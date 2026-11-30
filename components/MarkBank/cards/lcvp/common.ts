@@ -13749,30 +13749,12 @@ export const CARDS: SecCard[] = [
     paperFileid: "LC462CLPO00EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2016 Common Level — © State Examinations Commission.",
     id: "lcvp-2016-cl-b2a", topicId: "lcvp-link-modules-1-2", conceptId: "linked-stakeholder-contributions-benefits",
-    section: "B", questionRef: "2016 CL Section B Q2(a)",
+    section: "B", questionRef: "2016 CL Section B Q2(a)(i)",
     stem: "GLENOR COMMUNITY PROJECT Glenor is a small picturesque town of approximately two thousand inhabitants. It is located 80km from a large city and approximately 30km from three larger towns. Glenor’s Development Committee is a very active and progressive organisation and has been involved in community development for many years. All stakeholders work tirelessly on issues that matter to them. More recently, due to increased optimism in the local economy, the committee has tried to focus on more innovative ways to increase the town’s prosperity. Ratlow Forest Park is nearby, set in the scenic foot hills of Glenor and covers approximately 1,200 hectares. In recent years Glenor’s Development Committee has been busy developing this wonderful park which now includes 20km of looped walking trails of varying degrees of difficulty. A modern children’s playground and a picnic area are in close proximity to the park. The Cuan River stretches the full length of the park and is used for angling and offers the possibility of being used for water sports. The committee believes Glenor’s natural resources can be used to the area’s advantage. Glenor’s Development Committee has successfully completed a town improvement project including replacing old inefficient street lighting with new ornate poles incorporating high efficiency light bulbs. Also, new hanging baskets and large richly planted flower pots have been added to enhance the ambiance of the town. This improvement work has helped to transform the town in many ways resulting in it being a recent winner of a National Tidy Towns Award. The upsurge of general goodwill in recent years has resulted in considerable financial gains as is evident from the increased income generated from tourism. However, there is still scope to improve this further. Presently, members of the committee are developing a website and a smart phone app for the town. Both the website and app will contain all the information that a visitor may require about Glenor. These developments will be of huge benefit to visitors and residents alike. Glenor’s Development Committee plans to maximise the use of the area’s vast natural resources. Recently, a meeting of all interested stakeholders was held and from the discussions both a short and long-term project were identified. The ‘Glenor Active Challenge 2016’ was decided on as an achievable short-term project. This will be open to walkers and runners alike and will involve tracks ranging from easy to highly challenging, thus allowing for the full use of Rathlow Park. The committee can apply for grant aid which will provide funding to purchase necessary safety equipment and undertake marketing and promotional campaigns. Negotiations are still underway as to whether mobile catering should be allowed in the park during this event. Effective forward planning and consultation, with communities who have overseen similar projects, is fundamental. It is hoped that large numbers of people will be attracted to the town and, if successful, it is envisaged that it could become an annual event. Having spoken to groups in other regions experienced in community development, local residents and businesses, the committee realises that the future success of the area lies in the appropriate development of local amenities and natural resources. Consequently, after much enthusiastic debate a “Tree Top Adventure Walk” was agreed as a potential long-term project. This will involve doing a SWOT analysis, a feasibility study and long-term planning. All stakeholders will be involved in the planning and delivery of this new initiative. Both visitors and residents are looking forward to experiencing the rural environment in this new and innovative manner. The Development Committee realise that the future prosperity of the town is contingent on its ability to attract and manage investment while continuing to develop the town as a competitive tourist and recreational destination. List three stakeholders that could be involved in Glenor’s Development Committee.",
-    questionText: "Consider one of the stakeholders mentioned in Q1. (i) Outline what benefits he/she can bring to the committee. (ii) Give two benefits to this stakeholder of becoming involved with the committee.",
-    tariffModel: {"kind":"questionTotal","notation":"Original 2016 marking scheme allocation."}, totalMarks: 6,
+    questionText: "Consider one of the stakeholders mentioned in Q1. (i) Outline what benefits he/she can bring to the committee.",
+    tariffModel: {"kind":"fixed","notation":"Original 2016 scheme: part (i), 2 @ 1m."}, totalMarks: 2,
     rows: [
-    { id: "contributions", kind: "point", verbatim: "Type of support discussed specific to the stakeholder chosen.", marks: null, contextNote: "Numeric scoring held. One complete linked 6-mark task: (i) 2@1m; (ii) 2@2m (1+1). (If not linked; mark both and disallow the lower mark) The source does not name the comparison operands. Keep both subasks tied to the chosen stakeholder, all original models and the literal linkage clause; confidence review only pending authoritative clarification. No deduction rule is inferred." },
-    { id: "contribution-1", kind: "point", verbatim: "Skills/expertise", marks: null },
-    { id: "contribution-2", kind: "point", verbatim: "Donations/fundraising", marks: null },
-    { id: "contribution-3", kind: "point", verbatim: "Help with applying for grants", marks: null },
-    { id: "contribution-4", kind: "point", verbatim: "Training offered for others", marks: null },
-    { id: "contribution-5", kind: "point", verbatim: "Provide personnel/volunteers", marks: null },
-    { id: "contribution-6", kind: "point", verbatim: "Increases success/profitability of projects", marks: null },
-    { id: "contribution-7", kind: "point", verbatim: "Knowledge of the local area", marks: null },
-    { id: "contribution-8", kind: "point", verbatim: "Good contacts", marks: null },
-    { id: "benefits", kind: "point", verbatim: "(If not linked; mark both and disallow the lower mark)", marks: null },
-    { id: "benefit-1", kind: "point", verbatim: "Business improvement", marks: null },
-    { id: "benefit-2", kind: "point", verbatim: "Recognition of the contribution they have made/increase their profile/good for public image/they are seen as giving back to their local community/sense of achievement and pride in improving their community", marks: null },
-    { id: "benefit-3", kind: "point", verbatim: "Corporate Social Responsibility aspect", marks: null },
-    { id: "benefit-4", kind: "point", verbatim: "More informed on local issues", marks: null },
-    { id: "benefit-5", kind: "point", verbatim: "Get a say in the development of their own town", marks: null },
-    { id: "benefit-6", kind: "point", verbatim: "Good for networking – may meet people who would be able to help their own business", marks: null },
-    { id: "benefit-7", kind: "point", verbatim: "May help them develop new skills", marks: null },
-    { id: "benefit-8", kind: "point", verbatim: "Social aspect", marks: null },
-    { id: "benefit-9", kind: "point", verbatim: "Personal/ Use their involvement with the committee to improve their CV.", marks: null },
+    { id: "contributions", kind: "anyN", verbatim: "Type of support discussed specific to the stakeholder chosen.", marks: 2, contextNote: "The scheme gives marks for 2 distinct responses at 1 mark each (2 @ 1m). Keep the same chosen stakeholder for both parts. The original scheme also says: (If not linked; mark both and disallow the lower mark) Apply that printed instruction manually when assessing the original linked response. These practice cards record each part separately; no deduction across cards is calculated.", openList: true, group: {"claimMax":2,"perOption":1,"options":["Skills/expertise","Donations/fundraising","Help with applying for grants","Training offered for others","Provide personnel/volunteers","Increases success/profitability of projects","Knowledge of the local area","Good contacts"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -13878,13 +13860,12 @@ export const CARDS: SecCard[] = [
     paperFileid: "LC462CLPO00EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2016 Common Level — © State Examinations Commission.",
     id: "lcvp-2016-cl-b3b", topicId: "lcvp-link-modules-1-3", conceptId: "other-community-project-evaluation",
-    section: "B", questionRef: "2016 CL Section B Q3(b)",
+    section: "B", questionRef: "2016 CL Section B Q3(b) — Another project",
     stem: "GLENOR COMMUNITY PROJECT Glenor is a small picturesque town of approximately two thousand inhabitants. It is located 80km from a large city and approximately 30km from three larger towns. Glenor’s Development Committee is a very active and progressive organisation and has been involved in community development for many years. All stakeholders work tirelessly on issues that matter to them. More recently, due to increased optimism in the local economy, the committee has tried to focus on more innovative ways to increase the town’s prosperity. Ratlow Forest Park is nearby, set in the scenic foot hills of Glenor and covers approximately 1,200 hectares. In recent years Glenor’s Development Committee has been busy developing this wonderful park which now includes 20km of looped walking trails of varying degrees of difficulty. A modern children’s playground and a picnic area are in close proximity to the park. The Cuan River stretches the full length of the park and is used for angling and offers the possibility of being used for water sports. The committee believes Glenor’s natural resources can be used to the area’s advantage. Glenor’s Development Committee has successfully completed a town improvement project including replacing old inefficient street lighting with new ornate poles incorporating high efficiency light bulbs. Also, new hanging baskets and large richly planted flower pots have been added to enhance the ambiance of the town. This improvement work has helped to transform the town in many ways resulting in it being a recent winner of a National Tidy Towns Award. The upsurge of general goodwill in recent years has resulted in considerable financial gains as is evident from the increased income generated from tourism. However, there is still scope to improve this further. Presently, members of the committee are developing a website and a smart phone app for the town. Both the website and app will contain all the information that a visitor may require about Glenor. These developments will be of huge benefit to visitors and residents alike. Glenor’s Development Committee plans to maximise the use of the area’s vast natural resources. Recently, a meeting of all interested stakeholders was held and from the discussions both a short and long-term project were identified. The ‘Glenor Active Challenge 2016’ was decided on as an achievable short-term project. This will be open to walkers and runners alike and will involve tracks ranging from easy to highly challenging, thus allowing for the full use of Rathlow Park. The committee can apply for grant aid which will provide funding to purchase necessary safety equipment and undertake marketing and promotional campaigns. Negotiations are still underway as to whether mobile catering should be allowed in the park during this event. Effective forward planning and consultation, with communities who have overseen similar projects, is fundamental. It is hoped that large numbers of people will be attracted to the town and, if successful, it is envisaged that it could become an annual event. Having spoken to groups in other regions experienced in community development, local residents and businesses, the committee realises that the future success of the area lies in the appropriate development of local amenities and natural resources. Consequently, after much enthusiastic debate a “Tree Top Adventure Walk” was agreed as a potential long-term project. This will involve doing a SWOT analysis, a feasibility study and long-term planning. All stakeholders will be involved in the planning and delivery of this new initiative. Both visitors and residents are looking forward to experiencing the rural environment in this new and innovative manner. The Development Committee realise that the future prosperity of the town is contingent on its ability to attract and manage investment while continuing to develop the town as a competitive tourist and recreational destination.",
-    questionText: "Identify one other possible project that could be developed. How would you evaluate its short and long term success?",
-    tariffModel: {"kind":"fixed","notation":"Original 2016 marking scheme allocation."}, totalMarks: 6,
+    questionText: "Identify one other possible project that could be developed.",
+    tariffModel: {"kind":"fixed","notation":"Identify the project (1m) | 5 @ 1m"}, totalMarks: 1,
     rows: [
-    { id: "project", kind: "point", verbatim: "Identify the project", marks: 1 },
-    { id: "evaluation", kind: "anyN", verbatim: "Identify one other possible project that could be developed. How would you evaluate its short and long term success?", marks: 5, contextNote: "Identify one OTHER project (1m) and evaluate its short and long term success (5@1m). Retain both time horizons without an invented fixed split; all eleven original models remain.", openList: true, group: {"claimMax":5,"perOption":1,"options":["Employment created.","Financial viability.","Improvements to the area’s facilities.","Was there an increase in PR/profile for area.","Did the project attract other industry/create spin off business.","Was there a positive Environmental impact.","Is the Project sustainable into the future/still popular.","Ease of operation.","Wins awards.","Feedback from customers.","Did we achieve the aims and objectives."]} },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 1, contextNote: "Practice scope: Another project. One mark for identifying the project; no model project is printed. Printed directions: Identify the project (1m) | 5 @ 1m. Original criterion: Identify the project. ", permittedMarks: [0,1], unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -13970,6 +13951,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed","notation":"Original 2016 marking scheme allocation."}, totalMarks: 6,
     rows: [
     { id: "characteristics", kind: "criterion", verbatim: "Outline three characteristics of an entrepreneur.", marks: 6, contextNote: "Original 3@2m (1+1). List is not exhaustive. Preserve all eight models from both columns. Keep each response distinct and credit it only once. Complete original guidance: Risk-takers | Innovative | Hardworking | Future-focused | Motivated | Determined | Decisive | Self-confident", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"response-1","verbatim":"Response 1","marks":2,"permittedMarks":[0,1,2]},{"id":"response-2","verbatim":"Response 2","marks":2,"permittedMarks":[0,1,2]},{"id":"response-3","verbatim":"Response 3","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 0, contextNote: "Notice scope: the scheme names eight characteristics but prints no outlines of them. All eight names and the printed 3 @ 2 marks (1 + 1) criteria remain above. This notice adds no marks.", unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -14211,11 +14193,12 @@ export const CARDS: SecCard[] = [
     questionText: "Write out the evaluation you completed for your work experience/work shadowing placement.",
     tariffModel: {"kind":"questionTotal","notation":"Original 2016 marking scheme allocation."}, totalMarks: 9,
     rows: [
-    { id: "heading-1", kind: "point", verbatim: "Career Aspirations", marks: null, contextNote: "Numeric scoring held. Evaluation in light of ALL FIVE original headings. Printed total 9; literal allocation “4 @ 2m (0/2)” and “1 @ 1m”. Neither source assigns these values to particular headings or supplies a choose/best-four/ordered-response rule. Preserve the complete evaluation; confidence review only pending authoritative clarification. No positional or claim-order weights are inferred." },
+    { id: "heading-1", kind: "point", verbatim: "Career Aspirations", marks: null, contextNote: "Assess the complete evaluation against the printed total of 9 marks, considering all five headings. The scheme prints “4 @ 2m (0/2)” and “1 @ 1m” without identifying which heading receives each value. All five headings remain as guidance; their individual weights are not assigned." },
     { id: "heading-2", kind: "point", verbatim: "Future Studies", marks: null },
     { id: "heading-3", kind: "point", verbatim: "What has been learned can be applied to work in the: Home", marks: null },
     { id: "heading-4", kind: "point", verbatim: "School", marks: null },
     { id: "heading-5", kind: "point", verbatim: "Community", marks: null },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: null, contextNote: "The scheme prints assessment headings and marking directions but no completed response. The printed total and all marking directions above remain.", unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -14344,14 +14327,12 @@ export const CARDS: SecCard[] = [
     paperFileid: "LC462CLPO00EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2016 Common Level — © State Examinations Commission.",
     id: "lcvp-2016-cl-c4d", topicId: "lcvp-link-modules-0-1", conceptId: "interview-preparation-periods",
-    section: "C", questionRef: "2016 CL Section C Q4(d)",
+    section: "C", questionRef: "2016 CL Section C Q4(d) — Before interview",
     stem: "Choco Ltd needs to recruit an Accounts Manager. The following is a job advertisement for the position. ACCOUNTS MANAGER REQUIRED For a full-time position. The successful applicant should have three years post qualification experience in a similar position. They should be proficient in computers, be hardworking and have good interpersonal skills. Interested candidates should send their CV, covering letter and any references to the Personnel Manager before 06 June, 2016 Choco Ltd, Unit 2, Freeways Business Centre, Dublin 4. Tel: 01-082 1716 Email: chocopersonnel@eircom.net Choco Ltd is an equal opportunities employer.",
     questionText: "Discuss how the shortlisted applicants can prepare themselves before the interview, on the day of the interview and be prepared for the interview itself.",
-    tariffModel: {"kind":"fixed","notation":"Original 2016 marking scheme allocation."}, totalMarks: 9,
+    tariffModel: {"kind":"fixed","notation":"Before: (B) | On the day: (D) | During the interview: (I) | 3 @ 3m (2+1) | 2 points from each"}, totalMarks: 3,
     rows: [
-    { id: "period-1", kind: "anyN", verbatim: "Before", marks: 3, contextNote: "Original 3@3m (2+1), “2 points from each”. TWO distinct points under EACH required period; response slots 2 then 1, not fixed prices for named models. Retain every original example.", openList: true, group: {"claimMax":2,"perOption":2,"options":["Do your research on the company","Prepare a question you can ask at the end of the interview","Practise a mock interview/practise your answers/know your CV","Find out the exact location of the interview/transport","Prepare clothing/grooming","Review your CV/Application form"],"perOptionSteps":[2,1]} },
-    { id: "period-2", kind: "anyN", verbatim: "On the day", marks: 3, contextNote: "Original 3@3m (2+1), “2 points from each”. TWO distinct points under EACH required period; response slots 2 then 1, not fixed prices for named models. Retain every original example.", openList: true, group: {"claimMax":2,"perOption":2,"options":["Stay calm/eat","Dress appropriately","Be punctual/arrive early","Review your CV/prepare answers"],"perOptionSteps":[2,1]} },
-    { id: "period-3", kind: "anyN", verbatim: "During the interview", marks: 3, contextNote: "Original 3@3m (2+1), “2 points from each”. TWO distinct points under EACH required period; response slots 2 then 1, not fixed prices for named models. Retain every original example.", openList: true, group: {"claimMax":2,"perOption":2,"options":["Be honest","Answer questions asked as best you can/ simple short responses/Speak clearly and confidently","Be personable/courteous/pleasant to all you meet","Sit appropriately/shake hands/body language","If unsure of a question asked, ask for it to be repeated","Ask a question(s) at the end of the interview"],"perOptionSteps":[2,1]} },
+    { id: "period-1", kind: "anyN", verbatim: "Before", marks: 3, contextNote: "Practice scope: Before interview. Two distinct points from the Before pool: printed 2+1, total three. Two distinct points for this time period,3marks total through2then1response slots. Retain every original model; no fixed individual allocation to a named example.", openList: true, group: {"claimMax":2,"perOption":2,"options":["Do your research on the company","Prepare a question you can ask at the end of the interview","Practise a mock interview/practise your answers/know your CV","Find out the exact location of the interview/transport","Prepare clothing/grooming","Review your CV/Application form"],"perOptionSteps":[2,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -14505,13 +14486,12 @@ export const CARDS: SecCard[] = [
     paperFileid: "LC462CLPO00EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2016 Common Level — © State Examinations Commission.",
     id: "lcvp-2016-cl-c6a", topicId: "lcvp-link-modules-1-1", conceptId: "local-business-product-service",
-    section: "C", questionRef: "2016 CL Section C Q6(a)",
+    section: "C", questionRef: "2016 CL Section C Q6(a) — Business name",
     stem: "Consider a local business enterprise in your area.",
     questionText: "Name a business enterprise in your local area and give a brief outline of the product/service they provide.",
-    tariffModel: {"kind":"fixed","notation":"Original 2016 marking scheme allocation."}, totalMarks: 4,
+    tariffModel: {"kind":"fixed","notation":"Name: 1m | Outline: 2m + 1m"}, totalMarks: 1,
     rows: [
-    { id: "name", kind: "point", verbatim: "Name:", marks: 1 },
-    { id: "response-1", kind: "criterion", verbatim: "Outline:", marks: 3, contextNote: "Response 1 of 1. Name 1m, Outline 2m + 1m. Retain the same named local business and its product/service; no model enterprise or 1-of-2 component award is invented. Complete original guidance: Outline: 2m + 1m", permittedMarks: [0,1,2,3], parts: [{"id":"component-1","verbatim":"2m","marks":2,"permittedMarks":[0,2]},{"id":"component-2","verbatim":"1m","marks":1,"permittedMarks":[0,1]}] },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 1, contextNote: "Practice scope: Business name. Name: one mark. Printed directions: Name: 1m | Outline: 2m + 1m. Original criterion: Name:. ", permittedMarks: [0,1], unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -20214,6 +20194,176 @@ export const CARDS: SecCard[] = [
                 27
           ],
           "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LC462CLPO00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2016 Common Level — © State Examinations Commission.",
+    id: "lcvp-2016-cl-b2aii", topicId: "lcvp-link-modules-1-2", conceptId: "linked-stakeholder-benefits",
+    section: "B", questionRef: "2016 CL Section B Q2(a)(ii)",
+    stem: "GLENOR COMMUNITY PROJECT Glenor is a small picturesque town of approximately two thousand inhabitants. It is located 80km from a large city and approximately 30km from three larger towns. Glenor’s Development Committee is a very active and progressive organisation and has been involved in community development for many years. All stakeholders work tirelessly on issues that matter to them. More recently, due to increased optimism in the local economy, the committee has tried to focus on more innovative ways to increase the town’s prosperity. Ratlow Forest Park is nearby, set in the scenic foot hills of Glenor and covers approximately 1,200 hectares. In recent years Glenor’s Development Committee has been busy developing this wonderful park which now includes 20km of looped walking trails of varying degrees of difficulty. A modern children’s playground and a picnic area are in close proximity to the park. The Cuan River stretches the full length of the park and is used for angling and offers the possibility of being used for water sports. The committee believes Glenor’s natural resources can be used to the area’s advantage. Glenor’s Development Committee has successfully completed a town improvement project including replacing old inefficient street lighting with new ornate poles incorporating high efficiency light bulbs. Also, new hanging baskets and large richly planted flower pots have been added to enhance the ambiance of the town. This improvement work has helped to transform the town in many ways resulting in it being a recent winner of a National Tidy Towns Award. The upsurge of general goodwill in recent years has resulted in considerable financial gains as is evident from the increased income generated from tourism. However, there is still scope to improve this further. Presently, members of the committee are developing a website and a smart phone app for the town. Both the website and app will contain all the information that a visitor may require about Glenor. These developments will be of huge benefit to visitors and residents alike. Glenor’s Development Committee plans to maximise the use of the area’s vast natural resources. Recently, a meeting of all interested stakeholders was held and from the discussions both a short and long-term project were identified. The ‘Glenor Active Challenge 2016’ was decided on as an achievable short-term project. This will be open to walkers and runners alike and will involve tracks ranging from easy to highly challenging, thus allowing for the full use of Rathlow Park. The committee can apply for grant aid which will provide funding to purchase necessary safety equipment and undertake marketing and promotional campaigns. Negotiations are still underway as to whether mobile catering should be allowed in the park during this event. Effective forward planning and consultation, with communities who have overseen similar projects, is fundamental. It is hoped that large numbers of people will be attracted to the town and, if successful, it is envisaged that it could become an annual event. Having spoken to groups in other regions experienced in community development, local residents and businesses, the committee realises that the future success of the area lies in the appropriate development of local amenities and natural resources. Consequently, after much enthusiastic debate a “Tree Top Adventure Walk” was agreed as a potential long-term project. This will involve doing a SWOT analysis, a feasibility study and long-term planning. All stakeholders will be involved in the planning and delivery of this new initiative. Both visitors and residents are looking forward to experiencing the rural environment in this new and innovative manner. The Development Committee realise that the future prosperity of the town is contingent on its ability to attract and manage investment while continuing to develop the town as a competitive tourist and recreational destination. List three stakeholders that could be involved in Glenor’s Development Committee.",
+    questionText: "Consider one of the stakeholders mentioned in Q1. (ii) Give two benefits to this stakeholder of becoming involved with the committee.",
+    tariffModel: {"kind":"fixed","notation":"Original 2016 scheme: part (ii), 2 @ 2m (1 + 1)."}, totalMarks: 4,
+    rows: [
+    { id: "benefits", kind: "criterion", verbatim: "Give two benefits to this stakeholder of becoming involved with the committee.", marks: 4, contextNote: "The scheme gives marks for 2 distinct benefits at 2 marks each, in printed 1 + 1 components (2 @ 2m). Keep the same chosen stakeholder for both parts. The original scheme also says: (If not linked; mark both and disallow the lower mark) Apply that printed instruction manually when assessing the original linked response. These practice cards record each part separately; no deduction across cards is calculated. Keep each response distinct and credit it only once. Complete original guidance: Business improvement | Recognition of the contribution they have made/increase their profile/good for public image/they are seen as giving back to their local community/sense of achievement and pride in improving their community | Corporate Social Responsibility aspect | More informed on local issues | Get a say in the development of their own town | Good for networking – may meet people who would be able to help their own business | May help them develop new skills | Social aspect | Personal/ Use their involvement with the committee to improve their CV.", permittedMarks: [0,1,2,3,4], parts: [{"id":"response-1","verbatim":"Response 1","marks":2,"permittedMarks":[0,1,2]},{"id":"response-2","verbatim":"Response 2","marks":2,"permittedMarks":[0,1,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "OFFICIAL SOURCE",
+          "title": "Glenor Community Project — complete case study",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "OFFICIAL SOURCE",
+                "title": "Original question",
+                "pages": [
+                      10,
+                      11
+                ],
+                "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
+                "presentationNote": "Read the complete original source and question in context."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LC462CLPO00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2016 Common Level — © State Examinations Commission.",
+    id: "lcvp-2016-cl-b3b-2", topicId: "lcvp-link-modules-1-3", conceptId: "other-community-project-evaluation-r7-part-2",
+    section: "B", questionRef: "2016 CL Section B Q3(b) — Short and long term evaluation",
+    stem: "GLENOR COMMUNITY PROJECT Glenor is a small picturesque town of approximately two thousand inhabitants. It is located 80km from a large city and approximately 30km from three larger towns. Glenor’s Development Committee is a very active and progressive organisation and has been involved in community development for many years. All stakeholders work tirelessly on issues that matter to them. More recently, due to increased optimism in the local economy, the committee has tried to focus on more innovative ways to increase the town’s prosperity. Ratlow Forest Park is nearby, set in the scenic foot hills of Glenor and covers approximately 1,200 hectares. In recent years Glenor’s Development Committee has been busy developing this wonderful park which now includes 20km of looped walking trails of varying degrees of difficulty. A modern children’s playground and a picnic area are in close proximity to the park. The Cuan River stretches the full length of the park and is used for angling and offers the possibility of being used for water sports. The committee believes Glenor’s natural resources can be used to the area’s advantage. Glenor’s Development Committee has successfully completed a town improvement project including replacing old inefficient street lighting with new ornate poles incorporating high efficiency light bulbs. Also, new hanging baskets and large richly planted flower pots have been added to enhance the ambiance of the town. This improvement work has helped to transform the town in many ways resulting in it being a recent winner of a National Tidy Towns Award. The upsurge of general goodwill in recent years has resulted in considerable financial gains as is evident from the increased income generated from tourism. However, there is still scope to improve this further. Presently, members of the committee are developing a website and a smart phone app for the town. Both the website and app will contain all the information that a visitor may require about Glenor. These developments will be of huge benefit to visitors and residents alike. Glenor’s Development Committee plans to maximise the use of the area’s vast natural resources. Recently, a meeting of all interested stakeholders was held and from the discussions both a short and long-term project were identified. The ‘Glenor Active Challenge 2016’ was decided on as an achievable short-term project. This will be open to walkers and runners alike and will involve tracks ranging from easy to highly challenging, thus allowing for the full use of Rathlow Park. The committee can apply for grant aid which will provide funding to purchase necessary safety equipment and undertake marketing and promotional campaigns. Negotiations are still underway as to whether mobile catering should be allowed in the park during this event. Effective forward planning and consultation, with communities who have overseen similar projects, is fundamental. It is hoped that large numbers of people will be attracted to the town and, if successful, it is envisaged that it could become an annual event. Having spoken to groups in other regions experienced in community development, local residents and businesses, the committee realises that the future success of the area lies in the appropriate development of local amenities and natural resources. Consequently, after much enthusiastic debate a “Tree Top Adventure Walk” was agreed as a potential long-term project. This will involve doing a SWOT analysis, a feasibility study and long-term planning. All stakeholders will be involved in the planning and delivery of this new initiative. Both visitors and residents are looking forward to experiencing the rural environment in this new and innovative manner. The Development Committee realise that the future prosperity of the town is contingent on its ability to attract and manage investment while continuing to develop the town as a competitive tourist and recreational destination.\n\nIdentify one other possible project that could be developed. How would you evaluate its short and long term success?",
+    questionText: "How would you evaluate its short and long term success?",
+    tariffModel: {"kind":"fixed","notation":"Identify the project (1m) | 5 @ 1m"}, totalMarks: 5,
+    rows: [
+    { id: "evaluation", kind: "anyN", verbatim: "Identify one other possible project that could be developed. How would you evaluate its short and long term success?", marks: 5, contextNote: "Practice scope: Short and long term evaluation. Five evaluation points at one mark each. Identify one OTHER project (1m) and evaluate its short and long term success (5@1m). Retain both time horizons without an invented fixed split; all eleven original models remain.", openList: true, group: {"claimMax":5,"perOption":1,"options":["Employment created.","Financial viability.","Improvements to the area’s facilities.","Was there an increase in PR/profile for area.","Did the project attract other industry/create spin off business.","Was there a positive Environmental impact.","Is the Project sustainable into the future/still popular.","Ease of operation.","Wins awards.","Feedback from customers.","Did we achieve the aims and objectives."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "OFFICIAL SOURCE",
+          "title": "Glenor Community Project — complete case study",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "OFFICIAL SOURCE",
+                "title": "Original question",
+                "pages": [
+                      11,
+                      12
+                ],
+                "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
+                "presentationNote": "Read the complete original source and question in context."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LC462CLPO00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2016 Common Level — © State Examinations Commission.",
+    id: "lcvp-2016-cl-c4d-2", topicId: "lcvp-link-modules-0-1", conceptId: "interview-preparation-periods-r7-part-2",
+    section: "C", questionRef: "2016 CL Section C Q4(d) — On the day",
+    stem: "Choco Ltd needs to recruit an Accounts Manager. The following is a job advertisement for the position. ACCOUNTS MANAGER REQUIRED For a full-time position. The successful applicant should have three years post qualification experience in a similar position. They should be proficient in computers, be hardworking and have good interpersonal skills. Interested candidates should send their CV, covering letter and any references to the Personnel Manager before 06 June, 2016 Choco Ltd, Unit 2, Freeways Business Centre, Dublin 4. Tel: 01-082 1716 Email: chocopersonnel@eircom.net Choco Ltd is an equal opportunities employer.\n\nDiscuss how the shortlisted applicants can prepare themselves before the interview, on the day of the interview and be prepared for the interview itself.",
+    questionText: "Discuss how the shortlisted applicants can prepare themselves before the interview, on the day of the interview and be prepared for the interview itself.",
+    tariffModel: {"kind":"fixed","notation":"Before: (B) | On the day: (D) | During the interview: (I) | 3 @ 3m (2+1) | 2 points from each"}, totalMarks: 3,
+    rows: [
+    { id: "period-2", kind: "anyN", verbatim: "On the day", marks: 3, contextNote: "Practice scope: On the day. Two distinct points from the On the day pool: printed 2+1, total three. Two distinct points for this time period,3marks total through2then1response slots. Retain every original model; no fixed individual allocation to a named example.", openList: true, group: {"claimMax":2,"perOption":2,"options":["Stay calm/eat","Dress appropriately","Be punctual/arrive early","Review your CV/prepare answers"],"perOptionSteps":[2,1]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "OFFICIAL SOURCE",
+          "title": "Choco Ltd — complete original advertisement",
+          "pages": [
+                23
+          ],
+          "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context. The four underlined terms are interpersonal skills, covering letter, references and Personnel Manager."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "OFFICIAL SOURCE",
+                "title": "Original question",
+                "pages": [
+                      25
+                ],
+                "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
+                "presentationNote": "Read the complete original source and question in context."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LC462CLPO00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2016 Common Level — © State Examinations Commission.",
+    id: "lcvp-2016-cl-c4d-3", topicId: "lcvp-link-modules-0-1", conceptId: "interview-preparation-periods-r7-part-3",
+    section: "C", questionRef: "2016 CL Section C Q4(d) — During interview",
+    stem: "Choco Ltd needs to recruit an Accounts Manager. The following is a job advertisement for the position. ACCOUNTS MANAGER REQUIRED For a full-time position. The successful applicant should have three years post qualification experience in a similar position. They should be proficient in computers, be hardworking and have good interpersonal skills. Interested candidates should send their CV, covering letter and any references to the Personnel Manager before 06 June, 2016 Choco Ltd, Unit 2, Freeways Business Centre, Dublin 4. Tel: 01-082 1716 Email: chocopersonnel@eircom.net Choco Ltd is an equal opportunities employer.\n\nDiscuss how the shortlisted applicants can prepare themselves before the interview, on the day of the interview and be prepared for the interview itself.",
+    questionText: "Discuss how the shortlisted applicants can prepare themselves before the interview, on the day of the interview and be prepared for the interview itself.",
+    tariffModel: {"kind":"fixed","notation":"Before: (B) | On the day: (D) | During the interview: (I) | 3 @ 3m (2+1) | 2 points from each"}, totalMarks: 3,
+    rows: [
+    { id: "period-3", kind: "anyN", verbatim: "During the interview", marks: 3, contextNote: "Practice scope: During interview. Two distinct points from the During the interview pool: printed 2+1, total three. Two distinct points for this time period,3marks total through2then1response slots. Retain every original model; no fixed individual allocation to a named example.", openList: true, group: {"claimMax":2,"perOption":2,"options":["Be honest","Answer questions asked as best you can/ simple short responses/Speak clearly and confidently","Be personable/courteous/pleasant to all you meet","Sit appropriately/shake hands/body language","If unsure of a question asked, ask for it to be repeated","Ask a question(s) at the end of the interview"],"perOptionSteps":[2,1]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "OFFICIAL SOURCE",
+          "title": "Choco Ltd — complete original advertisement",
+          "pages": [
+                23
+          ],
+          "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context. The four underlined terms are interpersonal skills, covering letter, references and Personnel Manager."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "OFFICIAL SOURCE",
+                "title": "Original question",
+                "pages": [
+                      25
+                ],
+                "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
+                "presentationNote": "Read the complete original source and question in context."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LC462CLPO00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2016 Common Level — © State Examinations Commission.",
+    id: "lcvp-2016-cl-c6a-2", topicId: "lcvp-link-modules-1-1", conceptId: "local-business-product-service-r7-part-2",
+    section: "C", questionRef: "2016 CL Section C Q6(a) — Product or service",
+    stem: "Consider a local business enterprise in your area.\n\nName a business enterprise in your local area and give a brief outline of the product/service they provide.",
+    questionText: "Name a business enterprise in your local area and give a brief outline of the product/service they provide.",
+    tariffModel: {"kind":"fixed","notation":"Name: 1m | Outline: 2m + 1m"}, totalMarks: 3,
+    rows: [
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 3, contextNote: "Practice scope: Product or service. Outline: printed 2m + 1m, total three. Printed directions: Name: 1m | Outline: 2m + 1m. Original criterion: Outline:. Response 1 of 1. Name 1m, Outline 2m + 1m. Retain the same named local business and its product/service; no model enterprise or 1-of-2 component award is invented. Complete original guidance: Outline: 2m + 1m", permittedMarks: [0,1,2,3], parts: [{"id":"component-1","verbatim":"2m","marks":2,"permittedMarks":[0,2]},{"id":"component-2","verbatim":"1m","marks":1,"permittedMarks":[0,1]}], unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+                29
+          ],
+          "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
           "presentationNote": "Read the complete original source and question in context."
     },
   } as SecCard,

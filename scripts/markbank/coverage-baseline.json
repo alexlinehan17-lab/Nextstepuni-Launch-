@@ -513,8 +513,8 @@
     "refsHash": "08d5e39f5136dbc3"
   },
   "lcvp": {
-    "cards": 667,
-    "contentHash": "9e0f0cb98969d43c",
+    "cards": 672,
+    "contentHash": "e5480ce1c79a787c",
     "coveragePct": 80.5,
     "covered": 660,
     "excluded": 0,
@@ -525,7 +525,7 @@
       "count": 25,
       "hash": "aec10355e05833e6"
     },
-    "refsHash": "c6a398c9b3a997a1"
+    "refsHash": "8abeb78c381cf02d"
   },
   "lithuanian": {
     "cards": 775,

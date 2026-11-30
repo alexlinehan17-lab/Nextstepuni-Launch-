@@ -9,6 +9,9 @@ check=json.loads((folder/'latest-check.json').read_text());head=git('rev-parse',
 assert check['base']==head and check['year']==year
 assert check['coveredAsks']==check['sourceAsks']=={2015:47,2016:44}[year] and check['sourceAskOpen']==0
 assert check['allExistingIdsConceptsPreserved'] and check['approvedGroupTotalMarksPreserved'] and check['otherSubjectFilesByteIdentical']
+if year==2016:
+    screen=json.loads((folder/'latest-screen.json').read_text())
+    assert all(r['exitCode']==0 for r in screen['results'])
 patch=json.loads((folder/'patch.json').read_text());changes={c['id']:c for c in patch['after']}
 before=json.loads(git('show',head+':scripts/markbank/authored/lcvp.json'))
 after=json.loads((root/'scripts/markbank/authored/lcvp.json').read_text());by={c['id']:c for c in after}
@@ -28,6 +31,7 @@ paths=['components/MarkBank/cards/lcvp/common.ts','components/MarkBank/cards/siz
     'data/atlasModel/lcvp.json','scripts/atlas-model/filings/lcvp.json','scripts/markbank/authored/lcvp.json','scripts/markbank/coverage-baseline.json',
     'test/fixtures/atlasModelKnownMisses.json','test/fixtures/lcvpApprovedAdded.ts','test/markBankCardPreservation.test.ts',
     'test/markBankLcvpApprovedReviewed.test.ts',f'test/markBankLcvp{year}.test.ts','scripts/markbank/authoring/reviews/lcvp-batch3-20261130']
+if year==2016:paths.append('test/lcvp2016ConfidenceIntegration.test.tsx')
 changed=set(git('diff','--name-only').splitlines());unexpected={n for n in changed if not any(n==p or n.startswith(p+'/') for p in paths)}
 assert not unexpected,unexpected
 subprocess.run(['git','add',*paths],check=True)
