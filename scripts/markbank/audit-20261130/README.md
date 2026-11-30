@@ -78,3 +78,5 @@ For the Physics follow-up, mount the source aliases recorded by `phys_review_201
 Never update preservation baselines simply to make a failing check pass. Keep the branch for coordinator review; do not merge or deploy it automatically.
 
 Full Accounting reconciliation also passed 20,820 checks over 70 editions and 1,442 tasks. A fresh full Agricultural Science census could not be reproduced from the mounted partial corpus (1,039 of the original 2,927 asks); its original coverage/denominator was preserved, and the unchanged runtime IDs/references were checked separately. This does not establish a newly missing production card.
+
+The first representative check in the agreed frame is recorded in `design-review.md`: the isolated design/audit merge retains Claude’s frame, with Physics laptop/phone claims, Accounting phone source/manual marks, and Maths dark-laptop original print inspected. The combined checkout passed 273 audit/preservation/curriculum/deck tests, 68 shared/Accounting/source-reader tests and test type checking. Remaining cards, device/theme combinations and full-app review stay open; neither main nor design/screens was changed.

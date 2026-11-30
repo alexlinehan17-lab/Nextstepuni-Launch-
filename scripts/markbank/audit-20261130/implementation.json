@@ -243,5 +243,16 @@
     "phys-2013-ol-q3-ii"
   ],
   "sourceFollowup": "source-followup.json",
-  "progressPage": "https://mark-bank-fix-progress.nextstepuniinfo.chatgpt.site"
+  "progressPage": "https://mark-bank-fix-progress.nextstepuniinfo.chatgpt.site",
+  "designIntegrationReview": {
+    "record": "design-review.md",
+    "resolutionPatch": "design-integration.patch",
+    "designBase": "c975e6b7",
+    "auditBase": "692cdb1b8d611ae3b7b156566e3049efc3182950",
+    "localReviewCommit": "16bd6efdd10ccb576c89c7cb600b94bf5bca0edb",
+    "status": "representative_checks_passed_full_review_open",
+    "testFiles": 8,
+    "testsPassed": 341,
+    "testTypecheck": "passed"
+  }
 }
