@@ -57,11 +57,14 @@ def main():
                 members = [a for a in asks if a.get("sharedMarkingGroup") == group_id]
                 assert len(members) >= 2
                 assert {a["address"] for a in members} == set(shared["addresses"])
-                assert all(a["marks"] is None for a in members)
+                assert any(a["marks"] is None for a in members)
                 assert all((a["topic"], a["question"]) == (shared["topic"], shared["question"]) for a in members)
+                allocated = sum(a["marks"] for a in members if a["marks"] is not None)
+                assert allocated <= shared["totalMarks"]
                 if "unassignedPointMarks" in shared:
-                    assert sum(shared["unassignedPointMarks"]) == shared["totalMarks"]
+                    assert allocated + sum(shared["unassignedPointMarks"]) == shared["totalMarks"]
             assert all(a.get("sharedMarkingGroup") in shared_groups for a in asks if a["marks"] is None)
+            assert all(a["sharedMarkingGroup"] in shared_groups for a in asks if "sharedMarkingGroup" in a)
             checked = set()
             for check in ledger["markTotalChecks"]:
                 group = (check["topic"], check["question"])
@@ -69,8 +72,11 @@ def main():
                 checked.add(group)
                 group_asks = [ask for ask in asks if (ask["topic"], ask["question"]) == group]
                 assert group_asks
-                assigned = sum(a["marks"] for a in group_asks if a["marks"] is not None)
-                shared_ids = {a["sharedMarkingGroup"] for a in group_asks if a["marks"] is None}
+                # A source block can give marks for some requests and none for
+                # another. Count its printed total once, never invent zero or
+                # per-request marks for the unallocated response.
+                assigned = sum(a["marks"] for a in group_asks if "sharedMarkingGroup" not in a)
+                shared_ids = {a["sharedMarkingGroup"] for a in group_asks if "sharedMarkingGroup" in a}
                 shared_total = sum(shared_groups[group_id]["totalMarks"] for group_id in shared_ids)
                 assert assigned + shared_total == check["expectedMarks"]
             assert checked == {(ask["topic"], ask["question"]) for ask in asks}

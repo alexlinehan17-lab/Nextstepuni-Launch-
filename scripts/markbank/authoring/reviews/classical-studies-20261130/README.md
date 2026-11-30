@@ -130,4 +130,12 @@ At that checkpoint: **453 asks from nine of 33 available papers**, zero new card
 
 The source’s Pharsalus components total nineteen beside twenty, and its music answer gives 10+10 followed by ten while the paper prints twenty. Both conflicts are retained. The scheme references an appendix which is absent from the provided PDF. Source page renders and full text are pushed; no card or shared reader changes.
 
-Current measurement: **568 asks from ten of 33 available papers**, **zero new cards**, **23 unread**. All thirty complete-reading source PDF hashes, source addresses, count differences and question totals pass. All 99 listed source PDFs are local. Next: 2021 Higher, then Ordinary and the remaining papers before authoring. Current archive verification, independent second review and Russian/LCVP release/shared repairs remain.
+At that checkpoint: **568 asks from ten of 33 available papers**, zero new cards, 23 unread. All thirty complete-reading source PDF hashes, source addresses, count differences and question totals passed.
+
+## 2021 Higher source reading
+
+`2021-hl/` records 100 independently counted asks across 86 printed parts. All parts match the reader’s marks and pages; nine response boundaries add fourteen asks. The Oedipus/Tiresias and two-work response groups retain unequal point values without allocating them to named targets. The vase activity has an answer but no allocated mark after the two five-mark names; it remains in the count. Independent boundary review is still required.
+
+Five printed paper/scheme mark conflicts are retained: T1(i)(a)/(b), T4(ii)(b)/(c), T4(iii)(b). The actual appendix and all illustration pages are inspected. The review-only helper checks a source block with some assigned and some unassigned requests without inventing a zero or adding to its printed total. All earlier ledgers and application/shared-reader bytes remain unchanged.
+
+Current measurement: **668 asks from eleven of 33 available papers**, **zero new cards**, **22 unread**. All 33 source PDF hashes, source addresses, count differences and question-total checks pass. All 99 listed source PDFs remain local. Next: 2021 Ordinary, then remaining papers before authoring. Independent second review, current archive verification and Russian/LCVP release/shared repairs remain.
