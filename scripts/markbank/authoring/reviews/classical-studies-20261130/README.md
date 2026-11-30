@@ -236,3 +236,24 @@ Current measurement: **1,270 asks from seventeen of 33 available papers**, **zer
 new cards**, **16 unread**. All 51 complete-reading source PDF hashes and question
 totals pass. All sixteen earlier ledgers and application/shared-reader bytes are
 unchanged. Next: 2017 Higher, then the remaining source readings before authoring.
+
+## 2017 Higher source reading
+
+`2017-hl/` records 105 first-reader asks across 89 printed parts. All marks and
+paper pages match the unchanged reader. Twelve response boundaries add sixteen
+asks. Explicit unequal allocations are preserved; the two men's behaviour,
+three metope roles and two emperors' characters retain shared totals with no
+invented allocation. Whole comparisons and holistic responses stay intact,
+including the choice of one epic to compare with the Táin. Independent boundary
+and mapping review remains.
+
+The vase's scheme identity/use and the plan's g/h label mapping are flagged
+against the actual photographs without silently correcting the source. The
+Horace rubric mislabel and 8/4/8 point order are preserved. Seven reader rows
+absorb footers; the later painting parts require context from the first part.
+All source texts, before-reader hashes and selected evidence images are saved.
+
+Current measurement: **1,375 asks from eighteen of 33 available papers**, **zero
+new cards**, **15 unread**. All 54 complete-reading source PDF hashes and question
+totals pass. All seventeen earlier ledgers and application/shared-reader bytes
+are unchanged. Next: 2017 Ordinary, then remaining readings before authoring.

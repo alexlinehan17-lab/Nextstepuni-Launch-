@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T17:22:41.312421+00:00",
+  "updatedAt": "2026-11-30T17:35:11.490960+00:00",
   "goalStatus": "Work resumed by Alex; goal controller still reports blocked and must not be claimed active without confirmation.",
   "subject": {
     "branch": "codex/classical-studies-20261130",
@@ -148,6 +148,15 @@
         "level": "ol",
         "asks": 108,
         "record": "2018-ol/reading.json",
+        "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push.",
+        "head": "948b1bc2aa84bbaba75664dc9d9f4517ec056a3c",
+        "pushed": true
+      },
+      {
+        "year": 2017,
+        "level": "hl",
+        "asks": 105,
+        "record": "2017-hl/reading.json",
         "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push."
       }
     ],
@@ -159,13 +168,13 @@
     "questionPapersLocal": 33,
     "schemesLocal": 33,
     "missingIllustrations": 0,
-    "next": "Read/count 2017 Higher, then remaining available papers before authoring. Seventeen readings / 1270 asks, 16 unread. Independent boundary/source review and current archive verification remain. Logged-in Studyclix and Paper Trail sources are available for gaps.",
-    "head": "118cf5c8e9ea9f4ef601ec310698c637a8f4d811",
-    "asksCountedSoFar": 1270,
+    "next": "Read/count 2017 Ordinary, then remaining available papers before authoring. Eighteen readings / 1375 asks, 15 unread. Independent boundary/source review and current archive verification remain. Logged-in Studyclix and Paper Trail sources are available for gaps.",
+    "head": "948b1bc2aa84bbaba75664dc9d9f4517ec056a3c",
+    "asksCountedSoFar": 1375,
     "pr": 460,
     "prUrl": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/460",
-    "prHeadAtRecord": "118cf5c8e9ea9f4ef601ec310698c637a8f4d811",
-    "papersStillUnread": 16,
+    "prHeadAtRecord": "948b1bc2aa84bbaba75664dc9d9f4517ec056a3c",
+    "papersStillUnread": 15,
     "hostedSourceRecovery": "hosted-source-recovery.json"
   },
   "applicationDataChanged": false,
