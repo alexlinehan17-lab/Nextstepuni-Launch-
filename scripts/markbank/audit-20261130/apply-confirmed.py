@@ -29,6 +29,13 @@ def deck(subject):
 def card(subject, cid):
     return next(c for c in deck(subject) if c['id'] == cid)
 
+# Re-running against a later branch must not overwrite a newer source review.
+for cid, check in json.loads((Path(__file__).parent / 'authored-input-hashes.json').read_text()).items():
+    current = card(check['subject'], cid)
+    digest = hashlib.sha256(json.dumps(current, ensure_ascii=False, sort_keys=True, separators=(',', ':')).encode()).hexdigest()
+    if digest not in (check['before'], check['after']):
+        raise ValueError(f'{cid}: authored content changed; reconcile it before applying this dated audit')
+
 for case in assets:
     if case['subject'] in ['accounting', 'maths']:
         continue  # Accounting importer repaired separately; Maths uses existing reviewed pages.

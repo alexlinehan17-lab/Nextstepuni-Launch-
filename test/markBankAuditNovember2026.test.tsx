@@ -58,6 +58,13 @@ describe('source-confirmed audit repairs', () => {
     expect(card.totalMarks).toBe(6);
   });
 
+  it('uses the printed source’s own file even when no parent paper is bound', async () => {
+    const card = find(chemistry, 'chem-2023-hl-q2-b-iii');
+    show({ ...card, paperFileid: null });
+    expect(await screen.findByTestId('official-pdf')).toHaveTextContent('3');
+    expect(screen.queryByTestId('mark-bank-question-text')).toBeNull();
+  });
+
   it('cannot award six marks for two reasons without a position', () => {
     const card = find(agriculture, 'agsci-2026-hl-q16av');
     for (const variant of card.answerVariants!) {

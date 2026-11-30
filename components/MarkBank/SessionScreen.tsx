@@ -2966,7 +2966,8 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
   const figure = 'figure' in assessmentCard ? assessmentCard.figure : undefined;
   const questionFigure = 'questionFigure' in assessmentCard ? assessmentCard.questionFigure : undefined;
   const sourceMaterial = assessmentCard.sourceMaterial;
-  const printedSource = (!questionFigure || questionFigure.includesPrompt === false) && sourceMaterial?.kind === 'source-question'
+  const printedPaperFileid = sourceMaterial?.sourceFileid ?? assessmentCard.paperFileid;
+  const printedSource = printedPaperFileid && (!questionFigure || questionFigure.includesPrompt === false) && sourceMaterial?.kind === 'source-question'
     && (assessmentCard.subjectId === 'maths' || sourceMaterial.displayInline) ? sourceMaterial : undefined;
   const printedQuestionReplacesText = Boolean((questionFigure && questionFigure.includesPrompt !== false) || printedSource);
   const sourceMaterials = [
@@ -3263,10 +3264,10 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
               Practise: {assessmentCard.practiceFocus || `${assessmentCard.questionRef} only. The printed page may include other parts for context.`}
             </p>}
 
-            {printedSource && assessmentCard.paperFileid && <SourceMaterialReader
+            {printedSource && printedPaperFileid && <SourceMaterialReader
               key={assessmentCard.id} source={printedSource} subjectId={assessmentCard.subjectId}
               questionRef={assessmentCard.questionRef} year={assessmentCard.year}
-              paperFileid={assessmentCard.paperFileid} embedded
+              paperFileid={printedPaperFileid} embedded
             />}
 
             {questionFigure && (
