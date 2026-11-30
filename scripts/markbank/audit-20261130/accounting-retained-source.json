@@ -408,6 +408,833 @@
       "observation": "Restore both controllable and uncontrollable cost definitions, with the sales-commission and local-authority-rates examples, under the single six-mark allocation.",
       "totalMarks": 6,
       "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2013-hl-q2(d)(ii)",
+      "source": "paper-trail-corpus/markingschemes/2013/LC032ALP000EV.pdf",
+      "sourceSha256": "a3fc188d93315325481bf4da936a6bfa9f467a831d75163c74651c161de0e2bd",
+      "paperSource": "paper-trail-corpus/exampapers/2013/LC032ALP000EV.pdf",
+      "paperSha256": "892888553db7c080a6eb913b66918d3dfc656c2426bea01b352816073e544fcd",
+      "paperPages": [
+        3
+      ],
+      "reviewedPages": [
+        7
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore both straight-line and reducing-balance explanations, including the asset examples and final matching-concept sentence. One four-mark allocation prices the complete response.",
+      "totalMarks": 4,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2013-hl-q4(c)(i)",
+      "source": "paper-trail-corpus/markingschemes/2013/LC032ALP000EV.pdf",
+      "sourceSha256": "a3fc188d93315325481bf4da936a6bfa9f467a831d75163c74651c161de0e2bd",
+      "paperSource": "paper-trail-corpus/exampapers/2013/LC032ALP000EV.pdf",
+      "paperSha256": "892888553db7c080a6eb913b66918d3dfc656c2426bea01b352816073e544fcd",
+      "paperPages": [
+        5
+      ],
+      "reviewedPages": [
+        10
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete special-purpose account explanation through transfer of its profit/loss to the income and expenditure account. Stop before the separate seven-mark levy task.",
+      "totalMarks": 3,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2013-hl-q4(c)(ii)",
+      "source": "paper-trail-corpus/markingschemes/2013/LC032ALP000EV.pdf",
+      "sourceSha256": "a3fc188d93315325481bf4da936a6bfa9f467a831d75163c74651c161de0e2bd",
+      "paperSource": "paper-trail-corpus/exampapers/2013/LC032ALP000EV.pdf",
+      "paperSha256": "892888553db7c080a6eb913b66918d3dfc656c2426bea01b352816073e544fcd",
+      "paperPages": [
+        5
+      ],
+      "reviewedPages": [
+        10
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "The existing answer is only (ii). Restore the full levy/funding table and all arguments through increased advertising income; stop before Workings. One seven-mark allocation prices the complete response. This extra heading-only defect was found alongside the frozen boundary candidate.",
+      "totalMarks": 7,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2013-hl-q5(c)",
+      "source": "paper-trail-corpus/markingschemes/2013/LC032ALP000EV.pdf",
+      "sourceSha256": "a3fc188d93315325481bf4da936a6bfa9f467a831d75163c74651c161de0e2bd",
+      "paperSource": "paper-trail-corpus/exampapers/2013/LC032ALP000EV.pdf",
+      "paperSha256": "892888553db7c080a6eb913b66918d3dfc656c2426bea01b352816073e544fcd",
+      "paperPages": [
+        6
+      ],
+      "reviewedPages": [
+        13
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete AB Foods and XY Traders comparison plus the final advice to purchase XY Traders. The entire task is ten marks without printed paragraph subprices.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2013-hl-q6(b)(ii)-audit",
+      "source": "paper-trail-corpus/markingschemes/2013/LC032ALP000EV.pdf",
+      "sourceSha256": "a3fc188d93315325481bf4da936a6bfa9f467a831d75163c74651c161de0e2bd",
+      "paperSource": "paper-trail-corpus/exampapers/2013/LC032ALP000EV.pdf",
+      "paperSha256": "892888553db7c080a6eb913b66918d3dfc656c2426bea01b352816073e544fcd",
+      "paperPages": [
+        7
+      ],
+      "reviewedPages": [
+        16
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the full audit definition and the Companies Acts certification sentence. Stop before the separately priced qualified-report explanation.",
+      "totalMarks": 4,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2013-hl-q6(b)(ii)-qualified-report",
+      "source": "paper-trail-corpus/markingschemes/2013/LC032ALP000EV.pdf",
+      "sourceSha256": "a3fc188d93315325481bf4da936a6bfa9f467a831d75163c74651c161de0e2bd",
+      "paperSource": "paper-trail-corpus/exampapers/2013/LC032ALP000EV.pdf",
+      "paperSha256": "892888553db7c080a6eb913b66918d3dfc656c2426bea01b352816073e544fcd",
+      "paperPages": [
+        7
+      ],
+      "reviewedPages": [
+        16
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all five qualification conditions and the final sentence that the report states which elements are unsatisfactory. The source gives seven marks to the whole explanation.",
+      "totalMarks": 7,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2013-hl-q7(c)",
+      "source": "paper-trail-corpus/markingschemes/2013/LC032ALP000EV.pdf",
+      "sourceSha256": "a3fc188d93315325481bf4da936a6bfa9f467a831d75163c74651c161de0e2bd",
+      "paperSource": "paper-trail-corpus/exampapers/2013/LC032ALP000EV.pdf",
+      "paperSha256": "892888553db7c080a6eb913b66918d3dfc656c2426bea01b352816073e544fcd",
+      "paperPages": [
+        8
+      ],
+      "reviewedPages": [
+        18
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "The eight-mark allocation is explicit. Keep all eight additional-information entries through discounts allowed/received and stop before Workings; remove the false inferred flag and unrelated sales/purchases calculations.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2013-hl-q9(e)",
+      "source": "paper-trail-corpus/markingschemes/2013/LC032ALP000EV.pdf",
+      "sourceSha256": "a3fc188d93315325481bf4da936a6bfa9f467a831d75163c74651c161de0e2bd",
+      "paperSource": "paper-trail-corpus/exampapers/2013/LC032ALP000EV.pdf",
+      "paperSha256": "892888553db7c080a6eb913b66918d3dfc656c2426bea01b352816073e544fcd",
+      "paperPages": [
+        10
+      ],
+      "reviewedPages": [
+        22
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "The printed four-mark task covers both (i) useful cash-budget information and (ii) the Capital Budget. Restore both parts, including the closing shortage and Financial Controller responsibility, without inventing subpart prices.",
+      "totalMarks": 4,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2014-hl-q2(b)(ii)",
+      "source": "paper-trail-corpus/markingschemes/2014/LC032ALP000EV.pdf",
+      "sourceSha256": "c73094b35449abb3a8be7c5429d0b415624c7da853ac00b3aa84728597136f5c",
+      "paperSource": "paper-trail-corpus/exampapers/2014/LC032ALP000EV.pdf",
+      "paperSha256": "d97085be7186b19cdd47f80fdc53b8b1f9cdee5560164f693dae47404b678b06",
+      "paperPages": [
+        3
+      ],
+      "reviewedPages": [
+        8
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all five obligations, including the complete annual-report sentence. Stop before the separate cash-flow workings. The paper requests three obligations and the scheme prices the task at three without per-example prices.",
+      "totalMarks": 3,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2014-hl-q3(b)(i)",
+      "source": "paper-trail-corpus/markingschemes/2014/LC032ALP000EV.pdf",
+      "sourceSha256": "c73094b35449abb3a8be7c5429d0b415624c7da853ac00b3aa84728597136f5c",
+      "paperSource": "paper-trail-corpus/exampapers/2014/LC032ALP000EV.pdf",
+      "paperSha256": "d97085be7186b19cdd47f80fdc53b8b1f9cdee5560164f693dae47404b678b06",
+      "paperPages": [
+        4
+      ],
+      "reviewedPages": [
+        9
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all twelve permitted directors-report items through share holdings and dealings. Stop before the separately priced Exceptional Item task. Keep the whole three-mark allocation.",
+      "totalMarks": 3,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2014-hl-q6(e)",
+      "source": "paper-trail-corpus/markingschemes/2014/LC032ALP000EV.pdf",
+      "sourceSha256": "c73094b35449abb3a8be7c5429d0b415624c7da853ac00b3aa84728597136f5c",
+      "paperSource": "paper-trail-corpus/exampapers/2014/LC032ALP000EV.pdf",
+      "paperSha256": "d97085be7186b19cdd47f80fdc53b8b1f9cdee5560164f693dae47404b678b06",
+      "paperPages": [
+        7
+      ],
+      "reviewedPages": [
+        15
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete argument against the fee increase through the surplus and 17.1% ROCE. Stop before Workings. The six-mark whole-task allocation is explicit, so remove the false inferred flag.",
+      "totalMarks": 6,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2015-hl-q4(e)",
+      "source": "paper-trail-corpus/markingschemes/2015/LC032ALP000EV.pdf",
+      "sourceSha256": "dcbcd9be3fb823933ee4e3115015e03bf713072cc2bad312dbc42c8a0e7b029e",
+      "paperSource": "paper-trail-corpus/exampapers/2015/LC032ALP000EV.pdf",
+      "paperSha256": "f336be500af421c99188f225d6919ab73a8a6723fb9034046453c9251103d0fc",
+      "paperPages": [
+        5
+      ],
+      "reviewedPages": [
+        10
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore both farm-account purposes and all enterprise-analysis advantages through the contribution of each enterprise. The five marks price the whole response; remove the false inferred flag.",
+      "totalMarks": 5,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2015-hl-q8(a)(iii)",
+      "source": "paper-trail-corpus/markingschemes/2015/LC032ALP000EV.pdf",
+      "sourceSha256": "dcbcd9be3fb823933ee4e3115015e03bf713072cc2bad312dbc42c8a0e7b029e",
+      "paperSource": "paper-trail-corpus/exampapers/2015/LC032ALP000EV.pdf",
+      "paperSha256": "f336be500af421c99188f225d6919ab73a8a6723fb9034046453c9251103d0fc",
+      "paperPages": [
+        9
+      ],
+      "reviewedPages": [
+        20
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all five consequences and the remaining printed commentary through stock turnover. Stop before the separate production-overheads task. Keep the whole four-mark allocation.",
+      "totalMarks": 4,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2015-hl-q8(b)(iii)",
+      "source": "paper-trail-corpus/markingschemes/2015/LC032ALP000EV.pdf",
+      "sourceSha256": "dcbcd9be3fb823933ee4e3115015e03bf713072cc2bad312dbc42c8a0e7b029e",
+      "paperSource": "paper-trail-corpus/exampapers/2015/LC032ALP000EV.pdf",
+      "paperSha256": "f336be500af421c99188f225d6919ab73a8a6723fb9034046453c9251103d0fc",
+      "paperPages": [
+        9
+      ],
+      "reviewedPages": [
+        21
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore both complete definitions and their commission/local-authority-rates examples. Six marks price the whole explanation, without published prices per definition.",
+      "totalMarks": 6,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2015-hl-q9(c)(i)",
+      "source": "paper-trail-corpus/markingschemes/2015/LC032ALP000EV.pdf",
+      "sourceSha256": "dcbcd9be3fb823933ee4e3115015e03bf713072cc2bad312dbc42c8a0e7b029e",
+      "paperSource": "paper-trail-corpus/exampapers/2015/LC032ALP000EV.pdf",
+      "paperSha256": "f336be500af421c99188f225d6919ab73a8a6723fb9034046453c9251103d0fc",
+      "paperPages": [
+        10
+      ],
+      "reviewedPages": [
+        23
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete cash-surplus and cash-deficit alternatives through longer credit and overdraft accommodation. Stop before the separately priced advice task. Keep the whole four-mark allocation.",
+      "totalMarks": 4,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2015-ol-q5(a)",
+      "source": "paper-trail-corpus/markingschemes/2015/LC032GLP000EV.pdf",
+      "sourceSha256": "63beddacd17fd2871db95119e1337d2b23ee2e5f65c0f49dffaca252e298e815",
+      "paperSource": "paper-trail-corpus/exampapers/2015/LC032GLP000EV.pdf",
+      "paperSha256": "216336c192ab6583d9f4dbc8cab9e7bb180725bc53a42a2ff152844569f7b5b3",
+      "paperPages": [
+        6
+      ],
+      "reviewedPages": [
+        9
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all four calculations through the 80,000 unissued shares. Transcribe the printed fraction layout with explicit division/grouping. The scheme prints forty for this combined task, without separate calculation prices; keep manual whole-task scoring and remove the false inferred flag.",
+      "totalMarks": 40,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2015-ol-q5(b)(i)",
+      "source": "paper-trail-corpus/markingschemes/2015/LC032GLP000EV.pdf",
+      "sourceSha256": "63beddacd17fd2871db95119e1337d2b23ee2e5f65c0f49dffaca252e298e815",
+      "paperSource": "paper-trail-corpus/exampapers/2015/LC032GLP000EV.pdf",
+      "paperSha256": "216336c192ab6583d9f4dbc8cab9e7bb180725bc53a42a2ff152844569f7b5b3",
+      "paperPages": [
+        6
+      ],
+      "reviewedPages": [
+        9
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the definition, repayment years and fixed 9% annual interest before the €80,000 application. The whole definition/application is ten marks.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2015-ol-q5(b)(ii)",
+      "source": "paper-trail-corpus/markingschemes/2015/LC032GLP000EV.pdf",
+      "sourceSha256": "63beddacd17fd2871db95119e1337d2b23ee2e5f65c0f49dffaca252e298e815",
+      "paperSource": "paper-trail-corpus/exampapers/2015/LC032GLP000EV.pdf",
+      "paperSha256": "216336c192ab6583d9f4dbc8cab9e7bb180725bc53a42a2ff152844569f7b5b3",
+      "paperPages": [
+        6
+      ],
+      "reviewedPages": [
+        9
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete credit-sale definition and application. Preserve the scheme’s printed trade creditors wording and the existing visible allocation note explaining that the paper and €32,000 refer to debtors. No invented definition/application subprices.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2015-ol-q5(b)(iii)",
+      "source": "paper-trail-corpus/markingschemes/2015/LC032GLP000EV.pdf",
+      "sourceSha256": "63beddacd17fd2871db95119e1337d2b23ee2e5f65c0f49dffaca252e298e815",
+      "paperSource": "paper-trail-corpus/exampapers/2015/LC032GLP000EV.pdf",
+      "paperSha256": "216336c192ab6583d9f4dbc8cab9e7bb180725bc53a42a2ff152844569f7b5b3",
+      "paperPages": [
+        6
+      ],
+      "reviewedPages": [
+        9
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the full loss-of-value, wear/time, annual-rate definition and €30,000 application. Ten marks price the complete answer.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2015-ol-q5(b)(iv)",
+      "source": "paper-trail-corpus/markingschemes/2015/LC032GLP000EV.pdf",
+      "sourceSha256": "63beddacd17fd2871db95119e1337d2b23ee2e5f65c0f49dffaca252e298e815",
+      "paperSource": "paper-trail-corpus/exampapers/2015/LC032GLP000EV.pdf",
+      "paperSha256": "216336c192ab6583d9f4dbc8cab9e7bb180725bc53a42a2ff152844569f7b5b3",
+      "paperPages": [
+        6
+      ],
+      "reviewedPages": [
+        9
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the full borrowing-cost definition and application. Preserve the scheme’s printed €9,000 and the existing visible source-discrepancy note that the paper gives €7,200 (9% of €80,000). Ten marks price the whole answer.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2015-ol-q5(c)",
+      "source": "paper-trail-corpus/markingschemes/2015/LC032GLP000EV.pdf",
+      "sourceSha256": "63beddacd17fd2871db95119e1337d2b23ee2e5f65c0f49dffaca252e298e815",
+      "paperSource": "paper-trail-corpus/exampapers/2015/LC032GLP000EV.pdf",
+      "paperSha256": "216336c192ab6583d9f4dbc8cab9e7bb180725bc53a42a2ff152844569f7b5b3",
+      "paperPages": [
+        6
+      ],
+      "reviewedPages": [
+        9
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the acid-test result and its full liquidity interpretation through the recommended 1:1 benchmark. The existing row stopped at the denominator; ten marks price both calculation and interpretation together.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2015-ol-q5(d)",
+      "source": "paper-trail-corpus/markingschemes/2015/LC032GLP000EV.pdf",
+      "sourceSha256": "63beddacd17fd2871db95119e1337d2b23ee2e5f65c0f49dffaca252e298e815",
+      "paperSource": "paper-trail-corpus/exampapers/2015/LC032GLP000EV.pdf",
+      "paperSha256": "216336c192ab6583d9f4dbc8cab9e7bb180725bc53a42a2ff152844569f7b5b3",
+      "paperPages": [
+        6
+      ],
+      "reviewedPages": [
+        9
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Keep the full return comparison and profitability interpretation, remove the printed page number incorrectly included as answer text, and remove the false inferred flag. The printed allocation is ten for the whole comment.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2016-hl-q2(c)",
+      "source": "paper-trail-corpus/markingschemes/2016/LC032ALP000EV.pdf",
+      "sourceSha256": "d41d629cfdb0997478995591872687f888c184d67736cae5c9fa14e13691a681",
+      "paperSource": "paper-trail-corpus/exampapers/2016/LC032ALP000EV.pdf",
+      "paperSha256": "8ed92e94b26717cff0adce4c270362b3e3e8eed9fe80c3cc1b83b093a147fff7",
+      "paperPages": [
+        3
+      ],
+      "reviewedPages": [
+        6
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all four purposes and both limitations of control accounts. The paper requests two reasons and one limitation; eight marks price the whole response without individual prices.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2016-hl-q3(c)",
+      "source": "paper-trail-corpus/markingschemes/2016/LC032ALP000EV.pdf",
+      "sourceSha256": "d41d629cfdb0997478995591872687f888c184d67736cae5c9fa14e13691a681",
+      "paperSource": "paper-trail-corpus/exampapers/2016/LC032ALP000EV.pdf",
+      "paperSha256": "8ed92e94b26717cff0adce4c270362b3e3e8eed9fe80c3cc1b83b093a147fff7",
+      "paperPages": [
+        4
+      ],
+      "reviewedPages": [
+        8
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete levy and life-membership definitions and their accounting treatment. Stop before Workings. Eight marks price the whole response; remove the false inferred flag.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2016-hl-q4(b)",
+      "source": "paper-trail-corpus/markingschemes/2016/LC032ALP000EV.pdf",
+      "sourceSha256": "d41d629cfdb0997478995591872687f888c184d67736cae5c9fa14e13691a681",
+      "paperSource": "paper-trail-corpus/exampapers/2016/LC032ALP000EV.pdf",
+      "paperSha256": "8ed92e94b26717cff0adce4c270362b3e3e8eed9fe80c3cc1b83b093a147fff7",
+      "paperPages": [
+        5
+      ],
+      "reviewedPages": [
+        9
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Keep the full record-keeping advice through ascertaining profit. Remove the page footer and all next-page goodwill workings incorrectly included in the answer. The allocation remains eight for the complete advice.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2016-hl-q5(c)",
+      "source": "paper-trail-corpus/markingschemes/2016/LC032ALP000EV.pdf",
+      "sourceSha256": "d41d629cfdb0997478995591872687f888c184d67736cae5c9fa14e13691a681",
+      "paperSource": "paper-trail-corpus/exampapers/2016/LC032ALP000EV.pdf",
+      "paperSha256": "8ed92e94b26717cff0adce4c270362b3e3e8eed9fe80c3cc1b83b093a147fff7",
+      "paperPages": [
+        6
+      ],
+      "reviewedPages": [
+        12
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the full definition, four low-gearing benefits and four possible reductions through conversion of long-term debt to ordinary shares. Fifteen marks price the whole task; the paper requests two reductions and no separate item tariffs are printed.",
+      "totalMarks": 15,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2016-hl-q6(e)",
+      "source": "paper-trail-corpus/markingschemes/2016/LC032ALP000EV.pdf",
+      "sourceSha256": "d41d629cfdb0997478995591872687f888c184d67736cae5c9fa14e13691a681",
+      "paperSource": "paper-trail-corpus/exampapers/2016/LC032ALP000EV.pdf",
+      "paperSha256": "8ed92e94b26717cff0adce4c270362b3e3e8eed9fe80c3cc1b83b093a147fff7",
+      "paperPages": [
+        7
+      ],
+      "reviewedPages": [
+        14
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore both complete definitions and printed examples through the T. Long posting. Retain the source wording but disclose its conflicting compensating-error example in the allocation note. Six marks price the whole explanation; remove the false inferred flag.",
+      "totalMarks": 6,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2016-hl-q7(b)",
+      "source": "paper-trail-corpus/markingschemes/2016/LC032ALP000EV.pdf",
+      "sourceSha256": "d41d629cfdb0997478995591872687f888c184d67736cae5c9fa14e13691a681",
+      "paperSource": "paper-trail-corpus/exampapers/2016/LC032ALP000EV.pdf",
+      "paperSha256": "8ed92e94b26717cff0adce4c270362b3e3e8eed9fe80c3cc1b83b093a147fff7",
+      "paperPages": [
+        8
+      ],
+      "reviewedPages": [
+        17
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all five reasons and the complete European Union/directives explanation through the fourth-directive example. Twelve marks price the whole response with no subpart prices; remove the false inferred flag.",
+      "totalMarks": 12,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2017-hl-q2(b)",
+      "source": "paper-trail-corpus/markingschemes/2017/LC032ALP000EV.pdf",
+      "sourceSha256": "046911e90e29595c53673aa4cc9fa8400063558a5fa07114aabec2a2540f1783",
+      "paperSource": "paper-trail-corpus/exampapers/2017/LC032ALP000EV.pdf",
+      "paperSha256": "1bfcc1589783fc00be9b9debc7304db03ea5e73e28bc03847f0abcfc01cc369a",
+      "paperPages": [
+        4,
+        5
+      ],
+      "reviewedPages": [
+        7
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete solvency and Financial Reporting Standard definitions and all four implications of reduced gearing. Stop before Workings. Eight marks price the whole response; remove the false inferred flag.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2017-hl-q3(b)",
+      "source": "paper-trail-corpus/markingschemes/2017/LC032ALP000EV.pdf",
+      "sourceSha256": "046911e90e29595c53673aa4cc9fa8400063558a5fa07114aabec2a2540f1783",
+      "paperSource": "paper-trail-corpus/exampapers/2017/LC032ALP000EV.pdf",
+      "paperSha256": "1bfcc1589783fc00be9b9debc7304db03ea5e73e28bc03847f0abcfc01cc369a",
+      "paperPages": [
+        6
+      ],
+      "reviewedPages": [
+        9
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all four reasons for revaluation and all five property-price factors. Eight marks price the whole response; remove the false inferred flag.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2017-hl-q5(c)",
+      "source": "paper-trail-corpus/markingschemes/2017/LC032ALP000EV.pdf",
+      "sourceSha256": "046911e90e29595c53673aa4cc9fa8400063558a5fa07114aabec2a2540f1783",
+      "paperSource": "paper-trail-corpus/exampapers/2017/LC032ALP000EV.pdf",
+      "paperSha256": "1bfcc1589783fc00be9b9debc7304db03ea5e73e28bc03847f0abcfc01cc369a",
+      "paperPages": [
+        8,
+        9
+      ],
+      "reviewedPages": [
+        12
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all five employee-interest reasons and all six examples for the two other users requested. Ten marks price the whole response without individual item prices.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2017-hl-q6(e)",
+      "source": "paper-trail-corpus/markingschemes/2017/LC032ALP000EV.pdf",
+      "sourceSha256": "046911e90e29595c53673aa4cc9fa8400063558a5fa07114aabec2a2540f1783",
+      "paperSource": "paper-trail-corpus/exampapers/2017/LC032ALP000EV.pdf",
+      "paperSha256": "1bfcc1589783fc00be9b9debc7304db03ea5e73e28bc03847f0abcfc01cc369a",
+      "paperPages": [
+        10,
+        11
+      ],
+      "reviewedPages": [
+        15
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the full equipment-funding advice through the resulting higher future profits. Both alternative investment/share funding routes remain. Stop before Workings; ten marks price the complete answer.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2017-hl-q9(e)",
+      "source": "paper-trail-corpus/markingschemes/2017/LC032ALP000EV.pdf",
+      "sourceSha256": "046911e90e29595c53673aa4cc9fa8400063558a5fa07114aabec2a2540f1783",
+      "paperSource": "paper-trail-corpus/exampapers/2017/LC032ALP000EV.pdf",
+      "paperSha256": "1bfcc1589783fc00be9b9debc7304db03ea5e73e28bc03847f0abcfc01cc369a",
+      "paperPages": [
+        15
+      ],
+      "reviewedPages": [
+        21
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all four budgeting reasons, including investigation and correction of adverse variances. Keep the explicit six-mark whole-task allocation without invented item tariffs.",
+      "totalMarks": 6,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2017-ol-q7(e)",
+      "source": "paper-trail-corpus/markingschemes/2017/LC032GLP000EV.pdf",
+      "sourceSha256": "b889d3c056fc38cce9b3ce76a83e4f24773ff2ef3316ce57ed3d461d22fdd473",
+      "paperSource": "paper-trail-corpus/exampapers/2017/LC032GLP000EV.pdf",
+      "paperSha256": "90dc9f095c047ef126eacaa52cb0affbb90e44052437e4db9c021f126aa2152a",
+      "paperPages": [
+        12
+      ],
+      "reviewedPages": [
+        13
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore both complete differences between the cash balance and income/expenditure balance, including expenses due/prepaid. The complete setup and requested part are on paper page 12. Eight marks price the whole explanation.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2018-hl-q2(d)",
+      "source": "paper-trail-corpus/markingschemes/2018/LC032ALP000EV.pdf",
+      "sourceSha256": "5722db50dd1277f45a23191d454924b848d5715b4c0e1bd32668a430e4916de8",
+      "paperSource": "paper-trail-corpus/exampapers/2018/LC032ALP000EV.pdf",
+      "paperSha256": "311322e7ff537291b8f16572771dd98909ad55606d69599e24ac58c7aaef52f0",
+      "paperPages": [
+        4
+      ],
+      "reviewedPages": [
+        8
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete depreciation definition, both methods and all asset examples through the final approximation qualification. Retain the printed wording and explicit whole eight-mark allocation.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2018-hl-q3(b)",
+      "source": "paper-trail-corpus/markingschemes/2018/LC032ALP000EV.pdf",
+      "sourceSha256": "5722db50dd1277f45a23191d454924b848d5715b4c0e1bd32668a430e4916de8",
+      "paperSource": "paper-trail-corpus/exampapers/2018/LC032ALP000EV.pdf",
+      "paperSha256": "311322e7ff537291b8f16572771dd98909ad55606d69599e24ac58c7aaef52f0",
+      "paperPages": [
+        5
+      ],
+      "reviewedPages": [
+        10
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete drawings explanation and all four reasons for double-entry bookkeeping. The eight marks cover the whole task, without separate response prices.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2018-hl-q4(c)",
+      "source": "paper-trail-corpus/markingschemes/2018/LC032ALP000EV.pdf",
+      "sourceSha256": "5722db50dd1277f45a23191d454924b848d5715b4c0e1bd32668a430e4916de8",
+      "paperSource": "paper-trail-corpus/exampapers/2018/LC032ALP000EV.pdf",
+      "paperSha256": "311322e7ff537291b8f16572771dd98909ad55606d69599e24ac58c7aaef52f0",
+      "paperPages": [
+        6,
+        7
+      ],
+      "reviewedPages": [
+        13
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all four loan factors through the full fixed-assets and investments security comparison. Stop before unrelated Workings; preserve the whole six-mark award.",
+      "totalMarks": 6,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2018-hl-q5(c)",
+      "source": "paper-trail-corpus/markingschemes/2018/LC032ALP000EV.pdf",
+      "sourceSha256": "5722db50dd1277f45a23191d454924b848d5715b4c0e1bd32668a430e4916de8",
+      "paperSource": "paper-trail-corpus/exampapers/2018/LC032ALP000EV.pdf",
+      "paperSha256": "311322e7ff537291b8f16572771dd98909ad55606d69599e24ac58c7aaef52f0",
+      "paperPages": [
+        8,
+        9
+      ],
+      "reviewedPages": [
+        16
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the full debtors, creditors and stock-turnover analyses and final advice against the investment. Ten marks price the whole response.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2018-hl-q6(b)",
+      "source": "paper-trail-corpus/markingschemes/2018/LC032ALP000EV.pdf",
+      "sourceSha256": "5722db50dd1277f45a23191d454924b848d5715b4c0e1bd32668a430e4916de8",
+      "paperSource": "paper-trail-corpus/exampapers/2018/LC032ALP000EV.pdf",
+      "paperSha256": "311322e7ff537291b8f16572771dd98909ad55606d69599e24ac58c7aaef52f0",
+      "paperPages": [
+        10,
+        11
+      ],
+      "reviewedPages": [
+        20
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all four auditor safeguards through independence and responsibility to shareholders. Retain the explicit whole ten-mark allocation.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2018-hl-q7(e)",
+      "source": "paper-trail-corpus/markingschemes/2018/LC032ALP000EV.pdf",
+      "sourceSha256": "5722db50dd1277f45a23191d454924b848d5715b4c0e1bd32668a430e4916de8",
+      "paperSource": "paper-trail-corpus/exampapers/2018/LC032ALP000EV.pdf",
+      "paperSha256": "311322e7ff537291b8f16572771dd98909ad55606d69599e24ac58c7aaef52f0",
+      "paperPages": [
+        12,
+        13
+      ],
+      "reviewedPages": [
+        23
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore both complete suspense-account explanations through correcting the relevant errors and eliminating the balance. Six marks price the whole task.",
+      "totalMarks": 6,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2018-hl-q8(a)(iii)",
+      "source": "paper-trail-corpus/markingschemes/2018/LC032ALP000EV.pdf",
+      "sourceSha256": "5722db50dd1277f45a23191d454924b848d5715b4c0e1bd32668a430e4916de8",
+      "paperSource": "paper-trail-corpus/exampapers/2018/LC032ALP000EV.pdf",
+      "paperSha256": "311322e7ff537291b8f16572771dd98909ad55606d69599e24ac58c7aaef52f0",
+      "paperPages": [
+        14
+      ],
+      "reviewedPages": [
+        25
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the full prudence explanation through valuing stocks at the lower of cost or net realisable value. The scheme explicitly prices this whole response at one mark; preserve that published allocation.",
+      "totalMarks": 1,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2018-hl-q8(b)(iv)",
+      "source": "paper-trail-corpus/markingschemes/2018/LC032ALP000EV.pdf",
+      "sourceSha256": "5722db50dd1277f45a23191d454924b848d5715b4c0e1bd32668a430e4916de8",
+      "paperSource": "paper-trail-corpus/exampapers/2018/LC032ALP000EV.pdf",
+      "paperSha256": "311322e7ff537291b8f16572771dd98909ad55606d69599e24ac58c7aaef52f0",
+      "paperPages": [
+        14
+      ],
+      "reviewedPages": [
+        27
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the full role definition and all seven responsibilities through closing-stock valuation. The source gives six marks to the whole response; do not make seven separate awards.",
+      "totalMarks": 6,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2018-hl-q9(c)",
+      "source": "paper-trail-corpus/markingschemes/2018/LC032ALP000EV.pdf",
+      "sourceSha256": "5722db50dd1277f45a23191d454924b848d5715b4c0e1bd32668a430e4916de8",
+      "paperSource": "paper-trail-corpus/exampapers/2018/LC032ALP000EV.pdf",
+      "paperSha256": "311322e7ff537291b8f16572771dd98909ad55606d69599e24ac58c7aaef52f0",
+      "paperPages": [
+        15
+      ],
+      "reviewedPages": [
+        32
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore both definitions and all four flexible-budget reasons, including the final warning about comparisons between different activity levels. Five marks price the two-part task as a whole.",
+      "totalMarks": 5,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2019-hl-q3(b)",
+      "source": "paper-trail-corpus/markingschemes/2019/LC032ALP000EV.pdf",
+      "sourceSha256": "16d788b7351d92dee57d4367b5d7ee3284e56c5c9b9da09a5d7110f27b8de3fd",
+      "paperSource": "paper-trail-corpus/exampapers/2019/LC032ALP000EV.pdf",
+      "paperSha256": "b91a341b25c50ea34838cd9cbdc25012920607e0c2db1b3a97dcae8f71e67190",
+      "paperPages": [
+        5
+      ],
+      "reviewedPages": [
+        9
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete capital/revenue expenditure definitions and examples, revenue reserve and revaluation reserve explanation through the restriction on distribution before sale. Remove the terminal tariff token; eight marks price the whole task.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2019-hl-q5(a)(iii)",
+      "source": "paper-trail-corpus/markingschemes/2019/LC032ALP000EV.pdf",
+      "sourceSha256": "16d788b7351d92dee57d4367b5d7ee3284e56c5c9b9da09a5d7110f27b8de3fd",
+      "paperSource": "paper-trail-corpus/exampapers/2019/LC032ALP000EV.pdf",
+      "paperSha256": "b91a341b25c50ea34838cd9cbdc25012920607e0c2db1b3a97dcae8f71e67190",
+      "paperPages": [
+        8,
+        9
+      ],
+      "reviewedPages": [
+        11
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Replace the wrong-task liquidity paragraph from page 13 with the full dividend-cover formula, figures and result from bound page 11. The original source prices the whole calculation at ten marks without step prices; retain manual task assessment and retire the wrong-task r1 claim.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2019-hl-q5(c)",
+      "source": "paper-trail-corpus/markingschemes/2019/LC032ALP000EV.pdf",
+      "sourceSha256": "16d788b7351d92dee57d4367b5d7ee3284e56c5c9b9da09a5d7110f27b8de3fd",
+      "paperSource": "paper-trail-corpus/exampapers/2019/LC032ALP000EV.pdf",
+      "paperSha256": "b91a341b25c50ea34838cd9cbdc25012920607e0c2db1b3a97dcae8f71e67190",
+      "paperPages": [
+        8,
+        9
+      ],
+      "reviewedPages": [
+        13
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore both current and acid-test ratios with their interpretations and the complete liquidity advice through whether Shannon should buy Gener8. Exclude the terminal tariff token; the whole two-part task remains ten marks.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2019-hl-q6(d)",
+      "source": "paper-trail-corpus/markingschemes/2019/LC032ALP000EV.pdf",
+      "sourceSha256": "16d788b7351d92dee57d4367b5d7ee3284e56c5c9b9da09a5d7110f27b8de3fd",
+      "paperSource": "paper-trail-corpus/exampapers/2019/LC032ALP000EV.pdf",
+      "paperSha256": "b91a341b25c50ea34838cd9cbdc25012920607e0c2db1b3a97dcae8f71e67190",
+      "paperPages": [
+        10,
+        11
+      ],
+      "reviewedPages": [
+        16
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete funding table and all four arguments, including 259,200 borrowing, cash flow 83,630, prior repayments and the final warning about non-guaranteed income. The whole response remains ten marks.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2019-hl-q8(e)",
+      "source": "paper-trail-corpus/markingschemes/2019/LC032ALP000EV.pdf",
+      "sourceSha256": "16d788b7351d92dee57d4367b5d7ee3284e56c5c9b9da09a5d7110f27b8de3fd",
+      "paperSource": "paper-trail-corpus/exampapers/2019/LC032ALP000EV.pdf",
+      "paperSha256": "b91a341b25c50ea34838cd9cbdc25012920607e0c2db1b3a97dcae8f71e67190",
+      "paperPages": [
+        14,
+        15
+      ],
+      "reviewedPages": [
+        24
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete service-department explanation and definitions of allocation, apportionment and absorption through all rate bases. Twelve marks price the entire response; remove the false inferred flag and terminal tariff token.",
+      "totalMarks": 12,
+      "disposition": "retain-original-source-with-manual-task-marks"
     }
   ]
 }

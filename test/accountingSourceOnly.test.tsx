@@ -30,14 +30,14 @@ describe('Accounting original-source fallback', () => {
     const originalScope = [...truncated, ...additional.cards.map(card => card.cardId)].sort();
     expect(originalScope).toHaveLength(130);
     const repaired = reconstructed.map(item => item.cardId);
-    expect(repaired).toHaveLength(7);
+    expect(repaired).toHaveLength(15);
     const remainingOriginal = originalScope.filter(id => !repaired.includes(id));
-    expect(remainingOriginal).toHaveLength(123);
+    expect(remainingOriginal).toHaveLength(115);
     const reviewedAdditional = additionalSourceReviews.cards.map(card => card.cardId);
-    expect(reviewedAdditional).toHaveLength(10);
+    expect(reviewedAdditional).toHaveLength(17);
     expect(reviewedAdditional.some(id => originalScope.includes(id))).toBe(false);
     const expected = [...remainingOriginal, ...reviewedAdditional].sort();
-    expect(expected).toHaveLength(133);
+    expect(expected).toHaveLength(132);
     expect(sourceOnlyIds).toEqual(expected);
     expect(cards.filter(card => card.rubric.sourceOnlyAssessment).map(card => card.id).sort()).toEqual(expected);
     expect(evidence.cards.map(card => card.cardId)).toEqual(originalScope);
@@ -107,6 +107,270 @@ describe('Accounting original-source fallback', () => {
     expect(screen.getByText(/1.5 of 4 marks claimed/)).toBeInTheDocument();
     fireEvent.click(loan);
     expect(screen.getByText(/1 of 4 marks claimed/)).toBeInTheDocument();
+  });
+
+  it('replaces the 2019 dividend-cover mismatch with its own complete calculation', () => {
+    const card = byId('acc-2019-hl-q5(a)(iii)');
+    expect(card.rubric.rows).toEqual([{
+      id: 'dividend-cover-source', text: 'Dividend cover = (net profit − preference dividend) / Ordinary dividend = (90,000 − 20,000) / 35,000 = 2 times.',
+      marks: 10, page: 11, block: true,
+    }]);
+    expect(card.rubric.sourceOnlyAssessment).toBe(true);
+    expect(rubricMarks(card, { [accountingRowScoreId('r1')]: 1 })).toBe(0);
+    expect(rubricMarks(card, { [accountingScoreId]: 7.5 })).toBe(7.5);
+  });
+
+  it('completes all 2019 theory and funding explanations at the source boundaries', () => {
+    const cases = [
+      ['3(b)', 'A revaluation reserve arises', 'profit cannot be distributed to the owners.', 8],
+      ['5(c)', 'The acid test ratio is 0.68:1.', 'decides to buy this company or not.', 10],
+      ['6(d)', 'borrowing the remainder of €259,200', 'not guaranteed as a source of income.', 10],
+      ['8(e)', 'Apportionment is where overheads', 'per labour hour and per machine hour.', 12],
+    ] as const;
+    for (const [part, middle, end, marks] of cases) {
+      const card = byId(`acc-2019-hl-q${part}`);
+      expect(card.rubric.sourceOnlyAssessment).toBe(true);
+      expect(card.rubric.rows![0].text).toContain(middle);
+      expect(card.rubric.rows![0].text.endsWith(end)).toBe(true);
+      expect(card.rubric.rows![0].inferred).toBeUndefined();
+      expect(card.rubric.rows![0].marks).toBe(marks);
+    }
+  });
+
+  it('keeps the unpriced 2019 investment-policy note visible outside the seven awards', () => {
+    const card = byId('acc-2019-hl-q5(b)');
+    expect(card.rubric.rows!.map(row => row.marks)).toEqual([2, 7, 7, 7, 7, 5, 5]);
+    expect(card.rubric.rows![0].text).toContain('would be very satisfied');
+    expect(card.rubric.rows![4].text.endsWith('payment of interest easier.')).toBe(true);
+    expect(card.rubric.rows![5].text).toContain('renewable sources of energy.');
+    expect(card.rubric.rows![6].text.endsWith('one ordinary share.')).toBe(true);
+    render(<AccountingAssessment card={card} score={0} onScore={vi.fn()} onClaim={vi.fn()} />);
+    expect(screen.getByText(/Investment Policy note without a separate printed allocation:/)).toHaveTextContent('increase of €40,000 (19%)');
+    expect(screen.queryByRole('button', { name: /Investments which cost/ })).toBeNull();
+    expect(rubricMarks(card, Object.fromEntries(card.rubric.rows!.map(row => [accountingRowScoreId(row.id), 1])))).toBe(40);
+  });
+
+  it('completes 2018 explanations and retains their unsplit published awards', () => {
+    const cases = [
+      ['2(d)', 'The reducing balance applies', 'percentage figure is often an approximation.', 8],
+      ['3(b)', 'It reduces fraud', 'preparation of financial statements.', 8],
+      ['4(c)', 'What security can she offer?', 'cover a loan of €150,000.', 6],
+      ['5(c)', 'Period of credit received from creditors', 'should invest in this business.', 10],
+      ['6(b)', 'thereby discouraging fraud.', 'responsible to them.', 10],
+      ['7(e)', 'The relevant errors are corrected', 'the balance is then eliminated.', 6],
+      ['8(a)(iii)', 'only realised profits', 'lower of cost or net realisable value.', 1],
+      ['8(b)(iv)', '7. The valuation of closing stock', 'preparation of financial statements.', 6],
+      ['9(c)', 'This allows corrective action to be taken.', 'costs at a different level of activity.', 5],
+    ] as const;
+    for (const [part, middle, end, marks] of cases) {
+      const card = byId(`acc-2018-hl-q${part}`);
+      expect(card.rubric.sourceOnlyAssessment).toBe(true);
+      expect(card.rubric.rows).toHaveLength(1);
+      expect(card.rubric.rows![0].text).toContain(middle);
+      expect(card.rubric.rows![0].text.endsWith(end)).toBe(true);
+      expect(card.rubric.rows![0].text).not.toContain('Workings');
+      expect(card.rubric.rows![0].inferred).toBeUndefined();
+      expect(card.rubric.rows![0].marks).toBe(marks);
+      expect(rubricMarks(card, { [accountingRowScoreId('r1')]: 1 })).toBe(0);
+    }
+  });
+
+  it('retains the complete 2018 investment assessment and candidate-own-figure rule', () => {
+    const card = byId('acc-2018-hl-q5(b)');
+    expect(card.rubric.rows!.map(row => row.marks)).toEqual([4, 7, 4, 7, 7, 6, 5]);
+    expect(card.rubric.rows![0].text).toContain('would not be satisfied');
+    expect(card.rubric.rows![1].text).toContain('18.86 cent in 2017');
+    expect(card.rubric.rows![2].text).toContain('accept candidates own figure for dividend cover');
+    expect(card.rubric.rows![4].text).toContain('would concern debenture holders.');
+    expect(card.rubric.rows![5].text).toContain('poor investment decisions by management.');
+    expect(card.rubric.rows![6].text.endsWith('this may prove difficult.')).toBe(true);
+    expect(card.rubric.allocationNote).toContain('explicitly accepts candidates’ own dividend-cover figure');
+    expect(rubricMarks(card, { [accountingRowScoreId('r1')]: 1, [accountingRowScoreId('r3')]: 1 })).toBe(8);
+  });
+
+  it('replaces 2018 numbered-heading placeholders with complete published notes', () => {
+    const card = byId('acc-2018-hl-q6(a)-notes');
+    expect(card.rubric.rows!.map(row => row.marks)).toEqual([6, 5, 4, 2, 7]);
+    expect(card.rubric.rows![0].text).toContain('Stocks are valued on a first in first out basis');
+    expect(card.rubric.rows![1].text).toContain('Directors’ fees €22,000');
+    expect(card.rubric.rows![2].text).toContain('7.57 cent per share €45,400');
+    expect(card.rubric.rows![2].text).toContain('8 cent per share €9,600');
+    expect(card.rubric.rows![3].text).toContain('a cost of €120,000.');
+    expect(card.rubric.rows![4].text).toContain('Columns: Land and Buildings; Delivery Vans; Total (€).');
+    expect(card.rubric.rows![4].text.endsWith('850,000; 131,200; 981,200.')).toBe(true);
+    expect(card.rubric.allocationNote).toContain('€22,000 while the paper and administration working specify €32,000');
+    expect(rubricMarks(card, Object.fromEntries(['r2', 'r3', 'r4', 'r5'].map(id => [accountingRowScoreId(id), 1])))).toBe(0);
+    expect(rubricMarks(card, { [accountingRowScoreId('operating-profit-note')]: 1 })).toBe(5);
+  });
+
+  it('restores complete 2017 explanations without creating item tariffs', () => {
+    const cases = [
+      ['hl-q2(b)', 'A Financial Reporting Standard', 'additional loan finance.', 8],
+      ['hl-q3(b)', 'Factors that influence the price of property', 'credit from financial institutions.', 8],
+      ['hl-q5(c)', 'To assess pension security.', 'the revenue, competitors, directors.', 10],
+      ['hl-q6(e)', 'or €150,000 from shares and €75,000 from investments', 'higher future profits.', 10],
+      ['hl-q9(e)', 'Adverse variances can be investigated', 'it does not happen again.', 6],
+      ['ol-q7(e)', 'expenses due/prepaid', 'the receipts and payments account.', 8],
+    ] as const;
+    for (const [part, middle, end, marks] of cases) {
+      const card = byId(`acc-2017-${part}`);
+      expect(card.rubric.sourceOnlyAssessment).toBe(true);
+      expect(card.rubric.rows).toHaveLength(1);
+      expect(card.rubric.rows![0].text).toContain(middle);
+      expect(card.rubric.rows![0].text.endsWith(end)).toBe(true);
+      expect(card.rubric.rows![0].text).not.toContain('Workings');
+      expect(card.rubric.rows![0].inferred).toBeUndefined();
+      expect(card.rubric.rows![0].marks).toBe(marks);
+      expect(rubricMarks(card, { [accountingRowScoreId('r1')]: 1 })).toBe(0);
+    }
+  });
+
+  it('keeps eight complete 2017 loan-assessment blocks at their printed prices', () => {
+    const card = byId('acc-2017-hl-q5(b)');
+    expect(card.rubric.sourceOnlyAssessment).toBeUndefined();
+    expect(card.rubric.rows!.map(row => row.marks)).toEqual([7, 6, 6, 6, 5, 5, 3, 2]);
+    const endings = ['on the loan.', 'interest of €18,000.', '8.1 times in 2016.',
+      'security for the new loan is adequate.', 'more easily repaid.', 'good health.',
+      'repay and service the loan.', 'should grant the loan.'];
+    card.rubric.rows!.forEach((row, i) => expect(row.text.endsWith(endings[i])).toBe(true));
+    expect(card.rubric.rows!.map(row => row.text).join(' ')).not.toContain('As an employee');
+    expect(rubricMarks(card, { [accountingRowScoreId('r2')]: 1, [accountingRowScoreId('r8')]: 1 })).toBe(8);
+  });
+
+  it('restores all 2016 Higher explanations at their whole-task boundaries', () => {
+    const cases = [
+      ['2(c)', 'Limitations of control accounts', 'errors of original entry.', 8],
+      ['3(c)', 'Life Membership', 'income over a stated number of years.', 8],
+      ['4(b)', 'a detailed cash book and general ledger', 'net worth to ascertain profit.', 8],
+      ['5(c)', 'Benefits of low gearing', 'Convert long-term debt to ordinary shares.', 15],
+      ['6(e)', 'Errors of original entry:', 'to Long’s account.', 6],
+      ['7(b)', 'Good regulation makes fraud less likely', 'An example would be the fourth directive.', 12],
+    ] as const;
+    for (const [part, middle, end, marks] of cases) {
+      const card = byId(`acc-2016-hl-q${part}`);
+      expect(card.rubric.sourceOnlyAssessment).toBe(true);
+      expect(card.rubric.rows).toHaveLength(1);
+      expect(card.rubric.rows![0].text).toContain(middle);
+      expect(card.rubric.rows![0].text.endsWith(end)).toBe(true);
+      expect(card.rubric.rows![0].text).not.toContain('Workings');
+      expect(card.rubric.rows![0].inferred).toBeUndefined();
+      expect(card.rubric.rows![0].marks).toBe(marks);
+      expect(rubricMarks(card, { [accountingRowScoreId('r1')]: 1 })).toBe(0);
+    }
+    expect(byId('acc-2016-hl-q4(b)').rubric.rows![0].text).not.toContain('Goodwill');
+  });
+
+  it('discloses the inconsistent 2016 error example alongside the unchanged original source', () => {
+    const card = byId('acc-2016-hl-q6(e)');
+    expect(card.rubric.rows![0].text).toContain('a cash payment of €550');
+    expect(card.rubric.rows![0].text).toContain('repairs entered as €55');
+    expect(card.rubric.allocationNote).toContain('This conflicts with the distinction from original-entry errors');
+    render(<AccountingAssessment card={card} score={0} onScore={vi.fn()} onClaim={vi.fn()} />);
+    expect(screen.getByText(/Its example under “Compensating errors” uses one wrong amount/)).toBeInTheDocument();
+    expect(screen.getByRole('spinbutton', { name: 'Your marks out of 6' })).toHaveAttribute('max', '6');
+  });
+
+  it('restores all four 2015 interpretation calculations under the one published forty-mark award', () => {
+    const card = byId('acc-2015-ol-q5(a)');
+    expect(card.rubric.sourceOnlyAssessment).toBe(true);
+    expect(card.rubric.rows).toHaveLength(1);
+    expect(card.rubric.rows![0].marks).toBe(40);
+    for (const result of ['40.63%', '17.27 times', '16.37%', '80,000 shares']) {
+      expect(card.rubric.rows![0].text).toContain(result);
+    }
+    expect(card.rubric.rows![0].inferred).toBeUndefined();
+    expect(rubricMarks(card, { [accountingRowScoreId('r1')]: 1 })).toBe(0);
+    expect(rubricMarks(card, { [accountingScoreId]: 18 })).toBe(18);
+  });
+
+  it('completes 2015 definitions and interpretations while keeping printed discrepancies visible', () => {
+    const cases = [
+      ['(b)(i)', 'Debentures are long term loans.', 'a Debenture loan of €80,000'],
+      ['(b)(ii)', 'Goods are sold on credit to Debtors', 'trade creditors of €32,000'],
+      ['(b)(iii)', 'wear and tear or the passage of time', '€30,000 in the above Balance Sheet.'],
+      ['(b)(iv)', 'It is the cost of borrowing money.', '€9,000 interest at a rate of 9%'],
+      ['(c)', '= 1.26 : 1.', 'better than the recommended ratio of 1 : 1.'],
+      ['(d)', 'decreased from 19% in 2013 to 16.37% in 2014', 'bank or risk free investments.'],
+    ];
+    for (const [part, start, end] of cases) {
+      const card = byId(`acc-2015-ol-q5${part}`);
+      expect(card.rubric.rows![0].text).toContain(start);
+      expect(card.rubric.rows![0].text.endsWith(end)).toBe(true);
+      expect(card.rubric.rows![0].marks).toBe(10);
+      expect(card.rubric.rows![0].inferred).toBeUndefined();
+      expect(card.rubric.sourceOnlyAssessment).toBe(true);
+      expect(rubricMarks(card, { [accountingRowScoreId('r1')]: 1 })).toBe(0);
+    }
+    expect(byId('acc-2015-ol-q5(b)(ii)').rubric.allocationNote).toContain('refer to trade debtors');
+    expect(byId('acc-2015-ol-q5(b)(iv)').rubric.allocationNote).toContain('paper specifies €7,200 interest');
+    expect(byId('acc-2015-ol-q5(c)').rubric.rows![0].text).toContain('This ratio tells us that for every €1 they owe');
+  });
+
+  it('preserves the complete 2015 whole-task theory answers and stops at neighbouring task boundaries', () => {
+    const endings = [
+      ['4(e)', 'individual enterprise towards total profit can be seen.'],
+      ['8(a)(iii)', 'Therefore, the higher the better.'],
+      ['8(b)(iii)', 'local authority are uncontrollable.'],
+      ['9(c)(i)', 'bank overdraft accommodation to cover such deficits.'],
+    ];
+    for (const [part, ending] of endings) {
+      const card = byId(`acc-2015-hl-q${part}`);
+      expect(card.rubric.rows![0].text.endsWith(ending)).toBe(true);
+      expect(card.rubric.rows![0].text).not.toContain('Production overheads');
+      expect(card.rubric.rows![0].text).not.toContain('Retro Ltd should');
+      expect(card.rubric.rows![0].inferred).toBeUndefined();
+      expect(card.rubric.sourceOnlyAssessment).toBe(true);
+    }
+  });
+
+  it('restores all four published-account notes without claiming the unrelated task or inventing cell prices', () => {
+    const card = byId('acc-2014-hl-q3(a)-notes');
+    expect(card.rubric.sourceOnlyAssessment).toBeUndefined();
+    expect(card.rubric.rows!.map(row => [row.id, row.marks])).toEqual([
+      ['r3', 4], ['r4', 2], ['financial-fixed-assets', 2], ['tangible-fixed-assets', 7],
+    ]);
+    expect(card.rubric.rows![0].text).toMatch(/lower of cost and net realisable value\.$/);
+    expect(card.rubric.rows![2].text).toContain('280,000; 280,000');
+    expect(card.rubric.rows![2].text).toContain('€60,000.');
+    expect(card.rubric.allocationNote).toContain('correct arithmetic 320,000');
+    expect(card.rubric.rows![3].text).toMatch(/900,000; 167,000; 1,067,000\.$/);
+    expect(card.rubric.rows!.every(row => row.page === 10 && row.block)).toBe(true);
+    expect(card.rubric.rows!.some(row => /Exceptional Item|Dep\. Vehicles/.test(row.text))).toBe(false);
+    expect(rubricMarks(card, { [accountingRowScoreId('r1')]: 1, [accountingRowScoreId('r2')]: 1 })).toBe(0);
+    expect(rubricMarks(card, { [accountingRowScoreId('financial-fixed-assets')]: 1, [accountingRowScoreId('tangible-fixed-assets')]: 1 })).toBe(9);
+  });
+
+  it('keeps complete 2014 loan advice and the two independently priced ratio definitions', () => {
+    const advice = byId('acc-2014-hl-q5(b)');
+    expect(advice.rubric.rows!.map(row => row.marks)).toEqual([6, 6, 6, 6, 5, 5, 4, 2]);
+    expect(advice.rubric.rows![0].text).toMatch(/only 8\.21%\.$/);
+    expect(advice.rubric.rows![1].text).toMatch(/€31,500$/);
+    expect(advice.rubric.rows![2].text).toMatch(/€350,000 is given\.$/);
+    expect(advice.rubric.rows![5].text).toMatch(/demand is\/will be greater than supply\.$/);
+    const definitions = byId('acc-2014-hl-q5(c)');
+    expect(definitions.rubric.rows!.map(row => [row.id, row.marks])).toEqual([['liquidity', 5], ['solvency', 5]]);
+    expect(definitions.rubric.rows![0].text).toMatch(/^Liquidity measures.*cash and debtors\.$/);
+    expect(definitions.rubric.rows![1].text).toMatch(/^Solvency is the ability.*total assets are good guides\.$/);
+    expect(rubricMarks(definitions, { [accountingRowScoreId('r1')]: 1, [accountingRowScoreId('r2')]: 1 })).toBe(0);
+    expect(rubricMarks(definitions, { [accountingRowScoreId('liquidity')]: 1 })).toBe(5);
+  });
+
+  it('ends the 2014 whole-task answers at the source boundary and retains their unsplit awards', () => {
+    const cases = [
+      ['2(b)(ii)', 'as well as the published accounts.', 3],
+      ['3(b)(i)', 'share holdings and dealings during the year.', 3],
+      ['6(e)', 'Its return on capital employed is 17.1%.', 6],
+    ] as const;
+    for (const [part, ending, marks] of cases) {
+      const card = byId(`acc-2014-hl-q${part}`);
+      expect(card.rubric.sourceOnlyAssessment).toBe(true);
+      expect(card.rubric.rows![0].text.endsWith(ending)).toBe(true);
+      expect(card.rubric.rows![0].text).not.toContain('Workings');
+      expect(card.rubric.rows![0].text).not.toContain('Exceptional Item');
+      expect(card.rubric.rows![0].inferred).toBeUndefined();
+      expect(card.rubric.rows![0].marks).toBe(marks);
+      expect(rubricMarks(card, { [accountingRowScoreId('r1')]: 1 })).toBe(0);
+    }
   });
 
   it('keeps both loan-advice alternatives within the one published five-mark allocation', () => {
@@ -226,6 +490,47 @@ describe('Accounting original-source fallback', () => {
     ]);
     expect(card.rubric.rows!.every(row => row.page === 30)).toBe(true);
     expect(card.totalMarks).toBe(35);
+  });
+
+  it('retains the seven 2013 investment awards and the single Sector OR Investment Policy award', () => {
+    const card = byId('acc-2013-hl-q5(b)');
+    const rows = card.rubric.rows!;
+    expect(card.rubric.sourceOnlyAssessment).toBeUndefined();
+    expect(rows.map(row => [row.id, row.marks])).toEqual([
+      ['r1', 3], ['r2', 8], ['r3', 8], ['r4', 6], ['r5', 6], ['r6', 6], ['r7', 3],
+    ]);
+    expect(rows[0].text).toBe('I would advise my friend not to borrow money to purchase 200,000 shares in Dantzig plc.');
+    expect(rows[1].text).toMatch(/seeking a quick return on investment\.$/);
+    expect(rows[2].text).toContain('annual shortfall of €5,620');
+    expect(rows[4].text).toMatch(/even though it had made a profit\.$/);
+    expect(rows[6].text).toContain('Or Investment Policy and Long-term liability.');
+    expect(rows[6].text).toMatch(/borrowing or sale of fixed assets\.$/);
+    expect(rubricMarks(card, { [accountingRowScoreId('r7')]: 1 })).toBe(3);
+    expect(rubricMarks(card, Object.fromEntries(rows.map(row => [accountingRowScoreId(row.id), 1])))).toBe(40);
+  });
+
+  it('restores complete 2013 theory answers and excludes the next task and workings', () => {
+    const endings = [
+      ['2(d)(ii)', 'based on the matching concept.'],
+      ['4(c)(i)', 'transferred to the income and expenditure account.'],
+      ['4(c)(ii)', 'Encourage increased advertising income'],
+      ['5(c)', 'My advice to Dantzig plc is to purchase XY Traders'],
+      ['6(b)(ii)-audit', 'financial position of the business.'],
+      ['6(b)(ii)-qualified-report', 'The report will state the elements of the accounts that are unsatisfactory.'],
+      ['7(c)', 'Discounts allowed or received'],
+      ['9(e)', 'Carrying out of the capital budget is the responsibility of the Financial Controller.'],
+    ];
+    for (const [part, ending] of endings) {
+      const card = byId(`acc-2013-hl-q${part}`);
+      expect(card.rubric.sourceOnlyAssessment).toBe(true);
+      expect(card.rubric.rows![0].text.endsWith(ending), part).toBe(true);
+      expect(card.rubric.rows![0].text, part).not.toContain('Workings');
+    }
+    expect(byId('acc-2013-hl-q4(c)(ii)').rubric.rows![0].text).toContain('Investments 30,000 Building society 28,000 Cash 4,310 62,310');
+    expect(byId('acc-2013-hl-q5(c)').rubric.rows![0].text).toContain('XY Traders The Return on Capital Employed of 6%');
+    expect(byId('acc-2013-hl-q6(b)(ii)-qualified-report').rubric.rows![0].text).toContain('The net assets are more than 50% of the called up capital.');
+    expect(byId('acc-2013-hl-q9(e)').rubric.rows![0].text).toContain('Closing cash shortage is €4,850.');
+    expect(byId('acc-2013-hl-q7(c)').rubric.rows![0].inferred).toBeUndefined();
   });
 
   it('keeps each deferred cash-budget claim attached to its printed month and allocation', () => {
