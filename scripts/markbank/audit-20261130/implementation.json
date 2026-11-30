@@ -16,7 +16,7 @@
     "lt-2024-hl-a-1-c",
     "maths-2026-hl-p2-q1-a"
   ],
-  "status": "confirmed_batch_applied_validation_in_progress",
+  "status": "confirmed_batch_applied_local_validation_passed_CI_pending",
   "scopeSource": "https://mark-bank-revised-decisions.nextstepuniinfo.chatgpt.site/handoff.html",
   "categories": [
     {
@@ -178,5 +178,16 @@
     "sourceVerifiedAndFixed": 3,
     "pendingBoundaryReview": 122,
     "file": "accounting-restored.json"
+  },
+  "pullRequest": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/461",
+  "validation": {
+    "regressionFiles": 110,
+    "testsPassed": 1676,
+    "existingTestsSkipped": 6,
+    "testTypecheck": "passed",
+    "changedTypeScriptLint": "passed_no_warnings",
+    "generatorReproduction": "passed_zero_differences",
+    "requiredPreservationChecks": "passed_baseline_unchanged",
+    "remoteCI": "pending"
   }
 }

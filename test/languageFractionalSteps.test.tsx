@@ -42,8 +42,8 @@ describe('source-defined fractional language steps', () => {
     }
     render(<Harness />);
     const half = screen.getByRole('button', { name: 'Claim 2.5 marks for Accepted visitor detail' });
-    expect(half).toBeDisabled();
-    fireEvent.click(screen.getByRole('button', { name: 'Visitor detail' }));
+    expect(half).toBeEnabled();
+    expect(screen.queryByRole('button', { name: 'Visitor detail' })).toBeNull();
     fireEvent.click(half);
     expect(screen.getByText('2.5 / 5')).toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: 'Clear 2.5 marks for Accepted visitor detail' }));

@@ -36,7 +36,7 @@ The 239,811 overlapping category memberships are not an error count. Proposal re
 
 ## Validation
 
-The required card-preservation, curriculum-registry and deck checks passed without changing a baseline. Broader scoring, source-reader and subject regressions passed before the final language interaction change; final checks are recorded in the PR.
+The final local regression suite covered 110 files: 1,676 tests passed and six existing tests were skipped, across the main run and the corrected fractional-interaction test rerun. The required card-preservation, curriculum-registry and deck checks passed without changing a baseline. Test type checking passed. Lint on all changed TypeScript files produced no warnings or errors. Accounting and the six subject decks regenerate with zero tracked differences. Remote CI status is recorded in the PR.
 
 Actual SessionScreen rendering was inspected in Chrome at laptop and 390px phone widths: original Maths question and scheme, the complete circle diagram, Chemistry shared context, Biology original underlining in dark mode, in-app enlargement and the Agricultural Science zero/three/six-mark interaction. New inline-source controls use neutral borders; source canvases do not round off content edges. This is an isolated harness of the real component, not a signed-in end-to-end production run.
 
@@ -44,6 +44,6 @@ A full local production build is deferred to CI because available disk fell to r
 
 ## Reproduction
 
-From the repository root with the official corpus mounted at `paper-trail-corpus`, run `PYTHONPATH=<PyMuPDF environment> python3 scripts/markbank/audit-20261130/apply-confirmed.py`. This verifies source hashes before writing authored data. Regenerate the six affected subjects with the normal `scripts/markbank/build-deck.mjs` command, and Accounting rows with `python3 scripts/markbank/authoring/acc_rows.py --write`. Follow the repository heavy-check queue for generation, tests and builds.
+From the repository root with the official corpus mounted at `paper-trail-corpus`, run `PYTHONPATH=<PyMuPDF environment> python3 scripts/markbank/audit-20261130/apply-confirmed.py`. This verifies source hashes and the recorded authored before/after hashes before writing data; it refuses to overwrite a later card review. Regenerate the six affected subjects with the normal `scripts/markbank/build-deck.mjs` command, and Accounting rows with `python3 scripts/markbank/authoring/acc_rows.py --write`. Follow the repository heavy-check queue for generation, tests and builds.
 
 Never update preservation baselines simply to make a failing check pass. Keep the branch for coordinator review; do not merge or deploy it automatically.
