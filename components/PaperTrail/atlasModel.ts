@@ -204,12 +204,17 @@ export function modelHeadings(subjectId: string): ModelHeading[] | null {
   return id ? bySubject.get(id)!.headings : null;
 }
 
-/** The Mark Bank's heading groups at one level ('all' groups too), in list order. */
+/** Heading lists can be shared by exam levels. An Atlas 'common' topic list
+ *  (Japanese) is not a Common-level exam deck: Higher and Ordinary keep their
+ *  own cards. Match the topic-level rule below at the group boundary too. */
 export function modelHeadingGroups(subjectId: string, level: string): ModelHeadingGroup[] {
   const id = modelSubjectOf(subjectId);
   if (!id) return [];
-  return bySubject.get(id)!.groups.filter(g => g.level === level || g.level === 'all')
-    .map(g => ({ ...g, topics: g.topics.filter(t => t.level === level || t.level === 'all' || t.level === 'common' || level === 'common') }))
+  return bySubject.get(id)!.groups.filter(g => g.level === level || g.level === 'all' || g.level === 'common')
+    .map(g => ({ ...g,
+      label: g.level === 'common' && level !== 'common' && g.label === 'Common Level' ? 'Topics' : g.label,
+      topics: g.topics.filter(t => t.level === level || t.level === 'all' || t.level === 'common' || level === 'common'),
+    }))
     .filter(g => g.topics.length);
 }
 
