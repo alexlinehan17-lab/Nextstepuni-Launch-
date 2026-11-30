@@ -62,7 +62,7 @@ export const NOTE_SHAPES: readonly NoteShape[] = [
     find: /\b(?:Complete (?:original|historical|published|guidance|source)|Original historical \d{4})/,
     edits: [
       [/\b(?:Complete (?:original|historical|published|guidance|source)|Original historical \d{4})(?:[^:.]|\.(?=\S)|\d:\d)*?:(?!\d)/g, 'The scheme\u2019s list:'],
-      [/\b(?:Complete (?:original|historical|published|guidance|source)|Original historical \d{4})[^.]*(?:\.(?=\s|$)|$)/g, ''],
+      [/\b(?:Complete (?:original|historical|published|guidance|source)|Original historical \d{4})(?:[^.]|\.(?=\S))*?(?:\.(?=\s|$)|$)/g, ''],
       // The same label in a "Preserve" wording, before the scheme's list (he-2019-hl-sc-q1bii).
       [/\bPreserve each [\w/]+ relationship in the complete source pool:/g, 'The scheme\u2019s list:'],
     ],
@@ -131,7 +131,7 @@ export const NOTE_SHAPES: readonly NoteShape[] = [
       [/,? (?:with|and|but) no [^.;]*?\binvented\b(?: here)?/g, ''],
       [/,? and none (?:is|are|has been|have been) invented/g, ''],
       [/;\s*(?:it supplies )?(?:no|none|nothing)\b[^.;]*?\binvented\b[^.;]*/g, ''],
-      [/(?<=^|[.!?;]\s|\u0000)(?:No|None|Nothing)\b[^.;]*?\binvented\b[^.;]*(?:[.;]|$)/g, ''],
+      [/(?<=^|[.!?;:]\s+|\u0000\s*)(?:[Nn]o|[Nn]one|[Nn]othing)\b[^.;]*?\binvented\b[^.;]*(?:[.;]|$)/g, ''],
     ],
   },
   {
@@ -153,7 +153,7 @@ export const NOTE_SHAPES: readonly NoteShape[] = [
       [/;\s*[^.;]*\bsilently repaired\b[^.;]*/g, ''],
       [/,? so no [^.;]*?\binferred\b/g, ''],
       [/;\s*(?:no|none)\b[^.;]*?\binferred\b(?! but not stated)(?! in correct)[^.;]*/g, ''],
-      [/(?<=^|[.!?;]\s|\u0000)No\b[^.;]*?\binferred\b(?! but not stated)(?! in correct)[^.;]*(?:[.;]|$)/g, ''],
+      [/(?<=^|[.!?;:]\s+|\u0000\s*)[Nn]o\b[^.;]*?\binferred\b(?! but not stated)(?! in correct)[^.;]*(?:[.;]|$)/g, ''],
     ],
   },
   {
@@ -189,11 +189,12 @@ export const NOTE_SHAPES: readonly NoteShape[] = [
     action: 'plain',
     find: /The scheme heads\b|Under the scheme.s heading/,
     edits: [
-      [/The scheme heads (?:(?:this|its|it)(?: (?:answers?|list|points?|task|part|grid|response|line|question))?|(\([A-Za-z]+\)))\s*:?\s*(\u201c[^\u201d]*\u201d|"[^"]*"|'[^']*')\s+(?:and|but) (prints|prices|names)\b/g,
+      [/The scheme heads (?:(?:this|its|it|them|the|these)(?: (?:answers?|list|points?|task|part|grid|response|line|question))?|(\([A-Za-z]+\)|Q\.?\s?\d+|Part [IVX]+))\s*:?\s*(“[^”]*”|"[^"]*"|'[^']*')\s+(?:and|but) (\w+s)\b/g,
         (_m, part: string | undefined, quote: string, verb: string) => `Under ${part ? `${part} ` : ''}${quote}, the scheme ${verb}`],
-      [/The scheme heads part of the pool\b/g, 'The scheme\u2019s heading for part of the pool is'],
-      [/The scheme heads its answer with\b/g, 'The scheme\u2019s answer opens with'],
-      [/The scheme heads (?:this|its|it)(?: (?:answers?|list|points?|task|part|grid|response|line|question))?\s*:?\s*(?=[\u201c"'])/g, 'The scheme\u2019s heading is '],
+      [/The scheme heads part of the pool\b/g, 'The scheme’s heading for part of the pool is'],
+      [/The scheme heads its answer with\b/g, 'The scheme’s answer opens with'],
+      [/The scheme heads (?:(?:this|its|it|them|the|these)(?: (?:answers?|list|points?|task|part|grid|response|line|question))?|(\([A-Za-z]+\)|Q\.?\s?\d+|Part [IVX]+))\s*:?\s*(?=[“"'])/g,
+        (_m, part: string | undefined) => `The scheme’s heading${part ? ` for ${part}` : ''} is `],
       [/Under the scheme.s heading\b/g, 'Under the heading'],
     ],
   },
