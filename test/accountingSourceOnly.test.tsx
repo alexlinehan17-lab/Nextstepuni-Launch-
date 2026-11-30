@@ -109,6 +109,35 @@ describe('Accounting original-source fallback', () => {
     expect(screen.getByText(/1 of 4 marks claimed/)).toBeInTheDocument();
   });
 
+  it('restores all nine 2023 explanation boundaries without inventing separate awards', () => {
+    const cases = [
+      ['acc-2023-hl-q2(b)', 'to determine profit.'],
+      ['acc-2023-hl-q3(c)', 'customer’s premises etc.'],
+      ['acc-2023-hl-q5(c)', 'enhancing the productive capacity of the business.'],
+      ['acc-2023-hl-q6(b)', 'financial state of affairs the business.'],
+      ['acc-2023-hl-q7(e)', 'healthy return.'],
+      ['acc-2023-hl-q9(c)', 'business of €45,135.'],
+      ['acc-2023-hl-deferred-q5(c)', 'see if a takeover is possible.'],
+      ['acc-2023-hl-deferred-q6(b)', 'Details of directors’ share holdings and dealings during the year.'],
+      ['acc-2023-hl-deferred-q8(b)(iii)', 'Therefore, the higher the better.'],
+    ];
+    for (const [id, ending] of cases) {
+      const card = byId(id);
+      expect(card.rubric.sourceOnlyAssessment, id).toBe(true);
+      expect(card.rubric.rows, id).toHaveLength(1);
+      expect(card.rubric.rows![0].text.endsWith(ending), id).toBe(true);
+      expect(card.rubric.rows![0].text, id).not.toContain('Workings');
+      expect(card.rubric.rows![0].inferred, id).toBeUndefined();
+      expect(rubricMarks(card, { [accountingRowScoreId('r1')]: 1 }), id).toBe(0);
+    }
+    expect(byId('acc-2023-hl-q5(c)').rubric.rows![0].text).toContain('However, if the ratio is much higher than 1:1');
+    expect(byId('acc-2023-hl-q7(e)').rubric.rows![0].text).toContain('net non-recurring expenditure on equipment of €22,100');
+    expect(byId('acc-2023-hl-q9(c)').rubric.rows![0].text).toContain('Arrange a maximum bank overdraft of €69,525');
+    expect(byId('acc-2023-hl-deferred-q5(c)').rubric.allocationNote).toContain('different wording');
+    expect(byId('acc-2023-hl-deferred-q6(b)').questionText).toContain('State three items');
+    expect(byId('acc-2023-hl-deferred-q8(b)(iii)').questionText).toContain('Outline two implications');
+  });
+
   it('completes the deferred 2022 notes and replaces four numbered-heading claims with their priced notes', () => {
     const card = byId('acc-2022-hl-deferred-q4(a)-notes');
     const rows = card.rubric.rows!;

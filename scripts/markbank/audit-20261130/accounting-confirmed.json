@@ -7444,5 +7444,417 @@
       "after": "The SEC scheme allocates 40 marks to this task. A slip in the scheme: its gearing comments compare 2019 with 2020 and date the debentures 2026, where the paper gives 2020 and 2021 figures and debentures due in 2023. Its share-performance paragraph dates the €1.60 share price to 2019; the paper gives that price at 31/12/2021. The source also gives this Investment Policy note without a separate printed allocation: The market value of investments at €60,000 is lower than the cost of €80,000 and this 25% fall in value indicates poor management of resources. Shareholders will not be pleased with this.",
       "reason": "Preserve the unpriced source Investment Policy paragraph without adding an award; disclose the share-price year mismatch while retaining the existing gearing/debenture-date disclosure."
     }
+  },
+  {
+    "cardId": "acc-2023-hl-q2(b)",
+    "source": "paper-trail-corpus/markingschemes/2023/LC032ALP000EV.pdf",
+    "sourceSha256": "16fe9daa5704df676be10db014580e093464a61503fb95f010c94891f970452a",
+    "paperSource": "paper-trail-corpus/exampapers/2023/LC032ALP000EV.pdf",
+    "paperSha256": "beef25a4def353c4a77983fe6382a368cf9d7518eb24b2c8e4e8cc2ffe4cd65a",
+    "paperPages": [
+      6
+    ],
+    "reviewedPages": [
+      10
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore all eight additional-information items and the complete record-keeping advice. Exclude the earlier account workings and preserve the whole-task eight-mark award.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "• General/Nominal Ledger • Trial Balance • Total Sales figure • Total Purchases figure • Bank balance • Capital/Drawings • Expenses(Bad debts/Discount allowed etc.) • Incomes(Discount received/Rent received etc.) (ii) Shepard should keep a detailed cash book and general ledger supported by appropriate subsidiary day books. This would enable Shepard to prepare an accurate trading and profit and los",
+          "marks": 8,
+          "page": 10,
+          "block": true
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(b) (i) Additional Information • General/Nominal Ledger • Trial Balance • Total Sales figure • Total Purchases figure • Bank balance • Capital/Drawings • Expenses(Bad debts/Discount allowed etc.) • Incomes(Discount received/Rent received etc.) (ii) Shepard should keep a detailed cash book and general ledger supported by appropriate subsidiary day books. This would enable Shepard to prepare an accurate trading and profit and loss account and therefore would avoid reliance on rough estimates in order to determine profit.",
+          "marks": 8,
+          "page": 10,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2023-hl-q3(c)",
+    "source": "paper-trail-corpus/markingschemes/2023/LC032ALP000EV.pdf",
+    "sourceSha256": "16fe9daa5704df676be10db014580e093464a61503fb95f010c94891f970452a",
+    "paperSource": "paper-trail-corpus/exampapers/2023/LC032ALP000EV.pdf",
+    "paperSha256": "beef25a4def353c4a77983fe6382a368cf9d7518eb24b2c8e4e8cc2ffe4cd65a",
+    "paperPages": [
+      7
+    ],
+    "reviewedPages": [
+      12
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore all four purposes of creditors control accounts and the complete restocking-charge explanation, including each slash-separated possible cause. Eight marks price both parts together.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(i) Explain why creditors control accounts are prepared. 1. They act as a check on the accuracy of the ledgers by comparing the balance of the control account with the total as per the schedule. 2. They locate errors quickly and narrow searching for errors to confined areas. 3. They are useful when a firm needs to find credit purchases when preparing trading and profit accounts from incomplete rec",
+          "marks": 8,
+          "page": 12,
+          "block": true
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(i) Explain why creditors control accounts are prepared. 1. They act as a check on the accuracy of the ledgers by comparing the balance of the control account with the total as per the schedule. 2. They locate errors quickly and narrow searching for errors to confined areas. 3. They are useful when a firm needs to find credit purchases when preparing trading and profit accounts from incomplete records. 4. They allow amounts owed to creditors to be ascertained quickly by simply balancing the control accounts. (ii) Explain the term restocking charge and outline how it might arise. A restocking charge is a fee charged when stock is returned. It usually arises when a customer sends unwanted goods back to a supplier to cover the cost of repackaging the goods/policy of the company/goods returned that have been damaged on the customer’s premises etc.",
+          "marks": 8,
+          "page": 12,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2023-hl-q5(c)",
+    "source": "paper-trail-corpus/markingschemes/2023/LC032ALP000EV.pdf",
+    "sourceSha256": "16fe9daa5704df676be10db014580e093464a61503fb95f010c94891f970452a",
+    "paperSource": "paper-trail-corpus/exampapers/2023/LC032ALP000EV.pdf",
+    "paperSha256": "beef25a4def353c4a77983fe6382a368cf9d7518eb24b2c8e4e8cc2ffe4cd65a",
+    "paperPages": [
+      10,
+      11
+    ],
+    "reviewedPages": [
+      18
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore the complete liquidity and solvency distinction and both sides of the rising-liquidity discussion, including the warning about too much capital tied up in liquid assets. Ten marks price the whole task.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "inferred",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(c) Distinguish between the terms liquidity and solvency when used in ratio analysis. Liquidity measures the ability of the company to pay its short-term debts as they fall due. The acid test ratio is a good indicator of liquidity as it includes only liquid assets i.e. cash and debtors Solvency is the ability of a company to pay all of its debts as they fall due for payment . Solvency is the most ",
+          "marks": 10,
+          "page": 18,
+          "block": true,
+          "inferred": true
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Distinguish between the terms liquidity and solvency when used in ratio analysis. Liquidity measures the ability of the company to pay its short-term debts as they fall due. The acid test ratio is a good indicator of liquidity as it includes only liquid assets i.e. cash and debtors Solvency is the ability of a company to pay all of its debts as they fall due for payment . Solvency is the most important indicator of a business’s ability to survive in the long term. A business is solvent if its total assets exceeds its outside liabilities. Debt to equity or total debt to total assets are good guides. A rising liquidity ratio is a sign of prudent management. Discuss briefly. A rising liquidity ratio can be a sign of prudent management because it indicates that is easier for the firm to pay its short-term debts on time and so avoid paying interest or help it achieve cash discounts for prompt payment. However, if the ratio is much higher than 1:1 it could mean that the company has too much of its resources tied up in liquid assets when they could be invested in fixed assets enhancing the productive capacity of the business.",
+          "marks": 10,
+          "page": 18,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2023-hl-q6(b)",
+    "source": "paper-trail-corpus/markingschemes/2023/LC032ALP000EV.pdf",
+    "sourceSha256": "16fe9daa5704df676be10db014580e093464a61503fb95f010c94891f970452a",
+    "paperSource": "paper-trail-corpus/exampapers/2023/LC032ALP000EV.pdf",
+    "paperSha256": "beef25a4def353c4a77983fe6382a368cf9d7518eb24b2c8e4e8cc2ffe4cd65a",
+    "paperPages": [
+      12,
+      13
+    ],
+    "reviewedPages": [
+      22
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore the complete audit definition and all seven factors in the auditor’s opinion. Exclude the preceding dividends and contingent-liability notes. Ten marks price the whole task.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(b) (i) Explain what is meant by an Audit. An audit is an examination of the financial statements of an enterprise by an auditor, appointed by the ordinary shareholders, who is independent of the business. Auditors will consider the following factors when forming their opinion in order to prepare their report: (i) If proper books of account have been maintained (ii) If accounting concepts, standar",
+          "marks": 10,
+          "page": 22,
+          "block": true
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(b) (i) Explain what is meant by an Audit. An audit is an examination of the financial statements of an enterprise by an auditor, appointed by the ordinary shareholders, who is independent of the business. Auditors will consider the following factors when forming their opinion in order to prepare their report: (i) If proper books of account have been maintained (ii) If accounting concepts, standards and policies have been correctly applied (iii) If they have been given access to all relevant material (iv) If accounting policies have been applied consistently from previous years (v) If all legal requirements have been met - have the accounts been prepared according to the Companies Acts (vi) Are the net assets greater than 50% of the issued share capital (vii) Do the financial statements represent a true and fair view of the financial state of affairs the business.",
+          "marks": 10,
+          "page": 22,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2023-hl-q7(e)",
+    "source": "paper-trail-corpus/markingschemes/2023/LC032ALP000EV.pdf",
+    "sourceSha256": "16fe9daa5704df676be10db014580e093464a61503fb95f010c94891f970452a",
+    "paperSource": "paper-trail-corpus/exampapers/2023/LC032ALP000EV.pdf",
+    "paperSha256": "beef25a4def353c4a77983fe6382a368cf9d7518eb24b2c8e4e8cc2ffe4cd65a",
+    "paperPages": [
+      14,
+      15
+    ],
+    "reviewedPages": [
+      26
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore the full fee-increase advice with its profit, bank, repaid loan, net equipment expenditure, investment and return figures. Exclude earlier workings. The complete explanation carries one ten-mark award.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "inferred",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(e) In my opinion it is not advisable to increase the fees due to the danger of losing clients to other dental clinics. An increase in fees to private patients of 10% would bring in an extra €19,300 in revenue. The clinic is very profitable at the moment with a profit generated in 2022 of €140,560. They have €140,960 in the bank after paying back a loan plus interest of €83,200 and net non-recurri",
+          "marks": 10,
+          "page": 26,
+          "block": true,
+          "inferred": true
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "In my opinion it is not advisable to increase the fees due to the danger of losing clients to other dental clinics. An increase in fees to private patients of 10% would bring in an extra €19,300 in revenue. The clinic is very profitable at the moment with a profit generated in 2022 of €140,560. They have €140,960 in the bank after paying back a loan plus interest of €83,200 and net non-recurring expenditure on equipment of €22,100 . They also have investments worth €120,000. Their ROCE is 11.21% which is a very healthy return.",
+          "marks": 10,
+          "page": 26,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2023-hl-q9(c)",
+    "source": "paper-trail-corpus/markingschemes/2023/LC032ALP000EV.pdf",
+    "sourceSha256": "16fe9daa5704df676be10db014580e093464a61503fb95f010c94891f970452a",
+    "paperSource": "paper-trail-corpus/exampapers/2023/LC032ALP000EV.pdf",
+    "paperSha256": "beef25a4def353c4a77983fe6382a368cf9d7518eb24b2c8e4e8cc2ffe4cd65a",
+    "paperPages": [
+      18
+    ],
+    "reviewedPages": [
+      32,
+      30
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore all six forecasting factors and the full cash-shortage advice through the June surplus. Verify the 69,525 maximum overdraft against the original cash budget on page 30. Keep the six-mark whole-task award and the existing rotated budget binding.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(i) Market research/opinion of sales manager and sales representatives Trends/State of Economy Price to be charged/Sales price Competition Luxuries versus necessities Last year’s sales from other stores (ii) There are serious cash shortages in the business in February, March, April and May with a maximum forecast cash deficit, at the end of March of €69,525. This is even taking into consideration ",
+          "marks": 6,
+          "page": 32,
+          "block": true
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(i) Market research/opinion of sales manager and sales representatives Trends/State of Economy Price to be charged/Sales price Competition Luxuries versus necessities Last year’s sales from other stores (ii) There are serious cash shortages in the business in February, March, April and May with a maximum forecast cash deficit, at the end of March of €69,525. This is even taking into consideration the €80,000 invested in the company by the owners at the start of January. So for those months corrective action will need to be taken by increasing cash receipts and reducing cash expenditures. Lupin Ltd should change the credit terms for debtors to encourage more prompt payment by offering a bigger discount. Lupin Ltd. should hire equipment instead of buying it to reduce cash expenditure, and spread the payments over the life of the asset which is 5 years instead of the 3 year repayment period for the loan. The company could also delay the start date for the repayment of loan or repay the loan over a longer period of time. Agree better credit terms with creditors by negotiating a longer period of credit received. Examine variable overheads to see if they can be reduced. Examine the wage bill to see if it can be reduced. Arrange a maximum bank overdraft of €69,525, which, according to these forecasts, could be repaid very quickly, as by the end of June there is a forecast cash surplus in the business of €45,135.",
+          "marks": 6,
+          "page": 32,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2023-hl-deferred-q5(c)",
+    "source": "paper-trail-corpus/deferredmarkingschemes/2023/LC032ALP000EV.pdf",
+    "sourceSha256": "e20f69d5023a0ce45d903f18199a100cf216ee29e336e36fcf2547bace956f8d",
+    "paperSource": "paper-trail-corpus/deferredexams/2023/LC032ALP000EV.pdf",
+    "paperSha256": "ebbabf5da1d4d5d19a497acedde06446b88d369276dd2b61d74cccb90a964c29",
+    "paperPages": [
+      12,
+      13
+    ],
+    "reviewedPages": [
+      9
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore the complete employee explanation and all three other stakeholder references. Preserve the existing disclosure that the scheme asks why all four are interested, whereas the paper asks the employee explanation and identification of two others. Do not turn the four references into required separate claims.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "partition",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "would be of interest to these stakeholders. Employees Employees will be mainly interested to know whether the company is profitable enough for their jobs to be secure. Is the business making sufficient profits to maintain their jobs? Could the business afford to pay their pensions? They will also be interested in how much of the profits is being paid to shareholders in the form of dividends as the",
+          "marks": 10,
+          "page": 9,
+          "block": true
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Employees Employees will be mainly interested to know whether the company is profitable enough for their jobs to be secure. Is the business making sufficient profits to maintain their jobs? Could the business afford to pay their pensions? They will also be interested in how much of the profits is being paid to shareholders in the form of dividends as they might prefer for it to go towards wage increases or bonuses instead. Trade creditors Creditors will want to know if there is enough liquid capital to repay amount sowed to them, if their credit terms will be met and if they will have priority for payment. Customers. Customers will want to know if the business will continue to be able to supply them with the goods that they require into the future, the credit terms they will have and information on likely price rises. Competitors Competitors will want to compare their own performance and see if a takeover is possible.",
+          "marks": 10,
+          "page": 9,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2023-hl-deferred-q6(b)",
+    "source": "paper-trail-corpus/deferredmarkingschemes/2023/LC032ALP000EV.pdf",
+    "sourceSha256": "e20f69d5023a0ce45d903f18199a100cf216ee29e336e36fcf2547bace956f8d",
+    "paperSource": "paper-trail-corpus/deferredexams/2023/LC032ALP000EV.pdf",
+    "paperSha256": "ebbabf5da1d4d5d19a497acedde06446b88d369276dd2b61d74cccb90a964c29",
+    "paperPages": [
+      14,
+      15
+    ],
+    "reviewedPages": [
+      13
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore all four regulatory reasons and all twelve possible directors-report items. Preserve the request for three items and the whole-task ten-mark allocation; exclude the earlier contingent-liability note.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(i) Explain why it is important that financial statements are properly regulated. Regulation is important for the following reasons: • To ensure that financial statements are consistent from year to year • To ensure that financial statements can be easily compared with other businesses • To ensure that financial statements comply with national and international law • To ensure that the required ac",
+          "marks": 10,
+          "page": 13,
+          "block": true
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(i) Explain why it is important that financial statements are properly regulated. Regulation is important for the following reasons: • To ensure that financial statements are consistent from year to year • To ensure that financial statements can be easily compared with other businesses • To ensure that financial statements comply with national and international law • To ensure that the required accounting information is available to external users (e.g. banks). (ii) State three items of information that must be included in a director’s report. A director’s report must include the following: • The amount to be transferred to reserves • A report of any changes in the nature of the company’s business during the year • A fair view of the development of the business of the company during the year and of the position at the end of the year • The principal activities of the company and any changes therein • Details of any important events affecting the company since the end of the year • Any likely future developments in the business • An indication of activities in the field of research and development • Significant changes in fixed assets • Details of own shares purchased • A list of the company’s subsidiaries and affiliates • Evaluation of company’s compliance with its safety statement • Details of directors’ share holdings and dealings during the year.",
+          "marks": 10,
+          "page": 13,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2023-hl-deferred-q8(b)(iii)",
+    "source": "paper-trail-corpus/deferredmarkingschemes/2023/LC032ALP000EV.pdf",
+    "sourceSha256": "e20f69d5023a0ce45d903f18199a100cf216ee29e336e36fcf2547bace956f8d",
+    "paperSource": "paper-trail-corpus/deferredexams/2023/LC032ALP000EV.pdf",
+    "paperSha256": "ebbabf5da1d4d5d19a497acedde06446b88d369276dd2b61d74cccb90a964c29",
+    "paperPages": [
+      19
+    ],
+    "reviewedPages": [
+      18
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore all six stock-valuation consequences including the final paragraph below the table border. Reorder the heading from the PDF text layer to its printed position. Preserve the paper’s request for two implications and the whole-task four-mark award.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(iii) Outline the implications of an incorrect stock valuation Incorrect valuation of stock affects: • The financial statements of two years or two accounting periods i.e., the closing stock of one accounting period and the opening stock of the next accounting period. • The figures for cost of sales, gross profit, net profit and subsequent figures in the balance sheet. • In the balance sheet, it w",
+          "marks": 4,
+          "page": 18
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(iii) Outline the implications of an incorrect stock valuation. Incorrect valuation of stock affects: • The financial statements of two years or two accounting periods i.e., the closing stock of one accounting period and the opening stock of the next accounting period. • The figures for cost of sales, gross profit, net profit and subsequent figures in the balance sheet. • In the balance sheet, it will affect the figures for current assets and working capital/net assets. • In carrying out ratio analysis the figure for stock will affect the stock turnover, percentage mark-up on cost, gross profit percentage, net profit percentage and the current ratio. • The opinion of the firm in financial circles, its tax liability, its ability to borrow, public opinion and consequently its share price. • The mark-up on cost in an industry provides a valuable measure for any firm in that industry. A mark-up that is out of line with the norm is a cause for concern and should lead to immediate investigation to locate the reason and take remedial action. Stock turnover determines the total volume of profit. Therefore, the higher the better.",
+          "marks": 4,
+          "page": 18,
+          "block": true
+        }
+      ]
+    }
   }
 ]

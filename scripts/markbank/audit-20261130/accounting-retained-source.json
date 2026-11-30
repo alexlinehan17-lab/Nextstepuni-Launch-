@@ -1666,6 +1666,165 @@
       "observation": "Restore the principal-budget-factor definition, all five examples and all four cash-budget advice points, including the 63,690 overdraft limit. Exclude the earlier budgeted profit-and-loss table which the PDF text layer places after this paragraph. Six marks price both parts together.",
       "totalMarks": 6,
       "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2023-hl-q2(b)",
+      "source": "paper-trail-corpus/markingschemes/2023/LC032ALP000EV.pdf",
+      "sourceSha256": "16fe9daa5704df676be10db014580e093464a61503fb95f010c94891f970452a",
+      "paperSource": "paper-trail-corpus/exampapers/2023/LC032ALP000EV.pdf",
+      "paperSha256": "beef25a4def353c4a77983fe6382a368cf9d7518eb24b2c8e4e8cc2ffe4cd65a",
+      "paperPages": [
+        6
+      ],
+      "reviewedPages": [
+        10
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all eight additional-information items and the complete record-keeping advice. Exclude the earlier account workings and preserve the whole-task eight-mark award.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2023-hl-q3(c)",
+      "source": "paper-trail-corpus/markingschemes/2023/LC032ALP000EV.pdf",
+      "sourceSha256": "16fe9daa5704df676be10db014580e093464a61503fb95f010c94891f970452a",
+      "paperSource": "paper-trail-corpus/exampapers/2023/LC032ALP000EV.pdf",
+      "paperSha256": "beef25a4def353c4a77983fe6382a368cf9d7518eb24b2c8e4e8cc2ffe4cd65a",
+      "paperPages": [
+        7
+      ],
+      "reviewedPages": [
+        12
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all four purposes of creditors control accounts and the complete restocking-charge explanation, including each slash-separated possible cause. Eight marks price both parts together.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2023-hl-q5(c)",
+      "source": "paper-trail-corpus/markingschemes/2023/LC032ALP000EV.pdf",
+      "sourceSha256": "16fe9daa5704df676be10db014580e093464a61503fb95f010c94891f970452a",
+      "paperSource": "paper-trail-corpus/exampapers/2023/LC032ALP000EV.pdf",
+      "paperSha256": "beef25a4def353c4a77983fe6382a368cf9d7518eb24b2c8e4e8cc2ffe4cd65a",
+      "paperPages": [
+        10,
+        11
+      ],
+      "reviewedPages": [
+        18
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete liquidity and solvency distinction and both sides of the rising-liquidity discussion, including the warning about too much capital tied up in liquid assets. Ten marks price the whole task.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2023-hl-q6(b)",
+      "source": "paper-trail-corpus/markingschemes/2023/LC032ALP000EV.pdf",
+      "sourceSha256": "16fe9daa5704df676be10db014580e093464a61503fb95f010c94891f970452a",
+      "paperSource": "paper-trail-corpus/exampapers/2023/LC032ALP000EV.pdf",
+      "paperSha256": "beef25a4def353c4a77983fe6382a368cf9d7518eb24b2c8e4e8cc2ffe4cd65a",
+      "paperPages": [
+        12,
+        13
+      ],
+      "reviewedPages": [
+        22
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete audit definition and all seven factors in the auditor’s opinion. Exclude the preceding dividends and contingent-liability notes. Ten marks price the whole task.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2023-hl-q7(e)",
+      "source": "paper-trail-corpus/markingschemes/2023/LC032ALP000EV.pdf",
+      "sourceSha256": "16fe9daa5704df676be10db014580e093464a61503fb95f010c94891f970452a",
+      "paperSource": "paper-trail-corpus/exampapers/2023/LC032ALP000EV.pdf",
+      "paperSha256": "beef25a4def353c4a77983fe6382a368cf9d7518eb24b2c8e4e8cc2ffe4cd65a",
+      "paperPages": [
+        14,
+        15
+      ],
+      "reviewedPages": [
+        26
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the full fee-increase advice with its profit, bank, repaid loan, net equipment expenditure, investment and return figures. Exclude earlier workings. The complete explanation carries one ten-mark award.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2023-hl-q9(c)",
+      "source": "paper-trail-corpus/markingschemes/2023/LC032ALP000EV.pdf",
+      "sourceSha256": "16fe9daa5704df676be10db014580e093464a61503fb95f010c94891f970452a",
+      "paperSource": "paper-trail-corpus/exampapers/2023/LC032ALP000EV.pdf",
+      "paperSha256": "beef25a4def353c4a77983fe6382a368cf9d7518eb24b2c8e4e8cc2ffe4cd65a",
+      "paperPages": [
+        18
+      ],
+      "reviewedPages": [
+        32,
+        30
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all six forecasting factors and the full cash-shortage advice through the June surplus. Verify the 69,525 maximum overdraft against the original cash budget on page 30. Keep the six-mark whole-task award and the existing rotated budget binding.",
+      "totalMarks": 6,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2023-hl-deferred-q5(c)",
+      "source": "paper-trail-corpus/deferredmarkingschemes/2023/LC032ALP000EV.pdf",
+      "sourceSha256": "e20f69d5023a0ce45d903f18199a100cf216ee29e336e36fcf2547bace956f8d",
+      "paperSource": "paper-trail-corpus/deferredexams/2023/LC032ALP000EV.pdf",
+      "paperSha256": "ebbabf5da1d4d5d19a497acedde06446b88d369276dd2b61d74cccb90a964c29",
+      "paperPages": [
+        12,
+        13
+      ],
+      "reviewedPages": [
+        9
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete employee explanation and all three other stakeholder references. Preserve the existing disclosure that the scheme asks why all four are interested, whereas the paper asks the employee explanation and identification of two others. Do not turn the four references into required separate claims.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2023-hl-deferred-q6(b)",
+      "source": "paper-trail-corpus/deferredmarkingschemes/2023/LC032ALP000EV.pdf",
+      "sourceSha256": "e20f69d5023a0ce45d903f18199a100cf216ee29e336e36fcf2547bace956f8d",
+      "paperSource": "paper-trail-corpus/deferredexams/2023/LC032ALP000EV.pdf",
+      "paperSha256": "ebbabf5da1d4d5d19a497acedde06446b88d369276dd2b61d74cccb90a964c29",
+      "paperPages": [
+        14,
+        15
+      ],
+      "reviewedPages": [
+        13
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all four regulatory reasons and all twelve possible directors-report items. Preserve the request for three items and the whole-task ten-mark allocation; exclude the earlier contingent-liability note.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2023-hl-deferred-q8(b)(iii)",
+      "source": "paper-trail-corpus/deferredmarkingschemes/2023/LC032ALP000EV.pdf",
+      "sourceSha256": "e20f69d5023a0ce45d903f18199a100cf216ee29e336e36fcf2547bace956f8d",
+      "paperSource": "paper-trail-corpus/deferredexams/2023/LC032ALP000EV.pdf",
+      "paperSha256": "ebbabf5da1d4d5d19a497acedde06446b88d369276dd2b61d74cccb90a964c29",
+      "paperPages": [
+        19
+      ],
+      "reviewedPages": [
+        18
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all six stock-valuation consequences including the final paragraph below the table border. Reorder the heading from the PDF text layer to its printed position. Preserve the paper’s request for two implications and the whole-task four-mark award.",
+      "totalMarks": 4,
+      "disposition": "retain-original-source-with-manual-task-marks"
     }
   ]
 }
