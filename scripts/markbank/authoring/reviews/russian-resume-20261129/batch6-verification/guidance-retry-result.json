@@ -1,0 +1,14 @@
+{
+  "at": "2026-11-29T21:45:36.936304+00:00",
+  "results": [
+    {
+      "check": "visible-guidance-retry",
+      "exitCode": 0
+    },
+    {
+      "check": "visible-guidance-lint",
+      "exitCode": 0
+    }
+  ],
+  "applicationChanged": false
+}

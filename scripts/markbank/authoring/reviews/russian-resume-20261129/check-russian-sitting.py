@@ -10,7 +10,7 @@ out.mkdir(parents=True, exist_ok=True)
 base = subprocess.check_output(['git', 'rev-parse', 'HEAD'], text=True).strip()
 assert root.name == 'Nextstepuni-Russian-Release-20261119'
 import re
-assert subprocess.check_output(['git', 'branch', '--show-current'], text=True).strip() == 'codex/russian-completion-20261129'
+assert subprocess.check_output(['git', 'branch', '--show-current'], text=True).strip() == 'codex/russian-batch6-20261129'
 
 def run(name, command, allowed=(0,)):
     # Alex withdrew the disk-space stop rule on 29 November.
