@@ -12355,12 +12355,11 @@ export const CARDS: SecCard[] = [
     paperFileid: "LC462CLPO00EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2017 Common Level — © State Examinations Commission.",
     id: "lcvp-2017-cl-a5", topicId: "lcvp-link-modules-0-2", conceptId: "realistic-career-path",
-    section: "A", questionRef: "2017 CL Section A Q5",
+    section: "A", questionRef: "2017 CL Section A Q5 — YES/NO",
     questionText: "Do you believe that Cathal has a realistic career path thought out for himself? Why?",
-    tariffModel: {"kind":"fixed","notation":"Original 2017 marking scheme allocation."}, totalMarks: 4,
+    tariffModel: {"kind":"fixed","notation":"Original scheme allocation; practice scope: YES/NO."}, totalMarks: 1,
     rows: [
-    { id: "judgement", kind: "point", verbatim: "YES/NO", marks: 1 },
-    { id: "justification", kind: "anyN", verbatim: "Justification:", marks: 3, contextNote: "The source allows YES/NO (1m) plus three justification points (3@1m). Do not force a particular judgement.", openList: true, group: {"claimMax":3,"perOption":1,"options":["Aware of his own strengths and aptitudes/has blog/loves gaming/DCG/has experience.","Keen to do a college course in games development which will help him in creating own games.","Aware of competition/hard business to get into.","Aware technology always changing.","Aware of associated costs to keep up to-date with changing technology."]} },
+    { id: "judgement", kind: "point", verbatim: "YES/NO", marks: 1, contextNote: "Practice scope: YES/NO. " },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -12758,13 +12757,12 @@ export const CARDS: SecCard[] = [
     paperFileid: "LC462CLPO00EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2017 Common Level — © State Examinations Commission.",
     id: "lcvp-2017-cl-c1a", topicId: "lcvp-link-modules-0-2", conceptId: "career-choice-reason",
-    section: "C", questionRef: "2017 CL Section C Q1(a)",
+    section: "C", questionRef: "2017 CL Section C Q1(a) — Career name",
     stem: "The Career Investigation is a core LCVP activity.",
     questionText: "Name a career you have investigated and outline one reason why you chose to investigate this career.",
-    tariffModel: {"kind":"fixed","notation":"Original 2017 marking scheme allocation."}, totalMarks: 4,
+    tariffModel: {"kind":"fixed","notation":"Name the career 2 marks | Outline of reason career was chosen 2 marks"}, totalMarks: 2,
     rows: [
-    { id: "component-1", kind: "point", verbatim: "Name the career", marks: 2, contextNote: "Name 2 marks and reason 2 marks. The source supplies criteria for the personal response; no model career or unprinted internal 1-mark split is invented." },
-    { id: "component-2", kind: "point", verbatim: "Outline of reason career was chosen", marks: 2, contextNote: "Name 2 marks and reason 2 marks. The source supplies criteria for the personal response; no model career or unprinted internal 1-mark split is invented." },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 2, contextNote: "Practice scope: Career name. Name the career, two marks. Printed directions: Name the career 2 marks | Outline of reason career was chosen 2 marks. Original criterion: Name the career. Name 2 marks and reason 2 marks. The source supplies criteria for the personal response; no model career or unprinted internal 1-mark split is invented.", permittedMarks: [0,2], unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -12783,13 +12781,13 @@ export const CARDS: SecCard[] = [
     paperFileid: "LC462CLPO00EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2017 Common Level — © State Examinations Commission.",
     id: "lcvp-2017-cl-c1b", topicId: "lcvp-link-modules-0-2", conceptId: "career-skill-quality",
-    section: "C", questionRef: "2017 CL Section C Q1(b)",
+    section: "C", questionRef: "2017 CL Section C Q1(b) — Skill explained",
     stem: "The Career Investigation is a core LCVP activity. Name a career you have investigated and outline one reason why you chose to investigate this career.",
     questionText: "Explain one skill and one quality you have that make you suitable for this career.",
-    tariffModel: {"kind":"fixed","notation":"Original 2017 marking scheme allocation."}, totalMarks: 4,
+    tariffModel: {"kind":"fixed","notation":"Skill | Communication skills, interpersonal skills, a technical skill, leadership,.... | 2m(1+1) | Quality | Patience, caring, committment, perseverance,...."}, totalMarks: 2,
     rows: [
-    { id: "skill", kind: "criterion", verbatim: "Skill", marks: 2, contextNote: "ONE skill and ONE quality are required, each 2m(1+1), linked to the same career. Preserve the complete original example pool and its open ellipsis. Keep each response distinct and credit it only once. Complete original guidance: Communication skills, interpersonal skills, a technical skill, leadership,....", permittedMarks: [0,1,2] },
-    { id: "quality", kind: "criterion", verbatim: "Quality", marks: 2, contextNote: "ONE skill and ONE quality are required, each 2m(1+1), linked to the same career. Preserve the complete original example pool and its open ellipsis. Keep each response distinct and credit it only once. Complete original guidance: Patience, caring, committment, perseverance,....", permittedMarks: [0,1,2] },
+    { id: "skill", kind: "criterion", verbatim: "Skill", marks: 2, contextNote: "Practice scope: Skill explained. One skill with explanation, two marks, 1+1. ONE skill and ONE quality are required, each 2m(1+1), linked to the same career. Preserve the complete original example pool and its open ellipsis. Keep each response distinct and credit it only once. Complete original guidance: Communication skills, interpersonal skills, a technical skill, leadership,....", permittedMarks: [0,1,2] },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 0, contextNote: "Notice scope: The skill pool names Communication skills, interpersonal skills, a technical skill and leadership, but supplies no explanation of how any makes the student suitable for the chosen career. Retain every name and open ellipsis; scope the fixed notice to the missing personal/career explanation. The existing printed criteria carry the marks; this notice adds no marks.", unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -12841,6 +12839,7 @@ export const CARDS: SecCard[] = [
     { id: "response-1", kind: "criterion", verbatim: "Describe three methods of evaluating your career investigation.", marks: 3, contextNote: "Response 1 of 3. THREE distinct responses. Original 3@3m(1+2(0/2)): each has a 1-mark component and a separately controlled binary 0/2 component; no 1-of-2 award. Complete original guidance: Review information received. Has this information helped you to make an informed decision about your future career. | Review the quantity of information. Did you get enough information to complete the portfolio item/get answers to a range of questions. | Ask for feedback from teachers/interviewee on the information/details you got/ how well did you work. | Outcome of the career investigation. Has this motivated you to work harder to attain this career/ be more realistic in your goals. | Review of skills improved or new skills learned from doing the career investigation.", permittedMarks: [0,1,2,3], parts: [{"id":"component-1","verbatim":"1m","marks":1,"permittedMarks":[0,1]},{"id":"component-2","verbatim":"2m","marks":2,"permittedMarks":[0,2]}] },
     { id: "response-2", kind: "criterion", verbatim: "Describe three methods of evaluating your career investigation.", marks: 3, contextNote: "Response 2 of 3. THREE distinct responses. Original 3@3m(1+2(0/2)): each has a 1-mark component and a separately controlled binary 0/2 component; no 1-of-2 award. Complete original guidance: Review information received. Has this information helped you to make an informed decision about your future career. | Review the quantity of information. Did you get enough information to complete the portfolio item/get answers to a range of questions. | Ask for feedback from teachers/interviewee on the information/details you got/ how well did you work. | Outcome of the career investigation. Has this motivated you to work harder to attain this career/ be more realistic in your goals. | Review of skills improved or new skills learned from doing the career investigation.", permittedMarks: [0,1,2,3], parts: [{"id":"component-1","verbatim":"1m","marks":1,"permittedMarks":[0,1]},{"id":"component-2","verbatim":"2m","marks":2,"permittedMarks":[0,2]}] },
     { id: "response-3", kind: "criterion", verbatim: "Describe three methods of evaluating your career investigation.", marks: 3, contextNote: "Response 3 of 3. THREE distinct responses. Original 3@3m(1+2(0/2)): each has a 1-mark component and a separately controlled binary 0/2 component; no 1-of-2 award. Complete original guidance: Review information received. Has this information helped you to make an informed decision about your future career. | Review the quantity of information. Did you get enough information to complete the portfolio item/get answers to a range of questions. | Ask for feedback from teachers/interviewee on the information/details you got/ how well did you work. | Outcome of the career investigation. Has this motivated you to work harder to attain this career/ be more realistic in your goals. | Review of skills improved or new skills learned from doing the career investigation.", permittedMarks: [0,1,2,3], parts: [{"id":"component-1","verbatim":"1m","marks":1,"permittedMarks":[0,1]},{"id":"component-2","verbatim":"2m","marks":2,"permittedMarks":[0,2]}] },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 0, contextNote: "Notice scope: model 5 names a review of skills improved or learned but prints no developed evaluation. Keep that model, all other printed guidance and the original nine marks. This notice adds no marks.", unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -12959,13 +12958,12 @@ export const CARDS: SecCard[] = [
     paperFileid: "LC462CLPO00EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2017 Common Level — © State Examinations Commission.",
     id: "lcvp-2017-cl-c3a", topicId: "lcvp-link-modules-1-2", conceptId: "local-voluntary-organisation",
-    section: "C", questionRef: "2017 CL Section C Q3(a)",
+    section: "C", questionRef: "2017 CL Section C Q3(a) — Organisation name",
     stem: "Volunteers play a key role in the delivery of services both locally and nationally.",
     questionText: "Name a voluntary organisation in your local area and outline the type of work they carry out.",
-    tariffModel: {"kind":"fixed","notation":"Original 2017 marking scheme allocation."}, totalMarks: 3,
+    tariffModel: {"kind":"fixed","notation":"Name of organisation 1m | Activity of organisation 2m(0/2)"}, totalMarks: 1,
     rows: [
-    { id: "name", kind: "point", verbatim: "Name of organisation", marks: 1 },
-    { id: "activity", kind: "point", verbatim: "Activity of organisation", marks: 2, contextNote: "Original activity 2m(0/2); no 1-mark step. Use the same named local organisation; no personal model is invented." },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 1, contextNote: "Practice scope: Organisation name. Name of organisation at one mark. Printed directions: Name of organisation 1m | Activity of organisation 2m(0/2). Original criterion: Name of organisation. ", permittedMarks: [0,1], unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -13056,13 +13054,12 @@ export const CARDS: SecCard[] = [
     paperFileid: "LC462CLPO00EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2017 Common Level — © State Examinations Commission.",
     id: "lcvp-2017-cl-c4a", topicId: "lcvp-link-modules-1-1", conceptId: "business-visit-objectives",
-    section: "C", questionRef: "2017 CL Section C Q4(a)",
+    section: "C", questionRef: "2017 CL Section C Q4(a) — Business name",
     stem: "Your class is organising a visit‐out to a business enterprise in your local area.",
     questionText: "Name the business/enterprise you visited and briefly outline two objectives your class has for the proposed visit.",
-    tariffModel: {"kind":"fixed","notation":"Original 2017 marking scheme allocation."}, totalMarks: 3,
+    tariffModel: {"kind":"fixed","notation":"Original scheme allocation; practice scope: Business name."}, totalMarks: 1,
     rows: [
-    { id: "name", kind: "point", verbatim: "Name", marks: 1 },
-    { id: "objectives", kind: "anyN", verbatim: "two objectives", marks: 2, contextNote: "Name of the business 1m plus two objectives 1m each, for the same proposed visit.", openList: true, group: {"claimMax":2,"perOption":1,"options":["To work as part of a team.","Gain knowledge of the business/working world/of a particular job/H&S in the workplace.","Can find out about employment/career opportunities.","To interview the business person/ask questions.","To complete a portfolio item e.g. Action plan, Summary Report.","Improvement of skills."]} },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 1, contextNote: "Practice scope: Business name. Original criterion: Name. ", permittedMarks: [0,1], unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -13234,6 +13231,7 @@ export const CARDS: SecCard[] = [
     { id: "response-1", kind: "criterion", verbatim: "Describe in detail three important recruitment factors that employers look for in a potential employee.", marks: 3, contextNote: "Response 1 of 3. THREE distinct factors, original 3@3m(1+2). Keep the separate 1-mark and 2-mark components; no unprinted subdivision of the latter. Complete original guidance: Education/Qualifications, do they have the basic requirements for the job. | Relevent work experience | Personal traits such as confidence, committment,willing to learn on the job, hard- working/productive, shows initiative, honest/trustworthy, reliable. | Good communicator/ good personality, customer orientated employee, people person/ individuals need to be able to communicate with managers, other workers and customers. | Skill set, do they have the necessary skills/variety of skills to do the job | Team-player – teamwork is a major feature of any work place. Workers need to get on with other team members and also perform their assigned tasks.", permittedMarks: [0,1,2,3], parts: [{"id":"component-1","verbatim":"1m","marks":1,"permittedMarks":[0,1]},{"id":"component-2","verbatim":"2m","marks":2,"permittedMarks":[0,2]}] },
     { id: "response-2", kind: "criterion", verbatim: "Describe in detail three important recruitment factors that employers look for in a potential employee.", marks: 3, contextNote: "Response 2 of 3. THREE distinct factors, original 3@3m(1+2). Keep the separate 1-mark and 2-mark components; no unprinted subdivision of the latter. Complete original guidance: Education/Qualifications, do they have the basic requirements for the job. | Relevent work experience | Personal traits such as confidence, committment,willing to learn on the job, hard- working/productive, shows initiative, honest/trustworthy, reliable. | Good communicator/ good personality, customer orientated employee, people person/ individuals need to be able to communicate with managers, other workers and customers. | Skill set, do they have the necessary skills/variety of skills to do the job | Team-player – teamwork is a major feature of any work place. Workers need to get on with other team members and also perform their assigned tasks.", permittedMarks: [0,1,2,3], parts: [{"id":"component-1","verbatim":"1m","marks":1,"permittedMarks":[0,1]},{"id":"component-2","verbatim":"2m","marks":2,"permittedMarks":[0,2]}] },
     { id: "response-3", kind: "criterion", verbatim: "Describe in detail three important recruitment factors that employers look for in a potential employee.", marks: 3, contextNote: "Response 3 of 3. THREE distinct factors, original 3@3m(1+2). Keep the separate 1-mark and 2-mark components; no unprinted subdivision of the latter. Complete original guidance: Education/Qualifications, do they have the basic requirements for the job. | Relevent work experience | Personal traits such as confidence, committment,willing to learn on the job, hard- working/productive, shows initiative, honest/trustworthy, reliable. | Good communicator/ good personality, customer orientated employee, people person/ individuals need to be able to communicate with managers, other workers and customers. | Skill set, do they have the necessary skills/variety of skills to do the job | Team-player – teamwork is a major feature of any work place. Workers need to get on with other team members and also perform their assigned tasks.", permittedMarks: [0,1,2,3], parts: [{"id":"component-1","verbatim":"1m","marks":1,"permittedMarks":[0,1]},{"id":"component-2","verbatim":"2m","marks":2,"permittedMarks":[0,2]}] },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 0, contextNote: "Notice scope: model 2 prints “Relevent work experience” without the requested detailed description. Keep that exact source wording, every other model and the original nine marks. This notice adds no marks.", unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -17220,6 +17218,151 @@ export const CARDS: SecCard[] = [
                 31
           ],
           "attribution": "SEC LCVP Link Modules 2014 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LC462CLPO00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2017 Common Level — © State Examinations Commission.",
+    id: "lcvp-2017-cl-a5-2", topicId: "lcvp-link-modules-0-2", conceptId: "realistic-career-path-r7-part-2",
+    section: "A", questionRef: "2017 CL Section A Q5 — Justification",
+    questionText: "Do you believe that Cathal has a realistic career path thought out for himself? Why?",
+    tariffModel: {"kind":"fixed","notation":"Original scheme allocation; practice scope: Justification."}, totalMarks: 3,
+    rows: [
+    { id: "justification", kind: "anyN", verbatim: "Justification:", marks: 3, contextNote: "Practice scope: Justification. The source allows YES/NO (1m) plus three justification points (3@1m). Do not force a particular judgement.", openList: true, group: {"claimMax":3,"perOption":1,"options":["Aware of his own strengths and aptitudes/has blog/loves gaming/DCG/has experience.","Keen to do a college course in games development which will help him in creating own games.","Aware of competition/hard business to get into.","Aware technology always changing.","Aware of associated costs to keep up to-date with changing technology."]} },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 0, contextNote: "Notice scope: No specific justification for a NO judgment is printed. YES/NO are both allowed; retain all five printed justification models.", unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+                4,
+                5
+          ],
+          "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+    videoMaterial: {
+          "kind": "source-video",
+          "label": "OFFICIAL VIDEO",
+          "title": "2017 LCVP audiovisual examination",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2017/LC462CLP031EV.mp4",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2017/LC462CLP031EV.mp4",
+          "secFileid": "LC462CLP031EV.mp4",
+          "attribution": "State Examinations Commission — original 2017 Common Level English audiovisual recording.",
+          "presentationNote": "Watch the original Work Experience sequence with its sound before answering. Follow the printed viewing instructions. Use the original source link if embedded playback is unavailable."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "OFFICIAL SOURCE",
+                "title": "Original audiovisual instructions",
+                "pages": [
+                      2
+                ],
+                "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
+                "presentationNote": "Read the complete original source and question in context."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LC462CLPO00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2017 Common Level — © State Examinations Commission.",
+    id: "lcvp-2017-cl-c1a-2", topicId: "lcvp-link-modules-0-2", conceptId: "career-choice-reason-r7-part-2",
+    section: "C", questionRef: "2017 CL Section C Q1(a) — Reason for investigating it",
+    stem: "The Career Investigation is a core LCVP activity.\n\nName a career you have investigated and outline one reason why you chose to investigate this career.",
+    questionText: "Name a career you have investigated and outline one reason why you chose to investigate this career.",
+    tariffModel: {"kind":"fixed","notation":"Name the career 2 marks | Outline of reason career was chosen 2 marks"}, totalMarks: 2,
+    rows: [
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 2, contextNote: "Practice scope: Reason for investigating it. One outlined reason, two marks. Printed directions: Name the career 2 marks | Outline of reason career was chosen 2 marks. Original criterion: Outline of reason career was chosen. Name 2 marks and reason 2 marks. The source supplies criteria for the personal response; no model career or unprinted internal 1-mark split is invented.", permittedMarks: [0,2], unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+                14
+          ],
+          "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LC462CLPO00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2017 Common Level — © State Examinations Commission.",
+    id: "lcvp-2017-cl-c1b-2", topicId: "lcvp-link-modules-0-2", conceptId: "career-skill-quality-r7-part-2",
+    section: "C", questionRef: "2017 CL Section C Q1(b) — Quality explained",
+    stem: "The Career Investigation is a core LCVP activity. Name a career you have investigated and outline one reason why you chose to investigate this career.\n\nExplain one skill and one quality you have that make you suitable for this career.",
+    questionText: "Explain one skill and one quality you have that make you suitable for this career.",
+    tariffModel: {"kind":"fixed","notation":"Skill | Communication skills, interpersonal skills, a technical skill, leadership,.... | 2m(1+1) | Quality | Patience, caring, committment, perseverance,...."}, totalMarks: 2,
+    rows: [
+    { id: "quality", kind: "criterion", verbatim: "Quality", marks: 2, contextNote: "Practice scope: Quality explained. One quality with explanation, two marks, 1+1. ONE skill and ONE quality are required, each 2m(1+1), linked to the same career. Preserve the complete original example pool and its open ellipsis. Keep each response distinct and credit it only once. Complete original guidance: Patience, caring, committment, perseverance,....", permittedMarks: [0,1,2] },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 0, contextNote: "Notice scope: The quality pool names Patience, caring, committment and perseverance, but supplies no explanation linking a quality to the chosen career. Retain every name and open ellipsis; scope the fixed notice to the missing explanation. The existing printed criteria carry the marks; this notice adds no marks.", unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+                14,
+                15
+          ],
+          "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LC462CLPO00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2017 Common Level — © State Examinations Commission.",
+    id: "lcvp-2017-cl-c3a-2", topicId: "lcvp-link-modules-1-2", conceptId: "local-voluntary-organisation-r7-part-2",
+    section: "C", questionRef: "2017 CL Section C Q3(a) — Work it carries out",
+    stem: "Volunteers play a key role in the delivery of services both locally and nationally.\n\nName a voluntary organisation in your local area and outline the type of work they carry out.",
+    questionText: "Name a voluntary organisation in your local area and outline the type of work they carry out.",
+    tariffModel: {"kind":"fixed","notation":"Name of organisation 1m | Activity of organisation 2m(0/2)"}, totalMarks: 2,
+    rows: [
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 2, contextNote: "Practice scope: Work it carries out. Activity of organisation, two or zero marks. Printed directions: Name of organisation 1m | Activity of organisation 2m(0/2). Original criterion: Activity of organisation. Original activity 2m(0/2); no 1-mark step. Use the same named local organisation; no personal model is invented.", permittedMarks: [0,2], unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+                20
+          ],
+          "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LC462CLPO00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2017 Common Level — © State Examinations Commission.",
+    id: "lcvp-2017-cl-c4a-2", topicId: "lcvp-link-modules-1-1", conceptId: "business-visit-objectives-r7-part-2",
+    section: "C", questionRef: "2017 CL Section C Q4(a) — Visit objectives",
+    stem: "Your class is organising a visit‐out to a business enterprise in your local area.",
+    questionText: "Name the business/enterprise you visited and briefly outline two objectives your class has for the proposed visit.",
+    tariffModel: {"kind":"fixed","notation":"Original scheme allocation; practice scope: Visit objectives."}, totalMarks: 2,
+    rows: [
+    { id: "objectives", kind: "anyN", verbatim: "two objectives", marks: 2, contextNote: "Practice scope: Visit objectives. Name of the business 1m plus two objectives 1m each, for the same proposed visit.", openList: true, group: {"claimMax":2,"perOption":1,"options":["To work as part of a team.","Gain knowledge of the business/working world/of a particular job/H&S in the workplace.","Can find out about employment/career opportunities.","To interview the business person/ask questions.","To complete a portfolio item e.g. Action plan, Summary Report.","Improvement of skills."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+                23
+          ],
+          "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
           "presentationNote": "Read the complete original source and question in context."
     },
   } as SecCard,
