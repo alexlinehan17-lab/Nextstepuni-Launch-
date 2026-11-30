@@ -26,6 +26,14 @@ In John Dryden's translation of Aeneid Book 2, the escape instructions instead g
 
 Status: **confirmed source error**. Preserve the scheme answer literally, with a future verified after-reveal note under CARD-STANDARD 10f. The separate Creusa explanation remains flagged for review; no replacement answer or mark change is made.
 
+## Ordinary T5(iv)(a): the children's burial place
+
+The scheme, PDF page 12 / printed page 10, says Medea will leave for Athens and bury her sons there.
+
+Ian Johnston's translation distinguishes the burial at Hera's sacred place in Acraia, with rites in the land of Sisyphus, from Medea's subsequent destination in the land of Erechtheus with Aegeus. The relevant passage is at Greek lines 1378–1385 (translation lines 1641 onward). The text does not put the burial in Athens. [Euripides, Medea, final exchange with Jason](https://web.viu.ca/johnstoi/euripides/medea.htm).
+
+Status: **confirmed burial-location discrepancy**. Preserve the scheme answer, with a future verified after-reveal note under CARD-STANDARD 10f. This finding is limited to location; it does not establish that the scheme's surrounding sequence or interpretation is entirely incorrect. No frozen ledger, application answer or mark changes.
+
 ## Still open
 
 The other historical, textual and image-mapping flags remain open, as do all independent boundary decisions. The original source PDF hashes, reading.json, before-reader.json and READING-before-reader.md are unchanged by this verification. Source access used ordinary public text pages; no SEC bulk retrieval was attempted.

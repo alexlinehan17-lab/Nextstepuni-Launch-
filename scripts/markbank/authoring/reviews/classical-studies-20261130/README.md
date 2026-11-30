@@ -453,8 +453,8 @@ biography in the scheme. Bessus is extra scheme material, not a printed choice.
 Five footer captures and cross-part/Photograph A–E contexts are recorded. All
 question and illustrated pages were inspected. SOURCE-VERIFICATION-2013.md
 confirms against Aeneid Book 2 that Anchises holds the sacred objects, contrary
-to the scheme's attribution to Aeneas. Other source and mapping flags remain
-open; original SEC wording and frozen ledgers are unchanged.
+to the scheme's attribution to Aeneas. Medea's closing exchange also confirms
+the burial-location discrepancy. Other source and mapping flags remain open; original SEC wording and frozen ledgers are unchanged.
 
 Current measurement: **2,278 asks from twenty-seven of 33 available papers**, **zero
 new cards**, **6 unread**. All 81 complete-reading source PDF hashes and question
