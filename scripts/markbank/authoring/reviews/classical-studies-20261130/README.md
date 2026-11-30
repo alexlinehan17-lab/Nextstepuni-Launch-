@@ -301,3 +301,25 @@ new cards**, **13 unread**. All 60 complete-reading source PDF hashes and questi
 totals pass. All nineteen earlier ledgers and application/shared-reader bytes are
 unchanged. Next: 2016 Ordinary, then the remaining readings before authoring.
 The full automatic goal remains active.
+
+## 2016 Ordinary source reading
+
+`2016-ol/` records 101 first-reader asks across 94 printed parts. All paper pages
+and 91 direct mark values match the reader. The three Catullus parts have a
+single fifty-mark label on the paper; the reader gives null/null/fifty, while
+the scheme explicitly assigns lover/friend/brother 17/17/16. These are source
+allocations, not invented equal splits. Four further boundaries add seven asks;
+two unequal groups remain shared, and all three any-two pools stay intact.
+
+Independent review must check those boundaries and the retained comparisons,
+simile account, sculpture identity and baths-plan description. The Propertius
+summary/enjoyment task mismatch, Oedipus name slip and flagged chronology and
+attribution questions remain explicit. Seven rows absorb page footers. Chosen-
+poem and other cross-part context must accompany the eventual cards. All
+illustrated pages were inspected; this supplied scheme contains no appendix.
+
+Current measurement: **1,676 asks from twenty-one of 33 available papers**, **zero
+new cards**, **12 unread**. All 63 complete-reading source PDF hashes and question
+totals pass. All twenty earlier ledgers and application/shared-reader bytes are
+unchanged. Next: 2015 Higher, then remaining source readings before authoring.
+The full automatic goal remains active.
