@@ -1,0 +1,641 @@
+{
+  "status": "Preparation only; not applied or generated",
+  "rule": "The source wave supplies booklet and printed question identities. Its compatibility seeds use unchanged existing curriculum IDs from the bound cards. The single model takes every displayed heading from each card’s settled filing; the next sitting checks must verify this on the real model, including questions with more than two headings.",
+  "questions": [
+    {
+      "year": 2022,
+      "n": "1",
+      "label": "Section A · Q1",
+      "sourceCardIds": [
+        "lcvp-2022-cl-deferred-a1"
+      ],
+      "existingCurriculumSeeds": [
+        "lcvp-link-modules-1-0"
+      ],
+      "filedHeadingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "filingOwnsDisplayedTopics": true
+    },
+    {
+      "year": 2022,
+      "n": "2",
+      "label": "Section A · Q2",
+      "sourceCardIds": [
+        "lcvp-2022-cl-deferred-a2"
+      ],
+      "existingCurriculumSeeds": [
+        "lcvp-link-modules-1-1"
+      ],
+      "filedHeadingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "filingOwnsDisplayedTopics": true
+    },
+    {
+      "year": 2022,
+      "n": "3",
+      "label": "Section A · Q3",
+      "sourceCardIds": [
+        "lcvp-2022-cl-deferred-a3"
+      ],
+      "existingCurriculumSeeds": [
+        "lcvp-link-modules-1-1"
+      ],
+      "filedHeadingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "filingOwnsDisplayedTopics": true
+    },
+    {
+      "year": 2022,
+      "n": "4",
+      "label": "Section A · Q4",
+      "sourceCardIds": [
+        "lcvp-2022-cl-deferred-a4"
+      ],
+      "existingCurriculumSeeds": [
+        "lcvp-link-modules-0-0"
+      ],
+      "filedHeadingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "filingOwnsDisplayedTopics": true
+    },
+    {
+      "year": 2022,
+      "n": "5",
+      "label": "Section A · Q5",
+      "sourceCardIds": [
+        "lcvp-2022-cl-deferred-a5"
+      ],
+      "existingCurriculumSeeds": [
+        "lcvp-link-modules-1-1"
+      ],
+      "filedHeadingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "filingOwnsDisplayedTopics": true
+    },
+    {
+      "year": 2022,
+      "n": "6",
+      "label": "Section A · Q6",
+      "sourceCardIds": [
+        "lcvp-2022-cl-deferred-a6"
+      ],
+      "existingCurriculumSeeds": [
+        "lcvp-link-modules-1-1"
+      ],
+      "filedHeadingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "filingOwnsDisplayedTopics": true
+    },
+    {
+      "year": 2022,
+      "n": "7",
+      "label": "Section A · Q7",
+      "sourceCardIds": [
+        "lcvp-2022-cl-deferred-a7"
+      ],
+      "existingCurriculumSeeds": [
+        "lcvp-link-modules-1-1"
+      ],
+      "filedHeadingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "filingOwnsDisplayedTopics": true
+    },
+    {
+      "year": 2022,
+      "n": "8",
+      "label": "Section A · Q8",
+      "sourceCardIds": [
+        "lcvp-2022-cl-deferred-a8"
+      ],
+      "existingCurriculumSeeds": [
+        "lcvp-link-modules-1-1"
+      ],
+      "filedHeadingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "filingOwnsDisplayedTopics": true
+    },
+    {
+      "year": 2022,
+      "n": "9",
+      "label": "Section B · Q1",
+      "sourceCardIds": [
+        "lcvp-2022-cl-deferred-b1"
+      ],
+      "existingCurriculumSeeds": [
+        "lcvp-link-modules-1-1"
+      ],
+      "filedHeadingIds": [
+        "link-modules-common-2-enterprise-skills",
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "filingOwnsDisplayedTopics": true
+    },
+    {
+      "year": 2022,
+      "n": "10",
+      "label": "Section B · Q2",
+      "sourceCardIds": [
+        "lcvp-2022-cl-deferred-b2i",
+        "lcvp-2022-cl-deferred-b2ii",
+        "lcvp-2022-cl-deferred-b2iii"
+      ],
+      "existingCurriculumSeeds": [
+        "lcvp-link-modules-1-1"
+      ],
+      "filedHeadingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "filingOwnsDisplayedTopics": true
+    },
+    {
+      "year": 2022,
+      "n": "11",
+      "label": "Section B · Q3",
+      "sourceCardIds": [
+        "lcvp-2022-cl-deferred-b3i",
+        "lcvp-2022-cl-deferred-b3i-2",
+        "lcvp-2022-cl-deferred-b3ii"
+      ],
+      "existingCurriculumSeeds": [
+        "lcvp-link-modules-1-1"
+      ],
+      "filedHeadingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "filingOwnsDisplayedTopics": true
+    },
+    {
+      "year": 2022,
+      "n": "12",
+      "label": "Section C · Q1",
+      "sourceCardIds": [
+        "lcvp-2022-cl-deferred-c1a",
+        "lcvp-2022-cl-deferred-c1b",
+        "lcvp-2022-cl-deferred-c1c",
+        "lcvp-2022-cl-deferred-c1d"
+      ],
+      "existingCurriculumSeeds": [
+        "lcvp-link-modules-0-1",
+        "lcvp-link-modules-1-0"
+      ],
+      "filedHeadingIds": [
+        "link-modules-common-1-introduction-to-working-life",
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "filingOwnsDisplayedTopics": true
+    },
+    {
+      "year": 2022,
+      "n": "13",
+      "label": "Section C · Q2",
+      "sourceCardIds": [
+        "lcvp-2022-cl-deferred-c2a",
+        "lcvp-2022-cl-deferred-c2b",
+        "lcvp-2022-cl-deferred-c2ci",
+        "lcvp-2022-cl-deferred-c2cii",
+        "lcvp-2022-cl-deferred-c2d"
+      ],
+      "existingCurriculumSeeds": [
+        "lcvp-link-modules-1-2",
+        "lcvp-link-modules-1-0"
+      ],
+      "filedHeadingIds": [
+        "link-modules-common-2-enterprise-skills",
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "filingOwnsDisplayedTopics": true
+    },
+    {
+      "year": 2022,
+      "n": "14",
+      "label": "Section C · Q3",
+      "sourceCardIds": [
+        "lcvp-2022-cl-deferred-c3a",
+        "lcvp-2022-cl-deferred-c3b",
+        "lcvp-2022-cl-deferred-c3c",
+        "lcvp-2022-cl-deferred-c3d"
+      ],
+      "existingCurriculumSeeds": [
+        "lcvp-link-modules-1-0",
+        "lcvp-link-modules-1-3"
+      ],
+      "filedHeadingIds": [
+        "link-modules-common-2-an-enterprise-activity",
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "filingOwnsDisplayedTopics": true
+    },
+    {
+      "year": 2022,
+      "n": "15",
+      "label": "Section C · Q4",
+      "sourceCardIds": [
+        "lcvp-2022-cl-deferred-c4a",
+        "lcvp-2022-cl-deferred-c4b",
+        "lcvp-2022-cl-deferred-c4c",
+        "lcvp-2022-cl-deferred-c4c-2",
+        "lcvp-2022-cl-deferred-c4d",
+        "lcvp-2022-cl-deferred-c4d-2"
+      ],
+      "existingCurriculumSeeds": [
+        "lcvp-link-modules-0-0",
+        "lcvp-link-modules-0-3"
+      ],
+      "filedHeadingIds": [
+        "link-modules-common-1-work-placement",
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "filingOwnsDisplayedTopics": true
+    },
+    {
+      "year": 2022,
+      "n": "16",
+      "label": "Section C · Q5",
+      "sourceCardIds": [
+        "lcvp-2022-cl-deferred-c5a",
+        "lcvp-2022-cl-deferred-c5b",
+        "lcvp-2022-cl-deferred-c5c",
+        "lcvp-2022-cl-deferred-c5d"
+      ],
+      "existingCurriculumSeeds": [
+        "lcvp-link-modules-1-1",
+        "lcvp-link-modules-1-0"
+      ],
+      "filedHeadingIds": [
+        "link-modules-common-2-enterprise-skills",
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "filingOwnsDisplayedTopics": true
+    },
+    {
+      "year": 2022,
+      "n": "17",
+      "label": "Section C · Q6",
+      "sourceCardIds": [
+        "lcvp-2022-cl-deferred-c6ai",
+        "lcvp-2022-cl-deferred-c6aii",
+        "lcvp-2022-cl-deferred-c6b",
+        "lcvp-2022-cl-deferred-c6c",
+        "lcvp-2022-cl-deferred-c6c-2",
+        "lcvp-2022-cl-deferred-c6d"
+      ],
+      "existingCurriculumSeeds": [
+        "lcvp-link-modules-0-2",
+        "lcvp-link-modules-1-0"
+      ],
+      "filedHeadingIds": [
+        "link-modules-common-1-career-investigation",
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "filingOwnsDisplayedTopics": true
+    },
+    {
+      "year": 2022,
+      "n": "18",
+      "label": "Section C · Q7",
+      "sourceCardIds": [
+        "lcvp-2022-cl-deferred-c7a",
+        "lcvp-2022-cl-deferred-c7b",
+        "lcvp-2022-cl-deferred-c7c",
+        "lcvp-2022-cl-deferred-c7d"
+      ],
+      "existingCurriculumSeeds": [
+        "lcvp-link-modules-1-0"
+      ],
+      "filedHeadingIds": [
+        "link-modules-common-2-an-enterprise-activity",
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "filingOwnsDisplayedTopics": true
+    },
+    {
+      "year": 2023,
+      "n": "1",
+      "label": "Section A · Q1",
+      "sourceCardIds": [
+        "lcvp-2023-cl-deferred-a1"
+      ],
+      "existingCurriculumSeeds": [
+        "lcvp-link-modules-0-3"
+      ],
+      "filedHeadingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "filingOwnsDisplayedTopics": true
+    },
+    {
+      "year": 2023,
+      "n": "2",
+      "label": "Section A · Q2",
+      "sourceCardIds": [
+        "lcvp-2023-cl-deferred-a2"
+      ],
+      "existingCurriculumSeeds": [
+        "lcvp-link-modules-0-3"
+      ],
+      "filedHeadingIds": [
+        "link-modules-common-1-work-placement"
+      ],
+      "filingOwnsDisplayedTopics": true
+    },
+    {
+      "year": 2023,
+      "n": "3",
+      "label": "Section A · Q3",
+      "sourceCardIds": [
+        "lcvp-2023-cl-deferred-a3"
+      ],
+      "existingCurriculumSeeds": [
+        "lcvp-link-modules-1-2"
+      ],
+      "filedHeadingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "filingOwnsDisplayedTopics": true
+    },
+    {
+      "year": 2023,
+      "n": "4",
+      "label": "Section A · Q4",
+      "sourceCardIds": [
+        "lcvp-2023-cl-deferred-a4"
+      ],
+      "existingCurriculumSeeds": [
+        "lcvp-link-modules-0-0"
+      ],
+      "filedHeadingIds": [
+        "link-modules-common-1-introduction-to-working-life",
+        "link-modules-common-audio-visual"
+      ],
+      "filingOwnsDisplayedTopics": true
+    },
+    {
+      "year": 2023,
+      "n": "5",
+      "label": "Section A · Q5",
+      "sourceCardIds": [
+        "lcvp-2023-cl-deferred-a5"
+      ],
+      "existingCurriculumSeeds": [
+        "lcvp-link-modules-1-1"
+      ],
+      "filedHeadingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "filingOwnsDisplayedTopics": true
+    },
+    {
+      "year": 2023,
+      "n": "6",
+      "label": "Section A · Q6",
+      "sourceCardIds": [
+        "lcvp-2023-cl-deferred-a6"
+      ],
+      "existingCurriculumSeeds": [
+        "lcvp-link-modules-0-3"
+      ],
+      "filedHeadingIds": [
+        "link-modules-common-1-work-placement",
+        "link-modules-common-audio-visual"
+      ],
+      "filingOwnsDisplayedTopics": true
+    },
+    {
+      "year": 2023,
+      "n": "7",
+      "label": "Section A · Q7",
+      "sourceCardIds": [
+        "lcvp-2023-cl-deferred-a7"
+      ],
+      "existingCurriculumSeeds": [
+        "lcvp-link-modules-0-3"
+      ],
+      "filedHeadingIds": [
+        "link-modules-common-1-work-placement"
+      ],
+      "filingOwnsDisplayedTopics": true
+    },
+    {
+      "year": 2023,
+      "n": "8",
+      "label": "Section A · Q8",
+      "sourceCardIds": [
+        "lcvp-2023-cl-deferred-a8"
+      ],
+      "existingCurriculumSeeds": [
+        "lcvp-link-modules-0-3"
+      ],
+      "filedHeadingIds": [
+        "link-modules-common-1-work-placement"
+      ],
+      "filingOwnsDisplayedTopics": true
+    },
+    {
+      "year": 2023,
+      "n": "9",
+      "label": "Section B · Q1",
+      "sourceCardIds": [
+        "lcvp-2023-cl-deferred-b1"
+      ],
+      "existingCurriculumSeeds": [
+        "lcvp-link-modules-1-2"
+      ],
+      "filedHeadingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "filingOwnsDisplayedTopics": true
+    },
+    {
+      "year": 2023,
+      "n": "10",
+      "label": "Section B · Q2",
+      "sourceCardIds": [
+        "lcvp-2023-cl-deferred-b2i",
+        "lcvp-2023-cl-deferred-b2ii",
+        "lcvp-2023-cl-deferred-b2ii-2"
+      ],
+      "existingCurriculumSeeds": [
+        "lcvp-link-modules-1-2"
+      ],
+      "filedHeadingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "filingOwnsDisplayedTopics": true
+    },
+    {
+      "year": 2023,
+      "n": "11",
+      "label": "Section B · Q3",
+      "sourceCardIds": [
+        "lcvp-2023-cl-deferred-b3i",
+        "lcvp-2023-cl-deferred-b3ii",
+        "lcvp-2023-cl-deferred-b3iii"
+      ],
+      "existingCurriculumSeeds": [
+        "lcvp-link-modules-1-0",
+        "lcvp-link-modules-1-2",
+        "lcvp-link-modules-0-0"
+      ],
+      "filedHeadingIds": [
+        "link-modules-common-1-introduction-to-working-life",
+        "link-modules-common-2-enterprise-skills",
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "filingOwnsDisplayedTopics": true
+    },
+    {
+      "year": 2023,
+      "n": "12",
+      "label": "Section C · Q1",
+      "sourceCardIds": [
+        "lcvp-2023-cl-deferred-c1a",
+        "lcvp-2023-cl-deferred-c1a-2",
+        "lcvp-2023-cl-deferred-c1b",
+        "lcvp-2023-cl-deferred-c1c",
+        "lcvp-2023-cl-deferred-c1di",
+        "lcvp-2023-cl-deferred-c1dii",
+        "lcvp-2023-cl-deferred-c1dii-2"
+      ],
+      "existingCurriculumSeeds": [
+        "lcvp-link-modules-1-1",
+        "lcvp-link-modules-1-0",
+        "lcvp-link-modules-1-3"
+      ],
+      "filedHeadingIds": [
+        "link-modules-common-2-enterprise-skills",
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "filingOwnsDisplayedTopics": true
+    },
+    {
+      "year": 2023,
+      "n": "13",
+      "label": "Section C · Q2",
+      "sourceCardIds": [
+        "lcvp-2023-cl-deferred-c2a",
+        "lcvp-2023-cl-deferred-c2a-2",
+        "lcvp-2023-cl-deferred-c2b",
+        "lcvp-2023-cl-deferred-c2b-2",
+        "lcvp-2023-cl-deferred-c2c",
+        "lcvp-2023-cl-deferred-c2d"
+      ],
+      "existingCurriculumSeeds": [
+        "lcvp-link-modules-0-2",
+        "lcvp-link-modules-0-0"
+      ],
+      "filedHeadingIds": [
+        "link-modules-common-1-career-investigation",
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "filingOwnsDisplayedTopics": true
+    },
+    {
+      "year": 2023,
+      "n": "14",
+      "label": "Section C · Q3",
+      "sourceCardIds": [
+        "lcvp-2023-cl-deferred-c3a",
+        "lcvp-2023-cl-deferred-c3b",
+        "lcvp-2023-cl-deferred-c3b-2",
+        "lcvp-2023-cl-deferred-c3c",
+        "lcvp-2023-cl-deferred-c3d"
+      ],
+      "existingCurriculumSeeds": [
+        "lcvp-link-modules-1-2",
+        "lcvp-link-modules-1-1"
+      ],
+      "filedHeadingIds": [
+        "link-modules-common-2-local-business-enterprises",
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "filingOwnsDisplayedTopics": true
+    },
+    {
+      "year": 2023,
+      "n": "15",
+      "label": "Section C · Q4",
+      "sourceCardIds": [
+        "lcvp-2023-cl-deferred-c4a",
+        "lcvp-2023-cl-deferred-c4b",
+        "lcvp-2023-cl-deferred-c4b-2",
+        "lcvp-2023-cl-deferred-c4b-3",
+        "lcvp-2023-cl-deferred-c4c",
+        "lcvp-2023-cl-deferred-c4d"
+      ],
+      "existingCurriculumSeeds": [
+        "lcvp-link-modules-1-2"
+      ],
+      "filedHeadingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "filingOwnsDisplayedTopics": true
+    },
+    {
+      "year": 2023,
+      "n": "16",
+      "label": "Section C · Q5",
+      "sourceCardIds": [
+        "lcvp-2023-cl-deferred-c5a",
+        "lcvp-2023-cl-deferred-c5b",
+        "lcvp-2023-cl-deferred-c5c",
+        "lcvp-2023-cl-deferred-c5d"
+      ],
+      "existingCurriculumSeeds": [
+        "lcvp-link-modules-1-1",
+        "lcvp-link-modules-1-0"
+      ],
+      "filedHeadingIds": [
+        "link-modules-common-2-enterprise-skills",
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "filingOwnsDisplayedTopics": true
+    },
+    {
+      "year": 2023,
+      "n": "17",
+      "label": "Section C · Q6",
+      "sourceCardIds": [
+        "lcvp-2023-cl-deferred-c6a",
+        "lcvp-2023-cl-deferred-c6b",
+        "lcvp-2023-cl-deferred-c6b-2",
+        "lcvp-2023-cl-deferred-c6c",
+        "lcvp-2023-cl-deferred-c6d"
+      ],
+      "existingCurriculumSeeds": [
+        "lcvp-link-modules-1-0",
+        "lcvp-link-modules-0-0"
+      ],
+      "filedHeadingIds": [
+        "link-modules-common-1-introduction-to-working-life",
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "filingOwnsDisplayedTopics": true
+    },
+    {
+      "year": 2023,
+      "n": "18",
+      "label": "Section C · Q7",
+      "sourceCardIds": [
+        "lcvp-2023-cl-deferred-c7a",
+        "lcvp-2023-cl-deferred-c7b",
+        "lcvp-2023-cl-deferred-c7c",
+        "lcvp-2023-cl-deferred-c7d"
+      ],
+      "existingCurriculumSeeds": [
+        "lcvp-link-modules-0-1"
+      ],
+      "filedHeadingIds": [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "filingOwnsDisplayedTopics": true
+    }
+  ]
+}

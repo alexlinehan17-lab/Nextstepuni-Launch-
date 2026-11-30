@@ -1,0 +1,29 @@
+{
+  "initialResult": "Strict comparison failed on four stale split-wording copies; no application files changed",
+  "corrections": [
+    {
+      "cardId": "lcvp-2022-cl-deferred-b3i",
+      "before": "Describe one positive effect for an enterprise moving to selling online.",
+      "after": "Describe one positive and one negative effect for an enterprise moving to selling online.",
+      "reason": "The later source binding restores the complete printed compound instruction; the printed reference, address, identity and concept are unchanged."
+    },
+    {
+      "cardId": "lcvp-2022-cl-deferred-b3i-2",
+      "before": "Describe one negative effect for an enterprise moving to selling online.",
+      "after": "Describe one positive and one negative effect for an enterprise moving to selling online.",
+      "reason": "The later source binding restores the complete printed compound instruction; the printed reference, address, identity and concept are unchanged."
+    },
+    {
+      "cardId": "lcvp-2023-cl-deferred-c6b",
+      "before": "Outline two skills of an entrepreneur that you are familiar with.",
+      "after": "Outline two skills and two qualities of an entrepreneur that you are familiar with.",
+      "reason": "The later source binding restores the complete printed compound instruction; the printed reference, address, identity and concept are unchanged."
+    },
+    {
+      "cardId": "lcvp-2023-cl-deferred-c6b-2",
+      "before": "Outline two qualities of an entrepreneur that you are familiar with.",
+      "after": "Outline two skills and two qualities of an entrepreneur that you are familiar with.",
+      "reason": "The later source binding restores the complete printed compound instruction; the printed reference, address, identity and concept are unchanged."
+    }
+  ]
+}

@@ -1,0 +1,2141 @@
+{
+  "at": "2026-11-30T09:57:24.947694+00:00",
+  "sourceAddressFile": "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/scripts/markbank/authoring/reviews/lcvp-resume-20261129/atlas-address-review/deferred-question-rows.candidate.json",
+  "sourceAddressSha256": "cd884c62715a59c3fed0431ab144ce326445f99118b97f5394778031219252d7",
+  "questions": 36,
+  "asks": 100,
+  "rows": [
+    {
+      "subjectId": "link-modules",
+      "year": 2022,
+      "level": "common",
+      "lang": "ev",
+      "fileid": "LC462CLP000EV-deferred.pdf",
+      "n": "1",
+      "label": "Section A · Q1",
+      "sitting": "deferred",
+      "cardCount": 1,
+      "parts": [
+        {
+          "cardId": "lcvp-2022-cl-deferred-a1",
+          "questionRef": "2022 CL Section A Q1 — Deferred sitting",
+          "questionText": "Why are the students happy to be working together as a team?",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-0",
+          "sourceQuestionPages": [
+            4
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2022:cl:deferred:A1",
+          "finalHeadingIds": [
+            "link-modules-common-2-enterprise-skills"
+          ],
+          "filingMethod": "r2"
+        }
+      ],
+      "finalHeadingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "status": "Address and latest source-bound per-card filings checked; not installed as source wave rows"
+    },
+    {
+      "subjectId": "link-modules",
+      "year": 2022,
+      "level": "common",
+      "lang": "ev",
+      "fileid": "LC462CLP000EV-deferred.pdf",
+      "n": "10",
+      "label": "Section B · Q2",
+      "sitting": "deferred",
+      "cardCount": 3,
+      "parts": [
+        {
+          "cardId": "lcvp-2022-cl-deferred-b2i",
+          "questionRef": "2022 CL Section B Q2(i) — Deferred sitting",
+          "questionText": "Why do businesses diversify?",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-1",
+          "sourceQuestionPages": [
+            10
+          ],
+          "sourceQuestionTitle": "Alex and Rami — complete case study",
+          "sourceAskId": "lcvp:2022:cl:deferred:B2i",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2022-cl-deferred-b2ii",
+          "questionRef": "2022 CL Section B Q2(ii) — Deferred sitting",
+          "questionText": "Outline two examples of diversification evident in this case study.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-1",
+          "sourceQuestionPages": [
+            10
+          ],
+          "sourceQuestionTitle": "Alex and Rami — complete case study",
+          "sourceAskId": "lcvp:2022:cl:deferred:B2ii",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2022-cl-deferred-b2iii",
+          "questionRef": "2022 CL Section B Q2(iii) — Deferred sitting",
+          "questionText": "Describe two risks associated with diversification in business.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-1",
+          "sourceQuestionPages": [
+            10
+          ],
+          "sourceQuestionTitle": "Alex and Rami — complete case study",
+          "sourceAskId": "lcvp:2022:cl:deferred:B2iii",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "filingMethod": "r2"
+        }
+      ],
+      "finalHeadingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "status": "Address and latest source-bound per-card filings checked; not installed as source wave rows"
+    },
+    {
+      "subjectId": "link-modules",
+      "year": 2022,
+      "level": "common",
+      "lang": "ev",
+      "fileid": "LC462CLP000EV-deferred.pdf",
+      "n": "11",
+      "label": "Section B · Q3",
+      "sitting": "deferred",
+      "cardCount": 3,
+      "parts": [
+        {
+          "cardId": "lcvp-2022-cl-deferred-b3i",
+          "questionRef": "2022 CL Section B Q3(i) — positive effect — Deferred sitting",
+          "questionText": "Describe one positive and one negative effect for an enterprise moving to selling online.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-1",
+          "sourceQuestionPages": [
+            10
+          ],
+          "sourceQuestionTitle": "Alex and Rami — complete case study",
+          "sourceAskId": "lcvp:2022:cl:deferred:B3i.1",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "filingMethod": "r3"
+        },
+        {
+          "cardId": "lcvp-2022-cl-deferred-b3i-2",
+          "questionRef": "2022 CL Section B Q3(i) — negative effect — Deferred sitting",
+          "questionText": "Describe one positive and one negative effect for an enterprise moving to selling online.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-1",
+          "sourceQuestionPages": [
+            10
+          ],
+          "sourceQuestionTitle": "Alex and Rami — complete case study",
+          "sourceAskId": "lcvp:2022:cl:deferred:B3i.2",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "filingMethod": "r3"
+        },
+        {
+          "cardId": "lcvp-2022-cl-deferred-b3ii",
+          "questionRef": "2022 CL Section B Q3(ii) — Deferred sitting",
+          "questionText": "Identify and explain three issues which should be considered when preparing a long- term plan for the business.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-1",
+          "sourceQuestionPages": [
+            10
+          ],
+          "sourceQuestionTitle": "Alex and Rami — complete case study",
+          "sourceAskId": "lcvp:2022:cl:deferred:B3ii",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "filingMethod": "r3"
+        }
+      ],
+      "finalHeadingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "status": "Address and latest source-bound per-card filings checked; not installed as source wave rows"
+    },
+    {
+      "subjectId": "link-modules",
+      "year": 2022,
+      "level": "common",
+      "lang": "ev",
+      "fileid": "LC462CLP000EV-deferred.pdf",
+      "n": "12",
+      "label": "Section C · Q1",
+      "sitting": "deferred",
+      "cardCount": 4,
+      "parts": [
+        {
+          "cardId": "lcvp-2022-cl-deferred-c1a",
+          "questionRef": "2022 CL Section C Q1(a) — Deferred sitting",
+          "questionText": "State two steps that you should take to prepare for an interview for the above position.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-0-1",
+          "sourceQuestionPages": [
+            18
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2022:cl:deferred:C1a",
+          "finalHeadingIds": [
+            "link-modules-common-1-job-seeking-skills"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2022-cl-deferred-c1b",
+          "questionRef": "2022 CL Section C Q1(b) — Deferred sitting",
+          "questionText": "List two questions that might be asked at an interview for the position as advertised.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-0-1",
+          "sourceQuestionPages": [
+            18
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2022:cl:deferred:C1b",
+          "finalHeadingIds": [
+            "link-modules-common-1-job-seeking-skills"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2022-cl-deferred-c1c",
+          "questionRef": "2022 CL Section C Q1(c) — Deferred sitting",
+          "questionText": "Write a letter of application for the position of part-time Retail Assistant as advertised above.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-0-1",
+          "sourceQuestionPages": [
+            19
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2022:cl:deferred:C1c",
+          "finalHeadingIds": [
+            "link-modules-common-1-job-seeking-skills"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2022-cl-deferred-c1d",
+          "questionRef": "2022 CL Section C Q1(d) — Deferred sitting",
+          "questionText": "Why do employers emphasise communication skills when interviewing for new employees? Include three reasons in your answer.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-0",
+          "sourceQuestionPages": [
+            20
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2022:cl:deferred:C1d",
+          "finalHeadingIds": [
+            "link-modules-common-1-introduction-to-working-life"
+          ],
+          "filingMethod": "r3"
+        }
+      ],
+      "finalHeadingIds": [
+        "link-modules-common-1-introduction-to-working-life",
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "status": "Address and latest source-bound per-card filings checked; not installed as source wave rows"
+    },
+    {
+      "subjectId": "link-modules",
+      "year": 2022,
+      "level": "common",
+      "lang": "ev",
+      "fileid": "LC462CLP000EV-deferred.pdf",
+      "n": "13",
+      "label": "Section C · Q2",
+      "sitting": "deferred",
+      "cardCount": 5,
+      "parts": [
+        {
+          "cardId": "lcvp-2022-cl-deferred-c2a",
+          "questionRef": "2022 CL Section C Q2(a) — Deferred sitting",
+          "questionText": "Name one community association in your area.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-2",
+          "sourceQuestionPages": [
+            21
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2022:cl:deferred:C2a",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-voluntarycommunity-enterprises"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2022-cl-deferred-c2b",
+          "questionRef": "2022 CL Section C Q2(b) — Deferred sitting",
+          "questionText": "State three benefits this community association brings to your area.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-2",
+          "sourceQuestionPages": [
+            21
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2022:cl:deferred:C2b",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-voluntarycommunity-enterprises"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2022-cl-deferred-c2ci",
+          "questionRef": "2022 CL Section C Q2(c)(i) — Deferred sitting",
+          "questionText": "Outline two steps you should take in preparing for the visit.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-0",
+          "sourceQuestionPages": [
+            22
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2022:cl:deferred:C2ci",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-voluntarycommunity-enterprises"
+          ],
+          "filingMethod": "r3"
+        },
+        {
+          "cardId": "lcvp-2022-cl-deferred-c2cii",
+          "questionRef": "2022 CL Section C Q2(c)(ii) — Deferred sitting",
+          "questionText": "Identify three personal qualities you need to successfully organise the visit.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-0",
+          "sourceQuestionPages": [
+            22
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2022:cl:deferred:C2cii",
+          "finalHeadingIds": [
+            "link-modules-common-2-enterprise-skills"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2022-cl-deferred-c2d",
+          "questionRef": "2022 CL Section C Q2(d) — Deferred sitting",
+          "questionText": "Describe three ways you could evaluate the success of the visit.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-0",
+          "sourceQuestionPages": [
+            23
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2022:cl:deferred:C2d",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-voluntarycommunity-enterprises"
+          ],
+          "filingMethod": "r3"
+        }
+      ],
+      "finalHeadingIds": [
+        "link-modules-common-2-enterprise-skills",
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "status": "Address and latest source-bound per-card filings checked; not installed as source wave rows"
+    },
+    {
+      "subjectId": "link-modules",
+      "year": 2022,
+      "level": "common",
+      "lang": "ev",
+      "fileid": "LC462CLP000EV-deferred.pdf",
+      "n": "14",
+      "label": "Section C · Q3",
+      "sitting": "deferred",
+      "cardCount": 4,
+      "parts": [
+        {
+          "cardId": "lcvp-2022-cl-deferred-c3a",
+          "questionRef": "2022 CL Section C Q3(a) — Deferred sitting",
+          "questionText": "Draw up an agenda for the class meeting to organise the activity.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-0",
+          "sourceQuestionPages": [
+            24
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2022:cl:deferred:C3a",
+          "finalHeadingIds": [
+            "link-modules-common-2-an-enterprise-activity"
+          ],
+          "filingMethod": "r3"
+        },
+        {
+          "cardId": "lcvp-2022-cl-deferred-c3b",
+          "questionRef": "2022 CL Section C Q3(b) — Deferred sitting",
+          "questionText": "Outline two benefits of teamwork.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-0",
+          "sourceQuestionPages": [
+            24
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2022:cl:deferred:C3b",
+          "finalHeadingIds": [
+            "link-modules-common-2-enterprise-skills"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2022-cl-deferred-c3c",
+          "questionRef": "2022 CL Section C Q3(c) — Deferred sitting",
+          "questionText": "Identify and describe two skills that could be developed during this activty?",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-0",
+          "sourceQuestionPages": [
+            25
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2022:cl:deferred:C3c",
+          "finalHeadingIds": [
+            "link-modules-common-2-enterprise-skills"
+          ],
+          "filingMethod": "r3"
+        },
+        {
+          "cardId": "lcvp-2022-cl-deferred-c3d",
+          "questionRef": "2022 CL Section C Q3(d) — Deferred sitting",
+          "questionText": "Set out under four appropriate headings, a plan for organising the event.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-3",
+          "sourceQuestionPages": [
+            26
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2022:cl:deferred:C3d",
+          "finalHeadingIds": [
+            "link-modules-common-2-an-enterprise-activity"
+          ],
+          "filingMethod": "r2"
+        }
+      ],
+      "finalHeadingIds": [
+        "link-modules-common-2-an-enterprise-activity",
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "status": "Address and latest source-bound per-card filings checked; not installed as source wave rows"
+    },
+    {
+      "subjectId": "link-modules",
+      "year": 2022,
+      "level": "common",
+      "lang": "ev",
+      "fileid": "LC462CLP000EV-deferred.pdf",
+      "n": "15",
+      "label": "Section C · Q4",
+      "sitting": "deferred",
+      "cardCount": 6,
+      "parts": [
+        {
+          "cardId": "lcvp-2022-cl-deferred-c4a",
+          "questionRef": "2022 CL Section C Q4(a) — Deferred sitting",
+          "questionText": "List four sources of employment in your local area.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-0-0",
+          "sourceQuestionPages": [
+            27
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2022:cl:deferred:C4a",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "filingMethod": "r3"
+        },
+        {
+          "cardId": "lcvp-2022-cl-deferred-c4b",
+          "questionRef": "2022 CL Section C Q4(b) — Deferred sitting",
+          "questionText": "Outline two ways of finding work experience.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-0-3",
+          "sourceQuestionPages": [
+            27
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2022:cl:deferred:C4b",
+          "finalHeadingIds": [
+            "link-modules-common-1-work-placement"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2022-cl-deferred-c4c",
+          "questionRef": "2022 CL Section C Q4(c) — sources — Deferred sitting",
+          "questionText": "State three different sources of support or help available to you during your work experience.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-0-3",
+          "sourceQuestionPages": [
+            28
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2022:cl:deferred:C4c.1",
+          "finalHeadingIds": [
+            "link-modules-common-1-work-placement"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2022-cl-deferred-c4c-2",
+          "questionRef": "2022 CL Section C Q4(c) — developed support — Deferred sitting",
+          "questionText": "Explain in detail how one of the stated sources helped you.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-0-3",
+          "sourceQuestionPages": [
+            28
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2022:cl:deferred:C4c.2",
+          "finalHeadingIds": [
+            "link-modules-common-1-work-placement"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2022-cl-deferred-c4d",
+          "questionRef": "2022 CL Section C Q4(d) — challenges — Deferred sitting",
+          "questionText": "Describe three challenges which a student might face undertaking work experience.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-0-3",
+          "sourceQuestionPages": [
+            29
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2022:cl:deferred:C4d.1",
+          "finalHeadingIds": [
+            "link-modules-common-1-work-placement"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2022-cl-deferred-c4d-2",
+          "questionRef": "2022 CL Section C Q4(d) — solutions — Deferred sitting",
+          "questionText": "Outline how each challenge might be overcome.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-0-3",
+          "sourceQuestionPages": [
+            29
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2022:cl:deferred:C4d.2",
+          "finalHeadingIds": [
+            "link-modules-common-1-work-placement"
+          ],
+          "filingMethod": "r2"
+        }
+      ],
+      "finalHeadingIds": [
+        "link-modules-common-1-work-placement",
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "status": "Address and latest source-bound per-card filings checked; not installed as source wave rows"
+    },
+    {
+      "subjectId": "link-modules",
+      "year": 2022,
+      "level": "common",
+      "lang": "ev",
+      "fileid": "LC462CLP000EV-deferred.pdf",
+      "n": "16",
+      "label": "Section C · Q5",
+      "sitting": "deferred",
+      "cardCount": 4,
+      "parts": [
+        {
+          "cardId": "lcvp-2022-cl-deferred-c5a",
+          "questionRef": "2022 CL Section C Q5(a) — Deferred sitting",
+          "questionText": "Name one state agency that might offer assistance to Francis.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-1",
+          "sourceQuestionPages": [
+            30
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2022:cl:deferred:C5a",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2022-cl-deferred-c5b",
+          "questionRef": "2022 CL Section C Q5(b) — Deferred sitting",
+          "questionText": "Outline three reasons why it is important for a business to plan.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-1",
+          "sourceQuestionPages": [
+            30
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2022:cl:deferred:C5b",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "filingMethod": "r3"
+        },
+        {
+          "cardId": "lcvp-2022-cl-deferred-c5c",
+          "questionRef": "2022 CL Section C Q5(c) — Deferred sitting",
+          "questionText": "Describe four ways Francis could evaluate the success of his enterprise.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-1",
+          "sourceQuestionPages": [
+            31
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2022:cl:deferred:C5c",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "filingMethod": "r3"
+        },
+        {
+          "cardId": "lcvp-2022-cl-deferred-c5d",
+          "questionRef": "2022 CL Section C Q5(d) — Deferred sitting",
+          "questionText": "Describe three enterprising characteristics that Francis should possess which would help in getting his enterprise up and running.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-0",
+          "sourceQuestionPages": [
+            32
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2022:cl:deferred:C5d",
+          "finalHeadingIds": [
+            "link-modules-common-2-enterprise-skills"
+          ],
+          "filingMethod": "r2"
+        }
+      ],
+      "finalHeadingIds": [
+        "link-modules-common-2-enterprise-skills",
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "status": "Address and latest source-bound per-card filings checked; not installed as source wave rows"
+    },
+    {
+      "subjectId": "link-modules",
+      "year": 2022,
+      "level": "common",
+      "lang": "ev",
+      "fileid": "LC462CLP000EV-deferred.pdf",
+      "n": "17",
+      "label": "Section C · Q6",
+      "sitting": "deferred",
+      "cardCount": 6,
+      "parts": [
+        {
+          "cardId": "lcvp-2022-cl-deferred-c6ai",
+          "questionRef": "2022 CL Section C Q6(a)(i) — Deferred sitting",
+          "questionText": "What job would you like to do when you leave school?",
+          "internalTopicIdUnchanged": "lcvp-link-modules-0-2",
+          "sourceQuestionPages": [
+            33
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2022:cl:deferred:C6ai",
+          "finalHeadingIds": [
+            "link-modules-common-1-career-investigation"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2022-cl-deferred-c6aii",
+          "questionRef": "2022 CL Section C Q6(a)(ii) — Deferred sitting",
+          "questionText": "What qualification/training is needed for this position?",
+          "internalTopicIdUnchanged": "lcvp-link-modules-0-2",
+          "sourceQuestionPages": [
+            33
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2022:cl:deferred:C6aii",
+          "finalHeadingIds": [
+            "link-modules-common-1-career-investigation"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2022-cl-deferred-c6b",
+          "questionRef": "2022 CL Section C Q6(b) — Deferred sitting",
+          "questionText": "Identify three personal skills or qualities required for this position.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-0-2",
+          "sourceQuestionPages": [
+            33
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2022:cl:deferred:C6b",
+          "finalHeadingIds": [
+            "link-modules-common-1-career-investigation"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2022-cl-deferred-c6c",
+          "questionRef": "2022 CL Section C Q6(c) — sources — Deferred sitting",
+          "questionText": "State four sources of information used to investigate the position.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-0-2",
+          "sourceQuestionPages": [
+            34
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2022:cl:deferred:C6c.1",
+          "finalHeadingIds": [
+            "link-modules-common-1-career-investigation"
+          ],
+          "filingMethod": "r3"
+        },
+        {
+          "cardId": "lcvp-2022-cl-deferred-c6c-2",
+          "questionRef": "2022 CL Section C Q6(c) — relevance — Deferred sitting",
+          "questionText": "Outline how each source was relevant.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-0-2",
+          "sourceQuestionPages": [
+            34
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2022:cl:deferred:C6c.2",
+          "finalHeadingIds": [
+            "link-modules-common-1-career-investigation"
+          ],
+          "filingMethod": "r3"
+        },
+        {
+          "cardId": "lcvp-2022-cl-deferred-c6d",
+          "questionRef": "2022 CL Section C Q6(d) — Deferred sitting",
+          "questionText": "Does the LCVP prepare students with the skills they need to succeed in the modern world of work? Give three reasons for your answer.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-0",
+          "sourceQuestionPages": [
+            35
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2022:cl:deferred:C6d",
+          "finalHeadingIds": [
+            "link-modules-common-1-introduction-to-working-life"
+          ],
+          "filingMethod": "r3"
+        }
+      ],
+      "finalHeadingIds": [
+        "link-modules-common-1-career-investigation",
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "status": "Address and latest source-bound per-card filings checked; not installed as source wave rows"
+    },
+    {
+      "subjectId": "link-modules",
+      "year": 2022,
+      "level": "common",
+      "lang": "ev",
+      "fileid": "LC462CLP000EV-deferred.pdf",
+      "n": "18",
+      "label": "Section C · Q7",
+      "sitting": "deferred",
+      "cardCount": 4,
+      "parts": [
+        {
+          "cardId": "lcvp-2022-cl-deferred-c7a",
+          "questionRef": "2022 CL Section C Q7(a) — Deferred sitting",
+          "questionText": "What is meant by market research?",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-0",
+          "sourceQuestionPages": [
+            36
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2022:cl:deferred:C7a",
+          "finalHeadingIds": [
+            "link-modules-common-2-an-enterprise-activity"
+          ],
+          "filingMethod": "r3"
+        },
+        {
+          "cardId": "lcvp-2022-cl-deferred-c7b",
+          "questionRef": "2022 CL Section C Q7(b) — Deferred sitting",
+          "questionText": "Why is market research important when undertaking an activity such as this?",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-0",
+          "sourceQuestionPages": [
+            36
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2022:cl:deferred:C7b",
+          "finalHeadingIds": [
+            "link-modules-common-2-an-enterprise-activity"
+          ],
+          "filingMethod": "r3"
+        },
+        {
+          "cardId": "lcvp-2022-cl-deferred-c7c",
+          "questionRef": "2022 CL Section C Q7(c) — Deferred sitting",
+          "questionText": "Identify and explain four forms of promotion you would use for this activity.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-0",
+          "sourceQuestionPages": [
+            37
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2022:cl:deferred:C7c",
+          "finalHeadingIds": [
+            "link-modules-common-2-enterprise-skills"
+          ],
+          "filingMethod": "r3"
+        },
+        {
+          "cardId": "lcvp-2022-cl-deferred-c7d",
+          "questionRef": "2022 CL Section C Q7(d) — Deferred sitting",
+          "questionText": "Describe three ways participation in the organisation and running of this activity would benefit you as a student.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-0",
+          "sourceQuestionPages": [
+            38
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2022:cl:deferred:C7d",
+          "finalHeadingIds": [
+            "link-modules-common-2-an-enterprise-activity"
+          ],
+          "filingMethod": "r3"
+        }
+      ],
+      "finalHeadingIds": [
+        "link-modules-common-2-an-enterprise-activity",
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "status": "Address and latest source-bound per-card filings checked; not installed as source wave rows"
+    },
+    {
+      "subjectId": "link-modules",
+      "year": 2022,
+      "level": "common",
+      "lang": "ev",
+      "fileid": "LC462CLP000EV-deferred.pdf",
+      "n": "2",
+      "label": "Section A · Q2",
+      "sitting": "deferred",
+      "cardCount": 1,
+      "parts": [
+        {
+          "cardId": "lcvp-2022-cl-deferred-a2",
+          "questionRef": "2022 CL Section A Q2 — Deferred sitting",
+          "questionText": "Explain the two areas being researched by these students for their My Own Place project.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-1",
+          "sourceQuestionPages": [
+            4
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2022:cl:deferred:A2",
+          "finalHeadingIds": [
+            "link-modules-common-audio-visual"
+          ],
+          "filingMethod": "r2"
+        }
+      ],
+      "finalHeadingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "status": "Address and latest source-bound per-card filings checked; not installed as source wave rows"
+    },
+    {
+      "subjectId": "link-modules",
+      "year": 2022,
+      "level": "common",
+      "lang": "ev",
+      "fileid": "LC462CLP000EV-deferred.pdf",
+      "n": "3",
+      "label": "Section A · Q3",
+      "sitting": "deferred",
+      "cardCount": 1,
+      "parts": [
+        {
+          "cardId": "lcvp-2022-cl-deferred-a3",
+          "questionRef": "2022 CL Section A Q3 — Deferred sitting",
+          "questionText": "What is Corporate Social Responsibility (CSR)?",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-1",
+          "sourceQuestionPages": [
+            4
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2022:cl:deferred:A3",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "filingMethod": "r2"
+        }
+      ],
+      "finalHeadingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "status": "Address and latest source-bound per-card filings checked; not installed as source wave rows"
+    },
+    {
+      "subjectId": "link-modules",
+      "year": 2022,
+      "level": "common",
+      "lang": "ev",
+      "fileid": "LC462CLP000EV-deferred.pdf",
+      "n": "4",
+      "label": "Section A · Q4",
+      "sitting": "deferred",
+      "cardCount": 1,
+      "parts": [
+        {
+          "cardId": "lcvp-2022-cl-deferred-a4",
+          "questionRef": "2022 CL Section A Q4 — Deferred sitting",
+          "questionText": "Why does Cáit think that Kilabbey Supermarket is a great place to work?",
+          "internalTopicIdUnchanged": "lcvp-link-modules-0-0",
+          "sourceQuestionPages": [
+            5
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2022:cl:deferred:A4",
+          "finalHeadingIds": [
+            "link-modules-common-audio-visual"
+          ],
+          "filingMethod": "r2"
+        }
+      ],
+      "finalHeadingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "status": "Address and latest source-bound per-card filings checked; not installed as source wave rows"
+    },
+    {
+      "subjectId": "link-modules",
+      "year": 2022,
+      "level": "common",
+      "lang": "ev",
+      "fileid": "LC462CLP000EV-deferred.pdf",
+      "n": "5",
+      "label": "Section A · Q5",
+      "sitting": "deferred",
+      "cardCount": 1,
+      "parts": [
+        {
+          "cardId": "lcvp-2022-cl-deferred-a5",
+          "questionRef": "2022 CL Section A Q5 — Deferred sitting",
+          "questionText": "Give examples of CSR in action in one of the four areas named below. Community ☐ Workplace ☐ Environment ☐ Marketplace ☐",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-1",
+          "sourceQuestionPages": [
+            5
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2022:cl:deferred:A5",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "filingMethod": "r2"
+        }
+      ],
+      "finalHeadingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "status": "Address and latest source-bound per-card filings checked; not installed as source wave rows"
+    },
+    {
+      "subjectId": "link-modules",
+      "year": 2022,
+      "level": "common",
+      "lang": "ev",
+      "fileid": "LC462CLP000EV-deferred.pdf",
+      "n": "6",
+      "label": "Section A · Q6",
+      "sitting": "deferred",
+      "cardCount": 1,
+      "parts": [
+        {
+          "cardId": "lcvp-2022-cl-deferred-a6",
+          "questionRef": "2022 CL Section A Q6 — Deferred sitting",
+          "questionText": "Do you agree with Cáít that ‘giving back to the community’ is just a way for a business to advertise? Give two reasons for your answer.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-1",
+          "sourceQuestionPages": [
+            6
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2022:cl:deferred:A6",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "filingMethod": "r2"
+        }
+      ],
+      "finalHeadingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "status": "Address and latest source-bound per-card filings checked; not installed as source wave rows"
+    },
+    {
+      "subjectId": "link-modules",
+      "year": 2022,
+      "level": "common",
+      "lang": "ev",
+      "fileid": "LC462CLP000EV-deferred.pdf",
+      "n": "7",
+      "label": "Section A · Q7",
+      "sitting": "deferred",
+      "cardCount": 1,
+      "parts": [
+        {
+          "cardId": "lcvp-2022-cl-deferred-a7",
+          "questionRef": "2022 CL Section A Q7 — Deferred sitting",
+          "questionText": "Have the aims of CSR been met by Kilabbey Supermarket? Give reasons for your answer.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-1",
+          "sourceQuestionPages": [
+            7
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2022:cl:deferred:A7",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "filingMethod": "r2"
+        }
+      ],
+      "finalHeadingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "status": "Address and latest source-bound per-card filings checked; not installed as source wave rows"
+    },
+    {
+      "subjectId": "link-modules",
+      "year": 2022,
+      "level": "common",
+      "lang": "ev",
+      "fileid": "LC462CLP000EV-deferred.pdf",
+      "n": "8",
+      "label": "Section A · Q8",
+      "sitting": "deferred",
+      "cardCount": 1,
+      "parts": [
+        {
+          "cardId": "lcvp-2022-cl-deferred-a8",
+          "questionRef": "2022 CL Section A Q8 — Deferred sitting",
+          "questionText": "Why has CSR become more important in recent years?",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-1",
+          "sourceQuestionPages": [
+            8
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2022:cl:deferred:A8",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "filingMethod": "r2"
+        }
+      ],
+      "finalHeadingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "status": "Address and latest source-bound per-card filings checked; not installed as source wave rows"
+    },
+    {
+      "subjectId": "link-modules",
+      "year": 2022,
+      "level": "common",
+      "lang": "ev",
+      "fileid": "LC462CLP000EV-deferred.pdf",
+      "n": "9",
+      "label": "Section B · Q1",
+      "sitting": "deferred",
+      "cardCount": 1,
+      "parts": [
+        {
+          "cardId": "lcvp-2022-cl-deferred-b1",
+          "questionRef": "2022 CL Section B Q1 — Deferred sitting",
+          "questionText": "Explain three of the following terms: (i) Overheads (iii) Innovation (ii) Diversification (iv) Mentor",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-1",
+          "sourceQuestionPages": [
+            10
+          ],
+          "sourceQuestionTitle": "Alex and Rami — complete case study",
+          "sourceAskId": "lcvp:2022:cl:deferred:B1",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-business-enterprises",
+            "link-modules-common-2-enterprise-skills"
+          ],
+          "filingMethod": "r3"
+        }
+      ],
+      "finalHeadingIds": [
+        "link-modules-common-2-enterprise-skills",
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "status": "Address and latest source-bound per-card filings checked; not installed as source wave rows"
+    },
+    {
+      "subjectId": "link-modules",
+      "year": 2023,
+      "level": "common",
+      "lang": "ev",
+      "fileid": "LC462CLP000EV-deferred.pdf",
+      "n": "1",
+      "label": "Section A · Q1",
+      "sitting": "deferred",
+      "cardCount": 1,
+      "parts": [
+        {
+          "cardId": "lcvp-2023-cl-deferred-a1",
+          "questionRef": "2023 CL Section A Q1 — Deferred sitting",
+          "questionText": "What is the name of the company where Molly will do her work placement?",
+          "internalTopicIdUnchanged": "lcvp-link-modules-0-3",
+          "sourceQuestionPages": [
+            4
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:A1",
+          "finalHeadingIds": [
+            "link-modules-common-audio-visual"
+          ],
+          "filingMethod": "r2"
+        }
+      ],
+      "finalHeadingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "status": "Address and latest source-bound per-card filings checked; not installed as source wave rows"
+    },
+    {
+      "subjectId": "link-modules",
+      "year": 2023,
+      "level": "common",
+      "lang": "ev",
+      "fileid": "LC462CLP000EV-deferred.pdf",
+      "n": "10",
+      "label": "Section B · Q2",
+      "sitting": "deferred",
+      "cardCount": 3,
+      "parts": [
+        {
+          "cardId": "lcvp-2023-cl-deferred-b2i",
+          "questionRef": "2023 CL Section B Q2(i) — Deferred sitting",
+          "questionText": "What are the benefits to the local people in Ballyfert of volunteering to get involved with the Community Development Committee?",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-2",
+          "sourceQuestionPages": [
+            9
+          ],
+          "sourceQuestionTitle": "Ballyfert — complete case study",
+          "sourceAskId": "lcvp:2023:cl:deferred:B2i",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-voluntarycommunity-enterprises"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-b2ii",
+          "questionRef": "2023 CL Section B Q2(ii) — ways — Deferred sitting",
+          "questionText": "Suggest three ways that Ballyfert could further integrate the refugees.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-2",
+          "sourceQuestionPages": [
+            9
+          ],
+          "sourceQuestionTitle": "Ballyfert — complete case study",
+          "sourceAskId": "lcvp:2023:cl:deferred:B2ii.1",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-voluntarycommunity-enterprises"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-b2ii-2",
+          "questionRef": "2023 CL Section B Q2(ii) — reasons — Deferred sitting",
+          "questionText": "Give reasons for your answers.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-2",
+          "sourceQuestionPages": [
+            9
+          ],
+          "sourceQuestionTitle": "Ballyfert — complete case study",
+          "sourceAskId": "lcvp:2023:cl:deferred:B2ii.2",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-voluntarycommunity-enterprises"
+          ],
+          "filingMethod": "r2"
+        }
+      ],
+      "finalHeadingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "status": "Address and latest source-bound per-card filings checked; not installed as source wave rows"
+    },
+    {
+      "subjectId": "link-modules",
+      "year": 2023,
+      "level": "common",
+      "lang": "ev",
+      "fileid": "LC462CLP000EV-deferred.pdf",
+      "n": "11",
+      "label": "Section B · Q3",
+      "sitting": "deferred",
+      "cardCount": 3,
+      "parts": [
+        {
+          "cardId": "lcvp-2023-cl-deferred-b3i",
+          "questionRef": "2023 CL Section B Q3(i) — Deferred sitting",
+          "questionText": "The Community Development Committee carried out research. Give three benefits of the Community Development Committee conducting research.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-0",
+          "sourceQuestionPages": [
+            9
+          ],
+          "sourceQuestionTitle": "Ballyfert — complete case study",
+          "sourceAskId": "lcvp:2023:cl:deferred:B3i",
+          "finalHeadingIds": [
+            "link-modules-common-2-enterprise-skills"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-b3ii",
+          "questionRef": "2023 CL Section B Q3(ii) — Deferred sitting",
+          "questionText": "Outline two of the factors that might influence the Community Development Committee as they plan for the future.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-2",
+          "sourceQuestionPages": [
+            9
+          ],
+          "sourceQuestionTitle": "Ballyfert — complete case study",
+          "sourceAskId": "lcvp:2023:cl:deferred:B3ii",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-voluntarycommunity-enterprises"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-b3iii",
+          "questionRef": "2023 CL Section B Q3(iii) — Deferred sitting",
+          "questionText": "Outline the advantages and disadvantages of remote working for the employer.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-0-0",
+          "sourceQuestionPages": [
+            9
+          ],
+          "sourceQuestionTitle": "Ballyfert — complete case study",
+          "sourceAskId": "lcvp:2023:cl:deferred:B3iii",
+          "finalHeadingIds": [
+            "link-modules-common-1-introduction-to-working-life"
+          ],
+          "filingMethod": "r2"
+        }
+      ],
+      "finalHeadingIds": [
+        "link-modules-common-1-introduction-to-working-life",
+        "link-modules-common-2-enterprise-skills",
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "status": "Address and latest source-bound per-card filings checked; not installed as source wave rows"
+    },
+    {
+      "subjectId": "link-modules",
+      "year": 2023,
+      "level": "common",
+      "lang": "ev",
+      "fileid": "LC462CLP000EV-deferred.pdf",
+      "n": "12",
+      "label": "Section C · Q1",
+      "sitting": "deferred",
+      "cardCount": 7,
+      "parts": [
+        {
+          "cardId": "lcvp-2023-cl-deferred-c1a",
+          "questionRef": "2023 CL Section C Q1(a) — name — Deferred sitting",
+          "questionText": "Name an enterprise you planned to visit",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-1",
+          "sourceQuestionPages": [
+            16
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:C1a.1",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-c1a-2",
+          "questionRef": "2023 CL Section C Q1(a) — services — Deferred sitting",
+          "questionText": "and give a brief outline of the services it offers.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-1",
+          "sourceQuestionPages": [
+            16
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:C1a.2",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-c1b",
+          "questionRef": "2023 CL Section C Q1(b) — Deferred sitting",
+          "questionText": "Draft five suitable questions that you might ask on this visit out.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-0",
+          "sourceQuestionPages": [
+            16
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:C1b",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "filingMethod": "r3"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-c1c",
+          "questionRef": "2023 CL Section C Q1(c) — Deferred sitting",
+          "questionText": "How can the person giving the presentation to the students ensure it is successful?",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-0",
+          "sourceQuestionPages": [
+            17
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:C1c",
+          "finalHeadingIds": [
+            "link-modules-common-2-enterprise-skills"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-c1di",
+          "questionRef": "2023 CL Section C Q1(d)(i) — Deferred sitting",
+          "questionText": "Why is it important to evaluate the visit out?",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-3",
+          "sourceQuestionPages": [
+            18
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:C1di",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "filingMethod": "r3"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-c1dii",
+          "questionRef": "2023 CL Section C Q1(d)(ii) — methods — Deferred sitting",
+          "questionText": "Describe three methods that could be used to evaluate the visit out.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-0",
+          "sourceQuestionPages": [
+            18
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:C1dii.1",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "filingMethod": "r3"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-c1dii-2",
+          "questionRef": "2023 CL Section C Q1(d)(ii) — reasons — Deferred sitting",
+          "questionText": "Give a reason for choosing each method.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-0",
+          "sourceQuestionPages": [
+            18
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:C1dii.2",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "filingMethod": "r3"
+        }
+      ],
+      "finalHeadingIds": [
+        "link-modules-common-2-enterprise-skills",
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "status": "Address and latest source-bound per-card filings checked; not installed as source wave rows"
+    },
+    {
+      "subjectId": "link-modules",
+      "year": 2023,
+      "level": "common",
+      "lang": "ev",
+      "fileid": "LC462CLP000EV-deferred.pdf",
+      "n": "13",
+      "label": "Section C · Q2",
+      "sitting": "deferred",
+      "cardCount": 6,
+      "parts": [
+        {
+          "cardId": "lcvp-2023-cl-deferred-c2a",
+          "questionRef": "2023 CL Section C Q2(a) — career — Deferred sitting",
+          "questionText": "Name a career you have investigated",
+          "internalTopicIdUnchanged": "lcvp-link-modules-0-2",
+          "sourceQuestionPages": [
+            19
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:C2a.1",
+          "finalHeadingIds": [
+            "link-modules-common-1-career-investigation"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-c2a-2",
+          "questionRef": "2023 CL Section C Q2(a) — qualities — Deferred sitting",
+          "questionText": "and outline two qualities needed for this career.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-0-2",
+          "sourceQuestionPages": [
+            19
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:C2a.2",
+          "finalHeadingIds": [
+            "link-modules-common-1-career-investigation"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-c2b",
+          "questionRef": "2023 CL Section C Q2(b) — sources — Deferred sitting",
+          "questionText": "Identify three sources of information you used to investigate this career.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-0-2",
+          "sourceQuestionPages": [
+            19
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:C2b.1",
+          "finalHeadingIds": [
+            "link-modules-common-1-career-investigation"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-c2b-2",
+          "questionRef": "2023 CL Section C Q2(b) — relevance — Deferred sitting",
+          "questionText": "How was each source relevant?",
+          "internalTopicIdUnchanged": "lcvp-link-modules-0-2",
+          "sourceQuestionPages": [
+            19
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:C2b.2",
+          "finalHeadingIds": [
+            "link-modules-common-1-career-investigation"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-c2c",
+          "questionRef": "2023 CL Section C Q2(c) — Deferred sitting",
+          "questionText": "You have undertaken a career investigation on a job of your choice. Present your findings on one page. You should include at least five pieces of information.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-0-2",
+          "sourceQuestionPages": [
+            20
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:C2c",
+          "finalHeadingIds": [
+            "link-modules-common-1-career-investigation"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-c2d",
+          "questionRef": "2023 CL Section C Q2(d) — Deferred sitting",
+          "questionText": "Explain three ways a strong work ethic could benefit an employee.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-0-0",
+          "sourceQuestionPages": [
+            21
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:C2d",
+          "finalHeadingIds": [
+            "link-modules-common-1-introduction-to-working-life"
+          ],
+          "filingMethod": "r2"
+        }
+      ],
+      "finalHeadingIds": [
+        "link-modules-common-1-career-investigation",
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "status": "Address and latest source-bound per-card filings checked; not installed as source wave rows"
+    },
+    {
+      "subjectId": "link-modules",
+      "year": 2023,
+      "level": "common",
+      "lang": "ev",
+      "fileid": "LC462CLP000EV-deferred.pdf",
+      "n": "14",
+      "label": "Section C · Q3",
+      "sitting": "deferred",
+      "cardCount": 5,
+      "parts": [
+        {
+          "cardId": "lcvp-2023-cl-deferred-c3a",
+          "questionRef": "2023 CL Section C Q3(a) — Deferred sitting",
+          "questionText": "Name four different community organisations in your local area.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-2",
+          "sourceQuestionPages": [
+            22
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:C3a",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-voluntarycommunity-enterprises"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-c3b",
+          "questionRef": "2023 CL Section C Q3(b) — need — Deferred sitting",
+          "questionText": "Identify a need that is currently not being met in your local community",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-2",
+          "sourceQuestionPages": [
+            22
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:C3b.1",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-voluntarycommunity-enterprises"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-c3b-2",
+          "questionRef": "2023 CL Section C Q3(b) — solutions — Deferred sitting",
+          "questionText": "and suggest how this need could be met.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-2",
+          "sourceQuestionPages": [
+            22
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:C3b.2",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-voluntarycommunity-enterprises"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-c3c",
+          "questionRef": "2023 CL Section C Q3(c) — Deferred sitting",
+          "questionText": "Prepare a SWOT/SCOT analysis of your local area.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-2",
+          "sourceQuestionPages": [
+            23
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:C3c",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-voluntarycommunity-enterprises"
+          ],
+          "filingMethod": "r3"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-c3d",
+          "questionRef": "2023 CL Section C Q3(d) — Deferred sitting",
+          "questionText": "What advice would you give to an entrepreneur who is considering setting up a business in your local area? Give four points.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-1",
+          "sourceQuestionPages": [
+            24
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:C3d",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "filingMethod": "r2"
+        }
+      ],
+      "finalHeadingIds": [
+        "link-modules-common-2-local-business-enterprises",
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "status": "Address and latest source-bound per-card filings checked; not installed as source wave rows"
+    },
+    {
+      "subjectId": "link-modules",
+      "year": 2023,
+      "level": "common",
+      "lang": "ev",
+      "fileid": "LC462CLP000EV-deferred.pdf",
+      "n": "15",
+      "label": "Section C · Q4",
+      "sitting": "deferred",
+      "cardCount": 6,
+      "parts": [
+        {
+          "cardId": "lcvp-2023-cl-deferred-c4a",
+          "questionRef": "2023 CL Section C Q4(a) — Deferred sitting",
+          "questionText": "A voluntary organisation in your community has asked your class to promote volunteering in your school. Suggest four ways your class would do this.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-2",
+          "sourceQuestionPages": [
+            25
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:C4a",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-voluntarycommunity-enterprises"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-c4b",
+          "questionRef": "2023 CL Section C Q4(b) — Services provided — Deferred sitting",
+          "questionText": "Consider a voluntary organisation that you are familiar with, and write an account of the above body under the following three headings. Services provided Finance Staffing",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-2",
+          "sourceQuestionPages": [
+            25
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:C4b.1",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-voluntarycommunity-enterprises"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-c4b-2",
+          "questionRef": "2023 CL Section C Q4(b) — Finance — Deferred sitting",
+          "questionText": "Consider a voluntary organisation that you are familiar with, and write an account of the above body under the following three headings. Services provided Finance Staffing",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-2",
+          "sourceQuestionPages": [
+            25
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:C4b.2",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-voluntarycommunity-enterprises"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-c4b-3",
+          "questionRef": "2023 CL Section C Q4(b) — Staffing — Deferred sitting",
+          "questionText": "Consider a voluntary organisation that you are familiar with, and write an account of the above body under the following three headings. Services provided Finance Staffing",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-2",
+          "sourceQuestionPages": [
+            25
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:C4b.3",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-voluntarycommunity-enterprises"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-c4c",
+          "questionRef": "2023 CL Section C Q4(c) — Deferred sitting",
+          "questionText": "Explain the obligations of volunteers when working for a voluntary organisation.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-2",
+          "sourceQuestionPages": [
+            26
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:C4c",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-voluntarycommunity-enterprises"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-c4d",
+          "questionRef": "2023 CL Section C Q4(d) — Deferred sitting",
+          "questionText": "Outline how a voluntary organisation could evaluate its success.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-2",
+          "sourceQuestionPages": [
+            27
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:C4d",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-voluntarycommunity-enterprises"
+          ],
+          "filingMethod": "r2"
+        }
+      ],
+      "finalHeadingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "status": "Address and latest source-bound per-card filings checked; not installed as source wave rows"
+    },
+    {
+      "subjectId": "link-modules",
+      "year": 2023,
+      "level": "common",
+      "lang": "ev",
+      "fileid": "LC462CLP000EV-deferred.pdf",
+      "n": "16",
+      "label": "Section C · Q5",
+      "sitting": "deferred",
+      "cardCount": 4,
+      "parts": [
+        {
+          "cardId": "lcvp-2023-cl-deferred-c5a",
+          "questionRef": "2023 CL Section C Q5(a) — Deferred sitting",
+          "questionText": "Explain the term diversification.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-1",
+          "sourceQuestionPages": [
+            28
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:C5a",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-c5b",
+          "questionRef": "2023 CL Section C Q5(b) — Deferred sitting",
+          "questionText": "Outline three ways the owner of a business can ensure that customers remain loyal.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-1",
+          "sourceQuestionPages": [
+            28
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:C5b",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-c5c",
+          "questionRef": "2023 CL Section C Q5(c) — Deferred sitting",
+          "questionText": "Discuss the reasons why it is important for a business to diversify.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-1",
+          "sourceQuestionPages": [
+            29
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:C5c",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-c5d",
+          "questionRef": "2023 CL Section C Q5(d) — Deferred sitting",
+          "questionText": "Information and communications technology (ICT) plays an important role in business. Outline how changes in ICT have impacted on the operations/running of a business.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-0",
+          "sourceQuestionPages": [
+            30
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:C5d",
+          "finalHeadingIds": [
+            "link-modules-common-2-enterprise-skills"
+          ],
+          "filingMethod": "r2"
+        }
+      ],
+      "finalHeadingIds": [
+        "link-modules-common-2-enterprise-skills",
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "status": "Address and latest source-bound per-card filings checked; not installed as source wave rows"
+    },
+    {
+      "subjectId": "link-modules",
+      "year": 2023,
+      "level": "common",
+      "lang": "ev",
+      "fileid": "LC462CLP000EV-deferred.pdf",
+      "n": "17",
+      "label": "Section C · Q6",
+      "sitting": "deferred",
+      "cardCount": 5,
+      "parts": [
+        {
+          "cardId": "lcvp-2023-cl-deferred-c6a",
+          "questionRef": "2023 CL Section C Q6(a) — Deferred sitting",
+          "questionText": "Explain the term entrepreneur.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-0",
+          "sourceQuestionPages": [
+            31
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:C6a",
+          "finalHeadingIds": [
+            "link-modules-common-2-enterprise-skills"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-c6b",
+          "questionRef": "2023 CL Section C Q6(b) — skills — Deferred sitting",
+          "questionText": "Outline two skills and two qualities of an entrepreneur that you are familiar with.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-0",
+          "sourceQuestionPages": [
+            31
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:C6b.1",
+          "finalHeadingIds": [
+            "link-modules-common-2-enterprise-skills"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-c6b-2",
+          "questionRef": "2023 CL Section C Q6(b) — qualities — Deferred sitting",
+          "questionText": "Outline two skills and two qualities of an entrepreneur that you are familiar with.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-0",
+          "sourceQuestionPages": [
+            31
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:C6b.2",
+          "finalHeadingIds": [
+            "link-modules-common-2-enterprise-skills"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-c6c",
+          "questionRef": "2023 CL Section C Q6(c) — Deferred sitting",
+          "questionText": "Discuss four benefits to an organisation of employees upskilling.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-0-0",
+          "sourceQuestionPages": [
+            32
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:C6c",
+          "finalHeadingIds": [
+            "link-modules-common-1-introduction-to-working-life"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-c6d",
+          "questionRef": "2023 CL Section C Q6(d) — Deferred sitting",
+          "questionText": "Teamwork is an essential element of the modern workplace. What are the benefits of teamwork to an individual team member?",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-0",
+          "sourceQuestionPages": [
+            33
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:C6d",
+          "finalHeadingIds": [
+            "link-modules-common-2-enterprise-skills"
+          ],
+          "filingMethod": "r2"
+        }
+      ],
+      "finalHeadingIds": [
+        "link-modules-common-1-introduction-to-working-life",
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "status": "Address and latest source-bound per-card filings checked; not installed as source wave rows"
+    },
+    {
+      "subjectId": "link-modules",
+      "year": 2023,
+      "level": "common",
+      "lang": "ev",
+      "fileid": "LC462CLP000EV-deferred.pdf",
+      "n": "18",
+      "label": "Section C · Q7",
+      "sitting": "deferred",
+      "cardCount": 4,
+      "parts": [
+        {
+          "cardId": "lcvp-2023-cl-deferred-c7a",
+          "questionRef": "2023 CL Section C Q7(a) — Deferred sitting",
+          "questionText": "What does a recruitment agency do?",
+          "internalTopicIdUnchanged": "lcvp-link-modules-0-1",
+          "sourceQuestionPages": [
+            34
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:C7a",
+          "finalHeadingIds": [
+            "link-modules-common-1-job-seeking-skills"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-c7b",
+          "questionRef": "2023 CL Section C Q7(b) — Deferred sitting",
+          "questionText": "Outline the benefits to an employer of using a recruitment agency.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-0-1",
+          "sourceQuestionPages": [
+            34
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:C7b",
+          "finalHeadingIds": [
+            "link-modules-common-1-job-seeking-skills"
+          ],
+          "filingMethod": "r2"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-c7c",
+          "questionRef": "2023 CL Section C Q7(c) — Deferred sitting",
+          "questionText": "Discuss three important features that employers look for in a potential employee.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-0-1",
+          "sourceQuestionPages": [
+            35
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:C7c",
+          "finalHeadingIds": [
+            "link-modules-common-1-job-seeking-skills"
+          ],
+          "filingMethod": "r3"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-c7d",
+          "questionRef": "2023 CL Section C Q7(d) — Deferred sitting",
+          "questionText": "You have been called for an online job interview via Zoom. Describe in detail, four ways you would prepare for the Zoom interview.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-0-1",
+          "sourceQuestionPages": [
+            36
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:C7d",
+          "finalHeadingIds": [
+            "link-modules-common-1-job-seeking-skills"
+          ],
+          "filingMethod": "r2"
+        }
+      ],
+      "finalHeadingIds": [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "status": "Address and latest source-bound per-card filings checked; not installed as source wave rows"
+    },
+    {
+      "subjectId": "link-modules",
+      "year": 2023,
+      "level": "common",
+      "lang": "ev",
+      "fileid": "LC462CLP000EV-deferred.pdf",
+      "n": "2",
+      "label": "Section A · Q2",
+      "sitting": "deferred",
+      "cardCount": 1,
+      "parts": [
+        {
+          "cardId": "lcvp-2023-cl-deferred-a2",
+          "questionRef": "2023 CL Section A Q2 — Deferred sitting",
+          "questionText": "Why is it better for Molly to do a work placement rather than work shadowing?",
+          "internalTopicIdUnchanged": "lcvp-link-modules-0-3",
+          "sourceQuestionPages": [
+            4
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:A2",
+          "finalHeadingIds": [
+            "link-modules-common-1-work-placement"
+          ],
+          "filingMethod": "r2"
+        }
+      ],
+      "finalHeadingIds": [
+        "link-modules-common-1-work-placement"
+      ],
+      "status": "Address and latest source-bound per-card filings checked; not installed as source wave rows"
+    },
+    {
+      "subjectId": "link-modules",
+      "year": 2023,
+      "level": "common",
+      "lang": "ev",
+      "fileid": "LC462CLP000EV-deferred.pdf",
+      "n": "3",
+      "label": "Section A · Q3",
+      "sitting": "deferred",
+      "cardCount": 1,
+      "parts": [
+        {
+          "cardId": "lcvp-2023-cl-deferred-a3",
+          "questionRef": "2023 CL Section A Q3 — Deferred sitting",
+          "questionText": "From your understanding of the audio visual explain what a social enterprise is.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-2",
+          "sourceQuestionPages": [
+            4
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:A3",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-voluntarycommunity-enterprises"
+          ],
+          "filingMethod": "r2"
+        }
+      ],
+      "finalHeadingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "status": "Address and latest source-bound per-card filings checked; not installed as source wave rows"
+    },
+    {
+      "subjectId": "link-modules",
+      "year": 2023,
+      "level": "common",
+      "lang": "ev",
+      "fileid": "LC462CLP000EV-deferred.pdf",
+      "n": "4",
+      "label": "Section A · Q4",
+      "sitting": "deferred",
+      "cardCount": 1,
+      "parts": [
+        {
+          "cardId": "lcvp-2023-cl-deferred-a4",
+          "questionRef": "2023 CL Section A Q4 — Deferred sitting",
+          "questionText": "Give three examples of how Odhran takes health and safety in the workplace seriously.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-0-0",
+          "sourceQuestionPages": [
+            5
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:A4",
+          "finalHeadingIds": [
+            "link-modules-common-1-introduction-to-working-life",
+            "link-modules-common-audio-visual"
+          ],
+          "filingMethod": "r3"
+        }
+      ],
+      "finalHeadingIds": [
+        "link-modules-common-1-introduction-to-working-life",
+        "link-modules-common-audio-visual"
+      ],
+      "status": "Address and latest source-bound per-card filings checked; not installed as source wave rows"
+    },
+    {
+      "subjectId": "link-modules",
+      "year": 2023,
+      "level": "common",
+      "lang": "ev",
+      "fileid": "LC462CLP000EV-deferred.pdf",
+      "n": "5",
+      "label": "Section A · Q5",
+      "sitting": "deferred",
+      "cardCount": 1,
+      "parts": [
+        {
+          "cardId": "lcvp-2023-cl-deferred-a5",
+          "questionRef": "2023 CL Section A Q5 — Deferred sitting",
+          "questionText": "Explain how the company where Molly is doing her work experience finances its operations.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-1",
+          "sourceQuestionPages": [
+            5
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:A5",
+          "finalHeadingIds": [
+            "link-modules-common-audio-visual"
+          ],
+          "filingMethod": "r2"
+        }
+      ],
+      "finalHeadingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "status": "Address and latest source-bound per-card filings checked; not installed as source wave rows"
+    },
+    {
+      "subjectId": "link-modules",
+      "year": 2023,
+      "level": "common",
+      "lang": "ev",
+      "fileid": "LC462CLP000EV-deferred.pdf",
+      "n": "6",
+      "label": "Section A · Q6",
+      "sitting": "deferred",
+      "cardCount": 1,
+      "parts": [
+        {
+          "cardId": "lcvp-2023-cl-deferred-a6",
+          "questionRef": "2023 CL Section A Q6 — Deferred sitting",
+          "questionText": "How does Odhran ensure that Molly’s work placement is meaningful? Give reasons for your answers.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-0-3",
+          "sourceQuestionPages": [
+            6
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:A6",
+          "finalHeadingIds": [
+            "link-modules-common-1-work-placement",
+            "link-modules-common-audio-visual"
+          ],
+          "filingMethod": "r3"
+        }
+      ],
+      "finalHeadingIds": [
+        "link-modules-common-1-work-placement",
+        "link-modules-common-audio-visual"
+      ],
+      "status": "Address and latest source-bound per-card filings checked; not installed as source wave rows"
+    },
+    {
+      "subjectId": "link-modules",
+      "year": 2023,
+      "level": "common",
+      "lang": "ev",
+      "fileid": "LC462CLP000EV-deferred.pdf",
+      "n": "7",
+      "label": "Section A · Q7",
+      "sitting": "deferred",
+      "cardCount": 1,
+      "parts": [
+        {
+          "cardId": "lcvp-2023-cl-deferred-a7",
+          "questionRef": "2023 CL Section A Q7 — Deferred sitting",
+          "questionText": "In your opinion why is receiving feedback an important element of a work placement?",
+          "internalTopicIdUnchanged": "lcvp-link-modules-0-3",
+          "sourceQuestionPages": [
+            7
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:A7",
+          "finalHeadingIds": [
+            "link-modules-common-1-work-placement"
+          ],
+          "filingMethod": "r2"
+        }
+      ],
+      "finalHeadingIds": [
+        "link-modules-common-1-work-placement"
+      ],
+      "status": "Address and latest source-bound per-card filings checked; not installed as source wave rows"
+    },
+    {
+      "subjectId": "link-modules",
+      "year": 2023,
+      "level": "common",
+      "lang": "ev",
+      "fileid": "LC462CLP000EV-deferred.pdf",
+      "n": "8",
+      "label": "Section A · Q8",
+      "sitting": "deferred",
+      "cardCount": 1,
+      "parts": [
+        {
+          "cardId": "lcvp-2023-cl-deferred-a8",
+          "questionRef": "2023 CL Section A Q8 — Deferred sitting",
+          "questionText": "Other than providing feedback, explain why assigning a work place mentor to a student/new employee is important for work placement students/new employees.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-0-3",
+          "sourceQuestionPages": [
+            8
+          ],
+          "sourceQuestionTitle": "Original deferred question",
+          "sourceAskId": "lcvp:2023:cl:deferred:A8",
+          "finalHeadingIds": [
+            "link-modules-common-1-work-placement"
+          ],
+          "filingMethod": "r2"
+        }
+      ],
+      "finalHeadingIds": [
+        "link-modules-common-1-work-placement"
+      ],
+      "status": "Address and latest source-bound per-card filings checked; not installed as source wave rows"
+    },
+    {
+      "subjectId": "link-modules",
+      "year": 2023,
+      "level": "common",
+      "lang": "ev",
+      "fileid": "LC462CLP000EV-deferred.pdf",
+      "n": "9",
+      "label": "Section B · Q1",
+      "sitting": "deferred",
+      "cardCount": 1,
+      "parts": [
+        {
+          "cardId": "lcvp-2023-cl-deferred-b1",
+          "questionRef": "2023 CL Section B Q1 — Deferred sitting",
+          "questionText": "Describe three advantages to Ballyfert of organising the family festival.",
+          "internalTopicIdUnchanged": "lcvp-link-modules-1-2",
+          "sourceQuestionPages": [
+            9
+          ],
+          "sourceQuestionTitle": "Ballyfert — complete case study",
+          "sourceAskId": "lcvp:2023:cl:deferred:B1",
+          "finalHeadingIds": [
+            "link-modules-common-2-local-voluntarycommunity-enterprises"
+          ],
+          "filingMethod": "r2"
+        }
+      ],
+      "finalHeadingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "status": "Address and latest source-bound per-card filings checked; not installed as source wave rows"
+    }
+  ]
+}
