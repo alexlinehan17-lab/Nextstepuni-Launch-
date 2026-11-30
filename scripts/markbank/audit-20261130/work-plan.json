@@ -17,7 +17,7 @@
     {
       "id": "original-issues",
       "status": "active",
-      "next": "Four original Mathematics, three Applied Maths, two Business and the Accounting escape-code issue have source/component evidence, with full visual acceptance still open. Continue reconciling all 203 issues against sources and subject PRs."
+      "next": "Four original Mathematics, three Applied Maths, four Business, four Computer Science and the Accounting escape-code issue have source/component evidence, with full visual acceptance still open. Continue reconciling all 203 issues against sources and subject PRs; Engineering is next."
     },
     {
       "id": "source-dependencies",
@@ -78,6 +78,6 @@
       "next": "Reconcile branch integrations for coordinator review, run appropriate final checks and publish accurate final evidence. No main merge or production app deployment by Codex."
     }
   ],
-  "visualBlocker": "2026-11-30 20:40 UTC: 199 component checks pass at approved-frame integration 48959954. Native Chrome exposed the retained review tab, but tab selection did not change the active page and screenshot capture timed out. New visual checks remain open; owned Vite stopped.",
+  "visualBlocker": "2026-11-30 21:17 UTC: 232 component checks pass in retained agreed-frame integration ceeb1344. Safari visibly shows the restored CS phone question/output in both themes; later reader, answer and laptop screenshots omit animated content despite responsive accessibility controls. Those visual checks remain open. Owned Vite stopped; source work continues.",
   "issueLedger": "issue-resolution-ledger.json"
 }

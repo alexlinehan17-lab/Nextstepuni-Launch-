@@ -928,17 +928,21 @@
         "S4",
         "S7"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "bus-2012-hl-s1-q10ii",
           "snapshotFingerprint": "f8608a05a40b96db8e90789537fdd75e5ca938301e9356a0c07e8f576b4353e9",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": []
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "business-original-source-presentation.json",
+        "test/businessSourcePresentation.test.tsx",
+        "design-review.md"
+      ],
+      "remaining": "Original PDFs and current source bindings verified; component checks pass in both audit and agreed-design checkouts. Final visual reader/enlargement, device/theme acceptance, signed-in navigation and coordinator integration remain open."
     },
     {
       "id": "business-issue-4",
@@ -947,12 +951,12 @@
       "categories": [
         "S2"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "bus-2010-ol-s2-q3ai",
           "snapshotFingerprint": "6a0edc4b6a3db2193059f5423acb9eac5bbaa9e03df66a635773c6d933848318",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": [
             {
               "status": "proposal_regression",
@@ -965,12 +969,16 @@
         {
           "cardId": "bus-2015-hl-s1-q7a",
           "snapshotFingerprint": "70824a00a86fa049598e844532dbd52292f29a7683eaf99cefa6e711cc6737cc",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": []
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "business-original-source-presentation.json",
+        "test/businessSourcePresentation.test.tsx",
+        "design-review.md"
+      ],
+      "remaining": "Original PDFs and current source bindings verified; component checks pass in both audit and agreed-design checkouts. Final visual reader/enlargement, device/theme acceptance, signed-in navigation and coordinator integration remain open."
     },
     {
       "id": "accounting-issue-1",
@@ -3914,12 +3922,12 @@
       "categories": [
         "S5"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "cs-2020-hl-q16-b-ii",
           "snapshotFingerprint": "e579ea655e9a211a0f44bead7fe38d366278171b0a44e59af54322a642b9fb27",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": [
             {
               "status": "proposal_regression",
@@ -3936,7 +3944,7 @@
         {
           "cardId": "cs-2023-ol-q16-a-ii",
           "snapshotFingerprint": "024c7f58549a75bef9c3e674f899135c3ec7586864c4b0b546ade8a49fc859be",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": [
             {
               "status": "proposal_regression",
@@ -3950,8 +3958,13 @@
           ]
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "computer-science-original-issues.json",
+        "test/computerScienceAuditSources.test.tsx",
+        "test/markBankFigureZoom.test.tsx",
+        "design-review.md"
+      ],
+      "remaining": "Original PDFs and current source bindings verified; component checks pass in both audit and agreed-design checkouts. Final visual reader/enlargement, device/theme acceptance, signed-in navigation and coordinator integration remain open."
     },
     {
       "id": "small-computer-science-2",
@@ -3960,12 +3973,12 @@
       "categories": [
         "S13"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "cs-2023-ol-q16-a-ii",
           "snapshotFingerprint": "024c7f58549a75bef9c3e674f899135c3ec7586864c4b0b546ade8a49fc859be",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": [
             {
               "status": "proposal_regression",
@@ -3979,8 +3992,13 @@
           ]
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "computer-science-original-issues.json",
+        "test/computerScienceAuditSources.test.tsx",
+        "test/markBankFigureZoom.test.tsx",
+        "design-review.md"
+      ],
+      "remaining": "Original PDFs and current source bindings verified; component checks pass in both audit and agreed-design checkouts. Final visual reader/enlargement, device/theme acceptance, signed-in navigation and coordinator integration remain open."
     },
     {
       "id": "small-computer-science-3",
@@ -3989,12 +4007,12 @@
       "categories": [
         "S12"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "cs-2020-hl-q16-b-ii",
           "snapshotFingerprint": "e579ea655e9a211a0f44bead7fe38d366278171b0a44e59af54322a642b9fb27",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": [
             {
               "status": "proposal_regression",
@@ -4011,7 +4029,7 @@
         {
           "cardId": "cs-2023-ol-q16-a-ii",
           "snapshotFingerprint": "024c7f58549a75bef9c3e674f899135c3ec7586864c4b0b546ade8a49fc859be",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": [
             {
               "status": "proposal_regression",
@@ -4025,8 +4043,13 @@
           ]
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "computer-science-original-issues.json",
+        "test/computerScienceAuditSources.test.tsx",
+        "test/markBankFigureZoom.test.tsx",
+        "design-review.md"
+      ],
+      "remaining": "Original PDFs and current source bindings verified; component checks pass in both audit and agreed-design checkouts. Final visual reader/enlargement, device/theme acceptance, signed-in navigation and coordinator integration remain open."
     },
     {
       "id": "small-computer-science-4",
@@ -4035,12 +4058,12 @@
       "categories": [
         "S3"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "cs-2020-hl-q16-b-ii",
           "snapshotFingerprint": "e579ea655e9a211a0f44bead7fe38d366278171b0a44e59af54322a642b9fb27",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": [
             {
               "status": "proposal_regression",
@@ -4055,8 +4078,13 @@
           ]
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "computer-science-original-issues.json",
+        "test/computerScienceAuditSources.test.tsx",
+        "test/markBankFigureZoom.test.tsx",
+        "design-review.md"
+      ],
+      "remaining": "Original PDFs and current source bindings verified; component checks pass in both audit and agreed-design checkouts. Final visual reader/enlargement, device/theme acceptance, signed-in navigation and coordinator integration remain open."
     },
     {
       "id": "small-religious-education-1",

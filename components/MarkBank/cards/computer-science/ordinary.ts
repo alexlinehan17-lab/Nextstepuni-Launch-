@@ -3772,11 +3772,23 @@ export const CARDS: SecCard[] = [
     id: "cs-2023-ol-q16-a-ii", topicId: "cs-2-2", conceptId: "update-program-so-row-asterisks-appears",
     section: "C", questionRef: "2023 OL Q16(a)(ii)",
     stem: "The program below produces a times table for a specific number. A times table is a multiplication table in a list that shows the multiples of a specific number. The code below works by using a for loop to multiply the number seven by zero, then by one, then by two until the loop repeats ten times in total.",
-    questionText: "Update the program so that a row of asterisks appears above and below the line which outputs “Times Table program”. When the program is run the output may now look as follows: ******************** Times Table program ******************** Multiplications of 7 0 7 14 21 28 35 42 49 56 63",
+    questionText: "Update the program so that a row of asterisks appears above and below the line which outputs “Times Table program”.\nWhen the program is run the output may now look as follows:",
+    printedOutput: "********************\nTimes Table program\n********************\nMultiplications of 7\n0\n7\n14\n21\n28\n35\n42\n49\n56\n63",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "criterion", verbatim: "Correct insertion of row of asterisks in both locations", marks: 10, contextNote: "(ii) 10 marks (B-10 scale) 10 marks Correct response Correct insertion of row of asterisks in both locations 8 marks Almost correct response Correct implementation using solution above or similar but with minor syntax or semantic error 5 marks Response with some merit Any other reasonable attempt.", permittedMarks: [0,5,8,10] },
+    { id: "r-1", kind: "criterion", verbatim: "Correct insertion of row of asterisks in both locations", marks: 10, contextNote: "(ii) 10 marks (B-10 scale)\n10 marks Correct response\nCorrect insertion of row of asterisks in both locations\n\n8 marks Almost correct response\nCorrect implementation using solution above or similar but with minor syntax or semantic error\n\n5 marks Response with some merit\nAny other reasonable attempt.", permittedMarks: [0,5,8,10] },
     ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "Program and preceding part",
+          "title": "2023 OL Q16(a)(ii) — original question",
+          "pages": [
+                4,
+                5
+          ],
+          "attribution": "SEC Leaving Certificate Computer Science 2023 — © State Examinations Commission",
+          "presentationNote": "The original program, preceding task and printed output. Practise 2023 OL Q16(a)(ii) only."
+    },
     questionFigure: {
           "candId": "computer-science-2023-OL-paper-q16a-code",
           "src": "/exam-figures/computer-science/markbank/computer-science-2023-OL-paper-q16a-code.png",
@@ -3787,10 +3799,10 @@ export const CARDS: SecCard[] = [
           "includesPrompt": false
     },
     figure: {
-          "candId": "computer-science-2023-OL-scheme-q16a",
-          "src": "/exam-figures/computer-science/markbank/computer-science-2023-OL-scheme-q16a.png",
-          "srcHash": "20c1596977183ba0e6fa35631122bcb9",
-          "alt": "The marking scheme's possible solution to Question 16(a), lines 1 to 14: rows of asterisks printed above and below \"Times Table program\" (marked (ii) and (i)); number read with int(input()) (iii); a negative number refused with an error message (iv); and a for loop over range(13) (v) printing i, \"x\", number, \"=\", number*i (vi).",
+          "candId": "computer-science-2023-OL-scheme-q16a-ii-audit",
+          "src": "/exam-figures/computer-science/markbank/computer-science-2023-OL-scheme-q16a-ii-audit.png",
+          "srcHash": "64b9545d73545d0adb505f2478aab410",
+          "alt": "Lines 1 to 5 of the possible solution: print(\"********************\") above and below print(\"Times Table program\"). Both asterisk lines are labelled (ii); the title line is labelled (i).",
           "attribution": "SEC Leaving Certificate Computer Science 2023 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []

@@ -1,0 +1,18 @@
+diff --git a/components/MarkBank/SessionScreen.tsx b/components/MarkBank/SessionScreen.tsx
+index dc1b64da..a4254050 100644
+--- a/components/MarkBank/SessionScreen.tsx
++++ b/components/MarkBank/SessionScreen.tsx
+@@ -3236,6 +3236,13 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
+               <FrenchQuestionChoices key={assessmentCard.id} options={assessmentCard.questionChoices} />
+             </> : <QuestionText text={assessmentCard.questionText} />)}
+
++            {!printedQuestionReplacesText && assessmentCard.printedOutput && (
++              <pre className="t-readout" aria-label="Printed program output" style={{
++                margin: 'var(--space-4) 0 0', maxWidth: '100%', overflowX: 'auto',
++                color: INK, whiteSpace: 'pre',
++              }}>{assessmentCard.printedOutput}</pre>
++            )}
++
+             {figure && !figure.solution && (
+               /* The crop sits directly on the sheet — no third box competing
+                  with the card's own border. A full-bleed hairline rule marks

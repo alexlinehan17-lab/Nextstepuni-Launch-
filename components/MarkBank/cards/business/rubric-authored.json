@@ -5174,7 +5174,20 @@
    },
    "additionalTopicIds": [
     "business-2-12"
-   ]
+   ],
+   "sourceRegions": [
+    {
+     "p": 7,
+     "r": [
+      0.0756023,
+      0.53444181,
+      0.94082865,
+      0.70546318
+     ]
+    }
+   ],
+   "sourceDisplayInline": true,
+   "practiceFocus": "2010 OL Section 2 Q3(A)(i) only."
   },
   {
    "id": "bus-2010-ol-s2-q3aii",
@@ -27481,7 +27494,20 @@
      ],
      "lifted": "slice"
     }
-   }
+   },
+   "sourceRegions": [
+    {
+     "p": 4,
+     "r": [
+      0.04200128,
+      0.43705463,
+      0.97106957,
+      0.85629454
+     ]
+    }
+   ],
+   "sourceDisplayInline": true,
+   "practiceFocus": "2012 HL Section 1 Q10(ii) only."
   },
   {
    "id": "bus-2012-hl-s1-q10iii",
@@ -67445,7 +67471,18 @@
       }
      ]
     }
-   }
+   },
+   "sourceRegions": [
+    {
+     "p": 3,
+     "r": [
+      0.08736266,
+      0.71615202,
+      0.94754885,
+      0.74346793
+     ]
+    }
+   ]
   },
   {
    "id": "bus-2015-hl-s1-q7b",

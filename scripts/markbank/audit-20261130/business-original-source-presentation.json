@@ -1,0 +1,592 @@
+{
+  "scope": "Remaining two original Business issues; three named cards, preserving every question/rubric field and all scoring.",
+  "cards": [
+    {
+      "cardId": "bus-2010-ol-s2-q3ai",
+      "reviewedAt": "2026-11-30",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2010/LC033GLP000EV.pdf",
+          "pdfPages": [
+            7
+          ],
+          "sha256": "568ec0b2374c7dfa163159c2a8ec1736ab89578985b6f008462598c280ed5a31"
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2010/LC033GLP000EV.pdf",
+          "pdfPages": [
+            5,
+            14
+          ],
+          "sha256": "ac5bc2fed8c2d9f688983584ab64ab7350fb70f826f7cf5694a17b45cee58457"
+        }
+      ],
+      "sourceRegion": {
+        "year": 2010,
+        "source": "paper-trail-corpus/exampapers/2010/LC033GLP000EV.pdf",
+        "page": 7,
+        "rect": [
+          45,
+          450,
+          560,
+          594
+        ],
+        "fractions": [
+          0.0756023,
+          0.53444181,
+          0.94082865,
+          0.70546318
+        ]
+      },
+      "before": {
+        "id": "bus-2010-ol-s2-q3ai",
+        "year": 2010,
+        "level": "ordinary",
+        "section": "2",
+        "paperFileid": "LC033GLP000EV",
+        "paperPages": [
+          7
+        ],
+        "sourceLabel": "QUESTION PAPER",
+        "sourceTitle": "2010 Business · Section 2 Question 3",
+        "questionRef": "2010 OL Section 2 Q3(A)(i)",
+        "questionText": "The following table shows Unemployment Rates from November 2007 to May 2009.\n| November 2007 | May 2008 | November 2008 | May 2009\nTotal persons on the Live Register | 150,000 | 200,000 | 250,000 | 400,000\n\n(A) (i) Draw a bar chart to represent the above information.",
+        "totalMarks": 10,
+        "topicId": "business-5-15",
+        "conceptId": "live-register-bar-chart",
+        "rubric": {
+          "system": "business",
+          "taskRequirements": [
+            "Title 2 and each of the four bars 2."
+          ],
+          "guidance": [
+            "The allocation summary prints “Bar Chart: Title 2 marks 4 bars @ 2 marks each”. The scheme’s chart (page 14) is titled “Unemployment Rates Nov 07 - May 09”."
+          ],
+          "responses": [
+            {
+              "id": "response-1",
+              "label": "Bar chart",
+              "allocations": [
+                {
+                  "id": "entry-1",
+                  "label": "Title",
+                  "maxMarks": 2,
+                  "permittedMarks": [
+                    0,
+                    2
+                  ]
+                },
+                {
+                  "id": "entry-2",
+                  "label": "Bar: November 2007",
+                  "maxMarks": 2,
+                  "permittedMarks": [
+                    0,
+                    2
+                  ]
+                },
+                {
+                  "id": "entry-3",
+                  "label": "Bar: May 2008",
+                  "maxMarks": 2,
+                  "permittedMarks": [
+                    0,
+                    2
+                  ]
+                },
+                {
+                  "id": "entry-4",
+                  "label": "Bar: November 2008",
+                  "maxMarks": 2,
+                  "permittedMarks": [
+                    0,
+                    2
+                  ]
+                },
+                {
+                  "id": "entry-5",
+                  "label": "Bar: May 2009",
+                  "maxMarks": 2,
+                  "permittedMarks": [
+                    0,
+                    2
+                  ]
+                }
+              ]
+            }
+          ],
+          "schemeFileid": "LC033GLP000EV",
+          "schemePages": [
+            5,
+            14
+          ],
+          "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice."
+        },
+        "additionalTopicIds": [
+          "business-2-12"
+        ]
+      },
+      "after": {
+        "id": "bus-2010-ol-s2-q3ai",
+        "year": 2010,
+        "level": "ordinary",
+        "section": "2",
+        "paperFileid": "LC033GLP000EV",
+        "paperPages": [
+          7
+        ],
+        "sourceLabel": "QUESTION PAPER",
+        "sourceTitle": "2010 Business · Section 2 Question 3",
+        "questionRef": "2010 OL Section 2 Q3(A)(i)",
+        "questionText": "The following table shows Unemployment Rates from November 2007 to May 2009.\n| November 2007 | May 2008 | November 2008 | May 2009\nTotal persons on the Live Register | 150,000 | 200,000 | 250,000 | 400,000\n\n(A) (i) Draw a bar chart to represent the above information.",
+        "totalMarks": 10,
+        "topicId": "business-5-15",
+        "conceptId": "live-register-bar-chart",
+        "rubric": {
+          "system": "business",
+          "taskRequirements": [
+            "Title 2 and each of the four bars 2."
+          ],
+          "guidance": [
+            "The allocation summary prints “Bar Chart: Title 2 marks 4 bars @ 2 marks each”. The scheme’s chart (page 14) is titled “Unemployment Rates Nov 07 - May 09”."
+          ],
+          "responses": [
+            {
+              "id": "response-1",
+              "label": "Bar chart",
+              "allocations": [
+                {
+                  "id": "entry-1",
+                  "label": "Title",
+                  "maxMarks": 2,
+                  "permittedMarks": [
+                    0,
+                    2
+                  ]
+                },
+                {
+                  "id": "entry-2",
+                  "label": "Bar: November 2007",
+                  "maxMarks": 2,
+                  "permittedMarks": [
+                    0,
+                    2
+                  ]
+                },
+                {
+                  "id": "entry-3",
+                  "label": "Bar: May 2008",
+                  "maxMarks": 2,
+                  "permittedMarks": [
+                    0,
+                    2
+                  ]
+                },
+                {
+                  "id": "entry-4",
+                  "label": "Bar: November 2008",
+                  "maxMarks": 2,
+                  "permittedMarks": [
+                    0,
+                    2
+                  ]
+                },
+                {
+                  "id": "entry-5",
+                  "label": "Bar: May 2009",
+                  "maxMarks": 2,
+                  "permittedMarks": [
+                    0,
+                    2
+                  ]
+                }
+              ]
+            }
+          ],
+          "schemeFileid": "LC033GLP000EV",
+          "schemePages": [
+            5,
+            14
+          ],
+          "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice."
+        },
+        "additionalTopicIds": [
+          "business-2-12"
+        ],
+        "sourceRegions": [
+          {
+            "p": 7,
+            "r": [
+              0.0756023,
+              0.53444181,
+              0.94082865,
+              0.70546318
+            ]
+          }
+        ],
+        "sourceDisplayInline": true,
+        "practiceFocus": "2010 OL Section 2 Q3(A)(i) only."
+      },
+      "finding": "Show the complete original table and exact assessed instruction inline; exclude the preceding Wholefood Farm question."
+    },
+    {
+      "cardId": "bus-2012-hl-s1-q10ii",
+      "reviewedAt": "2026-11-30",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2012/LC033ALP000EV.pdf",
+          "pdfPages": [
+            4
+          ],
+          "sha256": "9bb1f8b26011b87008abb5e9c9068196501e4166846177590c623e8da499234a"
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2012/LC033ALP000EV.pdf",
+          "pdfPages": [
+            5,
+            16
+          ],
+          "sha256": "4b2f45a9a817ce0ebf10ec807d1bc1508e35792a2337d3b289ad904d0bbe7591"
+        }
+      ],
+      "sourceRegion": {
+        "year": 2012,
+        "source": "paper-trail-corpus/exampapers/2012/LC033ALP000EV.pdf",
+        "page": 4,
+        "rect": [
+          25,
+          368,
+          578,
+          721
+        ],
+        "fractions": [
+          0.04200128,
+          0.43705463,
+          0.97106957,
+          0.85629454
+        ]
+      },
+      "before": {
+        "id": "bus-2012-hl-s1-q10ii",
+        "year": 2012,
+        "level": "higher",
+        "section": "1",
+        "paperFileid": "LC033ALP000EV",
+        "paperPages": [
+          4
+        ],
+        "sourceLabel": "QUESTION PAPER",
+        "sourceTitle": "2012 Business · Section 1 Question 10",
+        "questionRef": "2012 HL Section 1 Q10(ii)",
+        "questionText": "Break-even chart\n(Chart: TR TC € ’000s 700 600 500 400 300 200 100 Costs & Revenues FC 5 10 15 Output in units ’000s; the TR, TC and FC lines are drawn on the printed grid.)\nAnswer the following questions in the Answer Box below.\n(ii) The Profit at Forecast Sales (15,000 units) in euros.",
+        "totalMarks": 2,
+        "topicId": "business-3-19",
+        "conceptId": "profit-at-forecast-2012",
+        "rubric": {
+          "system": "business",
+          "taskRequirements": [
+            "Profit: 2 marks."
+          ],
+          "guidance": [
+            "Scheme answer box (page 16): BEP Units: 10,000 and € 450,000; Profit at Forecast € 125,000."
+          ],
+          "responses": [
+            {
+              "id": "response-1",
+              "label": "Profit at forecast sales",
+              "allocations": [
+                {
+                  "id": "component-1",
+                  "label": "Component 1",
+                  "maxMarks": 2,
+                  "permittedMarks": [
+                    0,
+                    2
+                  ]
+                }
+              ]
+            }
+          ],
+          "schemeFileid": "LC033ALP000EV",
+          "schemePages": [
+            5,
+            16
+          ],
+          "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+          "expected": {
+            "page": 16,
+            "items": [
+              {
+                "id": "e1",
+                "text": "Profit at Forecast € 125,000"
+              }
+            ],
+            "lifted": "slice"
+          }
+        }
+      },
+      "after": {
+        "id": "bus-2012-hl-s1-q10ii",
+        "year": 2012,
+        "level": "higher",
+        "section": "1",
+        "paperFileid": "LC033ALP000EV",
+        "paperPages": [
+          4
+        ],
+        "sourceLabel": "QUESTION PAPER",
+        "sourceTitle": "2012 Business · Section 1 Question 10",
+        "questionRef": "2012 HL Section 1 Q10(ii)",
+        "questionText": "Break-even chart\n(Chart: TR TC € ’000s 700 600 500 400 300 200 100 Costs & Revenues FC 5 10 15 Output in units ’000s; the TR, TC and FC lines are drawn on the printed grid.)\nAnswer the following questions in the Answer Box below.\n(ii) The Profit at Forecast Sales (15,000 units) in euros.",
+        "totalMarks": 2,
+        "topicId": "business-3-19",
+        "conceptId": "profit-at-forecast-2012",
+        "rubric": {
+          "system": "business",
+          "taskRequirements": [
+            "Profit: 2 marks."
+          ],
+          "guidance": [
+            "Scheme answer box (page 16): BEP Units: 10,000 and € 450,000; Profit at Forecast € 125,000."
+          ],
+          "responses": [
+            {
+              "id": "response-1",
+              "label": "Profit at forecast sales",
+              "allocations": [
+                {
+                  "id": "component-1",
+                  "label": "Component 1",
+                  "maxMarks": 2,
+                  "permittedMarks": [
+                    0,
+                    2
+                  ]
+                }
+              ]
+            }
+          ],
+          "schemeFileid": "LC033ALP000EV",
+          "schemePages": [
+            5,
+            16
+          ],
+          "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+          "expected": {
+            "page": 16,
+            "items": [
+              {
+                "id": "e1",
+                "text": "Profit at Forecast € 125,000"
+              }
+            ],
+            "lifted": "slice"
+          }
+        },
+        "sourceRegions": [
+          {
+            "p": 4,
+            "r": [
+              0.04200128,
+              0.43705463,
+              0.97106957,
+              0.85629454
+            ]
+          }
+        ],
+        "sourceDisplayInline": true,
+        "practiceFocus": "2012 HL Section 1 Q10(ii) only."
+      },
+      "finding": "Show the complete original graph, axes, units, lines and associated printed questions inline, with explicit Q10(ii)-only practice scope. The original 125,000 answer and two-mark award remain."
+    },
+    {
+      "cardId": "bus-2015-hl-s1-q7a",
+      "reviewedAt": "2026-11-30",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2015/LC033ALP000EV.pdf",
+          "pdfPages": [
+            3
+          ],
+          "sha256": "83196d5c4d60a0a83a0a063e972e4cad9c6a6f9b86c0cb2f26b7e1e46d1b42b0"
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2015/LC033ALP000EV.pdf",
+          "pdfPages": [
+            5,
+            13
+          ],
+          "sha256": "5cc537842c29fedddbb3e1df6621262adf810a04aedaedcd6c69647616bb90c7"
+        }
+      ],
+      "sourceRegion": {
+        "year": 2015,
+        "source": "paper-trail-corpus/exampapers/2015/LC033ALP000EV.pdf",
+        "page": 3,
+        "rect": [
+          52,
+          603,
+          564,
+          626
+        ],
+        "fractions": [
+          0.08736266,
+          0.71615202,
+          0.94754885,
+          0.74346793
+        ]
+      },
+      "before": {
+        "id": "bus-2015-hl-s1-q7a",
+        "year": 2015,
+        "level": "higher",
+        "section": "1",
+        "paperFileid": "LC033ALP000EV",
+        "paperPages": [
+          3
+        ],
+        "sourceLabel": "QUESTION PAPER",
+        "sourceTitle": "2015 Business · Section 1 Question 7",
+        "questionRef": "2015 HL Section 1 Q7(a)",
+        "questionText": "Explain the term exchange rate.",
+        "totalMarks": 6,
+        "topicId": "business-5-15",
+        "conceptId": "exchange-rate",
+        "rubric": {
+          "system": "business",
+          "taskRequirements": [
+            "Explain the term for 6 marks (3 + 3)."
+          ],
+          "guidance": [],
+          "responses": [
+            {
+              "id": "response-1",
+              "label": "Exchange rate",
+              "allocations": [
+                {
+                  "id": "component-1",
+                  "label": "Component 1",
+                  "maxMarks": 3,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3
+                  ]
+                },
+                {
+                  "id": "component-2",
+                  "label": "Component 2",
+                  "maxMarks": 3,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3
+                  ]
+                }
+              ]
+            }
+          ],
+          "schemeFileid": "LC033ALP000EV",
+          "schemePages": [
+            5,
+            13
+          ],
+          "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+          "expected": {
+            "page": 13,
+            "items": [
+              {
+                "id": "e1",
+                "text": "This is the price of one currency expressed in terms of another currency."
+              }
+            ]
+          }
+        }
+      },
+      "after": {
+        "id": "bus-2015-hl-s1-q7a",
+        "year": 2015,
+        "level": "higher",
+        "section": "1",
+        "paperFileid": "LC033ALP000EV",
+        "paperPages": [
+          3
+        ],
+        "sourceLabel": "QUESTION PAPER",
+        "sourceTitle": "2015 Business · Section 1 Question 7",
+        "questionRef": "2015 HL Section 1 Q7(a)",
+        "questionText": "Explain the term exchange rate.",
+        "totalMarks": 6,
+        "topicId": "business-5-15",
+        "conceptId": "exchange-rate",
+        "rubric": {
+          "system": "business",
+          "taskRequirements": [
+            "Explain the term for 6 marks (3 + 3)."
+          ],
+          "guidance": [],
+          "responses": [
+            {
+              "id": "response-1",
+              "label": "Exchange rate",
+              "allocations": [
+                {
+                  "id": "component-1",
+                  "label": "Component 1",
+                  "maxMarks": 3,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3
+                  ]
+                },
+                {
+                  "id": "component-2",
+                  "label": "Component 2",
+                  "maxMarks": 3,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3
+                  ]
+                }
+              ]
+            }
+          ],
+          "schemeFileid": "LC033ALP000EV",
+          "schemePages": [
+            5,
+            13
+          ],
+          "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+          "expected": {
+            "page": 13,
+            "items": [
+              {
+                "id": "e1",
+                "text": "This is the price of one currency expressed in terms of another currency."
+              }
+            ]
+          }
+        },
+        "sourceRegions": [
+          {
+            "p": 3,
+            "r": [
+              0.08736266,
+              0.71615202,
+              0.94754885,
+              0.74346793
+            ]
+          }
+        ]
+      },
+      "finding": "The source page is correct but starts with Q4. Open at the exact Q7(a) instruction; retain typed wording and existing six-mark response."
+    }
+  ],
+  "visualAcceptance": "pending in agreed phone/laptop frame"
+}
