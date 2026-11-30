@@ -531,6 +531,8 @@ describe('answer clarity: priced answers are rows, not prose', () => {
       ['They dressed badly', 'wore shaggy jackets', 'kept their hands in their pockets', 'did not speak clearly.'],
       ['To watch over everyone', 'To warn in a friendly was those who are misbehaving', 'To report to ministers if necessary'],
       ['Training', 'Maintenance allowance', 'Bonus pay'],
+      // 2010 Early Modern Q2: the original scheme prices any three novelties at 2M each.
+      ['Venetian prisms', 'European books', 'Paintings and engravings', 'Sundials', 'Clocks', 'Maps'],
     ]);
     // A row that is the scheme pricing an answer it does not print says so.
     // ("ONE valid export (e.g. wool, butter, etc.)" prints its examples, so it is an answer.)
@@ -665,6 +667,7 @@ describe('answer clarity: priced answers are rows, not prose', () => {
       'hist-2013-hl-lm-s1-q2b',
       'hist-2013-ol-em-s1-q2a',
       'hist-2013-ol-em-s1-q2b',
+      'hist-2013-ol-lm-s3t6a-q4', // The scheme's positive and negative readings remain separate paragraphs.
       'hist-2014-ol-em-s1-q2b',
       'hist-2015-hl-em-s1-q2b',
       'hist-2015-ol-em-s1-q2b',
@@ -713,10 +716,11 @@ describe('answer clarity: priced answers are rows, not prose', () => {
     expect(residue).toEqual(accountingResidue.tasks.map(task => task.id).sort());
     for (const task of accountingResidue.tasks) expect(task.reason.length, task.id).toBeGreaterThan(0);
     // A part the scheme prices only through its section total is one flagged block row; pinned so it cannot grow unnoticed.
-    // June's, then each carded deferred sitting's (2022 Higher: three theory parts priced by their section total).
+    // June's, then each carded deferred sitting's remaining parser-inferred parts. The audit confirms
+    // the printed whole-task awards for deferred 2022 Q4(b) and Q6(d), so those no longer carry an inferred flag.
     expect(structured.filter(card => card.rubric.rows!.some(row => row.inferred) && card.id.includes('-deferred-')).map(card => card.id).sort())
-      .toEqual(['acc-2022-hl-deferred-q3(c)', 'acc-2022-hl-deferred-q4(b)', 'acc-2022-hl-deferred-q6(d)']);
-    expect(structured.filter(card => card.rubric.rows!.some(row => row.inferred) && !card.id.includes('-deferred-')).map(card => card.id).sort()).toEqual(["acc-2010-hl-q9(c)", "acc-2010-ol-q5(a)(i)", "acc-2010-ol-q5(b)(iv)", "acc-2011-hl-q2(c)", "acc-2011-ol-q4(c)", "acc-2011-ol-q5(d)", "acc-2011-ol-q8(a)(i)", "acc-2011-ol-q8(b)", "acc-2012-hl-q4(d)", "acc-2012-ol-q4(d)", "acc-2012-ol-q5(c)", "acc-2012-ol-q5(d)", "acc-2013-hl-q7(c)", "acc-2013-ol-q5(c)", "acc-2013-ol-q5(d)", "acc-2014-hl-q6(e)", "acc-2014-hl-q7(e)", "acc-2014-ol-q6(e)", "acc-2014-ol-q9(c)", "acc-2015-hl-q4(d)", "acc-2015-hl-q4(e)", "acc-2015-ol-q5(a)", "acc-2015-ol-q5(d)", "acc-2015-ol-q9(f)", "acc-2016-hl-q3(c)", "acc-2016-hl-q5(c)", "acc-2016-hl-q6(e)", "acc-2016-hl-q7(b)", "acc-2017-hl-q2(b)", "acc-2017-hl-q3(b)", "acc-2017-hl-q5(c)", "acc-2017-hl-q6(e)", "acc-2017-hl-q9(e)", "acc-2017-ol-q5(d)", "acc-2017-ol-q7(e)", "acc-2017-ol-q9(f)", "acc-2018-hl-q2(d)", "acc-2018-hl-q3(b)", "acc-2018-hl-q4(c)", "acc-2018-hl-q5(c)", "acc-2018-hl-q6(b)", "acc-2018-hl-q7(e)", "acc-2018-hl-q8(b)(iv)", "acc-2018-hl-q9(c)", "acc-2018-ol-q5(c)", "acc-2018-ol-q5(d)", "acc-2018-ol-q8(g)", "acc-2018-ol-q9(c)", "acc-2019-hl-q3(b)", "acc-2019-hl-q5(c)", "acc-2019-hl-q6(d)", "acc-2019-hl-q8(e)", "acc-2019-hl-q9(e)", "acc-2019-ol-q9(f)", "acc-2020-hl-q2(b)", "acc-2020-hl-q4(e)", "acc-2020-hl-q6(e)", "acc-2021-hl-q5(c)", "acc-2021-hl-q7(b)", "acc-2022-hl-q3(c)", "acc-2022-ol-q5(a)(ii)", "acc-2023-hl-q5(c)", "acc-2023-hl-q7(e)", "acc-2023-ol-q5(a)(ii)", "acc-2023-ol-q5(b)(iii)", "acc-2024-hl-q4(d)", "acc-2024-hl-q5(c)", "acc-2024-hl-q7(e)", "acc-2024-hl-q9(e)", "acc-2024-ol-q5(a)(i)", "acc-2024-ol-q5(a)(iv)", "acc-2024-ol-q5(c)", "acc-2024-ol-q6(b)", "acc-2024-ol-q8(g)", "acc-2026-hl-q4(c)", "acc-2026-hl-q8(b)(ii)"]);
+      .toEqual(['acc-2022-hl-deferred-q3(c)']);
+    expect(structured.filter(card => card.rubric.rows!.some(row => row.inferred) && !card.id.includes('-deferred-')).map(card => card.id).sort()).toEqual(["acc-2010-hl-q9(c)", "acc-2010-ol-q5(a)(i)", "acc-2010-ol-q5(b)(iv)", "acc-2011-hl-q2(c)", "acc-2011-ol-q4(c)", "acc-2011-ol-q5(d)", "acc-2011-ol-q8(a)(i)", "acc-2011-ol-q8(b)", "acc-2012-hl-q4(d)", "acc-2012-ol-q4(d)", "acc-2012-ol-q5(c)", "acc-2012-ol-q5(d)", "acc-2013-ol-q5(c)", "acc-2013-ol-q5(d)", "acc-2014-hl-q7(e)", "acc-2014-ol-q6(e)", "acc-2014-ol-q9(c)", "acc-2015-hl-q4(d)", "acc-2015-ol-q9(f)", "acc-2017-ol-q5(d)", "acc-2017-ol-q9(f)", "acc-2018-ol-q5(c)", "acc-2018-ol-q5(d)", "acc-2018-ol-q8(g)", "acc-2018-ol-q9(c)", "acc-2019-hl-q9(e)", "acc-2019-ol-q9(f)", "acc-2022-ol-q5(a)(ii)", "acc-2023-ol-q5(a)(ii)", "acc-2023-ol-q5(b)(iii)", "acc-2024-hl-q7(e)", "acc-2024-ol-q5(a)(i)", "acc-2024-ol-q5(a)(iv)", "acc-2024-ol-q5(c)", "acc-2024-ol-q8(g)"]);
   });
 
   it('Applied Maths: every published step shows the lines it prices as a crop of the scheme page, or the card is in the residue with its reason', () => {
