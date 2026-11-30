@@ -11,7 +11,7 @@ An isolated checkout at `~/Nextstepuni-MarkBank-Audit-Design-QA-20261130/` combi
 - `claim-rows.css`: retain the new ink-outline selection. A disabled route dims only its selection marker; the scheme’s answer remains readable.
 - `mathematics.css`: retain the design’s credit controls and typography; add original-print layout using the existing spacing/ink tokens, with no rounded clipping of source edges.
 
-Do not resolve these conflicts by taking the audit branch’s older frame wholesale. The isolated combined checkout is for integration review; the coordinator still owns the final merge. `design-integration.patch` records the four resolved files relative to design base `c975e6b7`; it is a review aid, not a substitute for merging the complete audit branch. The remaining shared-file changes merged cleanly.
+Do not resolve these conflicts by taking the audit branch’s older frame wholesale. The isolated combined checkout is for integration review; the coordinator still owns the final merge. `design-integration.patch` is a zero-context diff recording the four resolved files relative to design base `c975e6b7`; it is a review aid, not a substitute for merging the complete audit branch. The remaining shared-file changes merged cleanly.
 
 ## Browser observations
 
