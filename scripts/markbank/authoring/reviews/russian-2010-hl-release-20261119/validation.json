@@ -1,0 +1,27 @@
+{
+  "checkedAt": "2026-11-29T23:20:58.988040+00:00",
+  "base": "a7ff7d6b1eb90b0247e5a1313cfbcce2dae5dcf8",
+  "sitting": "Russian 2010 Higher",
+  "asksCarded": 43,
+  "cards": 43,
+  "newCards": 5,
+  "changedExistingCards": 4,
+  "unchangedReviewedCards": 34,
+  "allPreviousIdsAndConceptIdsPreserved": true,
+  "otherRussianCardsByteIdentical": true,
+  "selectedCardsExactlyMatchApprovedProposalExceptQaDate": false,
+  "selectedCardsMatchReviewedTargetsExceptQaDate": true,
+  "separatelySourceVerifiedQuestionCorrections": [
+    "ru-2010-hl-gw"
+  ],
+  "existingFilingPreservedForQuestionCorrections": [
+    "ru-2010-hl-gw"
+  ],
+  "allOtherSubjectCardFilesByteIdentical": true,
+  "selectedCardAtlasPrimaryMismatches": 0,
+  "supersededExclusionsRemoved": 0,
+  "subjectReconciliation": "ledger.json; later approved sittings still to replay",
+  "sourceFilingsProvidedThisSitting": 6,
+  "sourceFilingsProvidedInBatch": 1490,
+  "generatedModel": "Regenerated with the existing single-model generator; existing filings preserved."
+}

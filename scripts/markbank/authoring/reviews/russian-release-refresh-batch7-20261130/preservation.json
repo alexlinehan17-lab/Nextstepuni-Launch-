@@ -1,0 +1,12 @@
+{
+  "main": "cd09d2ef4d7e42557aaf396ae381ad9d1b4c7c7d",
+  "otherSubjectCardFilesByteIdentical": true,
+  "otherSubjectBaselineSizesShowcaseTagsIdentical": true,
+  "otherSubjectKnownMissesIdentical": true,
+  "runtimeFilesChangedFromMain": [
+    "components/MarkBank/cards/russian/reviewed.json",
+    "scripts/markbank/authored/russian-reviewed.json"
+  ],
+  "subjectKnownCardMisses": 0,
+  "subjectKnownQuestionMisses": 3
+}

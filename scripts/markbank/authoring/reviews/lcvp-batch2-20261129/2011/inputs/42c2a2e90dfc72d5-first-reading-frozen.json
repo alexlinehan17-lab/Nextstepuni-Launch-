@@ -1,0 +1,693 @@
+{
+  "recordedAt": "2026-11-19T17:13:56.962238+00:00",
+  "reader": "Codex root independent first reading; no second-reader choices opened before this freeze",
+  "status": "Original-page first reading complete. Independent comparison and any third-reader decisions remain outstanding; no cards authored.",
+  "printedLeafLabels": 39,
+  "provisionalSeparatelyMarkedAsks": 47,
+  "allOfferedQuestionMarks": 210,
+  "examMaximumAfterChoice": 160,
+  "items": [
+    {
+      "ref": "A1",
+      "paperPages": [
+        3
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "readingNote": "Definition of volunteering; printed answer 1m.",
+      "cardMarks": [
+        1
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "A2",
+      "paperPages": [
+        3
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "readingNote": "One definition/explanation, 2 @ 1m on a single printed sentence; preserve both clauses.",
+      "cardMarks": [
+        2
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "A3",
+      "paperPages": [
+        3
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "readingNote": "Three reasons the named charity appealed; 3 @ 1m.",
+      "cardMarks": [
+        3
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "A4",
+      "paperPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "readingNote": "Two changes at 2m each; no internal split is printed.",
+      "cardMarks": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "A5",
+      "paperPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "readingNote": "Four of seven printed services at 1m each.",
+      "cardMarks": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "A6",
+      "paperPages": [
+        5
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "readingNote": "Two reasons 2 @ 2m (1 + 1).",
+      "cardMarks": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "A7",
+      "paperPages": [
+        6
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "readingNote": "Two separately printed questions: decision not to show interview 1m; learning about homelessness 5 @ 1m.",
+      "cardMarks": [
+        1,
+        5
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "A8",
+      "paperPages": [
+        7
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "readingNote": "One explanation; ordered 2 @ 2m (1 + 1), 2 @ 1m, retaining all four printed support notes.",
+      "cardMarks": [
+        6
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "B1",
+      "paperPages": [
+        9
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "readingNote": "State and explain three characteristics: explicit 1m for stating + 1m for description, 3 @ 2m, no repetition. Proposed name/explanation split; seven complete models.",
+      "cardMarks": [
+        3,
+        3
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "B2(i)",
+      "paperPages": [
+        10
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "readingNote": "Four web-design/upskilling benefits at 1m each; preserve Sara source spelling despite Sarah in scheme.",
+      "cardMarks": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "B2(ii)",
+      "paperPages": [
+        10
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "readingNote": "ICT impact, 4 @ 2m (1 + 1), no marks for headings, no repetition. Six complete support pools.",
+      "cardMarks": [
+        8
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "B3(i)",
+      "paperPages": [
+        11
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "readingNote": "Business-plan benefits, 4 @ 1m from five options.",
+      "cardMarks": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "B3(ii)",
+      "paperPages": [
+        11,
+        12
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "readingNote": "One requested discussion across business start-up issues, 3 @ 2m (1 + 1), no marks for headings. Seven complete pools.",
+      "cardMarks": [
+        6
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "B3(iii)",
+      "paperPages": [
+        11,
+        12
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "readingNote": "Only Any relevant comment to the case study, 2m; no answer printed. R4 notice, whole case and original table required.",
+      "cardMarks": [
+        2
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C1(a)",
+      "paperPages": [
+        14
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "readingNote": "Any career mentioned, 1m; no concrete answer. R4 notice.",
+      "cardMarks": [
+        1
+      ],
+      "headingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C1(b)",
+      "paperPages": [
+        14
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "readingNote": "Explicit State 1m / Explain 1m, three times. Three characteristic names but no explanations printed. Proposed split and no-answer explanation notice.",
+      "cardMarks": [
+        3,
+        3
+      ],
+      "headingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C1(c)",
+      "paperPages": [
+        15
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "readingNote": "Out-of-school career investigation benefits, 3 @ 3m (1 + 2). Six printed options.",
+      "cardMarks": [
+        9
+      ],
+      "headingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C1(d)",
+      "paperPages": [
+        16
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "readingNote": "Advice to recently qualified jobseeker, 3 @ 3m (1 + 2), eight printed options.",
+      "cardMarks": [
+        9
+      ],
+      "headingIds": [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C2(a)",
+      "paperPages": [
+        17
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "readingNote": "Any business named, 2m; no concrete answer. R4 notice.",
+      "cardMarks": [
+        2
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C2(b)",
+      "paperPages": [
+        17
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "readingNote": "Visit-out goals, 2 @ 2m (0, 2); retain five options.",
+      "cardMarks": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C2(c)",
+      "paperPages": [
+        18
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "readingNote": "Success/failure factors for visit, 3 @ 3m (1 + 2). Actual paper page says activity; index/scheme say visit-out. Preserve actual prompt.",
+      "cardMarks": [
+        9
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C2(d)(i)",
+      "paperPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "readingNote": "One evaluation definition, 2m + 2m. Definition components do not create extra asks.",
+      "cardMarks": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C2(d)(ii)",
+      "paperPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "readingNote": "Two separately printed sentences request methods then reasons. Original scheme14 presents five methods, each followed by a separately labelled Reason block, and3@2m(1+1). First reader interprets one mark per method and one per reason, yielding3+3; allocation text has no explicit method/reason labels, so independent comparison must address this boundary.",
+      "cardMarks": [
+        3,
+        3
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C3(a)",
+      "paperPages": [
+        20
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "readingNote": "School location in the local area; one valid reason from four printed examples.",
+      "cardMarks": [
+        1
+      ],
+      "headingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C3(b)",
+      "paperPages": [
+        20
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "readingNote": "Explicit types 2 @ 1m and advantages 2 @ 2m (0, 2). Commercial and voluntary types in printed two-column table; preserve chosen-type context.",
+      "cardMarks": [
+        2,
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises",
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C3(c)",
+      "paperPages": [
+        21
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "readingNote": "Explicit [2 x 2m challenges (0, 2)] and [2 x 2m ways to overcome (1 + 1)]. Two names then two remedies per chosen challenge, no invented extra marks.",
+      "cardMarks": [
+        4,
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises",
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C3(d)",
+      "paperPages": [
+        22
+      ],
+      "schemePhysicalPages": [
+        17
+      ],
+      "readingNote": "Four advice points, ordered 2 @ 3m (1 + 2) plus 2 @ 2m (1 + 1), nine options.",
+      "cardMarks": [
+        10
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C4(a)",
+      "paperPages": [
+        23
+      ],
+      "schemePhysicalPages": [
+        18
+      ],
+      "readingNote": "Two non-employment work types at 1m, five options.",
+      "cardMarks": [
+        2
+      ],
+      "headingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C4(b)",
+      "paperPages": [
+        23
+      ],
+      "schemePhysicalPages": [
+        18
+      ],
+      "readingNote": "Three non-financial benefits at 2m (0, 2); explanation required.",
+      "cardMarks": [
+        6
+      ],
+      "headingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C4(c)",
+      "paperPages": [
+        24
+      ],
+      "schemePhysicalPages": [
+        18
+      ],
+      "readingNote": "Definition of trade union 2m (1 + 1), then three reasons for joining 3 @ 2m (1 + 1); distinct asks.",
+      "cardMarks": [
+        2,
+        6
+      ],
+      "headingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C4(d)",
+      "paperPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        19
+      ],
+      "readingNote": "Lifelong education/training benefits, 3 @ 3m (1 + 2), six options.",
+      "cardMarks": [
+        9
+      ],
+      "headingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C5(a)",
+      "paperPages": [
+        26
+      ],
+      "schemePhysicalPages": [
+        20
+      ],
+      "readingNote": "Idea-generation methods, 2 @ 2m (0, 2).",
+      "cardMarks": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C5(b)",
+      "paperPages": [
+        26
+      ],
+      "schemePhysicalPages": [
+        20
+      ],
+      "readingNote": "Market-research purpose, 2 @ 2m (0, 2).",
+      "cardMarks": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C5(c)",
+      "paperPages": [
+        27
+      ],
+      "schemePhysicalPages": [
+        21
+      ],
+      "readingNote": "One complete questionnaire. Five presentation criteria at 1m plus five questions at 1m; compulsory question asks willingness to pay. Preserve full six-question printed model, choices and layout.",
+      "cardMarks": [
+        10
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C5(d)",
+      "paperPages": [
+        28
+      ],
+      "schemePhysicalPages": [
+        22
+      ],
+      "readingNote": "One marketing-plan output: market research 1m, four marketing-mix elements weighted 2 @ 2m + 2 @ 1m. Preserve complete model and score grouping; do not split headings into asks.",
+      "cardMarks": [
+        7
+      ],
+      "headingIds": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C6(a)",
+      "paperPages": [
+        29
+      ],
+      "schemePhysicalPages": [
+        23
+      ],
+      "readingNote": "One email seeking placement, any four of eight printed criteria at 1m. No full email model; preserve criteria and R4 fixed notice.",
+      "cardMarks": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-1-work-placement"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C6(b)",
+      "paperPages": [
+        29
+      ],
+      "schemePhysicalPages": [
+        23
+      ],
+      "readingNote": "Work-placement responsibilities, 3 @ 2m (0, 2).",
+      "cardMarks": [
+        6
+      ],
+      "headingIds": [
+        "link-modules-common-1-work-placement"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C6(c)",
+      "paperPages": [
+        30
+      ],
+      "schemePhysicalPages": [
+        23
+      ],
+      "readingNote": "Career choice informed by placement, 3 @ 2m (1 + 1), five options.",
+      "cardMarks": [
+        6
+      ],
+      "headingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C6(d)",
+      "paperPages": [
+        31
+      ],
+      "schemePhysicalPages": [
+        24
+      ],
+      "readingNote": "Explicit 1m naming and 2 @ 1m why important, three characteristics; no repetition. Proposed split, eight complete paired models.",
+      "cardMarks": [
+        3,
+        6
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "originalPagesRead": true
+    }
+  ],
+  "sourceManifest": "source-manifest.json",
+  "sourceLimit": "Cached originals verified by SHA256 and all64 page images read. SEC archive recheck remains pending with the audio lane under the shared block.",
+  "frozenAt": "2026-11-19T17:50:54.568805+00:00",
+  "separatelyMarkedAsks": 47,
+  "authoredAsks": 0,
+  "provisionalTextSha256": "195ba476f651a8d8dc6a6299f41fa195d3aaf3275e9d96e3b342ff3f2055fcb9",
+  "visualReading": "visual-reading-progress.json"
+}

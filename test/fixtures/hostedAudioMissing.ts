@@ -168,6 +168,7 @@ export const HOSTED_AUDIO_MISSING: readonly string[] = [
   'video/2021/LC462CLP031EV.mov', // Recorded exception, coordinator ruling 19 Nov 2026: LCVP Link Modules video (#374), SEC archive blocked since 19 Nov 11:19 UTC; owner: audio-hosting lane.
   'video/2022/LC462CLP031EV.mov', // Recorded exception, coordinator ruling 19 Nov 2026: LCVP Link Modules video (#374), SEC archive blocked since 19 Nov 11:19 UTC; owner: audio-hosting lane.
   'video/2023/LC462CLP031EV.mov', // Recorded exception, coordinator ruling 19 Nov 2026: LCVP Link Modules video (#374), SEC archive blocked since 19 Nov 11:19 UTC; owner: audio-hosting lane.
+  'video/2023/LC462CLP031EV-deferred.mov', // Coordinator ruling 19 Nov 2026 (CARD-STANDARD 10g): SEC archive blocked; owner: audio-hosting lane. Exact deferred identity in saved 10 Nov inventory.
   'video/2024/LC462CLP031EV.mov', // Recorded exception, coordinator ruling 19 Nov 2026: LCVP Link Modules video (#374), SEC archive blocked since 19 Nov 11:19 UTC; owner: audio-hosting lane.
   'video/2025/LC462CLP031EV.mov', // Recorded exception, coordinator ruling 19 Nov 2026: LCVP Link Modules video (#374), SEC archive blocked since 19 Nov 11:19 UTC; owner: audio-hosting lane.
   'video/2026/LC462CLP031EV.mov', // Recorded exception, coordinator ruling 19 Nov 2026: LCVP Link Modules video (#374), SEC archive blocked since 19 Nov 11:19 UTC; owner: audio-hosting lane.
@@ -195,4 +196,8 @@ export const HOSTED_AUDIO_MISSING: readonly string[] = [
   'audio/2025/LC013ZLP017BV.mp3',
   // SEC archive blocked; audio-hosting lane owns upload (19 Nov 2026, CARD-STANDARD 10g).
   'video/2014/LC462CLP031EV.mp4',
+  'video/2010/LC462CLP031EV.mov', // SEC archive blocked; owner: audio-hosting lane; CARD-STANDARD 10g, coordinator ruling 19 Nov 2026 (new LCVP sitting, 30 Nov).
+  'video/2011/LC462CLP031EV.mp4', // SEC archive blocked; owner: audio-hosting lane; CARD-STANDARD 10g, coordinator ruling 19 Nov 2026 (new LCVP sitting, 30 Nov).
+  'video/2012/LC462CLP031EV.mov', // SEC archive blocked; owner: audio-hosting lane; CARD-STANDARD 10g, coordinator ruling 19 Nov 2026 (new LCVP sitting, 30 Nov).
+  'video/2013/LC462CLP031EV.mp4', // SEC archive blocked; owner: audio-hosting lane; CARD-STANDARD 10g, coordinator ruling 19 Nov 2026 (new LCVP sitting, 30 Nov).
 ];

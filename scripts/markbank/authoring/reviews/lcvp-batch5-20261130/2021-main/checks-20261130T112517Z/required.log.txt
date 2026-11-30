@@ -1,0 +1,30 @@
+
+ RUN  v4.1.11 /Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119
+
+ ❯ test/markBankLcvp2021.test.ts (8 tests | 1 failed) 10ms
+     × retains the whole personal placement profile and six-component original email 3ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/markBankLcvp2021.test.ts > LCVP 2021: complete original tasks and contextual source pools > retains the whole personal placement profile and six-component original email
+AssertionError: expected 'Printed criterion: Two valid reasons.…' to contain 'SAME named employer'
+
+Expected: "SAME named employer"
+Received: "Printed criterion: Two valid reasons. Printed allocation: Two valid reasons     2 x 1 mark. Both reasons must concern the same employer/placement selected in (i). The source gives marking criteria but no personal answer. No personal example is supplied."
+
+ ❯ test/markBankLcvp2021.test.ts:79:46
+     77|     expect(get('c2a').rows[0].permittedMarks).toEqual([0, 2]);
+     78|     expect(get('c2aii').rows[0].parts).toHaveLength(2);
+     79|     expect(get('c2aii').rows[0].contextNote).toContain('SAME named emp…
+       |                                              ^
+     80|     const email = get('c2b');
+     81|     expect(email.rows.map(r => r.verbatim)).toEqual(['To: email addres…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 11 passed (12)
+      Tests  1 failed | 4359 passed (4360)
+   Start at  11:25:46
+   Duration  77.99s (transform 19.86s, setup 295ms, import 17.03s, tests 57.14s, environment 2.95s)
+

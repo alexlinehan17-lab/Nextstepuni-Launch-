@@ -18,17 +18,17 @@ const get = (suffix: string) => {
 };
 
 describe('LCVP 2020: original task pools, explicit held allocations and restored Atlas routes', () => {
-  it('distinguishes 49 visual leaves from the 46 raw boundaries and 46 whole practice tasks', () => {
+  it('preserves the original leaf review and covers 47 independently counted source asks', () => {
     expect(review.manualOriginalLeaves).toBe(49);
     expect(review.manualSectionLeaves).toEqual({ A: 11, B: 8, C: 30 });
     expect(review.rawCensusClassification.rawLeaves).toBe(46);
     expect(review.rawCensusClassification.manualOptions).toHaveLength(4);
     expect(review.candidateWrittenMarks).toBe(160);
-    expect(all).toHaveLength(46);
+    expect(all).toHaveLength(47);
     expect(all.reduce((sum, c) => sum + c.totalMarks, 0)).toBe(210);
-    expect(all.map(c => c.id).sort()).toEqual(review.tasks.map(c => c.id).sort());
+    expect(all.map(c => c.id).sort()).toEqual([...review.tasks.map(c => c.id), 'lcvp-2020-cl-c4ai-2'].sort());
     expect(['c5c', 'c6di', 'c6dii'].map(s => get(s).totalMarks)).toEqual([8, 6, 3]);
-    expect(get('c4ai').rows.map(r => r.marks)).toEqual([1, 1]);
+    expect(['c4ai', 'c4ai-2'].map(s => get(s).totalMarks)).toEqual([1, 1]);
     for (const c of all) {
       if (c.kind !== 'question') throw new Error(c.id);
       expect(tariffReconciles(c), c.id).toBe(true);
@@ -57,7 +57,7 @@ describe('LCVP 2020: original task pools, explicit held allocations and restored
   it('retains all four B1 choices, the complete case and the paired promotion models', () => {
     expect(get('b1').rows[0].parts).toHaveLength(3);
     for (const name of ['Mentor:', 'Bookkeeping:', 'Sole trader:', 'Upskill:']) expect(get('b1').rows[0].contextNote).toContain(name);
-    for (const term of ['(i) mentor', '(ii) bookkeeping', '(iii) sole trader', '(iv) upskill']) expect(get('b1').questionText).toContain(term);
+    expect(get('b1').questionText).toBe('Explain three of the following terms.\n(i) mentor\n(ii) bookkeeping\n(iii) sole trader\n(iv) upskill');
     expect(get('b1').stem).toContain('Climate Entrepreneur');
     expect(get('b1').stem).toContain('600,000');
     expect(get('b1').sourceMaterial?.pages).toEqual([9]);

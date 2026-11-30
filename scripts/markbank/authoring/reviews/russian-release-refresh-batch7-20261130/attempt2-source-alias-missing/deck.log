@@ -1,0 +1,4 @@
+Russian: built 199 cards, dropped 0
+LEDGER unavailable (python3 missing?) — run reconcile.py by hand
+  higher: 704 cards -> components/MarkBank/cards/russian/higher.ts
+  ordinary: 781 cards -> components/MarkBank/cards/russian/ordinary.ts

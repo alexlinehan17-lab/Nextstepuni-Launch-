@@ -23,7 +23,7 @@ const pool = (suffix: string, index = 0) => {
 };
 
 describe('LCVP 2015: all original tasks, choices and Atlas identities', () => {
-  it('retains all 43 printed tasks and every emitted authored field', () => {
+  it('retains the original review and emits all 47 source-counted asks after the approved splits', () => {
     expect(review.manualOriginalLeaves).toBe(43);
     expect(review.manualPricedTasks).toBe(43);
     expect(review.manualSectionTasks).toEqual({ A: 8, B: 6, C: 29 });
@@ -31,7 +31,7 @@ describe('LCVP 2015: all original tasks, choices and Atlas identities', () => {
     expect(review.rawReaderAudit.capturedTariffSum).toBe(44);
     expect(review.candidateWrittenMarks).toBe(160);
     expect(review.originalMarkBankCards).toBe(0);
-    expect(all).toHaveLength(43);
+    expect(all).toHaveLength(47);
     expect(all.reduce((sum, c) => sum + c.totalMarks, 0)).toBe(210);
     const expected = authored.filter(c => c.year === 2015);
     expect(all.map(c => c.id).sort()).toEqual(expected.map(c => c.id).sort());
@@ -64,11 +64,12 @@ describe('LCVP 2015: all original tasks, choices and Atlas identities', () => {
     expect(get('a2').questionText).toBe('Why was this type of business suited to Sylvia?');
     expect(get('a2').rows[0].contextNote).toContain('no prescribed count of reasons');
     expect(pool('a2')).toHaveLength(3);
-    expect(get('a3').rows.map(r => r.marks)).toEqual([1, 2]);
-    expect(get('a3').rows[1].group).toMatchObject({ claimMax: 1, perOption: 2 });
-    expect(pool('a3', 1)).toHaveLength(4);
-    expect(get('a7').rows.map(r => [r.group?.claimMax, r.group?.perOption])).toEqual([[1, 2], [2, 2]]);
-    expect([pool('a7', 0).length, pool('a7', 1).length]).toEqual([4, 5]);
+    expect(get('a3').rows.map(r => r.marks)).toEqual([1]);
+    expect(get('a3-2').rows[0].group).toMatchObject({ claimMax: 1, perOption: 2 });
+    expect(pool('a3-2')).toHaveLength(4);
+    expect([get('a3').totalMarks, get('a3-2').totalMarks]).toEqual([1, 2]);
+    expect([get('a7'), get('a7-2')].map(c => [c.rows[0].group?.claimMax, c.rows[0].group?.perOption])).toEqual([[1, 2], [2, 2]]);
+    expect([pool('a7').length, pool('a7-2').length]).toEqual([4, 5]);
     expect(get('a5').sourceMaterial?.pages).toEqual([4, 5]);
     for (const [suffix, count] of [['a4', 2], ['a5', 3], ['a6', 4]] as const) {
       expect(get(suffix).rows[0].group).toMatchObject({ claimMax: 2, perOption: 2 });
@@ -111,7 +112,7 @@ describe('LCVP 2015: all original tasks, choices and Atlas identities', () => {
     expect(pool('b2iii')).toHaveLength(4);
     expect(pool('b3ii')).toHaveLength(6);
     const priced = all.filter(c => c.kind === 'question' && c.tariffModel.kind === 'fixed');
-    expect(priced).toHaveLength(42);
+    expect(priced).toHaveLength(46);
     expect(priced.reduce((sum, c) => sum + c.totalMarks, 0)).toBe(206);
   });
 
@@ -141,10 +142,13 @@ describe('LCVP 2015: all original tasks, choices and Atlas identities', () => {
     expect(letter.contextNote).toContain('* compulsory item: CV enclosure');
     expect(get('c4ci').rows[0].contextNote).toContain('* compulsory item');
     expect(get('c4ci').rows[0].contextNote).toContain('A written document*/between an employer and employee');
-    expect(get('c5c').rows.map(r => r.marks)).toEqual([3, 3]);
-    for (const row of get('c5c').rows) expect(row.parts?.map(p => p.marks)).toEqual([1, 2]);
-    expect(get('c5d').rows.map(r => r.marks)).toEqual([6, 6]);
-    for (const row of get('c5d').rows) {
+    expect(get('c5c').rows.map(r => r.marks)).toEqual([2]);
+    expect(get('c5c').rows[0].parts?.map(p => p.marks)).toEqual([1, 1]);
+    expect(get('c5c-2').rows.map(r => r.marks)).toEqual([4]);
+    expect(get('c5c-2').rows[0].parts?.map(p => p.marks)).toEqual([2, 2]);
+    expect(get('c5d').rows.map(r => r.marks)).toEqual([6, 6, 0]);
+    expect(get('c5d').rows[2].verbatim).toBe('The scheme prints no answer for this part.');
+    for (const row of get('c5d').rows.slice(0, 2)) {
       expect(row.parts?.map(p => p.verbatim)).toEqual(['Course Title', 'Duration', 'College name/location', 'Entry points/requirements', 'Details of course', 'End qualification/name of qualification']);
       expect(row.parts?.map(p => p.marks)).toEqual([1, 1, 1, 1, 1, 1]);
     }

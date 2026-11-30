@@ -1,0 +1,1256 @@
+{
+  "status": "Review-only source census; no live-card or filing completion claim",
+  "sitting": "2020-main",
+  "sources": [
+    {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2020/LC462CLP000EV.pdf",
+      "sha256": "2834437686d332ead96ce729989f46b8018dd2b3348914b5e55c45a9beeeef37",
+      "pageCountFromReadingRecord": 36
+    },
+    {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2020/LC462CLP000EV.pdf",
+      "sha256": "64a81c98ffb5ac3bd511c23e4f0215c8c5a06430c7332496123d8adcd9cf90c4",
+      "pageCountFromReadingRecord": 22
+    }
+  ],
+  "provenance": [
+    "Original frozen complete paper census; its reader/exposure statement is retained in the original input. Heading suggestions are not imported as final filings."
+  ],
+  "count": 47,
+  "offeredMarks": 210,
+  "rows": [
+    {
+      "readingRef": "A1",
+      "marks": 1,
+      "paperPhysicalPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/0"
+        }
+      ],
+      "readingNote": "Recall Denise environmental awareness",
+      "sourceAskId": "lcvp:2020:cl:main:A1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A2",
+      "marks": 2,
+      "paperPhysicalPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/1"
+        }
+      ],
+      "readingNote": "Recall committee goal",
+      "sourceAskId": "lcvp:2020:cl:main:A2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A3",
+      "marks": 3,
+      "paperPhysicalPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/2"
+        }
+      ],
+      "readingNote": "Recall three actions in committee plan",
+      "sourceAskId": "lcvp:2020:cl:main:A3",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A4",
+      "marks": 3,
+      "paperPhysicalPages": [
+        5
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/3"
+        }
+      ],
+      "readingNote": "Meaning of meeting minutes",
+      "sourceAskId": "lcvp:2020:cl:main:A4",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A5",
+      "marks": 4,
+      "paperPhysicalPages": [
+        5
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/4"
+        }
+      ],
+      "readingNote": "Committee secretary responsibilities; preserve writing-up-minutes model and aside-from-taking-minutes question",
+      "sourceAskId": "lcvp:2020:cl:main:A5",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A6i",
+      "marks": 4,
+      "paperPhysicalPages": [
+        6
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/5"
+        }
+      ],
+      "readingNote": "Recall aims of first meeting",
+      "sourceAskId": "lcvp:2020:cl:main:A6i",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A6ii",
+      "marks": 1,
+      "paperPhysicalPages": [
+        6
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/6"
+        }
+      ],
+      "readingNote": "Recall evidence of aims achieved",
+      "sourceAskId": "lcvp:2020:cl:main:A6ii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A7i",
+      "marks": 4,
+      "paperPhysicalPages": [
+        7
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/7"
+        }
+      ],
+      "readingNote": "Characteristics of good committee member",
+      "sourceAskId": "lcvp:2020:cl:main:A7i",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A7ii",
+      "marks": 2,
+      "paperPhysicalPages": [
+        7
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/8"
+        }
+      ],
+      "readingNote": "Reasons for age composition of committee; no separate opinion mark",
+      "sourceAskId": "lcvp:2020:cl:main:A7ii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A8i",
+      "marks": 4,
+      "paperPhysicalPages": [
+        8
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/9"
+        }
+      ],
+      "readingNote": "Compare well-run and badly run committee meetings",
+      "sourceAskId": "lcvp:2020:cl:main:A8i",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A8ii",
+      "marks": 2,
+      "paperPhysicalPages": [
+        8
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/10"
+        }
+      ],
+      "readingNote": "Two chairperson responsibilities",
+      "sourceAskId": "lcvp:2020:cl:main:A8ii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B1",
+      "marks": 6,
+      "paperPhysicalPages": [
+        9,
+        10
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/11"
+        }
+      ],
+      "readingNote": "Three of four definitions; business terms and upskilling remain one choice task",
+      "sourceAskId": "lcvp:2020:cl:main:B1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B2i",
+      "marks": 6,
+      "paperPhysicalPages": [
+        9,
+        11
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/12"
+        }
+      ],
+      "readingNote": "Recall research Jim actually carried out",
+      "sourceAskId": "lcvp:2020:cl:main:B2i",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B2ii",
+      "marks": 6,
+      "paperPhysicalPages": [
+        9,
+        11
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/13"
+        }
+      ],
+      "readingNote": "Three promotions with advantages; generic 1+1 does not divide allocation by task",
+      "sourceAskId": "lcvp:2020:cl:main:B2ii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B3i",
+      "marks": 6,
+      "paperPhysicalPages": [
+        9,
+        12
+      ],
+      "schemePhysicalPages": [
+        8,
+        9
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/14"
+        }
+      ],
+      "readingNote": "Importance of three business decisions discussed with mentor; preserve full case",
+      "sourceAskId": "lcvp:2020:cl:main:B3i",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B3ii",
+      "marks": 6,
+      "paperPhysicalPages": [
+        9,
+        12
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/15"
+        }
+      ],
+      "readingNote": "Business-loan approval reasons applied to Jim case",
+      "sourceAskId": "lcvp:2020:cl:main:B3ii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1a",
+      "marks": 4,
+      "paperPhysicalPages": [
+        16
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/16"
+        }
+      ],
+      "readingNote": "Two of four underlined terms; CHOICE SPANS iw,js,es. Full paper page16 confirms all four underlines.",
+      "sourceAskId": "lcvp:2020:cl:main:C1a",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1b",
+      "marks": 4,
+      "paperPhysicalPages": [
+        16
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/17"
+        }
+      ],
+      "readingNote": "Contract-of-employment information",
+      "sourceAskId": "lcvp:2020:cl:main:C1b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1c",
+      "marks": 8,
+      "paperPhysicalPages": [
+        17
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/18"
+        }
+      ],
+      "readingNote": "Communication skills required by recruiting employer",
+      "sourceAskId": "lcvp:2020:cl:main:C1c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1di",
+      "marks": 6,
+      "paperPhysicalPages": [
+        18
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/19"
+        }
+      ],
+      "readingNote": "Interview presentation content",
+      "sourceAskId": "lcvp:2020:cl:main:C1di",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1dii",
+      "marks": 3,
+      "paperPhysicalPages": [
+        18
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/20"
+        }
+      ],
+      "readingNote": "Make interview presentation stand out",
+      "sourceAskId": "lcvp:2020:cl:main:C1dii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2ai",
+      "marks": 2,
+      "paperPhysicalPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/21"
+        }
+      ],
+      "readingNote": "Entrepreneur definition",
+      "sourceAskId": "lcvp:2020:cl:main:C2ai",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2aii",
+      "marks": 2,
+      "paperPhysicalPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/22"
+        }
+      ],
+      "readingNote": "Two entrepreneur qualities",
+      "sourceAskId": "lcvp:2020:cl:main:C2aii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2b",
+      "marks": 4,
+      "paperPhysicalPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/23"
+        }
+      ],
+      "readingNote": "Reasons to keep business technology current; preserve 0-or-2 per reason",
+      "sourceAskId": "lcvp:2020:cl:main:C2b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2c",
+      "marks": 8,
+      "paperPhysicalPages": [
+        20
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/24"
+        }
+      ],
+      "readingNote": "Advantages and disadvantages of self-employment; flexible four-answer pool, no fixed category allocation",
+      "sourceAskId": "lcvp:2020:cl:main:C2c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2d",
+      "marks": 9,
+      "paperPhysicalPages": [
+        21
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/25"
+        }
+      ],
+      "readingNote": "Business failure factors",
+      "sourceAskId": "lcvp:2020:cl:main:C2d",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C3a",
+      "marks": 4,
+      "paperPhysicalPages": [
+        22
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/26"
+        }
+      ],
+      "readingNote": "Preparation after securing placement; retain Four valid points versus 2 x 2 source wording",
+      "sourceAskId": "lcvp:2020:cl:main:C3a",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C3b",
+      "marks": 6,
+      "paperPhysicalPages": [
+        22
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/27"
+        }
+      ],
+      "readingNote": "Personal placement goals",
+      "sourceAskId": "lcvp:2020:cl:main:C3b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C3c",
+      "marks": 6,
+      "paperPhysicalPages": [
+        23
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/28"
+        }
+      ],
+      "readingNote": "Employee health and safety duties",
+      "sourceAskId": "lcvp:2020:cl:main:C3c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C3di",
+      "marks": 6,
+      "paperPhysicalPages": [
+        24
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/29"
+        }
+      ],
+      "readingNote": "Three placement challenges",
+      "sourceAskId": "lcvp:2020:cl:main:C3di",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C3dii",
+      "marks": 3,
+      "paperPhysicalPages": [
+        24
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/30"
+        }
+      ],
+      "readingNote": "Solutions to same placement challenges",
+      "sourceAskId": "lcvp:2020:cl:main:C3dii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4ai.1",
+      "marks": 1,
+      "paperPhysicalPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/31"
+        }
+      ],
+      "readingNote": "Name investigated career",
+      "sourceAskId": "lcvp:2020:cl:main:C4ai.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4ai.2",
+      "marks": 1,
+      "paperPhysicalPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/32"
+        }
+      ],
+      "readingNote": "One benefit of career investigation",
+      "sourceAskId": "lcvp:2020:cl:main:C4ai.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4aii",
+      "marks": 2,
+      "paperPhysicalPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/33"
+        }
+      ],
+      "readingNote": "Two methods of career research",
+      "sourceAskId": "lcvp:2020:cl:main:C4aii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4b",
+      "marks": 6,
+      "paperPhysicalPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/34"
+        }
+      ],
+      "readingNote": "Reasons for choosing career entry pathway",
+      "sourceAskId": "lcvp:2020:cl:main:C4b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4c",
+      "marks": 6,
+      "paperPhysicalPages": [
+        26
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/35"
+        }
+      ],
+      "readingNote": "Demonstrate work ethic",
+      "sourceAskId": "lcvp:2020:cl:main:C4c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4d",
+      "marks": 9,
+      "paperPhysicalPages": [
+        27
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/36"
+        }
+      ],
+      "readingNote": "Employer benefits of skilled workforce; preserve literal 1m + (0/2) per benefit",
+      "sourceAskId": "lcvp:2020:cl:main:C4d",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C5ai",
+      "marks": 2,
+      "paperPhysicalPages": [
+        28
+      ],
+      "schemePhysicalPages": [
+        17
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/37"
+        }
+      ],
+      "readingNote": "Guest visit-in benefits; preserve Three points versus 2 x 1 source wording",
+      "sourceAskId": "lcvp:2020:cl:main:C5ai",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C5aii",
+      "marks": 1,
+      "paperPhysicalPages": [
+        28
+      ],
+      "schemePhysicalPages": [
+        17
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/38"
+        }
+      ],
+      "readingNote": "One other subject and its usefulness; one indivisible printed mark",
+      "sourceAskId": "lcvp:2020:cl:main:C5aii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C5b",
+      "marks": 6,
+      "paperPhysicalPages": [
+        28
+      ],
+      "schemePhysicalPages": [
+        17
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/39"
+        }
+      ],
+      "readingNote": "Importance of teamwork for visit in; concise actual reasons are printed",
+      "sourceAskId": "lcvp:2020:cl:main:C5b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C5c",
+      "marks": 8,
+      "paperPhysicalPages": [
+        29
+      ],
+      "schemePhysicalPages": [
+        17
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/40"
+        }
+      ],
+      "readingNote": "Whole briefing email; preserve six criterion rows and printed closing, no example email",
+      "sourceAskId": "lcvp:2020:cl:main:C5c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C5d",
+      "marks": 8,
+      "paperPhysicalPages": [
+        30
+      ],
+      "schemePhysicalPages": [
+        18,
+        19
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/41"
+        }
+      ],
+      "readingNote": "Four visit-in evaluation methods and reasons; all seven coherent method/reason pools retained",
+      "sourceAskId": "lcvp:2020:cl:main:C5d",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C6a",
+      "marks": 4,
+      "paperPhysicalPages": [
+        31
+      ],
+      "schemePhysicalPages": [
+        19
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/42"
+        }
+      ],
+      "readingNote": "Four sources of start-up finance",
+      "sourceAskId": "lcvp:2020:cl:main:C6a",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C6b",
+      "marks": 6,
+      "paperPhysicalPages": [
+        31
+      ],
+      "schemePhysicalPages": [
+        19
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/43"
+        }
+      ],
+      "readingNote": "Reasons for business plan",
+      "sourceAskId": "lcvp:2020:cl:main:C6b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C6c",
+      "marks": 6,
+      "paperPhysicalPages": [
+        32
+      ],
+      "schemePhysicalPages": [
+        19,
+        20
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/44"
+        }
+      ],
+      "readingNote": "Measures of business success; both source pages required",
+      "sourceAskId": "lcvp:2020:cl:main:C6c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C6di",
+      "marks": 6,
+      "paperPhysicalPages": [
+        33
+      ],
+      "schemePhysicalPages": [
+        20
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/45"
+        }
+      ],
+      "readingNote": "Three business-plan items explained; generic 1+1 no extra splitting",
+      "sourceAskId": "lcvp:2020:cl:main:C6di",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C6dii",
+      "marks": 3,
+      "paperPhysicalPages": [
+        33
+      ],
+      "schemePhysicalPages": [
+        20
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+          "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467",
+          "pointer": "/rows/46"
+        }
+      ],
+      "readingNote": "Importance of same three business-plan items; retain part i context",
+      "sourceAskId": "lcvp:2020:cl:main:C6dii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2020,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    }
+  ],
+  "boundaryChanges": []
+}

@@ -1,0 +1,1329 @@
+{
+  "approval": "../russian-after-release-20261119/approval.json",
+  "base": "a64cfe4f3582cf6b0d678b475fb327acb9ccb257",
+  "allExistingIdsAndConceptIdsUnchanged": true,
+  "allExistingTotalsUnchanged": true,
+  "previouslyApprovedTotalChanges": [],
+  "cards": [
+    {
+      "id": "ru-2013-ol-ir1-iii",
+      "questionRef": "2013 OL Section IR1 Q(iii)",
+      "schemeCitation": "SEC Russian 2013 Ordinary Level marking scheme, pages 5 — © State Examinations Commission.",
+      "schemePage": 5,
+      "before": {
+        "id": "ru-2013-ol-ir1-iii",
+        "subjectId": "russian",
+        "level": "ordinary",
+        "year": 2013,
+        "section": "IR1",
+        "topicId": "russian-3-4",
+        "conceptId": "complete-following-line-booking-form-outing",
+        "questionRef": "2013 OL Section IR1 Q(iii)",
+        "questionText": "Complete the following on-line booking form for an outing with friends to your chosen restaurant. Do not supply your real name or contact information. Answer in Russian or English. (8 marks)",
+        "totalMarks": 8,
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2013 Ordinary Russian — IR1",
+          "pages": [
+            4
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        },
+        "notes": "Source reviewed against the original paper and marking scheme, pages 5.",
+        "kind": "rubric",
+        "rubric": {
+          "system": "language-writing",
+          "taskRequirements": [
+            "Complete the following on-line booking form for an outing with friends to your chosen restaurant. Do not supply your real name or contact information. Answer in Russian or English. (1 mark for each line = 8 marks)"
+          ],
+          "criteria": [
+            {
+              "id": "line-1",
+              "label": "1. Название ресторана",
+              "maxMarks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "guidance": []
+            },
+            {
+              "id": "line-2",
+              "label": "2. На какую дату?",
+              "maxMarks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "guidance": []
+            },
+            {
+              "id": "line-3",
+              "label": "3. В какое время?",
+              "maxMarks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "guidance": []
+            },
+            {
+              "id": "line-4",
+              "label": "4. Количество персон",
+              "maxMarks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "guidance": []
+            },
+            {
+              "id": "line-5",
+              "label": "5. Планируемый бюджет (на человека)",
+              "maxMarks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "guidance": []
+            },
+            {
+              "id": "line-6",
+              "label": "6. Вашe имя",
+              "maxMarks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "guidance": []
+            },
+            {
+              "id": "line-7",
+              "label": "7. Вашa фамилия",
+              "maxMarks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "guidance": []
+            },
+            {
+              "id": "line-8",
+              "label": "8. Номер телефона для связи с Вами",
+              "maxMarks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "guidance": []
+            }
+          ],
+          "markingGuideNote": "The scheme awards one mark for each completed form line and supplies no personal example answers. Answer in Russian or English; do not supply real contact information. The original booklet and the scheme phrase some field labels differently."
+        },
+        "source": "sec",
+        "paperFileid": "LC099GLP000EV",
+        "specVersion": "lc-russian-syllabus",
+        "schemeCitation": "SEC Russian 2013 Ordinary Level marking scheme, pages 5 — © State Examinations Commission.",
+        "schemeRegion": {
+          "schemeFileid": "LC099GLP000EV.pdf",
+          "p": 5,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "qa": {
+          "gates": [
+            "original-pdf-review",
+            "printed-task-census",
+            "source-defined-tariff"
+          ],
+          "humanReviewedBy": "Codex source review; browser QA pending",
+          "humanReviewedAt": "2026-11-06"
+        }
+      },
+      "after": {
+        "id": "ru-2013-ol-ir1-iii",
+        "subjectId": "russian",
+        "level": "ordinary",
+        "year": 2013,
+        "section": "IR1",
+        "topicId": "russian-3-4",
+        "conceptId": "complete-following-line-booking-form-outing",
+        "questionRef": "2013 OL Section IR1 Q(iii)",
+        "questionText": "Complete the following on-line booking form for an outing with friends to your chosen restaurant. Do not supply your real name or contact information. Answer in Russian or English. (8 marks)",
+        "totalMarks": 8,
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2013 Ordinary Russian — IR1",
+          "pages": [
+            4
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        },
+        "notes": "Source reviewed against the original paper and marking scheme, pages 5.",
+        "kind": "rubric",
+        "rubric": {
+          "system": "language-writing",
+          "taskRequirements": [
+            "Complete the following on-line booking form for an outing with friends to your chosen restaurant. Do not supply your real name or contact information. Answer in Russian or English. (1 mark for each line = 8 marks)"
+          ],
+          "criteria": [
+            {
+              "id": "line-1",
+              "label": "1. Название ресторана",
+              "maxMarks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "guidance": []
+            },
+            {
+              "id": "line-2",
+              "label": "2. На какую дату?",
+              "maxMarks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "guidance": []
+            },
+            {
+              "id": "line-3",
+              "label": "3. В какое время?",
+              "maxMarks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "guidance": []
+            },
+            {
+              "id": "line-4",
+              "label": "4. Количество персон",
+              "maxMarks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "guidance": []
+            },
+            {
+              "id": "line-5",
+              "label": "5. Планируемый бюджет (на человека)",
+              "maxMarks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "guidance": []
+            },
+            {
+              "id": "line-6",
+              "label": "6. Вашe имя",
+              "maxMarks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "guidance": []
+            },
+            {
+              "id": "line-7",
+              "label": "7. Вашa фамилия",
+              "maxMarks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "guidance": []
+            },
+            {
+              "id": "line-8",
+              "label": "8. Номер телефона для связи с Вами",
+              "maxMarks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "guidance": []
+            }
+          ],
+          "markingGuideNote": "The scheme prints no answer for this part. The scheme awards one mark for each completed form line and supplies no personal example answers. Answer in Russian or English; do not supply real contact information. The original booklet and the scheme phrase some field labels differently."
+        },
+        "source": "sec",
+        "paperFileid": "LC099GLP000EV",
+        "specVersion": "lc-russian-syllabus",
+        "schemeCitation": "SEC Russian 2013 Ordinary Level marking scheme, pages 5 — © State Examinations Commission.",
+        "schemeRegion": {
+          "schemeFileid": "LC099GLP000EV.pdf",
+          "p": 5,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "qa": {
+          "gates": [
+            "original-pdf-review",
+            "printed-task-census",
+            "source-defined-tariff"
+          ],
+          "humanReviewedBy": "Codex source review; browser QA pending",
+          "humanReviewedAt": "2026-11-06"
+        }
+      }
+    },
+    {
+      "id": "ru-2013-ol-la1",
+      "questionRef": "2013 OL Section LA1",
+      "schemeCitation": "SEC Russian 2013 Ordinary Level marking scheme, pages 5 — © State Examinations Commission.",
+      "schemePage": 5,
+      "before": {
+        "id": "ru-2013-ol-la1",
+        "subjectId": "russian",
+        "level": "ordinary",
+        "year": 2013,
+        "section": "LA1",
+        "topicId": "russian-3-2",
+        "conceptId": "phrases-consisting-adjective-noun-masculine-feminine",
+        "questionRef": "2013 OL Section LA1",
+        "questionText": "Give three phrases consisting of an adjective (прилагательное) and a noun (существительное), one masculine, one feminine and one neuter. Select your answers from the short texts above. You may not use the example in the sample answer. (6 marks)",
+        "totalMarks": 6,
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2013 Ordinary Russian — LA1",
+          "pages": [
+            2,
+            3,
+            5
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        },
+        "notes": "Source reviewed against the original paper and marking scheme, pages 5.",
+        "kind": "rubric",
+        "rubric": {
+          "system": "language-writing",
+          "taskRequirements": [
+            "Award full marks for a noun phrase of the correct gender whether it is in the text or not. Award half the available marks for a noun (or an adjective) of the appropriate gender.",
+            "You may not use the example."
+          ],
+          "criteria": [
+            {
+              "id": "masculine",
+              "label": "Masculine phrase",
+              "maxMarks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "guidance": [
+                "Award full marks for a noun phrase of the correct gender whether it is in the text or not. Award half the available marks for a noun (or an adjective) of the appropriate gender."
+              ]
+            },
+            {
+              "id": "feminine",
+              "label": "Feminine phrase",
+              "maxMarks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "guidance": [
+                "Award full marks for a noun phrase of the correct gender whether it is in the text or not. Award half the available marks for a noun (or an adjective) of the appropriate gender."
+              ]
+            },
+            {
+              "id": "neuter",
+              "label": "Neuter phrase",
+              "maxMarks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "guidance": [
+                "Award full marks for a noun phrase of the correct gender whether it is in the text or not. Award half the available marks for a noun (or an adjective) of the appropriate gender."
+              ]
+            }
+          ],
+          "markingGuideNote": "The printed example банкетный зал cannot be used. The scheme accepts another correct-gender noun phrase whether or not it occurs in the passage; no closed phrase list is imposed."
+        },
+        "source": "sec",
+        "paperFileid": "LC099GLP000EV",
+        "specVersion": "lc-russian-syllabus",
+        "schemeCitation": "SEC Russian 2013 Ordinary Level marking scheme, pages 5 — © State Examinations Commission.",
+        "schemeRegion": {
+          "schemeFileid": "LC099GLP000EV.pdf",
+          "p": 5,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "qa": {
+          "gates": [
+            "original-pdf-review",
+            "printed-task-census",
+            "source-defined-tariff"
+          ],
+          "humanReviewedBy": "Codex source review; browser QA pending",
+          "humanReviewedAt": "2026-11-06"
+        }
+      },
+      "after": {
+        "id": "ru-2013-ol-la1",
+        "subjectId": "russian",
+        "level": "ordinary",
+        "year": 2013,
+        "section": "LA1",
+        "topicId": "russian-3-2",
+        "conceptId": "phrases-consisting-adjective-noun-masculine-feminine",
+        "questionRef": "2013 OL Section LA1",
+        "questionText": "Give three phrases consisting of an adjective (прилагательное) and a noun (существительное), one masculine, one feminine and one neuter. Select your answers from the short texts above. You may not use the example in the sample answer. (6 marks)",
+        "totalMarks": 6,
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2013 Ordinary Russian — LA1",
+          "pages": [
+            2,
+            3,
+            5
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        },
+        "notes": "Source reviewed against the original paper and marking scheme, pages 5.",
+        "kind": "rubric",
+        "rubric": {
+          "system": "language-writing",
+          "taskRequirements": [
+            "Award full marks for a noun phrase of the correct gender whether it is in the text or not. Award half the available marks for a noun (or an adjective) of the appropriate gender.",
+            "You may not use the example."
+          ],
+          "criteria": [
+            {
+              "id": "masculine",
+              "label": "Masculine phrase",
+              "maxMarks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "guidance": [
+                "Award full marks for a noun phrase of the correct gender whether it is in the text or not. Award half the available marks for a noun (or an adjective) of the appropriate gender."
+              ]
+            },
+            {
+              "id": "feminine",
+              "label": "Feminine phrase",
+              "maxMarks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "guidance": [
+                "Award full marks for a noun phrase of the correct gender whether it is in the text or not. Award half the available marks for a noun (or an adjective) of the appropriate gender."
+              ]
+            },
+            {
+              "id": "neuter",
+              "label": "Neuter phrase",
+              "maxMarks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "guidance": [
+                "Award full marks for a noun phrase of the correct gender whether it is in the text or not. Award half the available marks for a noun (or an adjective) of the appropriate gender."
+              ]
+            }
+          ],
+          "markingGuideNote": "The scheme prints no answer for this part. The printed example банкетный зал cannot be used. The scheme accepts another correct-gender noun phrase whether or not it occurs in the passage; no closed phrase list is imposed."
+        },
+        "source": "sec",
+        "paperFileid": "LC099GLP000EV",
+        "specVersion": "lc-russian-syllabus",
+        "schemeCitation": "SEC Russian 2013 Ordinary Level marking scheme, pages 5 — © State Examinations Commission.",
+        "schemeRegion": {
+          "schemeFileid": "LC099GLP000EV.pdf",
+          "p": 5,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "qa": {
+          "gates": [
+            "original-pdf-review",
+            "printed-task-census",
+            "source-defined-tariff"
+          ],
+          "humanReviewedBy": "Codex source review; browser QA pending",
+          "humanReviewedAt": "2026-11-06"
+        }
+      }
+    },
+    {
+      "id": "ru-2013-ol-sa",
+      "questionRef": "2013 OL Section SA",
+      "schemeCitation": "SEC Russian 2013 Ordinary Level marking scheme, pages 9, 10 — © State Examinations Commission.",
+      "schemePage": 9,
+      "before": {
+        "id": "ru-2013-ol-sa",
+        "subjectId": "russian",
+        "level": "ordinary",
+        "year": 2013,
+        "section": "SA",
+        "topicId": "russian-3-6",
+        "conceptId": "sentences-following-topics-russian-english-answer",
+        "questionRef": "2013 OL Section SA",
+        "questionText": "Write 3-5 sentences on TWO of the following topics in Russian or English. Each answer should contain three factual details. Marks are awarded for relevant content and textual coherence. Indicate which essays you are writing by supplying the essay titles. 1. Russian food and cooking / Русская кухня 2. Russian literature / Русская литература 3. The Russian language in Ireland / Русский язык в Ирландии 4. Shops and shopping in the Russian Federation / Магазины, рынки в Российской Федерации 5. Sport in the Russian Federation / Спорт в Российской Федерации 6. Russian music / Русская музыка 7. Education in the Russian Federation / Система образования в Российской Федерации",
+        "totalMarks": 30,
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2013 Ordinary Russian — SA",
+          "pages": [
+            14
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        },
+        "notes": "Source reviewed against the original paper and marking scheme, pages 9, 10.",
+        "kind": "rubric",
+        "rubric": {
+          "system": "language-writing",
+          "taskRequirements": [
+            "Write 3-5 sentences on TWO of the following topics in Russian or English. Each answer should contain three factual details. Marks are awarded for relevant content and textual coherence.",
+            "The quality of the English/Russian will only be an assessment factor insofar as it impedes communication."
+          ],
+          "criteria": [
+            {
+              "id": "first-content",
+              "label": "First chosen topic: content",
+              "maxMarks": 12,
+              "permittedMarks": [
+                0,
+                2,
+                4,
+                6,
+                8,
+                10,
+                12
+              ],
+              "guidance": [
+                "Allocate 4 marks for each correct idea/concept up to a maximum of 12 marks; Allocate 2 marks for a partially correct idea/concept up to a maximum of 6 marks."
+              ]
+            },
+            {
+              "id": "first-coherence",
+              "label": "First chosen topic: textual coherence",
+              "maxMarks": 3,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "guidance": [],
+              "bands": [
+                {
+                  "label": "3",
+                  "marks": [
+                    3
+                  ],
+                  "guidance": [
+                    "Excellent organisation. A high degree of coherence throughout."
+                  ]
+                },
+                {
+                  "label": "2",
+                  "marks": [
+                    2
+                  ],
+                  "guidance": [
+                    "Material generally developed within a carefully planned framework. Generally well constructed but lacking coherence in places."
+                  ]
+                },
+                {
+                  "label": "1",
+                  "marks": [
+                    1
+                  ],
+                  "guidance": [
+                    "Satisfactory organisation of material. Development of ideas patchy and/or unambitious. Rambling and/or repetitive at times."
+                  ]
+                },
+                {
+                  "label": "0",
+                  "marks": [
+                    0
+                  ],
+                  "guidance": [
+                    "Limited ability to organise material and develop ideas. Structure lacks coherence."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "second-content",
+              "label": "Second chosen topic: content",
+              "maxMarks": 12,
+              "permittedMarks": [
+                0,
+                2,
+                4,
+                6,
+                8,
+                10,
+                12
+              ],
+              "guidance": [
+                "Allocate 4 marks for each correct idea/concept up to a maximum of 12 marks; Allocate 2 marks for a partially correct idea/concept up to a maximum of 6 marks."
+              ]
+            },
+            {
+              "id": "second-coherence",
+              "label": "Second chosen topic: textual coherence",
+              "maxMarks": 3,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "guidance": [],
+              "bands": [
+                {
+                  "label": "3",
+                  "marks": [
+                    3
+                  ],
+                  "guidance": [
+                    "Excellent organisation. A high degree of coherence throughout."
+                  ]
+                },
+                {
+                  "label": "2",
+                  "marks": [
+                    2
+                  ],
+                  "guidance": [
+                    "Material generally developed within a carefully planned framework. Generally well constructed but lacking coherence in places."
+                  ]
+                },
+                {
+                  "label": "1",
+                  "marks": [
+                    1
+                  ],
+                  "guidance": [
+                    "Satisfactory organisation of material. Development of ideas patchy and/or unambitious. Rambling and/or repetitive at times."
+                  ]
+                },
+                {
+                  "label": "0",
+                  "marks": [
+                    0
+                  ],
+                  "guidance": [
+                    "Limited ability to organise material and develop ideas. Structure lacks coherence."
+                  ]
+                }
+              ]
+            }
+          ],
+          "markingGuideNote": ""
+        },
+        "source": "sec",
+        "paperFileid": "LC099GLP000EV",
+        "specVersion": "lc-russian-syllabus",
+        "schemeCitation": "SEC Russian 2013 Ordinary Level marking scheme, pages 9, 10 — © State Examinations Commission.",
+        "schemeRegion": {
+          "schemeFileid": "LC099GLP000EV.pdf",
+          "p": 9,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "qa": {
+          "gates": [
+            "original-pdf-review",
+            "printed-task-census",
+            "source-defined-tariff"
+          ],
+          "humanReviewedBy": "Codex source review; browser QA pending",
+          "humanReviewedAt": "2026-11-06"
+        }
+      },
+      "after": {
+        "id": "ru-2013-ol-sa",
+        "subjectId": "russian",
+        "level": "ordinary",
+        "year": 2013,
+        "section": "SA",
+        "topicId": "russian-3-6",
+        "conceptId": "sentences-following-topics-russian-english-answer",
+        "questionRef": "2013 OL Section SA",
+        "questionText": "Write 3-5 sentences on TWO of the following topics in Russian or English. Each answer should contain three factual details. Marks are awarded for relevant content and textual coherence. Indicate which essays you are writing by supplying the essay titles. 1. Russian food and cooking / Русская кухня 2. Russian literature / Русская литература 3. The Russian language in Ireland / Русский язык в Ирландии 4. Shops and shopping in the Russian Federation / Магазины, рынки в Российской Федерации 5. Sport in the Russian Federation / Спорт в Российской Федерации 6. Russian music / Русская музыка 7. Education in the Russian Federation / Система образования в Российской Федерации",
+        "totalMarks": 30,
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2013 Ordinary Russian — SA",
+          "pages": [
+            14
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        },
+        "notes": "Source reviewed against the original paper and marking scheme, pages 9, 10.",
+        "kind": "rubric",
+        "rubric": {
+          "system": "language-writing",
+          "taskRequirements": [
+            "Write 3-5 sentences on TWO of the following topics in Russian or English. Each answer should contain three factual details. Marks are awarded for relevant content and textual coherence.",
+            "The quality of the English/Russian will only be an assessment factor insofar as it impedes communication."
+          ],
+          "criteria": [
+            {
+              "id": "first-content",
+              "label": "First chosen topic: content",
+              "maxMarks": 12,
+              "permittedMarks": [
+                0,
+                2,
+                4,
+                6,
+                8,
+                10,
+                12
+              ],
+              "guidance": [
+                "Allocate 4 marks for each correct idea/concept up to a maximum of 12 marks; Allocate 2 marks for a partially correct idea/concept up to a maximum of 6 marks."
+              ]
+            },
+            {
+              "id": "first-coherence",
+              "label": "First chosen topic: textual coherence",
+              "maxMarks": 3,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "guidance": [],
+              "bands": [
+                {
+                  "label": "3",
+                  "marks": [
+                    3
+                  ],
+                  "guidance": [
+                    "Excellent organisation. A high degree of coherence throughout."
+                  ]
+                },
+                {
+                  "label": "2",
+                  "marks": [
+                    2
+                  ],
+                  "guidance": [
+                    "Material generally developed within a carefully planned framework. Generally well constructed but lacking coherence in places."
+                  ]
+                },
+                {
+                  "label": "1",
+                  "marks": [
+                    1
+                  ],
+                  "guidance": [
+                    "Satisfactory organisation of material. Development of ideas patchy and/or unambitious. Rambling and/or repetitive at times."
+                  ]
+                },
+                {
+                  "label": "0",
+                  "marks": [
+                    0
+                  ],
+                  "guidance": [
+                    "Limited ability to organise material and develop ideas. Structure lacks coherence."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "second-content",
+              "label": "Second chosen topic: content",
+              "maxMarks": 12,
+              "permittedMarks": [
+                0,
+                2,
+                4,
+                6,
+                8,
+                10,
+                12
+              ],
+              "guidance": [
+                "Allocate 4 marks for each correct idea/concept up to a maximum of 12 marks; Allocate 2 marks for a partially correct idea/concept up to a maximum of 6 marks."
+              ]
+            },
+            {
+              "id": "second-coherence",
+              "label": "Second chosen topic: textual coherence",
+              "maxMarks": 3,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "guidance": [],
+              "bands": [
+                {
+                  "label": "3",
+                  "marks": [
+                    3
+                  ],
+                  "guidance": [
+                    "Excellent organisation. A high degree of coherence throughout."
+                  ]
+                },
+                {
+                  "label": "2",
+                  "marks": [
+                    2
+                  ],
+                  "guidance": [
+                    "Material generally developed within a carefully planned framework. Generally well constructed but lacking coherence in places."
+                  ]
+                },
+                {
+                  "label": "1",
+                  "marks": [
+                    1
+                  ],
+                  "guidance": [
+                    "Satisfactory organisation of material. Development of ideas patchy and/or unambitious. Rambling and/or repetitive at times."
+                  ]
+                },
+                {
+                  "label": "0",
+                  "marks": [
+                    0
+                  ],
+                  "guidance": [
+                    "Limited ability to organise material and develop ideas. Structure lacks coherence."
+                  ]
+                }
+              ]
+            }
+          ],
+          "markingGuideNote": "The scheme prints no answer for this part."
+        },
+        "source": "sec",
+        "paperFileid": "LC099GLP000EV",
+        "specVersion": "lc-russian-syllabus",
+        "schemeCitation": "SEC Russian 2013 Ordinary Level marking scheme, pages 9, 10 — © State Examinations Commission.",
+        "schemeRegion": {
+          "schemeFileid": "LC099GLP000EV.pdf",
+          "p": 9,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "qa": {
+          "gates": [
+            "original-pdf-review",
+            "printed-task-census",
+            "source-defined-tariff"
+          ],
+          "humanReviewedBy": "Codex source review; browser QA pending",
+          "humanReviewedAt": "2026-11-06"
+        }
+      }
+    },
+    {
+      "id": "ru-2013-ol-ew",
+      "questionRef": "2013 OL Section EW",
+      "schemeCitation": "SEC Russian 2013 Ordinary Level marking scheme, pages 11, 12 — © State Examinations Commission.",
+      "schemePage": 11,
+      "before": {
+        "id": "ru-2013-ol-ew",
+        "subjectId": "russian",
+        "level": "ordinary",
+        "year": 2013,
+        "section": "EW",
+        "topicId": "russian-3-9",
+        "conceptId": "sentences-following-topics-russian-spend-holidays",
+        "questionRef": "2013 OL Section EW",
+        "questionText": "Write 6  -10 sentences on ONE of the following\ntopics IN RUSSIAN.\n\n1. How you spend your holidays.\n  A journalist is writing an article on how young\n    people spend their free time and relax. He asks\n   you to tell him what you usually do during\n   your holidays / annual leave. Don’t forget to\n     tell him (1) when you have holidays; (2)\n   where you spend your holidays; (3) why you\n    like spending your holidays there; (4) what\n   you do in good and bad weather; (5) whom\n   you meet and what you do together; (6) what\n   you do when you are alone.\n\n\n\n\nНа улице к Вам подошёл журналист, который\nпишет о том, как молодые люди проводят\nсвободное время, отдыхают. Он просит Вас\nрассказать, что Вы обычно делаете во время\nканикул или отпуска. Расскажите ему об этом.\nНе забудьте, что из вашего рассказа публика\nдолжна узнать:\n\n1.  когда у Вас бывают каникулы (отпуск);\n2.  где Вы обычно отдыхаете (место: ваша\n   страна или другая страна; родной город\n   или другие города; город или деревня;\n   горы; море; лес);\n3. почему Вам нравится это место (природа;\n    архитектура; новые или знакомые места);\n4. чем Вы занимаетесь в хорошую или\n   плохую погоду;\n5.  с кем Вы встречаетесь во время каникул;\n   что Вы обычно делаете, куда ходите,\n    ездите вместе с друзьями, с семьей и т.д.;\n6.  что Вы делаете, если отдыхаете один.\n\n\n\n             OR\n2. Conduct an interview with a famous Russian.\nYour interview should ask and answer 5 questions.\nСоставьте интервью с известным русским\nчеловеком\n\n             OR\n3.  Write a letter to a pen pal in Russia.\nYou want to correspond with a pen pal in Russia.\nWrite him/her a letter telling him/her about\nyourself. The following questions should help\nyou: (1) What is your name? (2) What do you do?\n(3) How old are you? (4) Say a few words about\nyour family. (5) What do your parents do? (6)\nWhere do you live? (7) How do you like to spend\nyour free time?\nВы хотите переписываться с жителем России.\nНапишите ему письмо и расскажите о себе.\nДанные ниже вопросы помогут Вам. Как Вас\nзовут? Кто Вы? Сколько Вам лет? Какая у Вас\nсемья? Кто ваши родители? Где Вы живёте\nсейчас? Что Вы любите делать в свободное\nвремя?\n\n\n             OR\n4.  Write a CV in Russian.\nIn the CV supply information on your education\nto date, your hobbies, your personal qualities and\n(if you have any) your work experience. (Please\ndo not supply your own name or contact details.)\nСоставьте резюме с описанием образования,\nхобби, личных качеств и опыта работы, если\nесть.",
+        "totalMarks": 30,
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2013 Ordinary Russian — EW",
+          "pages": [
+            15,
+            16
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        },
+        "notes": "Source reviewed against the original paper and marking scheme, pages 11, 12.",
+        "kind": "rubric",
+        "rubric": {
+          "system": "language-writing",
+          "taskRequirements": [
+            "Write 6-10 sentences on one of the following topics IN RUSSIAN.",
+            "No marks are awarded for additional information/content."
+          ],
+          "criteria": [
+            {
+              "id": "content",
+              "label": "Communication + content",
+              "maxMarks": 12,
+              "permittedMarks": [
+                0,
+                2,
+                4,
+                6,
+                8,
+                10,
+                12
+              ],
+              "guidance": [
+                "2 points for content details up to maximum of 12"
+              ]
+            },
+            {
+              "id": "expression",
+              "label": "Language + expression",
+              "maxMarks": 12,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12
+              ],
+              "guidance": [],
+              "bands": [
+                {
+                  "label": "12",
+                  "marks": [
+                    12
+                  ],
+                  "guidance": [
+                    "Almost flawless in terms of accuracy. Shows sophistication in the manipulation of the structures of the language."
+                  ]
+                },
+                {
+                  "label": "10-11",
+                  "marks": [
+                    10,
+                    11
+                  ],
+                  "guidance": [
+                    "A few errors, mostly of a minor nature. Successful manipulation of the language."
+                  ]
+                },
+                {
+                  "label": "7-9",
+                  "marks": [
+                    7,
+                    8,
+                    9
+                  ],
+                  "guidance": [
+                    "A number of major grammatical errors made, without impairing communication significantly. Satisfactory to good manipulation of the language."
+                  ]
+                },
+                {
+                  "label": "4-6",
+                  "marks": [
+                    4,
+                    5,
+                    6
+                  ],
+                  "guidance": [
+                    "Communication often impaired by basic error e.g. agreements, verb forms. Limited ability to manipulate language; mainly simple 'translated' language, which impedes communication."
+                  ]
+                },
+                {
+                  "label": "1-3",
+                  "marks": [
+                    1,
+                    2,
+                    3
+                  ],
+                  "guidance": [
+                    "Accuracy only in the simplest forms. A high incidence of basic error. Very little ability to manipulate language."
+                  ]
+                },
+                {
+                  "label": "0",
+                  "marks": [
+                    0
+                  ],
+                  "guidance": [
+                    "Knowledge and range so limited that no mark can be awarded"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "coherence",
+              "label": "Textual coherence",
+              "maxMarks": 6,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "guidance": [],
+              "bands": [
+                {
+                  "label": "6",
+                  "marks": [
+                    6
+                  ],
+                  "guidance": [
+                    "Excellent organisation. A high degree of coherence throughout."
+                  ]
+                },
+                {
+                  "label": "4-5",
+                  "marks": [
+                    4,
+                    5
+                  ],
+                  "guidance": [
+                    "Material generally developed within a carefully planned framework. Generally well constructed but lacking coherence in places."
+                  ]
+                },
+                {
+                  "label": "2-3",
+                  "marks": [
+                    2,
+                    3
+                  ],
+                  "guidance": [
+                    "Satisfactory organisation of material. Development of ideas patchy and/or unambitious. Rambling and/or repetitive at times."
+                  ]
+                },
+                {
+                  "label": "1",
+                  "marks": [
+                    1
+                  ],
+                  "guidance": [
+                    "Limited ability to organise material and develop ideas. Structure lacks coherence."
+                  ]
+                },
+                {
+                  "label": "0",
+                  "marks": [
+                    0
+                  ],
+                  "guidance": [
+                    "So ill-organised and lacking coherence that no credit can be given."
+                  ]
+                }
+              ]
+            }
+          ],
+          "markingGuideNote": ""
+        },
+        "source": "sec",
+        "paperFileid": "LC099GLP000EV",
+        "specVersion": "lc-russian-syllabus",
+        "schemeCitation": "SEC Russian 2013 Ordinary Level marking scheme, pages 11, 12 — © State Examinations Commission.",
+        "schemeRegion": {
+          "schemeFileid": "LC099GLP000EV.pdf",
+          "p": 11,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "qa": {
+          "gates": [
+            "original-pdf-review",
+            "printed-task-census",
+            "source-defined-tariff"
+          ],
+          "humanReviewedBy": "Codex source review; browser QA pending",
+          "humanReviewedAt": "2026-11-06"
+        }
+      },
+      "after": {
+        "id": "ru-2013-ol-ew",
+        "subjectId": "russian",
+        "level": "ordinary",
+        "year": 2013,
+        "section": "EW",
+        "topicId": "russian-3-9",
+        "conceptId": "sentences-following-topics-russian-spend-holidays",
+        "questionRef": "2013 OL Section EW",
+        "questionText": "Write 6  -10 sentences on ONE of the following\ntopics IN RUSSIAN.\n\n1. How you spend your holidays.\n  A journalist is writing an article on how young\n    people spend their free time and relax. He asks\n   you to tell him what you usually do during\n   your holidays / annual leave. Don’t forget to\n     tell him (1) when you have holidays; (2)\n   where you spend your holidays; (3) why you\n    like spending your holidays there; (4) what\n   you do in good and bad weather; (5) whom\n   you meet and what you do together; (6) what\n   you do when you are alone.\n\n\n\n\nНа улице к Вам подошёл журналист, который\nпишет о том, как молодые люди проводят\nсвободное время, отдыхают. Он просит Вас\nрассказать, что Вы обычно делаете во время\nканикул или отпуска. Расскажите ему об этом.\nНе забудьте, что из вашего рассказа публика\nдолжна узнать:\n\n1.  когда у Вас бывают каникулы (отпуск);\n2.  где Вы обычно отдыхаете (место: ваша\n   страна или другая страна; родной город\n   или другие города; город или деревня;\n   горы; море; лес);\n3. почему Вам нравится это место (природа;\n    архитектура; новые или знакомые места);\n4. чем Вы занимаетесь в хорошую или\n   плохую погоду;\n5.  с кем Вы встречаетесь во время каникул;\n   что Вы обычно делаете, куда ходите,\n    ездите вместе с друзьями, с семьей и т.д.;\n6.  что Вы делаете, если отдыхаете один.\n\n\n\n             OR\n2. Conduct an interview with a famous Russian.\nYour interview should ask and answer 5 questions.\nСоставьте интервью с известным русским\nчеловеком\n\n             OR\n3.  Write a letter to a pen pal in Russia.\nYou want to correspond with a pen pal in Russia.\nWrite him/her a letter telling him/her about\nyourself. The following questions should help\nyou: (1) What is your name? (2) What do you do?\n(3) How old are you? (4) Say a few words about\nyour family. (5) What do your parents do? (6)\nWhere do you live? (7) How do you like to spend\nyour free time?\nВы хотите переписываться с жителем России.\nНапишите ему письмо и расскажите о себе.\nДанные ниже вопросы помогут Вам. Как Вас\nзовут? Кто Вы? Сколько Вам лет? Какая у Вас\nсемья? Кто ваши родители? Где Вы живёте\nсейчас? Что Вы любите делать в свободное\nвремя?\n\n\n             OR\n4.  Write a CV in Russian.\nIn the CV supply information on your education\nto date, your hobbies, your personal qualities and\n(if you have any) your work experience. (Please\ndo not supply your own name or contact details.)\nСоставьте резюме с описанием образования,\nхобби, личных качеств и опыта работы, если\nесть.",
+        "totalMarks": 30,
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2013 Ordinary Russian — EW",
+          "pages": [
+            15,
+            16
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        },
+        "notes": "Source reviewed against the original paper and marking scheme, pages 11, 12.",
+        "kind": "rubric",
+        "rubric": {
+          "system": "language-writing",
+          "taskRequirements": [
+            "Write 6-10 sentences on one of the following topics IN RUSSIAN.",
+            "No marks are awarded for additional information/content."
+          ],
+          "criteria": [
+            {
+              "id": "content",
+              "label": "Communication + content",
+              "maxMarks": 12,
+              "permittedMarks": [
+                0,
+                2,
+                4,
+                6,
+                8,
+                10,
+                12
+              ],
+              "guidance": [
+                "2 points for content details up to maximum of 12"
+              ]
+            },
+            {
+              "id": "expression",
+              "label": "Language + expression",
+              "maxMarks": 12,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12
+              ],
+              "guidance": [],
+              "bands": [
+                {
+                  "label": "12",
+                  "marks": [
+                    12
+                  ],
+                  "guidance": [
+                    "Almost flawless in terms of accuracy. Shows sophistication in the manipulation of the structures of the language."
+                  ]
+                },
+                {
+                  "label": "10-11",
+                  "marks": [
+                    10,
+                    11
+                  ],
+                  "guidance": [
+                    "A few errors, mostly of a minor nature. Successful manipulation of the language."
+                  ]
+                },
+                {
+                  "label": "7-9",
+                  "marks": [
+                    7,
+                    8,
+                    9
+                  ],
+                  "guidance": [
+                    "A number of major grammatical errors made, without impairing communication significantly. Satisfactory to good manipulation of the language."
+                  ]
+                },
+                {
+                  "label": "4-6",
+                  "marks": [
+                    4,
+                    5,
+                    6
+                  ],
+                  "guidance": [
+                    "Communication often impaired by basic error e.g. agreements, verb forms. Limited ability to manipulate language; mainly simple 'translated' language, which impedes communication."
+                  ]
+                },
+                {
+                  "label": "1-3",
+                  "marks": [
+                    1,
+                    2,
+                    3
+                  ],
+                  "guidance": [
+                    "Accuracy only in the simplest forms. A high incidence of basic error. Very little ability to manipulate language."
+                  ]
+                },
+                {
+                  "label": "0",
+                  "marks": [
+                    0
+                  ],
+                  "guidance": [
+                    "Knowledge and range so limited that no mark can be awarded"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "coherence",
+              "label": "Textual coherence",
+              "maxMarks": 6,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "guidance": [],
+              "bands": [
+                {
+                  "label": "6",
+                  "marks": [
+                    6
+                  ],
+                  "guidance": [
+                    "Excellent organisation. A high degree of coherence throughout."
+                  ]
+                },
+                {
+                  "label": "4-5",
+                  "marks": [
+                    4,
+                    5
+                  ],
+                  "guidance": [
+                    "Material generally developed within a carefully planned framework. Generally well constructed but lacking coherence in places."
+                  ]
+                },
+                {
+                  "label": "2-3",
+                  "marks": [
+                    2,
+                    3
+                  ],
+                  "guidance": [
+                    "Satisfactory organisation of material. Development of ideas patchy and/or unambitious. Rambling and/or repetitive at times."
+                  ]
+                },
+                {
+                  "label": "1",
+                  "marks": [
+                    1
+                  ],
+                  "guidance": [
+                    "Limited ability to organise material and develop ideas. Structure lacks coherence."
+                  ]
+                },
+                {
+                  "label": "0",
+                  "marks": [
+                    0
+                  ],
+                  "guidance": [
+                    "So ill-organised and lacking coherence that no credit can be given."
+                  ]
+                }
+              ]
+            }
+          ],
+          "markingGuideNote": "The scheme prints no answer for this part."
+        },
+        "source": "sec",
+        "paperFileid": "LC099GLP000EV",
+        "specVersion": "lc-russian-syllabus",
+        "schemeCitation": "SEC Russian 2013 Ordinary Level marking scheme, pages 11, 12 — © State Examinations Commission.",
+        "schemeRegion": {
+          "schemeFileid": "LC099GLP000EV.pdf",
+          "p": 11,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "qa": {
+          "gates": [
+            "original-pdf-review",
+            "printed-task-census",
+            "source-defined-tariff"
+          ],
+          "humanReviewedBy": "Codex source review; browser QA pending",
+          "humanReviewedAt": "2026-11-06"
+        }
+      }
+    }
+  ]
+}

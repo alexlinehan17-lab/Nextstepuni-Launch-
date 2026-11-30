@@ -1,0 +1,1426 @@
+{
+  "status": "Review-only source census; no live-card or filing completion claim",
+  "sitting": "2025-main",
+  "sources": [
+    {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf",
+      "sha256": "070e0bc008f187ce2fdb833997be0d9a640ded62a5c92282bf33de6fefa6c0ce",
+      "pageCountFromReadingRecord": 40
+    },
+    {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2025/LC462CLP000EV.pdf",
+      "sha256": "c1d5ecb2fae99f3b47d8c21e0ae5af69291efeb1b925203f2418a117642f29af",
+      "pageCountFromReadingRecord": 20
+    }
+  ],
+  "provenance": [
+    "Original frozen complete paper census; its reader/exposure statement is retained in the original input. Heading suggestions are not imported as final filings."
+  ],
+  "count": 52,
+  "offeredMarks": 235,
+  "rows": [
+    {
+      "readingRef": "A1",
+      "marks": 1,
+      "paperPhysicalPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/0"
+        }
+      ],
+      "readingNote": "Recall charity-shop manager name",
+      "sourceAskId": "lcvp:2025:cl:main:A1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A2",
+      "marks": 2,
+      "paperPhysicalPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/1"
+        }
+      ],
+      "readingNote": "Recall teacher reasons for charity speaker; preserve0/2",
+      "sourceAskId": "lcvp:2025:cl:main:A2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A3",
+      "marks": 3,
+      "paperPhysicalPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/2"
+        }
+      ],
+      "readingNote": "Recall why manager accepted invitation",
+      "sourceAskId": "lcvp:2025:cl:main:A3",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A4",
+      "marks": 2,
+      "paperPhysicalPages": [
+        5
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/3"
+        }
+      ],
+      "readingNote": "Recall charity-shop jobs",
+      "sourceAskId": "lcvp:2025:cl:main:A4",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A5",
+      "marks": 4,
+      "paperPhysicalPages": [
+        5
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/4"
+        }
+      ],
+      "readingNote": "Two benefits to student volunteers",
+      "sourceAskId": "lcvp:2025:cl:main:A5",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A6i",
+      "marks": 2,
+      "paperPhysicalPages": [
+        6
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/5"
+        }
+      ],
+      "readingNote": "Two presentation resources; paper does not name Ciara although scheme does",
+      "sourceAskId": "lcvp:2025:cl:main:A6i",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A6ii",
+      "marks": 4,
+      "paperPhysicalPages": [
+        6
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/6"
+        }
+      ],
+      "readingNote": "Two ICT presentation benefits",
+      "sourceAskId": "lcvp:2025:cl:main:A6ii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A7",
+      "marks": 6,
+      "paperPhysicalPages": [
+        7
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/7"
+        }
+      ],
+      "readingNote": "Three ways voluntary work develops social skills/community involvement",
+      "sourceAskId": "lcvp:2025:cl:main:A7",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A8",
+      "marks": 6,
+      "paperPhysicalPages": [
+        8
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/8"
+        }
+      ],
+      "readingNote": "Three reasons charity shop is social enterprise",
+      "sourceAskId": "lcvp:2025:cl:main:A8",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B1",
+      "marks": 6,
+      "paperPhysicalPages": [
+        9,
+        10
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/9"
+        },
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/10"
+        },
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/11"
+        },
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/12"
+        },
+        {
+          "copy": "inputs/812cb68a96706b07-current-measurement.json",
+          "sha256": "812cb68a96706b07a34d90be33d9379a9e893bbc88bc9b179bf25d915bec0ee6",
+          "pointer": "/appliedRulings/2"
+        }
+      ],
+      "readingNote": "One SWOT task. The (2+2+1+1) vector is not assigned to its named categories. R7 does not permit invented category weights; CARD-STANDARD section 5 retains the printed total and exact conflicting/unclear directions.",
+      "sourceAskId": "lcvp:2025:cl:main:B1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B2i",
+      "marks": 3,
+      "paperPhysicalPages": [
+        9,
+        11
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/13"
+        }
+      ],
+      "readingNote": "Three reasons for committee market research",
+      "sourceAskId": "lcvp:2025:cl:main:B2i",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B2ii",
+      "marks": 6,
+      "paperPhysicalPages": [
+        9,
+        11
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/14"
+        }
+      ],
+      "readingNote": "Describe three public-consultation methods",
+      "sourceAskId": "lcvp:2025:cl:main:B2ii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B2iii",
+      "marks": 3,
+      "paperPhysicalPages": [
+        9,
+        11
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/15"
+        }
+      ],
+      "readingNote": "Choose successful method and give three reasons; only reasons carry marks, no invented choice mark",
+      "sourceAskId": "lcvp:2025:cl:main:B2iii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B3i",
+      "marks": 4,
+      "paperPhysicalPages": [
+        9,
+        12
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/16"
+        }
+      ],
+      "readingNote": "Two reasons for consulting stakeholders while action planning",
+      "sourceAskId": "lcvp:2025:cl:main:B3i",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B3ii.1",
+      "marks": 1,
+      "paperPhysicalPages": [
+        9,
+        12
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/17"
+        }
+      ],
+      "readingNote": "Identify specific town improvement; separate suggestion1 mark",
+      "sourceAskId": "lcvp:2025:cl:main:B3ii.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B3ii.2",
+      "marks": 5,
+      "paperPhysicalPages": [
+        9,
+        12
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/18"
+        }
+      ],
+      "readingNote": "Develop action plan for that suggestion; five1-mark points; no marks for headings; linked suggestion",
+      "sourceAskId": "lcvp:2025:cl:main:B3ii.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B3iii",
+      "marks": 2,
+      "paperPhysicalPages": [
+        9,
+        12
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/19"
+        }
+      ],
+      "readingNote": "Two reasons to evaluate action plan",
+      "sourceAskId": "lcvp:2025:cl:main:B3iii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1a",
+      "marks": 4,
+      "paperPhysicalPages": [
+        16
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/20"
+        }
+      ],
+      "readingNote": "Two school-location reasons; preserve0/2",
+      "sourceAskId": "lcvp:2025:cl:main:C1a",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1b",
+      "marks": 4,
+      "paperPhysicalPages": [
+        16
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/21"
+        }
+      ],
+      "readingNote": "Two benefits of local teenage facilities",
+      "sourceAskId": "lcvp:2025:cl:main:C1b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1c",
+      "marks": 8,
+      "paperPhysicalPages": [
+        17
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/22"
+        }
+      ],
+      "readingNote": "One questionnaire with five questions; layout3 plus questions5 are components of whole document",
+      "sourceAskId": "lcvp:2025:cl:main:C1c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1d",
+      "marks": 9,
+      "paperPhysicalPages": [
+        18
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/23"
+        }
+      ],
+      "readingNote": "Three factors for successful local research",
+      "sourceAskId": "lcvp:2025:cl:main:C1d",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2ai",
+      "marks": 2,
+      "paperPhysicalPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/24"
+        }
+      ],
+      "readingNote": "Name two LC subjects, linked to work-experience application",
+      "sourceAskId": "lcvp:2025:cl:main:C2ai",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2aii",
+      "marks": 2,
+      "paperPhysicalPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/25"
+        }
+      ],
+      "readingNote": "Outline how those subjects helped work experience; preserve two named subjects",
+      "sourceAskId": "lcvp:2025:cl:main:C2aii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2b.1",
+      "marks": 3,
+      "paperPhysicalPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/26"
+        }
+      ],
+      "readingNote": "List three employer-valued characteristics; three1-mark names",
+      "sourceAskId": "lcvp:2025:cl:main:C2b.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2b.2",
+      "marks": 3,
+      "paperPhysicalPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/27"
+        }
+      ],
+      "readingNote": "Explain importance of each chosen characteristic; paired1+1 for each; retain chosen names",
+      "sourceAskId": "lcvp:2025:cl:main:C2b.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2c",
+      "marks": 6,
+      "paperPhysicalPages": [
+        20
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/28"
+        }
+      ],
+      "readingNote": "Three ways placement influences career choice",
+      "sourceAskId": "lcvp:2025:cl:main:C2c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2d.1",
+      "marks": 6,
+      "paperPhysicalPages": [
+        21
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/29"
+        }
+      ],
+      "readingNote": "Describe three career-information sources; source1 plus description1 each",
+      "sourceAskId": "lcvp:2025:cl:main:C2d.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2d.2",
+      "marks": 3,
+      "paperPhysicalPages": [
+        21
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/30"
+        }
+      ],
+      "readingNote": "Reason for choosing each source; explicit Reason1 each; linked sources",
+      "sourceAskId": "lcvp:2025:cl:main:C2d.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C3a",
+      "marks": 4,
+      "paperPhysicalPages": [
+        22
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/31"
+        }
+      ],
+      "readingNote": "Four reasons to apply with CV",
+      "sourceAskId": "lcvp:2025:cl:main:C3a",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C3b",
+      "marks": 4,
+      "paperPhysicalPages": [
+        22
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/32"
+        }
+      ],
+      "readingNote": "Two work/school contrasts",
+      "sourceAskId": "lcvp:2025:cl:main:C3b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C3c",
+      "marks": 8,
+      "paperPhysicalPages": [
+        23
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/33"
+        }
+      ],
+      "readingNote": "Four benefits of clear workplace role",
+      "sourceAskId": "lcvp:2025:cl:main:C3c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C3d",
+      "marks": 9,
+      "paperPhysicalPages": [
+        24
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/34"
+        }
+      ],
+      "readingNote": "Three printed employer duties for under18 workers; retain historical scheme wording without outside rewriting",
+      "sourceAskId": "lcvp:2025:cl:main:C3d",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4a.1",
+      "marks": 2,
+      "paperPhysicalPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/35"
+        }
+      ],
+      "readingNote": "Name visited business; distinct2-mark award",
+      "sourceAskId": "lcvp:2025:cl:main:C4a.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4a.2",
+      "marks": 2,
+      "paperPhysicalPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/36"
+        }
+      ],
+      "readingNote": "Identify its product/service; distinct2-mark award and linked business",
+      "sourceAskId": "lcvp:2025:cl:main:C4a.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4b",
+      "marks": 4,
+      "paperPhysicalPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/37"
+        }
+      ],
+      "readingNote": "Four areas learned during visit; no marks for headings but ten headings only printed",
+      "sourceAskId": "lcvp:2025:cl:main:C4b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4c",
+      "marks": 8,
+      "paperPhysicalPages": [
+        26
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/38"
+        }
+      ],
+      "readingNote": "Four steps organising efficient visit",
+      "sourceAskId": "lcvp:2025:cl:main:C4c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4d.1",
+      "marks": 3,
+      "paperPhysicalPages": [
+        27
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/39"
+        }
+      ],
+      "readingNote": "Describe three business challenges; explicit challenge description1 each",
+      "sourceAskId": "lcvp:2025:cl:main:C4d.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4d.2",
+      "marks": 6,
+      "paperPhysicalPages": [
+        27
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/40"
+        }
+      ],
+      "readingNote": "Ways to overcome same challenges; explicit2(1+1) each; retain all eight source pairs",
+      "sourceAskId": "lcvp:2025:cl:main:C4d.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C5a",
+      "marks": 4,
+      "paperPhysicalPages": [
+        28
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/41"
+        }
+      ],
+      "readingNote": "Whole fundraising meeting agenda: heading1 plus three items1",
+      "sourceAskId": "lcvp:2025:cl:main:C5a",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C5b",
+      "marks": 4,
+      "paperPhysicalPages": [
+        28
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/42"
+        }
+      ],
+      "readingNote": "Two reasons to plan fundraising activity",
+      "sourceAskId": "lcvp:2025:cl:main:C5b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C5c",
+      "marks": 9,
+      "paperPhysicalPages": [
+        29
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/43"
+        }
+      ],
+      "readingNote": "Three benefits of whole-class project",
+      "sourceAskId": "lcvp:2025:cl:main:C5c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C5d",
+      "marks": 8,
+      "paperPhysicalPages": [
+        30
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/44"
+        }
+      ],
+      "readingNote": "Four key areas in activity report",
+      "sourceAskId": "lcvp:2025:cl:main:C5d",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C6a",
+      "marks": 4,
+      "paperPhysicalPages": [
+        31
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/45"
+        }
+      ],
+      "readingNote": "Four reasons ICT skills matter for business",
+      "sourceAskId": "lcvp:2025:cl:main:C6a",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C6b",
+      "marks": 4,
+      "paperPhysicalPages": [
+        31
+      ],
+      "schemePhysicalPages": [
+        17
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/46"
+        }
+      ],
+      "readingNote": "Four ICT uses during LCVP",
+      "sourceAskId": "lcvp:2025:cl:main:C6b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C6c.1",
+      "marks": 4,
+      "paperPhysicalPages": [
+        32
+      ],
+      "schemePhysicalPages": [
+        17
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/47"
+        }
+      ],
+      "readingNote": "Two advantages of technology when working from home; fixed two2-mark responses",
+      "sourceAskId": "lcvp:2025:cl:main:C6c.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C6c.2",
+      "marks": 4,
+      "paperPhysicalPages": [
+        32
+      ],
+      "schemePhysicalPages": [
+        17
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/48"
+        }
+      ],
+      "readingNote": "Two disadvantages; fixed two2-mark responses; no shared third-choice point",
+      "sourceAskId": "lcvp:2025:cl:main:C6c.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C6d",
+      "marks": 9,
+      "paperPhysicalPages": [
+        33
+      ],
+      "schemePhysicalPages": [
+        18
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/49"
+        }
+      ],
+      "readingNote": "Three ways to fund business ICT upgrades; preserve eight printed funding sources",
+      "sourceAskId": "lcvp:2025:cl:main:C6d",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C7ai",
+      "marks": 2,
+      "paperPhysicalPages": [
+        34
+      ],
+      "schemePhysicalPages": [
+        18
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/50"
+        }
+      ],
+      "readingNote": "Trade-union definition with two components",
+      "sourceAskId": "lcvp:2025:cl:main:C7ai",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C7aii",
+      "marks": 2,
+      "paperPhysicalPages": [
+        34
+      ],
+      "schemePhysicalPages": [
+        18
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/51"
+        }
+      ],
+      "readingNote": "Name one trade union; preserve0/2",
+      "sourceAskId": "lcvp:2025:cl:main:C7aii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C7b",
+      "marks": 4,
+      "paperPhysicalPages": [
+        34
+      ],
+      "schemePhysicalPages": [
+        18
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/52"
+        }
+      ],
+      "readingNote": "Two trade-union membership benefits",
+      "sourceAskId": "lcvp:2025:cl:main:C7b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C7c",
+      "marks": 8,
+      "paperPhysicalPages": [
+        35
+      ],
+      "schemePhysicalPages": [
+        19
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/53"
+        }
+      ],
+      "readingNote": "Four employer responsibilities",
+      "sourceAskId": "lcvp:2025:cl:main:C7c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C7d",
+      "marks": 9,
+      "paperPhysicalPages": [
+        36
+      ],
+      "schemePhysicalPages": [
+        19
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+          "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+          "pointer": "/rows/54"
+        }
+      ],
+      "readingNote": "Three consequences of poor industrial relations",
+      "sourceAskId": "lcvp:2025:cl:main:C7d",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2025,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    }
+  ],
+  "boundaryChanges": [
+    {
+      "sourceRef": "B1",
+      "before": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "after": [
+        6
+      ],
+      "reason": "One SWOT task. The (2+2+1+1) vector is not assigned to its named categories. R7 does not permit invented category weights; CARD-STANDARD section 5 retains the printed total and exact conflicting/unclear directions.",
+      "decisionEvidence": {
+        "copy": "inputs/812cb68a96706b07-current-measurement.json",
+        "sha256": "812cb68a96706b07a34d90be33d9379a9e893bbc88bc9b179bf25d915bec0ee6",
+        "pointer": "/appliedRulings/2"
+      },
+      "sitting": "2025-main"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "failure": "Strict authored/runtime rows equality rejected omission of an empty contextNote.",
+  "cardId": "lcvp-2011-cl-a7-2",
+  "onlyDifference": "rows[0].contextNote is empty in the authored input and absent in the generated output.",
+  "allAnswerWordsAndMarksUnchanged": true
+}

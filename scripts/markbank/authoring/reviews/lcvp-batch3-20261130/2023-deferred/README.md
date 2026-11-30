@@ -1,0 +1,5 @@
+Link Modules 2023 deferred: 52/52 independently counted asks have source-bound cards and settled filings. All 611 earlier runtime cards are byte-identical. Original paper/scheme hashes and complete recorded readings were rechecked. All 18 deferred Atlas questions have exactly their source asks, under the filed headings; the June booklet is separate. Source, generation, preservation, card lint, reconciliation and required application checks pass. Every other subject is preserved.
+
+This branch covers 605/905 source asks, with 300 open. It starts from main independently of #455; these figures must not be added to that PR's overlapping coverage. This is not merged or live coverage. Shared scoring and visible navigation still require their separate repairs/verification.
+
+Media: Recording identity from saved SEC inventory; hosting and playback remain open. No recording was downloaded, no playback success claimed, and no unpublished-recording claim made. This sitting is not media-complete. Original wrapper failures, if any, remain beside the final checks.

@@ -43,7 +43,7 @@ describe('Russian 2011 Ordinary source review',()=>{
     expect(c.rows.map(r=>r.verbatim)).toEqual(["20.00o'clock",'25th of August','2006',"18.00o'clock",'27th of August','2006']);
     expect(c.rows.every(r=>r.marks===null&&!r.group)).toBe(true);
     expect(c.rows[0].contextNote).toContain('No one-mark allocation or choose-three rule is inferred');
-    expect(c.rows[0].contextNote).toContain('numeric self-scoring is unavailable');
+    expect(c.rows[0].contextNote).toContain('Assess the complete response out of6 using all six printed entries');
   });
   it('retains all retrieval pools and the printed quota rather than inferred semantic exclusions',()=>{
     expect(['ii','iii','iv','v','vi','vii','viii','ix'].map(r=>points(`ir1-${r}`).rubric.groups.length)).toEqual([4,1,6,6,5,2,4,1]);

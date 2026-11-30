@@ -1,0 +1,1525 @@
+{
+  "frozenAt": "2026-11-19T18:20:09.727852+00:00",
+  "reader": "root",
+  "status": "Original-page reading complete; proposed count/filings await comparison/adjudication. No cards authored.",
+  "originalPagesViewed": {
+    "paper": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "scheme": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ]
+  },
+  "sourceManifest": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2022-deferred-independent/source-manifest.json",
+  "textFirstProvisionalSha256": "23c8e46b840f790d5101768d05ec6840dacb0ea08364ee6122b2a0e23fc958a4",
+  "printedParts": 44,
+  "fullyVisibleLeafLabels": 43,
+  "labelNote": "Paper13 shows only opening parenthesis before Q3 positive/negative part; scheme8 supplies (i).",
+  "proposedAsks": 47,
+  "offeredMarks": 230,
+  "candidateMarks": 130,
+  "independence": "Initial46count/all topic choices saved before second-reader decisions. Child sent51count/split group names before root completed original-page review. Root changes only B3(i) to2+2: informed agreement requiring third reading. Child per-ask topic file remains unopened.",
+  "splitValidationNeeded": [
+    "B3(i)"
+  ],
+  "splitDecisionsToCompare": [
+    "B3(ii)",
+    "C3(c)",
+    "C6(c)",
+    "C7(c)"
+  ],
+  "parts": [
+    {
+      "ref": "A1",
+      "provisionalCardMarks": [
+        1
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "paperPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "readingNote": "One teamwork reason from four printed options."
+    },
+    {
+      "ref": "A2",
+      "provisionalCardMarks": [
+        2
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "paperPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "readingNote": "Two researched areas, Tourism and Business enterprise, 2 x 1 mark; full explanations. Keep whole."
+    },
+    {
+      "ref": "A3",
+      "provisionalCardMarks": [
+        3
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "paperPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "readingNote": "Whole CSR definition, 3 x 1 mark; complete printed model."
+    },
+    {
+      "ref": "A4",
+      "provisionalCardMarks": [
+        4
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "paperPages": [
+        5
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "readingNote": "Four one-mark reasons from eight workplace-diversity options."
+    },
+    {
+      "ref": "A5",
+      "provisionalCardMarks": [
+        4
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "paperPages": [
+        5
+      ],
+      "schemePhysicalPages": [
+        4,
+        5
+      ],
+      "readingNote": "One printed choice of four CSR areas, 2 x 2m (0/2) within chosen area; retain all four complete pools. Never split choices into separate cards."
+    },
+    {
+      "ref": "A6",
+      "provisionalCardMarks": [
+        4
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "paperPages": [
+        6
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "readingNote": "Agreement question, two reasons at 2 (1+1); three complete advertising-benefit models. Do not invent a compulsory yes answer or negative models."
+    },
+    {
+      "ref": "A7",
+      "provisionalCardMarks": [
+        6
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "paperPages": [
+        7
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "readingNote": "Scheme says Three valid reasons and 6 x 1 mark. Keep whole six-mark question and full three groups; preserve both figures without inventing a mandatory grouping allocation."
+    },
+    {
+      "ref": "A8",
+      "provisionalCardMarks": [
+        6
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "paperPages": [
+        8
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "readingNote": "Three CSR reasons at 2 (1+1); eight full models."
+    },
+    {
+      "ref": "B1",
+      "provisionalCardMarks": [
+        6
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-2-local-business-enterprises",
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "paperPages": [
+        11
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "readingNote": "Printed three-of-four definitions choice, one card. CHOICE SPANS: business, skills, life. Overheads/diversification, innovation and mentoring span these headings; preserve all four full definitions."
+    },
+    {
+      "ref": "B2(i)",
+      "provisionalCardMarks": [
+        1
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "paperPages": [
+        12
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "readingNote": "One diversification reason from three printed models."
+    },
+    {
+      "ref": "B2(ii)",
+      "provisionalCardMarks": [
+        4
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "paperPages": [
+        12
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "readingNote": "Two case-specific diversification examples at 2 (1+1); three complete models and full Alex/Rami case."
+    },
+    {
+      "ref": "B2(iii)",
+      "provisionalCardMarks": [
+        4
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "paperPages": [
+        12
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "readingNote": "Two diversification risks at 2 (1+1); six models."
+    },
+    {
+      "ref": "B3(i)",
+      "provisionalCardMarks": [
+        2,
+        2
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "paperPages": [
+        13,
+        14
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "readingNote": "Split positive and negative effects into two2-mark asks. Paper13 demands one of each; scheme8 gives separate answer pools and two answers at2(1+1). Changed after second-reader summary arrived: informed agreement, third-reader validation required."
+    },
+    {
+      "ref": "B3(ii)",
+      "provisionalCardMarks": [
+        6
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "paperPages": [
+        13,
+        14
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "readingNote": "Retain whole6 provisionally. Scheme8 has named issues and explanations but only generic3x2(1+1), no named identification/explanation allocation. Third reader decides whether sufficient to split."
+    },
+    {
+      "ref": "C1(a)",
+      "provisionalCardMarks": [
+        4
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "paperPages": [
+        18
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "readingNote": "Two interview-preparation steps at 2 (0/2); ten full models. Full printed Rooney’s advertisement as shared context."
+    },
+    {
+      "ref": "C1(b)",
+      "provisionalCardMarks": [
+        4
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "paperPages": [
+        18
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "readingNote": "Two interview questions, 2+2; four printed examples. One ask, no fixed question pair."
+    },
+    {
+      "ref": "C1(c)",
+      "provisionalCardMarks": [
+        8
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "paperPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "readingNote": "Whole letter with eight one-mark criteria AND a full printed model. Keep complete model after reveal; not an R4 no-answer task. Original image needed to separate model from adjacent marks table."
+    },
+    {
+      "ref": "C1(d)",
+      "provisionalCardMarks": [
+        9
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "paperPages": [
+        20
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "readingNote": "Three communication reasons at 3 (1+1+1); six full models."
+    },
+    {
+      "ref": "C2(a)",
+      "provisionalCardMarks": [
+        2
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "paperPages": [
+        21
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "readingNote": "One valid community association, 2 (0/2), no example name: R4."
+    },
+    {
+      "ref": "C2(b)",
+      "provisionalCardMarks": [
+        6
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "paperPages": [
+        21
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "readingNote": "Three community benefits at 2 (1+1); eight full models plus Etc.; same chosen association."
+    },
+    {
+      "ref": "C2(c)(i)",
+      "provisionalCardMarks": [
+        2
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "paperPages": [
+        22
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "readingNote": "Two one-mark preparation steps; six actual models plus Etc., printed numbering skips5. No fabricated missing option."
+    },
+    {
+      "ref": "C2(c)(ii)",
+      "provisionalCardMarks": [
+        6
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "paperPages": [
+        22
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "readingNote": "Three personal qualities at 2; four models plus Etc. Paper’s combined8 is2+6 from scheme."
+    },
+    {
+      "ref": "C2(d)",
+      "provisionalCardMarks": [
+        9
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "paperPages": [
+        23
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "readingNote": "Three evaluation methods at 3 (1+1+1); seven full models and all continuations. No separate printed naming/reason totals."
+    },
+    {
+      "ref": "C3(a)",
+      "provisionalCardMarks": [
+        4
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "paperPages": [
+        24
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "readingNote": "One agenda, four one-mark items from seven; no heading/layout marks or compulsory item printed."
+    },
+    {
+      "ref": "C3(b)",
+      "provisionalCardMarks": [
+        4
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "paperPages": [
+        24
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "readingNote": "Two teamwork benefits at 2 (1+1); eight models."
+    },
+    {
+      "ref": "C3(c)",
+      "provisionalCardMarks": [
+        8
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "paperPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "readingNote": "Retain whole8 provisionally. Paper25 ends in question mark; index16 has period. Scheme13 gives2x4(2+2), eleven names plus Etc., no descriptions or named semantic allocation. Keep names and scoped partial R4; third reader decides split."
+    },
+    {
+      "ref": "C3(d)",
+      "provisionalCardMarks": [
+        9
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "paperPages": [
+        26
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "readingNote": "One event plan: four heading marks and five action-step marks. Seven headings printed, no actual action-step examples; partial R4 evidence. Do not split parts of the one plan into cards."
+    },
+    {
+      "ref": "C4(a)",
+      "provisionalCardMarks": [
+        4
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "paperPages": [
+        27
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "readingNote": "Any four workplaces named, 4 x 1; no actual example workplaces, R4."
+    },
+    {
+      "ref": "C4(b)",
+      "provisionalCardMarks": [
+        4
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-1-work-placement"
+      ],
+      "paperPages": [
+        27
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "readingNote": "Two ways of finding placement at 2 (1+1); nine models."
+    },
+    {
+      "ref": "C4(c)",
+      "provisionalCardMarks": [
+        3,
+        5
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-1-work-placement"
+      ],
+      "paperPages": [
+        28
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "readingNote": "Explicit three sources at1 plus one developed point(2+2+1); proposed split, nine source names but no developed example. Retain selected-source context and R4 for explanation."
+    },
+    {
+      "ref": "C4(d)",
+      "provisionalCardMarks": [
+        6,
+        3
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-1-work-placement"
+      ],
+      "paperPages": [
+        29
+      ],
+      "schemePhysicalPages": [
+        14,
+        15
+      ],
+      "readingNote": "Scheme separately labels(i)three challenges at2(1+1) and(ii)three solutions at1. Proposed split of paper’s two commands; retain five full challenges and five related solutions."
+    },
+    {
+      "ref": "C5(a)",
+      "provisionalCardMarks": [
+        2
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "paperPages": [
+        30
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "readingNote": "One state agency,2(0/2); twelve printed names including historical labels, no modernisation."
+    },
+    {
+      "ref": "C5(b)",
+      "provisionalCardMarks": [
+        6
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "paperPages": [
+        30
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "readingNote": "Three business-plan reasons at2(1+1); eight models."
+    },
+    {
+      "ref": "C5(c)",
+      "provisionalCardMarks": [
+        8
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "paperPages": [
+        31
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "readingNote": "Four enterprise-evaluation responses at2(1+1); seven full models."
+    },
+    {
+      "ref": "C5(d)",
+      "provisionalCardMarks": [
+        9
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "paperPages": [
+        32
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "readingNote": "Whole9. Scheme16 prints eight characteristic names and3x3(1+1+1), no descriptions. Keep names and scoped partial R4."
+    },
+    {
+      "ref": "C6(a)(i)",
+      "provisionalCardMarks": [
+        1
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "paperPages": [
+        33
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "readingNote": "One valid career, no actual name printed, R4."
+    },
+    {
+      "ref": "C6(a)(ii)",
+      "provisionalCardMarks": [
+        1
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "paperPages": [
+        33
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "readingNote": "One valid qualification/training for same career; no actual example, R4."
+    },
+    {
+      "ref": "C6(b)",
+      "provisionalCardMarks": [
+        6
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "paperPages": [
+        33
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "readingNote": "Three skills/qualities at2(0/2); six full models plus other relevant skill/quality with valid explanation. Keep tied to chosen career."
+    },
+    {
+      "ref": "C6(c)",
+      "provisionalCardMarks": [
+        8
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "paperPages": [
+        34
+      ],
+      "schemePhysicalPages": [
+        16,
+        17
+      ],
+      "readingNote": "Retain whole8 provisionally. Scheme16-17 gives4x2(1+1), no named source/relevance allocation. Keep all six models; options2and6 lack relevance, scoped partial R4. Third reader decides split."
+    },
+    {
+      "ref": "C6(d)",
+      "provisionalCardMarks": [
+        9
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "paperPages": [
+        35
+      ],
+      "schemePhysicalPages": [
+        17
+      ],
+      "readingNote": "Whole9. Scheme17 expressly permits YES or NO,3x3(1+1+1). Keep all positive models and duplicated numbering; no NO model printed, scoped partial R4 for this route."
+    },
+    {
+      "ref": "C7(a)",
+      "provisionalCardMarks": [
+        4
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "paperPages": [
+        36
+      ],
+      "schemePhysicalPages": [
+        17
+      ],
+      "readingNote": "Whole market-research definition,2+2; full model, no forced semantic split."
+    },
+    {
+      "ref": "C7(b)",
+      "provisionalCardMarks": [
+        4
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "paperPages": [
+        36
+      ],
+      "schemePhysicalPages": [
+        17
+      ],
+      "readingNote": "Two market-research benefits at2(1+1); six models, same swap-shop context."
+    },
+    {
+      "ref": "C7(c)",
+      "provisionalCardMarks": [
+        8
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "paperPages": [
+        37
+      ],
+      "schemePhysicalPages": [
+        18
+      ],
+      "readingNote": "Retain whole8 provisionally. Scheme18 gives4x2(1+1), no named identification/explanation allocation. Nine forms named, no explanations; scoped partial R4. Third reader decides split."
+    },
+    {
+      "ref": "C7(d)",
+      "provisionalCardMarks": [
+        9
+      ],
+      "provisionalHeadingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "paperPages": [
+        38
+      ],
+      "schemePhysicalPages": [
+        18
+      ],
+      "readingNote": "Three personal benefits at3(1+1+1); eight full models."
+    }
+  ],
+  "asks": [
+    {
+      "ref": "A1",
+      "componentIndex": 1,
+      "marks": 1,
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "paperPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "readingNote": "One teamwork reason from four printed options."
+    },
+    {
+      "ref": "A2",
+      "componentIndex": 1,
+      "marks": 2,
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "paperPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "readingNote": "Two researched areas, Tourism and Business enterprise, 2 x 1 mark; full explanations. Keep whole."
+    },
+    {
+      "ref": "A3",
+      "componentIndex": 1,
+      "marks": 3,
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "paperPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "readingNote": "Whole CSR definition, 3 x 1 mark; complete printed model."
+    },
+    {
+      "ref": "A4",
+      "componentIndex": 1,
+      "marks": 4,
+      "headingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "paperPages": [
+        5
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "readingNote": "Four one-mark reasons from eight workplace-diversity options."
+    },
+    {
+      "ref": "A5",
+      "componentIndex": 1,
+      "marks": 4,
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "paperPages": [
+        5
+      ],
+      "schemePhysicalPages": [
+        4,
+        5
+      ],
+      "readingNote": "One printed choice of four CSR areas, 2 x 2m (0/2) within chosen area; retain all four complete pools. Never split choices into separate cards."
+    },
+    {
+      "ref": "A6",
+      "componentIndex": 1,
+      "marks": 4,
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "paperPages": [
+        6
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "readingNote": "Agreement question, two reasons at 2 (1+1); three complete advertising-benefit models. Do not invent a compulsory yes answer or negative models."
+    },
+    {
+      "ref": "A7",
+      "componentIndex": 1,
+      "marks": 6,
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "paperPages": [
+        7
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "readingNote": "Scheme says Three valid reasons and 6 x 1 mark. Keep whole six-mark question and full three groups; preserve both figures without inventing a mandatory grouping allocation."
+    },
+    {
+      "ref": "A8",
+      "componentIndex": 1,
+      "marks": 6,
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "paperPages": [
+        8
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "readingNote": "Three CSR reasons at 2 (1+1); eight full models."
+    },
+    {
+      "ref": "B1",
+      "componentIndex": 1,
+      "marks": 6,
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises",
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "paperPages": [
+        11
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "readingNote": "Printed three-of-four definitions choice, one card. CHOICE SPANS: business, skills, life. Overheads/diversification, innovation and mentoring span these headings; preserve all four full definitions."
+    },
+    {
+      "ref": "B2(i)",
+      "componentIndex": 1,
+      "marks": 1,
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "paperPages": [
+        12
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "readingNote": "One diversification reason from three printed models."
+    },
+    {
+      "ref": "B2(ii)",
+      "componentIndex": 1,
+      "marks": 4,
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "paperPages": [
+        12
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "readingNote": "Two case-specific diversification examples at 2 (1+1); three complete models and full Alex/Rami case."
+    },
+    {
+      "ref": "B2(iii)",
+      "componentIndex": 1,
+      "marks": 4,
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "paperPages": [
+        12
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "readingNote": "Two diversification risks at 2 (1+1); six models."
+    },
+    {
+      "ref": "B3(i)",
+      "componentIndex": 1,
+      "marks": 2,
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "paperPages": [
+        13,
+        14
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "readingNote": "Split positive and negative effects into two2-mark asks. Paper13 demands one of each; scheme8 gives separate answer pools and two answers at2(1+1). Changed after second-reader summary arrived: informed agreement, third-reader validation required."
+    },
+    {
+      "ref": "B3(i)",
+      "componentIndex": 2,
+      "marks": 2,
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "paperPages": [
+        13,
+        14
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "readingNote": "Split positive and negative effects into two2-mark asks. Paper13 demands one of each; scheme8 gives separate answer pools and two answers at2(1+1). Changed after second-reader summary arrived: informed agreement, third-reader validation required."
+    },
+    {
+      "ref": "B3(ii)",
+      "componentIndex": 1,
+      "marks": 6,
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "paperPages": [
+        13,
+        14
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "readingNote": "Retain whole6 provisionally. Scheme8 has named issues and explanations but only generic3x2(1+1), no named identification/explanation allocation. Third reader decides whether sufficient to split."
+    },
+    {
+      "ref": "C1(a)",
+      "componentIndex": 1,
+      "marks": 4,
+      "headingIds": [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "paperPages": [
+        18
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "readingNote": "Two interview-preparation steps at 2 (0/2); ten full models. Full printed Rooney’s advertisement as shared context."
+    },
+    {
+      "ref": "C1(b)",
+      "componentIndex": 1,
+      "marks": 4,
+      "headingIds": [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "paperPages": [
+        18
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "readingNote": "Two interview questions, 2+2; four printed examples. One ask, no fixed question pair."
+    },
+    {
+      "ref": "C1(c)",
+      "componentIndex": 1,
+      "marks": 8,
+      "headingIds": [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "paperPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "readingNote": "Whole letter with eight one-mark criteria AND a full printed model. Keep complete model after reveal; not an R4 no-answer task. Original image needed to separate model from adjacent marks table."
+    },
+    {
+      "ref": "C1(d)",
+      "componentIndex": 1,
+      "marks": 9,
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "paperPages": [
+        20
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "readingNote": "Three communication reasons at 3 (1+1+1); six full models."
+    },
+    {
+      "ref": "C2(a)",
+      "componentIndex": 1,
+      "marks": 2,
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "paperPages": [
+        21
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "readingNote": "One valid community association, 2 (0/2), no example name: R4."
+    },
+    {
+      "ref": "C2(b)",
+      "componentIndex": 1,
+      "marks": 6,
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "paperPages": [
+        21
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "readingNote": "Three community benefits at 2 (1+1); eight full models plus Etc.; same chosen association."
+    },
+    {
+      "ref": "C2(c)(i)",
+      "componentIndex": 1,
+      "marks": 2,
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "paperPages": [
+        22
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "readingNote": "Two one-mark preparation steps; six actual models plus Etc., printed numbering skips5. No fabricated missing option."
+    },
+    {
+      "ref": "C2(c)(ii)",
+      "componentIndex": 1,
+      "marks": 6,
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "paperPages": [
+        22
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "readingNote": "Three personal qualities at 2; four models plus Etc. Paper’s combined8 is2+6 from scheme."
+    },
+    {
+      "ref": "C2(d)",
+      "componentIndex": 1,
+      "marks": 9,
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "paperPages": [
+        23
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "readingNote": "Three evaluation methods at 3 (1+1+1); seven full models and all continuations. No separate printed naming/reason totals."
+    },
+    {
+      "ref": "C3(a)",
+      "componentIndex": 1,
+      "marks": 4,
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "paperPages": [
+        24
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "readingNote": "One agenda, four one-mark items from seven; no heading/layout marks or compulsory item printed."
+    },
+    {
+      "ref": "C3(b)",
+      "componentIndex": 1,
+      "marks": 4,
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "paperPages": [
+        24
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "readingNote": "Two teamwork benefits at 2 (1+1); eight models."
+    },
+    {
+      "ref": "C3(c)",
+      "componentIndex": 1,
+      "marks": 8,
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "paperPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "readingNote": "Retain whole8 provisionally. Paper25 ends in question mark; index16 has period. Scheme13 gives2x4(2+2), eleven names plus Etc., no descriptions or named semantic allocation. Keep names and scoped partial R4; third reader decides split."
+    },
+    {
+      "ref": "C3(d)",
+      "componentIndex": 1,
+      "marks": 9,
+      "headingIds": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "paperPages": [
+        26
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "readingNote": "One event plan: four heading marks and five action-step marks. Seven headings printed, no actual action-step examples; partial R4 evidence. Do not split parts of the one plan into cards."
+    },
+    {
+      "ref": "C4(a)",
+      "componentIndex": 1,
+      "marks": 4,
+      "headingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "paperPages": [
+        27
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "readingNote": "Any four workplaces named, 4 x 1; no actual example workplaces, R4."
+    },
+    {
+      "ref": "C4(b)",
+      "componentIndex": 1,
+      "marks": 4,
+      "headingIds": [
+        "link-modules-common-1-work-placement"
+      ],
+      "paperPages": [
+        27
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "readingNote": "Two ways of finding placement at 2 (1+1); nine models."
+    },
+    {
+      "ref": "C4(c)",
+      "componentIndex": 1,
+      "marks": 3,
+      "headingIds": [
+        "link-modules-common-1-work-placement"
+      ],
+      "paperPages": [
+        28
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "readingNote": "Explicit three sources at1 plus one developed point(2+2+1); proposed split, nine source names but no developed example. Retain selected-source context and R4 for explanation."
+    },
+    {
+      "ref": "C4(c)",
+      "componentIndex": 2,
+      "marks": 5,
+      "headingIds": [
+        "link-modules-common-1-work-placement"
+      ],
+      "paperPages": [
+        28
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "readingNote": "Explicit three sources at1 plus one developed point(2+2+1); proposed split, nine source names but no developed example. Retain selected-source context and R4 for explanation."
+    },
+    {
+      "ref": "C4(d)",
+      "componentIndex": 1,
+      "marks": 6,
+      "headingIds": [
+        "link-modules-common-1-work-placement"
+      ],
+      "paperPages": [
+        29
+      ],
+      "schemePhysicalPages": [
+        14,
+        15
+      ],
+      "readingNote": "Scheme separately labels(i)three challenges at2(1+1) and(ii)three solutions at1. Proposed split of paper’s two commands; retain five full challenges and five related solutions."
+    },
+    {
+      "ref": "C4(d)",
+      "componentIndex": 2,
+      "marks": 3,
+      "headingIds": [
+        "link-modules-common-1-work-placement"
+      ],
+      "paperPages": [
+        29
+      ],
+      "schemePhysicalPages": [
+        14,
+        15
+      ],
+      "readingNote": "Scheme separately labels(i)three challenges at2(1+1) and(ii)three solutions at1. Proposed split of paper’s two commands; retain five full challenges and five related solutions."
+    },
+    {
+      "ref": "C5(a)",
+      "componentIndex": 1,
+      "marks": 2,
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "paperPages": [
+        30
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "readingNote": "One state agency,2(0/2); twelve printed names including historical labels, no modernisation."
+    },
+    {
+      "ref": "C5(b)",
+      "componentIndex": 1,
+      "marks": 6,
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "paperPages": [
+        30
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "readingNote": "Three business-plan reasons at2(1+1); eight models."
+    },
+    {
+      "ref": "C5(c)",
+      "componentIndex": 1,
+      "marks": 8,
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "paperPages": [
+        31
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "readingNote": "Four enterprise-evaluation responses at2(1+1); seven full models."
+    },
+    {
+      "ref": "C5(d)",
+      "componentIndex": 1,
+      "marks": 9,
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "paperPages": [
+        32
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "readingNote": "Whole9. Scheme16 prints eight characteristic names and3x3(1+1+1), no descriptions. Keep names and scoped partial R4."
+    },
+    {
+      "ref": "C6(a)(i)",
+      "componentIndex": 1,
+      "marks": 1,
+      "headingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "paperPages": [
+        33
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "readingNote": "One valid career, no actual name printed, R4."
+    },
+    {
+      "ref": "C6(a)(ii)",
+      "componentIndex": 1,
+      "marks": 1,
+      "headingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "paperPages": [
+        33
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "readingNote": "One valid qualification/training for same career; no actual example, R4."
+    },
+    {
+      "ref": "C6(b)",
+      "componentIndex": 1,
+      "marks": 6,
+      "headingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "paperPages": [
+        33
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "readingNote": "Three skills/qualities at2(0/2); six full models plus other relevant skill/quality with valid explanation. Keep tied to chosen career."
+    },
+    {
+      "ref": "C6(c)",
+      "componentIndex": 1,
+      "marks": 8,
+      "headingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "paperPages": [
+        34
+      ],
+      "schemePhysicalPages": [
+        16,
+        17
+      ],
+      "readingNote": "Retain whole8 provisionally. Scheme16-17 gives4x2(1+1), no named source/relevance allocation. Keep all six models; options2and6 lack relevance, scoped partial R4. Third reader decides split."
+    },
+    {
+      "ref": "C6(d)",
+      "componentIndex": 1,
+      "marks": 9,
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "paperPages": [
+        35
+      ],
+      "schemePhysicalPages": [
+        17
+      ],
+      "readingNote": "Whole9. Scheme17 expressly permits YES or NO,3x3(1+1+1). Keep all positive models and duplicated numbering; no NO model printed, scoped partial R4 for this route."
+    },
+    {
+      "ref": "C7(a)",
+      "componentIndex": 1,
+      "marks": 4,
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "paperPages": [
+        36
+      ],
+      "schemePhysicalPages": [
+        17
+      ],
+      "readingNote": "Whole market-research definition,2+2; full model, no forced semantic split."
+    },
+    {
+      "ref": "C7(b)",
+      "componentIndex": 1,
+      "marks": 4,
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "paperPages": [
+        36
+      ],
+      "schemePhysicalPages": [
+        17
+      ],
+      "readingNote": "Two market-research benefits at2(1+1); six models, same swap-shop context."
+    },
+    {
+      "ref": "C7(c)",
+      "componentIndex": 1,
+      "marks": 8,
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "paperPages": [
+        37
+      ],
+      "schemePhysicalPages": [
+        18
+      ],
+      "readingNote": "Retain whole8 provisionally. Scheme18 gives4x2(1+1), no named identification/explanation allocation. Nine forms named, no explanations; scoped partial R4. Third reader decides split."
+    },
+    {
+      "ref": "C7(d)",
+      "componentIndex": 1,
+      "marks": 9,
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "paperPages": [
+        38
+      ],
+      "schemePhysicalPages": [
+        18
+      ],
+      "readingNote": "Three personal benefits at3(1+1+1); eight full models."
+    }
+  ],
+  "sourceWarnings": [
+    "Scheme9 calls SectionC30marks; paper says100for selected B/C. Preserve discrepancy; offered230/exam130.",
+    "Paper16-17 are duplicate index;14continuation,39spare,40cover add no asks.",
+    "C1(c) scheme10 full model letter plus8one-mark criteria is not a no-answer task.",
+    "No fresh SEC/audio check; coordinator controls rechecks while blocked."
+  ]
+}

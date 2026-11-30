@@ -1,0 +1,1276 @@
+{
+  "status": "Review-only source census; no live-card or filing completion claim",
+  "sitting": "2018-main",
+  "sources": [
+    {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2018/LC462CLP000EV.pdf",
+      "sha256": "3e7b2a2c14343b958d854641b637afca191a22ba6ae674e7d0fcfc81cd9c1276",
+      "pageCountFromReadingRecord": 36
+    },
+    {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2018/LC462CLP000EV.pdf",
+      "sha256": "90aa2988c3fb84ca6fcea3ee15a371cb77b9b97da18ee1aad7dd3838c3ad7006",
+      "pageCountFromReadingRecord": 20
+    }
+  ],
+  "provenance": [
+    "Original frozen complete paper census; its reader/exposure statement is retained in the original input. Heading suggestions are not imported as final filings."
+  ],
+  "count": 48,
+  "offeredMarks": 210,
+  "rows": [
+    {
+      "readingRef": "A1",
+      "marks": 1,
+      "paperPhysicalPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/0"
+        }
+      ],
+      "readingNote": "Name of Evan business",
+      "sourceAskId": "lcvp:2018:cl:main:A1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A2",
+      "marks": 2,
+      "paperPhysicalPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/1"
+        }
+      ],
+      "readingNote": "Other elements Evan considers important",
+      "sourceAskId": "lcvp:2018:cl:main:A2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A3",
+      "marks": 3,
+      "paperPhysicalPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/2"
+        }
+      ],
+      "readingNote": "Recorded location influences",
+      "sourceAskId": "lcvp:2018:cl:main:A3",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A4",
+      "marks": 4,
+      "paperPhysicalPages": [
+        5
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/3"
+        }
+      ],
+      "readingNote": "Recorded sponsorship reasons",
+      "sourceAskId": "lcvp:2018:cl:main:A4",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A5",
+      "marks": 4,
+      "paperPhysicalPages": [
+        5
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/4"
+        }
+      ],
+      "readingNote": "Benefits of feasibility study; content rather than what Evan said",
+      "sourceAskId": "lcvp:2018:cl:main:A5",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A6",
+      "marks": 4,
+      "paperPhysicalPages": [
+        6
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/5"
+        }
+      ],
+      "readingNote": "Evidence of Evan innovation",
+      "sourceAskId": "lcvp:2018:cl:main:A6",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A7",
+      "marks": 6,
+      "paperPhysicalPages": [
+        7
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/6"
+        }
+      ],
+      "readingNote": "What Evan learned from evaluation",
+      "sourceAskId": "lcvp:2018:cl:main:A7",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A8.1",
+      "marks": 2,
+      "paperPhysicalPages": [
+        8
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/7"
+        }
+      ],
+      "readingNote": "Recorded evidence of awareness of IT",
+      "sourceAskId": "lcvp:2018:cl:main:A8.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A8.2",
+      "marks": 4,
+      "paperPhysicalPages": [
+        8
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/8"
+        }
+      ],
+      "readingNote": "How business can keep benefiting from IT",
+      "sourceAskId": "lcvp:2018:cl:main:A8.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B1",
+      "marks": 6,
+      "paperPhysicalPages": [
+        10
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/9"
+        }
+      ],
+      "readingNote": "Printed choice: three of four definitions. CHOICE SPANS lc,iw,lb; preserve one choice card.",
+      "sourceAskId": "lcvp:2018:cl:main:B1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B2i.1",
+      "marks": 4,
+      "paperPhysicalPages": [
+        11
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/10"
+        }
+      ],
+      "readingNote": "Tommy choice of volunteer placement; preserve complete case",
+      "sourceAskId": "lcvp:2018:cl:main:B2i.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B2i.2",
+      "marks": 4,
+      "paperPhysicalPages": [
+        11
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/11"
+        }
+      ],
+      "readingNote": "Gains Tommy might get from volunteering",
+      "sourceAskId": "lcvp:2018:cl:main:B2i.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B2ii",
+      "marks": 4,
+      "paperPhysicalPages": [
+        11
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/12"
+        }
+      ],
+      "readingNote": "Recruitment process for a volunteer",
+      "sourceAskId": "lcvp:2018:cl:main:B2ii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B3i",
+      "marks": 6,
+      "paperPhysicalPages": [
+        12
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/13"
+        }
+      ],
+      "readingNote": "Compare voluntary and commercial bodies; six-point pool with minimum two each, no separate fixed allocations",
+      "sourceAskId": "lcvp:2018:cl:main:B3i",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B3ii",
+      "marks": 6,
+      "paperPhysicalPages": [
+        12
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/14"
+        }
+      ],
+      "readingNote": "Challenges for new voluntary body",
+      "sourceAskId": "lcvp:2018:cl:main:B3ii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1a",
+      "marks": 4,
+      "paperPhysicalPages": [
+        16
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/15"
+        }
+      ],
+      "readingNote": "Meaning of enterprise",
+      "sourceAskId": "lcvp:2018:cl:main:C1a",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1bi",
+      "marks": 2,
+      "paperPhysicalPages": [
+        16
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/16"
+        }
+      ],
+      "readingNote": "Two household enterprise examples",
+      "sourceAskId": "lcvp:2018:cl:main:C1bi",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1bii",
+      "marks": 2,
+      "paperPhysicalPages": [
+        16
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/17"
+        }
+      ],
+      "readingNote": "Two community enterprise examples",
+      "sourceAskId": "lcvp:2018:cl:main:C1bii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1c.1",
+      "marks": 2,
+      "paperPhysicalPages": [
+        17
+      ],
+      "schemePhysicalPages": [
+        9,
+        10
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/18"
+        }
+      ],
+      "readingNote": "Two support agencies",
+      "sourceAskId": "lcvp:2018:cl:main:C1c.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1c.2",
+      "marks": 6,
+      "paperPhysicalPages": [
+        17
+      ],
+      "schemePhysicalPages": [
+        9,
+        10
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/19"
+        }
+      ],
+      "readingNote": "Support from the same agencies",
+      "sourceAskId": "lcvp:2018:cl:main:C1c.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1d.1",
+      "marks": 3,
+      "paperPhysicalPages": [
+        18
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/20"
+        }
+      ],
+      "readingNote": "Importance of planning",
+      "sourceAskId": "lcvp:2018:cl:main:C1d.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1d.2",
+      "marks": 3,
+      "paperPhysicalPages": [
+        18
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/21"
+        }
+      ],
+      "readingNote": "Importance of managerial skills",
+      "sourceAskId": "lcvp:2018:cl:main:C1d.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1d.3",
+      "marks": 3,
+      "paperPhysicalPages": [
+        18
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/22"
+        }
+      ],
+      "readingNote": "Importance of product development",
+      "sourceAskId": "lcvp:2018:cl:main:C1d.3",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2a.1",
+      "marks": 1,
+      "paperPhysicalPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/23"
+        }
+      ],
+      "readingNote": "Name career of interest",
+      "sourceAskId": "lcvp:2018:cl:main:C2a.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2a.2",
+      "marks": 2,
+      "paperPhysicalPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/24"
+        }
+      ],
+      "readingNote": "Two skills or qualities for same career",
+      "sourceAskId": "lcvp:2018:cl:main:C2a.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2bi",
+      "marks": 2,
+      "paperPhysicalPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/25"
+        }
+      ],
+      "readingNote": "Two methods of finding a placement",
+      "sourceAskId": "lcvp:2018:cl:main:C2bi",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2bii",
+      "marks": 3,
+      "paperPhysicalPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/26"
+        }
+      ],
+      "readingNote": "Two advantages of one selected method; 2 then 1 marks",
+      "sourceAskId": "lcvp:2018:cl:main:C2bii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2c",
+      "marks": 9,
+      "paperPhysicalPages": [
+        20
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/27"
+        }
+      ],
+      "readingNote": "Reasons for clearly defined role",
+      "sourceAskId": "lcvp:2018:cl:main:C2c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2d.1",
+      "marks": 4,
+      "paperPhysicalPages": [
+        21
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/28"
+        }
+      ],
+      "readingNote": "How placement influenced career choice",
+      "sourceAskId": "lcvp:2018:cl:main:C2d.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2d.2",
+      "marks": 4,
+      "paperPhysicalPages": [
+        21
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/29"
+        }
+      ],
+      "readingNote": "Two career paths evaluated; permits two routes to same profession",
+      "sourceAskId": "lcvp:2018:cl:main:C2d.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C3a",
+      "marks": 2,
+      "paperPhysicalPages": [
+        22
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/30"
+        }
+      ],
+      "readingNote": "Local employment sources",
+      "sourceAskId": "lcvp:2018:cl:main:C3a",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C3b",
+      "marks": 8,
+      "paperPhysicalPages": [
+        22
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/31"
+        }
+      ],
+      "readingNote": "One SWOT analysis for Tidy Towns; keep all four headings within the whole report",
+      "sourceAskId": "lcvp:2018:cl:main:C3b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C3c",
+      "marks": 6,
+      "paperPhysicalPages": [
+        23
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/32"
+        }
+      ],
+      "readingNote": "Community preparations for Tidy Towns",
+      "sourceAskId": "lcvp:2018:cl:main:C3c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C3d",
+      "marks": 9,
+      "paperPhysicalPages": [
+        24
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/33"
+        }
+      ],
+      "readingNote": "Community benefits of participation",
+      "sourceAskId": "lcvp:2018:cl:main:C3d",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4ai",
+      "marks": 2,
+      "paperPhysicalPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/34"
+        }
+      ],
+      "readingNote": "Two trade unions",
+      "sourceAskId": "lcvp:2018:cl:main:C4ai",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4aii",
+      "marks": 3,
+      "paperPhysicalPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/35"
+        }
+      ],
+      "readingNote": "Definition of shop steward",
+      "sourceAskId": "lcvp:2018:cl:main:C4aii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4b",
+      "marks": 8,
+      "paperPhysicalPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/36"
+        }
+      ],
+      "readingNote": "Reasons to join trade union",
+      "sourceAskId": "lcvp:2018:cl:main:C4b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4c.1",
+      "marks": 3,
+      "paperPhysicalPages": [
+        26
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/37"
+        }
+      ],
+      "readingNote": "Good industrial relations benefits",
+      "sourceAskId": "lcvp:2018:cl:main:C4c.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4c.2",
+      "marks": 3,
+      "paperPhysicalPages": [
+        26
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/38"
+        }
+      ],
+      "readingNote": "Poor industrial relations effects",
+      "sourceAskId": "lcvp:2018:cl:main:C4c.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4d",
+      "marks": 6,
+      "paperPhysicalPages": [
+        27
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/39"
+        }
+      ],
+      "readingNote": "Employee health and safety obligations",
+      "sourceAskId": "lcvp:2018:cl:main:C4d",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C5a",
+      "marks": 4,
+      "paperPhysicalPages": [
+        28
+      ],
+      "schemePhysicalPages": [
+        17
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/40"
+        }
+      ],
+      "readingNote": "Committee chairperson role",
+      "sourceAskId": "lcvp:2018:cl:main:C5a",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C5b",
+      "marks": 6,
+      "paperPhysicalPages": [
+        28
+      ],
+      "schemePhysicalPages": [
+        17
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/41"
+        }
+      ],
+      "readingNote": "Chairperson skills explained; retain earlier root interpretation of slash-linked IT phrase. Earlier third-reader R4 case remains open.",
+      "sourceAskId": "lcvp:2018:cl:main:C5b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C5c",
+      "marks": 6,
+      "paperPhysicalPages": [
+        29
+      ],
+      "schemePhysicalPages": [
+        17
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/42"
+        }
+      ],
+      "readingNote": "Reasons committee may be less successful",
+      "sourceAskId": "lcvp:2018:cl:main:C5c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C5d",
+      "marks": 9,
+      "paperPhysicalPages": [
+        30
+      ],
+      "schemePhysicalPages": [
+        18
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/43"
+        }
+      ],
+      "readingNote": "Recommendations for students planning first LCVP activity",
+      "sourceAskId": "lcvp:2018:cl:main:C5d",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C6a",
+      "marks": 3,
+      "paperPhysicalPages": [
+        31
+      ],
+      "schemePhysicalPages": [
+        18
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/44"
+        }
+      ],
+      "readingNote": "Generate idea for own class enterprise",
+      "sourceAskId": "lcvp:2018:cl:main:C6a",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C6b",
+      "marks": 6,
+      "paperPhysicalPages": [
+        31
+      ],
+      "schemePhysicalPages": [
+        18
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/45"
+        }
+      ],
+      "readingNote": "Marketing mix; one definition scored 1+4+1, not separate asks",
+      "sourceAskId": "lcvp:2018:cl:main:C6b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C6c",
+      "marks": 8,
+      "paperPhysicalPages": [
+        32
+      ],
+      "schemePhysicalPages": [
+        18
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/46"
+        }
+      ],
+      "readingNote": "Draft marketing section of activity report",
+      "sourceAskId": "lcvp:2018:cl:main:C6c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C6d",
+      "marks": 8,
+      "paperPhysicalPages": [
+        33
+      ],
+      "schemePhysicalPages": [
+        19
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+          "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+          "pointer": "/rows/47"
+        }
+      ],
+      "readingNote": "Future employment benefits of participating in activity",
+      "sourceAskId": "lcvp:2018:cl:main:C6d",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2018,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    }
+  ],
+  "boundaryChanges": []
+}

@@ -513,13 +513,13 @@
     "refsHash": "08d5e39f5136dbc3"
   },
   "lcvp": {
-    "cards": 563,
+    "cards": 905,
     "contentHash": "ab71baa3ff028729",
-    "coveragePct": 78.1,
-    "covered": 570,
+    "coveragePct": 100.0,
+    "covered": 820,
     "excluded": 0,
-    "leaves": 730,
-    "open": 160,
+    "leaves": 820,
+    "open": 0,
     "orphans": 0,
     "papers": {
       "count": 25,
@@ -723,12 +723,12 @@
     "refsHash": "9fce2f7819b2c061"
   },
   "russian": {
-    "cards": 1485,
+    "cards": 1495,
     "contentHash": "f8a3b9398155649a",
     "coveragePct": 100.0,
-    "covered": 1489,
+    "covered": 1496,
     "excluded": 0,
-    "leaves": 1489,
+    "leaves": 1496,
     "open": 0,
     "orphans": 0,
     "papers": {

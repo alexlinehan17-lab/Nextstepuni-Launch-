@@ -19,14 +19,14 @@ const get = (suffix: string) => {
 };
 
 describe('LCVP 2019: complete original tasks and unresolved ICT allocation', () => {
-  it('reconciles the independent 45-leaf census and restores six omissions and the named-enterprise mark', () => {
+  it('preserves the original review and covers 49 independently counted source asks', () => {
     expect(review.manualOriginalLeaves).toBe(45);
     expect(review.manualSectionLeaves).toEqual({ A: 9, B: 6, C: 30 });
     expect(review.rawCensusClassification.rawLeaves).toBe(45);
     expect(review.candidateWrittenMarks).toBe(160);
-    expect(all).toHaveLength(45);
+    expect(all).toHaveLength(49);
     expect(all.reduce((sum, c) => sum + c.totalMarks, 0)).toBe(210);
-    expect(all.map(c => c.id).sort()).toEqual(review.tasks.map(c => c.id).sort());
+    expect(all.map(c => c.id).sort()).toEqual([...review.tasks.map(c => c.id), 'lcvp-2019-cl-b3i-2', 'lcvp-2019-cl-c1a-2', 'lcvp-2019-cl-c4a-2', 'lcvp-2019-cl-c5d-2'].sort());
     const expected = authored.filter(c => c.year === 2019);
     expect(all.map(c => c.id).sort()).toEqual(expected.map(c => c.id).sort());
     for (const source of expected) {
@@ -42,8 +42,9 @@ describe('LCVP 2019: complete original tasks and unresolved ICT allocation', () 
       expect(emitted.additionalSourceMaterials, source.id).toEqual(source.additionalSourceMaterials);
       expect(emitted.videoMaterial, source.id).toEqual(source.videoMaterial);
     }
-    expect(['b3ii', 'c3ai', 'c3aii', 'c4a', 'c5ai', 'c5d'].map(s => get(s).totalMarks)).toEqual([9, 1, 3, 3, 2, 6]);
-    expect(get('b3i').rows.map(r => r.marks)).toEqual([1, 2]);
+    expect(['b3ii', 'c3ai', 'c3aii', 'c4a', 'c5ai', 'c5d'].map(s => get(s).totalMarks)).toEqual([9, 1, 3, 1, 2, 3]);
+    expect(['b3i', 'b3i-2'].map(s => get(s).totalMarks)).toEqual([1, 2]);
+    expect(get('b3i-2').rows[0]).toMatchObject({ verbatim: 'The scheme prints no answer for this part.', marks: 2, unprinted: true });
     for (const c of all) {
       if (c.kind !== 'question') throw new Error(c.id);
       expect(tariffReconciles(c), c.id).toBe(true);
@@ -104,15 +105,19 @@ describe('LCVP 2019: complete original tasks and unresolved ICT allocation', () 
     expect(get('c3b').stem).toContain(get('c3ai').questionText);
     expect(get('c3b').rows[1].group?.options).toHaveLength(8);
     expect(get('c3dii').stem).toContain(get('c3di').questionText);
-    expect(get('c4a').rows.map(r => r.marks)).toEqual([1, 2]);
+    expect(['c4a', 'c4a-2'].map(s => get(s).totalMarks)).toEqual([1, 2]);
+    for (const suffix of ['c4a', 'c4a-2']) expect(get(suffix).rows[0]).toMatchObject({ verbatim: 'The scheme prints no answer for this part.', unprinted: true });
     expect(get('c5d').rows).toHaveLength(3);
-    for (const row of get('c5d').rows) expect(row.parts?.map(p => p.marks)).toEqual([1, 1]);
+    expect(['c5d', 'c5d-2'].map(s => get(s).totalMarks)).toEqual([3, 3]);
+    for (const row of get('c5d').rows) expect(row.permittedMarks).toEqual([0, 1]);
+    expect(get('c5d-2').rows[0].parts?.map(p => p.permittedMarks)).toEqual([[0, 1], [0, 1], [0, 1]]);
+    expect(get('c5d-2').rows[0]).toMatchObject({ verbatim: 'The scheme prints no answer for this part.', unprinted: true });
     expect(get('c5d').rows[0].contextNote).toContain('Finding a suitable location');
     expect(get('c5d').rows[0].contextNote).toContain('no completed solution examples');
   });
 
   it('retains source-specific binary steps and complete two-column and cross-page pools', () => {
-    expect(get('c1a').rows[1].group?.options).toEqual(['Personal details', 'Skills/qualities', 'Education/qualifications', 'Work experience', 'Hobbies/interests', 'Achievements', 'Referees']);
+    expect(get('c1a-2').rows[0].group?.options).toEqual(['Personal details', 'Skills/qualities', 'Education/qualifications', 'Work experience', 'Hobbies/interests', 'Achievements', 'Referees']);
     expect(get('c1c').rows[0].contextNote).toContain('summary of the Protection of Young Person’s');
     expect(get('c1c').rows[0].contextNote).toContain('Etc.');
     expect(get('c4b').rows[0].group?.claimMax).toBe(4);

@@ -18,19 +18,19 @@ const get = (suffix: string) => {
   return card;
 };
 
-describe('LCVP 2018: full source tasks, preserved identities and marketing allocation hold', () => {
-  it('reconciles 43 printed leaves to 40 tasks while preserving every existing identity and full emitted content', () => {
+describe('LCVP 2018: source asks, preserved identities and approved marketing guidance', () => {
+  it('preserves the original review and covers 48 independently counted source asks', () => {
     expect(review.manualOriginalLeaves).toBe(43);
     expect(review.manualSectionLeaves).toEqual({ A: 8, B: 8, C: 27 });
     expect(review.manualPricedTasks).toBe(40);
     expect(review.manualSectionTasks).toEqual({ A: 8, B: 5, C: 27 });
     expect(review.rawCensusClassification.rawLeaves).toBe(43);
     expect(review.candidateWrittenMarks).toBe(160);
-    expect(all).toHaveLength(40);
+    expect(all).toHaveLength(48);
     expect(all.reduce((sum, c) => sum + c.totalMarks, 0)).toBe(210);
     expect(review.legacyAudit.originalIds).toHaveLength(32);
     for (const id of review.legacyAudit.originalIds) expect(all.some(c => c.id === id), id).toBe(true);
-    expect(['b3i', 'c1c', 'c2a', 'c2bii', 'c2d', 'c4aii', 'c6b', 'c6d'].map(s => get(s).totalMarks)).toEqual([6, 8, 3, 3, 8, 3, 6, 8]);
+    expect(['b3i', 'c1c', 'c2a', 'c2bii', 'c2d', 'c4aii', 'c6b', 'c6d'].map(s => get(s).totalMarks)).toEqual([6, 2, 1, 3, 4, 3, 6, 8]);
     const expected = authored.filter(c => c.year === 2018);
     expect(all.map(c => c.id).sort()).toEqual(expected.map(c => c.id).sort());
     for (const source of expected) {
@@ -62,11 +62,11 @@ describe('LCVP 2018: full source tasks, preserved identities and marketing alloc
     expect(get('a2').rows[0].group?.options).toEqual(['Price', 'Promotion', 'Place']);
     expect(get('a4').rows[0].group).toMatchObject({ claimMax: 2, perOption: 2 });
     expect(get('a4').rows[0].group?.options).toHaveLength(3);
-    expect(get('a8').rows.map(r => r.marks)).toEqual([2, 4]);
+    expect(['a8', 'a8-2'].map(s => get(s).totalMarks)).toEqual([2, 4]);
     expect(get('a8').rows[0].group?.options).toHaveLength(2);
-    expect(get('a8').rows[1].parts?.map(p => p.permittedMarks)).toEqual([[0, 1, 2], [0, 1, 2]]);
-    expect(get('a8').rows[1].contextNote).toContain('creating hyperlinks');
-    expect(get('a8').questionText).toContain('How can he ensure that IT development continues to be beneficial?');
+    expect(get('a8-2').rows[0].parts?.map(p => p.permittedMarks)).toEqual([[0, 1, 2], [0, 1, 2]]);
+    expect(get('a8-2').rows[0].contextNote).toContain('creating hyperlinks');
+    expect(get('a8-2').questionText).toBe('How can he ensure that IT development continues to be beneficial?');
   });
 
   it('retains the whole volunteering case, choice definitions and flexible compare/contrast minima', () => {
@@ -78,8 +78,8 @@ describe('LCVP 2018: full source tasks, preserved identities and marketing alloc
     expect(get('b1').rows[0].group).toMatchObject({ claimMax: 3, perOption: 2 });
     expect(get('b1').rows[0].group?.options).toHaveLength(4);
     expect(get('b1').questionText).toContain('Corporate Social Responsibility');
-    expect(get('b2i').rows.map(r => r.marks)).toEqual([4, 4]);
-    expect(get('b2i').rows.map(r => r.group?.options.length)).toEqual([6, 6]);
+    expect(['b2i', 'b2i-2'].map(s => get(s).totalMarks)).toEqual([4, 4]);
+    expect(['b2i', 'b2i-2'].map(s => get(s).rows[0].group?.options.length)).toEqual([6, 6]);
     expect(get('b2ii').rows[0].group?.options).toHaveLength(9);
     expect(get('b3i').rows.map(r => r.marks)).toEqual([2, 2, 2]);
     for (const row of get('b3i').rows) {
@@ -105,22 +105,27 @@ describe('LCVP 2018: full source tasks, preserved identities and marketing alloc
     expect(get('c1bi').rows[0].group?.options).toHaveLength(6);
     expect(get('c1bii').rows[0].group?.options).toHaveLength(5);
     expect(get('c1c').rows).toHaveLength(2);
-    for (const row of get('c1c').rows) expect(row.parts?.map(p => p.marks)).toEqual([1, 3]);
+    expect(get('c1c').rows.map(r => r.marks)).toEqual([1, 1]);
+    expect(get('c1c-2').rows.filter(r => !r.unprinted).map(r => r.marks)).toEqual([3, 3]);
+    expect(get('c1c-2').rows.at(-1)).toMatchObject({ verbatim: 'The scheme prints no answer for this part.', marks: 0, unprinted: true });
     for (const name of ['Local Enterprise Office/LEO/CEB', 'Enterprise Ireland', 'Local Area Partnerships', 'ETB’s/SOLAS/FAS', 'Leader Plus', 'Teagasc', 'Udaras Na Gaeltacha', 'Failte Ireland', 'IDA Ireland', 'Intertrade Ireland', 'Bord Bia', 'Glas']) expect(get('c1c').rows[0].contextNote).toContain(name);
-    expect(get('c1d').rows.map(r => r.marks)).toEqual([3, 3, 3]);
-    expect(get('c1d').rows.map(r => r.group?.options.length)).toEqual([8, 8, 4]);
+    expect(['c1d', 'c1d-2', 'c1d-3'].map(s => get(s).totalMarks)).toEqual([3, 3, 3]);
+    expect(['c1d', 'c1d-2', 'c1d-3'].map(s => get(s).rows[0].group?.options.length)).toEqual([8, 8, 4]);
   });
 
   it('keeps the unequal advantages tariff, same-profession routes and complete contextual SWOT requirements', () => {
-    expect(get('c2a').rows.map(r => r.marks)).toEqual([1, 2]);
+    expect(['c2a', 'c2a-2'].map(s => get(s).totalMarks)).toEqual([1, 2]);
+    for (const suffix of ['c2a', 'c2a-2']) expect(get(suffix).rows[0]).toMatchObject({ verbatim: 'The scheme prints no answer for this part.', unprinted: true });
     expect(get('c2bii').rows[0].group?.perOptionSteps).toEqual([2, 1]);
     expect(get('c2bii').rows[0].group?.options).toHaveLength(5);
     expect(get('c2bii').rows[0].contextNote).toContain('ONE of the methods');
     expect(get('c2bii').stem).toContain(get('c2bi').questionText);
-    expect(get('c2d').rows.map(r => r.marks)).toEqual([4, 4]);
-    expect(get('c2d').rows[1].verbatim).toContain('2 routes to same profession');
-    expect(get('c3b').rows.map(r => r.marks)).toEqual([2, 2, 2, 2]);
-    for (const row of get('c3b').rows) expect(row.parts?.map(p => p.permittedMarks)).toEqual([[0, 1], [0, 1]]);
+    expect(['c2d', 'c2d-2'].map(s => get(s).totalMarks)).toEqual([4, 4]);
+    expect(get('c2d-2').rows[0].contextNote).toContain('2 routes to same profession');
+    expect(get('c2d-2').rows[0]).toMatchObject({ verbatim: 'The scheme prints no answer for this part.', marks: 4, unprinted: true });
+    expect(get('c3b').rows.filter(r => !r.unprinted).map(r => r.marks)).toEqual([2, 2, 2, 2]);
+    expect(get('c3b').rows.at(-1)).toMatchObject({ verbatim: 'The scheme prints no answer for this part.', marks: 0, unprinted: true });
+    for (const row of get('c3b').rows.filter(r => !r.unprinted)) expect(row.parts?.map(p => p.permittedMarks)).toEqual([[0, 1], [0, 1]]);
     for (const note of ['1 specific point to tidy towns', 'No marks for headings', 'No repetition of points']) expect(get('c3b').rows[0].contextNote).toContain(note);
     expect(get('c3b').stem).toContain('Tidy Towns');
   });
@@ -129,8 +134,8 @@ describe('LCVP 2018: full source tasks, preserved identities and marketing alloc
     expect(get('c4ai').rows[0].group?.options).toHaveLength(8);
     expect(get('c4ai').rows[0].group?.options[7]).toBe('FORÁS');
     expect(get('c4aii').rows.map(r => r.marks)).toEqual([3]);
-    expect(get('c4c').rows.map(r => r.marks)).toEqual([3, 3]);
-    expect(get('c4c').rows.map(r => r.group?.options.length)).toEqual([6, 7]);
+    expect(['c4c', 'c4c-2'].map(s => get(s).totalMarks)).toEqual([3, 3]);
+    expect(['c4c', 'c4c-2'].map(s => get(s).rows[0].group?.options.length)).toEqual([6, 7]);
     expect(get('c5a').rows[0].group).toMatchObject({ claimMax: 2, perOption: 2 });
     expect(get('c5a').stem).toBe('You are part of your LCVP class committee to plan upcoming activities.');
     expect(get('c6b').rows.map(r => r.verbatim)).toEqual(['A combination of', 'Product', 'Price', 'Place', 'Promotion', 'to achieve goals, sell a product/service']);
@@ -138,18 +143,20 @@ describe('LCVP 2018: full source tasks, preserved identities and marketing alloc
     expect(get('c6d').rows[0].parts).toHaveLength(4);
   });
 
-  it('holds the whole marketing report with every heading and no invented choose-four scoring', () => {
+  it('retains the approved eight-mark whole-response guidance without inventing a heading allocation', () => {
     expect(all.filter(c => c.kind === 'question' && c.tariffModel.kind === 'questionTotal').map(c => c.id)).toEqual(['lcvp-2018-cl-c6c']);
     const card = get('c6c');
     expect(card.totalMarks).toBe(8);
-    expect(card.rows.map(r => r.verbatim)).toEqual(['Market research/target market', 'Product/Packaging/USP/design', 'Price', 'Place', 'Promotion']);
+    expect(card.rows.filter(r => !r.unprinted).map(r => r.verbatim)).toEqual(['Market research/target market', 'Product/Packaging/USP/design', 'Price', 'Place', 'Promotion']);
     for (const row of card.rows) {
       expect(row.marks).toBeNull();
       expect(row.parts).toBeUndefined();
       expect(row.group).toBeUndefined();
     }
-    for (const text of ['2 points under each heading', 'No marks for headings', '4@2(1+1)', 'confidence review only']) expect(card.rows[0].contextNote).toContain(text);
+    for (const text of ['2 points under each heading', 'No marks for headings', '4@2(1+1)', 'Assess the complete response against the printed total of 8 marks']) expect(card.rows[0].contextNote).toContain(text);
     expect(card.sourceMaterial?.pages).toEqual([32]);
+    expect(card.rows.at(-1)).toMatchObject({ verbatim: 'The scheme prints no answer for this part.', marks: null, unprinted: true });
+    // This verifies source guidance only. Shared confidence-only scoring is still unresolved.
   });
 
   it('retains all original Atlas identities and restores four missing runtime joins without narrowing canonical topics', () => {

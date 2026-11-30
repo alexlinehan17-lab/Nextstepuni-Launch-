@@ -1,0 +1,4 @@
+Russian: built 199 cards, dropped 0
+LEDGER russian: 1491/1491 paper asks covered (100.0%), 0 excluded, 0 OPEN | 1490 cards, 0 orphan(s), 0 unparsed, 894 census flag(s)
+  higher: 709 cards -> components/MarkBank/cards/russian/higher.ts
+  ordinary: 781 cards -> components/MarkBank/cards/russian/ordinary.ts

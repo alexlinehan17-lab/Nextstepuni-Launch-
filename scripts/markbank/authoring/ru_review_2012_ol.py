@@ -169,6 +169,7 @@ def build():
  docs=opened_sources();cards=reading(docs,RuPaper(2012,'ol'))+language_and_matching(docs)+writing(docs)+listening(docs)
  assert len(cards)==42 and sum(c['totalMarks'] for c in cards)==320
  old={c['id'] for c in json.loads((ROOT/'scripts/markbank/authored/russian.json').read_text())};assert not any(c['id'] in old for c in cards)
- return cards
+ from ru_no_answer import annotate_no_answers
+ return annotate_no_answers(cards)
 
 if __name__=='__main__':save_reviewed(build())

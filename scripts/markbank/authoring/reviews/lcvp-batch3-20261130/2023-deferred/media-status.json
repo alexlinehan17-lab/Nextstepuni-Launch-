@@ -1,0 +1,47 @@
+{
+  "recordingDownloaded": false,
+  "playbackVerified": false,
+  "unpublishedClaim": false,
+  "status": "Recording identity from saved SEC inventory; hosting and playback remain open.",
+  "inventoryRecord": {
+    "year": 2023,
+    "sitting": "deferred",
+    "fileid": "LC462CLP031EV.mov",
+    "requestUrl": "https://www.examinations.ie/exammaterialarchive/index.php?fp=91.108.93.98.99.112.95.41.94.95.96.95.108.108.95.94.95.114.91.103.109.41.44.42.44.45.41.70.61.46.48.44.61.70.74.42.45.43.63.80.40.103.105.112.104",
+    "checkedAt": "2026-11-10T11:33:48.655733+00:00",
+    "officialDownloadUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+    "status": 206,
+    "headers": {
+      "date": "Tue, 10 Nov 2026 11:33:50 GMT",
+      "content-type": "video/quicktime",
+      "content-length": "4096",
+      "connection": "close",
+      "server": "cloudflare",
+      "last-modified": "Mon, 13 Mar 2023 23:50:48 GMT",
+      "etag": "\"1bdaa7f7-5f6d0c7b96600\"",
+      "referrer-policy": "no-referrer",
+      "strict-transport-security": "max-age=31536000; includeSubDomains;",
+      "x-xss-protection": "1; mode=block",
+      "x-content-type-options": "nosniff",
+      "content-range": "bytes 0-4095/467314679",
+      "cf-cache-status": "REVALIDATED",
+      "cf-ray": "a584bea1587e79ea-DUB"
+    },
+    "sampleBytes": 4096,
+    "sampleSha256": "6529a8a007bdc514e666edd57e954b351dda60380be94e099b2bc017869df8a3",
+    "prefixHex": "000000146674797071742020000000007174202000000008776964651bd8ef346d646174000000000000000000000000",
+    "sampleOnly": true,
+    "fullFileHash": null,
+    "verificationScope": "Listing, response headers and first 4096 bytes only; no whole-file hash or playback claim"
+  },
+  "attachedCardIds": [
+    "lcvp-2023-cl-deferred-a1",
+    "lcvp-2023-cl-deferred-a2",
+    "lcvp-2023-cl-deferred-a3",
+    "lcvp-2023-cl-deferred-a4",
+    "lcvp-2023-cl-deferred-a5",
+    "lcvp-2023-cl-deferred-a6",
+    "lcvp-2023-cl-deferred-a7",
+    "lcvp-2023-cl-deferred-a8"
+  ]
+}

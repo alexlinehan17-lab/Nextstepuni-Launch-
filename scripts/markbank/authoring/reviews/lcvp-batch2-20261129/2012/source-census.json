@@ -1,0 +1,1394 @@
+{
+  "status": "Review-only source census; no live-card or filing completion claim",
+  "sitting": "2012-main",
+  "sources": [
+    {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    {
+      "role": "case-supplement",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP016EV.pdf",
+      "sha256": "9ee1fa88948caf8b453fbde59d0ec4ea9e75eb2e7f1491c9ad83fdee978e8e74",
+      "pageCountFromReadingRecord": 2
+    },
+    {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    }
+  ],
+  "provenance": [
+    "Original first-reading paper groups, expanded only by the later dated paper-reading boundary record; draft card arrays are not read."
+  ],
+  "count": 47,
+  "offeredMarks": 210,
+  "rows": [
+    {
+      "readingRef": "A1",
+      "marks": 1,
+      "paperPhysicalPages": [
+        3
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/0"
+        }
+      ],
+      "readingNote": "Company name; one printed answer.",
+      "sourceAskId": "lcvp:2012:cl:main:A1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A2",
+      "marks": 2,
+      "paperPhysicalPages": [
+        3
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/1"
+        }
+      ],
+      "readingNote": "Retain the full two printed qualification sentences with2 @1m. Do not turn studied engineering into an invented third separately marked qualification.",
+      "sourceAskId": "lcvp:2012:cl:main:A2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A3",
+      "marks": 3,
+      "paperPhysicalPages": [
+        3
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/2"
+        }
+      ],
+      "readingNote": "3 @ 1m; five project-manager role options.",
+      "sourceAskId": "lcvp:2012:cl:main:A3",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A4",
+      "marks": 4,
+      "paperPhysicalPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/3"
+        }
+      ],
+      "readingNote": "4 @ 1m; six reasons for the meeting.",
+      "sourceAskId": "lcvp:2012:cl:main:A4",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A5",
+      "marks": 4,
+      "paperPhysicalPages": [
+        4,
+        5
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/4"
+        }
+      ],
+      "readingNote": "4 @ 1m; five employee-benefit options.",
+      "sourceAskId": "lcvp:2012:cl:main:A5",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A6",
+      "marks": 4,
+      "paperPhysicalPages": [
+        5
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/5"
+        }
+      ],
+      "readingNote": "2 @ 2m (1 + 1); four management/planning responses.",
+      "sourceAskId": "lcvp:2012:cl:main:A6",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A7",
+      "marks": 6,
+      "paperPhysicalPages": [
+        6
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/6"
+        }
+      ],
+      "readingNote": "3 @ 2m (1 + 1); communication rationale.",
+      "sourceAskId": "lcvp:2012:cl:main:A7",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A8",
+      "marks": 6,
+      "paperPhysicalPages": [
+        7
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/7"
+        }
+      ],
+      "readingNote": "3 @ 2m (1 + 1); retain printed acceptance of a No answer.",
+      "sourceAskId": "lcvp:2012:cl:main:A8",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B1",
+      "marks": 6,
+      "paperPhysicalPages": [
+        9
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/8"
+        }
+      ],
+      "readingNote": "3 @ 2m, one for stating and one for description; preserve Glencar case.",
+      "sourceAskId": "lcvp:2012:cl:main:B1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B2(i)",
+      "marks": 4,
+      "paperPhysicalPages": [
+        10
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/9"
+        }
+      ],
+      "readingNote": "2 @ 2m (1 + 1); local community and business participation in committee.",
+      "sourceAskId": "lcvp:2012:cl:main:B2i",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B2(ii)",
+      "marks": 4,
+      "paperPhysicalPages": [
+        10
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/10"
+        }
+      ],
+      "readingNote": "2 @ 2m (1 + 1); market research purpose.",
+      "sourceAskId": "lcvp:2012:cl:main:B2ii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B2iii.1",
+      "marks": 2,
+      "paperPhysicalPages": [
+        10
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/11"
+        },
+        {
+          "copy": "inputs/02cc27b713521098-2012-main-reading.json",
+          "sha256": "02cc27b7135210983b90daab79a0b29aade182b94c20fdea849ffbca7a099bbc",
+          "pointer": "/separateMarkedAsks/0"
+        }
+      ],
+      "readingNote": "Selecting one community need is marked separately from its implications.",
+      "sourceAskId": "lcvp:2012:cl:main:B2iii.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B2iii.2",
+      "marks": 2,
+      "paperPhysicalPages": [
+        10
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/11"
+        },
+        {
+          "copy": "inputs/02cc27b713521098-2012-main-reading.json",
+          "sha256": "02cc27b7135210983b90daab79a0b29aade182b94c20fdea849ffbca7a099bbc",
+          "pointer": "/separateMarkedAsks/0"
+        }
+      ],
+      "readingNote": "Selecting one community need is marked separately from its implications.",
+      "sourceAskId": "lcvp:2012:cl:main:B2iii.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B3(i)",
+      "marks": 3,
+      "paperPhysicalPages": [
+        11
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/12"
+        }
+      ],
+      "readingNote": "3 @ 1m; benefits of FAS Community Employment Scheme.",
+      "sourceAskId": "lcvp:2012:cl:main:B3i",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B3(ii)",
+      "marks": 9,
+      "paperPhysicalPages": [
+        11,
+        12
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/13"
+        }
+      ],
+      "readingNote": "One finance-plan output; 3 @ 3m (1 + 1 + 1). Require two set-up points plus one running point OR reverse; no repeated points. Preserve all seven options and this restriction.",
+      "sourceAskId": "lcvp:2012:cl:main:B3ii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1(a)",
+      "marks": 4,
+      "paperPhysicalPages": [
+        14
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/14"
+        }
+      ],
+      "readingNote": "Any four job-advertising methods at 1m; preserve advertisement and other wording.",
+      "sourceAskId": "lcvp:2012:cl:main:C1a",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1(b)(i)",
+      "marks": 2,
+      "paperPhysicalPages": [
+        14
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/15"
+        }
+      ],
+      "readingNote": "2 @ 1m; interpersonal/team skills for advertised employee.",
+      "sourceAskId": "lcvp:2012:cl:main:C1bi",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1(b)(ii)",
+      "marks": 2,
+      "paperPhysicalPages": [
+        14
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/16"
+        }
+      ],
+      "readingNote": "2 @ 1m; references/referees in job selection.",
+      "sourceAskId": "lcvp:2012:cl:main:C1bii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1(c)",
+      "marks": 9,
+      "paperPhysicalPages": [
+        15
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/17"
+        }
+      ],
+      "readingNote": "One letter, 9 marks. The image prints one mark beside sender address/addressee grouping and one beside the opening/closing grouping, plus date, reason, statement, enclosed CV, spelling, grammar and layout. No complete letter answer is printed; preserve the criteria and fixed R4 line.",
+      "sourceAskId": "lcvp:2012:cl:main:C1c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1(d)",
+      "marks": 8,
+      "paperPhysicalPages": [
+        16
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/18"
+        }
+      ],
+      "readingNote": "4 @ 2m (1 + 1); interview behaviour.",
+      "sourceAskId": "lcvp:2012:cl:main:C1d",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2(a)",
+      "marks": 4,
+      "paperPhysicalPages": [
+        17
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/19"
+        }
+      ],
+      "readingNote": "2 @ 2m (1 + 1); reasons for volunteering.",
+      "sourceAskId": "lcvp:2012:cl:main:C2a",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2(b)",
+      "marks": 6,
+      "paperPhysicalPages": [
+        17
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/20"
+        }
+      ],
+      "readingNote": "3 @ 2m (1 + 1); volunteer responsibilities, valid expansion required.",
+      "sourceAskId": "lcvp:2012:cl:main:C2b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2(c)",
+      "marks": 6,
+      "paperPhysicalPages": [
+        18
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/21"
+        }
+      ],
+      "readingNote": "3 @ 2m (1 + 1); organisation preparations for volunteers.",
+      "sourceAskId": "lcvp:2012:cl:main:C2c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2(d)",
+      "marks": 9,
+      "paperPhysicalPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/22"
+        }
+      ],
+      "readingNote": "3 @ 3m (1 + 2); evaluating volunteers in community organisation.",
+      "sourceAskId": "lcvp:2012:cl:main:C2d",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C3(a)",
+      "marks": 1,
+      "paperPhysicalPages": [
+        20
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/23"
+        }
+      ],
+      "readingNote": "Any relevant activity is the entire criterion; no named answer printed. R4 notice required.",
+      "sourceAskId": "lcvp:2012:cl:main:C3a",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C3(b)",
+      "marks": 6,
+      "paperPhysicalPages": [
+        20
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/24"
+        }
+      ],
+      "readingNote": "3 @ 2m (1 + 1); teamwork benefits linked to named activity.",
+      "sourceAskId": "lcvp:2012:cl:main:C3b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C3(c)",
+      "marks": 8,
+      "paperPhysicalPages": [
+        21
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/25"
+        }
+      ],
+      "readingNote": "4 @ 2m (0, 2); successful-team characteristics. No one-mark award.",
+      "sourceAskId": "lcvp:2012:cl:main:C3c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C3(d)(i)",
+      "marks": 6,
+      "paperPhysicalPages": [
+        22
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/26"
+        }
+      ],
+      "readingNote": "State and explain 2 @ 3m (2 + 1); retain five paired challenge/response models.",
+      "sourceAskId": "lcvp:2012:cl:main:C3di",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C3(d)(ii)",
+      "marks": 4,
+      "paperPhysicalPages": [
+        22
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/27"
+        }
+      ],
+      "readingNote": "Overcoming 2 @ 2m (0, 2); maintain selected challenge context. No separate cross-part deduction is printed.",
+      "sourceAskId": "lcvp:2012:cl:main:C3dii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4(a)",
+      "marks": 4,
+      "paperPhysicalPages": [
+        23
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/28"
+        }
+      ],
+      "readingNote": "2 @ 2m (1 + 1); planning an enterprise activity.",
+      "sourceAskId": "lcvp:2012:cl:main:C4a",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4b.1",
+      "marks": 2,
+      "paperPhysicalPages": [
+        23
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/29"
+        },
+        {
+          "copy": "inputs/02cc27b713521098-2012-main-reading.json",
+          "sha256": "02cc27b7135210983b90daab79a0b29aade182b94c20fdea849ffbca7a099bbc",
+          "pointer": "/separateMarkedAsks/1"
+        }
+      ],
+      "readingNote": "Two separate instructions: state methods, then analyse their usefulness; the scheme gives 2 @ 3m (1+2).",
+      "sourceAskId": "lcvp:2012:cl:main:C4b.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4b.2",
+      "marks": 4,
+      "paperPhysicalPages": [
+        23
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/29"
+        },
+        {
+          "copy": "inputs/02cc27b713521098-2012-main-reading.json",
+          "sha256": "02cc27b7135210983b90daab79a0b29aade182b94c20fdea849ffbca7a099bbc",
+          "pointer": "/separateMarkedAsks/1"
+        }
+      ],
+      "readingNote": "Two separate instructions: state methods, then analyse their usefulness; the scheme gives 2 @ 3m (1+2).",
+      "sourceAskId": "lcvp:2012:cl:main:C4b.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4c.1",
+      "marks": 2,
+      "paperPhysicalPages": [
+        24
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/30"
+        },
+        {
+          "copy": "inputs/02cc27b713521098-2012-main-reading.json",
+          "sha256": "02cc27b7135210983b90daab79a0b29aade182b94c20fdea849ffbca7a099bbc",
+          "pointer": "/separateMarkedAsks/2"
+        }
+      ],
+      "readingNote": "Name two subjects, then give a reason for each; scheme names the one- and two-mark components.",
+      "sourceAskId": "lcvp:2012:cl:main:C4c.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4c.2",
+      "marks": 4,
+      "paperPhysicalPages": [
+        24
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/30"
+        },
+        {
+          "copy": "inputs/02cc27b713521098-2012-main-reading.json",
+          "sha256": "02cc27b7135210983b90daab79a0b29aade182b94c20fdea849ffbca7a099bbc",
+          "pointer": "/separateMarkedAsks/2"
+        }
+      ],
+      "readingNote": "Name two subjects, then give a reason for each; scheme names the one- and two-mark components.",
+      "sourceAskId": "lcvp:2012:cl:main:C4c.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4(d)(i)",
+      "marks": 3,
+      "paperPhysicalPages": [
+        24,
+        25
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/31"
+        }
+      ],
+      "readingNote": "Three separately requested evaluation areas, one mark each, from the printed 3 @ 3m / 1 + 2m award. Keep all six numbered scheme entries.",
+      "sourceAskId": "lcvp:2012:cl:main:C4di",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4(d)(ii)",
+      "marks": 6,
+      "paperPhysicalPages": [
+        24,
+        25
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/32"
+        }
+      ],
+      "readingNote": "The six numbered scheme entries primarily identify evaluation areas. The first explicitly adds This shows that they were realistic. Do not invent why-statements for the other areas. Preserve the full printed material, 3 @ 3m / 1 + 2m / (0, 2), selected-area context, and the fixed no-answer line for the missing explanation content.",
+      "sourceAskId": "lcvp:2012:cl:main:C4dii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C5a.1",
+      "marks": 1,
+      "paperPhysicalPages": [
+        26
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/33"
+        },
+        {
+          "copy": "inputs/02cc27b713521098-2012-main-reading.json",
+          "sha256": "02cc27b7135210983b90daab79a0b29aade182b94c20fdea849ffbca7a099bbc",
+          "pointer": "/separateMarkedAsks/3"
+        }
+      ],
+      "readingNote": "Name of enterprise and product/service have separate marks.",
+      "sourceAskId": "lcvp:2012:cl:main:C5a.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C5a.2",
+      "marks": 2,
+      "paperPhysicalPages": [
+        26
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/33"
+        },
+        {
+          "copy": "inputs/02cc27b713521098-2012-main-reading.json",
+          "sha256": "02cc27b7135210983b90daab79a0b29aade182b94c20fdea849ffbca7a099bbc",
+          "pointer": "/separateMarkedAsks/3"
+        }
+      ],
+      "readingNote": "Name of enterprise and product/service have separate marks.",
+      "sourceAskId": "lcvp:2012:cl:main:C5a.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C5b.1",
+      "marks": 2,
+      "paperPhysicalPages": [
+        26
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/34"
+        },
+        {
+          "copy": "inputs/02cc27b713521098-2012-main-reading.json",
+          "sha256": "02cc27b7135210983b90daab79a0b29aade182b94c20fdea849ffbca7a099bbc",
+          "pointer": "/separateMarkedAsks/4"
+        }
+      ],
+      "readingNote": "Name two agencies, then outline support; scheme gives 1m and 2 @ 1m per agency.",
+      "sourceAskId": "lcvp:2012:cl:main:C5b.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C5b.2",
+      "marks": 4,
+      "paperPhysicalPages": [
+        26
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/34"
+        },
+        {
+          "copy": "inputs/02cc27b713521098-2012-main-reading.json",
+          "sha256": "02cc27b7135210983b90daab79a0b29aade182b94c20fdea849ffbca7a099bbc",
+          "pointer": "/separateMarkedAsks/4"
+        }
+      ],
+      "readingNote": "Name two agencies, then outline support; scheme gives 1m and 2 @ 1m per agency.",
+      "sourceAskId": "lcvp:2012:cl:main:C5b.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C5(c)",
+      "marks": 7,
+      "paperPhysicalPages": [
+        27
+      ],
+      "schemePhysicalPages": [
+        17
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/35"
+        }
+      ],
+      "readingNote": "One agenda output: heading 1, layout 1, five items @1, with Election of committee compulsory. Preserve whole model and compulsory condition.",
+      "sourceAskId": "lcvp:2012:cl:main:C5c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C5(d)(i)",
+      "marks": 5,
+      "paperPhysicalPages": [
+        28
+      ],
+      "schemePhysicalPages": [
+        17
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/36"
+        }
+      ],
+      "readingNote": "5 @ 1m; practical arrangements for visit-in.",
+      "sourceAskId": "lcvp:2012:cl:main:C5di",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C5(d)(ii)",
+      "marks": 4,
+      "paperPhysicalPages": [
+        28
+      ],
+      "schemePhysicalPages": [
+        17
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/37"
+        }
+      ],
+      "readingNote": "2 @ 2m (0, 2); successful-business factors.",
+      "sourceAskId": "lcvp:2012:cl:main:C5dii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C6(a)",
+      "marks": 3,
+      "paperPhysicalPages": [
+        29
+      ],
+      "schemePhysicalPages": [
+        18
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/38"
+        }
+      ],
+      "readingNote": "One diversity explanation: mix of people 1m plus two examples at1. These are components of one requested explanation, not separate printed asks.",
+      "sourceAskId": "lcvp:2012:cl:main:C6a",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C6(b)",
+      "marks": 6,
+      "paperPhysicalPages": [
+        29
+      ],
+      "schemePhysicalPages": [
+        18
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/39"
+        }
+      ],
+      "readingNote": "2 @ 3m (2 + 1); diversity benefits.",
+      "sourceAskId": "lcvp:2012:cl:main:C6b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C6(c)",
+      "marks": 8,
+      "paperPhysicalPages": [
+        30
+      ],
+      "schemePhysicalPages": [
+        18
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/40"
+        }
+      ],
+      "readingNote": "4 @ 2m (0, 2); employment obligations as printed in this 2012 scheme. Historical source content, not current legal advice.",
+      "sourceAskId": "lcvp:2012:cl:main:C6c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C6(d)",
+      "marks": 8,
+      "paperPhysicalPages": [
+        31
+      ],
+      "schemePhysicalPages": [
+        18
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+          "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+          "pointer": "/items/41"
+        }
+      ],
+      "readingNote": "4 @ 2m (1 + 1); worker health/safety responsibilities.",
+      "sourceAskId": "lcvp:2012:cl:main:C6d",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2012,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    }
+  ],
+  "boundaryChanges": [
+    {
+      "sourceRef": "B2iii",
+      "before": [
+        4
+      ],
+      "after": [
+        2,
+        2
+      ],
+      "reason": "Selecting one community need is marked separately from its implications.",
+      "decisionEvidence": {
+        "copy": "inputs/02cc27b713521098-2012-main-reading.json",
+        "sha256": "02cc27b7135210983b90daab79a0b29aade182b94c20fdea849ffbca7a099bbc",
+        "pointer": "/separateMarkedAsks/0"
+      },
+      "sitting": "2012-main"
+    },
+    {
+      "sourceRef": "C4b",
+      "before": [
+        6
+      ],
+      "after": [
+        2,
+        4
+      ],
+      "reason": "Two separate instructions: state methods, then analyse their usefulness; the scheme gives 2 @ 3m (1+2).",
+      "decisionEvidence": {
+        "copy": "inputs/02cc27b713521098-2012-main-reading.json",
+        "sha256": "02cc27b7135210983b90daab79a0b29aade182b94c20fdea849ffbca7a099bbc",
+        "pointer": "/separateMarkedAsks/1"
+      },
+      "sitting": "2012-main"
+    },
+    {
+      "sourceRef": "C4c",
+      "before": [
+        6
+      ],
+      "after": [
+        2,
+        4
+      ],
+      "reason": "Name two subjects, then give a reason for each; scheme names the one- and two-mark components.",
+      "decisionEvidence": {
+        "copy": "inputs/02cc27b713521098-2012-main-reading.json",
+        "sha256": "02cc27b7135210983b90daab79a0b29aade182b94c20fdea849ffbca7a099bbc",
+        "pointer": "/separateMarkedAsks/2"
+      },
+      "sitting": "2012-main"
+    },
+    {
+      "sourceRef": "C5a",
+      "before": [
+        3
+      ],
+      "after": [
+        1,
+        2
+      ],
+      "reason": "Name of enterprise and product/service have separate marks.",
+      "decisionEvidence": {
+        "copy": "inputs/02cc27b713521098-2012-main-reading.json",
+        "sha256": "02cc27b7135210983b90daab79a0b29aade182b94c20fdea849ffbca7a099bbc",
+        "pointer": "/separateMarkedAsks/3"
+      },
+      "sitting": "2012-main"
+    },
+    {
+      "sourceRef": "C5b",
+      "before": [
+        6
+      ],
+      "after": [
+        2,
+        4
+      ],
+      "reason": "Name two agencies, then outline support; scheme gives 1m and 2 @ 1m per agency.",
+      "decisionEvidence": {
+        "copy": "inputs/02cc27b713521098-2012-main-reading.json",
+        "sha256": "02cc27b7135210983b90daab79a0b29aade182b94c20fdea849ffbca7a099bbc",
+        "pointer": "/separateMarkedAsks/4"
+      },
+      "sitting": "2012-main"
+    }
+  ]
+}
