@@ -1,5 +1,5 @@
 {
-  "scope": "Ten further tasks found by the original audit’s label-only Purchases example and review of its entire source page. These are additional reviewed whole-task allocations, outside the frozen 130-card discovery scope.",
+  "scope": "Eleven further tasks outside the frozen 130-card discovery: ten 2016 Ordinary interpretation answers and the 2013 Higher levy-advice answer, previously only a heading. Each complete source answer retains its unsplit whole-task allocation.",
   "cards": [
     {
       "cardId": "acc-2016-ol-q5(a)(i)",
@@ -150,6 +150,21 @@
       ],
       "reviewedAt": "2026-11-30",
       "observation": "The full return-on-capital calculation and interpretation are printed under an explicit [10]. Remove the page-footer 7 and the false inferred flag. The published block contains no independently priced substeps. Keep the complete original page and bounded manual task marking, allowing partial credit without invented prices."
+    },
+    {
+      "cardId": "acc-2013-hl-q4(c)(ii)",
+      "source": "paper-trail-corpus/markingschemes/2013/LC032ALP000EV.pdf",
+      "sourceSha256": "a3fc188d93315325481bf4da936a6bfa9f467a831d75163c74651c161de0e2bd",
+      "paperSource": "paper-trail-corpus/exampapers/2013/LC032ALP000EV.pdf",
+      "paperSha256": "892888553db7c080a6eb913b66918d3dfc656c2426bea01b352816073e544fcd",
+      "paperPages": [
+        5
+      ],
+      "reviewedPages": [
+        10
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "The existing answer is only (ii). Restore the full levy/funding table and all arguments through increased advertising income; stop before Workings. One seven-mark allocation prices the complete response. This extra heading-only defect was found alongside the frozen boundary candidate."
     }
   ]
 }

@@ -72,3 +72,9 @@ The explicit one-response, one-allocation cumulative-sequence scope contains 209
 All 893 audit/Business/preservation/inventory checks pass after the targeted fourteen-test answer-inventory rerun. Test type checking and changed-file lint pass. All nine Business interaction tests pass in the approved-frame checkout. Browser review of the new fifth-answer card reached the light-theme revealed answer in the accessibility tree, but another active Chrome workflow changed windows before the screenshot/theme check; no new visual acceptance is claimed for that card. The owned server was stopped, and source work continues.
 
 The cumulative Business follow-up and its nine passing approved-frame interaction tests are retained at `de918253` on the local review branch. The ten subsequent 2016 Ordinary Accounting repairs have source and regression verification; their new answer-screen checks remain open. No new browser acceptance is inferred from those tests.
+
+## Accounting source follow-ups
+
+The approved-frame checkout now retains the 2012 and 2016 Accounting repairs at `ee1eabf5bb4d2fc4390202562440dd93db78798b`. All 69 checks across Accounting source-only assessment, Business reference/scoring interactions and the November audit regression file pass there. The nine 2013 repairs pass their 574-check audit suite and type checking; they still need to be copied into the integration checkout and visually reviewed.
+
+At the latest browser attempt, both Chrome and Safari returned `cgWindowNotFound`; the browser host was unavailable. No new visual acceptance is claimed. Source work continues independently, with the owned preview server stopped.

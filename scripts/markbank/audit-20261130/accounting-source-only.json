@@ -1837,6 +1837,7 @@
     "cardIds": [
       "acc-2011-hl-q5(b)",
       "acc-2012-hl-q5(b)",
+      "acc-2013-hl-q5(b)",
       "acc-2020-hl-q4(d)",
       "acc-2022-hl-q7(b)",
       "acc-2022-ol-q7(c)",
@@ -1845,11 +1846,12 @@
     ],
     "sourceEvidence": "accounting-confirmed.json",
     "activeFallbackCards": 133,
-    "note": "The frozen 130-card discovery remains: seven source-priced resolutions, 109 pending boundaries and fourteen reviewed manual allocations. Ten additional reviewed whole-task allocations bring the complete-source assessments to 133, including 24 reviewed manual tasks."
+    "note": "Eight source-priced resolutions from the frozen 130-card fallback leave 122 original-source assessments. Eleven additional reviewed whole-task allocations give 133 active source assessments: 101 pending boundaries and 32 reviewed manual tasks."
   },
   "expandedReviewedScope": {
     "sourceEvidence": "accounting-additional-source-reviews.json",
     "cardIds": [
+      "acc-2013-hl-q4(c)(ii)",
       "acc-2016-ol-q5(a)(i)",
       "acc-2016-ol-q5(a)(ii)",
       "acc-2016-ol-q5(a)(iii)",
@@ -1861,6 +1863,6 @@
       "acc-2016-ol-q5(c)",
       "acc-2016-ol-q5(d)"
     ],
-    "reason": "Complete original calculations and explanations, each printed as one unsplit ten-mark allocation. Original 130-card discovery evidence remains frozen."
+    "reason": "Complete original answers with unsplit whole-task allocations; the frozen discovery inventory remains unchanged."
   }
 }

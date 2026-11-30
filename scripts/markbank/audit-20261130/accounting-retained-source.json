@@ -408,6 +408,142 @@
       "observation": "Restore both controllable and uncontrollable cost definitions, with the sales-commission and local-authority-rates examples, under the single six-mark allocation.",
       "totalMarks": 6,
       "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2013-hl-q2(d)(ii)",
+      "source": "paper-trail-corpus/markingschemes/2013/LC032ALP000EV.pdf",
+      "sourceSha256": "a3fc188d93315325481bf4da936a6bfa9f467a831d75163c74651c161de0e2bd",
+      "paperSource": "paper-trail-corpus/exampapers/2013/LC032ALP000EV.pdf",
+      "paperSha256": "892888553db7c080a6eb913b66918d3dfc656c2426bea01b352816073e544fcd",
+      "paperPages": [
+        3
+      ],
+      "reviewedPages": [
+        7
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore both straight-line and reducing-balance explanations, including the asset examples and final matching-concept sentence. One four-mark allocation prices the complete response.",
+      "totalMarks": 4,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2013-hl-q4(c)(i)",
+      "source": "paper-trail-corpus/markingschemes/2013/LC032ALP000EV.pdf",
+      "sourceSha256": "a3fc188d93315325481bf4da936a6bfa9f467a831d75163c74651c161de0e2bd",
+      "paperSource": "paper-trail-corpus/exampapers/2013/LC032ALP000EV.pdf",
+      "paperSha256": "892888553db7c080a6eb913b66918d3dfc656c2426bea01b352816073e544fcd",
+      "paperPages": [
+        5
+      ],
+      "reviewedPages": [
+        10
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete special-purpose account explanation through transfer of its profit/loss to the income and expenditure account. Stop before the separate seven-mark levy task.",
+      "totalMarks": 3,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2013-hl-q4(c)(ii)",
+      "source": "paper-trail-corpus/markingschemes/2013/LC032ALP000EV.pdf",
+      "sourceSha256": "a3fc188d93315325481bf4da936a6bfa9f467a831d75163c74651c161de0e2bd",
+      "paperSource": "paper-trail-corpus/exampapers/2013/LC032ALP000EV.pdf",
+      "paperSha256": "892888553db7c080a6eb913b66918d3dfc656c2426bea01b352816073e544fcd",
+      "paperPages": [
+        5
+      ],
+      "reviewedPages": [
+        10
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "The existing answer is only (ii). Restore the full levy/funding table and all arguments through increased advertising income; stop before Workings. One seven-mark allocation prices the complete response. This extra heading-only defect was found alongside the frozen boundary candidate.",
+      "totalMarks": 7,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2013-hl-q5(c)",
+      "source": "paper-trail-corpus/markingschemes/2013/LC032ALP000EV.pdf",
+      "sourceSha256": "a3fc188d93315325481bf4da936a6bfa9f467a831d75163c74651c161de0e2bd",
+      "paperSource": "paper-trail-corpus/exampapers/2013/LC032ALP000EV.pdf",
+      "paperSha256": "892888553db7c080a6eb913b66918d3dfc656c2426bea01b352816073e544fcd",
+      "paperPages": [
+        6
+      ],
+      "reviewedPages": [
+        13
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete AB Foods and XY Traders comparison plus the final advice to purchase XY Traders. The entire task is ten marks without printed paragraph subprices.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2013-hl-q6(b)(ii)-audit",
+      "source": "paper-trail-corpus/markingschemes/2013/LC032ALP000EV.pdf",
+      "sourceSha256": "a3fc188d93315325481bf4da936a6bfa9f467a831d75163c74651c161de0e2bd",
+      "paperSource": "paper-trail-corpus/exampapers/2013/LC032ALP000EV.pdf",
+      "paperSha256": "892888553db7c080a6eb913b66918d3dfc656c2426bea01b352816073e544fcd",
+      "paperPages": [
+        7
+      ],
+      "reviewedPages": [
+        16
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the full audit definition and the Companies Acts certification sentence. Stop before the separately priced qualified-report explanation.",
+      "totalMarks": 4,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2013-hl-q6(b)(ii)-qualified-report",
+      "source": "paper-trail-corpus/markingschemes/2013/LC032ALP000EV.pdf",
+      "sourceSha256": "a3fc188d93315325481bf4da936a6bfa9f467a831d75163c74651c161de0e2bd",
+      "paperSource": "paper-trail-corpus/exampapers/2013/LC032ALP000EV.pdf",
+      "paperSha256": "892888553db7c080a6eb913b66918d3dfc656c2426bea01b352816073e544fcd",
+      "paperPages": [
+        7
+      ],
+      "reviewedPages": [
+        16
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all five qualification conditions and the final sentence that the report states which elements are unsatisfactory. The source gives seven marks to the whole explanation.",
+      "totalMarks": 7,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2013-hl-q7(c)",
+      "source": "paper-trail-corpus/markingschemes/2013/LC032ALP000EV.pdf",
+      "sourceSha256": "a3fc188d93315325481bf4da936a6bfa9f467a831d75163c74651c161de0e2bd",
+      "paperSource": "paper-trail-corpus/exampapers/2013/LC032ALP000EV.pdf",
+      "paperSha256": "892888553db7c080a6eb913b66918d3dfc656c2426bea01b352816073e544fcd",
+      "paperPages": [
+        8
+      ],
+      "reviewedPages": [
+        18
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "The eight-mark allocation is explicit. Keep all eight additional-information entries through discounts allowed/received and stop before Workings; remove the false inferred flag and unrelated sales/purchases calculations.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2013-hl-q9(e)",
+      "source": "paper-trail-corpus/markingschemes/2013/LC032ALP000EV.pdf",
+      "sourceSha256": "a3fc188d93315325481bf4da936a6bfa9f467a831d75163c74651c161de0e2bd",
+      "paperSource": "paper-trail-corpus/exampapers/2013/LC032ALP000EV.pdf",
+      "paperSha256": "892888553db7c080a6eb913b66918d3dfc656c2426bea01b352816073e544fcd",
+      "paperPages": [
+        10
+      ],
+      "reviewedPages": [
+        22
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "The printed four-mark task covers both (i) useful cash-budget information and (ii) the Capital Budget. Restore both parts, including the closing shortage and Financial Controller responsibility, without inventing subpart prices.",
+      "totalMarks": 4,
+      "disposition": "retain-original-source-with-manual-task-marks"
     }
   ]
 }

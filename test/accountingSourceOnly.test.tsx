@@ -30,11 +30,11 @@ describe('Accounting original-source fallback', () => {
     const originalScope = [...truncated, ...additional.cards.map(card => card.cardId)].sort();
     expect(originalScope).toHaveLength(130);
     const repaired = reconstructed.map(item => item.cardId);
-    expect(repaired).toHaveLength(7);
+    expect(repaired).toHaveLength(8);
     const remainingOriginal = originalScope.filter(id => !repaired.includes(id));
-    expect(remainingOriginal).toHaveLength(123);
+    expect(remainingOriginal).toHaveLength(122);
     const reviewedAdditional = additionalSourceReviews.cards.map(card => card.cardId);
-    expect(reviewedAdditional).toHaveLength(10);
+    expect(reviewedAdditional).toHaveLength(11);
     expect(reviewedAdditional.some(id => originalScope.includes(id))).toBe(false);
     const expected = [...remainingOriginal, ...reviewedAdditional].sort();
     expect(expected).toHaveLength(133);
@@ -226,6 +226,47 @@ describe('Accounting original-source fallback', () => {
     ]);
     expect(card.rubric.rows!.every(row => row.page === 30)).toBe(true);
     expect(card.totalMarks).toBe(35);
+  });
+
+  it('retains the seven 2013 investment awards and the single Sector OR Investment Policy award', () => {
+    const card = byId('acc-2013-hl-q5(b)');
+    const rows = card.rubric.rows!;
+    expect(card.rubric.sourceOnlyAssessment).toBeUndefined();
+    expect(rows.map(row => [row.id, row.marks])).toEqual([
+      ['r1', 3], ['r2', 8], ['r3', 8], ['r4', 6], ['r5', 6], ['r6', 6], ['r7', 3],
+    ]);
+    expect(rows[0].text).toBe('I would advise my friend not to borrow money to purchase 200,000 shares in Dantzig plc.');
+    expect(rows[1].text).toMatch(/seeking a quick return on investment\.$/);
+    expect(rows[2].text).toContain('annual shortfall of €5,620');
+    expect(rows[4].text).toMatch(/even though it had made a profit\.$/);
+    expect(rows[6].text).toContain('Or Investment Policy and Long-term liability.');
+    expect(rows[6].text).toMatch(/borrowing or sale of fixed assets\.$/);
+    expect(rubricMarks(card, { [accountingRowScoreId('r7')]: 1 })).toBe(3);
+    expect(rubricMarks(card, Object.fromEntries(rows.map(row => [accountingRowScoreId(row.id), 1])))).toBe(40);
+  });
+
+  it('restores complete 2013 theory answers and excludes the next task and workings', () => {
+    const endings = [
+      ['2(d)(ii)', 'based on the matching concept.'],
+      ['4(c)(i)', 'transferred to the income and expenditure account.'],
+      ['4(c)(ii)', 'Encourage increased advertising income'],
+      ['5(c)', 'My advice to Dantzig plc is to purchase XY Traders'],
+      ['6(b)(ii)-audit', 'financial position of the business.'],
+      ['6(b)(ii)-qualified-report', 'The report will state the elements of the accounts that are unsatisfactory.'],
+      ['7(c)', 'Discounts allowed or received'],
+      ['9(e)', 'Carrying out of the capital budget is the responsibility of the Financial Controller.'],
+    ];
+    for (const [part, ending] of endings) {
+      const card = byId(`acc-2013-hl-q${part}`);
+      expect(card.rubric.sourceOnlyAssessment).toBe(true);
+      expect(card.rubric.rows![0].text.endsWith(ending), part).toBe(true);
+      expect(card.rubric.rows![0].text, part).not.toContain('Workings');
+    }
+    expect(byId('acc-2013-hl-q4(c)(ii)').rubric.rows![0].text).toContain('Investments 30,000 Building society 28,000 Cash 4,310 62,310');
+    expect(byId('acc-2013-hl-q5(c)').rubric.rows![0].text).toContain('XY Traders The Return on Capital Employed of 6%');
+    expect(byId('acc-2013-hl-q6(b)(ii)-qualified-report').rubric.rows![0].text).toContain('The net assets are more than 50% of the called up capital.');
+    expect(byId('acc-2013-hl-q9(e)').rubric.rows![0].text).toContain('Closing cash shortage is €4,850.');
+    expect(byId('acc-2013-hl-q7(c)').rubric.rows![0].inferred).toBeUndefined();
   });
 
   it('keeps each deferred cash-budget claim attached to its printed month and allocation', () => {

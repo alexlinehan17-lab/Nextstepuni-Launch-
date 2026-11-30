@@ -16,7 +16,7 @@
     "lt-2024-hl-a-1-c",
     "maths-2026-hl-p2-q1-a"
   ],
-  "status": "persistent_goal_active_2011_accounting_source_and_scoring_checks_passed_visual_review_open",
+  "status": "persistent_goal_active_accounting_2013_verified_full_audit_open",
   "scopeSource": "https://mark-bank-revised-decisions.nextstepuniinfo.chatgpt.site/handoff.html",
   "categories": [
     {
@@ -187,21 +187,21 @@
   "directClaims": "direct-claim-card-ids.json",
   "accountingDiscovery": {
     "cards": 125,
-    "sourceVerifiedAndFixed": 16,
-    "pendingBoundaryReview": 109,
+    "sourceVerifiedAndFixed": 24,
+    "pendingBoundaryReview": 101,
     "file": "accounting-restored.json",
     "sourceOnlyFallbackCards": 133,
     "additionalWrongTaskCards": 8,
     "fallbackFile": "accounting-source-only.json",
     "additionalSourceEvidence": "accounting-additional-mismatches.json",
-    "boundaryReviewMeaning": "The frozen original inventory contains 125 incomplete-extract candidates: sixteen have source-reviewed boundaries and 109 remain. Five of eight additional wrong-task cards have reconstructed priced rows; three retain manual assessment. Two completed multi-block answers now use their explicit printed prices. Twenty-four reviewed whole-task allocations retain manual marking, including ten further 2016 tasks outside the frozen discovery inventory.",
+    "boundaryReviewMeaning": "The frozen 125 incomplete-extract candidates now contain 24 reviewed boundaries and 101 pending. Five of eight additional wrong-task cards have reconstructed priced rows; three retain manual assessment. Three completed multi-block answers now use their explicit printed prices. Thirty-two reviewed whole-task allocations retain manual marking, including eleven additional completed answers outside the original discovery.",
     "sourceReconstructedWrongTaskCards": 5,
     "remainingWrongTaskCards": 3,
     "reconstructionFile": "accounting-confirmed.json",
-    "sourceReviewedRetainedManualCards": 24,
+    "sourceReviewedRetainedManualCards": 32,
     "retainedSourceEvidence": "accounting-retained-source.json",
-    "sourceCompletedPricedBlockCards": 2,
-    "additionalCompletedWholeTaskCards": 10,
+    "sourceCompletedPricedBlockCards": 3,
+    "additionalCompletedWholeTaskCards": 11,
     "additionalCompletedWholeTaskEvidence": "accounting-additional-source-reviews.json"
   },
   "pullRequest": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/461",
@@ -335,6 +335,20 @@
       ],
       "runtimeContentChanges": 0,
       "validatorRepair": "Correct the stale 2024 LCVP concept expectation to the existing canonical brief-overview-role-activity identity."
+    },
+    "accounting2013BoundaryReview": {
+      "cards": 9,
+      "originalBoundaryReviewsCompleted": 24,
+      "remainingBoundaryReviews": 101,
+      "sourceRegeneration": "passed; exactly the nine reviewed generated cards changed",
+      "tests": 574,
+      "testFiles": 10,
+      "sourceReconciliation": "passed: 20820 checks, 70 editions, 1442 tasks",
+      "sourceAssessments": 133,
+      "reviewedManualAssessments": 32,
+      "changedTypeScriptLint": "passed_no_warnings",
+      "testTypecheck": "passed",
+      "visualReview": "Original papers and marking schemes visually reviewed at the recorded pages. The seven advice blocks retain 3/8/8/6/6/6/3 marks, with Sector OR Investment policy sharing the final award. New agreed-frame answer-screen checks remain open."
     }
   },
   "contentFingerprints": "content-fingerprint-amendments.json",
