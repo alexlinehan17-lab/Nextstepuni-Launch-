@@ -322,7 +322,7 @@ export interface LinkedReading {
 }
 
 export interface CardSourceMaterial {
-  /** Source-reviewed question content displayed on the card before answering. */
+  /** Source-reviewed content displayed on the card; scheme content waits for reveal. */
   displayInline?: boolean;
   /** The SEC never published the recording this listening paper was set to (Irish 2010 Foundation aural, whose
    * ledger records the audio as 'unavailable'): the reader says so, in one plain line, above its trigger. */
@@ -571,7 +571,8 @@ export interface SecCardBase extends CardBase {
   };
   /** Verbatim from the QUESTION PAPER — not the scheme. Required, always. */
   questionText: string;
-  /** Source-verified printed program output, with exact whitespace. */
+  /** Source-verified program output following the prompt. Spaces and line
+   * breaks carry meaning; this is printed question content, never a solution. */
   printedOutput?: string;
   /** Names a separately priced task within a shared printed instruction. */
   practiceFocus?: string;
@@ -1435,6 +1436,8 @@ export interface BusinessExpected {
   /** The scheme page the items were read from. */
   page: number;
   items: BusinessExpectedItem[];
+  /** Source-reviewed examples or workings that do not each map to one full
+   * response allocation. Read them alongside the published mark controls. */
   presentation?: 'reference';
   /**
    * Read from the page's word positions rather than its text layer (bus_expected.py stage B): a table's rows, a

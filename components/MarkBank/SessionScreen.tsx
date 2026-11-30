@@ -2851,15 +2851,17 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
   const figure = 'figure' in assessmentCard ? assessmentCard.figure : undefined;
   const questionFigure = 'questionFigure' in assessmentCard ? assessmentCard.questionFigure : undefined;
   const sourceMaterial = assessmentCard.sourceMaterial;
+  const isSchemeSource = (source: CardSourceMaterial) => source.documentKind === 'scheme'
+    || source.kind === 'marking-scheme' || source.kind === 'source-scheme';
   const printedPaperFileid = sourceMaterial?.sourceFileid ?? assessmentCard.paperFileid;
   const printedSource = printedPaperFileid && (!questionFigure || questionFigure.includesPrompt === false) && sourceMaterial?.kind === 'source-question'
-    && (assessmentCard.subjectId === 'maths' || sourceMaterial.displayInline) ? sourceMaterial : undefined;
+    && !isSchemeSource(sourceMaterial) && (assessmentCard.subjectId === 'maths' || sourceMaterial.displayInline) ? sourceMaterial : undefined;
   const printedQuestionReplacesText = Boolean((questionFigure && questionFigure.includesPrompt !== false) || printedSource);
   const sourceMaterials = [
     ...(sourceMaterial ? [sourceMaterial] : []),
     ...(assessmentCard.additionalSourceMaterials ?? []),
   ];
-  const sourceReaders = sourceMaterials.filter(source => source !== printedSource).map((source, index) => {
+  const renderSourceReader = (source: CardSourceMaterial, index: number) => {
     const sourceFileid = source.sourceFileid ?? assessmentCard.paperFileid;
     return sourceFileid ? (
       <SourceMaterialReader
@@ -2872,7 +2874,9 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
         embedded={source.displayInline}
       />
     ) : null;
-  });
+  };
+  const sourceReaders = sourceMaterials.filter(source => source !== printedSource && !isSchemeSource(source)).map(renderSourceReader);
+  const answerSourceReaders = sourceMaterials.filter(isSchemeSource).map(renderSourceReader);
   const audioMaterial = assessmentCard.audioMaterial;
   const labelKey = assessmentCard.kind === 'diagram' ? assessmentCard.labelKey : undefined;
 
@@ -3404,6 +3408,8 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                       </button>
                     )}
                   </div>
+
+                  {answerSourceReaders}
 
                   {figure?.solution && !mathematicsCard && <figure style={{ margin: '16px 0' }}>
                     <FigureZoom src={figureUrl(figure.src)} alt={figure.alt}

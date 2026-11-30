@@ -1,3 +1,4 @@
+import audit from '../scripts/markbank/audit-20261130/home-economics-original-issues.json';
 import { describe, expect, it } from 'vitest';
 import { CARDS } from '../components/MarkBank/cards/home-economics/ordinary';
 import { tariffReconciles } from '../types/markBank';
@@ -91,9 +92,12 @@ describe('2020 Ordinary Home Economics: independent 78-page original sweep', () 
   });
   it('preserves coherent elective choices, cross-page profiles and visible name-only gaps', () => {
     expect(get('sc-q1aiii').taskGroups?.map(g => g.marks)).toEqual([5, 5]);
-    expect(get('sc-q1aiii').rows[0].contextNote).toContain('Builder:');
-    expect(get('sc-q1aiii').rows[0].contextNote).toContain('Interior Designer');
-    expect(get('sc-q1aiii').rows[1].contextNote).toContain('no description model is invented');
+    const services = audit.cards.find(c => c.cardId === 'he-2020-ol-sc-q1aiii')!;
+    const sourceText = services.crops.map(c => c.sourceText).join(' ');
+    expect(sourceText).toContain('Builder:');
+    expect(sourceText).toContain('Interior Designer');
+    expect(get('sc-q1aiii').additionalSourceMaterials).toEqual(services.after.additionalSourceMaterials);
+    expect(get('sc-q1aiii').rows[1].contextNote).toBe('Describe this same professional service.');
     expect(get('sc-q1bii').rows.map(r => r.marks)).toEqual([3, 6, 3, 6]);
     expect(get('sc-q1bii').rows[0].contextNote).toContain('electric motor rotates blades');
     expect(get('sc-q1cii').answerVariants).toHaveLength(8);

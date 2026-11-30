@@ -3897,19 +3897,36 @@ export const CARDS: SecCard[] = [
     id: "eng-2014-ol-q5-a-ii", topicId: "eng-1-9", conceptId: "any-manufacturing-processes-b-or-c",
     section: "A", questionRef: "2014 OL Q5(a)(ii)",
     questionText: "Describe any one of the manufacturing processes A, B or C shown above and identify one component produced by this process.",
+    practiceFocus: "2014 OL Q5(a)(ii) only.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Compression moulding A measured amount of thermosetting polymer, in power form, is placed into the cavity of the mould. Heat from the mould causes the polymer to melt. The mould cavity is shaped to form the outside of the object. The punch is shaped to form the inside of the object. The mould closes dispersing the melted plastic to form the object. Pressure is maintained as crosslinking takes place. Once solidified the molud opens and the part is released.", marks: 9, group: {"claimMax":1,"perOption":9,"options":["Compression moulding A measured amount of thermosetting polymer, in power form, is placed into the cavity of the mould. Heat from the mould causes the polymer to melt. The mould cavity is shaped to form the outside of the object. The punch is shaped to form the inside of the object. The mould closes dispersing the melted plastic to form the object. Pressure is maintained as crosslinking takes place. Once solidified the molud opens and the part is released.","Vacuum forming Vacuum forming is used to make articles from thermoplastic sheet. The sheet is clamped and a heater raises the temperature of the sheet until it becomes soft and flexible. The mould table is raised and air is removed from beneath the sheet allowing atmospheric pressure to push down, forcing the sheet to take up the shape of the mould. When the mould table is lowered the vacuumed formed sheet can be removed for finishing.","Injection moulding Thermoplastic is softened by heating it inside an injection nozzle. The softened plastic is forced by a plunger into a cold mould where it hardens rapidly. The mould opens and ejects the part."]} },
-    { id: "r-2", kind: "anyN", verbatim: "Compression moulding is used to produce plug sockets / light fittings.", marks: 3, group: {"claimMax":1,"perOption":3,"options":["Compression moulding is used to produce plug sockets / light fittings.","Vacuum forming is used to produce plastic baths / bins / containers.","Injection moulding is used for the rapid moulding of components such as Plastic toys / laptop bodies / remote control cases / lunch boxes."]} },
+    { id: "compression-moulding-process", kind: "point", verbatim: "Compression moulding\nA measured amount of thermosetting polymer, in power form, is placed into the cavity of the mould. Heat from the mould causes the polymer to melt. The mould cavity is shaped to form the outside of the object. The punch is shaped to form the inside of the object. The mould closes dispersing the melted plastic to form the object. Pressure is maintained as crosslinking takes place. Once solidified the molud opens and the part is released.", marks: 9, contextNote: "Choose one manufacturing process. Claim the description and a component produced by that same process.", route: "a" },
+    { id: "compression-moulding-component", kind: "point", verbatim: "Compression moulding is used to produce plug sockets / light fittings.", marks: 3, route: "a" },
+    { id: "vacuum-forming-process", kind: "point", verbatim: "Vacuum forming\nVacuum forming is used to make articles from thermoplastic sheet. The sheet is clamped and a heater raises the temperature of the sheet until it becomes soft and flexible. The mould table is raised and air is removed from beneath the sheet allowing atmospheric pressure to push down, forcing the sheet to take up the shape of the mould. When the mould table is lowered the vacuumed formed sheet can be removed for finishing.", marks: 9, route: "b" },
+    { id: "vacuum-forming-component", kind: "point", verbatim: "Vacuum forming is used to produce plastic baths / bins / containers.", marks: 3, route: "b" },
+    { id: "injection-moulding-process", kind: "point", verbatim: "Injection moulding\nThermoplastic is softened by heating it inside an injection nozzle. The softened plastic is forced by a plunger into a cold mould where it hardens rapidly. The mould opens and ejects the part.", marks: 9, route: "c" },
+    { id: "injection-moulding-component", kind: "point", verbatim: "Injection moulding is used for the rapid moulding of components such as Plastic toys / laptop bodies / remote control cases / lunch boxes.", marks: 3, route: "c" },
     ],
-    questionFigure: {
-          "candId": "engineering-2014-OL-paper-q5a-crop",
-          "src": "/exam-figures/engineering/markbank/engineering-2014-OL-paper-q5a-crop.png",
-          "srcHash": "bf18af1c8c1d4587d86d97a442fe1866",
-          "alt": "The table or diagram printed with 2014 OL Q5(a), as the State Examinations Commission set it. It reads: A B C.",
-          "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Engineering 2014 Ordinary Level — © State Examinations Commission",
-          "includesPrompt": false
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "Original question",
+          "title": "2014 OL Q5(a)(ii) — original question",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.09240281,
+                            0.51068884,
+                            0.95258901,
+                            0.74109264
+                      ]
+                }
+          ],
+          "attribution": "SEC Leaving Certificate Engineering 2014 — © State Examinations Commission",
+          "presentationNote": "The original printed question, data and figures. Practise 2014 OL Q5(a)(ii) only."
     },
   } as SecCard,
   {
@@ -6746,22 +6763,33 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Engineering 2017 Ordinary Level — © State Examinations Commission.",
     id: "eng-2017-ol-q6-c-ii", topicId: "eng-2-11", conceptId: "other-methods-holding-work-centre-lathe",
     section: "A", questionRef: "2017 OL Q6(c)(ii)",
-    questionText: "A chuck for use in a centre lathe is shown. Name two other methods for holding work on a centre lathe. OR A CNC lathe used for CAD/CAM technology is shown. Describe two advantages of using CAD/CAM technology in industry.",
+    questionText: "A chuck for use in a centre lathe is shown. Name two other methods for holding work on a centre lathe.\n\nOR\n\nA CNC lathe used for CAD/CAM technology is shown. Describe two advantages of using CAD/CAM technology in industry.",
+    practiceFocus: "2017 OL Q6(c)(ii) only.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "4-jaw independent chuck,", marks: 3, contextNote: "The paper sets two (c)s either side of an OR, the lathe chuck and the CNC lathe; the scheme prices their romans alike, (i) \"Award 1 @ 5 Marks\", (ii) \"Award 2 @ 3+2 Marks\" and (iii) \"Award 1 @ 5 Marks\", so this card holds this part of both branches: claim the rows for the branch you answered.", route: "a" },
-    { id: "r-2", kind: "point", verbatim: "faceplate.", marks: 2, route: "a" },
-    { id: "r-3", kind: "point", verbatim: "Precision of product.", marks: 3, route: "b" },
-    { id: "r-4", kind: "point", verbatim: "Easy to make alterations", marks: 2, route: "b" },
+    { id: "work-holding-methods", kind: "anyN", verbatim: "Work holding:", marks: 5, contextNote: "Answer either the lathe-chuck question or the CAD/CAM question. The scheme awards 3 + 2 marks for two correct answers in either question.", route: "a", group: {"claimMax":2,"perOption":3,"perOptionSteps":[3,2],"options":["4-jaw independent chuck,","faceplate."]} },
+    { id: "cad-cam-advantages", kind: "anyN", verbatim: "Advantages:", marks: 5, route: "b", group: {"claimMax":2,"perOption":3,"perOptionSteps":[3,2],"options":["Precision of product.","Easy to make alterations"]} },
     ],
-    questionFigure: {
-          "candId": "engineering-2017-OL-paper-q6c-crop",
-          "src": "/exam-figures/engineering/markbank/engineering-2017-OL-paper-q6c-crop.png",
-          "srcHash": "8c405ca7325b1cf2ced5c85a2e08cd09",
-          "alt": "The table or diagram printed with 2017 OL Q6(c), as the State Examinations Commission set it.",
-          "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Engineering 2017 Ordinary Level — © State Examinations Commission",
-          "includesPrompt": false
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "Original question",
+          "title": "2017 OL Q6(c)(ii) — original question",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.04536138,
+                            0.53444181,
+                            0.9458688,
+                            0.9263658
+                      ]
+                }
+          ],
+          "attribution": "SEC Leaving Certificate Engineering 2017 — © State Examinations Commission",
+          "presentationNote": "The original printed question, data and figures. Practise 2017 OL Q6(c)(ii) only."
     },
   } as SecCard,
   {

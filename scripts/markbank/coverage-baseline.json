@@ -1,7 +1,7 @@
 {
   "accounting": {
     "cards": 1442,
-    "contentHash": "c4247c221f92f2f5",
+    "contentHash": "3e765bc15bd99125",
     "coveragePct": 100.0,
     "covered": 1442,
     "excluded": 0,
@@ -124,7 +124,7 @@
   },
   "business": {
     "cards": 2163,
-    "contentHash": "69495b40f49060b2",
+    "contentHash": "629925a09bb90e1b",
     "coveragePct": 100.0,
     "covered": 2366,
     "excluded": 0,
@@ -169,7 +169,7 @@
   },
   "computer-science": {
     "cards": 582,
-    "contentHash": "023d1dc407016e6e",
+    "contentHash": "300866392fbe9b64",
     "coveragePct": 100.0,
     "covered": 620,
     "excluded": 0,
@@ -289,7 +289,7 @@
   },
   "engineering": {
     "cards": 2269,
-    "contentHash": "23ab34d47c1060f6",
+    "contentHash": "9c380767b104cf9c",
     "coveragePct": 100.0,
     "covered": 2807,
     "excluded": 0,
@@ -409,7 +409,7 @@
   },
   "home-economics": {
     "cards": 1953,
-    "contentHash": "5568efefaf99e3e7",
+    "contentHash": "31192cc2c1a85f17",
     "coveragePct": 100.0,
     "covered": 1908,
     "excluded": 0,
