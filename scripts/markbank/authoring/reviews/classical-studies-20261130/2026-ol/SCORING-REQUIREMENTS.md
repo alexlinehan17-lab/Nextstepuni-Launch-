@@ -48,6 +48,8 @@ subject label. Do not work around the gate using a misleading subject/type.
 
 Q4(b) stays one true/false card with all three four-mark statements. Q9 needs
 both illustration pages 8 and 9. Where the scheme gives only validity criteria
-or a price, R4 source-supported answer content still needs checking; those tasks
-remain in scope. Existing cards, Atlas filings and the broader source gaps are
+or a price, R4 requires a fresh SEC archive check and retained evidence. If it
+still prints no answer, use the exact fixed line “The scheme prints no answer
+for this part.” Do not supply an invented or independently composed substitute.
+Those tasks remain in scope. Existing cards, Atlas filings and the broader source gaps are
 unaffected by this plan.

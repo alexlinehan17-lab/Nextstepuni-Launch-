@@ -617,7 +617,7 @@
     "Q9(b) and Q11(b) retain their complete printed choice pools, subject to independent boundary/topic review.",
     "Q9 requires both illustration pages 8 and 9.",
     "Existing generic grid generation rejects Classical Studies, requires a continuous 0..max ladder, and rejects answerGuide/allocation. Its panel currently defaults unknown subjects to French. Shared changes belong to Claude.",
-    "R4 answer-content/source checks remain for open-name, relationship and factual prompts where the scheme gives no explicit named answers.",
+    "R4 requires a fresh SEC archive check with retained evidence. Where the scheme still prints no answer, use the exact fixed line “The scheme prints no answer for this part.” Do not compose replacement answers.",
     "All frozen readings remain unchanged; this classification is not final coverage, independent category review or a completion claim."
   ]
 }
