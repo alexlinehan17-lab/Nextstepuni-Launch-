@@ -33,5 +33,5 @@ changed=set(git('diff','--name-only').splitlines());unexpected={n for n in chang
 assert not unexpected,unexpected
 subprocess.run(['git','add',*paths],check=True)
 subprocess.run(['git','diff','--cached','--check','--','.',':(exclude)**/*.log.txt'],check=True)
-subprocess.run(['git','commit','-m',f'Apply approved Link Modules {year} corrections and cover {check["sourceAsks"]} asks'],check=True)
+subprocess.run(['git','commit','-q','-m',f'Apply approved Link Modules {year} corrections and cover {check["sourceAsks"]} asks'],check=True)
 print(git('rev-parse','HEAD'))
