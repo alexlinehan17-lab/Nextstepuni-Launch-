@@ -108,15 +108,17 @@ export const NOTE_SHAPES: readonly NoteShape[] = [
     action: 'plain',
     find: /Source discrepancy|Source wording differs|descriptor conflict/,
     edits: [
+      // The sentences about what the card "retains", only in a note that carries the label.
+      [/^[\s\S]*(?:Source discrepancy|Source wording differs|descriptor conflict)[\s\S]*$/g, (note: string) => note
+        .replace(/(?:This|The) (?:published typo|third-row answers?|original paper label|address|printed question)[^.]*\b(?:retained|retains|preserved in place)[^.]*\./g, '\u0000')
+        .replace(/This (?:task|card) retains [^.]*\./g, '\u0000')
+        .replace(/(?:Both|All) (?:literals|exact versions|original (?:spellings|options|versions|statements)|four original options)[^.]*\b(?:retained|remain(?:s)? (?:above|visible))[^.]*\./g, '\u0000')
+        .replace(/This explicitly source-bound reading correction[^.]*\./g, '\u0000')
+        .replace(/\s*it has not been silently replaced with [^.]*/g, '\u0000')],
       [/Source discrepancy in item\(([^)]+)\):/g, 'In item ($1) the paper and the scheme differ:'],
       [/(?:Source discrepancy|Source wording differs|Source descriptor conflict):/g, 'The printed papers differ here:'],
       [/Source discrepancy\./g, ''],
       [/\bhas a descriptor conflict:/g, 'differs within the scheme:'],
-      [/(?:This|The) (?:published typo|third-row answers?|original paper label|address|printed question)[^.]*\b(?:retained|retains|preserved in place)[^.]*\./g, ''],
-      [/This (?:task|card) retains [^.]*\./g, ''],
-      [/(?:Both|All) (?:literals|exact versions|original (?:spellings|options|versions|statements)|four original options)[^.]*\b(?:retained|remain(?:s)? (?:above|visible))[^.]*\./g, ''],
-      [/This explicitly source-bound reading correction[^.]*\./g, ''],
-      [/\s*it has not been silently replaced with [^.]*/g, ''],
     ],
   },
   {
@@ -128,10 +130,23 @@ export const NOTE_SHAPES: readonly NoteShape[] = [
     find: /(?:\b(?:is|are|been|was|were|nothing|no \w+(?: \w+)? (?:is|are)) (?:not )?invented\b|\binvented\.)(?! by\b| in [A-Z]|\/)/,
     edits: [
       [/These cards retain the individual printed task tariffs; no missing mark is invented\./g, ''],
-      [/,? (?:with|and|but) no [^.;]*?\binvented\b(?: here)?/g, ''],
+      [/,? (?:with|and|but) no [^.;]*?\binvented\b[^.;,]*/g, ''],
       [/,? and none (?:is|are|has been|have been) invented/g, ''],
       [/;\s*(?:it supplies )?(?:no|none|nothing)\b[^.;]*?\binvented\b[^.;]*/g, ''],
       [/(?<=^|[.!?;:]\s+|\u0000\s*)(?:[Nn]o|[Nn]one|[Nn]othing)\b[^.;]*?\binvented\b[^.;]*(?:[.;]|$)/g, ''],
+    ],
+  },
+  {
+    // 192 cards (192 strings, Home Economics), e.g. he-2010-hl-sa-q1. The detector counts 0 because
+    // its "inferred" shape matches these strings first; this rule runs before that one so the one
+    // distinct sentence pair becomes one plain line.
+    shape: 'The scheme prints N marks for the complete question ...',
+    action: 'plain',
+    find: /The scheme prints \d+ marks? for the (?:complete|whole)/,
+    edits: [
+      [/The scheme prints (\d+) marks? for the complete question, with no per-answer allocation or partial-credit ladder\.(\s+)Check the complete response; no separate answer marks have been inferred\./g,
+        'The scheme gives $1 marks for the whole question and does not split them between answers.$2Check your complete response.'],
+      [/The scheme prints (\d+) (marks?) for the (?:complete|whole)/g, 'The scheme gives $1 $2 for the whole'],
     ],
   },
   {
@@ -175,7 +190,7 @@ export const NOTE_SHAPES: readonly NoteShape[] = [
         'The scheme\u2019s answer is the drawing shown with it.'],
       [/The scheme prices the answer for the whole (?:part|calculation)(?: \(\d+\))? and sets out (?:the|its) working(?: that earns it)?, with the marks for each step, in a form its text cannot carry; its own print is shown with the answer\./g,
         'The scheme\u2019s answer and working, with the marks for each step, are shown as printed.'],
-      [/The scheme\u2019s answer and working are set in an equation font its text cannot carry; its own print is shown with the answer\./g,
+      [/The scheme['\u2019]s answer and working are set in an equation font its text cannot carry; its own print is shown with the answer\./g,
         'The scheme\u2019s answer and working are shown as printed.'],
       [/The scheme answers (?:this )?with (?:the expression set as a fraction|the completed nuclear equation),? (?:which |printed in a (?:font|form) )?its text cannot carry; its own print is shown with the answer\./g,
         'The scheme\u2019s answer is shown as printed.'],
@@ -196,15 +211,6 @@ export const NOTE_SHAPES: readonly NoteShape[] = [
       [/The scheme heads (?:(?:this|its|it|them|the|these)(?: (?:answers?|list|points?|task|part|grid|response|line|question))?|(\([A-Za-z]+\)|Q\.?\s?\d+|Part [IVX]+))\s*:?\s*(?=[“"'])/g,
         (_m, part: string | undefined) => `The scheme’s heading${part ? ` for ${part}` : ''} is `],
       [/Under the scheme.s heading\b/g, 'Under the heading'],
-    ],
-  },
-  {
-    // 0 cards on this export; kept so it stays at 0.
-    shape: 'The scheme prints N marks for the complete question ...',
-    action: 'plain',
-    find: /The scheme prints \d+ marks? for the (?:complete|whole)/,
-    edits: [
-      [/The scheme prints (\d+) (marks?) for the (?:complete|whole)/g, 'The scheme gives $1 $2 for the whole'],
     ],
   },
   {
