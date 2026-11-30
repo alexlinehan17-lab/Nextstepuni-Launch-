@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T12:54:35.077151+00:00",
+  "updatedAt": "2026-11-30T13:06:18.222303+00:00",
   "goalStatus": "active",
   "subject": {
     "branch": "codex/classical-studies-20261130",
@@ -43,6 +43,13 @@
         "asks": 39,
         "head": "61dd306fffeb22e1b50b51fe4190c4fa04b5819f",
         "pushed": true
+      },
+      {
+        "year": 2024,
+        "level": "ol",
+        "asks": 52,
+        "record": "2024-ol/reading.json",
+        "publication": "Included in this sitting commit; remote head is verified and posted in lanes STATUS after push."
       }
     ],
     "newCards": 0,
@@ -53,13 +60,13 @@
     "questionPapersLocal": 33,
     "schemesLocal": 33,
     "missingIllustrations": 5,
-    "next": "Read and count 2024 Ordinary, then 2023 Higher/Ordinary and every remaining available paper before authoring. PR #460 contains five independent first readings; coordinator review and missing-source/archive verification remain.",
+    "next": "Read/count 2023 Higher, then Ordinary and every remaining available paper before authoring. Six first-reader records are in PR #460; coordinator review and source/archive verification remain.",
     "head": "61dd306fffeb22e1b50b51fe4190c4fa04b5819f",
-    "asksCountedSoFar": 195,
+    "asksCountedSoFar": 247,
     "pr": 460,
     "prUrl": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/460",
     "prHeadAtRecord": "61dd306fffeb22e1b50b51fe4190c4fa04b5819f",
-    "papersStillUnread": 28
+    "papersStillUnread": 27
   },
   "applicationDataChanged": false,
   "sourceOnly": true,

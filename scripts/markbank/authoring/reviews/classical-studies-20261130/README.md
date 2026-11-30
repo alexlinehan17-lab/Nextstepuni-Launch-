@@ -46,7 +46,7 @@ reading notes, exact reader-count comparison and selected source-page renders.
 The reader ran only after the source count was recorded. These are first-reader
 records for coordinator review; the existing parser comparison is not an
 independent second reading. No card, filing, shared reader or application data
-is changed. Twenty-nine question papers remain to be read before authoring.
+is changed. At that checkpoint, twenty-nine question papers remained to be read before authoring.
 
 The most significant diagnostics are the false 2026 Higher question from
 answer-space furniture; the duplicate 2026 Ordinary direction; separately
@@ -68,8 +68,19 @@ marks; the two matching-table alternatives and three leadership prompts
 remain choices. Full source evidence and the exact count difference are in
 `2024-hl/`. Q14/Q16 each share 80 marks between two printed parts without
 an allocation. This brings measurement to five of 33 papers, 195 asks,
-zero new cards, with 28 papers still unread. Next: 2024 Ordinary.
+zero new cards, with 28 papers still unread at that checkpoint.
 
 `measurement-progress.json` calculates the cumulative total from the saved
 ledgers. It records the correction of a progress-only arithmetic error:
 156 + 39 = 195; no individual paper ledger changed.
+
+2024 Ordinary is now read: 52 asks versus 46 unique reader rows. The exact
+bridge, separate-question versus matching boundaries, printed Mercury example
+and Q4(b) nine-mark/ten-band conflict are retained in `2024-ol/`. All six
+readings total 247 asks, zero new cards, with 27 available papers unread.
+Next: 2023 Higher, then Ordinary.
+
+`verify_measurement.py` checks saved source hashes/page sequences, unique
+addresses, reader-count bridges and Section A totals and calculates cumulative
+progress. Run it through `tools/heavy.sh`; its passing result is evidence
+integrity only, never independent confirmation of a human count or live coverage.
