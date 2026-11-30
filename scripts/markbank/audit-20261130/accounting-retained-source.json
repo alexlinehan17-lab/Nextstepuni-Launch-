@@ -1235,6 +1235,146 @@
       "observation": "Restore the complete service-department explanation and definitions of allocation, apportionment and absorption through all rate bases. Twelve marks price the entire response; remove the false inferred flag and terminal tariff token.",
       "totalMarks": 12,
       "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2020-hl-q2(b)",
+      "source": "paper-trail-corpus/markingschemes/2020/LC032ALP000EV.pdf",
+      "sourceSha256": "abc1e2369a5f6c6bd0db9a7c439a4ee3bcc31105c8503b3f9c3add673b6b8f6b",
+      "paperSource": "paper-trail-corpus/exampapers/2020/LC032ALP000EV.pdf",
+      "paperSha256": "315482772010f13b4d51139e15a093f90a188ecc2e65c11df1756131e0799ee1",
+      "paperPages": [
+        4,
+        5
+      ],
+      "reviewedPages": [
+        8
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all three reasons for publishing annual reports, including the complete investor explanation. Nine marks price the whole response.",
+      "totalMarks": 9,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2020-hl-q3(b)",
+      "source": "paper-trail-corpus/markingschemes/2020/LC032ALP000EV.pdf",
+      "sourceSha256": "abc1e2369a5f6c6bd0db9a7c439a4ee3bcc31105c8503b3f9c3add673b6b8f6b",
+      "paperSource": "paper-trail-corpus/exampapers/2020/LC032ALP000EV.pdf",
+      "paperSha256": "315482772010f13b4d51139e15a093f90a188ecc2e65c11df1756131e0799ee1",
+      "paperPages": [
+        6
+      ],
+      "reviewedPages": [
+        10
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete expense and income accrual examples through the outstanding 250 investment income. Preserve the existing note explaining printed rates prepaid 2,480 versus the correct 2,580 working.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2020-hl-q4(e)",
+      "source": "paper-trail-corpus/markingschemes/2020/LC032ALP000EV.pdf",
+      "sourceSha256": "abc1e2369a5f6c6bd0db9a7c439a4ee3bcc31105c8503b3f9c3add673b6b8f6b",
+      "paperSource": "paper-trail-corpus/exampapers/2020/LC032ALP000EV.pdf",
+      "paperSha256": "315482772010f13b4d51139e15a093f90a188ecc2e65c11df1756131e0799ee1",
+      "paperPages": [
+        7
+      ],
+      "reviewedPages": [
+        13
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all four consequences through borrowing capacity. Exclude the earlier drawings table which the PDF text layer places after this paragraph. Six marks price the whole explanation.",
+      "totalMarks": 6,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2020-hl-q5(c)",
+      "source": "paper-trail-corpus/markingschemes/2020/LC032ALP000EV.pdf",
+      "sourceSha256": "abc1e2369a5f6c6bd0db9a7c439a4ee3bcc31105c8503b3f9c3add673b6b8f6b",
+      "paperSource": "paper-trail-corpus/exampapers/2020/LC032ALP000EV.pdf",
+      "paperSha256": "315482772010f13b4d51139e15a093f90a188ecc2e65c11df1756131e0799ee1",
+      "paperPages": [
+        8,
+        9
+      ],
+      "reviewedPages": [
+        18
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all five profitability explanations, including lower stock-holding costs and bulk-buying discounts. Ten marks price the whole task.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2020-hl-q6(e)",
+      "source": "paper-trail-corpus/markingschemes/2020/LC032ALP000EV.pdf",
+      "sourceSha256": "abc1e2369a5f6c6bd0db9a7c439a4ee3bcc31105c8503b3f9c3add673b6b8f6b",
+      "paperSource": "paper-trail-corpus/exampapers/2020/LC032ALP000EV.pdf",
+      "paperSha256": "315482772010f13b4d51139e15a093f90a188ecc2e65c11df1756131e0799ee1",
+      "paperPages": [
+        10,
+        11
+      ],
+      "reviewedPages": [
+        21
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the full error definition, named-account example and explanation why the trial balance still agrees. Exclude both trailing tariff tokens; eight marks price the whole task.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2020-hl-q7(e)",
+      "source": "paper-trail-corpus/markingschemes/2020/LC032ALP000EV.pdf",
+      "sourceSha256": "abc1e2369a5f6c6bd0db9a7c439a4ee3bcc31105c8503b3f9c3add673b6b8f6b",
+      "paperSource": "paper-trail-corpus/exampapers/2020/LC032ALP000EV.pdf",
+      "paperSha256": "315482772010f13b4d51139e15a093f90a188ecc2e65c11df1756131e0799ee1",
+      "paperPages": [
+        12,
+        13
+      ],
+      "reviewedPages": [
+        24
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore both funding alternatives and every supporting argument through eliminating future interest payments. Retain the full 140,000 funding task without invented step prices.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2020-hl-q8(b)(ii)",
+      "source": "paper-trail-corpus/markingschemes/2020/LC032ALP000EV.pdf",
+      "sourceSha256": "abc1e2369a5f6c6bd0db9a7c439a4ee3bcc31105c8503b3f9c3add673b6b8f6b",
+      "paperSource": "paper-trail-corpus/exampapers/2020/LC032ALP000EV.pdf",
+      "paperSha256": "315482772010f13b4d51139e15a093f90a188ecc2e65c11df1756131e0799ee1",
+      "paperPages": [
+        15
+      ],
+      "reviewedPages": [
+        29
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all closing-stock and profit comparisons and the final advice to use absorption costing. The complete response is one explicit eight-mark task.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2020-hl-q9(e)",
+      "source": "paper-trail-corpus/markingschemes/2020/LC032ALP000EV.pdf",
+      "sourceSha256": "abc1e2369a5f6c6bd0db9a7c439a4ee3bcc31105c8503b3f9c3add673b6b8f6b",
+      "paperSource": "paper-trail-corpus/exampapers/2020/LC032ALP000EV.pdf",
+      "paperSha256": "315482772010f13b4d51139e15a093f90a188ecc2e65c11df1756131e0799ee1",
+      "paperPages": [
+        16
+      ],
+      "reviewedPages": [
+        32
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the full deficit and later-surplus advice plus the master-budget definition and examples. Exclude the trailing task tariffs; six marks price both parts together.",
+      "totalMarks": 6,
+      "disposition": "retain-original-source-with-manual-task-marks"
     }
   ]
 }

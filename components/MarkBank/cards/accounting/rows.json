@@ -41751,15 +41751,14 @@
    ]
   },
   "acc-2020-hl-q2(b)": {
-   "how": "inferred",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(b) Explain three reasons why a public limited company publishes its annual report and accounts. 1. To comply with legal requirements. The companies’ acts require the publication of a profit and loss account and balance sheet. 2. To report to shareholders, final accounts are prepared along with a directors’ report and an auditor’s report. 3. To attract investors who might be interested in the fina",
+     "text": "Explain three reasons why a public limited company publishes its annual report and accounts. 1. To comply with legal requirements. The companies’ acts require the publication of a profit and loss account and balance sheet. 2. To report to shareholders, final accounts are prepared along with a directors’ report and an auditor’s report. 3. To attract investors who might be interested in the financial position of the company to determine whether or not to invest funds.",
      "marks": 9,
      "page": 8,
-     "block": true,
-     "inferred": true
+     "block": true
     }
    ]
   },
@@ -41929,11 +41928,11 @@
    ]
   },
   "acc-2020-hl-q3(b)": {
-   "how": "heading",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "The accruals concept states that all expenses incurred in a particular period are recorded in that period regardless of whether they are paid or not. For example in the year ending 31/12/2019 electricity due of €960 must be recorded in the accounts of 2019 even though it won’t be paid until 2020. Also even though rates paid in 2019 is €10,320 only the portion of this applying to 2019 would be incl",
+     "text": "The accruals concept states that all expenses incurred in a particular period are recorded in that period regardless of whether they are paid or not. For example in the year ending 31/12/2019 electricity due of €960 must be recorded in the accounts of 2019 even though it won’t be paid until 2020. Also even though rates paid in 2019 is €10,320 only the portion of this applying to 2019 would be included in the figure for rates in the profit and loss account and the remainder was shown in the balance sheet as a current asset €2,480. All incomes earned must be included in the accounts of that period whether received or not. Investment income €1,000 must be included in the profit and loss account for 2019 even though €250 of it has yet to be received.",
      "marks": 8,
      "page": 10,
      "block": true
@@ -42280,15 +42279,14 @@
    ]
   },
   "acc-2020-hl-q4(e)": {
-   "how": "grid",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(e) Implications of an incorrect closing stock valuation Incorrect valuation of stock affects: 1. The financial statements of two years or two accounting periods i.e. the closing stock of one accounting period and the opening stock of the next accounting period. 2. The figures for cost of sales, gross profit, net profit and the farm’s tax liability. 3. In carrying out ratio analysis the figure for",
+     "text": "Implications of an incorrect closing stock valuation Incorrect valuation of stock affects: 1. The financial statements of two years or two accounting periods i.e. the closing stock of one accounting period and the opening stock of the next accounting period. 2. The figures for cost of sales, gross profit, net profit and the farm’s tax liability. 3. In carrying out ratio analysis the figure for stock will affect the stock turnover, percentage mark-up on cost, gross profit percentage, net profit percentage and the current ratio. 4. The amount it may be able to borrow.",
      "marks": 6,
      "page": 13,
-     "block": true,
-     "inferred": true
+     "block": true
     }
    ]
   },
@@ -42350,58 +42348,65 @@
    ]
   },
   "acc-2020-hl-q5(b)": {
-   "how": "heading",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "prospects of the company for the following reasons: Performance",
+     "text": "The Shareholders would be/not be satisfied with the performance, state of affairs and prospects of the company for the following reasons:",
      "marks": 2,
-     "page": 16
+     "page": 16,
+     "block": true
     },
     {
      "id": "r2",
-     "text": "Profitability",
+     "text": "Performance. Profitability • The return on capital employed for 2019 is 10.15%. In 2018 the return was 9.8%. It has improved very slightly by 0.35%. • The return on shareholder’s funds is also very good at 15.81%. • The company is in a profitable position as the return of 10.15% is better than the return from risk free investments of 1-2% maximum and is above the debenture interest rate of 4% and the preference share capital rate of 6%. • The company is making efficient use of its resources this year. • The earnings per share have improved by 1.5c per share from 18.5c in 2018 to 20c in 2019.",
      "marks": 7,
-     "page": 16
+     "page": 16,
+     "block": true
     },
     {
      "id": "r3",
-     "text": "Dividend Policy",
+     "text": "Dividend Policy • The dividend per share has disimproved, falling slightly from 8.33c in 2018 to 7.83 cent in 2019. • The dividend cover is 2.56 times, the firm is paying out 39.06% of its available profits in dividends. Last year’s dividend cover was 2.22 times meaning the firm was paying out 45.03% of available profits to shareholders. This is a small improvement, as slightly more is being retained for expansion purposes and the repayments of loans. • The yield is 6.53%, a slight disimprovement from last year’s 6.72% but is higher than the return from risk free investments of 1-2% and 4% debentures, but similar to the 6% return on preference shares.",
      "marks": 7,
-     "page": 16
+     "page": 16,
+     "block": true
     },
     {
      "id": "r4",
-     "text": "Liquidity",
+     "text": "State of Affairs. Liquidity • The acid test (quick ratio) has disimproved slightly from 1.1:1 in 2018 to 1.08:1 in 2019, above the ideal of 1:1. • Robinson plc does not have liquidity problems and is able to pay its bills as they arise because it has 108c available in liquid assets for every euro it owes in the short-term. • It will not have problems paying dividends and other short-term debts as they fall due.",
      "marks": 7,
-     "page": 16
+     "page": 16,
+     "block": true
     },
     {
      "id": "r5",
-     "text": "Gearing • Gearing has improved. It has gone from being highly geared in 2018 at 55.76% down to 50.76% in 2019, still technically highly geared, but only just. The debt to equity ratio has disimproved from 55.76% to 103.1%. • This is a positive trend, Robinson plc are now less dependent on outside borrowing and would appear to be less of a risk from outside investors. If using the debt to equity ra",
+     "text": "Gearing • Gearing has improved. It has gone from being highly geared in 2018 at 55.76% down to 50.76% in 2019, still technically highly geared, but only just. The debt to equity ratio has disimproved from 55.76% to 103.1%. • This is a positive trend, Robinson plc are now less dependent on outside borrowing and would appear to be less of a risk from outside investors. If using the debt to equity ratio it is a negative trend etc. • Interest cover has risen slightly from 7 times in 2018 to 7.5 times in 2019. The firm should not have any difficulty making interest payments. • These figures should mean that the firm has more money available for paying dividends, or reinvesting, or paying off debt. However, the debentures are listed for repayment in 2023/2024. Robinson plc has not put aside sufficient resources to be able to repay these when the time comes. • Selling the investments is not going to raise enough to pay off the debentures, and if the firm delays, the investments may fall further in value.",
      "marks": 7,
-     "page": 17
+     "page": 17,
+     "block": true
     },
     {
      "id": "r6",
-     "text": "Sector Robinson plc is in the home renovation and insulation industry. • In the short term this industry is growing as more people take advantage of government grants to insulate their homes and reduce the high cost of home heating fuels. • In the long term, economic uncertainty may cause some people to delay investing in their homes. Alternatively it may cause others to invest if moving house is ",
+     "text": "Prospects. Sector Robinson plc is in the home renovation and insulation industry. • In the short term this industry is growing as more people take advantage of government grants to insulate their homes and reduce the high cost of home heating fuels. • In the long term, economic uncertainty may cause some people to delay investing in their homes. Alternatively it may cause others to invest if moving house is no longer an affordable option.",
      "marks": 5,
-     "page": 17
+     "page": 17,
+     "block": true
     },
     {
      "id": "r7",
-     "text": "Share Performance",
+     "text": "Share Performance • The earnings per share has risen slightly from 18.5c in 20.18 to 20c in 2019. • The price earnings ratio has dropped slightly in the same period from 6.7 years to 6 years, meaning it will take 6 years to make back the market price of the share at current performance levels. • The share price has fallen slightly from €1.24 to €1.20 since 2018. • This indicates a lack of confidence in the firm by the stock market.",
      "marks": 5,
-     "page": 17
+     "page": 17,
+     "block": true
     }
    ]
   },
   "acc-2020-hl-q5(c)": {
-   "how": "heading",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "Explain how a faster stock turnover can increase the profitability of a business. • Each time stock is sold, because it contains a mark-up, profitability increases. • If the cost of buying the extra stock increases at a slower rate than the mark-up then profitability increases. • The more times the stock is turned over the greater the mark-up and profit will be increased. • Where stock turnover is",
+     "text": "Explain how a faster stock turnover can increase the profitability of a business. • Each time stock is sold, because it contains a mark-up, profitability increases. • If the cost of buying the extra stock increases at a slower rate than the mark-up then profitability increases. • The more times the stock is turned over the greater the mark-up and profit will be increased. • Where stock turnover is high less stock may be held resulting in reduced stock holding costs (insurance, waste etc.) which could lead to an increase in profitability. • A faster stock turnover means that the firm may enjoy economies of scale, such as bulk-buying discounts, which will reduce costs and increase profitability.",
      "marks": 10,
      "page": 18,
      "block": true
@@ -42767,15 +42772,14 @@
    ]
   },
   "acc-2020-hl-q6(e)": {
-   "how": "inferred",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(e) Error of Commission This is where the correct amount is posted to the correct side of the incorrect Account. For example sales of €5,000 debited to M O’ Flaherty’s account instead of D O’ Flaherty. This will not be revealed by the trial balance as the correct amount has been entered on the debit side even though in wrong account. The debit side and credit side of the trial balance will agree s",
+     "text": "Error of Commission This is where the correct amount is posted to the correct side of the incorrect Account. For example sales of €5,000 debited to M O’ Flaherty’s account instead of D O’ Flaherty. This will not be revealed by the trial balance as the correct amount has been entered on the debit side even though in wrong account. The debit side and credit side of the trial balance will agree so it will not be obvious that an error has been made.",
      "marks": 8,
      "page": 21,
-     "block": true,
-     "inferred": true
+     "block": true
     }
    ]
   },
@@ -43137,11 +43141,11 @@
    ]
   },
   "acc-2020-hl-q7(e)": {
-   "how": "heading",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "Sell the investments of €80,000 and issue more ordinary shares for €60,000 or alternatively issue the remaining shares of €125,000 and sell €15,000 investments. The company has just repaid a loan with interest of €75,400 and still retained a current account balance of €27,200 and therefore is in a good position to borrow more money if needs be. The company still has money in the bank despite havin",
+     "text": "Sell the investments of €80,000 and issue more ordinary shares for €60,000 or alternatively issue the remaining shares of €125,000 and sell €15,000 investments. The company has just repaid a loan with interest of €75,400 and still retained a current account balance of €27,200 and therefore is in a good position to borrow more money if needs be. The company still has money in the bank despite having spent a net €163,000 on new fixed assets which are of a non-recurring nature. The company has made a net profit this year of €130,895. Therefore, the company has no need to borrow money to finance the project and this will eliminate any future interest payments.",
      "marks": 10,
      "page": 24,
      "block": true
@@ -43361,13 +43365,14 @@
    ]
   },
   "acc-2020-hl-q8(b)(ii)": {
-   "how": "heading",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(ii) Marginal v Absorption Costing There is a different profit figure because closing stock is valued differently. Marginal costing does not include fixed costs when costing a product whereas absorption costing does include the fixed costs. Therefore, closing stock under marginal costing is valued lower than under absorption costing because a share of fixed costs is included in the value of stock ",
+     "text": "Marginal v Absorption Costing There is a different profit figure because closing stock is valued differently. Marginal costing does not include fixed costs when costing a product whereas absorption costing does include the fixed costs. Therefore, closing stock under marginal costing is valued lower than under absorption costing because a share of fixed costs is included in the value of stock under absorption costing but not included under marginal costing. Under absorption costing, closing stock is valued at 20% of the production cost of €36,150. Under marginal costing, closing stock is valued at 20% of the production cost of €27,750. Closing stock under absorption costing is €7,230. Closing stock under marginal costing is €5,550. This is a difference of €1,680. The profit difference is €21,480 – €19,800 = €1,680 Absorption costing should be used as it agrees with standard accounting practice and concepts and matches costs with revenues.",
      "marks": 8,
-     "page": 29
+     "page": 29,
+     "block": true
     }
    ]
   },
@@ -43771,11 +43776,11 @@
    ]
   },
   "acc-2020-hl-q9(e)": {
-   "how": "heading",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(i) In July and August the company has a maximum cash deficit of €110,920. The company needs to arrange a bank overdraft of €110,920 or else take corrective action by leasing the equipment, saving €12,000, or extending the period of credit received from one month to two months. The company could also try and get customers to buy more goods for cash rather than credit. This shortfall is eliminated ",
+     "text": "(i) In July and August the company has a maximum cash deficit of €110,920. The company needs to arrange a bank overdraft of €110,920 or else take corrective action by leasing the equipment, saving €12,000, or extending the period of credit received from one month to two months. The company could also try and get customers to buy more goods for cash rather than credit. This shortfall is eliminated in September and October with a cash surplus at the end of October of €345,078. This could be used to purchase new fixed assets increasing the productive capacity of the firm or purchase investments which increase investment income and profit. (ii) Master Budget A master budget is a summary of all the other budgets and provides an overview of the operations for the planned period. For example; a manufacturing budget, a sales budget, a cash budget.",
      "marks": 6,
      "page": 32,
      "block": true
