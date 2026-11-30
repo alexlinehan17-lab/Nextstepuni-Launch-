@@ -417,3 +417,25 @@ new cards**, **8 unread**. All 75 complete-reading source PDF hashes and questio
 totals pass. All twenty-four earlier ledgers and application/shared-reader bytes
 are unchanged. Next: 2013 Higher, then remaining readings before authoring.
 The full automatic goal remains active.
+
+## 2013 Higher source reading
+
+`2013-hl/` records 102 first-reader asks across 86 printed parts. All marks and
+paper pages match the unchanged reader. Ten boundaries add sixteen asks; four
+groups preserve shared totals without assigning unequal values by list order.
+These cover the Opis speech, Catullus themes, government forms and three fixed
+Horace pieces. All splits and retained comparisons need independent review.
+
+The paper omits (iv) before its Oedipus questions; the scheme and reader supply
+the correct logical address. Five footer captures, cross-part/Photograph A/C/D
+contexts, seven caps and two partial credits are recorded. The source documents
+and all illustrated pages have been read. SOURCE-VERIFICATION-2013.md confirms
+against primary texts the Medea chorus error and Syracuse visit-scope mismatch,
+with an explicit caveat for the exact prescribed excerpt. Other source flags
+remain open; the SEC wording and frozen reading ledger are unchanged.
+
+Current measurement: **2,181 asks from twenty-six of 33 available papers**, **zero
+new cards**, **7 unread**. All 78 complete-reading source PDF hashes and question
+totals pass. All twenty-five earlier ledgers and application/shared-reader bytes
+are unchanged. Next: 2013 Ordinary, then remaining readings before authoring.
+The full automatic goal remains active.
