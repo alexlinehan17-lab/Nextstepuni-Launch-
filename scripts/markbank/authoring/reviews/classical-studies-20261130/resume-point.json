@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T15:18:03.384853+00:00",
+  "updatedAt": "2026-11-30T15:32:09.854937+00:00",
   "goalStatus": "active",
   "subject": {
     "branch": "codex/classical-studies-20261130",
@@ -110,6 +110,15 @@
         "level": "hl",
         "asks": 95,
         "record": "2020-hl/reading.json",
+        "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push.",
+        "head": "37156055fc14a4ab7e4d444d1e7b2c8f0688c3a4",
+        "pushed": true
+      },
+      {
+        "year": 2019,
+        "level": "hl",
+        "asks": 93,
+        "record": "2019-hl/reading.json",
         "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push."
       }
     ],
@@ -121,17 +130,19 @@
     "questionPapersLocal": 33,
     "schemesLocal": 33,
     "missingIllustrations": 0,
-    "next": "Read/count 2019 Higher then Ordinary and all remaining available papers before authoring. Thirteen readings / 876 asks; all 99 listed sources local. Current archive verification and independent second review remain. Russian/LCVP release/shared repairs remain open.",
-    "head": "6e339067a47c327f449062a62c4f609a564d2301",
-    "asksCountedSoFar": 876,
+    "next": "Read/count 2019 Ordinary then remaining available papers before authoring. Fourteen readings / 969 asks, 19 unread. All 99 sources local. Independent review of 2019 arch boundary and retained story-category task required. Current archive verification and Russian/LCVP release/shared repairs remain.",
+    "head": "37156055fc14a4ab7e4d444d1e7b2c8f0688c3a4",
+    "asksCountedSoFar": 969,
     "pr": 460,
     "prUrl": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/460",
-    "prHeadAtRecord": "6e339067a47c327f449062a62c4f609a564d2301",
-    "papersStillUnread": 20,
+    "prHeadAtRecord": "37156055fc14a4ab7e4d444d1e7b2c8f0688c3a4",
+    "papersStillUnread": 19,
     "hostedSourceRecovery": "hosted-source-recovery.json"
   },
   "applicationDataChanged": false,
   "sourceOnly": true,
   "laterSubjects": "Physics and Chemistry, Mandarin, Latin, Ancient Greek, Hebrew, both 2027 sample subjects remain in original order; check claims before starting each.",
-  "pendingEarlierSubjects": "Russian and LCVP release, scoring, same-heading navigation, recordings and reported source/filing decisions remain open."
+  "pendingEarlierSubjects": "Russian and LCVP release, scoring, same-heading navigation, recordings and reported source/filing decisions remain open.",
+  "recoveredFromThread": "01a2273e-cefe-73a3-8ccf-a740845e88ce",
+  "activeThread": "01a22d0f-7a50-7462-bda0-1b1a2dbd0eed"
 }

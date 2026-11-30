@@ -153,3 +153,22 @@ At that checkpoint: **781 asks from twelve of 33 available papers**, **zero new 
 The Sallust answer's listed points add to nineteen beside twenty. T10(iii)(c) prints ten on the paper but five in the scheme. The Erechtheion answers give contradictory colours/materials for the frieze. Exact source wording and renders are retained; no live-card mark or answer change is implied. Two reader rows absorb page footers. Appendix 1 and all seven illustrated Paper X pages are inspected.
 
 Current measurement: **876 asks from thirteen of 33 available papers**, **zero new cards**, **20 unread**. All 39 source PDF hashes and question-total checks pass; all twelve earlier ledgers and application/shared-reader bytes are unchanged. Next: 2019 Higher and Ordinary, then the remaining papers before authoring. The saved archive's absence of 2020 Ordinary/deferred entries still needs current verification; first-reader evidence still needs independent second review.
+
+## 2019 Higher source reading after session recovery
+
+`2019-hl/` records 93 first-reader asks across 85 printed parts. All marks and
+paper pages match the unchanged reader. Four boundaries add eight asks: two
+Cicero examples, two sculpture identities, five fixed plan labels and a
+three-response interpretation of the arch descriptions/comparison. The latter
+retains the shared 35 marks without assigning point groups to responses and
+requires independent review. The suitable/banned-stories account remains one
+response because its two point marks are not assigned to those categories;
+that judgment is also flagged. Two 26/25 scheme arithmetic conflicts and two
+reader footer captures are preserved. Appendix 1 and all illustrated pages
+are inspected.
+
+Current measurement: **969 asks from fourteen of 33 available papers**,
+**zero new cards**, **19 unread**. All 42 complete-reading source PDF hashes
+and question totals pass; all thirteen earlier ledgers and application/shared
+reader bytes remain unchanged. Next: 2019 Ordinary. The full goal was restored
+in thread `01a22d0f-7a50-7462-bda0-1b1a2dbd0eed` following the forced closure.
