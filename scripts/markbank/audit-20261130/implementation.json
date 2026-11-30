@@ -160,7 +160,7 @@
     {
       "id": "T3",
       "cardsInAuditScope": 612,
-      "disposition": "source_repairs_applied_candidates_still_require_review",
+      "disposition": "review_pending; no_inferred_allocation_claimed_fixed_in_this_batch",
       "candidateScopeIsNotErrorCount": true
     },
     {
