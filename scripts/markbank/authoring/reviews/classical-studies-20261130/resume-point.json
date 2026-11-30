@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T13:06:18.222303+00:00",
+  "updatedAt": "2026-11-30T13:12:19.155853+00:00",
   "goalStatus": "active",
   "subject": {
     "branch": "codex/classical-studies-20261130",
@@ -49,6 +49,14 @@
         "level": "ol",
         "asks": 52,
         "record": "2024-ol/reading.json",
+        "head": "4562fbe2339d80db5eb55db8eb1632d806626dd9",
+        "pushed": true
+      },
+      {
+        "year": 2023,
+        "level": "hl",
+        "asks": 53,
+        "record": "2023-hl/reading.json",
         "publication": "Included in this sitting commit; remote head is verified and posted in lanes STATUS after push."
       }
     ],
@@ -60,13 +68,13 @@
     "questionPapersLocal": 33,
     "schemesLocal": 33,
     "missingIllustrations": 5,
-    "next": "Read/count 2023 Higher, then Ordinary and every remaining available paper before authoring. Six first-reader records are in PR #460; coordinator review and source/archive verification remain.",
-    "head": "61dd306fffeb22e1b50b51fe4190c4fa04b5819f",
-    "asksCountedSoFar": 247,
+    "next": "Read/count 2023 Ordinary and every remaining available paper before authoring. Its listed Paper X is missing locally; find the source through saved references or record the precise missing dependency. Seven first-reader records are in PR #460; coordinator review and archive verification remain.",
+    "head": "4562fbe2339d80db5eb55db8eb1632d806626dd9",
+    "asksCountedSoFar": 300,
     "pr": 460,
     "prUrl": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/460",
-    "prHeadAtRecord": "61dd306fffeb22e1b50b51fe4190c4fa04b5819f",
-    "papersStillUnread": 27
+    "prHeadAtRecord": "4562fbe2339d80db5eb55db8eb1632d806626dd9",
+    "papersStillUnread": 26
   },
   "applicationDataChanged": false,
   "sourceOnly": true,

@@ -76,11 +76,17 @@ ledgers. It records the correction of a progress-only arithmetic error:
 
 2024 Ordinary is now read: 52 asks versus 46 unique reader rows. The exact
 bridge, separate-question versus matching boundaries, printed Mercury example
-and Q4(b) nine-mark/ten-band conflict are retained in `2024-ol/`. All six
-readings total 247 asks, zero new cards, with 27 available papers unread.
-Next: 2023 Higher, then Ordinary.
+and Q4(b) nine-mark/ten-band conflict are retained in `2024-ol/`. At that checkpoint, six
+readings totalled 247 asks, with 27 available papers unread.
 
 `verify_measurement.py` checks saved source hashes/page sequences, unique
 addresses, reader-count bridges and Section A totals and calculates cumulative
 progress. Run it through `tools/heavy.sh`; its passing result is evidence
 integrity only, never independent confirmation of a human count or live coverage.
+
+2023 Higher is read: 53 asks versus 37 reader rows. Its fixed numbered god
+facts, seating areas and separate text responses explain the main differences.
+The scheme names Q13/Q16 as subdivided but the paper labels Q14/Q16; the
+conflict and shared totals are retained. Current total: seven of 33 papers,
+300 asks counted, zero new cards, 26 available papers unread. Next: 2023
+Ordinary (its listed illustration booklet is one of the local source gaps).
