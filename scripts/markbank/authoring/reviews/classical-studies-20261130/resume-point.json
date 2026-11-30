@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T19:53:52.208118+00:00",
+  "updatedAt": "2026-11-30T20:03:09.918991+00:00",
   "goalStatus": "Active: confirmed by get_goal after Alex resumed on 30 November 2026.",
   "subject": {
     "branch": "codex/classical-studies-20261130",
@@ -266,7 +266,9 @@
         "level": "hl",
         "asks": 92,
         "record": "2011-hl/reading.json",
-        "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push."
+        "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push.",
+        "head": "3cf7cadce7256d8bc99095832f41ab53dba8a8d0",
+        "pushed": true
       }
     ],
     "newCards": 0,
@@ -275,16 +277,23 @@
     "sourceFilesListed": 99,
     "sourceFilesLocal": 99,
     "questionPapersLocal": 33,
-    "schemesLocal": 33,
     "missingIllustrations": 0,
-    "next": "Read/count 2011 Ordinary, then remaining available papers before authoring. Thirty readings / 2557 asks, 3 unread. Independent boundary/source review and current archive verification remain. Logged-in Studyclix and Paper Trail sources are available for gaps.",
-    "head": "0d1c0e7737d2544788f0dfadfc4c2bd8e9c903c0",
+    "next": "Read 2010 Higher and Ordinary while recovering 2011 Ordinary actual scheme. Thirty complete first readings / 2557 asks; three not completed. 2011 Ordinary nominal local and live Paper Trail scheme is an alternate question paper; SOURCE-ISSUE.md records evidence. No absence-of-scheme claim. Current archive verification and independent boundary review remain.",
+    "head": "3cf7cadce7256d8bc99095832f41ab53dba8a8d0",
     "asksCountedSoFar": 2557,
     "pr": 460,
     "prUrl": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/460",
-    "prHeadAtRecord": "0d1c0e7737d2544788f0dfadfc4c2bd8e9c903c0",
+    "prHeadAtRecord": "3cf7cadce7256d8bc99095832f41ab53dba8a8d0",
     "papersStillUnread": 3,
-    "hostedSourceRecovery": "hosted-source-recovery.json"
+    "hostedSourceRecovery": "hosted-source-recovery.json",
+    "nominalSchemesLocal": 33,
+    "knownMislabelledSchemes": [
+      {
+        "sitting": "2011-ol",
+        "record": "2011-ol/SOURCE-ISSUE.md",
+        "status": "Actual scheme unresolved; no ask count or completion claim."
+      }
+    ]
   },
   "applicationDataChanged": false,
   "sourceOnly": true,

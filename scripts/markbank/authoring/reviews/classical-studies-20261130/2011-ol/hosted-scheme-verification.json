@@ -1,0 +1,19 @@
+{
+  "checkedAt": "2026-11-30T20:00:05.649602+00:00",
+  "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fclassical-studies%2F2011%2Fscheme%2FLC008GLP000EV.pdf?alt=media",
+  "httpStatus": 200,
+  "headers": {
+    "Content-Type": "application/pdf",
+    "Date": "Mon, 30 Nov 2026 20:00:05 GMT",
+    "Last-Modified": "Thu, 11 Jun 2026 19:39:36 GMT",
+    "ETag": "\"8792b6c527442c6b5acd82e77e3dda23\"",
+    "Content-Length": "157950"
+  },
+  "bytes": 157950,
+  "sha256": "c869f3ab988ae0c4818d262a3d881d5ff6606465304ba5586c087b9075a8054b",
+  "localPath": "paper-trail-corpus/markingschemes/2011/LC008GLP000EV.pdf",
+  "matchesLocalBytes": true,
+  "pages": 8,
+  "firstPage": "Page 1 of 8 \n \n2011.  M. 86 \n \n \n \n \n \nCoimisi\u00fan na Scr\u00faduithe St\u00e1it \nState Examinations Commission \n \n_____________________________ \n \n \n \nLEAVING CERTIFICATE EXAMINATION, 2011 \n \n____________________________ \n \n \nCLASSICAL STUDIES \u2013 ORDINARY LEVEL \n(300 marks) \n_______________________________ \n \nWEDNESDAY, 22 JUNE \u2013 AFTERNOON 2.00 to 5.00  \n______________________________ \n \n \n\uf0b7 \nThere are questions on TEN TOPICS. \n \n \n\uf0b7 \nThe topics are divided into three groups as follows: \n \nGroup I  : \nTopics 1 to 4. \nGroup II  : \nTopics 5 to 7. \nGroup III  : \nTopics 8 to 10. \n \n \n\uf0b7 \nCandidates are required to answer questions on FOUR TOPICS as follows: \nOne topic must be chosen from each of the three groups and the fourth topic may be chosen from any one of \nthe three groups. \n \n \n\uf0b7 \nCandidates are required to answer SIX QUESTIONS drawn from the FOUR chosen topics as follows:  \n \nCandidates must answer two questions from two of their chosen topics and one question from each of the \nremaining two of their chosen topics. \n \n  \n\uf0b7 \nThere are fifty marks for each question.  The total marks for the paper are 300. \n \n \n\uf0b7 \nPhotographs required for answering questions on Topics 8 and 10 are provided on an accompanying paper \nmarked X. \n \n \n \n",
+  "finding": "Hosted Paper Trail scheme is the same alternate question paper as the saved nominal scheme; not a marking scheme. No absence of an official marking scheme is inferred."
+}

@@ -5,7 +5,9 @@ Codex began this independent measurement on 30 November 2026, from main
 115 old exclusions have not yet been independently re-counted here.
 
 The saved SEC listing identifies 33 English question papers, 33 associated
-illustration booklets and 33 English schemes for 2010–2026. The inventory
+illustration booklets and 33 nominal English schemes for 2010–2026. The 2011 Ordinary scheme entry
+was subsequently found to contain an alternate question paper; see the source
+issue below. The inventory
 checks source hashes and page counts, not question coverage. No live card,
 shared code, generated application data or original source file changes.
 
@@ -534,3 +536,19 @@ new cards**, **3 unread**. All 90 complete-reading source PDF hashes and questio
 totals pass. All twenty-nine earlier ledgers and application/shared-reader bytes
 are unchanged. Next: 2011 Ordinary, then remaining readings before authoring.
 The full automatic goal remains active.
+
+## 2011 Ordinary source mismatch — reading remains open
+
+`2011-ol/SOURCE-ISSUE.md` records that the saved nominal marking scheme is an
+eight-page alternate question paper. A fresh public Paper Trail download is
+byte-identical. Topic 10(i)(b)/(c) reverses interior and exterior relative to
+the real question paper. Both page renders and the cover are retained. The
+source was not overwritten, and the hosted object was not changed. Alternative
+public-source checks have not recovered a usable English Ordinary scheme.
+
+No 2011 Ordinary ask ledger or reader run exists, and no absence-of-scheme
+claim is made. Measurement remains **30 complete first readings / 2,557 asks /
+three incomplete papers / zero new cards**. The previously reported 33 local
+schemes are nominal archive entries, not proof of 33 valid marking schemes.
+Continue with 2010 Higher and Ordinary while recovering this source and
+completing current official archive verification under R4.
