@@ -22,7 +22,7 @@ tests = sorted(set(str(p) for pattern in ['markBankLcvp*.test.*','lcvp*.test.*',
 tests += ['test/markBankVideoMaterial.test.tsx','test/markBankHostedAudio.test.tsx','test/atlasModelChecks.test.ts','test/atlasModelLink.test.ts',
     'test/studyclixQuestionParity.test.ts','test/markBankCardPreservation.test.ts','test/markBankDeck.test.ts',
     'test/markBankCoverage.test.ts','test/curriculumRegistry.test.ts','test/paperTrailAnswers.test.ts',
-    'test/paperTrailTopics.test.ts','test/subjectShowcase.test.ts','test/askThePapers.test.tsx']
+    'test/paperTrailTopics.test.ts','test/paperTrailSyllabus.test.ts','test/subjectShowcase.test.ts','test/askThePapers.test.tsx']
 run('subject-tests',['node','node_modules/vitest/vitest.mjs','run',*tests,'--maxWorkers=1','--pool=threads'])
 run('typecheck',['npm','run','typecheck'])
 run('typecheck-test',['npm','run','typecheck:test'])
