@@ -30,14 +30,14 @@ describe('Accounting original-source fallback', () => {
     const originalScope = [...truncated, ...additional.cards.map(card => card.cardId)].sort();
     expect(originalScope).toHaveLength(130);
     const repaired = reconstructed.map(item => item.cardId);
-    expect(repaired).toHaveLength(16);
+    expect(repaired).toHaveLength(17);
     const remainingOriginal = originalScope.filter(id => !repaired.includes(id));
-    expect(remainingOriginal).toHaveLength(114);
+    expect(remainingOriginal).toHaveLength(113);
     const reviewedAdditional = additionalSourceReviews.cards.map(card => card.cardId);
     expect(reviewedAdditional).toHaveLength(17);
     expect(reviewedAdditional.some(id => originalScope.includes(id))).toBe(false);
     const expected = [...remainingOriginal, ...reviewedAdditional].sort();
-    expect(expected).toHaveLength(131);
+    expect(expected).toHaveLength(130);
     expect(sourceOnlyIds).toEqual(expected);
     expect(cards.filter(card => card.rubric.sourceOnlyAssessment).map(card => card.id).sort()).toEqual(expected);
     expect(evidence.cards.map(card => card.cardId)).toEqual(originalScope);
@@ -107,6 +107,53 @@ describe('Accounting original-source fallback', () => {
     expect(screen.getByText(/1.5 of 4 marks claimed/)).toBeInTheDocument();
     fireEvent.click(loan);
     expect(screen.getByText(/1 of 4 marks claimed/)).toBeInTheDocument();
+  });
+
+  it('retains the complete 2022 loan analysis and retires incomplete or misbound figure claims', () => {
+    const card = byId('acc-2022-hl-q5(b)');
+    const rows = card.rubric.rows!;
+    expect(card.rubric.sourceOnlyAssessment).toBeUndefined();
+    expect(rows.map(row => [row.id, row.marks])).toEqual([
+      ['r1', 7], ['dividend-assessment', 5], ['liquidity-assessment', 7], ['r4', 6],
+      ['security-assessment', 6], ['r6', 5], ['r7', 2], ['r8', 2],
+    ]);
+    expect(rows[0].text).toContain('profitable/not very profitable');
+    expect(rows[2].text.endsWith('The Current Ratio is also an extremely safe 3.43 to 1.')).toBe(true);
+    expect(rows[3].text).toContain('71.16%/246.78%');
+    expect(rows[4].text).toContain('€737,000/€787,000/487,000/1,037,000');
+    expect(rows[5].text.endsWith('the reduction in the real income of consumers.')).toBe(true);
+    expect(rows[7].text).toContain('The bank manager should not grant the loan');
+    expect(rows[7].text.endsWith('it would be insolvent if the loan is granted.')).toBe(true);
+    expect(rows[7].text).not.toContain('gross profit');
+    expect(rubricMarks(card, { [accountingRowScoreId('r2')]: 1, [accountingRowScoreId('r3')]: 1, [accountingRowScoreId('r5')]: 1 })).toBe(0);
+    expect(rubricMarks(card, { [accountingRowScoreId('liquidity-assessment')]: 1, [accountingRowScoreId('security-assessment')]: 1 })).toBe(13);
+    expect(rubricMarks(card, Object.fromEntries(rows.map(row => [accountingRowScoreId(row.id), 1])))).toBe(40);
+  });
+
+  it('restores 2022 whole-task examples through their final source lines without adjacent accounts or annotation keys', () => {
+    const cases = [
+      ['hl-q2(b)', 'investment income €3,700', 'profit on sale of fixed asset €1,000.'],
+      ['hl-q3(c)', '3. Entering one figure', 'Mathematical Errors/errors of calculation, addition, subtraction in totalling or closing off.'],
+      ['hl-q4(b)', 'percentage figure is often an approximation', 'preparing accounts.'],
+      ['hl-q5(c)', '28.21% a disimprovement of 7.79%', 'Avail of cash discount rather than relying on credit.'],
+      ['hl-q7(d)', 'reduce to €294,291', 'reduction in the subscription fee of 10%.'],
+      ['hl-q8(e)', '8- Transport costs have increased', '9- Depreciation expenses have increased due to higher expenditure on fixed assets.'],
+      ['hl-q9(e)', '(ii) Explain what is meant by a favourable variance', 'patents coming close to their retirement date.'],
+      ['ol-q7(e)', 'expenses due/prepaid', 'not regular or day to day income/expenditure.'],
+    ];
+    for (const [part, middle, ending] of cases) {
+      const card = byId(`acc-2022-${part}`);
+      expect(card.rubric.sourceOnlyAssessment).toBe(true);
+      expect(card.rubric.rows).toHaveLength(1);
+      const row = card.rubric.rows![0];
+      expect(row.inferred).toBeUndefined();
+      expect(row.text, part).toContain(middle);
+      expect(row.text.endsWith(ending), part).toBe(true);
+      expect(row.text).not.toMatch(/Annotation|Correct element/);
+      expect(row.text).not.toContain(String.fromCharCode(3));
+    }
+    expect(byId('acc-2022-hl-q7(d)').rubric.rows![0].text).toContain('Examples Running a bar, a restaurant, a lotto, a dance.');
+    expect(byId('acc-2022-hl-q9(e)').rubric.rows![0].text).toContain('7 To compare budgeted figures with actual figures and to identify variances.');
   });
 
   it('restores both parts of the 2021 whole-task answers, including the continuation page', () => {

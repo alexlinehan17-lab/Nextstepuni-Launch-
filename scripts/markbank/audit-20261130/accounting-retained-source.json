@@ -1446,6 +1446,155 @@
       "observation": "Restore the complete sensitivity definition, four variables and four flexible-budget purposes. Ten marks price both parts as a whole; exclude the trailing printed tariff.",
       "totalMarks": 10,
       "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2022-hl-q2(b)",
+      "source": "paper-trail-corpus/markingschemes/2022/LC032ALP000EV.pdf",
+      "sourceSha256": "36aa9eaa05422a41977fd4d88d8df4a31fbe751effe106ec978aa6299c2b4487",
+      "paperSource": "paper-trail-corpus/exampapers/2022/LC032ALP000EV.pdf",
+      "paperSha256": "903cc5726d7cc2f0e2d9f9a0c8f7aca024ba9a8b7df116f814f982ca8670a183",
+      "paperPages": [
+        6,
+        7
+      ],
+      "reviewedPages": [
+        12
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete Financial Reporting Standard definition and both cash/non-cash definitions with their investment-income 3,700 and asset-disposal 1,000 examples. Exclude the preceding net-debt account. Eight marks price the whole task.",
+      "textNormalization": "Decoded the existing 2022 font-family glyph map, checked against rendered source pages; restored printed punctuation and spaces where the PDF has unmapped codepoints. No wording or numeric rule was inferred.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2022-hl-q3(c)",
+      "source": "paper-trail-corpus/markingschemes/2022/LC032ALP000EV.pdf",
+      "sourceSha256": "36aa9eaa05422a41977fd4d88d8df4a31fbe751effe106ec978aa6299c2b4487",
+      "paperSource": "paper-trail-corpus/exampapers/2022/LC032ALP000EV.pdf",
+      "paperSha256": "903cc5726d7cc2f0e2d9f9a0c8f7aca024ba9a8b7df116f814f982ca8670a183",
+      "paperPages": [
+        8
+      ],
+      "reviewedPages": [
+        14
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore both trial-balance purposes and all four error types. Exclude the preceding corrected-profit account and trailing tariffs. The printed eight-mark award is explicit and unsplit.",
+      "textNormalization": "Decoded the existing 2022 font-family glyph map, checked against rendered source pages; restored printed punctuation and spaces where the PDF has unmapped codepoints. No wording or numeric rule was inferred.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2022-hl-q4(b)",
+      "source": "paper-trail-corpus/markingschemes/2022/LC032ALP000EV.pdf",
+      "sourceSha256": "36aa9eaa05422a41977fd4d88d8df4a31fbe751effe106ec978aa6299c2b4487",
+      "paperSource": "paper-trail-corpus/exampapers/2022/LC032ALP000EV.pdf",
+      "paperSha256": "903cc5726d7cc2f0e2d9f9a0c8f7aca024ba9a8b7df116f814f982ca8670a183",
+      "paperPages": [
+        9
+      ],
+      "reviewedPages": [
+        18
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the full straight-line and diminishing-balance explanations, their examples and the final method-choice/consistency explanation. Eight marks price both parts together.",
+      "textNormalization": "Decoded the existing 2022 font-family glyph map, checked against rendered source pages; restored printed punctuation and spaces where the PDF has unmapped codepoints. No wording or numeric rule was inferred.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2022-hl-q5(c)",
+      "source": "paper-trail-corpus/markingschemes/2022/LC032ALP000EV.pdf",
+      "sourceSha256": "36aa9eaa05422a41977fd4d88d8df4a31fbe751effe106ec978aa6299c2b4487",
+      "paperSource": "paper-trail-corpus/exampapers/2022/LC032ALP000EV.pdf",
+      "paperSha256": "903cc5726d7cc2f0e2d9f9a0c8f7aca024ba9a8b7df116f814f982ca8670a183",
+      "paperPages": [
+        10,
+        11
+      ],
+      "reviewedPages": [
+        22
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the 28.21% gross-profit answer, 7.79% deterioration, all eight possible causes and all five improvement suggestions. Exclude the preceding loan recommendation. Ten marks price the whole task.",
+      "textNormalization": "Decoded the existing 2022 font-family glyph map, checked against rendered source pages; restored printed punctuation and spaces where the PDF has unmapped codepoints. No wording or numeric rule was inferred.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2022-hl-q7(d)",
+      "source": "paper-trail-corpus/markingschemes/2022/LC032ALP000EV.pdf",
+      "sourceSha256": "36aa9eaa05422a41977fd4d88d8df4a31fbe751effe106ec978aa6299c2b4487",
+      "paperSource": "paper-trail-corpus/exampapers/2022/LC032ALP000EV.pdf",
+      "paperSha256": "903cc5726d7cc2f0e2d9f9a0c8f7aca024ba9a8b7df116f814f982ca8670a183",
+      "paperPages": [
+        14,
+        15
+      ],
+      "reviewedPages": [
+        32
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the full special-purpose account explanation/examples and all subscription-reduction arguments through the concluding affordability statement. The PDF text layer places the heading after the body; restore its visual order and exclude the tariff. Ten marks price both parts together.",
+      "textNormalization": "Decoded the existing 2022 font-family glyph map, checked against rendered source pages; restored printed punctuation and spaces where the PDF has unmapped codepoints. No wording or numeric rule was inferred.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2022-hl-q8(e)",
+      "source": "paper-trail-corpus/markingschemes/2022/LC032ALP000EV.pdf",
+      "sourceSha256": "36aa9eaa05422a41977fd4d88d8df4a31fbe751effe106ec978aa6299c2b4487",
+      "paperSource": "paper-trail-corpus/exampapers/2022/LC032ALP000EV.pdf",
+      "paperSha256": "903cc5726d7cc2f0e2d9f9a0c8f7aca024ba9a8b7df116f814f982ca8670a183",
+      "paperPages": [
+        16,
+        17
+      ],
+      "reviewedPages": [
+        35
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete budgeted-cost explanation and all nine under-absorption reasons, ending with fixed-asset depreciation. Exclude the preceding Job 310 cost table. Ten marks price both parts together.",
+      "textNormalization": "Decoded the existing 2022 font-family glyph map, checked against rendered source pages; restored printed punctuation and spaces where the PDF has unmapped codepoints. No wording or numeric rule was inferred.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2022-hl-q9(e)",
+      "source": "paper-trail-corpus/markingschemes/2022/LC032ALP000EV.pdf",
+      "sourceSha256": "36aa9eaa05422a41977fd4d88d8df4a31fbe751effe106ec978aa6299c2b4487",
+      "paperSource": "paper-trail-corpus/exampapers/2022/LC032ALP000EV.pdf",
+      "paperSha256": "903cc5726d7cc2f0e2d9f9a0c8f7aca024ba9a8b7df116f814f982ca8670a183",
+      "paperPages": [
+        18
+      ],
+      "reviewedPages": [
+        38,
+        39
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all seven budget-control purposes and the favourable-variance definition plus all four examples from the continuation page. Exclude the preceding budgeted trading account and tariff. Ten marks price both parts together.",
+      "textNormalization": "Decoded the existing 2022 font-family glyph map, checked against rendered source pages; restored printed punctuation and spaces where the PDF has unmapped codepoints. No wording or numeric rule was inferred.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2022-ol-q7(e)",
+      "source": "paper-trail-corpus/markingschemes/2022/LC032GLP000EV.pdf",
+      "sourceSha256": "f4c863c68cd49c798e4df73d0c0afd6c38c104784885657f37cf3a146bd822f6",
+      "paperSource": "paper-trail-corpus/exampapers/2022/LC032GLP000EV.pdf",
+      "paperSha256": "23d8863fcc958ea2d7ad02ebbe47386c300e215d0687150e9b69bc7dc2b67aeb",
+      "paperPages": [
+        14
+      ],
+      "reviewedPages": [
+        15
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all three cash-balance versus income/expenditure explanations, including the complete prepaid-expense and capital-asset distinctions. Exclude the preceding balance sheet. Eight marks price the whole task.",
+      "textNormalization": "Decoded the existing 2022 font-family glyph map, checked against rendered source pages; restored printed punctuation and spaces where the PDF has unmapped codepoints. No wording or numeric rule was inferred.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
     }
   ]
 }
