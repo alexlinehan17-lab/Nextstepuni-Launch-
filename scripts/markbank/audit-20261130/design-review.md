@@ -78,3 +78,9 @@ The cumulative Business follow-up and its nine passing approved-frame interactio
 The approved-frame checkout now retains the 2012 and 2016 Accounting repairs at `ee1eabf5bb4d2fc4390202562440dd93db78798b`. All 69 checks across Accounting source-only assessment, Business reference/scoring interactions and the November audit regression file pass there. The nine 2013 repairs pass their 574-check audit suite and type checking; they still need to be copied into the integration checkout and visually reviewed.
 
 At the latest browser attempt, both Chrome and Safari returned `cgWindowNotFound`; the browser host was unavailable. No new visual acceptance is claimed. Source work continues independently, with the owned preview server stopped.
+
+## Accounting through 2019 and original-issue checks
+
+The isolated agreed-frame checkout retains local integration commit `9f07c9d2863faee4833cbae5280009f757fa1a64` on `codex/markbank-audit-design-review-20261130`, with the complete reviewed Accounting data through audit commit `7967c7b5`, plus the original Mathematics, Applied Maths and Accounting source-reader checks. All 142 tests across `accountingSourceOnly`, `markBankAuditNovember2026` and `appliedMathsAuditSources` pass inside Claude’s frame. `SessionScreen`, `AccountingAssessment`, `SourceMaterialReader` and `BusinessRubricPanel` stayed byte-identical to the retained design integration during this update. The harness also includes the Applied Maths deck for the pending visual checks.
+
+This remains component evidence: the PDF canvas is mocked in these tests, and source regions were separately rendered and visually read. No new browser/device acceptance or signed-in navigation is claimed. The latest browser host is unavailable and native Chrome returns `cgWindowNotFound`; source work continues.

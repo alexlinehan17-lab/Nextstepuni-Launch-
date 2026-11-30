@@ -30,14 +30,14 @@ describe('Accounting original-source fallback', () => {
     const originalScope = [...truncated, ...additional.cards.map(card => card.cardId)].sort();
     expect(originalScope).toHaveLength(130);
     const repaired = reconstructed.map(item => item.cardId);
-    expect(repaired).toHaveLength(15);
+    expect(repaired).toHaveLength(16);
     const remainingOriginal = originalScope.filter(id => !repaired.includes(id));
-    expect(remainingOriginal).toHaveLength(115);
+    expect(remainingOriginal).toHaveLength(114);
     const reviewedAdditional = additionalSourceReviews.cards.map(card => card.cardId);
     expect(reviewedAdditional).toHaveLength(17);
     expect(reviewedAdditional.some(id => originalScope.includes(id))).toBe(false);
     const expected = [...remainingOriginal, ...reviewedAdditional].sort();
-    expect(expected).toHaveLength(132);
+    expect(expected).toHaveLength(131);
     expect(sourceOnlyIds).toEqual(expected);
     expect(cards.filter(card => card.rubric.sourceOnlyAssessment).map(card => card.id).sort()).toEqual(expected);
     expect(evidence.cards.map(card => card.cardId)).toEqual(originalScope);
@@ -107,6 +107,47 @@ describe('Accounting original-source fallback', () => {
     expect(screen.getByText(/1.5 of 4 marks claimed/)).toBeInTheDocument();
     fireEvent.click(loan);
     expect(screen.getByText(/1 of 4 marks claimed/)).toBeInTheDocument();
+  });
+
+  it('completes 2020 theory and budget advice without importing adjacent accounts or tariffs', () => {
+    const cases = [
+      ['2(b)', '3. To attract investors', 'whether or not to invest funds.', 9],
+      ['3(b)', 'All incomes earned must be included', '€250 of it has yet to be received.', 8],
+      ['4(e)', 'the farm’s tax liability.', '4. The amount it may be able to borrow.', 6],
+      ['5(c)', 'bulk-buying discounts', 'reduce costs and increase profitability.', 10],
+      ['6(e)', 'D O’ Flaherty.', 'an error has been made.', 8],
+      ['7(e)', 'a net €163,000 on new fixed assets', 'eliminate any future interest payments.', 10],
+      ['8(b)(ii)', 'The profit difference is €21,480 – €19,800 = €1,680', 'matches costs with revenues.', 8],
+      ['9(e)', '(ii) Master Budget', 'a sales budget, a cash budget.', 6],
+    ] as const;
+    for (const [part, middle, end, marks] of cases) {
+      const card = byId(`acc-2020-hl-q${part}`);
+      expect(card.rubric.sourceOnlyAssessment).toBe(true);
+      expect(card.rubric.rows).toHaveLength(1);
+      expect(card.rubric.rows![0].text).toContain(middle);
+      expect(card.rubric.rows![0].text.endsWith(end)).toBe(true);
+      expect(card.rubric.rows![0].inferred).toBeUndefined();
+      expect(card.rubric.rows![0].marks).toBe(marks);
+      expect(rubricMarks(card, { [accountingRowScoreId('r1')]: 1 })).toBe(0);
+    }
+    expect(byId('acc-2020-hl-q4(e)').rubric.rows![0].text).not.toContain('Drawings Account');
+    expect(byId('acc-2020-hl-q3(b)').rubric.allocationNote).toContain('€2,480, while the working and balance sheet correctly show €2,580');
+  });
+
+  it('preserves both 2020 opening judgments and the full seven shareholder assessments', () => {
+    const card = byId('acc-2020-hl-q5(b)');
+    expect(card.rubric.rows!.map(row => row.marks)).toEqual([2, 7, 7, 7, 7, 5, 5]);
+    expect(card.rubric.rows![0].text).toContain('would be/not be satisfied');
+    expect(card.rubric.rows![1].text).toContain('20c in 2019.');
+    expect(card.rubric.rows![2].text.endsWith('6% return on preference shares.')).toBe(true);
+    expect(card.rubric.rows![4].text).toContain('If using the debt to equity ratio it is a negative trend');
+    expect(card.rubric.rows![4].text.endsWith('investments may fall further in value.')).toBe(true);
+    expect(card.rubric.rows![5].text.endsWith('an affordable option.')).toBe(true);
+    expect(card.rubric.rows![6].text.endsWith('the firm by the stock market.')).toBe(true);
+    render(<AccountingAssessment card={card} score={0} onScore={vi.fn()} onClaim={vi.fn()} />);
+    expect(screen.getByText(/Investment Policy note without a separate printed allocation:/)).toHaveTextContent('valued at €130,000');
+    expect(screen.queryByRole('button', { name: /The firm has investments currently valued/ })).toBeNull();
+    expect(rubricMarks(card, { [accountingRowScoreId('r1')]: 1, [accountingRowScoreId('r5')]: 1 })).toBe(9);
   });
 
   it('replaces the 2019 dividend-cover mismatch with its own complete calculation', () => {

@@ -3,7 +3,7 @@
   "level": "higher",
   "fileid": "LC032ALP000IV.pdf",
   "englishReview": "2020-higher.json",
-  "englishReviewSha256": "70093eee6177134df9aea9f7eb25bd71bb07777f1d627501a0e6840ca125ccab",
+  "englishReviewSha256": "44c6972704fce27c8cc6cce3e2c057555851d9cbbbb0edef87e2d3685f177c5d",
   "reviewedAt": "2026-10-07",
   "reviewedBy": "Codex visual PDF audit",
   "paperSha256": "97aa54c6fd06cfca2ac111248467b8c8eff56507ea4405cb7932b6ca7fb682f8",
@@ -1481,5 +1481,6 @@
       35,
       36
     ]
-  }
+  },
+  "englishReviewAmendment20261130": "Only the English 5(b) allocation-evidence note changed to preserve the unpriced Investment Policy paragraph. All task boundaries, prompts, marks, source bindings and translated-source hashes remain unchanged; existing correspondence remains applicable."
 }

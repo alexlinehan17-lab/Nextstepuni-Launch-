@@ -187,20 +187,20 @@
   "directClaims": "direct-claim-card-ids.json",
   "accountingDiscovery": {
     "cards": 125,
-    "sourceVerifiedAndFixed": 65,
-    "pendingBoundaryReview": 60,
+    "sourceVerifiedAndFixed": 74,
+    "pendingBoundaryReview": 51,
     "file": "accounting-restored.json",
-    "sourceOnlyFallbackCards": 132,
+    "sourceOnlyFallbackCards": 131,
     "additionalWrongTaskCards": 8,
     "fallbackFile": "accounting-source-only.json",
     "additionalSourceEvidence": "accounting-additional-mismatches.json",
-    "boundaryReviewMeaning": "The frozen 125 incomplete-extract candidates now contain 65 reviewed boundaries and 60 pending. Five of eight additional wrong-task cards have reconstructed priced rows; three retain manual assessment. Ten completed multi-block answers now use their explicit printed prices. Seventy-two reviewed whole-task allocations retain manual marking, including seventeen additional completed answers outside the original discovery. The 2019 dividend-cover task within the original 125 now has its own complete calculation; its unsplit ten-mark allocation remains manual.",
+    "boundaryReviewMeaning": "The frozen 125 incomplete-extract candidates now contain 74 reviewed boundaries and 51 pending. Five of eight additional wrong-task cards have reconstructed priced rows; three retain manual assessment. Eleven completed multi-block answers now use their explicit printed prices. Eighty reviewed whole-task allocations retain manual marking, including seventeen additional completed answers outside the original discovery. The 2019 dividend-cover task within the original 125 now has its own complete calculation; its unsplit ten-mark allocation remains manual.",
     "sourceReconstructedWrongTaskCards": 5,
     "remainingWrongTaskCards": 3,
     "reconstructionFile": "accounting-confirmed.json",
-    "sourceReviewedRetainedManualCards": 72,
+    "sourceReviewedRetainedManualCards": 80,
     "retainedSourceEvidence": "accounting-retained-source.json",
-    "sourceCompletedPricedBlockCards": 10,
+    "sourceCompletedPricedBlockCards": 11,
     "additionalCompletedWholeTaskCards": 17,
     "additionalCompletedWholeTaskEvidence": "accounting-additional-source-reviews.json"
   },
@@ -475,6 +475,21 @@
         "passed": 171,
         "reason": "After expanding the single 2016 PDF fi ligature; global glyph scan and content fingerprints now pass."
       }
+    },
+    "accounting2020BoundaryReview": {
+      "cards": 9,
+      "originalBoundaryReviewsCompleted": 74,
+      "remainingBoundaryReviews": 51,
+      "sourceRegeneration": "passed; exactly nine row records and one authored unpriced guidance field changed",
+      "tests": 533,
+      "testFiles": 9,
+      "sourceReconciliation": "passed: 20820 checks, 70 editions, 1442 tasks",
+      "sourceAssessments": 131,
+      "reviewedManualAssessments": 80,
+      "changedTypeScriptLint": "passed_no_warnings",
+      "testTypecheck": "passed",
+      "authoredBuild": "passed; the correspondence fingerprint was refreshed only after checking that the unpriced source-note field is the sole amendment, with source hashes, tasks and bindings unchanged",
+      "visualReview": "Original papers and marking schemes visually reviewed at recorded pages. Shareholder advice retains 2/7/7/7/7/5/5 prices, the be/not-be opening choice and separate unpriced investment guidance. New agreed-frame answer-screen checks remain open."
     }
   },
   "contentFingerprints": "content-fingerprint-amendments.json",
@@ -502,6 +517,14 @@
     "status": "representative_checks_passed_full_review_open",
     "testFiles": 8,
     "testsPassed": 341,
-    "testTypecheck": "passed"
+    "testTypecheck": "passed",
+    "latestLocalReviewCommit": "9f07c9d2863faee4833cbae5280009f757fa1a64",
+    "latestChecks": {
+      "auditDataCommit": "7967c7b5",
+      "files": 3,
+      "passed": 142,
+      "sharedDesignComponentsUnchanged": true,
+      "visualAcceptance": "pending; source-reader component checks do not replace device/theme review"
+    }
   }
 }
