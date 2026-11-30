@@ -1,0 +1,3951 @@
+{
+  "scope": "Discovery only: one combined allocation with intermediate marks and multiple expected items. Not an error count or source sign-off. The current pool heuristic may fill the whole allocation from one example; review source meaning and rendering before applying fixes.",
+  "baselineCommit": "9a66993703aef2dd2758bd75507916ae0a6e83ed",
+  "cards": [
+    {
+      "cardId": "bus-2010-hl-s1-q4",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2010-hl-s1-q5b",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2011-hl-s1-q8",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2012-hl-s1-q2",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2012-hl-s1-q6",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          8,
+          9,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2013-hl-s1-q4",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "correct",
+        "label": "Total from the published 3 + 3 + 2 + 1 + 1 sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          8,
+          9,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2013-hl-s1-q8",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "correct",
+        "label": "Total from the published 3 + 3 + 2 + 1 + 1 sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          8,
+          9,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2014-hl-s1-q6",
+      "responseLabel": "Correct abbreviations",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          8,
+          9,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2015-hl-s1-q8",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          8,
+          9,
+          10
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2015-hl-s3-q5b-i",
+      "responseLabel": "Correct sequence",
+      "allocation": {
+        "id": "component-1",
+        "label": "Product Screening → Feasibility Study → Prototype Development → Test Marketing",
+        "maxMarks": 5,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2016-hl-s1-q1",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          8,
+          9,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2016-hl-s1-q10",
+      "responseLabel": "Correct institutions",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          7,
+          10
+        ]
+      },
+      "examples": 3
+    },
+    {
+      "cardId": "bus-2016-hl-s1-q3",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          8,
+          9,
+          10
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2016-hl-s1-q4",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          8,
+          9,
+          10
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2016-hl-s3-q6c-ii",
+      "responseLabel": "Limitation",
+      "allocation": {
+        "id": "limitation",
+        "label": "Relevant limitation explained",
+        "maxMarks": 5,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2017-hl-s1-q1",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2017-hl-s1-q2",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2017-hl-s1-q3",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2017-hl-s1-q4",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 3
+    },
+    {
+      "cardId": "bus-2017-hl-s1-q5",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2018-hl-s1-q1",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 6
+    },
+    {
+      "cardId": "bus-2018-hl-s1-q3",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2018-hl-s1-q4",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2018-hl-s1-q9",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2018-hl-s3-q6c-iv",
+      "responseLabel": "Net annual take-home pay",
+      "allocation": {
+        "id": "answer",
+        "label": "Net cash pay",
+        "maxMarks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2019-hl-s1-q1",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2019-hl-s1-q10iii",
+      "responseLabel": "Limitation",
+      "allocation": {
+        "id": "explain",
+        "label": "Limitation outlined",
+        "maxMarks": 3,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2019-hl-s1-q3",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2019-hl-s1-q4",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 6
+    },
+    {
+      "cardId": "bus-2020-hl-s1-q1",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2020-hl-s1-q2",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2020-hl-s1-q3a",
+      "responseLabel": "Tertiary sector",
+      "allocation": {
+        "id": "explain",
+        "label": "Explanation",
+        "maxMarks": 4,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "examples": 3
+    },
+    {
+      "cardId": "bus-2020-hl-s1-q4",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 3
+    },
+    {
+      "cardId": "bus-2020-hl-s1-q7",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2021-hl-s1-q1",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2021-hl-s1-q2",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2021-hl-s1-q4",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 3
+    },
+    {
+      "cardId": "bus-2021-hl-s3-q7bi",
+      "responseLabel": "Break-even point",
+      "allocation": {
+        "id": "indicator",
+        "label": "Break-even point",
+        "maxMarks": 4,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2021-hl-s3-q7bii",
+      "responseLabel": "Margin of safety",
+      "allocation": {
+        "id": "indicator",
+        "label": "Margin of safety",
+        "maxMarks": 4,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2021-hl-s3-q7biii",
+      "responseLabel": "Profit at forecast output",
+      "allocation": {
+        "id": "indicator",
+        "label": "Profit at forecast output",
+        "maxMarks": 4,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2022-hl-s1-q1",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2022-hl-s1-q2",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 8
+    },
+    {
+      "cardId": "bus-2022-hl-s1-q4",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2022-hl-s2-abq-c-ii",
+      "responseLabel": "Implication",
+      "allocation": {
+        "id": "analyse",
+        "label": "Analysis",
+        "maxMarks": 3,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "examples": 8
+    },
+    {
+      "cardId": "bus-2022-hl-s3-q1cii",
+      "responseLabel": "Grounds listed",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          8,
+          10,
+          12
+        ]
+      },
+      "examples": 9
+    },
+    {
+      "cardId": "bus-2023-hl-s1-q2",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2023-hl-s1-q4",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2023-hl-s1-q9",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2023-hl-s3-q1bii",
+      "responseLabel": "Right to cancel",
+      "allocation": {
+        "id": "component-1",
+        "label": "Explanation",
+        "maxMarks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ]
+      },
+      "examples": 7
+    },
+    {
+      "cardId": "bus-2024-hl-s1-q1",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2024-hl-s1-q12ii",
+      "responseLabel": "Stages named",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          5,
+          6
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2024-hl-s1-q2",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 6
+    },
+    {
+      "cardId": "bus-2024-hl-s3-q6aii",
+      "responseLabel": "Figures calculated",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 7,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7
+        ]
+      },
+      "examples": 3
+    },
+    {
+      "cardId": "bus-2025-hl-s1-q3",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2025-hl-s1-q4",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2025-hl-s2-abq-b-ii",
+      "responseLabel": "Recommendation",
+      "allocation": {
+        "id": "recommend",
+        "label": "Recommendation",
+        "maxMarks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ]
+      },
+      "examples": 16
+    },
+    {
+      "cardId": "bus-2025-hl-s3-q1cii",
+      "responseLabel": "Grounds listed",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 8,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          7,
+          8
+        ]
+      },
+      "examples": 8
+    },
+    {
+      "cardId": "bus-2025-hl-s3-q6ciii",
+      "responseLabel": "PRSI",
+      "allocation": {
+        "id": "answer",
+        "label": "Total PRSI paid: 0·04 x 75,000 = 3,000",
+        "maxMarks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2025-hl-s3-q8ciii",
+      "responseLabel": "Profit at forecast output",
+      "allocation": {
+        "id": "indicator",
+        "label": "Profit at forecast output",
+        "maxMarks": 4,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2026-hl-s1-q2",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2026-hl-s1-q5",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2026-hl-s1-q7",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2026-hl-s1-q9",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2022-hl-deferred-s1-q1",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2022-hl-deferred-s1-q12",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2022-hl-deferred-s1-q3",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2022-hl-deferred-s1-q5",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2022-hl-deferred-s2-abq-b-i",
+      "responseLabel": "Public Relations (PR)",
+      "allocation": {
+        "id": "component-1",
+        "label": "Explanation",
+        "maxMarks": 6,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "examples": 3
+    },
+    {
+      "cardId": "bus-2022-hl-deferred-s3-q7ai",
+      "responseLabel": "Net Profit Margin",
+      "allocation": {
+        "id": "component-1",
+        "label": "Ratio",
+        "maxMarks": 5,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2022-hl-deferred-s3-q7aii",
+      "responseLabel": "Return on Investment",
+      "allocation": {
+        "id": "component-1",
+        "label": "Ratio",
+        "maxMarks": 5,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2022-hl-deferred-s3-q7aiii",
+      "responseLabel": "Current Ratio",
+      "allocation": {
+        "id": "component-1",
+        "label": "Ratio",
+        "maxMarks": 5,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "examples": 3
+    },
+    {
+      "cardId": "bus-2022-hl-deferred-s3-q7aiv",
+      "responseLabel": "Acid Test Ratio",
+      "allocation": {
+        "id": "component-1",
+        "label": "Ratio",
+        "maxMarks": 5,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2023-hl-deferred-s1-q1",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2023-hl-deferred-s1-q3",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2023-hl-deferred-s1-q5",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2023-hl-deferred-s1-q7i",
+      "responseLabel": "Organisation",
+      "allocation": {
+        "id": "component-1",
+        "label": "Organisation",
+        "maxMarks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ]
+      },
+      "examples": 3
+    },
+    {
+      "cardId": "bus-2023-hl-deferred-s1-q8",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2010-ol-s1-q15",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          7,
+          10
+        ]
+      },
+      "examples": 7
+    },
+    {
+      "cardId": "bus-2010-ol-s1-q3",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 7
+    },
+    {
+      "cardId": "bus-2010-ol-s1-q5",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2010-ol-s1-q9",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          7,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2010-ol-s2-q8bi",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 9,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2011-ol-s1-q12",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          7,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2011-ol-s1-q3",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2011-ol-s1-q7",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 6
+    },
+    {
+      "cardId": "bus-2011-ol-s1-q9",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          7,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2011-ol-s2-q5ci",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 3,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2011-ol-s2-q6di",
+      "responseLabel": "Function of advertising",
+      "allocation": {
+        "id": "component-1",
+        "label": "Component 1",
+        "maxMarks": 5,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2012-ol-s1-q10",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2012-ol-s2-q1di",
+      "responseLabel": "Breach explained",
+      "allocation": {
+        "id": "component-1",
+        "label": "Explanation or reference to the text",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2012-ol-s2-q6b",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 15,
+        "permittedMarks": [
+          0,
+          5,
+          10,
+          15
+        ]
+      },
+      "examples": 6
+    },
+    {
+      "cardId": "bus-2012-ol-s2-q7eii",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 7,
+        "permittedMarks": [
+          0,
+          6,
+          7
+        ]
+      },
+      "examples": 9
+    },
+    {
+      "cardId": "bus-2012-ol-s2-q8bii",
+      "responseLabel": "Channel diagram",
+      "allocation": {
+        "id": "component-1",
+        "label": "Component 1",
+        "maxMarks": 7,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2013-ol-s1-q11",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          7,
+          10
+        ]
+      },
+      "examples": 8
+    },
+    {
+      "cardId": "bus-2013-ol-s1-q12",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          7,
+          10
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2013-ol-s1-q13",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2013-ol-s1-q14",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 6
+    },
+    {
+      "cardId": "bus-2013-ol-s1-q2",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          7,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2013-ol-s1-q3",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          7,
+          10
+        ]
+      },
+      "examples": 10
+    },
+    {
+      "cardId": "bus-2013-ol-s1-q4",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          7,
+          10
+        ]
+      },
+      "examples": 12
+    },
+    {
+      "cardId": "bus-2013-ol-s1-q7",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2013-ol-s1-q8",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          5,
+          10
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2013-ol-s1-q9",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 6
+    },
+    {
+      "cardId": "bus-2013-ol-s2-q1d",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 15,
+        "permittedMarks": [
+          0,
+          5,
+          10,
+          15
+        ]
+      },
+      "examples": 9
+    },
+    {
+      "cardId": "bus-2013-ol-s2-q2b",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          5,
+          10
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2013-ol-s2-q6c",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          5,
+          10
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2014-ol-s1-q10",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          6,
+          8,
+          9,
+          10
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2014-ol-s1-q12",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          5,
+          10
+        ]
+      },
+      "examples": 6
+    },
+    {
+      "cardId": "bus-2014-ol-s1-q13",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 12
+    },
+    {
+      "cardId": "bus-2014-ol-s1-q14",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          7,
+          10
+        ]
+      },
+      "examples": 10
+    },
+    {
+      "cardId": "bus-2014-ol-s1-q5",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          6,
+          8,
+          9,
+          10
+        ]
+      },
+      "examples": 6
+    },
+    {
+      "cardId": "bus-2014-ol-s1-q8",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          6,
+          8,
+          9,
+          10
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2014-ol-s2-q2aii",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 5,
+        "permittedMarks": [
+          0,
+          3,
+          5
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2014-ol-s2-q3d",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 15,
+        "permittedMarks": [
+          0,
+          5,
+          10,
+          15
+        ]
+      },
+      "examples": 8
+    },
+    {
+      "cardId": "bus-2014-ol-s2-q6d",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          5,
+          10
+        ]
+      },
+      "examples": 7
+    },
+    {
+      "cardId": "bus-2014-ol-s2-q8ai",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          5,
+          10
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2015-ol-s1-q11",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          7,
+          10
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2015-ol-s1-q12",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          7,
+          10
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2015-ol-s1-q13",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2015-ol-s1-q15",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 3
+    },
+    {
+      "cardId": "bus-2015-ol-s1-q3",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2015-ol-s1-q5",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          5,
+          10
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2015-ol-s1-q7",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          5,
+          10
+        ]
+      },
+      "examples": 3
+    },
+    {
+      "cardId": "bus-2015-ol-s1-q9",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2015-ol-s2-q3a",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          5,
+          10
+        ]
+      },
+      "examples": 3
+    },
+    {
+      "cardId": "bus-2015-ol-s2-q3c",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 15,
+        "permittedMarks": [
+          0,
+          5,
+          10,
+          15
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2016-ol-s1-q10",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2016-ol-s1-q12",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          5,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2016-ol-s1-q15",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2016-ol-s1-q2",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          7,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2016-ol-s1-q6",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          7,
+          10
+        ]
+      },
+      "examples": 3
+    },
+    {
+      "cardId": "bus-2016-ol-s1-q8",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          5,
+          10
+        ]
+      },
+      "examples": 10
+    },
+    {
+      "cardId": "bus-2016-ol-s2-q6e",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          5,
+          10
+        ]
+      },
+      "examples": 9
+    },
+    {
+      "cardId": "bus-2016-ol-s2-q8bii",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          5,
+          10
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2017-ol-s1-q10",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2017-ol-s1-q12",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          5,
+          10
+        ]
+      },
+      "examples": 6
+    },
+    {
+      "cardId": "bus-2017-ol-s1-q14",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2017-ol-s1-q15",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2017-ol-s1-q2",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          7,
+          10
+        ]
+      },
+      "examples": 7
+    },
+    {
+      "cardId": "bus-2017-ol-s1-q8",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          7,
+          10
+        ]
+      },
+      "examples": 9
+    },
+    {
+      "cardId": "bus-2017-ol-s2-q8bi",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          5,
+          10
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2017-ol-s2-q8d",
+      "responseLabel": "Channel diagram",
+      "allocation": {
+        "id": "component-1",
+        "label": "Diagram marked on the scheme’s template",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 6
+    },
+    {
+      "cardId": "bus-2018-ol-s1-q13",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          7,
+          10
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2018-ol-s1-q14",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2018-ol-s1-q15",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          8,
+          9,
+          10
+        ]
+      },
+      "examples": 3
+    },
+    {
+      "cardId": "bus-2018-ol-s1-q2",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2018-ol-s1-q5",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          7,
+          10
+        ]
+      },
+      "examples": 3
+    },
+    {
+      "cardId": "bus-2018-ol-s1-q7",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2018-ol-s2-q1e",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 15,
+        "permittedMarks": [
+          0,
+          4,
+          8,
+          12,
+          15
+        ]
+      },
+      "examples": 9
+    },
+    {
+      "cardId": "bus-2018-ol-s2-q8bi",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ]
+      },
+      "examples": 6
+    },
+    {
+      "cardId": "bus-2019-ol-s1-q12",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2019-ol-s1-q13",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2019-ol-s1-q15",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          8,
+          9,
+          10
+        ]
+      },
+      "examples": 3
+    },
+    {
+      "cardId": "bus-2019-ol-s1-q2",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          5,
+          10
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2019-ol-s1-q6",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          7,
+          9,
+          10
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2019-ol-s1-q8",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          7,
+          10
+        ]
+      },
+      "examples": 3
+    },
+    {
+      "cardId": "bus-2019-ol-s1-q9",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          5,
+          10
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2019-ol-s2-q4ci",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ]
+      },
+      "examples": 9
+    },
+    {
+      "cardId": "bus-2019-ol-s2-q6d",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 15,
+        "permittedMarks": [
+          0,
+          4,
+          8,
+          12,
+          15
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2020-ol-s1-q10",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          7,
+          10
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2020-ol-s1-q12",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2020-ol-s1-q13",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          7,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2020-ol-s1-q14",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 9
+    },
+    {
+      "cardId": "bus-2020-ol-s1-q15",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2020-ol-s1-q4",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          7,
+          10
+        ]
+      },
+      "examples": 6
+    },
+    {
+      "cardId": "bus-2020-ol-s1-q5",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 6
+    },
+    {
+      "cardId": "bus-2020-ol-s1-q6",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2020-ol-s1-q7",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2020-ol-s2-q4dii",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2020-ol-s2-q5ai",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          5,
+          10
+        ]
+      },
+      "examples": 8
+    },
+    {
+      "cardId": "bus-2020-ol-s2-q5d",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          5,
+          10
+        ]
+      },
+      "examples": 10
+    },
+    {
+      "cardId": "bus-2020-ol-s2-q7ci",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          5,
+          10
+        ]
+      },
+      "examples": 6
+    },
+    {
+      "cardId": "bus-2020-ol-s2-q7e",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          5,
+          10
+        ]
+      },
+      "examples": 6
+    },
+    {
+      "cardId": "bus-2021-ol-s1-q12",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 15,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12,
+          15
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2021-ol-s1-q13",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 15,
+        "permittedMarks": [
+          0,
+          8,
+          15
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2021-ol-s1-q14",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 15,
+        "permittedMarks": [
+          0,
+          4,
+          8,
+          12,
+          15
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2021-ol-s1-q15",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 15,
+        "permittedMarks": [
+          0,
+          4,
+          8,
+          12,
+          15
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2021-ol-s1-q2",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 15,
+        "permittedMarks": [
+          0,
+          4,
+          8,
+          12,
+          15
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2021-ol-s1-q4",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 15,
+        "permittedMarks": [
+          0,
+          5,
+          10,
+          15
+        ]
+      },
+      "examples": 3
+    },
+    {
+      "cardId": "bus-2021-ol-s1-q7",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 15,
+        "permittedMarks": [
+          0,
+          5,
+          10,
+          15
+        ]
+      },
+      "examples": 3
+    },
+    {
+      "cardId": "bus-2021-ol-s2-q2b",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          5,
+          10
+        ]
+      },
+      "examples": 6
+    },
+    {
+      "cardId": "bus-2021-ol-s2-q6c",
+      "responseLabel": "Redundancy package",
+      "allocation": {
+        "id": "component-1",
+        "label": "Package calculated",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          10
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2021-ol-s2-q9-c-ii",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 12,
+        "permittedMarks": [
+          0,
+          4,
+          8,
+          12
+        ]
+      },
+      "examples": 6
+    },
+    {
+      "cardId": "bus-2021-ol-s2-q9-d",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          5,
+          10
+        ]
+      },
+      "examples": 7
+    },
+    {
+      "cardId": "bus-2022-ol-s1-q12",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 15,
+        "permittedMarks": [
+          0,
+          4,
+          8,
+          12,
+          15
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2022-ol-s1-q13",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 15,
+        "permittedMarks": [
+          0,
+          5,
+          10,
+          15
+        ]
+      },
+      "examples": 3
+    },
+    {
+      "cardId": "bus-2022-ol-s1-q14",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 15,
+        "permittedMarks": [
+          0,
+          5,
+          10,
+          15
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2022-ol-s1-q15",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 15,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12,
+          15
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2022-ol-s1-q3",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 15,
+        "permittedMarks": [
+          0,
+          4,
+          8,
+          12,
+          15
+        ]
+      },
+      "examples": 3
+    },
+    {
+      "cardId": "bus-2022-ol-s1-q4",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 15,
+        "permittedMarks": [
+          0,
+          4,
+          8,
+          12,
+          15
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2022-ol-s1-q6",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 15,
+        "permittedMarks": [
+          0,
+          8,
+          15
+        ]
+      },
+      "examples": 7
+    },
+    {
+      "cardId": "bus-2022-ol-s1-q7",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 15,
+        "permittedMarks": [
+          0,
+          4,
+          8,
+          12,
+          15
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2022-ol-s2-q7cii",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          5,
+          10
+        ]
+      },
+      "examples": 3
+    },
+    {
+      "cardId": "bus-2022-ol-s2-q8ci",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 6,
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      },
+      "examples": 7
+    },
+    {
+      "cardId": "bus-2022-ol-s2-q8e",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          5,
+          10
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2023-ol-s1-q11",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2023-ol-s1-q12",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          7,
+          10
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2023-ol-s1-q15",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 3
+    },
+    {
+      "cardId": "bus-2023-ol-s1-q2",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2023-ol-s1-q4",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 3
+    },
+    {
+      "cardId": "bus-2023-ol-s1-q8",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2023-ol-s2-q1c",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 15,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12,
+          15
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2023-ol-s2-q3e",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          5,
+          10
+        ]
+      },
+      "examples": 7
+    },
+    {
+      "cardId": "bus-2023-ol-s2-q8c",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 15,
+        "permittedMarks": [
+          0,
+          8,
+          12,
+          15
+        ]
+      },
+      "examples": 7
+    },
+    {
+      "cardId": "bus-2023-ol-s2-q9-a",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          5,
+          10
+        ]
+      },
+      "examples": 10
+    },
+    {
+      "cardId": "bus-2024-ol-s1-q10",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          7,
+          10
+        ]
+      },
+      "examples": 3
+    },
+    {
+      "cardId": "bus-2024-ol-s1-q12",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          7,
+          10
+        ]
+      },
+      "examples": 3
+    },
+    {
+      "cardId": "bus-2024-ol-s1-q13",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          7,
+          10
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2024-ol-s1-q14",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          7,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2024-ol-s1-q15",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 3
+    },
+    {
+      "cardId": "bus-2024-ol-s1-q3",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2024-ol-s1-q4",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2024-ol-s2-q2aii",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          5,
+          10
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2024-ol-s2-q2di",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 15,
+        "permittedMarks": [
+          0,
+          5,
+          10,
+          15
+        ]
+      },
+      "examples": 11
+    },
+    {
+      "cardId": "bus-2024-ol-s2-q6e",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 15,
+        "permittedMarks": [
+          0,
+          5,
+          10,
+          15
+        ]
+      },
+      "examples": 6
+    },
+    {
+      "cardId": "bus-2024-ol-s2-q7ci",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          5,
+          10
+        ]
+      },
+      "examples": 8
+    },
+    {
+      "cardId": "bus-2024-ol-s2-q7cii",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          5,
+          10
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2025-ol-s1-q11",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          7,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2025-ol-s1-q12",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2025-ol-s1-q14",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 6
+    },
+    {
+      "cardId": "bus-2025-ol-s1-q15",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2025-ol-s1-q4",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 3
+    },
+    {
+      "cardId": "bus-2025-ol-s1-q6",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          7,
+          10
+        ]
+      },
+      "examples": 3
+    },
+    {
+      "cardId": "bus-2025-ol-s2-q3di",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 7,
+        "permittedMarks": [
+          0,
+          4,
+          6,
+          7
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2025-ol-s2-q8cii",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 8,
+        "permittedMarks": [
+          0,
+          6,
+          8
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2026-ol-s1-q10",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 5
+    },
+    {
+      "cardId": "bus-2026-ol-s1-q12",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2026-ol-s1-q15",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 2
+    },
+    {
+      "cardId": "bus-2026-ol-s1-q3",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          7,
+          10
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2026-ol-s1-q4",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          7,
+          10
+        ]
+      },
+      "examples": 3
+    },
+    {
+      "cardId": "bus-2026-ol-s1-q5",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          8,
+          10
+        ]
+      },
+      "examples": 4
+    },
+    {
+      "cardId": "bus-2026-ol-s2-q5a",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 15,
+        "permittedMarks": [
+          0,
+          6,
+          9,
+          11,
+          13,
+          15
+        ]
+      },
+      "examples": 12
+    },
+    {
+      "cardId": "bus-2026-ol-s2-q8c",
+      "responseLabel": "Correct answers",
+      "allocation": {
+        "id": "component-1",
+        "label": "Total from the published sequence",
+        "maxMarks": 15,
+        "permittedMarks": [
+          0,
+          10,
+          14,
+          15
+        ]
+      },
+      "examples": 12
+    },
+    {
+      "cardId": "bus-2022-ol-deferred-s2-q9ei",
+      "responseLabel": "Medium",
+      "allocation": {
+        "id": "component-1",
+        "label": "Medium",
+        "maxMarks": 5,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "examples": 2
+    }
+  ]
+}

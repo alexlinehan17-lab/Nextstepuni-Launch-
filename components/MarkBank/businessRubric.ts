@@ -46,11 +46,22 @@ export type BusinessExpectedLayout =
 
 const compact = (value: string) => value.toLowerCase().replace(/[^a-z0-9]+/g, '');
 
+/** A published sequence prices the correct-answer count, not each printed example. */
+export function businessHasCumulativeExamples(rubric: BusinessRubric): boolean {
+  if ((rubric.expected?.items.length ?? 0) < 2 || rubric.responses.length !== 1) return false;
+  const allocations = rubric.responses[0].allocations;
+  return allocations.length === 1
+    && allocations[0].label.startsWith('Total from the published')
+    && allocations[0].permittedMarks.length > 2;
+}
+
 /** How the scheme's printed responses map onto the card's responses. */
 export function businessExpectedLayout(rubric: BusinessRubric): BusinessExpectedLayout | null {
   const expected = rubric.expected;
   if (!expected?.items.length) return null;
-  if (expected.presentation === 'reference') return { kind: 'reference', items: expected.items };
+  if (expected.presentation === 'reference' || businessHasCumulativeExamples(rubric)) {
+    return { kind: 'reference', items: expected.items };
+  }
   const perResponse = new Map<string, BusinessExpectedItem>();
   const taken = new Set<string>();
   for (const response of rubric.responses) {
