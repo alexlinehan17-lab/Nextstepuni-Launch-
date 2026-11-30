@@ -231,5 +231,85 @@
       ],
       "presentation": "reference"
     }
+  },
+  {
+    "cardId": "bus-2013-hl-s1-q4",
+    "source": "paper-trail-corpus/markingschemes/2013/LC033ALP000EV.pdf",
+    "sourceSha256": "3b6eef02b21859d30aff0c8e2ab212cc412b3eaa8c38519ded744d71d6c22236",
+    "reviewedPages": [
+      5,
+      12
+    ],
+    "paperSource": "paper-trail-corpus/exampapers/2013/LC033ALP000EV.pdf",
+    "paperSha256": "abc495d75b7c62d13f8d4a0f52e6441e9226c27025325520bd3949038e69f835",
+    "paperPages": [
+      3
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "The original five-row True/False table ends with the low-gearing statement and True. The parser counted the table heading as an answer and omitted the fifth statement. Rebuild the five rows from the visually reviewed table, placing each printed True/False at the end of its sentence. Preserve e2–e5 for their existing meanings, retire heading e1 and add e6 for the missing fifth row. Page 5 prices the correct-answer count as 3+3+2+1+1; no single statement earns the full ten marks.",
+    "preservedItemIds": [
+      "e2",
+      "e3",
+      "e4",
+      "e5"
+    ],
+    "retiredItemIds": [
+      "e1"
+    ],
+    "addedItemIds": [
+      "e6"
+    ],
+    "before": {
+      "page": 12,
+      "items": [
+        {
+          "id": "e1",
+          "text": "Sentence True or False"
+        },
+        {
+          "id": "e2",
+          "text": "Batch Production is used when making a single, one off, False unique product."
+        },
+        {
+          "id": "e3",
+          "text": "In a Hire Purchase agreement legal ownership of the good False transfers to the buyer when the first instalment is made."
+        },
+        {
+          "id": "e4",
+          "text": "A Cash Flow deficit can be addressed by negotiating a True shorter period of credit with debtors."
+        },
+        {
+          "id": "e5",
+          "text": "A sole trader is an ownership structure that benefits from False limited liability."
+        }
+      ]
+    },
+    "after": {
+      "page": 12,
+      "lifted": "slice",
+      "presentation": "reference",
+      "items": [
+        {
+          "id": "e2",
+          "text": "Batch Production is used when making a single, one off, unique product. — False"
+        },
+        {
+          "id": "e3",
+          "text": "In a Hire Purchase agreement legal ownership of the good transfers to the buyer when the first instalment is made. — False"
+        },
+        {
+          "id": "e4",
+          "text": "A Cash Flow deficit can be addressed by negotiating a shorter period of credit with debtors. — True"
+        },
+        {
+          "id": "e5",
+          "text": "A sole trader is an ownership structure that benefits from limited liability. — False"
+        },
+        {
+          "id": "e6",
+          "text": "When a company’s equity capital is greater than its debt capital it has low gearing. — True"
+        }
+      ]
+    }
   }
 ]

@@ -17,7 +17,7 @@
     {
       "id": "original-issues",
       "status": "active",
-      "next": "Two Business boundary defects source-verified and repaired; continue reconciling all 203 issues against original sources and existing subject PRs."
+      "next": "Two original Business issues source/component verified, with an additional missing fifth True/False answer restored. Continue reconciling all 203 issues against sources and subject PRs."
     },
     {
       "id": "source-dependencies",
@@ -52,7 +52,7 @@
     },
     {
       "id": "scoring",
-      "status": "queued",
+      "status": "active",
       "categories": [
         "S11",
         "T1",
@@ -60,7 +60,7 @@
         "T3",
         "T4"
       ],
-      "next": "Resolve inferred and pooled allocations against source. Business review also exposed unsafe auto-claims when examples map to cumulative or chart allocations: two source-reviewed cards fixed; inspect the wider mapping scope before generalizing."
+      "next": "The 209 explicit Business cumulative-total mappings now use reference examples with the original published mark controls. Review the 25 other single-allocation candidates and continue wider T3/source review."
     },
     {
       "id": "shared-ui",

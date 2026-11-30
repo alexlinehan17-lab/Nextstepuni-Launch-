@@ -1118,6 +1118,8 @@ def main():
         new_ids={row['id'] for row in item['after']['items']}
         if old_ids & new_ids != set(item['preservedItemIds']) or old_ids-new_ids != set(item['retiredItemIds']):
             raise ValueError(f'{cid}: saved item identities must retain their meaning')
+        if new_ids-old_ids != set(item.get('addedItemIds', [])):
+            raise ValueError(f'{cid}: new answer identities need explicit source review')
         if len(new_ids)!=len(item['after']['items']) or not all(row['text'].strip() for row in item['after']['items']):
             raise ValueError(f'{cid}: invalid reviewed items')
         card['rubric']['expected']=item['after']

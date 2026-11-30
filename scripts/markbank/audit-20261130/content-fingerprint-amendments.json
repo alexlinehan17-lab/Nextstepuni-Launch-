@@ -67,9 +67,9 @@
       "cardsUnchanged": 2163,
       "refsHashUnchanged": "fe3ddea26ba3fb3e",
       "before": "4baf895f016eba4a",
-      "after": "9a07d5e39ee7ce28",
+      "after": "69495b40f49060b2",
       "sourceEvidence": "business-confirmed.json",
-      "change": "Two expected-answer objects corrected against task boundaries and explicitly presented as reference text; their published response allocations and all other card data are unchanged."
+      "change": "Three expected-answer objects corrected against task boundaries, including the missing fifth 2013 True/False answer. Published responses and allocations remain unchanged. The separate renderer rule preserves cumulative totals on 209 existing cards."
     }
   ]
 }

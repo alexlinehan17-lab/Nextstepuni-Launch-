@@ -64,3 +64,9 @@ Chrome became available again after Alex finished using the laptop. The native a
 These observations close the previously blocked two Accounting answer checks. They do not establish every device/theme combination, native safe areas, or signed-in application acceptance. The owned preview server was stopped after this review to release the shared heavy slot.
 
 This follow-up is retained at local integration commit `96c112b281a3bc20c4bf4fef1f2621ad08e5f1dd` on `codex/markbank-audit-design-review-20261130`. Its six Business interaction tests pass in the approved frame. The integration patch now also records the Business panel reference block relative to the design base. Audit-branch regression verification covers 876 checks after the targeted answer-inventory rerun; types and changed-file lint pass. These overlapping suites are not added to prior totals.
+
+## Cumulative Business allocation guard
+
+The explicit one-response, one-allocation cumulative-sequence scope contains 209 cards. Their examples now use the same reference treatment, leaving the published score buttons and saved total keys unchanged. Three source spot checks cover equal matching/True-False sequences and the unequal 3+3+2+1+1 sequence. The 2013 Higher Q4 table also now includes its missing fifth statement and removes the table-heading pseudo-answer.
+
+All 893 audit/Business/preservation/inventory checks pass after the targeted fourteen-test answer-inventory rerun. Test type checking and changed-file lint pass. All nine Business interaction tests pass in the approved-frame checkout. Browser review of the new fifth-answer card reached the light-theme revealed answer in the accessibility tree, but another active Chrome workflow changed windows before the screenshot/theme check; no new visual acceptance is claimed for that card. The owned server was stopped, and source work continues.

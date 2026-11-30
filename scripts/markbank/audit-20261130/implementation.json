@@ -204,7 +204,7 @@
     "changedTypeScriptLint": "passed_no_warnings",
     "generatorReproduction": "passed_zero_differences",
     "requiredPreservationChecks": "passed_baseline_unchanged",
-    "remoteCI": "Head 511351f175b9fcfee8db6203cbab9dcdac6538af passed Verify and deploy (46461287043), browser review (46461287042) and CodeQL (46461287061). Subsequent Accounting reconstruction awaits its own checks.",
+    "remoteCI": "9a669937 passed all workflows. 8be3c8dc Verify and deploy failed only the stale Accounting inferred-allocation inventory assertion; that assertion was already corrected and locally verified in 2fd7b522. Latest head workflows remain pending.",
     "accountingFallback": {
       "files": 9,
       "passed": 345,
@@ -270,6 +270,17 @@
       "activeSourceAssessments": 124,
       "reviewedManualAssessments": 8,
       "visualReview": "Original papers and marking schemes visually reviewed. New answer-screen checks in the agreed design remain open."
+    },
+    "businessCumulative": {
+      "scope": 209,
+      "individualContentRepairs": 3,
+      "regressionTests": 893,
+      "regressionNote": "892 passed in the eight-file run; the stale slice inventory was updated for the newly reviewed table and its fourteen-test file passed on rerun.",
+      "testTypecheck": "passed",
+      "changedTypeScriptLint": "passed_no_warnings",
+      "approvedFrameInteractionTests": 9,
+      "sourceEvidence": "business-cumulative-policy.json",
+      "visualReview": "Earlier two source repairs reviewed in phone light/dark; the new fifth-answer card and cumulative mapping spot checks need final visual follow-up."
     }
   },
   "contentFingerprints": "content-fingerprint-amendments.json",
