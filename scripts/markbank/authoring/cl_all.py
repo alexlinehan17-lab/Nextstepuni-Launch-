@@ -88,6 +88,7 @@ from cl_scheme import (ClScheme, BAND, KEYLIKE, SEAM,         # noqa: E402
 from cl_topics import legacy_topic, current_topic             # noqa: E402
 from hist_topics import concept_for                           # noqa: E402
 from cl_source_corrections import apply_source_corrections     # noqa: E402
+from cl_full_stems import restore_source_stems                 # noqa: E402
 
 YEARS = (2021, 2022, 2023, 2024, 2025)
 LEVELS = ('hl', 'ol')
@@ -693,7 +694,7 @@ def build():
                 stem = min((a.stem for a in asks if a.stem), key=len,
                            default='')
                 if stem and len(stem) >= 20:
-                    card['stem'] = stem[:600]
+                    card['stem'] = stem
                 if sources:
                     card['sourceMaterial'] = sources[0]
                     if len(sources) > 1:
@@ -701,7 +702,7 @@ def build():
                 card['coversAsks'] = len(asks)
                 cards.append(card)
                 stats['carded'] += 1
-    return apply_source_corrections(cards), exclusions, refused, examples, stats, joins
+    return restore_source_stems(apply_source_corrections(cards)), exclusions, refused, examples, stats, joins
 
 
 def _joined_question(asks):

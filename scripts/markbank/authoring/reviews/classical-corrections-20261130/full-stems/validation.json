@@ -1,0 +1,32 @@
+[
+  {
+    "check": "tests",
+    "exitCode": 0,
+    "seconds": 60.47,
+    "log": "tests.log"
+  },
+  {
+    "check": "lint",
+    "exitCode": 0,
+    "seconds": 26.01,
+    "log": "lint.log"
+  },
+  {
+    "check": "typecheck",
+    "exitCode": 0,
+    "seconds": 44.69,
+    "log": "typecheck.log"
+  },
+  {
+    "check": "typecheck-test",
+    "exitCode": 0,
+    "seconds": 70.56,
+    "log": "typecheck-test.log"
+  },
+  {
+    "check": "build",
+    "exitCode": 0,
+    "seconds": 70.83,
+    "log": "build.log"
+  }
+]

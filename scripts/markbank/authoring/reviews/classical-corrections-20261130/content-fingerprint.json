@@ -1,6 +1,6 @@
 {
   "oldContentHash": "5329cf932e3d9e7c",
-  "reviewedContentHash": "cb16196bdea4645b",
+  "reviewedContentHash": "2b32006008ef72ea",
   "refsHashUnchanged": true,
   "preservationBaselineUnchanged": true,
   "coverageMeasurementsToPreserve": {
@@ -17,7 +17,8 @@
     },
     "refsHash": "d22e9502e212efb6"
   },
-  "reason": "Source-verified one-card correction; all 516 IDs and references retained, other515 card objects unchanged. Only the content fingerprint is proposed for refresh; no coverage measurement or paper scope is changed.",
-  "status": "applied after one-card preservation verification; existing coverage measurements retained, not remeasured",
-  "notACompletenessClaim": true
+  "reason": "Twenty-one source-verified passage restorations, including the existing Q10(a) marks/answer correction. All 516 IDs and references retained; other 495 card objects unchanged. Only the content fingerprint refreshed; no coverage measurement or paper scope changed.",
+  "status": "Applied after authored/runtime preservation and generator comparison; existing historical coverage measurements retained, not remeasured.",
+  "notACompletenessClaim": true,
+  "previousCorrectionContentHash": "cb16196bdea4645b"
 }

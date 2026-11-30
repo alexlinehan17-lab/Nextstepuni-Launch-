@@ -22,7 +22,11 @@ def apply_source_corrections(cards):
         raise ValueError(f"Expected exactly one {review['id']}; found {len(matches)}")
     index = matches[0]
     current = {key: value for key, value in cards[index].items() if key != 'coversAsks'}
-    if current not in (before, after):
+    # The uncapped reader now supplies the reviewed complete passage before
+    # the separate four-mark correction is applied. All other fields must
+    # still match the original reviewed object exactly.
+    complete_source_before = dict(before, stem=after['stem'])
+    if current not in (before, complete_source_before, after):
         raise ValueError(f"{review['id']}: source correction needs review after input drift")
     result = copy.deepcopy(cards)
     result[index].update(copy.deepcopy(after))

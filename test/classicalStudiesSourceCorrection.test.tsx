@@ -5,6 +5,7 @@ import { fireEvent, render, screen } from '@testing-library/react';
 import { expect, test, vi } from 'vitest';
 import SessionScreen, { marksClaimed } from '../components/MarkBank/SessionScreen';
 import { CARDS } from '../components/MarkBank/cards/classical-studies/ordinary';
+import { CARDS as HIGHER_CARDS } from '../components/MarkBank/cards/classical-studies/higher';
 import { isPointCard, tariffReconciles } from '../types/markBank';
 import review from '../scripts/markbank/authoring/reviews/classical-corrections-20261130/correction.json';
 
@@ -58,6 +59,7 @@ expected = dict(r['after'], coversAsks=1)
 assert apply_source_corrections([before]) == [expected]
 assert before == dict(r['before'], coversAsks=1)
 assert apply_source_corrections([expected]) == [expected]
+assert apply_source_corrections([dict(before, stem=expected['stem'])]) == [expected]
 drift = copy.deepcopy(before)
 drift['totalMarks'] = 99
 for cards in ([], [before, before], [drift]):
@@ -66,6 +68,55 @@ for cards in ([], [before, before], [drift]):
     except ValueError:
         continue
     raise AssertionError('Unreviewed input accepted')
+print('passed')
+`], { encoding: 'utf8' });
+  expect(output.trim()).toBe('passed');
+});
+
+test('long passages retain the second source and its ending under the correct heading', () => {
+  const piratePassage = HIGHER_CARDS.find(candidate => candidate.id === 'clas-2025-hl-q8a')!;
+  expect(piratePassage.stem).toContain('Extract B');
+  expect(piratePassage.stem).toMatch(/and got most of them into his power\.$/);
+  expect(piratePassage.stem!.length).toBeGreaterThan(2200);
+  expect(piratePassage.sourceMaterial?.pages).toEqual([10]);
+
+  for (const id of ['clas-2025-hl-q4a', 'clas-2025-hl-q4b']) {
+    const stem = HIGHER_CARDS.find(candidate => candidate.id === id)!.stem!;
+    // The PDF has two columns: each heading must precede its own passage.
+    expect(stem).toContain('Extract A: Euripides’ Medea Do you');
+    expect(stem).toContain('remain one day. Extract B: Sophocles’ Philoctetes “I know');
+    expect(stem).toMatch(/most god-fearing man in the world!”$/);
+  }
+  for (const id of ['clas-2025-ol-q10a', 'clas-2025-ol-q10c', 'clas-2025-ol-q10d']) {
+    expect(CARDS.find(candidate => candidate.id === id)!.stem).toMatch(/Say something to me\.$/);
+  }
+});
+
+test('passage restoration preserves manual scoring and rejects source or identity drift', () => {
+  const output = execFileSync('python3', ['-c', `
+import copy, json, sys
+sys.path.insert(0, 'scripts/markbank/authoring')
+from cl_full_stems import restore_source_stems, REVIEW
+records = json.loads(REVIEW.read_text())['cards']
+cards = [dict(r['identity'], id=r['id'], stem=r['beforeStem'],
+              totalMarks=99, rows=[{'verbatim': 'manual scoring retained'}]) for r in records]
+original = copy.deepcopy(cards)
+restored = restore_source_stems(cards)
+assert cards == original
+assert restore_source_stems(restored) == restored
+reader_cards = [dict(c, stem=r['readerStem']) for c,r in zip(cards, records)]
+assert restore_source_stems(reader_cards) == restored
+for before, after, record in zip(original, restored, records):
+    assert after == dict(before, stem=record['afterStem'])
+bad_stem, bad_identity = copy.deepcopy(cards), copy.deepcopy(cards)
+bad_stem[0]['stem'] += ' unreviewed change'
+bad_identity[0]['questionRef'] += ' unreviewed change'
+for invalid in (cards[1:], cards + [cards[0]], bad_stem, bad_identity):
+    try:
+        restore_source_stems(invalid)
+    except ValueError:
+        continue
+    raise AssertionError('Unreviewed source input accepted')
 print('passed')
 `], { encoding: 'utf8' });
   expect(output.trim()).toBe('passed');
