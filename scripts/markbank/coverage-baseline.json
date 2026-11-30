@@ -513,19 +513,19 @@
     "refsHash": "08d5e39f5136dbc3"
   },
   "lcvp": {
-    "cards": 611,
-    "contentHash": "566683baa6144b7b",
-    "coveragePct": 75.2,
-    "covered": 617,
+    "cards": 663,
+    "contentHash": "431aab686882bdaf",
+    "coveragePct": 80.5,
+    "covered": 660,
     "excluded": 0,
     "leaves": 820,
-    "open": 203,
+    "open": 160,
     "orphans": 0,
     "papers": {
       "count": 25,
       "hash": "aec10355e05833e6"
     },
-    "refsHash": "3b7c9d466a8c75cc"
+    "refsHash": "a4c4a6204bcd0163"
   },
   "lithuanian": {
     "cards": 775,

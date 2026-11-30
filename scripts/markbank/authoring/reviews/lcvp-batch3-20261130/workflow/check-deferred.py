@@ -119,7 +119,8 @@ run('required', ['node', 'node_modules/vitest/vitest.mjs', 'run',
     'test/markBankCardPreservation.test.ts', 'test/curriculumRegistry.test.ts', 'test/markBankDeck.test.ts',
     'test/markBankCoverage.test.ts', 'test/atlasModelChecks.test.ts', 'test/atlasModelLink.test.ts',
     'test/markBankLcvpDeferredReviewed.test.ts', 'test/markBankLcvpIdentity.test.ts',
-    'test/paperTrailAnswers.test.ts', 'test/markBankLcvpDeferredSources.test.ts', f'test/markBankLcvp{YEAR}.test.ts', '--maxWorkers=1', '--pool=threads'])
+    'test/paperTrailAnswers.test.ts', 'test/markBankLcvpDeferredSources.test.ts', f'test/markBankLcvp{YEAR}.test.ts',
+    'test/markBankHostedAudio.test.tsx', 'test/markBankVideoMaterial.test.tsx', '--maxWorkers=1', '--pool=threads'])
 run('lint', ['node', 'node_modules/eslint/bin/eslint.js', 'test/markBankCardPreservation.test.ts',
     'test/markBankLcvpDeferredReviewed.test.ts', 'test/fixtures/lcvpDeferredReviewed.ts', f'test/markBankLcvp{YEAR}.test.ts', '--max-warnings', '0'])
 for relative in subprocess.check_output(['git', 'ls-tree', '-r', '--name-only', BASE, 'components/MarkBank/cards', 'scripts/markbank/authored', 'data/atlasModel', 'scripts/atlas-model/filings'], text=True).splitlines():

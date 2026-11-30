@@ -35,7 +35,8 @@ paths=['components/MarkBank/cards/lcvp/common.ts','components/MarkBank/cards/siz
     f'examiner-reports/lcvp/schemes/{year}-cl-deferred.md',f'scripts/markbank/authoring/lcvp/{year}-cl-deferred-review.json',
     'scripts/markbank/authoring/reviews/lcvp-batch3-20261130']
 changed=set(git('diff','--name-only').splitlines())
-assert changed<=set(paths),changed-set(paths)
+unexpected={name for name in changed if not any(name==allowed or name.startswith(allowed+'/') for allowed in paths)}
+assert not unexpected,unexpected
 subprocess.run(['git','add',*paths],check=True)
 # Preserve the exact imported transcripts; their recorded hashes include their whitespace.
 for name,info in json.loads((folder/'prepared.json').read_text())['sourceInputs'].items():
