@@ -611,3 +611,15 @@ ask count. Further public-source attempts are recorded in
 `additional-recovery-checks-20261130.json`; Studyclix's frontend endpoint
 requires authentication (HTTP 401) and the logged-in browser host is unavailable.
 No actual scheme or current official nonpublication evidence was recovered.
+
+## Existing-card source worklist
+
+`EXISTING-CARD-SOURCE-REVIEW.md` and the JSON worklist compare all 516 existing
+cards with the 32 frozen independent readings. There are 2,152 tasks without a
+candidate card reference and 50 cards whose references overlap several tasks.
+These are review candidates, not a coverage sign-off. Three existing-card
+mark discrepancies have focused paper/scheme image evidence; two contain
+Q11(a) guidance incorrectly attached to Q10(a). No card, identity, score or
+shared reader was changed. The 516 existing generated Atlas entries match
+their filing headings and source identities; full source coverage and live
+navigation are not established by that stored-data check.

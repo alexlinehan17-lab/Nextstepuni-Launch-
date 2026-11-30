@@ -105,3 +105,11 @@ no alternate backend was tried and no bypass was attempted. The browser
 access host remains unavailable, so Alex's logged-in session has not yielded
 the scheme. These checks do not prove nonpublication. The cumulative total
 remains 32 complete readings / 2,750 asks, with this saved-paper reading open.
+
+The later subject-level StikLeaf index was readable through the web tool. Its
+publicly linked Ordinary 2011 marking-scheme PDF is also an eight-page
+question paper with the reversed interior/exterior wording. This is recorded
+in `stikleaf-recovery-check-20261130.json`; no byte-identity claim is made for
+that mirror. The direct HTML request returned 403 and was stopped. The
+mirror's missing 2020 Ordinary/deferred entries do not establish the SEC's
+publication position. The actual scheme remains unresolved.
