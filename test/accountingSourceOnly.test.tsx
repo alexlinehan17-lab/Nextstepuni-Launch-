@@ -9,6 +9,7 @@ import evidence from '../scripts/markbank/audit-20261130/accounting-source-only.
 import additional from '../scripts/markbank/audit-20261130/accounting-additional-mismatches.json';
 import confirmed from '../scripts/markbank/audit-20261130/accounting-confirmed.json';
 import retainedSource from '../scripts/markbank/audit-20261130/accounting-retained-source.json';
+import additionalSourceReviews from '../scripts/markbank/audit-20261130/accounting-additional-source-reviews.json';
 import AccountingAssessment, { accountingMarks, accountingRowScoreId, accountingScoreId } from '../components/MarkBank/AccountingAssessment';
 import SessionScreen, { rubricMarks } from '../components/MarkBank/SessionScreen';
 import type { AccountingRubric, SecRubricCard } from '../types/markBank';
@@ -30,13 +31,19 @@ describe('Accounting original-source fallback', () => {
     expect(originalScope).toHaveLength(130);
     const repaired = reconstructed.map(item => item.cardId);
     expect(repaired).toHaveLength(6);
-    const expected = originalScope.filter(id => !repaired.includes(id));
-    expect(expected).toHaveLength(124);
+    const remainingOriginal = originalScope.filter(id => !repaired.includes(id));
+    expect(remainingOriginal).toHaveLength(124);
+    const reviewedAdditional = additionalSourceReviews.cards.map(card => card.cardId);
+    expect(reviewedAdditional).toHaveLength(10);
+    expect(reviewedAdditional.some(id => originalScope.includes(id))).toBe(false);
+    const expected = [...remainingOriginal, ...reviewedAdditional].sort();
+    expect(expected).toHaveLength(134);
     expect(sourceOnlyIds).toEqual(expected);
     expect(cards.filter(card => card.rubric.sourceOnlyAssessment).map(card => card.id).sort()).toEqual(expected);
     expect(evidence.cards.map(card => card.cardId)).toEqual(originalScope);
     expect(evidence.reconstructed.cardIds.sort()).toEqual(repaired.sort());
     expect(evidence.reconstructed.activeFallbackCards).toBe(expected.length);
+    expect(evidence.expandedReviewedScope.cardIds).toEqual(reviewedAdditional.sort());
     expect(cards).toHaveLength(authored.cards.length);
     for (const task of authored.cards) {
       const card = byId(task.id);
@@ -135,6 +142,35 @@ describe('Accounting original-source fallback', () => {
       expect(rubricMarks(card, { [accountingRowScoreId('r1')]: 1 })).toBe(0);
       expect(rubricMarks(card, { [accountingScoreId]: 2.5 })).toBe(2.5);
     }
+  });
+
+  it('restores complete 2016 interpretation answers without inventing substep allocations', () => {
+    const cases = [
+      ['(a)(i)', '680,000 − 300,000 = 380,000', '396,000'],
+      ['(a)(ii)', '300,000 / 380,000', '78.95%'],
+      ['(a)(iii)', '80,000 / 680,000', '11.76%'],
+      ['(a)(iv)', '20,000 / 680,000', '10.73 days'],
+      ['(b)(i)', 'wear and tear or the passage of time', '€50,000'],
+      ['(b)(ii)', 'real value and can be seen', '€450,000'],
+      ['(b)(iii)', 'Issued share capital 342,000', 'Retained profit 80,000'],
+      ['(b)(iv)', 'The amount of shares that McBreen Ltd can issue', '€600,000'],
+      ['(c)', '(210,000 − 58,000) : 88,000 = 1.73 : 1', 'recommended ratio of 1 : 1'],
+      ['(d)', '(80,000 + 9,000) / 572,000', '15.56%'],
+    ];
+    for (const [part, first, last] of cases) {
+      const card = byId(`acc-2016-ol-q5${part}`);
+      expect(card.rubric.sourceOnlyAssessment).toBe(true);
+      expect(card.rubric.rows).toHaveLength(1);
+      expect(card.rubric.rows![0].text).toContain(first);
+      expect(card.rubric.rows![0].text).toContain(last);
+      expect(card.rubric.rows![0].marks).toBe(10);
+      expect(card.rubric.rows![0].inferred).toBeUndefined();
+      expect(rubricMarks(card, { [accountingRowScoreId('r1')]: 1 })).toBe(0);
+      expect(rubricMarks(card, { [accountingScoreId]: 4.5 })).toBe(4.5);
+    }
+    expect(byId('acc-2016-ol-q5(c)').rubric.rows![0].text).not.toContain('Authorised Share Capital');
+    expect(byId('acc-2016-ol-q5(c)').rubric.rows![0].id).toBe('acid-test-source');
+    expect(byId('acc-2016-ol-q5(d)').rubric.rows![0].text).toMatch(/risk free investment\.$/);
   });
 
   it('restores the missing income and trading figures without pricing account subtotals', () => {

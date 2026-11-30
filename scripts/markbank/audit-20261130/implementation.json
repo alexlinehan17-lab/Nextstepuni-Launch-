@@ -183,17 +183,19 @@
     "sourceVerifiedAndFixed": 9,
     "pendingBoundaryReview": 116,
     "file": "accounting-restored.json",
-    "sourceOnlyFallbackCards": 124,
+    "sourceOnlyFallbackCards": 134,
     "additionalWrongTaskCards": 8,
     "fallbackFile": "accounting-source-only.json",
     "additionalSourceEvidence": "accounting-additional-mismatches.json",
-    "boundaryReviewMeaning": "The frozen discovery inventory remains unchanged. Nine of the original 125 incomplete extracts have source-reviewed boundaries. Five of eight additional wrong-task cards have reconstructed source-priced rows; three retain manual task scoring. Five newly completed blocks also retain manual task scoring because their schemes give whole-task allocations. One completed seven-block answer restores the published independent prices and keeps its OR alternatives in one five-mark row. The remaining 116 incomplete extracts still require review.",
+    "boundaryReviewMeaning": "The frozen discovery inventory remains unchanged. Nine of the original 125 incomplete extracts have source-reviewed boundaries. Five of eight additional wrong-task cards have reconstructed source-priced rows; three retain manual task scoring. Five newly completed blocks also retain manual task scoring because their schemes give whole-task allocations. One completed seven-block answer restores the published independent prices and keeps its OR alternatives in one five-mark row. The remaining 116 incomplete extracts still require review. Ten further 2016 Ordinary Q5 tasks have now been reviewed on their original page, with complete answers restored and unsplit allocations retained as manual task assessment; these are outside the frozen discovery scope.",
     "sourceReconstructedWrongTaskCards": 5,
     "remainingWrongTaskCards": 3,
     "reconstructionFile": "accounting-confirmed.json",
-    "sourceReviewedRetainedManualCards": 8,
+    "sourceReviewedRetainedManualCards": 18,
     "retainedSourceEvidence": "accounting-retained-source.json",
-    "sourceCompletedPricedBlockCards": 1
+    "sourceCompletedPricedBlockCards": 1,
+    "additionalCompletedWholeTaskCards": 10,
+    "additionalCompletedWholeTaskEvidence": "accounting-additional-source-reviews.json"
   },
   "pullRequest": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/461",
   "validation": {
@@ -281,6 +283,20 @@
       "approvedFrameInteractionTests": 9,
       "sourceEvidence": "business-cumulative-policy.json",
       "visualReview": "Earlier two source repairs reviewed in phone light/dark; the new fifth-answer card and cumulative mapping spot checks need final visual follow-up."
+    },
+    "accounting2016Interpretation": {
+      "cards": 10,
+      "sourceEvidence": "accounting-additional-source-reviews.json",
+      "sourceRegeneration": "passed; exactly the ten reviewed generated cards changed",
+      "tests": 554,
+      "testFiles": 10,
+      "sourceReconciliation": "passed: 20820 checks, 70 editions, 1442 tasks",
+      "sourceAssessments": 134,
+      "reviewedManualAssessments": 18,
+      "pendingOriginalBoundaryReviews": 116,
+      "testTypecheck": "passed",
+      "visualReview": "Source scheme page 9 and original question page 6 visually reviewed; agreed-frame answer-screen follow-up remains open.",
+      "changedTypeScriptLint": "passed_no_warnings"
     }
   },
   "contentFingerprints": "content-fingerprint-amendments.json",

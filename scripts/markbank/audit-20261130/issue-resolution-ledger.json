@@ -969,7 +969,7 @@
         "S8",
         "S15"
       ],
-      "status": "review_pending",
+      "status": "source_and_regression_verified",
       "examples": [
         {
           "cardId": "acc-2011-hl-q2(c)",
@@ -985,8 +985,12 @@
           ]
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "accounting-confirmed.json",
+        "test/markBankAuditNovember2026.test.tsx",
+        "test/accountingSourceOnly.test.tsx"
+      ],
+      "remaining": "Original-source repair and regression verified. Final visual follow-up in the agreed frame, coordinator integration and signed-in full-app acceptance remain open. This does not close all other cards in the same category."
     },
     {
       "id": "accounting-issue-3",
@@ -995,7 +999,7 @@
       "categories": [
         "S15"
       ],
-      "status": "review_pending",
+      "status": "source_and_regression_verified",
       "examples": [
         {
           "cardId": "acc-2019-hl-q2(c)",
@@ -1011,8 +1015,12 @@
           ]
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "accounting-confirmed.json",
+        "test/markBankAuditNovember2026.test.tsx",
+        "test/accountingSourceOnly.test.tsx"
+      ],
+      "remaining": "Original-source repair and regression verified. Final visual follow-up in the agreed frame, coordinator integration and signed-in full-app acceptance remain open. This does not close all other cards in the same category."
     },
     {
       "id": "accounting-issue-4",
@@ -1021,12 +1029,12 @@
       "categories": [
         "S15"
       ],
-      "status": "review_pending",
+      "status": "source_and_regression_verified",
       "examples": [
         {
           "cardId": "acc-2016-ol-q5(a)(i)",
           "snapshotFingerprint": "fb846097fe968f4594652e2c49be74538bfbb824079a8e0ebdd60845a799fa8f",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": [
             {
               "status": "proposal_regression",
@@ -1039,8 +1047,13 @@
           ]
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "accounting-confirmed.json",
+        "test/markBankAuditNovember2026.test.tsx",
+        "test/accountingSourceOnly.test.tsx",
+        "accounting-additional-source-reviews.json"
+      ],
+      "remaining": "Original-source repair and regression verified. Final visual follow-up in the agreed frame, coordinator integration and signed-in full-app acceptance remain open. This does not close all other cards in the same category."
     },
     {
       "id": "home-economics-issue-1",

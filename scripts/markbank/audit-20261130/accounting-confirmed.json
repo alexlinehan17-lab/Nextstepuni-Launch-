@@ -1879,5 +1879,451 @@
         }
       ]
     }
+  },
+  {
+    "cardId": "acc-2016-ol-q5(a)(i)",
+    "source": "paper-trail-corpus/markingschemes/2016/LC032GLP000EV.pdf",
+    "sourceSha256": "4c58907dbef0d6e1bddd85cbb1c826dd71fa1b334e6a34fe1a8670983468e736",
+    "paperSource": "paper-trail-corpus/exampapers/2016/LC032GLP000EV.pdf",
+    "paperSha256": "66539dbae778e2705f8e35dc9138388d3df1b299345bc3aae7ae41e4eb04d74a",
+    "paperPages": [
+      6
+    ],
+    "reviewedPages": [
+      9
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "The current row is only the Purchases heading. Restore the complete derivation ending at 396,000. The original [10] prices the calculation as one block, with no printed step prices. Keep the complete original page and bounded manual task marking, allowing partial credit without invented prices.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(a) (i) Purchases",
+          "marks": 10,
+          "page": 9
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Purchases\n680,000 − 300,000 = 380,000\nAdd closing stock 58,000\n438,000\nLess opening stock (42,000)\n396,000",
+          "marks": 10,
+          "page": 9,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2016-ol-q5(a)(ii)",
+    "source": "paper-trail-corpus/markingschemes/2016/LC032GLP000EV.pdf",
+    "sourceSha256": "4c58907dbef0d6e1bddd85cbb1c826dd71fa1b334e6a34fe1a8670983468e736",
+    "paperSource": "paper-trail-corpus/exampapers/2016/LC032GLP000EV.pdf",
+    "paperSha256": "66539dbae778e2705f8e35dc9138388d3df1b299345bc3aae7ae41e4eb04d74a",
+    "paperPages": [
+      6
+    ],
+    "reviewedPages": [
+      9
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "The current extract keeps formula labels but loses the figures and 78.95% result. Restore both the ratio and the substitution. One [10] prices the complete calculation. Keep the complete original page and bounded manual task marking, allowing partial credit without invented prices.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(ii) Percentage Mark up on cost Gross profit 100 Cost of sales 1",
+          "marks": 10,
+          "page": 9
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Percentage Mark up on cost\nGross profit / Cost of sales × 100 / 1\n300,000 / 380,000 × 100 / 1 = 78.95%",
+          "marks": 10,
+          "page": 9,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2016-ol-q5(a)(iii)",
+    "source": "paper-trail-corpus/markingschemes/2016/LC032GLP000EV.pdf",
+    "sourceSha256": "4c58907dbef0d6e1bddd85cbb1c826dd71fa1b334e6a34fe1a8670983468e736",
+    "paperSource": "paper-trail-corpus/exampapers/2016/LC032GLP000EV.pdf",
+    "paperSha256": "66539dbae778e2705f8e35dc9138388d3df1b299345bc3aae7ae41e4eb04d74a",
+    "paperPages": [
+      6
+    ],
+    "reviewedPages": [
+      9
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "The current extract loses the figures and 11.76% result. Restore the full net-profit-margin calculation under its single [10]. Keep the complete original page and bounded manual task marking, allowing partial credit without invented prices.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(iii) Net Profit Margin Net profit 100 Sales 1",
+          "marks": 10,
+          "page": 9
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Net Profit Margin\nNet profit / Sales × 100 / 1\n80,000 / 680,000 × 100 / 1 = 11.76%",
+          "marks": 10,
+          "page": 9,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2016-ol-q5(a)(iv)",
+    "source": "paper-trail-corpus/markingschemes/2016/LC032GLP000EV.pdf",
+    "sourceSha256": "4c58907dbef0d6e1bddd85cbb1c826dd71fa1b334e6a34fe1a8670983468e736",
+    "paperSource": "paper-trail-corpus/exampapers/2016/LC032GLP000EV.pdf",
+    "paperSha256": "66539dbae778e2705f8e35dc9138388d3df1b299345bc3aae7ae41e4eb04d74a",
+    "paperPages": [
+      6
+    ],
+    "reviewedPages": [
+      9
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "The current extract retains 10.73 days but omits the 20,000 and 680,000 substitution. Restore the full calculation under its single [10]. Keep the complete original page and bounded manual task marking, allowing partial credit without invented prices.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(iv) Period of credit given to debtors Debtors 365 Credit sales 1 × = 10.73 days",
+          "marks": 10,
+          "page": 9
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Period of credit given to debtors\nDebtors / Credit sales × 365 / 1\n20,000 / 680,000 × 365 / 1 = 10.73 days",
+          "marks": 10,
+          "page": 9,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2016-ol-q5(b)(i)",
+    "source": "paper-trail-corpus/markingschemes/2016/LC032GLP000EV.pdf",
+    "sourceSha256": "4c58907dbef0d6e1bddd85cbb1c826dd71fa1b334e6a34fe1a8670983468e736",
+    "paperSource": "paper-trail-corpus/exampapers/2016/LC032GLP000EV.pdf",
+    "paperSha256": "66539dbae778e2705f8e35dc9138388d3df1b299345bc3aae7ae41e4eb04d74a",
+    "paperPages": [
+      6
+    ],
+    "reviewedPages": [
+      9
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "The current extract keeps only the €50,000 application and omits the requested definition. Restore the definition and its application under one [10]; do not assign separate prices. Keep the complete original page and bounded manual task marking, allowing partial credit without invented prices.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Depreciation in the above balance sheet is €50,000.",
+          "marks": 10,
+          "page": 9,
+          "figure": "€50,000."
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Depreciation: This is the loss in value of a fixed asset during the year due to wear and tear or the passage of time. A business will decide a suitable percentage for the yearly charge. Depreciation in the above balance sheet is €50,000.",
+          "marks": 10,
+          "page": 9,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2016-ol-q5(b)(ii)",
+    "source": "paper-trail-corpus/markingschemes/2016/LC032GLP000EV.pdf",
+    "sourceSha256": "4c58907dbef0d6e1bddd85cbb1c826dd71fa1b334e6a34fe1a8670983468e736",
+    "paperSource": "paper-trail-corpus/exampapers/2016/LC032GLP000EV.pdf",
+    "paperSha256": "66539dbae778e2705f8e35dc9138388d3df1b299345bc3aae7ae41e4eb04d74a",
+    "paperPages": [
+      6
+    ],
+    "reviewedPages": [
+      9
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "The current extract keeps the fixed-assets amount but omits the definition. Restore both under the one [10] allocation. Keep the complete original page and bounded manual task marking, allowing partial credit without invented prices.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "McBreen has fixed assets worth €450,000.",
+          "marks": 10,
+          "page": 9,
+          "figure": "€450,000."
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Tangible Assets: These are assets that have real value and can be seen. McBreen has fixed assets worth €450,000.",
+          "marks": 10,
+          "page": 9,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2016-ol-q5(b)(iii)",
+    "source": "paper-trail-corpus/markingschemes/2016/LC032GLP000EV.pdf",
+    "sourceSha256": "4c58907dbef0d6e1bddd85cbb1c826dd71fa1b334e6a34fe1a8670983468e736",
+    "paperSource": "paper-trail-corpus/exampapers/2016/LC032GLP000EV.pdf",
+    "paperSha256": "66539dbae778e2705f8e35dc9138388d3df1b299345bc3aae7ae41e4eb04d74a",
+    "paperPages": [
+      6
+    ],
+    "reviewedPages": [
+      9
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "The current extract is only the final 422,000 fragment. Restore the definition and both components, without inventing subprices for the table. Keep the complete original page and bounded manual task marking, allowing partial credit without invented prices.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "the 422,000",
+          "marks": 10,
+          "page": 9,
+          "figure": "422,000"
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Shareholders’ Funds: The amount of money that belongs to the shareholders in the business made up of:\nIssued share capital 342,000\nRetained profit 80,000\n422,000",
+          "marks": 10,
+          "page": 9,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2016-ol-q5(b)(iv)",
+    "source": "paper-trail-corpus/markingschemes/2016/LC032GLP000EV.pdf",
+    "sourceSha256": "4c58907dbef0d6e1bddd85cbb1c826dd71fa1b334e6a34fe1a8670983468e736",
+    "paperSource": "paper-trail-corpus/exampapers/2016/LC032GLP000EV.pdf",
+    "paperSha256": "66539dbae778e2705f8e35dc9138388d3df1b299345bc3aae7ae41e4eb04d74a",
+    "paperPages": [
+      6
+    ],
+    "reviewedPages": [
+      9
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "The current extract is only issue €1. Restore the complete definition and the authorised-capital example under one [10]. Keep the complete original page and bounded manual task marking, allowing partial credit without invented prices.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "partition",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "issue €1",
+          "marks": 10,
+          "page": 9,
+          "figure": "€1"
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Authorised Share Capital: The amount of shares that McBreen Ltd can issue e.g. €600,000 €1 ordinary shares.",
+          "marks": 10,
+          "page": 9,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2016-ol-q5(c)",
+    "source": "paper-trail-corpus/markingschemes/2016/LC032GLP000EV.pdf",
+    "sourceSha256": "4c58907dbef0d6e1bddd85cbb1c826dd71fa1b334e6a34fe1a8670983468e736",
+    "paperSource": "paper-trail-corpus/exampapers/2016/LC032GLP000EV.pdf",
+    "paperSha256": "66539dbae778e2705f8e35dc9138388d3df1b299345bc3aae7ae41e4eb04d74a",
+    "paperPages": [
+      6
+    ],
+    "reviewedPages": [
+      9
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "The current row repeats Authorised Share Capital from part (b)(iv), not the acid-test calculation and interpretation requested by part (c). Retire that wrong-task row identity; show the correct complete calculation and interpretation under one [10]. Keep the complete original page and bounded manual task marking, allowing partial credit without invented prices.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [],
+    "retiredRowIds": [
+      "r1"
+    ],
+    "before": {
+      "how": "partition",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Authorised Share Capital: The amount shares that McBreen Ltd can issue",
+          "marks": 10,
+          "page": 9
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "acid-test-source",
+          "text": "Acid Test Ratio:\n(210,000 − 58,000) : 88,000 = 1.73 : 1\nThis ratio tells us that for every €1 they owe they have liquid assets of €1.73. This is better than the recommended ratio of 1 : 1.",
+          "marks": 10,
+          "page": 9,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2016-ol-q5(d)",
+    "source": "paper-trail-corpus/markingschemes/2016/LC032GLP000EV.pdf",
+    "sourceSha256": "4c58907dbef0d6e1bddd85cbb1c826dd71fa1b334e6a34fe1a8670983468e736",
+    "paperSource": "paper-trail-corpus/exampapers/2016/LC032GLP000EV.pdf",
+    "paperSha256": "66539dbae778e2705f8e35dc9138388d3df1b299345bc3aae7ae41e4eb04d74a",
+    "paperPages": [
+      6
+    ],
+    "reviewedPages": [
+      9
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "The full return-on-capital calculation and interpretation are printed under an explicit [10]. Remove the page-footer 7 and the false inferred flag. The published block contains no independently priced substeps. Keep the complete original page and bounded manual task marking, allowing partial credit without invented prices.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "inferred",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(d) Return on Capital Employed: Net profit + interest 100 80,000 + 9,000 100 × = × = 15.56% Capital employed 1 572,000 1 Return on capital employed has decreased from 18% in 2014 to 15.56% in 2015. This is a decrease of 2.44%. This is a good return, the business is profitable, and you would only get a return of about 2/3% from a bank or risk free investment. 7",
+          "marks": 10,
+          "page": 9,
+          "block": true,
+          "inferred": true
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Return on Capital Employed:\n(Net profit + interest) / Capital employed × 100 / 1 = (80,000 + 9,000) / 572,000 × 100 / 1 = 15.56%\nReturn on capital employed has decreased from 18% in 2014 to 15.56% in 2015. This is a decrease of 2.44%. This is a good return, the business is profitable, and you would only get a return of about 2/3% from a bank or risk free investment.",
+          "marks": 10,
+          "page": 9,
+          "block": true
+        }
+      ]
+    }
   }
 ]
