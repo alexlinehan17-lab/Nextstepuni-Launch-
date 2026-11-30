@@ -86,7 +86,9 @@ LIVE = frozenset((y, l) for y in (2021, 2022, 2023, 2024, 2025)
 # Sittings the Arabic lane (29 Nov 2026) has carded WHOLE, newest first: every
 # printed ask a card, the grid asks (Q5, Q6, Q7-9's nine alternatives, Q15)
 # as rubric cards on the scheme's own three rows. Grows one sitting a commit.
-LANE_SITTINGS = () + tuple(
+LANE_SITTINGS = (
+    (2026, 'hl'),
+) + tuple(
     # A review build may name more ("2026-hl,2026-ol"); never committed so.
     (int(y), l) for y, l in (x.split('-') for x in
                              os.environ.get('ARABIC_LANE_SITTINGS', '').split(',') if x))
@@ -113,15 +115,11 @@ GRID_QUESTIONS = (5, 6, 7, 8, 9, 15)
 # literature sections; Q15 is the composition.
 GRID_TOPIC = {5: 'arabic-3-6', 6: 'arabic-3-6', 7: 'arabic-6-0',
               8: 'arabic-6-1', 9: 'arabic-6-2', 15: 'arabic-4-0'}
-# HELD (29 Nov 2026, until the coordinator rules): the grid asks whose scheme
-# prints an Arabic list. The marking-grid panel (FrenchRubricPanel) sets its
-# list lines with no text direction, so an Arabic line shows its bullet and
-# full stop on the wrong side (screenshots: NextStepUni-MarkBank-Lanes-20261104
-# /arabic/work/shots/proto). The lane may not change the shared panel, so these
-# cards are built (ARABIC_GRID_LISTS=1 builds them for review) but not shipped;
-# Q15, whose grid is all English, ships. A live sitting's held asks keep their
-# old exclusion entry; a new sitting's stay open.
-GRID_HELD = () if os.environ.get('ARABIC_GRID_LISTS') else (5, 6, 7, 8, 9)
+# Held on 29 Nov 2026 while the marking-grid panel set Arabic list lines left
+# to right; the coordinator approved the panel's dir="auto" (pull request from
+# claude/rubric-list-dir-auto-20261129, merged before these cards ship), so no
+# grid ask is held now.
+GRID_HELD = ()
 GRID_IDS = {'Communication and Content': 'communication',
             'Knowledge and Application of Language': 'knowledge',
             'Accuracy of Language': 'accuracy'}

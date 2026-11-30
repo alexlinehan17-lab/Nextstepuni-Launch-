@@ -298,5 +298,35 @@
   "md5": "001ef8eace060dd188520218c4723b53",
   "alt": "The printed line of 2025 OL Q11(e), exactly as the examination set it: \"(ه) يا محمد أين كتابك؟\". The paper underlines \"محمد\".",
   "attribution": "SEC Leaving Certificate Arabic 2025 Ordinary Level examination paper — © State Examinations Commission"
+ },
+ "ara-2026-hl-q11-a-line": {
+  "src": "/exam-figures/arabic/ara-2026-hl-q11-a-line.png",
+  "md5": "3fd21dbe27df98b9f512a91f1a26b180",
+  "alt": "The printed line of 2026 HL Q11(a), exactly as the examination set it: \"(أ) لم يأت إلا زائر واحد.\". The paper underlines \"زائر\".",
+  "attribution": "SEC Leaving Certificate Arabic 2026 Higher Level examination paper — © State Examinations Commission"
+ },
+ "ara-2026-hl-q11-b-line": {
+  "src": "/exam-figures/arabic/ara-2026-hl-q11-b-line.png",
+  "md5": "10f96586dc7bc1b349e99675a0d6e796",
+  "alt": "The printed line of 2026 HL Q11(b), exactly as the examination set it: \"(ب) من يعمل خيرًا يؤجر عليه.\". The paper underlines \"يؤجر\".",
+  "attribution": "SEC Leaving Certificate Arabic 2026 Higher Level examination paper — © State Examinations Commission"
+ },
+ "ara-2026-hl-q11-c-line": {
+  "src": "/exam-figures/arabic/ara-2026-hl-q11-c-line.png",
+  "md5": "70790a34b57b77d4007fabef4bf9b5c8",
+  "alt": "The printed line of 2026 HL Q11(c), exactly as the examination set it: \"(ج) درّب مدير المحلاّت الموظفين الجدد.\". The paper underlines \"المحلاّت\".",
+  "attribution": "SEC Leaving Certificate Arabic 2026 Higher Level examination paper — © State Examinations Commission"
+ },
+ "ara-2026-hl-q11-d-line": {
+  "src": "/exam-figures/arabic/ara-2026-hl-q11-d-line.png",
+  "md5": "03324430398bbc422e0e86dcff458a6f",
+  "alt": "The printed line of 2026 HL Q11(d), exactly as the examination set it: \"(د) هل رجعت سامية تعبانة بعد زيارة صديقاتها؟\". The paper underlines \"تعبانة\".",
+  "attribution": "SEC Leaving Certificate Arabic 2026 Higher Level examination paper — © State Examinations Commission"
+ },
+ "ara-2026-hl-q11-e-line": {
+  "src": "/exam-figures/arabic/ara-2026-hl-q11-e-line.png",
+  "md5": "f4c256a39a2b76783785e370348f0e87",
+  "alt": "The printed line of 2026 HL Q11(e), exactly as the examination set it: \"(ه) سعر الفنجان الواحد ١٥ دينارًا.\". The paper underlines \"الواحد\".",
+  "attribution": "SEC Leaving Certificate Arabic 2026 Higher Level examination paper — © State Examinations Commission"
  }
 }
