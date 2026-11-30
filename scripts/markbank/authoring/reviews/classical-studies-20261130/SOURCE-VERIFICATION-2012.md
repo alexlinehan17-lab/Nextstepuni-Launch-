@@ -1,4 +1,4 @@
-# 2012 Higher source verification — 30 November 2026
+# 2012 Higher and Ordinary source verification — 30 November 2026
 
 These checks follow the frozen independent reading and the reader comparison. They supplement the source record without replacing SEC wording, changing marks or resolving every flagged passage. No application card is changed.
 
@@ -28,6 +28,26 @@ Suetonius, Augustus 29.4–5, distinguishes works dedicated in family members' n
 
 Status: **confirmed attribution/category discrepancy**. Retain the scheme answer and explain the distinction after reveal; Augustus's wider encouragement of building remains relevant to the question. No correction to application content or marks is made here.
 
+## Ordinary T4(i)(a): Julia's final place of exile
+
+The Ordinary scheme, PDF page 7 / printed page 5, places Julia's death on her island of exile. Tacitus, Annals 1.53, instead describes her confinement first on Pandateria and later at Rhegium, followed by her death there. This supports a distinction between the initial island exile and her final place of confinement. [Tacitus, Annals 1.53](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/1C%2A.html).
+
+Suetonius, Augustus 65.3, independently describes the move from the island to the mainland after five years. His 63.1–2 gives the marriage sequence as Marcellus, Agrippa, then Tiberius. The scheme's parenthetical list has the same husbands in another order; it does not explicitly claim chronological ordering. [Suetonius, Augustus 63 and 65](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Augustus%2A.html).
+
+Status: **confirmed final-location discrepancy; marriage chronology clarified**. Preserve SEC wording and explain the checked location distinction after reveal. Do not describe the parenthetical order as a separately proven factual error.
+
+## Ordinary T4(iii)(a): three-year remarriage exemption
+
+The Ordinary scheme, PDF page 7 / printed page 5, mentions a three-year grace period for a widow or widower. The checked Loeb translation of Suetonius, Augustus 34.1, expressly gives a three-year exemption after a spouse's death. [Suetonius, Augustus 34](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Augustus%2A.html).
+
+Status: **supported by the checked primary-text translation, not a confirmed scheme error**. This resolves the narrow source-support flag; it is not a reconstruction of every marriage-law provision or textual interpretation. Retain the scheme answer.
+
+## Ordinary T6(i)(b): Laocoon's children
+
+The Ordinary scheme, PDF page 9 / printed page 7, refers to Laocoon and his son in the singular. In Dryden's translation of Aeneid Book 2, the serpents attack his children, described as boys, before attacking the father as he comes to help. The plural contradicts a single-child account. [Virgil, Aeneid Book 2, Laocoon episode](https://classics.mit.edu/Virgil/aeneid.2.ii.html).
+
+Status: **confirmed singular/plural discrepancy**. Preserve the scheme sentence and explain the source distinction after reveal. This check is limited to that discrepancy; it does not supply or replace a missing marking-scheme answer.
+
 ## Still open
 
-The remaining historical, literary and architectural flags, figure mappings and all task-boundary decisions require review. The original source PDF hashes, reading.json, before-reader.json and READING-before-reader.md are unchanged by these checks. Access used ordinary public primary-text pages; no SEC bulk retrieval was attempted.
+The remaining historical, literary and architectural flags, including the Ordinary Trajan-column claims, figure mappings and all task-boundary decisions require review. Sparse Ordinary guidance still needs current archive/version verification under R4. The original source PDF hashes, reading.json, before-reader.json and READING-before-reader.md are unchanged by these checks. Access used ordinary public primary-text pages; no SEC bulk retrieval was attempted. One Theoi page returned 403; it was not retried, and the Laocoon check used the accessible MIT translation.

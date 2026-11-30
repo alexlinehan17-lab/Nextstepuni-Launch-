@@ -485,3 +485,27 @@ new cards**, **5 unread**. All 84 complete-reading source PDF hashes and questio
 totals pass. All twenty-seven earlier ledgers and application/shared-reader bytes
 are unchanged. Next: 2012 Ordinary, then remaining readings before authoring.
 The full automatic goal remains active.
+
+## 2012 Ordinary source reading
+
+`2012-ol/` records 98 first-reader asks across 91 printed parts. All marks and
+paper pages match the unchanged reader. Five boundaries add seven asks: two
+futures, three temple labels, two gods, three class roles and two painting figures.
+The two futures share twenty-five with unequal 13/12 values unassigned. Both
+any-two-of-three pools stay whole, including the internally lettered Caesar options.
+
+The Varus paper forty/ten is preserved alongside the scheme's combined fifty
+notation. Three omission caps, partial credit and the general cumulative-credit
+rule are retained. Several blocks have sparse or absent factual guidance; current
+source-version verification is required before final R4 classification. Five footer
+captures and cross-part/Photograph E/F contexts are recorded. All question and
+illustrated pages were inspected. SOURCE-VERIFICATION-2012.md confirms Julia's
+final-location and Laocoon singular/plural discrepancies and supports the three-year
+remarriage statement in the checked Suetonius translation. Other flags and all
+independent boundary review remain open; SEC wording and frozen ledgers are unchanged.
+
+Current measurement: **2,465 asks from twenty-nine of 33 available papers**, **zero
+new cards**, **4 unread**. All 87 complete-reading source PDF hashes and question
+totals pass. All twenty-eight earlier ledgers and application/shared-reader bytes
+are unchanged. Next: 2011 Higher, then remaining readings before authoring.
+The full automatic goal remains active.

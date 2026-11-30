@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T19:31:08.979441+00:00",
+  "updatedAt": "2026-11-30T19:43:57.486980+00:00",
   "goalStatus": "Active: confirmed by get_goal after Alex resumed on 30 November 2026.",
   "subject": {
     "branch": "codex/classical-studies-20261130",
@@ -248,6 +248,15 @@
         "level": "hl",
         "asks": 89,
         "record": "2012-hl/reading.json",
+        "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push.",
+        "head": "e78fe535c146df68d18f1eb79647766a681ce480",
+        "pushed": true
+      },
+      {
+        "year": 2012,
+        "level": "ol",
+        "asks": 98,
+        "record": "2012-ol/reading.json",
         "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push."
       }
     ],
@@ -259,13 +268,13 @@
     "questionPapersLocal": 33,
     "schemesLocal": 33,
     "missingIllustrations": 0,
-    "next": "Read/count 2012 Ordinary, then remaining available papers before authoring. Twenty-eight readings / 2367 asks, 5 unread. Independent boundary/source review and current archive verification remain. Logged-in Studyclix and Paper Trail sources are available for gaps.",
-    "head": "680d0b5741f2350a32b54926596dd65eb4be9bd7",
-    "asksCountedSoFar": 2367,
+    "next": "Read/count 2011 Higher, then remaining available papers before authoring. Twenty-nine readings / 2465 asks, 4 unread. Independent boundary/source review and current archive verification remain. Logged-in Studyclix and Paper Trail sources are available for gaps.",
+    "head": "e78fe535c146df68d18f1eb79647766a681ce480",
+    "asksCountedSoFar": 2465,
     "pr": 460,
     "prUrl": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/460",
-    "prHeadAtRecord": "680d0b5741f2350a32b54926596dd65eb4be9bd7",
-    "papersStillUnread": 5,
+    "prHeadAtRecord": "e78fe535c146df68d18f1eb79647766a681ce480",
+    "papersStillUnread": 4,
     "hostedSourceRecovery": "hosted-source-recovery.json"
   },
   "applicationDataChanged": false,
