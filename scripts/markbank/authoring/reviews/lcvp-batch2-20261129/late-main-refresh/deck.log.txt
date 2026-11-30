@@ -1,0 +1,3 @@
+Link Modules: built 744 cards, dropped 0
+LEDGER lcvp: 730/820 paper asks covered (89.0%), 0 excluded, 90 OPEN | 744 cards, 0 orphan(s), 0 unparsed, 11 census flag(s)
+  common: 744 cards -> components/MarkBank/cards/lcvp/common.ts

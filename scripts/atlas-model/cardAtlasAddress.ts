@@ -282,7 +282,9 @@ export function atlasAddress(c: SecCard, atlas: string, ctx: ReturnType<typeof a
       if (l) return { fileid: fid, cands: [String('ABCDE'.indexOf(l[1]) + 1)], cls: 'inferred' };
       // The old Portuguese paper (2010-2021): Section I's questions are Atlas 1-6, then Section II (the commentary) is
       // Atlas 7 and Section III (the discursive essay) Atlas 8; their own Q<n> restarts at 1 (coordinator, 20 Nov).
-      const later = c.subjectId === 'portuguese' && c.year <= 2021 ? /\bSection (II|III)\b/.exec(ref) : null;
+      // The old Lithuanian paper (2010-2021 Higher) is the same shape (I, II, III DALIS; 2021 I and II only).
+      const later = (c.subjectId === 'portuguese' || c.subjectId === 'lithuanian') && c.year <= 2021
+        ? /\bSection (II|III)\b/.exec(ref) : null;
       if (later) return { fileid: fid, cands: [later[1] === 'II' ? '7' : '8'], cls: 'inferred' };
       // The Polish paper to 2021: the Atlas lists it by part. 2010-2020: Część I, II, III (two Część III rows in some
       // years, one per essay title); 2021: Section I's six questions, then Część II as row 7. A card's own Q<n> restarts

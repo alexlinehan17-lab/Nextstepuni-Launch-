@@ -1,0 +1,928 @@
+{
+  "scope": "Static projection of the actual generated model for all four new sittings; the official application check still must run",
+  "newDifferences": [
+    {
+      "key": "link-modules|link-modules-common-audio-visual|2010 - Section A - Question 1-8|LC462CLP000EV.pdf|Q2",
+      "year": 2010,
+      "question": "2",
+      "referenceTopic": "link-modules-common-audio-visual",
+      "filedHeadings": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "cards": [
+        "lcvp-2010-cl-a2"
+      ],
+      "sourceAndFilingEvidence": [
+        {
+          "cardId": "lcvp-2010-cl-a2",
+          "questionRef": "2010 CL Section A Q2",
+          "questionText": "Name two skills required to run a business",
+          "filing": [
+            [
+              "link-modules-common-2-enterprise-skills"
+            ],
+            "r2"
+          ],
+          "provenance": [
+            "2010-replay-inputs/original-filing-additions.json"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "link-modules|link-modules-common-audio-visual|2010 - Section A - Question 1-8|LC462CLP000EV.pdf|Q3",
+      "year": 2010,
+      "question": "3",
+      "referenceTopic": "link-modules-common-audio-visual",
+      "filedHeadings": [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "cards": [
+        "lcvp-2010-cl-a3"
+      ],
+      "sourceAndFilingEvidence": [
+        {
+          "cardId": "lcvp-2010-cl-a3",
+          "questionRef": "2010 CL Section A Q3",
+          "questionText": "What is the key to success for a recruitment agency?",
+          "filing": [
+            [
+              "link-modules-common-1-job-seeking-skills"
+            ],
+            "r3"
+          ],
+          "provenance": [
+            "2010-replay-inputs/original-filing-additions.json"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "link-modules|link-modules-common-audio-visual|2010 - Section A - Question 1-8|LC462CLP000EV.pdf|Q6",
+      "year": 2010,
+      "question": "6",
+      "referenceTopic": "link-modules-common-audio-visual",
+      "filedHeadings": [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "cards": [
+        "lcvp-2010-cl-a6"
+      ],
+      "sourceAndFilingEvidence": [
+        {
+          "cardId": "lcvp-2010-cl-a6",
+          "questionRef": "2010 CL Section A Q6",
+          "questionText": "What advice does Jane offer for a good CV?",
+          "filing": [
+            [
+              "link-modules-common-1-job-seeking-skills"
+            ],
+            "r2"
+          ],
+          "provenance": [
+            "2010-replay-inputs/original-filing-additions.json"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "link-modules|link-modules-common-audio-visual|2010 - Section A - Question 1-8|LC462CLP000EV.pdf|Q7",
+      "year": 2010,
+      "question": "7",
+      "referenceTopic": "link-modules-common-audio-visual",
+      "filedHeadings": [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "cards": [
+        "lcvp-2010-cl-a7"
+      ],
+      "sourceAndFilingEvidence": [
+        {
+          "cardId": "lcvp-2010-cl-a7",
+          "questionRef": "2010 CL Section A Q7",
+          "questionText": "Outline three reasons why preparation for interviews pays off.",
+          "filing": [
+            [
+              "link-modules-common-1-job-seeking-skills"
+            ],
+            "r2"
+          ],
+          "provenance": [
+            "2010-replay-inputs/original-filing-additions.json"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "link-modules|link-modules-common-audio-visual|2011 - Section A - Question 1-8|LC462CLP000EV.pdf|Q1",
+      "year": 2011,
+      "question": "1",
+      "referenceTopic": "link-modules-common-audio-visual",
+      "filedHeadings": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "cards": [
+        "lcvp-2011-cl-a1"
+      ],
+      "sourceAndFilingEvidence": [
+        {
+          "cardId": "lcvp-2011-cl-a1",
+          "questionRef": "2011 CL Section A Q1",
+          "questionText": "What is volunteering?",
+          "filing": [
+            [
+              "link-modules-common-2-local-voluntarycommunity-enterprises"
+            ],
+            "r2"
+          ],
+          "provenance": [
+            "2011-corrected-inputs/filing-additions-45.json"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "link-modules|link-modules-common-audio-visual|2011 - Section A - Question 1-8|LC462CLP000EV.pdf|Q2",
+      "year": 2011,
+      "question": "2",
+      "referenceTopic": "link-modules-common-audio-visual",
+      "filedHeadings": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "cards": [
+        "lcvp-2011-cl-a2"
+      ],
+      "sourceAndFilingEvidence": [
+        {
+          "cardId": "lcvp-2011-cl-a2",
+          "questionRef": "2011 CL Section A Q2",
+          "questionText": "Why is volunteering considered to be a selfless activity?",
+          "filing": [
+            [
+              "link-modules-common-2-local-voluntarycommunity-enterprises"
+            ],
+            "r2"
+          ],
+          "provenance": [
+            "2011-corrected-inputs/filing-additions-45.json"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "link-modules|link-modules-common-audio-visual|2011 - Section A - Question 1-8|LC462CLP000EV.pdf|Q8",
+      "year": 2011,
+      "question": "8",
+      "referenceTopic": "link-modules-common-audio-visual",
+      "filedHeadings": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "cards": [
+        "lcvp-2011-cl-a8"
+      ],
+      "sourceAndFilingEvidence": [
+        {
+          "cardId": "lcvp-2011-cl-a8",
+          "questionRef": "2011 CL Section A Q8",
+          "questionText": "Personal growth and development can be achieved through involvement in voluntary work. Explain the meaning of this statement.",
+          "filing": [
+            [
+              "link-modules-common-2-local-voluntarycommunity-enterprises"
+            ],
+            "r2"
+          ],
+          "provenance": [
+            "2011-corrected-inputs/filing-additions-45.json"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "link-modules|link-modules-common-audio-visual|2012 - Section A - Question 1-8|LC462CLP000EV.pdf|Q3",
+      "year": 2012,
+      "question": "3",
+      "referenceTopic": "link-modules-common-audio-visual",
+      "filedHeadings": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "cards": [
+        "lcvp-2012-cl-a3"
+      ],
+      "sourceAndFilingEvidence": [
+        {
+          "cardId": "lcvp-2012-cl-a3",
+          "questionRef": "2012 CL Section A Q3",
+          "questionText": "Describe Dermot’s role as a ‘Project Manager’.",
+          "filing": [
+            [
+              "link-modules-common-2-enterprise-skills"
+            ],
+            "r3"
+          ],
+          "provenance": [
+            "Third-reader file; coordinator final at 19:17 UTC, item 5."
+          ]
+        }
+      ]
+    },
+    {
+      "key": "link-modules|link-modules-common-audio-visual|2012 - Section A - Question 1-8|LC462CLP000EV.pdf|Q5",
+      "year": 2012,
+      "question": "5",
+      "referenceTopic": "link-modules-common-audio-visual",
+      "filedHeadings": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "cards": [
+        "lcvp-2012-cl-a5"
+      ],
+      "sourceAndFilingEvidence": [
+        {
+          "cardId": "lcvp-2012-cl-a5",
+          "questionRef": "2012 CL Section A Q5",
+          "questionText": "Describe how Tom might benefit from his meeting with Dermot.",
+          "filing": [
+            [
+              "link-modules-common-1-introduction-to-working-life"
+            ],
+            "r3"
+          ],
+          "provenance": [
+            "2012-replay-inputs/original-filing-additions.json"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "link-modules|link-modules-common-audio-visual|2012 - Section A - Question 1-8|LC462CLP000EV.pdf|Q6",
+      "year": 2012,
+      "question": "6",
+      "referenceTopic": "link-modules-common-audio-visual",
+      "filedHeadings": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "cards": [
+        "lcvp-2012-cl-a6"
+      ],
+      "sourceAndFilingEvidence": [
+        {
+          "cardId": "lcvp-2012-cl-a6",
+          "questionRef": "2012 CL Section A Q6",
+          "questionText": "What could Dermot have done to reduce Tom’s stress levels on this particular project?",
+          "filing": [
+            [
+              "link-modules-common-2-enterprise-skills"
+            ],
+            "r3"
+          ],
+          "provenance": [
+            "Third-reader file; coordinator final at 19:17 UTC, item 5."
+          ]
+        }
+      ]
+    },
+    {
+      "key": "link-modules|link-modules-common-audio-visual|2012 - Section A - Question 1-8|LC462CLP000EV.pdf|Q7",
+      "year": 2012,
+      "question": "7",
+      "referenceTopic": "link-modules-common-audio-visual",
+      "filedHeadings": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "cards": [
+        "lcvp-2012-cl-a7"
+      ],
+      "sourceAndFilingEvidence": [
+        {
+          "cardId": "lcvp-2012-cl-a7",
+          "questionRef": "2012 CL Section A Q7",
+          "questionText": "Why is it necessary for managers like Dermot to have good communication skills? Explain your answer.",
+          "filing": [
+            [
+              "link-modules-common-2-enterprise-skills"
+            ],
+            "r2"
+          ],
+          "provenance": [
+            "2012-replay-inputs/original-filing-additions.json"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "link-modules|link-modules-common-audio-visual|2012 - Section A - Question 1-8|LC462CLP000EV.pdf|Q8",
+      "year": 2012,
+      "question": "8",
+      "referenceTopic": "link-modules-common-audio-visual",
+      "filedHeadings": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "cards": [
+        "lcvp-2012-cl-a8"
+      ],
+      "sourceAndFilingEvidence": [
+        {
+          "cardId": "lcvp-2012-cl-a8",
+          "questionRef": "2012 CL Section A Q8",
+          "questionText": "Dermot has shown a good aptitude/ability for management. Do you agree with this statement? Explain your answer.",
+          "filing": [
+            [
+              "link-modules-common-2-enterprise-skills"
+            ],
+            "r2"
+          ],
+          "provenance": [
+            "2012-replay-inputs/original-filing-additions.json"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "link-modules|link-modules-common-audio-visual|2013 - Section A - Question 1-8|LC462CLP000EV.pdf|Q5",
+      "year": 2013,
+      "question": "5",
+      "referenceTopic": "link-modules-common-audio-visual",
+      "filedHeadings": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "cards": [
+        "lcvp-2013-cl-a5"
+      ],
+      "sourceAndFilingEvidence": [
+        {
+          "cardId": "lcvp-2013-cl-a5",
+          "questionRef": "2013 CL Section A Q5",
+          "questionText": "Explain two advantages of buying a locally produced craft product as a gift instead of buying a mass-produced product.",
+          "filing": [
+            [
+              "link-modules-common-2-local-business-enterprises"
+            ],
+            "r2"
+          ],
+          "provenance": [
+            "2013-replay-inputs/original-filing-additions.json"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "link-modules|link-modules-common-audio-visual|2013 - Section A - Question 1-8|LC462CLP000EV.pdf|Q6",
+      "year": 2013,
+      "question": "6",
+      "referenceTopic": "link-modules-common-audio-visual",
+      "filedHeadings": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "cards": [
+        "lcvp-2013-cl-a6"
+      ],
+      "sourceAndFilingEvidence": [
+        {
+          "cardId": "lcvp-2013-cl-a6",
+          "questionRef": "2013 CL Section A Q6",
+          "questionText": "Outline two problems that craft industries in Ireland have faced in recent years.",
+          "filing": [
+            [
+              "link-modules-common-2-local-business-enterprises"
+            ],
+            "r2"
+          ],
+          "provenance": [
+            "2013-replay-inputs/original-filing-additions.json"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "link-modules|link-modules-common-audio-visual|2013 - Section A - Question 1-8|LC462CLP000EV.pdf|Q7",
+      "year": 2013,
+      "question": "7",
+      "referenceTopic": "link-modules-common-audio-visual",
+      "filedHeadings": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "cards": [
+        "lcvp-2013-cl-a7"
+      ],
+      "sourceAndFilingEvidence": [
+        {
+          "cardId": "lcvp-2013-cl-a7",
+          "questionRef": "2013 CL Section A Q7",
+          "questionText": "Explain three ways in which Information and Communications Technology (ICT) could be used to market Irish craft industries.",
+          "filing": [
+            [
+              "link-modules-common-2-enterprise-skills"
+            ],
+            "r2"
+          ],
+          "provenance": [
+            "2013-replay-inputs/original-filing-additions.json"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "link-modules|link-modules-common-audio-visual|2013 - Section A - Question 1-8|LC462CLP000EV.pdf|Q8",
+      "year": 2013,
+      "question": "8",
+      "referenceTopic": "link-modules-common-audio-visual",
+      "filedHeadings": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "cards": [
+        "lcvp-2013-cl-a8"
+      ],
+      "sourceAndFilingEvidence": [
+        {
+          "cardId": "lcvp-2013-cl-a8",
+          "questionRef": "2013 CL Section A Q8",
+          "questionText": "What advice would you give to someone considering setting up a craft business in Ireland at present?",
+          "filing": [
+            [
+              "link-modules-common-2-local-business-enterprises"
+            ],
+            "r3"
+          ],
+          "provenance": [
+            "2013-replay-inputs/original-filing-additions.json"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "link-modules|link-modules-common-case-study|2010 - Section B - Question 1-3|LC462CLP000EV.pdf|Q10",
+      "year": 2010,
+      "question": "10",
+      "referenceTopic": "link-modules-common-case-study",
+      "filedHeadings": [
+        "link-modules-common-2-local-business-enterprises",
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "cards": [
+        "lcvp-2010-cl-b2i",
+        "lcvp-2010-cl-b2i-2",
+        "lcvp-2010-cl-b2ii",
+        "lcvp-2010-cl-b2ii-2"
+      ],
+      "sourceAndFilingEvidence": [
+        {
+          "cardId": "lcvp-2010-cl-b2i",
+          "questionRef": "2010 CL Section B Q2(i) — County Enterprise Board",
+          "questionText": "County Enterprise Board",
+          "filing": [
+            [
+              "link-modules-common-2-local-business-enterprises"
+            ],
+            "r3"
+          ],
+          "provenance": [
+            "2010-replay-inputs/original-filing-additions.json"
+          ]
+        },
+        {
+          "cardId": "lcvp-2010-cl-b2i-2",
+          "questionRef": "2010 CL Section B Q2(i) — County Council",
+          "questionText": "County Council",
+          "filing": [
+            [
+              "link-modules-common-2-local-voluntarycommunity-enterprises"
+            ],
+            "r3"
+          ],
+          "provenance": [
+            "2010-replay-inputs/original-filing-additions.json"
+          ]
+        },
+        {
+          "cardId": "lcvp-2010-cl-b2ii",
+          "questionRef": "2010 CL Section B Q2(ii) — ways",
+          "questionText": "Identify three ways the development of new enterprises in Killmaloe can be encouraged.",
+          "filing": [
+            [
+              "link-modules-common-2-local-business-enterprises"
+            ],
+            "r2"
+          ],
+          "provenance": [
+            "2010-replay-inputs/original-filing-additions.json"
+          ]
+        },
+        {
+          "cardId": "lcvp-2010-cl-b2ii-2",
+          "questionRef": "2010 CL Section B Q2(ii) — explanations",
+          "questionText": "Explain each of your answers.",
+          "filing": [
+            [
+              "link-modules-common-2-local-business-enterprises"
+            ],
+            "r2"
+          ],
+          "provenance": [
+            "2010-replay-inputs/original-filing-additions.json"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "link-modules|link-modules-common-case-study|2010 - Section B - Question 1-3|LC462CLP000EV.pdf|Q11",
+      "year": 2010,
+      "question": "11",
+      "referenceTopic": "link-modules-common-case-study",
+      "filedHeadings": [
+        "link-modules-common-2-enterprise-skills",
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "cards": [
+        "lcvp-2010-cl-b3i",
+        "lcvp-2010-cl-b3i-2",
+        "lcvp-2010-cl-b3ii",
+        "lcvp-2010-cl-b3iii"
+      ],
+      "sourceAndFilingEvidence": [
+        {
+          "cardId": "lcvp-2010-cl-b3i",
+          "questionRef": "2010 CL Section B Q3(i) — description",
+          "questionText": "Describe one way the local people may have been asked for their opinion.",
+          "filing": [
+            [
+              "link-modules-common-2-enterprise-skills"
+            ],
+            "r2"
+          ],
+          "provenance": [
+            "2010-replay-inputs/original-filing-additions.json"
+          ]
+        },
+        {
+          "cardId": "lcvp-2010-cl-b3i-2",
+          "questionRef": "2010 CL Section B Q3(i) — advantages",
+          "questionText": "Give two advantages of this method of gathering information.",
+          "filing": [
+            [
+              "link-modules-common-2-enterprise-skills"
+            ],
+            "r2"
+          ],
+          "provenance": [
+            "2010-replay-inputs/original-filing-additions.json"
+          ]
+        },
+        {
+          "cardId": "lcvp-2010-cl-b3ii",
+          "questionRef": "2010 CL Section B Q3(ii)",
+          "questionText": "Using the information in the Table suggest one trend that will influence the Community Development Committee’s decisions.",
+          "filing": [
+            [
+              "link-modules-common-2-local-voluntarycommunity-enterprises"
+            ],
+            "r2"
+          ],
+          "provenance": [
+            "2010-replay-inputs/original-filing-additions.json"
+          ]
+        },
+        {
+          "cardId": "lcvp-2010-cl-b3iii",
+          "questionRef": "2010 CL Section B Q3(iii)",
+          "questionText": "Outline two projects you think the Community Development Committee should prioritise to enable Killmaloe meet the challenges it now faces yet retain what’s good about the town/area.",
+          "filing": [
+            [
+              "link-modules-common-2-local-voluntarycommunity-enterprises"
+            ],
+            "r2"
+          ],
+          "provenance": [
+            "2010-replay-inputs/original-filing-additions.json"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "link-modules|link-modules-common-case-study|2010 - Section B - Question 1-3|LC462CLP000EV.pdf|Q9",
+      "year": 2010,
+      "question": "9",
+      "referenceTopic": "link-modules-common-case-study",
+      "filedHeadings": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "cards": [
+        "lcvp-2010-cl-b1i",
+        "lcvp-2010-cl-b1ii"
+      ],
+      "sourceAndFilingEvidence": [
+        {
+          "cardId": "lcvp-2010-cl-b1i",
+          "questionRef": "2010 CL Section B Q1(i)",
+          "questionText": "List three stakeholders other than the County Enterprise Board and the County Council.",
+          "filing": [
+            [
+              "link-modules-common-2-local-voluntarycommunity-enterprises"
+            ],
+            "r2"
+          ],
+          "provenance": [
+            "2010-replay-inputs/original-filing-additions.json"
+          ]
+        },
+        {
+          "cardId": "lcvp-2010-cl-b1ii",
+          "questionRef": "2010 CL Section B Q1(ii)",
+          "questionText": "Give one reason why each stakeholder you mentioned would be involved with the Community Development Committee.",
+          "filing": [
+            [
+              "link-modules-common-2-local-voluntarycommunity-enterprises"
+            ],
+            "r2"
+          ],
+          "provenance": [
+            "2010-replay-inputs/original-filing-additions.json"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "link-modules|link-modules-common-case-study|2012 - Section B - Question 1-3|LC462CLP000EV.pdf|Q10",
+      "year": 2012,
+      "question": "10",
+      "referenceTopic": "link-modules-common-case-study",
+      "filedHeadings": [
+        "link-modules-common-2-an-enterprise-activity",
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "cards": [
+        "lcvp-2012-cl-b2i",
+        "lcvp-2012-cl-b2ii",
+        "lcvp-2012-cl-b2iii",
+        "lcvp-2012-cl-b2iii-2"
+      ],
+      "sourceAndFilingEvidence": [
+        {
+          "cardId": "lcvp-2012-cl-b2i",
+          "questionRef": "2012 CL Section B Q2(i)",
+          "questionText": "Outline two reasons why the County Council wants people from the local community and business groups to participate in the resource centre committee.",
+          "filing": [
+            [
+              "link-modules-common-2-local-voluntarycommunity-enterprises"
+            ],
+            "r2"
+          ],
+          "provenance": [
+            "2012-replay-inputs/original-filing-additions.json"
+          ]
+        },
+        {
+          "cardId": "lcvp-2012-cl-b2ii",
+          "questionRef": "2012 CL Section B Q2(ii)",
+          "questionText": "Explain why it is important that the committee carried out market research before devising its plan.",
+          "filing": [
+            [
+              "link-modules-common-2-an-enterprise-activity"
+            ],
+            "r3"
+          ],
+          "provenance": [
+            "2012-replay-inputs/original-filing-additions.json"
+          ]
+        },
+        {
+          "cardId": "lcvp-2012-cl-b2iii",
+          "questionRef": "2012 CL Section B Q2(iii)",
+          "questionText": "Select one of the community needs identified in the survey.",
+          "filing": [
+            [
+              "link-modules-common-2-local-voluntarycommunity-enterprises"
+            ],
+            "r2"
+          ],
+          "provenance": [
+            "2012-replay-inputs/original-filing-additions.json"
+          ]
+        },
+        {
+          "cardId": "lcvp-2012-cl-b2iii-2",
+          "questionRef": "2012 CL Section B Q2(iii) — implications for the committee",
+          "questionText": "What are the implications for the committee if they decide to provide that service?",
+          "filing": [
+            [
+              "link-modules-common-2-local-voluntarycommunity-enterprises"
+            ],
+            "r2"
+          ],
+          "provenance": [
+            "2012-replay-inputs/original-filing-additions.json"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "link-modules|link-modules-common-case-study|2012 - Section B - Question 1-3|LC462CLP000EV.pdf|Q11",
+      "year": 2012,
+      "question": "11",
+      "referenceTopic": "link-modules-common-case-study",
+      "filedHeadings": [
+        "link-modules-common-2-an-enterprise-activity",
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "cards": [
+        "lcvp-2012-cl-b3i",
+        "lcvp-2012-cl-b3ii"
+      ],
+      "sourceAndFilingEvidence": [
+        {
+          "cardId": "lcvp-2012-cl-b3i",
+          "questionRef": "2012 CL Section B Q3(i)",
+          "questionText": "What are the benefits for the local community of using the FÁS CES?",
+          "filing": [
+            [
+              "link-modules-common-2-local-voluntarycommunity-enterprises"
+            ],
+            "r3"
+          ],
+          "provenance": [
+            "2012-replay-inputs/original-filing-additions.json"
+          ]
+        },
+        {
+          "cardId": "lcvp-2012-cl-b3ii",
+          "questionRef": "2012 CL Section B Q3(ii)",
+          "questionText": "Set out the Finance section of the Development Plan for the Glencar resource centre, covering the initial set up and subsequent running of the centre.",
+          "filing": [
+            [
+              "link-modules-common-2-an-enterprise-activity"
+            ],
+            "r3"
+          ],
+          "provenance": [
+            "2012-replay-inputs/original-filing-additions.json"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "link-modules|link-modules-common-case-study|2012 - Section B - Question 1-3|LC462CLP000EV.pdf|Q9",
+      "year": 2012,
+      "question": "9",
+      "referenceTopic": "link-modules-common-case-study",
+      "filedHeadings": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "cards": [
+        "lcvp-2012-cl-b1"
+      ],
+      "sourceAndFilingEvidence": [
+        {
+          "cardId": "lcvp-2012-cl-b1",
+          "questionRef": "2012 CL Section B Q1",
+          "questionText": "Explain the benefits that the community resource centre will bring to the people of Glencar.",
+          "filing": [
+            [
+              "link-modules-common-2-local-voluntarycommunity-enterprises"
+            ],
+            "r2"
+          ],
+          "provenance": [
+            "2012-replay-inputs/original-filing-additions.json"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "link-modules|link-modules-common-case-study|2013 - Section B - Question 1-3|LC462CLP000EV.pdf|Q10",
+      "year": 2013,
+      "question": "10",
+      "referenceTopic": "link-modules-common-case-study",
+      "filedHeadings": [
+        "link-modules-common-2-local-business-enterprises",
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "cards": [
+        "lcvp-2013-cl-b2i",
+        "lcvp-2013-cl-b2ii",
+        "lcvp-2013-cl-b2iii"
+      ],
+      "sourceAndFilingEvidence": [
+        {
+          "cardId": "lcvp-2013-cl-b2i",
+          "questionRef": "2013 CL Section B Q2(i)",
+          "questionText": "Name two relevant government agencies the Town Council and Local Chamber of Commerce should consult for support in dealing with the closure of Axel Computers.",
+          "filing": [
+            [
+              "link-modules-common-2-local-business-enterprises"
+            ],
+            "r2"
+          ],
+          "provenance": [
+            "2013-replay-inputs/original-filing-additions.json"
+          ]
+        },
+        {
+          "cardId": "lcvp-2013-cl-b2ii",
+          "questionRef": "2013 CL Section B Q2(ii)",
+          "questionText": "Outline the types of support these agencies can give to help the town deal with the closure of Axel Computers.",
+          "filing": [
+            [
+              "link-modules-common-2-local-business-enterprises"
+            ],
+            "r2"
+          ],
+          "provenance": [
+            "2013-replay-inputs/original-filing-additions.json"
+          ]
+        },
+        {
+          "cardId": "lcvp-2013-cl-b2iii",
+          "questionRef": "2013 CL Section B Q2(iii)",
+          "questionText": "Why is it important for locals to attend the planned town meeting?",
+          "filing": [
+            [
+              "link-modules-common-2-local-voluntarycommunity-enterprises"
+            ],
+            "r2"
+          ],
+          "provenance": [
+            "2013-replay-inputs/original-filing-additions.json"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "link-modules|link-modules-common-case-study|2013 - Section B - Question 1-3|LC462CLP000EV.pdf|Q11",
+      "year": 2013,
+      "question": "11",
+      "referenceTopic": "link-modules-common-case-study",
+      "filedHeadings": [
+        "link-modules-common-1-career-investigation",
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "cards": [
+        "lcvp-2013-cl-b3i",
+        "lcvp-2013-cl-b3ii"
+      ],
+      "sourceAndFilingEvidence": [
+        {
+          "cardId": "lcvp-2013-cl-b3i",
+          "questionRef": "2013 CL Section B Q3(i)",
+          "questionText": "Describe how Mark should proceed so that that he obtains the best formal qualification suited to his requirements",
+          "filing": [
+            [
+              "link-modules-common-1-career-investigation"
+            ],
+            "r2"
+          ],
+          "provenance": [
+            "2013-replay-inputs/original-filing-additions.json"
+          ]
+        },
+        {
+          "cardId": "lcvp-2013-cl-b3ii",
+          "questionRef": "2013 CL Section B Q3(ii)",
+          "questionText": "Mark, as a mature student, has an interview for a place on an IT course. Explain how can he ensure that he performs well at his interview.",
+          "filing": [
+            [
+              "link-modules-common-1-job-seeking-skills"
+            ],
+            "r2"
+          ],
+          "provenance": [
+            "2013-replay-inputs/original-filing-additions.json"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "link-modules|link-modules-common-case-study|2013 - Section B - Question 1-3|LC462CLP000EV.pdf|Q9",
+      "year": 2013,
+      "question": "9",
+      "referenceTopic": "link-modules-common-case-study",
+      "filedHeadings": [
+        "link-modules-common-1-introduction-to-working-life",
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "cards": [
+        "lcvp-2013-cl-b1"
+      ],
+      "sourceAndFilingEvidence": [
+        {
+          "cardId": "lcvp-2013-cl-b1",
+          "questionRef": "2013 CL Section B Q1",
+          "questionText": "Explain three of the following terms: Smartphones Plan of Action Redundancy Package Curriculum Vitae",
+          "filing": [
+            [
+              "link-modules-common-2-enterprise-skills",
+              "link-modules-common-1-introduction-to-working-life"
+            ],
+            "r3"
+          ],
+          "provenance": [
+            "2013-replay-inputs/original-filing-additions.json"
+          ]
+        }
+      ]
+    }
+  ],
+  "resolvedDifferences": [],
+  "newCount": 25,
+  "resolvedCount": 0,
+  "otherSubjectsChanged": false,
+  "rule": "PLAN R9 and CARD-STANDARD section 9: each ask follows its settled subject heading rather than the format-only Audio Visual or Case Study label. The full question, filing method and recorded independent-reading/ruling evidence are attached for every affected card."
+}

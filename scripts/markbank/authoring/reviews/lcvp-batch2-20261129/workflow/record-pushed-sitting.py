@@ -23,7 +23,9 @@ batch.update(head=head, newCards=sum(s['asks'] for s in batch['sittings']),
     submittedCoveredAsks=check['sourceAskAudit'], sourceAsks=905, remainingSourceAsks=check['remainingWholeSubjectSourceAsks'])
 state['lcvp']['activeHead'] = head
 state['lcvp']['next'] = f'{year+1} main sitting' if year < 2013 else 'Open four-sitting PR and run full batch checks, then deferred 2022 and 2023'
-state.update(updatedAt=now.isoformat(), activeChecks=[], previousGoalTurnClassification='progress')
+state.update(updatedAt=now.isoformat(),
+    activeChecks=[item for item in state.get('activeChecks',[]) if item.get('subject') != 'lcvp'],
+    previousGoalTurnClassification='progress')
 path.write_text(json.dumps(state, ensure_ascii=False, indent=2) + '\n')
 next_step = f'Apply {year+1} ({ {2011:45,2012:47,2013:41}[year+1]} asks)' if year < 2013 else 'Open the four-sitting PR and complete batch checks'
 entry = (f'{now:%Y-%m-%d %H:%M} UTC — Codex: Link Modules {year} committed and pushed at {head}; remote verified.\n'
