@@ -26465,6 +26465,7 @@ export const CARDS: SecCard[] = [
     { id: "r3", kind: "point", verbatim: "real depth", marks: 6, route: "depths" },
     { id: "r4", kind: "point", verbatim: "apparent depth", marks: 6, route: "depths" },
     { id: "r5", kind: "point", verbatim: "critical angle", marks: 12, contextNote: "Critical angle alone is a complete accepted 12-mark method. General reference to angles or height earns 6. Measurements may be inferred from the diagram.", route: "critical-angle" },
+    { id: "r6", kind: "point", verbatim: "partial answer e.g. angles / height", marks: 6, contextNote: "The scheme awards 6 marks for this partial answer instead of the full method. Measurements may be inferred from the diagram.", route: "partial", alone: true },
     ],
   } as SecCard,
   {

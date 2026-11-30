@@ -1,0 +1,65 @@
+{
+  "reason": "Fingerprints of source-reviewed content repairs. No coverage, identity, preservation, count or exclusion baseline changed.",
+  "verification": "All eight changed subjects retain their original ID/reference hashes and counts. Source evidence is pinned in this audit directory; the Physics follow-up changes exactly one authored card by appending one published partial-credit row.",
+  "remeasurement": "Accounting full reconciliation passed 20820 checks, 70 editions, 1442 tasks. Full Agricultural Science paper census could not be reproduced from the mounted partial local corpus (1039 of the baseline 2927 asks); its denominator, coverage and orphan baseline were deliberately not overwritten. No new whole-corpus completeness claim is made.",
+  "subjects": [
+    {
+      "subject": "accounting",
+      "cardsUnchanged": 1442,
+      "refsHashUnchanged": "0c04e43bb9cfd03e",
+      "before": "d70537129a79e4be",
+      "after": "922f732a8d4d6ec1"
+    },
+    {
+      "subject": "agricultural-science",
+      "cardsUnchanged": 2549,
+      "refsHashUnchanged": "fa2d8993a6e34b69",
+      "before": "e66c6c9f2f9275d1",
+      "after": "af832e9d6e6daf9f"
+    },
+    {
+      "subject": "ancient-greek",
+      "cardsUnchanged": 404,
+      "refsHashUnchanged": "d07829765aae8bf1",
+      "before": "20c4392f54a33e25",
+      "after": "9e00542315ed6d54"
+    },
+    {
+      "subject": "biology",
+      "cardsUnchanged": 6597,
+      "refsHashUnchanged": "9c52a9738a3c0ca4",
+      "before": "4d960d74f6563f0f",
+      "after": "d24704aebc5d2fc8"
+    },
+    {
+      "subject": "chemistry",
+      "cardsUnchanged": 3655,
+      "refsHashUnchanged": "d5b9f16a1e1b4af7",
+      "before": "4568d7443ae4904f",
+      "after": "95feecba8da23790"
+    },
+    {
+      "subject": "dcg",
+      "cardsUnchanged": 1284,
+      "refsHashUnchanged": "0ffa06bee95d8270",
+      "before": "5c9495ca47f289d4",
+      "after": "630d5f2eb39c5ca3"
+    },
+    {
+      "subject": "lithuanian",
+      "cardsUnchanged": 775,
+      "refsHashUnchanged": "6a4935cdbbd3952d",
+      "before": "227259acb8a171b5",
+      "after": "5b108d658ce0d75a"
+    },
+    {
+      "subject": "physics",
+      "cardsUnchanged": 4059,
+      "refsHashUnchanged": "c8412e48ab29b939",
+      "before": "70f52ffc394db870",
+      "after": "305fa339fe1ab434",
+      "sourceEvidence": "source-followup.json",
+      "change": "One original six-mark partial-credit alternative restored; existing rows, card fields and all other Physics cards byte-equivalent in authored data."
+    }
+  ]
+}

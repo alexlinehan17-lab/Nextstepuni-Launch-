@@ -1,0 +1,234 @@
+[
+  {
+    "cardId": "lt-2024-hl-a-1-c",
+    "finding": "Current row.group.perOption is 2; source gives whole4 and ANY TWO professions without an explicit internal tariff. Do not assert an official 2-mark per-profession split.",
+    "sources": [
+      {
+        "path": "paper-trail-corpus/markingschemes/2024/LC550ALP000EV.pdf",
+        "pages": [
+          3,
+          4
+        ],
+        "sha256": "855fd21e5215624324539243963a8f9e675c0f3f29787225377cb8bd71135992"
+      }
+    ],
+    "reviewStatus": "source_verified",
+    "implementationStatus": "applied_pending_PR_checks"
+  },
+  {
+    "cardId": "bio-2021-hl-q3-f",
+    "finding": "Current totalMarks is 3 for isolated Q3(f), while official Q3 pools 6(3)+2 over seven responses. No independently fixed 3-mark tariff is printed for (f).",
+    "sources": [
+      {
+        "path": "paper-trail-corpus/markingschemes/2021/LC025ALP000EV.pdf",
+        "pages": [
+          8
+        ],
+        "sha256": "734448a721f9216d91ab7a07d2148339d9bff10245160aa3c20e4511f762031a"
+      }
+    ],
+    "reviewStatus": "source_verified",
+    "implementationStatus": "applied_pending_PR_checks"
+  },
+  {
+    "cardId": "bio-2020-ol-q5-d",
+    "finding": "Current totalMarks is 7 for isolated Q5(d); official whole Q5 pools 7+7+2+4(1), total 20. No independently fixed 7-mark tariff is printed for (d).",
+    "sources": [
+      {
+        "path": "paper-trail-corpus/markingschemes/2020/LC025GLP000EV.pdf",
+        "pages": [
+          6
+        ],
+        "sha256": "f9882d2413e659b8071ed262d09c18d2054f4b667194edf99a71dd4538b1c219"
+      }
+    ],
+    "reviewStatus": "source_verified",
+    "implementationStatus": "applied_pending_PR_checks"
+  },
+  {
+    "cardId": "bio-2017-hl-q12-b-ii",
+    "finding": "Current totalMarks is 24 on Q12(b)(ii), while notation itself is 3(4)+3(3)+3(2)=27 for full (b)(i)+(ii). The source 24 belongs to (c), so neither 24 nor whole 27 is a standalone (b)(ii) tariff.",
+    "sources": [
+      {
+        "path": "paper-trail-corpus/markingschemes/2017/LC025ALP000EV.pdf",
+        "pages": [
+          14
+        ],
+        "sha256": "9a1d6777f5a1d9968787013a74698768febcb6af5cb01a4f4a848d335f20aadb"
+      }
+    ],
+    "reviewStatus": "source_verified",
+    "implementationStatus": "applied_pending_PR_checks"
+  },
+  {
+    "cardId": "dcg-2018-ol-a4a",
+    "finding": "Current totalMarks is 17 and rows append Presentation 2 to part (a). Official part (a) is 15; Presentation 2 belongs to whole Q4.",
+    "sources": [
+      {
+        "path": "paper-trail-corpus/markingschemes/2018/LC562GLP000EV.pdf",
+        "pages": [
+          5
+        ],
+        "sha256": "4ecc36e96a321639409855c31d7f0226e712b6fa10306a37f4b43bdf09d6732c"
+      }
+    ],
+    "reviewStatus": "source_verified",
+    "implementationStatus": "applied_pending_PR_checks"
+  },
+  {
+    "cardId": "acc-2011-hl-q2(c)",
+    "finding": "Current rubric.rows[0].text is exactly 400 characters and ends in “inco”; official page 7 contains the continuation. The proposal’s complete reading layout was good, but the bank source row remains truncated.",
+    "sources": [
+      {
+        "path": "paper-trail-corpus/markingschemes/2011/LC032ALP000EV.pdf",
+        "pages": [
+          7
+        ],
+        "sha256": "88946d77c1714e98a54b87937b96a28fe2889f76c2b2b2cb2c78127da1b44902"
+      }
+    ],
+    "reviewStatus": "source_verified",
+    "implementationStatus": "applied_pending_PR_checks"
+  },
+  {
+    "cardId": "acc-2019-hl-q2(c)",
+    "finding": "Current rubric.rows[0].text is exactly 400 characters and ends in “used to”; official page 6 continues the explanation. The proposal correctly restores the complete block.",
+    "sources": [
+      {
+        "path": "paper-trail-corpus/markingschemes/2019/LC032ALP000EV.pdf",
+        "pages": [
+          6
+        ],
+        "sha256": "16d788b7351d92dee57d4367b5d7ee3284e56c5c9b9da09a5d7110f27b8de3fd"
+      }
+    ],
+    "reviewStatus": "source_verified",
+    "implementationStatus": "applied_pending_PR_checks"
+  },
+  {
+    "cardId": "chem-2023-hl-q2-b-iii",
+    "finding": "The card asks what the results of “these tests” tell the student, but provides no stem, figure, sourceMaterial, or additionalSourceMaterials. The official paper defines the bromine and acidified potassium manganate(VII) tests in the preceding two parts. The independent card cannot identify those tests from its question.",
+    "sources": [
+      {
+        "path": "paper-trail-corpus/exampapers/2023/LC022ALP000EV.pdf",
+        "pdf_page": 3,
+        "sha256": "707a8980bc93d34cc273645208fed0fc4a6cbbe10c3af225dce366c29321ee9a"
+      },
+      {
+        "path": "paper-trail-corpus/markingschemes/2023/LC022ALP000EV.pdf",
+        "pdf_page": 8,
+        "sha256": "9351253bdd55281f2ebbc65638bd698b6bb3a749f496370c64e65ac8101f7108"
+      }
+    ],
+    "reviewStatus": "source_verified",
+    "implementationStatus": "applied_pending_PR_checks"
+  },
+  {
+    "cardId": "agr-2024-hl-b-q3-ii-g",
+    "finding": "The prompt asks the student to scan the first line in “the passage above”, but only the answer-any-three instruction and scan prompt are in the card. It has no passage, figure, or reader.",
+    "sources": [
+      {
+        "path": "paper-trail-corpus/exampapers/2024/LC007ALP000EV.pdf",
+        "pdf_page": 8,
+        "sha256": "ea43f19370b479d72812984cfebe911c5fce98e1aed98989f08043fdc58bed42"
+      },
+      {
+        "path": "paper-trail-corpus/markingschemes/2024/LC007ALP000EV.pdf",
+        "pdf_page": 6,
+        "sha256": "5118a9b2f6ab1eb03ab8017c61fc46f04dd2cc78c674886dbc76b42d1417dfff"
+      }
+    ],
+    "reviewStatus": "source_verified",
+    "implementationStatus": "applied_pending_PR_checks"
+  },
+  {
+    "cardId": "acc-2010-hl-q6(e)",
+    "finding": "The only rubric row ends at exactly 400 characters with “has fi”. The official scheme continues with the financing of the extension and its reasoning about falling costs and competition. The attached scheme is intact; the visible extracted answer is not.",
+    "sources": [
+      {
+        "path": "paper-trail-corpus/exampapers/2010/LC032ALP000EV.pdf",
+        "pdf_page": 6,
+        "sha256": "78ac0597dbd597e7393c817d9dcfaf329c9a44305ae3df75c31647d1d3cfb6fa"
+      },
+      {
+        "path": "paper-trail-corpus/markingschemes/2010/LC032ALP000EV.pdf",
+        "pdf_page": 18,
+        "sha256": "e466b34661c2ede96101139379be3de5ae6a24687337bfda84a553d95751a602"
+      }
+    ],
+    "reviewStatus": "source_verified",
+    "implementationStatus": "applied_pending_PR_checks"
+  },
+  {
+    "cardId": "bio-2025-hl-q13-c-iii",
+    "finding": "The paper underlines “denatured”, and asks the student to explain the underlined term. The card keeps the words but loses that source underline; no printed prompt is attached. The generic Clause renderer emphasizes command clauses rather than restoring source-defined semantic spans.",
+    "sources": [
+      {
+        "path": "paper-trail-corpus/exampapers/2025/LC025ALP040EV.pdf",
+        "pdf_page": 4,
+        "sha256": "d56e7550c86a92f8d9285d7265fd6b0c316f266d1a5d74e75cae425684d9044b"
+      },
+      {
+        "path": "paper-trail-corpus/markingschemes/2025/LC025ALP000EV.pdf",
+        "pdf_page": 23,
+        "sha256": "f3417b27f2446080891b3f05444eaeccc06a7b820992a2d371662f2e6ec93843"
+      }
+    ],
+    "reviewStatus": "source_verified",
+    "implementationStatus": "applied_pending_PR_checks"
+  },
+  {
+    "cardId": "maths-2026-hl-p2-q1-a",
+    "finding": "The inline stem-and-leaf graph is flattened into one prose line and the printed response table is retold. The data are present, so this is a presentation/wording fidelity problem, not missing data. The official question is available only behind the reader.",
+    "sources": [
+      {
+        "path": "paper-trail-corpus/exampapers/2026/LC003ALP200EV.pdf",
+        "pdf_page": 4,
+        "sha256": "15dc629eb04c0b751e218b5dfa8324eab688fc75ae4d804cc414dfb241b90dba"
+      },
+      {
+        "path": "paper-trail-corpus/markingschemes/2026/LC003ALP000EV.pdf",
+        "pdf_page": 45,
+        "sha256": "4855c3b6f5672316c570a084bb835955e8fea2dbbb492a18e7520b882e0fa701"
+      }
+    ],
+    "reviewStatus": "source_verified",
+    "implementationStatus": "applied_pending_PR_checks"
+  },
+  {
+    "cardId": "agsci-2021-hl-q8b",
+    "finding": "The card turns the cattle docket and factory price table into prose separated by pipes and comma lists. The source relies on column associations between tag, carcase weight, conformation/fat and price. The exact table is available behind a reader. In addition, the final-answer row carries 2 marks while its own context note says the correct final answer alone earns all 4. The current generic marksClaimed scorer returns the selected row marks and has no exception encoded for this card, so selecting only that final-answer row returns 2.",
+    "sources": [
+      {
+        "path": "paper-trail-corpus/exampapers/2021/LC024ALP000EV.pdf",
+        "pdf_page": 13,
+        "sha256": "d60e656eff0863123d5c8152f114bcd323ed0cf81144676becf1f367c2b9d4e3"
+      },
+      {
+        "path": "paper-trail-corpus/markingschemes/2021/LC024ALP000EV.pdf",
+        "pdf_page": 16,
+        "sha256": "6a1ad8c18dcabcd40f63f9b10f28ea23089a29bf4c34cd22ce097c8e988e99a8"
+      }
+    ],
+    "reviewStatus": "source_verified",
+    "implementationStatus": "applied_pending_PR_checks"
+  },
+  {
+    "cardId": "agsci-2026-hl-q16av",
+    "finding": "The scheme and card context note require a position plus one matching reason, 2(3). The No and Yes answer variants exist, so the 400-character default row is not evidence that Yes was lost. However, each variant is an any-two menu mixing the position with several reasons. The generic renderer calls this “Any 2 of these — 3 marks each”, and the scorer pays for any two selected options. That wording does not express the printed position-and-reason constraint.",
+    "sources": [
+      {
+        "path": "paper-trail-corpus/exampapers/2026/LC024ALP000EV.pdf",
+        "pdf_page": 32,
+        "sha256": "900dc33c639e740c3e50079caa34400ff62ada89418cc677142eec53335fd990"
+      },
+      {
+        "path": "paper-trail-corpus/markingschemes/2026/LC024ALP000EV.pdf",
+        "pdf_page": 27,
+        "sha256": "efc3a2aa5656657aaec9364c23caf927f47078ecd622976e97b10628f8ecf6a6"
+      }
+    ],
+    "reviewStatus": "source_verified",
+    "implementationStatus": "applied_pending_PR_checks"
+  }
+]

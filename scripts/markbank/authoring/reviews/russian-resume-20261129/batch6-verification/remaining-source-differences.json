@@ -1,0 +1,99 @@
+{
+  "at": "2026-11-29T21:43:14.099555+00:00",
+  "runtimeHead": "e8fd5f5acd34a85c67a636d70f78048cd297f010",
+  "sourceAsksFullSubject": 1496,
+  "currentReaderLeaves": 1489,
+  "readerDifferences": [
+    {
+      "year": 2012,
+      "level": "hl",
+      "currentLeaves": 40,
+      "paperAsks": 42
+    },
+    {
+      "year": 2010,
+      "level": "hl",
+      "currentLeaves": 38,
+      "paperAsks": 43
+    }
+  ],
+  "remainingSittings": [
+    {
+      "year": 2014,
+      "level": "hl",
+      "sourceAsks": 40,
+      "preparedCards": 40,
+      "newIdsStillToReplay": []
+    },
+    {
+      "year": 2013,
+      "level": "ol",
+      "sourceAsks": 42,
+      "preparedCards": 42,
+      "newIdsStillToReplay": []
+    },
+    {
+      "year": 2013,
+      "level": "hl",
+      "sourceAsks": 40,
+      "preparedCards": 40,
+      "newIdsStillToReplay": []
+    },
+    {
+      "year": 2012,
+      "level": "ol",
+      "sourceAsks": 42,
+      "preparedCards": 42,
+      "newIdsStillToReplay": []
+    },
+    {
+      "year": 2012,
+      "level": "hl",
+      "sourceAsks": 42,
+      "preparedCards": 42,
+      "newIdsStillToReplay": [
+        "ru-2012-hl-la1-ii",
+        "ru-2012-hl-la1-iii"
+      ]
+    },
+    {
+      "year": 2011,
+      "level": "ol",
+      "sourceAsks": 42,
+      "preparedCards": 42,
+      "newIdsStillToReplay": []
+    },
+    {
+      "year": 2011,
+      "level": "hl",
+      "sourceAsks": 39,
+      "preparedCards": 39,
+      "newIdsStillToReplay": [
+        "ru-2011-hl-c2-2",
+        "ru-2011-hl-c2-3",
+        "ru-2011-hl-c2-4"
+      ]
+    },
+    {
+      "year": 2010,
+      "level": "ol",
+      "sourceAsks": 42,
+      "preparedCards": 42,
+      "newIdsStillToReplay": []
+    },
+    {
+      "year": 2010,
+      "level": "hl",
+      "sourceAsks": 43,
+      "preparedCards": 43,
+      "newIdsStillToReplay": [
+        "ru-2010-hl-la1-1-ii",
+        "ru-2010-hl-la1-2-i",
+        "ru-2010-hl-la1-2-ii",
+        "ru-2010-hl-la1-3",
+        "ru-2010-hl-la1-4"
+      ]
+    }
+  ],
+  "scope": "Current batch branch, not a new main completion claim. The printed source counts came from the prior full paper readings; the card arrays identify pending reviewed additions only."
+}

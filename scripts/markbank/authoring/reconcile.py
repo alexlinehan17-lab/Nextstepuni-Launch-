@@ -964,7 +964,7 @@ def content_hash(subject):
             names += [*irish_manifest_files()[1:], 'answers.ts', 'tariffs.ts']
         if subject == 'accounting':
             # The priced lines a student claims are lifted from the scheme PDF (acc_rows.py).
-            names += ['rows.json']
+            names += ['rows.json', 'source-only.json']
         for name in names:
             h.update(open(os.path.join(DECKS, subject, name), 'rb').read())
     if subject in ('physical-education', 'applied-maths', 'russian', 'japanese'):

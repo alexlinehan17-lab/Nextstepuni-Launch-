@@ -8551,9 +8551,9 @@ export const CARDS: SecCard[] = [
     section: "U1", questionRef: "2024 HL Section A Q1(c)",
     stem: "Pirma užduotis",
     questionText: "Kokių profesijų žmonės gyveno pasakotojos name? Parašykite dvi profesijas. (2 dalis)",
-    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":2,"perOption":2,"options":["Pilotas","Gestų kalbos mokytojas","Jogos mokytoja","Mechanikas"]} },
+    { id: "r-1", kind: "point", verbatim: "Any two of: Pilotas / Gestų kalbos mokytojas / Jogos mokytoja / Mechanikas", marks: null, contextNote: "4 marks for the complete response. Answers given in the wrong language e.g. answers in Irish/English when Lithuanian is required or answers in Lithuanian when Irish/English is required – award 50% of the marks. Excess material -1 mark." },
     ],
     sourceMaterial: {
           "kind": "source-text",

@@ -19853,9 +19853,11 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 OL Q5(a)",
     stem: "A selection of different cells is shown below.",
     questionText: "Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.",
-    tariffModel: {"kind":"orderedSplit","notation":"7+7+2+4(1)"}, totalMarks: 7,
+    practiceFocus: "Q5(a) only. The published allocation is shared across Q5.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme"},
     rows: [
-    { id: "r1", kind: "point", verbatim: "Cheek cell", marks: null },
+    { id: "r1", kind: "point", verbatim: "Cheek cell", marks: null, contextNote: "Published allocation for Q5: 7+7+2+4(1)." },
     ],
     questionFigure: {
           "candId": "biology-2020-ol-q5-cells",
@@ -19875,9 +19877,11 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 OL Q5(b)",
     stem: "A selection of different cells is shown below.",
     questionText: "Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.",
-    tariffModel: {"kind":"orderedSplit","notation":"7+7+2+4(1)"}, totalMarks: 7,
+    practiceFocus: "Q5(b) only. The published allocation is shared across Q5.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme"},
     rows: [
-    { id: "r1", kind: "point", verbatim: "Amoeba", marks: null },
+    { id: "r1", kind: "point", verbatim: "Amoeba", marks: null, contextNote: "Published allocation for Q5: 7+7+2+4(1)." },
     ],
     questionFigure: {
           "candId": "biology-2020-ol-q5-cells",
@@ -19897,9 +19901,11 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 OL Q5(c)",
     stem: "A selection of different cells is shown below.",
     questionText: "Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.",
-    tariffModel: {"kind":"orderedSplit","notation":"7+7+2+4(1)"}, totalMarks: 7,
+    practiceFocus: "Q5(c) only. The published allocation is shared across Q5.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme"},
     rows: [
-    { id: "r1", kind: "point", verbatim: "Root hair", marks: null },
+    { id: "r1", kind: "point", verbatim: "Root hair", marks: null, contextNote: "Published allocation for Q5: 7+7+2+4(1)." },
     ],
     questionFigure: {
           "candId": "biology-2020-ol-q5-cells",
@@ -19919,9 +19925,11 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 OL Q5(d)",
     stem: "A selection of different cells is shown below.",
     questionText: "Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.",
-    tariffModel: {"kind":"orderedSplit","notation":"7+7+2+4(1)"}, totalMarks: 7,
+    practiceFocus: "Q5(d) only. The published allocation is shared across Q5.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme"},
     rows: [
-    { id: "r1", kind: "point", verbatim: "Red blood cell", marks: null },
+    { id: "r1", kind: "point", verbatim: "Red blood cell", marks: null, contextNote: "Published allocation for Q5: 7+7+2+4(1)." },
     ],
     questionFigure: {
           "candId": "biology-2020-ol-q5-cells",
@@ -19941,9 +19949,11 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 OL Q5(e)",
     stem: "A selection of different cells is shown below.",
     questionText: "Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.",
-    tariffModel: {"kind":"orderedSplit","notation":"7+7+2+4(1)"}, totalMarks: 7,
+    practiceFocus: "Q5(e) only. The published allocation is shared across Q5.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme"},
     rows: [
-    { id: "r1", kind: "point", verbatim: "Xylem", marks: null },
+    { id: "r1", kind: "point", verbatim: "Xylem", marks: null, contextNote: "Published allocation for Q5: 7+7+2+4(1)." },
     ],
     questionFigure: {
           "candId": "biology-2020-ol-q5-cells",
@@ -19963,9 +19973,11 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 OL Q5(f)",
     stem: "A selection of different cells is shown below.",
     questionText: "Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.",
-    tariffModel: {"kind":"orderedSplit","notation":"7+7+2+4(1)"}, totalMarks: 7,
+    practiceFocus: "Q5(f) only. The published allocation is shared across Q5.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme"},
     rows: [
-    { id: "r1", kind: "point", verbatim: "Sperm", marks: null },
+    { id: "r1", kind: "point", verbatim: "Sperm", marks: null, contextNote: "Published allocation for Q5: 7+7+2+4(1)." },
     ],
     questionFigure: {
           "candId": "biology-2020-ol-q5-cells",
@@ -19985,9 +19997,11 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2020 OL Q5(g)",
     stem: "A selection of different cells is shown below.",
     questionText: "Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.",
-    tariffModel: {"kind":"orderedSplit","notation":"7+7+2+4(1)"}, totalMarks: 7,
+    practiceFocus: "Q5(g) only. The published allocation is shared across Q5.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q5","totalMarks":20,"allocationSource":"scheme"},
     rows: [
-    { id: "r1", kind: "point", verbatim: "Neuron", marks: null },
+    { id: "r1", kind: "point", verbatim: "Neuron", marks: null, contextNote: "Published allocation for Q5: 7+7+2+4(1)." },
     ],
     questionFigure: {
           "candId": "biology-2020-ol-q5-cells",

@@ -13,6 +13,21 @@ vi.mock('../components/PaperTrail/CropView', () => ({ default: () => <div>Offici
 afterEach(() => { cleanup(); vi.clearAllMocks(); });
 
 describe('Mark Bank source reader provenance', () => {
+  it('retries a failed embedded page and keeps it visible when enlargement closes', async () => {
+    vi.mocked(vaultPdf).mockRejectedValueOnce(new Error('Temporary network failure'));
+    const source: CardSourceMaterial = { kind: 'source-question', label: 'Q1', title: 'Original question', pages: [1],
+      attribution: 'SEC', presentationNote: 'Source print.' };
+    render(<SourceMaterialReader embedded source={source} subjectId="maths" year={2026} paperFileid="LC003ALP100EV" />);
+    await screen.findByText('The printed page could not load. Use Enlarge printed pages to retry.');
+    const trigger = screen.getByRole('button', { name: 'Enlarge printed pages' });
+    fireEvent.click(trigger);
+    await waitFor(() => expect(screen.getAllByText('Official PDF page')).toHaveLength(2));
+    expect(vaultPdf).toHaveBeenCalledTimes(2);
+    fireEvent.keyDown(document.body, { key: 'Escape' });
+    expect(screen.getByText('Official PDF page')).toBeInTheDocument();
+    await waitFor(() => expect(document.activeElement).toBe(trigger));
+  });
+
   it('opens attributed reading links for poems absent from the examination', async () => {
     const source = sourceReview.attachments['english-2014-ol-p2-prescribed-c-q2-iii'].additionalSources[0] as CardSourceMaterial;
     render(<SourceMaterialReader source={source} subjectId="english" year={2014} paperFileid="LC002GLP200EV" />);

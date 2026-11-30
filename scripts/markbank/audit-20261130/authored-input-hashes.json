@@ -1,0 +1,117 @@
+{
+  "chem-2023-hl-q2-b-iii": {
+    "subject": "chemistry",
+    "before": "bef0d72c6508204e8a0b7699566f984920cd02372559a6832c652d208f24a4a8",
+    "after": "c07cec1773c11a20d71bf80eac6e7a6418492ba9f858435795968d431134fef8"
+  },
+  "agr-2024-hl-b-q3-ii-g": {
+    "subject": "ancient-greek",
+    "before": "bd64c76414b9d96c9768e83ca2c7e4d83627537cb6df731927032ff716b1581e",
+    "after": "1b901e4fadf84a81ec5f179b2aa3434c121b2c8c7c456c2d82108587a1e2ab8f"
+  },
+  "bio-2025-hl-q13-c-iii": {
+    "subject": "biology",
+    "before": "eea07acbf245313ef9b9db9d4e339bf164c26b66785ef39ed29c08a75fc5f8c0",
+    "after": "3b197a55a6b00a55ca9f5b2957b27166c21d1d0dd629e058233c15368337fedc"
+  },
+  "bio-2021-hl-q3-d": {
+    "subject": "biology",
+    "before": "626da35f127086729de95306447e2bb17d76ecb6c44e0a703973d42a81d062bb",
+    "after": "b704b323de2264550211b5ed44b49c3d670fca4c0abc19b084a498ef5a7907a3"
+  },
+  "bio-2021-hl-q3-f": {
+    "subject": "biology",
+    "before": "12c64d4badd1efaf85359ef488c9f51ddd73c986bcffaab43de1939540f912c0",
+    "after": "438b7410be6bfd7748c95bc4237ad5a7018c5554113d8b5db0de26fd171cf2f6"
+  },
+  "bio-2021-hl-q3-g": {
+    "subject": "biology",
+    "before": "4ff65b17e3deaafd64ca475341e70295d1291bf18e40e245fbf3082b362dc574",
+    "after": "8de1d97047e90d8cda6e510f63df772c16d5edc6bdc8e38ee94013a5ed9bbbc7"
+  },
+  "bio-2021-hl-q3-a-fig": {
+    "subject": "biology",
+    "before": "f02c2a7fac520139dceecfa8310f8e48683c8d4a9f441f5bc771a8771cbc8c81",
+    "after": "31721daa66f26f8ca75eea1ce8eeda16bc59729e9d414e314f3d5d904dd00e0c"
+  },
+  "bio-2021-hl-q3-b-fig": {
+    "subject": "biology",
+    "before": "c0400b2b0cdfef6f2bd9f1843e8023bc9d65c6295dd051a063f88185c8ca46fd",
+    "after": "f0f9ce687f086be06f1755ef8bcad398e7b17aa839d94ff8f86daca612b38199"
+  },
+  "bio-2021-hl-q3-c-fig": {
+    "subject": "biology",
+    "before": "054536886d37314bf9b860f0ea3bd860b2a827c501dfec6bbe041b1bd21a7126",
+    "after": "5ec9db45a4072a5bd4c7d2dfc51b45668d1e9cdd34992f6fd09a6d3e3736346a"
+  },
+  "bio-2021-hl-q3-e-fig": {
+    "subject": "biology",
+    "before": "ff0a68aa35ba09ab114409513a6bbd623a775e5673054baa9cce961dc95c6c55",
+    "after": "7cbade82e72091e17a236f38cf409567671f706d127054f4e23420b3130f7da9"
+  },
+  "bio-2020-ol-q5-a": {
+    "subject": "biology",
+    "before": "6f62936f47a95de9c0e70bd8ff987465871b79ce37bc70e3e84c1144c1f733aa",
+    "after": "3a7b5c3419768e3c532760ac0cef714fe459bb2aa3a8544047602a4a58b0559c"
+  },
+  "bio-2020-ol-q5-b": {
+    "subject": "biology",
+    "before": "fb4bb3894361ea1d8e957f5ee290fc4165e5a698f7458f1b9308597c40650cea",
+    "after": "c328aadfcbfd9859fca2fc4d8e9d1c6f5ba9c8f179c6cebd2298bd31d7ab6d84"
+  },
+  "bio-2020-ol-q5-c": {
+    "subject": "biology",
+    "before": "29e1c871daf062c11e872bfc85dfaa6e20bd6abdb5ab598374a893f47db1eedd",
+    "after": "f009944e1b33542ea150d5611e80bd8559dff51ef718d67b152b558f3d727ec1"
+  },
+  "bio-2020-ol-q5-d": {
+    "subject": "biology",
+    "before": "d24b7b0b8da5a9d53f815bdf030d7585d52315ec3909e82af3ee312c09f4fc75",
+    "after": "b3e0d75d7187c6f5a92f363535d1a7ab998cf8f0cb0cfd0ccb3d985582394ca5"
+  },
+  "bio-2020-ol-q5-e": {
+    "subject": "biology",
+    "before": "879f138cb07f4010193060c07729659fe827ce913f84ff1241a2ff148c098bed",
+    "after": "c730c7f0bdf2781220a5bd87a08e297dcf27c8f41f0f60f77e10cfa378b8f231"
+  },
+  "bio-2020-ol-q5-f": {
+    "subject": "biology",
+    "before": "10ed99d99fe3bd6fbf998697a2754b318696be8e5dd0bf58f436b67570a58a80",
+    "after": "e47bd5648dc2534745ee497b144516f1bd0a5517b41c732b7e741c85fc90ea3b"
+  },
+  "bio-2020-ol-q5-g": {
+    "subject": "biology",
+    "before": "0ad50e8ff98e5712a2adcb8d6b32e523f23a0e4843ee81e0454dae9783d96457",
+    "after": "b7285a554f4cc0cabf888c05e54e3bcb5355b7a34afe5f99cb61d18fa2a2a842"
+  },
+  "bio-2017-hl-q12-b-i": {
+    "subject": "biology",
+    "before": "a575416d4c9831581c32a216d9208d70c4c533176280ebd428f20cc6303a1659",
+    "after": "6bbb8de91d42f4205c310ec999262573bb674779a31a19d1d6da7b061b7349d6"
+  },
+  "bio-2017-hl-q12-b-ii": {
+    "subject": "biology",
+    "before": "90de224b2bc627f0c81d04b74ac08fb0378000e969235b908248f29abbbdb80c",
+    "after": "d217c845b4786002c84edb478fb617180b0b5a230b799ca768efe97a381d31a9"
+  },
+  "agsci-2021-hl-q8b": {
+    "subject": "agricultural-science",
+    "before": "3c597bb251573b6d738e547833ea20b4e869a48ae3df80aaceaf4f0be100e6eb",
+    "after": "1ef2e4a29058f8d4e6cb30e29381259e5dde84ecd1965f97bf539b270237d297"
+  },
+  "agsci-2026-hl-q16av": {
+    "subject": "agricultural-science",
+    "before": "5ef0c20376bc5bddbac5cf32dd060b58a82d44a6e8f5b9ba2d475fd15a589acc",
+    "after": "76ff221d28f9ea769b1a0e03e5d740a43119950b1b3ebc33298b5458f1e25934"
+  },
+  "dcg-2018-ol-a4a": {
+    "subject": "dcg",
+    "before": "f274a9575fda1425466ae33dcacca95e00519b5e7a7fcb5301b0a6c6d1afcdf7",
+    "after": "e11cf2d0529180dc3270437f97484f87eeaa4e5714726795be358747dbf39ace"
+  },
+  "lt-2024-hl-a-1-c": {
+    "subject": "lithuanian",
+    "before": "6c0550f52e4bb806fd259fcd74d68401a1ec10019528063b5c64df131a74a108",
+    "after": "ca1869232ffa6041189148049cd1232c71964fa121a906dd1bf0fdccfc317082"
+  }
+}

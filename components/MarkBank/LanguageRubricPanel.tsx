@@ -10,6 +10,13 @@ export default function LanguageRubricPanel({ card, scores, onScore }: {
   onScore: (id: LanguageScoreId, marks: number) => void;
 }) {
   const { rubric } = card;
+  // When every group is required and has only point rows, selecting an
+  // "Answer N" heading adds no choice. A row claim activates its existing
+  // group ID so saved scoring semantics and genuine choice gates stay intact.
+  const directClaims = rubric.system === 'language-points'
+    && rubric.count === rubric.groups.length && !rubric.allocationCap && !rubric.alternativeSets?.length
+    && rubric.groups.every(group => !group.alternativeSet && !group.criteria?.length);
+
   const writingRubric: LanguageWritingRubric = { ...rubric, system: 'language-writing', criteria: rubric.criteria ?? [] };
   const scoringContext = rubric.system === 'language-points'
     ? { selectedGroupMarks: languagePointsAllocation(rubric, scores, card.answerLanguageRule) } : undefined;
@@ -98,7 +105,7 @@ export default function LanguageRubricPanel({ card, scores, onScore }: {
         <p>Assess {exceptionLabels.join(', ')} separately under the source guidance.</p>
         <p>{manualExceptions.sourceText}</p>
       </>}
-      <p>{rubric.allocationCap?.answerCount
+      <p>{directClaims ? 'Claim the details included in your answer.' : rubric.allocationCap?.answerCount
         ? `Select up to ${rubric.count} groups, then claim up to ${rubric.allocationCap.answerCount} details in total.`
         : `Select the ${rubric.count} items you answered, then claim each component.`}</p>
       {rubric.allocationCap && <>
@@ -120,27 +127,39 @@ export default function LanguageRubricPanel({ card, scores, onScore }: {
         {alternativeConflicts.has(set.id) && <p role="status">Choose one alternative for {set.label} to assess it. The conflicting alternatives are currently unassessed.</p>}
       </React.Fragment>)}
       {rubric.groups.map(group => {
-        const selected = scores[languageGroupId(group.id)] === 1;
-        const claimed = group.rows.filter(row => (scores[languageRowId(group.id, row.id)] ?? 0) > 0).length;
+        const storedSelection = scores[languageGroupId(group.id)] === 1;
+        const selected = directClaims || storedSelection;
+        const claimed = directClaims && !storedSelection ? 0 : group.rows.filter(row => (scores[languageRowId(group.id, row.id)] ?? 0) > 0).length;
         const anotherAlternativeSelected = group.alternativeSet !== undefined && rubric.groups.some(other => other.id !== group.id
           && other.alternativeSet === group.alternativeSet && scores[languageGroupId(other.id)] === 1);
         const conflicting = !!group.alternativeSet && alternativeConflicts.has(group.alternativeSet);
         const groupFlags = [...new Map((group.criteria ?? []).flatMap(criterion => (criterion.limits ?? []).flatMap(limit =>
           limit.when.any.flatMap(condition => 'flag' in condition ? [[condition.flag, condition] as const] : [])))).values()];
         return <section className="mb-language-criterion" key={group.id}>
-          <button type="button" className="mb-language-choice" aria-pressed={selected}
+          {directClaims ? <h4>{group.label}</h4> : <button type="button" className="mb-language-choice" aria-pressed={selected}
             disabled={!selected && (selectedGroups >= rubric.count || anotherAlternativeSelected)}
-            onClick={() => onScore(languageGroupId(group.id), selected ? 0 : 1)}>{group.label}</button>
+            onClick={() => onScore(languageGroupId(group.id), selected ? 0 : 1)}>{group.label}</button>}
           {group.rows.map(row => {
-            const value = scores[languageRowId(group.id, row.id)] ?? 0;
+            const value = directClaims && !storedSelection ? 0 : scores[languageRowId(group.id, row.id)] ?? 0;
+            const place = (marks: number) => {
+              if (directClaims && !storedSelection) {
+                for (const previous of group.rows) {
+                  if (previous.id !== row.id && scores[languageRowId(group.id, previous.id)]) {
+                    onScore(languageRowId(group.id, previous.id), 0);
+                  }
+                }
+                onScore(languageGroupId(group.id), 1);
+              }
+              onScore(languageRowId(group.id, row.id), marks);
+            };
             const quotaReached = claimed >= (group.answerCount ?? group.rows.length)
               || claimedDetails >= (rubric.allocationCap?.answerCount ?? Infinity);
             const otherIncreased = compensation ? compensation.increasedCount - ((compensation.values.get(group.id) ?? 0) > compensation.normalMarks ? 1 : 0) : 0;
             const otherReduced = compensation ? compensation.reducedCount - (compensation.values.get(group.id) === compensation.reducedMarks ? 1 : 0) : 0;
             const disabledSteps = compensation && otherReduced <= otherIncreased ? row.steps?.filter(mark => mark > compensation.normalMarks) : undefined;
             return <React.Fragment key={row.id}><ClaimRow text={row.text} marks={row.marks} steps={row.steps} disabledSteps={disabledSteps} claimed={value > 0} value={value} disabled={!selected || conflicting || (value === 0 && quotaReached)}
-              onToggle={() => onScore(languageRowId(group.id, row.id), value ? 0 : 1)}
-              onStep={mark => onScore(languageRowId(group.id, row.id), value === mark ? 0 : mark)} />
+              onToggle={() => place(value ? 0 : 1)}
+              onStep={mark => place(value === mark ? 0 : mark)} />
               {otherLanguageControl(`row:${group.id}:${row.id}`, row.text, !selected)}
             </React.Fragment>;
           })}

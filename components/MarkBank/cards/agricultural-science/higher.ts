@@ -409,8 +409,9 @@ export const CARDS: SecCard[] = [
     questionText: "As part of the Bord Bia quality assurance scheme John gets a 20c bonus per kg for each animal in addition to the factory base price. Calculate the total amount John obtained for tag number 215038714153.",
     tariffModel: {"kind":"fixed","notation":"2 + 2"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "395 + 20 = 415c/kg / (395 x 367 ) + (20 x 367)", marks: 2 },
-    { id: "r-2", kind: "point", verbatim: "367 x 415 = €1523.05", marks: 2, contextNote: "The scheme adds: (If candidate just gives €1523.05 then award full marks (4m)) — the correct final answer alone takes all 4 marks, so working is not required." },
+    { id: "r-1", kind: "point", verbatim: "395 + 20 = 415c/kg / (395 x 367 ) + (20 x 367)", marks: 2, route: "working" },
+    { id: "r-2", kind: "point", verbatim: "367 x 415 = €1523.05", marks: 2, contextNote: "The scheme adds: (If candidate just gives €1523.05 then award full marks (4m)) — the correct final answer alone takes all 4 marks, so working is not required.", route: "working" },
+    { id: "final-answer", kind: "point", verbatim: "€1523.05", marks: 4, contextNote: "(If candidate just gives €1523.05 then award full marks (4m))", route: "final-answer" },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -17697,7 +17698,8 @@ export const CARDS: SecCard[] = [
     questionText: "State with reason if farmers should graze grass in spring to 4cm prior to closing grass for silage.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "No / Yield reduction - grazing too tightly (e.g., to 4cm) removes a large portion of the active leaf area required for photosynthesis / slow recovery - the growth of the grass is severely hindered by hard grazing or plant needs adequate energy reserves to initiate strong regrowth / increased contamination risk - hard grazing can expose the base of the plant and potentially disturb the soil surface", marks: 6, contextNote: "The position and one matching reason, 2(3). The scheme credits either position when the reason matches it.", group: {"claimMax":2,"perOption":3,"options":["No","Yield reduction - grazing too tightly (e.g., to 4cm) removes a large portion of the active leaf area required for photosynthesis","slow recovery - the growth of the grass is severely hindered by hard grazing or plant needs adequate energy reserves to initiate strong regrowth","increased contamination risk - hard grazing can expose the base of the plant and potentially disturb the soil surface"]} },
+    { id: "r-1", kind: "point", verbatim: "No", marks: 3 },
+    { id: "reason", kind: "anyN", verbatim: "Yield reduction - grazing too tightly (e.g., to 4cm) removes a large portion of the active leaf area required for photosynthesis / slow recovery - the growth of the grass is severely hindered by hard grazing or plant needs adequate energy reserves to initiate strong regrowth / increased contamination risk - hard grazing can expose the base of the plant and potentially disturb the soil surface", marks: 3, contextNote: "The position and one matching reason, 2(3). The scheme credits either position when the reason matches it.", group: {"claimMax":1,"perOption":3,"options":["Yield reduction - grazing too tightly (e.g., to 4cm) removes a large portion of the active leaf area required for photosynthesis","slow recovery - the growth of the grass is severely hindered by hard grazing or plant needs adequate energy reserves to initiate strong regrowth","increased contamination risk - hard grazing can expose the base of the plant and potentially disturb the soil surface"]} },
     ],
     answerVariants: [
           {
@@ -17705,21 +17707,26 @@ export const CARDS: SecCard[] = [
                 "label": "No",
                 "rows": [
                       {
+                            "id": "r-1",
+                            "kind": "point",
+                            "verbatim": "No",
+                            "marks": 3
+                      },
+                      {
+                            "id": "reason",
                             "kind": "anyN",
-                            "verbatim": "No / Yield reduction - grazing too tightly (e.g., to 4cm) removes a large portion of the active leaf area required for photosynthesis / slow recovery - the growth of the grass is severely hindered by hard grazing or plant needs adequate energy reserves to initiate strong regrowth / increased contamination risk - hard grazing can expose the base of the plant and potentially disturb the soil surface",
-                            "marks": 6,
+                            "verbatim": "Yield reduction - grazing too tightly (e.g., to 4cm) removes a large portion of the active leaf area required for photosynthesis / slow recovery - the growth of the grass is severely hindered by hard grazing or plant needs adequate energy reserves to initiate strong regrowth / increased contamination risk - hard grazing can expose the base of the plant and potentially disturb the soil surface",
+                            "marks": 3,
                             "contextNote": "The position and one matching reason, 2(3). The scheme credits either position when the reason matches it.",
                             "group": {
-                                  "claimMax": 2,
+                                  "claimMax": 1,
                                   "perOption": 3,
                                   "options": [
-                                        "No",
                                         "Yield reduction - grazing too tightly (e.g., to 4cm) removes a large portion of the active leaf area required for photosynthesis",
                                         "slow recovery - the growth of the grass is severely hindered by hard grazing or plant needs adequate energy reserves to initiate strong regrowth",
                                         "increased contamination risk - hard grazing can expose the base of the plant and potentially disturb the soil surface"
                                   ]
-                            },
-                            "id": "r-1"
+                            }
                       }
                 ]
           },
@@ -17728,35 +17735,53 @@ export const CARDS: SecCard[] = [
                 "label": "Yes",
                 "rows": [
                       {
+                            "id": "r-1",
+                            "kind": "point",
+                            "verbatim": "Yes",
+                            "marks": 3
+                      },
+                      {
+                            "id": "reason",
                             "kind": "anyN",
-                            "verbatim": "Yes / To remove dead (winter damaged) vegetation / increase light penetration / increased tillering / promotes rapid leafy (uniform) growth",
-                            "marks": 6,
+                            "verbatim": "To remove dead (winter damaged) vegetation / increase light penetration / increased tillering / promotes rapid leafy (uniform) growth",
+                            "marks": 3,
                             "contextNote": "The position and one matching reason, 2(3). The scheme credits either position when the reason matches it.",
                             "group": {
-                                  "claimMax": 2,
+                                  "claimMax": 1,
                                   "perOption": 3,
                                   "options": [
-                                        "Yes",
                                         "To remove dead (winter damaged) vegetation",
                                         "increase light penetration",
                                         "increased tillering",
                                         "promotes rapid leafy (uniform) growth"
                                   ]
-                            },
-                            "id": "r-1"
+                            }
                       }
                 ]
           }
     ],
     sourceMaterial: {
-          "kind": "source-text",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Agricultural Science 2026 Higher — Q16(a)(v)",
+          "kind": "source-question",
+          "displayInline": true,
+          "label": "2026 HL Q16(a)(v)",
+          "title": "Question and required context",
           "pages": [
                 32
           ],
-          "attribution": "SEC Agricultural Science 2026 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the original page for the published wording, photographs, tables and examination context."
+          "regions": [
+                {
+                      "p": 32,
+                      "r": [
+                            0.1344040924996134,
+                            0.2980997624703088,
+                            0.8988273685911647,
+                            0.33847980997624705
+                      ]
+                }
+          ],
+          "sourceFileid": "LC024ALP000EV.pdf",
+          "attribution": "© State Examinations Commission",
+          "presentationNote": "Original examination wording and required context. Enlarge to inspect the print."
     },
   } as SecCard,
   {

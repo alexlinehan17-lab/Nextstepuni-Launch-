@@ -51,8 +51,15 @@ const MathematicsScalePanel: React.FC<{
   onComponentSelect?: (id: string, marks: number) => void;
 }> = ({ card, selected, onSelect, componentScores = {}, onComponentSelect }) => {
   const scale = card.mathematicsScale;
+  const printedSolution = !card.figure?.solution && <SourceMaterialReader embedded
+    subjectId={card.subjectId} year={card.year} paperFileid={scale.schemeFileid}
+    source={{ kind: 'source-scheme', documentKind: 'scheme', label: 'SEC WORKED SOLUTION',
+      title: 'Worked solution and task marking notes', pages: scale.schemePages,
+      sourceFileid: scale.schemeFileid, attribution: card.schemeCitation,
+      presentationNote: 'The original task solution and credit notes. General marking rules remain in the reader below.' }} />;
   if (scale.methods) return <section className="mb-maths-scale" aria-label="SEC step marks and deductions">
     {card.figure?.solution && <MathematicsWorkedSolution figure={card.figure} />}
+    {printedSolution}
     <SourceMaterialReader subjectId={card.subjectId} year={card.year} paperFileid={card.paperFileid ?? scale.schemeFileid}
       source={{kind: 'source-scheme', documentKind: 'scheme', label: 'SEC STEP MARKS', title: 'Worked solution and marking notes',
         pages: [...new Set([...scale.schemePages, ...scale.generalNotesPages])], sourceFileid: scale.schemeFileid,
@@ -66,6 +73,7 @@ const MathematicsScalePanel: React.FC<{
   return (
     <section className="mb-maths-scale" aria-label={componentMode ? 'SEC component scales' : `SEC scale ${scale.code}`}>
       {card.figure?.solution && <MathematicsWorkedSolution figure={card.figure} />}
+      {printedSolution}
       <h3>Select the credit your working earns.</h3>
       <p>{componentMode ? 'This is one complete question. Choose the credit earned for each component; the awards add to your total.'
         : `Read the worked solution and marking notes, then choose one award on scale ${scale.code}.`}</p>

@@ -748,12 +748,13 @@ def S(start, end=None, page=None, after=None, before=None, nth=1, skip_marks=Fal
 
 
 def pt(sel, marks, label=None, kind=None, note=None, units=None, first_alt=False,
-       note_sel=None, note_lead=None, whole=False, route=None):
+       note_sel=None, note_lead=None, whole=False, route=None, alone=False):
     """One marking row lifted whole from the scheme. `whole` keeps a printed
     "Word: ..." line as one answer instead of reading "Word" as its label."""
     return {'type': 'pt', 'sel': sel, 'marks': marks, 'label': label, 'kind': kind,
             'note': note, 'units': units or [marks], 'first_alt': first_alt,
-            'note_sel': note_sel, 'note_lead': note_lead, 'whole': whole, **({'route': route} if route else {})}
+            'note_sel': note_sel, 'note_lead': note_lead, 'whole': whole,
+            **({'route': route} if route else {}), **({'alone': True} if alone else {})}
 
 
 def anyn(sel, claim, per, steps=None, note=None, options=None, note_sel=None, open_list=False, sep=None,

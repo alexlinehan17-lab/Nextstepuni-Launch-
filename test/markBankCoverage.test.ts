@@ -335,7 +335,7 @@ describe('Mark Bank paper-coverage ratchet', () => {
           : subject === 'art' ? ['factory.ts', 'authored.json', 'answers.ts']
             : subject === 'politics-and-society' ? ['factory.ts', 'authored.json', 'answers.ts', 'corrections.ts', 'corrections.json']
             : subject === 'irish' ? ['factory.ts', ...irishManifests(), 'answers.ts', 'tariffs.ts']
-            : subject === 'accounting' ? ['factory.ts', 'authored.json', 'rows.json']
+            : subject === 'accounting' ? ['factory.ts', 'authored.json', 'rows.json', 'source-only.json']
             : ['factory.ts', 'authored.json'];
       for (const name of names) {
         h.update(readFileSync(resolve(

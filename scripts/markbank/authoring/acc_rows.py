@@ -530,6 +530,16 @@ for item in review['tasks']:
             reasons[cid]=item['observation']+' '+item['nextAction']
     else:
         raise ValueError(f'{cid}: unknown review status')
+# Source-verified completions of parser-truncated blocks. Keep the reviewed
+# whole allocation and refuse a stale override if either source or parser changes.
+for item in json.load(open('scripts/markbank/audit-20261130/accounting-confirmed.json')):
+    cid=item['cardId']
+    with open(item['source'], 'rb') as source:
+        if hashlib.sha256(source.read()).hexdigest()!=item['sourceSha256']:
+            raise ValueError(f'{cid}: reviewed completion source changed')
+    if sidecar.get(cid)!=item['before']:
+        raise ValueError(f'{cid}: parser changed; reconcile the reviewed completion')
+    sidecar[cid]=item['after']
 sidecar=dict(sorted(sidecar.items()))
 residue=[{'id':cid,'reason':reasons[cid]} for cid in sorted(reasons)]
 if '--write' in sys.argv:

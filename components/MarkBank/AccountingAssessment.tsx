@@ -17,6 +17,9 @@ export function accountingMark(maximum: number, value = 0): number {
 /** The task's marks: the claimed rows' marks, never above the task. A task without rows, or a session saved
  * before its rows existed (no row claimed, a stepper figure kept), keeps the stepper's figure. */
 export function accountingMarks(card: SecRubricCard & { rubric: AccountingRubric }, scores: Partial<Record<string, number>>): number {
+  // Incomplete or misassociated extracts cannot award credit, including claims
+  // restored from a session saved before the source-only repair.
+  if (card.rubric.sourceOnlyAssessment) return accountingMark(card.totalMarks, scores[accountingScoreId]);
   const rows = card.rubric.rows ?? [];
   const claimed = rows.filter(row => (scores[accountingRowScoreId(row.id)] ?? 0) > 0);
   if (!claimed.length) return accountingMark(card.totalMarks, scores[accountingScoreId]);
@@ -47,7 +50,7 @@ const AccountingAssessment: React.FC<{
       </section>
     );
   }
-  if (rows?.length && onClaim) {
+  if (rows?.length && onClaim && !card.rubric.sourceOnlyAssessment) {
     const claimed = accountingMarks(card, scores);
     return (
       <section aria-label="Accounting assessment">
@@ -77,8 +80,13 @@ const AccountingAssessment: React.FC<{
       <p className="mb-scheme-sub">
         {card.rubric.allocationNote}
       </p>
+      {card.rubric.sourceOnlyAssessment && (
+        <p className="mb-scheme-sub">
+          Assess {card.questionRef} only. The printed pages may also show other parts.
+        </p>
+      )}
       <SourceMaterialReader source={card.rubric.solution} subjectId={card.subjectId}
-        year={card.year} paperFileid={card.paperFileid!} />
+        year={card.year} paperFileid={card.paperFileid!} embedded={card.rubric.sourceOnlyAssessment} />
       <p className="mb-scheme-sub" style={{ marginTop: 16 }}>
         Use the printed marks and any calculation or transfer penalties. Record the marks
         earned for this task, including partial credit for workings.

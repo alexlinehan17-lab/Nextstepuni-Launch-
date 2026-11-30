@@ -52,7 +52,8 @@ describe('Russian 2019 approved source-scoring integration', () => {
       } else {
         expect(card.rubric.system).toBe('language-points');
         await waitFor(() => expect(screen.getByText(/Two marks per complete requested detail are inferred/)).toBeVisible());
-        fireEvent.click(screen.getByRole('button', { name: 'Answer 1' }));
+        if (suffix === 'l3') expect(screen.queryByRole('button', { name: 'Answer 1' })).toBeNull();
+        else fireEvent.click(screen.getByRole('button', { name: 'Answer 1' }));
         fireEvent.click(screen.getByRole('button', { name: answer }));
       }
       expect(screen.queryByText(/^Confidence review/)).not.toBeInTheDocument();

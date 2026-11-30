@@ -657,7 +657,9 @@ function unpricedSectionFault(c) {
   if (s === undefined) return 'a card with no total of its own must name the section its paper prices (unpricedSection)';
   if (c.noScheme) return 'an unpriced-section card has a scheme to lift its answers from';
   if (typeof s !== 'object' || s === null || typeof s.label !== 'string' || !s.label.length || s.label !== s.label.trim()
-    || !Number.isInteger(s.totalMarks) || s.totalMarks <= 0 || Object.keys(s).some(k => !['label', 'totalMarks'].includes(k))) {
+    || !Number.isInteger(s.totalMarks) || s.totalMarks <= 0
+    || (s.allocationSource !== undefined && s.allocationSource !== 'scheme')
+    || Object.keys(s).some(k => !['label', 'totalMarks', 'allocationSource'].includes(k))) {
     return 'unpricedSection is { label: the section as printed, totalMarks: its printed total }';
   }
   if ((c.tariffModel ?? {}).kind !== 'questionTotal') return 'an unpriced-section card has the questionTotal tariff';
@@ -2328,7 +2330,7 @@ for (const c of cards) {
     : `Marking points quoted from the SEC marking scheme, ${SUBJECT.title} ${year} ${levelWord} Level${deferredEntry || reviewedSource?.sitting === 'deferred' ? ', deferred examination' : ''} — © State Examinations Commission.`)},
     id: ${q(c.id)}, topicId: ${q(c.topicId)},${c.additionalTopicIds?.length ? ` additionalTopicIds: ${JSON.stringify(c.additionalTopicIds)},` : ''} conceptId: ${q(c.conceptId)},
     section: ${q(c.section)}, questionRef: ${q(c.questionRef)},${c.stem ? `\n    stem: ${q(c.stem)},` : ''}
-    questionText: ${q(c.questionText)},${c.questionChoices?.length ? `\n    questionChoices: ${JSON.stringify(c.questionChoices)},` : ''}
+    questionText: ${q(c.questionText)},${c.practiceFocus ? `\n    practiceFocus: ${q(c.practiceFocus)},` : ''}${c.questionChoices?.length ? `\n    questionChoices: ${JSON.stringify(c.questionChoices)},` : ''}
     tariffModel: ${JSON.stringify(c.tariffModel)}, totalMarks: ${c.totalMarks},${c.noScheme ? '\n    noScheme: true,' : ''}${c.unpricedSection ? `\n    unpricedSection: ${JSON.stringify(c.unpricedSection)},` : ''}
     rows: [
 ${rows}

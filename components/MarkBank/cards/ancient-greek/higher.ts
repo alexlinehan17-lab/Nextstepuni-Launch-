@@ -6740,6 +6740,38 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "Dactylic hexameter. - v v / - v v / - v v / - v v / - v v / - -", marks: 10 },
     ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "displayInline": true,
+          "label": "2024 HL Section B Q3(ii)(g)",
+          "title": "Question and required context",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.260407929218001,
+                            0.12826603325415678,
+                            0.8937872151224292,
+                            0.498812351543943
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0.11088337631218106,
+                            0.7790973871733967,
+                            0.831625322341358,
+                            0.8040380047505938
+                      ]
+                }
+          ],
+          "sourceFileid": "LC007ALP000EV.pdf",
+          "attribution": "© State Examinations Commission",
+          "presentationNote": "Original examination wording and required context. Enlarge to inspect the print."
+    },
   } as SecCard,
   {
     ...base, kind: "question",

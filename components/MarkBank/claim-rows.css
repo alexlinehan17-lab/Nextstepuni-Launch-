@@ -14,7 +14,9 @@ button.mb-claim-row {
   color: var(--ink-primary); font: 400 15px/21px var(--font-ui); letter-spacing: 0; text-align: left;
 }
 button.mb-claim-row > .ui-mark { margin-left: 0; }
-button.mb-claim-row:disabled { cursor: default; opacity: .5; }
+/* Keep the scheme readable when a competing route locks this control. */
+button.mb-claim-row:disabled { cursor: default; opacity: 1; }
+button.mb-claim-row:disabled > .ui-mark { opacity: .5; }
 button.mb-claim-row:disabled:active { transform: none; }
 .mb-claim-row[data-tone="deduction"] { border-style: dashed; }
 .mb-claim-row[data-tone="deduction"][data-claimed="true"] { border-color: var(--ink-primary); }

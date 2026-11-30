@@ -168,3 +168,22 @@
 }
 .mb-maths-step-awards strong { font: 400 17px/20px 'Departure Mono', 'Apercu Mono Pro', ui-monospace, monospace; }
 .mb-maths-step-awards span { color: var(--ink-muted); font: 400 11px/14px var(--font-ui); }
+
+/* Original question print sits directly on the card; enlargement stays in-app. */
+.mb-printed-source { margin: var(--space-5) 0 0; min-width: 0; color: var(--ink-primary); }
+.mb-printed-source-page + .mb-printed-source-page { margin-top: var(--space-5); }
+.mb-printed-source-page > p,
+.mb-printed-source-attribution,
+.mb-printed-source-transcript { font: 400 13px/18px var(--font-ui); }
+.mb-printed-source-attribution { color: var(--ink-muted); margin: var(--space-3) 0; }
+.mb-printed-source-transcript { margin-top: var(--space-2); }
+.mb-printed-source-transcript summary { cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+
+.mb-printed-source-enlarge > span {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+/* Source edges are content: rounded masks can trim symbols at a crop boundary. */
+.mb-printed-source canvas { border-radius: 0; box-shadow: none; }
