@@ -571,6 +571,8 @@ export interface SecCardBase extends CardBase {
   };
   /** Verbatim from the QUESTION PAPER — not the scheme. Required, always. */
   questionText: string;
+  /** Source-verified printed program output, with exact whitespace. */
+  printedOutput?: string;
   /** Names a separately priced task within a shared printed instruction. */
   practiceFocus?: string;
   /** Printed MCQ options, in paper order; no answer key is included here. */

@@ -55309,7 +55309,7 @@
         }
       ],
       "taskFocus": null,
-      "allocationNote": "The SEC scheme allocates 8 marks to this task.",
+      "allocationNote": "The SEC scheme allocates 8 marks to this task. The source examples contain mismatches: its principle example cites (i), whereas the purchase entered in equipment is (ii); its original-entry example calls the transaction in (v) a purchase, whereas the paper describes a purchase return. Its compensating-errors example credits Purchases instead of Sales, illustrating a wrong-account posting rather than clearly showing two cancelling amount errors. The original source wording is retained.",
       "reviewedAt": "2026-10-07"
     },
     {
@@ -55519,7 +55519,7 @@
         }
       ],
       "taskFocus": null,
-      "allocationNote": "The SEC scheme allocates 18 marks to this task.",
+      "allocationNote": "The SEC scheme allocates 18 marks to this task. The source prices each of the four materials/labour component amounts at one mark. Its materials subtotal 21,900.00, labour subtotal 14,500.00 and prime cost 36,400.00 have no separate printed awards.",
       "reviewedAt": "2026-10-07"
     },
     {

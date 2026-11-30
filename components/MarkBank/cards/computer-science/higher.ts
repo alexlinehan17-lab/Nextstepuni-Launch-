@@ -7644,11 +7644,23 @@ export const CARDS: SecCard[] = [
     id: "cs-2020-hl-q16-b-ii", topicId: "cs-2-2", conceptId: "insert-line-code-change-password-contained",
     section: "C", questionRef: "2020 HL Q16(b)(ii)",
     stem: "This program is very similar to that provided for part (a) with two main differences: - The code to calculate the password score is contained in a function definition called calculate_score. This function accepts a parameter called password and returns the calculated score. - Instead of prompting the user to enter a single password this program, uses a list of hard‐coded passwords called test_passwords. When the program is run it loops through each password in the list test_passwords. As it does so, it calculates and displays the score of each password.",
-    questionText: "Insert a line of code to change the password contained at index 4 of the list test_passwords from 123456789 to Moonlight. When the program is run the output may look as follows: Score Password ----- -------- 1 sun 6 Sun 11 Sunshine 0 12345 11 Moonlight",
+    questionText: "Insert a line of code to change the password contained at index 4 of the list test_passwords from 123456789 to Moonlight.\nWhen the program is run the output may look as follows:",
+    printedOutput: "Score    Password\n-----    --------\n1        sun\n6        Sun\n11       Sunshine\n0        12345\n11       Moonlight",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "criterion", verbatim: "Correct implementation using included solution or similar.", marks: 5, contextNote: "(ii) 5 marks (B-5 scale) 5 marks Correct response Correct implementation using included solution or similar. 4 marks Almost correct response Correct design of solution evident but syntax/semantic error in implementation. Changes the wrong password (e.g. index 5) or similar. 3 marks Response about half-right Good attempt at changing the password. 2 marks Response with some merit Hard-coded change of the password in the list.", permittedMarks: [0,2,3,4,5] },
+    { id: "r-1", kind: "criterion", verbatim: "Correct implementation using included solution or similar.", marks: 5, contextNote: "(ii) 5 marks (B-5 scale)\n5 marks Correct response\nCorrect implementation using included solution or similar.\n\n4 marks Almost correct response\nCorrect design of solution evident but syntax/semantic error in implementation. Changes the wrong password (e.g. index 5) or similar.\n\n3 marks Response about half-right\nGood attempt at changing the password.\n\n2 marks Response with some merit\nHard-coded change of the password in the list.", permittedMarks: [0,2,3,4,5] },
     ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "Program and preceding part",
+          "title": "2020 HL Q16(b)(ii) — original question",
+          "pages": [
+                8,
+                9
+          ],
+          "attribution": "SEC Leaving Certificate Computer Science 2020 — © State Examinations Commission",
+          "presentationNote": "The original program, preceding task and printed output. Practise 2020 HL Q16(b)(ii) only."
+    },
     questionFigure: {
           "candId": "computer-science-2020-HL-paper-q16b-code",
           "src": "/exam-figures/computer-science/markbank/computer-science-2020-HL-paper-q16b-code.png",

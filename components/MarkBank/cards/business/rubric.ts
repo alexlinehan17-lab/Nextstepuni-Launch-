@@ -1,5 +1,5 @@
 /** @license SPDX-License-Identifier: Apache-2.0 */
-import type { BusinessRubric, SecRubricCard } from '../../../../types/markBank';
+import type { BusinessRubric, CardSourceMaterial, SecRubricCard } from '../../../../types/markBank';
 import { resolveCurriculumSpecification } from '../../../../curriculumRegistry';
 import data from './rubric-authored.json';
 import routePools from './route-pools.json';
@@ -23,6 +23,9 @@ interface AuthoredCard {
   paperPages: number[];
   sourceTitle: string;
   sourceLabel?: string;
+  sourceRegions?: CardSourceMaterial['regions'];
+  sourceDisplayInline?: boolean;
+  practiceFocus?: string;
   rubric: BusinessRubric;
 }
 
@@ -42,9 +45,13 @@ export function businessRubricCards(level: 'higher' | 'ordinary'): SecRubricCard
       year: card.year, level: card.level, topicId: card.topicId, conceptId: card.conceptId,
       ...(card.additionalTopicIds?.length ? { additionalTopicIds: card.additionalTopicIds } : {}),
       section: card.section, questionRef: card.questionRef, questionText: card.questionText,
+      ...(card.practiceFocus ? { practiceFocus: card.practiceFocus } : {}),
       totalMarks: card.totalMarks, paperFileid: card.paperFileid,
       sourceMaterial: {
-        kind: 'source-text', label: card.sourceLabel ?? 'CASE STUDY', title: card.sourceTitle,
+        kind: card.sourceDisplayInline ? 'source-question' : 'source-text',
+        label: card.sourceLabel ?? 'CASE STUDY', title: card.sourceTitle,
+        ...(card.sourceDisplayInline ? { displayInline: true } : {}),
+        ...(card.sourceRegions ? { regions: card.sourceRegions } : {}),
         pages: card.paperPages,
         attribution: `SEC Business ${card.year} examination paper${sitting} — © State Examinations Commission.`,
         presentationNote: card.sourceLabel === 'QUESTION PAPER'

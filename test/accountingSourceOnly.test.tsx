@@ -30,14 +30,14 @@ describe('Accounting original-source fallback', () => {
     const originalScope = [...truncated, ...additional.cards.map(card => card.cardId)].sort();
     expect(originalScope).toHaveLength(130);
     const repaired = reconstructed.map(item => item.cardId);
-    expect(repaired).toHaveLength(21);
+    expect(repaired).toHaveLength(23);
     const remainingOriginal = originalScope.filter(id => !repaired.includes(id));
-    expect(remainingOriginal).toHaveLength(109);
+    expect(remainingOriginal).toHaveLength(107);
     const reviewedAdditional = additionalSourceReviews.cards.map(card => card.cardId);
     expect(reviewedAdditional).toHaveLength(17);
     expect(reviewedAdditional.some(id => originalScope.includes(id))).toBe(false);
     const expected = [...remainingOriginal, ...reviewedAdditional].sort();
-    expect(expected).toHaveLength(126);
+    expect(expected).toHaveLength(124);
     expect(sourceOnlyIds).toEqual(expected);
     expect(cards.filter(card => card.rubric.sourceOnlyAssessment).map(card => card.id).sort()).toEqual(expected);
     expect(evidence.cards.map(card => card.cardId)).toEqual(originalScope);
@@ -107,6 +107,86 @@ describe('Accounting original-source fallback', () => {
     expect(screen.getByText(/1.5 of 4 marks claimed/)).toBeInTheDocument();
     fireEvent.click(loan);
     expect(screen.getByText(/1 of 4 marks claimed/)).toBeInTheDocument();
+  });
+
+  it('retains all seven complete 2026 debenture blocks and both sides of the liquidity and sector advice', () => {
+    const card = byId('acc-2026-hl-q5(b)');
+    const rows = card.rubric.rows!;
+    expect(card.rubric.sourceOnlyAssessment).toBeUndefined();
+    expect(rows.map(row => row.marks)).toEqual([7, 5, 6, 8, 6, 5, 3]);
+    expect(rows[0].text.endsWith('All very positive trends.')).toBe(true);
+    expect(rows[1].id).toBe('dividend-policy');
+    expect(rows[2].text).toContain('May be a disimproving trend');
+    expect(rows[2].text.endsWith('There should be no issue meeting interest repayments.')).toBe(true);
+    expect(rows[3].text).toContain('interest cover in 2025 is 7.6 times');
+    expect(rows[4].text.endsWith('Investments are generating €6,000 in interest every year.')).toBe(true);
+    expect(rows[5].text).toContain('Long term prospects are mixed as:');
+    expect(rows[5].text.endsWith('national and international competition.')).toBe(true);
+    expect(rubricMarks(card, { [accountingRowScoreId('r2')]: 1 })).toBe(0);
+    expect(rubricMarks(card, { [accountingRowScoreId('dividend-policy')]: 1 })).toBe(5);
+  });
+
+  it('rebuilds the 2026 job price from its own nine claims and retires neighbouring-task marks', () => {
+    const card = byId('acc-2026-hl-q8(d)');
+    const rows = card.rubric.rows!;
+    expect(card.rubric.sourceOnlyAssessment).toBeUndefined();
+    expect(rows.map(row => [row.figure, row.marks])).toEqual([
+      ['18,000', 1], ['3,900', 1], ['4,000', 1], ['10,500', 1], ['380.40', 3],
+      ['580.80', 3], ['37,361.20', 3], ['9,340.30', 2], ['46,701.50', 3],
+    ]);
+    expect(rows.every(row => row.page === 30)).toBe(true);
+    expect(rows.some(row => /Actual overhead incurred|Service departments/.test(row.text))).toBe(false);
+    expect(card.rubric.allocationNote).toContain('prime cost 36,400.00 have no separate printed awards');
+    expect(rubricMarks(card, Object.fromEntries(['r1', 'r7', 'r8'].map(id => [accountingRowScoreId(id), 1])))).toBe(0);
+    expect(rubricMarks(card, Object.fromEntries(rows.slice(0, 4).map(row => [accountingRowScoreId(row.id), 1])))).toBe(4);
+    expect(rubricMarks(card, Object.fromEntries(rows.map(row => [accountingRowScoreId(row.id), 1])))).toBe(18);
+  });
+
+  it('restores eight whole-task 2026 explanations with source conflicts and comparison columns intact', () => {
+    const endings = [
+      ['acc-2026-hl-q3(c)', 'which would attract more members.'],
+      ['acc-2026-hl-q4(c)', 'liability due within one year in the Balance Sheet.'],
+      ['acc-2026-hl-q5(c)', 'There is no charge over fixed assets.'],
+      ['acc-2026-hl-q6(b)', 'Ensure taxation returns are made.'],
+      ['acc-2026-hl-q7(e)', 'credits the expenses account.'],
+      ['acc-2026-hl-q8(b)(ii)', 'included as a cost of production.'],
+      ['acc-2026-hl-q9(e)', 'Accounting Standard such as FRS’s.'],
+      ['acc-2026-ol-q7(e)', 'not regular or day to day income/expenditure.'],
+    ];
+    for (const [id, ending] of endings) {
+      const card = byId(id);
+      expect(card.rubric.sourceOnlyAssessment, id).toBe(true);
+      expect(card.rubric.rows![0].text.endsWith(ending), id).toBe(true);
+      expect(card.rubric.rows![0].inferred, id).toBeUndefined();
+      expect(rubricMarks(card, { [accountingRowScoreId('r1')]: 1 }), id).toBe(0);
+    }
+    expect(byId('acc-2026-hl-q3(c)').rubric.rows![0].text).toContain('I would or would not recommend');
+    expect(byId('acc-2026-hl-q7(e)').rubric.allocationNote).toContain('the purchase entered in equipment is (ii)');
+    expect(byId('acc-2026-hl-q7(e)').rubric.allocationNote).toContain('rather than clearly showing two cancelling amount errors');
+    expect(byId('acc-2026-hl-q9(e)').rubric.rows![0].text).toContain('Frequency — Management Accounting: Prepared regularly, whenever required by managers. Financial Accounting: Prepared on an annual basis.');
+  });
+
+  it('completes 2025 explanations and preserves the original opening-credit-balance question', () => {
+    const endings = [
+      ['2(c)', 'balancing the control accounts.'],
+      ['3(b)', 'on a straight-line basis each year at 2% per annum.'],
+      ['4(c)', 'branches of the business.'],
+      ['5(c)', 'as they are already highly geared.'],
+      ['9(e)', 'rates to the local authority are uncontrollable.'],
+    ];
+    for (const [part, ending] of endings) {
+      const card = byId(`acc-2025-hl-q${part}`);
+      expect(card.rubric.sourceOnlyAssessment, part).toBe(true);
+      expect(card.rubric.rows![0].text.endsWith(ending), part).toBe(true);
+      expect(card.rubric.rows![0].text, part).not.toContain('Workings');
+      expect(card.rubric.rows![0].text, part).not.toMatch(/[\uFB00-\uFB06ƟƩ]/);
+      expect(rubricMarks(card, { [accountingRowScoreId('r1')]: 1 }), part).toBe(0);
+    }
+    expect(byId('acc-2025-hl-q2(c)').questionText).toContain('an opening credit balance');
+    expect(byId('acc-2025-hl-q2(c)').questionText).not.toContain('an ongoing credit balance');
+    expect(byId('acc-2025-hl-q4(c)').rubric.rows![0].text).toContain('a sports shop attached to a gym');
+    expect(byId('acc-2025-hl-q5(c)').rubric.rows![0].text).toContain('additional dividend of €24,725');
+    expect(byId('acc-2025-hl-q5(c)').rubric.rows![0].text).toContain('interest in this case would be €28,000');
   });
 
   it('restores 2024 loan advice while preserving eight prices and retiring a heading-only claim', () => {
@@ -803,7 +883,7 @@ describe('Accounting original-source fallback', () => {
     expect(card.rubric.allocationNote).toContain('Its heading says July to December 2023');
   });
 
-  it.each(['acc-2019-hl-q5(a)(iii)', 'acc-2026-hl-q8(d)'])(
+  it.each(['acc-2019-hl-q5(a)(iii)', 'acc-2026-hl-q8(b)(ii)'])(
     'shows the original scheme and assessed scope, never the wrong-task extract: %s', id => {
       const card = byId(id);
       render(<AccountingAssessment card={card} score={0} onScore={vi.fn()} onClaim={vi.fn()} />);
