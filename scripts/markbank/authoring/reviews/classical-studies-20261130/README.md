@@ -323,3 +323,27 @@ new cards**, **12 unread**. All 63 complete-reading source PDF hashes and questi
 totals pass. All twenty earlier ledgers and application/shared-reader bytes are
 unchanged. Next: 2015 Higher, then remaining source readings before authoring.
 The full automatic goal remains active.
+
+## 2015 Higher source reading
+
+`2015-hl/` records 91 first-reader asks across 80 printed parts. All marks and
+paper pages match the unchanged reader. Seven boundaries add eleven asks. The
+Parthenon identity/location responses retain shared ten because the source's
+8/2/3 awards conflict with that total. The town type/location reason retain
+shared fifteen with unequal points unassigned. Priced answer components for a
+single historical event stay together; all boundary decisions need independent
+review. The materials question preserves the roof/foundation alternative route.
+
+The scheme's two points conflict with the paper's one requested theatre
+difference. Its Virgil total is partly obscured in the render, while the paper,
+extracted text and visible 14/14/7 grid confirm thirty-five. All figures and the
+actual appendix were inspected. Five rows absorb footer text, including both
+blank-page labels at the end; cross-part context must accompany eventual cards.
+`SOURCE-VERIFICATION-2016.md` adds primary-source checks for previously flagged
+period, chronology and shipwreck issues without altering SEC text or ledgers.
+
+Current measurement: **1,767 asks from twenty-two of 33 available papers**, **zero
+new cards**, **11 unread**. All 66 complete-reading source PDF hashes and question
+totals pass. All twenty-one earlier ledgers and application/shared-reader bytes
+are unchanged. Next: 2015 Ordinary, then remaining readings before authoring.
+The full automatic goal remains active.
