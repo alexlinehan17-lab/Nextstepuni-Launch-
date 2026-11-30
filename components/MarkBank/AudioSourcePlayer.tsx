@@ -14,7 +14,6 @@
 import React, { useState } from 'react';
 import type { CardAudioMaterial } from '../../types/markBank';
 import { audioPlaybackUrl, hostedAudioPath } from './audioStorage';
-import { studentNote } from './studentNotes';
 
 interface AudioSourcePlayerProps {
   source: CardAudioMaterial;
@@ -83,7 +82,7 @@ const AudioSourcePlayer: React.FC<AudioSourcePlayerProps> = ({ source }) => {
         </p>
       ) : (
         <p style={{ margin: '7px 0 0', fontSize: 10.5, lineHeight: 1.45, color: 'var(--mb-label, #756e66)' }}>
-          {studentNote(source.presentationNote)}{hosted ? ` ${source.attribution}` : null}
+          {source.presentationNote}{hosted ? ` ${source.attribution}` : null}
         </p>
       )}
     </section>

@@ -28,7 +28,6 @@ import PdfRuler from './PdfRuler';
 import { paperStoragePath, paperUrl } from '../PaperTrail/storage';
 import { vaultPdf } from '../PaperTrail/vaultDocs';
 import { archiveSubjectId } from '../PaperTrail/atlasModel';
-import { studentNote } from './studentNotes';
 
 interface SourceMaterialReaderProps {
   source: CardSourceMaterial;
@@ -373,7 +372,7 @@ const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
 
         {isLinked ? (
           <div className="mb-source-reader-reading-list">
-            <p>{studentNote(source.presentationNote)}</p>
+            <p>{source.presentationNote}</p>
             {readings.map(reading => (
               <article key={reading.sourceUrl}>
                 <h3>{reading.title}</h3>
@@ -498,7 +497,7 @@ const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
         <footer className="mb-source-reader-footer">
           <div className={`mb-source-reader-provenance${SOURCE_NOTES_FULL.has(subjectId) ? ' mb-source-notes-full' : ''}`}>
             <strong>{isSupplementary ? texts[pageIndex]?.edition : source.attribution}</strong>
-            {!isLinked && <span>{studentNote(source.presentationNote)}</span>}
+            {!isLinked && <span>{source.presentationNote}</span>}
             {!isLinked && <a href={isSupplementary ? texts[pageIndex]?.sourceUrl : isImage ? url : `${url}#page=${source.pages[pageIndex]}`} target="_blank" rel="noreferrer">
               {isSupplementary ? 'View this edition and attribution' : `Open the original ${isScheme ? 'marking scheme' : isIllustration && materialLabel !== 'question paper' ? materialLabel : 'paper'}`}
             </a>}

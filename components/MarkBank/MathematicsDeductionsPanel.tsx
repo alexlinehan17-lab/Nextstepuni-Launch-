@@ -1,6 +1,5 @@
 import React from 'react';
 import type { MathematicsDeductionComponent, MathematicsDeductionMethod } from '../../types/markBank';
-import { studentNote } from './studentNotes';
 
 export type MathematicsComponentScores = Partial<Record<`mathematics:${string}`, number>>;
 
@@ -40,7 +39,7 @@ const MathematicsDeductionsPanel: React.FC<{
       a numerical slip or permitted misreading loses 1. Apply the task’s specific rules first.</p>
     <p>A correct, relevant step earns at least its attempt mark. An answer with no creditworthy work earns 0.
       Do not deduct for the same error twice in the same section.</p></>}
-    {studentNote(markingNote) && <p className="mb-maths-scale-note">{studentNote(markingNote)}</p>}
+    {markingNote && <p className="mb-maths-scale-note">{markingNote}</p>}
     {methods.length > 1 && <fieldset className="mb-maths-methods">
       <legend>Choose the method you used</legend>
       {methods.map((candidate, index) => <label key={candidate.id} className={methodIndex === index ? 'is-selected' : ''}>

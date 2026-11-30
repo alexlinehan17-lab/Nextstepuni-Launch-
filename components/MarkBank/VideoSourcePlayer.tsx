@@ -4,7 +4,6 @@
 import React, { useState } from 'react';
 import type { CardVideoMaterial } from '../../types/markBank';
 import { audioPlaybackUrl } from './audioStorage';
-import { studentNote } from './studentNotes';
 
 const VideoSourcePlayer: React.FC<{ source: CardVideoMaterial }> = ({ source }) => {
   const [failedUrl, setFailedUrl] = useState<string | null>(null);
@@ -32,7 +31,7 @@ const VideoSourcePlayer: React.FC<{ source: CardVideoMaterial }> = ({ source }) 
         style={{ display: 'block', width: '100%', maxHeight: 430, marginTop: 11, background: '#000' }}
       >Your browser does not support video playback.</video>
       <p style={{ margin: '8px 0 0', fontSize: 11.5, lineHeight: 1.45, color: 'var(--mb-muted, #6b6b6b)' }}>
-        {studentNote(source.presentationNote)}
+        {source.presentationNote}
       </p>
       {failedUrl === src && (
         <p role="status" style={{ margin: '8px 0 0', fontSize: 11.5, lineHeight: 1.45,

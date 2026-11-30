@@ -3,7 +3,6 @@ import type { CardFigure, SecPointCardBase } from '../../types/markBank';
 import SourceMaterialReader from './SourceMaterialReader';
 import MathematicsWorkedSolution from './MathematicsWorkedSolution';
 import MathematicsDeductionsPanel, { deductionTotal } from './MathematicsDeductionsPanel';
-import { studentNote } from './studentNotes';
 
 export type MathematicsScaleCard = SecPointCardBase & {
   mathematicsScale: NonNullable<SecPointCardBase['mathematicsScale']>;
@@ -80,7 +79,7 @@ const MathematicsScalePanel: React.FC<{
           presentationNote: 'The task-specific solution and credit notes come first, followed by the general marking rules.',
         }}
       />
-      {studentNote(scale.markingNote) && <p className="mb-maths-scale-note">{studentNote(scale.markingNote)}</p>}
+      {scale.markingNote && <p className="mb-maths-scale-note">{scale.markingNote}</p>}
       {bands.map(band => <fieldset key={band.id}>
         <legend>{componentMode ? `${band.label} · ${band.code}` : 'Credit awarded'}</legend>
         {creditChoices(band.marks, componentMode ? !!band.fullCreditMinusOne : scale.fullCreditMinusOne).map(choice => {

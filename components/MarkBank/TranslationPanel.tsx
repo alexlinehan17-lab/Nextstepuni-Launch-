@@ -27,7 +27,6 @@ import {
   type TranslationScores,
 } from './translationScoring';
 import './translation.css';
-import { studentNote } from './studentNotes';
 
 interface Props {
   card: SecRubricCard & { rubric: TranslationRubric };
@@ -133,7 +132,7 @@ const TranslationPanel: React.FC<Props> = ({ card, scores, onScore }) => {
         <span>Your marks · {tally.marked} of {tally.units} units marked</span>
         <strong>{translationMarks(card, scores)} / {card.totalMarks}</strong>
       </div>
-      <p className="mb-tr-note">{studentNote(rubric.markingGuideNote)}</p>
+      <p className="mb-tr-note">{rubric.markingGuideNote}</p>
       <SourceMaterialReader
         subjectId={card.subjectId}
         year={card.year}

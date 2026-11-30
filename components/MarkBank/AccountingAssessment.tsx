@@ -4,7 +4,6 @@ import { UNPRINTED_ANSWER, type AccountingRubric, type SecRubricCard } from '../
 import SourceMaterialReader from './SourceMaterialReader';
 import { ClaimRow } from './ClaimRows';
 import { COLORS } from '../../design/tokens';
-import { studentNote } from './studentNotes';
 
 export const accountingScoreId = 'accounting:allocation' as const;
 export type AccountingScoreId = typeof accountingScoreId | `accounting:row:${string}`;
@@ -43,7 +42,7 @@ const AccountingAssessment: React.FC<{
           <p style={{ margin: 0, fontWeight: 600, fontSize: 13 }}>{UNPRINTED_ANSWER}</p>
           <p style={{ margin: '4px 0 0', color: 'var(--mb-muted)', fontSize: 12 }}>{card.rubric.unprintedAnswer.citation}</p>
         </div>
-        <p style={{ color: 'var(--mb-muted)', margin: '0 0 8px', fontSize: 13 }}>{studentNote(card.rubric.allocationNote)}</p>
+        <p style={{ color: 'var(--mb-muted)', margin: '0 0 8px', fontSize: 13 }}>{card.rubric.allocationNote}</p>
         <SourceMaterialReader source={card.rubric.solution} subjectId={card.subjectId}
           year={card.year} paperFileid={card.paperFileid!} />
       </section>
@@ -67,7 +66,7 @@ const AccountingAssessment: React.FC<{
             );
           })}
         </div>
-        <p style={{ color: 'var(--mb-muted)', margin: '16px 0 8px', fontSize: 13 }}>{studentNote(card.rubric.allocationNote)}</p>
+        <p style={{ color: 'var(--mb-muted)', margin: '16px 0 8px', fontSize: 13 }}>{card.rubric.allocationNote}</p>
         <SourceMaterialReader source={card.rubric.solution} subjectId={card.subjectId}
           year={card.year} paperFileid={card.paperFileid!} />
       </section>
@@ -82,7 +81,7 @@ const AccountingAssessment: React.FC<{
     <section aria-label="Accounting assessment">
       <p style={{ fontWeight: 700, margin: '0 0 8px' }}>Compare your workings with the SEC solution.</p>
       <p style={{ color: 'var(--mb-muted)', margin: '0 0 16px', fontSize: 13 }}>
-        {studentNote(card.rubric.allocationNote)}
+        {card.rubric.allocationNote}
       </p>
       <SourceMaterialReader source={card.rubric.solution} subjectId={card.subjectId}
         year={card.year} paperFileid={card.paperFileid!} />

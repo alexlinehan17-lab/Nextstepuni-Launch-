@@ -42,7 +42,6 @@ import {
   type HistoryStatementTally,
 } from './historyEssayScoring';
 import './history-essay.css';
-import { studentNote } from './studentNotes';
 
 interface Props {
   card: SecRubricCard & { rubric: HistoryEssayRubric };
@@ -270,7 +269,7 @@ const HistoryEssayPanel: React.FC<Props> = ({ card, scores, onScore }) => {
         <span>Your placement · CM {tally.cm}{oe ? ` + OE ${oeMark ?? 0}` : ''}</span>
         <strong>{historyEssayMarks(card, scores)} / {card.totalMarks}</strong>
       </div>
-      <p className="mb-hist-note">{studentNote(rubric.markingGuideNote)}</p>
+      <p className="mb-hist-note">{rubric.markingGuideNote}</p>
       <SourceMaterialReader
         subjectId={card.subjectId}
         year={card.year}

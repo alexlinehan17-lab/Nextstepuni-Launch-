@@ -69,12 +69,15 @@ export const NOTE_SHAPES: readonly NoteShape[] = [
     ],
   },
   {
-    // 296 cards (296 strings, Irish), e.g. irish-2018-hl-p2-reading-b-q5.
+    // 296 cards (296 strings, Irish), e.g. irish-2018-hl-p2-reading-b-q5. The builder's sentence goes.
     shape: 'Complete printed question. Score each published part ...',
     action: 'hide',
     find: /Complete printed question/,
     edits: [
-      [/Complete printed question(?:: [^.]*)?\.(?:\s+Score each published (?:part|term) separately using these SEC allocations\.)?/g, ''],
+      [/Complete printed question(?:: [^.]*)?\./g, ''],
+      // The instruction after it stays, in plain words: on 176 cards it is the whole of the note the
+      // Irish panel draws under "How to use this guide", which would otherwise be an empty box.
+      [/Score each published (?:part|term) separately using these SEC allocations\./g, 'Score each part separately, using the marks the scheme gives it.'],
     ],
   },
   {
@@ -358,4 +361,75 @@ export function studentRows(card: { rows: readonly MarkRow[]; answerLanguageRule
   });
   rowCache.set(card.rows, out);
   return out;
+}
+
+type Loose = Record<string, unknown>;
+const cardCache = new WeakMap<object, object>();
+
+/** A list of notes as a student sees them. A list item is never dropped (requirement checks are
+ *  kept by index), so an item with nothing left to show keeps its own words. */
+const noteList = (list: unknown, keepWhole?: (text: string) => boolean): unknown =>
+  Array.isArray(list)
+    ? list.map(text => (typeof text === 'string' && !keepWhole?.(text) ? studentNote(text) ?? text : text))
+    : list;
+
+/** A field a validator needs non-empty (Accounting's allocation note) keeps its words if all would go. */
+const noteOrSelf = (text: unknown) => (typeof text === 'string' ? studentNote(text) ?? text : text);
+const noteOrNone = (text: unknown) => (typeof text === 'string' ? studentNote(text) ?? undefined : text);
+
+/**
+ * The card as a student sees it: every note a student can read goes through `studentNote`, and the
+ * rows through `studentRows` (the once rule). Ids, marks, rows, criteria and the order of every list
+ * are unchanged; only note text changes. One object per card (memoised), so it can stand in for the
+ * card on the session screen. Used where the screen takes its card (SessionScreen's
+ * baseAssessmentCard), so every render site below it shows the student's text: the row notes in
+ * MarkRowView and SchemeNotice, the no-scheme notice, the stem, every rubric panel's marking-guide
+ * note, requirements, practice notes and guidance, Accounting's allocation note, the source readers'
+ * presentation notes, and the Maths marking and worked-solution notes.
+ */
+export function studentCard<T extends object>(card: T): T {
+  const cached = cardCache.get(card);
+  if (cached) return cached as T;
+  const c = card as unknown as Loose;
+  const out: Loose = { ...c };
+  if (Array.isArray(c.rows)) out.rows = studentRows({ rows: c.rows as MarkRow[], answerLanguageRule: c.answerLanguageRule as { sourceText?: string } | undefined });
+  if (Array.isArray(c.answerVariants)) {
+    out.answerVariants = (c.answerVariants as Loose[]).map(variant => (Array.isArray(variant.rows)
+      ? { ...variant, rows: studentRows({ rows: variant.rows as MarkRow[], answerLanguageRule: c.answerLanguageRule as { sourceText?: string } | undefined }) }
+      : variant));
+  }
+  if (c.questionBonus && typeof c.questionBonus === 'object') {
+    const bonus = c.questionBonus as MarkRow;
+    const shown = studentNote(bonus.contextNote);
+    if (shown) out.questionBonus = withNote(bonus, shown);
+  }
+  if (typeof c.stem === 'string') out.stem = studentText(c.stem) || c.stem;
+  if (c.rubric && typeof c.rubric === 'object') {
+    const rubric = c.rubric as Loose;
+    const r: Loose = { ...rubric };
+    if ('markingGuideNote' in rubric) r.markingGuideNote = noteOrNone(rubric.markingGuideNote);
+    if ('allocationNote' in rubric) r.allocationNote = noteOrSelf(rubric.allocationNote);
+    for (const key of ['taskRequirements', 'practiceNotes', 'guidance']) if (key in rubric) r[key] = noteList(rubric[key]);
+    if (Array.isArray(rubric.criteria)) {
+      r.criteria = (rubric.criteria as Loose[]).map(criterion => {
+        if (!criterion || typeof criterion !== 'object' || !Array.isArray(criterion.guidance)) return criterion;
+        // The language panel hides the guidance line that repeats its automatic award, by equality.
+        const award = (criterion.automaticAward as { sourceText?: string } | undefined)?.sourceText;
+        return { ...criterion, guidance: noteList(criterion.guidance, text => text === award) };
+      });
+    }
+    out.rubric = r;
+  }
+  const source = (material: unknown) => (material && typeof material === 'object' && 'presentationNote' in material
+    ? { ...(material as Loose), presentationNote: noteOrNone((material as Loose).presentationNote) ?? '' } : material);
+  if (c.sourceMaterial) out.sourceMaterial = source(c.sourceMaterial);
+  if (Array.isArray(c.additionalSourceMaterials)) out.additionalSourceMaterials = c.additionalSourceMaterials.map(source);
+  if (c.mathematicsScale && typeof c.mathematicsScale === 'object' && 'markingNote' in c.mathematicsScale) {
+    out.mathematicsScale = { ...(c.mathematicsScale as Loose), markingNote: noteOrNone((c.mathematicsScale as Loose).markingNote) };
+  }
+  if (c.figure && typeof c.figure === 'object' && 'sourceNote' in c.figure) {
+    out.figure = { ...(c.figure as Loose), sourceNote: noteOrNone((c.figure as Loose).sourceNote) };
+  }
+  cardCache.set(card, out);
+  return out as T;
 }
