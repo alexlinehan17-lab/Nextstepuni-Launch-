@@ -8299,6 +8299,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed","notation":"Original 2024 allocation; complete source guidance retained"}, totalMarks: 6,
     rows: [
     { id: "responses", kind: "anyN", verbatim: "Outline the benefits of teamwork to the volunteers at Pax. 6 marks 3 @ 2m (0/2) expansion needed", marks: 6, contextNote: "Choose any 3 distinct responses across the complete original pool. Each response receives 2 or 0 marks; no unprinted partial step is inferred.  Original allocation is 3 @ 2m (0/2), expansion needed. Each complete expanded response receives 2 or 0; there is no 1-mark step.", openList: true, group: {"claimMax":3,"perOption":2,"options":["Sharing the workload, not doing all the work yourself, work is completed quicker, reduces stress, less responsibility, no one person is under too much pressure","Working together to achieve a common goal, more motivated","Builds friendships, meet new people, sense of belonging","Encourages communication, collaboration, creativity, builds empathy (any one of these points with an expansion)","Helps volunteers to feel good by doing good, sense of wellbeing","Decisions can be made, problems solved more quickly","Team members will have a variety of skills, strengths, more ideas, experience"]} },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 0, contextNote: "Notice scope: Option 4 lists communication, collaboration, creativity and empathy and explicitly requires an expansion, but prints none for those four alternatives. All seven printed options remain.", unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -8435,6 +8436,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed","notation":"Original 2024 allocation; complete source guidance retained"}, totalMarks: 6,
     rows: [
     { id: "responses", kind: "criterion", verbatim: "Explain three enterprising characteristics/skills shown by Sandra. 6 marks 3@2m (1 + 1)", marks: 6, contextNote: "Choose any 3 distinct responses across the full pool. Original allocation: Explain three enterprising characteristics/skills shown by Sandra. 6 marks 3@2m (1 + 1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Proactive | 2. Creative/Innovative | 3. Risk Taker | 4. Flexible/Adaptable | 5. Independent | 6. Future focussed/long term focus | 7. Decisive | 8. Self-aware | 9. Persistent | 10. Hardworking List is not exhaustive, but answer must be relevant to Sandra", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"response-1","verbatim":"Response 1","marks":2,"permittedMarks":[0,1,2]},{"id":"response-2","verbatim":"Response 2","marks":2,"permittedMarks":[0,1,2]},{"id":"response-3","verbatim":"Response 3","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 0, contextNote: "Notice scope: The ten printed characteristics have no explanations linked to Sandra. All ten names and the requirement to relate explanations to Sandra remain.", unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -8609,13 +8611,12 @@ export const CARDS: SecCard[] = [
     paperFileid: "LC462CLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2024 Common Level — © State Examinations Commission.",
     id: "lcvp-2024-cl-b3iii", topicId: "lcvp-link-modules-1-1", conceptId: "b3iii",
-    section: "B", questionRef: "2024 CL Section B Q3(iii)",
-    stem: "So Soft by Sandra Sandra always had an interest in fashion and graduated from college with a degree in Business. Having worked as a fashion buyer for several years, she was promoted to team leader. She enjoyed her job and gained experience in contract negotiation, budgetary control, logistics, predicting future trends and people management. A few years later, Sandra had a baby born with sensitive skin. She found it very difficult to source baby clothes in Ireland that did not irritate his skin. She realised there was a gap in the market for sustainable organic clothing for children and babies. Following her return to work after maternity leave, Sandra was made redundant. Her employer left the Irish market due to a downturn in the global economy. Remembering her organic clothing idea, Sandra arranged a meeting with her Local Enterprise Office (LEO). They explained the importance of preparing a business plan and advised her how to secure funding for her new venture. She was also informed that she may be eligible for social welfare supports. With this knowledge, Sandra decided to take the risk to start up So Soft by Sandra. Using her own savings, a small loan from her local bank, and a grant from LEO, Sandra launched her online business. She became a member of a local co‐operative, buying recycled organic clothing from local suppliers and using the services of dressmakers to make her clothes. It was important to Sandra to stay true to her core values and to reduce waste while promoting a circular economy. After two years of trading, Sandra felt that there was no more capacity to expand in the organic baby clothes market. She had already added organic baby accessories and personalised gifts to her product range. Sticking to her theme of a circular economy and having completed online surveys and focus groups with clients, Sandra now offers an online marketplace, called Babyboo, where pre‐loved baby clothes can be bought and sold. Sandra’s business model takes 15% of each sale made on the Babyboo platform. By reselling baby clothes, Sandra is keeping these clothes in use for longer. Despite the hard work involved in running a small business, Sandra does not regret moving from being an employee to being a business owner. She has won several industry awards for her innovative product design and sustainable business practices. Sandra has been offered the opportunity to sell her clothing range and accessories in a large Dublin department store. It will mean that she will reach a wider audience and grow her business but it will require further financial investment. At the same time, the online fashion retailer, Zebra, has offered her €1 million for her Babyboo platform. She is presently examining the various options available to her.",
-    questionText: "Sandra’s options for the future include selling to Zebra or expanding into the large Dublin department store. Which option would you recommend for Sandra? Give reasons for your choice.",
-    tariffModel: {"kind":"fixed","notation":"Original 2024 allocation; complete source guidance retained"}, totalMarks: 4,
+    section: "B", questionRef: "2024 CL Section B Q3(iii) — Choose option for Sandra",
+    stem: "So Soft by Sandra Sandra always had an interest in fashion and graduated from college with a degree in Business. Having worked as a fashion buyer for several years, she was promoted to team leader. She enjoyed her job and gained experience in contract negotiation, budgetary control, logistics, predicting future trends and people management. A few years later, Sandra had a baby born with sensitive skin. She found it very difficult to source baby clothes in Ireland that did not irritate his skin. She realised there was a gap in the market for sustainable organic clothing for children and babies. Following her return to work after maternity leave, Sandra was made redundant. Her employer left the Irish market due to a downturn in the global economy. Remembering her organic clothing idea, Sandra arranged a meeting with her Local Enterprise Office (LEO). They explained the importance of preparing a business plan and advised her how to secure funding for her new venture. She was also informed that she may be eligible for social welfare supports. With this knowledge, Sandra decided to take the risk to start up So Soft by Sandra. Using her own savings, a small loan from her local bank, and a grant from LEO, Sandra launched her online business. She became a member of a local co‐operative, buying recycled organic clothing from local suppliers and using the services of dressmakers to make her clothes. It was important to Sandra to stay true to her core values and to reduce waste while promoting a circular economy. After two years of trading, Sandra felt that there was no more capacity to expand in the organic baby clothes market. She had already added organic baby accessories and personalised gifts to her product range. Sticking to her theme of a circular economy and having completed online surveys and focus groups with clients, Sandra now offers an online marketplace, called Babyboo, where pre‐loved baby clothes can be bought and sold. Sandra’s business model takes 15% of each sale made on the Babyboo platform. By reselling baby clothes, Sandra is keeping these clothes in use for longer. Despite the hard work involved in running a small business, Sandra does not regret moving from being an employee to being a business owner. She has won several industry awards for her innovative product design and sustainable business practices. Sandra has been offered the opportunity to sell her clothing range and accessories in a large Dublin department store. It will mean that she will reach a wider audience and grow her business but it will require further financial investment. At the same time, the online fashion retailer, Zebra, has offered her €1 million for her Babyboo platform. She is presently examining the various options available to her.\n\nSandra’s options for the future include selling to Zebra or expanding into the large Dublin department store.",
+    questionText: "Which option would you recommend for Sandra?",
+    tariffModel: {"kind":"fixed","notation":"4 marks – Option 1m | + 3 valid reasons 3@1m"}, totalMarks: 1,
     rows: [
-    { id: "option", kind: "criterion", verbatim: "Option", marks: 1, contextNote: "Choose ONE of the two complete printed options, 1 mark. All THREE reasons must support that SAME option. Option 1 - Sell Babyboo to Zebra | Option 2 - Expand into the Department store", permittedMarks: [0,1] },
-    { id: "reasons", kind: "criterion", verbatim: "3 valid reasons", marks: 3, contextNote: "Three distinct matching reasons, 1 mark each. Both full source pools are preserved: Option 1 - Sell Babyboo to Zebra: Make a lot of money/€1 million on sale / Less responsibility / Better work life balance / More time and energy to focus on So Soft / Reinvest money into So Soft / Start a new business with the €1 million proceeds from the sale of Babyboo | Option 2 - Expand into the Department store: Retain control of the business/core values / Grow her sales and business / Make greater profits / Self-Actualisation / Company could become more valuable / Professional marketing including merchandising, advertising and display / Opportunity for collaboration with other brands or baby products / Access to established customer base", permittedMarks: [0,1,2,3], parts: [{"id":"response-1","verbatim":"Response 1","marks":1,"permittedMarks":[0,1]},{"id":"response-2","verbatim":"Response 2","marks":1,"permittedMarks":[0,1]},{"id":"response-3","verbatim":"Response 3","marks":1,"permittedMarks":[0,1]}] },
+    { id: "option", kind: "criterion", verbatim: "Option", marks: 1, contextNote: "Practice scope: Choose option for Sandra. One option at one mark. Preserve full So Soft by Sandra case and the sentence giving both options. Retain six sale-route and eight department-store-route reasons. The student chooses one route; do not add both routes together. Choose ONE of the two complete printed options, 1 mark. All THREE reasons must support that SAME option. Option 1 - Sell Babyboo to Zebra | Option 2 - Expand into the Department store", permittedMarks: [0,1] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -8670,13 +8671,12 @@ export const CARDS: SecCard[] = [
     paperFileid: "LC462CLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2024 Common Level — © State Examinations Commission.",
     id: "lcvp-2024-cl-c1bi", topicId: "lcvp-link-modules-1-1", conceptId: "c1bi",
-    section: "C", questionRef: "2024 CL Section C Q1(b)(i)",
+    section: "C", questionRef: "2024 CL Section C Q1(b)(i) — Name research type",
     stem: "Marketing is an essential part of business. Information, like that in the table below, is available to all businesses. Forecast Growth in Irish Economy Years 2022 2023 2024 2025 % 9.5 2.9 2.6 2.3 (www.centralbank.ie, 2023)",
-    questionText: "What is the term used to describe this type of market research? Explain your answer.",
-    tariffModel: {"kind":"fixed","notation":"Original 2024 allocation; complete source guidance retained"}, totalMarks: 4,
+    questionText: "What is the term used to describe this type of market research?",
+    tariffModel: {"kind":"fixed","notation":"Type of Research 1m | Explanation 3@1m | Type of Research = Desk/Secondary (1m)"}, totalMarks: 1,
     rows: [
-    { id: "research-type", kind: "point", verbatim: "Desk/Secondary", marks: 1, contextNote: "Required type of research, 1 mark; explanation is a separate required three-mark component." },
-    { id: "explanation", kind: "criterion", verbatim: "Desk Research is a type of market research that involves collecting/and examining information/that already exists/and is easy to get such as published government reports to get initial ideas about your research topic/helps to make decisions.", marks: 3, contextNote: "Explanation 3@1m. Credit three valid content points in the complete source definition; no additional mandatory phrase set is inferred.", permittedMarks: [0,1,2,3], parts: [{"id":"response-1","verbatim":"Response 1","marks":1,"permittedMarks":[0,1]},{"id":"response-2","verbatim":"Response 2","marks":1,"permittedMarks":[0,1]},{"id":"response-3","verbatim":"Response 3","marks":1,"permittedMarks":[0,1]}] },
+    { id: "research-type", kind: "point", verbatim: "Desk/Secondary", marks: 1, contextNote: "Practice scope: Name research type. One term at one mark; Desk/Secondary. Retain the original table and source attribution: Forecast Growth in Irish Economy, 2022–2025, 9.5/2.9/2.6/2.3, centralbank.ie 2023. Preserve the complete definition of desk research after reveal. Carry the chosen term and original table into the explanation part. Required type of research, 1 mark; explanation is a separate required three-mark component." },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -8773,6 +8773,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed","notation":"Original 2024 allocation; complete source guidance retained"}, totalMarks: 9,
     rows: [
     { id: "responses", kind: "criterion", verbatim: "Explain three reasons why a business might fail. 9 marks 3@3m (1 + 1 + 1) Reason and 2 valid expansions No repetition of expansions", marks: 9, contextNote: "Choose any 3 distinct responses across the full pool. Original allocation: Explain three reasons why a business might fail. 9 marks 3@3m (1 + 1 + 1) Reason and 2 valid expansions No repetition of expansions Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Lack of planning | 2. Lack of finance | 3. Poor market research | 4. Lack of availability of skilled work force/badly trained workers | 5. Lack of management skills | 6. Poor location | 7. Slowdown in the economy/ economic factors/recession/high unemployment/government policy e.g. minimum wage | 8. Poor quality product/service/lack of customers | 9. Industrial relations issues | 10. Competition | 11. Poor customer service | 12. Continuity of the business – death of the owner | 13. Not having the correct price point/price too high/too low Each profile is a reason plus TWO valid expansions; no repetition of expansions.", permittedMarks: [0,1,2,3,4,5,6,7,8,9], parts: [{"id":"response-1","verbatim":"Response 1","marks":3,"permittedMarks":[0,1,2,3]},{"id":"response-2","verbatim":"Response 2","marks":3,"permittedMarks":[0,1,2,3]},{"id":"response-3","verbatim":"Response 3","marks":3,"permittedMarks":[0,1,2,3]}] },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 0, contextNote: "Notice scope: The scheme requires two valid expansions for each chosen reason, but does not supply all of those expansions. Keep all thirteen reasons and every printed example or clarification; the notice applies only where a required expansion is absent.", unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -8791,13 +8792,12 @@ export const CARDS: SecCard[] = [
     paperFileid: "LC462CLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2024 Common Level — © State Examinations Commission.",
     id: "lcvp-2024-cl-c2a", topicId: "lcvp-link-modules-1-1", conceptId: "c2a",
-    section: "C", questionRef: "2024 CL Section C Q2(a)",
+    section: "C", questionRef: "2024 CL Section C Q2(a)(i)",
     stem: "Your Link Modules class is organising a visit in from a business enterprise.",
-    questionText: "(i) Name the business enterprise you invited to your school. (ii) Explain why you chose to invite this business to your school.",
-    tariffModel: {"kind":"fixed","notation":"Original 2024 allocation; complete source guidance retained"}, totalMarks: 4,
+    questionText: "(i) Name the business enterprise you invited to your school.",
+    tariffModel: {"kind":"fixed","notation":"Original 2024 allocation for printed part (i)."}, totalMarks: 2,
     rows: [
-    { id: "business", kind: "criterion", verbatim: "Name of any business", marks: 2, contextNote: "Name the business YOU invited, 2 or 0. The reason must refer to this same business; no personal model is invented.", permittedMarks: [0,2] },
-    { id: "reason", kind: "criterion", verbatim: "Any valid reason", marks: 2, contextNote: "Explain why YOU chose to invite that SAME business, 2 or 0. No internal 1-mark step is printed.", permittedMarks: [0,2] },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 2, contextNote: "Printed criterion: Name of any business. Printed allocation: Name of any business     2 mark (0/2). The source gives marking criteria but no personal answer. No personal example is supplied.", permittedMarks: [0,2], unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -8866,14 +8866,14 @@ export const CARDS: SecCard[] = [
     paperFileid: "LC462CLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2024 Common Level — © State Examinations Commission.",
     id: "lcvp-2024-cl-c2d", topicId: "lcvp-link-modules-1-1", conceptId: "methods-could-be-used-evaluate-visit",
-    section: "C", questionRef: "2024 CL Section C Q2(d)",
+    section: "C", questionRef: "2024 CL Section C Q2(d) — Describe three evaluation methods",
     stem: "Your Link Modules class is organising a visit in from a business enterprise.",
-    questionText: "Describe three methods that could be used to evaluate the visit in. Give one reason for each method chosen.",
-    tariffModel: {"kind":"fixed","notation":"Original 2024 allocation; complete source guidance retained"}, totalMarks: 9,
+    questionText: "Describe three methods that could be used to evaluate the visit in.",
+    tariffModel: {"kind":"fixed","notation":"9 marks 3@3m (1 + 1 + 1) | Method, expansion, and reason method chosen | No repetition of reason allowed"}, totalMarks: 6,
     rows: [
-    { id: "profile-1", kind: "criterion", verbatim: "Method", marks: 3, contextNote: "THREE matching method + expansion + reason profiles. No repetition of reason allowed. Full original guidance: Analyse the success of the activity/were the aims achieved – comparison to the action plan/schedule of time/information received etc. Measure the results against the aims/objectives. This is a good method to choose as it allows you to see clearly if the aims of the activity have been met, discover what we would do differently next time | Group discussion – everyone gets a chance to speak/review of how the team worked/disagreements/how were disputes settled – easy to do/inexpensive/variety of opinions given | Ask teacher/visitor/another adult – can give objective opinion on how they think the event went - This allows the class to practise communication skills If questions are unclear they can be explained It is very easy to organise and carry out There is no cost involved/honest feedback/review of the activity can be received | Survey/Questionnaire – can be given to all parties involved-anonymous/easy to administer/collate results/generally inexpensive/good response rate/objectivity | Compare your performance with other teams/other year groups – will be able to see the similarities and differences. Review teamwork – what teamwork elements worked well/didn’t work well? Did all team members work well as a team? Were all class members aware of their role and function? How were any conflicts handled? | Self-evaluation – students can gain an insight into what was learned/set future goals for improvement/consider what strengths and weaknesses they have – may critique their own future work within a team | Quality of portfolio item written – if you have enough information to complete the portfolio item. This is an easy method to use as class members must produce a report for the Portfolio of Coursework. Reports can be discussed/compared for quality and content", permittedMarks: [0,1,2,3], parts: [{"id":"component-1","verbatim":"Method","marks":1,"permittedMarks":[0,1]},{"id":"component-2","verbatim":"Expansion","marks":1,"permittedMarks":[0,1]},{"id":"component-3","verbatim":"Reason method chosen","marks":1,"permittedMarks":[0,1]}] },
-    { id: "profile-2", kind: "criterion", verbatim: "Method", marks: 3, contextNote: "Use a different complete profile with its matching components.", permittedMarks: [0,1,2,3], parts: [{"id":"component-1","verbatim":"Method","marks":1,"permittedMarks":[0,1]},{"id":"component-2","verbatim":"Expansion","marks":1,"permittedMarks":[0,1]},{"id":"component-3","verbatim":"Reason method chosen","marks":1,"permittedMarks":[0,1]}] },
-    { id: "profile-3", kind: "criterion", verbatim: "Method", marks: 3, contextNote: "Use a different complete profile with its matching components.", permittedMarks: [0,1,2,3], parts: [{"id":"component-1","verbatim":"Method","marks":1,"permittedMarks":[0,1]},{"id":"component-2","verbatim":"Expansion","marks":1,"permittedMarks":[0,1]},{"id":"component-3","verbatim":"Reason method chosen","marks":1,"permittedMarks":[0,1]}] },
+    { id: "profile-1", kind: "criterion", verbatim: "Method + Expansion", marks: 2, contextNote: "Practice scope: Describe three evaluation methods. Three method-and-expansion responses at 2 marks, 1+1. Preserve all seven full models over scheme pages 8–9, including explanations and selection reasons. No repetition of reasons. Keep visit-in stem and same three chosen methods. Complete original guidance: Analyse the success of the activity/were the aims achieved – comparison to the action plan/schedule of time/information received etc. Measure the results against the aims/objectives. This is a good method to choose as it allows you to see clearly if the aims of the activity have been met, discover what we would do differently next time | Group discussion – everyone gets a chance to speak/review of how the team worked/disagreements/how were disputes settled – easy to do/inexpensive/variety of opinions given | Ask teacher/visitor/another adult – can give objective opinion on how they think the event went - This allows the class to practise communication skills If questions are unclear they can be explained It is very easy to organise and carry out There is no cost involved/honest feedback/review of the activity can be received | Survey/Questionnaire – can be given to all parties involved-anonymous/easy to administer/collate results/generally inexpensive/good response rate/objectivity | Compare your performance with other teams/other year groups – will be able to see the similarities and differences. Review teamwork – what teamwork elements worked well/didn’t work well? Did all team members work well as a team? Were all class members aware of their role and function? How were any conflicts handled? | Self-evaluation – students can gain an insight into what was learned/set future goals for improvement/consider what strengths and weaknesses they have – may critique their own future work within a team | Quality of portfolio item written – if you have enough information to complete the portfolio item. This is an easy method to use as class members must produce a report for the Portfolio of Coursework. Reports can be discussed/compared for quality and content", permittedMarks: [0,1,2], parts: [{"id":"component-1","verbatim":"Method","marks":1,"permittedMarks":[0,1]},{"id":"component-2","verbatim":"Expansion","marks":1,"permittedMarks":[0,1]}] },
+    { id: "profile-2", kind: "criterion", verbatim: "Method + Expansion", marks: 2, contextNote: "Practice scope: Describe three evaluation methods. Three method-and-expansion responses at 2 marks, 1+1. Preserve all seven full models over scheme pages 8–9, including explanations and selection reasons. No repetition of reasons. Keep visit-in stem and same three chosen methods.", permittedMarks: [0,1,2], parts: [{"id":"component-1","verbatim":"Method","marks":1,"permittedMarks":[0,1]},{"id":"component-2","verbatim":"Expansion","marks":1,"permittedMarks":[0,1]}] },
+    { id: "profile-3", kind: "criterion", verbatim: "Method + Expansion", marks: 2, contextNote: "Practice scope: Describe three evaluation methods. Three method-and-expansion responses at 2 marks, 1+1. Preserve all seven full models over scheme pages 8–9, including explanations and selection reasons. No repetition of reasons. Keep visit-in stem and same three chosen methods.", permittedMarks: [0,1,2], parts: [{"id":"component-1","verbatim":"Method","marks":1,"permittedMarks":[0,1]},{"id":"component-2","verbatim":"Expansion","marks":1,"permittedMarks":[0,1]}] },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -8921,7 +8921,7 @@ export const CARDS: SecCard[] = [
     questionText: "Design three suitable questions to be used in a questionnaire investigating an aspect mentioned in (a) above.",
     tariffModel: {"kind":"fixed","notation":"Original 2024 allocation; complete source guidance retained"}, totalMarks: 6,
     rows: [
-    { id: "questions", kind: "criterion", verbatim: "Three questions", marks: 6, contextNote: "Three suitable questions about ONE aspect chosen in C3(a), 2 or 0 each. No repetition; each question must be specific to that same aspect. Original guidance: Three questions relevant to the aspect mentioned in part (a). No repetition of questions/need to be specific to the one aspect only.. The source supplies a grid, not completed model questions; no models are invented.", permittedMarks: [0,2,4,6], parts: [{"id":"response-1","verbatim":"Response 1","marks":2,"permittedMarks":[0,2]},{"id":"response-2","verbatim":"Response 2","marks":2,"permittedMarks":[0,2]},{"id":"response-3","verbatim":"Response 3","marks":2,"permittedMarks":[0,2]}] },
+    { id: "questions", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 6, contextNote: "Printed criterion: Three questions Three suitable questions about ONE aspect chosen in C3(a), 2 or 0 each. No repetition; each question must be specific to that same aspect. Original guidance: Three questions relevant to the aspect mentioned in part (a). No repetition of questions/need to be specific to the one aspect only.. The source supplies a grid, not completed model questions; no models are invented. The scheme gives marks for the response but supplies no model answer.", permittedMarks: [0,2,4,6], parts: [{"id":"response-1","verbatim":"Response 1","marks":2,"permittedMarks":[0,2]},{"id":"response-2","verbatim":"Response 2","marks":2,"permittedMarks":[0,2]},{"id":"response-3","verbatim":"Response 3","marks":2,"permittedMarks":[0,2]}], unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -8964,14 +8964,14 @@ export const CARDS: SecCard[] = [
     paperFileid: "LC462CLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2024 Common Level — © State Examinations Commission.",
     id: "lcvp-2024-cl-c3d", topicId: "lcvp-link-modules-1-4", conceptId: "issues-might-arise-local-communities-these",
-    section: "C", questionRef: "2024 CL Section C Q3(d)",
+    section: "C", questionRef: "2024 CL Section C Q3(d) — Three community issues",
     stem: "My Own Place encourages change for the future.",
-    questionText: "Identify three issues that might arise in local communities. Explain how these issues may be overcome.",
-    tariffModel: {"kind":"fixed","notation":"Original 2024 allocation; complete source guidance retained"}, totalMarks: 9,
+    questionText: "Identify three issues that might arise in local communities.",
+    tariffModel: {"kind":"fixed","notation":"9 marks 3@3m (1 + 1 + 1) | Challenge/Issue 1m + 2 ways to overcome 1m, 1m"}, totalMarks: 3,
     rows: [
-    { id: "profile-1", kind: "criterion", verbatim: "Challenge/Issue", marks: 3, contextNote: "THREE different issue profiles: issue 1 mark + TWO matching ways to overcome, 1 mark each. Each source row is kept paired. Some printed examples contain only one illustrative way; no second model is invented. Full table: Challenge/Issue → Way to overcome (Examples) | Housing/homelessness → Discussion with council/politicians | Employment/availability of jobs/lack of workers → Attract new employers to the local areas/work with education partners to provide training to attract certain industries | Transport/Infrastructure → Lobby transport companies/council to provide infrastructure/local link buses | Education/school places → Contact Dept. of Education to increase places | Environment/Litter/pollution → Promote environmental awareness in the local area/voluntary groups/clean ups/electric car charging points | Lack of facilities → Politicians/Local Authority/Funding/Fundraise/Donations | Social issues (vandalism/crime/gangs/addiction) → Community groups /cameras/available funding | Any other relevant point", permittedMarks: [0,1,2,3], parts: [{"id":"component-1","verbatim":"Challenge/Issue","marks":1,"permittedMarks":[0,1]},{"id":"component-2","verbatim":"First way to overcome","marks":1,"permittedMarks":[0,1]},{"id":"component-3","verbatim":"Second way to overcome","marks":1,"permittedMarks":[0,1]}] },
-    { id: "profile-2", kind: "criterion", verbatim: "Challenge/Issue", marks: 3, contextNote: "Use a different complete profile with its matching components.", permittedMarks: [0,1,2,3], parts: [{"id":"component-1","verbatim":"Challenge/Issue","marks":1,"permittedMarks":[0,1]},{"id":"component-2","verbatim":"First way to overcome","marks":1,"permittedMarks":[0,1]},{"id":"component-3","verbatim":"Second way to overcome","marks":1,"permittedMarks":[0,1]}] },
-    { id: "profile-3", kind: "criterion", verbatim: "Challenge/Issue", marks: 3, contextNote: "Use a different complete profile with its matching components.", permittedMarks: [0,1,2,3], parts: [{"id":"component-1","verbatim":"Challenge/Issue","marks":1,"permittedMarks":[0,1]},{"id":"component-2","verbatim":"First way to overcome","marks":1,"permittedMarks":[0,1]},{"id":"component-3","verbatim":"Second way to overcome","marks":1,"permittedMarks":[0,1]}] },
+    { id: "profile-1", kind: "criterion", verbatim: "Challenge/Issue", marks: 1, contextNote: "Practice scope: Three community issues. Three issues at one mark each. Retain the same three chosen issues with the second part. Preserve the full seven-row issue/ways table and Any other relevant point. The scheme requires two ways per issue, not one way with two invented expansions. Housing shows Discussion with council/politicians. Preserve this wording; do not automatically count the slash as two independent actions. Complete original guidance: Challenge/Issue → Way to overcome (Examples) | Housing/homelessness → Discussion with council/politicians | Employment/availability of jobs/lack of workers → Attract new employers to the local areas/work with education partners to provide training to attract certain industries | Transport/Infrastructure → Lobby transport companies/council to provide infrastructure/local link buses | Education/school places → Contact Dept. of Education to increase places | Environment/Litter/pollution → Promote environmental awareness in the local area/voluntary groups/clean ups/electric car charging points | Lack of facilities → Politicians/Local Authority/Funding/Fundraise/Donations | Social issues (vandalism/crime/gangs/addiction) → Community groups /cameras/available funding | Any other relevant point", permittedMarks: [0,1] },
+    { id: "profile-2", kind: "criterion", verbatim: "Challenge/Issue", marks: 1, contextNote: "Practice scope: Three community issues. Three issues at one mark each. Retain the same three chosen issues with the second part. Preserve the full seven-row issue/ways table and Any other relevant point. The scheme requires two ways per issue, not one way with two invented expansions. Housing shows Discussion with council/politicians. Preserve this wording; do not automatically count the slash as two independent actions.", permittedMarks: [0,1] },
+    { id: "profile-3", kind: "criterion", verbatim: "Challenge/Issue", marks: 1, contextNote: "Practice scope: Three community issues. Three issues at one mark each. Retain the same three chosen issues with the second part. Preserve the full seven-row issue/ways table and Any other relevant point. The scheme requires two ways per issue, not one way with two invented expansions. Housing shows Discussion with council/politicians. Preserve this wording; do not automatically count the slash as two independent actions.", permittedMarks: [0,1] },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -9093,6 +9093,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "career", kind: "criterion", verbatim: "Career aspiration/future studies - Do they still want/does not want to pursue the career and why. How are they going to achieve the career/career plan/course? * Compulsory point.", marks: 2, contextNote: "COMPULSORY career aspirations/future studies response, 2 marks (1+1). Explain YOUR evaluation; no completed personal model is invented.", permittedMarks: [0,1,2] },
     { id: "other-applications", kind: "criterion", verbatim: "How what is learnt can be applied", marks: 4, contextNote: "TWO other applications, each 2 marks (1+1). These cannot replace the compulsory career/future studies point. Full original guidance: How what is learnt can be applied at - home? | How what is learnt can be applied at - school? | How what is learnt can be applied in the - community?", permittedMarks: [0,1,2,3,4], parts: [{"id":"response-1","verbatim":"Response 1","marks":2,"permittedMarks":[0,1,2]},{"id":"response-2","verbatim":"Response 2","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 0, contextNote: "The scheme prints career and application criteria but no completed personal evaluation. All original scoring rows remain unchanged; this final notice adds no marks.", unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -9159,14 +9160,14 @@ export const CARDS: SecCard[] = [
     paperFileid: "LC462CLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2024 Common Level — © State Examinations Commission.",
     id: "lcvp-2024-cl-c5c", topicId: "lcvp-link-modules-1-3", conceptId: "resources-needed-run-apprenticeship-fair-each",
-    section: "C", questionRef: "2024 CL Section C Q5(c)",
+    section: "C", questionRef: "2024 CL Section C Q5(c) — Identify resources for fair",
     stem: "Your Link Modules class has decided to run an Apprenticeship Fair for the students in your school.",
-    questionText: "Identify the resources needed to run this Apprenticeship Fair. Outline why each resource is needed.",
-    tariffModel: {"kind":"fixed","notation":"Original 2024 allocation; complete source guidance retained"}, totalMarks: 6,
+    questionText: "Identify the resources needed to run this Apprenticeship Fair.",
+    tariffModel: {"kind":"fixed","notation":"Identify the Resource = 1m | Why needed = 1m | 6 marks 3@2m (1 + 1) | Any relevant statement why the resource is needed for the Apprenticeship Fair"}, totalMarks: 3,
     rows: [
-    { id: "profile-1", kind: "criterion", verbatim: "Resource", marks: 2, contextNote: "THREE matched resource/reason profiles, 1+1 each. The reason MUST relate to this Apprenticeship Fair. Full original guidance: Exhibitors – businesses/colleges to come into school and students | Staffing – e.g. need teachers involved to help with organising the event e.g. Career Guidance teacher/Caretakers | Materials – exhibitor booths/refreshments/socket points/free merchandise | Facilities – location of the exhibition/right venue | Finance – attendance fee/sponsorship | Internet and ICT - customise an event page/promotion of the fair/set up registration Any relevant statement why the resource is needed for the Apprenticeship Fair", permittedMarks: [0,1,2], parts: [{"id":"component-1","verbatim":"Resource","marks":1,"permittedMarks":[0,1]},{"id":"component-2","verbatim":"Why needed","marks":1,"permittedMarks":[0,1]}] },
-    { id: "profile-2", kind: "criterion", verbatim: "Resource", marks: 2, contextNote: "Use a different complete profile with its matching components.", permittedMarks: [0,1,2], parts: [{"id":"component-1","verbatim":"Resource","marks":1,"permittedMarks":[0,1]},{"id":"component-2","verbatim":"Why needed","marks":1,"permittedMarks":[0,1]}] },
-    { id: "profile-3", kind: "criterion", verbatim: "Resource", marks: 2, contextNote: "Use a different complete profile with its matching components.", permittedMarks: [0,1,2], parts: [{"id":"component-1","verbatim":"Resource","marks":1,"permittedMarks":[0,1]},{"id":"component-2","verbatim":"Why needed","marks":1,"permittedMarks":[0,1]}] },
+    { id: "profile-1", kind: "criterion", verbatim: "Resource", marks: 1, contextNote: "Practice scope: Identify resources for fair. Three resources at one mark each. Retain the full Apprenticeship Fair stem and same three resources. Preserve all six resource models and every printed example. Any reason must relate to the Apprenticeship Fair. Complete original guidance: Exhibitors – businesses/colleges to come into school and students | Staffing – e.g. need teachers involved to help with organising the event e.g. Career Guidance teacher/Caretakers | Materials – exhibitor booths/refreshments/socket points/free merchandise | Facilities – location of the exhibition/right venue | Finance – attendance fee/sponsorship | Internet and ICT - customise an event page/promotion of the fair/set up registration Any relevant statement why the resource is needed for the Apprenticeship Fair", permittedMarks: [0,1] },
+    { id: "profile-2", kind: "criterion", verbatim: "Resource", marks: 1, contextNote: "Practice scope: Identify resources for fair. Three resources at one mark each. Retain the full Apprenticeship Fair stem and same three resources. Preserve all six resource models and every printed example. Any reason must relate to the Apprenticeship Fair.", permittedMarks: [0,1] },
+    { id: "profile-3", kind: "criterion", verbatim: "Resource", marks: 1, contextNote: "Practice scope: Identify resources for fair. Three resources at one mark each. Retain the full Apprenticeship Fair stem and same three resources. Preserve all six resource models and every printed example. Any reason must relate to the Apprenticeship Fair.", permittedMarks: [0,1] },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -9306,13 +9307,12 @@ export const CARDS: SecCard[] = [
     paperFileid: "LC462CLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2024 Common Level — © State Examinations Commission.",
     id: "lcvp-2024-cl-c7aii", topicId: "lcvp-link-modules-1-3", conceptId: "brief-overview-role-activity",
-    section: "C", questionRef: "2024 CL Section C Q7(a)",
-    stem: "Teamwork is an important part of any enterprise.",
-    questionText: "(i) Name one LCVP team activity in which you participated. (ii) Give a brief overview of your role in this activity.",
-    tariffModel: {"kind":"fixed","notation":"Original 2024 allocation; complete source guidance retained"}, totalMarks: 4,
+    section: "C", questionRef: "2024 CL Section C Q7(a)(ii)",
+    stem: "Teamwork is an important part of any enterprise.\n(i) Name one LCVP team activity in which you participated.",
+    questionText: "(ii) Give a brief overview of your role in this activity.",
+    tariffModel: {"kind":"fixed","notation":"Original 2024 allocation for printed part (ii)."}, totalMarks: 2,
     rows: [
-    { id: "activity", kind: "criterion", verbatim: "Name of the activity", marks: 2, contextNote: "Name ONE LCVP team activity YOU participated in, 2 or 0. Keep the matching role within the same task.", permittedMarks: [0,2] },
-    { id: "role", kind: "criterion", verbatim: "Brief explanation of the role", marks: 2, contextNote: "Briefly explain YOUR role in that SAME activity, 2 or 0. No completed personal activity/role model is printed or invented.", permittedMarks: [0,2] },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 2, contextNote: "Printed criterion: Brief explanation of the role. Printed allocation: Brief explanation of the role     2 marks (0/2). The student’s role must be in the same LCVP team activity selected in (i). The source gives marking criteria but no personal answer. No personal example is supplied.", permittedMarks: [0,2], unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -17699,6 +17699,194 @@ export const CARDS: SecCard[] = [
                 34
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "LC462CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2024 Common Level — © State Examinations Commission.",
+    id: "lcvp-2024-cl-b3iii-2", topicId: "lcvp-link-modules-1-1", conceptId: "b3iii-r7-part-2",
+    section: "B", questionRef: "2024 CL Section B Q3(iii) — Three reasons for the choice",
+    stem: "So Soft by Sandra Sandra always had an interest in fashion and graduated from college with a degree in Business. Having worked as a fashion buyer for several years, she was promoted to team leader. She enjoyed her job and gained experience in contract negotiation, budgetary control, logistics, predicting future trends and people management. A few years later, Sandra had a baby born with sensitive skin. She found it very difficult to source baby clothes in Ireland that did not irritate his skin. She realised there was a gap in the market for sustainable organic clothing for children and babies. Following her return to work after maternity leave, Sandra was made redundant. Her employer left the Irish market due to a downturn in the global economy. Remembering her organic clothing idea, Sandra arranged a meeting with her Local Enterprise Office (LEO). They explained the importance of preparing a business plan and advised her how to secure funding for her new venture. She was also informed that she may be eligible for social welfare supports. With this knowledge, Sandra decided to take the risk to start up So Soft by Sandra. Using her own savings, a small loan from her local bank, and a grant from LEO, Sandra launched her online business. She became a member of a local co‐operative, buying recycled organic clothing from local suppliers and using the services of dressmakers to make her clothes. It was important to Sandra to stay true to her core values and to reduce waste while promoting a circular economy. After two years of trading, Sandra felt that there was no more capacity to expand in the organic baby clothes market. She had already added organic baby accessories and personalised gifts to her product range. Sticking to her theme of a circular economy and having completed online surveys and focus groups with clients, Sandra now offers an online marketplace, called Babyboo, where pre‐loved baby clothes can be bought and sold. Sandra’s business model takes 15% of each sale made on the Babyboo platform. By reselling baby clothes, Sandra is keeping these clothes in use for longer. Despite the hard work involved in running a small business, Sandra does not regret moving from being an employee to being a business owner. She has won several industry awards for her innovative product design and sustainable business practices. Sandra has been offered the opportunity to sell her clothing range and accessories in a large Dublin department store. It will mean that she will reach a wider audience and grow her business but it will require further financial investment. At the same time, the online fashion retailer, Zebra, has offered her €1 million for her Babyboo platform. She is presently examining the various options available to her.\n\nSandra’s options for the future include selling to Zebra or expanding into the large Dublin department store. Which option would you recommend for Sandra?",
+    questionText: "Give reasons for your choice.",
+    tariffModel: {"kind":"fixed","notation":"4 marks – Option 1m | + 3 valid reasons 3@1m"}, totalMarks: 3,
+    rows: [
+    { id: "reasons", kind: "criterion", verbatim: "3 valid reasons", marks: 3, contextNote: "Practice scope: Three reasons for the choice. Three valid reasons at one mark each, within selected route. Preserve full So Soft by Sandra case and the sentence giving both options. Retain six sale-route and eight department-store-route reasons. The student chooses one route; do not add both routes together. Three distinct matching reasons, 1 mark each. Both full source pools are preserved: Option 1 - Sell Babyboo to Zebra: Make a lot of money/€1 million on sale / Less responsibility / Better work life balance / More time and energy to focus on So Soft / Reinvest money into So Soft / Start a new business with the €1 million proceeds from the sale of Babyboo | Option 2 - Expand into the Department store: Retain control of the business/core values / Grow her sales and business / Make greater profits / Self-Actualisation / Company could become more valuable / Professional marketing including merchandising, advertising and display / Opportunity for collaboration with other brands or baby products / Access to established customer base", permittedMarks: [0,1,2,3], parts: [{"id":"response-1","verbatim":"Response 1","marks":1,"permittedMarks":[0,1]},{"id":"response-2","verbatim":"Response 2","marks":1,"permittedMarks":[0,1]},{"id":"response-3","verbatim":"Response 3","marks":1,"permittedMarks":[0,1]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "OFFICIAL SOURCE",
+          "title": "So Soft by Sandra — complete case study",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "OFFICIAL SOURCE",
+                "title": "Original question",
+                "pages": [
+                      12
+                ],
+                "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
+                "presentationNote": "Read the complete original source and question in context."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "LC462CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2024 Common Level — © State Examinations Commission.",
+    id: "lcvp-2024-cl-c1bi-2", topicId: "lcvp-link-modules-1-1", conceptId: "c1bi-r7-part-2",
+    section: "C", questionRef: "2024 CL Section C Q1(b)(i) — Explain that type",
+    stem: "Marketing is an essential part of business. Information, like that in the table below, is available to all businesses. Forecast Growth in Irish Economy Years 2022 2023 2024 2025 % 9.5 2.9 2.6 2.3 (www.centralbank.ie, 2023)\n\nWhat is the term used to describe this type of market research?",
+    questionText: "Explain your answer.",
+    tariffModel: {"kind":"fixed","notation":"Type of Research 1m | Explanation 3@1m | Type of Research = Desk/Secondary (1m)"}, totalMarks: 3,
+    rows: [
+    { id: "explanation", kind: "criterion", verbatim: "Desk Research is a type of market research that involves collecting/and examining information/that already exists/and is easy to get such as published government reports to get initial ideas about your research topic/helps to make decisions.", marks: 3, contextNote: "Practice scope: Explain that type. Three one-mark explanation components from the full printed model. Retain the original table and source attribution: Forecast Growth in Irish Economy, 2022–2025, 9.5/2.9/2.6/2.3, centralbank.ie 2023. Preserve the complete definition of desk research after reveal. Carry the chosen term and original table into the explanation part. Explanation 3@1m. Credit three valid content points in the complete source definition; no additional mandatory phrase set is inferred.", permittedMarks: [0,1,2,3], parts: [{"id":"response-1","verbatim":"Response 1","marks":1,"permittedMarks":[0,1]},{"id":"response-2","verbatim":"Response 2","marks":1,"permittedMarks":[0,1]},{"id":"response-3","verbatim":"Response 3","marks":1,"permittedMarks":[0,1]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original growth table, attribution and question",
+          "pages": [
+                16
+          ],
+          "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "LC462CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2024 Common Level — © State Examinations Commission.",
+    id: "lcvp-2024-cl-c2aii", topicId: "lcvp-link-modules-1-1", conceptId: "c2aii",
+    section: "C", questionRef: "2024 CL Section C Q2(a)(ii)",
+    stem: "Your Link Modules class is organising a visit in from a business enterprise.\n(i) Name the business enterprise you invited to your school.",
+    questionText: "(ii) Explain why you chose to invite this business to your school.",
+    tariffModel: {"kind":"fixed","notation":"Original 2024 allocation for printed part (ii)."}, totalMarks: 2,
+    rows: [
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 2, contextNote: "Printed criterion: Any valid reason. Printed allocation: Any valid reason     2 marks (0/2). The reason concerns the same business enterprise invited to school in (i). The source gives marking criteria but no personal answer. No personal example is supplied.", permittedMarks: [0,2], unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+                19
+          ],
+          "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "LC462CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2024 Common Level — © State Examinations Commission.",
+    id: "lcvp-2024-cl-c2d-2", topicId: "lcvp-link-modules-1-1", conceptId: "methods-could-be-used-evaluate-visit-r7-part-2",
+    section: "C", questionRef: "2024 CL Section C Q2(d) — Reasons for each choice",
+    stem: "Your Link Modules class is organising a visit in from a business enterprise.\n\nDescribe three methods that could be used to evaluate the visit in.",
+    questionText: "Give one reason for each method chosen.",
+    tariffModel: {"kind":"fixed","notation":"9 marks 3@3m (1 + 1 + 1) | Method, expansion, and reason method chosen | No repetition of reason allowed"}, totalMarks: 3,
+    rows: [
+    { id: "profile-1", kind: "criterion", verbatim: "Reason method chosen", marks: 1, contextNote: "Practice scope: Reasons for each choice. One reason for each of the same three methods, one mark each. Preserve all seven full models over scheme pages 8–9, including explanations and selection reasons. No repetition of reasons. Keep visit-in stem and same three chosen methods. Complete original guidance: Analyse the success of the activity/were the aims achieved – comparison to the action plan/schedule of time/information received etc. Measure the results against the aims/objectives. This is a good method to choose as it allows you to see clearly if the aims of the activity have been met, discover what we would do differently next time | Group discussion – everyone gets a chance to speak/review of how the team worked/disagreements/how were disputes settled – easy to do/inexpensive/variety of opinions given | Ask teacher/visitor/another adult – can give objective opinion on how they think the event went - This allows the class to practise communication skills If questions are unclear they can be explained It is very easy to organise and carry out There is no cost involved/honest feedback/review of the activity can be received | Survey/Questionnaire – can be given to all parties involved-anonymous/easy to administer/collate results/generally inexpensive/good response rate/objectivity | Compare your performance with other teams/other year groups – will be able to see the similarities and differences. Review teamwork – what teamwork elements worked well/didn’t work well? Did all team members work well as a team? Were all class members aware of their role and function? How were any conflicts handled? | Self-evaluation – students can gain an insight into what was learned/set future goals for improvement/consider what strengths and weaknesses they have – may critique their own future work within a team | Quality of portfolio item written – if you have enough information to complete the portfolio item. This is an easy method to use as class members must produce a report for the Portfolio of Coursework. Reports can be discussed/compared for quality and content", permittedMarks: [0,1] },
+    { id: "profile-2", kind: "criterion", verbatim: "Reason method chosen", marks: 1, contextNote: "Practice scope: Reasons for each choice. One reason for each of the same three methods, one mark each. Preserve all seven full models over scheme pages 8–9, including explanations and selection reasons. No repetition of reasons. Keep visit-in stem and same three chosen methods.", permittedMarks: [0,1] },
+    { id: "profile-3", kind: "criterion", verbatim: "Reason method chosen", marks: 1, contextNote: "Practice scope: Reasons for each choice. One reason for each of the same three methods, one mark each. Preserve all seven full models over scheme pages 8–9, including explanations and selection reasons. No repetition of reasons. Keep visit-in stem and same three chosen methods.", permittedMarks: [0,1] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+                21
+          ],
+          "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "LC462CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2024 Common Level — © State Examinations Commission.",
+    id: "lcvp-2024-cl-c3d-2", topicId: "lcvp-link-modules-1-4", conceptId: "issues-might-arise-local-communities-these-r7-part-2",
+    section: "C", questionRef: "2024 CL Section C Q3(d) — Ways to overcome each issue",
+    stem: "My Own Place encourages change for the future.\n\nIdentify three issues that might arise in local communities.",
+    questionText: "Explain how these issues may be overcome.",
+    tariffModel: {"kind":"fixed","notation":"9 marks 3@3m (1 + 1 + 1) | Challenge/Issue 1m + 2 ways to overcome 1m, 1m"}, totalMarks: 6,
+    rows: [
+    { id: "profile-1", kind: "criterion", verbatim: "2 ways to overcome", marks: 2, contextNote: "Practice scope: Ways to overcome each issue. Two distinct ways for each of the same three issues, one mark each. Retain the same three chosen issues with the second part. Preserve the full seven-row issue/ways table and Any other relevant point. The scheme requires two ways per issue, not one way with two invented expansions. Housing shows Discussion with council/politicians. Preserve this wording; do not automatically count the slash as two independent actions. Complete original guidance: Challenge/Issue → Way to overcome (Examples) | Housing/homelessness → Discussion with council/politicians | Employment/availability of jobs/lack of workers → Attract new employers to the local areas/work with education partners to provide training to attract certain industries | Transport/Infrastructure → Lobby transport companies/council to provide infrastructure/local link buses | Education/school places → Contact Dept. of Education to increase places | Environment/Litter/pollution → Promote environmental awareness in the local area/voluntary groups/clean ups/electric car charging points | Lack of facilities → Politicians/Local Authority/Funding/Fundraise/Donations | Social issues (vandalism/crime/gangs/addiction) → Community groups /cameras/available funding | Any other relevant point", permittedMarks: [0,1,2], parts: [{"id":"component-2","verbatim":"First way to overcome","marks":1,"permittedMarks":[0,1]},{"id":"component-3","verbatim":"Second way to overcome","marks":1,"permittedMarks":[0,1]}] },
+    { id: "profile-2", kind: "criterion", verbatim: "2 ways to overcome", marks: 2, contextNote: "Practice scope: Ways to overcome each issue. Two distinct ways for each of the same three issues, one mark each. Retain the same three chosen issues with the second part. Preserve the full seven-row issue/ways table and Any other relevant point. The scheme requires two ways per issue, not one way with two invented expansions. Housing shows Discussion with council/politicians. Preserve this wording; do not automatically count the slash as two independent actions.", permittedMarks: [0,1,2], parts: [{"id":"component-2","verbatim":"First way to overcome","marks":1,"permittedMarks":[0,1]},{"id":"component-3","verbatim":"Second way to overcome","marks":1,"permittedMarks":[0,1]}] },
+    { id: "profile-3", kind: "criterion", verbatim: "2 ways to overcome", marks: 2, contextNote: "Practice scope: Ways to overcome each issue. Two distinct ways for each of the same three issues, one mark each. Retain the same three chosen issues with the second part. Preserve the full seven-row issue/ways table and Any other relevant point. The scheme requires two ways per issue, not one way with two invented expansions. Housing shows Discussion with council/politicians. Preserve this wording; do not automatically count the slash as two independent actions.", permittedMarks: [0,1,2], parts: [{"id":"component-2","verbatim":"First way to overcome","marks":1,"permittedMarks":[0,1]},{"id":"component-3","verbatim":"Second way to overcome","marks":1,"permittedMarks":[0,1]}] },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 0, contextNote: "Notice scope: For Education/school places the only model is Contact Dept. of Education to increase places. A second way is not printed. Retain this model and every other table row; scope the notice to the missing additional way. The existing printed criteria carry the marks; this notice adds no marks.", unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+                24
+          ],
+          "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "LC462CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2024 Common Level — © State Examinations Commission.",
+    id: "lcvp-2024-cl-c5c-2", topicId: "lcvp-link-modules-1-3", conceptId: "resources-needed-run-apprenticeship-fair-each-r7-part-2",
+    section: "C", questionRef: "2024 CL Section C Q5(c) — Why each is needed",
+    stem: "Your Link Modules class has decided to run an Apprenticeship Fair for the students in your school.\n\nIdentify the resources needed to run this Apprenticeship Fair.",
+    questionText: "Outline why each resource is needed.",
+    tariffModel: {"kind":"fixed","notation":"Identify the Resource = 1m | Why needed = 1m | 6 marks 3@2m (1 + 1) | Any relevant statement why the resource is needed for the Apprenticeship Fair"}, totalMarks: 3,
+    rows: [
+    { id: "profile-1", kind: "criterion", verbatim: "Why needed", marks: 1, contextNote: "Practice scope: Why each is needed. One reason for each of the same three resources, one mark each. Retain the full Apprenticeship Fair stem and same three resources. Preserve all six resource models and every printed example. Any reason must relate to the Apprenticeship Fair. Complete original guidance: Exhibitors – businesses/colleges to come into school and students | Staffing – e.g. need teachers involved to help with organising the event e.g. Career Guidance teacher/Caretakers | Materials – exhibitor booths/refreshments/socket points/free merchandise | Facilities – location of the exhibition/right venue | Finance – attendance fee/sponsorship | Internet and ICT - customise an event page/promotion of the fair/set up registration Any relevant statement why the resource is needed for the Apprenticeship Fair", permittedMarks: [0,1] },
+    { id: "profile-2", kind: "criterion", verbatim: "Why needed", marks: 1, contextNote: "Practice scope: Why each is needed. One reason for each of the same three resources, one mark each. Retain the full Apprenticeship Fair stem and same three resources. Preserve all six resource models and every printed example. Any reason must relate to the Apprenticeship Fair.", permittedMarks: [0,1] },
+    { id: "profile-3", kind: "criterion", verbatim: "Why needed", marks: 1, contextNote: "Practice scope: Why each is needed. One reason for each of the same three resources, one mark each. Retain the full Apprenticeship Fair stem and same three resources. Preserve all six resource models and every printed example. Any reason must relate to the Apprenticeship Fair.", permittedMarks: [0,1] },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 0, contextNote: "Notice scope: Options 1 Exhibitors, 3 Materials, 4 Facilities and 5 Finance list people/items/examples without a model explaining why they are needed. Options 2 and 6 do supply purpose clauses. Keep all six and scope the fixed-line notice to absent reasons. The existing printed criteria carry the marks; this notice adds no marks.", unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+                29
+          ],
+          "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "LC462CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2024 Common Level — © State Examinations Commission.",
+    id: "lcvp-2024-cl-c7ai", topicId: "lcvp-link-modules-1-3", conceptId: "c7ai",
+    section: "C", questionRef: "2024 CL Section C Q7(a)(i)",
+    stem: "Teamwork is an important part of any enterprise.",
+    questionText: "(i) Name one LCVP team activity in which you participated.",
+    tariffModel: {"kind":"fixed","notation":"Original 2024 allocation for printed part (i)."}, totalMarks: 2,
+    rows: [
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 2, contextNote: "Printed criterion: Name of the activity. Printed allocation: Name of the activity     2 marks (0/2). The source gives marking criteria but no personal answer. No personal example is supplied.", permittedMarks: [0,2], unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+                34
+          ],
+          "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
           "presentationNote": "Read the complete original source and question in context."
     },
   } as SecCard,
