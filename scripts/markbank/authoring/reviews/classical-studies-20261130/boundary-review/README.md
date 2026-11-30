@@ -1,9 +1,15 @@
 # Existing-card boundary review
 
-The first batch checks all eleven multi-task references in the 2024 and 2025
-papers against the full paper, scheme and relevant illustration pages. There
-are 39 references from 2021–2023 still to review. This is a same-reader recheck;
-independent review and implementation remain outstanding.
+Two batches check 22 of the 50 multi-task references against 46 full paper,
+scheme and relevant illustration pages. The remaining 28 references are from
+2021 and 2022. These are same-reader rechecks; independent review and
+implementation remain outstanding. [progress.json](progress.json) is the
+current worklist; each batch retains its original snapshot.
+
+The [2023 review](2023-README.md) covers eleven references, proposing seven
+splits, three retained supported responses and one retained diagram. It also
+records three source-total differences and the figure/grid decisions needing
+independent review. The first 2024/2025 batch follows below.
 
 [2024-2025.json](2024-2025.json) retains each current card, its original
 first-reader task records, complete supporting page text, proposed grouping,
@@ -70,12 +76,13 @@ examples. The diagram has its own explicit treatment in CARD-STANDARD section 2.
   separately scored two-mark title and ten-mark discussion with the complete
   printed bands. The **another** restriction refers to the supplied Odes 1.11
   extract; that context must survive.
-- 2024 OL Q8(c): the printed question concerns Plato's **Crito**. Its current
-  stem instead tells the student to read the neighbouring **Horace** extract.
+- 2024 OL Q8(c): the printed question concerns Plato's **Crito**. The preserved
+  before-record stem tells the student to read the neighbouring **Horace** extract.
   The complete page confirms that Horace is not the source for this question.
-  Remove that irrelevant instruction in a guarded context correction; preserve
-  the exact Crito question, ID, concept, marks and the correct question-page
-  reference. Its scoring also needs the 2+10 components and printed bands.
+  A guarded context correction is now saved separately in PR #462 at
+  `152d69fa5`, preserving the exact Crito question, ID, concept, marks and
+  question-page binding. It remains draft and unmerged. Its scoring still
+  needs the 2+10 components and printed bands.
 
 These proposals do not introduce a new rubric system. The shared Classical
 rubric support recorded in the 2026 Ordinary scoring plan remains coordinator

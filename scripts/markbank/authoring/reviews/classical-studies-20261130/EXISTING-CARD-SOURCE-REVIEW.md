@@ -32,16 +32,19 @@ no answer, score, figure, full context, choice handling or topic correctness.
 The 50 multi-task references require source-boundary review; preserve existing
 IDs and concept IDs through any later split.
 
-The [first focused boundary review](boundary-review/README.md) now checks all
-eleven such references in 2024 and 2025, using 24 visually inspected paper,
-scheme and illustration pages. It proposes six factual splits, four retained
-open responses and one retained diagram task. Those 31 first-reader candidate
-tasks would form 24 practice units; no denominator or card count has been
-changed. Thirty-nine references from 2021–2023 remain for this focused recheck,
-and independent boundary review remains outstanding for all proposals.
+The [focused boundary review](boundary-review/README.md) now checks all 22
+such references in 2023–2025 against 46 visually inspected paper, scheme and
+illustration pages. It proposes thirteen splits, seven retained supported
+responses and two retained diagrams. Those 65 first-reader candidates would
+form 50 practice units; no denominator or card count has changed. Twenty-eight
+references from 2021–2022 remain for this focused recheck, and independent
+boundary review remains outstanding for every proposal. The 2023 review
+explicitly flags the distinction between factual grids and diagram labelling.
 The review also confirms that 2024 Ordinary Q8(c), which asks about Crito,
-currently carries an unrelated Horace passage. See the before object and
-page-12 evidence in [2024-2025.json](boundary-review/2024-2025.json).
+carries an unrelated Horace passage in the preserved base card. See the before
+object and page-12 evidence in [2024-2025.json](boundary-review/2024-2025.json).
+The guarded removal is saved separately in correction PR #462 at `152d69fa5`,
+which remains draft and unmerged. That context fix does not repair its 2+10 scoring.
 
 ## Source-confirmed issues in three existing card records
 
@@ -67,13 +70,15 @@ No correction, score migration or release has been applied. Read-only
 inspection of these same three authored records in the active audit checkout
 also found the old values; that checkout was not changed.
 
-Three other total differences occur at references requiring split review:
-2023 HL Q5(a), current one versus five separately priced areas; 2023 OL Q4(a),
-current eight versus thirteen across (i)/(ii); and 2023 OL Q9(a), current four
-versus ten across emotion and two text phrases. Do not simply increase a
-retained card's total: first assign the preserved ID to its correct task and
-review the additional tasks and references. All fifty multi-task candidates
-and exact addresses are in the JSON report.
+Three other total differences are now rechecked in the
+[2023 boundary review](boundary-review/2023-README.md): HL Q5(a) should retain
+one complete diagram with five one-mark labels (current total one); OL Q4(a)
+should split its printed (i)/(ii), preserving the old ID on the eight-mark
+(i) and adding the five-mark (ii); OL Q9(a) should retain one emotion with
+supporting phrases at 4+3+3 (current total four). These proposals preserve the
+source allocations and original IDs without blindly increasing bundled
+totals. Independent review, score treatment and release remain outstanding.
+All fifty multi-task candidates and exact addresses remain in the JSON report.
 
 ## Existing generated Atlas model
 
