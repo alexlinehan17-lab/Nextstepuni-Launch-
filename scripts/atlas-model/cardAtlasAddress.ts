@@ -14,6 +14,7 @@ import spanishAtlas from '../markbank/authoring/spanish-atlas.json';
 import japaneseAtlas from '../markbank/authoring/japanese-atlas.json';
 import italianAtlas from '../markbank/authoring/italian-atlas.json';
 import irishSectionCredit from './irish-section-credit.json';
+import russianAliases from './question-aliases/russian.json';
 import physicalEducationTasks from '../../data/paperTrail/physicalEducationTasks.json';
 import accountingAuthored from '../../components/MarkBank/cards/accounting/authored.json';
 import agsciRuntime from '../../data/examTopics/agricultural-science-question-runtime.json';
@@ -31,8 +32,15 @@ export interface AtlasAddress {
   /** Candidate printed numbers, first match wins; {ifHas, n} applies only when the paper lists ifHas. */
   cands: Array<string | { ifHas: string; n: string }>;
   cls: 'test' | 'join' | 'inferred';
-  /** Parent rows a card also counts toward (an Irish part credits its question). */
+  /** Parent rows a card also counts toward in the check alone: the app shows no card on them (Irish, Maths,
+   *  Accounting, Agricultural Science, French; checks.ts reports them as `creditOnly`). `aliases` replaces it. */
   extraCredit?: string[];
+  /** Question aliases: other rows of the card's own booklet that list its printed question, or a part of it, again
+   *  (Russian's older whole-question rows above its part rows, Japanese part rows inside a whole-section card). The
+   *  card keeps its one Atlas question (`cands`); the generated record lists it on each alias row too (askTopics.ts),
+   *  so the Atlas shows the card there under the card's own headings, and the check counts the row only through
+   *  that. */
+  aliases?: string[];
   /** Further booklets the card's question is also printed in (English). */
   extraPlacements?: Array<{ fileid: string; n: string }>;
   /** Physical Education: the Atlas question IS the reviewed task row. */
@@ -59,6 +67,19 @@ const irishCredit = (irishSectionCredit as { papers: Record<string, Record<strin
 const econByCard = new Map<string, { n: string }>();
 for (const review of Object.values(economicsReviews)) for (const q of review.questions) for (const t of q.tasks ?? []) if (t.cardId) econByCard.set(t.cardId, { n: q.n });
 const politicsByCard = new Map((politicsTasks as Json[]).map(t => [String(t.id), t]));
+// Russian: the older numbered rows that list a card's printed question again (question aliases), by card.
+const russianAliasRows = new Map<string, Array<{ fileid: string; n: string }>>();
+for (const row of (russianAliases as { rows: Array<{ fileid: string; n: string; cards: string[] }> }).rows) {
+  for (const id of row.cards) russianAliasRows.set(id, [...(russianAliasRows.get(id) ?? []), { fileid: row.fileid, n: row.n }]);
+}
+/** Nine Russian card ids kept from before their question was split: the suffix names the whole question ("c2", "l1")
+ *  but the card is now its first printed part, whose Atlas row is named here (Codex's reviewed source manifest,
+ *  29 Nov 2026; the 2011 summary card covers Sections 1-4 until its approved split lands, then Section 1 alone). */
+const RUSSIAN_RETAINED_ID_ROW: Record<string, string> = {
+  'ru-2011-hl-c2': 'c2-1',
+  'ru-2019-hl-l1': 'l1-1', 'ru-2019-hl-l2': 'l2-1-i', 'ru-2019-hl-l3': 'l3-1-i', 'ru-2019-hl-l4': 'l4-1-i',
+  'ru-2020-hl-l1': 'l1-1', 'ru-2020-hl-l2': 'l2-1-i', 'ru-2020-hl-l3': 'l3-1', 'ru-2020-hl-l4': 'l4-1-i',
+};
 
 /** The small languages' older Atlas rows that hold a whole Part II or III, numbered on from Part I (each read on its
  *  paper's page and answer map: Danish 2018 rows 7 and 8 are "Opgave II" and "Opgave III"; Slovenian 2018, 2023 and
@@ -207,17 +228,24 @@ export function atlasAddress(c: SecCard, atlas: string, ctx: ReturnType<typeof a
     }
     case 'russian': {
       // The Atlas numbers Russian parts by the card id's own suffix (c1-1-i, la1-ii, sd); 2019-2020 aural lists 1-4.
+      // A card is also listed on the older numbered rows that repeat its printed question (question aliases,
+      // ./question-aliases/russian.json); each must be a row of the card's own booklet.
       const m = /^ru-\d{4}-(?:hl|ol)-(?:deferred-)?(.+)$/.exec(c.id);
       if (!m) return { fail: 'unreadable-ref', cls: 'inferred' };
+      const rows = (russianAliasRows.get(c.id) ?? []).filter(row => row.fileid === fid).map(row => row.n);
+      const aliases = rows.length ? { aliases: rows } : {};
+      const retained = RUSSIAN_RETAINED_ID_ROW[c.id];
+      if (retained) return { fileid: fid, cands: [retained], cls: 'join', ...aliases };
       const aural = /^l(\d)$/.exec(m[1]);
-      return { fileid: fid, cands: aural ? [m[1], { ifHas: aural[1], n: aural[1] }] : [m[1]], cls: 'inferred' };
+      return { fileid: fid, cands: aural ? [m[1], { ifHas: aural[1], n: aural[1] }] : [m[1]], cls: 'inferred', ...aliases };
     }
     case 'japanese': {
       // The Atlas numbers each Japanese paper straight through, with labels that change by year: a committed join.
-      // A card on a whole section also counts toward the rows the Atlas lists inside it ('also', coordinator 21 Nov).
+      // A card on a whole section also stands for the rows the Atlas lists inside it ('also', coordinator 21 Nov):
+      // question aliases, so the card shows on each of them too.
       const e = japanese[c.id];
       if (!e?.n) return { fail: e ? 'no-atlas-question' : 'no-join-entry', cls: 'join' };
-      return { fileid: e.fileid, cands: [e.n], cls: 'join', extraCredit: e.also ?? [] };
+      return { fileid: e.fileid, cands: [e.n], cls: 'join', ...(e.also?.length ? { aliases: e.also } : {}) };
     }
     case 'italian': {
       // The Atlas numbers each Italian paper straight through by section: a committed join, like Japanese.
@@ -254,7 +282,9 @@ export function atlasAddress(c: SecCard, atlas: string, ctx: ReturnType<typeof a
       if (l) return { fileid: fid, cands: [String('ABCDE'.indexOf(l[1]) + 1)], cls: 'inferred' };
       // The old Portuguese paper (2010-2021): Section I's questions are Atlas 1-6, then Section II (the commentary) is
       // Atlas 7 and Section III (the discursive essay) Atlas 8; their own Q<n> restarts at 1 (coordinator, 20 Nov).
-      const later = c.subjectId === 'portuguese' && c.year <= 2021 ? /\bSection (II|III)\b/.exec(ref) : null;
+      // The old Lithuanian paper (2010-2021 Higher) is the same shape (I, II, III DALIS; 2021 I and II only).
+      const later = (c.subjectId === 'portuguese' || c.subjectId === 'lithuanian') && c.year <= 2021
+        ? /\bSection (II|III)\b/.exec(ref) : null;
       if (later) return { fileid: fid, cands: [later[1] === 'II' ? '7' : '8'], cls: 'inferred' };
       // The Polish paper to 2021: the Atlas lists it by part. 2010-2020: Część I, II, III (two Część III rows in some
       // years, one per essay title); 2021: Section I's six questions, then Część II as row 7. A card's own Q<n> restarts

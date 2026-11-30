@@ -153,6 +153,182 @@ export const CARDS: SecCard[] = [
   } as SecCard,
   {
     ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2010 Higher Level — © State Examinations Commission.",
+    id: "lt-2010-hl-i-2", topicId: "lithuanian-2-0", conceptId: "kokias-grupes-suskilusi-visuomene-kokias-idejas",
+    section: "U1", questionRef: "2010 HL Section I Q2",
+    questionText: "Į kokias grupes suskilusi visuomenė? Kokias idėjas jos gina?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Visuomenė suskilusi į dvi dalis: vieni mano, kad „Krantinės arka“ yra „negraži, bjauroja miestą, yra paprasčiausias vamzdis, kainavo per daug“, o kiti „pamėgo vamzdį ir ėmė jį ginti“.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 2",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2010 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2010 Higher Level — © State Examinations Commission.",
+    id: "lt-2010-hl-i-3", topicId: "lithuanian-2-0", conceptId: "vamzdis-duoda-musu-paima-kaip-autoriaus",
+    section: "U1", questionRef: "2010 HL Section I Q3",
+    questionText: "„Vamzdis duoda ir iš mūsų paima“. Kaip, autoriaus nuomone, jis tai atlieka?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "„Vamzdis duoda (tiekia dujas, vandenį, šilumą) ir iš mūsų paima tai, ko nebenorime (išmatas, atliekas, organines ir neorganines). Paprastai jis visa tai daro slapta, lygiai kaip ir mus valdantys mechanizmai – duodantys ir imantys – jie yra paslėpti.“", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 3",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2010 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2010 Higher Level — © State Examinations Commission.",
+    id: "lt-2010-hl-i-4", topicId: "lithuanian-2-0", conceptId: "autorius-mano-kad-vamzdis-provokacija",
+    section: "U1", questionRef: "2010 HL Section I Q4",
+    questionText: "Kodėl autorius mano, kad vamzdis yra provokacija?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Nes jis suskaldė visuomenę, sukėlė diskusijas, ginčus, išprovokavo neigiamus jausmus ir reakcijas, vamzdis nėra tradicinis menas, jis yra kitoks.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 4",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2010 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2010 Higher Level — © State Examinations Commission.",
+    id: "lt-2010-hl-i-5", topicId: "lithuanian-2-0", conceptId: "pagal-autoriu-reikia-issaugoti-vlado-urbanaviciaus",
+    section: "U1", questionRef: "2010 HL Section I Q5",
+    questionText: "Kodėl pagal autorių reikia išsaugoti Vlado Urbanavičiaus „Krantinės arką“? Kokie yra 3 argumentai, kuriuos jūs labiausiai palaikote? Paaiškinkite kodėl?",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Nes, jo nuomone, „Krantinės arka“ yra meno kūrinys, net jei jis yra netradicinis, nesuprantamas, negražus ir baisus kai kuriems žmonėms, ir padarytas iš surūdijusių vamzdžių. „Krantinės arka“ yra „meno kūrinys, sujungiantis tai, kas negražu, tarsi neegzistuoja ir gąsdina, su tuo, kas šventa ir gražu, ir taip sutrikdantis įsitikinimų banalybes ir įprastą mąstymą (ar nemąstymą) apie meną, visuomenę, miestą, peizažą, vertybes ir daugelį kitų dalykų“.", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The paper prints 5 marks for the question (“(5 taškai)”), and the scheme prints no mark for each answer." },
+    { id: "r-2", kind: "point", verbatim: "„Tai yra daugiasluoksnė metafora. Vamzdis duoda (tiekia dujas, vandenį, šilumą) ir iš mūsų paima tai, ko nebenorime (išmatas, atliekas, organines ir neorganines). Paprastai jis visa tai daro slapta, lygiai kaip ir mus valdantys mechanizmai – duodantys ir imantys – jie yra paslėpti. Pats nesusireikšmindamas, išnykdamas, vamzdis, kaip ir upė, prie kurios stovi, yra jungtis – tik jungtis – tarp duodančio ir imančio, geidžiamo ir nereikalingo, tavęs ir manęs, dangaus ir pragaro, gyvenimo ir mirties.“", marks: null },
+    { id: "r-3", kind: "point", verbatim: "„Šis vamzdis primena ir tai, dėl ko nesutariama visame pasaulyje – žemei (ne)gresiančią ekologinę katastrofą, kuriai sudarome sąlygas plėtotis, saugiai paslėpdami vamzdžius ir jais nutekančius kenksmingus savo veiklos produktus, išstumdami juos iš savo sąmonės, nes jie negražūs, nes mes norime matyti tik tai, kas gražu ir naudinga.“", marks: null },
+    { id: "r-4", kind: "point", verbatim: "„Tas vamzdis – tai arka. Tai svarbu, nes arka yra mitinis statinys – čia pakaks prisiminti Triumfo ir Nojaus arkas. Be to, tai yra struktūra, panaikinanti ir paskirstanti tempimo jėgas, sukurianti priešybių pusiausvyrą ir taip leidžianti aprėpti erdvę.“", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 5",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2010 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2010 Higher Level — © State Examinations Commission.",
+    id: "lt-2010-hl-i-6", topicId: "lithuanian-2-0", conceptId: "meno-teikiama-nauda-priklauso-nuo-pastangos",
+    section: "U1", questionRef: "2010 HL Section I Q6",
+    questionText: "„Meno teikiama nauda priklauso nuo pastangos jį suprasti dydžio“. Paaiškinkite ir pakomentuokite šį sakinį savais žodžiais.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Ši citata galbūt reiškia, kad mes labiau įvertinsime meną ir jis turės daugiau reikšmės, jei pabandysime jį suprasti, įdėsime daugiau pastangų.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 6",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2010 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2010 Higher Level — © State Examinations Commission.",
+    id: "lt-2010-hl-ii", topicId: "lithuanian-2-2", conceptId: "pakomentuokite-sia-istrauka-savo-teiginius-argumentuokite",
+    section: "II", questionRef: "2010 HL Section II",
+    questionText: "Pakomentuokite šią ištrauką. Savo teiginius argumentuokite (ne mažiau kaip 100 žodžių) „Menas turi būti transgresyvus, nes gyvenimas nėra tik malonumas“.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Menas turi būti šokiruojantis, netradicinis, atspindėti gyvenimo realybę „Pasipiktinimas ar pasišlykštėjimas žiūrint į tam tikrus meno kūrinius yra svarbus jų suvokimo elementas“. Transgresyvus, kuris pažeidžia normą, teisę, komandą, kuris peržengia nustatytas ribas (teisės, tvarkos ir kt.)", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir sugeba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 9, contextNote: "For “PASTABA: Vertinant antros ir trečios dalies atsakymus bus atsižvelgiama i šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Dėstymo tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 9, permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbine raiška: Kandidatas sugeba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiauda-mas perteikti savo mintis ir nuomone. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 9, permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno taisyklių ir normų laikymasis. 10 %", marks: 3, permittedMarks: [0,1,2,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2010 Higher Level — © State Examinations Commission.",
+    id: "lt-2010-hl-iii-1", topicId: "lithuanian-2-3", conceptId: "mes-norime-matyti-tik-tai-kas",
+    section: "III", questionRef: "2010 HL Section III Q1",
+    stem: "Esė Pasirinkite vieną iš pasiūlytų temų ir parašykite esė (apytiksliai 300 žodžių).",
+    questionText: "„Mes norime matyti tik tai, kas gražu ir naudinga“.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir sugeba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 12, contextNote: "For “PASTABA: Vertinant antros ir trečios dalies atsakymus bus atsižvelgiama i šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Dėstymo tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbine raiška: Kandidatas sugeba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiauda-mas perteikti savo mintis ir nuomone. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno taisyklių ir normų laikymasis. 10 %", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2010 Higher Level — © State Examinations Commission.",
+    id: "lt-2010-hl-iii-2", topicId: "lithuanian-2-3", conceptId: "vienas-zmogus-nera-sala-jis",
+    section: "III", questionRef: "2010 HL Section III Q2",
+    stem: "Esė Pasirinkite vieną iš pasiūlytų temų ir parašykite esė (apytiksliai 300 žodžių).",
+    questionText: "Nė vienas žmogus nėra sala, jis – dalis…",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir sugeba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 12, contextNote: "For “PASTABA: Vertinant antros ir trečios dalies atsakymus bus atsižvelgiama i šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Dėstymo tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbine raiška: Kandidatas sugeba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiauda-mas perteikti savo mintis ir nuomone. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno taisyklių ir normų laikymasis. 10 %", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
     year: 2011, level: "higher",
     paperFileid: "LC550ALP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2011 Higher Level — © State Examinations Commission.",
@@ -321,6 +497,158 @@ export const CARDS: SecCard[] = [
   } as SecCard,
   {
     ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2011 Higher Level — © State Examinations Commission.",
+    id: "lt-2011-hl-i-3", topicId: "lithuanian-2-0", conceptId: "kokiu-vertybiu-pasak-autoriaus-truksta-siandienos",
+    section: "U1", questionRef: "2011 HL Section I Q3",
+    questionText: "Kokių vertybių, pasak autoriaus, trūksta šiandienos Lietuvos piliečiui, kurios „galėtų pažadinti panašią atsakomybę, kokią daugelis turėjo anuomet?“",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "„gyvas tikėjimas į Dievą ir meilė“", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The paper prints 5 marks for the question (“(5 taškai)”), and the scheme prints no mark for each answer." },
+    { id: "r-2", kind: "point", verbatim: "„pagarba šalia mūsų esančiam žmogui“", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 3",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2011 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2011 Higher Level — © State Examinations Commission.",
+    id: "lt-2011-hl-i-4", topicId: "lithuanian-2-0", conceptId: "autoriaus-nuomone-daugelis-nusivyle-net-laisve",
+    section: "U1", questionRef: "2011 HL Section I Q4",
+    questionText: "Kodėl, autoriaus nuomone, „daugelis yra nusivylę net laisve“?",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "„Daugelis naiviai vylėsi, kad laisvoje Lietuvoje bus galima dirbti kaip kolūkyje – šiek tiek darbuotis, šį tą pasivogti, o gyventi kaip laisvame pasaulyje, kur nors Amerikoje, Švedijoje ar Vokietijoje“.", marks: null, contextNote: "For “Todėl, kad:”: The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The paper prints 5 marks for the question (“(5 taškai)”), and the scheme prints no mark for each answer." },
+    { id: "r-2", kind: "point", verbatim: "„Atrodo, daugelis manė, kad laisvė beveik stebuklingai sunaikins blogį: nesąžiningumą, veidmainystę ir savanaudiškumą.“", marks: null },
+    { id: "r-3", kind: "point", verbatim: "„Daug kam atrodė, kad pasikeitus Lietuvai greitai keisis ir žmonių mąstymas.“", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 4",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2011 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2011 Higher Level — © State Examinations Commission.",
+    id: "lt-2011-hl-i-5", topicId: "lithuanian-2-0", conceptId: "autoriaus-alkoholio-problema-siandienos-lietuvoje-jus",
+    section: "U1", questionRef: "2011 HL Section I Q5",
+    questionText: "Kokia, anot autoriaus, yra alkoholio problema šiandienos Lietuvoje? Ar jūs sutinkate?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Autorius sako, kad „Lietuva yra girdoma todėl, kad lengviau būtų galima ją valdyti“, kad „alkoholis yra aukso gysla“. Jo nuomone, valdžios atstovai nesiima jokių veiksmų tam užkirsti. Anot autoriaus, jei nebus užtvenkta alkoholio upė, mes išsigimsime, sunyksime.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 5",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2011 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2011 Higher Level — © State Examinations Commission.",
+    id: "lt-2011-hl-i-6", topicId: "lithuanian-2-0", conceptId: "kokias-autoriaus-minimas-vertybes-turinti-zmogu",
+    section: "U1", questionRef: "2011 HL Section I Q6",
+    questionText: "Kokias autoriaus minimas vertybes turintį žmogų galėtume pavadinti patriotu? Ar jūs su juo sutinkate? Paaiškinkite, kodėl.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Anot autoriaus, patriotizmas - tai „noras savarankiškai tvarkyti savo tautos gyvenimą, viltis, kad tai įmanoma pasiekti, ir atsakomybės už Lietuvos dabartį bei ateitį prisiėmimas.“ Tai ginantis, bandantis kuo nors padėti Tėvynei, tikintis žmogus. Jis nėra vergiškos mąstysenos žmogus, kuris gali už dešimt litų balsuoti nors už velnią, kuris savo ar savo partijos interesus gali iškelti aukščiau už Lietuvos ateitį, jis nėra aklas kitų vargui ir kančiai. Tai pilietis, turintis atsakomybę už savo Tėvynę, gyvą tikėjimą ir meilę Dievui, gerbiantis šalia esantį žmogų.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 6",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2011 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2011 Higher Level — © State Examinations Commission.",
+    id: "lt-2011-hl-ii", topicId: "lithuanian-2-2", conceptId: "pakomentuokite-sia-istrauka-savo-teiginius-argumentuokite",
+    section: "II", questionRef: "2011 HL Section II",
+    questionText: "Pakomentuokite šią ištrauką. Savo teiginius argumentuokite (ne mažiau kaip 100 žodžių). „Kristus žinojo, kad žmogui reikės nuolat budėti, idant blogis neįleistų šaknų į mūsų sielą.“",
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "„Atrodė, kad savo laisvei ir nepriklausomybei turime visus saugiklius ir ramiai galėsime statyti laisvės namą. Atrodė, nebereikės Sausio 13-osios barikadų, jau niekas negresia, galime atsipalaiduoti... Netiesa, barikados visada bus reikalingos, kol gyvuos šis pasaulis.“ Žmogus turi nuolat saugotis, nepasiduoti neigiamai įtakai, žalingiems įpročiams. Visada reikia budėti, ginti įgytas vertybes, jas puoselėti.", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir sugeba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 9, contextNote: "For “PASTABA: Vertinant antros ir trečios dalies atsakymus bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Dėstymo tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 9, permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbine raiška: Kandidatas sugeba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiauda-mas perteikti savo mintis ir nuomone. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 9, permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno taisyklių ir normų laikymasis. 10 %", marks: 3, permittedMarks: [0,1,2,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2011 Higher Level — © State Examinations Commission.",
+    id: "lt-2011-hl-iii-1", topicId: "lithuanian-2-3", conceptId: "pagarba-kitam",
+    section: "III", questionRef: "2011 HL Section III Q1",
+    stem: "Esė Pasirinkite vieną iš pasiūlytų temų ir parašykite esė (apytiksliai 300 žodžių).",
+    questionText: "Pagarba kitam.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir sugeba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 12, contextNote: "For “PASTABA: Vertinant antros ir trečios dalies atsakymus bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Dėstymo tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbine raiška: Kandidatas sugeba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiauda-mas perteikti savo mintis ir nuomone. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno taisyklių ir normų laikymasis. 10 %", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2011 Higher Level — © State Examinations Commission.",
+    id: "lt-2011-hl-iii-2", topicId: "lithuanian-2-3", conceptId: "dauguma-zmoniu-laimingi-tiek-kiek-nusprendzia",
+    section: "III", questionRef: "2011 HL Section III Q2",
+    stem: "Esė Pasirinkite vieną iš pasiūlytų temų ir parašykite esė (apytiksliai 300 žodžių).",
+    questionText: "Dauguma žmonių yra laimingi tiek, kiek nusprendžia tokie būti. (Abraomas Linkolnas - 16-asis Jungtinių Amerikos Valstijų prezidentas)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir sugeba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 12, contextNote: "For “PASTABA: Vertinant antros ir trečios dalies atsakymus bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Dėstymo tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbine raiška: Kandidatas sugeba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiauda-mas perteikti savo mintis ir nuomone. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno taisyklių ir normų laikymasis. 10 %", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
     year: 2012, level: "higher",
     paperFileid: "LC550ALP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2012 Higher Level — © State Examinations Commission.",
@@ -438,6 +766,183 @@ export const CARDS: SecCard[] = [
           "attribution": "SEC Lithuanian 2012 Higher Level examination paper — © State Examinations Commission.",
           "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
     },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2012, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2012 Higher Level — © State Examinations Commission.",
+    id: "lt-2012-hl-i-2", topicId: "lithuanian-2-0", conceptId: "kaimo-mokyklos-bruozai-autoriui-padeda-suvokti",
+    section: "U1", questionRef: "2012 HL Section I Q2",
+    questionText: "Kokie kaimo mokyklos bruožai autoriui padeda suvokti „kuo gyvenimas vis dėlto laikosi“?",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Romybė – tyla, ramybė, švelnūs kvapai, nuolankūs veidai, paklusnūs vaikai, šnabždesys", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The paper prints 5 marks for the question (“(5 taškai)”), and the scheme prints no mark for each answer." },
+    { id: "r-2", kind: "point", verbatim: "Gyvybė – sveikas juokas, tikri veidai", marks: null },
+    { id: "r-3", kind: "point", verbatim: "Tikruma – tikros vertybės, pirmutinė klasė, mokykla, paskutinis skambutis", marks: null },
+    { id: "r-4", kind: "point", verbatim: "Paprastumas", marks: null },
+    { id: "r-5", kind: "point", verbatim: "Šventinė nuotaika", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 2",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2012 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2012, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2012 Higher Level — © State Examinations Commission.",
+    id: "lt-2012-hl-i-3", topicId: "lithuanian-2-0", conceptId: "autorius-nori-pasakyti-posakiu-isdziuvusioje-tarsi",
+    section: "U1", questionRef: "2012 HL Section I Q3",
+    questionText: "Ką autorius nori pasakyti posakiu „išdžiūvusioje ir tarsi bevaisėje Lietuvos panoramoje“",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Autorius pavartoja šį posakį tarsi kontrastą sultingo kaimo vaiko įvaizdžiui. Žodžio išdžiūvusi tiesioginė reikšmė yra sausa, nedirbama žemė. Žodžio bevaisė tiesioginė reikšmė yra nevaisinga, neduodanti derliaus, be gyvybės ženklų. Autorius šiuo posakiu turbūt norėjo pasakyti, kad Lietuvos gyvenime trūksta gyvybės, pokyčių, tikrų vertybių.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 3",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2012 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2012, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2012 Higher Level — © State Examinations Commission.",
+    id: "lt-2012-hl-i-4", topicId: "lithuanian-2-0", conceptId: "jusu-nuomone-autorius-nori-papasakoti-senioko",
+    section: "U1", questionRef: "2012 HL Section I Q4",
+    questionText: "Kodėl, jūsų nuomone, autorius nori papasakoti senioko istoriją šiame tekste?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Nes norima papasakoti apie žaibo pavojų ir galimas nelaimingas pasekmes, parodyti žmogaus ir gamtos gyvybės santykį, galimybes atsinaujinti.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 4",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2012 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2012, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2012 Higher Level — © State Examinations Commission.",
+    id: "lt-2012-hl-i-5", topicId: "lithuanian-2-0", conceptId: "naujuju-laiku-turtuoliu-bruozai-minimi-autoriaus",
+    section: "U1", questionRef: "2012 HL Section I Q5",
+    questionText: "Kokie naujųjų laikų turtuolių bruožai minimi tekste? Kokia autoriaus nuomonė apie naujųjų laikų turtuolius? Kokias problemas jie kelia visuomenei?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Naujųjų laikų turtuoliai yra greitai praturtėję žmonės. Jie yra snobai, šykštūs, išlaidūs. Jie siekia bet kokia kaina pranokti kitus, neatsilikti nuo kitų. Yra tuščiagarbiai. Autoriaus požiūris į naujųjų laikų turtuolius yra neigiamas, jis piktinasi jų elgesiu. Šie turtuoliai formuoja visuomenės masinį skonį, daro neigiamą įtaką kitiems žmonėms.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 5",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2012 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2012, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2012 Higher Level — © State Examinations Commission.",
+    id: "lt-2012-hl-i-6", topicId: "lithuanian-2-0", conceptId: "autorius-mano-kad-lietuva-gali-isgelbeti",
+    section: "U1", questionRef: "2012 HL Section I Q6",
+    questionText: "Kodėl autorius mano, kad Lietuvą gali išgelbėti gyva kaimo mokykla ir žaibas? Atsakymus argumentuokite.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Autorius mano, kad kaimo mokykla yra gyvybės, dvasinių vertybių, tyrumo, paprastumo simbolis. Žaibas yra gamtos galios, naujovių, perversmo, pokyčių, apsivalymo simbolis. Autorius mano, kad žaibas apvalytų žmonių sielas, suteiktų naujų idėjų ir minčių kaip išgelbėti Lietuvą. Kaimo mokykla autoriui yra tarsi vertybių pamatas, egzistencijos, mokslo, pažinimo šaknys. Jis mano, kad kaimo mokyklos dvasinės vertybės turėtų išgelbėti Lietuvą.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 6",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2012 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2012, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2012 Higher Level — © State Examinations Commission.",
+    id: "lt-2012-hl-ii", topicId: "lithuanian-2-2", conceptId: "pakomentuokite-sia-istrauka-savo-teiginius-argumentuokite",
+    section: "II", questionRef: "2012 HL Section II",
+    questionText: "Pakomentuokite šią ištrauką. Savo teiginius argumentuokite (ne mažiau kaip 100 žodžių). „Retai pasitaiko tokie dalykai – laiminga mokykla ir laimingas žaibas“.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Laiminga mokykla yra tada, kai yra šilti, abipusiu supratimu paremti bendruomenės narių santykiai, geros ugdymo sąlygos, vaikai žino savo tėvų ir protėvių šaknis, gali užuosti žemę, jausti vėją, rytmetinę drėgmę. Šiuo metu uždaromos kaimo mokyklos, mažinamas mokytojų skaičius. Žaibas yra laimingas kai negriauna, nenaikina, nežudo, bet kai moko džiaugtis, sugeba padėti atrasti dvasinį visavertį gyvenimą. Žaibas gali būti asocijuojamas su reforma, pokyčiais, nauju gyvenimu. Dabartinėmis sąlygomis labai retai pasitaiko tokie dalykai: laiminga mokykla ir laimingas žaibas.", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas Kandidatas suvokia temą, pagrindinę mintį ir sugeba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 9, contextNote: "For “PASTABA: Vertinant antros ir trečios dalies atsakymus bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas Dėstymo tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 9, permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbine raiška Kandidatas sugeba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomone. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 9, permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis Rašybos, skyrybos, gramatikos, žodyno taisyklių ir normų laikymasis. 10 %", marks: 3, permittedMarks: [0,1,2,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2012, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2012 Higher Level — © State Examinations Commission.",
+    id: "lt-2012-hl-iii-1", topicId: "lithuanian-2-3", conceptId: "gamta-atgimstancios-galios-saltinis",
+    section: "III", questionRef: "2012 HL Section III Q1",
+    stem: "Esė Pasirinkite vieną iš pasiūlytų temų ir parašykite esė (apytiksliai 300 žodžių).",
+    questionText: "Gamta – atgimstančios galios šaltinis",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas Kandidatas suvokia temą, pagrindinę mintį ir sugeba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 12, contextNote: "For “PASTABA: Vertinant antros ir trečios dalies atsakymus bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas Dėstymo tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbine raiška Kandidatas sugeba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomone. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis Rašybos, skyrybos, gramatikos, žodyno taisyklių ir normų laikymasis. 10 %", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2012, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2012 Higher Level — © State Examinations Commission.",
+    id: "lt-2012-hl-iii-2", topicId: "lithuanian-2-3", conceptId: "musu-modernioje-visuomeneje-viskas-orientuota-cia",
+    section: "III", questionRef: "2012 HL Section III Q2",
+    stem: "Esė Pasirinkite vieną iš pasiūlytų temų ir parašykite esė (apytiksliai 300 žodžių).",
+    questionText: "Mūsų modernioje visuomenėje viskas orientuota į čia ir dabar",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas Kandidatas suvokia temą, pagrindinę mintį ir sugeba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 12, contextNote: "For “PASTABA: Vertinant antros ir trečios dalies atsakymus bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas Dėstymo tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbine raiška Kandidatas sugeba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomone. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis Rašybos, skyrybos, gramatikos, žodyno taisyklių ir normų laikymasis. 10 %", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
   } as SecCard,
   {
     ...base, kind: "question",
@@ -561,6 +1066,179 @@ export const CARDS: SecCard[] = [
   } as SecCard,
   {
     ...base, kind: "question",
+    year: 2013, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2013 Higher Level — © State Examinations Commission.",
+    id: "lt-2013-hl-i-2", topicId: "lithuanian-2-0", conceptId: "kokios-tyrimo-emigracija-isvados-kaip-emigrantai",
+    section: "U1", questionRef: "2013 HL Section I Q2",
+    questionText: "Kokios yra tyrimo apie emigraciją išvados ir kaip emigrantai į jas reaguoja?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Tyrimo išvados: „Ne pinigai – laimė, o emigracija dėl didesnio uždarbio yra klaida.“ Emigrantai nesutinka su tyrimo išvadomis, piktinasi, jaučiasi pažeminti.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 2",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2013 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2013, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2013 Higher Level — © State Examinations Commission.",
+    id: "lt-2013-hl-i-3", topicId: "lithuanian-2-0", conceptId: "emigrantai-labai-sunkiai-kalba-savo-problemas",
+    section: "U1", questionRef: "2013 HL Section I Q3",
+    questionText: "Kodėl „emigrantai labai sunkiai kalba apie savo problemas“?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Emigrantai, išvažiuodami iš Lietuvos, ją niekino, o jų lūkesčiams nepasiteisinus, nenori pripažinti savo nesėkmės. Kuriamas gero gyvenimo įvaizdis, bet realybė kartais yra visai kitokia. Jiems gėda pripažinti, kad klydo, kad nepavyko įgyvendinti svajonių. Emigrantai mano, jog jie neturi teisės skųstis, nes patys pasirinko šį kelią.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 3",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2013 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2013, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2013 Higher Level — © State Examinations Commission.",
+    id: "lt-2013-hl-i-4", topicId: "lithuanian-2-0", conceptId: "paaiskinkite-emigrantu-drama-mums-kalba-autore",
+    section: "U1", questionRef: "2013 HL Section I Q4",
+    questionText: "Paaiškinkite apie kokią emigrantų dramą mums kalba autorė?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Autorė kalba apie trečiosios kartos emigrantų identiteto dramą. Jie neturi savo tapatumo, savasties. Jie netapo amerikiečiais, britais ir turbūt jais netaps. Jie „blaškosi tarp paniekos dar nesuprastai kitos kultūros realybei, paliktajai Lietuvai ir naujojo lietuviškumo paieškų“. . Emigrantui sunku, nes jis paliko Lietuvą dėl ekonominių priežasčių, o užsienyje, kur yra daugiau galimybių, jam trūksta Lietuvos.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 4",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2013 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2013, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2013 Higher Level — © State Examinations Commission.",
+    id: "lt-2013-hl-i-5", topicId: "lithuanian-2-0", conceptId: "kokius-atgimusio-lietuviskumo-pavyzdzius-pateikia-autore",
+    section: "U1", questionRef: "2013 HL Section I Q5",
+    questionText: "Kokius atgimusio lietuviškumo pavyzdžius pateikia autorė? Kodėl?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Autorė pateikia du atgimusio lietuviškumo pavyzdžius. Vienas Londono lietuvis vos kelias knygas per gyvenimą perskaitęs čiumpa lyg juodą duoną Platono „Valstybę“, kitas lietuvis savo laisvalaikį praleidžia Lietuvos naujienų svetainėse. Autorė nori parodyti lietuvybės svarbą emigracijoje, ilgesį Lietuvai.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 5",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2013 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2013, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2013 Higher Level — © State Examinations Commission.",
+    id: "lt-2013-hl-i-6", topicId: "lithuanian-2-0", conceptId: "emigracijos-lietuva-vadinama-nelaimingaja-jus-tuo",
+    section: "U1", questionRef: "2013 HL Section I Q6",
+    questionText: "Kodėl emigracijos Lietuva vadinama nelaimingąja? Ar jūs su tuo sutinkate? Paaiškinkite, kodėl.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Emigracijos Lietuva autorei yra iš Lietuvos emigravę lietuviai. Emigracijos Lietuva vadinama nelaimingąja todėl, kad emigrantai niekur neranda savo laimės: nei Lietuvoje, nei svetur. „Lietuvoje trūko pinigų ir galimybių, o ten, kur jų yra, trūksta Lietuvos“. Nelaimingoji emigracija, nes irsta šeimos, be tėvų Lietuvoje auga vaikai, žmones kamuoja tėvynės ilgesys.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 6",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2013 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2013, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2013 Higher Level — © State Examinations Commission.",
+    id: "lt-2013-hl-ii", topicId: "lithuanian-2-2", conceptId: "pakomentuokite-sia-istrauka-pateikta-klausima-savo",
+    section: "II", questionRef: "2013 HL Section II",
+    questionText: "Pakomentuokite šią ištrauką ir atsakykite į pateiktą klausimą. Savo teiginius argumentuokite. (ne mažiau kaip 100 žodžių) Kokia Jūsų nuomone yra tikroji realybė? „Lietuvių susibūrimai [...] primena viena už kitą labiau pagyrūniškų istorijų konkursą [...]. O visai greta – tikros, bet garsiai nepapasakotos istorijos [...].“",
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Šioje ištraukoje autorė kalba apie dvi skirtingas realybes, kurios viena kitai prieštarauja. Viena realybė – gražios, bet išgalvotos istorijos apie lietuvių pasiekimus emigracijoje, kita – tikros, bet nutylimos istorijos apie ilgesį Lietuvai, irstančias šeimas, nepasisekimus. Iš teksto paaiškėja, kad tikroji realybė yra kita, skaudi, todėl nepasakojama. Galima manyti, kad emigrantas, palikdamas Lietuvą, turėjo daug vilčių, kad jo gyvenimas pagerės. Išvykus paaiškėjo, kad gyvenimas svetur nėra vien rožėmis klotas. Emigrantui sunku pripažinti, kad jis galbūt padarė klaidą emigruodamas, kad nors išvykdamas jis niekino Lietuvą, dabar jam trūksta gimtinės, trūksta paliktos šeimos. Todėl emigrantai yra piversti užsidėti kaukę, pagražinti skaudžią realybę, kad nereikėtų pripažinti nesėkmės ir kad gyvenimas atrodytų gražesnis. Aš manau, kad yra įvairių laimingų ir nelaimingų emigracijos istorijų. Manau, kad visi iš pradžių susiduria su didesniais ar mažesniais adaptacijos svetimoje šalyje sunkumais. Nors vėliau emigrantai ir yra laimingi, bet jiems nuolat trūksta jų šaknų.", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir sugeba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 9, contextNote: "For “PASTABA: Vertinant antrosios ir trečiosios dalių atsakymus, bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Dėstymo tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 9, permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbinė raiška: Kandidatas sugeba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomonę. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 9, permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, žodyno, gramatikos taisyklių ir normų laikymasis. 10 %", marks: 3, permittedMarks: [0,1,2,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2013, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2013 Higher Level — © State Examinations Commission.",
+    id: "lt-2013-hl-iii-1", topicId: "lithuanian-2-3", conceptId: "mano-namai-ten-kur-esu",
+    section: "III", questionRef: "2013 HL Section III Q1",
+    stem: "Esė Pasirinkite vieną iš pasiūlytų temų ir parašykite esė (apytiksliai 300 žodžių).",
+    questionText: "Mano namai - ten, kur aš esu.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir sugeba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 12, contextNote: "For “PASTABA: Vertinant antrosios ir trečiosios dalių atsakymus, bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Dėstymo tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbinė raiška: Kandidatas sugeba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomonę. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, žodyno, gramatikos taisyklių ir normų laikymasis. 10 %", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2013, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2013 Higher Level — © State Examinations Commission.",
+    id: "lt-2013-hl-iii-2", topicId: "lithuanian-2-3", conceptId: "kelias-svajoniu-link-vien-rozemis-klotas",
+    section: "III", questionRef: "2013 HL Section III Q2",
+    stem: "Esė Pasirinkite vieną iš pasiūlytų temų ir parašykite esė (apytiksliai 300 žodžių).",
+    questionText: "Kelias svajonių link ne vien rožėmis klotas.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir sugeba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 12, contextNote: "For “PASTABA: Vertinant antrosios ir trečiosios dalių atsakymus, bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Dėstymo tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbinė raiška: Kandidatas sugeba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomonę. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, žodyno, gramatikos taisyklių ir normų laikymasis. 10 %", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
     year: 2014, level: "higher",
     paperFileid: "LC550ALP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2014 Higher Level — © State Examinations Commission.",
@@ -678,6 +1356,179 @@ export const CARDS: SecCard[] = [
           "attribution": "SEC Lithuanian 2014 Higher Level examination paper — © State Examinations Commission.",
           "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
     },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2014 Higher Level — © State Examinations Commission.",
+    id: "lt-2014-hl-i-2", topicId: "lithuanian-2-0", conceptId: "kas-kelione-dviem-keliautojams",
+    section: "U1", questionRef: "2014 HL Section I Q2",
+    questionText: "Kas yra kelionė dviem keliautojams?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Kelionė jiems yra gyvenimo iššūkis, naujas gyvenimo etapas. Jie keliauja autostopu. Keliautojams tai – jų vidaus ir juos supančio pasaulio pažinimas, patirtis, galimybė pristatyti Lietuvą ir lietuviams papasakoti apie matytą pasaulį. Kelionė jiems yra galimybė keliauti drauge su žmonėmis, gamta, klimatu, žemės paviršiumi.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 2",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2014 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2014 Higher Level — © State Examinations Commission.",
+    id: "lt-2014-hl-i-3", topicId: "lithuanian-2-0", conceptId: "koks-buvo-keliautoju-tikslas-jie-ismoko",
+    section: "U1", questionRef: "2014 HL Section I Q3",
+    questionText: "Koks buvo keliautojų tikslas ir ko jie išmoko kelionėje?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Jų tikslas – apkeliauti pasaulį autostopu, susipažinti su gamta, klimatu, žemės paviršiumi, žmonėmis ir jų kultūromis, pajusti pasaulio pulsą, pažinti save ir juos supantį pasaulį, pasidalinti mintimis apie Lietuvą, o lietuviams papasakoti apie nefasadinį, nesaldų, nenuvalkiotą pasaulį. Keliautojai išmoko pasitikėti savimi ir kitais žmonėmis, atsisakyti patogumų, pasitenkinti turimais ir paprastais dalykais, priimti gyvenimą tokį koks jis yra, gerbti kitų kraštų papročius ir tradicijas, sustoti ir apmąstyti savo gyvenimą.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 3",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2014 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2014 Higher Level — © State Examinations Commission.",
+    id: "lt-2014-hl-i-4", topicId: "lithuanian-2-0", conceptId: "kaip-keliautojai-pajaucia-zmoniu-altruizma",
+    section: "U1", questionRef: "2014 HL Section I Q4",
+    questionText: "Kaip keliautojai pajaučia žmonių altruizmą?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Kelyje sutikti žmonės juos pavalgydindavo, pasidalindavo kukliomis maisto atsargomis, atverdavo savo namų duris ir širdį, suteikdavo pastogę, paveždavo be jokio mokesčio. „Ypatingi yra tie, kurie nežinodami mūsų vardų, tautybės ir istorijos, drąsiai ir nesavanaudiškai sustoja ir nesitikėdami atlygio mums padeda, priglaudžia, pamaitina“.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 4",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2014 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2014 Higher Level — © State Examinations Commission.",
+    id: "lt-2014-hl-i-5", topicId: "lithuanian-2-0", conceptId: "zmoniu-kulturos-skiriasi-drabuziais-issakykite-savo",
+    section: "U1", questionRef: "2014 HL Section I Q5",
+    questionText: "„Žmonių kultūros skiriasi drabužiais“. Išsakykite savo nuomonę apie šią citatą remdamiesi keliautojų ir jūsų pačių idėjomis.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Ši citata teigia, kad drabužiai yra žmonių kultūros atspindys. Kiekviena šalis turi savas tradicijas, savo papročius, religiją, kurie nulemia rengimosi stilių. Irane moteriai reikia prisidengti galvą ir vilkėti sijoną. Šio rengimosi kodo reikalauja religija, bet tuo pačiu jis parodo moters santūrumą, tam tikras elgesio taisykles. Brazilijoje drabužiai trumpučiai, nes klimatas šiltas ir žmonių temperamentas karštas. Tekste minima, kad drabužiai yra tik detalės, kurios gali atspindėti žmogaus kultūrą, bet, aš manau, kad jos nėra pagrindinis kultūros bruožas. Pasaulio žmonės keliautojams ypatingi savo giliu ir paprastu vidumi.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 5",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2014 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2014 Higher Level — © State Examinations Commission.",
+    id: "lt-2014-hl-i-6", topicId: "lithuanian-2-0", conceptId: "mes-gyvenime-paliekame-maza-ispauda-jie",
+    section: "U1", questionRef: "2014 HL Section I Q6",
+    questionText: "„Mes jų gyvenime paliekame mažą įspaudą, o jie – mumyse“. Pakomentuokite šį sakinį remdamiesi tekstu.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Keliautojų pasirinkta kelionės linija dažnai pakrypsta dėl kitų atkeliaujančių žmonių. Tarp žmonių atsiranda vidinis ryšys, pasidalijimas turimomis vertybėmis. Vieni kitiems palieka prisiminimus apie save, pasidalina savo patirtimi. Keliautojai ir sutikti žmonės praturtina vieni kitus kukliomis materialinėmis ir neįkainojamomis dvasinėmis dovanomis.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 6",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2014 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2014 Higher Level — © State Examinations Commission.",
+    id: "lt-2014-hl-ii", topicId: "lithuanian-2-2", conceptId: "pakomentuokite-sia-istrauka-savo-teiginius-argumentuokite",
+    section: "II", questionRef: "2014 HL Section II",
+    questionText: "Pakomentuokite šią ištrauką. Savo teiginius argumentuokite (ne mažiau kaip 100 žodžių). „Keliaudami suprantam, kad ne egzotika mus žavi, o sielos, namų, žodžio paprastumas“.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Keliaujame į svečias šalis dažniausiai tam, kad pamatytume įvairias žinomas vietas, aplankytume įžymiausias turistines ir kultūrines įžymybes. Bet po ilgų turistinių kelionių nuvargstame ir norime atrasti gilesnių ir originalesnių išgyvenimų. Kartais paprasti, bet saviti dalykai mus sužavi labiau nei turistų lankomos vietos. Kartais norisi pamatuoti tos šalies „temperatūrą“, susipažinti su vietiniais žmonėmis, pažinti jų temperamentą, papročius. Turėdamas galimybę tai padaryti pamatai, kad atrandi neįkainojamų vertybių, įgyji unikalią patirtį. Tada supranti, kad gyvenimo grožis slypi ne iškiliausiuose paminkluose ar nuostabiausiuose gamtos kampeliuose, bet žmonių sielos, namų, žodžio paprastume. Svečiuodamasi užsienyje, aš turėjau galimybę susipažinti su mažo kaimelio vietinių gyventojų kasdienybe. Tai buvo nepasiturintys, bet turtingi savo širdimi žmonės. Jie pasidalino savo gyvenimo patirtimi, tradiciniais patiekalų receptais. Šis susitikimas man buvo daug brangesnis, nei aplankyti turistiniai objektai.", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir sugeba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 9, contextNote: "For “PASTABA: Vertinant antrosios ir trečiosios dalių atsakymus, bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Dėstymo tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 9, permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbinė raiška: Kandidatas sugeba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomonę. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 9, permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, žodyno, gramatikos taisyklių ir normų laikymasis. 10 %", marks: 3, permittedMarks: [0,1,2,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2014 Higher Level — © State Examinations Commission.",
+    id: "lt-2014-hl-iii-1", topicId: "lithuanian-2-3", conceptId: "turime-tiek-daug-tiek-nedaug-mums",
+    section: "III", questionRef: "2014 HL Section III Q1",
+    stem: "Esė Pasirinkite vieną iš pasiūlytų temų ir parašykite esė (apytiksliai 300 žodžių).",
+    questionText: "„Turime tiek daug, ir tiek nedaug mums tereikia būti laimingiems“.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir sugeba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 12, contextNote: "For “PASTABA: Vertinant antrosios ir trečiosios dalių atsakymus, bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Dėstymo tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbinė raiška: Kandidatas sugeba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomonę. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, žodyno, gramatikos taisyklių ir normų laikymasis. 10 %", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2014 Higher Level — © State Examinations Commission.",
+    id: "lt-2014-hl-iii-2", topicId: "lithuanian-2-3", conceptId: "kiek-beieskotume-grozio-keliaudami-visa-pasauli",
+    section: "III", questionRef: "2014 HL Section III Q2",
+    stem: "Esė Pasirinkite vieną iš pasiūlytų temų ir parašykite esė (apytiksliai 300 žodžių).",
+    questionText: "„Kiek beieškotume grožio keliaudami po visą pasaulį, jo nerasime, jei neturėsime grožio savyje“ (Ralfas Voldas Emersonas).",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir sugeba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 12, contextNote: "For “PASTABA: Vertinant antrosios ir trečiosios dalių atsakymus, bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Dėstymo tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbinė raiška: Kandidatas sugeba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomonę. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, žodyno, gramatikos taisyklių ir normų laikymasis. 10 %", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
   } as SecCard,
   {
     ...base, kind: "question",
@@ -801,6 +1652,179 @@ export const CARDS: SecCard[] = [
   } as SecCard,
   {
     ...base, kind: "question",
+    year: 2015, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2015 Higher Level — © State Examinations Commission.",
+    id: "lt-2015-hl-i-2", topicId: "lithuanian-2-0", conceptId: "kokias-galimybes-teikia-medijos",
+    section: "U1", questionRef: "2015 HL Section I Q2",
+    questionText: "Kokias galimybes teikia medijos?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Medijos padeda greitai perteikti ir pasiekti informaciją žmonėms, kuriuos skiria vieta bei laikas. Jos suteikia galimybę pažinti kultūras ir gauti žinių, keliauti po pasaulį virtualiu būdu, formuoja žmonių elgesį ir įsitikinimus, daro įtaką asmeniniam, grupės, šalies ar tarptautiniam gyvenimui, leidžia žmogui realizuoti savo svajones, pabėgti nuo realaus gyvenimo.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 2",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2015 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2015, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2015 Higher Level — © State Examinations Commission.",
+    id: "lt-2015-hl-i-3", topicId: "lithuanian-2-0", conceptId: "mediju-pasaulis-gali-kelti-gresme",
+    section: "U1", questionRef: "2015 HL Section I Q3",
+    questionText: "Kodėl medijų pasaulis gali kelti grėsmę? `",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Dauguma paauglių rizikuoja prarasti ryšį su realybe susikoncentruodami tik į virtualų pasaulį. Berniukų įgyti kompiuterinių žaidimų pasiekimai nepadeda surasti savo vietos realiame gyvenime. Mergaičių bendravimas virtualioje erdvėje neatstoja tikros draugystės ryšių.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 3",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2015 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2015, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2015 Higher Level — © State Examinations Commission.",
+    id: "lt-2015-hl-i-4", topicId: "lithuanian-2-0", conceptId: "ivardinkite-pakomentuokite-jaunuoliu-baziniai-poreikiai",
+    section: "U1", questionRef: "2015 HL Section I Q4",
+    questionText: "Remdamiesi tekstu įvardinkite ir pakomentuokite, kokie yra jaunuolių baziniai poreikiai?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Tekste minimi du baziniai poreikiai. Pirmas jaunuolių bazinis poreikis yra noras „būti bendro reikalo dalyviais“. Jie nori tarpusavyje bendrauti, leisti laiką drauge. Antras poreikis yra noras kažko pasiekti. Kiekvienas norime save realizuoti, todėl išsikeliame tikslus ir norime juos įgyvendinti. Realiame gyvenime reikia įdėti daugiau pastangų, kad pasiektume gerų rezultatų.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 4",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2015 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2015, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2015 Higher Level — © State Examinations Commission.",
+    id: "lt-2015-hl-i-5", topicId: "lithuanian-2-0", conceptId: "berniuku-mergaiciu-poreikiai-mediju-pasaulyje",
+    section: "U1", questionRef: "2015 HL Section I Q5",
+    questionText: "Kokie yra berniukų ir mergaičių poreikiai medijų pasaulyje?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Berniukai nori kompensuoti savo bejėgiškumo jausmą kompiuterinių žaidimų pagalba. Jie trokšta pasiekti greitą rezultatą, įgyti naujos patirties. Naikindami monstrus jie stengiasi laimėti, pasiekti kalno viršūnę. Mergaitės turi stipresnį poreikį bendrauti, jos stengiasi kompensuoti tikros draugystės trūkumą bendraudamos virtualioje erdvėje.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 5",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2015 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2015, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2015 Higher Level — © State Examinations Commission.",
+    id: "lt-2015-hl-i-6", topicId: "lithuanian-2-0", conceptId: "kaip-metafora-iliustruoja-siuolaikines-visuomenes-problema",
+    section: "U1", questionRef: "2015 HL Section I Q6",
+    questionText: "Kaip ši metafora iliustruoja šiuolaikinės visuomenės problemą? „Mes rizikuojame tapti iliuzijos belaisviais – kaip tie oloje gyvenę žmonės iš Platono alegorinio pasakojimo, kurie, matydami šešėlius, judančius ant sienos, tikėjo, jog mato tikrus žmones“.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "„Mes rizikuojame tapti iliuzijos belaisviais – kaip tie oloje gyvenę žmonės iš Platono alegorinio pasakojimo, kurie, matydami šešėlius, judančius ant sienos, tikėjo, jog mato tikrus žmones“. Tikrovės ir fantazijos susipynimas realiame pasaulyje klaidina žmogų. Jis nežino, kas yra tikra, todėl gali pasiklysti medijų sukurtame iliuzijų pasaulyje. Bendraudamas su šešėliu ar su išgalvotu personažu jis patenka į medijų sukurtus spąstus, neatskiria realybės nuo fantazijos.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 6",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2015 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2015, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2015 Higher Level — © State Examinations Commission.",
+    id: "lt-2015-hl-ii", topicId: "lithuanian-2-2", conceptId: "klausima-kaip-elgtis-jaunam-zmogui-kad",
+    section: "II", questionRef: "2015 HL Section II",
+    questionText: "Remdamiesi tekstu atsakykite į šį klausimą: kaip elgtis jaunam žmogui, kad jis nepasiklystų virtualiame pasaulyje? Savo teiginius argumentuokite (ne mažiau kaip 100 žodžių).",
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Jis turi mąstyti kritiškai: - nemeluoti sau pačiam nei kitiems, - nekurti, neišgalvoti kito personažo, neužsidėti kaukės, būti savimi, - rašyti tiesą, - nepatikėti viskuo, atskirti melą nuo tiesos, - turėti savo nuomonę. Jis turi būti atsargus dalindamasis informacija viešai: - tai turi įtakos jo asmeniniam gyvenimui (darbdavys gali pasirinkti kitą kandidatą, jei rastų kompromotuojančių nuotraukų ar video internete), - tai gali sukelti nusikaltėlių susidomėjimą. Jis neturi tapti priklausomas nuo medijų, netapti jų įkaitu. „Medijų vartotojas turi atsirinkti, kas jam reikalinga informacijos gausoje, turėti savo nuomonę ir neprarasti savų vertybių, neleisti, kad medijos juo manipuliuotų“.", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir sugeba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 9, contextNote: "For “PASTABA: Vertinant antrosios ir trečiosios dalių atsakymus bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Rašinio tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 9, permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbinė raiška: Kandidatas sugeba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomonę. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 9, permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno, taisyklių ir normų laikymasis. 10 %", marks: 3, permittedMarks: [0,1,2,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2015, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2015 Higher Level — © State Examinations Commission.",
+    id: "lt-2015-hl-iii-1", topicId: "lithuanian-2-3", conceptId: "kauke-nukrinta-esme-pasilieka-lukrecijus",
+    section: "III", questionRef: "2015 HL Section III Q1",
+    stem: "Samprotavimo rašinys Pasirinkite vieną iš pasiūlytų temų ir parašykite samprotavimo tipo rašinį (apytiksliai 300 žodžių).",
+    questionText: "„Kaukė nukrinta, o esmė pasilieka“. (Lukrecijus)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir sugeba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 12, contextNote: "For “PASTABA: Vertinant antrosios ir trečiosios dalių atsakymus bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Rašinio tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbinė raiška: Kandidatas sugeba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomonę. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno, taisyklių ir normų laikymasis. 10 %", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2015, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2015 Higher Level — © State Examinations Commission.",
+    id: "lt-2015-hl-iii-2", topicId: "lithuanian-2-3", conceptId: "turtingiausi-tie-kurie-pasitenkina-mazais-dalykais",
+    section: "III", questionRef: "2015 HL Section III Q2",
+    stem: "Samprotavimo rašinys Pasirinkite vieną iš pasiūlytų temų ir parašykite samprotavimo tipo rašinį (apytiksliai 300 žodžių).",
+    questionText: "„Turtingiausi yra tie, kurie pasitenkina mažais dalykais“. (Sokratas)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir sugeba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 12, contextNote: "For “PASTABA: Vertinant antrosios ir trečiosios dalių atsakymus bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Rašinio tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbinė raiška: Kandidatas sugeba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomonę. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno, taisyklių ir normų laikymasis. 10 %", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
     year: 2016, level: "higher",
     paperFileid: "LC550ALP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2016 Higher Level — © State Examinations Commission.",
@@ -918,6 +1942,179 @@ export const CARDS: SecCard[] = [
           "attribution": "SEC Lithuanian 2016 Higher Level examination paper — © State Examinations Commission.",
           "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
     },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2016, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2016 Higher Level — © State Examinations Commission.",
+    id: "lt-2016-hl-i-2", topicId: "lithuanian-2-0", conceptId: "kuo-zalioji-mokykla-skiriasi-nuo-tradicines",
+    section: "U1", questionRef: "2016 HL Section I Q2",
+    questionText: "Kuo Žalioji mokykla skiriasi nuo tradicinės mokyklos?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Joje nėra įprastų mokyklinių suolų, vadovėlių ir pratybų sąsiuvinių, vaikai nelyginami su bendraamžiais ir mokosi savo tempu. Mokykloje nėra įprasto tradicinei mokyklai direktoriaus, o visi sprendimai priimami kolegialiu valdymo metodu. Labai svarbus yra ryšys su gamta.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 2",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2016 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2016, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2016 Higher Level — © State Examinations Commission.",
+    id: "lt-2016-hl-i-3", topicId: "lithuanian-2-0", conceptId: "zaliosios-mokyklos-kertiniai-akmenys",
+    section: "U1", questionRef: "2016 HL Section I Q3",
+    questionText: "Kokie yra Žaliosios mokyklos kertiniai akmenys?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Mokyklai labai svarbus ryšys su gamta. „Mokyklos idėja gimė, nes norėjome pasiūlyti miesto tėvų vaikams pabūti gamtoje“. Ypatinga mokyklos vieta suteikia galimybę mokiniams kiekvieną dieną būti gamtoje, šis privalumas išnaudojamas ir mokymo procese – bent vieną dieną per savaitę lauke vyksta visi dienos užsiėmimai. „Būdami gamtoje vaikai mokosi ne tik ją stebėti, bet ir suvokia, kad yra jos dalis, randa joje savo vietą“. Kita mokyklos stiprybė – bendruomenė. Visi sprendimai priimami kolegialiu valdymo metodu, tai reiškia, bendruomenės – tėvų ir mokytojų sutarimu. Kiekviena mokyklos bendruomenės šeima dalyvauja mokyklos kūrime. Vaikai taip pat dalyvauja. Žaliosios mokyklos prioritetai: siekti gyventi darnoje su gamta, skatinti bendrystę, savirealizaciją, sąmoningą vartojimą ir ekologišką gyvenimo būdą.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 3",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2016 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2016, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2016 Higher Level — © State Examinations Commission.",
+    id: "lt-2016-hl-i-4", topicId: "lithuanian-2-0", conceptId: "nastaraviciutes-dabartine-svietimo-sistema-privalo-keistis",
+    section: "U1", questionRef: "2016 HL Section I Q4",
+    questionText: "Kodėl, anot B. Nastaravičiūtės, dabartinė švietimo sistema privalo keistis?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Nes dabartinė švietimo sistema yra orientuota į žinių įsiminimą, o ne suvokimą. Taip pat vaikai mokyklose yra nelaimingi, nes abiturientai neatitinka rinkos reikalavimų.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 4",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2016 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2016, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2016 Higher Level — © State Examinations Commission.",
+    id: "lt-2016-hl-i-5", topicId: "lithuanian-2-0", conceptId: "nurodykite-mokyklos-judesio-formas-pateiktas-jas",
+    section: "U1", questionRef: "2016 HL Section I Q5",
+    questionText: "Nurodykite mokyklos judesio formas, pateiktas tekste, ir jas pakomentuokite pateikdami savo nuomonę.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Žalioji mokykla yra gyva. Joje nuolat judama (tiesioginis judesys) – rytiniai kasdieniai vaikų žygiai, pertraukos pievose, klasės žygiai. Žaliojoje mokykloje taip pat vyksta vidinis judesys. Tai mokytojui suteikta laisvė pagal turimas mokymo programas sudaryti ugdymo turinį. Mokytojo kūrybiškumas atsiskleidžia mokymo turinį derinant prie mokinių gyvenimo, parengiant pritaikytus vadovėlius ir pratybas. Ryškiausiai matomas mokyklos judesys yra susijęs su mokyklos statybomis. „Vaikai, stebėdami statybas, girdėdami kalbas apie jas, gauna žinutę, kad niekas neatsiranda be pastangų, viskas mūsų rankose“. Jie „mato visą mokyklos kūrimo procesą: kad reikia statyti mokyklą, iš kažkur gauti pinigų, reikia išvalyti langus“. „Jie mato, kad mokykla statoma savo jėgomis, kad tai procesas, ir tai leidžia jiems labiau pasitikėti savo jėgomis, suteikia drąsos kurti“. Dalyvaudami mokyklos statybose vaikai vertins ir tausos jos materialines vertybes, džiaugsis jų pačių atliktais darbais.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 5",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2016 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2016, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2016 Higher Level — © State Examinations Commission.",
+    id: "lt-2016-hl-i-6", topicId: "lithuanian-2-0", conceptId: "pakomentuokite-posaki-mokykla-siandien-tiek-isore",
+    section: "U1", questionRef: "2016 HL Section I Q6",
+    questionText: "Pakomentuokite posakį „kokia mokykla yra šiandien (tiek išore, tiek vidumi) priklauso nuo mūsų, t.y. nuo manęs“.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Šiuo posakiu norima pasakyti, kad mokyklos įvaizdis ir išorė priklauso nuo kiekvieno mokinio, mokytojo ir tėvo. Žaliosios mokyklos vaikai „mato visą mokyklos kūrimo procesą: kad reikia statyti mokyklą ir iš kažkur gauti pinigų, kad reikia išvalyti langus“. Jie gali tiesiogiai prisidėti prie savo mokyklos statybų. Kitose mokyklose taip pat galima pagerinti mokyklos būklę jei netrūksta noro ir nepagailima pastangų. Mokykla – tai tarsi antrieji namai, todėl labai svarbu sukurti jaukią atmosferą, kad kiekvienas joje gerai jaustųsi. Kiekvienas mokyklos bendruomenės narys turi įdėti pastangų, įsiklausyti į kitą ir kartu kurti savo mokyklą.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 6",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2016 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2016, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2016 Higher Level — © State Examinations Commission.",
+    id: "lt-2016-hl-ii", topicId: "lithuanian-2-2", conceptId: "jusu-patirtimi-pakomentuokite-sia-istrauka-savo",
+    section: "II", questionRef: "2016 HL Section II",
+    questionText: "Remdamiesi tekstu ir jūsų patirtimi, pakomentuokite šią ištrauką. Savo teiginius argumentuokite (ne mažiau kaip 100 žodžių). „Nėra universalaus laimės recepto, visi turime patys atrasti, kas mums teikia džiaugsmą“.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Žalioji mokykla ieško alternatyvos tradicinės mokyklos modeliui. Ji nenori pateikti universalaus laimės recepto. Žalioji mokykla nori parodyti, kad gali būti kitokių nei tradicinėje mokykloje mokymo ir mokymosi būdų. Ji siekia sudaryti sąlygas vaikams patiems ieškoti, įgyti patirties. Ji padeda jiems atrasti gamtos paslaptis (grybų rinkimas, gamtos stebėjimas). Kiekvienas turime savo laimės sampratą. Vienam ji yra ramybė, saugumas, draugystė. Kitiems laimė yra susijusi su materialinėmis vertybėmis. Jie trokšta turėti daug pinigų, įsigyti vertingų objektų. Kai mes esame vaikai, mūsų laimę kuria mūsų tėvai. Jie mus padaro laimingais dovanodami įvairias dovanas, parodydami savo prisirišimą ir mus mylėdami. Kartais mums net nekyla klausimas, iš kur ateina laimė ir kas man teikia malonumo? Todėl mes turime išmokti džiaugtis paprastais kasdieniais dalykais, mums rodomu dėmesiu. Reikia įsiklausyti į save, kad galėtume suprasti, kas mums teikia džiaugsmo. Tai supratę žinosime, ką turime padaryti patys, kad pasijustume laimingais.", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir geba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 9, contextNote: "For “PASTABA: Vertinant antrosios ir trečiosios dalių atsakymus, bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Rašinio tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 9, permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbinė raiška: Kandidatas geba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomonę. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 9, permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno, taisyklių ir normų laikymasis. 10 %", marks: 3, permittedMarks: [0,1,2,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2016, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2016 Higher Level — © State Examinations Commission.",
+    id: "lt-2016-hl-iii-1", topicId: "lithuanian-2-3", conceptId: "kiekvienas-esame-savo-likimo-kalvis",
+    section: "III", questionRef: "2016 HL Section III Q1",
+    stem: "Samprotavimo rašinys Pasirinkite vieną iš pasiūlytų temų ir parašykite samprotavimo tipo rašinį (apytiksliai 300 žodžių).",
+    questionText: "„Kiekvienas esame savo likimo kalvis.“",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir geba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 12, contextNote: "For “PASTABA: Vertinant antrosios ir trečiosios dalių atsakymus, bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Rašinio tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbinė raiška: Kandidatas geba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomonę. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno, taisyklių ir normų laikymasis. 10 %", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2016, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2016 Higher Level — © State Examinations Commission.",
+    id: "lt-2016-hl-iii-2", topicId: "lithuanian-2-3", conceptId: "pasaulis-gali-buti-bloga-vieta-jei",
+    section: "III", questionRef: "2016 HL Section III Q2",
+    stem: "Samprotavimo rašinys Pasirinkite vieną iš pasiūlytų temų ir parašykite samprotavimo tipo rašinį (apytiksliai 300 žodžių).",
+    questionText: "„Pasaulis gali būti bloga vieta, jei mes kartu nesistengsime jo padaryti lygiaverčiu, demokratišku ir patvariu“. – Fintan O'Toole, The Irish Times, 22-02-2016.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir geba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 12, contextNote: "For “PASTABA: Vertinant antrosios ir trečiosios dalių atsakymus, bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Rašinio tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbinė raiška: Kandidatas geba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomonę. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno, taisyklių ir normų laikymasis. 10 %", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
   } as SecCard,
   {
     ...base, kind: "question",
@@ -1041,6 +2238,181 @@ export const CARDS: SecCard[] = [
   } as SecCard,
   {
     ...base, kind: "question",
+    year: 2017, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2017 Higher Level — © State Examinations Commission.",
+    id: "lt-2017-hl-i-2", topicId: "lithuanian-2-0", conceptId: "kas-skatina-musu-vartotojiskuma",
+    section: "U1", questionRef: "2017 HL Section I Q2",
+    questionText: "Kas skatina mūsų vartotojiškumą?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Vartotojiškumą skatina mados tendencijos, gyvenimo kokybės standartai. Šv. Valentino diena, Helovinas ir kitos populiarios šventės pritraukia jaunimą, vilioja nauja patirtimi, netikėtomis atrakcijomis. Jos švenčiamos kavinėse, baruose, kur vartojama įvairių alkoholinių gėrimų. Gyvenimo tempas mus skatina skubėti, todėl pritrūksta laiko dovanos, papuošalo pasigaminimui. Amatai nyksta, tampa daug paprasčiau nusipirkti jau pagamintą prekę nei ją pasidaryti pačiam.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 2",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2017 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2017, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2017 Higher Level — © State Examinations Commission.",
+    id: "lt-2017-hl-i-3", topicId: "lithuanian-2-0", conceptId: "kuo-mokytojos-skiriasi-pilietiskumo-tautinio-tapatumo",
+    section: "U1", questionRef: "2017 HL Section I Q3",
+    questionText: "Kuo, anot mokytojos, skiriasi pilietiškumo ir tautinio tapatumo sąvokos?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Pilietis yra žmogus, kuris atlieka visuomeninius įsipareigojimus, lojalus savo valstybei. Tautinis tapatumas siejamas su tuo, kaip žmogus priima ir kaip vertina tautos tradicijas, papročius, kiek jis pats gyvena pagal tautos kultūros tradicinį kalendorių.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 3",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2017 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2017, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2017 Higher Level — © State Examinations Commission.",
+    id: "lt-2017-hl-i-4", topicId: "lithuanian-2-0", conceptId: "kokius-gebejimus-turetume-isugdyti-ateinancioms-kartoms",
+    section: "U1", questionRef: "2017 HL Section I Q4",
+    questionText: "Kokius gebėjimus turėtume išugdyti ateinančioms kartoms?",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Mes turime išugdyti gebėjimus saugoti iš savo tėvų perimtą tautinio tapatumo turinį.", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The paper prints 5 marks for the question (“(5 taškai)”), and the scheme prints no mark for each answer." },
+    { id: "r-2", kind: "point", verbatim: "Išsaugoję savo tradicijas ir papročius mes turime juos kūrybiškai papildyti.", marks: null },
+    { id: "r-3", kind: "point", verbatim: "Mes turime gebėti perduoti ateinančioms kartoms etninės kultūros esmę.", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 4",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2017 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2017, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2017 Higher Level — © State Examinations Commission.",
+    id: "lt-2017-hl-i-5", topicId: "lithuanian-2-0", conceptId: "kas-kelia-gresme-musu-tautos-savitumui",
+    section: "U1", questionRef: "2017 HL Section I Q5",
+    questionText: "Kas kelia grėsmę mūsų tautos savitumui ir kaip mes turėtume išsaugoti tautiškumą?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Mūsų tautos savitumui grėsmę kelia stiprios globalizacijos tendencijos, mados, gyvenimo ritmas, vartotojiškumas. Gyvenimo kokybės standartai skverbdamiesi gožia mūsų etninę kultūrą, niveliuoja papročius. Išlaikyti savo tautiškumą nėra lengva, nes net norėdami išsaugoti etninę kultūrą, kartais turime paklūsti visai kitokiems pasaulio reikalavimams. „Šiuo metu mano karta išgyvename kontrasto situaciją – tarp to, ką norėtume teigti, atsinešdami iš etninės kultūros, ir to, ką teigia pasaulis“. Taigi reikia daug vidinės jėgos, kad išlaikytume savo tautiškumą, nepasiduotume globalizacijos tendencijų įtakai, neišduotume savęs. Kad išlaikytume mūsų tautiškumą, mes turėtume gyventi pagal tautos kultūros tradicinį kalendorių, minėti tautos tradicijas ir papročius.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 5",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2017 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2017, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2017 Higher Level — © State Examinations Commission.",
+    id: "lt-2017-hl-i-6", topicId: "lithuanian-2-0", conceptId: "paaiskinkite-sakini-musu-kulturai-budingas-gamtos",
+    section: "U1", questionRef: "2017 HL Section I Q6",
+    questionText: "Remdamiesi tekstu paaiškinkite šį sakinį: „Mūsų kultūrai būdingas gamtos rato ciklas“. Savo atsakymą argumentuokite.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Lietuvio ryšys su gamta yra stiprus ir ypatingas. „Mūsų kultūrai būdingas gamtos rato ciklas“. Mes gyvename cikliniame laike, kurį sudaro keturi metų laikai, dvylika mėnesių. Gamtos rato ciklui būdinga nuolatinė kaita, virsmas, kiekvienas metų laikas pulsuoja žemės darbų ritmu, juos vainikuoja kalendorinės šventės. Išlaikyti lietuviški mėnesių pavadinimai atspindi mūsų tautos sąsają su gamta ir žemdirbystės darbais. „Natūralus gamtos ritmas mums suteikia galimybę išgyventi kasdieną, gyventi čia ir dabar“. „Kaip priešprieša tokiam gyvenimo būdui – ciklas, kuriame nuolatinė kaita, ryškios sustojimo „stotelės“ – šventės. Tradicija siūlo gyventi pagal gamtos laiko ciklus. Tarpinės švenčių „stotelės“ leidžia nurimti, susikaupti. Ilgas ruošimasis sutikti didžiąsias šventes – šv. Velykas ir šv. Kalėdas – nuoširdus pasninkavimas apvalo ne tik žmogaus kūną, bet ir sielą. Pasninkas ugdo kantrybę ir sutvirtina valią“. „Mūsų tauta, gražiai priėmusi krikščioniškąjį kalendorių, savitai susiejo gamtos ciklo šventes“.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 6",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2017 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2017, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2017 Higher Level — © State Examinations Commission.",
+    id: "lt-2017-hl-ii", topicId: "lithuanian-2-2", conceptId: "jusu-patirtimi-pakomentuokite-sia-istrauka-savo",
+    section: "II", questionRef: "2017 HL Section II",
+    questionText: "Remdamiesi tekstu ir jūsų patirtimi, pakomentuokite šią ištrauką. Savo teiginius argumentuokite (ne mažiau kaip 100 žodžių). „Svarbūs pasauliui esame tiek, kiek gebame vartoti. O įdomūs tik tuo, kuo skiriamės, kiek mumyse liko autentiškumo“.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Mažoms valstybėms yra sunku paveikti pasaulį, jo vystymosi raidą. Stiprios globalizacijos tendencijos veikia mažesnes tautas paversdamos jas aktyviais vartotojais. Kad mes pritrauktume investuotojus į mūsų šalį, mes turime būti originalūs, sukurti unikalius produktus, skatinti kūrybiškumą. Kad mūsų tauta susidomėtų, turime parodyti, kuo mes skiriamės nuo kitų šalių, kokius papročius ir tradicijas minime, kuo mes esame autentiški. Mes įdomūs pasauliui tuo, kad išsaugojome savo tautos unikalius papročius, kad krikščionišką kalendorių savitai susiejome su gamtos ciklo šventėmis, kad turime archajišką kalbą, autentiškas liaudies dainas, sutartines, turtingą tautosakos lobyną. Mūsų tautos stiprybė, kad išlikome vieningi, kovojome už savo šalį ir kalbą, nepasidavėme okupantams. Daug sporto šakų, ypač krepšinis, garsina Lietuvos vardą pasaulyje, suvienija tautą ir yra mūsų šalies pasididžiavimas. Džiugu, kad turime puikių menininkų, mokslininkų, įvairių amatų puoselėtojų, kurie taip pat populiarina Lietuvos vardą pasaulyje.", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir geba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 9, contextNote: "For “PASTABA: Vertinant antrosios ir trečiosios dalių atsakymus, bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Rašinio tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 9, permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbinė raiška: Kandidatas geba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomonę. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 9, permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno, taisyklių ir normų laikymasis. 10 %", marks: 3, permittedMarks: [0,1,2,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2017, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2017 Higher Level — © State Examinations Commission.",
+    id: "lt-2017-hl-iii-1", topicId: "lithuanian-2-3", conceptId: "esu-aktyvus-svenciu-puoseletojas-stebetojas",
+    section: "III", questionRef: "2017 HL Section III Q1",
+    stem: "Samprotavimo rašinys Pasirinkite vieną iš pasiūlytų temų ir parašykite samprotavimo tipo rašinį (apytiksliai 300 žodžių).",
+    questionText: "Aš esu aktyvus švenčių puoselėtojas ar stebėtojas? Kodėl?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir geba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 12, contextNote: "For “PASTABA: Vertinant antrosios ir trečiosios dalių atsakymus, bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Rašinio tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbinė raiška: Kandidatas geba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomonę. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno, taisyklių ir normų laikymasis. 10 %", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2017, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2017 Higher Level — © State Examinations Commission.",
+    id: "lt-2017-hl-iii-2", topicId: "lithuanian-2-3", conceptId: "kiekvieno-nuomone-svarbi-turetu-buti-vertinama",
+    section: "III", questionRef: "2017 HL Section III Q2",
+    stem: "Samprotavimo rašinys Pasirinkite vieną iš pasiūlytų temų ir parašykite samprotavimo tipo rašinį (apytiksliai 300 žodžių).",
+    questionText: "Kiekvieno nuomonė yra svarbi ir turėtų būti vertinama vienodai. Parašykite samprotavimo rašinį remdamiesi šiuolaikinio pasaulio kontekstu, ypač socialine žiniasklaida.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir geba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 12, contextNote: "For “PASTABA: Vertinant antrosios ir trečiosios dalių atsakymus, bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Rašinio tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbinė raiška: Kandidatas geba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomonę. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno, taisyklių ir normų laikymasis. 10 %", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
     year: 2018, level: "higher",
     paperFileid: "LC550ALP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2018 Higher Level — © State Examinations Commission.",
@@ -1158,6 +2530,179 @@ export const CARDS: SecCard[] = [
           "attribution": "SEC Lithuanian 2018 Higher Level examination paper — © State Examinations Commission.",
           "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
     },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2018, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2018 Higher Level — © State Examinations Commission.",
+    id: "lt-2018-hl-i-2", topicId: "lithuanian-2-0", conceptId: "smetonos-dabartine-lietuviu-kalbos-bukle",
+    section: "U1", questionRef: "2018 HL Section I Q2",
+    questionText: "Kokia, anot A. Smetonos, yra dabartinė lietuvių kalbos būklė?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Smetona vertina dabartinę lietuvių kalbos būklę dvejopai. Viena vertus, ji dar nebuvo gerenėje padėtyje per pastaruosius 500 metų, ji vartojama visose gyvenimo srityse: valdyme, kariuomenėje, politikoje, švietime, kasdieniniame bendravime. Sukurta ir teisinė bazė. Lietuvių kalba paskelbta valstybine. Kita vertus, kiekviena lazda turi du galus. Prisiminę istorinę raidą matome, kad baltų plotas traukėsi, mažėjo. Lietuvoje kaskart susikūręs elitas pradėdavo vartoti kitas kalbas, atsiverdavo pasauliui ir nutautėdavo, prarasdavo lietuviškumą. Dabar globaliame pasaulyje susidariusios palankesnės bendravimo sąlygos neturėtų sukelti kalbos išlikimo problemos.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 2",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2018 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2018, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2018 Higher Level — © State Examinations Commission.",
+    id: "lt-2018-hl-i-3", topicId: "lithuanian-2-0", conceptId: "itaka-kalbos-vartojimui-daro-naujosios-technologijos",
+    section: "U1", questionRef: "2018 HL Section I Q3",
+    questionText: "Kokią įtaką kalbos vartojimui daro naujosios technologijos?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Lietuvių kalba modernėja, ji naudojama kompiuteriuose ir telefonuose. Nors naujosios technologijos suteikia platesnes bendravimo galimybes, bet tuo pačiu metu jos skatina tendenciją supaprastinti rašybą, rašyti be lietuviškų raidžių.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 3",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2018 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2018, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2018 Higher Level — © State Examinations Commission.",
+    id: "lt-2018-hl-i-4", topicId: "lithuanian-2-0", conceptId: "pasak-smetonos-isliko-lietuviu-kalba",
+    section: "U1", questionRef: "2018 HL Section I Q4",
+    questionText: "Kodėl, pasak A. Smetonos, išliko lietuvių kalba?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Lietuvių kalba išliko paprasto valstiečio gryčiose ir pirkiose, nes elitas prarado savo lietuviškumą. Paprasti ir neturtingi žmonės sugebėjo išsaugoti gimtąją kalbą ir lietuviškumą. „Kai tik Lietuvoje susikurdavo elitas, atsirasdavo žmonės, kurie pakeldavo galvas nuo žemės ir pažvelgdavo plačiau į pasaulį, jie anksčiau ar vėliau nutautėdavo, juos tauta prarasdavo. “", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 4",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2018 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2018, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2018 Higher Level — © State Examinations Commission.",
+    id: "lt-2018-hl-i-5", topicId: "lithuanian-2-0", conceptId: "paaiskinkite-sakini-dabar-mes-kiekvienas-bajoras",
+    section: "U1", questionRef: "2018 HL Section I Q5",
+    questionText: "Remdamiesi tekstu paaiškinkite šį sakinį: „Dabar mes kiekvienas – bajoras“. Savo atsakymą argumentuokite, pateikite savo nuomonę.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Dabar mes visi jaučiamės ypatingi, privilegijuoti, kilmingi žmonės. Mes vis labiau atsiveriame pasauliui, mokomės užsienio kalbų, keliaujame, pamatome platesnį pasaulį. Dabar labai populiaru vartoti angliškus žodžius. Naturalu, kad atsivėrimas pasauliui mums pasiūlo vis įvairesnių bendravimo būdų, bei galimybių. Bet tuo pačiu, mes turime branginti ir puoselėti mums suteiktas privilegijas: mokėti archajišką lietuvių kalbą, pažinti ja perduodamas kultūrines vertybes.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 5",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2018 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2018, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2018 Higher Level — © State Examinations Commission.",
+    id: "lt-2018-hl-i-6", topicId: "lithuanian-2-0", conceptId: "kalbininko-jusu-nuomone-kalbos-mirtis-didziulis",
+    section: "U1", questionRef: "2018 HL Section I Q6",
+    questionText: "Kodėl kalbininko ir Jūsų nuomone „kalbos mirtis – didžiulis neįkainojamas praradimas žmonijai?“",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Kalba yra bendravimo priemonė, todėl nebekalbant gimtąja kalba pamažu išnyksta žodžiai, kartu su jais nyksta daiktai, skursta žodynas ir pats žmogus. Jei neperduodame savo gimtosios kalbos iš kartos į kartą, prarandame kalbą. Kalbos mirtis yra didžiulis praradimas, nes ją prarasdami, prarandame ir savo kultūros, identiteto dalį. Prarasta kalba tai - prarastos artimesnio bendravimo galimybės. Seneliai, nebegalėdami susikalbėti su anūkais lietuviškai, nesugeba išlaikyti stipraus juos siejančio ryšio. Siauresnis žodynas riboja bendravimo galimybes. Jei bendravimas apsiriboja trumpiniais, pagrindinėmis formomis, nebegalime suprasti žmogaus, jo pasaulio, nebegalime perduoti kultūrinių vertybių. „Gimtoji kalba yra įrankis, kuriuo žmogus tiksliausiai gali išreikšti savo mintis. Jokia svetima kalba neįmanoma išreikšti minčių taip, kaip gimtąja kalba.“", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 6",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2018 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2018, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2018 Higher Level — © State Examinations Commission.",
+    id: "lt-2018-hl-ii", topicId: "lithuanian-2-2", conceptId: "jusu-nuomone-klausima-savo-teiginius-argumentuokite",
+    section: "II", questionRef: "2018 HL Section II",
+    questionText: "Remdamiesi tekstu ir jūsų nuomone, atsakykite į šį klausimą. Savo teiginius argumentuokite (ne mažiau kaip 100 žodžių). „Kaip išsaugoti lietuvių kalbą globaliame ir daugiakalbiame pasaulyje?“",
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Pirmiausia reikia nebijoti atvirumo pasauliui. Užsienio kalbos ir kelionės praplečia mūsų pasaulį, suteikia daugiau bendravimo galimybių. Tačiau turime nepamiršti, kad gimtoji kalba yra mūsų kultūrinis paveldas, kurį turime puoselėti ir perduoti ateinančioms kartoms. Nereikėtų būti per daug griežtiems moralizuojant ir skatinant kalbėti taisyklingai lietuviškai, kad žmonės nesišalintų nuo kalbos. Reikėtų stengtis populiarinti kalbą, ja kuriant lietuviškas kompiuterines programas, pritraukiant jaunimą prie naujų projektų. Reikia pasirūpinti auklėjimu, kad „jauni žmonės žinotų savo vietą pasaulyje, suvoktų, kad jie yra to pasaulio dalis, nebijotų to pasaulio, bet kartu ir puoselėtų, saugotų savo būtį, tapatybę, lietuvybę.“", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir geba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 9, contextNote: "For “PASTABA: Vertinant antrosios ir trečiosios dalių atsakymus, bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Rašinio tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 9, permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbinė raiška: Kandidatas geba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomonę. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 9, permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno, taisyklių ir normų laikymasis. 10 %", marks: 3, permittedMarks: [0,1,2,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2018, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2018 Higher Level — © State Examinations Commission.",
+    id: "lt-2018-hl-iii-1", topicId: "lithuanian-2-3", conceptId: "moki-zodi-zinai-kelia",
+    section: "III", questionRef: "2018 HL Section III Q1",
+    stem: "Samprotavimo rašinys Pasirinkite vieną iš pasiūlytų temų ir parašykite samprotavimo tipo rašinį (apytiksliai 300 žodžių).",
+    questionText: "Moki žodį, žinai kelią.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir geba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 12, contextNote: "For “PASTABA: Vertinant antrosios ir trečiosios dalių atsakymus, bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Rašinio tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbinė raiška: Kandidatas geba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomonę. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno, taisyklių ir normų laikymasis. 10 %", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2018, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2018 Higher Level — © State Examinations Commission.",
+    id: "lt-2018-hl-iii-2", topicId: "lithuanian-2-3", conceptId: "drabuzis-puosia-zmogu-sako-patarle-galetume",
+    section: "III", questionRef: "2018 HL Section III Q2",
+    stem: "Samprotavimo rašinys Pasirinkite vieną iš pasiūlytų temų ir parašykite samprotavimo tipo rašinį (apytiksliai 300 žodžių).",
+    questionText: "Ne drabužis puošia žmogų, – sako patarlė. Ar galėtume vertinti žmones pagal jų dėvimą drabužį? Kokioje situacijoje galėtume tai padaryti? Pateikite už ir prieš argumentus, išsakykite savo nuomonę.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir geba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 12, contextNote: "For “PASTABA: Vertinant antrosios ir trečiosios dalių atsakymus, bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Rašinio tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbinė raiška: Kandidatas geba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomonę. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno, taisyklių ir normų laikymasis. 10 %", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
   } as SecCard,
   {
     ...base, kind: "question",
@@ -1281,6 +2826,179 @@ export const CARDS: SecCard[] = [
   } as SecCard,
   {
     ...base, kind: "question",
+    year: 2019, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2019 Higher Level — © State Examinations Commission.",
+    id: "lt-2019-hl-i-2", topicId: "lithuanian-2-0", conceptId: "kokias-siuolaikinio-gyvenimo-vertybes-tendencijas-pateikia",
+    section: "U1", questionRef: "2019 HL Section I Q2",
+    questionText: "Kokias šiuolaikinio gyvenimo vertybes ir tendencijas pateikia autorius?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Mes gyvename skubėjimo, laiko neturėjimo ir visuotinės infliacijos laikmečiu. Neturime laiko sau, mylimoms knygoms ir draugams, neturime laiko gyventi bei džiaugtis kasdienybe. Dirbame daugelį darbų vienu metu. Esame nuolat užimti. Viskas atliekama greitai: greitai valgoma, skaitoma, rašoma, kalbama, bendraujama. Kartu tai ir greitas bei lengvas vartojimas – įskaitant ir meno kūrinių vartojimą. Neįsigilinama į meno kūrinių prasmę, bendraujama paviršutiniškai su draugais. Kiekybės, rezultato ir pasiekimų svarba; reikia daug pagaminti, parašyti daug straipsnių, padaryti daug darbų, turėti daug rekomendacinių laiškų, kad būtum įvertintas, pastebėtas, kad būtum žinomas. Viskas greitai ir nuolat praranda savo vertę.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 2",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2019 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2019 Higher Level — © State Examinations Commission.",
+    id: "lt-2019-hl-i-3", topicId: "lithuanian-2-0", conceptId: "jusu-nuomone-paaiskinkite-sakini-greiti-dalykai",
+    section: "U1", questionRef: "2019 HL Section I Q3",
+    questionText: "Remdamiesi tekstu ir Jūsų nuomone, paaiškinkite sakinį: „Greiti dalykai dažnai esti menkaverčiai“.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Autorius teigia, kad greiti dalykai neturi didelės vertės. Greitai pagaminamas ir suvalgomas maistas paranda sujungimo, dalijimosi, bendravimo funkciją. Greitas skaitymas, rašymas, greitas meno kūrinių vartojimas neatveria juose slypinčių prasmės klodų, kultūrinių vertybių. Greitas kalbėjimas susiaurina auditorijos akiratį, nesuteikia galimybės pamąstyti. Greitas bendravimas sunaikina artimus ir šiltus ryšius, tikri draugai pakeičiami virtualiais.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 3",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2019 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2019 Higher Level — © State Examinations Commission.",
+    id: "lt-2019-hl-i-4", topicId: "lithuanian-2-0", conceptId: "jusu-nuomone-paaiskinkite-reiskia-suomijos-gyvenimo",
+    section: "U1", questionRef: "2019 HL Section I Q4",
+    questionText: "Remdamiesi tekstu ir Jūsų nuomone, paaiškinkite, ką reiškia „Suomijos gyvenimo tempas yra amžina sekmadienio popietė, o Baltijos šalių – nuolatinis pirmadienio rytas“? (5 taškai).",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Remdamiesi tekstu, galime pasakyti, kad Suomijos gyvenimo tempas atrodo ramus, be streso, mokant džiaugtis ir mėgautis gyvenimu. Baltijos šalių gyvenimo ritmas lyginamas su nuolatiniu pirmadienio rytu. Tai galėtų reikšti nuolatinę konkurenciją, kovą, stresą. Skandinavijos šalyse daug dėmesio skiriama asmenybės vystymuisi, socialinei gerovei. Sauna yra tapusi Skandinavijos šalių kultūros dalimi. Ji suteikia galimybę atsipalaiduoti po dienos darbų. Švedijoje fika – kavos pertrauka su kolegomis, draugais. Kartu tai ir socialinis fenomenas, kurio metu bendraujama, sustojama ir mėgaujamasi akimirka.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 4",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2019 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2019 Higher Level — © State Examinations Commission.",
+    id: "lt-2019-hl-i-5", topicId: "lithuanian-2-0", conceptId: "kas-autoriaus-jusu-nuomone-lemia-vertybiu",
+    section: "U1", questionRef: "2019 HL Section I Q5",
+    questionText: "Kas, autoriaus ir Jūsų nuomone, lemia vertybių nuvertėjimą?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Globalizacija yra viena iš vertybių nuvertėjimo priežasčių. Civilizacijos, technologijų pažanga, tarpusavio ryšių intensyvėjimas, keliavimas ne tik palengvina, paspartina, pagerina mūsų gyvenimą, bet tuo pačiu ir pripratina prie lengvai ir greitai pasiekiamo rezultato. Kiekybė nugali kokybę. Nebesuvokiame tikrų vertybių, pasimetame informacijos sraute, nebemokame atsirinkti vertingų straipsnių, knygų, laidų, pašnekovų. Palengvinantis virtualus gyvenimas mus izoliuoja nuo žmogiškų santykių esmės. Draugai paverčiami pseudo draugais, elektroniniai laiškai, internetinės svetainės prigrūstos reklamos, šiukšlių, bevertės informacijos.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 5",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2019 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2019 Higher Level — © State Examinations Commission.",
+    id: "lt-2019-hl-i-6", topicId: "lithuanian-2-0", conceptId: "alternatyva-siulo-autorius-jus-sutinkate",
+    section: "U1", questionRef: "2019 HL Section I Q6",
+    questionText: "Kokią alternatyvą siūlo autorius tekste? Ar Jūs su ja sutinkate? Kodėl?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Autorius siūlo alternatyvą neskubėti, apmąstyti, ką daryti greitai, o ką lėtai. Autorius teigia, kad „greitai reikėtų daryti tą, kas susiję su mūsų veiklos priemonėmis, bet jokiu būdu ne su tikslais ar juolab prasmės šaltiniais“. Autoriaus nuomone, reikėtų retai ir greitai posėdžiauti, greitai rašyti ataskaitas, greitai ir nedaug kalbėti apie darbą. Jis turi būti dirbamas, o ne aptarinėjamas. Reikėtų greitai bendrauti su biurokratais, greitai skaityti laikraščių ir interneto portalų žinias. Mes turėtume visai neskaityti destruktyvios ir lėkštos informacijos. Anot autoriaus, mes turėtume mėgautis lėtu geros literatūros skaitymu nuolat sugrįžtant prie didžiųjų tekstų; pakartotiniu mėgstamų spektaklių ir filmų žiūrėjimu; lėtu bendravimu su draugais ir šeimos nariais. Turėtume neskubant mėgautis mylimais peizažais ir muziejais. Lėtas maistas turi savo vertę. Laikas praleistas prie stalo, sustojant, bendraujant atveria bendravimo, artimesnio ryšio galimybes. Kartu tai dalijimosi metas.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 6",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2019 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2019 Higher Level — © State Examinations Commission.",
+    id: "lt-2019-hl-ii", topicId: "lithuanian-2-2", conceptId: "jusu-patirtimi-pakomentuokite-sia-minti-visa",
+    section: "II", questionRef: "2019 HL Section II",
+    questionText: "Remdamiesi tekstu ir jūsų patirtimi, pakomentuokite šią mintį: „visa gyvenimo prasmė ir vertė slypi startiniame jaudulyje ir finišavime“. Savo teiginius argumentuokite (ne mažiau kaip 100 žodžių).",
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Gyvenimo prasmė neslypi tik startiniame jaudulyje ir finišavime. Pats bėgimas gali būti svarbesnis už finišo įveikimą. Šiuolaikinio gyvenimo vertybės yra greito ir aukšto rezultato siekimas. Kad būtum pastebėtas, kad užimtum svarbią vietą visuomenėje reikalingi rezultatai, didelis kiekis nuveiktų darbų. Tai turi tokią didelę reikšmę mūsų visuomenėje, kad mes nebegalvojame, kas mums iš tikrųjų svarbu. Ar nuolat skubėdami neprasilenkiame su tikromis vertybėmis, tikrais šiltais tarpusavio santykiais su šeima, bendradarbiais, kaimynais ar nepažįstamais žmonėmis? Nuolatinė konkurencija sukuria įtampą, negalime pasitikėti bendradarbiais, siekiančiais to pačio posto (gali būti ir tų pačių pareigų), pripažinimo. Noras mokytis groti pianinu, sportuoti ar užsiimti kita veikla turi būti lydimas malonumo, o ne tik naudos, pasiekimų tikslų. Ar mes jaučiame malonumą atliekamoje veikloje ar tik darome kažką dėl to, kad reikia pasiekti atitinkamus rezultatus. Mokydamiesi kalbą turėtume pajusti malonumą, norą turėti galimybę bendrauti su ta kalba kalbančiais žmonėmis, o ne tik galvoti apie tai, kad mūsų CV (gyvenimo aprašymas) būtų įspūdingas.", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir geba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 9, contextNote: "For “PASTABA: Vertinant antrosios ir trečiosios dalių atsakymus, bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Rašinio tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 9, permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbinė raiška: Kandidatas geba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomonę. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 9, permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno, taisyklių ir normų laikymasis. 10 %", marks: 3, permittedMarks: [0,1,2,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2019 Higher Level — © State Examinations Commission.",
+    id: "lt-2019-hl-iii-1", topicId: "lithuanian-2-3", conceptId: "imanoma-xxi-amziaus-jaunuoliui-suletinti-gyvenimo",
+    section: "III", questionRef: "2019 HL Section III Q1",
+    stem: "Samprotavimo rašinys Pasirinkite vieną iš pasiūlytų temų ir parašykite samprotavimo tipo rašinį (apytiksliai 300 žodžių). Atsakykite į pasirinktą klausimą pateikdami argumentus už ir prieš.",
+    questionText: "Ar įmanoma XXI amžiaus jaunuoliui sulėtinti jo gyvenimo tempą?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir geba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 12, contextNote: "For “PASTABA: Vertinant antrosios ir trečiosios dalių atsakymus, bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Rašinio tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbinė raiška: Kandidatas geba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomonę. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno, taisyklių ir normų laikymasis. 10 %", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2019 Higher Level — © State Examinations Commission.",
+    id: "lt-2019-hl-iii-2", topicId: "lithuanian-2-3", conceptId: "metu-pertrauka-baigus-mokykla-nauda-laiko",
+    section: "III", questionRef: "2019 HL Section III Q2",
+    stem: "Samprotavimo rašinys Pasirinkite vieną iš pasiūlytų temų ir parašykite samprotavimo tipo rašinį (apytiksliai 300 žodžių). Atsakykite į pasirinktą klausimą pateikdami argumentus už ir prieš.",
+    questionText: "Metų pertrauka baigus mokyklą – nauda ar laiko švaistymas?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir geba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 12, contextNote: "For “PASTABA: Vertinant antrosios ir trečiosios dalių atsakymus, bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Rašinio tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbinė raiška: Kandidatas geba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomonę. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno, taisyklių ir normų laikymasis. 10 %", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
     year: 2020, level: "higher",
     paperFileid: "LC550ALP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2020 Higher Level — © State Examinations Commission.",
@@ -1401,6 +3119,167 @@ export const CARDS: SecCard[] = [
   } as SecCard,
   {
     ...base, kind: "question",
+    year: 2020, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2020 Higher Level — © State Examinations Commission.",
+    id: "lt-2020-hl-i-2", topicId: "lithuanian-2-0", conceptId: "kokios-lietuviu-tautines-kulturos-istorijos-dalys",
+    section: "U1", questionRef: "2020 HL Section I Q2",
+    questionText: "Kokios lietuvių tautinės kultūros, istorijos dalys minimos tekste?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Kugelis, bulviniai blynai, Kūčios, nuolatinės okupacijos, Nepriklausomybės aktas, krepšinis, margučiai, lietuvių kalba.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 2",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2020 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2020, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2020 Higher Level — © State Examinations Commission.",
+    id: "lt-2020-hl-i-3", topicId: "lithuanian-2-0", conceptId: "kaip-elenos-bradunaites-aglinskienes-nuomone-reikia",
+    section: "U1", questionRef: "2020 HL Section I Q3",
+    questionText: "Kaip, Elenos Bradūnaitės-Aglinskienės nuomone reikia elgtis gyvenant užsienyje, kad išlaikytum lietuvybę?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Namuose kalbėti tik lietuviškai, mokytis ir vaikus mokyti turtingos, ne vien buitinės lietuvių kalbos. Laikytis tradicinių papročių, švęsti Kūčias, marginti kiaušinius. Gyvenimo partneriu rinktis lietuvį arba lietuvę. Galvoti apie tautą ir jos išlikimą, savo pasiekimus, išsilavinimą panaudoti Lietuvos valstybės gerovei, progresui. Svarbu didžiuotis Lietuva, lietuviškais papročiais, kultūriniu palikimu.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 3",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2020 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2020, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2020 Higher Level — © State Examinations Commission.",
+    id: "lt-2020-hl-i-4", topicId: "lithuanian-2-0", conceptId: "aprasykite-kokius-skirtumus-elena-bradunaite-aglinskiene",
+    section: "U1", questionRef: "2020 HL Section I Q4",
+    questionText: "Aprašykite kokius skirtumus Elena Bradūnaitė-Aglinskienė pastebi tarp Havajų ir JAV bei Lietuvos.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Lietuvoje galima patirti visus keturis metų laikus – žiemą, pavasarį, vasarą ir rudenį, kurie visi skirtingi. Tai maža šalis, todėl lengva palaikyti ryšius su giminėmis, šeimos nariais, dažnai susitikti. Be to, Lietuvoje kultūrinis gyvenimas intensyvus ir turtingas, „reikia „persiplėšti“, kad spėtum viską, kas domina, aplankyti. Lietuvoje santykiai tarp žmonių nėra labai draugiški. Gatvėje ar kitose viešose vietose žmonės nesišypso vienas kitam, nemoka džiaugtis vieni kitais. Lietuviai turi nepilnavertiškumo kompleksą, nevertina savo kultūros, papročių. Be to, lietuviai per daug vertina materialias vertybes, per daug rūpinasi ekonomika, vaikosi vartojimo madų.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 4",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2020 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2020, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2020 Higher Level — © State Examinations Commission.",
+    id: "lt-2020-hl-i-5", topicId: "lithuanian-2-0", conceptId: "jusu-nuomone-pasvarstykite-kalba-svarbi-tapatybes",
+    section: "U1", questionRef: "2020 HL Section I Q5",
+    questionText: "Remdamiesi tekstu ir Jūsų nuomone, pasvarstykite kodėl kalba yra svarbi tapatybės dalis ir „didžiausias turtas, kurį tėvai“ gali perduoti.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Mokėdamas kalbą gali geriau pažinti tos šalies kultūrą, istoriją ir dabartinį gyvenimą. Suprasti jos šalies papročius ir vertybes, dalyvauti viešajame tos šalies gyvenime. Didžiuotis tos šalies kultūriniu paveldu. Mokant kalbą galima lengvai bendrauti su giminaičiais, džiaugtis šeimos ratu, jaustis jo dalimi. Kalba susijusi ir su savęs suvokimu, pasaulio matymu, emocijų raiška. Elenos Bradūnaitės-Aglinskienės nuomone vaikystės kalba lengviau reikšti emocijas nei vėliau ne šeimoje, bet mokykloje, gatvėje išmokta kalba. Todėl ji, kaip ir daugelis žmonių mano, kad netekus vaikystės kalbos, galime netekto ir didelės dalies savęs. Nors šiuolaikiniai kalbos tyrinėjimai tokią nuomonę neigia ir įrodo, kad emocijas galima taip pat adekvačiai reikšti ir vėliau išmokta kalba. Mokėdamas kalbą, gali lengvai keliauti ir jaustis kaip namie keliose šalyse priklausyti daugiau nei vienai šaliai, turėti platesnė nei viena tapatybę, prisidėti prie pasaulio įvairovės.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 5",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2020 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2020, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2020 Higher Level — © State Examinations Commission.",
+    id: "lt-2020-hl-i-6", topicId: "lithuanian-2-0", conceptId: "jusu-nuomone-pakomentuokite-suki-parvezkit-lietuvai",
+    section: "U1", questionRef: "2020 HL Section I Q6",
+    questionText: "Remdamiesi tekstu ir Jūsų nuomone, pakomentuokite šį šūkį „parvežkit Lietuvai pasaulį, o pasauliui pristatykite Lietuvą!“.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Kai straipsnio herojė buvo maža, tėvai ją mokė, kad visa, ką ji išmoksta, turi panaudoti Lietuvos labui. Ji gyveno JAV, nes tuo metu Lietuva buvo okupuota Sovietų Sąjungos. To meto emigrantai laukė, kada Lietuva vėl taps nepriklausoma, kad galėtų vėl grįžti ten gyventi ir savo žinias panaudoti Lietuvos kūrimui. Dabar Lietuva yra nepriklausoma valstybė ir lietuviai gali netrukdomi gyventi Lietuvoje arba bet kurioje kitoje šalyje. Gyvendami kitose šalyse lietuviai gali skleisti gerąją patirtį arba naudingas žinias apie kitų šalių patirtį Lietuvoje, o savo gyvenamose šalyse gali skleisti žinias apie Lietuvą, kurti teigiamą Lietuvos įvaizdį svetur.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 6",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2020 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2020, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2020 Higher Level — © State Examinations Commission.",
+    id: "lt-2020-hl-ii", topicId: "lithuanian-2-2", conceptId: "jusu-patirtimi-pakomentuokite-globalizacijos-pliusus-minusus",
+    section: "II", questionRef: "2020 HL Section II",
+    questionText: "Remdamiesi tekstu ir Jūsų patirtimi, pakomentuokite globalizacijos pliusus ir minusus (100 - 150 žodžių).",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Elenos Bradūnaitės-Aglinskienės nuomone globalizacija turi ir privalumų ir trūkumų. Svarbiausias jos privalumas – kultūrų, kalbų, tapatybių įvairovė. Ji daro pasaulį margesnį, įdomesnį. Be to, kultūrų įvairovė užtikrina ir jų išlikimą. Antras globalizacijos privalumas yra lengvesnis žmonių bendravimas, galimybė keliauti ir visur jaustis kaip namie, gyventi skirtingose šalyse, susikurti pilnavertį gyvenimą gyvenant keliose šalyse. Tačiau globalizacija pasaulį suvienodina, nutrina kultūrinius skirtumus. Dabar žmonės valgo ir rengiasi panašiai, klauso panašios muzikos. Todėl globalizacijos sąlygomis sunkiau išlaikyti tautinę tapatybę. Mano nuomone globalizacija yra gerai. Man patinka keliauti ir tai, kad Europoje turime tą pačią valiutą, visur susikalbame anglų kalba. Tačiau nereikia pamiršti, kad globalizacija prasidėjo nuo kolonizacijos. Kai kurios šalys vis dar išnaudoja kitas ir lobsta kitų sąskaita. Todėl džiaugiantis globalizacijos privalumais reikia atsakingai, nepamirštant galvoti apie nelygybę pasaulyje ir apie tai, kaip ją panaikinti.", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2020, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2020 Higher Level — © State Examinations Commission.",
+    id: "lt-2020-hl-iii-1", topicId: "lithuanian-2-3", conceptId: "imanoma-xxi-amziuje-islaikyti-tautine-tapatybe",
+    section: "III", questionRef: "2020 HL Section III Q1",
+    stem: "Samprotavimo rašinys Pasirinkite vieną iš pasiūlytų temų ir parašykite samprotavimo tipo rašinį (apytiksliai 300 žodžių).",
+    questionText: "Ar įmanoma XXI amžiuje išlaikyti tautinę tapatybę gyvenant ne tėvų gimtojoje šalyje?",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2020, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2020 Higher Level — © State Examinations Commission.",
+    id: "lt-2020-hl-iii-2", topicId: "lithuanian-2-3", conceptId: "krizes-metu-isryskeja-geriausios-blogiausios-zmoniu",
+    section: "III", questionRef: "2020 HL Section III Q2",
+    stem: "Samprotavimo rašinys Pasirinkite vieną iš pasiūlytų temų ir parašykite samprotavimo tipo rašinį (apytiksliai 300 žodžių).",
+    questionText: "Krizės metu išryškėja geriausios ir blogiausios žmonių savybės.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
     year: 2021, level: "higher",
     paperFileid: "LC550ALP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2021 Higher Level — © State Examinations Commission.",
@@ -1518,6 +3397,168 @@ export const CARDS: SecCard[] = [
           "attribution": "SEC Lithuanian 2021 Higher Level examination paper — © State Examinations Commission.",
           "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
     },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2021 Higher Level — © State Examinations Commission.",
+    id: "lt-2021-hl-i-2", topicId: "lithuanian-2-0", conceptId: "kas-akvilinai-australijoje-patinka",
+    section: "U1", questionRef: "2021 HL Section I Q2",
+    questionText: "Kas Akvilinai Australijoje patinka ?",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "gamta ‐ krūmokšniai ir raudono smėlio plynės, kengūros.", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The paper prints 5 marks for the question (“(5 taškai)”), and the scheme prints no mark for each answer." },
+    { id: "r-2", kind: "point", verbatim: "dramatiški sezonai ‐ saulėlydžiai, negailestingos/stiprios sausros, stiprios liūtys.", marks: null },
+    { id: "r-3", kind: "point", verbatim: "australų humoro jausmas ‐ vyrai apsivilkę marškinėlius su užrašu Grumpy Old Bastard vairuoja visureigius", marks: null },
+    { id: "r-4", kind: "point", verbatim: "gyvūnai ‐ mėgstu ilgai vaikščioti ir stebėti paukščius, mėgstu sėdėti ant vandenyno kranto ir laukti, kol horizonte pasirodys migruojantys banginiai.", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 2",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2021 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2021 Higher Level — © State Examinations Commission.",
+    id: "lt-2021-hl-i-3", topicId: "lithuanian-2-0", conceptId: "akvilinos-cicenaites-charles-zmones-grizta-lietuva",
+    section: "U1", questionRef: "2021 HL Section I Q3",
+    questionText: "Anot Akvilinos Cicėnaitės-Charles, žmonės grįžta į Lietuvą dėl kelių skirtingų priežasčių? Išvardinkite penkias priežastis.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Skyrybos", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The paper prints 5 marks for the question (“(5 taškai)”), and the scheme prints no mark for each answer." },
+    { id: "r-2", kind: "point", verbatim: "Meilė", marks: null },
+    { id: "r-3", kind: "point", verbatim: "Vaikų mokslas, išsilavinimas", marks: null },
+    { id: "r-4", kind: "point", verbatim: "Artimieji", marks: null },
+    { id: "r-5", kind: "point", verbatim: "Bankrotas", marks: null },
+    { id: "r-6", kind: "point", verbatim: "Praturtėjimas", marks: null },
+    { id: "r-7", kind: "point", verbatim: "Pandemija", marks: null },
+    { id: "r-8", kind: "point", verbatim: "noras gyventi vienoje šalyje", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 3",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2021 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2021 Higher Level — © State Examinations Commission.",
+    id: "lt-2021-hl-i-4", topicId: "lithuanian-2-0", conceptId: "akvilina-sako-man-atiteko-vientiso-gyvenimo",
+    section: "U1", questionRef: "2021 HL Section I Q4",
+    questionText: "Akvilina sako: „Man atiteko ne vientiso gyvenimo, bet dvejopo buvimo, išvykusiųjų laimė.“ Ką šio straipsnio kontekste Akvilina nori pasakyti?",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Ji atrado kitokį būdą kurti", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The paper prints 5 marks for the question (“(5 taškai)”), and the scheme prints no mark for each answer." },
+    { id: "r-2", kind: "point", verbatim: "Ji suprato, kad pasaulis daug sudėtingesnis, įdomesnis, labiau daugialypis", marks: null },
+    { id: "r-3", kind: "point", verbatim: "Ji atrado pasaulio ir savo releatyvumą, tai, kad pasaulyje yra daugiau tiesų, nei viena", marks: null },
+    { id: "r-4", kind: "point", verbatim: "Ji gali grožėtis kitokia Australijos gamta", marks: null },
+    { id: "r-5", kind: "point", verbatim: "Ji gali garsinti Lietuvą pasaulyje", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 4",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2021 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2021 Higher Level — © State Examinations Commission.",
+    id: "lt-2021-hl-i-5", topicId: "lithuanian-2-0", conceptId: "savanoriska-emigracija-sudetinga-tiek-kulturine-tiek",
+    section: "U1", questionRef: "2021 HL Section I Q5",
+    questionText: "‘Savanoriška emigracija yra sudėtinga tiek kultūrine, tiek socialine, tiek paprasčiausiai žmogiškąja prasme.’ Remdamiesi tekstu ir asmenine nuomone, pasvarstykite ką tai reiškia.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Negalima sakyti, kad žmonės emigruoja vien tam, kad jiems pasisektų finansiškai. Žmonės emigruoja dėl daugelio priežaščių, todėl emigracijos negalima vertinti kaip sėkmės arba nesėkmės. Emigracija nereiškia, kad žmogus nebegali grįžti, ar kad niekada nebegrįš.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 5",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2021 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2021 Higher Level — © State Examinations Commission.",
+    id: "lt-2021-hl-i-6", topicId: "lithuanian-2-0", conceptId: "aptarkite-akvilina-neteko-atrado-gyvendama-australijoje",
+    section: "U1", questionRef: "2021 HL Section I Q6",
+    questionText: "Aptarkite, ko Akvilina neteko ir ką atrado gyvendama Australijoje.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Ji neteko komforto zonos, galėjimo gyventi vienoje kalboje, neteko statuso, namų, bet atrado kitų šalių grožį ir kitokias savo asmenybės ir kūrybos dalis.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 6",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2021 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2021 Higher Level — © State Examinations Commission.",
+    id: "lt-2021-hl-ii-1", topicId: "lithuanian-2-3", conceptId: "isivaizduokite-kad-esate-lietuviu-rasytojas-gyvenantis",
+    section: "II", questionRef: "2021 HL Section II Q1",
+    stem: "Pasirinkite vieną iš pasiūlytų temų ir parašykite samprotavimo tipo rašinį (ne mažiau kaip 300 žodžių).",
+    questionText: "Įsivaizduokite, kad esate lietuvių rašytojas, gyvenantis ir kuriantis Airijoje. Ką verta papasakoti apie gyvenimą, kai esi ir airė(is), ir lietuvė(is) ? Parašykite tą istoriją.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 40, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40], unprinted: true },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2021 Higher Level — © State Examinations Commission.",
+    id: "lt-2021-hl-ii-2", topicId: "lithuanian-2-3", conceptId: "negali-isgalvoti-faktu-tik-todel-kad",
+    section: "II", questionRef: "2021 HL Section II Q2",
+    stem: "Pasirinkite vieną iš pasiūlytų temų ir parašykite samprotavimo tipo rašinį (ne mažiau kaip 300 žodžių).",
+    questionText: "“Negali išgalvoti faktų tik todėl, kad tau nepatinka, ką girdi.” (Greta Thunberg)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 40, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40], unprinted: true },
+    ],
   } as SecCard,
   {
     ...base, kind: "question",
