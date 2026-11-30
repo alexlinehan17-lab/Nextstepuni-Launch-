@@ -1,0 +1,43 @@
+{
+  "updatedAt": "2026-11-30T12:31:19.885261+00:00",
+  "goalStatus": "active",
+  "subject": {
+    "branch": "codex/classical-studies-20261130",
+    "worktree": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130",
+    "base": "cd09d2ef4d7e42557aaf396ae381ad9d1b4c7c7d",
+    "phase": "source-measurement",
+    "coordinatorCount": 2599,
+    "independentCount": null,
+    "sittingsRead": [
+      {
+        "year": 2026,
+        "level": "hl",
+        "asks": 33,
+        "head": "6af4ec03641e814c27106157a5e7460da3f24e2f",
+        "pushed": true
+      },
+      {
+        "year": 2026,
+        "level": "ol",
+        "asks": 41,
+        "head": "e67b7dba99cb038bb08d81e4feffb2e46acad300",
+        "pushed": true
+      }
+    ],
+    "newCards": 0,
+    "inventoryHead": "75c12ecf196b980a7d86704ec331c1a3d4cf2ff3",
+    "inventoryPushed": true,
+    "sourceFilesListed": 99,
+    "sourceFilesLocal": 94,
+    "questionPapersLocal": 33,
+    "schemesLocal": 33,
+    "missingIllustrations": 5,
+    "next": "Measure 2025 Higher then Ordinary. After four source-reading sittings, open a source-evidence PR; continue all 33 papers before authoring.",
+    "head": "e67b7dba99cb038bb08d81e4feffb2e46acad300",
+    "asksCountedSoFar": 74
+  },
+  "applicationDataChanged": false,
+  "sourceOnly": true,
+  "laterSubjects": "Physics and Chemistry, Mandarin, Latin, Ancient Greek, Hebrew, both 2027 sample subjects remain in original order; check claims before starting each.",
+  "pendingEarlierSubjects": "Russian and LCVP release, scoring, same-heading navigation, recordings and reported source/filing decisions remain open."
+}
