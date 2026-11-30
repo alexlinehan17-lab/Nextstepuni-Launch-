@@ -1,0 +1,269 @@
+{
+  "readerPath": "scripts/markbank/authoring/cl_paper.py",
+  "readerSha256": "728548820a996266f2002037ff3aa00e315556c1d8b1e1ffa9e6e853c2cc87f1",
+  "readerRows": 90,
+  "readerUniqueKeys": 90,
+  "independentAsks": 101,
+  "difference": 11,
+  "changes": [
+    {
+      "address": "T1 Q(i)(b)",
+      "delta": 1,
+      "paperPage": 2,
+      "schemePage": 4,
+      "reason": "Scheme explicitly requires one reason from each side, ten each, for the two named sides resuming war. Contrast generic three reasons in part a."
+    },
+    {
+      "address": "T8 Q(i)(a)",
+      "delta": 1,
+      "paperPage": 5,
+      "schemePage": 21,
+      "reason": "Vase type and purpose separately requested with two five-mark awards."
+    },
+    {
+      "address": "T8 Q(iii)(a)",
+      "delta": 1,
+      "paperPage": 5,
+      "schemePage": 22,
+      "reason": "Period of each of the two fixed metopes, five each."
+    },
+    {
+      "address": "T8 Q(iii)(c)",
+      "delta": 1,
+      "paperPage": 5,
+      "schemePage": 22,
+      "reason": "Event in each of the two fixed metopes, five each. The figures within each event are not further priced tasks."
+    },
+    {
+      "address": "T8 Q(iv)(a)",
+      "delta": 1,
+      "paperPage": 5,
+      "schemePage": 23,
+      "reason": "Statue identity and sculptor separately requested, five each."
+    },
+    {
+      "address": "T9 Q(i)(a)",
+      "delta": 1,
+      "paperPage": 6,
+      "schemePage": 23,
+      "reason": "Scheme explicitly assigns Wealth effect thirteen and Poverty effect twelve. Preserve the combined twenty-mark cap if the potter is absent; do not invent its allocation across the split."
+    },
+    {
+      "address": "T10 Q(i)(a)",
+      "delta": 4,
+      "paperPage": 6,
+      "schemePage": 26,
+      "reason": "Five fixed labeled plan features, three marks each."
+    },
+    {
+      "address": "T10 Q(i)(c)",
+      "delta": 1,
+      "paperPage": 6,
+      "schemePage": 26,
+      "reason": "Description ten and original purpose five are separately named in the scheme."
+    }
+  ],
+  "printedPartMarksAndPagesMatched": 90,
+  "printedPartPagesMatched": 90,
+  "pageFaults": [],
+  "textFaults": [
+    {
+      "key": [
+        "Topic 2(iv)",
+        null,
+        null,
+        null
+      ],
+      "text": "“The truth is that he was fighting mad and such was his passion for glory that he had not the strength of mind, when there was action afoot, to consider his own safety. The sheer pleasure of battle was irresistible.” (Arrian) Discuss this statement with reference to Alexander. Page 2 of 8"
+    },
+    {
+      "key": [
+        "Topic 4(iv)",
+        null,
+        "b",
+        null
+      ],
+      "text": "What is your opinion of the way Augustus treated women in general? Page 3 of 8 Turn over"
+    },
+    {
+      "key": [
+        "Topic 6(iv)",
+        null,
+        "b",
+        null
+      ],
+      "text": "What purpose does Odysseus’ disguise as a beggar serve in the story? Page 4 of 8"
+    },
+    {
+      "key": [
+        "Topic 8(iv)",
+        null,
+        "c",
+        null
+      ],
+      "text": "What new developments in sculpture are evident in this statue? Page 5 of 8 Turn over"
+    },
+    {
+      "key": [
+        "Topic 10(iv)",
+        null,
+        "d",
+        null
+      ],
+      "text": "Give one other example of Greek subject matter in Roman art. Page 6 of 8 Blank Page Page 7 of 8 Blank Page Page 8 of 8"
+    }
+  ],
+  "contextFaults": [
+    {
+      "address": "T1 Q(i)(b)",
+      "note": "Empty stem omits Peace of Nicias, Athens/Sparta and preceding agreement context. Carry original part a wording into both later split tasks."
+    },
+    {
+      "address": "T2 Q(i)(b), T2 Q(ii)(b)/(c)",
+      "note": "Empty stems need preceding Granicus battle and Miletus/navy decision context."
+    },
+    {
+      "address": "T3 Q(iv)(b)",
+      "note": "Empty stem omits identification of the 56 BC Lucceius letter."
+    },
+    {
+      "address": "T5 Q(ii)(b), T5 Q(iii)(b), T5 Q(iv)(b), T6 Q(i)(b), T6 Q(iv)(b)",
+      "note": "Empty stems omit preceding play or epic references; retain printed source context without supplying answers."
+    },
+    {
+      "address": "T7 Q(i)(b)",
+      "note": "Empty stem omits Orpheus and Eurydice poem title. T7(iv)(b) concerns prescribed poems generally, so do not narrow it to part a Ode to Spring."
+    },
+    {
+      "address": "T9 Q(ii)(b), T9 Q(iii)(b), T9 Q(iv)(b)",
+      "note": "Preserve Cave, Plato visit and training-programme context from preceding parts."
+    },
+    {
+      "address": "T10 Q(iii)(b)/(c)/(d)",
+      "note": "Photograph I is named only inside part a; these empty-stem rows need that figure reference and original context, without revealing the arch identity."
+    }
+  ],
+  "printedDiscrepancies": [],
+  "sourceConflicts": [
+    {
+      "address": "T1 Q(iv)(a)",
+      "schemePage": 5,
+      "paperPage": 2,
+      "note": "Three points 10/10/10 total thirty beside final thirty-five; paper also thirty-five. Preserve component mismatch."
+    },
+    {
+      "address": "T1 Q(iv)(b)",
+      "schemePage": 5,
+      "paperPage": 2,
+      "note": "Two reasons 10/10 total twenty beside final fifteen; paper also fifteen. Preserve component mismatch."
+    },
+    {
+      "address": "T7 Q(i)(b)",
+      "schemePage": 19,
+      "paperPage": 5,
+      "note": "Visibly printed Two points. (87.) beside fifteen; do not silently insert a comma or treat as eighty-seven marks."
+    },
+    {
+      "address": "T4 Q(ii)",
+      "schemePage": 11,
+      "paperPage": 3,
+      "note": "Paper specifies Suetonius; scheme repeatedly names Tacitus. Preserve source-attribution mismatch."
+    },
+    {
+      "address": "T2 Q(iii)",
+      "schemePage": 7,
+      "paperPage": 2,
+      "note": "Coronation location and lifetime horned-coin attribution require primary-source verification; not corrected here."
+    },
+    {
+      "address": "T4 Q(i)(a)",
+      "schemePage": 10,
+      "paperPage": 3,
+      "note": "Treaty/date and proscriptions chronology, later campaign wording and account continuing beyond requested Actium endpoint require review; continuation page eleven."
+    },
+    {
+      "address": "T4 Q(iii)(a)",
+      "schemePage": 12,
+      "paperPage": 3,
+      "note": "Verginius imperial-claim account needs primary-source verification."
+    },
+    {
+      "address": "T4 Q(iv)",
+      "schemePage": 12,
+      "paperPage": 3,
+      "note": "Julia/Antony family relationships and Scribonia first-wife wording on page thirteen need primary-source verification."
+    },
+    {
+      "address": "T6 Q(iii)",
+      "schemePage": 17,
+      "paperPage": 4,
+      "note": "Categorical warfare/chariot claims and only-three-allies wording require primary-text review; do not silently replace."
+    },
+    {
+      "address": "T6 Q(iv)(a)",
+      "schemePage": 18,
+      "paperPage": 4,
+      "note": "First person in Ithaca to meet returned Odysseus wording needs review against the Athena encounter and intended human-retainer context."
+    },
+    {
+      "address": "T8 Q(i)(b)",
+      "schemePage": 21,
+      "paperPage": 5,
+      "note": "Unlabeled 5/5 for two names plus action; chess wording also requires historical verification."
+    },
+    {
+      "address": "T9 Q(iii)",
+      "schemePage": 25,
+      "paperPage": 6,
+      "note": "Visit numbering, enslavement location, repeated Dionysus/Dionysius spelling and final capture/death attribution need primary-text review."
+    },
+    {
+      "address": "T10 Q(i)",
+      "schemePage": 26,
+      "paperPage": 6,
+      "note": "Independently verify all five plan labels and broad historical claims; source image and scheme are preserved."
+    }
+  ],
+  "sourceCaps": [
+    {
+      "address": "T2 Q(iii)(a)",
+      "schemePage": 7,
+      "maximum": 20,
+      "condition": "Siwah only"
+    },
+    {
+      "address": "T6 Q(i)(a)",
+      "schemePage": 16,
+      "condition": "At least one latter-part relationship aspect for full marks; no numerical cap printed"
+    },
+    {
+      "address": "T7 Q(iii)(a)",
+      "schemePage": 20,
+      "maximum": 24,
+      "condition": "No treatment of collapsing centre"
+    },
+    {
+      "address": "T9 Q(i)(a)",
+      "schemePage": 24,
+      "maximum": 20,
+      "originalMarks": 25,
+      "condition": "No mention of potter; combined condition, no per-side reduction allocation"
+    },
+    {
+      "address": "T10 Q(iv)(c)",
+      "schemePage": 28,
+      "maximum": 20,
+      "condition": "No focus on four brightly coloured Trojans"
+    }
+  ],
+  "sharedReaderChanged": false,
+  "beforeReaderLedgerHashStillMatches": true,
+  "beforeReaderNoteArchive": "READING-before-reader.md",
+  "independentBoundaryReviewRequired": [
+    "All eight boundaries and retained compounds, particularly T8 figure/activity allocation and materials response",
+    "Named wealth/poverty 13/12 and original combined cap, preserving no invented reduction assignment",
+    "Whole comparisons, multi-poem answers, narrative and training-stage responses under generic grids",
+    "Táin either-epic choice kept one, open examples and overall examination selection classified",
+    "All caps, actual appendix, source arithmetic, attribution and historical flags, figure mappings and cross-part context"
+  ]
+}

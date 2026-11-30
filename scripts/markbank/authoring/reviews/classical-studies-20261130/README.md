@@ -371,3 +371,26 @@ new cards**, **10 unread**. All 69 complete-reading source PDF hashes and questi
 totals pass. All twenty-two earlier ledgers and application/shared-reader bytes
 are unchanged. Next: 2014 Higher, then remaining readings before authoring.
 The full automatic goal remains active.
+
+## 2014 Higher source reading
+
+`2014-hl/` records 101 first-reader asks across 90 printed parts. All marks and
+paper pages match the unchanged reader. Eight boundaries add eleven asks,
+including explicitly named wealth/poverty thirteen/twelve and Aula Palatina
+description/purpose ten/five. The wealth/poverty answer also has a combined cap;
+its reduction has no stated per-side allocation. The Táin either-epic comparison
+stays one task. Ambiguous figure/activity awards and the materials response
+remain whole for independent review, alongside all other boundary decisions.
+
+Two Thucydides-speech component sums conflict with their final totals, the Virgil
+imagery allocation prints 87., and Suetonius in the paper becomes Tacitus in the
+scheme. These and other historical flags are preserved, not silently corrected.
+The literal appendix and all caps are saved. Five reader rows absorb footers,
+including the final blank-page labels; cross-part context and Photograph I must
+accompany the eventual cards. All question and illustrated pages were inspected.
+
+Current measurement: **1,974 asks from twenty-four of 33 available papers**, **zero
+new cards**, **9 unread**. All 72 complete-reading source PDF hashes and question
+totals pass. All twenty-three earlier ledgers and application/shared-reader bytes
+are unchanged. Next: 2014 Ordinary, then remaining readings before authoring.
+The full automatic goal remains active.
