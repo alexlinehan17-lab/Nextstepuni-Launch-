@@ -32,14 +32,18 @@ no answer, score, figure, full context, choice handling or topic correctness.
 The 50 multi-task references require source-boundary review; preserve existing
 IDs and concept IDs through any later split.
 
-The [focused boundary review](boundary-review/README.md) now checks all 22
-such references in 2023–2025 against 46 visually inspected paper, scheme and
-illustration pages. It proposes thirteen splits, seven retained supported
-responses and two retained diagrams. Those 65 first-reader candidates would
-form 50 practice units; no denominator or card count has changed. Twenty-eight
-references from 2021–2022 remain for this focused recheck, and independent
-boundary review remains outstanding for every proposal. The 2023 review
-explicitly flags the distinction between factual grids and diagram labelling.
+The [focused boundary review](boundary-review/README.md) now checks all 35
+such references in 2022–2025 against 69 visually inspected paper, scheme and
+illustration pages. It proposes 23 splits, seven retained supported responses
+and three retained diagrams; two unequal 2022 allocations remain unresolved.
+Those references overlap 94 frozen first-reader candidates. The 33 references
+with a proposed grouping would form 71 practice units; no whole-batch unit
+total, denominator or card count is asserted while two decisions remain open.
+Fifteen 2021 references remain for the focused source recheck, and independent
+review remains outstanding for every proposal. The 2023 review explicitly
+flags factual grids versus diagram labelling; the 2022 review preserves the
+potter cap, unassigned 13+12/8+7 values and the Ostia figure's repeated and
+background labels.
 The review also confirms that 2024 Ordinary Q8(c), which asks about Crito,
 carries an unrelated Horace passage in the preserved base card. See the before
 object and page-12 evidence in [2024-2025.json](boundary-review/2024-2025.json).

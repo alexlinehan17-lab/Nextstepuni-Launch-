@@ -1,10 +1,17 @@
 # Existing-card boundary review
 
-Two batches check 22 of the 50 multi-task references against 46 full paper,
-scheme and relevant illustration pages. The remaining 28 references are from
-2021 and 2022. These are same-reader rechecks; independent review and
-implementation remain outstanding. [progress.json](progress.json) is the
-current worklist; each batch retains its original snapshot.
+Three batches check 35 of the 50 multi-task references against 69 full paper,
+scheme and relevant illustration pages. The remaining fifteen references are
+from 2021; two 2022 allocation decisions also remain unresolved. These are
+same-reader rechecks; independent review and implementation remain
+outstanding. [progress.json](progress.json) is the current worklist; each
+batch retains its original snapshot.
+
+The [2022 review](2022-README.md) covers thirteen references: ten proposed
+splits, one retained diagram and two unequal allocations that cannot safely
+be assigned by name or textual order. It retains the whole-answer potter cap,
+two scheme-page continuations and the complete Ostia label-binding issues.
+There is no final practice-unit total while the allocations are unresolved.
 
 The [2023 review](2023-README.md) covers eleven references, proposing seven
 splits, three retained supported responses and one retained diagram. It also
