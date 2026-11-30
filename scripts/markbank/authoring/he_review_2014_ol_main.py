@@ -63,7 +63,8 @@ def a_build():
   if n in figures:c.update(questionFigureKey=f'home-economics-2014-ol-sa-q{n}',questionFigureIncludesPrompt=True)
   cards.append(c)
  assert len(cards)==12 and sum(c['totalMarks'] for c in cards)==72
- return cards
+ from he_audit_20261130 import apply
+ return apply(cards, ['he-2014-ol-sa-q2'])
 if __name__=='__main__':
  cards=a_build()
  if '--write' in sys.argv:transcript();write_section('A',cards,dict(tasks=12,marks=72,tariffDecision='Twelve printed whole-six questions retain all unpriced source answers, complete companion prompts and original pools. No invented per-answer marks or one-per-source-line quota. Vitamin/iron, cheese tick/effects, PAYE/use and fibre/reason companions intact; three meat blanks preserved.'))

@@ -1,6 +1,6 @@
 {
   "reason": "Fingerprints of source-reviewed content repairs. No coverage, identity, preservation, count or exclusion baseline changed.",
-  "verification": "All ten changed subjects retain their original ID/reference hashes and counts. Source evidence is pinned in this audit directory; authored data changes are constrained to the reviewed cards and fields.",
+  "verification": "All twelve changed subjects retain their original ID/reference hashes and counts. Source evidence is pinned in this audit directory; authored data changes are constrained to the reviewed cards and fields.",
   "remeasurement": "Accounting full reconciliation passed 20820 checks, 70 editions, 1442 tasks. Full Agricultural Science paper census could not be reproduced from the mounted partial local corpus (1039 of the baseline 2927 asks); its denominator, coverage and orphan baseline were deliberately not overwritten. No new whole-corpus completeness claim is made.",
   "subjects": [
     {
@@ -80,6 +80,22 @@
       "after": "300866392fbe9b64",
       "sourceEvidence": "computer-science-original-issues.json",
       "change": "Two source-reviewed cards preserve exact program output as preformatted text, separate published band paragraphs, expose original program/preceding-part pages and narrow one solution crop. The source builder still reconciles 620/620 asks into 582 cards. All card/criterion identities and permitted marks remain unchanged."
+    },
+    {
+      "subject": "engineering",
+      "cardsUnchanged": 2269,
+      "refsHashUnchanged": "f8c5b0fdc8cb31f7",
+      "before": "23ab34d47c1060f6",
+      "after": "9c380767b104cf9c",
+      "followup": "Exactly six reviewed cards change: complete question/data bindings, source-priced alternative-route grouping and separated photovoltaic headings. Runtime IDs, references, counts and published task totals remain."
+    },
+    {
+      "subject": "home-economics",
+      "cardsUnchanged": 1953,
+      "refsHashUnchanged": "06b764f923a27680",
+      "before": "5568efefaf99e3e7",
+      "after": "31192cc2c1a85f17",
+      "followup": "Exactly four reviewed cards change: source answer tables once behind reveal and plain student instructions. Every row identity, price, partial-mark choice, group, task total and original question binding is preserved."
     }
   ]
 }

@@ -609,7 +609,7 @@
       "testFiles": 5,
       "finalFingerprintChecks": 167,
       "testTypecheck": "passed",
-      "changedTypeScriptLint": "Initial run reported no TypeScript errors; it exited on the intentionally ignored generator warning. Clean TypeScript-only repeat is queued behind another checkout’s full test run.",
+      "changedTypeScriptLint": "passed_no_warnings",
       "generatorSyntax": "passed",
       "computerScienceBuild": "passed; 582 cards, 620/620 asks, no dropped asks or orphan tasks; only two card records changed",
       "businessPreservation": "all prior fields in the three authored records preserved; only exact source regions, inline presentation and assessed scope added",
@@ -625,6 +625,26 @@
       "testFiles": 5,
       "designComponents": "AccountingAssessment, SourceMaterialReader and BusinessRubricPanel unchanged; SessionScreen receives only the seven-line printed-output rendering block using existing design tokens",
       "visualAcceptance": "Phone question/output checked; source reader, answer, laptop and full-app checks remain open because Safari captures omit animated content."
+    },
+    "engineeringAndHomeEconomicsOriginalIssues": {
+      "cards": 10,
+      "originalIssues": 8,
+      "tests": 398,
+      "testFiles": 12,
+      "testTypecheck": "passed",
+      "changedTypeScriptLint": "passed_no_warnings",
+      "sourceBuilds": "passed; Engineering 2269 and Home Economics 1953 cards; zero dropped. Exactly six Engineering and four Home Economics runtime records changed.",
+      "reconciliation": "Engineering 2807/2807 asks and Home Economics 1908/1908 asks; zero open, orphan or unparsed tasks. Eleven pre-existing Home Economics census flags remain.",
+      "homeEconomicsAuthoring": "All 70 cards from the four original section builders reproduce the current authored data exactly.",
+      "engineeringAuthoring": "Full original Engineering author reproduces all 2,269 current authored cards exactly. Exact six-record replay, source hashes and conflict rejection pass. Local scheme/deferred-paper aliases were restored for verification.",
+      "agreedFrameTests": 48,
+      "agreedFrameTestFiles": 5,
+      "sourceEvidence": [
+        "engineering-original-issues.json",
+        "home-economics-original-issues.json"
+      ],
+      "visualReview": "2018 Higher flooring question, original paper reader at 125%, single two-page scheme table and 5/18 scoring visibly checked in Chrome at 390 × 844 in both themes. Other repaired cards, laptop review and signed-in navigation remain open.",
+      "finalFollowup": "42 Engineering/shared-reader checks pass after removing duplicated question figures already included in the complete source crops. All 181 final fingerprint/Engineering checks pass; exact runtime comparison confirms only the six Engineering and four Home Economics cards change, with all counts, IDs and references retained."
     }
   },
   "contentFingerprints": "content-fingerprint-amendments.json",

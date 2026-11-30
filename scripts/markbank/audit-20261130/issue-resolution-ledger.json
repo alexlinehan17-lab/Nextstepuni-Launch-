@@ -1130,12 +1130,12 @@
       "categories": [
         "S1"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "he-2018-hl-sc-q1bii",
           "snapshotFingerprint": "475a9da9cc7be9a69a5e989e81cd1b6111dad6f1548ccfc2468f291e53050200",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": [
             {
               "status": "proposal_regression",
@@ -1152,8 +1152,13 @@
           ]
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "home-economics-original-issues.json",
+        "test/homeEconomicsAuditSources.test.tsx",
+        "answer-reader-integration.patch",
+        "design-review.md"
+      ],
+      "remaining": "Original sources and exact crops are verified. Audit and agreed-frame component checks pass. The 2018 flooring question, original reader, two-page answer and 5/18 scoring have phone light/dark visual checks; remaining card/device combinations, signed-in navigation and coordinator integration are open."
     },
     {
       "id": "home-economics-issue-2",
@@ -1163,12 +1168,12 @@
         "S7",
         "S9"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "he-2018-hl-sc-q1bii",
           "snapshotFingerprint": "475a9da9cc7be9a69a5e989e81cd1b6111dad6f1548ccfc2468f291e53050200",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": [
             {
               "status": "proposal_regression",
@@ -1185,8 +1190,13 @@
           ]
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "home-economics-original-issues.json",
+        "test/homeEconomicsAuditSources.test.tsx",
+        "answer-reader-integration.patch",
+        "design-review.md"
+      ],
+      "remaining": "Original sources and exact crops are verified. Audit and agreed-frame component checks pass. The 2018 flooring question, original reader, two-page answer and 5/18 scoring have phone light/dark visual checks; remaining card/device combinations, signed-in navigation and coordinator integration are open."
     },
     {
       "id": "home-economics-issue-3",
@@ -1196,23 +1206,28 @@
         "S10",
         "S11"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "he-2014-ol-sa-q2",
           "snapshotFingerprint": "21ed435f484d613112a4f47667872f08ddf57f10d43354b238db040964cf4171",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": []
         },
         {
           "cardId": "he-2020-ol-sc-q1aiii",
           "snapshotFingerprint": "1371725cd1e36b756070265e15e2b1be74129539c56c0e85acfb9901a1b315d7",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": []
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "home-economics-original-issues.json",
+        "test/homeEconomicsAuditSources.test.tsx",
+        "answer-reader-integration.patch",
+        "design-review.md"
+      ],
+      "remaining": "Original sources and exact crops are verified. Audit and agreed-frame component checks pass. The 2018 flooring question, original reader, two-page answer and 5/18 scoring have phone light/dark visual checks; remaining card/device combinations, signed-in navigation and coordinator integration are open."
     },
     {
       "id": "home-economics-issue-4",
@@ -1223,17 +1238,22 @@
         "S5",
         "S7"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "he-2010-ol-sa-q7",
           "snapshotFingerprint": "c933b544d6d64223beccdac78586c9f4b4179adc7026e192d82923445a71ac7d",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": []
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "home-economics-original-issues.json",
+        "test/homeEconomicsAuditSources.test.tsx",
+        "answer-reader-integration.patch",
+        "design-review.md"
+      ],
+      "remaining": "Original sources and exact crops are verified. Audit and agreed-frame component checks pass. The 2018 flooring question, original reader, two-page answer and 5/18 scoring have phone light/dark visual checks; remaining card/device combinations, signed-in navigation and coordinator integration are open."
     },
     {
       "id": "link-modules-issue-1",
@@ -3814,12 +3834,12 @@
       "categories": [
         "S10"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "eng-2017-ol-q6-c-ii",
           "snapshotFingerprint": "7b4aa3c0a980bce62ee7fd7125c378991f5a35a7d21857083abccfefcf6fa012",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": [
             {
               "status": "proposal_regression",
@@ -3836,8 +3856,13 @@
           ]
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "engineering-original-issues.json",
+        "test/engineeringAuditSources.test.tsx",
+        "answer-reader-integration.patch",
+        "design-review.md"
+      ],
+      "remaining": "Original sources, exact question crops and source-priced route scoring are verified. Audit and agreed-frame component checks pass. Phone/laptop visual checks, signed-in navigation and coordinator integration remain open."
     },
     {
       "id": "small-engineering-2",
@@ -3846,17 +3871,22 @@
       "categories": [
         "S4"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "eng-2022-hl-q3-b-iii",
           "snapshotFingerprint": "17299c71e92e09bca7e2c9c52529c3d74cc183674e94d9a56737d02516fa3a17",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": []
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "engineering-original-issues.json",
+        "test/engineeringAuditSources.test.tsx",
+        "answer-reader-integration.patch",
+        "design-review.md"
+      ],
+      "remaining": "Original sources, exact question crops and source-priced route scoring are verified. Audit and agreed-frame component checks pass. Phone/laptop visual checks, signed-in navigation and coordinator integration remain open."
     },
     {
       "id": "small-engineering-3",
@@ -3865,23 +3895,28 @@
       "categories": [
         "S8"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "eng-2014-ol-q5-a-ii",
           "snapshotFingerprint": "8ea8730750f50cbd41fdca547386908cd28c39e8a44b2d200811a851bdca1ab1",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": []
         },
         {
           "cardId": "eng-2020-hl-q8-c-ii",
           "snapshotFingerprint": "24542f738d542d4db8c23a90aa03b7eb481a32b9b4aff8c558d8009ab0825081",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": []
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "engineering-original-issues.json",
+        "test/engineeringAuditSources.test.tsx",
+        "answer-reader-integration.patch",
+        "design-review.md"
+      ],
+      "remaining": "Original sources, exact question crops and source-priced route scoring are verified. Audit and agreed-frame component checks pass. Phone/laptop visual checks, signed-in navigation and coordinator integration remain open."
     },
     {
       "id": "small-engineering-4",
@@ -3890,12 +3925,12 @@
       "categories": [
         "S5"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "eng-2017-ol-q6-c-ii",
           "snapshotFingerprint": "7b4aa3c0a980bce62ee7fd7125c378991f5a35a7d21857083abccfefcf6fa012",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": [
             {
               "status": "proposal_regression",
@@ -3912,8 +3947,13 @@
           ]
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "engineering-original-issues.json",
+        "test/engineeringAuditSources.test.tsx",
+        "answer-reader-integration.patch",
+        "design-review.md"
+      ],
+      "remaining": "Original sources, exact question crops and source-priced route scoring are verified. Audit and agreed-frame component checks pass. Phone/laptop visual checks, signed-in navigation and coordinator integration remain open."
     },
     {
       "id": "small-computer-science-1",

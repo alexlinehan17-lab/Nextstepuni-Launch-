@@ -52,7 +52,8 @@ def build():
  judged(3,'c','i','3-11',3,5,'value of leisure',select(select(s[25],'3.(c)','(ii)'),'3 points @ 5 marks each'))
  full=guide(25,'(1 reference to social, 1 reference to cultural + 1 other point)');heads=['Social:','Cultural Influences:'];add(3,'c','ii','3-11',15,[criterion(f'heading-{i}',head.rstrip(':'),1,[0,5],model) for i,(head,model) in enumerate(zip(heads,named(full,heads)),1)]+[criterion('other','1 other point',1,[0,5],'One ADDITIONAL point from either required category. '+full)],'Social5 + cultural5 + one additional point5')
  assert len(cards)==20 and sum(c['totalMarks'] for c in cards)==275,(len(cards),sum(c['totalMarks'] for c in cards))
- return cards
+ from he_audit_20261130 import apply
+ return apply(cards, ['he-2018-hl-sc-q1bii'])
 if __name__=='__main__':
  cards=build()
  if '--write' in sys.argv:write_section('C',cards,dict(tasks=20,marks=275,selectionDecisions='Both housing sectors, unrestricted importance/regulation points, nine full flooring profiles plus three name-only alternatives, linked energy/sustainability and emission/effect accounts, all four outfits, original unsplit fibre/burning-test tariffs, matching pattern methods and six complete programme models including the LCVP continuation plus PLC acceptance, and social/cultural/additional leisure quota.'))

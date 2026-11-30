@@ -9,6 +9,12 @@ Live review page: https://mark-bank-fix-progress.nextstepuniinfo.chatgpt.site �
 
 **Authority for this work:** the Mark Bank card audit and reviewed specification above govern technical fixes, source evidence, context, scoring, affected-card scope and regression checks. Claude’s agreed Mark Bank boards govern the design those fixes use. Alex explicitly confirmed this distinction on 30 November: "primary reference  - Design wise - We are still following the mark bank card audit technical fix wise". Both requirements apply; the design reference does not replace the audit.
 
+## Current checkpoint
+
+There are 189 individual card repairs in this review batch. All 125 original Accounting boundary candidates are source reviewed; 124 active whole-task source assessments are reviewed and intentionally manual. Eighteen completed multi-block answers retain the scheme’s prices. The original issue ledger has 24 source/component dispositions and three source/regression dispositions; 176 issues remain in review. Category membership is a candidate count, not an error count.
+
+The latest six Engineering and four Home Economics repairs change exactly ten runtime cards. Their 398 checks across twelve files, types and lint pass; 48 checks pass in Claude’s retained frame. The Home Economics flooring question, original reader, complete two-page scheme and 5/18 score are visually checked at 390 × 844 in both themes. Full-app review, other card/device combinations, wider source/scoring work and coordinator integration remain open. `implementation.json`, `issue-resolution-ledger.json`, `work-plan.json` and `design-review.md` hold the current evidence. The older implementation and recovery notes below are historical checkpoints.
+
 ## Approved design reference
 
 **Primary design reference explicitly named by Alex:** https://claude.ai/artifact/1yieYFcSvhfh1eJsW3n3au#agreed — "Look at mark bank bits in this doc - These were the designs we settled on" and "iF THEY are not the style references you are using, use them". Follow Agreed sections 23 "Mark Bank, rebuilt", 24 "The Practice button", and 67 "Mark Bank" (phone and laptop states); section 22 is the old-page comparison. The saved page at `~/NextStepUni-Design-System-20261124/site/dist/index.html` and its `c-markbank.html` / `r5-c2.html` source sections were inspected. The screenshots listed below are references from that design package. The remote artifact did not load in Guest mode; no fresh remote-version comparison is claimed.
@@ -21,7 +27,7 @@ Alex confirmed these references after seeing them: "Yeh you got it - Make sure t
 
 The audit branch starts before the separate design build in PR #432. Its older-frame captures establish content and interaction evidence only: they do **not** establish compliance with the approved design. Final visual acceptance requires the repaired cards in the current design frame, at laptop and phone sizes and in light and dark. Do not replace the design branch's shared frame/styles with the audit branch's older versions when reconciling the two.
 
-## Applied changes
+## Initial applied changes (historical checkpoint)
 
 - All 734 Maths cards in the print-first scope have a bound original question source; the shared renderer now displays it before answering. Existing complete question figures, including the 2012 circle question, stay intact. On reveal, Maths shows the original worked solution and task notes when no reviewed solution figure exists. Published scales and deductions are unchanged.
 - Five source-reviewed questions now show original dependencies inline: Chemistry 2023 Q2(b)(iii), Ancient Greek 2024 Q3(ii)(g), Biology 2025 Q13(c)(iii), Agricultural Science 2021 Q8(b) and 2026 Q16(a)(v). Required print, tables, passages and meaningful underlining are preserved. Chemistry explicitly identifies the assessed six-mark subpart beside the shared twelve-mark print.
@@ -49,13 +55,13 @@ The audit branch starts before the separate design build in PR #432. Its older-f
 
 The 239,811 overlapping category memberships are not an error count. Proposal regressions are not proof of live-card faults. The original proposal's removal of the circle diagram was rejected; the real app crop is preserved.
 
-## Remaining work
+## Initial remaining work (historical checkpoint)
 
 - `accounting-restored.json` records 138 truncated-row candidates across 125 cards. Three extracted blocks are source-verified and restored. The other 122 now use complete original-scheme assessment, alongside eight newly found wrong-task extracts. Reconstructing trustworthy row-by-row versions remains open: removing the importer limit blindly can attach later calculations or annotation keys to an answer. The general importer limit remains; no faulty scoped row is offered for marking.
 - Other source-specific category candidates remain open. Inferred marks, document dependencies, symbols and crop completeness require their actual paper/scheme; no blanket text or tariff rewrite is authorized by a heuristic match.
 - Reconcile existing work before editing overlapping cards: PR #445 (Maths stems), #443 (Applied Maths i/j), #453 (Construction rows), #442 (three card faults), #447/#451/#452 (Russian), #455–#459 (LCVP), and later Russian refresh branches. The design-system branch #432 is separate.
 
-## Validation
+## Initial validation (historical checkpoint)
 
 The final local regression suite covered 110 files: 1,676 tests passed and six existing tests were skipped, across the main run and the corrected fractional-interaction test rerun. The required card-preservation, curriculum-registry and deck checks passed without changing preservation or coverage counts. The seven changed-content fingerprints were refreshed after verifying all ID/reference hashes and card counts; no denominator or exclusion baseline was relaxed. Test type checking passed. Lint on all changed TypeScript files produced no warnings or errors. Accounting and the six subject decks regenerate with zero tracked differences. Remote CI status is recorded in the PR. The first full run exposed stale historical tariff/content assertions and the source reader’s additional custom control; all five failing files now pass locally in a seven-file / 507-test follow-up, using the recorded source amendments and shared Button component. The Accounting follow-up passed nine files / 345 tests, type checking and lint.
 

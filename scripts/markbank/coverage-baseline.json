@@ -289,7 +289,7 @@
   },
   "engineering": {
     "cards": 2269,
-    "contentHash": "23ab34d47c1060f6",
+    "contentHash": "9c380767b104cf9c",
     "coveragePct": 100.0,
     "covered": 2807,
     "excluded": 0,
@@ -409,7 +409,7 @@
   },
   "home-economics": {
     "cards": 1953,
-    "contentHash": "5568efefaf99e3e7",
+    "contentHash": "31192cc2c1a85f17",
     "coveragePct": 100.0,
     "covered": 1908,
     "excluded": 0,

@@ -16588,21 +16588,34 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Engineering 2020 Higher Level — © State Examinations Commission.",
     id: "eng-2020-hl-q8-c-ii", topicId: "eng-2-15", conceptId: "aid-diagram-suitable-mechanism-will-rotate",
     section: "A", questionRef: "2020 HL Q8(c)(ii)",
-    questionText: "The all-terrain surveillance vehicle shown opposite operates on tracks and has a camera capable of rotating through 360°. Describe, with the aid of a diagram, a suitable mechanism which will rotate the camera through 360°. OR Photovoltaic (PV) panels are often used to power flashing beacons at pedestrian and train crossings. Describe one advantage and one disadvantage of the use of photovoltaic panels.",
+    questionText: "The all-terrain surveillance vehicle shown opposite operates on tracks and has a camera capable of rotating through 360°. Describe, with the aid of a diagram, a suitable mechanism which will rotate the camera through 360°.\n\nOR\n\nPhotovoltaic (PV) panels are often used to power flashing beacons at pedestrian and train crossings. Describe one advantage and one disadvantage of the use of photovoltaic panels.",
+    practiceFocus: "2020 HL Q8(c)(ii) only.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Using bevel gear mechanism would provide the possibility of 360° rotation for the camera. This mechanism transmits rotation through 90°. The motor is attached to the top smaller bevel gear and the camera shaft is attached to the larger bevel gear.", marks: 8, contextNote: "The paper sets two (c)s either side of an OR, the surveillance vehicle and the photovoltaic panels; the scheme prices each (i) and each (ii) at 8. Both branches are on this card: claim the rows for the branch you answered.", route: "a" },
-    { id: "r-2", kind: "anyN", verbatim: "Advantages of photovoltaic (PV) panels Electricity produced by solar cells is clean and silent. As these panels do not use fuel other than sunshine, PV systems do not release any harmful air or water pollution into the environment, deplete natural resources, endanger animal or human health.", marks: 4, route: "b", group: {"claimMax":1,"perOption":4,"options":["Advantages of photovoltaic (PV) panels Electricity produced by solar cells is clean and silent. As these panels do not use fuel other than sunshine, PV systems do not release any harmful air or water pollution into the environment, deplete natural resources, endanger animal or human health.","Advantages of photovoltaic (PV) panels Photovoltaic systems are quiet and visually unobtrusive.","Advantages of photovoltaic (PV) panels Small-scale solar plants can take advantage of unused space on rooftops of existing buildings.","Advantages of photovoltaic (PV) panels Solar energy is a locally available renewable resource.","Advantages of photovoltaic (PV) panels Solar energy can be used to charge battery or capacitor systems and release energy when sun is not available."]} },
-    { id: "r-3", kind: "anyN", verbatim: "Disadvantages of photovoltaic panels Some toxic chemicals, like cadmium and arsenic, are used in the PV production process. These environmental impacts are minor and can be easily controlled through recycling and proper disposal.", marks: 4, route: "b", group: {"claimMax":1,"perOption":4,"options":["Disadvantages of photovoltaic panels Some toxic chemicals, like cadmium and arsenic, are used in the PV production process. These environmental impacts are minor and can be easily controlled through recycling and proper disposal.","Disadvantages of photovoltaic panels Solar energy is somewhat more expensive to produce than conventional sources of energy due in part to the cost of manufacturing PV devices and in part to the conversion efficiencies of the equipment.","Disadvantages of photovoltaic panels Solar power is a variable energy source, with energy production dependent on the sun. Solar facilities may produce no power at all some of the time, which could lead to an energy shortage if too much of a region's power comes from solar power."]} },
+    { id: "r-1", kind: "point", verbatim: "Using bevel gear mechanism would provide the possibility of 360° rotation for the camera. This mechanism transmits rotation through 90°. The motor is attached to the top smaller bevel gear and the camera shaft is attached to the larger bevel gear.", marks: 8, contextNote: "Answer either the camera-mechanism question or the photovoltaic-panel question. Each question is worth 8 marks; the photovoltaic answer has 4 marks for one advantage and 4 for one disadvantage.", route: "a" },
+    { id: "r-2", kind: "anyN", verbatim: "Advantages of photovoltaic (PV) panels", marks: 4, route: "b", group: {"claimMax":1,"perOption":4,"options":["Electricity produced by solar cells is clean and silent. As these panels do not use fuel other than sunshine, PV systems do not release any harmful air or water pollution into the environment, deplete natural resources, endanger animal or human health.","Photovoltaic systems are quiet and visually unobtrusive.","Small-scale solar plants can take advantage of unused space on rooftops of existing buildings.","Solar energy is a locally available renewable resource.","Solar energy can be used to charge battery or capacitor systems and release energy when sun is not available."]} },
+    { id: "r-3", kind: "anyN", verbatim: "Disadvantages of photovoltaic panels", marks: 4, route: "b", group: {"claimMax":1,"perOption":4,"options":["Some toxic chemicals, like cadmium and arsenic, are used in the PV production process. These environmental impacts are minor and can be easily controlled through recycling and proper disposal.","Solar energy is somewhat more expensive to produce than conventional sources of energy due in part to the cost of manufacturing PV devices and in part to the conversion efficiencies of the equipment.","Solar power is a variable energy source, with energy production dependent on the sun. Solar facilities may produce no power at all some of the time, which could lead to an energy shortage if too much of a region's power comes from solar power."]} },
     ],
-    questionFigure: {
-          "candId": "engineering-2020-HL-paper-q8c-crop",
-          "src": "/exam-figures/engineering/markbank/engineering-2020-HL-paper-q8c-crop.png",
-          "srcHash": "878c4d997c72e8dc51834652251bd4c1",
-          "alt": "The table or diagram printed with 2020 HL Q8(c), as the State Examinations Commission set it. It reads: camera.",
-          "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Engineering 2020 Higher Level — © State Examinations Commission",
-          "includesPrompt": false
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "Original question",
+          "title": "2020 HL Q8(c)(ii) — original question",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.09576292,
+                            0.45724466,
+                            0.95258901,
+                            0.96437055
+                      ]
+                }
+          ],
+          "attribution": "SEC Leaving Certificate Engineering 2020 — © State Examinations Commission",
+          "presentationNote": "The original printed question, data and figures. Practise 2020 HL Q8(c)(ii) only."
     },
     figure: {
           "candId": "engineering-2020-HL-scheme-q8cii-sol",
@@ -18390,18 +18403,32 @@ export const CARDS: SecCard[] = [
     id: "eng-2022-hl-q3-b-ii", topicId: "eng-3-8", conceptId: "reference-metal-b-aid-diagram-profile",
     section: "A", questionRef: "2022 HL Q3(b)(ii)",
     questionText: "With reference to metal B, describe with the aid of a diagram, the profile of the tensile test specimen when subjected to a load value of 158N/mm².",
+    practiceFocus: "2022 HL Q3(b)(ii) only.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r-1", kind: "point", verbatim: "At load value of 158N/mm², metal B will be in the “necking” phase of the tensile test. This is where the middle of the specimen is noticeably thinner than the rest of the specimen and with a little more stress the piece is going to fracture.", marks: 4 },
     ],
-    questionFigure: {
-          "candId": "engineering-2022-HL-paper-q3bi-art",
-          "src": "/exam-figures/engineering/markbank/engineering-2022-HL-paper-q3bi-art.png",
-          "srcHash": "9f8874c016cf6286a5bcf7d1c0a1ab49",
-          "alt": "The table or diagram printed with 2022 HL Q3(b)(i), as the State Examinations Commission set it.",
-          "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Engineering 2022 Higher Level — © State Examinations Commission",
-          "includesPrompt": false
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "Original question",
+          "title": "2022 HL Q3(b)(ii) — original question",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.08400256,
+                            0.32660333,
+                            0.9492289,
+                            0.66508314
+                      ]
+                }
+          ],
+          "attribution": "SEC Leaving Certificate Engineering 2022 — © State Examinations Commission",
+          "displayInline": true,
+          "presentationNote": "The original printed question, data and figures. Practise 2022 HL Q3(b)(ii) only."
     },
   } as SecCard,
   {
@@ -18412,19 +18439,33 @@ export const CARDS: SecCard[] = [
     id: "eng-2022-hl-q3-b-iii", topicId: "eng-3-8", conceptId: "calculate-young-s-modulus-elasticity-metal",
     section: "A", questionRef: "2022 HL Q3(b)(iii)",
     questionText: "Calculate Young’s modulus of elasticity for metal A and Young’s modulus of elasticity for metal B.",
+    practiceFocus: "2022 HL Q3(b)(iii) only.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r-1", kind: "point", verbatim: "Young’s Modulus of elasticity for metal A = 260 kN/mm²", marks: 2 },
     { id: "r-2", kind: "point", verbatim: "Young’s Modulus of elasticity for metal B = 60 kN/mm²", marks: 2 },
     ],
-    questionFigure: {
-          "candId": "engineering-2022-HL-paper-q3bi-art",
-          "src": "/exam-figures/engineering/markbank/engineering-2022-HL-paper-q3bi-art.png",
-          "srcHash": "9f8874c016cf6286a5bcf7d1c0a1ab49",
-          "alt": "The table or diagram printed with 2022 HL Q3(b)(i), as the State Examinations Commission set it.",
-          "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Engineering 2022 Higher Level — © State Examinations Commission",
-          "includesPrompt": false
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "Original question",
+          "title": "2022 HL Q3(b)(iii) — original question",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.08400256,
+                            0.32660333,
+                            0.9492289,
+                            0.66508314
+                      ]
+                }
+          ],
+          "attribution": "SEC Leaving Certificate Engineering 2022 — © State Examinations Commission",
+          "displayInline": true,
+          "presentationNote": "The original printed question, data and figures. Practise 2022 HL Q3(b)(iii) only."
     },
   } as SecCard,
   {
@@ -19305,18 +19346,32 @@ export const CARDS: SecCard[] = [
     id: "eng-2022-hl-q3-b-i", topicId: "eng-3-8", conceptId: "using-graph-paper-supplied-plot-stress",
     section: "A", questionRef: "2022 HL Q3(b)(i)",
     questionText: "Using the graph paper supplied, plot the stress-strain diagram for metal A and the stress-strain diagram for metal B on the same graph axes, as shown opposite.",
+    practiceFocus: "2022 HL Q3(b)(i) only.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
     { id: "r-1", kind: "point", verbatim: "Using the graph paper supplied, plot the stress-strain diagram for metal A and the stress-strain diagram for metal B on the same graph axes, as shown opposite.", marks: 10, contextNote: "The scheme answers this part with a drawing or notation its text cannot carry; its own print is shown with the answer.", ask: true },
     ],
-    questionFigure: {
-          "candId": "engineering-2022-HL-paper-q3bi-art",
-          "src": "/exam-figures/engineering/markbank/engineering-2022-HL-paper-q3bi-art.png",
-          "srcHash": "9f8874c016cf6286a5bcf7d1c0a1ab49",
-          "alt": "The table or diagram printed with 2022 HL Q3(b)(i), as the State Examinations Commission set it.",
-          "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Engineering 2022 Higher Level — © State Examinations Commission",
-          "includesPrompt": false
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "Original question",
+          "title": "2022 HL Q3(b)(i) — original question",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.08400256,
+                            0.32660333,
+                            0.9492289,
+                            0.66508314
+                      ]
+                }
+          ],
+          "attribution": "SEC Leaving Certificate Engineering 2022 — © State Examinations Commission",
+          "displayInline": true,
+          "presentationNote": "The original printed question, data and figures. Practise 2022 HL Q3(b)(i) only."
     },
     figure: {
           "candId": "engineering-2022-HL-scheme-q3bi-sol",

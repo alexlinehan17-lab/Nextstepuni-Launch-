@@ -65,6 +65,7 @@ import eng_lists                                            # noqa: E402
 import eng_rownotes                                         # noqa: E402
 import eng_residue                                          # noqa: E402
 import eng_deferred                                         # noqa: E402
+import eng_audit_20261130                                    # noqa: E402
 
 MAX_ROWS = 12
 
@@ -1110,6 +1111,8 @@ def main():
     # + 11" price, a reading of the scheme, scheme text no row carries, a
     # misprint) goes on the row it qualifies, as the row's contextNote.
     eng_rownotes.promote(cards)
+    # Exact source-reviewed context, alternatives and heading corrections.
+    eng_audit_20261130.apply(cards)
     # A part's tariff is never an answer. "(Any three) 6 + 6 + 6", printed under
     # (b)'s last roman, shipped as a claimable row on four 2021-2022 Higher cards.
     for c in cards:

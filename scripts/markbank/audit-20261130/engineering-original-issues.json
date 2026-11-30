@@ -1,0 +1,774 @@
+{
+  "scope": "Four original Engineering issues and their four examples, plus both sibling tasks using the same omitted stress/strain table. No wider category completeness is inferred.",
+  "cards": [
+    {
+      "cardId": "eng-2022-hl-q3-b-i",
+      "reviewedAt": "2026-11-30",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2022/LC027ALP000EV.pdf",
+          "sha256": "c815ddd627053c4c24519bdc4a4c1eea0fb7ec75fc229cd3d974cafdfccc9e80",
+          "pdfPages": [
+            5
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2022/LC027ALP000EV.pdf",
+          "sha256": "d18fdc8caa0e66638fa805df0b1cacf6ff9c4b55d156a941134029fb07c1fd17",
+          "pdfPages": [
+            13,
+            14
+          ]
+        }
+      ],
+      "finding": "The original sketch is deliberately unlabelled. The defect is the omitted stress/strain data table, including values, units and metal names. Restore the complete printed (b) context for all three dependent siblings; retain each task’s separate published total and answer. The complete printed question region includes the former question figure; omit that separate figure to avoid displaying the same diagram twice.",
+      "before": {
+        "id": "eng-2022-hl-q3-b-i",
+        "topicId": "eng-3-8",
+        "conceptId": "using-graph-paper-supplied-plot-stress",
+        "level": "higher",
+        "year": 2022,
+        "subjectId": "engineering",
+        "section": "A",
+        "questionRef": "2022 HL Q3(b)(i)",
+        "questionText": "Using the graph paper supplied, plot the stress-strain diagram for metal A and the stress-strain diagram for metal B on the same graph axes, as shown opposite.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 10,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "Using the graph paper supplied, plot the stress-strain diagram for metal A and the stress-strain diagram for metal B on the same graph axes, as shown opposite.",
+            "marks": 10,
+            "contextNote": "The scheme answers this part with a drawing or notation its text cannot carry; its own print is shown with the answer.",
+            "ask": true
+          }
+        ],
+        "notes": "The scheme prints 'Draw graphs on same axes', 10 marks.",
+        "figureKey": "engineering-2022-HL-scheme-q3bi-sol",
+        "questionFigureKey": "engineering-2022-HL-paper-q3bi-art",
+        "questionFigureIncludesPrompt": false
+      },
+      "after": {
+        "id": "eng-2022-hl-q3-b-i",
+        "topicId": "eng-3-8",
+        "conceptId": "using-graph-paper-supplied-plot-stress",
+        "level": "higher",
+        "year": 2022,
+        "subjectId": "engineering",
+        "section": "A",
+        "questionRef": "2022 HL Q3(b)(i)",
+        "questionText": "Using the graph paper supplied, plot the stress-strain diagram for metal A and the stress-strain diagram for metal B on the same graph axes, as shown opposite.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 10,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "Using the graph paper supplied, plot the stress-strain diagram for metal A and the stress-strain diagram for metal B on the same graph axes, as shown opposite.",
+            "marks": 10,
+            "contextNote": "The scheme answers this part with a drawing or notation its text cannot carry; its own print is shown with the answer.",
+            "ask": true
+          }
+        ],
+        "notes": "The scheme prints 'Draw graphs on same axes', 10 marks.",
+        "figureKey": "engineering-2022-HL-scheme-q3bi-sol",
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "Original question",
+          "title": "2022 HL Q3(b)(i) — original question",
+          "pages": [
+            5
+          ],
+          "regions": [
+            {
+              "p": 5,
+              "r": [
+                0.08400256,
+                0.32660333,
+                0.9492289,
+                0.66508314
+              ]
+            }
+          ],
+          "attribution": "SEC Leaving Certificate Engineering 2022 — © State Examinations Commission",
+          "displayInline": true,
+          "presentationNote": "The original printed question, data and figures. Practise 2022 HL Q3(b)(i) only."
+        },
+        "practiceFocus": "2022 HL Q3(b)(i) only."
+      }
+    },
+    {
+      "cardId": "eng-2022-hl-q3-b-ii",
+      "reviewedAt": "2026-11-30",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2022/LC027ALP000EV.pdf",
+          "sha256": "c815ddd627053c4c24519bdc4a4c1eea0fb7ec75fc229cd3d974cafdfccc9e80",
+          "pdfPages": [
+            5
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2022/LC027ALP000EV.pdf",
+          "sha256": "d18fdc8caa0e66638fa805df0b1cacf6ff9c4b55d156a941134029fb07c1fd17",
+          "pdfPages": [
+            13,
+            14
+          ]
+        }
+      ],
+      "finding": "The original sketch is deliberately unlabelled. The defect is the omitted stress/strain data table, including values, units and metal names. Restore the complete printed (b) context for all three dependent siblings; retain each task’s separate published total and answer. The complete printed question region includes the former question figure; omit that separate figure to avoid displaying the same diagram twice.",
+      "before": {
+        "id": "eng-2022-hl-q3-b-ii",
+        "topicId": "eng-3-8",
+        "conceptId": "reference-metal-b-aid-diagram-profile",
+        "level": "higher",
+        "year": 2022,
+        "subjectId": "engineering",
+        "section": "A",
+        "questionRef": "2022 HL Q3(b)(ii)",
+        "questionText": "With reference to metal B, describe with the aid of a diagram, the profile of the tensile test specimen when subjected to a load value of 158N/mm².",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 4,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "At load value of 158N/mm², metal B will be in the “necking” phase of the tensile test. This is where the middle of the specimen is noticeably thinner than the rest of the specimen and with a little more stress the piece is going to fracture.",
+            "marks": 4
+          }
+        ],
+        "questionFigureKey": "engineering-2022-HL-paper-q3bi-art",
+        "questionFigureIncludesPrompt": false
+      },
+      "after": {
+        "id": "eng-2022-hl-q3-b-ii",
+        "topicId": "eng-3-8",
+        "conceptId": "reference-metal-b-aid-diagram-profile",
+        "level": "higher",
+        "year": 2022,
+        "subjectId": "engineering",
+        "section": "A",
+        "questionRef": "2022 HL Q3(b)(ii)",
+        "questionText": "With reference to metal B, describe with the aid of a diagram, the profile of the tensile test specimen when subjected to a load value of 158N/mm².",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 4,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "At load value of 158N/mm², metal B will be in the “necking” phase of the tensile test. This is where the middle of the specimen is noticeably thinner than the rest of the specimen and with a little more stress the piece is going to fracture.",
+            "marks": 4
+          }
+        ],
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "Original question",
+          "title": "2022 HL Q3(b)(ii) — original question",
+          "pages": [
+            5
+          ],
+          "regions": [
+            {
+              "p": 5,
+              "r": [
+                0.08400256,
+                0.32660333,
+                0.9492289,
+                0.66508314
+              ]
+            }
+          ],
+          "attribution": "SEC Leaving Certificate Engineering 2022 — © State Examinations Commission",
+          "displayInline": true,
+          "presentationNote": "The original printed question, data and figures. Practise 2022 HL Q3(b)(ii) only."
+        },
+        "practiceFocus": "2022 HL Q3(b)(ii) only."
+      }
+    },
+    {
+      "cardId": "eng-2022-hl-q3-b-iii",
+      "reviewedAt": "2026-11-30",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2022/LC027ALP000EV.pdf",
+          "sha256": "c815ddd627053c4c24519bdc4a4c1eea0fb7ec75fc229cd3d974cafdfccc9e80",
+          "pdfPages": [
+            5
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2022/LC027ALP000EV.pdf",
+          "sha256": "d18fdc8caa0e66638fa805df0b1cacf6ff9c4b55d156a941134029fb07c1fd17",
+          "pdfPages": [
+            13,
+            14
+          ]
+        }
+      ],
+      "finding": "The original sketch is deliberately unlabelled. The defect is the omitted stress/strain data table, including values, units and metal names. Restore the complete printed (b) context for all three dependent siblings; retain each task’s separate published total and answer. The complete printed question region includes the former question figure; omit that separate figure to avoid displaying the same diagram twice.",
+      "before": {
+        "id": "eng-2022-hl-q3-b-iii",
+        "topicId": "eng-3-8",
+        "conceptId": "calculate-young-s-modulus-elasticity-metal",
+        "level": "higher",
+        "year": 2022,
+        "subjectId": "engineering",
+        "section": "A",
+        "questionRef": "2022 HL Q3(b)(iii)",
+        "questionText": "Calculate Young’s modulus of elasticity for metal A and Young’s modulus of elasticity for metal B.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 4,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "Young’s Modulus of elasticity for metal A = 260 kN/mm²",
+            "marks": 2
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "Young’s Modulus of elasticity for metal B = 60 kN/mm²",
+            "marks": 2
+          }
+        ],
+        "questionFigureKey": "engineering-2022-HL-paper-q3bi-art",
+        "questionFigureIncludesPrompt": false
+      },
+      "after": {
+        "id": "eng-2022-hl-q3-b-iii",
+        "topicId": "eng-3-8",
+        "conceptId": "calculate-young-s-modulus-elasticity-metal",
+        "level": "higher",
+        "year": 2022,
+        "subjectId": "engineering",
+        "section": "A",
+        "questionRef": "2022 HL Q3(b)(iii)",
+        "questionText": "Calculate Young’s modulus of elasticity for metal A and Young’s modulus of elasticity for metal B.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 4,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "Young’s Modulus of elasticity for metal A = 260 kN/mm²",
+            "marks": 2
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "Young’s Modulus of elasticity for metal B = 60 kN/mm²",
+            "marks": 2
+          }
+        ],
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "Original question",
+          "title": "2022 HL Q3(b)(iii) — original question",
+          "pages": [
+            5
+          ],
+          "regions": [
+            {
+              "p": 5,
+              "r": [
+                0.08400256,
+                0.32660333,
+                0.9492289,
+                0.66508314
+              ]
+            }
+          ],
+          "attribution": "SEC Leaving Certificate Engineering 2022 — © State Examinations Commission",
+          "displayInline": true,
+          "presentationNote": "The original printed question, data and figures. Practise 2022 HL Q3(b)(iii) only."
+        },
+        "practiceFocus": "2022 HL Q3(b)(iii) only."
+      }
+    },
+    {
+      "cardId": "eng-2017-ol-q6-c-ii",
+      "reviewedAt": "2026-11-30",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2017/LC027GLP000EV.pdf",
+          "sha256": "7180d3db9b9d38f7a7c416827beb4ae06379ca570f5cd4f3ce9138303770bd4b",
+          "pdfPages": [
+            7
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2017/LC027GLP000EV.pdf",
+          "sha256": "c48aa53b99f5f1ad9560c1e979bbe62bd1a285ac34d74dd5ffd376a7aead3e81",
+          "pdfPages": [
+            15
+          ]
+        }
+      ],
+      "finding": "Separate the printed OR and replace the authoring explanation with the task’s actual choice/award. The scheme prices two answers at 3+2 within each alternative; it does not attach 2 specifically to faceplate or to alterations. Use the existing descending two-answer group on each mutually exclusive route. Retire r-1 through r-4 to avoid reinterpreting their saved fixed-price claims. The complete printed question region includes the former question figure; omit that separate figure to avoid displaying the same diagram twice.",
+      "before": {
+        "id": "eng-2017-ol-q6-c-ii",
+        "topicId": "eng-2-11",
+        "conceptId": "other-methods-holding-work-centre-lathe",
+        "level": "ordinary",
+        "year": 2017,
+        "subjectId": "engineering",
+        "section": "A",
+        "questionRef": "2017 OL Q6(c)(ii)",
+        "questionText": "A chuck for use in a centre lathe is shown. Name two other methods for holding work on a centre lathe. OR A CNC lathe used for CAD/CAM technology is shown. Describe two advantages of using CAD/CAM technology in industry.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 5,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "4-jaw independent chuck,",
+            "marks": 3,
+            "route": "a",
+            "contextNote": "The paper sets two (c)s either side of an OR, the lathe chuck and the CNC lathe; the scheme prices their romans alike, (i) \"Award 1 @ 5 Marks\", (ii) \"Award 2 @ 3+2 Marks\" and (iii) \"Award 1 @ 5 Marks\", so this card holds this part of both branches: claim the rows for the branch you answered."
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "faceplate.",
+            "marks": 2,
+            "route": "a"
+          },
+          {
+            "id": "r-3",
+            "kind": "point",
+            "verbatim": "Precision of product.",
+            "marks": 3,
+            "route": "b"
+          },
+          {
+            "id": "r-4",
+            "kind": "point",
+            "verbatim": "Easy to make alterations",
+            "marks": 2,
+            "route": "b"
+          }
+        ],
+        "notes": "The scheme prints 'Award 2 @ 3+2 Marks' for each (ii), each pair in the order the scheme names them. The paper sets two (c)s either side of an OR, the lathe chuck and the CNC lathe; the scheme prices their romans alike, (i) \"Award 1 @ 5 Marks\", (ii) \"Award 2 @ 3+2 Marks\" and (iii) \"Award 1 @ 5 Marks\", so each roman is one card, each branch a route.",
+        "questionFigureKey": "engineering-2017-OL-paper-q6c-crop",
+        "questionFigureIncludesPrompt": false
+      },
+      "after": {
+        "id": "eng-2017-ol-q6-c-ii",
+        "topicId": "eng-2-11",
+        "conceptId": "other-methods-holding-work-centre-lathe",
+        "level": "ordinary",
+        "year": 2017,
+        "subjectId": "engineering",
+        "section": "A",
+        "questionRef": "2017 OL Q6(c)(ii)",
+        "questionText": "A chuck for use in a centre lathe is shown. Name two other methods for holding work on a centre lathe.\n\nOR\n\nA CNC lathe used for CAD/CAM technology is shown. Describe two advantages of using CAD/CAM technology in industry.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 5,
+        "rows": [
+          {
+            "id": "work-holding-methods",
+            "kind": "anyN",
+            "verbatim": "Work holding:",
+            "marks": 5,
+            "route": "a",
+            "group": {
+              "claimMax": 2,
+              "perOption": 3,
+              "perOptionSteps": [
+                3,
+                2
+              ],
+              "options": [
+                "4-jaw independent chuck,",
+                "faceplate."
+              ]
+            },
+            "contextNote": "Answer either the lathe-chuck question or the CAD/CAM question. The scheme awards 3 + 2 marks for two correct answers in either question."
+          },
+          {
+            "id": "cad-cam-advantages",
+            "kind": "anyN",
+            "verbatim": "Advantages:",
+            "marks": 5,
+            "route": "b",
+            "group": {
+              "claimMax": 2,
+              "perOption": 3,
+              "perOptionSteps": [
+                3,
+                2
+              ],
+              "options": [
+                "Precision of product.",
+                "Easy to make alterations"
+              ]
+            }
+          }
+        ],
+        "notes": "The scheme prints 'Award 2 @ 3+2 Marks' for each (ii), each pair in the order the scheme names them. The paper sets two (c)s either side of an OR, the lathe chuck and the CNC lathe; the scheme prices their romans alike, (i) \"Award 1 @ 5 Marks\", (ii) \"Award 2 @ 3+2 Marks\" and (iii) \"Award 1 @ 5 Marks\", so each roman is one card, each branch a route.",
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "Original question",
+          "title": "2017 OL Q6(c)(ii) — original question",
+          "pages": [
+            7
+          ],
+          "regions": [
+            {
+              "p": 7,
+              "r": [
+                0.04536138,
+                0.53444181,
+                0.9458688,
+                0.9263658
+              ]
+            }
+          ],
+          "attribution": "SEC Leaving Certificate Engineering 2017 — © State Examinations Commission",
+          "presentationNote": "The original printed question, data and figures. Practise 2017 OL Q6(c)(ii) only."
+        },
+        "practiceFocus": "2017 OL Q6(c)(ii) only."
+      }
+    },
+    {
+      "cardId": "eng-2014-ol-q5-a-ii",
+      "reviewedAt": "2026-11-30",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2014/LC027GLP000EV.pdf",
+          "sha256": "cf5b0ebdeef8f3e030addf4a8009b0cefa61e6655d597d1fba6cd7bac755be58",
+          "pdfPages": [
+            4
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2014/LC027GLP000EV.pdf",
+          "sha256": "54b0854b31616c1e4cabb39b515d8be394d3b94e00c51f98e9664ae5673a2789",
+          "pdfPages": [
+            13
+          ]
+        }
+      ],
+      "finding": "Separate each process heading from its complete explanation. The paper requires a component produced by the chosen process; bind each 9-mark description and its 3-mark component to the same route, preventing a mixed-process 12/12. All source words and slash alternatives remain; retire the two former independent menu IDs rather than reinterpret saved choices. The complete printed question region includes the former question figure; omit that separate figure to avoid displaying the same diagram twice.",
+      "before": {
+        "id": "eng-2014-ol-q5-a-ii",
+        "topicId": "eng-1-9",
+        "conceptId": "any-manufacturing-processes-b-or-c",
+        "level": "ordinary",
+        "year": 2014,
+        "subjectId": "engineering",
+        "section": "A",
+        "questionRef": "2014 OL Q5(a)(ii)",
+        "questionText": "Describe any one of the manufacturing processes A, B or C shown above and identify one component produced by this process.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 12,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "anyN",
+            "verbatim": "Compression moulding A measured amount of thermosetting polymer, in power form, is placed into the cavity of the mould. Heat from the mould causes the polymer to melt. The mould cavity is shaped to form the outside of the object. The punch is shaped to form the inside of the object. The mould closes dispersing the melted plastic to form the object. Pressure is maintained as crosslinking takes place. Once solidified the molud opens and the part is released.",
+            "marks": 9,
+            "group": {
+              "claimMax": 1,
+              "perOption": 9,
+              "options": [
+                "Compression moulding A measured amount of thermosetting polymer, in power form, is placed into the cavity of the mould. Heat from the mould causes the polymer to melt. The mould cavity is shaped to form the outside of the object. The punch is shaped to form the inside of the object. The mould closes dispersing the melted plastic to form the object. Pressure is maintained as crosslinking takes place. Once solidified the molud opens and the part is released.",
+                "Vacuum forming Vacuum forming is used to make articles from thermoplastic sheet. The sheet is clamped and a heater raises the temperature of the sheet until it becomes soft and flexible. The mould table is raised and air is removed from beneath the sheet allowing atmospheric pressure to push down, forcing the sheet to take up the shape of the mould. When the mould table is lowered the vacuumed formed sheet can be removed for finishing.",
+                "Injection moulding Thermoplastic is softened by heating it inside an injection nozzle. The softened plastic is forced by a plunger into a cold mould where it hardens rapidly. The mould opens and ejects the part."
+              ]
+            }
+          },
+          {
+            "id": "r-2",
+            "kind": "anyN",
+            "verbatim": "Compression moulding is used to produce plug sockets / light fittings.",
+            "marks": 3,
+            "group": {
+              "claimMax": 1,
+              "perOption": 3,
+              "options": [
+                "Compression moulding is used to produce plug sockets / light fittings.",
+                "Vacuum forming is used to produce plastic baths / bins / containers.",
+                "Injection moulding is used for the rapid moulding of components such as Plastic toys / laptop bodies / remote control cases / lunch boxes."
+              ]
+            }
+          }
+        ],
+        "notes": "The scheme prints 'Any one process: Process Award 9 Marks' and 'Component Award 3 Marks', for the process chosen.",
+        "questionFigureKey": "engineering-2014-OL-paper-q5a-crop",
+        "questionFigureIncludesPrompt": false
+      },
+      "after": {
+        "id": "eng-2014-ol-q5-a-ii",
+        "topicId": "eng-1-9",
+        "conceptId": "any-manufacturing-processes-b-or-c",
+        "level": "ordinary",
+        "year": 2014,
+        "subjectId": "engineering",
+        "section": "A",
+        "questionRef": "2014 OL Q5(a)(ii)",
+        "questionText": "Describe any one of the manufacturing processes A, B or C shown above and identify one component produced by this process.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 12,
+        "rows": [
+          {
+            "id": "compression-moulding-process",
+            "kind": "point",
+            "verbatim": "Compression moulding\nA measured amount of thermosetting polymer, in power form, is placed into the cavity of the mould. Heat from the mould causes the polymer to melt. The mould cavity is shaped to form the outside of the object. The punch is shaped to form the inside of the object. The mould closes dispersing the melted plastic to form the object. Pressure is maintained as crosslinking takes place. Once solidified the molud opens and the part is released.",
+            "marks": 9,
+            "route": "a",
+            "contextNote": "Choose one manufacturing process. Claim the description and a component produced by that same process."
+          },
+          {
+            "id": "compression-moulding-component",
+            "kind": "point",
+            "verbatim": "Compression moulding is used to produce plug sockets / light fittings.",
+            "marks": 3,
+            "route": "a"
+          },
+          {
+            "id": "vacuum-forming-process",
+            "kind": "point",
+            "verbatim": "Vacuum forming\nVacuum forming is used to make articles from thermoplastic sheet. The sheet is clamped and a heater raises the temperature of the sheet until it becomes soft and flexible. The mould table is raised and air is removed from beneath the sheet allowing atmospheric pressure to push down, forcing the sheet to take up the shape of the mould. When the mould table is lowered the vacuumed formed sheet can be removed for finishing.",
+            "marks": 9,
+            "route": "b"
+          },
+          {
+            "id": "vacuum-forming-component",
+            "kind": "point",
+            "verbatim": "Vacuum forming is used to produce plastic baths / bins / containers.",
+            "marks": 3,
+            "route": "b"
+          },
+          {
+            "id": "injection-moulding-process",
+            "kind": "point",
+            "verbatim": "Injection moulding\nThermoplastic is softened by heating it inside an injection nozzle. The softened plastic is forced by a plunger into a cold mould where it hardens rapidly. The mould opens and ejects the part.",
+            "marks": 9,
+            "route": "c"
+          },
+          {
+            "id": "injection-moulding-component",
+            "kind": "point",
+            "verbatim": "Injection moulding is used for the rapid moulding of components such as Plastic toys / laptop bodies / remote control cases / lunch boxes.",
+            "marks": 3,
+            "route": "c"
+          }
+        ],
+        "notes": "The scheme prints 'Any one process: Process Award 9 Marks' and 'Component Award 3 Marks', for the process chosen.",
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "Original question",
+          "title": "2014 OL Q5(a)(ii) — original question",
+          "pages": [
+            4
+          ],
+          "regions": [
+            {
+              "p": 4,
+              "r": [
+                0.09240281,
+                0.51068884,
+                0.95258901,
+                0.74109264
+              ]
+            }
+          ],
+          "attribution": "SEC Leaving Certificate Engineering 2014 — © State Examinations Commission",
+          "presentationNote": "The original printed question, data and figures. Practise 2014 OL Q5(a)(ii) only."
+        },
+        "practiceFocus": "2014 OL Q5(a)(ii) only."
+      }
+    },
+    {
+      "cardId": "eng-2020-hl-q8-c-ii",
+      "reviewedAt": "2026-11-30",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2020/LC027ALP000EV.pdf",
+          "sha256": "32563e7788ba7b4116a4fcb425dba26c32cb441837564231262a8fa79af566bc",
+          "pdfPages": [
+            11
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2020/LC027ALP000EV.pdf",
+          "sha256": "1a88687659f44ecc16ad5f9ee05b25175d7996176e969bab271ec1d5c1bba823",
+          "pdfPages": [
+            24
+          ]
+        }
+      ],
+      "finding": "Show each existing source heading once above its options rather than glue it onto every sentence. Keep all source paragraphs, option order, 8 versus 4+4 alternative routes, row IDs and prices. Separate the question OR and expose the complete original context. The complete printed question region includes the former question figure; omit that separate figure to avoid displaying the same diagram twice.",
+      "before": {
+        "id": "eng-2020-hl-q8-c-ii",
+        "topicId": "eng-2-15",
+        "conceptId": "aid-diagram-suitable-mechanism-will-rotate",
+        "level": "higher",
+        "year": 2020,
+        "subjectId": "engineering",
+        "section": "A",
+        "questionRef": "2020 HL Q8(c)(ii)",
+        "questionText": "The all-terrain surveillance vehicle shown opposite operates on tracks and has a camera capable of rotating through 360°. Describe, with the aid of a diagram, a suitable mechanism which will rotate the camera through 360°. OR Photovoltaic (PV) panels are often used to power flashing beacons at pedestrian and train crossings. Describe one advantage and one disadvantage of the use of photovoltaic panels.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 8,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "Using bevel gear mechanism would provide the possibility of 360° rotation for the camera. This mechanism transmits rotation through 90°. The motor is attached to the top smaller bevel gear and the camera shaft is attached to the larger bevel gear.",
+            "marks": 8,
+            "route": "a",
+            "contextNote": "The paper sets two (c)s either side of an OR, the surveillance vehicle and the photovoltaic panels; the scheme prices each (i) and each (ii) at 8. Both branches are on this card: claim the rows for the branch you answered."
+          },
+          {
+            "id": "r-2",
+            "kind": "anyN",
+            "verbatim": "Advantages of photovoltaic (PV) panels Electricity produced by solar cells is clean and silent. As these panels do not use fuel other than sunshine, PV systems do not release any harmful air or water pollution into the environment, deplete natural resources, endanger animal or human health.",
+            "marks": 4,
+            "group": {
+              "claimMax": 1,
+              "perOption": 4,
+              "options": [
+                "Advantages of photovoltaic (PV) panels Electricity produced by solar cells is clean and silent. As these panels do not use fuel other than sunshine, PV systems do not release any harmful air or water pollution into the environment, deplete natural resources, endanger animal or human health.",
+                "Advantages of photovoltaic (PV) panels Photovoltaic systems are quiet and visually unobtrusive.",
+                "Advantages of photovoltaic (PV) panels Small-scale solar plants can take advantage of unused space on rooftops of existing buildings.",
+                "Advantages of photovoltaic (PV) panels Solar energy is a locally available renewable resource.",
+                "Advantages of photovoltaic (PV) panels Solar energy can be used to charge battery or capacitor systems and release energy when sun is not available."
+              ]
+            },
+            "route": "b"
+          },
+          {
+            "id": "r-3",
+            "kind": "anyN",
+            "verbatim": "Disadvantages of photovoltaic panels Some toxic chemicals, like cadmium and arsenic, are used in the PV production process. These environmental impacts are minor and can be easily controlled through recycling and proper disposal.",
+            "marks": 4,
+            "group": {
+              "claimMax": 1,
+              "perOption": 4,
+              "options": [
+                "Disadvantages of photovoltaic panels Some toxic chemicals, like cadmium and arsenic, are used in the PV production process. These environmental impacts are minor and can be easily controlled through recycling and proper disposal.",
+                "Disadvantages of photovoltaic panels Solar energy is somewhat more expensive to produce than conventional sources of energy due in part to the cost of manufacturing PV devices and in part to the conversion efficiencies of the equipment.",
+                "Disadvantages of photovoltaic panels Solar power is a variable energy source, with energy production dependent on the sun. Solar facilities may produce no power at all some of the time, which could lead to an energy shortage if too much of a region's power comes from solar power."
+              ]
+            },
+            "route": "b"
+          }
+        ],
+        "notes": "The paper sets two (c)s either side of an OR, the surveillance vehicle and the photovoltaic panels; the scheme prices each (i) and each (ii) at 8.",
+        "figureKey": "engineering-2020-HL-scheme-q8cii-sol",
+        "questionFigureKey": "engineering-2020-HL-paper-q8c-crop",
+        "questionFigureIncludesPrompt": false
+      },
+      "after": {
+        "id": "eng-2020-hl-q8-c-ii",
+        "topicId": "eng-2-15",
+        "conceptId": "aid-diagram-suitable-mechanism-will-rotate",
+        "level": "higher",
+        "year": 2020,
+        "subjectId": "engineering",
+        "section": "A",
+        "questionRef": "2020 HL Q8(c)(ii)",
+        "questionText": "The all-terrain surveillance vehicle shown opposite operates on tracks and has a camera capable of rotating through 360°. Describe, with the aid of a diagram, a suitable mechanism which will rotate the camera through 360°.\n\nOR\n\nPhotovoltaic (PV) panels are often used to power flashing beacons at pedestrian and train crossings. Describe one advantage and one disadvantage of the use of photovoltaic panels.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 8,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "Using bevel gear mechanism would provide the possibility of 360° rotation for the camera. This mechanism transmits rotation through 90°. The motor is attached to the top smaller bevel gear and the camera shaft is attached to the larger bevel gear.",
+            "marks": 8,
+            "route": "a",
+            "contextNote": "Answer either the camera-mechanism question or the photovoltaic-panel question. Each question is worth 8 marks; the photovoltaic answer has 4 marks for one advantage and 4 for one disadvantage."
+          },
+          {
+            "id": "r-2",
+            "kind": "anyN",
+            "verbatim": "Advantages of photovoltaic (PV) panels",
+            "marks": 4,
+            "group": {
+              "claimMax": 1,
+              "perOption": 4,
+              "options": [
+                "Electricity produced by solar cells is clean and silent. As these panels do not use fuel other than sunshine, PV systems do not release any harmful air or water pollution into the environment, deplete natural resources, endanger animal or human health.",
+                "Photovoltaic systems are quiet and visually unobtrusive.",
+                "Small-scale solar plants can take advantage of unused space on rooftops of existing buildings.",
+                "Solar energy is a locally available renewable resource.",
+                "Solar energy can be used to charge battery or capacitor systems and release energy when sun is not available."
+              ]
+            },
+            "route": "b"
+          },
+          {
+            "id": "r-3",
+            "kind": "anyN",
+            "verbatim": "Disadvantages of photovoltaic panels",
+            "marks": 4,
+            "group": {
+              "claimMax": 1,
+              "perOption": 4,
+              "options": [
+                "Some toxic chemicals, like cadmium and arsenic, are used in the PV production process. These environmental impacts are minor and can be easily controlled through recycling and proper disposal.",
+                "Solar energy is somewhat more expensive to produce than conventional sources of energy due in part to the cost of manufacturing PV devices and in part to the conversion efficiencies of the equipment.",
+                "Solar power is a variable energy source, with energy production dependent on the sun. Solar facilities may produce no power at all some of the time, which could lead to an energy shortage if too much of a region's power comes from solar power."
+              ]
+            },
+            "route": "b"
+          }
+        ],
+        "notes": "The paper sets two (c)s either side of an OR, the surveillance vehicle and the photovoltaic panels; the scheme prices each (i) and each (ii) at 8.",
+        "figureKey": "engineering-2020-HL-scheme-q8cii-sol",
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "Original question",
+          "title": "2020 HL Q8(c)(ii) — original question",
+          "pages": [
+            11
+          ],
+          "regions": [
+            {
+              "p": 11,
+              "r": [
+                0.09576292,
+                0.45724466,
+                0.95258901,
+                0.96437055
+              ]
+            }
+          ],
+          "attribution": "SEC Leaving Certificate Engineering 2020 — © State Examinations Commission",
+          "presentationNote": "The original printed question, data and figures. Practise 2020 HL Q8(c)(ii) only."
+        },
+        "practiceFocus": "2020 HL Q8(c)(ii) only."
+      }
+    }
+  ]
+}
