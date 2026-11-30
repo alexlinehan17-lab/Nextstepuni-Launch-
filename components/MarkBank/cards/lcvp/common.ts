@@ -4281,13 +4281,13 @@ export const CARDS: SecCard[] = [
     paperFileid: "LC462CLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2021 Common Level — © State Examinations Commission.",
     id: "lcvp-2021-cl-a6i", topicId: "lcvp-link-modules-0-1", conceptId: "a6i",
-    section: "A", questionRef: "2021 CL Section A Q6(i)",
+    section: "A", questionRef: "2021 CL Section A Q6(i) — Skill",
     stem: "People are born with qualities but can learn skills.",
     questionText: "Name and explain one skill and one quality that Mark shows in his interview.",
-    tariffModel: {"kind":"fixed","notation":"Original 2021 allocation; complete source guidance retained"}, totalMarks: 4,
+    tariffModel: {"kind":"fixed","notation":"Original scheme allocation; practice scope: Skill."}, totalMarks: 2,
     rows: [
-    { id: "skill", kind: "criterion", verbatim: "one skill", marks: 2, contextNote: "ONE skill, name1 + explanation1; keep the explanation tied to Mark’s interview. Complete original skill pool: Organisation | Planning | Research | Teamwork | Problem solving | Leadership | Ability to work under pressure. | ", permittedMarks: [0,1,2] },
-    { id: "quality", kind: "criterion", verbatim: "one quality", marks: 2, contextNote: "ONE quality, name1 + explanation1; both skill and quality are required. Complete original quality pool: Honest | Flexible | Friendly | Hardworking | Patient | Motivated | Takes initiative | Dependable", permittedMarks: [0,1,2] },
+    { id: "skill", kind: "criterion", verbatim: "one skill", marks: 2, contextNote: "Practice scope: Skill. ONE skill, name1 + explanation1; keep the explanation tied to Mark’s interview. Complete original skill pool: Communication | Organisation | Planning | Research | Teamwork | Problem solving | Leadership | Ability to work under pressure. | ", permittedMarks: [0,1,2] },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 0, contextNote: "Notice scope: The scheme names eight skills but prints no explanation of how Mark shows any of them in his interview.", unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -4331,9 +4331,9 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2021 CL Section A Q6(ii)",
     stem: "People are born with qualities but can learn skills. Name and explain one skill and one quality that Mark shows in his interview.",
     questionText: "Which of these might be more important to Kate for this particular job? Give one reason for your answer.",
-    tariffModel: {"kind":"fixed","notation":"Original 2021 allocation; complete source guidance retained"}, totalMarks: 2,
+    tariffModel: {"kind":"fixed","notation":"One valid reason linked to the skill or quality discussed in part (i) | 2 marks (1+1)"}, totalMarks: 2,
     rows: [
-    { id: "linked-reason", kind: "criterion", verbatim: "One valid reason linked to the skill or quality discussed in part (i)", marks: 2, contextNote: "ONE linked reason,1+1. It must concern the SAME skill or quality selected in part(i); the source supplies no completed personal explanation and none is invented.", permittedMarks: [0,1,2] },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 2, contextNote: "Printed criterion: One valid reason linked to the skill or quality discussed in part (i). Printed allocation: 2 marks (1+1). Keep the same chosen skill or quality; no additional mark for selecting it. ONE linked reason,1+1. It must concern the SAME skill or quality selected in part(i); the source supplies no completed personal explanation and none is invented.", permittedMarks: [0,1,2], unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -4511,7 +4511,7 @@ export const CARDS: SecCard[] = [
     id: "lcvp-2021-cl-b1", topicId: "lcvp-link-modules-1-1", conceptId: "following-terms",
     section: "B", questionRef: "2021 CL Section B Q1",
     stem: "Grosvenor Hotel The Grosvenor Hotel is a small family run business situated in a historic town on the Wild Atlantic Way. The hotel has 45 bedrooms, a function room that can hold up to 200 people, a small dining room and a bar which hosts live music. The hotel employs 40 people, many of the staff are local to the town itself and have worked at the hotel for many years. The hotel supports the local community and economy. During the summer tourist season extra part-time staff are employed in the bar, kitchen and housekeeping sections of the hotel. Up until recently the Grosvenor Hotel was the only hotel in the town. However, an international chain of hotels has received planning permission to build a state of the art hotel on the outskirts of the town. This hotel will be open for the coming tourist season. It will have 150 bedrooms, a ballroom which can hold up to 300 people, a restaurant and a bar. It will also have a swimming pool, leisure centre and a spa. The owners of the Grosvenor Hotel are very concerned about the new hotel and the impact it will have on their business. They decided to commission a report from a business consultant who specialises in the travel and tourism sector. He conducted extensive market research to identify their target market and to establish ideas for diversification. Once the data from the market research was analysed the business consultant met with the owners to discuss the report. He reminded them that while they are a small hotel they can use this as their unique selling point. He outlined some of the positives, for example, the character and history of the hotel, the personal attention the guests receive and the location of the hotel. A number of negative factors were also highlighted; the dated décor in some of the rooms and accessibility for guests with disabilities. The owners reflected on the report, prioritised a number of the recommendations and drew up a business plan. They realised they needed to invest money in the hotel to bring all the bedrooms up to the same standard. As the hotel is an old Georgian building they have arranged for a visit from the National Disability Authority to advise them on the changes they need to undertake to make it more accessible for people with disabilities. Rebranding the hotel and creating a new logo was another area that required both attention and investment. The owners decided to update their website and establish a presence on social media. They contacted Fáilte Ireland for advice and assistance with marketing and promoting the hotel. Creating mutually beneficial partnerships with the local community and local businesses was another recommendation from the business consultant. The owners reached out to the local golf club and water sports centre as they realise activity holidays are very popular with tourists. The owners invested their personal savings along with securing a business loan from their local bank to finance the project. With a limited budget and time frame the owners set about safeguarding the future of their hotel.",
-    questionText: "Explain three of the following terms (i) Market research (iii) Diversification (ii) To invest (iv) Unique selling point",
+    questionText: "Explain three of the following terms\n(i) Market research\n(ii) To invest\n(iii) Diversification\n(iv) Unique selling point",
     tariffModel: {"kind":"fixed","notation":"Original 2021 allocation; complete source guidance retained"}, totalMarks: 6,
     rows: [
     { id: "definitions", kind: "criterion", verbatim: "Explain three of the following terms", marks: 6, contextNote: "Choose THREE of the FOUR printed definitions,1+1 each. Full original models: Market research: Is the process of gathering information and analysing it so that decisions can be made on how best to proceed with the business. Desk Research/Field Research. | To invest: To put money (time/effort) into a financial scheme, shares, property or a commercial venture with the expectation of making a profit. An investment is an asset or item that is purchased with the hope that it will generate income or appreciate in value at some point in the future. | Diversification: Is a business strategy which is designed to reduce risk by increasing or varying the range of products or services offered by a business using their existing skills to offer complimentary services or expanding into a completely different market. | Unique selling point: Is a feature of a product or service that makes it stand out from its competitors e.g. aftersales service, reusable packaging, luxury at affordable prices.", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"response-1","verbatim":"Response 1","marks":2,"permittedMarks":[0,1,2]},{"id":"response-2","verbatim":"Response 2","marks":2,"permittedMarks":[0,1,2]},{"id":"response-3","verbatim":"Response 3","marks":2,"permittedMarks":[0,1,2]}] },
@@ -4617,13 +4617,12 @@ export const CARDS: SecCard[] = [
     paperFileid: "LC462CLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2021 Common Level — © State Examinations Commission.",
     id: "lcvp-2021-cl-b3i", topicId: "lcvp-link-modules-1-1", conceptId: "challenges-exist-other-than-competition-businesses",
-    section: "B", questionRef: "2021 CL Section B Q3(i)",
+    section: "B", questionRef: "2021 CL Section B Q3(i) — Challenges",
     stem: "Grosvenor Hotel The Grosvenor Hotel is a small family run business situated in a historic town on the Wild Atlantic Way. The hotel has 45 bedrooms, a function room that can hold up to 200 people, a small dining room and a bar which hosts live music. The hotel employs 40 people, many of the staff are local to the town itself and have worked at the hotel for many years. The hotel supports the local community and economy. During the summer tourist season extra part-time staff are employed in the bar, kitchen and housekeeping sections of the hotel. Up until recently the Grosvenor Hotel was the only hotel in the town. However, an international chain of hotels has received planning permission to build a state of the art hotel on the outskirts of the town. This hotel will be open for the coming tourist season. It will have 150 bedrooms, a ballroom which can hold up to 300 people, a restaurant and a bar. It will also have a swimming pool, leisure centre and a spa. The owners of the Grosvenor Hotel are very concerned about the new hotel and the impact it will have on their business. They decided to commission a report from a business consultant who specialises in the travel and tourism sector. He conducted extensive market research to identify their target market and to establish ideas for diversification. Once the data from the market research was analysed the business consultant met with the owners to discuss the report. He reminded them that while they are a small hotel they can use this as their unique selling point. He outlined some of the positives, for example, the character and history of the hotel, the personal attention the guests receive and the location of the hotel. A number of negative factors were also highlighted; the dated décor in some of the rooms and accessibility for guests with disabilities. The owners reflected on the report, prioritised a number of the recommendations and drew up a business plan. They realised they needed to invest money in the hotel to bring all the bedrooms up to the same standard. As the hotel is an old Georgian building they have arranged for a visit from the National Disability Authority to advise them on the changes they need to undertake to make it more accessible for people with disabilities. Rebranding the hotel and creating a new logo was another area that required both attention and investment. The owners decided to update their website and establish a presence on social media. They contacted Fáilte Ireland for advice and assistance with marketing and promoting the hotel. Creating mutually beneficial partnerships with the local community and local businesses was another recommendation from the business consultant. The owners reached out to the local golf club and water sports centre as they realise activity holidays are very popular with tourists. The owners invested their personal savings along with securing a business loan from their local bank to finance the project. With a limited budget and time frame the owners set about safeguarding the future of their hotel.",
-    questionText: "What challenges exist, other than competition, for businesses? How might these challenges be overcome?",
-    tariffModel: {"kind":"fixed","notation":"Original 2021 allocation; complete source guidance retained"}, totalMarks: 4,
+    questionText: "What challenges exist, other than competition, for businesses?",
+    tariffModel: {"kind":"fixed","notation":"Two valid challenges — 2 x 1 mark"}, totalMarks: 2,
     rows: [
-    { id: "profile-1", kind: "criterion", verbatim: "challenges", marks: 2, contextNote: "TWO challenge/solution pairs: challenge1 + matching way to overcome1. Complete original14 challenge models: Securing finance/lack of finance/limited budget | Availability of trained and experienced staff/retention of staff | Management workload/time management | Availability of raw materials/problems in the supply chain/JIT | Availability of suitable premises for expansion/parking/broadband | Location: accessible for customers/near staff/transport links/infrastructure | Unforeseen business closure: Covid-19/flood/storm damage | Brexit | Quality of product/service/décor outdated/rooms outdated/accessibility for guests with disabilities | Consumer tastes | Promotion | Legalities/public support/comply with building regulations (accessibility) | High Wages/Increasing costs. | Recession The source prints no separate model solutions; none is invented.", permittedMarks: [0,1,2], parts: [{"id":"component-1","verbatim":"challenges","marks":1,"permittedMarks":[0,1]},{"id":"component-2","verbatim":"ways to overcome","marks":1,"permittedMarks":[0,1]}] },
-    { id: "profile-2", kind: "criterion", verbatim: "challenges", marks: 2, contextNote: "Use a different complete profile with its matching components.", permittedMarks: [0,1,2], parts: [{"id":"component-1","verbatim":"challenges","marks":1,"permittedMarks":[0,1]},{"id":"component-2","verbatim":"ways to overcome","marks":1,"permittedMarks":[0,1]}] },
+    { id: "challenges", kind: "anyN", verbatim: "Two valid challenges", marks: 2, contextNote: "Printed allocation: Two valid challenges — 2 x 1 mark. This card covers the challenges; the separate ways-to-overcome task has its own two marks.", openList: true, group: {"claimMax":2,"perOption":1,"options":["Securing finance/lack of finance/limited budget","Availability of trained and experienced staff/retention of staff","Management workload/time management","Availability of raw materials/problems in the supply chain/JIT","Availability of suitable premises for expansion/parking/broadband","Location: accessible for customers/near staff/transport links/infrastructure","Unforeseen business closure: Covid-19/flood/storm damage","Brexit","Quality of product/service/décor outdated/rooms outdated/accessibility for guests with disabilities","Consumer tastes","Promotion","Legalities/public support/comply with building regulations (accessibility)","High Wages/Increasing costs.","Recession"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -4810,13 +4809,12 @@ export const CARDS: SecCard[] = [
     paperFileid: "LC462CLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2021 Common Level — © State Examinations Commission.",
     id: "lcvp-2021-cl-c2a", topicId: "lcvp-link-modules-0-3", conceptId: "c2a",
-    section: "C", questionRef: "2021 CL Section C Q2(a)",
+    section: "C", questionRef: "2021 CL Section C Q2(a)(i)",
     stem: "Work experience/shadowing is an important first step into the world of work.",
-    questionText: "(i) Identify an employer/placement where you would like to do work experience. (ii) List two reasons why you chose this employer to carry out your work experience/ shadowing.",
-    tariffModel: {"kind":"fixed","notation":"Original 2021 allocation; complete source guidance retained"}, totalMarks: 4,
+    questionText: "(i) Identify an employer/placement where you would like to do work experience.",
+    tariffModel: {"kind":"fixed","notation":"Original 2021 allocation for printed part (i)."}, totalMarks: 2,
     rows: [
-    { id: "placement", kind: "point", verbatim: "Name of employer/placement", marks: 2, contextNote: "Name ONE employer/placement,2marks as printed; no internal1mark step. Both following reasons refer to this SAME placement." },
-    { id: "reasons", kind: "criterion", verbatim: "Two valid reasons", marks: 2, contextNote: "TWO reasons for choosing the SAME named employer/placement,1each. No personal model answer is printed or invented.", permittedMarks: [0,1,2], parts: [{"id":"response-1","verbatim":"Response 1","marks":1,"permittedMarks":[0,1]},{"id":"response-2","verbatim":"Response 2","marks":1,"permittedMarks":[0,1]}] },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 2, contextNote: "Printed criterion: Name of employer/placement. Printed allocation: Name of employer/placement     2 marks. The source gives marking criteria but no personal answer. No personal example is supplied.", permittedMarks: [0,2], unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -4936,13 +4934,12 @@ export const CARDS: SecCard[] = [
     paperFileid: "LC462CLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2021 Common Level — © State Examinations Commission.",
     id: "lcvp-2021-cl-c3b", topicId: "lcvp-link-modules-1-4", conceptId: "advantages-disadvantages-using-questionnaire-method-gathering",
-    section: "C", questionRef: "2021 CL Section C Q3(b)",
+    section: "C", questionRef: "2021 CL Section C Q3(b) — Advantages",
     stem: "My Own Place develops an understanding of the area you live in.",
     questionText: "Outline two advantages and two disadvantages of using a questionnaire as a method of gathering information.",
-    tariffModel: {"kind":"fixed","notation":"Original 2021 allocation; complete source guidance retained"}, totalMarks: 4,
+    tariffModel: {"kind":"fixed","notation":"Two Advantages — 2 x 1 mark"}, totalMarks: 2,
     rows: [
-    { id: "advantages", kind: "anyN", verbatim: "Advantages", marks: 2, contextNote: "TWO from this category,1each. The other category is separately required.", openList: true, group: {"claimMax":2,"perOption":1,"options":["Inexpensive: cost-efficient way to quickly collect large amounts of information","Quick and easy way to collect results with online versions e.g. survey monkey","Gather information from a large audience: send people a link to the survey, they can be anywhere in the world","Data can be used to compare and contrast with other research and can be used to measure change","Results can be shown on charts and graphs","Anonymity puts people at ease and encourages them to answer truthfully"]} },
-    { id: "disadvantages", kind: "anyN", verbatim: "Disadvantages", marks: 2, contextNote: "TWO from this category,1each. The other category is separately required.", openList: true, group: {"claimMax":2,"perOption":1,"options":["Respondents may not answer the questions honestly/biased questions/biased answers/leading questions/closed questions","If a question is omitted it may not be possible to ask the respondent again especially if there is anonymity","Respondents can ignore certain questions: they may not be willing to answer a question as they do not want to reveal information about themselves","Respondents may misinterpret questions due to poor design and ambiguous language therefore skewing the results","It can be difficult to get an adequate response to a postal questionnaire or one that requires the respondent to return it","Questionnaire fatigue: if it is too long or complex","Not suitable for the visually impaired","Can be expensive to administer/print/distribute","Can be difficult to get an appropriate sample to complete the questionnaire/not representative of everyone as only sent to certain people in the population."]} },
+    { id: "advantages", kind: "anyN", verbatim: "Advantages", marks: 2, contextNote: "Practice scope: Advantages. The complete joint question is shown verbatim. This card gives the printed two marks for this category only: 2 x 1 mark. The other category has its own card.", openList: true, group: {"claimMax":2,"perOption":1,"options":["Inexpensive: cost-efficient way to quickly collect large amounts of information","Quick and easy way to collect results with online versions e.g. survey monkey","Gather information from a large audience: send people a link to the survey, they can be anywhere in the world","Data can be used to compare and contrast with other research and can be used to measure change","Results can be shown on charts and graphs","Anonymity puts people at ease and encourages them to answer truthfully"]} },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -5405,6 +5402,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed","notation":"Original 2021 allocation; complete source guidance retained"}, totalMarks: 9,
     rows: [
     { id: "responses", kind: "criterion", verbatim: "Describe in detail three challenges for a business that wants to move to online sales. Three challenges 3 x 3 marks (1+1+1)", marks: 9, contextNote: "Choose any 3 distinct responses across the full pool. Original allocation: Describe in detail three challenges for a business that wants to move to online sales. Three challenges 3 x 3 marks (1+1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Secure online sales/processing of payments | 2. Developing a website | 3. Managing the website | 4. Lack of skills\\upskilling in order to establish a website | 5. Using social media\\marketing | 6. Communicating with customers /retaining loyal customers – newsletters, discounts | 7. Refunds and returns | 8. Product display and information | 9. Competition | 10. Data security | 11. Delivery/cost of shipping | 12. Finance | 13. Availability of broadband | 14. Workers don’t know how to use it/resist change | 15. Extra expenses - shipping/boxes/equipment/location/warehousing/space/storage | 16. Getting the supplies/stock in – pandemic/Brexit", permittedMarks: [0,1,2,3,4,5,6,7,8,9], parts: [{"id":"response-1","verbatim":"Response 1","marks":3,"permittedMarks":[0,1,2,3]},{"id":"response-2","verbatim":"Response 2","marks":3,"permittedMarks":[0,1,2,3]},{"id":"response-3","verbatim":"Response 3","marks":3,"permittedMarks":[0,1,2,3]}] },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 0, contextNote: "Notice scope: options 1–3, 5 and 7–13 name challenges but give no detailed account. The scheme prints context, examples or causes for options 4, 6 and 14–16. Every printed model remains above. This notice adds no marks.", unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -17220,6 +17218,137 @@ export const CARDS: SecCard[] = [
                 31
           ],
           "attribution": "SEC LCVP Link Modules 2014 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LC462CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2021 Common Level — © State Examinations Commission.",
+    id: "lcvp-2021-cl-a6i-2", topicId: "lcvp-link-modules-0-1", conceptId: "a6i-r7-part-2",
+    section: "A", questionRef: "2021 CL Section A Q6(i) — Quality",
+    stem: "People are born with qualities but can learn skills.",
+    questionText: "Name and explain one skill and one quality that Mark shows in his interview.",
+    tariffModel: {"kind":"fixed","notation":"Original scheme allocation; practice scope: Quality."}, totalMarks: 2,
+    rows: [
+    { id: "quality", kind: "criterion", verbatim: "one quality", marks: 2, contextNote: "Practice scope: Quality. ONE quality, name1 + explanation1; both skill and quality are required. Complete original quality pool: Honest | Flexible | Friendly | Hardworking | Patient | Motivated | Takes initiative | Dependable", permittedMarks: [0,1,2] },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 0, contextNote: "Notice scope: The scheme names eight qualities but prints no explanation of how Mark shows any of them in his interview.", unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+    videoMaterial: {
+          "kind": "source-video",
+          "label": "OFFICIAL VIDEO",
+          "title": "2021 LCVP audiovisual examination",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2021/LC462CLP031EV.mov",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2021/LC462CLP031EV.mov",
+          "secFileid": "LC462CLP031EV.mov",
+          "attribution": "State Examinations Commission — original 2021 Common Level English audiovisual recording.",
+          "presentationNote": "Watch the original interviewing-for-a-job sequence with its sound before answering. Follow the printed viewing instructions. Use the original source link if embedded playback is unavailable."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "OFFICIAL SOURCE",
+                "title": "Original audiovisual instructions",
+                "pages": [
+                      3
+                ],
+                "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
+                "presentationNote": "Read the complete original source and question in context."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LC462CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2021 Common Level — © State Examinations Commission.",
+    id: "lcvp-2021-cl-b3i-2", topicId: "lcvp-link-modules-1-1", conceptId: "challenges-exist-other-than-competition-businesses-2",
+    section: "B", questionRef: "2021 CL Section B Q3(i) — Ways to overcome",
+    stem: "Grosvenor Hotel The Grosvenor Hotel is a small family run business situated in a historic town on the Wild Atlantic Way. The hotel has 45 bedrooms, a function room that can hold up to 200 people, a small dining room and a bar which hosts live music. The hotel employs 40 people, many of the staff are local to the town itself and have worked at the hotel for many years. The hotel supports the local community and economy. During the summer tourist season extra part-time staff are employed in the bar, kitchen and housekeeping sections of the hotel. Up until recently the Grosvenor Hotel was the only hotel in the town. However, an international chain of hotels has received planning permission to build a state of the art hotel on the outskirts of the town. This hotel will be open for the coming tourist season. It will have 150 bedrooms, a ballroom which can hold up to 300 people, a restaurant and a bar. It will also have a swimming pool, leisure centre and a spa. The owners of the Grosvenor Hotel are very concerned about the new hotel and the impact it will have on their business. They decided to commission a report from a business consultant who specialises in the travel and tourism sector. He conducted extensive market research to identify their target market and to establish ideas for diversification. Once the data from the market research was analysed the business consultant met with the owners to discuss the report. He reminded them that while they are a small hotel they can use this as their unique selling point. He outlined some of the positives, for example, the character and history of the hotel, the personal attention the guests receive and the location of the hotel. A number of negative factors were also highlighted; the dated décor in some of the rooms and accessibility for guests with disabilities. The owners reflected on the report, prioritised a number of the recommendations and drew up a business plan. They realised they needed to invest money in the hotel to bring all the bedrooms up to the same standard. As the hotel is an old Georgian building they have arranged for a visit from the National Disability Authority to advise them on the changes they need to undertake to make it more accessible for people with disabilities. Rebranding the hotel and creating a new logo was another area that required both attention and investment. The owners decided to update their website and establish a presence on social media. They contacted Fáilte Ireland for advice and assistance with marketing and promoting the hotel. Creating mutually beneficial partnerships with the local community and local businesses was another recommendation from the business consultant. The owners reached out to the local golf club and water sports centre as they realise activity holidays are very popular with tourists. The owners invested their personal savings along with securing a business loan from their local bank to finance the project. With a limited budget and time frame the owners set about safeguarding the future of their hotel.\n\nWhat challenges exist, other than competition, for businesses?",
+    questionText: "How might these challenges be overcome?",
+    tariffModel: {"kind":"fixed","notation":"Two ways to overcome — 2 x 1 mark"}, totalMarks: 2,
+    rows: [
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 2, contextNote: "Printed criterion: Two ways to overcome. Printed allocation: 2 x 1 mark. Give ways to overcome the same two challenges; the first printed prompt is retained as context. The scheme prints challenge examples but no solution examples.", permittedMarks: [0,1,2], parts: [{"id":"response-1","verbatim":"Response 1","marks":1,"permittedMarks":[0,1]},{"id":"response-2","verbatim":"Response 2","marks":1,"permittedMarks":[0,1]}], unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "OFFICIAL SOURCE",
+          "title": "Grosvenor Hotel — complete case study",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "OFFICIAL SOURCE",
+                "title": "Original question",
+                "pages": [
+                      13
+                ],
+                "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
+                "presentationNote": "Read the complete original source and question in context."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LC462CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2021 Common Level — © State Examinations Commission.",
+    id: "lcvp-2021-cl-c2aii", topicId: "lcvp-link-modules-0-3", conceptId: "c2aii",
+    section: "C", questionRef: "2021 CL Section C Q2(a)(ii)",
+    stem: "Work experience/shadowing is an important first step into the world of work.\n(i) Identify an employer/placement where you would like to do work experience.",
+    questionText: "(ii) List two reasons why you chose this employer to carry out your work experience/ shadowing.",
+    tariffModel: {"kind":"fixed","notation":"Original 2021 allocation for printed part (ii)."}, totalMarks: 2,
+    rows: [
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 2, contextNote: "Printed criterion: Two valid reasons. Printed allocation: Two valid reasons     2 x 1 mark. Both reasons must concern the same employer/placement selected in (i). The source gives marking criteria but no personal answer. No personal example is supplied.", permittedMarks: [0,1,2], parts: [{"id":"response-1","verbatim":"Response 1","marks":1,"permittedMarks":[0,1]},{"id":"response-2","verbatim":"Response 2","marks":1,"permittedMarks":[0,1]}], unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+                21
+          ],
+          "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LC462CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2021 Common Level — © State Examinations Commission.",
+    id: "lcvp-2021-cl-c3b-2", topicId: "lcvp-link-modules-1-4", conceptId: "advantages-disadvantages-using-questionnaire-method-gathering-2",
+    section: "C", questionRef: "2021 CL Section C Q3(b) — Disadvantages",
+    stem: "My Own Place develops an understanding of the area you live in.",
+    questionText: "Outline two advantages and two disadvantages of using a questionnaire as a method of gathering information.",
+    tariffModel: {"kind":"fixed","notation":"Two Disadvantages — 2 x 1 mark"}, totalMarks: 2,
+    rows: [
+    { id: "disadvantages", kind: "anyN", verbatim: "Disadvantages", marks: 2, contextNote: "Practice scope: Disadvantages. The complete joint question is shown verbatim. This card gives the printed two marks for this category only: 2 x 1 mark. The other category has its own card.", openList: true, group: {"claimMax":2,"perOption":1,"options":["Respondents may not answer the questions honestly/biased questions/biased answers/leading questions/closed questions","If a question is omitted it may not be possible to ask the respondent again especially if there is anonymity","Respondents can ignore certain questions: they may not be willing to answer a question as they do not want to reveal information about themselves","Respondents may misinterpret questions due to poor design and ambiguous language therefore skewing the results","It can be difficult to get an adequate response to a postal questionnaire or one that requires the respondent to return it","Questionnaire fatigue: if it is too long or complex","Not suitable for the visually impaired","Can be expensive to administer/print/distribute","Can be difficult to get an appropriate sample to complete the questionnaire/not representative of everyone as only sent to certain people in the population."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+                24
+          ],
+          "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
           "presentationNote": "Read the complete original source and question in context."
     },
   } as SecCard,

@@ -1,0 +1,378 @@
+[
+  {
+    "cardId": "lcvp-2021-cl-c3a",
+    "before": [
+      [
+        "link-modules-common-1-work-placement"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "r2"
+    ],
+    "authority": "Coordinator 2026-11-29 19:17 FINDINGS: two independent readings then re-file; list for coordinator.",
+    "case": {
+      "cardId": "lcvp-2021-cl-c3a",
+      "questionText": "Name four key areas that should be investigated in order to understand the area you live in.",
+      "sourceBinding": {
+        "sourceAskId": "lcvp:2021:cl:main:C3a",
+        "cardId": "lcvp-2021-cl-c3a",
+        "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+        "conceptId": "key-areas-should-be-investigated-order",
+        "sourceIdentity": {
+          "subject": "lcvp",
+          "year": 2021,
+          "level": "cl",
+          "language": "ev",
+          "sitting": "main"
+        },
+        "marks": 4,
+        "questionRef": "2021 CL Section C Q3(a)",
+        "questionText": "Name four key areas that should be investigated in order to understand the area you live in.",
+        "questionTextSha256": "f4c03f1e185cdc0cc3a4daf4f70d4ec0642e9d77e91a9cd5d3e90b112699b91d",
+        "paper": {
+          "role": "paper",
+          "path": "paper-trail-corpus/exampapers/2021/LC462CLP000EV.pdf",
+          "sha256": "483769937547e57f5de2e552b0b850efb929cb1cfc3bf67fdc421665b6ea6445",
+          "pageCountFromReadingRecord": 40
+        },
+        "scheme": {
+          "role": "scheme",
+          "path": "paper-trail-corpus/markingschemes/2021/LC462CLP000EV.pdf",
+          "sha256": "3ac15fb1ca2dc4c37401c3f5d9472323c51d07e04e285bd16905469efe37ca98",
+          "pageCountFromReadingRecord": 24
+        },
+        "paperPhysicalPages": [
+          24
+        ],
+        "schemePhysicalPages": [
+          14
+        ],
+        "originalReadingEvidence": [
+          {
+            "copy": "inputs/f36016f57f6eebcb-census-root-frozen.json",
+            "sha256": "f36016f57f6eebcb0adebe38f7975129b792f3d7a93f0826ac69712112b71448",
+            "pointer": "/rows/27"
+          }
+        ],
+        "originalReadingNote": "Four areas in My Own Place investigation"
+      },
+      "first": {
+        "ref": "C3a",
+        "marks": 4,
+        "paperPhysicalPages": [
+          24
+        ],
+        "schemePhysicalPages": [
+          14
+        ],
+        "headingIds": [
+          "link-modules-common-1-introduction-to-working-life"
+        ],
+        "scope": "Four areas in My Own Place investigation",
+        "r4": "none"
+      },
+      "second": {
+        "sourceAddress": "C3(a)",
+        "marks": 4,
+        "headingCodes": [
+          "intro"
+        ],
+        "headingReason": "Local-area profile in My Own Place: employment, services, transport, economy and community context.",
+        "literalQuestionSpan": "Name four key areas that should be investigated in order to understand the area you live in.",
+        "id": "lcvp-2021-cl-c3a",
+        "conceptId": "key-areas-should-be-investigated-order",
+        "headingIds": [
+          "link-modules-common-1-introduction-to-working-life"
+        ],
+        "identityStatus": "existing live identity preserved",
+        "fullQuestionContext": "Name four key areas that should be investigated in order to understand the area you live in.",
+        "precedingSourcePages": [
+          24
+        ],
+        "sameChosenContextRequired": false,
+        "paperPages": [
+          24
+        ],
+        "schemePages": [
+          14
+        ]
+      },
+      "firstExposure": {
+        "at": "2026-11-20T00:11:24.246947+00:00",
+        "reader": "root",
+        "secondCensusSeen": false,
+        "earlierExposure": "Nine earlier selected 2021 candidate readings known and retained. Full original-source census frozen before opening the second full census or matching baseline cards."
+      },
+      "secondExposure": {
+        "frozenAt": "2026-11-20T00:12:31.595631+00:00",
+        "stage": "Source-derived units, marks, R4 and headings frozen before extracting/opening baseline cards.",
+        "exposure": "Earlier selected2021/2022 source/card review and its additional source-discovered case are known. All original2021 pages reread; independent of parent full census, not pristine blindness to earlier card content. No2021 baseline records or other-reader results opened before this freeze.",
+        "priorPacketPreservation": {
+          "pathsAndHashes": {
+            "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2021-2022/second-reader.json": "e4a1de772c1029ed5d5db86782e492ab0f7c45700f5705d91d8fdc5008b5188b",
+            "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-live-linked-parts/second-reader-frozen.json": "1c21c5e762aa17ed19288b95ddbe36fa5dc0b52d7756a2c52792e6babb564ffe",
+            "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-live-linked-parts/second-reader-filings.json": "922e91d012af6ff5279ff61ace414cf63685516c663a7e985205f8f261fbb531",
+            "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-unlettered-asks/second-reader.json": "85972b57c52852a4868921475ee707121e733ab544c917aacfd9b111f8740d51"
+          },
+          "selected2021BoundaryIdentityMarksUnchanged": [
+            "lcvp-2021-cl-a4",
+            "lcvp-2021-cl-a6i",
+            "lcvp-2021-cl-a6ii",
+            "lcvp-2021-cl-a8ii",
+            "lcvp-2021-cl-b1",
+            "lcvp-2021-cl-c1dii",
+            "lcvp-2021-cl-c3c",
+            "lcvp-2021-cl-c5c",
+            "lcvp-2021-cl-c7c"
+          ],
+          "earlierUnletteredBoundaryIdentityMarksHeadingsUnchanged": [
+            "lcvp-2021-cl-b3i",
+            "lcvp-2021-cl-c3b"
+          ],
+          "earlierLinkedC2aBoundaryMarksR4HeadingsAndSuggestedIdsUnchanged": true,
+          "laterSourceReadingHeadingDifferences": [
+            {
+              "askId": "lcvp-2021-cl-a6ii",
+              "earlierFrozenHeadingIds": [
+                "link-modules-common-1-job-seeking-skills"
+              ],
+              "fullCensusSourceFirstHeadingIds": [
+                "link-modules-common-2-enterprise-skills"
+              ],
+              "earlierReason": "Judges an applicant’s suitability for the particular job.",
+              "fullCensusReason": "Evaluate the relevance of the chosen skill or quality to the specific job."
+            },
+            {
+              "askId": "lcvp-2021-cl-b1",
+              "earlierFrozenHeadingIds": [
+                "link-modules-common-2-local-business-enterprises",
+                "link-modules-common-2-enterprise-skills"
+              ],
+              "fullCensusSourceFirstHeadingIds": [
+                "link-modules-common-2-local-business-enterprises"
+              ],
+              "earlierReason": "Choice covers business concepts and the market research skill.",
+              "fullCensusReason": "Definitions of market research, investment, diversification and unique selling point."
+            }
+          ],
+          "laterSourceReadingR4Differences": [
+            {
+              "liveId": "lcvp-2021-cl-a8ii",
+              "earlierScopeKinds": [],
+              "fullCensusScopeKinds": [
+                [
+                  "lcvp-2021-cl-a8ii",
+                  "partial"
+                ]
+              ],
+              "reason": "Fresh reading records no printed disagreement model on A8(ii); all affirmative models remain. This is not applied or an overwrite of the earlier packet."
+            }
+          ],
+          "allPriorFrozenFilesUntouched": true,
+          "pendingThirdReaderCasesNotResolvedOrOverwritten": true
+        }
+      },
+      "firstEvidence": "evidence/2021-full-root.json",
+      "secondEvidence": "evidence/2021-full-second.json",
+      "fullReadingsAgree": true,
+      "existingPreparedFiling": [
+        [
+          "link-modules-common-1-work-placement"
+        ],
+        "xa"
+      ]
+    }
+  },
+  {
+    "cardId": "lcvp-2021-cl-c3d",
+    "before": [
+      [
+        "link-modules-common-1-work-placement"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r2"
+    ],
+    "authority": "Coordinator 2026-11-29 19:17 FINDINGS: two independent readings then re-file; list for coordinator.",
+    "case": {
+      "cardId": "lcvp-2021-cl-c3d",
+      "questionText": "Describe the benefits to a community when different organisations come together to work on a project.",
+      "sourceBinding": {
+        "sourceAskId": "lcvp:2021:cl:main:C3d",
+        "cardId": "lcvp-2021-cl-c3d",
+        "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+        "conceptId": "benefits-community-when-different-organisations-come",
+        "sourceIdentity": {
+          "subject": "lcvp",
+          "year": 2021,
+          "level": "cl",
+          "language": "ev",
+          "sitting": "main"
+        },
+        "marks": 9,
+        "questionRef": "2021 CL Section C Q3(d)",
+        "questionText": "Describe the benefits to a community when different organisations come together to work on a project.",
+        "questionTextSha256": "5a63b3b739e4b3f44deabb8beedf2e45409fbd06b71bffb68bbd733e7be428bd",
+        "paper": {
+          "role": "paper",
+          "path": "paper-trail-corpus/exampapers/2021/LC462CLP000EV.pdf",
+          "sha256": "483769937547e57f5de2e552b0b850efb929cb1cfc3bf67fdc421665b6ea6445",
+          "pageCountFromReadingRecord": 40
+        },
+        "scheme": {
+          "role": "scheme",
+          "path": "paper-trail-corpus/markingschemes/2021/LC462CLP000EV.pdf",
+          "sha256": "3ac15fb1ca2dc4c37401c3f5d9472323c51d07e04e285bd16905469efe37ca98",
+          "pageCountFromReadingRecord": 24
+        },
+        "paperPhysicalPages": [
+          26
+        ],
+        "schemePhysicalPages": [
+          16
+        ],
+        "originalReadingEvidence": [
+          {
+            "copy": "inputs/f36016f57f6eebcb-census-root-frozen.json",
+            "sha256": "f36016f57f6eebcb0adebe38f7975129b792f3d7a93f0826ac69712112b71448",
+            "pointer": "/rows/31"
+          }
+        ],
+        "originalReadingNote": "Community benefits of organisations collaborating on project"
+      },
+      "first": {
+        "ref": "C3d",
+        "marks": 9,
+        "paperPhysicalPages": [
+          26
+        ],
+        "schemePhysicalPages": [
+          16
+        ],
+        "headingIds": [
+          "link-modules-common-2-local-voluntarycommunity-enterprises"
+        ],
+        "scope": "Community benefits of organisations collaborating on project",
+        "r4": "none"
+      },
+      "second": {
+        "sourceAddress": "C3(d)",
+        "marks": 9,
+        "headingCodes": [
+          "community"
+        ],
+        "headingReason": "Benefits to a community of organisations collaborating on a project.",
+        "literalQuestionSpan": "Describe the benefits to a community when different organisations come together to work on a project.",
+        "id": "lcvp-2021-cl-c3d",
+        "conceptId": "benefits-community-when-different-organisations-come",
+        "headingIds": [
+          "link-modules-common-2-local-voluntarycommunity-enterprises"
+        ],
+        "identityStatus": "existing live identity preserved",
+        "fullQuestionContext": "Describe the benefits to a community when different organisations come together to work on a project.",
+        "precedingSourcePages": [
+          24
+        ],
+        "sameChosenContextRequired": false,
+        "paperPages": [
+          26
+        ],
+        "schemePages": [
+          16
+        ]
+      },
+      "firstExposure": {
+        "at": "2026-11-20T00:11:24.246947+00:00",
+        "reader": "root",
+        "secondCensusSeen": false,
+        "earlierExposure": "Nine earlier selected 2021 candidate readings known and retained. Full original-source census frozen before opening the second full census or matching baseline cards."
+      },
+      "secondExposure": {
+        "frozenAt": "2026-11-20T00:12:31.595631+00:00",
+        "stage": "Source-derived units, marks, R4 and headings frozen before extracting/opening baseline cards.",
+        "exposure": "Earlier selected2021/2022 source/card review and its additional source-discovered case are known. All original2021 pages reread; independent of parent full census, not pristine blindness to earlier card content. No2021 baseline records or other-reader results opened before this freeze.",
+        "priorPacketPreservation": {
+          "pathsAndHashes": {
+            "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2021-2022/second-reader.json": "e4a1de772c1029ed5d5db86782e492ab0f7c45700f5705d91d8fdc5008b5188b",
+            "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-live-linked-parts/second-reader-frozen.json": "1c21c5e762aa17ed19288b95ddbe36fa5dc0b52d7756a2c52792e6babb564ffe",
+            "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-live-linked-parts/second-reader-filings.json": "922e91d012af6ff5279ff61ace414cf63685516c663a7e985205f8f261fbb531",
+            "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-unlettered-asks/second-reader.json": "85972b57c52852a4868921475ee707121e733ab544c917aacfd9b111f8740d51"
+          },
+          "selected2021BoundaryIdentityMarksUnchanged": [
+            "lcvp-2021-cl-a4",
+            "lcvp-2021-cl-a6i",
+            "lcvp-2021-cl-a6ii",
+            "lcvp-2021-cl-a8ii",
+            "lcvp-2021-cl-b1",
+            "lcvp-2021-cl-c1dii",
+            "lcvp-2021-cl-c3c",
+            "lcvp-2021-cl-c5c",
+            "lcvp-2021-cl-c7c"
+          ],
+          "earlierUnletteredBoundaryIdentityMarksHeadingsUnchanged": [
+            "lcvp-2021-cl-b3i",
+            "lcvp-2021-cl-c3b"
+          ],
+          "earlierLinkedC2aBoundaryMarksR4HeadingsAndSuggestedIdsUnchanged": true,
+          "laterSourceReadingHeadingDifferences": [
+            {
+              "askId": "lcvp-2021-cl-a6ii",
+              "earlierFrozenHeadingIds": [
+                "link-modules-common-1-job-seeking-skills"
+              ],
+              "fullCensusSourceFirstHeadingIds": [
+                "link-modules-common-2-enterprise-skills"
+              ],
+              "earlierReason": "Judges an applicant’s suitability for the particular job.",
+              "fullCensusReason": "Evaluate the relevance of the chosen skill or quality to the specific job."
+            },
+            {
+              "askId": "lcvp-2021-cl-b1",
+              "earlierFrozenHeadingIds": [
+                "link-modules-common-2-local-business-enterprises",
+                "link-modules-common-2-enterprise-skills"
+              ],
+              "fullCensusSourceFirstHeadingIds": [
+                "link-modules-common-2-local-business-enterprises"
+              ],
+              "earlierReason": "Choice covers business concepts and the market research skill.",
+              "fullCensusReason": "Definitions of market research, investment, diversification and unique selling point."
+            }
+          ],
+          "laterSourceReadingR4Differences": [
+            {
+              "liveId": "lcvp-2021-cl-a8ii",
+              "earlierScopeKinds": [],
+              "fullCensusScopeKinds": [
+                [
+                  "lcvp-2021-cl-a8ii",
+                  "partial"
+                ]
+              ],
+              "reason": "Fresh reading records no printed disagreement model on A8(ii); all affirmative models remain. This is not applied or an overwrite of the earlier packet."
+            }
+          ],
+          "allPriorFrozenFilesUntouched": true,
+          "pendingThirdReaderCasesNotResolvedOrOverwritten": true
+        }
+      },
+      "firstEvidence": "evidence/2021-full-root.json",
+      "secondEvidence": "evidence/2021-full-second.json",
+      "fullReadingsAgree": true,
+      "existingPreparedFiling": [
+        [
+          "link-modules-common-1-work-placement"
+        ],
+        "xa"
+      ]
+    }
+  }
+]
