@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T17:45:11.312795+00:00",
+  "updatedAt": "2026-11-30T17:57:26.592137+00:00",
   "goalStatus": "Active: confirmed by get_goal after Alex resumed on 30 November 2026.",
   "subject": {
     "branch": "codex/classical-studies-20261130",
@@ -166,6 +166,15 @@
         "level": "ol",
         "asks": 105,
         "record": "2017-ol/reading.json",
+        "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push.",
+        "head": "43c709042bdcd3bd5acf7d92e6390e594c5ecff7",
+        "pushed": true
+      },
+      {
+        "year": 2016,
+        "level": "hl",
+        "asks": 95,
+        "record": "2016-hl/reading.json",
         "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push."
       }
     ],
@@ -177,13 +186,13 @@
     "questionPapersLocal": 33,
     "schemesLocal": 33,
     "missingIllustrations": 0,
-    "next": "Read/count 2016 Higher, then remaining available papers before authoring. Nineteen readings / 1480 asks, 14 unread. Independent boundary/source review and current archive verification remain. Logged-in Studyclix and Paper Trail sources are available for gaps.",
-    "head": "2d1a0d4ecad7633dd9cd2d0cbf5caf9228d9d4ff",
-    "asksCountedSoFar": 1480,
+    "next": "Read/count 2016 Ordinary, then remaining available papers before authoring. Twenty readings / 1575 asks, 13 unread. Independent boundary/source review and current archive verification remain. Logged-in Studyclix and Paper Trail sources are available for gaps.",
+    "head": "43c709042bdcd3bd5acf7d92e6390e594c5ecff7",
+    "asksCountedSoFar": 1575,
     "pr": 460,
     "prUrl": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/460",
-    "prHeadAtRecord": "2d1a0d4ecad7633dd9cd2d0cbf5caf9228d9d4ff",
-    "papersStillUnread": 14,
+    "prHeadAtRecord": "43c709042bdcd3bd5acf7d92e6390e594c5ecff7",
+    "papersStillUnread": 13,
     "hostedSourceRecovery": "hosted-source-recovery.json"
   },
   "applicationDataChanged": false,

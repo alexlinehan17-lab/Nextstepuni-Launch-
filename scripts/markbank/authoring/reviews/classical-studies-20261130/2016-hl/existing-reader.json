@@ -1,0 +1,998 @@
+[
+  {
+    "key": [
+      "Topic 1(i)",
+      null,
+      "a",
+      null
+    ],
+    "marks": 35,
+    "text": "Describe how the plague affected the people of Athens.",
+    "stem": "In 430 BC the city of Athens was stricken by a great plague.",
+    "page": 2
+  },
+  {
+    "key": [
+      "Topic 1(i)",
+      null,
+      "b",
+      null
+    ],
+    "marks": 15,
+    "text": "How did the plague influence the way the Athenians conducted the war?",
+    "stem": "In 430 BC the city of Athens was stricken by a great plague.",
+    "page": 2
+  },
+  {
+    "key": [
+      "Topic 1(ii)",
+      null,
+      "a",
+      null
+    ],
+    "marks": 30,
+    "text": "In 433 BC, envoys from Corcyra came to Athens seeking an alliance against the Corinthians. What arguments did they use to persuade the Athenians to form an alliance?",
+    "stem": "",
+    "page": 2
+  },
+  {
+    "key": [
+      "Topic 1(ii)",
+      null,
+      "b",
+      null
+    ],
+    "marks": 10,
+    "text": "What arguments did the Corinthians put forward against the alliance?",
+    "stem": "",
+    "page": 2
+  },
+  {
+    "key": [
+      "Topic 1(ii)",
+      null,
+      "c",
+      null
+    ],
+    "marks": 10,
+    "text": "What was the final decision of the Athenians?",
+    "stem": "",
+    "page": 2
+  },
+  {
+    "key": [
+      "Topic 1(iii)",
+      null,
+      "a",
+      null
+    ],
+    "marks": 35,
+    "text": "Give an account of the Battle of Mantinea in 418 BC.",
+    "stem": "",
+    "page": 2
+  },
+  {
+    "key": [
+      "Topic 1(iii)",
+      null,
+      "b",
+      null
+    ],
+    "marks": 15,
+    "text": "How was the situation in the Peloponnese changed by the Spartan victory at Mantinea?",
+    "stem": "",
+    "page": 2
+  },
+  {
+    "key": [
+      "Topic 1(iv)",
+      null,
+      null,
+      null
+    ],
+    "marks": 50,
+    "text": "From your reading of The History of the Peloponnesian War, do you agree that Thucydides is a great historian? Give reasons for your answer.",
+    "stem": "",
+    "page": 2
+  },
+  {
+    "key": [
+      "Topic 2(i)",
+      null,
+      null,
+      null
+    ],
+    "marks": 50,
+    "text": "Before Alexander went east, it was already clear that he would have a remarkable career ahead of him. Discuss this view based on your reading of Arrian and Plutarch.",
+    "stem": "",
+    "page": 2
+  },
+  {
+    "key": [
+      "Topic 2(ii)",
+      null,
+      "a",
+      null
+    ],
+    "marks": 30,
+    "text": "Describe the sequence of events which led to the death of Cleitus.",
+    "stem": "",
+    "page": 2
+  },
+  {
+    "key": [
+      "Topic 2(ii)",
+      null,
+      "b",
+      null
+    ],
+    "marks": 5,
+    "text": "What advice did Anaxarchus give to Alexander after the incident?",
+    "stem": "",
+    "page": 2
+  },
+  {
+    "key": [
+      "Topic 2(ii)",
+      null,
+      "c",
+      null
+    ],
+    "marks": 15,
+    "text": "In your opinion, are Plutarch and Arrian justified in trying to excuse Alexander’s killing of Cleitus? Support your answer with reference to the texts.",
+    "stem": "",
+    "page": 2
+  },
+  {
+    "key": [
+      "Topic 2(iii)",
+      null,
+      null,
+      null
+    ],
+    "marks": 50,
+    "text": "“If Alexander deserves fame as a general, then it is above all in his capacity as a besieger, and of all his sieges, Tyre was his masterpiece.” (Paul Cartledge) From your reading of Arrian, do you agree with this statement? Give reasons for your answer.",
+    "stem": "",
+    "page": 2
+  },
+  {
+    "key": [
+      "Topic 2(iv)",
+      null,
+      "a",
+      null
+    ],
+    "marks": 20,
+    "text": "In what ways did Alexander become more oriental in his style of leadership?",
+    "stem": "After the Battle of Gaugamela, Alexander began to adopt a policy of orientalism.",
+    "page": 2
+  },
+  {
+    "key": [
+      "Topic 2(iv)",
+      null,
+      "b",
+      null
+    ],
+    "marks": 30,
+    "text": "In what ways did some of the Macedonians object to this policy? Support your answer by reference to the texts. Page 2 of 8",
+    "stem": "After the Battle of Gaugamela, Alexander began to adopt a policy of orientalism.",
+    "page": 2
+  },
+  {
+    "key": [
+      "Topic 3(i)",
+      null,
+      "a",
+      null
+    ],
+    "marks": 25,
+    "text": "Give an account of the conspiracy of Catiline in the year 63 BC.",
+    "stem": "",
+    "page": 3
+  },
+  {
+    "key": [
+      "Topic 3(i)",
+      null,
+      "b",
+      null
+    ],
+    "marks": 25,
+    "text": "From your reading of the prescribed texts, what impression did you get of Catiline’s character?",
+    "stem": "",
+    "page": 3
+  },
+  {
+    "key": [
+      "Topic 3(ii)",
+      null,
+      null,
+      null
+    ],
+    "marks": 50,
+    "text": "According to Plutarch, Cicero thought that Julius Caesar was to be feared, “as one might fear the smiling surface of the sea”. Do you think that this is an accurate assessment of the character of Caesar? Give reasons for your answer.",
+    "stem": "",
+    "page": 3
+  },
+  {
+    "key": [
+      "Topic 3(iii)",
+      null,
+      "a",
+      null
+    ],
+    "marks": 30,
+    "text": "Analyse the main reasons for the breakdown of relations between Mark Antony and Cicero after the murder of Julius Caesar.",
+    "stem": "",
+    "page": 3
+  },
+  {
+    "key": [
+      "Topic 3(iii)",
+      null,
+      "b",
+      null
+    ],
+    "marks": 20,
+    "text": "Give an account of how Cicero met his death.",
+    "stem": "",
+    "page": 3
+  },
+  {
+    "key": [
+      "Topic 3(iv)",
+      null,
+      "a",
+      null
+    ],
+    "marks": 30,
+    "text": "From your reading of the prescribed poems by Catullus, give an account of the love affair between the poet and Lesbia.",
+    "stem": "",
+    "page": 3
+  },
+  {
+    "key": [
+      "Topic 3(iv)",
+      null,
+      "b",
+      null
+    ],
+    "marks": 20,
+    "text": "Discuss Catullus’s treatment of the theme of loss in his poetry.",
+    "stem": "",
+    "page": 3
+  },
+  {
+    "key": [
+      "Topic 4(i)",
+      null,
+      "a",
+      null
+    ],
+    "marks": 30,
+    "text": "What were the grievances and what were the demands of the troops who mutinied?",
+    "stem": "At the beginning of the reign of Tiberius, mutinies broke out among the legions in Pannonia and in Germany.",
+    "page": 3
+  },
+  {
+    "key": [
+      "Topic 4(i)",
+      null,
+      "b",
+      null
+    ],
+    "marks": 20,
+    "text": "Assess either the way Drusus dealt with the mutiny in Pannonia or the way Germanicus dealt with the mutiny in Germany.",
+    "stem": "At the beginning of the reign of Tiberius, mutinies broke out among the legions in Pannonia and in Germany.",
+    "page": 3
+  },
+  {
+    "key": [
+      "Topic 4(ii)",
+      null,
+      "a",
+      null
+    ],
+    "marks": 40,
+    "text": "Discuss the role of Agrippina during the reigns of Claudius and Nero.",
+    "stem": "",
+    "page": 3
+  },
+  {
+    "key": [
+      "Topic 4(ii)",
+      null,
+      "b",
+      null
+    ],
+    "marks": 10,
+    "text": "Why did Nero have Agrippina killed?",
+    "stem": "",
+    "page": 3
+  },
+  {
+    "key": [
+      "Topic 4(iii)",
+      null,
+      "a",
+      null
+    ],
+    "marks": 40,
+    "text": "Give an account of the rise and fall of Sejanus.",
+    "stem": "",
+    "page": 3
+  },
+  {
+    "key": [
+      "Topic 4(iii)",
+      null,
+      "b",
+      null
+    ],
+    "marks": 10,
+    "text": "What does the career of Sejanus tell us about the character of the emperor Tiberius?",
+    "stem": "",
+    "page": 3
+  },
+  {
+    "key": [
+      "Topic 4(iv)",
+      null,
+      null,
+      null
+    ],
+    "marks": 50,
+    "text": "Based on your study of the prescribed texts of Tacitus and Suetonius, which of the two historians, Tacitus or Suetonius, do you prefer? Support your answer by reference to the texts. Turn over GROUP II: Topics 5 to 7 Page 3 of 8",
+    "stem": "",
+    "page": 3
+  },
+  {
+    "key": [
+      "Topic 5(i)",
+      null,
+      null,
+      null
+    ],
+    "marks": 50,
+    "text": "Analyse the different types of humour in Aristophanes’ play Frogs.",
+    "stem": "",
+    "page": 4
+  },
+  {
+    "key": [
+      "Topic 5(ii)",
+      null,
+      null,
+      null
+    ],
+    "marks": 50,
+    "text": "From your study of Euripides’ play Medea, what do you learn of the differing views of men and women towards marriage at that time? Support your answer with reference to the text.",
+    "stem": "",
+    "page": 4
+  },
+  {
+    "key": [
+      "Topic 5(iii)",
+      null,
+      null,
+      null
+    ],
+    "marks": 50,
+    "text": "In Aeschylus’ Prometheus Bound, Oceanus advises Prometheus to, “know yourself and take upon yourself new ways to suit the time.” Do you think that this is good advice for Prometheus? Support your answer with reference to the text.",
+    "stem": "",
+    "page": 4
+  },
+  {
+    "key": [
+      "Topic 5(iv)",
+      null,
+      null,
+      null
+    ],
+    "marks": 50,
+    "text": "Analyse the relationship between Oedipus and Creon in Sophocles’ tragedy, Oedipus the King.",
+    "stem": "",
+    "page": 4
+  },
+  {
+    "key": [
+      "Topic 6(i)",
+      null,
+      "a",
+      null
+    ],
+    "marks": 30,
+    "text": "From your reading of Homer’s Odyssey, describe how Odysseus defeats the Suitors in the Battle in the Hall.",
+    "stem": "",
+    "page": 4
+  },
+  {
+    "key": [
+      "Topic 6(i)",
+      null,
+      "b",
+      null
+    ],
+    "marks": 20,
+    "text": "Do you think that the Suitors and the disloyal maidservants deserved their fate? Give reasons for your answer.",
+    "stem": "",
+    "page": 4
+  },
+  {
+    "key": [
+      "Topic 6(ii)",
+      null,
+      "a",
+      null
+    ],
+    "marks": 40,
+    "text": "Discuss this statement, supporting your answer by reference to Virgil’s Aeneid.",
+    "stem": "Aeneas’s most admirable characteristic is his strong sense of duty.",
+    "page": 4
+  },
+  {
+    "key": [
+      "Topic 6(ii)",
+      null,
+      "b",
+      null
+    ],
+    "marks": 10,
+    "text": "Do you think Aeneas’s strong sense of duty makes him a more interesting character or a less interesting character? Explain your answer.",
+    "stem": "Aeneas’s most admirable characteristic is his strong sense of duty.",
+    "page": 4
+  },
+  {
+    "key": [
+      "Topic 6(iii)",
+      null,
+      "a",
+      null
+    ],
+    "marks": 10,
+    "text": "Explain how the Trojans are persuaded to bring the wooden horse inside the city walls in Book 2 of Virgil’s Aeneid.",
+    "stem": "",
+    "page": 4
+  },
+  {
+    "key": [
+      "Topic 6(iii)",
+      null,
+      "b",
+      null
+    ],
+    "marks": 40,
+    "text": "Virgil is renowned for his powerful descriptions of suffering and sadness. Discuss this view with reference to Book 2 of Virgil’s Aeneid.",
+    "stem": "",
+    "page": 4
+  },
+  {
+    "key": [
+      "Topic 6(iv)",
+      null,
+      null,
+      null
+    ],
+    "marks": 50,
+    "text": "In your opinion, how does the world of Homer’s Odyssey compare with the world portrayed in the Irish epic the Táin? Support your answer with reference to both texts. Page 4 of 8",
+    "stem": "",
+    "page": 4
+  },
+  {
+    "key": [
+      "Topic 7(i)",
+      null,
+      "a",
+      null
+    ],
+    "marks": 40,
+    "text": "From your reading of Virgil’s poems A Farmer’s Calendar and Rustic Happiness, what does Virgil find so attractive about rural life?",
+    "stem": "",
+    "page": 5
+  },
+  {
+    "key": [
+      "Topic 7(i)",
+      null,
+      "b",
+      null
+    ],
+    "marks": 10,
+    "text": "Do you think that his description of rural life is realistic? Give reasons for your answer.",
+    "stem": "",
+    "page": 5
+  },
+  {
+    "key": [
+      "Topic 7(ii)",
+      null,
+      "a",
+      null
+    ],
+    "marks": 35,
+    "text": "Give an account of Horace’s Journey to Brundisium.",
+    "stem": "",
+    "page": 5
+  },
+  {
+    "key": [
+      "Topic 7(ii)",
+      null,
+      "b",
+      null
+    ],
+    "marks": 15,
+    "text": "Imagine you had been with Horace on this journey. Do you think you would have enjoyed his company? Give reasons for your answer.",
+    "stem": "",
+    "page": 5
+  },
+  {
+    "key": [
+      "Topic 7(iii)",
+      null,
+      "a",
+      null
+    ],
+    "marks": 20,
+    "text": "From your reading of Livy’s Preface, what is Livy’s opinion of the Rome of his day?",
+    "stem": "",
+    "page": 5
+  },
+  {
+    "key": [
+      "Topic 7(iii)",
+      null,
+      "b",
+      null
+    ],
+    "marks": 30,
+    "text": "From your reading of Class Warfare and Horatius on the Bridge, discuss the qualities that Livy admires about Rome in the distant past.",
+    "stem": "",
+    "page": 5
+  },
+  {
+    "key": [
+      "Topic 7(iv)",
+      null,
+      null,
+      null
+    ],
+    "marks": 50,
+    "text": "“To Propertius, love is a like a war, to Ovid it is like a game.” Do you agree with this statement about the two poets? Answer with reference to the prescribed poems of Ovid and Propertius. Page 5 of 8",
+    "stem": "",
+    "page": 5
+  },
+  {
+    "key": [
+      "Topic 8(i)",
+      null,
+      "a",
+      null
+    ],
+    "marks": 10,
+    "text": "Identify the type of vase shown and say what it was used for.",
+    "stem": "Study the vase shown in Photograph A on Paper X.",
+    "page": 6
+  },
+  {
+    "key": [
+      "Topic 8(i)",
+      null,
+      "b",
+      null
+    ],
+    "marks": 5,
+    "text": "Name the painter of the vase.",
+    "stem": "Study the vase shown in Photograph A on Paper X.",
+    "page": 6
+  },
+  {
+    "key": [
+      "Topic 8(i)",
+      null,
+      "c",
+      null
+    ],
+    "marks": 20,
+    "text": "Describe the scene on the vase and comment on its artistic quality.",
+    "stem": "Study the vase shown in Photograph A on Paper X.",
+    "page": 6
+  },
+  {
+    "key": [
+      "Topic 8(i)",
+      null,
+      "d",
+      null
+    ],
+    "marks": 15,
+    "text": "Briefly outline the technique used in the creation of black-figure vases.",
+    "stem": "Study the vase shown in Photograph A on Paper X.",
+    "page": 6
+  },
+  {
+    "key": [
+      "Topic 8(ii)",
+      null,
+      "a",
+      null
+    ],
+    "marks": 5,
+    "text": "Identify the temple in the photographs.",
+    "stem": "Study Photograph B and Photograph C on Paper X and answer the following questions.",
+    "page": 6
+  },
+  {
+    "key": [
+      "Topic 8(ii)",
+      null,
+      "b",
+      null
+    ],
+    "marks": 10,
+    "text": "Where is this temple located and in what order is it built?",
+    "stem": "Study Photograph B and Photograph C on Paper X and answer the following questions.",
+    "page": 6
+  },
+  {
+    "key": [
+      "Topic 8(ii)",
+      null,
+      "c",
+      null
+    ],
+    "marks": 20,
+    "text": "Using the correct architectural terms, give a full description of this temple.",
+    "stem": "Study Photograph B and Photograph C on Paper X and answer the following questions.",
+    "page": 6
+  },
+  {
+    "key": [
+      "Topic 8(ii)",
+      null,
+      "d",
+      null
+    ],
+    "marks": 15,
+    "text": "To which era of Greek architecture does this temple belong? Give reasons for your answer.",
+    "stem": "Study Photograph B and Photograph C on Paper X and answer the following questions.",
+    "page": 6
+  },
+  {
+    "key": [
+      "Topic 8(iii)",
+      null,
+      "a",
+      null
+    ],
+    "marks": 5,
+    "text": "What is the name given to this type of male figure?",
+    "stem": "Study Photograph D and Photograph E on Paper X and answer the following questions.",
+    "page": 6
+  },
+  {
+    "key": [
+      "Topic 8(iii)",
+      null,
+      "b",
+      null
+    ],
+    "marks": 10,
+    "text": "To which two periods do these two figures belong?",
+    "stem": "Study Photograph D and Photograph E on Paper X and answer the following questions.",
+    "page": 6
+  },
+  {
+    "key": [
+      "Topic 8(iii)",
+      null,
+      "c",
+      null
+    ],
+    "marks": 35,
+    "text": "Use these two sculptures to explain the developments in sculpture in the hundred years that separate them.",
+    "stem": "Study Photograph D and Photograph E on Paper X and answer the following questions.",
+    "page": 6
+  },
+  {
+    "key": [
+      "Topic 8(iv)",
+      null,
+      "a",
+      null
+    ],
+    "marks": 10,
+    "text": "Identify the figure shown in the sculpture and say where it was located.",
+    "stem": "Study the sculpture shown in Photograph F on Paper X.",
+    "page": 6
+  },
+  {
+    "key": [
+      "Topic 8(iv)",
+      null,
+      "b",
+      null
+    ],
+    "marks": 5,
+    "text": "To which period of Greek sculpture does this work belong?",
+    "stem": "Study the sculpture shown in Photograph F on Paper X.",
+    "page": 6
+  },
+  {
+    "key": [
+      "Topic 8(iv)",
+      null,
+      "c",
+      null
+    ],
+    "marks": 35,
+    "text": "Compare this sculpture with the typical sculptures of women in the Archaic period. Page 6 of 8",
+    "stem": "Study the sculpture shown in Photograph F on Paper X.",
+    "page": 6
+  },
+  {
+    "key": [
+      "Topic 9(i)",
+      null,
+      "a",
+      null
+    ],
+    "marks": 25,
+    "text": "In Plato’s Republic, how does Socrates argue that his Ideal State is possible?",
+    "stem": "",
+    "page": 7
+  },
+  {
+    "key": [
+      "Topic 9(i)",
+      null,
+      "b",
+      null
+    ],
+    "marks": 25,
+    "text": "How, according to Socrates, can his Ideal State defeat another larger and richer state?",
+    "stem": "",
+    "page": 7
+  },
+  {
+    "key": [
+      "Topic 9(ii)",
+      null,
+      "a",
+      null
+    ],
+    "marks": 40,
+    "text": "Explain how, in Letter VII, Plato justifies his return to Syracuse for a second time.",
+    "stem": "",
+    "page": 7
+  },
+  {
+    "key": [
+      "Topic 9(ii)",
+      null,
+      "b",
+      null
+    ],
+    "marks": 10,
+    "text": "What does his return to Syracuse tell you about Plato’s character?",
+    "stem": "",
+    "page": 7
+  },
+  {
+    "key": [
+      "Topic 9(iii)",
+      null,
+      "a",
+      null
+    ],
+    "marks": 25,
+    "text": "Outline the ‘magnificent myth’ Socrates wants the citizens of his Ideal State to believe.",
+    "stem": "",
+    "page": 7
+  },
+  {
+    "key": [
+      "Topic 9(iii)",
+      null,
+      "b",
+      null
+    ],
+    "marks": 15,
+    "text": "Why does Socrates think such a myth is necessary?",
+    "stem": "",
+    "page": 7
+  },
+  {
+    "key": [
+      "Topic 9(iii)",
+      null,
+      "c",
+      null
+    ],
+    "marks": 10,
+    "text": "What movement between the classes would Socrates permit?",
+    "stem": "",
+    "page": 7
+  },
+  {
+    "key": [
+      "Topic 9(iv)",
+      null,
+      "a",
+      null
+    ],
+    "marks": 20,
+    "text": "According to Socrates why was physical education important in the training of the Guardians?",
+    "stem": "",
+    "page": 7
+  },
+  {
+    "key": [
+      "Topic 9(iv)",
+      null,
+      "b",
+      null
+    ],
+    "marks": 20,
+    "text": "Summarise Socrates’ views on the relationship between the intellectual and physical sides of education.",
+    "stem": "",
+    "page": 7
+  },
+  {
+    "key": [
+      "Topic 9(iv)",
+      null,
+      "c",
+      null
+    ],
+    "marks": 10,
+    "text": "Do you agree with Socrates’ ideas on physical education? Page 7 of 8 Turn over Topic 10",
+    "stem": "",
+    "page": 7
+  },
+  {
+    "key": [
+      "Topic 10(i)",
+      null,
+      "a",
+      null
+    ],
+    "marks": 15,
+    "text": "Identify the features shown at bb, c, g, f and n.",
+    "stem": "Photograph G on Paper X shows the plan of Lepcis Magna in North Africa.",
+    "page": 8
+  },
+  {
+    "key": [
+      "Topic 10(i)",
+      null,
+      "b",
+      null
+    ],
+    "marks": 30,
+    "text": "Using this plan, trace the development of Lepcis Magna from the time of Augustus to the reign of Septimius Severus. Include the major features of the town.",
+    "stem": "Photograph G on Paper X shows the plan of Lepcis Magna in North Africa.",
+    "page": 8
+  },
+  {
+    "key": [
+      "Topic 10(i)",
+      null,
+      "c",
+      null
+    ],
+    "marks": 5,
+    "text": "Why, according to Wheeler, was the scheme to reconstruct the harbour at o on the plan, “still-born”?",
+    "stem": "Photograph G on Paper X shows the plan of Lepcis Magna in North Africa.",
+    "page": 8
+  },
+  {
+    "key": [
+      "Topic 10(ii)",
+      null,
+      "a",
+      null
+    ],
+    "marks": 10,
+    "text": "Identify both of the amphitheatres.",
+    "stem": "Photograph H and Photograph I on Paper X show two famous Roman amphitheatres.",
+    "page": 8
+  },
+  {
+    "key": [
+      "Topic 10(ii)",
+      null,
+      "b",
+      null
+    ],
+    "marks": 15,
+    "text": "What evidence is there to show that the amphitheatre in Photograph H was built long before the amphitheatre in Photograph I?",
+    "stem": "Photograph H and Photograph I on Paper X show two famous Roman amphitheatres.",
+    "page": 8
+  },
+  {
+    "key": [
+      "Topic 10(ii)",
+      null,
+      "c",
+      null
+    ],
+    "marks": 25,
+    "text": "Compare the architecture of the two amphitheatres. In your answer, refer to the exteriors and the interiors of both.",
+    "stem": "Photograph H and Photograph I on Paper X show two famous Roman amphitheatres.",
+    "page": 8
+  },
+  {
+    "key": [
+      "Topic 10(iii)",
+      null,
+      "a",
+      null
+    ],
+    "marks": 5,
+    "text": "On which monument does this relief sculpture belong?",
+    "stem": "Study Photograph J on Paper X.",
+    "page": 8
+  },
+  {
+    "key": [
+      "Topic 10(iii)",
+      null,
+      "b",
+      null
+    ],
+    "marks": 10,
+    "text": "What does the monument commemorate?",
+    "stem": "Study Photograph J on Paper X.",
+    "page": 8
+  },
+  {
+    "key": [
+      "Topic 10(iii)",
+      null,
+      "c",
+      null
+    ],
+    "marks": 35,
+    "text": "Why is the monument considered to be, “the masterpiece of Roman historical art”? (Wheeler)",
+    "stem": "Study Photograph J on Paper X.",
+    "page": 8
+  },
+  {
+    "key": [
+      "Topic 10(iv)",
+      null,
+      "a",
+      null
+    ],
+    "marks": 20,
+    "text": "Give a description of the two paintings.",
+    "stem": "Photograph K and Photograph L on Paper X, show wall paintings from the House of Julia Felix in Pompeii.",
+    "page": 8
+  },
+  {
+    "key": [
+      "Topic 10(iv)",
+      null,
+      "b",
+      null
+    ],
+    "marks": 15,
+    "text": "Wheeler’s view is that Roman artists recognised the world about them as a field of study in its own right, even in its more trivial aspects. Discuss this view with reference to these paintings.",
+    "stem": "Photograph K and Photograph L on Paper X, show wall paintings from the House of Julia Felix in Pompeii.",
+    "page": 8
+  },
+  {
+    "key": [
+      "Topic 10(iv)",
+      null,
+      "c",
+      null
+    ],
+    "marks": 15,
+    "text": "Comment briefly on any one other style of wall painting favoured by the Romans. Page 8 of 8",
+    "stem": "Photograph K and Photograph L on Paper X, show wall paintings from the House of Julia Felix in Pompeii.",
+    "page": 8
+  }
+]

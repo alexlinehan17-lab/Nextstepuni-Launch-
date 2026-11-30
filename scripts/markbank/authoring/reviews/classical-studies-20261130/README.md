@@ -280,3 +280,24 @@ new cards**, **14 unread**. All 57 complete-reading source PDF hashes and questi
 totals pass. All eighteen earlier ledgers and application/shared-reader bytes are
 unchanged. Next: 2016 Higher. Alex resumed the goal; its controller now reports
 active, superseding the earlier blocked-status checkpoint.
+
+## 2016 Higher source reading
+
+`2016-hl/` records 95 first-reader asks across 83 printed parts. All marks and
+paper pages match the unchanged reader. Nine boundaries add twelve asks. The
+statue-development responses retain a shared thirty-five without assigning the
+unequal point values to either figure. Fixed labels and separately priced
+identifications are counted; whole judgments, relationship summaries, multi-text
+discussions and unlabelled answer slots remain intact pending independent review.
+
+The sculpture period/figure mapping, apparent Oceanus/Prometheus name slip,
+paper wording, inconsistent foot/metre values and appendix's blank D-band cell
+are preserved for source review. No printed question-total conflict was found.
+Seven reader rows absorb footers. Cross-part context must accompany later cards.
+All illustrated pages and the actual appendix were inspected.
+
+Current measurement: **1,575 asks from twenty of 33 available papers**, **zero
+new cards**, **13 unread**. All 60 complete-reading source PDF hashes and question
+totals pass. All nineteen earlier ledgers and application/shared-reader bytes are
+unchanged. Next: 2016 Ordinary, then the remaining readings before authoring.
+The full automatic goal remains active.
