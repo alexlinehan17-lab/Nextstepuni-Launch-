@@ -1,6 +1,6 @@
 {
-  "at": "2026-11-30T12:21:16.457074+00:00",
-  "base": "cd09d2ef4d7e42557aaf396ae381ad9d1b4c7c7d",
+  "at": "2026-11-30T13:16:29.178968+00:00",
+  "base": "a1201422fd81aa055b4a93e801fd41f792e65b9d",
   "manifest": {
     "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/sources-tools/sec-archive-manifest-20260831.jsonl",
     "sha256": "c9a0e23fcf6492894caf87cc88ab1177243f18b07da5393f63c8f6f274fb70b9"
@@ -808,7 +808,20 @@
       "role": "illustrations",
       "level": "ol",
       "path": "paper-trail-corpus/exampapers/2016/LC008GLP004EV.pdf",
-      "exists": false
+      "exists": true,
+      "sha256": "3f5e399bde730d57955606bcee1c1a4edfb4585711feb3ccc0b75320956b91f8",
+      "bytes": 11129440,
+      "pages": 8,
+      "pageTextLengths": [
+        162,
+        103,
+        21,
+        151,
+        121,
+        125,
+        322,
+        49
+      ]
     },
     {
       "archive": {
@@ -853,7 +866,20 @@
       "role": "illustrations",
       "level": "hl",
       "path": "paper-trail-corpus/exampapers/2017/LC008ALP004EV.pdf",
-      "exists": false
+      "exists": true,
+      "sha256": "14520348ce1f19fb95ede8ba0b6714abbdb2a39f6dc34e12586f56d057e6385c",
+      "bytes": 14264799,
+      "pages": 8,
+      "pageTextLengths": [
+        185,
+        95,
+        45,
+        57,
+        63,
+        79,
+        334,
+        103
+      ]
     },
     {
       "archive": {
@@ -1188,7 +1214,20 @@
       "role": "illustrations",
       "level": "hl",
       "path": "paper-trail-corpus/exampapers/2020/LC008ALP004EV.pdf",
-      "exists": false
+      "exists": true,
+      "sha256": "7598e49b2f0c2f899639da9615dfc7925dcad0022dfff1e080bcc1bd355f5f34",
+      "bytes": 14181282,
+      "pages": 8,
+      "pageTextLengths": [
+        232,
+        123,
+        123,
+        103,
+        83,
+        99,
+        354,
+        89
+      ]
     },
     {
       "archive": {
@@ -1233,7 +1272,20 @@
       "role": "illustrations",
       "level": "hl",
       "path": "paper-trail-corpus/exampapers/2021/LC008ALP004EV.pdf",
-      "exists": false
+      "exists": true,
+      "sha256": "adddce580a3c9e1b2c80ded17856bcaf3b6b956eb181c6c307754e363fafb3ad",
+      "bytes": 11219615,
+      "pages": 8,
+      "pageTextLengths": [
+        258,
+        122,
+        119,
+        122,
+        125,
+        160,
+        116,
+        327
+      ]
     },
     {
       "archive": {
@@ -1550,7 +1602,20 @@
       "role": "illustrations",
       "level": "ol",
       "path": "paper-trail-corpus/exampapers/2023/LC008GLP004BV.pdf",
-      "exists": false
+      "exists": true,
+      "sha256": "87e8d31836c142640e2d6950e9683e8a963dfad4e97dd9d9b3e722ac9efe3f6f",
+      "bytes": 12053078,
+      "pages": 8,
+      "pageTextLengths": [
+        375,
+        137,
+        115,
+        115,
+        114,
+        135,
+        1248,
+        298
+      ]
     },
     {
       "archive": {
@@ -3741,11 +3806,25 @@
       "officialFileid": "LC008GLP000EV.pdf"
     },
     {
+      "alias": "examiner-reports/classical-studies/papers/2016-ol-004-paper.pdf",
+      "archivePath": "paper-trail-corpus/exampapers/2016/LC008GLP004EV.pdf",
+      "sha256": "3f5e399bde730d57955606bcee1c1a4edfb4585711feb3ccc0b75320956b91f8",
+      "role": "illustrations",
+      "officialFileid": "LC008GLP004EV.pdf"
+    },
+    {
       "alias": "examiner-reports/classical-studies/papers/2017-hl-000-paper.pdf",
       "archivePath": "paper-trail-corpus/exampapers/2017/LC008ALP000EV.pdf",
       "sha256": "7a4741f540162db9ea3dda6129960c9351e96d4c085ca49b81ed018b32d43cf3",
       "role": "paper",
       "officialFileid": "LC008ALP000EV.pdf"
+    },
+    {
+      "alias": "examiner-reports/classical-studies/papers/2017-hl-004-paper.pdf",
+      "archivePath": "paper-trail-corpus/exampapers/2017/LC008ALP004EV.pdf",
+      "sha256": "14520348ce1f19fb95ede8ba0b6714abbdb2a39f6dc34e12586f56d057e6385c",
+      "role": "illustrations",
+      "officialFileid": "LC008ALP004EV.pdf"
     },
     {
       "alias": "examiner-reports/classical-studies/papers/2017-ol-000-paper.pdf",
@@ -3825,11 +3904,25 @@
       "officialFileid": "LC008ALP000EV.pdf"
     },
     {
+      "alias": "examiner-reports/classical-studies/papers/2020-hl-004-paper.pdf",
+      "archivePath": "paper-trail-corpus/exampapers/2020/LC008ALP004EV.pdf",
+      "sha256": "7598e49b2f0c2f899639da9615dfc7925dcad0022dfff1e080bcc1bd355f5f34",
+      "role": "illustrations",
+      "officialFileid": "LC008ALP004EV.pdf"
+    },
+    {
       "alias": "examiner-reports/classical-studies/papers/2021-hl-000-paper.pdf",
       "archivePath": "paper-trail-corpus/exampapers/2021/LC008ALP000EV.pdf",
       "sha256": "175c2fd9572cc875466e4e5ef1ac62423044a82abdc908c98fc975443b1f7e33",
       "role": "paper",
       "officialFileid": "LC008ALP000EV.pdf"
+    },
+    {
+      "alias": "examiner-reports/classical-studies/papers/2021-hl-004-paper.pdf",
+      "archivePath": "paper-trail-corpus/exampapers/2021/LC008ALP004EV.pdf",
+      "sha256": "adddce580a3c9e1b2c80ded17856bcaf3b6b956eb181c6c307754e363fafb3ad",
+      "role": "illustrations",
+      "officialFileid": "LC008ALP004EV.pdf"
     },
     {
       "alias": "examiner-reports/classical-studies/papers/2021-ol-000-paper.pdf",
@@ -3893,6 +3986,13 @@
       "sha256": "8633e466f593ab86be1475caa1084f4da04a8c906ef21fa21df70902d050da8c",
       "role": "paper",
       "officialFileid": "LC008GLP000EV.pdf"
+    },
+    {
+      "alias": "examiner-reports/classical-studies/papers/2023-ol-004-paper.pdf",
+      "archivePath": "paper-trail-corpus/exampapers/2023/LC008GLP004BV.pdf",
+      "sha256": "87e8d31836c142640e2d6950e9683e8a963dfad4e97dd9d9b3e722ac9efe3f6f",
+      "role": "illustrations",
+      "officialFileid": "LC008GLP004BV.pdf"
     },
     {
       "alias": "examiner-reports/classical-studies/papers/2024-hl-000-paper.pdf",
@@ -3979,88 +4079,7 @@
       "officialFileid": "LC008GLP004BV.pdf"
     }
   ],
-  "missingLocalFiles": [
-    {
-      "archive": {
-        "view": "exampapers",
-        "exam": "lc",
-        "year": "2016",
-        "subjectId": "8",
-        "subjectName": "Classical Studies",
-        "fileid": "LC008GLP004EV.pdf",
-        "label": "Picture/Illustration / Ordinary Level (EV)",
-        "sizeHint": ""
-      },
-      "role": "illustrations",
-      "level": "ol",
-      "path": "paper-trail-corpus/exampapers/2016/LC008GLP004EV.pdf",
-      "exists": false
-    },
-    {
-      "archive": {
-        "view": "exampapers",
-        "exam": "lc",
-        "year": "2017",
-        "subjectId": "8",
-        "subjectName": "Classical Studies",
-        "fileid": "LC008ALP004EV.pdf",
-        "label": "Picture/Illustration / Higher Level (EV)",
-        "sizeHint": ""
-      },
-      "role": "illustrations",
-      "level": "hl",
-      "path": "paper-trail-corpus/exampapers/2017/LC008ALP004EV.pdf",
-      "exists": false
-    },
-    {
-      "archive": {
-        "view": "exampapers",
-        "exam": "lc",
-        "year": "2020",
-        "subjectId": "8",
-        "subjectName": "Classical Studies",
-        "fileid": "LC008ALP004EV.pdf",
-        "label": "Picture/Illustration / Higher Level (EV)",
-        "sizeHint": ""
-      },
-      "role": "illustrations",
-      "level": "hl",
-      "path": "paper-trail-corpus/exampapers/2020/LC008ALP004EV.pdf",
-      "exists": false
-    },
-    {
-      "archive": {
-        "view": "exampapers",
-        "exam": "lc",
-        "year": "2021",
-        "subjectId": "8",
-        "subjectName": "Classical Studies",
-        "fileid": "LC008ALP004EV.pdf",
-        "label": "Picture/Illustration / Higher Level (EV)",
-        "sizeHint": ""
-      },
-      "role": "illustrations",
-      "level": "hl",
-      "path": "paper-trail-corpus/exampapers/2021/LC008ALP004EV.pdf",
-      "exists": false
-    },
-    {
-      "archive": {
-        "view": "exampapers",
-        "exam": "lc",
-        "year": "2023",
-        "subjectId": "8",
-        "subjectName": "Classical Studies",
-        "fileid": "LC008GLP004BV.pdf",
-        "label": "Picture/Illustration / Ordinary Level (BV)",
-        "sizeHint": ""
-      },
-      "role": "illustrations",
-      "level": "ol",
-      "path": "paper-trail-corpus/exampapers/2023/LC008GLP004BV.pdf",
-      "exists": false
-    }
-  ],
+  "missingLocalFiles": [],
   "sittings": [
     [
       2010,

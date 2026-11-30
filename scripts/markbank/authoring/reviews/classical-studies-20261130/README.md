@@ -9,11 +9,11 @@ illustration booklets and 33 English schemes for 2010–2026. The inventory
 checks source hashes and page counts, not question coverage. No live card,
 shared code, generated application data or original source file changes.
 
-Five illustration PDFs are absent from the local corpus: 2016 Ordinary,
+The initial inventory found five illustration PDFs absent from the local corpus: 2016 Ordinary,
 2017 Higher, 2020 Higher, 2021 Higher and 2023 Ordinary. A local Documents
 filename search found no alternate official-named copy. These are local
 source gaps, not evidence that the SEC did not publish the booklets.
-All 33 question papers and schemes are present. No network request was made.
+All 33 question papers and schemes were present. That initial inventory made no network requests. The later hosted-source recovery below clears those five local gaps.
 
 The saved 31 August listing has no Classical Studies 2022–2025 deferred entry
 and no 2020 Ordinary entry. The exact saved records and deferred-view coverage
@@ -89,4 +89,25 @@ facts, seating areas and separate text responses explain the main differences.
 The scheme names Q13/Q16 as subdivided but the paper labels Q14/Q16; the
 conflict and shared totals are retained. Current total: seven of 33 papers,
 300 asks counted, zero new cards, 26 available papers unread. Next: 2023
-Ordinary (its listed illustration booklet is one of the local source gaps).
+Ordinary; its illustration booklet is now restored as described below.
+
+## Hosted illustration sources recovered
+
+All five missing local Paper X files were recovered from the app's existing
+Firebase Storage corpus: 2016 Ordinary, 2017 Higher, 2020 Higher, 2021 Higher
+and 2023 Ordinary. Object identities and expected sizes came from the existing
+Classical Studies entries in `paperTrailData.ts` and the app's public addressing
+function; no SEC request or recording download was made. All five returned
+PDFs with the expected byte counts and verified metadata MD5 hashes. Their
+covers were rendered through `tools/heavy.sh` and inspected for year, level
+and Paper X identity. SHA-256 values, source URLs, HTTP metadata, cover text
+and screenshots are retained in `hosted-source-recovery.json` and
+`recovered-source-covers/`. These are source identity checks, not complete
+readings of those sittings.
+
+The refreshed inventory now has all 99 listed PDFs locally (33 question papers,
+33 schemes and 33 illustration booklets), 1,524 PDF pages, zero missing local
+files. Existing files were not overwritten. The original missing-file evidence
+is preserved in commit `a1201422fd81aa055b4a93e801fd41f792e65b9d`;
+`previous-source-register.json` is still a historical source register. The
+saved archive's 2020 Ordinary/deferred absences still need current verification.

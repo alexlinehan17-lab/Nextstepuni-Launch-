@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T13:12:19.155853+00:00",
+  "updatedAt": "2026-11-30T13:16:55.699818+00:00",
   "goalStatus": "active",
   "subject": {
     "branch": "codex/classical-studies-20261130",
@@ -57,24 +57,26 @@
         "level": "hl",
         "asks": 53,
         "record": "2023-hl/reading.json",
-        "publication": "Included in this sitting commit; remote head is verified and posted in lanes STATUS after push."
+        "head": "a1201422fd81aa055b4a93e801fd41f792e65b9d",
+        "pushed": true
       }
     ],
     "newCards": 0,
     "inventoryHead": "75c12ecf196b980a7d86704ec331c1a3d4cf2ff3",
     "inventoryPushed": true,
     "sourceFilesListed": 99,
-    "sourceFilesLocal": 94,
+    "sourceFilesLocal": 99,
     "questionPapersLocal": 33,
     "schemesLocal": 33,
-    "missingIllustrations": 5,
-    "next": "Read/count 2023 Ordinary and every remaining available paper before authoring. Its listed Paper X is missing locally; find the source through saved references or record the precise missing dependency. Seven first-reader records are in PR #460; coordinator review and archive verification remain.",
-    "head": "4562fbe2339d80db5eb55db8eb1632d806626dd9",
+    "missingIllustrations": 0,
+    "next": "Read/count 2023 Ordinary, then all remaining papers before authoring. All five missing local Paper X sources have been restored from the app-hosted corpus with size/hash/cover verification. Seven readings/300 asks are in PR #460; independent second review and current archive verification remain.",
+    "head": "a1201422fd81aa055b4a93e801fd41f792e65b9d",
     "asksCountedSoFar": 300,
     "pr": 460,
     "prUrl": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/460",
-    "prHeadAtRecord": "4562fbe2339d80db5eb55db8eb1632d806626dd9",
-    "papersStillUnread": 26
+    "prHeadAtRecord": "a1201422fd81aa055b4a93e801fd41f792e65b9d",
+    "papersStillUnread": 26,
+    "hostedSourceRecovery": "hosted-source-recovery.json"
   },
   "applicationDataChanged": false,
   "sourceOnly": true,
