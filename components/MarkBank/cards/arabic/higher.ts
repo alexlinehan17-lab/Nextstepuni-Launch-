@@ -1397,6 +1397,664 @@ export const CARDS: SecCard[] = [
     },
   } as SecCard,
   {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "LC059ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2024 Higher Level, p.4 — © State Examinations Commission.",
+    id: "ara-2024-hl-q5", topicId: "arabic-3-6", conceptId: "ara-directed-writing-5",
+    section: "1", questionRef: "2024 HL Q5",
+    questionText: "أي من هذه المجلات في رأيكم تهتم بحقوق المرأة كما نفهمها نحن اليوم؟ اكتب بما يقارب أربعين كلمة في ذلك مستنداً على أمثلة من النص.",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "تجدر الإشارة إلى:",
+                "• الحرية هي معرفة ما لنا وما علينا من حقوق.",
+                "• معرفة المرأة ما لها من حقوق في المجتمع.",
+                "• معاملة الزوج كشريك وزميل.",
+                "• التساوي مع الرجل في العمل وفي البيت.",
+                "• الحرية ليست بالتزيين وبالملابس الفاخرة."
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Knowledge and Application of Language",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of Language",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+                "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الأول — PART 1",
+          "title": "Part 1 reading passage — answer in Arabic",
+          "pages": [
+                3,
+                4,
+                5
+          ],
+          "attribution": "SEC Arabic 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "LC059ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2024 Higher Level, p.5 — © State Examinations Commission.",
+    id: "ara-2024-hl-q6", topicId: "arabic-3-6", conceptId: "ara-directed-writing-6",
+    section: "1", questionRef: "2024 HL Q6",
+    questionText: "ما المعلومات الجديدة التي عرفتها عن الصحافة النسائية العربية من هذا النص؟ اكتب بما يقارب أربعين كلمة مفسراً أهمية الصحافة النسائية. Leaving Certificat Examination 2024 5",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "تجدر الإشارة إلى:",
+                "• بداية الصحافة النسائية في القرن التاسع عشر.",
+                "• ظهور عدة صحف نسائية.",
+                "• اهتمام هذه الصحف بالمرأة ودورها في المجتمع.",
+                "(Accept any 4)",
+                "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Knowledge and Application of Language",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of Language",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+                "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الأول — PART 1",
+          "title": "Part 1 reading passage — answer in Arabic",
+          "pages": [
+                3,
+                4,
+                5
+          ],
+          "attribution": "SEC Arabic 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "LC059ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2024 Higher Level, p.6 — © State Examinations Commission.",
+    id: "ara-2024-hl-q7-a", topicId: "arabic-6-0", conceptId: "ara-literature-7-a",
+    section: "2", questionRef: "2024 HL Q7(a)",
+    stem: "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+    questionText: "ما الحبل المقصود في النص وما علاقته بما جاء بعده؟ اكتب ٥٠ كلمة عن ذلك.",
+    totalMarks: 35,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "تجدر الإشارة إلى:",
+                "• عهد الله.",
+                "• حبل النجاة.",
+                "• الثقة با�.",
+                "• الرجوع إلى الله.",
+                "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 24,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Knowledge and Application of Language",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of Language",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,1,2,3,4,5],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+                "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الثاني — PART 2",
+          "title": "Question 7 — answer in Arabic",
+          "pages": [
+                6,
+                7
+          ],
+          "attribution": "SEC Arabic 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "LC059ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2024 Higher Level, p.7 — © State Examinations Commission.",
+    id: "ara-2024-hl-q7-b", topicId: "arabic-6-0", conceptId: "ara-literature-7-b",
+    section: "2", questionRef: "2024 HL Q7(b)",
+    stem: "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+    questionText: "ما واجبات الأمة التي يدعو إليها الله تعالى في الآية ١٠٤. هات مثالاً على كل واجب من واقع الحياة التي نعيشها. اكتب ٥٠ كلمة عن ذلك.",
+    totalMarks: 35,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "تجدر الإشارة إلى التكلم عن:",
+                "• الدعوة إلى المعروف.",
+                "• النهيي عن المنكر.",
+                "• نشر الخير.",
+                "• نشر السلام في الأرض.",
+                "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 24,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Knowledge and Application of Language",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of Language",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,1,2,3,4,5],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+                "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الثاني — PART 2",
+          "title": "Question 7 — answer in Arabic",
+          "pages": [
+                6,
+                7
+          ],
+          "attribution": "SEC Arabic 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "LC059ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2024 Higher Level, p.8 — © State Examinations Commission.",
+    id: "ara-2024-hl-q7-c", topicId: "arabic-6-0", conceptId: "ara-literature-7-c",
+    section: "2", questionRef: "2024 HL Q7(c)",
+    stem: "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+    questionText: "ما هي صفات المتقين حسب ما جاء في الآيات الكريمة أعلاه؟ وما معنى قول الله تعالى: \"الذين ينفقون في السراء والضراء\". اكتب ٥٠ كلمة عن ذلك. Leaving Certificat Examination 2024 7 القسم الثاني: الشعر قال جرير بن عطية في رثاء زوجته: لولا الحياء لهاجني استعبارُ ولزرت قبركِ والحبيب يزارُ ولقد نظرت وما تمتع نظرةٍ في اللحد حيث تمكن المِحفارُ فجزاكِ ربُكِ في عشيركِ نظرةٍ وسقى صداك مجلجل مدرارُ ولهت قلبي إذ علتني كَبرةٌ وذوو التمائم من بينك صغارُ أرعى النجوم وقد مضت غوريةً عصبُ النجوم كأنهن صوارُ نعم القرينُ وكنتِ علق مضنة وأرى بنعف بُلية الأحجارُ كانت مكرمة العشير ولم يكن يخشى غوائل أم حزرة جارُ ولقد أراك كُسيت أجمل منظرٍ ومع الجمال سكينةُ ووقارُ والريح طيبةٌ إذا استقبلتهِا والعرض لا دنسُ ولا خَوارُ وإذا سريت رأيت ناركِ نورت وجهًا أغر يزينه الإسفارُ صلى الملائكة الذين تخُيرُوا والصالحون عليكِ والأبرارُ وعليك من صلوات ربكِ كلما نصِب الحجيج ملبدين وغاروا",
+    totalMarks: 35,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "تجدر الإشارة إلى أن:",
+                "• الإنفاق في السراء والضراء عند الرخاء وعند الحاجة.",
+                "• حسن التصرف والابتعاد عن الغضب.",
+                "• من سامح الناس وما حمل ضغينة في قلبه على أحد.",
+                "(Accept any 4)",
+                "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 24,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Knowledge and Application of Language",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of Language",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,1,2,3,4,5],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+                "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الثاني — PART 2",
+          "title": "Question 7 — answer in Arabic",
+          "pages": [
+                6,
+                7
+          ],
+          "attribution": "SEC Arabic 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "LC059ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2024 Higher Level, p.9 — © State Examinations Commission.",
+    id: "ara-2024-hl-q8-a", topicId: "arabic-6-1", conceptId: "ara-literature-8-a",
+    section: "2", questionRef: "2024 HL Q8(a)",
+    stem: "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+    questionText: "اكتب حوالي ٥٠ كلمة عما وصف به الشاعر زوجته. بينّ رأيك في أسلوبه.",
+    totalMarks: 35,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "تجدر الإشارة إلى:",
+                "• كونها خير صديق له.",
+                "• كرمها وحبها لجيرانها.",
+                "• جمالها.",
+                "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 24,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Knowledge and Application of Language",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of Language",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,1,2,3,4,5],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+                "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الثاني — PART 2",
+          "title": "Question 8 — answer in Arabic",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Arabic 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "LC059ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2024 Higher Level, p.10 — © State Examinations Commission.",
+    id: "ara-2024-hl-q8-b", topicId: "arabic-6-1", conceptId: "ara-literature-8-b",
+    section: "2", questionRef: "2024 HL Q8(b)",
+    stem: "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+    questionText: "لخص بأسلوبك الخاص الأبيات أعلاه بحوالي ٥٠ كلمة.",
+    totalMarks: 35,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "تجدر الإشارة إلى:",
+                "• شوق الشاعر إلى زوجته المتوفية.",
+                "• وصف الشوق والحياة بدونها.",
+                "• وصف صفاتها الخلقية والجسدية.",
+                "• الدعوة لها بالجنة.",
+                "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 24,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Knowledge and Application of Language",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of Language",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,1,2,3,4,5],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+                "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الثاني — PART 2",
+          "title": "Question 8 — answer in Arabic",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Arabic 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "LC059ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2024 Higher Level, p.11 — © State Examinations Commission.",
+    id: "ara-2024-hl-q8-c", topicId: "arabic-6-1", conceptId: "ara-literature-8-c",
+    section: "2", questionRef: "2024 HL Q8(c)",
+    stem: "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+    questionText: "اكتب حوالي ٥٠ كلمة عما تعرفه عن الشاعر وعن المقصود بشعر الرثاء وعن أشهر شعرائه. Leaving Certificat Examination 2024 8 القسم الثالث: الأدب المعاصر وكذلك اتصلت أيام الصبي بين البيت والكتاب والمحكمة والمسجد وبيت المفتش ومجالس العلماء وحلقات الذكر٬ لا هي بالحلوة ولا هي بالمرة٬ ولكنها تحلو حينًا وتمر حينًا آخر٬ وتمضي فيما بين ذلك فاترة سخيفة. حتى كان يوم من الأيام ذاق الصبي فيه الألم حقًا٬ وعرف منذ ذلك أن تلك الآلام التي كان يشقى بها ويكره من أجلها الحياة لم تكن شيئًا. وأن الدهر قادر على أن يؤلم الناس ويؤذيهم٬ ويحبب إليهم الحياة ويهون من أمرها على نفوسهم في وقت واحد. كانت للصبي أخت هي صغرى أبناء الأسرة كانت في الرابعة من عمرها. كانت خفيفة الروح طلقة الوجه فصيحة اللسان عذبة الحديث قوية الخيال٬ كانت لهو الأسرة كلها٬ كانت تخلو إلى نفسها ساعات طوالاً في لهو وعبث٬ تجلس إلى الحائط فتتحدث إليه كما تتحدث أمها إلى زائراتها٬ وتبعث في كل اللعب التي كانت بين يديها روحًا قوياً وتُسبغ عليها شخصية. فهذه اللعبة امرأة٬ وهذه اللعبة رجل٬ وهذه اللعبة فتى٬ وهذه اللعبة فتاة٬ والطفلة بين هؤلاء الأشخاص جميعًا تذهب وتجيئ٬ وتصل بينها الأحاديث مرة في لهو وعبث٬ وأخرى في غيظ وغضب٬ ومرة ثالثة في هدوء واطمئنان. وكانت الأسرة كلها تجد لذة قوية في الاستماع إلى هذه الأحاديث والنظر تستمع إلى هذه الألوان من اللعب دون أن ترى الطفلة أو أو تحس أن أحدًا يرقبها. فما هي إلا أن أقبلت بوادر عيد الأضحى في سنة من السنين٬ وأخذت أم الصبي تستعد لهذا العيد٬ تهيئ له الدار وتعد له الخبز والوان الفطير. وأخذ إخوة الصبي يستعدون لهذا العيد٬ يختلف كبارهم إلى الخياط حينًا٬ وإلى الحذاء حينًا آخر٬ ويلهو صغارهم بهذه الحركة الطارئة على الدار. فينظر صبينا إلى أولئك وهؤلاء في شيء من الفلسفة كان قد تعودّه٬ فلم يكن في حاجة إلى أن يختلف إلى خياط أو حذاء٬ وما كان ميالاً إلى اللهو بمثل هذه الحركات الطارئة. للدكتور طه حسين في رواية \"الأيام\"",
+    totalMarks: 35,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "تجدر الإشارة إلى:",
+                "إجابة تعتمد على دراسة الطالب لشعر الرثاء.",
+                "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 24,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Knowledge and Application of Language",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of Language",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,1,2,3,4,5],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+                "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الثاني — PART 2",
+          "title": "Question 8 — answer in Arabic",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Arabic 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "LC059ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2024 Higher Level, p.12 — © State Examinations Commission.",
+    id: "ara-2024-hl-q9-a", topicId: "arabic-6-2", conceptId: "ara-literature-9-a",
+    section: "2", questionRef: "2024 HL Q9(a)",
+    stem: "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+    questionText: "اكتب ٥٠ كلمة تصوّر فيها حياة أخت الصبي الصغيرة.",
+    totalMarks: 35,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "تجدر الإشارة إلى:",
+                "• وصف الفتاة كخفيفة الروح.",
+                "• وصفها كعذبة الحديث.",
+                "• أنها متعة العائلة كلها.",
+                "• لعبها ومرحها لوقت طويل.",
+                "(Accept 4)"
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 24,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Knowledge and Application of Language",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of Language",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,1,2,3,4,5],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+                "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الثاني — PART 2",
+          "title": "Question 9 — answer in Arabic",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Arabic 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "LC059ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2024 Higher Level, p.13 — © State Examinations Commission.",
+    id: "ara-2024-hl-q9-b", topicId: "arabic-6-2", conceptId: "ara-literature-9-b",
+    section: "2", questionRef: "2024 HL Q9(b)",
+    stem: "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+    questionText: "اكتب ٥٠ كلمة تذكر فيها طبيعة الحياة التي عاشها الصبي في الكتاب؟",
+    totalMarks: 35,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "تجدر الإشارة إلى:",
+                "• كون حياته بين البيت والكتاب والمحكمة والمسجد.",
+                "• أن حياته بين بيت المفتش ومجالس العلماء وعلاقات الذكر.",
+                "• الشرح السابق يعتمد على دراسة الطالب وقراءته لرواية الأيام.",
+                "(Accept 4)",
+                "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 24,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Knowledge and Application of Language",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of Language",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,1,2,3,4,5],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+                "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الثاني — PART 2",
+          "title": "Question 9 — answer in Arabic",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Arabic 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "LC059ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2024 Higher Level, pp.13-14 — © State Examinations Commission.",
+    id: "ara-2024-hl-q9-c", topicId: "arabic-6-2", conceptId: "ara-literature-9-c",
+    section: "2", questionRef: "2024 HL Q9(c)",
+    stem: "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+    questionText: "حلل أسلوب طه حسين في النص السابق في حوالي ٥٠ كلمة.",
+    totalMarks: 35,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "• الاعتماد على قراءة \"الأيام\".",
+                "(Accept 4)",
+                "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 24,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Knowledge and Application of Language",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of Language",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,1,2,3,4,5],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+                "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الثاني — PART 2",
+          "title": "Question 9 — answer in Arabic",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Arabic 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+    },
+  } as SecCard,
+  {
     ...base, kind: "question",
     year: 2024, level: "higher",
     paperFileid: "LC059ALP000EV",
@@ -1716,6 +2374,58 @@ export const CARDS: SecCard[] = [
     { id: "r-3", kind: "point", verbatim: "ما عدا ما حرف مصدري- عدا: فعل ماض مبني على الفتحة المقدرة على الألف والفاعل ضمير مستتر تقديره هو", marks: 4 },
     { id: "r-4", kind: "point", verbatim: "متحفين متحفين: مفعول به منصوب وغلامة نصبه الياء لأنه مثنى", marks: 4 },
     ],
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "LC059ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2024 Higher Level, p.16 — © State Examinations Commission.",
+    id: "ara-2024-hl-q15", topicId: "arabic-4-0", conceptId: "ara-composition",
+    section: "4", questionRef: "2024 HL Q15",
+    questionText: "اكتب ما بين ٣٠٠- ٤٠٠ كلمة في أحد الموضوعات التالية مع مراعاة الاستخدام السليم لعلامات الترقيم، والإملاء، والخط:\n١. إن كنت وزيرًا للصحة ما الذي تقوم بتوفيره؟ وما الخطوات التي تقوم بها لتحسين الخدمات الصحية في بلدك؟\n٢. اكتب موضوعًا عن أكلاتك العربية المفضلة.\n٣. \"جلست معها نشرب الشاي بالنعناع ونشاهد الفيلم\". أكمل القصة.\n٤. اكتب مقالاً بعنوان \"حرية الرأي والتعبير حق ومسؤولية\" لنشره في جريدة مدرستك.\n٥. ماذا تريد أن تدرس في الجامعة؟ اكتب رسالة إلى صديقك تبينّ فيها أمنياتك الدراسية وتوضح سبب اختيارك لها.\n٦. اكتب بالطريقة التي ترغب فيها مستخدماً عناصر الصورة في الصفحة التالية واصفاً الشخص الذي تراه والنشاط الذي يقوم به.",
+    totalMarks: 100,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 60,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Knowledge and Application of Language",
+                      "maxMarks": 30,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of Language",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الرابع — PART 4",
+          "title": "Question 15 — answer in Arabic",
+          "pages": [
+                12,
+                13
+          ],
+          "attribution": "SEC Arabic 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The composition titles exactly as the examination printed them, with the picture the sixth title is written from. Arabic reads right to left."
+    },
   } as SecCard,
   {
     ...base, kind: "question",
