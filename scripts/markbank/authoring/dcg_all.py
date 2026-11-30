@@ -958,6 +958,8 @@ def author(bind_figures=True):
                     })
         stats.append((year, level, wording, letter_only, forced, order_only))
 
+    from dcg_audit_20261130 import apply
+    apply(cards)
     return cards, refused, examples, verdicts, stats
 
 

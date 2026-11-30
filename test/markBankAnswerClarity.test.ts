@@ -531,6 +531,8 @@ describe('answer clarity: priced answers are rows, not prose', () => {
       ['They dressed badly', 'wore shaggy jackets', 'kept their hands in their pockets', 'did not speak clearly.'],
       ['To watch over everyone', 'To warn in a friendly was those who are misbehaving', 'To report to ministers if necessary'],
       ['Training', 'Maintenance allowance', 'Bonus pay'],
+      // 2010 Early Modern Q2: the original scheme prices any three novelties at 2M each.
+      ['Venetian prisms', 'European books', 'Paintings and engravings', 'Sundials', 'Clocks', 'Maps'],
     ]);
     // A row that is the scheme pricing an answer it does not print says so.
     // ("ONE valid export (e.g. wool, butter, etc.)" prints its examples, so it is an answer.)
@@ -665,6 +667,7 @@ describe('answer clarity: priced answers are rows, not prose', () => {
       'hist-2013-hl-lm-s1-q2b',
       'hist-2013-ol-em-s1-q2a',
       'hist-2013-ol-em-s1-q2b',
+      'hist-2013-ol-lm-s3t6a-q4', // The scheme's positive and negative readings remain separate paragraphs.
       'hist-2014-ol-em-s1-q2b',
       'hist-2015-hl-em-s1-q2b',
       'hist-2015-ol-em-s1-q2b',

@@ -114,6 +114,15 @@
       "after": "0646e705641395c8",
       "sourceEvidence": "french-original-issues.json",
       "change": "Exactly eight records: four complete ten-gap letters with source 0/2/3 scoring, one shared message guide, one identified single gap and two exact writing-task source regions. All identities and totals retained."
+    },
+    {
+      "subject": "dcg",
+      "cardsUnchanged": 1284,
+      "refsHashUnchanged": "0ffa06bee95d8270",
+      "before": "630d5f2eb39c5ca3",
+      "after": "549fb4e341473556",
+      "sourceEvidence": "dcg-original-solutions.json",
+      "change": "All 1284 cards retain their typed assessed task beside the existing complete shared figure. Exactly two cards gain original completed solution drawings behind reveal. All prior authored fields are preserved; the original author also replays the earlier 15-mark 2018 correction."
     }
   ]
 }

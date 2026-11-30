@@ -132,3 +132,10 @@ Retained QA commit `ab8e9b911bebfc4cfad90fd75f3520cbdf6193db` contains the eight
 Four full-letter cards retain every printed blank and word-bank item; each of ten independent gaps offers exactly 0, 2 or 3 marks. One message card carries its complete communication guidance once while retaining three five-mark chosen-point controls and the 15-mark language scale. The 2010 gap-5 instruction appears before reveal, with the complete original letter in the reader. Two Higher tasks use source-faithful regions containing their full illustrations/text and word counts without neighbouring tasks.
 
 Native Chrome control timed out twice during review. The preview server was stopped, releasing the shared heavy-work slot. No French phone, laptop, light or dark visual acceptance is claimed; those checks and signed-in navigation remain open. The earlier confirmed History/Home Economics and other visual checks remain valid.
+
+
+## DCG typed tasks and original drawings — 30 November, 23:14 UTC
+
+Retained QA commit `7206c1a9a66722dac674f6e1ab489fcd8bfc8154` passes 146 checks across six DCG, figure, History/answer-clarity and session files. All 1,284 typed assessed tasks remain visible beside their unchanged full question figures. The 2010 Ordinary C1(c) and 2025 Higher B2(d) cards show the complete original solution on scheme PDF page 18 after reveal; the 2010 solution rotates 90 degrees, and the original Section A contour map retains its 270-degree orientation before reveal. All original row identities, prices and task totals remain. No shared component or stylesheet changes were needed.
+
+Original question, map and scheme pages were visually inspected independently. Component checks verify typed prompts, reveal gating, archive routes, page/orientation, enlargement, original map access and partial/full scoring. Native Chrome could report its current page, but selecting the dedicated review window timed out. These checks are not DCG phone/laptop or theme visual acceptance; those checks remain open.

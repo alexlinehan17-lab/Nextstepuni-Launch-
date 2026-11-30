@@ -16,7 +16,7 @@
     "lt-2024-hl-a-1-c",
     "maths-2026-hl-p2-q1-a"
   ],
-  "status": "persistent_goal_active_french_source_verified_full_audit_open",
+  "status": "persistent_goal_active_dcg_source_verified_full_audit_open",
   "scopeSource": "https://mark-bank-revised-decisions.nextstepuniinfo.chatgpt.site/handoff.html",
   "categories": [
     {
@@ -676,6 +676,23 @@
       "agreedFrameTestFiles": 4,
       "visualReview": "Pending: native Chrome control timed out twice. No French device/theme visual acceptance is claimed.",
       "reconciliation": "2012/2097 paper asks covered, 2286 cards, zero orphans or unparsed tasks. The 85 pre-existing open asks and 208 census flags remain; no coverage claim is expanded."
+    },
+    "dcgOriginalIssues": {
+      "individualCards": 2,
+      "sharedPromptScope": 1284,
+      "originalIssues": 2,
+      "tests": 217,
+      "testFiles": 7,
+      "testTypecheck": "passed",
+      "changedTypeScriptLint": "passed_no_warnings",
+      "authoring": "Original author reproduces all 1284 records exactly, including the earlier source-verified 2018 15-mark correction. Five original PDF hashes, both source bindings, idempotency and conflicting-binding rejection pass.",
+      "preservation": "All 1284 card IDs, references and every prior authored field remain. Exactly two original solution attachments are added; the typed assessed task stays visible on all 1284 cards.",
+      "sourceReconciliation": "1083/1083 asks; zero open, orphan or unparsed tasks. Nine existing census flags remain.",
+      "sourceEvidence": "dcg-original-solutions.json",
+      "agreedFrameTests": 146,
+      "agreedFrameTestFiles": 6,
+      "historyCIRepair": "Updated two strict History inventories for the source-verified Ricci six-option pool and Life cover positive/negative paragraph separation. No History runtime data changed.",
+      "visualReview": "Pending: native Chrome reports the current page but selecting the dedicated window times out. No new DCG device/theme acceptance claimed."
     }
   },
   "contentFingerprints": "content-fingerprint-amendments.json",
@@ -704,13 +721,13 @@
     "testFiles": 8,
     "testsPassed": 341,
     "testTypecheck": "passed",
-    "latestLocalReviewCommit": "ab8e9b911bebfc4cfad90fd75f3520cbdf6193db",
+    "latestLocalReviewCommit": "7206c1a9a66722dac674f6e1ab489fcd8bfc8154",
     "latestChecks": {
-      "auditDataCommit": "64a95323c6cca85e226a9831be81a46b97cd64d6 plus eight source-reviewed French repairs",
-      "files": 4,
-      "passed": 83,
-      "designChange": "No shared component or stylesheet changes. Existing source reader, task groups, criterion controls and French guide render the repaired data.",
-      "visualAcceptance": "French device/theme review pending after native Chrome timeouts; prior verified visual checks remain recorded separately."
+      "auditDataCommit": "506e0304daf83a79a7da9165bfbaf87fb53d6ed3 plus DCG source/prompt repairs and History inventory corrections",
+      "files": 6,
+      "passed": 146,
+      "designChange": "No shared component or stylesheet changes. Existing source reader and marking controls present the repaired DCG data.",
+      "visualAcceptance": "New DCG device/theme review pending after native Chrome control timeout. Previously verified visual checks remain recorded separately."
     },
     "printedOutputPatch": "printed-output-integration.patch",
     "answerReaderPatch": "answer-reader-integration.patch",

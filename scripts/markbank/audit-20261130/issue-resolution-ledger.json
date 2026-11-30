@@ -380,12 +380,12 @@
         "S3",
         "S7"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "dcg-2025-hl-b2d",
           "snapshotFingerprint": "cdefb44bac1f640866be2586af28f8ea497bc534424ecb4a52d79748b0d259be",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": [
             {
               "status": "proposal_regression",
@@ -404,8 +404,13 @@
           ]
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "dcg-original-solutions.json",
+        "test/dcgAuditSolutions.test.tsx",
+        "test/dcgStepScoring.test.ts",
+        "design-review.md"
+      ],
+      "remaining": "Complete phone/laptop and light/dark visual checks in Claude’s frame. Native Chrome window control timed out. Other DCG crop, shared-context and solution-coverage candidates remain open."
     },
     {
       "id": "design-and-communication-graphics-issue-2",
@@ -454,18 +459,18 @@
       "categories": [
         "S12"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "dcg-2010-ol-c1c",
           "snapshotFingerprint": "ca50fa04a5742fcaf183d8ec5f12de5958188e3315293292e8e3732b2fd54bfc",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": []
         },
         {
           "cardId": "dcg-2025-hl-b2d",
           "snapshotFingerprint": "cdefb44bac1f640866be2586af28f8ea497bc534424ecb4a52d79748b0d259be",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": [
             {
               "status": "proposal_regression",
@@ -484,8 +489,13 @@
           ]
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "dcg-original-solutions.json",
+        "test/dcgAuditSolutions.test.tsx",
+        "test/dcgStepScoring.test.ts",
+        "design-review.md"
+      ],
+      "remaining": "Complete phone/laptop and light/dark visual checks in Claude’s frame. Native Chrome window control timed out. Other DCG crop, shared-context and solution-coverage candidates remain open."
     },
     {
       "id": "design-and-communication-graphics-issue-4",
