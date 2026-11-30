@@ -16,6 +16,7 @@ for (const stream of [server.stdout, server.stderr]) stream.on('data', data => {
 const browser = await chromium.launch({ headless: true });
 const results = [], errors = [], writes = [];
 const origin = 'http://127.0.0.1:5271';
+let page;
 try {
   let ready = false;
   for (let attempt = 0; attempt < 100; attempt++) {
@@ -24,7 +25,7 @@ try {
     await new Promise(done => setTimeout(done, 500));
   }
   assert.ok(ready, serverOutput);
-  const page = await browser.newPage({ viewport: { width: 1440, height: 1000 }, reducedMotion: 'reduce' });
+  page = await browser.newPage({ viewport: { width: 1440, height: 1000 }, reducedMotion: 'reduce' });
   page.setDefaultTimeout(60000);
   page.on('pageerror', error => errors.push(error.message));
   page.on('request', request => {
@@ -40,7 +41,7 @@ try {
 
   async function choose(deck) {
     const picker = frame.getByRole('combobox', { name:'Choose subject' });
-    if (!(await picker.innerText()).includes(deck.title)) {
+    if ((await picker.innerText()).trim() !== deck.title) {
       await picker.click();
       await frame.getByRole('option', { name:deck.title, exact:true }).click();
     }
@@ -83,6 +84,10 @@ try {
   }
   assert.deepEqual(writes,[],'sample review must not write production student data');
   assert.deepEqual(errors,[],'uncaught browser errors');
+} catch (error) {
+  errors.push(error.stack);
+  if (page) await page.screenshot({path:resolve(destination,'failure.png'),animations:'disabled'});
+  throw error;
 } finally {
   await writeFile(resolve(destination,'browser.json'),JSON.stringify({results,errors,writes,serverOutput},null,2)+'\n');
   await browser.close();
