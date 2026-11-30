@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T13:16:55.699818+00:00",
+  "updatedAt": "2026-11-30T13:29:32.469122+00:00",
   "goalStatus": "active",
   "subject": {
     "branch": "codex/classical-studies-20261130",
@@ -59,23 +59,30 @@
         "record": "2023-hl/reading.json",
         "head": "a1201422fd81aa055b4a93e801fd41f792e65b9d",
         "pushed": true
+      },
+      {
+        "year": 2023,
+        "level": "ol",
+        "asks": 54,
+        "record": "2023-ol/reading.json",
+        "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push."
       }
     ],
     "newCards": 0,
-    "inventoryHead": "75c12ecf196b980a7d86704ec331c1a3d4cf2ff3",
+    "inventoryHead": "094a7dd98b7eed877110eb7d011132a66f36bd42",
     "inventoryPushed": true,
     "sourceFilesListed": 99,
     "sourceFilesLocal": 99,
     "questionPapersLocal": 33,
     "schemesLocal": 33,
     "missingIllustrations": 0,
-    "next": "Read/count 2023 Ordinary, then all remaining papers before authoring. All five missing local Paper X sources have been restored from the app-hosted corpus with size/hash/cover verification. Seven readings/300 asks are in PR #460; independent second review and current archive verification remain.",
-    "head": "a1201422fd81aa055b4a93e801fd41f792e65b9d",
-    "asksCountedSoFar": 300,
+    "next": "Read/count 2022 Higher, then Ordinary and remaining available papers before authoring. Eight readings/354 asks; all 99 listed sources local. Independent second review, current archive verification and the 2023 Ordinary figure appearance remain tracked.",
+    "head": "094a7dd98b7eed877110eb7d011132a66f36bd42",
+    "asksCountedSoFar": 354,
     "pr": 460,
     "prUrl": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/460",
-    "prHeadAtRecord": "a1201422fd81aa055b4a93e801fd41f792e65b9d",
-    "papersStillUnread": 26,
+    "prHeadAtRecord": "094a7dd98b7eed877110eb7d011132a66f36bd42",
+    "papersStillUnread": 25,
     "hostedSourceRecovery": "hosted-source-recovery.json"
   },
   "applicationDataChanged": false,

@@ -87,9 +87,9 @@ integrity only, never independent confirmation of a human count or live coverage
 2023 Higher is read: 53 asks versus 37 reader rows. Its fixed numbered god
 facts, seating areas and separate text responses explain the main differences.
 The scheme names Q13/Q16 as subdivided but the paper labels Q14/Q16; the
-conflict and shared totals are retained. Current total: seven of 33 papers,
-300 asks counted, zero new cards, 26 available papers unread. Next: 2023
-Ordinary; its illustration booklet is now restored as described below.
+conflict and shared totals are retained. At that checkpoint: seven of 33 papers,
+300 asks counted, zero new cards, 26 available papers unread. The 2023
+Ordinary illustration booklet was then restored as described below.
 
 ## Hosted illustration sources recovered
 
@@ -111,3 +111,9 @@ files. Existing files were not overwritten. The original missing-file evidence
 is preserved in commit `a1201422fd81aa055b4a93e801fd41f792e65b9d`;
 `previous-source-register.json` is still a historical source register. The
 saved archive's 2020 Ordinary/deferred absences still need current verification.
+
+## Eight source readings complete
+
+2023 Ordinary adds 54 asks versus 52 reader rows. Its five separately marked opinion/explanation pairs, fixed text fields, true/false grid and diagram/prompt choices explain every difference. The 30-mark Q11(b) structure, conflicting descriptor heading and Horace attribution are retained. The purple region in Image Z appears in both PyMuPDF and PDFium; both renders are retained for source-figure review.
+
+Current measurement is **354 asks from eight of 33 available papers**, zero new cards, **25 unread**. All 24 complete-reading PDF hashes, page sequences, unique addresses, count differences and Section A totals pass. All 99 listed sources are local. Next: 2022 Higher. Source reading precedes authoring, and these records still need independent second review.
