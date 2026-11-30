@@ -16,7 +16,7 @@
       "categories": [
         "S3"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "maths-2017-ol-p1-q1-a",
@@ -25,8 +25,14 @@
           "priorFindings": []
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "mathematics-original-issues.json",
+        "test/markBankAuditNovember2026.test.tsx",
+        "test/mathematicsSourceReader.test.tsx",
+        "test/mathematicsScale.test.tsx",
+        "test/markBankFigureZoom.test.tsx"
+      ],
+      "remaining": "Actual phone/laptop themes, enlargement and signed-in full-app acceptance in the agreed frame remain open. Named examples and current source bindings verified; this is not all-Maths certification. Separate typed-stem PR #445 remains with the coordinator."
     },
     {
       "id": "mathematics-issue-2",
@@ -36,7 +42,7 @@
         "S10",
         "S12"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "maths-2019-hl-p2-q9-a",
@@ -52,8 +58,14 @@
           ]
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "mathematics-original-issues.json",
+        "test/markBankAuditNovember2026.test.tsx",
+        "test/mathematicsSourceReader.test.tsx",
+        "test/mathematicsScale.test.tsx",
+        "test/markBankFigureZoom.test.tsx"
+      ],
+      "remaining": "Actual phone/laptop themes, enlargement and signed-in full-app acceptance in the agreed frame remain open. Named examples and current source bindings verified; this is not all-Maths certification. Separate typed-stem PR #445 remains with the coordinator."
     },
     {
       "id": "mathematics-issue-3",
@@ -62,7 +74,7 @@
       "categories": [
         "S2"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "maths-2011-hl-p2-q6-a",
@@ -90,8 +102,14 @@
           ]
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "mathematics-original-issues.json",
+        "test/markBankAuditNovember2026.test.tsx",
+        "test/mathematicsSourceReader.test.tsx",
+        "test/mathematicsScale.test.tsx",
+        "test/markBankFigureZoom.test.tsx"
+      ],
+      "remaining": "Actual phone/laptop themes, enlargement and signed-in full-app acceptance in the agreed frame remain open. Named examples and current source bindings verified; this is not all-Maths certification. Separate typed-stem PR #445 remains with the coordinator."
     },
     {
       "id": "mathematics-issue-4",
@@ -101,7 +119,7 @@
         "S3",
         "S12"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "maths-2012-hl-p2-q6b",
@@ -129,8 +147,14 @@
           ]
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "mathematics-original-issues.json",
+        "test/markBankAuditNovember2026.test.tsx",
+        "test/mathematicsSourceReader.test.tsx",
+        "test/mathematicsScale.test.tsx",
+        "test/markBankFigureZoom.test.tsx"
+      ],
+      "remaining": "Actual phone/laptop themes, enlargement and signed-in full-app acceptance in the agreed frame remain open. Named examples and current source bindings verified; this is not all-Maths certification. Separate typed-stem PR #445 remains with the coordinator."
     },
     {
       "id": "applied-maths-issue-1",

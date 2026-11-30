@@ -17,7 +17,7 @@
     {
       "id": "original-issues",
       "status": "active",
-      "next": "Two original Business issues source/component verified, with an additional missing fifth True/False answer restored. Continue reconciling all 203 issues against sources and subject PRs."
+      "next": "Four original Mathematics issues and two Business issues have source/component evidence, with full visual acceptance still open. Continue reconciling all 203 issues against sources and subject PRs."
     },
     {
       "id": "source-dependencies",

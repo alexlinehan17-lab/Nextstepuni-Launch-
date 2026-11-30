@@ -15,6 +15,7 @@ import { CARDS as dcg } from '../components/MarkBank/cards/dcg/ordinary';
 import { CARDS as lithuanian } from '../components/MarkBank/cards/lithuanian/higher';
 import { CARDS as physicsOL } from '../components/MarkBank/cards/physics/ordinary';
 import accounting from '../components/MarkBank/cards/accounting/rows.json';
+import { vaultPdf } from '../components/PaperTrail/vaultDocs';
 import { isPointCard, tariffReconciles, unpricedSectionLine, type SecCard } from '../types/markBank';
 
 vi.mock('../components/PaperTrail/vaultDocs', () => ({ vaultPdf: vi.fn().mockResolvedValue({
@@ -49,6 +50,39 @@ describe('source-confirmed audit repairs', () => {
     show(card);
     expect(screen.getByAltText(card.questionFigure!.alt)).toBeInTheDocument();
     expect(screen.queryByTestId('mark-bank-question-text')).toBeNull();
+  });
+
+  it('lets the original 2017 small-print example open and zoom without changing its printed question', () => {
+    const card = find(mathsOL, 'maths-2017-ol-p1-q1-a');
+    show(card);
+    fireEvent.click(screen.getByRole('button', { name: 'Enlarge: Printed question' }));
+    expect(screen.getByRole('dialog', { name: 'Printed question, enlarged' })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Zoom in' }));
+    expect(screen.getByRole('button', { name: 'Zoomed to 150%. Fit to screen' })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Close enlarged figure' }));
+    expect(screen.queryByRole('dialog')).toBeNull();
+  });
+
+  it('reveals the 2019 helicopter solution from its correct marking-scheme file and page', async () => {
+    vi.mocked(vaultPdf).mockClear();
+    const card = find(maths, 'maths-2019-hl-p2-q9-a');
+    show(card);
+    expect(screen.queryByRole('region', { name: 'Worked solution and task marking notes — original print' })).toBeNull();
+    fireEvent.click(screen.getByRole('button', { name: /Reveal the marking scheme/i }));
+    expect(await screen.findByTestId('official-pdf')).toHaveTextContent(/^47$/);
+    expect(vi.mocked(vaultPdf).mock.calls.some(([url]) => decodeURIComponent(String(url)).includes('papers/lc/mathematics/2019/scheme/LC003ALP000EV.pdf'))).toBe(true);
+    expect(screen.getByRole('button', { name: /Enlarge printed pages/ })).toBeInTheDocument();
+  });
+
+  it.each([
+    ['maths-2011-hl-p2-q6-a', maths, 2011, 'LC003ALP200EV.pdf', 4],
+    ['maths-2012-ol-p2-q4-a', mathsOL, 2012, 'LC003GLP200EV.pdf', 6],
+  ] as const)('opens the original task source for the historical wrong-page example %s', async (id, deck, year, fileid, page) => {
+    vi.mocked(vaultPdf).mockClear();
+    show(find(deck, id));
+    fireEvent.click(screen.getByRole('button', { name: /Open question pages/i }));
+    expect(await screen.findByTestId('official-pdf')).toHaveTextContent(new RegExp(`^${page}$`));
+    expect(vi.mocked(vaultPdf).mock.calls.some(([url]) => decodeURIComponent(String(url)).includes(`papers/lc/mathematics/${year}/paper/${fileid}`))).toBe(true);
   });
 
   it('shows the preceding chemical tests while assessing only part (iii) for six marks', async () => {

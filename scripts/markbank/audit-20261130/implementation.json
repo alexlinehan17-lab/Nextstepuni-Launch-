@@ -392,6 +392,18 @@
       "testTypecheck": "passed",
       "authoredBuild": "passed; stale correspondence fingerprint first detected; refreshed after confirming only the source-discrepancy note changed, with all original translated-source hashes, tasks and bindings unchanged",
       "visualReview": "Original papers and marking schemes visually reviewed at the recorded pages. All six tasks retain whole-source manual assessment. New agreed-frame answer-screen checks remain open."
+    },
+    "mathematicsOriginalIssues": {
+      "issues": 4,
+      "uniqueCards": 5,
+      "runtimeContentChanges": 0,
+      "evidence": "mathematics-original-issues.json",
+      "componentTests": 34,
+      "testFiles": 4,
+      "targetedFollowup": 18,
+      "testTypecheck": "passed",
+      "changedFileLint": "passed_no_warnings",
+      "visualReview": "Original source pages and existing image assets independently read. Actual phone/laptop themes, enlargement and full-app acceptance remain open."
     }
   },
   "contentFingerprints": "content-fingerprint-amendments.json",
