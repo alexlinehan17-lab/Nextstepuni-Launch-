@@ -62105,11 +62105,11 @@
    ]
   },
   "acc-2024-hl-q2(b)": {
-   "how": "heading",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(i) An exceptional item is a material item of significant size. It is a profit or loss and must be shown separately in the profit and loss account because of its size. In Lyne Plc the profit on the sale of land of €60,000 is an example of an exceptional item. (ii) Accountants must comply with the following regulations: The Government – Legislation The European Union – Directives Accounting Standar",
+     "text": "(i) An exceptional item is a material item of significant size. It is a profit or loss and must be shown separately in the profit and loss account because of its size. In Lyne Plc the profit on the sale of land of €60,000 is an example of an exceptional item. (ii) Accountants must comply with the following regulations: The Government – Legislation The European Union – Directives Accounting Standards Board-FRS’s and SSAP’s. The Stock Exchange-Listing Rules",
      "marks": 8,
      "page": 12,
      "block": true
@@ -62433,11 +62433,11 @@
    ]
   },
   "acc-2024-hl-q3(d)": {
-   "how": "partition",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "I would recommend that Fleming install the Solar Panels The light and heat bill would be reduced by €16,747/€18,608 per annum. As a result profit would increase and the business would recover the investment of €100,000 in approximately 6 years. The farm business can easily afford to finance the €100,000 as it has €32,605 in the bank and €120,000 in investments and has just repaid a loan of €30,000",
+     "text": "I would recommend that Fleming install the Solar Panels The light and heat bill would be reduced by €16,747/€18,608 per annum. As a result profit would increase and the business would recover the investment of €100,000 in approximately 6 years. The farm business can easily afford to finance the €100,000 as it has €32,605 in the bank and €120,000 in investments and has just repaid a loan of €30,000.",
      "marks": 8,
      "page": 14,
      "block": true
@@ -62595,15 +62595,14 @@
    ]
   },
   "acc-2024-hl-q4(d)": {
-   "how": "inferred",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(d) (i) Depreciation is charged so as to write off the cost/value of fixed assets over their estimated useful economic life. Depreciation is an expense in the Profit and Loss Account. Failure to include depreciation in the final accounts causes the profit to be overstated and the net worth to be overstated. The financial statements would not show a true and fair view of the business. (ii) Useful e",
+     "text": "(i) Depreciation is charged so as to write off the cost/value of fixed assets over their estimated useful economic life. Depreciation is an expense in the Profit and Loss Account. Failure to include depreciation in the final accounts causes the profit to be overstated and the net worth to be overstated. The financial statements would not show a true and fair view of the business. (ii) Useful economic life is the expected period of time during which a fixed asset remains beneficial/useful to the business. It is essentially how long the fixed asset is expected to contribute to generating income before it becomes obsolete or is no longer cost-effective to use. When an asset depreciates to the point that it is no longer useful to the business, then it is said to be past its economic life. For example, a business purchases a Motor Vehicle which can be used for 5 years but has no scrap value at the end of the 5 years. The company will depreciate it by 20% a year over the 5 year period.",
      "marks": 8,
      "page": 17,
-     "block": true,
-     "inferred": true
+     "block": true
     }
    ]
   },
@@ -62668,68 +62667,75 @@
    ]
   },
   "acc-2024-hl-q5(b)": {
-   "how": "heading",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "Purpose The bank manager would want to know the reason for the loan which is for upgrading the manufacturing equipmentof the company. This seems like a good reason for granting the loan as it will improve the efficiency of the business, lower cost per unit and increase long- term profitability. Performance",
+     "text": "Purpose The bank manager would want to know the reason for the loan which is for upgrading the manufacturing equipmentof the company. This seems like a good reason for granting the loan as it will improve the efficiency of the business, lower cost per unit and increase long- term profitability.",
      "marks": 2,
-     "page": 19
+     "page": 19,
+     "block": true
     },
     {
      "id": "r2",
-     "text": "Profitability • Kelly plc is a profitable company. • The return on capital employed in 2023 is 17.3%. • Profitability has improved compared to 2022 when the return was 15%. • This is well above the return from risk-free investments of 0.25% - 3.75% and the cost of borrowing of 8%, and 9% on the new loan. • This indicates efficient use of its resources this year.",
+     "text": "Performance. Profitability • Kelly plc is a profitable company. • The return on capital employed in 2023 is 17.3%. • Profitability has improved compared to 2022 when the return was 15%. • This is well above the return from risk-free investments of 0.25% - 3.75% and the cost of borrowing of 8%, and 9% on the new loan. • This indicates efficient use of its resources this year. • The earnings per share has increased from 15 cent in 2022 to 27.1 cent in 2023. This is a positive trend and would satisfy the bank manager.",
      "marks": 7,
-     "page": 19
+     "page": 19,
+     "block": true
     },
     {
-     "id": "r3",
-     "text": "Dividend Policy",
+     "id": "dividend-policy",
+     "text": "Dividend Policy • In 2023 the dividend cover is 5.89 times. (16.98% of the profits are paid out to the ordinary shareholders). • In 2022 the dividend cover was 2.5 times. (40% of the profits are paid out to the ordinary shareholders).This is an improving trend. • Bank Manager would be happy that Kelly plc is retaining profits for expansion and future repayments of loans and interest.",
      "marks": 4,
-     "page": 19
+     "page": 19,
+     "block": true
     },
     {
      "id": "r4",
-     "text": "Liquidity Acid test/Quick ratio in 2023 is 1.37:1.",
+     "text": "State of Affairs. Liquidity • Acid test/Quick ratio in 2023 is 1.37:1. • This means that for every €1 of short-term debt the firm has €1.37 in liquid assets to cover that debt. • The Acid Test Ratio in 2022 was 1.20:1. This is an improving trend and the company is liquid. • The ratio is above the ideal ratio of 1:1 • There should be no issue meeting interest repayments.",
      "marks": 5,
-     "page": 19
+     "page": 19,
+     "block": true
     },
     {
      "id": "r5",
-     "text": "Gearing • Gearing ratio in 2023 is 26.95%(Debt to Capital Employed)/36.89%(Debt to Equity) • The company is lowly geared as this is below 50%/100%(Debt to Equity). • This means it is financed more by equity than debt and is not reliant on outside investors. • Gearing in 2022 was 15%, the trend is dis-improving. Goodwin plc is becoming more reliant on debt but the company is still considerably lowl",
+     "text": "Gearing • Gearing ratio in 2023 is 26.95%(Debt to Capital Employed)/36.89%(Debt to Equity) • The company is lowly geared as this is below 50%/100%(Debt to Equity). • This means it is financed more by equity than debt and is not reliant on outside investors. • Gearing in 2022 was 15%, the trend is dis-improving. Goodwin plc is becoming more reliant on debt but the company is still considerably lowly geared. • If the new loan was granted gearing would increase to 43.1%(Debt to Capital Employed) or 75.73%(Debt to Equity). The company would still be lowly geared so there is no cause for concern. • Interest cover in 2023 is 10.17 times. • This indicates that the company has sufficient profits to pay interest payments. • The interest cover in 2022 was 5 times, so this is an improving trend. • With the new loan the interest cover would dis-improve to 4.06 times which is still a very healthy cover and would indicate that the interest payments on the new loan would be more than covered from profits.",
      "marks": 9,
-     "page": 20
+     "page": 20,
+     "block": true
     },
     {
      "id": "r6",
-     "text": "Security • Debentures are €150,000 are secured against the fixed assets and and due for repayment in 2027. • Tangible Fixed assets are valued at €480,000/€530,000/€630,000. • There is sufficient security to cover the existing debentures, however the bank manager would like to question the depreciation policy of the business to ascertain the real value of the fixed assets. • The existing Tangible F",
+     "text": "Security • Debentures are €150,000 are secured against the fixed assets and and due for repayment in 2027. • Tangible Fixed assets are valued at €480,000/€530,000/€630,000. • There is sufficient security to cover the existing debentures, however the bank manager would like to question the depreciation policy of the business to ascertain the real value of the fixed assets. • The existing Tangible Fixed Assets if valued correctly could also be used as security for the new loan (480,000 – 150,000 = 330,000) with €330,000(adequate security) available, this more than covers the new loan of €200,000. • Kelly plc also has investments which cost €100,000 and are now worth €120,000. This would indicate good investment decisions by management.",
      "marks": 7,
-     "page": 20
+     "page": 20,
+     "block": true
     },
     {
      "id": "r7",
-     "text": "Sector The company operates in the renewable energy sector. Short term prospects are good as the renewable energy industry is a growing industry as more people become environmentally aware – households can receive grants for the installation of solar panels and no VAT is charged on the installation of these panels. Long term prospects are also encouraging as people try to move away from reliance o",
+     "text": "Prospects. Sector The company operates in the renewable energy sector. Short term prospects are good as the renewable energy industry is a growing industry as more people become environmentally aware – households can receive grants for the installation of solar panels and no VAT is charged on the installation of these panels. Long term prospects are also encouraging as people try to move away from reliance on fossil fuels and from higher energy bills due to volatile economic conditions.",
      "marks": 5,
-     "page": 20
+     "page": 20,
+     "block": true
     },
     {
      "id": "r8",
      "text": "Conclusion: • The bank manager should grant the loan as the company is profitable, liquid and has low gearing.",
      "marks": 1,
-     "page": 20
+     "page": 20,
+     "block": true
     }
    ]
   },
   "acc-2024-hl-q5(c)": {
-   "how": "inferred",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(c) (i) The rate of Dividend is fixed for Preference shares. There is no fixed rate of dividend for ordinary shares. Preference shareholders do not have any voting rights for taking crucial decisions related to the company. Ordinary shareholders have voting rights. Preference shareholders have priority when it comes to being paid a dividend. Ordinary Shareholders are paid a dividend if the company",
+     "text": "(c) (i) The rate of Dividend is fixed for Preference shares. There is no fixed rate of dividend for ordinary shares. Preference shareholders do not have any voting rights for taking crucial decisions related to the company. Ordinary shareholders have voting rights. Preference shareholders have priority when it comes to being paid a dividend. Ordinary Shareholders are paid a dividend if the company has enough profits to cover the payment. (ii) Purchasing €20,000 worth of Ordinary Shares in Kelly Plc would give an investor 16,000 ordinary shares in the company. On present DPS the investor would receive €736/3.68% of a dividend. Last year they would have received €960. This could increase or decrease in any given year. The value of the share could also increase or decrease. Purchasing €20,000 worth of Preference shares would give a guaranteed dividend of €800/4%. However the investor has no say in how the company is run. I would recommend for my friend to buy the preference shares if they would like a guaranteed return on their money but if they are prepared to take a risk, buying ordinary shares could give them a better return on their investment.",
      "marks": 10,
      "page": 21,
-     "block": true,
-     "inferred": true
+     "block": true
     }
    ]
   },
@@ -63040,11 +63046,11 @@
    ]
   },
   "acc-2024-hl-q6(b)": {
-   "how": "heading",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(b) (i) Profit shows the financial performance of a business but cash flow highlights a firm’s ability to pay its bills etc. A cashflow statement is beneficial for a business for the following reasons: • It helps a business to manage its cash flow/liquidity better. • It can help with financial planning/decision-making for the future. • It shows profit is not always equal to cash. • It ensures that",
+     "text": "(i) Profit shows the financial performance of a business but cash flow highlights a firm’s ability to pay its bills etc. A cashflow statement is beneficial for a business for the following reasons: • It helps a business to manage its cash flow/liquidity better. • It can help with financial planning/decision-making for the future. • It shows profit is not always equal to cash. • It ensures that the business complies with Company Law. • It can be used as part of a loan application strategy. • It shows all the cash inflows and outflows for the period. (ii) Simpsons plc’s Profit and Loss A/C and Cash Flow Statement show an operating profit of €92,000 was made but the increase in cash for the year was only €5,310. Profit but Not Cash: Credit Sales affects profit but not cash. Debtors increased by €2,000. Credit purchases affects profit but not cash. Creditors increased by €14,000. Loss on Sale of Fixed Asset affects profit but not cash. There is a loss on sale of €500. Depreciation on Fixed Assets affects profit but does not affect cash. Depreciation of €48,000. Patents amortised affects profit but does not affect cash. Patents amortised of €13,000. Increase in bad debt provision affects profit but has no effect on cash. There is an increase in the bad debts provision of €60. Cash but not Profit: Receipts from sale of Fixed Assets affects cash but has no immediate effect on profit. €8,500 was received from the sale of fixed assets. Payments for the purchases of fixed assets affects cash but has no immediate effect on profit. New fixed assets were bought for €150,000. Receipts from Issue of Shares and Premium affects cash but has no immediate effect on profit. New shares were issued for €65,000. Receipts from Issue of Debenture affects cash but has no immediate effect on profit. €10,000 was received from the issue of Debentures. Purchase of government securities affects cash but has no immediate effect on profit. €8,000 was spent on government securities.",
      "marks": 10,
      "page": 24,
      "block": true
@@ -64212,15 +64218,14 @@
    ]
   },
   "acc-2024-hl-q9(e)": {
-   "how": "inferred",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(e) Variance analysis is a technique used in cost and management accounting to compare the actual results achieved with the budgeted figures. It's a quantitative method that helps to maintain control over a business. A favourable variance arises when actual expenses are less than budgeted expenses or actual revenue is above the budgeted revenue figure. For example O’Neill may negotiate a better de",
+     "text": "Variance analysis is a technique used in cost and management accounting to compare the actual results achieved with the budgeted figures. It's a quantitative method that helps to maintain control over a business. A favourable variance arises when actual expenses are less than budgeted expenses or actual revenue is above the budgeted revenue figure. For example O’Neill may negotiate a better deal from suppliers and purchase the raw materials for less than €4. O’Neill may end up paying his employees a commission of less than 10% sales revenue per month.",
      "marks": 10,
      "page": 33,
-     "block": true,
-     "inferred": true
+     "block": true
     }
    ]
   },
@@ -65037,15 +65042,100 @@
    ]
   },
   "acc-2024-ol-q6(b)": {
-   "how": "inferred",
+   "how": "visual-review-20261130",
    "rows": [
     {
-     "id": "r1",
-     "text": "(b) Cash Flow Statement of Rush Ltd for the year ended 31/12/2023 (65) € Operating Activities [2) Net cash inflow from operating activities 166,000 [6) Return on Investment and Servicing of Finance [2) Interest paid (9,000) [6) Taxation [2) Tax paid (46,000) [8) Capital Expenditure and Financial Investment [2) Purchase of land/buildings (150,000) [8) Equity Dividends Paid [2) Dividends paid (32,00",
-     "marks": 65,
+     "id": "operating-heading",
+     "text": "Operating Activities",
+     "marks": 2,
+     "page": 14
+    },
+    {
+     "id": "operating-inflow",
+     "text": "Net cash inflow from operating activities 166,000",
+     "marks": 6,
      "page": 14,
-     "block": true,
-     "inferred": true
+     "figure": "166,000"
+    },
+    {
+     "id": "returns-heading",
+     "text": "Return on Investment and Servicing of Finance",
+     "marks": 2,
+     "page": 14
+    },
+    {
+     "id": "interest-paid",
+     "text": "Interest paid (9,000)",
+     "marks": 6,
+     "page": 14,
+     "figure": "(9,000)"
+    },
+    {
+     "id": "taxation-heading",
+     "text": "Taxation",
+     "marks": 2,
+     "page": 14
+    },
+    {
+     "id": "tax-paid",
+     "text": "Tax paid (46,000)",
+     "marks": 8,
+     "page": 14,
+     "figure": "(46,000)"
+    },
+    {
+     "id": "capital-heading",
+     "text": "Capital Expenditure and Financial Investment",
+     "marks": 2,
+     "page": 14
+    },
+    {
+     "id": "land-buildings",
+     "text": "Purchase of land/buildings (150,000)",
+     "marks": 8,
+     "page": 14,
+     "figure": "(150,000)"
+    },
+    {
+     "id": "dividends-heading",
+     "text": "Equity Dividends Paid",
+     "marks": 2,
+     "page": 14
+    },
+    {
+     "id": "dividends-paid",
+     "text": "Dividends paid (32,000)",
+     "marks": 6,
+     "page": 14,
+     "figure": "(32,000)"
+    },
+    {
+     "id": "ordinary-capital",
+     "text": "Financing — Issue of ordinary share capital 100,000",
+     "marks": 6,
+     "page": 14,
+     "figure": "100,000"
+    },
+    {
+     "id": "share-premium",
+     "text": "Financing — Share premium 10,000",
+     "marks": 6,
+     "page": 14,
+     "figure": "10,000"
+    },
+    {
+     "id": "debentures-financing",
+     "text": "Financing — Debentures (30,000); net financing 80,000",
+     "marks": 6,
+     "page": 14,
+     "figure": "80,000"
+    },
+    {
+     "id": "increase-cash",
+     "text": "Increase in cash 9,000",
+     "marks": 3,
+     "page": 14,
+     "figure": "9,000"
     }
    ]
   },

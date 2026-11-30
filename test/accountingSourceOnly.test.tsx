@@ -30,14 +30,14 @@ describe('Accounting original-source fallback', () => {
     const originalScope = [...truncated, ...additional.cards.map(card => card.cardId)].sort();
     expect(originalScope).toHaveLength(130);
     const repaired = reconstructed.map(item => item.cardId);
-    expect(repaired).toHaveLength(19);
+    expect(repaired).toHaveLength(21);
     const remainingOriginal = originalScope.filter(id => !repaired.includes(id));
-    expect(remainingOriginal).toHaveLength(111);
+    expect(remainingOriginal).toHaveLength(109);
     const reviewedAdditional = additionalSourceReviews.cards.map(card => card.cardId);
     expect(reviewedAdditional).toHaveLength(17);
     expect(reviewedAdditional.some(id => originalScope.includes(id))).toBe(false);
     const expected = [...remainingOriginal, ...reviewedAdditional].sort();
-    expect(expected).toHaveLength(128);
+    expect(expected).toHaveLength(126);
     expect(sourceOnlyIds).toEqual(expected);
     expect(cards.filter(card => card.rubric.sourceOnlyAssessment).map(card => card.id).sort()).toEqual(expected);
     expect(evidence.cards.map(card => card.cardId)).toEqual(originalScope);
@@ -107,6 +107,61 @@ describe('Accounting original-source fallback', () => {
     expect(screen.getByText(/1.5 of 4 marks claimed/)).toBeInTheDocument();
     fireEvent.click(loan);
     expect(screen.getByText(/1 of 4 marks claimed/)).toBeInTheDocument();
+  });
+
+  it('restores 2024 loan advice while preserving eight prices and retiring a heading-only claim', () => {
+    const card = byId('acc-2024-hl-q5(b)');
+    const rows = card.rubric.rows!;
+    expect(card.rubric.sourceOnlyAssessment).toBeUndefined();
+    expect(rows.map(row => row.marks)).toEqual([2, 7, 4, 5, 9, 7, 5, 1]);
+    expect(rows[1].text).toContain('27.1 cent in 2023');
+    expect(rows[2].id).toBe('dividend-policy');
+    expect(rows[2].text.endsWith('future repayments of loans and interest.')).toBe(true);
+    expect(rows[4].text).toContain('4.06 times');
+    expect(rows[5].text).toContain('€480,000/€530,000/€630,000');
+    expect(rows[6].text.endsWith('energy bills due to volatile economic conditions.')).toBe(true);
+    expect(card.rubric.allocationNote).toContain('refers once to Goodwin plc');
+    expect(rubricMarks(card, { [accountingRowScoreId('r3')]: 1 })).toBe(0);
+    expect(rubricMarks(card, { [accountingRowScoreId('dividend-policy')]: 1 })).toBe(4);
+  });
+
+  it('keeps the five priced 2024 cash-flow headings distinct from nine numerical awards', () => {
+    const card = byId('acc-2024-ol-q6(b)');
+    const rows = card.rubric.rows!;
+    expect(card.rubric.sourceOnlyAssessment).toBeUndefined();
+    expect(rows).toHaveLength(14);
+    expect(rows.filter(row => row.id.endsWith('-heading')).map(row => row.marks)).toEqual([2, 2, 2, 2, 2]);
+    expect(rows.filter(row => row.figure).map(row => [row.figure, row.marks])).toEqual([
+      ['166,000', 6], ['(9,000)', 6], ['(46,000)', 8], ['(150,000)', 8], ['(32,000)', 6],
+      ['100,000', 6], ['10,000', 6], ['80,000', 6], ['9,000', 3],
+    ]);
+    expect(rows.find(row => row.id === 'debentures-financing')?.text).toContain('Debentures (30,000); net financing 80,000');
+    expect(card.rubric.allocationNote).toContain('the paper names Davy Ltd');
+    expect(card.rubric.allocationNote).toContain('(71,000), without a separate allocation');
+    expect(rubricMarks(card, { [accountingRowScoreId('r1')]: 1 })).toBe(0);
+    expect(rubricMarks(card, { [accountingRowScoreId('operating-heading')]: 1, [accountingRowScoreId('operating-inflow')]: 1 })).toBe(8);
+    expect(rubricMarks(card, Object.fromEntries(rows.map(row => [accountingRowScoreId(row.id), 1])))).toBe(65);
+  });
+
+  it('completes the six 2024 explanations and excludes neighbouring account allocations', () => {
+    const endings = [
+      ['2(b)', 'The Stock Exchange-Listing Rules'],
+      ['3(d)', 'has just repaid a loan of €30,000.'],
+      ['4(d)', 'over the 5 year period.'],
+      ['5(c)', 'a better return on their investment.'],
+      ['6(b)', '€8,000 was spent on government securities.'],
+      ['9(e)', 'per month.'],
+    ];
+    for (const [part, ending] of endings) {
+      const card = byId(`acc-2024-hl-q${part}`);
+      expect(card.rubric.sourceOnlyAssessment, part).toBe(true);
+      expect(card.rubric.rows![0].text.endsWith(ending), part).toBe(true);
+      expect(card.rubric.rows![0].inferred, part).toBeUndefined();
+      expect(rubricMarks(card, { [accountingRowScoreId('r1')]: 1 }), part).toBe(0);
+    }
+    expect(byId('acc-2024-hl-q3(d)').rubric.rows![0].text).toContain('€16,747/€18,608');
+    expect(byId('acc-2024-hl-q5(c)').rubric.rows![0].text).toContain('if they are prepared to take a risk');
+    expect(byId('acc-2024-hl-q6(b)').rubric.rows![0].text).toContain('Cash but not Profit:');
   });
 
   it('restores all nine 2023 explanation boundaries without inventing separate awards', () => {
