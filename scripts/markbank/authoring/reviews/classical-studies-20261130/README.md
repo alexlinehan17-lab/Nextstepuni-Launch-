@@ -30,3 +30,32 @@ without using the existing ask parser. Run it through the plans folder's
 `tools/heavy.sh`. Rendered pages are temporary; the source hashes, text,
 independent reading ledger and any parser comparison are retained here.
 Preparation alone is never recorded as a complete paper reading.
+
+## First four papers read
+
+| Sitting | Asks counted from paper and scheme | Raw reader rows | Unique reader keys |
+|---|---:|---:|---:|
+| 2026 Higher | 33 | 34 | 34 |
+| 2026 Ordinary | 41 | 45 | 44 |
+| 2025 Higher | 33 | 37 | 37 |
+| 2025 Ordinary | 49 | 43 | 43 |
+| Total | 156 | 159 | 158 |
+
+Each sitting directory has its full source text/hashes, independent hand ledger,
+reading notes, exact reader-count comparison and selected source-page renders.
+The reader ran only after the source count was recorded. These are first-reader
+records for coordinator review; the existing parser comparison is not an
+independent second reading. No card, filing, shared reader or application data
+is changed. Twenty-nine question papers remain to be read before authoring.
+
+The most significant diagnostics are the false 2026 Higher question from
+answer-space furniture; the duplicate 2026 Ordinary direction; separately
+marked facts lost inside combined parts; choice prompts split into compulsory
+rows; and the missing second 2026 Ordinary Q9 illustration page. The 2025
+Ordinary scheme mislabels the Pantheon image. Details and source pages sit
+beside each ledger. No correction to an existing live card is implied by this
+source-evidence pull request.
+
+`first-four-integrity.json` verifies all 12 source PDF hashes, the extracted
+page sequences, unique source addresses, the exact reader-count bridges and
+Section A totals. It does not prove authoring, Atlas coverage or live status.

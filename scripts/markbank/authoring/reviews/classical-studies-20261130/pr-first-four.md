@@ -1,0 +1,9 @@
+The existing Classical Studies reader combines some separately marked asks, splits printed choices and picks up answer-space text. This source-only PR records independent readings of the 2025 and 2026 Higher and Ordinary papers before authoring: 156 asks, compared with 159 raw reader rows (158 unique keys). No application, card, filing or shared-reader file changes.
+
+Each sitting includes the complete extracted source pages, PDF hashes, a hand-counted ask ledger, a written reading, selected page renders and an exact explanation of its count differences. The inventory covers all 33 saved English question papers and schemes for 2010–2026. Five listed illustration booklets are missing locally; the saved archive's absence of 2020 Ordinary/deferred entries is recorded without claiming current nonpublication.
+
+Validation: all 12 source PDF hashes, extracted page sequences, unique ask addresses, reader-count differences and Section A mark totals pass. All three repository-required Mark Bank check files pass (259 checks); the full log is retained alongside the evidence. No build was needed for source-only records.
+
+Coordinator review: these are first-reader records, not a second independent reading or a completion claim. Please review the proposed task boundaries, particularly the fixed fact cells versus printed choice tables, the separately marked 2025 Ordinary Q9(c)/Q10(c)/Q11(a) responses, and the unallocated two-part 80-mark questions. Preserve all existing live IDs and obtain Alex's approval before any live-mark change. The evidence also identifies 2026 Ordinary Q9's missing second illustration page and the 2025 Ordinary Pantheon image-label discrepancy.
+
+Twenty-nine question papers remain unread. No new Classical Studies card is authored in this PR. Russian and LCVP release/shared repairs remain tracked separately; the full goal stays active. Only the Claude coordinator merges.
