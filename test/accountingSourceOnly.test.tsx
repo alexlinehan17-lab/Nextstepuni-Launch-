@@ -30,14 +30,14 @@ describe('Accounting original-source fallback', () => {
     const originalScope = [...truncated, ...additional.cards.map(card => card.cardId)].sort();
     expect(originalScope).toHaveLength(130);
     const repaired = reconstructed.map(item => item.cardId);
-    expect(repaired).toHaveLength(6);
+    expect(repaired).toHaveLength(7);
     const remainingOriginal = originalScope.filter(id => !repaired.includes(id));
-    expect(remainingOriginal).toHaveLength(124);
+    expect(remainingOriginal).toHaveLength(123);
     const reviewedAdditional = additionalSourceReviews.cards.map(card => card.cardId);
     expect(reviewedAdditional).toHaveLength(10);
     expect(reviewedAdditional.some(id => originalScope.includes(id))).toBe(false);
     const expected = [...remainingOriginal, ...reviewedAdditional].sort();
-    expect(expected).toHaveLength(134);
+    expect(expected).toHaveLength(133);
     expect(sourceOnlyIds).toEqual(expected);
     expect(cards.filter(card => card.rubric.sourceOnlyAssessment).map(card => card.id).sort()).toEqual(expected);
     expect(evidence.cards.map(card => card.cardId)).toEqual(originalScope);
@@ -171,6 +171,40 @@ describe('Accounting original-source fallback', () => {
     expect(byId('acc-2016-ol-q5(c)').rubric.rows![0].text).not.toContain('Authorised Share Capital');
     expect(byId('acc-2016-ol-q5(c)').rubric.rows![0].id).toBe('acid-test-source');
     expect(byId('acc-2016-ol-q5(d)').rubric.rows![0].text).toMatch(/risk free investment\.$/);
+  });
+
+  it('restores the six individually priced investment-advice paragraphs and retires the old combined claim', () => {
+    const card = byId('acc-2012-hl-q5(b)');
+    expect(card.rubric.sourceOnlyAssessment).toBeUndefined();
+    expect(card.rubric.rows!.map(row => [row.id, row.marks, row.page])).toEqual([
+      ['profitability', 6, 13], ['dividend-policy', 6, 13], ['liquidity', 6, 14],
+      ['market-price', 6, 14], ['gearing', 6, 14], ['sector', 5, 14],
+    ]);
+    expect(card.rubric.rows![0].text).toMatch(/resources in 2011\.$/);
+    expect(card.rubric.rows![1].text).toMatch(/rise to 16 to 1 in 2012$/);
+    expect(card.rubric.rows![5].text).toMatch(/rising oil prices$/);
+    expect(rubricMarks(card, { [accountingRowScoreId('r1')]: 1 })).toBe(0);
+    expect(rubricMarks(card, { [accountingRowScoreId('profitability')]: 1, [accountingRowScoreId('sector')]: 1 })).toBe(11);
+  });
+
+  it('completes the remaining 2012 theory blocks at their printed boundaries', () => {
+    const endings = [
+      ['2(c)', 'credit entry is on the debit'],
+      ['4(e)', 'amount owed by and owed to the farmer'],
+      ['5(c)(ii)', 'without corresponding drop in cost of sales'],
+      ['6(e)', 'non-recurring and non-trading items.'],
+      ['7(b)', 'Directors’ report Auditor’s Report Financial Statements'],
+      ['8(b)(iii)', 'rates to the local authority are uncontrollable.'],
+    ];
+    for (const [part, ending] of endings) {
+      const card = byId(`acc-2012-hl-q${part}`);
+      expect(card.rubric.rows![0].text.endsWith(ending), card.id).toBe(true);
+      expect(card.rubric.rows![0].text, card.id).not.toContain('Workings');
+      expect(card.rubric.sourceOnlyAssessment, card.id).toBe(true);
+    }
+    expect(byId('acc-2012-hl-q2(c)').rubric.rows![0].text).toContain('Errors of commission');
+    expect(byId('acc-2012-hl-q6(e)').rubric.rows![0].text).toContain('Sell remaining shares 50,000 Borrow 60,000 150,000');
+    expect(byId('acc-2012-hl-q7(b)').rubric.rows![0].text).toContain('Responsibility of Directors');
   });
 
   it('restores the missing income and trading figures without pricing account subtotals', () => {

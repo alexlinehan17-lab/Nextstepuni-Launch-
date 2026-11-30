@@ -1836,6 +1836,7 @@
     "reviewedAt": "2026-11-30",
     "cardIds": [
       "acc-2011-hl-q5(b)",
+      "acc-2012-hl-q5(b)",
       "acc-2020-hl-q4(d)",
       "acc-2022-hl-q7(b)",
       "acc-2022-ol-q7(c)",
@@ -1843,8 +1844,8 @@
       "acc-2024-hl-q8(b)(ii)"
     ],
     "sourceEvidence": "accounting-confirmed.json",
-    "activeFallbackCards": 134,
-    "note": "The frozen 130-card discovery remains: six source-priced resolutions, 116 pending boundaries and eight reviewed manual allocations. Ten additional reviewed whole-task allocations are now included, for 134 complete-source assessments in total."
+    "activeFallbackCards": 133,
+    "note": "The frozen 130-card discovery remains: seven source-priced resolutions, 109 pending boundaries and fourteen reviewed manual allocations. Ten additional reviewed whole-task allocations bring the complete-source assessments to 133, including 24 reviewed manual tasks."
   },
   "expandedReviewedScope": {
     "sourceEvidence": "accounting-additional-source-reviews.json",

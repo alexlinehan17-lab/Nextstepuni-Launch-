@@ -306,6 +306,108 @@
       "observation": "The full return-on-capital calculation and interpretation are printed under an explicit [10]. Remove the page-footer 7 and the false inferred flag. The published block contains no independently priced substeps. Keep the complete original page and bounded manual task marking, allowing partial credit without invented prices.",
       "totalMarks": 10,
       "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2012-hl-q2(c)",
+      "source": "paper-trail-corpus/markingschemes/2012/LC032ALP000EV.pdf",
+      "sourceSha256": "a7796475e0fcf3f5dde412581166cca04c31c629e947e3dc3436a34138af7863",
+      "paperSource": "paper-trail-corpus/exampapers/2012/LC032ALP000EV.pdf",
+      "paperSha256": "69d65d758ab90e9c691f3fcfce9047ed8d6700edc96ff024a88c3886a24eab00",
+      "paperPages": [
+        3
+      ],
+      "reviewedPages": [
+        8
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "The complete trial-balance purpose and all six accepted error alternatives are printed under a single six-mark allocation. The paper requires the purpose plus two error types; do not require all alternatives or invent subprices.",
+      "totalMarks": 6,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2012-hl-q4(e)",
+      "source": "paper-trail-corpus/markingschemes/2012/LC032ALP000EV.pdf",
+      "sourceSha256": "a7796475e0fcf3f5dde412581166cca04c31c629e947e3dc3436a34138af7863",
+      "paperSource": "paper-trail-corpus/exampapers/2012/LC032ALP000EV.pdf",
+      "paperSha256": "69d65d758ab90e9c691f3fcfce9047ed8d6700edc96ff024a88c3886a24eab00",
+      "paperPages": [
+        5
+      ],
+      "reviewedPages": [
+        12
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "The six purposes end before Workings. The three-mark allocation is explicit, so remove the false inferred flag and the subsequent interest calculation.",
+      "totalMarks": 3,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2012-hl-q5(c)(ii)",
+      "source": "paper-trail-corpus/markingschemes/2012/LC032ALP000EV.pdf",
+      "sourceSha256": "a7796475e0fcf3f5dde412581166cca04c31c629e947e3dc3436a34138af7863",
+      "paperSource": "paper-trail-corpus/exampapers/2012/LC032ALP000EV.pdf",
+      "paperSha256": "69d65d758ab90e9c691f3fcfce9047ed8d6700edc96ff024a88c3886a24eab00",
+      "paperPages": [
+        6
+      ],
+      "reviewedPages": [
+        14
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "All seven accepted explanations end at without corresponding drop in cost of sales. The paper asks for five explanations under one ten-mark allocation; retain manual task marking, not a price invented for each alternative.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2012-hl-q6(e)",
+      "source": "paper-trail-corpus/markingschemes/2012/LC032ALP000EV.pdf",
+      "sourceSha256": "a7796475e0fcf3f5dde412581166cca04c31c629e947e3dc3436a34138af7863",
+      "paperSource": "paper-trail-corpus/exampapers/2012/LC032ALP000EV.pdf",
+      "paperSha256": "69d65d758ab90e9c691f3fcfce9047ed8d6700edc96ff024a88c3886a24eab00",
+      "paperPages": [
+        7
+      ],
+      "reviewedPages": [
+        17
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Keep the full 40,000/50,000/60,000 funding table, total 150,000 and advice through non-recurring and non-trading items. The following Workings answer other tasks; exclude them. One six-mark block prices this advice.",
+      "totalMarks": 6,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2012-hl-q7(b)",
+      "source": "paper-trail-corpus/markingschemes/2012/LC032ALP000EV.pdf",
+      "sourceSha256": "a7796475e0fcf3f5dde412581166cca04c31c629e947e3dc3436a34138af7863",
+      "paperSource": "paper-trail-corpus/exampapers/2012/LC032ALP000EV.pdf",
+      "paperSha256": "69d65d758ab90e9c691f3fcfce9047ed8d6700edc96ff024a88c3886a24eab00",
+      "paperPages": [
+        8
+      ],
+      "reviewedPages": [
+        19
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "The twelve-mark task includes both (i) profit-versus-cash reasons and (ii) directors’ responsibilities. Restore all content through the Annual Report components and Financial Statements. No separate subpart prices are printed.",
+      "totalMarks": 12,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2012-hl-q8(b)(iii)",
+      "source": "paper-trail-corpus/markingschemes/2012/LC032ALP000EV.pdf",
+      "sourceSha256": "a7796475e0fcf3f5dde412581166cca04c31c629e947e3dc3436a34138af7863",
+      "paperSource": "paper-trail-corpus/exampapers/2012/LC032ALP000EV.pdf",
+      "paperSha256": "69d65d758ab90e9c691f3fcfce9047ed8d6700edc96ff024a88c3886a24eab00",
+      "paperPages": [
+        9
+      ],
+      "reviewedPages": [
+        21
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore both controllable and uncontrollable cost definitions, with the sales-commission and local-authority-rates examples, under the single six-mark allocation.",
+      "totalMarks": 6,
+      "disposition": "retain-original-source-with-manual-task-marks"
     }
   ]
 }
