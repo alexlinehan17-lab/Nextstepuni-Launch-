@@ -172,3 +172,26 @@ Current measurement: **969 asks from fourteen of 33 available papers**,
 and question totals pass; all thirteen earlier ledgers and application/shared
 reader bytes remain unchanged. Next: 2019 Ordinary. The full goal was restored
 in thread `01a22d0f-7a50-7462-bda0-1b1a2dbd0eed` following the forced closure.
+
+## 2019 Ordinary source reading and completed comparison
+
+`2019-ol/` records 100 first-reader asks across 95 printed parts. All marks and
+paper pages match the unchanged reader. Three boundaries add five asks: three
+fixed temple labels, two relief definitions and three principal painting figures.
+The latter two groups retain unequal point marks without assigning them to
+named responses. Three any-two pools remain single choice tasks. Independent
+review must check those decisions and the retained wealth/poverty explanation.
+
+Paper X reverses the scheme's a/b feature identities. T8(ii)(d) prints fifteen
+on the paper but twenty-five in the scheme; T4(iv)(a)'s components add to
+twenty-six beside twenty-five. Both values and exact source wording are retained.
+One reader row absorbs a page footer. The manual reading was pushed while the
+comparison queued behind the shared resource lock; its before-reader hashes
+still match the ledger and archived note after comparison.
+
+Current measurement: **1,069 asks from fifteen of 33 available papers**, **zero
+new cards**, **18 unread**. All 45 source PDF hashes and question totals pass;
+all fourteen earlier ledgers and application/shared-reader bytes are unchanged.
+Next: 2018 Higher. The separate archive-access record is not evidence of any
+paper's publication or absence. Alex's logged-in Studyclix session and existing
+Paper Trail sources are available for missing source discovery.

@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-30T15:32:09.854937+00:00",
-  "goalStatus": "active",
+  "updatedAt": "2026-11-30T16:59:47.165726+00:00",
+  "goalStatus": "Work resumed by Alex; goal controller still reports blocked and must not be claimed active without confirmation.",
   "subject": {
     "branch": "codex/classical-studies-20261130",
     "worktree": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130",
@@ -119,7 +119,18 @@
         "level": "hl",
         "asks": 93,
         "record": "2019-hl/reading.json",
-        "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push."
+        "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push.",
+        "head": "43199398adac3c6583f2279b26e7db0806ef97d8",
+        "pushed": true
+      },
+      {
+        "year": 2019,
+        "level": "ol",
+        "asks": 100,
+        "record": "2019-ol/reading.json",
+        "manualReadingHead": "7b569fc43518ef3e11611b4e482b29a74c08f053",
+        "manualReadingPushed": true,
+        "commit": "Comparison/integrity completed in this sitting verification commit; exact pushed head is recorded in the plans checkpoint."
       }
     ],
     "newCards": 0,
@@ -130,13 +141,13 @@
     "questionPapersLocal": 33,
     "schemesLocal": 33,
     "missingIllustrations": 0,
-    "next": "Read/count 2019 Ordinary then remaining available papers before authoring. Fourteen readings / 969 asks, 19 unread. All 99 sources local. Independent review of 2019 arch boundary and retained story-category task required. Current archive verification and Russian/LCVP release/shared repairs remain.",
-    "head": "37156055fc14a4ab7e4d444d1e7b2c8f0688c3a4",
-    "asksCountedSoFar": 969,
+    "next": "Read/count 2018 Higher, then remaining available papers before authoring. Fifteen readings / 1069 asks, 18 unread. Independent boundary/source-conflict review and current archive verification remain. Alex offered logged-in Studyclix and existing Paper Trail sources on 30 November.",
+    "head": "f5425603a78f6583e9ff199a29ffb49fc613ca5e",
+    "asksCountedSoFar": 1069,
     "pr": 460,
     "prUrl": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/460",
-    "prHeadAtRecord": "37156055fc14a4ab7e4d444d1e7b2c8f0688c3a4",
-    "papersStillUnread": 19,
+    "prHeadAtRecord": "f5425603a78f6583e9ff199a29ffb49fc613ca5e",
+    "papersStillUnread": 18,
     "hostedSourceRecovery": "hosted-source-recovery.json"
   },
   "applicationDataChanged": false,

@@ -73,3 +73,12 @@ Source conflicts, retained without correction:
 Each ask records paper/scheme addresses, continuations and applicable Paper X
 pages/figures. The full source texts and selected visual evidence are retained.
 No cards or shared reader code are changed by this measurement.
+
+## Reader comparison after the independent count
+
+The unchanged reader returns 95 rows / 95 unique keys. Every printed-part mark
+and paper page matches the frozen manual ledger. The three response boundaries
+add five asks, explaining the difference to 100. T9(iv)(c) absorbs a page footer;
+the exact text is retained in reader-comparison.json. The pre-reader ledger
+and archived original reading note still match before-reader.json. This is
+a parser comparison, not an independent second source reading.
