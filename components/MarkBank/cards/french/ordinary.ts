@@ -43,19 +43,42 @@ export const CARDS: SecCard[] = [
     id: "fr-2021-ol-b-1-a", topicId: "french-6-6", conceptId: "cloze-letter-gap-fill",
     section: "B", questionRef: "2021 OL Section B Q1(a)",
     questionText: "Complétez la lettre ci-dessous en écrivant les mots suivants dans les espaces appropriés. (N.B. Cette liste n’est pas dans le bon ordre.) petit, mois, faire, ai, vas, tes, visité, la, classe, appartement Thurles, le 26 juin Chère Caroline, J’espère que tu ________________ bien. Les examens sont terminés et je suis crevé ! Maintenant j’attends les résultats au ________________ d’août. Comme tu sais, je voudrais aller à ________________ fac à Cork pour étudier les sciences, si j’________________ les points nécessaires. J’ai déjà ________________ l’université avec ma ________________ et j’ai hâte d’y aller ! Mon ami Mark a trouvé un ________________ tout près de la fac, et il m’a proposé de le partager avec lui. Pour l’été, je vais devoir trouver un ________________ boulot. Je dois _______________ des économies pour l’université. Et toi ? Quels sont ________________ projets pour l’année prochaine ? Écris-moi bientôt, Paul.",
+    practiceFocus: "Complete all ten gaps in the letter. Gaps are counted in reading order.",
     tariffModel: {"kind":"fixed"}, totalMarks: 30,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The word the scheme places in each gap, in gap order", marks: null, contextNote: "The letter is printed on the examination page below, and the words are listed here in the order its gaps come. The scheme deducts one mark for careless transcription, accents included, and accepts capital letters.", group: {"claimMax":10,"perOption":3,"options":["vas","mois","la","ai","visité","classe","appartement","petit","faire","tes"]} },
+    { id: "gap-1", kind: "criterion", verbatim: "vas", marks: 3, contextNote: "10 gaps for 3 marks each. Careless transcription, including accents, deduct 1 mark. Accept capital letters.", permittedMarks: [0,2,3] },
+    { id: "gap-2", kind: "criterion", verbatim: "mois", marks: 3, permittedMarks: [0,2,3] },
+    { id: "gap-3", kind: "criterion", verbatim: "la", marks: 3, permittedMarks: [0,2,3] },
+    { id: "gap-4", kind: "criterion", verbatim: "ai", marks: 3, permittedMarks: [0,2,3] },
+    { id: "gap-5", kind: "criterion", verbatim: "visité", marks: 3, permittedMarks: [0,2,3] },
+    { id: "gap-6", kind: "criterion", verbatim: "classe", marks: 3, permittedMarks: [0,2,3] },
+    { id: "gap-7", kind: "criterion", verbatim: "appartement", marks: 3, permittedMarks: [0,2,3] },
+    { id: "gap-8", kind: "criterion", verbatim: "petit", marks: 3, permittedMarks: [0,2,3] },
+    { id: "gap-9", kind: "criterion", verbatim: "faire", marks: 3, permittedMarks: [0,2,3] },
+    { id: "gap-10", kind: "criterion", verbatim: "tes", marks: 3, permittedMarks: [0,2,3] },
     ],
+    taskGroups: [{"sourceCardId":"fr-2021-ol-cloze-b1a-gap-1","label":"Gap 1","marks":3,"rowIds":["gap-1"]},{"sourceCardId":"fr-2021-ol-cloze-b1a-gap-2","label":"Gap 2","marks":3,"rowIds":["gap-2"]},{"sourceCardId":"fr-2021-ol-cloze-b1a-gap-3","label":"Gap 3","marks":3,"rowIds":["gap-3"]},{"sourceCardId":"fr-2021-ol-cloze-b1a-gap-4","label":"Gap 4","marks":3,"rowIds":["gap-4"]},{"sourceCardId":"fr-2021-ol-cloze-b1a-gap-5","label":"Gap 5","marks":3,"rowIds":["gap-5"]},{"sourceCardId":"fr-2021-ol-cloze-b1a-gap-6","label":"Gap 6","marks":3,"rowIds":["gap-6"]},{"sourceCardId":"fr-2021-ol-cloze-b1a-gap-7","label":"Gap 7","marks":3,"rowIds":["gap-7"]},{"sourceCardId":"fr-2021-ol-cloze-b1a-gap-8","label":"Gap 8","marks":3,"rowIds":["gap-8"]},{"sourceCardId":"fr-2021-ol-cloze-b1a-gap-9","label":"Gap 9","marks":3,"rowIds":["gap-9"]},{"sourceCardId":"fr-2021-ol-cloze-b1a-gap-10","label":"Gap 10","marks":3,"rowIds":["gap-10"]}],
     sourceMaterial: {
-          "kind": "source-text",
+          "kind": "source-question",
           "label": "SECTION B QUESTION 1(a)",
           "title": "The printed letter — answer in French",
           "pages": [
                 12
           ],
           "attribution": "SEC French 2021 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the letter exactly as the examination printed it and place each word in its gap."
+          "presentationNote": "Read the letter exactly as the examination printed it and place each word in its gap.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.08400255781225839,
+                            0.167458432304038,
+                            0.920668033622352,
+                            0.8729216152019003
+                      ]
+                }
+          ],
+          "displayInline": true
     },
   } as SecCard,
   {
@@ -66,19 +89,42 @@ export const CARDS: SecCard[] = [
     id: "fr-2023-ol-b-1-a", topicId: "french-6-6", conceptId: "cloze-letter-gap-fill",
     section: "B", questionRef: "2023 OL Section B Q1(a)",
     questionText: "Complétez la lettre ci‐dessous en écrivant les mots suivants dans les espaces appropriés. (N.B. Cette liste n’est pas dans le bon ordre.) nous, sympas, travaille, famille, trouvé, la, mes, pas, j’, chez Clonmel, le 28 mai Cher Arnaud, Merci pour ______________ carte postale. Tu as passé de bonnes vacances avec tes copains. Tu as de la chance ! Moi, j’ai ______________ un petit boulot dans le supermarché local. Je ______________ à la caisse et à la boulangerie. Ce n’est ______________trop fatigant. Les clients sont ______________et le salaire est assez bon – dix euros par heure. J’économise pour aller à un festival de musique avec ______________ amis. C’est pour trois jours, et nous allons faire du camping – espérons qu’il fera beau – mais qu’importe le temps, nous ______________ amuserons. Après, ______________ ai l’intention de passer quelques jours ______________ mes cousins à Galway. J’espère que toute la ______________ va bien. Dis bonjour de ma part à ta mère. Écris‐moi bientôt avec tes nouvelles. Seán.",
+    practiceFocus: "Complete all ten gaps in the letter. Gaps are counted in reading order.",
     tariffModel: {"kind":"fixed"}, totalMarks: 30,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The word the scheme places in each gap, in gap order", marks: null, contextNote: "The letter is printed on the examination page below, and the words are listed here in the order its gaps come. The scheme deducts one mark for careless transcription, accents included, and accepts capital letters.", group: {"claimMax":10,"perOption":3,"options":["la","trouvé","travaille","pas","sympas","mes","nous","j’","chez","famille"]} },
+    { id: "gap-1", kind: "criterion", verbatim: "la", marks: 3, contextNote: "10 gaps for 3 marks each. Careless transcription, including accents, deduct 1 mark. Accept capital letters.", permittedMarks: [0,2,3] },
+    { id: "gap-2", kind: "criterion", verbatim: "trouvé", marks: 3, permittedMarks: [0,2,3] },
+    { id: "gap-3", kind: "criterion", verbatim: "travaille", marks: 3, permittedMarks: [0,2,3] },
+    { id: "gap-4", kind: "criterion", verbatim: "pas", marks: 3, permittedMarks: [0,2,3] },
+    { id: "gap-5", kind: "criterion", verbatim: "sympas", marks: 3, permittedMarks: [0,2,3] },
+    { id: "gap-6", kind: "criterion", verbatim: "mes", marks: 3, permittedMarks: [0,2,3] },
+    { id: "gap-7", kind: "criterion", verbatim: "nous", marks: 3, permittedMarks: [0,2,3] },
+    { id: "gap-8", kind: "criterion", verbatim: "j’", marks: 3, permittedMarks: [0,2,3] },
+    { id: "gap-9", kind: "criterion", verbatim: "chez", marks: 3, permittedMarks: [0,2,3] },
+    { id: "gap-10", kind: "criterion", verbatim: "famille", marks: 3, permittedMarks: [0,2,3] },
     ],
+    taskGroups: [{"sourceCardId":"fr-2023-ol-cloze-b1a-gap-1","label":"Gap 1","marks":3,"rowIds":["gap-1"]},{"sourceCardId":"fr-2023-ol-cloze-b1a-gap-2","label":"Gap 2","marks":3,"rowIds":["gap-2"]},{"sourceCardId":"fr-2023-ol-cloze-b1a-gap-3","label":"Gap 3","marks":3,"rowIds":["gap-3"]},{"sourceCardId":"fr-2023-ol-cloze-b1a-gap-4","label":"Gap 4","marks":3,"rowIds":["gap-4"]},{"sourceCardId":"fr-2023-ol-cloze-b1a-gap-5","label":"Gap 5","marks":3,"rowIds":["gap-5"]},{"sourceCardId":"fr-2023-ol-cloze-b1a-gap-6","label":"Gap 6","marks":3,"rowIds":["gap-6"]},{"sourceCardId":"fr-2023-ol-cloze-b1a-gap-7","label":"Gap 7","marks":3,"rowIds":["gap-7"]},{"sourceCardId":"fr-2023-ol-cloze-b1a-gap-8","label":"Gap 8","marks":3,"rowIds":["gap-8"]},{"sourceCardId":"fr-2023-ol-cloze-b1a-gap-9","label":"Gap 9","marks":3,"rowIds":["gap-9"]},{"sourceCardId":"fr-2023-ol-cloze-b1a-gap-10","label":"Gap 10","marks":3,"rowIds":["gap-10"]}],
     sourceMaterial: {
-          "kind": "source-text",
+          "kind": "source-question",
           "label": "SECTION B QUESTION 1(a)",
           "title": "The printed letter — answer in French",
           "pages": [
                 12
           ],
           "attribution": "SEC French 2023 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the letter exactly as the examination printed it and place each word in its gap."
+          "presentationNote": "Read the letter exactly as the examination printed it and place each word in its gap.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.08400255781225839,
+                            0.167458432304038,
+                            0.920668033622352,
+                            0.8729216152019003
+                      ]
+                }
+          ],
+          "displayInline": true
     },
   } as SecCard,
   {
@@ -89,19 +135,42 @@ export const CARDS: SecCard[] = [
     id: "fr-2024-ol-b-1-a", topicId: "french-6-6", conceptId: "cloze-letter-gap-fill",
     section: "B", questionRef: "2024 OL Section B Q1(a)",
     questionText: "Complétez la lettre ci‐dessous en écrivant les mots suivants dans les espaces appropriés. (N.B. Cette liste n’est pas dans le bon ordre.) prochaine, me, desserts, en, soleil, allons, passe, acheté, ma, une La Rochelle, le 10 août. Cher Declan, Me voici ____________ France. Je ____________ des vacances ici avec ma famille. Le camping est super bien équipé. Il y a une piscine donc je ____________ baigne tous les jours. Le ciel est bleu et le _____________ brille. Je m’amuse tellement. J’adore la nourriture. Il y a _____________ grande variété de fromages ici, du camembert, du brie et du roquefort. J’aime aussi les _____________ et les glaces. Hier, maman m’a emmenée faire du shopping et elle a _____________ beaucoup de cadeaux pour l’anniversaire de ____________ grand‐mère. La semaine ______________, nous ferons plus de tourisme dans la région. Nous _______________ visiter des villages pittoresques. Ça va être formidable. À bientôt, Isabelle.",
+    practiceFocus: "Complete all ten gaps in the letter. Gaps are counted in reading order.",
     tariffModel: {"kind":"fixed"}, totalMarks: 30,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The word the scheme places in each gap, in gap order", marks: null, contextNote: "The letter is printed on the examination page below, and the words are listed here in the order its gaps come. The scheme deducts one mark for careless transcription, accents included, and accepts capital letters.", group: {"claimMax":10,"perOption":3,"options":["en","passe","me","soleil","une","desserts","acheté","ma","prochaine","allons"]} },
+    { id: "gap-1", kind: "criterion", verbatim: "en", marks: 3, contextNote: "10 gaps for 3 marks each. Careless transcription, including accents, deduct 1 mark. Accept capital letters.", permittedMarks: [0,2,3] },
+    { id: "gap-2", kind: "criterion", verbatim: "passe", marks: 3, permittedMarks: [0,2,3] },
+    { id: "gap-3", kind: "criterion", verbatim: "me", marks: 3, permittedMarks: [0,2,3] },
+    { id: "gap-4", kind: "criterion", verbatim: "soleil", marks: 3, permittedMarks: [0,2,3] },
+    { id: "gap-5", kind: "criterion", verbatim: "une", marks: 3, permittedMarks: [0,2,3] },
+    { id: "gap-6", kind: "criterion", verbatim: "desserts", marks: 3, permittedMarks: [0,2,3] },
+    { id: "gap-7", kind: "criterion", verbatim: "acheté", marks: 3, permittedMarks: [0,2,3] },
+    { id: "gap-8", kind: "criterion", verbatim: "ma", marks: 3, permittedMarks: [0,2,3] },
+    { id: "gap-9", kind: "criterion", verbatim: "prochaine", marks: 3, permittedMarks: [0,2,3] },
+    { id: "gap-10", kind: "criterion", verbatim: "allons", marks: 3, permittedMarks: [0,2,3] },
     ],
+    taskGroups: [{"sourceCardId":"fr-2024-ol-cloze-b1a-gap-1","label":"Gap 1","marks":3,"rowIds":["gap-1"]},{"sourceCardId":"fr-2024-ol-cloze-b1a-gap-2","label":"Gap 2","marks":3,"rowIds":["gap-2"]},{"sourceCardId":"fr-2024-ol-cloze-b1a-gap-3","label":"Gap 3","marks":3,"rowIds":["gap-3"]},{"sourceCardId":"fr-2024-ol-cloze-b1a-gap-4","label":"Gap 4","marks":3,"rowIds":["gap-4"]},{"sourceCardId":"fr-2024-ol-cloze-b1a-gap-5","label":"Gap 5","marks":3,"rowIds":["gap-5"]},{"sourceCardId":"fr-2024-ol-cloze-b1a-gap-6","label":"Gap 6","marks":3,"rowIds":["gap-6"]},{"sourceCardId":"fr-2024-ol-cloze-b1a-gap-7","label":"Gap 7","marks":3,"rowIds":["gap-7"]},{"sourceCardId":"fr-2024-ol-cloze-b1a-gap-8","label":"Gap 8","marks":3,"rowIds":["gap-8"]},{"sourceCardId":"fr-2024-ol-cloze-b1a-gap-9","label":"Gap 9","marks":3,"rowIds":["gap-9"]},{"sourceCardId":"fr-2024-ol-cloze-b1a-gap-10","label":"Gap 10","marks":3,"rowIds":["gap-10"]}],
     sourceMaterial: {
-          "kind": "source-text",
+          "kind": "source-question",
           "label": "SECTION B QUESTION 1(a)",
           "title": "The printed letter — answer in French",
           "pages": [
                 12
           ],
           "attribution": "SEC French 2024 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the letter exactly as the examination printed it and place each word in its gap."
+          "presentationNote": "Read the letter exactly as the examination printed it and place each word in its gap.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.08400255781225839,
+                            0.1876484560570071,
+                            0.920668033622352,
+                            0.7719714964370546
+                      ]
+                }
+          ],
+          "displayInline": true
     },
   } as SecCard,
   {
@@ -112,19 +181,42 @@ export const CARDS: SecCard[] = [
     id: "fr-2025-ol-b-1-a", topicId: "french-6-6", conceptId: "cloze-letter-gap-fill",
     section: "B", questionRef: "2025 OL Section B Q1(a)",
     questionText: "Complétez la lettre ci‐dessous en écrivant les mots suivants dans les espaces appropriés. (N.B. Cette liste n’est pas dans le bon ordre.) irons, musique, amuse, à, fait, visite, magnifiques, restaurant, nationale, moi Rouen, le 14 juillet Cher Marc, Me voici __________ Rouen. Je rends __________ à ma sœur qui habite ici. Aujourd’hui, c’est le 14 juillet, la fête __________ en France. Chaque année, Il y a de la ___________ dans les rues et tout le monde s’___________ bien. Les feux d’artifice sont ___________. Lundi dernier, ma sœur et ____________ nous avons ___________ une visite guidée. C’était formidable ! Demain nous ____________ au ______________ et nous allons manger des moules locales. Amitiés, Hannah",
+    practiceFocus: "Complete all ten gaps in the letter. Gaps are counted in reading order.",
     tariffModel: {"kind":"fixed"}, totalMarks: 30,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The word the scheme places in each gap, in gap order", marks: null, contextNote: "The letter is printed on the examination page below, and the words are listed here in the order its gaps come. The scheme deducts one mark for careless transcription, accents included, and accepts capital letters.", group: {"claimMax":10,"perOption":3,"options":["à","visite","nationale","musique","amuse","magnifiques","moi","fait","irons","restaurant"]} },
+    { id: "gap-1", kind: "criterion", verbatim: "à", marks: 3, contextNote: "10 gaps for 3 marks each. Careless transcription, including accents, deduct 1 mark. Accept capital letters.", permittedMarks: [0,2,3] },
+    { id: "gap-2", kind: "criterion", verbatim: "visite", marks: 3, permittedMarks: [0,2,3] },
+    { id: "gap-3", kind: "criterion", verbatim: "nationale", marks: 3, permittedMarks: [0,2,3] },
+    { id: "gap-4", kind: "criterion", verbatim: "musique", marks: 3, permittedMarks: [0,2,3] },
+    { id: "gap-5", kind: "criterion", verbatim: "amuse", marks: 3, permittedMarks: [0,2,3] },
+    { id: "gap-6", kind: "criterion", verbatim: "magnifiques", marks: 3, contextNote: "The numbered answer list prints “maqnifiques”; the completed letter and the question paper word bank both print “magnifiques”.", permittedMarks: [0,2,3] },
+    { id: "gap-7", kind: "criterion", verbatim: "moi", marks: 3, permittedMarks: [0,2,3] },
+    { id: "gap-8", kind: "criterion", verbatim: "fait", marks: 3, permittedMarks: [0,2,3] },
+    { id: "gap-9", kind: "criterion", verbatim: "irons", marks: 3, permittedMarks: [0,2,3] },
+    { id: "gap-10", kind: "criterion", verbatim: "restaurant", marks: 3, permittedMarks: [0,2,3] },
     ],
+    taskGroups: [{"sourceCardId":"fr-2025-ol-cloze-b1a-gap-1","label":"Gap 1","marks":3,"rowIds":["gap-1"]},{"sourceCardId":"fr-2025-ol-cloze-b1a-gap-2","label":"Gap 2","marks":3,"rowIds":["gap-2"]},{"sourceCardId":"fr-2025-ol-cloze-b1a-gap-3","label":"Gap 3","marks":3,"rowIds":["gap-3"]},{"sourceCardId":"fr-2025-ol-cloze-b1a-gap-4","label":"Gap 4","marks":3,"rowIds":["gap-4"]},{"sourceCardId":"fr-2025-ol-cloze-b1a-gap-5","label":"Gap 5","marks":3,"rowIds":["gap-5"]},{"sourceCardId":"fr-2025-ol-cloze-b1a-gap-6","label":"Gap 6","marks":3,"rowIds":["gap-6"]},{"sourceCardId":"fr-2025-ol-cloze-b1a-gap-7","label":"Gap 7","marks":3,"rowIds":["gap-7"]},{"sourceCardId":"fr-2025-ol-cloze-b1a-gap-8","label":"Gap 8","marks":3,"rowIds":["gap-8"]},{"sourceCardId":"fr-2025-ol-cloze-b1a-gap-9","label":"Gap 9","marks":3,"rowIds":["gap-9"]},{"sourceCardId":"fr-2025-ol-cloze-b1a-gap-10","label":"Gap 10","marks":3,"rowIds":["gap-10"]}],
     sourceMaterial: {
-          "kind": "source-text",
+          "kind": "source-question",
           "label": "SECTION B QUESTION 1(a)",
           "title": "The printed letter — answer in French",
           "pages": [
                 12
           ],
           "attribution": "SEC French 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the letter exactly as the examination printed it and place each word in its gap."
+          "presentationNote": "Read the letter exactly as the examination printed it and place each word in its gap.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.08400255781225839,
+                            0.1876484560570071,
+                            0.920668033622352,
+                            0.831353919239905
+                      ]
+                }
+          ],
+          "displayInline": true
     },
   } as SecCard,
   ...writingCardsForLevel("ordinary"),

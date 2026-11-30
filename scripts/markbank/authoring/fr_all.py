@@ -160,6 +160,8 @@ def build():
             _reading(P, S, year, level, cards, refuse, pairs)
             _section_b(P, S, year, level, cards, refuse)
             _listening(P, year, level, refuse)
+    from fr_audit_20261130 import apply
+    apply(cards, 'legacy')
     return cards, refused, examples, excluded, pairs
 
 
