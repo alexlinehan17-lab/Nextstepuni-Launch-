@@ -116,4 +116,10 @@ saved archive's 2020 Ordinary/deferred absences still need current verification.
 
 2023 Ordinary adds 54 asks versus 52 reader rows. Its five separately marked opinion/explanation pairs, fixed text fields, true/false grid and diagram/prompt choices explain every difference. The 30-mark Q11(b) structure, conflicting descriptor heading and Horace attribution are retained. The purple region in Image Z appears in both PyMuPDF and PDFium; both renders are retained for source-figure review.
 
-Current measurement is **354 asks from eight of 33 available papers**, zero new cards, **25 unread**. All 24 complete-reading PDF hashes, page sequences, unique addresses, count differences and Section A totals pass. All 99 listed sources are local. Next: 2022 Higher. Source reading precedes authoring, and these records still need independent second review.
+At the eight-paper checkpoint, measurement was **354 asks from eight of 33 available papers**, zero new cards, **25 unread**. All 24 complete-reading PDF hashes, page sequences, unique addresses, count differences and Section A totals pass. All 99 listed sources are local. Next: 2022 Higher. Source reading precedes authoring, and these records still need independent second review.
+
+## First older-structure paper read
+
+2022 Higher adds 99 asks across 88 printed parts. All forty 50-mark question groups and all 88 printed-part marks/pages check against the manually saved ledger. The eight fixed-response splits, the shared potter-related cap and the fifteen/twenty-mark frieze conflict are documented in `2022-hl/`. The review-only integrity helper now supports explicit topic/question total checks; all eight previous reading ledgers are byte-identical.
+
+Current measurement: **453 asks from nine of 33 available papers**, zero new cards, **24 unread**. All 27 complete-reading source PDF hashes and both paper structures’ mark-total checks pass. Next: 2022 Ordinary. All 99 listed source PDFs remain local.

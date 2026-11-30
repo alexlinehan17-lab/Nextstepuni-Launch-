@@ -48,8 +48,22 @@ def main():
             pages = read(directory / f'{source["role"]}-pages.json')
             assert [p["pdfPage"] for p in pages] == list(range(1, source["pdfPages"] + 1))
             hashes += 1
-        section_a = sum(ask["marks"] for ask in asks if ask["question"] <= 10)
-        assert section_a == (200 if ledger["sitting"].endswith("hl") else 300)
+        if "markTotalChecks" in ledger:
+            # Older papers use topic/question addresses, not the new course's
+            # Section A. Check each source-recorded question total separately.
+            checked = set()
+            for check in ledger["markTotalChecks"]:
+                group = (check["topic"], check["question"])
+                assert group not in checked
+                checked.add(group)
+                group_asks = [ask for ask in asks if (ask["topic"], ask["question"]) == group]
+                assert group_asks
+                assert sum(ask["marks"] for ask in group_asks) == check["expectedMarks"]
+            assert checked == {(ask["topic"], ask["question"]) for ask in asks}
+        else:
+            assert int(ledger["sitting"][:4]) >= 2023
+            section_a = sum(ask["marks"] for ask in asks if ask["question"] <= 10)
+            assert section_a == (200 if ledger["sitting"].endswith("hl") else 300)
         entries.append(dict(sitting=ledger["sitting"], asks=len(asks), readerRows=len(rows), readerUniqueKeys=unique))
     progress = dict(
         at=datetime.datetime.now(datetime.timezone.utc).isoformat(),
