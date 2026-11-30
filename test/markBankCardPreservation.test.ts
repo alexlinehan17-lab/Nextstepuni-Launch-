@@ -2998,7 +2998,7 @@ const italianAdditions = {
   ordinary: [ITALIAN_ORDINARY, 594, '9066ee51202bc70844c40804b6cdbf9e656e713dc0a83e3149d4bb44bfacc9bc'],
 } as const;
 const arabicAdditions = {
-  higher: [ARABIC_HIGHER, 37, '80453bdb0a6f32ff9b75c540e54be5482680fe603ba0ff1b6ef3e90683299322'],
+  higher: [ARABIC_HIGHER, 49, 'a97827c7b378384a587bd186274e66a6e084b016467537ae803834651988b05b'],
   ordinary: [ARABIC_ORDINARY, 37, '5865bd969c1dfd1ba4af757eec20e778b397d3ca48d7bce5417fde06c8cb77a2'],
 } as const;
 const dcgAdditions = {
@@ -3150,7 +3150,8 @@ describe('Mark Bank card preservation', () => {
     // Added sitting by sitting, newest first, one card per printed ask the census
     // reads (reconcile.py arabic), a printed choice one card: 2026 Higher added
     // whole, 37 cards for its 37 asks (the composition's six titles are one card);
-    // 2026 Ordinary added whole, 37 cards for its 37 asks.
+    // 2026 Ordinary added whole, 37 cards for its 37 asks; 2025 Higher 12 cards for
+    // the 12 grid asks its 25 live cards left out (Q5, Q6, Q7-9's nine alternatives, Q15).
     const additions = cards.map(card => card.id).filter(isArabicAdded);
     expect(additions).toHaveLength(count);
     expect(additions.filter(id => id in CARD_ID_ALIASES)).toEqual([]);

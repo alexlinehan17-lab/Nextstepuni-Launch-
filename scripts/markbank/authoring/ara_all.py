@@ -89,6 +89,7 @@ LIVE = frozenset((y, l) for y in (2021, 2022, 2023, 2024, 2025)
 LANE_SITTINGS = (
     (2026, 'hl'),
     (2026, 'ol'),
+    (2025, 'hl'),
 ) + tuple(
     # A review build may name more ("2026-hl,2026-ol"); never committed so.
     (int(y), l) for y, l in (x.split('-') for x in
