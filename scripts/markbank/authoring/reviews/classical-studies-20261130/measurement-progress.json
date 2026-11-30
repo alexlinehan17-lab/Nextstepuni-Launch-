@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-30T19:02:41.405292+00:00",
+  "at": "2026-11-30T19:12:43.022159+00:00",
   "sittings": [
     {
       "sitting": "2026-ol",
@@ -152,18 +152,24 @@
       "readerUniqueKeys": 90
     },
     {
+      "sitting": "2013-ol",
+      "asks": 97,
+      "readerRows": 90,
+      "readerUniqueKeys": 90
+    },
+    {
       "sitting": "2013-hl",
       "asks": 102,
       "readerRows": 86,
       "readerUniqueKeys": 86
     }
   ],
-  "asksCounted": 2181,
-  "readerRows": 1986,
-  "readerUniqueKeys": 1985,
-  "sourcePdfHashesVerified": 78,
+  "asksCounted": 2278,
+  "readerRows": 2076,
+  "readerUniqueKeys": 2075,
+  "sourcePdfHashesVerified": 81,
   "newCardsAuthored": 0,
-  "availablePapersUnread": 7,
+  "availablePapersUnread": 6,
   "scope": "Sum and integrity of independent first-reader ledgers, not proof of application coverage or completed independent second review.",
   "reportingCorrection": {
     "previousIncorrectTotal": 193,

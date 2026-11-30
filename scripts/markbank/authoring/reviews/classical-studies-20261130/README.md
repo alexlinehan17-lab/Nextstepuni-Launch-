@@ -439,3 +439,25 @@ new cards**, **7 unread**. All 78 complete-reading source PDF hashes and questio
 totals pass. All twenty-five earlier ledgers and application/shared-reader bytes
 are unchanged. Next: 2013 Ordinary, then remaining readings before authoring.
 The full automatic goal remains active.
+## 2013 Ordinary source reading
+
+`2013-ol/` records 97 first-reader asks across 90 printed parts. All marks and
+paper pages match the unchanged reader. Five response boundaries add seven asks.
+Three groups retain shared totals and unassigned unequal values: horrors and
+monsters, building name/location and the identities/descriptions of two column
+orders. The printed mark pairing is preserved without invented allocation.
+Three any-two pools remain whole, with all original options and two answer slots.
+
+The paper's Agrippina wife of Claudius is replaced by a different Agrippina's
+biography in the scheme. Bessus is extra scheme material, not a printed choice.
+Five footer captures and cross-part/Photograph A–E contexts are recorded. All
+question and illustrated pages were inspected. SOURCE-VERIFICATION-2013.md
+confirms against Aeneid Book 2 that Anchises holds the sacred objects, contrary
+to the scheme's attribution to Aeneas. Other source and mapping flags remain
+open; original SEC wording and frozen ledgers are unchanged.
+
+Current measurement: **2,278 asks from twenty-seven of 33 available papers**, **zero
+new cards**, **6 unread**. All 81 complete-reading source PDF hashes and question
+totals pass. All twenty-six earlier ledgers and application/shared-reader bytes
+are unchanged. Next: 2012 Higher, then remaining readings before authoring.
+The full automatic goal remains active.
