@@ -1,0 +1,515 @@
+{
+  "base": "cd09d2ef4d7e42557aaf396ae381ad9d1b4c7c7d",
+  "refCount": 1013,
+  "uniqueTips": 701,
+  "distinctSizeFiles": 205,
+  "subjects": {
+    "agricultural-science": {
+      "distinctTrees": 11
+    },
+    "art": {
+      "distinctTrees": 5
+    },
+    "biology": {
+      "distinctTrees": 12
+    },
+    "business": {
+      "distinctTrees": 14
+    },
+    "chemistry": {
+      "distinctTrees": 13
+    },
+    "computer-science": {
+      "distinctTrees": 6
+    },
+    "construction-studies": {
+      "distinctTrees": 12
+    },
+    "economics": {
+      "distinctTrees": 15
+    },
+    "engineering": {
+      "distinctTrees": 10
+    },
+    "english": {
+      "distinctTrees": 6
+    },
+    "geography": {
+      "distinctTrees": 6
+    },
+    "home-economics": {
+      "distinctTrees": 13
+    },
+    "irish": {
+      "distinctTrees": 10
+    },
+    "maths": {
+      "distinctTrees": 18
+    },
+    "physics": {
+      "distinctTrees": 17
+    },
+    "accounting": {
+      "distinctTrees": 8
+    },
+    "ancient-greek": {
+      "distinctTrees": 3
+    },
+    "applied-maths": {
+      "distinctTrees": 14
+    },
+    "arabic": {
+      "distinctTrees": 2
+    },
+    "bulgarian": {
+      "distinctTrees": 3
+    },
+    "classical-studies": {
+      "distinctTrees": 3
+    },
+    "croatian": {
+      "distinctTrees": 2
+    },
+    "czech": {
+      "distinctTrees": 3
+    },
+    "danish": {
+      "distinctTrees": 2
+    },
+    "dcg": {
+      "distinctTrees": 9
+    },
+    "dutch": {
+      "distinctTrees": 2
+    },
+    "estonian": {
+      "distinctTrees": 2
+    },
+    "finnish": {
+      "distinctTrees": 2
+    },
+    "french": {
+      "distinctTrees": 6
+    },
+    "german": {
+      "distinctTrees": 11
+    },
+    "history": {
+      "distinctTrees": 5
+    },
+    "hungarian": {
+      "distinctTrees": 3
+    },
+    "italian": {
+      "distinctTrees": 9
+    },
+    "japanese": {
+      "distinctTrees": 9
+    },
+    "latin": {
+      "distinctTrees": 3
+    },
+    "latvian": {
+      "distinctTrees": 3
+    },
+    "lcvp": {
+      "distinctTrees": 16
+    },
+    "lithuanian": {
+      "distinctTrees": 7
+    },
+    "maltese": {
+      "distinctTrees": 6
+    },
+    "mandarin-chinese": {
+      "distinctTrees": 1
+    },
+    "modern-greek": {
+      "distinctTrees": 3
+    },
+    "music": {
+      "distinctTrees": 7
+    },
+    "physical-education": {
+      "distinctTrees": 6
+    },
+    "polish": {
+      "distinctTrees": 5
+    },
+    "politics-and-society": {
+      "distinctTrees": 6
+    },
+    "portuguese": {
+      "distinctTrees": 7
+    },
+    "religious-education": {
+      "distinctTrees": 3
+    },
+    "romanian": {
+      "distinctTrees": 3
+    },
+    "russian": {
+      "distinctTrees": 21
+    },
+    "slovakian": {
+      "distinctTrees": 3
+    },
+    "slovenian": {
+      "distinctTrees": 2
+    },
+    "spanish": {
+      "distinctTrees": 8
+    },
+    "swedish": {
+      "distinctTrees": 3
+    },
+    "technology": {
+      "distinctTrees": 7
+    },
+    "ukrainian": {
+      "distinctTrees": 3
+    }
+  },
+  "candidates": [
+    {
+      "sha": "59a4f8973a21328aee3e8f6e2bede36d3f936be7",
+      "refs": [
+        {
+          "ref": "refs/heads/claude/arabic-lane-20261129",
+          "date": "2026-11-30T09:49:56Z"
+        },
+        {
+          "ref": "refs/remotes/origin/claude/arabic-lane-20261129",
+          "date": "2026-11-30T09:49:56Z"
+        }
+      ],
+      "higherCounts": {
+        "arabic": {
+          "base": {
+            "higher": 125,
+            "ordinary": 125
+          },
+          "branch": {
+            "higher": 186,
+            "ordinary": 174
+          }
+        }
+      }
+    },
+    {
+      "sha": "5b79022883079ecb32c80c5f1aaa456e6f2aa78a",
+      "refs": [
+        {
+          "ref": "refs/heads/codex/lcvp-batch2-20261129",
+          "date": "2026-11-30T10:27:00Z"
+        },
+        {
+          "ref": "refs/remotes/origin/codex/lcvp-batch2-20261129",
+          "date": "2026-11-30T10:27:00Z"
+        }
+      ],
+      "higherCounts": {
+        "lcvp": {
+          "base": {
+            "common": 563
+          },
+          "branch": {
+            "common": 744
+          }
+        }
+      }
+    },
+    {
+      "sha": "22a0cf8cf9aee7307b1b2b9198f09e613c904da5",
+      "refs": [
+        {
+          "ref": "refs/heads/codex/lcvp-batch3-20261130",
+          "date": "2026-11-30T11:42:27Z"
+        },
+        {
+          "ref": "refs/remotes/origin/codex/lcvp-batch3-20261130",
+          "date": "2026-11-30T11:42:27Z"
+        }
+      ],
+      "higherCounts": {
+        "lcvp": {
+          "base": {
+            "common": 563
+          },
+          "branch": {
+            "common": 672
+          }
+        }
+      }
+    },
+    {
+      "sha": "bd7ebfbfcbe63a25718fbd524429c747e9058603",
+      "refs": [
+        {
+          "ref": "refs/heads/codex/lcvp-batch4-20261130",
+          "date": "2026-11-30T11:21:20Z"
+        },
+        {
+          "ref": "refs/remotes/origin/codex/lcvp-batch4-20261130",
+          "date": "2026-11-30T11:21:20Z"
+        }
+      ],
+      "higherCounts": {
+        "lcvp": {
+          "base": {
+            "common": 563
+          },
+          "branch": {
+            "common": 581
+          }
+        }
+      }
+    },
+    {
+      "sha": "61c747362ae2afcee3a16cba9dd65c63b21bee52",
+      "refs": [
+        {
+          "ref": "refs/heads/codex/lcvp-batch5-20261130",
+          "date": "2026-11-30T11:53:29Z"
+        },
+        {
+          "ref": "refs/remotes/origin/codex/lcvp-batch5-20261130",
+          "date": "2026-11-30T11:53:29Z"
+        }
+      ],
+      "higherCounts": {
+        "lcvp": {
+          "base": {
+            "common": 563
+          },
+          "branch": {
+            "common": 587
+          }
+        }
+      }
+    },
+    {
+      "sha": "b0ac3b033bf0938f3cd75b4c9575751460d03698",
+      "refs": [
+        {
+          "ref": "refs/heads/codex/lcvp-batch6-20261130",
+          "date": "2026-11-30T12:11:52Z"
+        },
+        {
+          "ref": "refs/remotes/origin/codex/lcvp-batch6-20261130",
+          "date": "2026-11-30T12:11:52Z"
+        }
+      ],
+      "higherCounts": {
+        "lcvp": {
+          "base": {
+            "common": 563
+          },
+          "branch": {
+            "common": 573
+          }
+        }
+      }
+    },
+    {
+      "sha": "77ebd67f9e89f51cb05e8b86c969ac70c23941b6",
+      "refs": [
+        {
+          "ref": "refs/heads/codex/mathematics-cards-2015-20261028",
+          "date": "2026-10-30T17:59:28Z"
+        }
+      ],
+      "higherCounts": {
+        "maths": {
+          "base": {
+            "higher": 1917,
+            "ordinary": 2134,
+            "foundation": 1137
+          },
+          "branch": {
+            "higher": 1615,
+            "ordinary": 1800,
+            "foundation": 1270
+          }
+        }
+      }
+    },
+    {
+      "sha": "de9273e33e3be8f6b29657f8d43877d7082107db",
+      "refs": [
+        {
+          "ref": "refs/heads/codex/politics-corpus-completion-20261007",
+          "date": "2026-10-07T13:25:09+01:00"
+        },
+        {
+          "ref": "refs/remotes/origin/codex/politics-corpus-completion-20261007",
+          "date": "2026-10-07T13:25:09+01:00"
+        }
+      ],
+      "higherCounts": {
+        "politics-and-society": {
+          "base": {
+            "higher": 263,
+            "ordinary": 360
+          },
+          "branch": {
+            "higher": 272,
+            "ordinary": 814
+          }
+        }
+      }
+    },
+    {
+      "sha": "0f94ea1c9063474462c0979c66b315a9562d031d",
+      "refs": [
+        {
+          "ref": "refs/heads/codex/russian-batch8-20261129",
+          "date": "2026-11-30T14:40:47Z"
+        },
+        {
+          "ref": "refs/remotes/origin/codex/russian-batch8-20261129",
+          "date": "2026-11-30T14:40:47Z"
+        }
+      ],
+      "higherCounts": {
+        "russian": {
+          "base": {
+            "higher": 704,
+            "ordinary": 781
+          },
+          "branch": {
+            "higher": 709,
+            "ordinary": 781
+          }
+        }
+      }
+    },
+    {
+      "sha": "2274aa8b82dfb0a4c631eed05ed95a534f43c329",
+      "refs": [
+        {
+          "ref": "refs/heads/codex/russian-batch9-20261129",
+          "date": "2026-11-30T14:42:14Z"
+        },
+        {
+          "ref": "refs/remotes/origin/codex/russian-batch9-20261129",
+          "date": "2026-11-30T14:42:14Z"
+        }
+      ],
+      "higherCounts": {
+        "russian": {
+          "base": {
+            "higher": 704,
+            "ordinary": 781
+          },
+          "branch": {
+            "higher": 709,
+            "ordinary": 781
+          }
+        }
+      }
+    },
+    {
+      "sha": "b85e4efa320fbcdd0d0249eb95af0142ec8c0f92",
+      "refs": [
+        {
+          "ref": "refs/heads/codex/subject-checkpoints-20261008",
+          "date": "2026-10-08T11:10:15+01:00"
+        }
+      ],
+      "higherCounts": {
+        "physical-education": {
+          "base": {
+            "higher": 496,
+            "ordinary": 390
+          },
+          "branch": {
+            "higher": 443,
+            "ordinary": 430
+          }
+        },
+        "politics-and-society": {
+          "base": {
+            "higher": 263,
+            "ordinary": 360
+          },
+          "branch": {
+            "higher": 272,
+            "ordinary": 814
+          }
+        }
+      }
+    },
+    {
+      "sha": "d256e014f6c9711b208727744dc74b4a3262b2ca",
+      "refs": [
+        {
+          "ref": "refs/heads/verification/subject-checkpoint-20261008",
+          "date": "2026-10-08T09:22:47+01:00"
+        }
+      ],
+      "higherCounts": {
+        "politics-and-society": {
+          "base": {
+            "higher": 263,
+            "ordinary": 360
+          },
+          "branch": {
+            "higher": 272,
+            "ordinary": 814
+          }
+        }
+      }
+    },
+    {
+      "sha": "30de19ef3112e65821ffb5d9020fcfa08beff06e",
+      "refs": [
+        {
+          "ref": "refs/heads/wip-4items-20261121",
+          "date": "2026-11-21T13:06:24Z"
+        },
+        {
+          "ref": "refs/remotes/origin/backup/deferred-wip-4items-20261129",
+          "date": "2026-11-21T13:06:24Z"
+        }
+      ],
+      "higherCounts": {
+        "politics-and-society": {
+          "base": {
+            "higher": 263,
+            "ordinary": 360
+          },
+          "branch": {
+            "higher": 294,
+            "ordinary": 360
+          }
+        }
+      }
+    },
+    {
+      "sha": "4330feb13e7969187bf187f39de919f99ec9680b",
+      "refs": [
+        {
+          "ref": "refs/heads/wip/russian-2026-11-19",
+          "date": "2026-11-19T12:53:49Z"
+        },
+        {
+          "ref": "refs/remotes/origin/wip/russian-2026-11-19",
+          "date": "2026-11-19T12:53:49Z"
+        }
+      ],
+      "higherCounts": {
+        "russian": {
+          "base": {
+            "higher": 704,
+            "ordinary": 781
+          },
+          "branch": {
+            "higher": 714,
+            "ordinary": 781
+          }
+        }
+      }
+    }
+  ]
+}
