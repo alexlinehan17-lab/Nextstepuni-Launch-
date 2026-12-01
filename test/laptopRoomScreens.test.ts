@@ -151,3 +151,12 @@ describe('Command-Word Reflex (the survey\'s sections 21 and 22)', () => {
     expect(ruleIn(css, '.frame-laptop-page .cr7-play .cr7-stem')).toMatch(/max-width:\s*80ch/);
   });
 });
+
+describe('Comeback Engine (the survey\'s sections 23 and 24)', () => {
+  test('a question step: two halves once the page has the room, the choices at today\'s 572px', () => {
+    const css = read('components/comeback/comeback-7.css');
+    expect(ruleIn(css, '.frame-laptop-page .cb7')).toMatch(/container:\s*cb7 \/ inline-size/);
+    expect(css).toMatch(/@container cb7 \(min-width: 1000px\) \{\s*\.frame-laptop-page \.cb7-step:has\(\.cb7-choices\) \{ display: grid; grid-template-columns: minmax\(0, 1fr\) 572px;/);
+    expect(ruleIn(css, '.frame-laptop-page .cb7-step:has(.cb7-choices) > .cb7-main')).toMatch(/display:\s*contents/);
+  });
+});
