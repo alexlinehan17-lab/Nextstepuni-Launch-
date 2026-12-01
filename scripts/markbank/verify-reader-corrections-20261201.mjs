@@ -49,7 +49,39 @@ function expectedCards(cards, served) {
 }
 
 assert.deepEqual(authoredAfter, expectedCards(authoredBefore, false), 'Authored cards differ outside approved corrections');
-assert.deepEqual(after, expectedCards(before, true), 'Served cards differ outside approved corrections');
+const expectedRuntime = expectedCards(before, true);
+const boundaryIds = [];
+if (subject === 'construction-studies') {
+  const boundaries = JSON.parse(readFileSync('scripts/markbank/authoring/reviews/construction-boundaries-20261201/review.json', 'utf8'));
+  for (const record of boundaries.records) {
+    const raw = authoredAfter.find(card => card.id === record.cardId);
+    assert(record.rawAccepted.some(accepted => hash(accepted) === hash(raw)), `${record.cardId}: unreviewed authored input`);
+    const card = expectedRuntime.find(item => item.id === record.cardId);
+    assert.equal(card.kind, 'question');
+    assert.deepEqual(card.sourceMaterial, raw.sourceMaterial, `${card.id}: original reader`);
+    assert.equal(card.questionFigure.candId, raw.questionFigureKey);
+    assert.equal(card.figure.candId, record.retainedSolution.key);
+    if (record.correctionAfter.set.rows) {
+      // These rows keep their identities/tariffs. Only the incorrectly divided
+      // illustrative excerpts disappear; the complete original guide remains.
+      assert.deepEqual(card.rows.map(({ contextNote, ...row }) => row), record.correctionAfter.set.rows);
+      card.rows = record.correctionAfter.set.rows;
+    }
+    if (record.correctionAfter.set.stem === null) delete card.stem;
+    card.sourceMaterial = {
+      kind: 'source-illustration', label: 'OFFICIAL QUESTION PAGE', title: 'Official question page',
+      pages: record.bindingAfter.pages, regions: record.bindingAfter.regions,
+      attribution: `SEC Construction Studies ${card.year} ${card.level === 'higher' ? 'Higher' : 'Ordinary'} Level examination paper — © State Examinations Commission.`,
+      presentationNote: 'Open the exact examination page to use its published chart, table, photograph or diagram.',
+    };
+    card.questionFigure = {
+      candId: record.figureKey, src: record.figureAfter.src, srcHash: record.figureAfter.md5,
+      alt: record.figureAfter.alt, lettersVisible: [], attribution: record.figureAfter.attribution, includesPrompt: true,
+    };
+    boundaryIds.push(card.id);
+  }
+}
+assert.deepEqual(after, expectedRuntime, 'Served cards differ outside approved corrections and inspected question boundaries');
 assert.deepEqual(JSON.parse(readFileSync('components/MarkBank/cards/sizes.json', 'utf8'))[subject], JSON.parse(fromBase('components/MarkBank/cards/sizes.json'))[subject], 'Reviewed subject deck counts changed');
 
 // Refresh only this subject's content fingerprint, after proving every card field above.
@@ -85,6 +117,7 @@ const result = {
   changedIds: after.filter((card, index) => hash(card) !== hash(before[index])).map(card => card.id),
   beforeSha256: hash(before), afterSha256: hash(after),
   authoredBeforeSha256: hash(authoredBefore), authoredAfterSha256: hash(authoredAfter),
+  reviewedBoundaryIds: boundaryIds,
   idsOrderMarksAndAllOtherFieldsPreserved: true,
   previousContentHash: JSON.parse(fromBase(baselinePath))[subject].contentHash,
   contentHash: fingerprint,
