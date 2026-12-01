@@ -146,7 +146,7 @@ try {
   for (const change of arabicProof.changes) for (const width of [1440,390]) for (const theme of ['light','dark']) {
     const id=change.id, cardFrame=await openCard(id,width,theme), name=`${id}-${width}-${theme}`;
     await page.screenshot({path:resolve(destination,`${name}-question.png`),animations:'disabled'});
-    const trigger=cardFrame.locator('button.mb-source-material').first();
+    const trigger=cardFrame.locator('button.mb-source-material-trigger').first();
     await trigger.click();
     const dialog=cardFrame.locator('.mb-source-reader-dialog');
     await dialog.waitFor();
