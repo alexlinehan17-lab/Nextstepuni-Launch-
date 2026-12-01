@@ -1,0 +1,230 @@
+{
+  "baseline": "cd09d2ef4d7e42557aaf396ae381ad9d1b4c7c7d",
+  "comparedRefChanges": 32,
+  "dispositions": [
+    {
+      "ref": "refs/heads/claude/markbank-applied-maths-ij-20261129",
+      "sha": "3d0389025986d5c85854c8c6c77341de8a21bf14",
+      "previous": null,
+      "status": "new",
+      "disposition": "tracked active source/repair/release or isolated QA branch"
+    },
+    {
+      "ref": "refs/heads/claude/markbank-card-faults-2-20261129",
+      "sha": "c8d4a09e4e468a41e112f0e632d0898106d95b98",
+      "previous": null,
+      "status": "new",
+      "disposition": "tracked active source/repair/release or isolated QA branch"
+    },
+    {
+      "ref": "refs/heads/codex/card-reader-design-qa-20261201",
+      "sha": "e36487ea48465be74186dc34d8bbc73f5d072e55",
+      "previous": null,
+      "status": "new",
+      "disposition": "tracked active source/repair/release or isolated QA branch"
+    },
+    {
+      "ref": "refs/heads/codex/card-reader-runner-inputs-20261201",
+      "sha": "35fa953969f4944b3d89c0fa5d49480d54ad4527",
+      "previous": null,
+      "status": "new",
+      "disposition": "input-only PDF branch"
+    },
+    {
+      "ref": "refs/heads/codex/classical-design-qa-20261201",
+      "sha": "a23cc76be827d3d7c4b0c18dcc1b9b1370446dc4",
+      "previous": null,
+      "status": "new",
+      "disposition": "tracked active source/repair/release or isolated QA branch"
+    },
+    {
+      "ref": "refs/heads/codex/classical-point-cards-20261201",
+      "sha": "ca5307b72dc194d2ff1fa34ed9b0b6da41d17573",
+      "previous": null,
+      "status": "new",
+      "disposition": "tracked active source/repair/release or isolated QA branch"
+    },
+    {
+      "ref": "refs/heads/codex/classical-source-corrections-20261130",
+      "sha": "7d4f7c02f229f6d0b914568db7d033f5f5f7cac0",
+      "previous": "0d75519602583de363ca9ef83ecf29295804a486",
+      "status": "updated",
+      "disposition": "tracked active source/repair/release or isolated QA branch"
+    },
+    {
+      "ref": "refs/heads/codex/classical-studies-20261130",
+      "sha": "9f08a750dc947116a6d0a4c41f6c1be54138e0d8",
+      "previous": "ab042fe25e5899d314b31c15b84eed8487697767",
+      "status": "updated",
+      "disposition": "tracked active source/repair/release or isolated QA branch"
+    },
+    {
+      "ref": "refs/heads/codex/construction-reader-corrections-20261201",
+      "sha": "acfa5ceeb6a939d25f46d03af7c57282c6dca954",
+      "previous": null,
+      "status": "new",
+      "disposition": "tracked active source/repair/release or isolated QA branch"
+    },
+    {
+      "ref": "refs/heads/codex/markbank-release-union-20261130",
+      "sha": "d1b5075f31b57f1d68c60f22cf84e160193ab2b6",
+      "previous": null,
+      "status": "new",
+      "disposition": "tracked active source/repair/release or isolated QA branch"
+    },
+    {
+      "ref": "refs/heads/codex/markbank-serving-audit-20261130",
+      "sha": "2ecd43aaef67b8be0fca77776e488940a0826613",
+      "previous": "cd09d2ef4d7e42557aaf396ae381ad9d1b4c7c7d",
+      "status": "updated",
+      "disposition": "tracked active source/repair/release or isolated QA branch"
+    },
+    {
+      "ref": "refs/heads/codex/markbank-serving-design-qa-20261201",
+      "sha": "360d8cc6c0f514b51f72be8146bd26a7e8cee21a",
+      "previous": null,
+      "status": "new",
+      "disposition": "tracked active source/repair/release or isolated QA branch"
+    },
+    {
+      "ref": "refs/heads/codex/maths-reader-corrections-20261201",
+      "sha": "ce8d7db324712c5e923ebc5d67da1975fac5fc82",
+      "previous": null,
+      "status": "new",
+      "disposition": "tracked active source/repair/release or isolated QA branch"
+    },
+    {
+      "ref": "refs/remotes/origin/claude/accounting-content-build-89wmk3",
+      "sha": "3ee6c7908a29a2abfb21d1bfb0f622858ed96ddf",
+      "previous": null,
+      "status": "new",
+      "disposition": "pre-Mark-Bank April-July historical branch; no card/source paths"
+    },
+    {
+      "ref": "refs/remotes/origin/claude/github-version-check-uvjuwn",
+      "sha": "baaa6f800cf7887c374daa1b789fc462f3aeef9e",
+      "previous": null,
+      "status": "new",
+      "disposition": "pre-Mark-Bank April-July historical branch; no card/source paths"
+    },
+    {
+      "ref": "refs/remotes/origin/claude/latest-codebase-changes-3pdtz1",
+      "sha": "a2759c5fd7f1d62e6ceb9077e238a823beed4147",
+      "previous": null,
+      "status": "new",
+      "disposition": "pre-Mark-Bank April-July historical branch; no card/source paths"
+    },
+    {
+      "ref": "refs/remotes/origin/claude/markbank-applied-maths-ij-20261129",
+      "sha": "3d0389025986d5c85854c8c6c77341de8a21bf14",
+      "previous": "3a3313d425c1a2f80625d8b827b4828a758295b8",
+      "status": "updated",
+      "disposition": "tracked active source/repair/release or isolated QA branch"
+    },
+    {
+      "ref": "refs/remotes/origin/claude/markbank-card-faults-2-20261129",
+      "sha": "c8d4a09e4e468a41e112f0e632d0898106d95b98",
+      "previous": "b6866d4b2d95e44e4ca028f0527583318727cd2e",
+      "status": "updated",
+      "disposition": "tracked active source/repair/release or isolated QA branch"
+    },
+    {
+      "ref": "refs/remotes/origin/claude/paper-trail-display-error-d284i2",
+      "sha": "e405d671cba3efc16c6c0792f0a44eb4b6b6b2fb",
+      "previous": null,
+      "status": "new",
+      "disposition": "pre-Mark-Bank April-July historical branch; no card/source paths"
+    },
+    {
+      "ref": "refs/remotes/origin/codex/card-reader-runner-inputs-20261201",
+      "sha": "35fa953969f4944b3d89c0fa5d49480d54ad4527",
+      "previous": null,
+      "status": "new",
+      "disposition": "input-only PDF branch"
+    },
+    {
+      "ref": "refs/remotes/origin/codex/classical-point-cards-20261201",
+      "sha": "ca5307b72dc194d2ff1fa34ed9b0b6da41d17573",
+      "previous": null,
+      "status": "new",
+      "disposition": "tracked active source/repair/release or isolated QA branch"
+    },
+    {
+      "ref": "refs/remotes/origin/codex/classical-source-corrections-20261130",
+      "sha": "7d4f7c02f229f6d0b914568db7d033f5f5f7cac0",
+      "previous": "0d75519602583de363ca9ef83ecf29295804a486",
+      "status": "updated",
+      "disposition": "tracked active source/repair/release or isolated QA branch"
+    },
+    {
+      "ref": "refs/remotes/origin/codex/classical-studies-20261130",
+      "sha": "9f08a750dc947116a6d0a4c41f6c1be54138e0d8",
+      "previous": "093dd553fe95d997c1f18c4aaf0f3ae12de6de98",
+      "status": "updated",
+      "disposition": "tracked active source/repair/release or isolated QA branch"
+    },
+    {
+      "ref": "refs/remotes/origin/codex/construction-reader-corrections-20261201",
+      "sha": "acfa5ceeb6a939d25f46d03af7c57282c6dca954",
+      "previous": null,
+      "status": "new",
+      "disposition": "tracked active source/repair/release or isolated QA branch"
+    },
+    {
+      "ref": "refs/remotes/origin/codex/markbank-audit-fixes-20261130",
+      "sha": "54eaf2a2a47d42431f6205949f8eab5a32168f47",
+      "previous": "dcabee219a703ffa1679b5d0f91572b2613a52c9",
+      "status": "updated",
+      "disposition": "tracked active source/repair/release or isolated QA branch"
+    },
+    {
+      "ref": "refs/remotes/origin/codex/markbank-release-union-20261130",
+      "sha": "d1b5075f31b57f1d68c60f22cf84e160193ab2b6",
+      "previous": null,
+      "status": "new",
+      "disposition": "tracked active source/repair/release or isolated QA branch"
+    },
+    {
+      "ref": "refs/remotes/origin/codex/markbank-serving-audit-20261130",
+      "sha": "9d6bbd4ca10d5497d810d1508f04ad3202b2994b",
+      "previous": null,
+      "status": "new",
+      "disposition": "tracked active source/repair/release or isolated QA branch"
+    },
+    {
+      "ref": "refs/remotes/origin/codex/markbank-serving-design-qa-20261201",
+      "sha": "360d8cc6c0f514b51f72be8146bd26a7e8cee21a",
+      "previous": null,
+      "status": "new",
+      "disposition": "tracked active source/repair/release or isolated QA branch"
+    },
+    {
+      "ref": "refs/remotes/origin/codex/maths-reader-corrections-20261201",
+      "sha": "ce8d7db324712c5e923ebc5d67da1975fac5fc82",
+      "previous": null,
+      "status": "new",
+      "disposition": "tracked active source/repair/release or isolated QA branch"
+    },
+    {
+      "ref": "refs/remotes/origin/design/screens",
+      "sha": "24d9439d2b492315a5f6e77748e818381aca117c",
+      "previous": "c975e6b7b3f31983f46556cd6c736c86b38637d1",
+      "status": "updated",
+      "disposition": "tracked active source/repair/release or isolated QA branch"
+    },
+    {
+      "ref": "refs/remotes/origin/fix/functions-audit-20261201",
+      "sha": "3f0c252fd297d9b5380a5c8b25e397a30c16140d",
+      "previous": null,
+      "status": "new",
+      "disposition": "tracked active source/repair/release or isolated QA branch"
+    },
+    {
+      "ref": "refs/remotes/origin/fix/navigation-url-sync-auth-gate",
+      "sha": "d17df3874764fbb1ed86eea63a3e71bdfc99b92e",
+      "previous": null,
+      "status": "new",
+      "disposition": "pre-Mark-Bank April-July historical branch; no card/source paths"
+    }
+  ]
+}

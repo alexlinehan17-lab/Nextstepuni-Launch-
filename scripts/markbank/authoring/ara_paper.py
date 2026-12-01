@@ -307,6 +307,13 @@ class AraPaper:
                 continue
             if part:
                 self.part_pages.setdefault(part, []).append(pno)
+            if part == 2 and re.match(r'^القسم\s+(الأول|الثاني|الثالث)\b', text):
+                # A literature section opens its own source passage. It must
+                # not become the tail of the preceding question (e.g. Q7(c)
+                # swallowed Q8's poem). Keep the passage in the source reader;
+                # the next printed question head opens its own ask as usual.
+                current = None
+                continue
             if MCQ_RUBRIC in text:
                 mcq = True
                 continue

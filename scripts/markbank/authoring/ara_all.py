@@ -144,6 +144,27 @@ ANSWER_LANGUAGE = (
 # nothing else here states more than one.
 MAX_ROWS = 8
 
+# Source-specific, visually checked restorations and exact reader boundaries.
+# Neither changes a tariff nor guesses a missing answer from its wording.
+_SERVING_REVIEW = os.path.join(ROOT, 'scripts/markbank/serving-audit/release-union/boundaries-20261201')
+_GRID_TEXT_REPAIRS = json.load(open(os.path.join(_SERVING_REVIEW, 'arabic-glyph-repairs.json'), encoding='utf-8'))
+_SOURCE_BOUNDARIES = json.load(open(os.path.join(_SERVING_REVIEW, 'arabic-source-boundaries.json'), encoding='utf-8'))['cards']
+
+
+def apply_reviewed_source_repairs(card):
+    repair = _GRID_TEXT_REPAIRS.get(card['id'])
+    if repair:
+        lines = card['rubric']['taskRequirements']
+        if lines.count(repair['before']) != 1:
+            raise ValueError(f"{card['id']}: reviewed scheme line changed")
+        card['rubric']['taskRequirements'] = [repair['after'] if line == repair['before'] else line for line in lines]
+    boundary = _SOURCE_BOUNDARIES.get(card['id'])
+    if boundary:
+        if not card.get('sourceMaterial'):
+            raise ValueError(f"{card['id']}: source binding disappeared")
+        card['sourceMaterial'] = {**card['sourceMaterial'], 'pages': boundary['pages'], 'regions': boundary['regions']}
+    return card
+
 
 def card_id(year, level, question, letter=None):
     parts = ['ara', str(year), level, f'q{question}']
@@ -208,6 +229,7 @@ class Author:
                 except FileNotFoundError:
                     continue
                 self.sitting(P, S, year, level)
+        self.cards = [apply_reviewed_source_repairs(card) for card in self.cards]
 
     def sitting(self, P, S, year, level):
         leaves = P.leaves
