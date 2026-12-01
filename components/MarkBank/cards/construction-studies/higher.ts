@@ -25958,20 +25958,48 @@ export const CARDS: SecCard[] = [
     ],
     sourceMaterial: {
           "kind": "source-illustration",
-          "label": "ORIGINAL QUESTION 4",
-          "title": "Wood-burning stove and solar collector heating",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
           "pages": [
-                1,
                 3
           ],
-          "attribution": "SEC Leaving Certificate Construction Studies 2013 Higher Level — © State Examinations Commission.",
-          "presentationNote": "Original sketch retained. The listed components are a marking menu, not a printed choice."
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.08736266,
+                            0.06413302,
+                            0.93074834,
+                            0.10095012
+                      ]
+                },
+                {
+                      "p": 3,
+                      "r": [
+                            0.71402174,
+                            0.12351544,
+                            0.92738824,
+                            0.23396675
+                      ]
+                },
+                {
+                      "p": 3,
+                      "r": [
+                            0.13440409,
+                            0.23634204,
+                            0.93074834,
+                            0.25771971
+                      ]
+                }
+          ],
+          "attribution": "SEC Construction Studies 2013 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
     },
     questionFigure: {
-          "candId": "construction-studies-2013-HL-q4-original",
-          "src": "/exam-figures/construction-studies/markbank/construction-studies-2013-HL-q4-original.png",
-          "srcHash": "40cfb42f1fe8ecde37178d29644dff23",
-          "alt": "Original SEC 2013 Higher Construction Studies Question 4: the printed question with a sketch of a solar collector on a pitched roof.",
+          "candId": "construction-studies-2013-HL-q4-c-only-20261201",
+          "src": "/exam-figures/construction-studies/markbank/construction-studies-2013-HL-q4-c-only-20261201.png",
+          "srcHash": "67d42f060bbe6f82d923db65da85b2b8",
+          "alt": "Original wood-burning stove and solar-collector heating stem, complete collector illustration and Q4(c), asking for two advantages and two disadvantages.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Construction Studies 2013 Higher Level — © State Examinations Commission.",
           "includesPrompt": true
@@ -27881,7 +27909,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Construction Studies 2012 Higher Level — © State Examinations Commission.",
     id: "cons-2012-hl-q5-c", topicId: "cons-4-2", conceptId: "uninsulated-floor-u-value-c",
     section: "B", questionRef: "2012 HL Q5(c)",
-    stem: "A house built in the 1970s has an un-insulated solid concrete ground floor with a sand/cement fine screed finish.",
     questionText: "An insulated concrete ground floor is designed to prevent the penetration of radon gas through the floor and to meet the Passive House standard. Using notes and freehand sketches, show the typical design detailing for such a floor.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
@@ -27890,20 +27917,30 @@ export const CARDS: SecCard[] = [
     ],
     sourceMaterial: {
           "kind": "source-illustration",
-          "label": "ORIGINAL QUESTION 5",
-          "title": "Uninsulated ground floor U-value, heat-loss cost and a Passive floor",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
           "pages": [
-                1,
                 3
           ],
-          "attribution": "SEC Leaving Certificate Construction Studies 2012 Higher Level — © State Examinations Commission.",
-          "presentationNote": "All printed data are retained in the original question. Part (b) uses the U-value from (a); the scheme’s worked answers are U = 0.704 W/m²K and an annual cost of €183.13."
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.13440409,
+                            0.87529691,
+                            0.93074834,
+                            0.92874109
+                      ]
+                }
+          ],
+          "attribution": "SEC Construction Studies 2012 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
     },
     questionFigure: {
-          "candId": "construction-studies-2012-HL-q5-original",
-          "src": "/exam-figures/construction-studies/markbank/construction-studies-2012-HL-q5-original.png",
-          "srcHash": "2bc41d7b377431138b26d5bc0d910d18",
-          "alt": "Original SEC 2012 Higher Construction Studies Question 5: the printed question with a sketch of the floor and all the thermal data.",
+          "candId": "construction-studies-2012-HL-q5-c-only-20261201",
+          "src": "/exam-figures/construction-studies/markbank/construction-studies-2012-HL-q5-c-only-20261201.png",
+          "srcHash": "e8ab274c214faff1c78c5e16dfb87d9b",
+          "alt": "Complete printed Q5(c): design an insulated concrete ground floor that excludes radon and meets the Passive House standard.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Construction Studies 2012 Higher Level — © State Examinations Commission.",
           "includesPrompt": true
@@ -29268,25 +29305,62 @@ export const CARDS: SecCard[] = [
     questionText: "For each of the above, discuss in detail the reasons for your proposed design choices when redesigning the house shown.",
     tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
-    { id: "envelope-reasons", kind: "criterion", verbatim: "Reason - external envelope", marks: 10, contextNote: "Such as: south and west glazing admits more sunlight and heat; tall windows give deeper penetration; low-e, argon-filled glazing and thermally broken frames keep the heat; walls upgraded to the regulations and every leakage route sealed.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
-    { id: "layout-reasons", kind: "criterion", verbatim: "Reason - layout", marks: 10, contextNote: "Such as: living rooms on the sunny south side gain morning and day-long sun; open plan lets heated air move freely; rooflights with a raised ceiling let sunlight in deeper; thermal mass stores the heat.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
+    { id: "envelope-reasons", kind: "criterion", verbatim: "Reason - external envelope", marks: 10, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
+    { id: "layout-reasons", kind: "criterion", verbatim: "Reason - layout", marks: 10, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
-          "label": "ORIGINAL QUESTION 3",
-          "title": "Renovating a house for solar gain",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
           "pages": [
-                1,
                 2
           ],
-          "attribution": "SEC Leaving Certificate Construction Studies 2011 Higher Level — © State Examinations Commission.",
-          "presentationNote": "Original plan and elevation retained. Both printed aims are required; the designs are open responses."
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.09912302,
+                            0.51068884,
+                            0.92402814,
+                            0.53087886
+                      ]
+                },
+                {
+                      "p": 2,
+                      "r": [
+                            0.1478445,
+                            0.52969121,
+                            0.52921611,
+                            0.76009501
+                      ]
+                },
+                {
+                      "p": 2,
+                      "r": [
+                            0.53425627,
+                            0.53087886,
+                            0.92402814,
+                            0.83966746
+                      ]
+                },
+                {
+                      "p": 2,
+                      "r": [
+                            0.14616445,
+                            0.84204276,
+                            0.92402814,
+                            0.88004751
+                      ]
+                }
+          ],
+          "attribution": "SEC Construction Studies 2011 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
     },
     questionFigure: {
-          "candId": "construction-studies-2011-HL-q3-original",
-          "src": "/exam-figures/construction-studies/markbank/construction-studies-2011-HL-q3-original.png",
-          "srcHash": "f624327bf686b35fe1d3698036b95ff9",
-          "alt": "Original SEC 2011 Higher Construction Studies Question 3: the printed question with the elevation and plan of the thirty-year-old house, wall A-A marked.",
+          "candId": "construction-studies-2011-HL-q3-b-only-20261201",
+          "src": "/exam-figures/construction-studies/markbank/construction-studies-2011-HL-q3-b-only-20261201.png",
+          "srcHash": "6215ca43e43897bf7d01926d1fba8331",
+          "alt": "Original house-renovation stem, both solar-gain aims, complete elevation and floor plan with wall A-A, and Q3(b), asking for reasons for the proposed designs.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Construction Studies 2011 Higher Level — © State Examinations Commission.",
           "includesPrompt": true
