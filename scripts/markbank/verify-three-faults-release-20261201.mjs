@@ -94,12 +94,16 @@ let baselineRaw = readFileSync(baselinePath, 'utf8');
 const baselineBefore = JSON.parse(at(reviewed, baselinePath));
 const baselineAfter = JSON.parse(baselineRaw);
 const fingerprints = {};
+// Main's coverage contract also hashes the Japanese saved-card aliases. They
+// are unchanged by this release and must participate in the same file order.
+const aliasesPath = 'components/MarkBank/cards/japanese/aliases.json';
+assert.equal(readFileSync(aliasesPath, 'utf8'), at('9982663b9905af3d594f9a719f0e83c4ca95fff0', aliasesPath), 'Japanese aliases changed');
 for (const subject of subjects) {
   const measured = structuredClone(baselineBefore[subject]);
   measured.contentHash = baselineAfter[subject].contentHash;
   assert.deepEqual(baselineAfter[subject], measured, `${subject}: historical coverage changed`);
   const digest = createHash('sha256');
-  for (const name of ['higher.ts', 'ordinary.ts', 'common.ts', ...(subject === 'japanese' ? ['reviewed.ts', 'reviewed.json'] : [])]) {
+  for (const name of ['higher.ts', 'ordinary.ts', 'common.ts', ...(subject === 'japanese' ? ['reviewed.ts', 'reviewed.json', 'aliases.json'] : [])]) {
     const path = `components/MarkBank/cards/${subject}/${name}`;
     if (existsSync(path)) digest.update(readFileSync(path));
   }

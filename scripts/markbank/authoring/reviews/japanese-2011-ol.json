@@ -2387,11 +2387,19 @@
         "label": "2011 Japanese Ordinary Level",
         "title": "Original examination material",
         "pages": [
-          8
+          10
         ],
         "attribution": "© State Examinations Commission.",
         "presentationNote": "Where the examination paper prints a kana reading above a kanji (furigana), this card shows it in brackets after the kanji it belongs to — 秋葉原（あきはばら） — because a card is one line of text and the paper sets it on two.",
-        "_component": "paper"
+        "_component": "paper",
+        "regions": [
+          [
+            0.065,
+            0.025,
+            0.97,
+            0.325
+          ]
+        ]
       },
       "questionFigureKey": "ja-2011-ol-3b-1",
       "taskGroups": [

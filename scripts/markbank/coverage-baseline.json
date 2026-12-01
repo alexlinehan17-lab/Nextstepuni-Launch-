@@ -379,7 +379,7 @@
   },
   "german": {
     "cards": 1776,
-    "contentHash": "95d25e74e79a4171",
+    "contentHash": "a5d1fb95ef0fd50f",
     "coveragePct": 100.0,
     "covered": 1742,
     "excluded": 0,
@@ -469,7 +469,7 @@
   },
   "japanese": {
     "cards": 1941,
-    "contentHash": "31873b2ea048e9b5",
+    "contentHash": "b3948226b64e8e9b",
     "coveragePct": 100.0,
     "covered": 1941,
     "excluded": 0,
