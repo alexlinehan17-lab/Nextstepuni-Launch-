@@ -157951,7 +157951,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2012 Ordinary Project Maths Phase 3 Paper 1 on 2026-10-30; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2012-OL-ask-p1-project-q5-c",
-  "stem": "The diagram shows the graph of a function f. The functions g and f are defined for x ∈ ℝ by: g: x ↦ ax + b · f: x ↦ x² + px + q · where a, b, p, and q are constants. The graph of f crosses the x-axis at –1 and 3, as shown.",
+  "stem": "The diagram shows the graph of a function f. The functions g and f are defined for x ∈ ℝ by: g: x ↦ ax + b\nf: x ↦ x² + px + q\nwhere a, b, p, and q are constants. The graph of f crosses the x-axis at –1 and 3, as shown.",
   "figureKey": "maths-2012-OL-scheme-project-p011-i2"
  },
  {
@@ -158140,7 +158140,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2012 Ordinary Project Maths Phase 3 Paper 1 on 2026-10-30; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2012-OL-ask-p1-project-q7-a",
-  "stem": "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. One rule for working out the child’s dose from the adult dose is called Clark’s rule. It is: C = (W/68) × A · where C is the child’s dose, A is the adult’s dose, and W is the child’s weight in kilograms. The adult dose of a certain medicine is 125 mg per day.",
+  "stem": "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. One rule for working out the child’s dose from the adult dose is called Clark’s rule. It is: C = (W/68) × A\nwhere C is the child’s dose, A is the adult’s dose, and W is the child’s weight in kilograms. The adult dose of a certain medicine is 125 mg per day.",
   "figureKey": "maths-2012-OL-scheme-project-p014-i0"
  },
  {
@@ -158420,7 +158420,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2012 Ordinary Project Maths Phase 3 Paper 1 on 2026-10-30; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2012-OL-ask-p1-project-q7-f",
-  "stem": "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. Another rule for working out a child’s dose is based on “body surface area” (BSA). The rule is: child's dose = (child's BSA in m²)/1·73 × adult dose · BSA is difficult to measure directly, but an estimate can be calculated from a person’s height and weight. The chart below allows you to read off the BSA for a given height and weight, by drawing a straight line from the height on the left scale to the weight on the right. For example, the dotted line shows that a person of height 100 cm and weight 16 kg has a BSA of 0·67 m². The correct adult dose of a certain medicine is 200 mg per day.",
+  "stem": "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. Another rule for working out a child’s dose is based on “body surface area” (BSA). The rule is: child's dose = (child's BSA in m²)/1·73 × adult dose\nBSA is difficult to measure directly, but an estimate can be calculated from a person’s height and weight. The chart below allows you to read off the BSA for a given height and weight, by drawing a straight line from the height on the left scale to the weight on the right. For example, the dotted line shows that a person of height 100 cm and weight 16 kg has a BSA of 0·67 m². The correct adult dose of a certain medicine is 200 mg per day.",
   "figureKey": "maths-2012-OL-scheme-project-p016-i0"
  },
  {
@@ -160941,7 +160941,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2012 Foundation Project Maths Phase 3 Paper 1 on 2026-10-30; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2012-FL-ask-p1-project-q6-a",
-  "stem": "The graphs of two functions f and g are shown on the next page. The functions are: f(x) = 8 + 3x − x² · g(x) = 2x² − 5x − 2 · Use the diagram to answer the questions below. Show your work on the diagram.",
+  "stem": "The graphs of two functions f and g are shown on the next page. The functions are: f(x) = 8 + 3x − x²\ng(x) = 2x² − 5x − 2\nUse the diagram to answer the questions below. Show your work on the diagram.",
   "figureKey": "maths-2012-FL-scheme-project-p012-i0"
  },
  {

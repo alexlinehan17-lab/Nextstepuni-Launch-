@@ -1,0 +1,79 @@
+{
+  "base": "63106a8b67817477bbf7bbb2d67fd0eee64813ff",
+  "fixes": [
+    {
+      "pr": 445,
+      "cardId": "maths-2012-fl-p1-project-q6",
+      "field": "stem",
+      "kind": "unprinted-separator",
+      "severity": "wrong character; potentially changes mathematical reading",
+      "sourceFile": "exampapers/2012/LC003BLP130EV.pdf",
+      "sourcePages": [
+        8
+      ],
+      "beforeFix": "The graphs of two functions f and g are shown on the next page. The functions are: f(x) = 8 + 3x − x² · g(x) = 2x² − 5x − 2 · Use the diagram to answer the questions below. Show your work on the diagram.",
+      "proposedAfter": "The graphs of two functions f and g are shown on the next page. The functions are: f(x) = 8 + 3x − x²\ng(x) = 2x² − 5x − 2\nUse the diagram to answer the questions below. Show your work on the diagram.",
+      "review": "The printed formulas are on separate lines, without the inserted middle-dot separators. All four source pages visually rechecked.",
+      "sourceSha256": "308d4051b5e9ccdbf3688dd72a468b99c1b47fe53dd18123404ef42ab42f63a4"
+    },
+    {
+      "pr": 445,
+      "cardId": "maths-2012-ol-p1-project-q5-c",
+      "field": "stem",
+      "kind": "unprinted-separator",
+      "severity": "wrong character; potentially changes mathematical reading",
+      "sourceFile": "exampapers/2012/LC003GLP130EV.pdf",
+      "sourcePages": [
+        7
+      ],
+      "beforeFix": "The diagram shows the graph of a function f. The functions g and f are defined for x ∈ ℝ by: g: x ↦ ax + b · f: x ↦ x² + px + q · where a, b, p, and q are constants. The graph of f crosses the x-axis at –1 and 3, as shown.",
+      "proposedAfter": "The diagram shows the graph of a function f. The functions g and f are defined for x ∈ ℝ by: g: x ↦ ax + b\nf: x ↦ x² + px + q\nwhere a, b, p, and q are constants. The graph of f crosses the x-axis at –1 and 3, as shown.",
+      "review": "The printed formulas are on separate lines, without the inserted middle-dot separators. All four source pages visually rechecked.",
+      "sourceSha256": "3b3d2bbace29e65578cd80c2040d84bb66a6fb75f9a581490f1f9e57e6882ae2"
+    },
+    {
+      "pr": 445,
+      "cardId": "maths-2012-ol-p1-project-q7-a",
+      "field": "stem",
+      "kind": "unprinted-separator",
+      "severity": "wrong character; potentially changes mathematical reading",
+      "sourceFile": "exampapers/2012/LC003GLP130EV.pdf",
+      "sourcePages": [
+        10
+      ],
+      "beforeFix": "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. One rule for working out the child’s dose from the adult dose is called Clark’s rule. It is: C = (W/68) × A · where C is the child’s dose, A is the adult’s dose, and W is the child’s weight in kilograms. The adult dose of a certain medicine is 125 mg per day.",
+      "proposedAfter": "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. One rule for working out the child’s dose from the adult dose is called Clark’s rule. It is: C = (W/68) × A\nwhere C is the child’s dose, A is the adult’s dose, and W is the child’s weight in kilograms. The adult dose of a certain medicine is 125 mg per day.",
+      "review": "The printed formulas are on separate lines, without the inserted middle-dot separators. All four source pages visually rechecked.",
+      "sourceSha256": "3b3d2bbace29e65578cd80c2040d84bb66a6fb75f9a581490f1f9e57e6882ae2"
+    },
+    {
+      "pr": 445,
+      "cardId": "maths-2012-ol-p1-project-q7-f",
+      "field": "stem",
+      "kind": "unprinted-separator",
+      "severity": "wrong character; potentially changes mathematical reading",
+      "sourceFile": "exampapers/2012/LC003GLP130EV.pdf",
+      "sourcePages": [
+        10,
+        12
+      ],
+      "beforeFix": "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. Another rule for working out a child’s dose is based on “body surface area” (BSA). The rule is: child's dose = (child's BSA in m²)/1·73 × adult dose · BSA is difficult to measure directly, but an estimate can be calculated from a person’s height and weight. The chart below allows you to read off the BSA for a given height and weight, by drawing a straight line from the height on the left scale to the weight on the right. For example, the dotted line shows that a person of height 100 cm and weight 16 kg has a BSA of 0·67 m². The correct adult dose of a certain medicine is 200 mg per day.",
+      "proposedAfter": "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. Another rule for working out a child’s dose is based on “body surface area” (BSA). The rule is: child's dose = (child's BSA in m²)/1·73 × adult dose\nBSA is difficult to measure directly, but an estimate can be calculated from a person’s height and weight. The chart below allows you to read off the BSA for a given height and weight, by drawing a straight line from the height on the left scale to the weight on the right. For example, the dotted line shows that a person of height 100 cm and weight 16 kg has a BSA of 0·67 m². The correct adult dose of a certain medicine is 200 mg per day.",
+      "review": "The printed formulas are on separate lines, without the inserted middle-dot separators. All four source pages visually rechecked.",
+      "sourceSha256": "3b3d2bbace29e65578cd80c2040d84bb66a6fb75f9a581490f1f9e57e6882ae2"
+    }
+  ],
+  "updatedCopies": {
+    "components/MarkBank/figures.json": 4,
+    "scripts/markbank/authored/maths-question-figures-catalogue.json": 4,
+    "scripts/markbank/authored/maths.json": 4,
+    "scripts/markbank/authoring/maths/2012-fl-p1-project-source-review.json": 1,
+    "scripts/markbank/authoring/maths/2012-ol-p1-project-source-review.json": 3,
+    "scripts/markbank/authoring/maths_qfig_overrides.json": 4,
+    "scripts/markbank/authoring/reviews/maths-stems-20261129.json": 4,
+    "scripts/markbank/card-corrections.json": 4,
+    "scripts/markbank/mathematics/reviews/2012-foundation-p1-project.json": 1,
+    "scripts/markbank/mathematics/reviews/2012-ordinary-p1-project.json": 3
+  },
+  "sourceLiftCheck": "{'target': 273, 'sibling-reworded': 79, 'sibling-no-stem': 23, 'sibling-verbatim': 7} changed 352 glyph-repaired 140\nindependent reading: Counter({'agrees': 320, 'explained': 32})\nevery listed card carries what its paper prints\n"
+}

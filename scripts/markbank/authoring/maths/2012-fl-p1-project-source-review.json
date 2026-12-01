@@ -309,7 +309,7 @@
         26
       ],
       "questionText": "(a) Find f(2·6). (b) Find the maximum value of f. (c) Find the values of x for which g(x) = 11. (d) Find the range of x for which g(x) ≤ 0. (e) Solve 8 + 3x − x² = 2x² − 5x − 2.",
-      "stem": "The graphs of two functions f and g are shown on the next page. The functions are: f(x) = 8 + 3x − x² · g(x) = 2x² − 5x − 2 · Use the diagram to answer the questions below. Show your work on the diagram.",
+      "stem": "The graphs of two functions f and g are shown on the next page. The functions are: f(x) = 8 + 3x − x²\ng(x) = 2x² − 5x − 2\nUse the diagram to answer the questions below. Show your work on the diagram.",
       "measurementRequired": true
     },
     {

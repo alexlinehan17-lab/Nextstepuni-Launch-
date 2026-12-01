@@ -1,0 +1,24 @@
+{
+  "am": {
+    "head": "3a3313d425c1a2f80625d8b827b4828a758295b8",
+    "recordSha256": "c768ddb3b45ca9feab78fb905b45c62a6a394889206c62c251c0c39a751d73f0",
+    "recordMatchesHead": true,
+    "snapshotChangedCards": 447
+  },
+  "ms": {
+    "head": "63106a8b67817477bbf7bbb2d67fd0eee64813ff",
+    "recordSha256": "df9af51f9473d7d3d277a273fd56775772f397dad8d345d5d7d603040d818e4b",
+    "recordMatchesHead": true,
+    "snapshotChangedCards": 352
+  },
+  "cr": {
+    "head": "06f2726a8c8f41581a915e7494c3553d4aaed483",
+    "recordSha256": "8935fb1fb66beb59bb33c18303334aabc0e946c3825b102799059b72bbddceac",
+    "recordMatchesHead": true,
+    "sampleRows": 160,
+    "samplePages": 119,
+    "snapshotChangedCards": 444,
+    "snapshotChangedRows": 723
+  },
+  "recoveredAt": "2026-11-30T23:17:38.161460+00:00"
+}
