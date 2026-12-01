@@ -1,207 +1,207 @@
 {
-  "biology": {
-    "higher": 3392,
-    "ordinary": 3205
-  },
-  "chemistry": {
-    "higher": 2083,
-    "ordinary": 1572
-  },
-  "physics": {
-    "higher": 2189,
-    "ordinary": 1870
-  },
-  "agricultural-science": {
-    "higher": 1292,
-    "ordinary": 1257
-  },
-  "business": {
-    "higher": 984,
-    "ordinary": 1179
-  },
-  "home-economics": {
-    "higher": 1026,
-    "ordinary": 927
-  },
-  "economics": {
-    "higher": 1214,
-    "ordinary": 1083
-  },
-  "construction-studies": {
-    "higher": 784,
-    "ordinary": 526
-  },
-  "maths": {
-    "higher": 1917,
-    "ordinary": 2134,
-    "foundation": 1137
-  },
-  "english": {
-    "higher": 917,
-    "ordinary": 2188
-  },
-  "irish": {
-    "higher": 1750,
-    "ordinary": 1481,
-    "foundation": 1006
-  },
-  "art": {
-    "higher": 990,
-    "ordinary": 880
-  },
-  "geography": {
-    "higher": 2495,
-    "ordinary": 2146
-  },
-  "computer-science": {
-    "higher": 350,
-    "ordinary": 232
-  },
-  "engineering": {
-    "higher": 1452,
-    "ordinary": 817
-  },
-  "religious-education": {
-    "higher": 377,
-    "ordinary": 409
-  },
-  "lcvp": {
-    "common": 905
-  },
-  "technology": {
-    "higher": 1239,
-    "ordinary": 1101
-  },
-  "history": {
-    "higher": 1855,
-    "ordinary": 3088
-  },
-  "french": {
-    "higher": 942,
-    "ordinary": 1344
-  },
-  "applied-maths": {
-    "higher": 811,
-    "ordinary": 770
-  },
-  "german": {
-    "higher": 839,
-    "ordinary": 937
-  },
-  "spanish": {
-    "higher": 1342,
-    "ordinary": 926
-  },
-  "italian": {
-    "higher": 1145,
-    "ordinary": 1036
-  },
-  "russian": {
-    "higher": 714,
-    "ordinary": 781
-  },
-  "japanese": {
-    "higher": 1053,
-    "ordinary": 888
-  },
-  "classical-studies": {
-    "higher": 240,
-    "ordinary": 276
-  },
-  "latin": {
-    "higher": 149,
-    "ordinary": 82
-  },
-  "polish": {
-    "higher": 468,
-    "ordinary": 337
-  },
-  "arabic": {
-    "higher": 186,
-    "ordinary": 174
-  },
-  "portuguese": {
-    "higher": 450,
-    "ordinary": 294
-  },
-  "romanian": {
-    "higher": 187
-  },
-  "dutch": {
-    "higher": 219
-  },
-  "lithuanian": {
-    "higher": 440,
-    "ordinary": 335
-  },
-  "latvian": {
-    "higher": 167
-  },
-  "czech": {
-    "higher": 155
-  },
-  "ancient-greek": {
-    "higher": 369,
-    "ordinary": 35
-  },
-  "modern-greek": {
-    "higher": 142
-  },
-  "hungarian": {
-    "higher": 219
-  },
-  "bulgarian": {
-    "higher": 219
-  },
-  "slovakian": {
-    "higher": 206
-  },
-  "swedish": {
-    "higher": 191
-  },
-  "estonian": {
-    "higher": 172
-  },
-  "finnish": {
-    "higher": 168
-  },
-  "croatian": {
-    "higher": 151
-  },
-  "danish": {
-    "higher": 126
-  },
-  "slovenian": {
-    "higher": 60
-  },
-  "mandarin-chinese": {
-    "higher": 114,
-    "ordinary": 87
-  },
-  "ukrainian": {
-    "higher": 26
-  },
-  "dcg": {
-    "higher": 767,
-    "ordinary": 517
-  },
-  "physical-education": {
-    "higher": 496,
-    "ordinary": 390
-  },
-  "maltese": {
-    "higher": 77
-  },
-  "politics-and-society": {
-    "higher": 263,
-    "ordinary": 360
-  },
-  "accounting": {
-    "higher": 798,
-    "ordinary": 644
-  },
-  "music": {
-    "higher": 904,
-    "ordinary": 804
-  }
+ "biology": {
+  "higher": 3392,
+  "ordinary": 3205
+ },
+ "chemistry": {
+  "higher": 2083,
+  "ordinary": 1572
+ },
+ "physics": {
+  "higher": 2189,
+  "ordinary": 1870
+ },
+ "agricultural-science": {
+  "higher": 1292,
+  "ordinary": 1257
+ },
+ "business": {
+  "higher": 984,
+  "ordinary": 1179
+ },
+ "home-economics": {
+  "higher": 1026,
+  "ordinary": 927
+ },
+ "economics": {
+  "higher": 1214,
+  "ordinary": 1083
+ },
+ "construction-studies": {
+  "higher": 784,
+  "ordinary": 526
+ },
+ "maths": {
+  "higher": 1917,
+  "ordinary": 2134,
+  "foundation": 1137
+ },
+ "english": {
+  "higher": 917,
+  "ordinary": 2188
+ },
+ "irish": {
+  "higher": 1750,
+  "ordinary": 1481,
+  "foundation": 1006
+ },
+ "art": {
+  "higher": 990,
+  "ordinary": 880
+ },
+ "geography": {
+  "higher": 2495,
+  "ordinary": 2146
+ },
+ "computer-science": {
+  "higher": 350,
+  "ordinary": 232
+ },
+ "engineering": {
+  "higher": 1452,
+  "ordinary": 817
+ },
+ "religious-education": {
+  "higher": 377,
+  "ordinary": 409
+ },
+ "lcvp": {
+  "common": 905
+ },
+ "technology": {
+  "higher": 1239,
+  "ordinary": 1101
+ },
+ "history": {
+  "higher": 1855,
+  "ordinary": 3088
+ },
+ "french": {
+  "higher": 942,
+  "ordinary": 1344
+ },
+ "applied-maths": {
+  "higher": 811,
+  "ordinary": 770
+ },
+ "german": {
+  "higher": 839,
+  "ordinary": 937
+ },
+ "spanish": {
+  "higher": 1342,
+  "ordinary": 926
+ },
+ "italian": {
+  "higher": 1145,
+  "ordinary": 1036
+ },
+ "russian": {
+  "higher": 714,
+  "ordinary": 781
+ },
+ "japanese": {
+  "higher": 1053,
+  "ordinary": 888
+ },
+ "classical-studies": {
+  "higher": 240,
+  "ordinary": 276
+ },
+ "latin": {
+  "higher": 149,
+  "ordinary": 82
+ },
+ "polish": {
+  "higher": 468,
+  "ordinary": 337
+ },
+ "arabic": {
+  "higher": 186,
+  "ordinary": 174
+ },
+ "portuguese": {
+  "higher": 450,
+  "ordinary": 294
+ },
+ "romanian": {
+  "higher": 187
+ },
+ "dutch": {
+  "higher": 219
+ },
+ "lithuanian": {
+  "higher": 440,
+  "ordinary": 335
+ },
+ "latvian": {
+  "higher": 167
+ },
+ "czech": {
+  "higher": 155
+ },
+ "ancient-greek": {
+  "higher": 369,
+  "ordinary": 35
+ },
+ "modern-greek": {
+  "higher": 142
+ },
+ "hungarian": {
+  "higher": 219
+ },
+ "bulgarian": {
+  "higher": 219
+ },
+ "slovakian": {
+  "higher": 206
+ },
+ "swedish": {
+  "higher": 191
+ },
+ "estonian": {
+  "higher": 172
+ },
+ "finnish": {
+  "higher": 168
+ },
+ "croatian": {
+  "higher": 151
+ },
+ "danish": {
+  "higher": 126
+ },
+ "slovenian": {
+  "higher": 60
+ },
+ "mandarin-chinese": {
+  "higher": 114,
+  "ordinary": 87
+ },
+ "ukrainian": {
+  "higher": 26
+ },
+ "dcg": {
+  "higher": 767,
+  "ordinary": 517
+ },
+ "physical-education": {
+  "higher": 496,
+  "ordinary": 390
+ },
+ "maltese": {
+  "higher": 77
+ },
+ "politics-and-society": {
+  "higher": 263,
+  "ordinary": 360
+ },
+ "accounting": {
+  "higher": 798,
+  "ordinary": 644
+ },
+ "music": {
+  "higher": 904,
+  "ordinary": 804
+ }
 }

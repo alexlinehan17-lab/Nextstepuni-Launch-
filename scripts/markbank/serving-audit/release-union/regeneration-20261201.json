@@ -1,0 +1,676 @@
+{
+  "at": "2026-12-01T21:26:52.778Z",
+  "sourceHead": "c4a532539390ac1c327bc0be01edaf77320c2c9e",
+  "method": "Canonical generators run through shared heavy queue against original corpus; before/after actual loaders compared by every ID and canonical full-card hash. No paper rereading or whole-source-completeness claim.",
+  "cards": 81445,
+  "decks": [
+    {
+      "subjectId": "accounting",
+      "level": "higher",
+      "loadedCount": 798,
+      "writtenCount": 798,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "accounting",
+      "level": "ordinary",
+      "loadedCount": 644,
+      "writtenCount": 644,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "biology",
+      "level": "higher",
+      "loadedCount": 3396,
+      "writtenCount": 3396,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "biology",
+      "level": "ordinary",
+      "loadedCount": 3205,
+      "writtenCount": 3205,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "chemistry",
+      "level": "higher",
+      "loadedCount": 2083,
+      "writtenCount": 2083,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "chemistry",
+      "level": "ordinary",
+      "loadedCount": 1572,
+      "writtenCount": 1572,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "physics",
+      "level": "higher",
+      "loadedCount": 2189,
+      "writtenCount": 2189,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "physics",
+      "level": "ordinary",
+      "loadedCount": 1870,
+      "writtenCount": 1870,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "agricultural-science",
+      "level": "higher",
+      "loadedCount": 1292,
+      "writtenCount": 1292,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "agricultural-science",
+      "level": "ordinary",
+      "loadedCount": 1257,
+      "writtenCount": 1257,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "business",
+      "level": "higher",
+      "loadedCount": 984,
+      "writtenCount": 984,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "business",
+      "level": "ordinary",
+      "loadedCount": 1179,
+      "writtenCount": 1179,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "home-economics",
+      "level": "higher",
+      "loadedCount": 1026,
+      "writtenCount": 1026,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "home-economics",
+      "level": "ordinary",
+      "loadedCount": 927,
+      "writtenCount": 927,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "economics",
+      "level": "higher",
+      "loadedCount": 1214,
+      "writtenCount": 1214,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "economics",
+      "level": "ordinary",
+      "loadedCount": 1083,
+      "writtenCount": 1083,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "construction-studies",
+      "level": "higher",
+      "loadedCount": 784,
+      "writtenCount": 784,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "construction-studies",
+      "level": "ordinary",
+      "loadedCount": 526,
+      "writtenCount": 526,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "maths",
+      "level": "higher",
+      "loadedCount": 1917,
+      "writtenCount": 1917,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "maths",
+      "level": "ordinary",
+      "loadedCount": 2134,
+      "writtenCount": 2134,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "maths",
+      "level": "foundation",
+      "loadedCount": 1137,
+      "writtenCount": 1137,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "english",
+      "level": "higher",
+      "loadedCount": 917,
+      "writtenCount": 917,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "english",
+      "level": "ordinary",
+      "loadedCount": 2188,
+      "writtenCount": 2188,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "irish",
+      "level": "higher",
+      "loadedCount": 1750,
+      "writtenCount": 1559,
+      "listeningCount": 191
+    },
+    {
+      "subjectId": "irish",
+      "level": "ordinary",
+      "loadedCount": 1481,
+      "writtenCount": 1335,
+      "listeningCount": 146
+    },
+    {
+      "subjectId": "irish",
+      "level": "foundation",
+      "loadedCount": 1006,
+      "writtenCount": 774,
+      "listeningCount": 232
+    },
+    {
+      "subjectId": "art",
+      "level": "higher",
+      "loadedCount": 990,
+      "writtenCount": 990,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "art",
+      "level": "ordinary",
+      "loadedCount": 880,
+      "writtenCount": 880,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "geography",
+      "level": "higher",
+      "loadedCount": 2495,
+      "writtenCount": 2495,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "geography",
+      "level": "ordinary",
+      "loadedCount": 2146,
+      "writtenCount": 2146,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "politics-and-society",
+      "level": "higher",
+      "loadedCount": 263,
+      "writtenCount": 263,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "politics-and-society",
+      "level": "ordinary",
+      "loadedCount": 360,
+      "writtenCount": 360,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "computer-science",
+      "level": "higher",
+      "loadedCount": 350,
+      "writtenCount": 350,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "computer-science",
+      "level": "ordinary",
+      "loadedCount": 232,
+      "writtenCount": 232,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "engineering",
+      "level": "higher",
+      "loadedCount": 1452,
+      "writtenCount": 1452,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "engineering",
+      "level": "ordinary",
+      "loadedCount": 817,
+      "writtenCount": 817,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "religious-education",
+      "level": "higher",
+      "loadedCount": 377,
+      "writtenCount": 377,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "religious-education",
+      "level": "ordinary",
+      "loadedCount": 409,
+      "writtenCount": 409,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "lcvp",
+      "level": "common",
+      "loadedCount": 905,
+      "writtenCount": 905,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "technology",
+      "level": "higher",
+      "loadedCount": 1239,
+      "writtenCount": 1239,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "technology",
+      "level": "ordinary",
+      "loadedCount": 1101,
+      "writtenCount": 1101,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "physical-education",
+      "level": "higher",
+      "loadedCount": 496,
+      "writtenCount": 496,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "physical-education",
+      "level": "ordinary",
+      "loadedCount": 390,
+      "writtenCount": 390,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "history",
+      "level": "higher",
+      "loadedCount": 1855,
+      "writtenCount": 1855,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "history",
+      "level": "ordinary",
+      "loadedCount": 3088,
+      "writtenCount": 3088,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "french",
+      "level": "higher",
+      "loadedCount": 942,
+      "writtenCount": 567,
+      "listeningCount": 375
+    },
+    {
+      "subjectId": "french",
+      "level": "ordinary",
+      "loadedCount": 1344,
+      "writtenCount": 1004,
+      "listeningCount": 340
+    },
+    {
+      "subjectId": "german",
+      "level": "higher",
+      "loadedCount": 839,
+      "writtenCount": 446,
+      "listeningCount": 393
+    },
+    {
+      "subjectId": "german",
+      "level": "ordinary",
+      "loadedCount": 937,
+      "writtenCount": 551,
+      "listeningCount": 386
+    },
+    {
+      "subjectId": "applied-maths",
+      "level": "higher",
+      "loadedCount": 811,
+      "writtenCount": 811,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "applied-maths",
+      "level": "ordinary",
+      "loadedCount": 770,
+      "writtenCount": 770,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "spanish",
+      "level": "higher",
+      "loadedCount": 1342,
+      "writtenCount": 861,
+      "listeningCount": 481
+    },
+    {
+      "subjectId": "spanish",
+      "level": "ordinary",
+      "loadedCount": 926,
+      "writtenCount": 548,
+      "listeningCount": 378
+    },
+    {
+      "subjectId": "italian",
+      "level": "higher",
+      "loadedCount": 1145,
+      "writtenCount": 737,
+      "listeningCount": 408
+    },
+    {
+      "subjectId": "italian",
+      "level": "ordinary",
+      "loadedCount": 1036,
+      "writtenCount": 652,
+      "listeningCount": 384
+    },
+    {
+      "subjectId": "russian",
+      "level": "higher",
+      "loadedCount": 714,
+      "writtenCount": 360,
+      "listeningCount": 354
+    },
+    {
+      "subjectId": "russian",
+      "level": "ordinary",
+      "loadedCount": 781,
+      "writtenCount": 457,
+      "listeningCount": 324
+    },
+    {
+      "subjectId": "japanese",
+      "level": "higher",
+      "loadedCount": 1053,
+      "writtenCount": 637,
+      "listeningCount": 416
+    },
+    {
+      "subjectId": "japanese",
+      "level": "ordinary",
+      "loadedCount": 888,
+      "writtenCount": 429,
+      "listeningCount": 459
+    },
+    {
+      "subjectId": "polish",
+      "level": "higher",
+      "loadedCount": 468,
+      "writtenCount": 339,
+      "listeningCount": 129
+    },
+    {
+      "subjectId": "polish",
+      "level": "ordinary",
+      "loadedCount": 337,
+      "writtenCount": 206,
+      "listeningCount": 131
+    },
+    {
+      "subjectId": "portuguese",
+      "level": "higher",
+      "loadedCount": 450,
+      "writtenCount": 297,
+      "listeningCount": 153
+    },
+    {
+      "subjectId": "portuguese",
+      "level": "ordinary",
+      "loadedCount": 294,
+      "writtenCount": 148,
+      "listeningCount": 146
+    },
+    {
+      "subjectId": "romanian",
+      "level": "higher",
+      "loadedCount": 187,
+      "writtenCount": 187,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "dutch",
+      "level": "higher",
+      "loadedCount": 219,
+      "writtenCount": 219,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "lithuanian",
+      "level": "higher",
+      "loadedCount": 440,
+      "writtenCount": 304,
+      "listeningCount": 136
+    },
+    {
+      "subjectId": "lithuanian",
+      "level": "ordinary",
+      "loadedCount": 335,
+      "writtenCount": 199,
+      "listeningCount": 136
+    },
+    {
+      "subjectId": "latvian",
+      "level": "higher",
+      "loadedCount": 167,
+      "writtenCount": 167,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "czech",
+      "level": "higher",
+      "loadedCount": 155,
+      "writtenCount": 155,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "loadedCount": 240,
+      "writtenCount": 240,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "classical-studies",
+      "level": "ordinary",
+      "loadedCount": 276,
+      "writtenCount": 276,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "latin",
+      "level": "higher",
+      "loadedCount": 149,
+      "writtenCount": 149,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "latin",
+      "level": "ordinary",
+      "loadedCount": 82,
+      "writtenCount": 82,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "arabic",
+      "level": "higher",
+      "loadedCount": 186,
+      "writtenCount": 186,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "arabic",
+      "level": "ordinary",
+      "loadedCount": 174,
+      "writtenCount": 174,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "ancient-greek",
+      "level": "higher",
+      "loadedCount": 369,
+      "writtenCount": 369,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "ancient-greek",
+      "level": "ordinary",
+      "loadedCount": 35,
+      "writtenCount": 35,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "modern-greek",
+      "level": "higher",
+      "loadedCount": 142,
+      "writtenCount": 142,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "hungarian",
+      "level": "higher",
+      "loadedCount": 219,
+      "writtenCount": 219,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "bulgarian",
+      "level": "higher",
+      "loadedCount": 219,
+      "writtenCount": 219,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "slovakian",
+      "level": "higher",
+      "loadedCount": 206,
+      "writtenCount": 206,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "swedish",
+      "level": "higher",
+      "loadedCount": 191,
+      "writtenCount": 191,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "maltese",
+      "level": "higher",
+      "loadedCount": 77,
+      "writtenCount": 77,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "estonian",
+      "level": "higher",
+      "loadedCount": 172,
+      "writtenCount": 172,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "finnish",
+      "level": "higher",
+      "loadedCount": 168,
+      "writtenCount": 168,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "croatian",
+      "level": "higher",
+      "loadedCount": 151,
+      "writtenCount": 151,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "danish",
+      "level": "higher",
+      "loadedCount": 126,
+      "writtenCount": 126,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "slovenian",
+      "level": "higher",
+      "loadedCount": 60,
+      "writtenCount": 60,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "mandarin-chinese",
+      "level": "higher",
+      "loadedCount": 114,
+      "writtenCount": 114,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "mandarin-chinese",
+      "level": "ordinary",
+      "loadedCount": 87,
+      "writtenCount": 87,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "ukrainian",
+      "level": "higher",
+      "loadedCount": 26,
+      "writtenCount": 26,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "dcg",
+      "level": "higher",
+      "loadedCount": 767,
+      "writtenCount": 767,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "dcg",
+      "level": "ordinary",
+      "loadedCount": 517,
+      "writtenCount": 517,
+      "listeningCount": 0
+    },
+    {
+      "subjectId": "music",
+      "level": "higher",
+      "loadedCount": 904,
+      "writtenCount": 216,
+      "listeningCount": 688
+    },
+    {
+      "subjectId": "music",
+      "level": "ordinary",
+      "loadedCount": 804,
+      "writtenCount": 155,
+      "listeningCount": 649
+    }
+  ],
+  "canonicalCardChanges": 0,
+  "missingRoutes": 0,
+  "logSha256": "8bca1942263267a756c7e53ac97315fcb0be172c8f947c1c1588a3debdc0012a"
+}

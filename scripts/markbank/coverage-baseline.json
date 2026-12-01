@@ -514,7 +514,7 @@
   },
   "lcvp": {
     "cards": 905,
-    "contentHash": "ab71baa3ff028729",
+    "contentHash": "acab8e054ea29a02",
     "coveragePct": 100.0,
     "covered": 820,
     "excluded": 0,
@@ -525,7 +525,7 @@
       "count": 25,
       "hash": "aec10355e05833e6"
     },
-    "refsHash": "1c562edeb4cd0c1d"
+    "refsHash": "2f1240d3b8a2ff02"
   },
   "lithuanian": {
     "cards": 775,
@@ -724,7 +724,7 @@
   },
   "russian": {
     "cards": 1495,
-    "contentHash": "f8a3b9398155649a",
+    "contentHash": "0a8e147ef2b9f422",
     "coveragePct": 100.0,
     "covered": 1496,
     "excluded": 0,
@@ -735,7 +735,7 @@
       "count": 66,
       "hash": "ff06e1bdb6b5283e"
     },
-    "refsHash": "922dcd4bb5770390"
+    "refsHash": "164bb3c7cbd54760"
   },
   "slovakian": {
     "cards": 206,
