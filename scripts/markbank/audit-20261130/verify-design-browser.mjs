@@ -41,9 +41,9 @@ try {
   }
   async function captureReader(button, name) {
     await button.click();
-    const dialog = page.locator('.mb-source-reader');
+    const dialog = page.locator('.mb-source-reader-dialog');
     await dialog.waitFor({ state: 'visible' });
-    await page.waitForFunction(() => [...document.querySelectorAll('.mb-source-reader canvas')].some(canvas => canvas.width > 0 && canvas.height > 0));
+    await page.waitForFunction(() => [...document.querySelectorAll('.mb-source-reader-dialog canvas')].some(canvas => canvas.width > 0 && canvas.height > 0));
     await page.screenshot({ path: resolve(output, `${name}-reader.png`), animations: 'disabled' });
     await page.locator('.mb-source-reader-close').click();
   }
