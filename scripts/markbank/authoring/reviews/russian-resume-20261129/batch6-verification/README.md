@@ -1,0 +1,7 @@
+# Russian batch 6 verification
+
+Four original-paper reviews cover 188 asks across 187 cards. Ten existing cards change exactly as already approved: nine fixed missing-answer notices and the whole-response guidance on 2014 Ordinary LA2. IDs, concepts and total marks are unchanged. Each sitting has its own pushed commit and source/preservation/heading/reconciliation evidence.
+
+The initial 54-file batch run passed 4,852 checks and failed one assertion expecting the retired numeric-unavailable message. The production card was correct; the old assertion and failure log are retained. The corrected file passes all 59 checks and lint. No application or card change followed the initial batch run. Both type checks and the production build passed; dist was removed. The complete 54-file set was not repeated after the assertion-only repair.
+
+Both real Atlas directions ran in that initial set and match the existing nine card gaps and 215 question gaps. They are not zero and remain with the coordinator. The earlier browser evidence includes the nine changed notice cards; the remaining guidance card is covered by the focused UI integration check, not a new browser capture. This is a four-sitting submission, not whole-subject completion. Nine sitting replays remain: 372 asks, including ten reviewed card additions still to apply. The current reader counts 1,489 parts against the paper-derived 1,496; the remaining differences are 2012 Higher (+2) and 2010 Higher (+5).

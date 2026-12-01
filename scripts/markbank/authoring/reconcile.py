@@ -771,11 +771,12 @@ def reconcile_subject(subject, census=None):
                 ref['paper'] = 'Deferred'
         if subject in ('economics', 'engineering', 'dcg', 'spanish', 'german', 'biology', 'physics', 'home-economics',
                        'business', 'french', 'chemistry', 'agricultural-science', 'construction-studies',
-                       'physical-education'):
+                       'physical-education', 'lcvp'):
             # A deferred sitting is its own census paper, 'Deferred', and its
             # card says so twice: the id ("econ-2022-hl-deferred-...",
             # "eng-2022-hl-deferred-...", "dcg-2022-hl-deferred-...", "bio-2022-hl-deferred-...",
-            # "chem-2022-hl-deferred-...") and the
+            # "chem-2022-hl-deferred-...", Link Modules' common-level
+            # "lcvp-2023-cl-deferred-...") and the
             # citation ("... — Deferred sitting"). The two must agree. The
             # same rule as Physics and Home Economics on codex/home-economics-
             # continuation-20261101.
@@ -792,7 +793,8 @@ def reconcile_subject(subject, census=None):
                                       'chemistry': r'^chem-\d{4}-(?:hl|ol)-deferred-',
                                       'agricultural-science': r'^agsci-\d{4}-(?:hl|ol)-deferred-',
                                       'construction-studies': r'^cons-\d{4}-(?:hl|ol)-deferred-',
-                                      'physical-education': r'^pe-\d{4}-(?:hl|ol)-deferred-'}[subject], cid))
+                                      'physical-education': r'^pe-\d{4}-(?:hl|ol)-deferred-',
+                                      'lcvp': r'^lcvp-\d{4}-cl-deferred-'}[subject], cid))
             if deferred != (' — Deferred sitting' in refstr):
                 unparsed.append({'id': cid, 'ref': refstr})
                 continue

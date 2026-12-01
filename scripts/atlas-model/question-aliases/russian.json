@@ -1,0 +1,2385 @@
+{
+ "note": "Russian question aliases (scripts/atlas-model/cardAtlasAddress.ts). Each row is an older numbered Topic Atlas row that lists, a second time, a printed question whose cards are filed on its part rows (c1-2-i, ir1-iii, ...). The row keeps its number (students' saved questions are keyed by it) and shows the cards listed here, under their own headings; each card keeps its one Atlas question. Mapped by Codex from the printed labels and the original papers (scripts/markbank/authoring/reviews/russian-resume-20261129/atlas-proposal/, 29 Nov 2026); 20 rows (the 10th, 20th, ... 200th) re-read on the printed paper by the model lane, all 20 held.",
+ "rows": [
+  {
+   "year": 2010,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "1",
+   "label": "Comprehension 1 · Q1",
+   "page": 3,
+   "cards": [
+    "ru-2010-hl-c1-1"
+   ]
+  },
+  {
+   "year": 2010,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "2",
+   "label": "Comprehension 1 · Q2.i",
+   "page": 3,
+   "cards": [
+    "ru-2010-hl-c1-2-i"
+   ]
+  },
+  {
+   "year": 2010,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "3",
+   "label": "Comprehension 1 · Q2.ii",
+   "page": 3,
+   "cards": [
+    "ru-2010-hl-c1-2-ii"
+   ]
+  },
+  {
+   "year": 2010,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "4",
+   "label": "Comprehension 1 · Q2.iii",
+   "page": 3,
+   "cards": [
+    "ru-2010-hl-c1-2-iii"
+   ]
+  },
+  {
+   "year": 2010,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "5",
+   "label": "Comprehension 1 · Q3.i",
+   "page": 4,
+   "cards": [
+    "ru-2010-hl-c1-3-i"
+   ]
+  },
+  {
+   "year": 2010,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "6",
+   "label": "Comprehension 1 · Q3.ii",
+   "page": 4,
+   "cards": [
+    "ru-2010-hl-c1-3-ii"
+   ]
+  },
+  {
+   "year": 2010,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "7",
+   "label": "Comprehension 1 · Q4",
+   "page": 4,
+   "cards": [
+    "ru-2010-hl-c1-4"
+   ]
+  },
+  {
+   "year": 2010,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "8",
+   "label": "Comprehension 1 · Q5",
+   "page": 4,
+   "cards": [
+    "ru-2010-hl-c1-5"
+   ]
+  },
+  {
+   "year": 2010,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "9",
+   "label": "Comprehension 2 · Section 1",
+   "page": 7,
+   "cards": [
+    "ru-2010-hl-c2-1"
+   ]
+  },
+  {
+   "year": 2010,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "10",
+   "label": "Comprehension 2 · Section 2",
+   "page": 7,
+   "cards": [
+    "ru-2010-hl-c2-2"
+   ]
+  },
+  {
+   "year": 2010,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "11",
+   "label": "Comprehension 2 · Section 3",
+   "page": 8,
+   "cards": [
+    "ru-2010-hl-c2-3"
+   ]
+  },
+  {
+   "year": 2010,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "12",
+   "label": "Comprehension 2 · Section 4",
+   "page": 8,
+   "cards": [
+    "ru-2010-hl-c2-4"
+   ]
+  },
+  {
+   "year": 2010,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "13",
+   "label": "Comprehension 2 · Section 5",
+   "page": 8,
+   "cards": [
+    "ru-2010-hl-c2-5"
+   ]
+  },
+  {
+   "year": 2010,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "1",
+   "label": "Section A · Q1 (Information Retrieval)",
+   "page": 2,
+   "cards": [
+    "ru-2010-ol-ir1-i",
+    "ru-2010-ol-ir1-ii",
+    "ru-2010-ol-ir1-iii",
+    "ru-2010-ol-ir1-iv",
+    "ru-2010-ol-ir1-v",
+    "ru-2010-ol-ir1-vi",
+    "ru-2010-ol-ir1-vii",
+    "ru-2010-ol-la1"
+   ]
+  },
+  {
+   "year": 2010,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "2",
+   "label": "Section A · Q2 (Information Retrieval)",
+   "page": 6,
+   "cards": [
+    "ru-2010-ol-ir2-i",
+    "ru-2010-ol-ir2-ii-a",
+    "ru-2010-ol-ir2-ii-b",
+    "ru-2010-ol-ir2-ii-c",
+    "ru-2010-ol-ir2-iii",
+    "ru-2010-ol-ir2-iv",
+    "ru-2010-ol-la2"
+   ]
+  },
+  {
+   "year": 2010,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "3",
+   "label": "Section B · Mix and Match",
+   "page": 8,
+   "cards": [
+    "ru-2010-ol-mm"
+   ]
+  },
+  {
+   "year": 2010,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "4",
+   "label": "Section C · Structuring Discourse",
+   "page": 10,
+   "cards": [
+    "ru-2010-ol-sd"
+   ]
+  },
+  {
+   "year": 2010,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "5",
+   "label": "Section D · Q1.i (Comprehension)",
+   "page": 13,
+   "cards": [
+    "ru-2010-ol-cd-1-i"
+   ]
+  },
+  {
+   "year": 2010,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "6",
+   "label": "Section D · Q1.ii (Comprehension)",
+   "page": 13,
+   "cards": [
+    "ru-2010-ol-cd-1-ii"
+   ]
+  },
+  {
+   "year": 2010,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "7",
+   "label": "Section D · Q2.i (Comprehension)",
+   "page": 13,
+   "cards": [
+    "ru-2010-ol-cd-2-i"
+   ]
+  },
+  {
+   "year": 2010,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "8",
+   "label": "Section D · Q3 (Comprehension)",
+   "page": 13,
+   "cards": [
+    "ru-2010-ol-cd-3"
+   ]
+  },
+  {
+   "year": 2010,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "9",
+   "label": "Section D · Q4 (Comprehension)",
+   "page": 13,
+   "cards": [
+    "ru-2010-ol-cd-4"
+   ]
+  },
+  {
+   "year": 2011,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "1",
+   "label": "Section I · Q1 i",
+   "page": 3,
+   "cards": [
+    "ru-2011-hl-c1-1-i"
+   ]
+  },
+  {
+   "year": 2011,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "2",
+   "label": "Section I · Q1 ii",
+   "page": 3,
+   "cards": [
+    "ru-2011-hl-c1-1-ii"
+   ]
+  },
+  {
+   "year": 2011,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "3",
+   "label": "Section I · Q2 i",
+   "page": 3,
+   "cards": [
+    "ru-2011-hl-c1-2-i"
+   ]
+  },
+  {
+   "year": 2011,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "4",
+   "label": "Section I · Q2 ii",
+   "page": 3,
+   "cards": [
+    "ru-2011-hl-c1-2-ii"
+   ]
+  },
+  {
+   "year": 2011,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "5",
+   "label": "Section I · Q3 i",
+   "page": 3,
+   "cards": [
+    "ru-2011-hl-c1-3-i"
+   ]
+  },
+  {
+   "year": 2011,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "6",
+   "label": "Section I · Q3 ii",
+   "page": 4,
+   "cards": [
+    "ru-2011-hl-c1-3-ii"
+   ]
+  },
+  {
+   "year": 2011,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "7",
+   "label": "Section I · Q4 i",
+   "page": 4,
+   "cards": [
+    "ru-2011-hl-c1-4-i"
+   ]
+  },
+  {
+   "year": 2011,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "8",
+   "label": "Section I · Q4 ii",
+   "page": 4,
+   "cards": [
+    "ru-2011-hl-c1-4-ii"
+   ]
+  },
+  {
+   "year": 2011,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "1",
+   "label": "Section I A · Text 1 (Drum festival) Q i-ix",
+   "page": 3,
+   "cards": [
+    "ru-2011-ol-ir1-i",
+    "ru-2011-ol-ir1-ii",
+    "ru-2011-ol-ir1-iii",
+    "ru-2011-ol-ir1-iv",
+    "ru-2011-ol-ir1-ix",
+    "ru-2011-ol-ir1-v",
+    "ru-2011-ol-ir1-vi",
+    "ru-2011-ol-ir1-vii",
+    "ru-2011-ol-ir1-viii"
+   ]
+  },
+  {
+   "year": 2011,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "2",
+   "label": "Section I A · Text 2 (Kaliningrad) Q i-iv",
+   "page": 7,
+   "cards": [
+    "ru-2011-ol-ir2-i",
+    "ru-2011-ol-ir2-ii",
+    "ru-2011-ol-ir2-iii",
+    "ru-2011-ol-ir2-iv",
+    "ru-2011-ol-la2"
+   ]
+  },
+  {
+   "year": 2011,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "3",
+   "label": "Section I B · Mix and Match (Novotel)",
+   "page": 8,
+   "cards": [
+    "ru-2011-ol-mm"
+   ]
+  },
+  {
+   "year": 2011,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "4",
+   "label": "Section I C · Structuring discourse (interview cloze)",
+   "page": 10,
+   "cards": [
+    "ru-2011-ol-sd"
+   ]
+  },
+  {
+   "year": 2011,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "5",
+   "label": "Section I D · Comprehension Q1.i",
+   "page": 13,
+   "cards": [
+    "ru-2011-ol-cd-1-i"
+   ]
+  },
+  {
+   "year": 2011,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "6",
+   "label": "Section I D · Comprehension Q1.ii",
+   "page": 13,
+   "cards": [
+    "ru-2011-ol-cd-1-ii"
+   ]
+  },
+  {
+   "year": 2011,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "7",
+   "label": "Section I D · Comprehension Q2",
+   "page": 13,
+   "cards": [
+    "ru-2011-ol-cd-2"
+   ]
+  },
+  {
+   "year": 2011,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "8",
+   "label": "Section I D · Comprehension Q3",
+   "page": 14,
+   "cards": [
+    "ru-2011-ol-cd-3"
+   ]
+  },
+  {
+   "year": 2011,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "9",
+   "label": "Section I D · Comprehension Q4.i",
+   "page": 14,
+   "cards": [
+    "ru-2011-ol-cd-4-i"
+   ]
+  },
+  {
+   "year": 2011,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "10",
+   "label": "Section I D · Comprehension Q4.ii",
+   "page": 14,
+   "cards": [
+    "ru-2011-ol-cd-4-ii"
+   ]
+  },
+  {
+   "year": 2011,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "11",
+   "label": "Section I D · Comprehension Q5.i",
+   "page": 14,
+   "cards": [
+    "ru-2011-ol-cd-5-i"
+   ]
+  },
+  {
+   "year": 2011,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "12",
+   "label": "Section I D · Comprehension Q5.ii",
+   "page": 14,
+   "cards": [
+    "ru-2011-ol-cd-5-ii"
+   ]
+  },
+  {
+   "year": 2012,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "1",
+   "label": "C.1 Comprehension · Q1.i",
+   "page": 3,
+   "cards": [
+    "ru-2012-hl-c1-1-i"
+   ]
+  },
+  {
+   "year": 2012,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "2",
+   "label": "C.1 Comprehension · Q1.ii",
+   "page": 3,
+   "cards": [
+    "ru-2012-hl-c1-1-ii"
+   ]
+  },
+  {
+   "year": 2012,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "3",
+   "label": "C.1 Comprehension · Q2.i",
+   "page": 3,
+   "cards": [
+    "ru-2012-hl-c1-2-i"
+   ]
+  },
+  {
+   "year": 2012,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "4",
+   "label": "C.1 Comprehension · Q2.ii",
+   "page": 3,
+   "cards": [
+    "ru-2012-hl-c1-2-ii"
+   ]
+  },
+  {
+   "year": 2012,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "5",
+   "label": "C.1 Comprehension · Q2.iii",
+   "page": 3,
+   "cards": [
+    "ru-2012-hl-c1-2-iii"
+   ]
+  },
+  {
+   "year": 2012,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "6",
+   "label": "C.1 Comprehension · Q3.i",
+   "page": 3,
+   "cards": [
+    "ru-2012-hl-c1-3-i"
+   ]
+  },
+  {
+   "year": 2012,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "7",
+   "label": "C.1 Comprehension · Q3.ii",
+   "page": 4,
+   "cards": [
+    "ru-2012-hl-c1-3-ii"
+   ]
+  },
+  {
+   "year": 2012,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "8",
+   "label": "C.1 Comprehension · Q4",
+   "page": 4,
+   "cards": [
+    "ru-2012-hl-c1-4"
+   ]
+  },
+  {
+   "year": 2012,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "9",
+   "label": "C.2 Comprehension · Q1",
+   "page": 6,
+   "cards": [
+    "ru-2012-hl-c2-1"
+   ]
+  },
+  {
+   "year": 2012,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "10",
+   "label": "C.2 Comprehension · Q2",
+   "page": 6,
+   "cards": [
+    "ru-2012-hl-c2-2"
+   ]
+  },
+  {
+   "year": 2012,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "11",
+   "label": "C.2 Comprehension · Q3",
+   "page": 7,
+   "cards": [
+    "ru-2012-hl-c2-3"
+   ]
+  },
+  {
+   "year": 2012,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "12",
+   "label": "C.2 Comprehension · Q4",
+   "page": 7,
+   "cards": [
+    "ru-2012-hl-c2-4"
+   ]
+  },
+  {
+   "year": 2012,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "1",
+   "label": "Section I · A · Q1 (Café)",
+   "page": 2,
+   "cards": [
+    "ru-2012-ol-ir1-i",
+    "ru-2012-ol-ir1-ii",
+    "ru-2012-ol-ir1-iii",
+    "ru-2012-ol-ir1-iv-a",
+    "ru-2012-ol-ir1-iv-b",
+    "ru-2012-ol-ir1-iv-c",
+    "ru-2012-ol-ir1-iv-d"
+   ]
+  },
+  {
+   "year": 2012,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "2",
+   "label": "Section I · A · Q2 (AVOR Travel)",
+   "page": 6,
+   "cards": [
+    "ru-2012-ol-ir2-i",
+    "ru-2012-ol-ir2-ii",
+    "ru-2012-ol-ir2-iii",
+    "ru-2012-ol-la2"
+   ]
+  },
+  {
+   "year": 2012,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "3",
+   "label": "Section I · B (Mix and Match)",
+   "page": 8,
+   "cards": [
+    "ru-2012-ol-mm"
+   ]
+  },
+  {
+   "year": 2012,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "4",
+   "label": "Section I · D · Q1.i (sister)",
+   "page": 11,
+   "cards": [
+    "ru-2012-ol-cd-1-i"
+   ]
+  },
+  {
+   "year": 2012,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "5",
+   "label": "Section I · D · Q1.ii (father)",
+   "page": 11,
+   "cards": [
+    "ru-2012-ol-cd-1-ii"
+   ]
+  },
+  {
+   "year": 2012,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "6",
+   "label": "Section I · D · Q1.iii (aunt)",
+   "page": 11,
+   "cards": [
+    "ru-2012-ol-cd-1-iii"
+   ]
+  },
+  {
+   "year": 2012,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "7",
+   "label": "Section I · D · Q2.i (mother)",
+   "page": 11,
+   "cards": [
+    "ru-2012-ol-cd-2-i"
+   ]
+  },
+  {
+   "year": 2012,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "8",
+   "label": "Section I · D · Q2.ii (maternal uncle)",
+   "page": 11,
+   "cards": [
+    "ru-2012-ol-cd-2-ii"
+   ]
+  },
+  {
+   "year": 2012,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "9",
+   "label": "Section I · D · Q2.iii (grandparents)",
+   "page": 11,
+   "cards": [
+    "ru-2012-ol-cd-2-iii"
+   ]
+  },
+  {
+   "year": 2012,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "10",
+   "label": "Section I · D · Q3 (daily routine)",
+   "page": 12,
+   "cards": [
+    "ru-2012-ol-cd-3"
+   ]
+  },
+  {
+   "year": 2012,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "11",
+   "label": "Section I · D · Q4 (Alexander)",
+   "page": 12,
+   "cards": [
+    "ru-2012-ol-cd-4"
+   ]
+  },
+  {
+   "year": 2013,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "1",
+   "label": "Comprehension · Q1.i",
+   "page": 3,
+   "cards": [
+    "ru-2013-hl-c1-1-i"
+   ]
+  },
+  {
+   "year": 2013,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "2",
+   "label": "Comprehension · Q1.ii",
+   "page": 3,
+   "cards": [
+    "ru-2013-hl-c1-1-ii"
+   ]
+  },
+  {
+   "year": 2013,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "3",
+   "label": "Comprehension · Q1.iii",
+   "page": 3,
+   "cards": [
+    "ru-2013-hl-c1-1-iii"
+   ]
+  },
+  {
+   "year": 2013,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "4",
+   "label": "Comprehension · Q2.ii",
+   "page": 4,
+   "cards": [
+    "ru-2013-hl-c1-2-ii"
+   ]
+  },
+  {
+   "year": 2013,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "5",
+   "label": "Comprehension · Q3.i",
+   "page": 4,
+   "cards": [
+    "ru-2013-hl-c1-3-i"
+   ]
+  },
+  {
+   "year": 2013,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "6",
+   "label": "Comprehension · Q3.ii",
+   "page": 4,
+   "cards": [
+    "ru-2013-hl-c1-3-ii"
+   ]
+  },
+  {
+   "year": 2013,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "7",
+   "label": "Comprehension · Q3.iii",
+   "page": 4,
+   "cards": [
+    "ru-2013-hl-c1-3-iii"
+   ]
+  },
+  {
+   "year": 2013,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "8",
+   "label": "Comprehension · Q4.i",
+   "page": 4,
+   "cards": [
+    "ru-2013-hl-c1-4-i"
+   ]
+  },
+  {
+   "year": 2013,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "9",
+   "label": "Comprehension · Q4.ii",
+   "page": 4,
+   "cards": [
+    "ru-2013-hl-c1-4-ii"
+   ]
+  },
+  {
+   "year": 2013,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "1",
+   "label": "Text I · Q(i)",
+   "page": 3,
+   "cards": [
+    "ru-2013-ol-ir1-i"
+   ]
+  },
+  {
+   "year": 2013,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "2",
+   "label": "Text I · Q(ii)",
+   "page": 4,
+   "cards": [
+    "ru-2013-ol-ir1-ii-a",
+    "ru-2013-ol-ir1-ii-b"
+   ]
+  },
+  {
+   "year": 2013,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "3",
+   "label": "Text I · Q(iii)",
+   "page": 4,
+   "cards": [
+    "ru-2013-ol-ir1-iii"
+   ]
+  },
+  {
+   "year": 2013,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "4",
+   "label": "Text I · Language awareness",
+   "page": 5,
+   "cards": [
+    "ru-2013-ol-la1"
+   ]
+  },
+  {
+   "year": 2013,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "5",
+   "label": "Text II · Q(i)",
+   "page": 7,
+   "cards": [
+    "ru-2013-ol-ir2-i"
+   ]
+  },
+  {
+   "year": 2013,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "6",
+   "label": "Text II · Q(ii)",
+   "page": 7,
+   "cards": [
+    "ru-2013-ol-ir2-ii"
+   ]
+  },
+  {
+   "year": 2013,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "7",
+   "label": "Text II · Language awareness",
+   "page": 7,
+   "cards": [
+    "ru-2013-ol-la2"
+   ]
+  },
+  {
+   "year": 2013,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "8",
+   "label": "Section C · Structuring discourse",
+   "page": 10,
+   "cards": [
+    "ru-2013-ol-sd"
+   ]
+  },
+  {
+   "year": 2013,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "9",
+   "label": "Comprehension · Q1.i",
+   "page": 12,
+   "cards": [
+    "ru-2013-ol-cd-1-i"
+   ]
+  },
+  {
+   "year": 2013,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "10",
+   "label": "Comprehension · Q1.ii",
+   "page": 12,
+   "cards": [
+    "ru-2013-ol-cd-1-ii"
+   ]
+  },
+  {
+   "year": 2013,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "11",
+   "label": "Comprehension · Q1.iii",
+   "page": 12,
+   "cards": [
+    "ru-2013-ol-cd-1-iii"
+   ]
+  },
+  {
+   "year": 2013,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "12",
+   "label": "Comprehension · Q1.iv",
+   "page": 12,
+   "cards": [
+    "ru-2013-ol-cd-1-iv"
+   ]
+  },
+  {
+   "year": 2013,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "13",
+   "label": "Comprehension · Q2.i",
+   "page": 12,
+   "cards": [
+    "ru-2013-ol-cd-2-i"
+   ]
+  },
+  {
+   "year": 2013,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "14",
+   "label": "Comprehension · Q2.ii",
+   "page": 12,
+   "cards": [
+    "ru-2013-ol-cd-2-ii"
+   ]
+  },
+  {
+   "year": 2013,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "15",
+   "label": "Comprehension · Q3.i",
+   "page": 13,
+   "cards": [
+    "ru-2013-ol-cd-3-i"
+   ]
+  },
+  {
+   "year": 2013,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "16",
+   "label": "Comprehension · Q3.ii",
+   "page": 13,
+   "cards": [
+    "ru-2013-ol-cd-3-ii"
+   ]
+  },
+  {
+   "year": 2013,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "17",
+   "label": "Comprehension · Q4.i",
+   "page": 13,
+   "cards": [
+    "ru-2013-ol-cd-4-i"
+   ]
+  },
+  {
+   "year": 2013,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "18",
+   "label": "Comprehension · Q4.ii",
+   "page": 13,
+   "cards": [
+    "ru-2013-ol-cd-4-ii"
+   ]
+  },
+  {
+   "year": 2013,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "19",
+   "label": "Comprehension · Q4.iii",
+   "page": 13,
+   "cards": [
+    "ru-2013-ol-cd-4-iii"
+   ]
+  },
+  {
+   "year": 2013,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "20",
+   "label": "Comprehension · Q4.iv",
+   "page": 13,
+   "cards": [
+    "ru-2013-ol-cd-4-iv"
+   ]
+  },
+  {
+   "year": 2014,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "1",
+   "label": "Text I · Q1.i",
+   "page": 3,
+   "cards": [
+    "ru-2014-hl-c1-1-i"
+   ]
+  },
+  {
+   "year": 2014,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "2",
+   "label": "Text I · Q1.ii",
+   "page": 3,
+   "cards": [
+    "ru-2014-hl-c1-1-ii"
+   ]
+  },
+  {
+   "year": 2014,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "3",
+   "label": "Text I · Q2.i",
+   "page": 3,
+   "cards": [
+    "ru-2014-hl-c1-2-i"
+   ]
+  },
+  {
+   "year": 2014,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "4",
+   "label": "Text I · Q2.ii",
+   "page": 4,
+   "cards": [
+    "ru-2014-hl-c1-2-ii"
+   ]
+  },
+  {
+   "year": 2014,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "5",
+   "label": "Text I · Q2.iii",
+   "page": 4,
+   "cards": [
+    "ru-2014-hl-c1-2-iii"
+   ]
+  },
+  {
+   "year": 2014,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "6",
+   "label": "Text I · Q3.i",
+   "page": 4,
+   "cards": [
+    "ru-2014-hl-c1-3-i"
+   ]
+  },
+  {
+   "year": 2014,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "7",
+   "label": "Text I · Q3.ii",
+   "page": 4,
+   "cards": [
+    "ru-2014-hl-c1-3-ii"
+   ]
+  },
+  {
+   "year": 2014,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "8",
+   "label": "Text I · Q4",
+   "page": 4,
+   "cards": [
+    "ru-2014-hl-c1-4"
+   ]
+  },
+  {
+   "year": 2014,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "9",
+   "label": "Text I · Language awareness",
+   "page": 5,
+   "cards": [
+    "ru-2014-hl-la1"
+   ]
+  },
+  {
+   "year": 2014,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "10",
+   "label": "Text II · Q1",
+   "page": 7,
+   "cards": [
+    "ru-2014-hl-c2-1"
+   ]
+  },
+  {
+   "year": 2014,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "11",
+   "label": "Text II · Q2",
+   "page": 8,
+   "cards": [
+    "ru-2014-hl-c2-2"
+   ]
+  },
+  {
+   "year": 2014,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "12",
+   "label": "Text II · Q3",
+   "page": 8,
+   "cards": [
+    "ru-2014-hl-c2-3"
+   ]
+  },
+  {
+   "year": 2014,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "13",
+   "label": "Text II · Q4",
+   "page": 8,
+   "cards": [
+    "ru-2014-hl-c2-4"
+   ]
+  },
+  {
+   "year": 2014,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "14",
+   "label": "Text II · Language awareness (words)",
+   "page": 9,
+   "cards": [
+    "ru-2014-hl-la2-i"
+   ]
+  },
+  {
+   "year": 2014,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "15",
+   "label": "Text II · Language awareness (verbs)",
+   "page": 9,
+   "cards": [
+    "ru-2014-hl-la2-ii"
+   ]
+  },
+  {
+   "year": 2014,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "1",
+   "label": "Text 1 · Information Retrieval",
+   "page": 2,
+   "cards": [
+    "ru-2014-ol-ir1-i",
+    "ru-2014-ol-ir1-ii",
+    "ru-2014-ol-ir1-iii",
+    "ru-2014-ol-ir1-iv",
+    "ru-2014-ol-ir1-v",
+    "ru-2014-ol-ir1-vi",
+    "ru-2014-ol-la1"
+   ]
+  },
+  {
+   "year": 2014,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "2",
+   "label": "Text 2 · Information Retrieval",
+   "page": 6,
+   "cards": [
+    "ru-2014-ol-ir2-i",
+    "ru-2014-ol-ir2-ii",
+    "ru-2014-ol-ir2-iii",
+    "ru-2014-ol-ir2-iv",
+    "ru-2014-ol-ir2-v",
+    "ru-2014-ol-ir2-vi",
+    "ru-2014-ol-la2"
+   ]
+  },
+  {
+   "year": 2014,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "3",
+   "label": "B · Mix and Match (Putin)",
+   "page": 10,
+   "cards": [
+    "ru-2014-ol-mm"
+   ]
+  },
+  {
+   "year": 2014,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "4",
+   "label": "C · Structuring discourse",
+   "page": 11,
+   "cards": [
+    "ru-2014-ol-sd"
+   ]
+  },
+  {
+   "year": 2014,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "5",
+   "label": "D · Comprehension (Sergei)",
+   "page": 14,
+   "cards": [
+    "ru-2014-ol-cd-1-i",
+    "ru-2014-ol-cd-1-ii",
+    "ru-2014-ol-cd-1-iii",
+    "ru-2014-ol-cd-2-i",
+    "ru-2014-ol-cd-2-ii",
+    "ru-2014-ol-cd-2-iii",
+    "ru-2014-ol-cd-3-i",
+    "ru-2014-ol-cd-3-ii",
+    "ru-2014-ol-cd-3-iii",
+    "ru-2014-ol-cd-4-i",
+    "ru-2014-ol-cd-4-ii",
+    "ru-2014-ol-cd-4-iii"
+   ]
+  },
+  {
+   "year": 2015,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "1",
+   "label": "Comprehension Q.1 · 1.i",
+   "page": 3,
+   "cards": [
+    "ru-2015-hl-c1-1-i"
+   ]
+  },
+  {
+   "year": 2015,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "2",
+   "label": "Comprehension Q.1 · 1.ii",
+   "page": 3,
+   "cards": [
+    "ru-2015-hl-c1-1-ii"
+   ]
+  },
+  {
+   "year": 2015,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "3",
+   "label": "Comprehension Q.1 · 1.iii",
+   "page": 3,
+   "cards": [
+    "ru-2015-hl-c1-1-iii"
+   ]
+  },
+  {
+   "year": 2015,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "4",
+   "label": "Comprehension Q.1 · 2.i",
+   "page": 3,
+   "cards": [
+    "ru-2015-hl-c1-2-i"
+   ]
+  },
+  {
+   "year": 2015,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "5",
+   "label": "Comprehension Q.1 · 2.ii",
+   "page": 3,
+   "cards": [
+    "ru-2015-hl-c1-2-ii"
+   ]
+  },
+  {
+   "year": 2015,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "6",
+   "label": "Comprehension Q.1 · 2.iii",
+   "page": 3,
+   "cards": [
+    "ru-2015-hl-c1-2-iii"
+   ]
+  },
+  {
+   "year": 2015,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "7",
+   "label": "Comprehension Q.1 · 3.i",
+   "page": 4,
+   "cards": [
+    "ru-2015-hl-c1-3-i"
+   ]
+  },
+  {
+   "year": 2015,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "8",
+   "label": "Comprehension Q.1 · 3.ii",
+   "page": 4,
+   "cards": [
+    "ru-2015-hl-c1-3-ii"
+   ]
+  },
+  {
+   "year": 2015,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "9",
+   "label": "Comprehension Q.1 · 3.iii",
+   "page": 4,
+   "cards": [
+    "ru-2015-hl-c1-3-iii"
+   ]
+  },
+  {
+   "year": 2015,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "10",
+   "label": "Comprehension Q.1 · 4.i",
+   "page": 4,
+   "cards": [
+    "ru-2015-hl-c1-4-i"
+   ]
+  },
+  {
+   "year": 2015,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "11",
+   "label": "Comprehension Q.1 · 4.ii",
+   "page": 4,
+   "cards": [
+    "ru-2015-hl-c1-4-ii"
+   ]
+  },
+  {
+   "year": 2015,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "12",
+   "label": "Comprehension Q.1 · 4.iii",
+   "page": 4,
+   "cards": [
+    "ru-2015-hl-c1-4-iii"
+   ]
+  },
+  {
+   "year": 2015,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "13",
+   "label": "Comprehension Q.1 · 4.iv",
+   "page": 4,
+   "cards": [
+    "ru-2015-hl-c1-4-iv"
+   ]
+  },
+  {
+   "year": 2015,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "14",
+   "label": "Summary Q.2 · Section 1",
+   "page": 7,
+   "cards": [
+    "ru-2015-hl-c2-1"
+   ]
+  },
+  {
+   "year": 2015,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "15",
+   "label": "Summary Q.2 · Section 2",
+   "page": 8,
+   "cards": [
+    "ru-2015-hl-c2-2"
+   ]
+  },
+  {
+   "year": 2015,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "16",
+   "label": "Summary Q.2 · Section 3",
+   "page": 8,
+   "cards": [
+    "ru-2015-hl-c2-3"
+   ]
+  },
+  {
+   "year": 2015,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "17",
+   "label": "Summary Q.2 · Section 4",
+   "page": 8,
+   "cards": [
+    "ru-2015-hl-c2-4"
+   ]
+  },
+  {
+   "year": 2015,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "1",
+   "label": "A · Information Retrieval · Text 1",
+   "page": 2,
+   "cards": [
+    "ru-2015-ol-ir1-i",
+    "ru-2015-ol-ir1-ii",
+    "ru-2015-ol-ir1-iii",
+    "ru-2015-ol-ir1-iv",
+    "ru-2015-ol-ir1-ix",
+    "ru-2015-ol-ir1-v",
+    "ru-2015-ol-ir1-vi",
+    "ru-2015-ol-ir1-vii",
+    "ru-2015-ol-ir1-viii",
+    "ru-2015-ol-la1"
+   ]
+  },
+  {
+   "year": 2015,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "2",
+   "label": "A · Information Retrieval · Text 2",
+   "page": 6,
+   "cards": [
+    "ru-2015-ol-ir2-i",
+    "ru-2015-ol-ir2-ii",
+    "ru-2015-ol-ir2-iii",
+    "ru-2015-ol-ir2-iv",
+    "ru-2015-ol-ir2-v",
+    "ru-2015-ol-ir2-vi",
+    "ru-2015-ol-ir2-vii",
+    "ru-2015-ol-ir2-viii",
+    "ru-2015-ol-la2"
+   ]
+  },
+  {
+   "year": 2015,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "3",
+   "label": "B · Mix and Match (images)",
+   "page": 9,
+   "cards": [
+    "ru-2015-ol-mm-i"
+   ]
+  },
+  {
+   "year": 2015,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "4",
+   "label": "B · Match headlines to texts",
+   "page": 10,
+   "cards": [
+    "ru-2015-ol-mm-ii"
+   ]
+  },
+  {
+   "year": 2015,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "5",
+   "label": "B · Department store panel",
+   "page": 10,
+   "cards": [
+    "ru-2015-ol-mm-iii"
+   ]
+  },
+  {
+   "year": 2015,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "6",
+   "label": "C · Structuring discourse",
+   "page": 11,
+   "cards": [
+    "ru-2015-ol-sd"
+   ]
+  },
+  {
+   "year": 2015,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "7",
+   "label": "D · Comprehension · Q1",
+   "page": 15,
+   "cards": [
+    "ru-2015-ol-cd-1-i",
+    "ru-2015-ol-cd-1-ii",
+    "ru-2015-ol-cd-1-iii"
+   ]
+  },
+  {
+   "year": 2015,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "8",
+   "label": "D · Comprehension · Q2",
+   "page": 15,
+   "cards": [
+    "ru-2015-ol-cd-2-i",
+    "ru-2015-ol-cd-2-ii"
+   ]
+  },
+  {
+   "year": 2015,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "9",
+   "label": "D · Comprehension · Q3",
+   "page": 15,
+   "cards": [
+    "ru-2015-ol-cd-3-i",
+    "ru-2015-ol-cd-3-ii",
+    "ru-2015-ol-cd-3-iii"
+   ]
+  },
+  {
+   "year": 2015,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "10",
+   "label": "D · Comprehension · Q4",
+   "page": 16,
+   "cards": [
+    "ru-2015-ol-cd-4-i",
+    "ru-2015-ol-cd-4-ii"
+   ]
+  },
+  {
+   "year": 2016,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "1",
+   "label": "Q.1 Comprehension",
+   "page": 3,
+   "cards": [
+    "ru-2016-hl-c1-1-i",
+    "ru-2016-hl-c1-1-ii",
+    "ru-2016-hl-c1-1-iii",
+    "ru-2016-hl-c1-2-i",
+    "ru-2016-hl-c1-2-ii",
+    "ru-2016-hl-c1-3-i",
+    "ru-2016-hl-c1-3-ii",
+    "ru-2016-hl-c1-4-i",
+    "ru-2016-hl-c1-4-ii",
+    "ru-2016-hl-la1"
+   ]
+  },
+  {
+   "year": 2016,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "2",
+   "label": "Q.2 Summary writing",
+   "page": 6,
+   "cards": [
+    "ru-2016-hl-c2-1",
+    "ru-2016-hl-c2-2",
+    "ru-2016-hl-c2-3",
+    "ru-2016-hl-c2-4",
+    "ru-2016-hl-la2-i",
+    "ru-2016-hl-la2-ii"
+   ]
+  },
+  {
+   "year": 2016,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "3",
+   "label": "Q.3 Structuring discourse",
+   "page": 10,
+   "cards": [
+    "ru-2016-hl-sd"
+   ]
+  },
+  {
+   "year": 2016,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "1",
+   "label": "Text 1 (Language courses)",
+   "page": 2,
+   "cards": [
+    "ru-2016-ol-ir1-ii",
+    "ru-2016-ol-ir1-iii",
+    "ru-2016-ol-ir1-iv",
+    "ru-2016-ol-ir1-ix",
+    "ru-2016-ol-ir1-v",
+    "ru-2016-ol-ir1-vi",
+    "ru-2016-ol-ir1-vii",
+    "ru-2016-ol-ir1-viii",
+    "ru-2016-ol-la1"
+   ]
+  },
+  {
+   "year": 2016,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "2",
+   "label": "Text 2 (Sports Centre)",
+   "page": 5,
+   "cards": [
+    "ru-2016-ol-ir2-i",
+    "ru-2016-ol-ir2-ii",
+    "ru-2016-ol-ir2-iii",
+    "ru-2016-ol-ir2-iv",
+    "ru-2016-ol-ir2-v",
+    "ru-2016-ol-ir2-vi",
+    "ru-2016-ol-ir2-vii",
+    "ru-2016-ol-la2"
+   ]
+  },
+  {
+   "year": 2016,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "3",
+   "label": "Comprehension · Q1.i",
+   "page": 12,
+   "cards": [
+    "ru-2016-ol-cd-1-i"
+   ]
+  },
+  {
+   "year": 2016,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "4",
+   "label": "Comprehension · Q1.ii",
+   "page": 12,
+   "cards": [
+    "ru-2016-ol-cd-1-ii"
+   ]
+  },
+  {
+   "year": 2016,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "5",
+   "label": "Comprehension · Q1.iii",
+   "page": 12,
+   "cards": [
+    "ru-2016-ol-cd-1-iii"
+   ]
+  },
+  {
+   "year": 2016,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "6",
+   "label": "Comprehension · Q2.i",
+   "page": 12,
+   "cards": [
+    "ru-2016-ol-cd-2-i"
+   ]
+  },
+  {
+   "year": 2016,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "7",
+   "label": "Comprehension · Q2.ii",
+   "page": 12,
+   "cards": [
+    "ru-2016-ol-cd-2-ii"
+   ]
+  },
+  {
+   "year": 2016,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "8",
+   "label": "Comprehension · Q2.iii",
+   "page": 12,
+   "cards": [
+    "ru-2016-ol-cd-2-iii"
+   ]
+  },
+  {
+   "year": 2016,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "9",
+   "label": "Comprehension · Q3.i",
+   "page": 12,
+   "cards": [
+    "ru-2016-ol-cd-3-i"
+   ]
+  },
+  {
+   "year": 2016,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "10",
+   "label": "Comprehension · Q3.ii",
+   "page": 13,
+   "cards": [
+    "ru-2016-ol-cd-3-ii"
+   ]
+  },
+  {
+   "year": 2016,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "11",
+   "label": "Comprehension · Q3.iii",
+   "page": 13,
+   "cards": [
+    "ru-2016-ol-cd-3-iii"
+   ]
+  },
+  {
+   "year": 2016,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "12",
+   "label": "Comprehension · Q4.i",
+   "page": 13,
+   "cards": [
+    "ru-2016-ol-cd-4-i"
+   ]
+  },
+  {
+   "year": 2016,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "13",
+   "label": "Comprehension · Q4.ii",
+   "page": 13,
+   "cards": [
+    "ru-2016-ol-cd-4-ii"
+   ]
+  },
+  {
+   "year": 2016,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "14",
+   "label": "Comprehension · Q4.iii",
+   "page": 13,
+   "cards": [
+    "ru-2016-ol-cd-4-iii"
+   ]
+  },
+  {
+   "year": 2016,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "15",
+   "label": "Comprehension · Q4.iv",
+   "page": 13,
+   "cards": [
+    "ru-2016-ol-cd-4-iv"
+   ]
+  },
+  {
+   "year": 2017,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "1",
+   "label": "Comprehension 1 · Q1",
+   "page": 2,
+   "cards": [
+    "ru-2017-hl-c1-1"
+   ]
+  },
+  {
+   "year": 2017,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "2",
+   "label": "Comprehension 1 · Q2.i",
+   "page": 3,
+   "cards": [
+    "ru-2017-hl-c1-2-i"
+   ]
+  },
+  {
+   "year": 2017,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "3",
+   "label": "Comprehension 1 · Q2.ii",
+   "page": 3,
+   "cards": [
+    "ru-2017-hl-c1-2-ii"
+   ]
+  },
+  {
+   "year": 2017,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "4",
+   "label": "Comprehension 1 · Q2.iii",
+   "page": 3,
+   "cards": [
+    "ru-2017-hl-c1-2-iii"
+   ]
+  },
+  {
+   "year": 2017,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "5",
+   "label": "Comprehension 1 · Q3.i",
+   "page": 3,
+   "cards": [
+    "ru-2017-hl-c1-3-i"
+   ]
+  },
+  {
+   "year": 2017,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "6",
+   "label": "Comprehension 1 · Q3.ii",
+   "page": 3,
+   "cards": [
+    "ru-2017-hl-c1-3-ii"
+   ]
+  },
+  {
+   "year": 2017,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "7",
+   "label": "Comprehension 1 · Q4.i",
+   "page": 3,
+   "cards": [
+    "ru-2017-hl-c1-4-i"
+   ]
+  },
+  {
+   "year": 2017,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "8",
+   "label": "Comprehension 1 · Q4.ii",
+   "page": 4,
+   "cards": [
+    "ru-2017-hl-c1-4-ii"
+   ]
+  },
+  {
+   "year": 2017,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "9",
+   "label": "Comprehension 1 · Q4.iii",
+   "page": 4,
+   "cards": [
+    "ru-2017-hl-c1-4-iii"
+   ]
+  },
+  {
+   "year": 2017,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "10",
+   "label": "Comprehension 1 · Q4.iv",
+   "page": 4,
+   "cards": [
+    "ru-2017-hl-c1-4-iv"
+   ]
+  },
+  {
+   "year": 2017,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "11",
+   "label": "Comprehension 2 (Summary) · Section 1",
+   "page": 7,
+   "cards": [
+    "ru-2017-hl-c2-1"
+   ]
+  },
+  {
+   "year": 2017,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "12",
+   "label": "Comprehension 2 (Summary) · Section 2",
+   "page": 7,
+   "cards": [
+    "ru-2017-hl-c2-2"
+   ]
+  },
+  {
+   "year": 2017,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "13",
+   "label": "Comprehension 2 (Summary) · Section 3",
+   "page": 8,
+   "cards": [
+    "ru-2017-hl-c2-3"
+   ]
+  },
+  {
+   "year": 2017,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "14",
+   "label": "Comprehension 2 (Summary) · Section 4",
+   "page": 8,
+   "cards": [
+    "ru-2017-hl-c2-4"
+   ]
+  },
+  {
+   "year": 2017,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "1",
+   "label": "Section I A · Text 1 (House for sale)",
+   "page": 2,
+   "cards": [
+    "ru-2017-ol-ir1-i",
+    "ru-2017-ol-ir1-ii",
+    "ru-2017-ol-ir1-iii",
+    "ru-2017-ol-ir1-iv",
+    "ru-2017-ol-ir1-v",
+    "ru-2017-ol-ir1-vi",
+    "ru-2017-ol-ir1-vii",
+    "ru-2017-ol-ir1-viii",
+    "ru-2017-ol-la1"
+   ]
+  },
+  {
+   "year": 2017,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "2",
+   "label": "Section I A · Text 2 (Young journalists competition)",
+   "page": 5,
+   "cards": [
+    "ru-2017-ol-ir2-i",
+    "ru-2017-ol-ir2-ii",
+    "ru-2017-ol-ir2-iii",
+    "ru-2017-ol-ir2-iv",
+    "ru-2017-ol-ir2-v",
+    "ru-2017-ol-ir2-vi",
+    "ru-2017-ol-ir2-vii",
+    "ru-2017-ol-la2"
+   ]
+  },
+  {
+   "year": 2017,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "3",
+   "label": "Section I B · Mix and Match (Department store)",
+   "page": 8,
+   "cards": [
+    "ru-2017-ol-mm-1"
+   ]
+  },
+  {
+   "year": 2017,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "4",
+   "label": "Section I D · Comprehension (The dog story)",
+   "page": 11,
+   "cards": [
+    "ru-2017-ol-cd-1-i",
+    "ru-2017-ol-cd-1-ii",
+    "ru-2017-ol-cd-1-iii",
+    "ru-2017-ol-cd-2",
+    "ru-2017-ol-cd-3-i",
+    "ru-2017-ol-cd-3-ii",
+    "ru-2017-ol-cd-3-iii",
+    "ru-2017-ol-cd-3-iv",
+    "ru-2017-ol-cd-4-i",
+    "ru-2017-ol-cd-4-ii",
+    "ru-2017-ol-cd-4-iii",
+    "ru-2017-ol-cd-4-iv"
+   ]
+  },
+  {
+   "year": 2018,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "1",
+   "label": "Text I · Q1.i",
+   "page": 3,
+   "cards": [
+    "ru-2018-hl-c1-1-i"
+   ]
+  },
+  {
+   "year": 2018,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "2",
+   "label": "Text I · Q1.ii",
+   "page": 3,
+   "cards": [
+    "ru-2018-hl-c1-1-ii"
+   ]
+  },
+  {
+   "year": 2018,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "3",
+   "label": "Text I · Q1.iii",
+   "page": 3,
+   "cards": [
+    "ru-2018-hl-c1-1-iii"
+   ]
+  },
+  {
+   "year": 2018,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "4",
+   "label": "Text I · Q2.i",
+   "page": 3,
+   "cards": [
+    "ru-2018-hl-c1-2-i"
+   ]
+  },
+  {
+   "year": 2018,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "5",
+   "label": "Text I · Q2.ii",
+   "page": 4,
+   "cards": [
+    "ru-2018-hl-c1-2-ii"
+   ]
+  },
+  {
+   "year": 2018,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "6",
+   "label": "Text I · Q3.i",
+   "page": 4,
+   "cards": [
+    "ru-2018-hl-c1-3-i"
+   ]
+  },
+  {
+   "year": 2018,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "7",
+   "label": "Text I · Q3.ii",
+   "page": 4,
+   "cards": [
+    "ru-2018-hl-c1-3-ii"
+   ]
+  },
+  {
+   "year": 2018,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "8",
+   "label": "Text I · Q4.i",
+   "page": 4,
+   "cards": [
+    "ru-2018-hl-c1-4-i"
+   ]
+  },
+  {
+   "year": 2018,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "9",
+   "label": "Text I · Q4.ii",
+   "page": 4,
+   "cards": [
+    "ru-2018-hl-c1-4-ii"
+   ]
+  },
+  {
+   "year": 2018,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "10",
+   "label": "Text II · Q1",
+   "page": 6,
+   "cards": [
+    "ru-2018-hl-c2-1"
+   ]
+  },
+  {
+   "year": 2018,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "11",
+   "label": "Text II · Q2",
+   "page": 7,
+   "cards": [
+    "ru-2018-hl-c2-2"
+   ]
+  },
+  {
+   "year": 2018,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "12",
+   "label": "Text II · Q3",
+   "page": 8,
+   "cards": [
+    "ru-2018-hl-c2-3"
+   ]
+  },
+  {
+   "year": 2018,
+   "level": "higher",
+   "fileid": "LC099ALP000EV.pdf",
+   "n": "13",
+   "label": "Text II · Q4",
+   "page": 9,
+   "cards": [
+    "ru-2018-hl-c2-4"
+   ]
+  },
+  {
+   "year": 2018,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "1",
+   "label": "Section I A · Text 1 (Hotel Sputnik)",
+   "page": 2,
+   "cards": [
+    "ru-2018-ol-ir1-i",
+    "ru-2018-ol-ir1-ii",
+    "ru-2018-ol-ir1-iii",
+    "ru-2018-ol-ir1-iv",
+    "ru-2018-ol-ir1-v",
+    "ru-2018-ol-ir1-vi",
+    "ru-2018-ol-ir1-vii",
+    "ru-2018-ol-la1"
+   ]
+  },
+  {
+   "year": 2018,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "2",
+   "label": "Section I A · Text 2 (Small advertisements)",
+   "page": 5,
+   "cards": [
+    "ru-2018-ol-ir2-1",
+    "ru-2018-ol-ir2-2",
+    "ru-2018-ol-ir2-3",
+    "ru-2018-ol-ir2-4",
+    "ru-2018-ol-la2"
+   ]
+  },
+  {
+   "year": 2018,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "3",
+   "label": "Section I B · Mix and Match (CV sections)",
+   "page": 8,
+   "cards": [
+    "ru-2018-ol-mm"
+   ]
+  },
+  {
+   "year": 2018,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "4",
+   "label": "Section I C · Structuring discourse (Dialogues)",
+   "page": 9,
+   "cards": [
+    "ru-2018-ol-sd"
+   ]
+  },
+  {
+   "year": 2018,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "5",
+   "label": "Section I D · Comprehension · Q1.i",
+   "page": 12,
+   "cards": [
+    "ru-2018-ol-cd-1-i"
+   ]
+  },
+  {
+   "year": 2018,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "6",
+   "label": "Section I D · Comprehension · Q1.ii",
+   "page": 12,
+   "cards": [
+    "ru-2018-ol-cd-1-ii"
+   ]
+  },
+  {
+   "year": 2018,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "7",
+   "label": "Section I D · Comprehension · Q1.iii",
+   "page": 12,
+   "cards": [
+    "ru-2018-ol-cd-1-iii"
+   ]
+  },
+  {
+   "year": 2018,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "8",
+   "label": "Section I D · Comprehension · Q1.iv",
+   "page": 12,
+   "cards": [
+    "ru-2018-ol-cd-1-iv"
+   ]
+  },
+  {
+   "year": 2018,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "9",
+   "label": "Section I D · Comprehension · Q2.i",
+   "page": 12,
+   "cards": [
+    "ru-2018-ol-cd-2-i"
+   ]
+  },
+  {
+   "year": 2018,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "10",
+   "label": "Section I D · Comprehension · Q2.ii",
+   "page": 13,
+   "cards": [
+    "ru-2018-ol-cd-2-ii"
+   ]
+  },
+  {
+   "year": 2018,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "11",
+   "label": "Section I D · Comprehension · Q3",
+   "page": 13,
+   "cards": [
+    "ru-2018-ol-cd-3"
+   ]
+  },
+  {
+   "year": 2018,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "12",
+   "label": "Section I D · Comprehension · Q4.i",
+   "page": 13,
+   "cards": [
+    "ru-2018-ol-cd-4-i"
+   ]
+  },
+  {
+   "year": 2018,
+   "level": "ordinary",
+   "fileid": "LC099GLP000EV.pdf",
+   "n": "13",
+   "label": "Section I D · Comprehension · Q4.ii",
+   "page": 13,
+   "cards": [
+    "ru-2018-ol-cd-4-ii"
+   ]
+  }
+ ]
+}
