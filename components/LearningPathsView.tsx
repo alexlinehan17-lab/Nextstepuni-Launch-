@@ -20,6 +20,7 @@ import { type CourseData } from './Library';
 import { LEARNING_PATHS, type LearningPath } from '../learningPaths';
 import { availableLearningPaths } from '../utils/courseVisibility';
 import type { CurriculumLevel } from '../utils/authUtils';
+import { useMobileAppDesign } from '../hooks/useMobileAppDesign';
 
 type UserProgress = {
   [moduleId: string]: { unlockedSection: number };
@@ -56,6 +57,8 @@ const LearningPathsView: React.FC<LearningPathsViewProps> = ({
   curriculumLevel,
 }) => {
   const [expandedPathId, setExpandedPathId] = useState<string | null>(null);
+  // A laptop takes the laptop page (plans-paths.css); phones and iPads keep today's columns.
+  const desk = !useMobileAppDesign();
   const paths = useMemo(() => availableLearningPaths(LEARNING_PATHS, allCourses, curriculumLevel), [allCourses, curriculumLevel]);
 
   const isModuleComplete = (moduleId: string) => {
@@ -94,7 +97,7 @@ const LearningPathsView: React.FC<LearningPathsViewProps> = ({
   }, [allCourses, userProgress, paths]);
 
   return (
-    <div className="product-shell learning-paths-shell pp-page min-h-screen">
+    <div className={`product-shell learning-paths-shell pp-page${desk ? ' pp-page--desk' : ''} min-h-screen`}>
       <div className="pp-bar"><div className="pp-width"><PageHeader onBack={onBack} eyebrow="Guided learning" title="Learning Paths" /></div></div>
       <div className="pp-width pp-body">
         <div className="pp-grid pp-grid--paths">

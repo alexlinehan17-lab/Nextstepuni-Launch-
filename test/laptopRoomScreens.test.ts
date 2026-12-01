@@ -220,4 +220,9 @@ describe('Year Plans and Learning paths (the survey\'s sections 30 and 31)', () 
     expect(css).toMatch(/@container pp-body \(min-width: 1000px\) \{\s*\.pp-page--desk \.pp-grid:not\(\.pp-grid--paths\) \{ grid-template-columns: repeat\(3, minmax\(0, 1fr\)\); \}/);
     expect(read('components/YearPlansView.tsx')).toMatch(/const desk = !useMobileAppDesign\(\);[\s\S]*pp-page\$\{desk \? ' pp-page--desk' : ''\}/);
   });
+
+  test('Learning paths takes the same laptop page and keeps two paths to a row', () => {
+    expect(read('components/LearningPathsView.tsx')).toMatch(/const desk = !useMobileAppDesign\(\);[\s\S]*pp-page\$\{desk \? ' pp-page--desk' : ''\}/);
+    expect(read('components/LearningPathsView.tsx')).toMatch(/className="pp-grid pp-grid--paths"/);
+  });
 });
