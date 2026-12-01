@@ -101,3 +101,11 @@ describe('Mark Bank (the survey\'s sections 7 and 8)', () => {
     expect(ruleIn(read('components/MarkBank/practice-card.css'), '.mb-practice')).toMatch(/--mb-col:\s*904px/);
   });
 });
+
+describe('Planner (the survey\'s sections 9 and 10)', () => {
+  test('the six days three to a row once the week\'s column has the room, two on a narrower page as today', () => {
+    const css = read('components/launchpad/planner.css');
+    expect(ruleIn(css, '.frame-laptop-page .pl7-week-col')).toMatch(/container:\s*pl7-week \/ inline-size/);
+    expect(css).toMatch(/@container pl7-week \(min-width: 700px\) \{\s*\.frame-laptop-page \.pl7-days \{ grid-template-columns: repeat\(3, minmax\(0, 1fr\)\); \}/);
+  });
+});

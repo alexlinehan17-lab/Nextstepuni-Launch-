@@ -143,6 +143,13 @@
 @media (min-width: 1024px) {
   .pl7-days { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6) var(--space-4); }
 }
+/* On the laptop page (the survey's sections 9 and 10): the six days sit three to a row once the week's column has
+   the room for it, so the whole week is in view at once beside the next small step; on a narrower page (1280,
+   sidebar open) two to a row, as today. */
+.frame-laptop-page .pl7-week-col { container: pl7-week / inline-size; }
+@container pl7-week (min-width: 700px) {
+  .frame-laptop-page .pl7-days { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
 @media (prefers-reduced-motion: reduce) {
   .pl7-cue-head .ui-icon { transition: none; }
 }
