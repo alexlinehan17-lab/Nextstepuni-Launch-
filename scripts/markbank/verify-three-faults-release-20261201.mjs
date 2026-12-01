@@ -51,7 +51,28 @@ for (const fix of boundaries) {
   assert.deepEqual(card.sourceMaterial, fix.runtimeBefore, `${fix.id}: original reader binding`);
   card.sourceMaterial = fix.runtimeAfter;
 }
-assert.deepEqual(current, withBoundaries, 'Regeneration changes fields beyond the reviewed wording and two source-reader bindings');
+const breedsReview = JSON.parse(readFileSync('scripts/markbank/authoring/reviews/agricultural-science-q1a-boundary-20261201/review.json'));
+const breeds = withBoundaries[1].find(card => card.id === breedsReview.cardId);
+assert.equal(breeds.kind, 'diagram');
+assert.deepEqual(breeds.rows, breedsReview.correctionBefore.set.rows);
+assert.equal(breeds.figure.candId, 'agricultural-science-2025-HL-paper-p03-art');
+assert.deepEqual(breeds.labelKey, [
+  { letter: 'A', meaning: 'Aberdeen Angus', askedInThisQuestion: true },
+  { letter: 'B', meaning: 'Hereford', askedInThisQuestion: true },
+]);
+assert.deepEqual(breeds.sourceMaterial.pages, breedsReview.bindingBefore.pages);
+assert.equal(breeds.sourceMaterial.regions, undefined);
+breeds.kind = 'question';
+breeds.rows = breedsReview.correctionAfter.set.rows;
+breeds.sourceMaterial.regions = breedsReview.bindingAfter.regions;
+delete breeds.figure;
+delete breeds.labelKey;
+breeds.questionFigure = {
+  candId: breedsReview.figureKey, src: breedsReview.figureAfter.src,
+  srcHash: breedsReview.figureAfter.md5, alt: breedsReview.figureAfter.alt,
+  lettersVisible: [], attribution: breedsReview.figureAfter.attribution, includesPrompt: true,
+};
+assert.deepEqual(current, withBoundaries, 'Regeneration changes fields beyond the reviewed wording, two reader bindings and inspected Agricultural Science crop/5+1 tariff');
 for (const path of ['scripts/markbank/authored/german.json', 'scripts/markbank/authoring/reviews/japanese-2011-ol.json']) {
   const original = JSON.parse(at(reviewed, path));
   for (const fix of boundaries) {
@@ -95,7 +116,8 @@ for (const subject of subjects) {
 assert.deepEqual(JSON.parse(baselineRaw), baselineAfter, 'Unrelated baseline changes');
 writeFileSync(baselinePath, baselineRaw);
 const proof = { reviewedHead: reviewed, originalBase: beforeFixes, idsOrderMarksAndAllOtherFieldsPreserved: true,
-  reviewedReaderBindingIds: boundaries.map(fix => fix.id), fingerprints,
+  reviewedReaderBindingIds: [...boundaries.map(fix => fix.id), breedsReview.cardId],
+  reviewedScoringAndFigureIds: [breedsReview.cardId], fingerprints,
   subjects: subjects.map((subject, i) => ({ subject, count: current[i].length, beforeSha256: hash(old[i]), afterSha256: hash(current[i]),
     changedIds: current[i].filter((card, j) => hash(card) !== hash(old[i][j])).map(card => card.id) })) };
 console.log(JSON.stringify(proof, null, 2));

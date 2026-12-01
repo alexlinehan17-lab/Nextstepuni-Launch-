@@ -23,3 +23,9 @@ Original Japanese paper pages8/10 and German pages10/11 were independently viewe
 `source-reader-boundaries.json` pins the exact original/after authored and runtime sourceMaterial objects and original PDF hashes. The source generators apply guarded replacements; the complete6,266-card runtime proof permits only the original three text changes plus these two reader fields. It preserves all questions, rows, IDs, order, totals and scoring. Historical coverage/count/address measurements remain frozen; only the affected content fingerprints refresh after the full proof passes.
 
 The Agricultural Science image/scoring correction remains with audit#461 for a portable handoff. These two source bindings do not certify its current5+1 row assignment or wider image boundary. Approved-design device/theme and live acceptance remain outstanding.
+
+## 1 December, portable Agricultural Science integration
+
+The audit handoff174ac409 was independently checked against the exact Q1(a)-only image and original scheme pages3/4/12. Both complete photographs and A/B labels stay; sibling(b)/(c) disappear. The general instructions confirm that either first correct breed earns5 and both earn6. The portable commit changes no shared screen. It is included with the two own-question reader bindings above.
+
+The release verifier first proves the original three wording fixes against their original base, then applies only the exact Japanese/German sourceMaterial replacements and the reviewed Agricultural Science rows, question image, source region and resulting card kind. The full6266-card comparison still rejects every other difference; IDs, order, totals and historical measurements remain frozen. Source replay and the targeted boundary/5+1 behaviour suites run before generated output can be accepted. Final generated output, latest-head CI and approved-design review are still required.

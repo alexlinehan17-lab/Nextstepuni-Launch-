@@ -28,6 +28,7 @@ jobs:
           python3 scripts/markbank/authoring/lift_card_faults_2_20261129.py > "$RUNNER_TEMP/reader-release/source-lift.json"
           python3 scripts/markbank/authoring/ja_reviewed_2011_ol.py --write > "$RUNNER_TEMP/reader-release/japanese-source.log" 2>&1
           python3 scripts/markbank/authoring/reader_source_boundaries_20261201.py > "$RUNNER_TEMP/reader-release/reader-boundaries.log" 2>&1
+          python3 scripts/markbank/authoring/agricultural_science_q1a_boundary_20261201.py > "$RUNNER_TEMP/reader-release/agriculture-boundary.log" 2>&1
       - name: Regenerate served cards and prove exact preservation
         run: |
           node scripts/markbank/japanese-reviewed.mjs > "$RUNNER_TEMP/reader-release/japanese-build.log" 2>&1
@@ -37,7 +38,7 @@ jobs:
       - name: Required subject and preservation checks
         env:
           VITEST_MAX_WORKERS: 1
-        run: npx vitest run test/markBankCardPreservation.test.ts test/curriculumRegistry.test.ts test/markBankDeck.test.ts test/markBankCoverage.test.ts test/japanese2011OrdinaryMarkBank.test.ts test/markBankAgriculturalScienceCompletion.test.ts
+        run: npx vitest run test/markBankCardPreservation.test.ts test/curriculumRegistry.test.ts test/markBankDeck.test.ts test/markBankCoverage.test.ts test/japanese2011OrdinaryMarkBank.test.ts test/markBankAgriculturalScienceCompletion.test.ts test/agriculturalScienceBreedsBoundary.test.tsx test/sourceBindingRegions.test.ts
       - name: Capture generated changes
         if: always()
         run: |
