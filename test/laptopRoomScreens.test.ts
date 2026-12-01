@@ -176,3 +176,18 @@ describe('Listening Studio (the survey\'s section 20)', () => {
       .toMatch(/max-width:\s*max\(min\(1140px, 100%\), min\(100% - 36px, var\(--page-cap\) \+ 42px\)\) !important/);
   });
 });
+
+describe('Settings (the survey\'s sections 27 and 35)', () => {
+  const css = read('components/settings-modal.css');
+
+  test('with the room for two columns, the laptop page: the eight characters in one row, the rest in two columns', () => {
+    expect(css).toMatch(/\.nsu-settings-page--desk \{ container: st-room \/ inline-size; \}/);
+    expect(css).toMatch(/@container st-room \(min-width: 976px\) \{\s*\.nsu-settings \{ max-width: var\(--page-w\); \}\s*\.nsu-settings \.st-body \{ column-count: 2; column-gap: 96px; \}/);
+    expect(css).toMatch(/column-span: all;[^}]*\}\s*\.nsu-settings \.st-crew \{ grid-template-columns: repeat\(8, minmax\(0, 1fr\)\); \}/);
+  });
+
+  test('only a laptop takes it: phones and iPads keep the one 640px column', () => {
+    expect(read('components/SettingsModal.tsx')).toMatch(/const desk = !useMobileAppDesign\(\);[\s\S]*nsu-settings-page\$\{desk \? ' nsu-settings-page--desk' : ''\}/);
+    expect(css).toMatch(/\.nsu-settings \{ max-width: 640px; margin: 0 auto;/);
+  });
+});

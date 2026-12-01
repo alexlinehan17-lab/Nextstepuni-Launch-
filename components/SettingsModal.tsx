@@ -18,6 +18,7 @@ import KobraScope, { Button, Switch } from './approved-ui-runtime';
 import PageHeader from './ui/PageHeader';
 import { SelectionMark } from './ui/Choice';
 import { useStudyNotifications } from '../hooks/useStudyNotifications';
+import { useMobileAppDesign } from '../hooks/useMobileAppDesign';
 import { LegalModal, type LegalDoc } from './legal/LegalModal';
 import { DataRightsModal } from './account/DataRightsModal';
 import { AVATAR_SEEDS, nextYearAction, yearGroupLabel, yearGroupToCurriculumLevel } from '../utils/authUtils';
@@ -80,6 +81,8 @@ const SettingsModal: React.FC<SettingsModalProps> = ({
   const [dataRightsOpen, setDataRightsOpen] = useState(false);
   const flashTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const notify = useStudyNotifications();
+  // A laptop spreads the page out (settings-modal.css); phones and iPads keep the one column.
+  const desk = !useMobileAppDesign();
   const id = useId();
 
   useEffect(() => {
@@ -103,7 +106,7 @@ const SettingsModal: React.FC<SettingsModalProps> = ({
 
   return (
     <>
-    <div className="product-shell nsu-settings-page min-h-[100dvh] bg-[var(--surface-canvas)] text-[var(--ink-primary)]">
+    <div className={`product-shell nsu-settings-page${desk ? ' nsu-settings-page--desk' : ''} min-h-[100dvh] bg-[var(--surface-canvas)] text-[var(--ink-primary)]`}>
       <KobraScope className="nsu-settings st-scope">
           <div className="st-bar">
             <PageHeader onBack={onClose} backLabel="Back" title="Settings"

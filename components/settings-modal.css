@@ -186,6 +186,22 @@
   .nsu-settings .st-crew-name { font-size: 11px; }
 }
 
+/* ── On a laptop, spread out (the survey's section 27, approved 29 Nov 2026: "implement that"). The page
+   takes the laptop page (--page-w: the room less 48px at each side, up to 1280px, centred); your name and
+   the eight characters, in one row, run across it; the other sections flow down two columns. Only where
+   the page has room for two columns (880px and up); a narrower laptop window keeps the 640px column, and
+   phones and iPads (no --desk class) never change. ── */
+@media (min-width: 768px) {
+  .nsu-settings-page--desk { container: st-room / inline-size; }
+}
+@container st-room (min-width: 976px) {
+  .nsu-settings { max-width: var(--page-w); }
+  .nsu-settings .st-body { column-count: 2; column-gap: 96px; }
+  .nsu-settings .st-group { break-inside: avoid; }
+  .nsu-settings .st-group:is(:has(> .st-identity), :has(> .st-prompt), :has(> .st-crew)) { column-span: all; }
+  .nsu-settings .st-crew { grid-template-columns: repeat(8, minmax(0, 1fr)); }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .nsu-settings .st-saved > span { animation: none; }
   .nsu-settings .st-crew-option,
