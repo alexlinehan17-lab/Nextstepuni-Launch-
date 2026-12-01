@@ -38,8 +38,8 @@ export interface ProfileSubjectLike {
 /**
  * The deck a session's subject maps to, or null when Mark Bank has nothing
  * built for it. Mirrors Mark Bank's own profile default: a one-level subject
- * uses that level; otherwise Ordinary and Foundation students get Ordinary and
- * everyone else Higher.
+ * uses that level; Foundation students get Foundation where that deck exists,
+ * otherwise Ordinary, matching the library's profile default.
  */
 export function resolveQuizDeck(
   subjectName: string,
@@ -52,9 +52,11 @@ export function resolveQuizDeck(
   if (!subject) return null;
   const profile = profileSubjects?.find(item => sameStudySubject(item.subjectName, subjectName));
   const levels = levelsFor(subject.id);
+  const stated = profile?.level?.toLowerCase() ?? '';
   const level: Level = levels.length === 1
     ? levels[0]
-    : /^(ordinary|foundation)/i.test(profile?.level ?? '') ? 'ordinary' : 'higher';
+    : stated.startsWith('foundation') ? (levels.includes('foundation') ? 'foundation' : 'ordinary')
+    : stated.startsWith('ordinary') ? 'ordinary' : 'higher';
   if (deckSize(subject.id, level) <= 0) return null;
   return { subjectId: subject.id, level, title: subject.title, deckId: `${subject.id}-${level}` };
 }

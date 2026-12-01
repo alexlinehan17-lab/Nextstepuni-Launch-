@@ -24,7 +24,7 @@ import { downloadPack } from './revisionPack';
 import VaultQuestionCard from './VaultQuestionCard';
 import HorizontalTabs from '../ui/HorizontalTabs';
 import { releaseVaultPdfs } from './vaultDocs';
-import { buildVaultLink, consumeInitialVaultLocation, initialVaultFocus } from './vaultDeepLink';
+import { buildVaultLink, consumeInitialVaultLocation, initialVaultFocus, prioritiseVaultFocus } from './vaultDeepLink';
 import { examTopicTaxonomyFor } from '../../data/examTopics/registry';
 import { isModelLoaded, isModelSubject, loadAtlasModel } from './atlasModel';
 import { COLORS } from '../../design/tokens';
@@ -100,6 +100,7 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
   // Language preference — English by default, remembered per device. The feed
   // shows one edition per question; the other stays a click away.
   const [langPref, setLangPref] = useState<'ev' | 'iv'>(() => {
+    if (focus?.fileid) return /IV(?:-deferred)?\.pdf$/i.test(focus.fileid) ? 'iv' : 'ev';
     try { return localStorage.getItem('atlas.lang') === 'iv' ? 'iv' : 'ev'; } catch { return 'ev'; }
   });
   const pickLang = (l: 'ev' | 'iv') => {
@@ -244,7 +245,8 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
     const levels = [...new Set(questions.map(q => q.level))];
     const yearList = [...years].sort((a, b) => b - a);
     const inYear = yearFilter === 'all' ? questions : questions.filter(q => q.year === yearFilter);
-    const shown = levelFilter === 'all' ? inYear : inYear.filter(q => q.level === levelFilter);
+    const filtered = levelFilter === 'all' ? inYear : inYear.filter(q => q.level === levelFilter);
+    const shown = prioritiseVaultFocus(filtered, boot?.subjectId === subjectId && boot?.subtopicId === subtopicId ? focus : null);
     const levelCount = (l: string) => (l === 'all' ? inYear.length : inYear.filter(q => q.level === l).length);
     return (
       <div className="w-full max-w-2xl mx-auto pb-12">
