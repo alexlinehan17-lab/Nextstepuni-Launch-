@@ -28,24 +28,26 @@
   gap: 12px;
   margin-top: 20px;
 }
+/* A picture you press is a set-up choice tile (onboarding.css .setup-choice): a thin line on the paper; chosen
+   is the ink outline and the shared drawn tick (SelectionMark), as the year tiles. Never an orange disc: the
+   set-up's orange is its orange pages only. */
 .setup-appearance-card {
   position: relative;
   min-width: 0;
   padding: 7px;
-  border: 1px solid var(--setup-line);
-  border-radius: 13px;
-  background: var(--setup-bg);
-  color: var(--setup-ink);
+  border: 1px solid var(--outline-soft);
+  border-radius: var(--r-sm);
+  background: var(--surface-paper);
+  color: var(--ink-primary);
   cursor: pointer;
-  transition: border-color .16s, box-shadow .16s;
+  transition: border-color var(--t-ui) var(--ease-out), box-shadow var(--t-ui) var(--ease-out);
 }
-.setup-appearance-card:hover { border-color: var(--setup-ink); }
 .setup-appearance-card[data-selected=true] {
-  border-color: var(--setup-ink);
-  box-shadow: 0 0 0 1px var(--setup-ink);
+  border-color: var(--ink-primary);
+  box-shadow: inset 0 0 0 1px var(--ink-primary);
 }
 .setup-appearance-card:has(input:focus-visible) {
-  outline: 3px solid var(--setup-ink);
+  outline: 2px solid var(--outline-strong);
   outline-offset: 4px;
 }
 .setup-appearance-card > input {
@@ -68,19 +70,7 @@
   font-size: 15px;
   font-weight: 500;
 }
-.setup-appearance-name > i {
-  display: grid;
-  place-items: center;
-  width: 18px;
-  height: 18px;
-  border: 1px solid var(--setup-muted);
-  border-radius: 50%;
-}
-.setup-appearance-card[data-selected=true] .setup-appearance-name > i {
-  background: var(--nsu-orange);
-  border-color: var(--nsu-orange);
-  color: #1a1a1a;
-}
+.setup-appearance-name > .ui-mark { margin: 0; }
 /* The two little pictures show the app as it is now (12d piece 7): the one typeface, a regular headline, ink
    marks, the charcoal main button (white in dark) with its forward arrow; orange only as the wordmark's full
    stop. Each depicts its own theme whichever theme is showing, so its colours are its own. */

@@ -35,13 +35,20 @@ describe('the last page: "Choose your view." and the two little pictures of the 
     expect(ruleIn(css, '.setup-appearance-preview[data-mode=dark]')).toMatch(/--mini-paper:\s*#181818;\s*--mini-ink:\s*#fff/);
   });
 
-  test('orange only as the wordmark\'s full stop (and the set-up\'s own chosen mark)', () => {
+  test('orange only as the wordmark\'s full stop: no orange disc on the chosen picture', () => {
     const orange = css.split('\n').filter(line => /--nsu-orange/.test(line));
-    expect(orange.map(line => line.trim().split(' {')[0].split(' ').slice(0, 3).join(' '))).toEqual([
-      'background: var(--nsu-orange);',
-      'border-color: var(--nsu-orange);',
-      '.setup-appearance-mini-nav > i',
-    ]);
+    expect(orange).toHaveLength(1);
+    expect(orange[0]).toMatch(/^\.setup-appearance-mini-nav > i \{/);
+  });
+
+  test('chosen is the set-up\'s choice tile: the ink outline and the shared drawn tick, as the year tiles', () => {
+    expect(ruleIn(css, '.setup-appearance-card')).toMatch(/border:\s*1px solid var\(--outline-soft\)/);
+    expect(ruleIn(css, '.setup-appearance-card[data-selected=true]')).toMatch(/border-color:\s*var\(--ink-primary\);\s*box-shadow:\s*inset 0 0 0 1px var\(--ink-primary\)/);
+    // The old card read --setup-line / --setup-ink, which nothing defines, so it drew no line and no outline.
+    expect(ruleIn(css, '.setup-appearance-card')).not.toMatch(/--setup-/);
+    expect(ruleIn(css, '.setup-appearance-card[data-selected=true]')).not.toMatch(/--setup-/);
+    const tsx = readFileSync(join(process.cwd(), 'components/onboarding/AppearanceChoice.tsx'), 'utf8');
+    expect(tsx).toMatch(/<SelectionMark on=\{darkMode === option\.dark\} \/>/);
   });
 
   test('the main button carries the forward arrow, not the one that means "leaves the app"', () => {
