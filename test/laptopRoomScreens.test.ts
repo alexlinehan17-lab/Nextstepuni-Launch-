@@ -45,3 +45,24 @@ describe('the Launchpad (the survey\'s section 6)', () => {
     expect(ruleIn(css, '.frame-laptop-page .lp7-dealer')).toMatch(/width:\s*148px;\s*height:\s*148px/);
   });
 });
+
+describe('Paper Trail (the survey\'s sections 1 and 2)', () => {
+  const css = read('components/PaperTrail/paper-kobra.css');
+  const desk = '.paper-trail-host:not(.mobile-editorial)';
+
+  test('on a laptop the archive uses the page: two halves, 5 to 6, 96px apart', () => {
+    expect(ruleIn(css, `${desk} .pt-archive:is(.pt-home, .pt-selection)`)).toMatch(/max-width:\s*none/);
+    expect(ruleIn(css, `${desk} .pt-cols`)).toMatch(/grid-template-columns:\s*minmax\(0, 5fr\) minmax\(0, 6fr\);\s*column-gap:\s*96px/);
+  });
+
+  test('the two halves are centred on each other: each is the screen under the bar, its content in the middle', () => {
+    expect(ruleIn(css, '.pt-lead')).toMatch(/min-height:\s*calc\(100dvh - var\(--pt-shell-top, 73px\)\);[^}]*justify-content:\s*center/);
+    expect(ruleIn(css, `${desk} .pt-side`)).toMatch(/min-height:\s*calc\(100dvh - var\(--pt-shell-top, 73px\)\);[^}]*justify-content:\s*center/);
+  });
+
+  test('the character and the two covers take a real size; an iPad keeps today\'s bar column', () => {
+    expect(ruleIn(css, `${desk} .pt-lead .pt-top-art`)).toMatch(/width:\s*208px;\s*height:\s*208px/);
+    expect(ruleIn(css, `${desk} .pt-side .pt-pair`)).toMatch(/repeat\(2, minmax\(0, 1fr\)\)/);
+    expect(ruleIn(css, '.paper-trail-host.mobile-editorial .lp-navigation-column')).toMatch(/868px/);
+  });
+});

@@ -110,8 +110,20 @@
   .pt-side .pt-end { margin-top: 28px; padding-top: 20px; }
   .pt-side .pt-end > .t-meta { padding-top: var(--space-1); }
   .pt-home .pt-side .pt-end { margin-top: 38px; }
-  /* The bar lines up with the two columns' outer edges. */
-  .paper-trail-host .lp-navigation-column { max-width: calc(868px + 2 * var(--space-6)); }
+  /* On an iPad the bar lines up with the two columns' outer edges; on a laptop the frame's laptop page
+     (.frame-laptop-page) gives the bar and the page one column. */
+  .paper-trail-host.mobile-editorial .lp-navigation-column { max-width: calc(868px + 2 * var(--space-6)); }
+
+  /* On a laptop the archive uses the room (the survey's sections 1 and 2): the two halves share the page and
+     are centred on each other, top to bottom (Alex, 29 Nov 2026: "The bit on the right should be centred with
+     the bit on the left"); the character and the two covers take a real size. Each half is the height of the
+     screen under the bar with its content in the middle, so a long list (All subjects, All years) starts at
+     the top while the block at the left stays halfway down the first screen, as today. */
+  .paper-trail-host:not(.mobile-editorial) .pt-archive:is(.pt-home, .pt-selection) { max-width: none; }
+  .paper-trail-host:not(.mobile-editorial) .pt-cols { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); column-gap: 96px; justify-content: stretch; }
+  .paper-trail-host:not(.mobile-editorial) .pt-side { display: flex; min-height: calc(100dvh - var(--pt-shell-top, 73px)); flex-direction: column; justify-content: center; padding-block: var(--space-6); }
+  .paper-trail-host:not(.mobile-editorial) .pt-lead .pt-top-art { width: 208px; height: 208px; margin: -12px 0 4px; }
+  .paper-trail-host:not(.mobile-editorial) .pt-side .pt-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6); }
 }
 
 @media (prefers-reduced-motion: reduce) {

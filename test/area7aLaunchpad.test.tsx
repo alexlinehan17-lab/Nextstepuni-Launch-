@@ -42,7 +42,7 @@ vi.mock('@/contexts/InnovationDataContext', () => ({
   useInnovationData: () => ({ topicMastery: { mastery: {} } }),
 }));
 // The tools themselves load lazily; the shell and its bar are what is tested here.
-for (const path of ['WarRoom', 'CatchUpLane', 'YourPossibleLife', 'AcademicJourneyGame', 'HowTheyDidIt', 'ExaminersChair', 'PointsPassport', 'CollegeCompass', 'ComebackEngineV2']) {
+for (const path of ['WarRoom', 'CatchUpLane', 'YourPossibleLife', 'AcademicJourneyGame', 'HowTheyDidIt', 'ExaminersChair', 'PointsPassport', 'CollegeCompass', 'ComebackEngineV2', 'PaperTrail']) {
   vi.doMock(`@/components/${path}`, () => ({ default: () => null }));
 }
 
@@ -141,6 +141,18 @@ describe('the Launchpad list', () => {
     renderLaunchpad();
     expect(document.querySelector('.lp-navigation-column')).not.toHaveClass('frame-laptop-page');
     expect(document.querySelector('main[data-tool="catalogue"]')).toHaveClass('max-w-4xl');
+  });
+
+  test('a tool moved onto the laptop page shares it with its bar; a tool not yet moved keeps its column', () => {
+    navigation.activeTool = 'paper-trail';
+    renderLaunchpad();
+    expect(document.querySelector('.lp-navigation-column')).toHaveClass('frame-laptop-page');
+    expect(document.querySelector('main[data-tool="paper-trail"]')).toHaveClass('frame-laptop-page');
+    cleanup();
+    navigation.activeTool = 'how-they-did-it';
+    renderLaunchpad();
+    expect(document.querySelector('.lp-navigation-column')).not.toHaveClass('frame-laptop-page');
+    expect(document.querySelector('main[data-tool="how-they-did-it"]')).toHaveClass('max-w-4xl');
   });
 });
 
