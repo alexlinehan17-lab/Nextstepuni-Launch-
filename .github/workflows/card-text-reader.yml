@@ -15,6 +15,7 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - run: python3 -m pip install PyMuPDF==1.26.5
       - name: Fetch the independently reviewed base
         run: |
           base=$(node -p "require('./scripts/markbank/authoring/reviews/construction-reader-corrections-20261201.json').base")
