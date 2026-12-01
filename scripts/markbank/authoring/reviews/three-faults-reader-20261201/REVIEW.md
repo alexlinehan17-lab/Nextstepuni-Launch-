@@ -1,0 +1,17 @@
+# Independent source review of PR #442
+
+Source-wording verdict: PASS at b6866d4b2d95e44e4ca028f0527583318727cd2e. Release verification remains separate.
+
+The reader visually inspected the full original PDF pages recorded in source-evidence.json, then compared actual runtime loaders before and after the PR. Across Japanese 1,941, Agricultural Science 2,549 and German 1,776 cards, only the three listed fields change. Every ID, order, mark, scoring rule and other field is preserved (preservation-before-integration.json).
+
+- Japanese ja-2011-ol-3b-1, row (v): the 2011 Ordinary paper p10 prints で as option b and has no option d. The scheme p10 prints d. で, 2 marks. The revised note accurately explains this discrepancy while preserving both source labels and the award.
+- Agricultural Science agsci-2025-hl-q1a, first row: the 2025 Higher scheme p12 prints A: Aberdeen Angus and B: Hereford, with 5+1 against the pair. It does not print the removed description of the two bulls. The question photographs and their description remain unchanged.
+- German de-2014-ol-at-b, point A: scheme 2014 Ordinary PDFp18 (printed16) includes the complete line Ich heiβe .... Ich bin ... Jahre alt. Ich komme aus Irland. The restored opening matches the glyph-derived reading and the rendered page. The criterion remains two marks with the published one-mark partial award, and its original scheme image is retained.
+
+## Existing scoring issue outside these three wording changes
+
+The Agricultural Science card fixes A=5 and B=1, whereas the scheme places 5+1 against the pair. This needs the audit's T1/S11 source adjudication; this wording pass does not certify the existing scoring allocation. Its separate crop/context issue is agricultural-science-issue-4. The audit-fixes terminal was asked to handle both in STATUS.md on 1 December at21:42 UTC. Do not reintroduce the removed note through its correction overlay.
+
+## Release gates
+
+Runner regeneration, current-main integration after #464, required latest-head CI and approved-design laptop/phone/light/dark review must pass before this release merges. #432 is not part of this release. The source-packet history is input only and must never merge to main.

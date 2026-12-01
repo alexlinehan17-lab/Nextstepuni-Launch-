@@ -1,0 +1,59 @@
+import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
+import { readFileSync, writeFileSync } from 'node:fs';
+import { relative, resolve } from 'node:path';
+import { runInNewContext } from 'node:vm';
+import { build } from 'esbuild';
+
+const root = process.cwd();
+const reviewed = 'b6866d4b2d95e44e4ca028f0527583318727cd2e';
+const beforeFixes = '08a85f916420d1e4b6c7c9588e29c1e9cc0623de';
+const subjects = ['japanese', 'agricultural-science', 'german'];
+const hash = value => createHash('sha256').update(JSON.stringify(value)).digest('hex');
+const at = (ref, path) => execFileSync('git', ['show', `${ref}:${path}`], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
+async function cards(ref) {
+  const entry = subjects.flatMap((subject, s) => ['higher', 'ordinary'].map((level, l) =>
+    `import { CARDS as c${s}${l} } from './components/MarkBank/cards/${subject}/${level}';`)).join('\n')
+    + '\nexport const cards = [' + subjects.map((_, s) => `[...c${s}0,...c${s}1]`).join(',') + '];';
+  const output = await build({ stdin: { contents: entry, resolveDir: root, loader: 'ts' },
+    bundle: true, write: false, platform: 'node', format: 'cjs', logLevel: 'silent',
+    plugins: ref ? [{ name: 'reviewed-git-sources', setup(builder) {
+      builder.onLoad({ filter: /\.(?:ts|tsx|json)$/ }, args => {
+        const path = relative(root, args.path);
+        assert(!path.startsWith('..') && !path.includes('node_modules'), path);
+        return { contents: at(ref, path), loader: path.endsWith('.json') ? 'json' : path.endsWith('.tsx') ? 'tsx' : 'ts', resolveDir: resolve(args.path, '..') };
+      });
+    } }] : [] });
+  const module = { exports: {} };
+  runInNewContext(output.outputFiles[0].text, { module, exports: module.exports, console, structuredClone });
+  return JSON.parse(JSON.stringify(module.exports.cards));
+}
+const old = await cards(beforeFixes);
+const accepted = await cards(reviewed);
+const current = await cards();
+const expected = structuredClone(old);
+const japanese = expected[0].find(card => card.id === 'ja-2011-ol-3b-1').rows[4];
+const oldSuffix = ' — Source discrepancy: scheme labels で as d, but the paper labels it b and has no d option. Preserve the answer text で and both literal labels.';
+assert(japanese.contextNote.endsWith(oldSuffix));
+japanese.contextNote = japanese.contextNote.slice(0, -oldSuffix.length) + ' — The scheme prints this answer as d. で; on the paper で is option b, and there is no option d.';
+const agriculture = expected[1].find(card => card.id === 'agsci-2025-hl-q1a').rows[0];
+assert(agriculture.contextNote.startsWith('Two bulls photographed side by side.'));
+delete agriculture.contextNote;
+const german = expected[2].find(card => card.id === 'de-2014-ol-at-b').rubric.criteria[0].guidance;
+assert.equal(german[1], 'Ich bin ... Jahre alt. Ich komme aus Irland.');
+german[1] = 'Ich heiβe .... Ich bin ... Jahre alt. Ich komme aus Irland.';
+assert.deepEqual(accepted, expected, 'Original PR changes fields beyond the three source-reviewed corrections');
+assert.deepEqual(current, accepted, 'Regeneration changes source-reviewed runtime cards');
+for (const path of ['scripts/markbank/authored/german.json', 'scripts/markbank/authoring/reviews/japanese-2011-ol.json']) {
+  assert.deepEqual(JSON.parse(readFileSync(path)), JSON.parse(at(reviewed, path)), `Authored record changed: ${path}`);
+}
+for (const path of ['components/MarkBank/cards/sizes.json', 'scripts/markbank/coverage-baseline.json']) {
+  const baseline = JSON.parse(at(reviewed, path)), actual = JSON.parse(readFileSync(path));
+  for (const subject of subjects) assert.deepEqual(actual[subject], baseline[subject], `${subject} baseline changed`);
+}
+const proof = { reviewedHead: reviewed, originalBase: beforeFixes, idsOrderMarksAndAllOtherFieldsPreserved: true,
+  subjects: subjects.map((subject, i) => ({ subject, count: current[i].length, beforeSha256: hash(old[i]), afterSha256: hash(current[i]),
+    changedIds: current[i].filter((card, j) => hash(card) !== hash(old[i][j])).map(card => card.id) })) };
+console.log(JSON.stringify(proof, null, 2));
+writeFileSync(process.argv[2], JSON.stringify(proof, null, 2) + '\n');
