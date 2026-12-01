@@ -15,7 +15,7 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - run: python3 -m pip install PyMuPDF==1.26.5
+      - run: python3 -m pip install PyMuPDF==1.26.5 Pillow==11.3.0
       - name: Restore pinned source evidence
         run: |
           mkdir -p "$RUNNER_TEMP/reader-inputs" "$RUNNER_TEMP/card-text-review"
@@ -29,13 +29,15 @@ jobs:
       - name: Regenerate and prove exact card preservation
         run: |
           mkdir -p "$RUNNER_TEMP/card-text-review"
+          python3 scripts/markbank/authoring/maths_boundaries_20261201.py --write > "$RUNNER_TEMP/card-text-review/boundary-replay.log" 2>&1
+          python3 scripts/markbank/authoring/maths_boundaries_20261201.py >> "$RUNNER_TEMP/card-text-review/boundary-replay.log" 2>&1
           python3 scripts/markbank/authoring/lift_maths_stems_20261129.py --check > "$RUNNER_TEMP/card-text-review/source-check.log" 2>&1
           node scripts/markbank/build-deck.mjs scripts/markbank/authored/maths.json > "$RUNNER_TEMP/card-text-review/build.log" 2>&1
           node scripts/markbank/verify-reader-corrections-20261201.mjs maths "$RUNNER_TEMP/card-text-review/preservation.json"
       - name: Required preservation and source consistency checks
         env:
           VITEST_MAX_WORKERS: 1
-        run: npx vitest run test/markBankCardPreservation.test.ts test/curriculumRegistry.test.ts test/markBankDeck.test.ts test/markBankCoverage.test.ts test/markBankMathsAccessibility.test.ts
+        run: npx vitest run test/markBankCardPreservation.test.ts test/curriculumRegistry.test.ts test/markBankDeck.test.ts test/markBankCoverage.test.ts test/markBankMathsAccessibility.test.ts test/mathematicsQuestionBoundaries.test.tsx test/sourceBindingRegions.test.ts
       - name: Capture generated changes
         if: always()
         run: |
