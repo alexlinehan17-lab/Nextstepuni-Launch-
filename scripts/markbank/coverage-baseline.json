@@ -64,7 +64,7 @@
   },
   "arabic": {
     "cards": 360,
-    "contentHash": "2d05759696e0ceff",
+    "contentHash": "553bef25654bc7f3",
     "coveragePct": 38.5,
     "covered": 360,
     "excluded": 84,
@@ -514,7 +514,7 @@
   },
   "lcvp": {
     "cards": 905,
-    "contentHash": "58fc636cc2d02f93",
+    "contentHash": "0383c81a0de18845",
     "coveragePct": 100.0,
     "covered": 819,
     "excluded": 0,
@@ -724,7 +724,7 @@
   },
   "russian": {
     "cards": 1495,
-    "contentHash": "0a8e147ef2b9f422",
+    "contentHash": "cacbd07bd3c43cf6",
     "coveragePct": 100.0,
     "covered": 1496,
     "excluded": 0,

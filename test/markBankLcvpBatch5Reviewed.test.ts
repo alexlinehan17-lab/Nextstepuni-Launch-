@@ -21,6 +21,8 @@ const counted: Record<number, number> = { 2021: 49, 2022: 49, 2023: 52, 2024: 52
 const sectionOffsets: Record<string, number> = { A: 0, B: 8, C: 11 };
 const read = <T,>(year: number, file: string): T => JSON.parse(readFileSync(
   `${__dirname}/../scripts/markbank/authoring/reviews/lcvp-batch5-20261130/${year}-main/${file}`, 'utf8'));
+const servingFilings: { changes: Array<{ id: string; after: [string[], string] }> } = JSON.parse(readFileSync(
+  `${__dirname}/../scripts/markbank/serving-audit/release-union/decisions-20261201/filings.json`, 'utf8'));
 
 beforeAll(() => loadAtlasModel('lcvp'));
 
@@ -59,7 +61,8 @@ describe.each(years)('LCVP %i: approved corrections and separately read source a
       expect(link, b.cardId).not.toBeNull();
       const params = new URL(link!.href, 'https://example.test').searchParams;
       expect(params.get('subject'), b.cardId).toBe('link-modules');
-      expect(filings[b.cardId][0], b.cardId).toContain(link!.heading.id);
+      const reviewed = servingFilings.changes.find(change => change.id === b.cardId);
+      expect((reviewed?.after ?? filings[b.cardId])[0], b.cardId).toContain(link!.heading.id);
       expect(params.get('topic'), b.cardId).toBe(link!.heading.id);
       const match = /Section ([ABC]) Q(\d+)/.exec(b.questionRef)!;
       const n = String((sectionOffsets[match[1]] ?? -100) + Number(match[2]));

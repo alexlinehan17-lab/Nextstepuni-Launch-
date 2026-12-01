@@ -38,7 +38,8 @@ describe('Russian 2011 Higher reviewed original allocations', () => {
       expect(c.questionRef).toBe(`2011 HL Section C2 Q${section}`);
       expect(c.questionText.match(/Give five details\./g)).toHaveLength(1);
       expect(c.questionText).toContain('Write a summary in English');
-      expect(c.sourceMaterial?.pages).toEqual([section+5]);
+      // Common instructions are on p6; paragraph 4 is on p8 before its p9 ask.
+      expect(c.sourceMaterial?.pages).toEqual({1:[6],2:[6,7],3:[6,8],4:[6,8,9]}[section]);
       expect(c.rubric.groups[0].criteria?.map(k => k.maxMarks)).toEqual([10,2]);
       expect(c.totalMarks).toBe(12);
       expect(c.rubric.markingGuideNote).toContain('scheme’s printed 45');

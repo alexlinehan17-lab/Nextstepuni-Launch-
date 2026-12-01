@@ -26,7 +26,8 @@ describe('reviewed Russian shared-question coverage and Atlas identities', () =>
       // first ID carries the old joint manifest's explicit question identity.
       expect(questions).toBeNull();
     }
-    expect(card.sourceMaterial.pages).toEqual([n + 5]);
+    // Common instructions are on p6; paragraph 4 is on p8 before its p9 ask.
+      expect(card.sourceMaterial.pages).toEqual({1:[6],2:[6,7],3:[6,8],4:[6,8,9]}[n]);
     expect(source.questionPages).toEqual([n + 5]);
     const anchors = map.q.filter((q: {n:string}) => q.n === `c2-${n}`);
     expect(anchors).toHaveLength(1);
