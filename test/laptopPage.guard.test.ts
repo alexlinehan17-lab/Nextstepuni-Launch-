@@ -18,6 +18,11 @@
  *   LAPTOP_PAGE_UPDATE=1 npx vitest run test/laptopPage.guard.test.ts
  *
  * which lowers the baseline and never raises it.
+ *
+ * A component types a width too: a Tailwind class of 880 to 1279px (`max-w-[1140px]`, `w-[min(936px,...)]`),
+ * the named classes that land there (`max-w-4xl` 896px, `max-w-5xl` 1024px, `max-w-6xl` 1152px) or an inline
+ * style (`maxWidth: 1240`). The Launchpad's tool frame typed two of these and so decided how wide every tool
+ * was; on a laptop it now takes `.frame-laptop-page` (components/ui/frame.css). The same ratchet counts them.
  */
 import { existsSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
@@ -37,12 +42,20 @@ function countTypedWidths(css: string): number {
   return (css.replace(/\/\*[\s\S]*?\*\//g, ' ').match(TYPED_WIDTH) ?? []).length;
 }
 
+/** The same widths typed in a component: a Tailwind width class, a named one that lands there, an inline style. */
+const TYPED_IN_CODE = /(?<![\w-])(?:max-)?w-\[(?:min\(\s*)?(?:8[89]\d|9\d\d|1[01]\d\d|12[0-7]\d)px|(?<![\w-])max-w-(?:4xl|5xl|6xl)(?![\w-])|(?<![\w-])(?:maxWidth|width)\s*:\s*['"]?(?:8[89]\d|9\d\d|1[01]\d\d|12[0-7]\d)(?:px)?(?!\d)/g;
+
+function countTypedWidthsInCode(code: string): number {
+  const bare = code.replace(/\/\*[\s\S]*?\*\//g, ' ').replace(/(^|[^:'"`\\])\/\/.*$/gm, '$1');
+  return (bare.match(TYPED_IN_CODE) ?? []).length;
+}
+
 function walk(dir: string, files: string[]) {
   for (const name of readdirSync(dir)) {
     if (SKIP_DIRS.has(name) || name.startsWith('.')) continue;
     const path = join(dir, name);
     if (statSync(path).isDirectory()) walk(path, files);
-    else if (name.endsWith('.css')) files.push(path);
+    else if (name.endsWith('.css') || name.endsWith('.tsx')) files.push(path);
   }
 }
 
@@ -53,7 +66,8 @@ function scan(): Record<string, number> {
   for (const file of files) {
     const path = relative(ROOT, file).split(sep).join('/');
     if (SKIP_FILES.has(path)) continue;
-    const n = countTypedWidths(readFileSync(file, 'utf8'));
+    const text = readFileSync(file, 'utf8');
+    const n = path.endsWith('.tsx') ? countTypedWidthsInCode(text) : countTypedWidths(text);
     if (n) result[path] = n;
   }
   return result;
@@ -64,6 +78,13 @@ describe('one laptop page width', () => {
     expect(countTypedWidths('.a { width: min(936px, 100% - 48px); } .b{max-width:1140px} .c { width: 1040px }')).toBe(3);
     expect(countTypedWidths('@media (max-width: 1099px) { .a { width: 560px } } @media(min-width:1000px){.b{max-width:320px}}')).toBe(0);
     expect(countTypedWidths('.a { width: var(--page-w); } .b { max-width: var(--page-max); } /* width: 936px */')).toBe(0);
+  });
+
+  it('catches a typed laptop width in a component, and leaves small widths, comments and the frame class alone', () => {
+    expect(countTypedWidthsInCode('<main className={`w-full ${wide ? "max-w-[1140px]" : "max-w-4xl"}`} style={{ maxWidth: 1240 }} />')).toBe(3);
+    expect(countTypedWidthsInCode('<div className="w-[min(936px,100%)] md:max-w-5xl" />')).toBe(2);
+    expect(countTypedWidthsInCode('<div className="frame-laptop-page max-w-3xl w-[640px]" style={{ maxWidth: 620, width: 12800 }} />')).toBe(0);
+    expect(countTypedWidthsInCode('// max-w-[1140px] was the frame\n{/* max-w-4xl */}<a href="https://x.test/a" className="max-w-xl" />')).toBe(0);
   });
 
   it('the page rule: the room less 48px at each side, up to 1280px', () => {

@@ -1,11 +1,15 @@
 {
   "files": {
+    "components/CutContentPage.tsx": 2,
+    "components/InnovationZone.tsx": 2,
     "components/MarkBank/figure-zoom.css": 1,
     "components/MarkBank/mark-bank-library.css": 1,
     "components/MarkBank/mark-bank-session-paper.css": 1,
     "components/MarkBank/mathematics.css": 1,
     "components/PaperTrail/archive.css": 2,
+    "components/RankUpModal.tsx": 2,
     "components/WaysIn/waysIn.css": 2,
+    "components/YourPossibleLife.tsx": 1,
     "components/account-live.css": 1,
     "components/auth-paper.css": 1,
     "components/certle/certle.css": 1,
@@ -32,6 +36,7 @@
     "components/study/study-kobra.css": 1,
     "components/study/study-post-session.css": 1,
     "components/study/study-session.css": 2,
+    "components/ui/ModalFrame.tsx": 1,
     "index.css": 2
   }
 }

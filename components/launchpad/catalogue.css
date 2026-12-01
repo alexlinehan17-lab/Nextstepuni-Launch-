@@ -88,10 +88,22 @@
 @media (min-width: 1024px) {
   .lp7-tools { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
-/* The catalogue's column on a laptop: 904px of content, the bar's hairline the same width. */
+/* The column of a tool not yet on the laptop page, and of the list on an iPad: 904px of content, the bar's
+   hairline the same width. On a laptop the list takes the frame's laptop page (.frame-laptop-page). */
 @media (min-width: 768px) {
-  .lp7-host .lp-navigation-column,
-  .lp7-host > main.launchpad-approved { max-width: 952px !important; }
+  .lp7-host .lp-navigation-column:not(.frame-laptop-page),
+  .lp7-host > main.launchpad-approved:not(.frame-laptop-page) { max-width: 952px !important; }
+}
+/* On the laptop page (the survey's section 6): four of today's boxes to a row once the page has the room for
+   them, so the twelve tools sit in three rows; the card dealer beside the opening words a little larger. */
+.frame-laptop-page .lp7-catalogue { container: lp7-catalogue / inline-size; }
+/* A long name ("Command-Word Reflex" in a box of four to a row) takes a second line rather than losing its end. */
+.frame-laptop-page .lp7-tool-title { white-space: normal; }
+@container lp7-catalogue (min-width: 1000px) {
+  .frame-laptop-page .lp7-tools { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (min-width: 1024px) {
+  .frame-laptop-page .lp7-dealer { width: 148px; height: 148px; margin: -12px 4px -12px 0; }
 }
 @media (prefers-reduced-motion: reduce) {
   .lp7-tool.ui-press:active { transform: none; }

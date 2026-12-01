@@ -267,7 +267,7 @@ describe('the study room bloom and breathing guide', () => {
     // "jaggedly pops down ... goes from large to small" (owner, 29 Nov): the copy travelled to the Snoozer drawn
     // at full size, then the first breath began at scale(.94), 5px lower.
     const css = readFileSync(resolve(__dirname, '../components/study/study-room.css'), 'utf8');
-    const rest = (selector: string) => css.match(new RegExp(`${selector.replace(/\./g, '\\.')} \\{[^}]*transform: ([^;]+);`))?.[1];
+    const rest = (selector: string) => css.match(new RegExp(`${selector.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')} \\{[^}]*transform: ([^;]+);`))?.[1];
     render(<Harness />);
     fireEvent.click(screen.getByRole('button', { name: 'Pause study session' }));
     await advance(1300);

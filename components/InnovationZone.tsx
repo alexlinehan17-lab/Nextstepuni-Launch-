@@ -166,6 +166,14 @@ const MOBILE_TOOL_EYEBROWS: Record<string, string> = {
     };
 /** The tools whose laptop column is the boards' 904px, bar and page alike (area 7a; the list too; area 7b's tools). */
 const LP7_COLUMN_TOOLS = new Set(['planner', 'future-finder-revamped', 'points-passport', 'college-compass', 'coursework-companion', 'comeback', 'command-word-reflex', 'how-they-did-it']);
+/**
+ * On a laptop these take the frame's laptop page (`.frame-laptop-page`, tokens.md "The laptop page"; Alex,
+ * 29 Nov 2026, of every laptop screen spread out: "implement that"): the bar's column and the page share it,
+ * the room beside the sidebar less 48px at each side, up to 1280px. 'catalogue' is the list of tools. A tool
+ * joins when its own page has been spread out to match (area 12d, group by group); until then it keeps its
+ * own column. Phones and iPads never take it.
+ */
+const LAPTOP_PAGE_TOOLS = new Set(['catalogue']);
 /** The Launchpad's categories, in one menu (board c-launch-header: "All tools"). */
 const CATEGORY_OPTIONS = [
   { value: 'all', label: 'All tools' },
@@ -1003,6 +1011,10 @@ const InnovationZone: React.FC<InnovationZoneProps> = ({ onBack: _onBack, user, 
     const toolBarAction = toolBar?.onSearch
       ? <IconButton label={toolBar.searchLabel ?? 'Search'} onClick={toolBar.onSearch} icon={<Glyph icon={Search} />} />
       : undefined;
+    // One column for the bar and the page under it (a bar spans the same width as its page): on a laptop the
+    // frame's laptop page, else the tool's own column as before.
+    const laptopPage = !mobileAppDesign && LAPTOP_PAGE_TOOLS.has(activeTool ?? 'catalogue');
+    const toolColumn = laptopPage ? 'frame-laptop-page' : WIDE_TOOLS.has(activeTool ?? '') ? 'max-w-[1140px]' : 'max-w-4xl';
 
   return (
     <div
@@ -1021,7 +1033,7 @@ const InnovationZone: React.FC<InnovationZoneProps> = ({ onBack: _onBack, user, 
       <div data-student-page-header
         className="lp-navigation-header frame-top z-[60] bg-[var(--surface-canvas)] pl-[var(--safe-left)] pr-[var(--safe-right)]"
       >
-        <div className={`lp-navigation-column mx-auto w-full md:px-6 ${WIDE_TOOLS.has(activeTool ?? '') ? 'max-w-[1140px]' : 'max-w-4xl'}`}>
+        <div className={`lp-navigation-column mx-auto w-full ${laptopPage ? '' : 'md:px-6'} ${toolColumn}`}>
           <TopBar tool ruled leave={toolLeave} over={toolBar?.over ?? toolEyebrow} title={toolBar?.title ?? toolTitle}
             art={toolBar ? undefined : activeTool && WORKSHOP_TOOLS_WITHOUT_ART.has(activeTool) ? undefined : activeTool ? <ToolArtwork tool={toolArtwork} /> : LAUNCHPAD_ART} action={toolBarAction} />
         </div>
@@ -1031,7 +1043,7 @@ const InnovationZone: React.FC<InnovationZoneProps> = ({ onBack: _onBack, user, 
           usable width, which is a reading column, not a desk: Mark Bank puts a
           question and its marking scheme side by side and needs 1092px. Tools
           listed here also own their top spacing, so `pt-16` comes off. */}
-      <main data-tool={activeTool ?? 'catalogue'} className={`${activeTool === 'journey' ? '' : 'launchpad-approved'} ${activeTool && (WORKSHOP_TOOLS_WITHOUT_ART.has(activeTool) || activeTool === 'future-finder') ? 'ws7-tool' : ''} relative z-10 w-full flex-grow ${activeTool === 'paper-trail' || activeTool === 'mark-bank' || activeTool === 'listening-studio' ? '' : 'px-4 sm:px-6'} ${WIDE_TOOLS.has(activeTool ?? '') ? 'max-w-[1140px]' : 'max-w-4xl'} ${activeTool === 'paper-trail' || activeTool === 'journey' || activeTool === 'war-room' || activeTool === 'college-compass' || WIDE_TOOLS.has(activeTool ?? '') ? 'pt-0' : 'pt-6 md:pt-16'}`}>
+      <main data-tool={activeTool ?? 'catalogue'} className={`${activeTool === 'journey' ? '' : 'launchpad-approved'} ${activeTool && (WORKSHOP_TOOLS_WITHOUT_ART.has(activeTool) || activeTool === 'future-finder') ? 'ws7-tool' : ''} relative z-10 w-full flex-grow ${laptopPage || activeTool === 'paper-trail' || activeTool === 'mark-bank' || activeTool === 'listening-studio' ? '' : 'px-4 sm:px-6'} ${toolColumn} ${activeTool === 'paper-trail' || activeTool === 'journey' || activeTool === 'war-room' || activeTool === 'college-compass' || WIDE_TOOLS.has(activeTool ?? '') ? 'pt-0' : 'pt-6 md:pt-16'}`}>
          <AnimatePresence mode="wait">
             {!activeTool ? (
                 <MotionDiv

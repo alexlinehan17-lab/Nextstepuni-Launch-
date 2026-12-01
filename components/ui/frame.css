@@ -96,6 +96,13 @@
    --frame-pad-bottom. */
 .frame-foot { padding-bottom: calc(var(--frame-pad-bottom, 0px) + var(--safe-bottom)); }
 
+/* The laptop page as a column that pads itself (tokens.md, "The laptop page"; Alex, 29 Nov 2026, of every
+   laptop screen spread out: "implement that"): the room beside the sidebar less --page-m at each side, up to
+   --page-cap, centred. A page and its bar's column both take it, so a bar spans the same width as its page.
+   A component puts it on only on a laptop, never on a phone or an iPad, and in place of its own width and
+   side-padding utilities (which, coming after this file, would win). */
+.frame-laptop-page { width: 100%; max-width: var(--page-max); margin-inline: auto; padding-inline: var(--page-m); }
+
 /* ── 3. Full-screen takeovers ───────────────────────────────────────────── */
 
 /* Paints edge to edge, under the status bar and the home indicator. Put the

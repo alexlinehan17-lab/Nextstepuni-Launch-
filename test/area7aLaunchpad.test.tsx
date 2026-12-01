@@ -125,6 +125,23 @@ describe('the Launchpad list', () => {
     expect(screen.queryByText('Your plan for today')).not.toBeInTheDocument();
     expect(document.querySelector('.lp7-intro .lp7-dealer')).toHaveAttribute('src', expect.stringContaining('card-dealer'));
   });
+
+  // The laptop page (tokens.md; Alex, 29 Nov 2026, of every laptop screen spread out: "implement that"): the
+  // list and its bar share the frame's one column; a phone or an iPad keeps today's column.
+  test('on a laptop the list and its bar take the frame\'s laptop page; a phone keeps its own column', () => {
+    renderLaunchpad();
+    const column = document.querySelector('.lp-navigation-column');
+    const main = document.querySelector('main[data-tool="catalogue"]');
+    expect(column).toHaveClass('frame-laptop-page');
+    expect(main).toHaveClass('frame-laptop-page');
+    expect(column?.className).not.toMatch(/max-w-|px-6/);
+    expect(main?.className).not.toMatch(/max-w-|px-4|px-6/);
+    cleanup();
+    device.mobile = true;
+    renderLaunchpad();
+    expect(document.querySelector('.lp-navigation-column')).not.toHaveClass('frame-laptop-page');
+    expect(document.querySelector('main[data-tool="catalogue"]')).toHaveClass('max-w-4xl');
+  });
 });
 
 describe('the four tools that are leaving have no door', () => {
