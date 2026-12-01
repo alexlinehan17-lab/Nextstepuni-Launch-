@@ -86,3 +86,18 @@ describe('a module world (the survey\'s section 5)', () => {
     expect(ruleIn(css, '.mw-world--desk .mw-wlead .mw-wlead-art')).toMatch(/margin-left:\s*0/);
   });
 });
+
+describe('Mark Bank (the survey\'s sections 7 and 8)', () => {
+  const css = read('components/MarkBank/mark-bank-library.css');
+
+  test('the library uses the laptop page; no button grows: the practice half 528px, the topic panel 320px', () => {
+    expect(ruleIn(css, '.frame-laptop-page .mb-library')).toMatch(/max-width:\s*none/);
+    expect(ruleIn(css, '.frame-laptop-page .mb-page.mb-cols')).toMatch(/grid-template-columns:\s*minmax\(0, 1fr\) 320px;\s*gap:\s*96px/);
+    expect(ruleIn(css, '.frame-laptop-page .mb-page.mb-cols:has(.mb-now)')).toMatch(/grid-template-columns:\s*528px minmax\(320px, 1fr\);\s*gap:\s*clamp\(56px, 100% - 528px - 320px, 96px\)/);
+  });
+
+  test('an iPad keeps today\'s 904px column and bar; the practice run keeps its own column', () => {
+    expect(ruleIn(css, '.mark-bank-host.mobile-editorial .lp-navigation-column')).toMatch(/904px/);
+    expect(ruleIn(read('components/MarkBank/practice-card.css'), '.mb-practice')).toMatch(/--mb-col:\s*904px/);
+  });
+});
