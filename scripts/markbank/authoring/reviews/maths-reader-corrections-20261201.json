@@ -80,6 +80,6 @@
     "built": 5188,
     "dropped": 0,
     "reviewedSourceHashesPagesAndSelectionDecisions": "pass",
-    "fullInventoryAudit": "Existing non-blocking missing Irish-language source/association findings are retained in maths-build-deck.log; not a whole-inventory pass."
+    "fullInventoryAudit": "Existing non-blocking missing Irish-language source/association findings are retained in maths-build-deck.txt; not a whole-inventory pass."
   }
 }
