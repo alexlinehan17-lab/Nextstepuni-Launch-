@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Lift the two 2026 Higher Q3 tasks, retaining the complete matching table."""
+"""Lift 2026 Higher Q2/Q3/Q4 responses with exact source and task boundaries."""
 import argparse
+import copy
 import hashlib
 import json
 import subprocess
@@ -61,12 +62,88 @@ def source_inputs():
     }
 
 
+def identification_inputs(sources, regions):
+    pages = json.loads((SOURCE / 'paper-pages.json').read_text())
+    scheme = json.loads((SOURCE / 'scheme-pages.json').read_text())
+    raw_q2 = pages[3]['text'].split('(20 marks)', 1)[1]
+    stem2, rest = raw_q2.split('(a)', 1)
+    question2 = norm(rest.split('Feature:', 1)[0])
+    shared_command = 'State the name of '
+    assert question2.startswith(shared_command)
+    feature, temple = question2.split(' and ', 1)
+    assert temple == 'the temple it comes from.'
+    raw_q4 = pages[5]['text'].split('(20 marks)', 1)[1]
+    stem4, rest = raw_q4.split('(a)', 1)
+    question4 = norm(rest.split('Speaker:', 1)[0])
+    speaker, addressee = question4.split(' and ', 1)
+    assert speaker == 'Who is the speaker of this passage'
+    assert addressee == 'who is being addressed?'
+    lead, passage = stem4.strip().split('\n', 1)
+    assert norm(lead) == 'Read the passage below from Book 11 of the Odyssey.'
+    assert norm(passage).endswith('supersede him would soon have me to deal with.’')
+    entries = []
+    for q, page, maximum, per in [(2, 6, 4, 2), (4, 7, 2, 1)]:
+        entry = norm(scheme[page]['text'].split(f'Question {q}.', 1)[1].split('(a)', 1)[1].split('(b)', 1)[0])
+        assert entry.startswith(f'{maximum} marks, {per} mark' + ('s' if per == 2 else '') + ' each: ')
+        answers = entry.split(':', 1)[1].strip().split(', ')
+        assert len(answers) == 2
+        entries.append((entry, answers))
+    b, passage_region = regions[2:]
+    cards = []
+    for q, part, question, stem, answer, marks, topic in [
+        (2, 'feature', feature, norm(stem2), entries[0][1][0], 2, '3-1'),
+        (2, 'temple', shared_command + temple, norm(stem2), entries[0][1][1], 2, '3-1'),
+        (4, 'speaker', speaker, norm(lead) + '\n\n' + norm(passage), entries[1][1][0], 1, '0-3'),
+        (4, 'addressee', addressee, norm(lead) + '\n\n' + norm(passage), entries[1][1][1], 1, '0-3'),
+    ]:
+        region = b if q == 2 else passage_region
+        source = sources[1] if q == 2 else sources[0]
+        card = {
+            'id': f'clas-2026-hl-q{q}a-{part}', 'subjectId': 'classical-studies',
+            'level': 'higher', 'year': 2026, 'section': 'A',
+            'topicId': f'classical-studies-{topic}', 'conceptId': concept_for(question),
+            'questionRef': f'2026 HL Q{q}(a) — {part.title()}', 'questionText': question, 'stem': stem,
+            'tariffModel': {'kind': 'fixed'}, 'totalMarks': marks,
+            'rows': [{'id': 'r-1', 'kind': 'point', 'verbatim': answer, 'marks': marks}], 'coversAsks': 1,
+            'sourceMaterial': {
+                'kind': 'source-illustration' if q == 2 else 'source-text',
+                'label': 'Image B' if q == 2 else 'OFFICIAL EXTRACT',
+                'title': 'Image B' if q == 2 else 'The printed passage',
+                'pages': [region['pdfPage']], 'regions': [region['region']],
+                'sourceFileid': source['officialFileid'].removesuffix('.pdf'),
+                'attribution': region['attribution'],
+                'presentationNote': 'The original printed source required for this question.',
+            },
+        }
+        if q == 2:
+            card.update(questionFigureKey=b['key'], questionFigureIncludesPrompt=False)
+        cards.append(card)
+    # These are source spans, not rewritten questions. Only the exact common
+    # imperative is repeated for the second Q2 operand; no connector/answer leaks.
+    spans = []
+    for card, original_question, pieces in [
+        (cards[0], question2, [feature]), (cards[1], question2, [shared_command, temple]),
+        (cards[2], question4, [speaker]), (cards[3], question4, [addressee]),
+    ]:
+        offsets = [[original_question.index(piece), original_question.index(piece) + len(piece)] for piece in pieces]
+        assert ''.join(original_question[a:z] for a, z in offsets) == card['questionText']
+        spans.append({'id': card['id'], 'originalQuestion': original_question, 'spans': offsets,
+                      'questionText': card['questionText'], 'sourceLabel': card['id'].rsplit('-', 1)[1].title() + ':'})
+    return cards, {'question2': question2, 'question4': question4, 'scheme2a': entries[0][0],
+                   'scheme4a': entries[1][0], 'sourceSpans': spans,
+                   'fullPassage': norm(passage), 'paperPages': [4, 6], 'schemePages': [7, 8],
+                   'hiddenQuestion2HyperlinkExcluded': 'https://en.wikipedia.org/' in rest or 'https://en.wikipedia.org/' in raw_q2}
+
+
 def build():
     sources, stem, qa, qb, descriptions, aa, ab, record = source_inputs()
     regions = json.loads((REVIEW / 'regions.json').read_text())
-    assert all(r['visuallyChecked'] for r in regions), 'Inspect both final crops first'
+    assert all(r['visuallyChecked'] for r in regions), 'Inspect all final crops first'
     figures = {}
     for region in regions:
+        if 'src' not in region:
+            assert hashlib.sha256((ROOT / region['reviewPath']).read_bytes()).hexdigest() == region['imageSha256']
+            continue
         data = (ROOT / 'public' / region['src'].lstrip('/')).read_bytes()
         assert hashlib.sha256(data).hexdigest() == region['imageSha256']
         figures[region['key']] = {
@@ -100,6 +177,14 @@ def build():
             },
         })
     assert sum(c['totalMarks'] for c in cards) == 6
+    # This task explicitly says "table below". The existing non-solution
+    # figure slot renders after its typed instruction; no shared UI change.
+    cards[1]['figureKey'] = cards[1].pop('questionFigureKey')
+    cards[1]['questionFigureKey'] = regions[0]['key']
+    identification_cards, identification_record = identification_inputs(sources, regions)
+    cards.extend(identification_cards)
+    record['identification'] = identification_record
+    assert len(cards) == 6 and sum(c['totalMarks'] for c in cards) == 12
     return cards, figures, record
 
 
@@ -113,13 +198,26 @@ def main():
     assert len(before) == 516 and not ({c['id'] for c in cards} & {c['id'] for c in before})
     filing = json.loads(original(FILINGS))
     for card in cards:
-        filing['asks'][card['id']] = [['classical-studies-higher-mythology'], 'x']
+        topic = {'3-0': 'mythology', '3-1': 'temples', '0-3': 'world-of-heroes'}[card['topicId'].removeprefix('classical-studies-')]
+        filing['asks'][card['id']] = [[f'classical-studies-higher-{topic}'], 'x']
     if args.write:
         actual = json.loads((ROOT / MANIFEST).read_text())
-        assert actual in (before, before + cards), 'Refuse to replace unrelated work'
-        assert json.loads((ROOT / FILINGS).read_text()) in (json.loads(original(FILINGS)), filing)
+        legacy = copy.deepcopy(cards)
+        legacy[1]['questionFigureKey'] = legacy[1].pop('figureKey')
+        legacy[1]['questionFigureIncludesPrompt'] = False
+        for card in legacy[2:]:
+            core, part = card['questionRef'].split(' — ')
+            card['questionRef'] = core.removesuffix(')') + '-' + part.lower() + ')'
+        intermediate = copy.deepcopy(cards)
+        intermediate[1].pop('questionFigureKey')
+        intermediate[1].pop('questionFigureIncludesPrompt')
+        assert actual in (before, before + legacy[:2], before + legacy, before + intermediate, before + cards), 'Refuse to replace unrelated work'
+        old_filing = json.loads(original(FILINGS))
+        for card in cards[:2]:
+            old_filing['asks'][card['id']] = filing['asks'][card['id']]
+        assert json.loads((ROOT / FILINGS).read_text()) in (json.loads(original(FILINGS)), old_filing, filing)
         target = ROOT / FIGURES
-        assert not target.exists() or json.loads(target.read_text()) == figures
+        assert not target.exists() or json.loads(target.read_text()) in (dict(list(figures.items())[:2]), figures)
         prefix = before_raw.rstrip()
         assert prefix.endswith(']')
         suffix = json.dumps(cards, ensure_ascii=False, indent=2)[1:-1].strip('\n')
@@ -131,7 +229,7 @@ def main():
     assert json.loads((ROOT / MANIFEST).read_text()) == before + cards
     assert json.loads((ROOT / FILINGS).read_text()) == filing
     assert json.loads((ROOT / FIGURES).read_text()) == figures
-    print('Two source-lifted tasks; all 516 prior authored cards unchanged; 6 published marks.')
+    print('Six source-lifted tasks; all 516 prior authored cards unchanged; 12 published marks.')
 
 
 if __name__ == '__main__':

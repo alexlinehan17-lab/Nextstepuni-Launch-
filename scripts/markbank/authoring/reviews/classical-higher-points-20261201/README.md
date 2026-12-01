@@ -1,62 +1,64 @@
-# 2026 Higher Q3: names and matching, six published marks
+# Six 2026 Higher responses: twelve published marks
 
-Two new cards preserve the two printed tasks: Q3(a) asks for the two boys in
-Image C; Q3(b) asks for four Roman names in a matching table. The scheme prints
-one mark for each name: two and four marks respectively. No part inherits the
-whole question's twenty marks.
+This draft adds Q3(a)'s two-name list and Q3(b)'s complete four-row matching
+question, plus four separately priced responses: Q2(a) Feature/Temple (2+2)
+and Q4(a) Speaker/Addressee (1+1). The source reading already counts those
+four labelled responses separately. Neither identification pair is a matching
+grid or an answer-any choice. Q3 remains two whole tasks under section 10c.
 
-The paper, Paper X and scheme were checked against their original PDFs. The
-three complete relevant pages are retained here. The invisible Wikipedia link
-in the paper's answer box is absent from the print and is omitted from the
-question. The source-record retains that raw extraction. Printed “Sybil” and
-curly apostrophes are preserved exactly.
+The exact source words and independent allocations come from paper PDF pages
+4–6, Paper X pages 2–3 and scheme pages 7–8. Sources and page records are in
+`../classical-studies-20261130/2026-hl/`; hashes are checked on every authoring
+run. Q2/Q4 question clauses are lifted by recorded offsets, with only the exact
+shared command “State the name of ” repeated for Q2's second operand. No new
+question wording or punctuation is invented. Printed labels distinguish the
+references with the existing “Q2(a) — Feature” suffix grammar. The paper's
+invisible Wikipedia answer-box hyperlinks are excluded after print inspection.
 
-The two final cropped assets were visually compared with the complete originals:
+The full Odyssey extract stays on both Q4 cards, from its original introduction
+through the closing quotation mark. No Q4(b) theme question, other answer label
+or adjacent assessed ask is included. Each Q2 card retains the complete front
+and back views of Image B. The three inline assets and bounded passage reader
+have exact PDF regions, hashes and visual findings in `regions.json`.
 
-- Image C retains the full mosaic and its C label, without the page furniture.
-- The complete matching table retains both headings, four descriptions, all
-  ruled lines and four empty answer cells. Neither neighbouring (a)/(c) nor a
-  writing area enters the crop. Its instruction remains typed once above it.
+The approved-design run 46766945787 passed 148 automated cases on the previous
+37-card review. Actual screenshot inspection found Q3(b)'s table above the
+instruction saying “below”. This revision uses the existing non-solution
+`figureKey` slot for the blank matching table after that instruction and keeps
+Image C inline through `questionFigureKey`. Neither shared UI code nor styles
+change. All descriptions, headings, blank cells and ruled lines remain; the
+printed “Sybil” spelling is unchanged. The four revealed names each keep their
+own description. Both figures can be enlarged before reveal.
 
-Both crops appear before reveal through the existing question-figure contract.
-They are explicitly not substitutes for the complete typed instruction/stem.
-Both cards retain the Image C source reader because the table's first row
-refers to its boys. After reveal, each matching answer retains the exact paper
-description identifying its cell. No answer leaks into the table or image alt.
-There is no shared UI or scoring change.
+The original source base is #460 at `993682d35afc6770d737c0aa2fd21daec70162fe`.
+All 516 prior full authored/runtime objects and Atlas joins remain unchanged.
+Against the earlier two-card draft `9e1eb6c9e`, 517 full objects are unchanged;
+Q3(b) changes only the displayed figures as specified above. The four further
+cards are new. No #462 or #467 card data is silently included in this branch.
+`verify.mjs` proves these full-object boundaries before refreshing any count pin.
 
-`classical_higher_points_20261201.py` lifts the exact source strings and checks
-the PDF hashes, six named answers and independently printed allocations. It
-will not write cards before both cropped assets have been visually approved.
-The figure manifest is separate from the authored cards; the canonical builder
-resolves the inspected keys and verifies the image hashes.
+The extension builds 522 cards (246 Higher, 276 Ordinary), with zero dropped or
+unplaced. Full checks are running after the visual placement repair. The first
+extension run passed 341 of 342 checks; the remaining check rejected four
+unsupported reference suffixes. Those were corrected to the established suffix
+grammar, not waived. Its original failure log is retained. The next run includes
+all fixed-point zero/full cases, all four/sixteen Q3 score combinations, source
+boundaries, preservation, coverage, curriculum and Atlas checks, types and lint.
 
-Canonical build: 518 cards, zero dropped, 242 Higher and 276 Ordinary. Complete
-authored/runtime and Atlas comparisons preserve all 516 prior objects and joins.
-Both new tasks are filed under Higher Mythology, with zero unplaced cards. The
-source base is #460 at `993682d35afc6770d737c0aa2fd21daec70162fe`, including main
-`9982663b`/#464. These are additions alongside that base, not a union with the
-separate #462 correction or #467 Ordinary drafts.
+Coverage is a parser measurement, not subject completion. The baseline uses the
+current 66-entry, 2,599-leaf scope; its open leaves and census flags remain
+explicit in `measurement.json`. Reconciliation exits 120 while work remains.
+No other subject's baseline changes. The unsupported temporary references had inflated a local uncommitted measurement to 532; the corrected references measure 529 against the committed 527. Only that temporary record was reset to the committed baseline before fresh reconciliation; no regression override is used. Both records and the refusal log are retained. The Atlas missing-question record removes
+only newly represented Q2/Q3/Q4; that whole-question presence test does not
+claim the remaining parts have been authored.
 
-The 336 focused checks across six files pass after updating the two-card total
-and removing only `2026|higher|LC008ALP000EV.pdf|3` from the generated Atlas
-missing-question record. The original run's two maintenance failures remain in
-`tests-before-ratchet-refresh.log`. All four and sixteen possible score
-combinations pass. Configured test types and lint also pass; their logs are retained separately.
+All 25 categories and section 11 are recorded in `AUDIT-CHECKS.md`.
+Independent review, updated approved-design checks, final-main CI and live
+verification remain required. Shared S5/S16 paragraph rendering is also in the
+audit lane's review: source-authored breaks must not be collapsed. The previous
+QA screenshots and findings are retained under the shared lane directory at
+`REVIEW/classical-design-20261201/run-46766945787/`.
 
-The coverage baseline is a parser measurement, not a completion claim: 527 of
-2,599 parser leaves covered, 115 excluded, 1,957 still open, zero orphans and
-1,072 census flags. The historical baseline measured a smaller paper scope;
-this revision records the currently available scope. `reconcile.py` writes that
-measurement and exits 120 because work remains. It is not a clean whole-subject
-reconciliation. Every other subject's baseline remains unchanged.
-
-All 25 audit categories and CARD-STANDARD section 11 have explicit dispositions
-in AUDIT-CHECKS.md. Independent source/category review, current approved-design
-phone/laptop/light/dark and enlargement/reader checks, final-main CI and live
-verification remain outstanding. This batch is draft and is not live.
-
-Release uses Alex's 1 December own-merge authority and the STATUS.md
-MERGING/MERGED sequence. Integrate the then-current main and regenerate the
-deck, Atlas and counts without manually merging generated files. The isolated
-#432 design review branch is never part of a release merge.
+Release follows Alex's 1 December own-merge authority and the STATUS.md
+MERGING/MERGED sequence. Integrate current main and regenerate instead of
+hand-merging generated data. The isolated #432 design QA branch never merges.

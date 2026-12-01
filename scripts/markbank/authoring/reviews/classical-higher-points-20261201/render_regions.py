@@ -15,7 +15,7 @@ for region in regions:
         page = pdf[region['pdfPage'] - 1]
         l, t, r, b = region['region']
         clip = fitz.Rect(l * page.rect.width, t * page.rect.height, r * page.rect.width, b * page.rect.height)
-        target = ROOT / 'public' / region['src'].lstrip('/')
+        target = ROOT / 'public' / region['src'].lstrip('/') if 'src' in region else ROOT / region['reviewPath']
         target.parent.mkdir(parents=True, exist_ok=True)
         page.get_pixmap(matrix=fitz.Matrix(2, 2), clip=clip).save(target)
         digest = hashlib.sha256(target.read_bytes()).hexdigest()
@@ -29,7 +29,13 @@ for region in regions:
             assert '(a)' not in region['cropText'] and '(c)' not in region['cropText']
             assert 'Description' in region['cropText'] and 'Roman Name' in region['cropText']
             assert 'The Sybil of Cumae is this god’s priestess.' in region['cropText']
-        else:
+        elif region['pdfPage'] == 3:
             assert region['cropText'].strip() == 'C'
+        elif region['pdfPage'] == 2:
+            assert region['cropText'].strip() == 'B'
+        elif region['pdfPage'] == 6:
+            assert '(a)' not in region['cropText'] and '(b)' not in region['cropText']
+            assert 'supersede him would soon have me to deal with.' in region['cropText']
+            assert 'Read the passage below from Book 11 of the Odyssey.' in region['cropText']
 path.write_text(json.dumps(regions, ensure_ascii=False, indent=2) + '\n')
-print('Rendered two bounded original-print assets; final visual approval required.')
+print('Rendered four bounded source regions; final visual approval required.')

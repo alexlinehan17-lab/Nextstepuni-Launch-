@@ -44,5 +44,52 @@
     ],
     "cropText": "Description \nRoman Name \nThe god who fathered the boys in Image C.  \n \nAeneas’ greatest divine enemy; she hates the Trojans. \n \nAeneas’ mother. \n \nThe Sybil of Cumae is this god’s priestess. \n \n",
     "visuallyCheckedAt": "2026-12-01T22:59:45.175551+00:00"
+  },
+  {
+    "key": "classical-studies-2026-hl-paper-x-p02-image-b",
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008ALP004BV.pdf",
+    "sourceSha256": "bea6c17118f9026a036136a7e8132dc355038929bc223ec0f6e6ceb21707e2bb",
+    "pdfPage": 2,
+    "region": [
+      0.09,
+      0.115,
+      0.89,
+      0.825
+    ],
+    "src": "/exam-figures/classical-studies/classical-studies-2026-hl-paper-x-p02-image-b.png",
+    "alt": "Image B: front and back views of the same architectural feature, showing a standing sculpted female figure.",
+    "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+    "visuallyChecked": true,
+    "imageSha256": "9741e1a41b17f63aeed8d9cf45ddcc46b7fce7c20ebc7e83a8f4b91bc8d58da6",
+    "sourcePageDimensions": [
+      595.219970703125,
+      842.0
+    ],
+    "cropText": " \n \n \n          \n            \n \n   \nB \n",
+    "visuallyCheckedAt": "2026-12-01T23:22:30.910197+00:00",
+    "visualFinding": "Complete B label and both front/back views; no adjacent task."
+  },
+  {
+    "key": "classical-studies-2026-hl-q4-passage",
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008ALP000EV.pdf",
+    "sourceSha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+    "pdfPage": 6,
+    "region": [
+      0.09,
+      0.09,
+      0.91,
+      0.305
+    ],
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-higher-points-20261201/q4-passage.png",
+    "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    "visuallyChecked": true,
+    "imageSha256": "255316319a137256c4be3887581d0f4f256fb3ef481890ecbff2103ee556cb0c",
+    "sourcePageDimensions": [
+      595.219970703125,
+      842.0
+    ],
+    "cropText": " \nRead the passage below from Book 11 of the Odyssey. \n \n‘Don’t say a word,’ he answered, ‘in death's favour; I would rather be a paid servant in a poor \nman's house and be above ground than king of kings among the dead. But give me news \nabout my son; is he gone to the wars and will he be a great soldier, or not? Tell me also if \nyou have heard anything about my father Peleus – does he still rule among the Myrmidons, or \ndo they show him no respect throughout Hellas and Phthia now that he is old and his limbs \nfail him? Could I but stand by his side, in the light of day, with the same strength that I had \nwhen I killed the bravest of our foes upon the plain of Troy – could I but be as I then was and \ngo even for a short time to my father's house, any one who tried to do him violence or \nsupersede him would soon have me to deal with.’ \n  \n",
+    "visuallyCheckedAt": "2026-12-01T23:22:30.910293+00:00",
+    "visualFinding": "Complete introduction and full passage through final closing quote; no Q4(a)/(b) or answer boxes."
   }
 ]
