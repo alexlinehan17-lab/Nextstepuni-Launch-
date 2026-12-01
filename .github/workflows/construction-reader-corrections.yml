@@ -19,8 +19,8 @@ jobs:
       - name: Restore pinned source evidence
         run: |
           mkdir -p "$RUNNER_TEMP/reader-inputs" "$RUNNER_TEMP/card-text-review"
-          git fetch --no-tags --depth=1 origin dac4ccf0c0364f734cff4b802d172904a3ee3ca7
-          git archive dac4ccf0c0364f734cff4b802d172904a3ee3ca7 | tar -x -C "$RUNNER_TEMP/reader-inputs"
+          git fetch --no-tags --depth=1 origin ce4ce52e6b01f3060e70c38765be0250d9c9c4d3
+          git archive ce4ce52e6b01f3060e70c38765be0250d9c9c4d3 | tar -x -C "$RUNNER_TEMP/reader-inputs"
           python3 scripts/markbank/restore-reader-inputs-20261201.py "$RUNNER_TEMP/reader-inputs"
       - name: Fetch the independently reviewed base
         run: |
