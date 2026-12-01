@@ -1,0 +1,66 @@
+import React from 'react';
+import { afterEach, describe, expect, it, vi } from 'vitest';
+import { cleanup, fireEvent, render, screen, within } from '@testing-library/react';
+import { createHash } from 'node:crypto';
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import SessionScreen, { marksClaimed } from '../components/MarkBank/SessionScreen';
+import { CARDS as HIGHER } from '../components/MarkBank/cards/construction-studies/higher';
+import { CARDS as ORDINARY } from '../components/MarkBank/cards/construction-studies/ordinary';
+import review from '../scripts/markbank/authoring/reviews/construction-boundaries-20261201/review.json';
+
+vi.mock('../components/PaperTrail/vaultDocs', () => ({ vaultPdf: vi.fn().mockResolvedValue({ getPage: async () => ({ getTextContent: async () => ({ items: [] }) }) }) }));
+vi.mock('../components/PaperTrail/CropView', () => ({ default: ({ region }: { region: unknown }) => <div data-testid="original-region">{JSON.stringify(region)}</div> }));
+afterEach(cleanup);
+const cards = [...HIGHER, ...ORDINARY];
+const byId = (id: string) => {
+  const card = cards.find(c => c.id === id);
+  if (!card || card.kind !== 'question') throw new Error(`Missing reviewed question: ${id}`);
+  return card;
+};
+const fileHash = (src: string) => createHash('sha256').update(readFileSync(resolve('public', src.slice(1)))).digest('hex');
+
+describe('Construction own-question release boundaries', () => {
+  it.each(review.records)('$cardId opens only its inspected question/context regions', async record => {
+    const card = byId(record.cardId);
+    expect(card.questionFigure?.candId).toBe(record.figureKey);
+    expect(card.questionFigure?.includesPrompt).toBe(true);
+    expect(fileHash(record.figureAfter.src)).toBe(record.imageSha256);
+    expect(card.sourceMaterial?.pages).toEqual(record.bindingAfter.pages);
+    expect(card.sourceMaterial?.regions).toEqual(record.bindingAfter.regions);
+    expect(card.figure?.candId).toBe(record.retainedSolution.key);
+    expect(fileHash(record.retainedSolution.figure.src)).toBe(record.retainedSolution.sha256);
+    render(<SessionScreen cards={[card]} subjectLabel="Construction Studies" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} />);
+    fireEvent.click(screen.getByRole('button', { name: /Read OFFICIAL QUESTION PAGE/i }));
+    const dialog = screen.getByRole('dialog');
+    expect(await within(dialog).findByTestId('original-region')).toHaveTextContent(JSON.stringify(record.bindingAfter.regions));
+    expect(within(dialog).getByRole('button', { name: 'Previous source page' })).toBeDisabled();
+    expect(within(dialog).getByRole('button', { name: 'Next source page' })).toBeDisabled();
+  });
+
+  it('does not replace the three reader-restored answer rows', () => {
+    const raw = JSON.parse(readFileSync(resolve('scripts/markbank/authored/construction-studies.json'), 'utf8')) as Array<{ id: string; rows: Array<{ id: string; contextNote?: string }> }>;
+    for (const record of review.records.filter(r => r.cardId !== 'cons-2011-hl-q3-b')) {
+      expect(record.correctionAfter.set).not.toHaveProperty('rows');
+      const current = raw.find(c => c.id === record.cardId)!;
+      expect(byId(record.cardId).rows.map(r => [r.id, r.contextNote])).toEqual(current.rows.map(r => [r.id, r.contextNote]));
+    }
+  });
+
+  it('keeps the self-contained Passive House task without the unrelated 1970s floor stem', () => {
+    expect(byId('cons-2012-hl-q5-c').stem).toBeUndefined();
+    expect(byId('cons-2012-hl-q5-c').questionText).toContain('prevent the penetration of radon gas');
+  });
+
+  it('retains the two published 10-mark reasons and the complete part(b) guide without part(a) excerpts', () => {
+    const card = byId('cons-2011-hl-q3-b');
+    expect(card.totalMarks).toBe(20);
+    expect(card.rows.map(r => [r.id, r.verbatim, r.marks, r.contextNote])).toEqual([
+      ['envelope-reasons', 'Reason - external envelope', 10, undefined],
+      ['layout-reasons', 'Reason - layout', 10, undefined],
+    ]);
+    expect(card.rows.every(r => JSON.stringify(r.permittedMarks) === JSON.stringify([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]))).toBe(true);
+    expect(marksClaimed(card, { 'envelope-reasons': 7, 'layout-reasons': 5 })).toBe(12);
+    expect(marksClaimed(card, { 'envelope-reasons': 10, 'layout-reasons': 10 })).toBe(20);
+  });
+});
