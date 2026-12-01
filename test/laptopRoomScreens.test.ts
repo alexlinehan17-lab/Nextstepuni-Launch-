@@ -160,3 +160,12 @@ describe('Comeback Engine (the survey\'s sections 23 and 24)', () => {
     expect(ruleIn(css, '.frame-laptop-page .cb7-step:has(.cb7-choices) > .cb7-main')).toMatch(/display:\s*contents/);
   });
 });
+
+describe('How They Did It (the survey\'s sections 25 and 26)', () => {
+  test('the story sheet up to 640px, "Another way in" the rest; a story spans the page, its words today\'s line', () => {
+    const css = read('components/HowTheyDidIt/how-they-did-it-7.css');
+    expect(ruleIn(css, '.frame-laptop-page .hw7-layout')).toMatch(/grid-template-columns:\s*minmax\(0, 640px\) minmax\(300px, 1fr\);\s*gap:\s*64px/);
+    expect(ruleIn(css, '.frame-laptop-page .hw7-read')).toMatch(/max-width:\s*none/);
+    expect(ruleIn(css, '.frame-laptop-page .hw7-read p')).toMatch(/max-width:\s*680px/);
+  });
+});

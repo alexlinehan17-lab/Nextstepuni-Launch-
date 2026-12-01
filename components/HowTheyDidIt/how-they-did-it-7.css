@@ -106,3 +106,12 @@
   .hw7 .hw7-name { font-size: 44px; line-height: 48px; letter-spacing: -0.045em; }
   .hw7-hook { grid-column: 1; }
 }
+/* On the laptop page (the survey's sections 25 and 26). The opening: the story's sheet grows a little (to 640px at
+   most, so it has no empty band inside it) and "Another way in" takes the rest, so fewer of its lines wrap (at
+   least today's 300px). A story: its progress line and name span the page; its own words keep today's reading
+   line (680px). */
+@media (min-width: 1024px) {
+  .frame-laptop-page .hw7-layout { grid-template-columns: minmax(0, 640px) minmax(300px, 1fr); gap: 64px; }
+}
+.frame-laptop-page .hw7-read { max-width: none; }
+.frame-laptop-page .hw7-read p { max-width: 680px; }
