@@ -116,7 +116,7 @@ export default function YourSetupView({
     : null;
 
   return (
-    <KobraScope className="nsu-your-setup">
+    <KobraScope className={`nsu-your-setup${mobileAppDesign ? '' : ' ys--desk'}`}>
       <div className="product-shell min-h-screen bg-[var(--surface-canvas)] text-[var(--ink-primary)]">
         <div className="ys-topbar">
           <div className="ys-width">

@@ -19,6 +19,7 @@ import './plans-paths.css';
 import { type CourseData } from './Library';
 import { YEAR_PLANS, type YearPlan } from '../yearPlans';
 import { type YearGroup } from './subjectData';
+import { useMobileAppDesign } from '../hooks/useMobileAppDesign';
 
 type UserProgress = {
   [moduleId: string]: { unlockedSection: number };
@@ -50,6 +51,8 @@ const YearPlansView: React.FC<YearPlansViewProps> = ({
   currentYearGroup,
 }) => {
   const [expandedId, setExpandedId] = useState<string | null>(null);
+  // A laptop takes the laptop page (plans-paths.css); phones and iPads keep today's columns.
+  const desk = !useMobileAppDesign();
   const plans = YEAR_PLANS.filter(p => (isLca ? p.cycle === 'lca' : p.cycle !== 'lca'));
   const currentPlanId = currentYearGroup === 'LCA1' ? 'lca-year-1'
     : currentYearGroup === 'LCA2' ? 'lca-year-2'
@@ -78,7 +81,7 @@ const YearPlansView: React.FC<YearPlansViewProps> = ({
   };
 
   return (
-    <div className="theme-compat pp-page min-h-screen">
+    <div className={`theme-compat pp-page${desk ? ' pp-page--desk' : ''} min-h-screen`}>
       <div className="pp-bar"><div className="pp-width"><PageHeader onBack={onBack} eyebrow="Plan ahead" title="Year Plans" /></div></div>
       <div className="pp-width pp-body">
         <p className="t-sub pp-intro">

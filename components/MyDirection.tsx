@@ -13,6 +13,7 @@ import { PressBox } from './ui/List';
 import ThemeArtwork from './ThemeArtwork';
 import './my-direction.css';
 import { useProgress } from '../contexts/ProgressContext';
+import { useMobileAppDesign } from '../hooks/useMobileAppDesign';
 import { DEMO_STUDENT_UID } from '../data/devStudent';
 
 interface MyDirectionProps {
@@ -37,6 +38,8 @@ const MyDirection: React.FC<MyDirectionProps> = ({
 }) => {
   const { rawProgressDoc, updateDemoProgress } = useProgress();
   const isDemo = uid === DEMO_STUDENT_UID;
+  // A laptop takes the laptop page (my-direction.css); phones and iPads keep today's column.
+  const desk = !useMobileAppDesign();
   const [profile, setProfile] = useState<DirectionProfile>(() => createDirectionProfile(northStar));
   const [loaded, setLoaded] = useState(false);
 
@@ -77,7 +80,7 @@ const MyDirection: React.FC<MyDirectionProps> = ({
   // vision ideas and next moves on the page between thin rules; "Edit my
   // direction" under the quote; each idea's place is the shared menu.
   return (
-    <main className="md-page min-h-screen">
+    <main className={`md-page${desk ? ' md-page--desk' : ''} min-h-screen`}>
       <div className="md-bar"><div className="md-width"><PageHeader onBack={onBack} title="My Direction" /></div></div>
       <div className={`md-width md-body ${loaded ? '' : 'opacity-70'}`}>
         <section className="md-north" aria-labelledby="md-quote">

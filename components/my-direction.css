@@ -47,3 +47,10 @@
   .md-idea + .md-idea { border-top: 0; }
   .md-doors { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-4); }
 }
+/* On a laptop, the laptop page (the survey's section 29, approved 29 Nov 2026: "implement that"): the bar and
+   the page one column, the room less 48px at each side, up to 1280px, centred; the North Star stays centred
+   and the three ideas spread across. Phones and iPads (no md-page--desk) keep the column above. */
+@media (min-width: 768px) {
+  .md-page--desk .md-bar { padding-inline: 0; }
+  .md-page--desk .md-width { max-width: var(--page-max); padding-inline: var(--page-m); }
+}

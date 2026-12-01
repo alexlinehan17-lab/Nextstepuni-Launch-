@@ -176,3 +176,53 @@ describe('Listening Studio (the survey\'s section 20)', () => {
       .toMatch(/max-width:\s*max\(min\(1140px, 100%\), min\(100% - 36px, var\(--page-cap\) \+ 42px\)\) !important/);
   });
 });
+
+describe('Settings (the survey\'s sections 27 and 35)', () => {
+  const css = read('components/settings-modal.css');
+
+  test('with the room for two columns, the laptop page: the eight characters in one row, the rest in two columns', () => {
+    expect(css).toMatch(/\.nsu-settings-page--desk \{ container: st-room \/ inline-size; \}/);
+    expect(css).toMatch(/@container st-room \(min-width: 976px\) \{\s*\.nsu-settings \{ max-width: var\(--page-w\); \}\s*\.nsu-settings \.st-body \{ column-count: 2; column-gap: 96px; \}/);
+    expect(css).toMatch(/column-span: all;[^}]*\}\s*\.nsu-settings \.st-crew \{ grid-template-columns: repeat\(8, minmax\(0, 1fr\)\); \}/);
+  });
+
+  test('only a laptop takes it: phones and iPads keep the one 640px column', () => {
+    expect(read('components/SettingsModal.tsx')).toMatch(/const desk = !useMobileAppDesign\(\);[\s\S]*nsu-settings-page\$\{desk \? ' nsu-settings-page--desk' : ''\}/);
+    expect(css).toMatch(/\.nsu-settings \{ max-width: 640px; margin: 0 auto;/);
+  });
+});
+
+describe('Your setup (the survey\'s section 28)', () => {
+  test('on a laptop the bar and the page are one laptop page; phones and iPads keep the 1040px column', () => {
+    const css = read('components/setup/your-setup.css');
+    expect(ruleIn(css, '.nsu-your-setup.ys--desk .ys-topbar')).toMatch(/padding-inline:\s*0/);
+    expect(ruleIn(css, '.nsu-your-setup.ys--desk .ys-width')).toMatch(/max-width:\s*var\(--page-max\);\s*padding-inline:\s*var\(--page-m\)/);
+    expect(read('components/setup/YourSetupView.tsx')).toMatch(/nsu-your-setup\$\{mobileAppDesign \? '' : ' ys--desk'\}/);
+  });
+});
+
+describe('My Direction (the survey\'s section 29)', () => {
+  test('on a laptop the bar and the page are one laptop page; phones and iPads keep the 1040px column', () => {
+    const css = read('components/my-direction.css');
+    expect(ruleIn(css, '.md-page--desk .md-bar')).toMatch(/padding-inline:\s*0/);
+    expect(ruleIn(css, '.md-page--desk .md-width')).toMatch(/max-width:\s*var\(--page-max\);\s*padding-inline:\s*var\(--page-m\)/);
+    expect(read('components/MyDirection.tsx')).toMatch(/const desk = !useMobileAppDesign\(\);[\s\S]*md-page\$\{desk \? ' md-page--desk' : ''\}/);
+  });
+});
+
+describe('Year Plans and Learning paths (the survey\'s sections 30 and 31)', () => {
+  const css = read('components/plans-paths.css');
+
+  test('on a laptop the bar and the page are one laptop page; the years three to a row once the page has the room', () => {
+    expect(ruleIn(css, '.pp-page--desk .pp-bar')).toMatch(/padding-inline:\s*0/);
+    expect(ruleIn(css, '.pp-page--desk .pp-width')).toMatch(/max-width:\s*var\(--page-max\);\s*padding-inline:\s*var\(--page-m\)/);
+    expect(ruleIn(css, '.pp-page--desk .pp-body')).toMatch(/container:\s*pp-body \/ inline-size/);
+    expect(css).toMatch(/@container pp-body \(min-width: 1000px\) \{\s*\.pp-page--desk \.pp-grid:not\(\.pp-grid--paths\) \{ grid-template-columns: repeat\(3, minmax\(0, 1fr\)\); \}/);
+    expect(read('components/YearPlansView.tsx')).toMatch(/const desk = !useMobileAppDesign\(\);[\s\S]*pp-page\$\{desk \? ' pp-page--desk' : ''\}/);
+  });
+
+  test('Learning paths takes the same laptop page and keeps two paths to a row', () => {
+    expect(read('components/LearningPathsView.tsx')).toMatch(/const desk = !useMobileAppDesign\(\);[\s\S]*pp-page\$\{desk \? ' pp-page--desk' : ''\}/);
+    expect(read('components/LearningPathsView.tsx')).toMatch(/className="pp-grid pp-grid--paths"/);
+  });
+});
