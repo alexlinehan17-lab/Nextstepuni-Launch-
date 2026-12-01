@@ -1,37 +1,9 @@
 {
   "status": "active",
-  "branch": "codex/russian-completion-20261129",
-  "base": "ca12634f41ab551ec4774f85835c252c8a854428",
-  "currentSitting": "All seventeen source recounts complete; four sitting replays in PR #434. Thirteen replays remain.",
+  "branch": "codex/russian-batch6-20261129",
+  "base": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7",
+  "currentSitting": "Batch 6 four sitting replays complete; batch checks and PR next",
   "remainingSittings": [
-    {
-      "year": 2016,
-      "level": "hl",
-      "asksCountedFromPapers": 40,
-      "candidateCards": 40,
-      "note": ""
-    },
-    {
-      "year": 2015,
-      "level": "ol",
-      "asksCountedFromPapers": 54,
-      "candidateCards": 54,
-      "note": ""
-    },
-    {
-      "year": 2015,
-      "level": "hl",
-      "asksCountedFromPapers": 44,
-      "candidateCards": 43,
-      "note": "Two printed listening asks share one unsplit 8-mark award; retain the source evidence."
-    },
-    {
-      "year": 2014,
-      "level": "ol",
-      "asksCountedFromPapers": 50,
-      "candidateCards": 50,
-      "note": ""
-    },
     {
       "year": 2014,
       "level": "hl",
@@ -115,7 +87,7 @@
       "sourceReview": 43
     }
   ],
-  "next": "Coordinator review of shared Atlas proposal; after MERGES LANDED refresh Russian and #386 once and regenerate. Continue the next four sitting replays after the coordinator releases the batch boundary.",
+  "next": "Run batch 6 checks and open its PR. Nine sitting replays remain, starting 2014 Higher. Preserve the five queued branch refs.",
   "otherActiveWork": "#386 refreshed and pushed at 66244332255d9e2906510dedeaea9d4af3845ad9; 45 approved filings; final main refresh after MERGES LANDED.",
   "constraints": [
     "No main merge or deploy",
@@ -159,14 +131,49 @@
       "changedCards": 3,
       "newCards": 0,
       "checksPassed": 4433
+    },
+    {
+      "year": 2016,
+      "level": "hl",
+      "asksCarded": 40,
+      "asksCountedFromPapers": 40,
+      "changedCards": 1,
+      "newCards": 0,
+      "checksPassed": 4444
+    },
+    {
+      "year": 2015,
+      "level": "ol",
+      "asksCarded": 54,
+      "asksCountedFromPapers": 54,
+      "changedCards": 3,
+      "newCards": 0,
+      "checksPassed": 4440
+    },
+    {
+      "year": 2015,
+      "level": "hl",
+      "asksCarded": 44,
+      "asksCountedFromPapers": 44,
+      "changedCards": 2,
+      "newCards": 0,
+      "checksPassed": 4444
+    },
+    {
+      "year": 2014,
+      "level": "ol",
+      "asksCarded": 50,
+      "asksCountedFromPapers": 50,
+      "changedCards": 4,
+      "newCards": 0,
+      "checksPassed": 4441
     }
   ],
-  "updatedAt": "2026-11-29T15:26:17.574530+00:00",
+  "updatedAt": "2026-11-29T22:44:14.348673+00:00",
   "pullRequest": {
-    "number": 434,
-    "url": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/434",
-    "status": "batch verified; ready for coordinator after MERGES LANDED refresh",
-    "verifiedAppHead": "4f8b92ac97ce319b2c0157c37d279220e4f2523e"
+    "number": 446,
+    "url": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/446",
+    "status": "Refreshed on evening main; local verification complete, commit/push next."
   },
   "verification": "batch-5-checks/summary.json",
   "nextSourceOnlyRecounts": {
@@ -183,5 +190,13 @@
     "atlasProjection": "atlas-proposal/candidate-validation.json",
     "noAnswerRegister": "no-answer-register.json",
     "appliedToRuntime": false
+  },
+  "eveningMainRefresh": {
+    "main": "08a85f916420d1e4b6c7c9588e29c1e9cc0623de",
+    "preMergeHead": "62465e123a49ffa4e0b12db605f3d7caee047a64",
+    "checksPassed": 4854,
+    "testFiles": 54,
+    "verifiedAt": "2026-11-29T22:43:46.132468+00:00",
+    "reviewPath": "scripts/markbank/authoring/reviews/russian-evening-refresh-batch6-20261129"
   }
 }
