@@ -690,7 +690,7 @@
             "kind": "criterion",
             "verbatim": "Advantage",
             "marks": 5,
-            "contextNote": "• Energy bills are reduced\n• Heat loss through external walls is reduced\n• Improves the U-value\n• No loss of internal floor area\n• Improves the appearance of the house and looks well when complete",
+            "contextNote": "• Energy bills are reduced\n• Heat loss through external walls is reduced\n• Improves the BER rating\n• Improves the U-value\n• No loss of internal floor area\n• Improves the appearance of the house and looks well when complete",
             "permittedMarks": [
               0,
               1,
@@ -912,7 +912,7 @@
             "kind": "criterion",
             "verbatim": "Advantage",
             "marks": 5,
-            "contextNote": "• Energy bills are reduced\n• Heat loss through external walls is reduced\n• Improves the U-value\n• No loss of internal floor area\n• Improves the appearance of the house and looks well when complete",
+            "contextNote": "• Energy bills are reduced\n• Heat loss through external walls is reduced\n• Improves the BER rating\n• Improves the U-value\n• No loss of internal floor area\n• Improves the appearance of the house and looks well when complete",
             "permittedMarks": [
               0,
               1,
@@ -5841,14 +5841,15 @@
     {
       "cardId": "cons-2018-ol-q2-c",
       "priorSha256": "9bb988a1d34bd591f59503cd18556bd2465d513e5c5707387c53f4ed78e57e49",
-      "correctedSha256": "4b5d38c774174c11872e9d7ae2a17cb6fa56f4131b6ccf9523f170eecd7c1baf",
+      "correctedSha256": "1101e607121a8aa847d48cabb3c53831a2ddc4f6afef62c0d5b906d970526e22",
       "priorTotalMarks": 10,
       "correctedTotalMarks": 10,
       "priorTopicId": "cons-1-1",
       "correctedTopicId": "cons-6-2",
-      "reason": "Question wording lifted from the paper. Split into the printed advantage and disadvantage (5 each); tariff unchanged (10). 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "reason": "Question wording lifted from the paper. Split into the printed advantage and disadvantage (5 each); tariff unchanged (10). 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged. 1 Dec 2026 independent source review: restore the published bullet omitted by the 29 Nov lift; reader-corrections-20261201 records the source and exact before/after. IDs and marks unchanged.",
       "supersededSha256": [
-        "eac0af1c32a881dfb5948fad3778a878f3fa4c3433c95a816bc7cbe4bdfb526a"
+        "eac0af1c32a881dfb5948fad3778a878f3fa4c3433c95a816bc7cbe4bdfb526a",
+        "4b5d38c774174c11872e9d7ae2a17cb6fa56f4131b6ccf9523f170eecd7c1baf"
       ]
     },
     {
@@ -6457,8 +6458,11 @@
     {
       "cardId": "cons-2018-ol-q2-complete",
       "priorSha256": "66cd33d6ca71201def977b69f93d7c57ad2245cdf2a4ee92ede8a426061c0ab0",
-      "correctedSha256": "176157f7440ec0962f26471f75ecb20863337bcd40951b3ea26c7491afbd5a45",
-      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+      "correctedSha256": "a7a7de095cf940303fda1087bcccd708112832681dfc601ccaddeaae71039f60",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged. 1 Dec 2026 independent source review: restore the published bullet omitted by the 29 Nov lift; reader-corrections-20261201 records the source and exact before/after. IDs and marks unchanged.",
+      "supersededSha256": [
+        "176157f7440ec0962f26471f75ecb20863337bcd40951b3ea26c7491afbd5a45"
+      ]
     },
     {
       "cardId": "cons-2018-ol-q6-complete",

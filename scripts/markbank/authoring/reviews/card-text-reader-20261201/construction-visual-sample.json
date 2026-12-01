@@ -1,0 +1,1101 @@
+[
+  {
+    "index": 0,
+    "cardId": "cons-2010-hl-q4-b",
+    "rowId": "note",
+    "year": 2010,
+    "level": "higher",
+    "sitting": "june",
+    "questionRef": "2010 HL Q4(b)",
+    "rowLabel": "Note 8marks",
+    "marks": 8,
+    "before": "Such as: a 150 mm mass concrete base; branches laid obliquely into a half-round channel at or above its horizontal diameter; benching rounded and up to the top of the outgoing pipe; rendered concrete or block walls; a cast iron, pressed steel or precast cover; step irons over 1 m deep.",
+    "after": "• 150 mm min mass concrete base - 20 N\n• Branch pipes laid obliquely\n• Where half round channels are used the branches should discharge into the channel at or above the level of the horizontal diameter\n• Channels and branches should be benched at least up to the top of the outgoing pipe\n• Benching should be rounded off\n• Rendered internally and externally\n• Mass concrete or high density concrete block\n• Where branch angle is more than 45 degrees, a ¾ section branch should be used\n• Access provided at junction of branch, change of pipe size, bend, change of gradient\n• Manhole for depths of over 1m. Internal dimensions depend on depth - min internal size\n- 1200 x 750 to 1200 x 840 (internal sizes)\n• Should have removable non ventilating covers of durable material such as cast iron pressed steel, precast concrete\n• Manholes deeper than 1m should have step irons or fixed ladders",
+    "schemeFile": "markingschemes/2010/LC029ALP000EV.pdf",
+    "schemePages": [
+      9
+    ],
+    "glyphRepaired": false,
+    "repairs": [],
+    "alsoOn": [
+      [
+        "cons-2010-hl-q4-complete",
+        "b-note"
+      ]
+    ],
+    "boundaryCheck": true
+  },
+  {
+    "index": 14,
+    "cardId": "cons-2010-ol-q1-b",
+    "rowId": "cold-bridge",
+    "year": 2010,
+    "level": "ordinary",
+    "sitting": "june",
+    "questionRef": "2010 OL Q1(b)",
+    "rowLabel": "Design detail to prevent a thermal/cold bridge at the junction of the concrete floor and the external wall",
+    "marks": 3,
+    "before": "Such as: an inner leaf of thermal blocks from the foundation to floor level; the cavity insulation overlapping the floor insulation; perimeter insulation at floor level; a flexible seal between wall and floor.",
+    "after": "• Inner leaf built with thermal blocks k value - 0.20 W/m/K - from foundation to floor level- b\n• Cavity insulation overlaps floor insulation - b1\n• Insert perimeter insulation at floor level - b2\n• Flexible seal between wall and floor",
+    "schemeFile": "markingschemes/2010/LC029GLP000EV.pdf",
+    "schemePages": [
+      4
+    ],
+    "glyphRepaired": false,
+    "repairs": [],
+    "alsoOn": [
+      [
+        "cons-2010-ol-q1-complete",
+        "b-cold-bridge"
+      ]
+    ],
+    "boundaryCheck": true
+  },
+  {
+    "index": 32,
+    "cardId": "cons-2011-hl-q3-b",
+    "rowId": "layout-reasons",
+    "year": 2011,
+    "level": "higher",
+    "sitting": "june",
+    "questionRef": "2011 HL Q3(b)",
+    "rowLabel": "Reason - layout",
+    "marks": 10,
+    "before": "Such as: living rooms on the sunny south side gain morning and day-long sun; open plan lets heated air move freely; rooflights with a raised ceiling let sunlight in deeper; thermal mass stores the heat.",
+    "after": "• Dining room moved to front /south of house to avail of morning and day long sunshine\n• Open plan on southern elevation to allow free movement of heated air\n• Tiled floor in kitchen area to increase thermal mass\n• Rooflight windows inserted into roof\n• Ceiling raised above rooflights to allow greater sunlight penetration",
+    "schemeFile": "markingschemes/2011/LC029ALP000EV.pdf",
+    "schemePages": [
+      10,
+      11
+    ],
+    "glyphRepaired": false,
+    "repairs": [],
+    "alsoOn": [
+      [
+        "cons-2011-hl-q3-complete",
+        "b-layout-reasons"
+      ]
+    ],
+    "boundaryCheck": true
+  },
+  {
+    "index": 41,
+    "cardId": "cons-2011-hl-q6-b",
+    "rowId": "form",
+    "year": 2011,
+    "level": "higher",
+    "sitting": "june",
+    "questionRef": "2011 HL Q6(b)",
+    "rowLabel": "Form of house",
+    "marks": 6,
+    "before": "Such as: a narrow plan with south-facing living rooms one room wide; economical use of space with small rooms; a pitched roof giving attic rooms and solar panels at 45°.",
+    "after": "Narrow Plan\n• South facing facade, south facing living areas i.e. kitchen, dining and sitting rooms which are all one room wide gain maximum benefit from sun\n• Reduced demand for heating using fossil fuels reduces costs and CO₂ emissions.\nAny other relevant points\nEconomical Use of Space\n• Kitchen & dining area combined is economical use of space\n• Modest size ground floor bedroom\n• Small rooms conserve heat & reduces fossil fuel / energy requirements\n• Reduced burning of non-renewable energy i.e. fossil fuel\n• Less CO₂ emissions\nAny other relevant points\nPitched Roof\n• Designed to maximise attic space as living area – economy of materials\n• Enables maximum use of attic space - providing two extra bedrooms and bathroom\n• Less materials – less embodied energy less CO₂\n• Enables fitting of solar panels at optimum angle of 45° for maximum efficiency and solar gain\nAny other relevant points",
+    "schemeFile": "markingschemes/2011/LC029ALP000EV.pdf",
+    "schemePages": [
+      17
+    ],
+    "glyphRepaired": true,
+    "repairs": [
+      "2->₂"
+    ],
+    "alsoOn": [
+      [
+        "cons-2011-hl-q6-complete",
+        "b-form"
+      ]
+    ],
+    "boundaryCheck": false
+  },
+  {
+    "index": 42,
+    "cardId": "cons-2011-hl-q6-b",
+    "rowId": "materials",
+    "year": 2011,
+    "level": "higher",
+    "sitting": "june",
+    "questionRef": "2011 HL Q6(b)",
+    "rowLabel": "Materials and labour",
+    "marks": 6,
+    "before": "Such as: local, renewable, naturally durable timber cladding such as larch; less concrete and low-carbon GGBS concrete; local stone and timber; local labour building skills and communities.",
+    "after": "External Wooden Cladding\n• Purposeful design to reduce embodied energy - timber - carbon neutral reduces need for concrete\n• Locally grown timber has less embodied energy less transportation costs\n• Timber species that are sustainable and renewable i.e. capable of being harvested between 25-40 years i.e. from managed forests\n• Some timbers are more naturally durable i.e. European Larch and do not require treatment with chemical preservatives\n• Use of sustainable, renewable, and durable timbers reduce the use of concrete which has a high embodied energy\nAny other relevant points\nConcrete\n• Design shown excludes all round the house footpath\n• Footpath and ramp provided on one narrow end of house - amount of concrete reduced by 66%\n• Concrete made from Portland Cement has high embodied energy\n• Portland cement produces 900Kg of CO₂ emissions for 1000 Kg of cement\n• Ground Granulated Blast furnace Slag/Cement (GGBS ) is manufactured from a waste product produced by the Steel industry – “Slag”\n• Concrete made from GGBS cement has a much lower embodied energy\n• Low Carbon Concrete uses 50% Normal Portland Cement and 50% GGBS cement which reduces the CO₂ emissions\n• By using low carbon concrete in the footpath CO₂ emissions are further reduced\n• While GGBS is imported into Ireland the embodied energy value is still considerably low compared to that required to extract raw material from the landscape and its subsequent manufacturing costs.\n• Low Carbon Concrete has a significantly less damaging impact on the environment.\nAny other relevant points\nLocal Materials\n• The use of locally available materials reduces transport costs, reduces CO₂ emissions and demand for scarce & expensive fossil fuels\n• Stone for hardcore best sourced locally\n• Timbers for roof, partitions, floors to be sourced from a local supplier / sawmill\nAny other relevant points\nLabour\n• The use of locally available labour reduces transport costs and CO₂ emissions\n• Using local labour also encourages the development of skills – both traditional and modern\n• Employing local labour maintains employment and creates sustainable communities\n• Reduces need for imported goods and services, more energy efficient\n• Simple form – the less is the more - can be built from local store of skills – no specialised processes\nAny other relevant points",
+    "schemeFile": "markingschemes/2011/LC029ALP000EV.pdf",
+    "schemePages": [
+      18
+    ],
+    "glyphRepaired": true,
+    "repairs": [
+      "2->₂"
+    ],
+    "alsoOn": [
+      [
+        "cons-2011-hl-q6-complete",
+        "b-materials"
+      ]
+    ],
+    "boundaryCheck": false
+  },
+  {
+    "index": 47,
+    "cardId": "cons-2011-hl-q10-c",
+    "rowId": "disadvantage-1",
+    "year": 2011,
+    "level": "higher",
+    "sitting": "june",
+    "questionRef": "2011 HL Q10(c)",
+    "rowLabel": "Disadvantage 1",
+    "marks": 4,
+    "before": "Such as: complete dependence on a mechanical, electrical system; filters to replace regularly.",
+    "after": "• Complete dependence on mechanical system for fresh air provision\n• Filters need regular replacement with associated costs",
+    "schemeFile": "markingschemes/2011/LC029ALP000EV.pdf",
+    "schemePages": [
+      26
+    ],
+    "glyphRepaired": false,
+    "repairs": [],
+    "alsoOn": [
+      [
+        "cons-2011-hl-q10-complete",
+        "c-disadvantage-1"
+      ]
+    ],
+    "boundaryCheck": true
+  },
+  {
+    "index": 50,
+    "cardId": "cons-2011-ol-q3-b",
+    "rowId": "advantage-1",
+    "year": 2011,
+    "level": "ordinary",
+    "sitting": "june",
+    "questionRef": "2011 OL Q3(b)",
+    "rowLabel": "Advantage one",
+    "marks": 5,
+    "before": "Such as: water heated by a renewable, carbon-neutral wood stove, cheaper and better for the environment than an electric shower using fossil-fuel electricity.",
+    "after": "• As wood is renewable and less expensive a mixer shower heated by a wood burning stove is better for the environment and is more economical\n• A wood burning stove is carbon neutral and has a relatively low effect on the CO₂ level in the atmosphere\n• The energy to heat the electric power shower comes from a non-renewable source and adds to the burning of fossil fuels and the emission of greenhouse gasses",
+    "schemeFile": "markingschemes/2011/LC029GLP000EV.pdf",
+    "schemePages": [
+      7
+    ],
+    "glyphRepaired": true,
+    "repairs": [
+      "2->₂"
+    ],
+    "alsoOn": [
+      [
+        "cons-2011-ol-q3-complete",
+        "b-advantage-1"
+      ]
+    ],
+    "boundaryCheck": false
+  },
+  {
+    "index": 53,
+    "cardId": "cons-2011-ol-q4-c",
+    "rowId": "advantage-1",
+    "year": 2011,
+    "level": "ordinary",
+    "sitting": "june",
+    "questionRef": "2011 OL Q4(c)",
+    "rowLabel": "Advantage one",
+    "marks": 4,
+    "before": "Such as: a work triangle that cuts walking while cooking; worktop space beside the sink and cooker.",
+    "after": "• The location of the sink, cooker and fridge forms a work triangle\n• The amount of walking is reduced when cooking\n• There is adequate worktop space next to the sink and cooker",
+    "schemeFile": "markingschemes/2011/LC029GLP000EV.pdf",
+    "schemePages": [
+      9
+    ],
+    "glyphRepaired": false,
+    "repairs": [],
+    "alsoOn": [
+      [
+        "cons-2011-ol-q4-complete",
+        "c-advantage-1"
+      ]
+    ],
+    "boundaryCheck": true
+  },
+  {
+    "index": 65,
+    "cardId": "cons-2012-hl-q3-b",
+    "rowId": "layout-reasons",
+    "year": 2012,
+    "level": "higher",
+    "sitting": "june",
+    "questionRef": "2012 HL Q3(b)",
+    "rowLabel": "Discussion - reasons for revised floor layout",
+    "marks": 10,
+    "before": "Such as: warm, sunlit, spacious living; the health benefits of natural light; tall windows for winter sun, with shades or brise-soleil against summer overheating.",
+    "after": "• Warm, sunlit, spacious living spaces desired following alteration\n• Health benefits associated with sunlight and natural light\n• Tall windows allow for greater penetration of sunlight in winter\n• Use of shades or brise-soleil to prevent overheating in summer",
+    "schemeFile": "markingschemes/2012/LC029ALP000EV.pdf",
+    "schemePages": [
+      7
+    ],
+    "glyphRepaired": false,
+    "repairs": [],
+    "alsoOn": [
+      [
+        "cons-2012-hl-q3-complete",
+        "b-layout-reasons"
+      ]
+    ],
+    "boundaryCheck": true
+  },
+  {
+    "index": 66,
+    "cardId": "cons-2012-hl-q3-b",
+    "rowId": "wall-reasons",
+    "year": 2012,
+    "level": "higher",
+    "sitting": "june",
+    "questionRef": "2012 HL Q3(b)",
+    "rowLabel": "Discussion - reasons for external wall upgrade",
+    "marks": 10,
+    "before": "Such as: external insulation preferred to dry lining, using the thermal mass of the block walls; less condensation with thermal bridges removed; lower costs, fossil fuel use and CO₂.",
+    "after": "• External insulation preferable to internal dry lining\n• Utilise the thermal mass of the block walls\n• Reduced condensation resulting from elimination of thermal bridging\n• Increased economic benefit\n• Reduced dependence on fossil fuels\n• Reduction of CO₂ emissions.",
+    "schemeFile": "markingschemes/2012/LC029ALP000EV.pdf",
+    "schemePages": [
+      7
+    ],
+    "glyphRepaired": true,
+    "repairs": [
+      "2->₂"
+    ],
+    "alsoOn": [
+      [
+        "cons-2012-hl-q3-complete",
+        "b-wall-reasons"
+      ]
+    ],
+    "boundaryCheck": false
+  },
+  {
+    "index": 68,
+    "cardId": "cons-2012-hl-q5-c",
+    "rowId": "notes",
+    "year": 2012,
+    "level": "higher",
+    "sitting": "june",
+    "questionRef": "2012 HL Q5(c)",
+    "rowLabel": "Passive insulated ground floor with radon barrier Notes",
+    "marks": 5,
+    "before": "Such as: 25 mm screed on a 75 mm slab; 250–400 mm expanded polystyrene for U ≤ 0.15 W/m²K; a radon barrier; sand blinding and hardcore; a low-conductivity thermal block in the inner leaf; 300 mm cavity insulation.",
+    "after": "• 25 mm fine screed\n• 75 mm floor slab\n• Min 250 mm to 400 mm expanded polystyrene in floor U-value ≤ 0.15W/m²K\n• Radon barrier\n• Sand blinding – 3 to 8 mm diameter\n• Low conductivity thermal block to inner leaf - and tanked\n• 300 mm insulation in cavity of wall.",
+    "schemeFile": "markingschemes/2012/LC029ALP000EV.pdf",
+    "schemePages": [
+      9
+    ],
+    "glyphRepaired": true,
+    "repairs": [
+      "2->²"
+    ],
+    "alsoOn": [
+      [
+        "cons-2012-hl-q5-complete",
+        "c-notes"
+      ]
+    ],
+    "boundaryCheck": false
+  },
+  {
+    "index": 75,
+    "cardId": "cons-2012-ol-q2-b",
+    "rowId": "advantage-1",
+    "year": 2012,
+    "level": "ordinary",
+    "sitting": "june",
+    "questionRef": "2012 OL Q2(b)",
+    "rowLabel": "Advantage one",
+    "marks": 5,
+    "before": "Such as: less heat loss; lower bills and CO₂; no loss of floor area and no disruption inside.",
+    "after": "• External wall insulation reduces heat loss from the building\n• Reduces heating bills and reduces CO₂ emissions\n• No loss of floor area and no internal disruption",
+    "schemeFile": "markingschemes/2012/LC029GLP000EV.pdf",
+    "schemePages": [
+      5
+    ],
+    "glyphRepaired": true,
+    "repairs": [
+      "2->₂"
+    ],
+    "alsoOn": [
+      [
+        "cons-2012-ol-q2-complete",
+        "b-advantage-1"
+      ]
+    ],
+    "boundaryCheck": true
+  },
+  {
+    "index": 86,
+    "cardId": "cons-2013-hl-q2-a",
+    "rowId": "teamwork",
+    "year": 2013,
+    "level": "higher",
+    "sitting": "june",
+    "questionRef": "2013 HL Q2(a)",
+    "rowLabel": "Teamwork",
+    "marks": 9,
+    "before": "Such as: inexperienced workers paired with trained ones; trust and good communication between management and employees; a shared responsibility and a climate of openness; work suited to each worker’s skills.",
+    "after": "• Peer to peer training. Inexperienced workers paired with experienced and properly trained personnel\n• Trust between management and employees and employees – good communication\n• Development of a shared responsibility for health and safety in the workplace\n• Develop a climate of openness and trust. Workers encouraged to make suggestions\n• Each worker is part of a team and given work suitable to their skills\n• Foster a positive atmosphere towards health and safety in the workplace – buddy system – esprit de corps.",
+    "schemeFile": "markingschemes/2013/LC029ALP000EV.pdf",
+    "schemePages": [
+      5
+    ],
+    "glyphRepaired": false,
+    "repairs": [],
+    "alsoOn": [
+      [
+        "cons-2013-hl-q2-complete",
+        "a-teamwork"
+      ]
+    ],
+    "boundaryCheck": true
+  },
+  {
+    "index": 88,
+    "cardId": "cons-2013-hl-q4-c",
+    "rowId": "advantage-1",
+    "year": 2013,
+    "level": "higher",
+    "sitting": "june",
+    "questionRef": "2013 HL Q4(c)",
+    "rowLabel": "Advantage 1",
+    "marks": 2,
+    "before": "Such as: solar power is renewable and silent, with less CO₂; up to 60% of hot water demand.",
+    "after": "• Solar power is a renewable and natural resource.\n• Reduction in CO₂ emissions.\n• Can provide up to 60% of hot water demand",
+    "schemeFile": "markingschemes/2013/LC029ALP000EV.pdf",
+    "schemePages": [
+      9
+    ],
+    "glyphRepaired": true,
+    "repairs": [
+      "2->₂"
+    ],
+    "alsoOn": [
+      [
+        "cons-2013-hl-q4-complete",
+        "c-advantage-1"
+      ]
+    ],
+    "boundaryCheck": false
+  },
+  {
+    "index": 91,
+    "cardId": "cons-2013-hl-q5-b",
+    "rowId": "environmental",
+    "year": 2013,
+    "level": "higher",
+    "sitting": "june",
+    "questionRef": "2013 HL Q5(b)",
+    "rowLabel": "Environmental considerations",
+    "marks": 7,
+    "before": "Such as: less demand for finite fossil fuels and less CO₂; locally sourced, naturally durable timber such as larch, cedar or Douglas fir from FSC-certified sources, with low embodied energy and no chemical preservatives or aluminium.",
+    "after": "• Reduced demand for scarce and finite fossil fuels\n• Reduced CO₂ emissions\n• Locally sourced wood for framing has low embodied energy - less damaging on the environment – lower transport costs\n• Naturally durable timbers such as European Larch, Cedar or Douglas Fir eliminate need for treatment with chemical preservatives – benefit to the environment\n• Naturally durable wood framing eliminates need for alloys such as aluminium which has a high embodied energy value – benefit to the environment\n• Wood to be from a sustainable source - FSC certified\n• Reduced demand for tropical hardwoods - benefit to the environment\n• Reduce visual impact on the landscape – less mining.",
+    "schemeFile": "markingschemes/2013/LC029ALP000EV.pdf",
+    "schemePages": [
+      11
+    ],
+    "glyphRepaired": true,
+    "repairs": [
+      "2->₂"
+    ],
+    "alsoOn": [
+      [
+        "cons-2013-hl-q5-complete",
+        "b-environmental"
+      ]
+    ],
+    "boundaryCheck": false
+  },
+  {
+    "index": 97,
+    "cardId": "cons-2013-ol-q3-b",
+    "rowId": "primary",
+    "year": 2013,
+    "level": "ordinary",
+    "sitting": "june",
+    "questionRef": "2013 OL Q3(b)",
+    "rowLabel": "Primary communication of relevant information",
+    "marks": 4,
+    "before": "Such as: a spatula lever tap needing a quarter turn from off to full flow; a tall swivel-neck mixer for filling large containers.",
+    "after": "• Taps should be spatula lever type, with the lever requiring a quarter turn between off and full flow\n• Taps should be tall, swivel-neck mixer type. This makes filling large containers easier and the person will not have to hold large items while filling with water",
+    "schemeFile": "markingschemes/2013/LC029GLP000EV.pdf",
+    "schemePages": [
+      6
+    ],
+    "glyphRepaired": false,
+    "repairs": [],
+    "alsoOn": [
+      [
+        "cons-2013-ol-q3-complete",
+        "b-primary"
+      ]
+    ],
+    "boundaryCheck": true
+  },
+  {
+    "index": 110,
+    "cardId": "cons-2014-hl-q4-a",
+    "rowId": "disadvantage-1",
+    "year": 2014,
+    "level": "higher",
+    "sitting": "june",
+    "questionRef": "2014 HL Q4(a)",
+    "rowLabel": "Disadvantage 1 (point 3 marks, discussion 3 marks)",
+    "marks": 6,
+    "before": "Such as: disruption over a long period; hard to keep momentum while living in the house.",
+    "after": "• Upgrading disruptive over long period, workers coming and going over number of years\n• Difficult to maintain momentum over time, especially while living in house",
+    "schemeFile": "markingschemes/2014/LC029ALP000EV.pdf",
+    "schemePages": [
+      8
+    ],
+    "glyphRepaired": false,
+    "repairs": [],
+    "alsoOn": [
+      [
+        "cons-2014-hl-q4-complete",
+        "a-disadvantage-1"
+      ]
+    ],
+    "boundaryCheck": true
+  },
+  {
+    "index": 118,
+    "cardId": "cons-2014-ol-q2-c",
+    "rowId": "advantage-1",
+    "year": 2014,
+    "level": "ordinary",
+    "sitting": "june",
+    "questionRef": "2014 OL Q2(c)",
+    "rowLabel": "Advantage one",
+    "marks": 5,
+    "before": "Such as: less heat loss; lower energy bills; lower CO₂ emissions.",
+    "after": "• Insulation of the external walls reduces the heat loss\n• Energy bills are reduced\n• Lower CO₂ emissions, therefore better for the environment",
+    "schemeFile": "markingschemes/2014/LC029GLP000EV.pdf",
+    "schemePages": [
+      6
+    ],
+    "glyphRepaired": true,
+    "repairs": [
+      "2->₂"
+    ],
+    "alsoOn": [
+      [
+        "cons-2014-ol-q2-complete",
+        "c-advantage-1"
+      ]
+    ],
+    "boundaryCheck": true
+  },
+  {
+    "index": 138,
+    "cardId": "cons-2016-hl-q3-b",
+    "rowId": "redesign-1",
+    "year": 2016,
+    "level": "higher",
+    "sitting": "june",
+    "questionRef": "2016 HL Q3(b)",
+    "rowLabel": "Redesign 1 - Discussion",
+    "marks": 10,
+    "before": "Such as, the internal layout: living areas to the south; furniture kept from windows; light colours and mirrors reflecting light; a glass door or roof light bringing light to the hallway.",
+    "after": "Internal layout\n• south facing facades should have large windows and openings to maximise natural light - it is advantageous to have living areas to the south\n• keeping furniture away from windows will enhance the flow of both space and of light\n• painting window frames a light colour internally will increase the amount of reflected light- keep window dressings light in both colour\n• adding a roof light to an internal hallway can make it a light filled space and avoid having to artificially light it during the day\n• natural light enhances internal space and gives a sense of comfort and well-being\n• fitting a glass door from a bright living room to a dark hallway can bring light into the hallway and highlight the entrance to the main room\n• balance the flow of light in the house as a whole, where space and other considerations allow, by opening up between the front and rear rooms - this will allow, for example, a north facing rear room benefit from the sun\n• use of appropriately placed mirrors to maximise reflective light\n• selective use of colour – dark colours absorb light and make a room appear dark and smaller.",
+    "schemeFile": "markingschemes/2016/LC029ALP000EV.pdf",
+    "schemePages": [
+      9
+    ],
+    "glyphRepaired": false,
+    "repairs": [],
+    "alsoOn": [
+      [
+        "cons-2016-hl-q3-complete",
+        "b-redesign-1"
+      ]
+    ],
+    "boundaryCheck": true
+  },
+  {
+    "index": 145,
+    "cardId": "cons-2016-hl-q6-b",
+    "rowId": "notes",
+    "year": 2016,
+    "level": "higher",
+    "sitting": "june",
+    "questionRef": "2016 HL Q6(b)",
+    "rowLabel": "Notes",
+    "marks": 10,
+    "before": "Such as: a micro wind turbine of 1.5–2.0 m sited at least 10 m above obstructions within 100 m, with an inverter and batteries or a grid connection; photovoltaic panels; evacuated tubes for up to 60% of hot water; air, water or ground heat exchangers.",
+    "after": "Wind charger/micro generator for electricity generation\n• individual turbines vary in size and power output, ranging from a few hundred watts as used on caravans through 5 or 6 kW turbines, from 1.5 m to 2.0 m in diameter suitable for a single dwelling, to 2-3 megawatts for community-owned turbines or wind farms supplying electricity to the national grid\n• wind speed is critical for electricity generation\n• height of turbine is also critical: a turbine should be a minimum of 10.0 m above the roof or any other obstruction within 100.0 m - such as buildings or trees, to reduce turbulence, which reduces efficiency and causes undue wear\n• a micro turbine between 1.5 m and 2.0 m in diameter will provide about 10% of t he average power use of a house - 4700 kW hr/year\n• most small wind turbines generate direct current (DC) electricity\n• off-grid systems require battery storage and an inverter to convert DC electricity to AC alternating current, as used for mains electricity\n• no battery storage is required if connected to the grid\n• a controller is also required to ensure the batteries are not over- or under-charged.\n• solar panels can also be used for water heating\nevacuated tubes\n• evacuated tubes can provide up to 60% of hot water requirements - less electricity used\n• the installation of evacuated tubes reduces demand for mains electricity for domestic water heating\nphotovoltaic (PV) panels to generate electricity\n• solar energy can also be turned into electricity in a photovoltaic (PV) panel, which converts solar energy into electrical energy using silicon cells\n• small photovoltaic panels are often used to power calculators, which require very little power\n• photovoltaic panels are used for houses that cannot be supplied from the grid\n• photovoltaic panels are becoming more economic for domestic electricity generation\n• photovoltaic panels reduce the use of mains electricity replacing some of the mains power with electricity from renewable sources\n• average annual consumption of electricity per household is about 3.0 to 4.7 kW – an area of 21.0 m² of photovoltaic panels produces about 3.12 kW of electricity\n• lithium-ion batteries are being developed to store electricity generated by photovoltaic panels – e.g. Tesla Powerwall home batteries which store enough energy to allow you go off-grid\nother means\n• air to water exchanger for space heating system\n• water to water exchanger for space heating\n• earth to water exchanger for space heating\n• aim of nZEB is to provide all energy requirements on-site and to go off-grid.",
+    "schemeFile": "markingschemes/2016/LC029ALP000EV.pdf",
+    "schemePages": [
+      14,
+      15
+    ],
+    "glyphRepaired": true,
+    "repairs": [
+      "2->²"
+    ],
+    "alsoOn": [
+      [
+        "cons-2016-hl-q6-complete",
+        "b-notes"
+      ]
+    ],
+    "boundaryCheck": false
+  },
+  {
+    "index": 156,
+    "cardId": "cons-2016-ol-q2-b",
+    "rowId": "reason-1",
+    "year": 2016,
+    "level": "ordinary",
+    "sitting": "june",
+    "questionRef": "2016 OL Q2(b)",
+    "rowLabel": "Reason one",
+    "marks": 5,
+    "before": "Such as: the greatest heat loss, up to 30%, is through the roof; the most effective way to save energy.",
+    "after": "• The greatest heat loss is through the roof, up to 30% of heat is lost\n• Most effective way to save energy inside the home",
+    "schemeFile": "markingschemes/2016/LC029GLP000EV.pdf",
+    "schemePages": [
+      5
+    ],
+    "glyphRepaired": false,
+    "repairs": [],
+    "alsoOn": [
+      [
+        "cons-2016-ol-q2-complete",
+        "b-reason-1"
+      ]
+    ],
+    "boundaryCheck": true
+  },
+  {
+    "index": 165,
+    "cardId": "cons-2017-hl-q3-b",
+    "rowId": "reason-1",
+    "year": 2017,
+    "level": "higher",
+    "sitting": "june",
+    "questionRef": "2017 HL Q3(b)",
+    "rowLabel": "Reason 1",
+    "marks": 6,
+    "before": "Such as: glazing to the south and west for long sunshine into the room and the existing house.",
+    "after": "• glazing to south east and west walls to get day long sunshine and natural light into room and into existing house – morning, midday and evening sunshine into house",
+    "schemeFile": "markingschemes/2017/LC029ALP000EV.pdf",
+    "schemePages": [
+      7
+    ],
+    "glyphRepaired": false,
+    "repairs": [],
+    "alsoOn": [
+      [
+        "cons-2017-hl-q3-complete",
+        "b-reason-1"
+      ]
+    ],
+    "boundaryCheck": true
+  },
+  {
+    "index": 173,
+    "cardId": "cons-2017-ol-q2-b",
+    "rowId": "advantage-1",
+    "year": 2017,
+    "level": "ordinary",
+    "sitting": "june",
+    "questionRef": "2017 OL Q2(b)",
+    "rowLabel": "Advantage one",
+    "marks": 6,
+    "before": "Such as: less heat lost; the most effective way to save energy; better thermal comfort.",
+    "after": "• Insulation reduces the heat loss\n• Most effective way to save energy inside the home\n• Ensures better thermal comfort for occupants",
+    "schemeFile": "markingschemes/2017/LC029GLP000EV.pdf",
+    "schemePages": [
+      5
+    ],
+    "glyphRepaired": false,
+    "repairs": [],
+    "alsoOn": [
+      [
+        "cons-2017-ol-q2-complete",
+        "b-advantage-1"
+      ]
+    ],
+    "boundaryCheck": true
+  },
+  {
+    "index": 189,
+    "cardId": "cons-2018-hl-q2-a",
+    "rowId": "trench",
+    "year": 2018,
+    "level": "higher",
+    "sitting": "june",
+    "questionRef": "2018 HL Q2(a)",
+    "rowLabel": "Working in a deep trench",
+    "marks": 4,
+    "before": "Such as: the sides collapsing and burying workers; neighbouring structures undermined; materials, plant or people falling in.",
+    "after": "• sides of trench collapsing leading to risk of workers being crushed or buried or fatally injured due to instability of trench\n• risk of neighbouring structures being undermined leading to collapse of structures\n• risk of injury or death resulting from workers or others falling into unguarded trench\n• risks from materials falling into trench and injuring or killing workers\n• plant or machinery falling into unguarded deep trench\n• materials stored too near trench, leading to collapse of walls of trench and injury or death of workers",
+    "schemeFile": "markingschemes/2018/LC029ALP000EV.pdf",
+    "schemePages": [
+      6
+    ],
+    "glyphRepaired": false,
+    "repairs": [],
+    "alsoOn": [
+      [
+        "cons-2018-hl-q2-complete",
+        "a-trench"
+      ]
+    ],
+    "boundaryCheck": true
+  },
+  {
+    "index": 204,
+    "cardId": "cons-2018-ol-q2-c",
+    "rowId": "advantage",
+    "year": 2018,
+    "level": "ordinary",
+    "sitting": "june",
+    "questionRef": "2018 OL Q2(c)",
+    "rowLabel": "Advantage",
+    "marks": 5,
+    "before": "Such as: lower energy bills and heat loss; a better BER and U-value; no loss of internal floor area; an improved appearance.",
+    "after": "• Energy bills are reduced\n• Heat loss through external walls is reduced\n• Improves the U-value\n• No loss of internal floor area\n• Improves the appearance of the house and looks well when complete",
+    "schemeFile": "markingschemes/2018/LC029GLP000EV.pdf",
+    "schemePages": [
+      6
+    ],
+    "glyphRepaired": false,
+    "repairs": [],
+    "alsoOn": [
+      [
+        "cons-2018-ol-q2-complete",
+        "c-advantage"
+      ]
+    ],
+    "boundaryCheck": true
+  },
+  {
+    "index": 206,
+    "cardId": "cons-2018-ol-q3-b",
+    "rowId": "advantage",
+    "year": 2018,
+    "level": "ordinary",
+    "sitting": "june",
+    "questionRef": "2018 OL Q3(b)",
+    "rowLabel": "Advantage",
+    "marks": 7,
+    "before": "Such as: wood is renewable and less expensive; modern stoves are highly efficient; trees reabsorb the CO₂ released; it supplements other heating as fossil fuels dwindle.",
+    "after": "• Wood is renewable and less expensive\n• Modern wood burning stoves are highly efficient\n• Trees will almost re-absorb as much CO₂ released by burning wood\n• Wood burning stoves can supplement other forms of central heating\n• The world supply of fossil fuels is dwindling making wood burning stoves a viable option",
+    "schemeFile": "markingschemes/2018/LC029GLP000EV.pdf",
+    "schemePages": [
+      7
+    ],
+    "glyphRepaired": true,
+    "repairs": [
+      "2->₂"
+    ],
+    "alsoOn": [
+      [
+        "cons-2018-ol-q3-complete",
+        "b-advantage"
+      ]
+    ],
+    "boundaryCheck": false
+  },
+  {
+    "index": 219,
+    "cardId": "cons-2019-ol-q2-a",
+    "rowId": "thickness",
+    "year": 2019,
+    "level": "ordinary",
+    "sitting": "june",
+    "questionRef": "2019 OL Q2(a)",
+    "rowLabel": "Thickness of insulation",
+    "marks": 5,
+    "before": "Such as: a minimum of 350 mm.",
+    "after": "• Minimum thickness of insulation used is 350 mm.",
+    "schemeFile": "markingschemes/2019/LC029GLP000EV.pdf",
+    "schemePages": [
+      5
+    ],
+    "glyphRepaired": false,
+    "repairs": [],
+    "alsoOn": [
+      [
+        "cons-2019-ol-q2-complete",
+        "a-thickness"
+      ]
+    ],
+    "boundaryCheck": true
+  },
+  {
+    "index": 233,
+    "cardId": "cons-2020-hl-q3-c-disadvantages",
+    "rowId": "disadvantage-1",
+    "year": 2020,
+    "level": "higher",
+    "sitting": "june",
+    "questionRef": "2020 HL Q3(c) — disadvantages",
+    "rowLabel": "Disadvantage 1",
+    "marks": 3,
+    "before": "Such as: a larger volume to heat; less privacy.",
+    "after": "• Larger space increases the volume of air to be heated and can be more costly\n• Reduced privacy for occupants\nAny other relevant points",
+    "schemeFile": "markingschemes/2020/LC029ALP000EV.pdf",
+    "schemePages": [
+      11
+    ],
+    "glyphRepaired": false,
+    "repairs": [],
+    "alsoOn": [
+      [
+        "cons-2020-hl-q3-c",
+        "c-disadvantages-disadvantage-1"
+      ],
+      [
+        "cons-2020-hl-q3-complete",
+        "c-c-disadvantages-disadvantage-1"
+      ]
+    ],
+    "boundaryCheck": true
+  },
+  {
+    "index": 239,
+    "cardId": "cons-2020-ol-q2-a",
+    "rowId": "thickness",
+    "year": 2020,
+    "level": "ordinary",
+    "sitting": "june",
+    "questionRef": "2020 OL Q2(a)",
+    "rowLabel": "Thickness of insulation",
+    "marks": 5,
+    "before": "Such as: 200 mm for a full-filled cavity; 150 mm boards for a partial fill.",
+    "after": "• Full-filled cavity insulation - 200 mm insulation\n• Partial filled cavity - 150 mm insulation boards.\nAny other suitable method will be accepted",
+    "schemeFile": "markingschemes/2020/LC029GLP000EV.pdf",
+    "schemePages": [
+      5
+    ],
+    "glyphRepaired": false,
+    "repairs": [],
+    "alsoOn": [
+      [
+        "cons-2020-ol-q2-complete",
+        "a-thickness"
+      ]
+    ],
+    "boundaryCheck": true
+  },
+  {
+    "index": 249,
+    "cardId": "cons-2021-hl-q4-b",
+    "rowId": "consideration-1",
+    "year": 2021,
+    "level": "higher",
+    "sitting": "june",
+    "questionRef": "2021 HL Q4(b)",
+    "rowLabel": "Consideration 1",
+    "marks": 4,
+    "before": "Such as, site A: away from the main road with less noise and more privacy, no houses overlooking it.",
+    "after": "Why site A may be considered suitable for a new house - such as\n• Less noise pollution as the site is located away from the main road\n• No existing houses in close proximity overlooking the property\n• Greater privacy as it is not adjacent to the main road\n• The lane leading to the site joins the main road on a straight point so clear sight lines can be obtained which increase safety when entering or exiting the site\n• Existing natural hedgerow boundary so minimal environmental visual impact\n• Existing tall vegetation can act as solar shading and increase privacy\n• Unobstructed views of the lake and forest so enhance health and wellbeing of the occupants.\nAny other relevant points",
+    "schemeFile": "markingschemes/2021/LC029ALP000EV.pdf",
+    "schemePages": [
+      13
+    ],
+    "glyphRepaired": false,
+    "repairs": [],
+    "alsoOn": [
+      [
+        "cons-2021-hl-q4-complete",
+        "b-consideration-1"
+      ]
+    ],
+    "boundaryCheck": true
+  },
+  {
+    "index": 254,
+    "cardId": "cons-2021-ol-q2-c",
+    "rowId": "floor",
+    "year": 2021,
+    "level": "ordinary",
+    "sitting": "june",
+    "questionRef": "2021 OL Q2(c)",
+    "rowLabel": "Suitable floor type",
+    "marks": 6,
+    "before": "Such as: tiles, solid wood, laminate, polished concrete or natural stone.",
+    "after": "Tiles\nSolid wood\nLaminate flooring\nPolished Concrete\nNatural stone\nAny other suitable floor type and reason will be accepted.",
+    "schemeFile": "markingschemes/2021/LC029GLP000EV.pdf",
+    "schemePages": [
+      5
+    ],
+    "glyphRepaired": false,
+    "repairs": [],
+    "alsoOn": [
+      [
+        "cons-2021-ol-q2-complete",
+        "c-floor"
+      ]
+    ],
+    "boundaryCheck": true
+  },
+  {
+    "index": 269,
+    "cardId": "cons-2022-hl-q3-a",
+    "rowId": "daylight",
+    "year": 2022,
+    "level": "higher",
+    "sitting": "june",
+    "questionRef": "2022 HL Q3(a)",
+    "rowLabel": "Note for optimising daylight",
+    "marks": 5,
+    "before": "Such as: large south-facing windows for light and solar gain; triple or quadruple low-e glazing; glazing in place of part of the rear wall; lower cills.",
+    "after": "• Large south facing windows to maximise light, solar gains and create a visual connection with nature\n• High performance - triple and quadruple low-e glazing - maintains thermal comfort internally and reduces glare\n• Remove large section of rear wall of house and install glazing to allow light into the rear of the house\n• Lower cill levels to allow daylight and sunlight to penetrate deeper into the house.\nAny other relevant points",
+    "schemeFile": "markingschemes/2022/LC029ALP000EV.pdf",
+    "schemePages": [
+      9
+    ],
+    "glyphRepaired": false,
+    "repairs": [],
+    "alsoOn": [
+      [
+        "cons-2022-hl-q3-complete",
+        "a-daylight"
+      ]
+    ],
+    "boundaryCheck": true
+  },
+  {
+    "index": 279,
+    "cardId": "cons-2022-ol-q3-c",
+    "rowId": "advantage",
+    "year": 2022,
+    "level": "ordinary",
+    "sitting": "june",
+    "questionRef": "2022 OL Q3(c)",
+    "rowLabel": "Advantage",
+    "marks": 6,
+    "before": "Such as: sustainable living; less flooding around the property; lower water treatment costs from reduced use.",
+    "after": "• Sustainable living\n• Reduces flooding around property\n• Reduce the cost of water treatment due to reduced usage.\nAny other suitable reason will be accepted",
+    "schemeFile": "markingschemes/2022/LC029GLP000EV.pdf",
+    "schemePages": [
+      6
+    ],
+    "glyphRepaired": false,
+    "repairs": [],
+    "alsoOn": [
+      [
+        "cons-2022-ol-q3-complete",
+        "c-advantage"
+      ]
+    ],
+    "boundaryCheck": true
+  },
+  {
+    "index": 292,
+    "cardId": "cons-2023-ol-q3-b",
+    "rowId": "consideration-1",
+    "year": 2023,
+    "level": "ordinary",
+    "sitting": "june",
+    "questionRef": "2023 OL Q3(b)",
+    "rowLabel": "Consideration 1",
+    "marks": 5,
+    "before": "Such as: the orientation of the roof; the position and proximity of neighbouring buildings; the pitch of the roof.",
+    "after": "• Orientation of roof\n• Position and proximity of neighbouring buildings\n• The pitch of the roof\nAny other suitable reason will be accepted",
+    "schemeFile": "markingschemes/2023/LC029GLP000EV.pdf",
+    "schemePages": [
+      6
+    ],
+    "glyphRepaired": false,
+    "repairs": [],
+    "alsoOn": [
+      [
+        "cons-2023-ol-q3-complete",
+        "b-consideration-1"
+      ]
+    ],
+    "boundaryCheck": true
+  },
+  {
+    "index": 304,
+    "cardId": "cons-2024-hl-q4-c",
+    "rowId": "outdoor",
+    "year": 2024,
+    "level": "higher",
+    "sitting": "june",
+    "questionRef": "2024 HL Q4(c)",
+    "rowLabel": "Outdoor living space",
+    "marks": 5,
+    "before": "Such as: placed for sunlight through the day, scenic views and privacy; easily reached from inside the house; sheltered from the weather by trees or the house itself.",
+    "after": "• Take advantage of scenic views and natural surroundings while also considering privacy from neighbouring properties\n• Benefit of the path of the sun throughout the day. Position in location that receives ample sunlight for relaxation and outdoor dining\n• Ensure space is easily accessible from the interior of the house to allow flow of movement between indoor and outdoor areas\n• Position spaces to minimise exposure to weather conditions. Utilise barriers such as trees and the house itself, to create outdoor living spaces that are comfortable year-round\n• Position area that complements the architectural style of the house and creates a harmonious blend of indoor and outdoor aesthetics\nAny other relevant points",
+    "schemeFile": "markingschemes/2024/LC029ALP000EV.pdf",
+    "schemePages": [
+      15
+    ],
+    "glyphRepaired": false,
+    "repairs": [],
+    "alsoOn": [
+      [
+        "cons-2024-hl-q4-complete",
+        "c-outdoor"
+      ]
+    ],
+    "boundaryCheck": true
+  },
+  {
+    "index": 308,
+    "cardId": "cons-2024-hl-q9-b",
+    "rowId": "floor-notes",
+    "year": 2024,
+    "level": "higher",
+    "sitting": "june",
+    "questionRef": "2024 HL Q9(b)",
+    "rowLabel": "Floor detail Notes",
+    "marks": 8,
+    "before": "Such as: added mass with dry sand pugging (80 kg/m²) on a false bottom between the joists; absorbent quilt packed tightly between the joists; a floating floor on 25 mm resilient acoustic matting; a soft floor finish (carpet, rubber, cork); a second staggered layer of plasterboard to the ceiling; a viscoelastic damping compound.",
+    "after": "• Increase mass with the addition of dry sand plugging, 80 kg/m². Battens are fixed to joist with a false bottom supporting dry sand plugging\n• Fill between joints with absorbent quilt insulation, tightly pack between joints for completeness and uniformity\n• Remove floorboards, tie joists together with 18 mm sheeting, apply 25 mm resilient acoustic matting under floating floor\n• Replace floorboards with soft, absorbent floor finish; carpet, rubber flooring, cork tiles\n• At ceiling level, attach second layer of plasterboard, stagger plasterboard joints\n• Apply noise proofing compound, a viscoelastic damping compound dissipates sound vibrations when layered between sheets",
+    "schemeFile": "markingschemes/2024/LC029ALP000EV.pdf",
+    "schemePages": [
+      27
+    ],
+    "glyphRepaired": true,
+    "repairs": [
+      "2->²"
+    ],
+    "alsoOn": [
+      [
+        "cons-2024-hl-q9-complete",
+        "b-floor-notes"
+      ]
+    ],
+    "boundaryCheck": false
+  },
+  {
+    "index": 314,
+    "cardId": "cons-2024-ol-q2-c",
+    "rowId": "reason-1",
+    "year": 2024,
+    "level": "ordinary",
+    "sitting": "june",
+    "questionRef": "2024 OL Q2(c)",
+    "rowLabel": "Reason 1",
+    "marks": 7,
+    "before": "Such as: a more complete finish with better airtightness; more cost-effective to carry out several upgrades together.",
+    "after": "• To ensure a more complete finish with better airtightness achieved\n• More cost effective to carry out multiple energy upgrades at the same time\nAny other suitable reason will be accepted",
+    "schemeFile": "markingschemes/2024/LC029GLP000EV.pdf",
+    "schemePages": [
+      5
+    ],
+    "glyphRepaired": false,
+    "repairs": [],
+    "alsoOn": [
+      [
+        "cons-2024-ol-q2-complete",
+        "c-reason-1"
+      ]
+    ],
+    "boundaryCheck": true
+  },
+  {
+    "index": 325,
+    "cardId": "cons-2025-hl-q10-b",
+    "rowId": "orientation",
+    "year": 2025,
+    "level": "higher",
+    "sitting": "june",
+    "questionRef": "2025 HL Q10(b)",
+    "rowLabel": "Orientation",
+    "marks": 4,
+    "before": "Such as: the long axis with the largest amount of glazing facing south to maximise solar gain, with minimal glazing on the north.",
+    "after": "• The long axis of the house with the largest amount of glazing should face south to maximise solar gain\n• By orientating the house to maximise solar gains this will reduce the need for artificial light which will help to reduce energy bills\n• It will also reduce the need for artificial heating methods which will reduce the CO² emissions of the dwelling\n• The natural sunlight flooding into the house will have a positive effect on the mental health and wellbeing of the occupants\n• Minimal glazing on the north side of the house to minimise thermal losses.\nAny other relevant points",
+    "schemeFile": "markingschemes/2025/LC029ALP000EV.pdf",
+    "schemePages": [
+      32
+    ],
+    "glyphRepaired": true,
+    "repairs": [
+      "2->²"
+    ],
+    "alsoOn": [
+      [
+        "cons-2025-hl-q10-complete",
+        "b-orientation"
+      ]
+    ],
+    "boundaryCheck": false
+  },
+  {
+    "index": 326,
+    "cardId": "cons-2025-ol-q2-a",
+    "rowId": "advantage-1",
+    "year": 2025,
+    "level": "ordinary",
+    "sitting": "june",
+    "questionRef": "2025 OL Q2(a)",
+    "rowLabel": "Advantage 1",
+    "marks": 6,
+    "before": "Such as: less heat loss, so the house is more energy efficient; lower energy bills.",
+    "after": "• Insulation will reduce heat loss in the house making it more energy efficient.\n• To lower energy bills in the house",
+    "schemeFile": "markingschemes/2025/LC029GLP000EV.pdf",
+    "schemePages": [
+      5
+    ],
+    "glyphRepaired": false,
+    "repairs": [],
+    "alsoOn": [
+      [
+        "cons-2025-ol-q2-complete",
+        "a-advantage-1"
+      ]
+    ],
+    "boundaryCheck": true
+  },
+  {
+    "index": 342,
+    "cardId": "cons-2026-hl-q10-c",
+    "rowId": "notes",
+    "year": 2026,
+    "level": "higher",
+    "sitting": "june",
+    "questionRef": "2026 HL Q10(c)",
+    "rowLabel": "Testing method to determine efficiency of the retrofit",
+    "marks": 6,
+    "before": "Such as the blower door test: a calibrated fan in a temporary door frame, with a manometer, depressurises or pressurises the house to 50 Pa with external openings closed, internal doors open and vents sealed; the airflow needed gives the leakage rate (EnerPHit target 1.0 air change per hour at 50 Pa); leaks are found with thermal imaging or smoke pencils.",
+    "after": "Blower Door Test (Airtightness Testing):\nThe Blower Door Test measures the airtightness of a building by quantifying how much air leaks through the building envelope. For EnerPHit certification, the house must achieve a result of 1.0 air changes per hour (ACH) at a pressure of 50 Pascals\nTest Equipment and Setup\n• A temporary flexible fabric frame is fitted into an external door opening (usually the front door)\n• A calibrated variable-speed fan is mounted within this frame\n• A manometer (pressure gauge) is connected to the fan and a computer to measure the pressure difference between the inside and outside of the house\nTesting Procedure\n• All external windows and doors are closed. Internal doors are left open to treat the house as a single zone\n• All intentional ventilation (mechanical vents, MVHR) is temporarily sealed\n• The fan is used to either depressurise (suck air out) or pressurise (blow air in) the house to a constant pressure of 50 Pascal\n• The computer calculates the volume of air required to maintain that pressure, which identifies the total leakage rate of the dwelling\nIdentifying Leaks during the Test\nWhile the house is under pressure, the assessor can identify specific failure points in the retrofit (e.g., around window seals or service penetrations) using:\n• Thermal Imaging Cameras: Showing cold air entering through gaps\n• Smoke Pens/Smoke Pencils: Showing smoke being pulled through cracks in the building fabric\n• Anemometers: Measuring the velocity of air through specific leak\nAny other relevant points",
+    "schemeFile": "markingschemes/2026/LC029ALP000EV.pdf",
+    "schemePages": [
+      38,
+      39
+    ],
+    "glyphRepaired": false,
+    "repairs": [],
+    "alsoOn": [
+      [
+        "cons-2026-hl-q10-complete",
+        "c-notes"
+      ]
+    ],
+    "boundaryCheck": true
+  },
+  {
+    "index": 352,
+    "cardId": "cons-2026-ol-q7-c",
+    "rowId": "benefit-1",
+    "year": 2026,
+    "level": "ordinary",
+    "sitting": "june",
+    "questionRef": "2026 OL Q7(c)",
+    "rowLabel": "Benefit 1",
+    "marks": 6,
+    "before": "Such as: sunlight all day for outdoor living; a warmer, brighter, more comfortable garden.",
+    "after": "• South facing gardens enjoy sunlight all day which is ideal for indoor/outdoor living\n• A south facing garden is generally warmer and brighter than gardens with other orientations, making it more comfortable to use\nAny other valid reason will be accepted.",
+    "schemeFile": "markingschemes/2026/LC029GLP000EV.pdf",
+    "schemePages": [
+      13
+    ],
+    "glyphRepaired": false,
+    "repairs": [],
+    "alsoOn": [
+      [
+        "cons-2026-ol-q7-complete",
+        "c-benefit-1"
+      ]
+    ],
+    "boundaryCheck": true
+  }
+]

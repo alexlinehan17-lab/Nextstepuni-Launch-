@@ -2063,7 +2063,7 @@
             "kind": "criterion",
             "verbatim": "Advantage 1",
             "marks": 2,
-            "contextNote": "• Solar power is a renewable and natural resource.\n• Reduction in CO₂ emissions.\n• Can provide up to 60% of hot water demand",
+            "contextNote": "• Solar power is a renewable and natural resource.\n• Reduction in CO₂ emissions.\n• Solar power is silent.\n• Can provide up to 60% of hot water demand",
             "permittedMarks": [
               0,
               1,
@@ -2306,7 +2306,7 @@
             "kind": "criterion",
             "verbatim": "Advantage 1",
             "marks": 2,
-            "contextNote": "• Solar power is a renewable and natural resource.\n• Reduction in CO₂ emissions.\n• Can provide up to 60% of hot water demand",
+            "contextNote": "• Solar power is a renewable and natural resource.\n• Reduction in CO₂ emissions.\n• Solar power is silent.\n• Can provide up to 60% of hot water demand",
             "permittedMarks": [
               0,
               1,
@@ -8958,10 +8958,11 @@
     {
       "cardId": "cons-2013-hl-q4-complete",
       "priorSha256": "4dab033d9540565112b70c868425461ffc08e0ee00716a39b0fc39bf9c635912",
-      "correctedSha256": "ef33ec767cb90c7962571bf666f4312deabea0b838841329148777f16e41cd0b",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "correctedSha256": "0605dda96a99c32c446527598ae42ba0bd6b6be16e9bb3dc9c56515936882043",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged. 1 Dec 2026 independent source review: restore the published bullet omitted by the 29 Nov lift; reader-corrections-20261201 records the source and exact before/after. IDs and marks unchanged.",
       "supersededSha256": [
-        "a55b85dc5560a626cdfb126600ccd60f1de57e6913959d3895941c9fcd113c74"
+        "a55b85dc5560a626cdfb126600ccd60f1de57e6913959d3895941c9fcd113c74",
+        "ef33ec767cb90c7962571bf666f4312deabea0b838841329148777f16e41cd0b"
       ]
     },
     {
@@ -9072,8 +9073,11 @@
     {
       "cardId": "cons-2013-hl-q4-c",
       "priorSha256": "f088e0bfa75d0552f4b4825729268ce0dddf62e6f949177d6cb792cbc72cba7e",
-      "correctedSha256": "bd0edb219a847f1b4bd484bd462bc03ccd8f1411198a49e14116466b36fc0b7a",
-      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+      "correctedSha256": "3fd844f3f27896dd02399267e0ad90b6c70162520a87731f171154aceb72ed33",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged. 1 Dec 2026 independent source review: restore the published bullet omitted by the 29 Nov lift; reader-corrections-20261201 records the source and exact before/after. IDs and marks unchanged.",
+      "supersededSha256": [
+        "bd0edb219a847f1b4bd484bd462bc03ccd8f1411198a49e14116466b36fc0b7a"
+      ]
     },
     {
       "cardId": "cons-2013-hl-q5-b",

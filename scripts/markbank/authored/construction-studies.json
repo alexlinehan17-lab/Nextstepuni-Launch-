@@ -10505,7 +10505,7 @@
         "kind": "criterion",
         "verbatim": "Advantage",
         "marks": 5,
-        "contextNote": "• Energy bills are reduced\n• Heat loss through external walls is reduced\n• Improves the U-value\n• No loss of internal floor area\n• Improves the appearance of the house and looks well when complete",
+        "contextNote": "• Energy bills are reduced\n• Heat loss through external walls is reduced\n• Improves the BER rating\n• Improves the U-value\n• No loss of internal floor area\n• Improves the appearance of the house and looks well when complete",
         "permittedMarks": [
           0,
           1,
@@ -106919,7 +106919,7 @@
         "kind": "criterion",
         "verbatim": "Advantage",
         "marks": 5,
-        "contextNote": "• Energy bills are reduced\n• Heat loss through external walls is reduced\n• Improves the U-value\n• No loss of internal floor area\n• Improves the appearance of the house and looks well when complete",
+        "contextNote": "• Energy bills are reduced\n• Heat loss through external walls is reduced\n• Improves the BER rating\n• Improves the U-value\n• No loss of internal floor area\n• Improves the appearance of the house and looks well when complete",
         "permittedMarks": [
           0,
           1,
@@ -128502,7 +128502,7 @@
         "kind": "criterion",
         "verbatim": "Advantage 1",
         "marks": 2,
-        "contextNote": "• Solar power is a renewable and natural resource.\n• Reduction in CO₂ emissions.\n• Can provide up to 60% of hot water demand",
+        "contextNote": "• Solar power is a renewable and natural resource.\n• Reduction in CO₂ emissions.\n• Solar power is silent.\n• Can provide up to 60% of hot water demand",
         "permittedMarks": [
           0,
           1,
@@ -128695,7 +128695,7 @@
         "kind": "criterion",
         "verbatim": "Advantage 1",
         "marks": 2,
-        "contextNote": "• Solar power is a renewable and natural resource.\n• Reduction in CO₂ emissions.\n• Can provide up to 60% of hot water demand",
+        "contextNote": "• Solar power is a renewable and natural resource.\n• Reduction in CO₂ emissions.\n• Solar power is silent.\n• Can provide up to 60% of hot water demand",
         "permittedMarks": [
           0,
           1,
@@ -136929,7 +136929,7 @@
         "kind": "criterion",
         "verbatim": "Passive insulated ground floor with radon barrier Notes",
         "marks": 5,
-        "contextNote": "• 25 mm fine screed\n• 75 mm floor slab\n• Min 250 mm to 400 mm expanded polystyrene in floor U-value ≤ 0.15W/m²K\n• Radon barrier\n• Sand blinding – 3 to 8 mm diameter\n• Low conductivity thermal block to inner leaf - and tanked\n• 300 mm insulation in cavity of wall.",
+        "contextNote": "• 25 mm fine screed\n• 75 mm floor slab\n• Min 250 mm to 400 mm expanded polystyrene in floor U-value ≤ 0.15W/m²K\n• Radon barrier\n• Sand blinding – 3 to 8 mm diameter\n• Hardcore – 15 to 35 mm diameter\n• Low conductivity thermal block to inner leaf - and tanked\n• 300 mm insulation in cavity of wall.",
         "permittedMarks": [
           0,
           1,
@@ -137115,7 +137115,7 @@
         "kind": "criterion",
         "verbatim": "Passive insulated ground floor with radon barrier Notes",
         "marks": 5,
-        "contextNote": "• 25 mm fine screed\n• 75 mm floor slab\n• Min 250 mm to 400 mm expanded polystyrene in floor U-value ≤ 0.15W/m²K\n• Radon barrier\n• Sand blinding – 3 to 8 mm diameter\n• Low conductivity thermal block to inner leaf - and tanked\n• 300 mm insulation in cavity of wall.",
+        "contextNote": "• 25 mm fine screed\n• 75 mm floor slab\n• Min 250 mm to 400 mm expanded polystyrene in floor U-value ≤ 0.15W/m²K\n• Radon barrier\n• Sand blinding – 3 to 8 mm diameter\n• Hardcore – 15 to 35 mm diameter\n• Low conductivity thermal block to inner leaf - and tanked\n• 300 mm insulation in cavity of wall.",
         "permittedMarks": [
           0,
           1,

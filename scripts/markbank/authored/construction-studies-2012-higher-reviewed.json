@@ -2622,7 +2622,7 @@
             "kind": "criterion",
             "verbatim": "Passive insulated ground floor with radon barrier Notes",
             "marks": 5,
-            "contextNote": "• 25 mm fine screed\n• 75 mm floor slab\n• Min 250 mm to 400 mm expanded polystyrene in floor U-value ≤ 0.15W/m²K\n• Radon barrier\n• Sand blinding – 3 to 8 mm diameter\n• Low conductivity thermal block to inner leaf - and tanked\n• 300 mm insulation in cavity of wall.",
+            "contextNote": "• 25 mm fine screed\n• 75 mm floor slab\n• Min 250 mm to 400 mm expanded polystyrene in floor U-value ≤ 0.15W/m²K\n• Radon barrier\n• Sand blinding – 3 to 8 mm diameter\n• Hardcore – 15 to 35 mm diameter\n• Low conductivity thermal block to inner leaf - and tanked\n• 300 mm insulation in cavity of wall.",
             "permittedMarks": [
               0,
               1,
@@ -2853,7 +2853,7 @@
             "kind": "criterion",
             "verbatim": "Passive insulated ground floor with radon barrier Notes",
             "marks": 5,
-            "contextNote": "• 25 mm fine screed\n• 75 mm floor slab\n• Min 250 mm to 400 mm expanded polystyrene in floor U-value ≤ 0.15W/m²K\n• Radon barrier\n• Sand blinding – 3 to 8 mm diameter\n• Low conductivity thermal block to inner leaf - and tanked\n• 300 mm insulation in cavity of wall.",
+            "contextNote": "• 25 mm fine screed\n• 75 mm floor slab\n• Min 250 mm to 400 mm expanded polystyrene in floor U-value ≤ 0.15W/m²K\n• Radon barrier\n• Sand blinding – 3 to 8 mm diameter\n• Hardcore – 15 to 35 mm diameter\n• Low conductivity thermal block to inner leaf - and tanked\n• 300 mm insulation in cavity of wall.",
             "permittedMarks": [
               0,
               1,
@@ -8802,14 +8802,20 @@
     {
       "cardId": "cons-2012-hl-q5-c",
       "priorSha256": "650ab9d2cd5eca86ccae8f3c6f343f175f966fe85ba7a8d6d95fa40d4e74f4f5",
-      "correctedSha256": "8de04e9429e7a2d850e90266f5617cecd213884a577875bd2623b09d4a968ad2",
-      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+      "correctedSha256": "16fc57d0e74d373ae6b3f311300e5e81e784291ca4da413a58a251f81bb62f7e",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged. 1 Dec 2026 independent source review: restore the published bullet omitted by the 29 Nov lift; reader-corrections-20261201 records the source and exact before/after. IDs and marks unchanged.",
+      "supersededSha256": [
+        "8de04e9429e7a2d850e90266f5617cecd213884a577875bd2623b09d4a968ad2"
+      ]
     },
     {
       "cardId": "cons-2012-hl-q5-complete",
       "priorSha256": "5d2321409b184db57b5f0e7c1af36504c5b406932b93c9bb9c3bdd634217aed6",
-      "correctedSha256": "7b364bb73debbe3b9fb5ac534ce3e0697949f828ea11856569583b650333e56b",
-      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+      "correctedSha256": "1c35634b90fbfb724580ede473fb26d1cdd048932878fbcfa31f91eed93eb8a8",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged. 1 Dec 2026 independent source review: restore the published bullet omitted by the 29 Nov lift; reader-corrections-20261201 records the source and exact before/after. IDs and marks unchanged.",
+      "supersededSha256": [
+        "7b364bb73debbe3b9fb5ac534ce3e0697949f828ea11856569583b650333e56b"
+      ]
     },
     {
       "cardId": "cons-2012-hl-q8-c",

@@ -2581,6 +2581,11 @@
     ],
     [
      9,
+     724,
+     "Hardcore – 15 to 35 mm diameter"
+    ],
+    [
+     9,
      740,
      "Low conductivity thermal block to inner leaf - and tanked"
     ],
@@ -2590,7 +2595,7 @@
      "300 mm insulation in cavity of wall."
     ]
    ],
-   "why": "1.00x2 0.80 1.00 0.67 1.00 1.00"
+   "why": "1.00x2 0.80 1.00 0.67 1.00 1.00; 1 Dec source reader restored omitted printed bullet."
   },
   {
    "card": "cons-2012-hl-q8-c",
@@ -3211,11 +3216,16 @@
     ],
     [
      9,
+     507,
+     "Solar power is silent."
+    ],
+    [
+     9,
      523,
      "Can provide up to 60% of hot water demand"
     ]
    ],
-   "why": "0.75 1.00 1.00"
+   "why": "0.75 1.00 1.00; 1 Dec source reader restored omitted printed bullet."
   },
   {
    "card": "cons-2013-hl-q4-c",
@@ -6833,6 +6843,11 @@
     ],
     [
      6,
+     176,
+     "Improves the BER rating"
+    ],
+    [
+     6,
      192,
      "Improves the U-value"
     ],
@@ -6847,7 +6862,7 @@
      "Improves the appearance of the house and looks well when com"
     ]
    ],
-   "why": "0.80x2 0.50 1.00 1.00"
+   "why": "0.80x2 0.50 1.00 1.00; 1 Dec source reader restored omitted printed bullet."
   },
   {
    "card": "cons-2018-ol-q2-c",

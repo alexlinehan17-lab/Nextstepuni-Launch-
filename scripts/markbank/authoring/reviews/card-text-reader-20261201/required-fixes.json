@@ -1,0 +1,125 @@
+[
+  {
+    "pr": 445,
+    "cardId": "maths-2012-fl-p1-project-q6",
+    "field": "stem",
+    "kind": "unprinted-separator",
+    "severity": "wrong character; potentially changes mathematical reading",
+    "sourceFile": "exampapers/2012/LC003BLP130EV.pdf",
+    "sourcePages": [
+      8
+    ],
+    "beforeFix": "The graphs of two functions f and g are shown on the next page. The functions are: f(x) = 8 + 3x − x² · g(x) = 2x² − 5x − 2 · Use the diagram to answer the questions below. Show your work on the diagram.",
+    "proposedAfter": "The graphs of two functions f and g are shown on the next page. The functions are: f(x) = 8 + 3x − x²\ng(x) = 2x² − 5x − 2\nUse the diagram to answer the questions below. Show your work on the diagram.",
+    "review": "The printed formulas are on separate lines, without the inserted middle-dot separators. All four source pages visually rechecked."
+  },
+  {
+    "pr": 445,
+    "cardId": "maths-2012-ol-p1-project-q5-c",
+    "field": "stem",
+    "kind": "unprinted-separator",
+    "severity": "wrong character; potentially changes mathematical reading",
+    "sourceFile": "exampapers/2012/LC003GLP130EV.pdf",
+    "sourcePages": [
+      7
+    ],
+    "beforeFix": "The diagram shows the graph of a function f. The functions g and f are defined for x ∈ ℝ by: g: x ↦ ax + b · f: x ↦ x² + px + q · where a, b, p, and q are constants. The graph of f crosses the x-axis at –1 and 3, as shown.",
+    "proposedAfter": "The diagram shows the graph of a function f. The functions g and f are defined for x ∈ ℝ by: g: x ↦ ax + b\nf: x ↦ x² + px + q\nwhere a, b, p, and q are constants. The graph of f crosses the x-axis at –1 and 3, as shown.",
+    "review": "The printed formulas are on separate lines, without the inserted middle-dot separators. All four source pages visually rechecked."
+  },
+  {
+    "pr": 445,
+    "cardId": "maths-2012-ol-p1-project-q7-a",
+    "field": "stem",
+    "kind": "unprinted-separator",
+    "severity": "wrong character; potentially changes mathematical reading",
+    "sourceFile": "exampapers/2012/LC003GLP130EV.pdf",
+    "sourcePages": [
+      10
+    ],
+    "beforeFix": "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. One rule for working out the child’s dose from the adult dose is called Clark’s rule. It is: C = (W/68) × A · where C is the child’s dose, A is the adult’s dose, and W is the child’s weight in kilograms. The adult dose of a certain medicine is 125 mg per day.",
+    "proposedAfter": "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. One rule for working out the child’s dose from the adult dose is called Clark’s rule. It is: C = (W/68) × A\nwhere C is the child’s dose, A is the adult’s dose, and W is the child’s weight in kilograms. The adult dose of a certain medicine is 125 mg per day.",
+    "review": "The printed formulas are on separate lines, without the inserted middle-dot separators. All four source pages visually rechecked."
+  },
+  {
+    "pr": 445,
+    "cardId": "maths-2012-ol-p1-project-q7-f",
+    "field": "stem",
+    "kind": "unprinted-separator",
+    "severity": "wrong character; potentially changes mathematical reading",
+    "sourceFile": "exampapers/2012/LC003GLP130EV.pdf",
+    "sourcePages": [
+      10,
+      12
+    ],
+    "beforeFix": "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. Another rule for working out a child’s dose is based on “body surface area” (BSA). The rule is: child's dose = (child's BSA in m²)/1·73 × adult dose · BSA is difficult to measure directly, but an estimate can be calculated from a person’s height and weight. The chart below allows you to read off the BSA for a given height and weight, by drawing a straight line from the height on the left scale to the weight on the right. For example, the dotted line shows that a person of height 100 cm and weight 16 kg has a BSA of 0·67 m². The correct adult dose of a certain medicine is 200 mg per day.",
+    "proposedAfter": "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. Another rule for working out a child’s dose is based on “body surface area” (BSA). The rule is: child's dose = (child's BSA in m²)/1·73 × adult dose\nBSA is difficult to measure directly, but an estimate can be calculated from a person’s height and weight. The chart below allows you to read off the BSA for a given height and weight, by drawing a straight line from the height on the left scale to the weight on the right. For example, the dotted line shows that a person of height 100 cm and weight 16 kg has a BSA of 0·67 m². The correct adult dose of a certain medicine is 200 mg per day.",
+    "review": "The printed formulas are on separate lines, without the inserted middle-dot separators. All four source pages visually rechecked."
+  },
+  {
+    "pr": 453,
+    "cardId": "cons-2012-hl-q5-c",
+    "rowId": "notes",
+    "field": "contextNote",
+    "kind": "omitted-published-detail",
+    "severity": "answer detail lost",
+    "sourceFile": "markingschemes/2012/LC029ALP000EV.pdf",
+    "sourcePages": [
+      9
+    ],
+    "omittedPrintedLine": "• Hardcore – 15 to 35 mm diameter",
+    "beforeFix": "• 25 mm fine screed\n• 75 mm floor slab\n• Min 250 mm to 400 mm expanded polystyrene in floor U-value ≤ 0.15W/m²K\n• Radon barrier\n• Sand blinding – 3 to 8 mm diameter\n• Low conductivity thermal block to inner leaf - and tanked\n• 300 mm insulation in cavity of wall.",
+    "proposedAfter": "• 25 mm fine screed\n• 75 mm floor slab\n• Min 250 mm to 400 mm expanded polystyrene in floor U-value ≤ 0.15W/m²K\n• Radon barrier\n• Sand blinding – 3 to 8 mm diameter\n• Hardcore – 15 to 35 mm diameter\n• Low conductivity thermal block to inner leaf - and tanked\n• 300 mm insulation in cavity of wall.",
+    "alsoOn": [
+      [
+        "cons-2012-hl-q5-complete",
+        "c-notes"
+      ]
+    ],
+    "review": "The omitted detail was represented in the old summary and is printed under this same source part. Restore it using source text, retaining the original row marks."
+  },
+  {
+    "pr": 453,
+    "cardId": "cons-2013-hl-q4-c",
+    "rowId": "advantage-1",
+    "field": "contextNote",
+    "kind": "omitted-published-detail",
+    "severity": "answer detail lost",
+    "sourceFile": "markingschemes/2013/LC029ALP000EV.pdf",
+    "sourcePages": [
+      9
+    ],
+    "omittedPrintedLine": "• Solar power is silent.",
+    "beforeFix": "• Solar power is a renewable and natural resource.\n• Reduction in CO₂ emissions.\n• Can provide up to 60% of hot water demand",
+    "proposedAfter": "• Solar power is a renewable and natural resource.\n• Reduction in CO₂ emissions.\n• Solar power is silent.\n• Can provide up to 60% of hot water demand",
+    "alsoOn": [
+      [
+        "cons-2013-hl-q4-complete",
+        "c-advantage-1"
+      ]
+    ],
+    "review": "The omitted detail was represented in the old summary and is printed under this same source part. Restore it using source text, retaining the original row marks."
+  },
+  {
+    "pr": 453,
+    "cardId": "cons-2018-ol-q2-c",
+    "rowId": "advantage",
+    "field": "contextNote",
+    "kind": "omitted-published-detail",
+    "severity": "answer detail lost",
+    "sourceFile": "markingschemes/2018/LC029GLP000EV.pdf",
+    "sourcePages": [
+      6
+    ],
+    "omittedPrintedLine": "• Improves the BER rating",
+    "beforeFix": "• Energy bills are reduced\n• Heat loss through external walls is reduced\n• Improves the U-value\n• No loss of internal floor area\n• Improves the appearance of the house and looks well when complete",
+    "proposedAfter": "• Energy bills are reduced\n• Heat loss through external walls is reduced\n• Improves the BER rating\n• Improves the U-value\n• No loss of internal floor area\n• Improves the appearance of the house and looks well when complete",
+    "alsoOn": [
+      [
+        "cons-2018-ol-q2-complete",
+        "c-advantage"
+      ]
+    ],
+    "review": "The omitted detail was represented in the old summary and is printed under this same source part. Restore it using source text, retaining the original row marks."
+  }
+]

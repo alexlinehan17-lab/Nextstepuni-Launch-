@@ -1669,7 +1669,7 @@
       "rowLabel": "Passive insulated ground floor with radon barrier Notes",
       "marks": 5,
       "before": "Such as: 25 mm screed on a 75 mm slab; 250–400 mm expanded polystyrene for U ≤ 0.15 W/m²K; a radon barrier; sand blinding and hardcore; a low-conductivity thermal block in the inner leaf; 300 mm cavity insulation.",
-      "after": "• 25 mm fine screed\n• 75 mm floor slab\n• Min 250 mm to 400 mm expanded polystyrene in floor U-value ≤ 0.15W/m²K\n• Radon barrier\n• Sand blinding – 3 to 8 mm diameter\n• Low conductivity thermal block to inner leaf - and tanked\n• 300 mm insulation in cavity of wall.",
+      "after": "• 25 mm fine screed\n• 75 mm floor slab\n• Min 250 mm to 400 mm expanded polystyrene in floor U-value ≤ 0.15W/m²K\n• Radon barrier\n• Sand blinding – 3 to 8 mm diameter\n• Hardcore – 15 to 35 mm diameter\n• Low conductivity thermal block to inner leaf - and tanked\n• 300 mm insulation in cavity of wall.",
       "schemeFile": "markingschemes/2012/LC029ALP000EV.pdf",
       "schemePages": [
         9
@@ -2153,7 +2153,7 @@
       "rowLabel": "Advantage 1",
       "marks": 2,
       "before": "Such as: solar power is renewable and silent, with less CO₂; up to 60% of hot water demand.",
-      "after": "• Solar power is a renewable and natural resource.\n• Reduction in CO₂ emissions.\n• Can provide up to 60% of hot water demand",
+      "after": "• Solar power is a renewable and natural resource.\n• Reduction in CO₂ emissions.\n• Solar power is silent.\n• Can provide up to 60% of hot water demand",
       "schemeFile": "markingschemes/2013/LC029ALP000EV.pdf",
       "schemePages": [
         9
@@ -4950,7 +4950,7 @@
       "rowLabel": "Advantage",
       "marks": 5,
       "before": "Such as: lower energy bills and heat loss; a better BER and U-value; no loss of internal floor area; an improved appearance.",
-      "after": "• Energy bills are reduced\n• Heat loss through external walls is reduced\n• Improves the U-value\n• No loss of internal floor area\n• Improves the appearance of the house and looks well when complete",
+      "after": "• Energy bills are reduced\n• Heat loss through external walls is reduced\n• Improves the BER rating\n• Improves the U-value\n• No loss of internal floor area\n• Improves the appearance of the house and looks well when complete",
       "schemeFile": "markingschemes/2018/LC029GLP000EV.pdf",
       "schemePages": [
         6

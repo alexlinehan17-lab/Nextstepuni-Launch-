@@ -1,0 +1,90 @@
+{
+  "base": "06f2726a8c8f41581a915e7494c3553d4aaed483",
+  "fixes": [
+    {
+      "pr": 453,
+      "cardId": "cons-2012-hl-q5-c",
+      "rowId": "notes",
+      "field": "contextNote",
+      "kind": "omitted-published-detail",
+      "severity": "answer detail lost",
+      "sourceFile": "markingschemes/2012/LC029ALP000EV.pdf",
+      "sourcePages": [
+        9
+      ],
+      "omittedPrintedLine": "• Hardcore – 15 to 35 mm diameter",
+      "beforeFix": "• 25 mm fine screed\n• 75 mm floor slab\n• Min 250 mm to 400 mm expanded polystyrene in floor U-value ≤ 0.15W/m²K\n• Radon barrier\n• Sand blinding – 3 to 8 mm diameter\n• Low conductivity thermal block to inner leaf - and tanked\n• 300 mm insulation in cavity of wall.",
+      "proposedAfter": "• 25 mm fine screed\n• 75 mm floor slab\n• Min 250 mm to 400 mm expanded polystyrene in floor U-value ≤ 0.15W/m²K\n• Radon barrier\n• Sand blinding – 3 to 8 mm diameter\n• Hardcore – 15 to 35 mm diameter\n• Low conductivity thermal block to inner leaf - and tanked\n• 300 mm insulation in cavity of wall.",
+      "alsoOn": [
+        [
+          "cons-2012-hl-q5-complete",
+          "c-notes"
+        ]
+      ],
+      "review": "The omitted detail was represented in the old summary and is printed under this same source part. Restore it using source text, retaining the original row marks.",
+      "addedSelector": [
+        9,
+        724,
+        "Hardcore – 15 to 35 mm diameter"
+      ],
+      "sourceSha256": "1d92d18557cfb807abeb7d938cf5baac82f061135cb8a6f755e2c1d607c93995"
+    },
+    {
+      "pr": 453,
+      "cardId": "cons-2013-hl-q4-c",
+      "rowId": "advantage-1",
+      "field": "contextNote",
+      "kind": "omitted-published-detail",
+      "severity": "answer detail lost",
+      "sourceFile": "markingschemes/2013/LC029ALP000EV.pdf",
+      "sourcePages": [
+        9
+      ],
+      "omittedPrintedLine": "• Solar power is silent.",
+      "beforeFix": "• Solar power is a renewable and natural resource.\n• Reduction in CO₂ emissions.\n• Can provide up to 60% of hot water demand",
+      "proposedAfter": "• Solar power is a renewable and natural resource.\n• Reduction in CO₂ emissions.\n• Solar power is silent.\n• Can provide up to 60% of hot water demand",
+      "alsoOn": [
+        [
+          "cons-2013-hl-q4-complete",
+          "c-advantage-1"
+        ]
+      ],
+      "review": "The omitted detail was represented in the old summary and is printed under this same source part. Restore it using source text, retaining the original row marks.",
+      "addedSelector": [
+        9,
+        507,
+        "Solar power is silent."
+      ],
+      "sourceSha256": "1c269d4c127339d06f4efe11b0d4cfcd0126230fde3aab345f89839aaf1abba3"
+    },
+    {
+      "pr": 453,
+      "cardId": "cons-2018-ol-q2-c",
+      "rowId": "advantage",
+      "field": "contextNote",
+      "kind": "omitted-published-detail",
+      "severity": "answer detail lost",
+      "sourceFile": "markingschemes/2018/LC029GLP000EV.pdf",
+      "sourcePages": [
+        6
+      ],
+      "omittedPrintedLine": "• Improves the BER rating",
+      "beforeFix": "• Energy bills are reduced\n• Heat loss through external walls is reduced\n• Improves the U-value\n• No loss of internal floor area\n• Improves the appearance of the house and looks well when complete",
+      "proposedAfter": "• Energy bills are reduced\n• Heat loss through external walls is reduced\n• Improves the BER rating\n• Improves the U-value\n• No loss of internal floor area\n• Improves the appearance of the house and looks well when complete",
+      "alsoOn": [
+        [
+          "cons-2018-ol-q2-complete",
+          "c-advantage"
+        ]
+      ],
+      "review": "The omitted detail was represented in the old summary and is printed under this same source part. Restore it using source text, retaining the original row marks.",
+      "addedSelector": [
+        6,
+        176,
+        "Improves the BER rating"
+      ],
+      "sourceSha256": "7344fc028e7e7588c55886d87002958a42fe5b79a47980256560228d44000f9c"
+    }
+  ],
+  "sourceLiftCheck": "checked: 355 rows hold the lift\n"
+}
