@@ -34,6 +34,15 @@ jobs:
           PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/classical-browser/node_modules/playwright/index.mjs
           CLASSICAL_BROWSER_OUTPUT: ${{ runner.temp }}/classical-review
           CLASSICAL_BATCH: new
+      - name: Review the two Higher tasks and their exact printed figures
+        if: always()
+        run: |
+          cp classical-review-inputs/new-higher.ts.txt components/MarkBank/cards/classical-studies/higher.ts
+          node classical-review-inputs/verify-browser.mjs
+        env:
+          PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/classical-browser/node_modules/playwright/index.mjs
+          CLASSICAL_BROWSER_OUTPUT: ${{ runner.temp }}/classical-review
+          CLASSICAL_BATCH: higher
       - name: Upload screenshots and findings
         if: always()
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a

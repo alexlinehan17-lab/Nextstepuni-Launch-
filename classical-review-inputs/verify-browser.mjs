@@ -71,6 +71,19 @@ try {
     await page.screenshot({ path: resolve(output, `${name}-question.png`), animations: 'disabled' });
     await pane.screenshot({ path: resolve(output, `${name}-full-question.png`), animations: 'disabled' });
 
+    let figureEnlarged = false;
+    if (card.questionFigureKey) {
+      await pane.getByRole('button', { name: 'Enlarge: Figure', exact: true }).click();
+      const enlarged = frame.locator('.mb-figzoom-dialog');
+      await enlarged.waitFor();
+      await page.screenshot({ path: resolve(output, `${name}-enlarged.png`), animations: 'disabled' });
+      const zoom = enlarged.getByRole('button', { name: 'Zoom in', exact: true });
+      for (let n = 0; n < 2; n++) if (await zoom.isEnabled()) await zoom.click();
+      await page.screenshot({ path: resolve(output, `${name}-zoomed.png`), animations: 'disabled' });
+      await enlarged.getByRole('button', { name: 'Close enlarged figure', exact: true }).click();
+      figureEnlarged = true;
+    }
+
     const trigger = frame.locator('.mb-source-material-trigger').first();
     await trigger.click();
     const dialog = frame.locator('[role="dialog"][aria-labelledby="mb-source-reader-title"]');
@@ -90,7 +103,7 @@ try {
     await scheme.scrollIntoViewIfNeeded();
     await page.screenshot({ path: resolve(output, `${name}-answer.png`), animations: 'disabled' });
     await scheme.screenshot({ path: resolve(output, `${name}-full-answer.png`), animations: 'disabled' });
-    results.push({ id: card.id, width, theme, exactQuestion: true, geometry, renderedPages, source: card.sourceMaterial, revealed: true });
+    results.push({ id: card.id, width, theme, exactQuestion: true, geometry, renderedPages, source: card.sourceMaterial, figureEnlarged, revealed: true });
     console.log(`CLASSICAL ${name}: exact question, real source reader and marking scheme opened`);
   }
   assert.equal(results.length, cases.length * 4);
