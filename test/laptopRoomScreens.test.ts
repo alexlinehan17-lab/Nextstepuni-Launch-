@@ -66,3 +66,69 @@ describe('Paper Trail (the survey\'s sections 1 and 2)', () => {
     expect(ruleIn(css, '.paper-trail-host.mobile-editorial .lp-navigation-column')).toMatch(/868px/);
   });
 });
+
+describe('My Progress (the survey\'s sections 3 and 4)', () => {
+  test('on a laptop the column is the laptop page', () => {
+    expect(ruleIn(read('components/dashboard/progress/my-progress.css'), '.mp-page--desk .mp-col')).toMatch(/width:\s*var\(--page-w\)/);
+  });
+});
+
+describe('a module world (the survey\'s section 5)', () => {
+  const css = read('components/module-cards.css');
+
+  test('on a laptop a world\'s page is the laptop page; the library keeps its own column', () => {
+    expect(ruleIn(css, '.mw-page--desk .mw-col')).toMatch(/width:\s*var\(--page-w\)/);
+    expect(ruleIn(css, '.modules-shell.mw-page--desk .mw-col')).toMatch(/width:\s*min\(1200px, 100% - 2 \* var\(--space-12\)\)/);
+  });
+
+  test('the drawing and words get a little more width, the modules beside them', () => {
+    expect(ruleIn(css, '.mw-world--desk .mw-wcols')).toMatch(/grid-template-columns:\s*clamp\(300px, 33\.3%, 360px\) minmax\(0, 1fr\);\s*column-gap:\s*clamp\(56px, 9%, 96px\)/);
+    expect(ruleIn(css, '.mw-world--desk .mw-wlead .mw-wlead-art')).toMatch(/margin-left:\s*0/);
+  });
+});
+
+describe('Mark Bank (the survey\'s sections 7 and 8)', () => {
+  const css = read('components/MarkBank/mark-bank-library.css');
+
+  test('the library uses the laptop page; no button grows: the practice half 528px, the topic panel 320px', () => {
+    expect(ruleIn(css, '.frame-laptop-page .mb-library')).toMatch(/max-width:\s*none/);
+    expect(ruleIn(css, '.frame-laptop-page .mb-page.mb-cols')).toMatch(/grid-template-columns:\s*minmax\(0, 1fr\) 320px;\s*gap:\s*96px/);
+    expect(ruleIn(css, '.frame-laptop-page .mb-page.mb-cols:has(.mb-now)')).toMatch(/grid-template-columns:\s*528px minmax\(320px, 1fr\);\s*gap:\s*clamp\(56px, 100% - 528px - 320px, 96px\)/);
+  });
+
+  test('an iPad keeps today\'s 904px column and bar; the practice run keeps its own column', () => {
+    expect(ruleIn(css, '.mark-bank-host.mobile-editorial .lp-navigation-column')).toMatch(/904px/);
+    expect(ruleIn(read('components/MarkBank/practice-card.css'), '.mb-practice')).toMatch(/--mb-col:\s*904px/);
+  });
+});
+
+describe('Planner (the survey\'s sections 9 and 10)', () => {
+  test('the six days three to a row once the week\'s column has the room, two on a narrower page as today', () => {
+    const css = read('components/launchpad/planner.css');
+    expect(ruleIn(css, '.frame-laptop-page .pl7-week-col')).toMatch(/container:\s*pl7-week \/ inline-size/);
+    expect(css).toMatch(/@container pl7-week \(min-width: 700px\) \{\s*\.frame-laptop-page \.pl7-days \{ grid-template-columns: repeat\(3, minmax\(0, 1fr\)\); \}/);
+  });
+});
+
+describe('Topic Atlas (the survey\'s sections 11 and 12; piece 4: its bar did not line up with its page)', () => {
+  test('Paper Trail\'s own atlas view does not add its 24px inside the laptop page', () => {
+    expect(ruleIn(read('components/PaperTrail/paper-kobra.css'), '.paper-trail-host:not(.mobile-editorial) .pt-study-surface')).toMatch(/padding-inline:\s*0/);
+  });
+});
+
+describe('Points Passport (the survey\'s sections 13 and 14)', () => {
+  test('the table and the note share the page; the points card\'s bar takes the wider half', () => {
+    const css = read('components/points-passport-7.css');
+    expect(ruleIn(css, '.frame-laptop-page .pp7-split')).toMatch(/grid-template-columns:\s*minmax\(0, 1fr\) clamp\(270px, 31\.5%, 340px\);\s*gap:\s*clamp\(56px, 9%, 96px\)/);
+    expect(ruleIn(css, '.frame-laptop-page .pp7-hero .ui-paper-face')).toMatch(/grid-template-columns:\s*minmax\(0, 1fr\) minmax\(400px, 1\.3fr\);\s*gap:\s*64px/);
+  });
+});
+
+describe('Future Finder (the survey\'s sections 15 and 16)', () => {
+  test('two halves centred on each other; the route choices and the question\'s card keep today\'s size', () => {
+    const css = read('components/future-finder-7.css');
+    expect(ruleIn(css, '.frame-laptop-page .ff7-intro')).toMatch(/align-items:\s*center/);
+    expect(ruleIn(css, '.frame-laptop-page .ff7-discovery')).toMatch(/grid-template-columns:\s*minmax\(220px, 1fr\) 628px;[^}]*align-items:\s*center/);
+    expect(css).toMatch(/\.ff7-intro \{ display: grid; grid-template-columns: minmax\(0, 1fr\) 400px;/);
+  });
+});

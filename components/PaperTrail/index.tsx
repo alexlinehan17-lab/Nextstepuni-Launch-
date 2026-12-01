@@ -672,7 +672,7 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
   // The archive owns its padding; the existing study screens previously
   // inherited theirs from Launchpad. Keep that inset when entered here.
   const studySurface = (content: React.ReactNode) => (
-    <div className={initialView ? undefined : 'px-6 pt-6'}>{content}</div>
+    <div className={initialView ? undefined : 'pt-study-surface px-6 pt-6'}>{content}</div>
   );
 
   // ═══════════════════════ REVISE BY TOPIC ═══════════════════════

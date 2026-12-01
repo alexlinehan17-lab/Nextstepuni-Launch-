@@ -88,7 +88,8 @@
 .mb-subject-menu .ui-menu-label { padding: 8px 10px 6px; }
 
 @media (min-width: 1024px) {
-  .mark-bank-host .lp-navigation-column { max-width: calc(904px + 2 * var(--space-6)); }
+  /* An iPad: one 904px column, the bar the same width. A laptop takes the frame's laptop page (below). */
+  .mark-bank-host.mobile-editorial .lp-navigation-column { max-width: calc(904px + 2 * var(--space-6)); }
   .mb-library { max-width: 904px; margin: 0 auto; padding-bottom: var(--space-12); }
   .mb-page { padding: 28px 0 0; }
   .mb-page.mb-cols { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 56px; align-items: start; }
@@ -103,6 +104,14 @@
   .mb-panel .mb-topic > .mb-head { padding: 0; }
   .mb-panel .mb-topic > .mb-sec + .mb-sec { margin-top: 0; }
   .mb-side .mb-sec-head { min-height: 0; }
+
+  /* On the laptop page (the survey's sections 7 and 8): the library uses the room, but no button grows. On
+     the opening the practice half keeps today's 528px and the list of topics takes the rest; on all topics
+     the chosen topic's panel keeps today's 320px and the list takes the rest, so long names fit on one line.
+     96px between the halves, less on a narrower page so the topics keep at least 320px. */
+  .frame-laptop-page .mb-library { max-width: none; }
+  .frame-laptop-page .mb-page.mb-cols { grid-template-columns: minmax(0, 1fr) 320px; gap: 96px; }
+  .frame-laptop-page .mb-page.mb-cols:has(.mb-now) { grid-template-columns: 528px minmax(320px, 1fr); gap: clamp(56px, 100% - 528px - 320px, 96px); }
 }
 
 /* ── The end of a practice run (MarkBank.tsx, screen 'close') ──────────────────────────────
