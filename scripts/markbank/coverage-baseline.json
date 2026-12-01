@@ -514,11 +514,11 @@
   },
   "lcvp": {
     "cards": 905,
-    "contentHash": "acab8e054ea29a02",
+    "contentHash": "58fc636cc2d02f93",
     "coveragePct": 100.0,
-    "covered": 820,
+    "covered": 819,
     "excluded": 0,
-    "leaves": 820,
+    "leaves": 819,
     "open": 0,
     "orphans": 0,
     "papers": {

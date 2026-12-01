@@ -1689,15 +1689,17 @@
     ],
     "lcvp-2021-cl-c3b": [
       [
-        "link-modules-common-2-enterprise-skills"
+        "link-modules-common-2-enterprise-skills",
+        "link-modules-common-2-an-enterprise-activity"
       ],
       "r2"
     ],
     "lcvp-2021-cl-c3c": [
       [
-        "link-modules-common-1-work-placement"
+        "link-modules-common-2-enterprise-skills",
+        "link-modules-common-2-an-enterprise-activity"
       ],
-      "xa"
+      "r2"
     ],
     "lcvp-2021-cl-c3d": [
       [
@@ -2505,7 +2507,8 @@
     ],
     "lcvp-2024-cl-c3d": [
       [
-        "link-modules-common-2-local-voluntarycommunity-enterprises"
+        "link-modules-common-2-local-voluntarycommunity-enterprises",
+        "link-modules-common-1-introduction-to-working-life"
       ],
       "r2"
     ],
@@ -5291,7 +5294,8 @@
     ],
     "lcvp-2021-cl-c3b-2": [
       [
-        "link-modules-common-2-enterprise-skills"
+        "link-modules-common-2-enterprise-skills",
+        "link-modules-common-2-an-enterprise-activity"
       ],
       "r2"
     ],
@@ -5393,7 +5397,8 @@
     ],
     "lcvp-2024-cl-c3d-2": [
       [
-        "link-modules-common-2-local-voluntarycommunity-enterprises"
+        "link-modules-common-2-local-voluntarycommunity-enterprises",
+        "link-modules-common-1-introduction-to-working-life"
       ],
       "r2"
     ],
