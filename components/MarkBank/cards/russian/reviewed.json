@@ -95031,10 +95031,41 @@
       "label": "Official question and source",
       "title": "2013 Ordinary Russian — IR1",
       "pages": [
+        2,
+        3,
         4
       ],
       "attribution": "© State Examinations Commission.",
-      "presentationNote": "Read the complete printed source and instructions before answering."
+      "presentationNote": "Read the complete printed source and instructions before answering.",
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.033601,
+            0.198337,
+            0.969759,
+            0.944181
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0.033601,
+            0.021378,
+            0.969759,
+            0.250594
+          ]
+        },
+        {
+          "p": 4,
+          "r": [
+            0.033601,
+            0.344418,
+            0.969759,
+            0.730404
+          ]
+        }
+      ]
     },
     "notes": "Source reviewed against the original paper and marking scheme, pages 5.",
     "kind": "rubric",
@@ -97313,7 +97344,36 @@
         5
       ],
       "attribution": "© State Examinations Commission.",
-      "presentationNote": "Read the complete printed source and instructions before answering."
+      "presentationNote": "Read the complete printed source and instructions before answering.",
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.033601,
+            0.198337,
+            0.969759,
+            0.944181
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0.033601,
+            0.021378,
+            0.969759,
+            0.250594
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.033601,
+            0.049881,
+            0.969759,
+            0.406176
+          ]
+        }
+      ]
     },
     "notes": "Source reviewed against the original paper and marking scheme, pages 5.",
     "kind": "rubric",
@@ -100794,11 +100854,48 @@
       "pages": [
         2,
         3,
-        4,
-        5
+        4
       ],
       "attribution": "© State Examinations Commission.",
-      "presentationNote": "Read the complete printed source and instructions before answering."
+      "presentationNote": "Read the complete printed source and instructions before answering.",
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.033601,
+            0.180523,
+            0.969759,
+            0.950119
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0.033601,
+            0.030879,
+            0.969759,
+            0.951306
+          ]
+        },
+        {
+          "p": 4,
+          "r": [
+            0.033601,
+            0.457245,
+            0.969759,
+            0.528504
+          ]
+        },
+        {
+          "p": 4,
+          "r": [
+            0.033601,
+            0.539192,
+            0.969759,
+            0.824228
+          ]
+        }
+      ]
     },
     "notes": "Source reviewed against the original paper and marking scheme, pages 4.",
     "kind": "rubric",
@@ -101025,7 +101122,45 @@
         5
       ],
       "attribution": "© State Examinations Commission.",
-      "presentationNote": "Read the complete printed source and instructions before answering."
+      "presentationNote": "Read the complete printed source and instructions before answering.",
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.033601,
+            0.180523,
+            0.969759,
+            0.950119
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0.033601,
+            0.030879,
+            0.969759,
+            0.951306
+          ]
+        },
+        {
+          "p": 4,
+          "r": [
+            0.033601,
+            0.457245,
+            0.969759,
+            0.528504
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.033601,
+            0.030879,
+            0.969759,
+            0.315914
+          ]
+        }
+      ]
     },
     "notes": "Source reviewed against the original paper and marking scheme, pages 4.",
     "kind": "rubric",
@@ -101138,7 +101273,45 @@
         5
       ],
       "attribution": "© State Examinations Commission.",
-      "presentationNote": "Read the complete printed source and instructions before answering."
+      "presentationNote": "Read the complete printed source and instructions before answering.",
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.033601,
+            0.180523,
+            0.969759,
+            0.950119
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0.033601,
+            0.030879,
+            0.969759,
+            0.951306
+          ]
+        },
+        {
+          "p": 4,
+          "r": [
+            0.033601,
+            0.457245,
+            0.969759,
+            0.528504
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.033601,
+            0.325416,
+            0.969759,
+            0.578385
+          ]
+        }
+      ]
     },
     "notes": "Source reviewed against the original paper and marking scheme, pages 4.",
     "kind": "rubric",
@@ -101212,7 +101385,45 @@
         5
       ],
       "attribution": "© State Examinations Commission.",
-      "presentationNote": "Read the complete printed source and instructions before answering."
+      "presentationNote": "Read the complete printed source and instructions before answering.",
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.033601,
+            0.180523,
+            0.969759,
+            0.950119
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0.033601,
+            0.030879,
+            0.969759,
+            0.951306
+          ]
+        },
+        {
+          "p": 4,
+          "r": [
+            0.033601,
+            0.457245,
+            0.969759,
+            0.528504
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.033601,
+            0.587886,
+            0.969759,
+            0.710214
+          ]
+        }
+      ]
     },
     "notes": "Source reviewed against the original paper and marking scheme, pages 4.",
     "kind": "rubric",
@@ -103595,7 +103806,27 @@
         7
       ],
       "attribution": "© State Examinations Commission.",
-      "presentationNote": "Read the complete printed source and instructions before answering."
+      "presentationNote": "Read the complete printed source and instructions before answering.",
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.033601,
+            0.097387,
+            0.969759,
+            0.907363
+          ]
+        },
+        {
+          "p": 7,
+          "r": [
+            0.033601,
+            0.688836,
+            0.969759,
+            0.935867
+          ]
+        }
+      ]
     },
     "notes": "Source reviewed against the original paper and marking scheme, pages 5.",
     "kind": "rubric",
@@ -106707,11 +106938,30 @@
       "title": "2011 Ordinary Russian — IR1",
       "pages": [
         2,
-        3,
-        4
+        3
       ],
       "attribution": "© State Examinations Commission.",
-      "presentationNote": "Read the complete printed source and instructions before answering."
+      "presentationNote": "Read the complete printed source and instructions before answering.",
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.033601,
+            0.174584,
+            0.969759,
+            0.958432
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0.033601,
+            0.032067,
+            0.969759,
+            0.124703
+          ]
+        }
+      ]
     },
     "notes": "Source reviewed against the original paper and marking scheme, pages 4.",
     "kind": "question",
@@ -109884,7 +110134,27 @@
         7
       ],
       "attribution": "© State Examinations Commission.",
-      "presentationNote": "Read the complete printed source and instructions before answering."
+      "presentationNote": "Read the complete printed source and instructions before answering.",
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.033601,
+            0.129454,
+            0.969759,
+            0.948931
+          ]
+        },
+        {
+          "p": 7,
+          "r": [
+            0.033601,
+            0.682898,
+            0.969759,
+            0.87886
+          ]
+        }
+      ]
     },
     "notes": "Source reviewed against the original paper and marking scheme, pages 5.",
     "kind": "rubric",
@@ -116154,7 +116424,36 @@
         4
       ],
       "attribution": "© State Examinations Commission.",
-      "presentationNote": "Read the complete printed source and instructions before answering."
+      "presentationNote": "Read the complete printed source and instructions before answering.",
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.033601,
+            0.194774,
+            0.969759,
+            0.947743
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0.033601,
+            0.030879,
+            0.969759,
+            0.519002
+          ]
+        },
+        {
+          "p": 4,
+          "r": [
+            0.033601,
+            0.69715,
+            0.969759,
+            0.884798
+          ]
+        }
+      ]
     },
     "notes": "Source reviewed against the original paper and marking scheme, pages 4.",
     "kind": "rubric",
@@ -158806,7 +159105,18 @@
         5
       ],
       "attribution": "© State Examinations Commission.",
-      "presentationNote": "Read the complete printed source and instructions before answering."
+      "presentationNote": "Read the complete printed source and instructions before answering.",
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.033601,
+            0.37886,
+            0.969759,
+            0.9038
+          ]
+        }
+      ]
     },
     "notes": "Source reviewed against the original paper and marking scheme, pages 5.",
     "kind": "rubric",
@@ -171399,7 +171709,27 @@
         4
       ],
       "attribution": "© State Examinations Commission.",
-      "presentationNote": "Read the complete printed source and instructions before answering."
+      "presentationNote": "Read the complete printed source and instructions before answering.",
+      "regions": [
+        {
+          "p": 4,
+          "r": [
+            0.033601,
+            0.434679,
+            0.969759,
+            0.686461
+          ]
+        },
+        {
+          "p": 4,
+          "r": [
+            0.033601,
+            0.69715,
+            0.969759,
+            0.744656
+          ]
+        }
+      ]
     },
     "notes": "Source reviewed against the original paper and marking scheme, pages 7.",
     "kind": "rubric",
@@ -171659,7 +171989,63 @@
         8
       ],
       "attribution": "© State Examinations Commission.",
-      "presentationNote": "Read the complete printed source and instructions before answering."
+      "presentationNote": "Read the complete printed source and instructions before answering.",
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.033601,
+            0.030879,
+            0.969759,
+            0.290974
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0.033601,
+            0.513064,
+            0.969759,
+            0.764846
+          ]
+        },
+        {
+          "p": 7,
+          "r": [
+            0.033601,
+            0.030879,
+            0.969759,
+            0.21734
+          ]
+        },
+        {
+          "p": 7,
+          "r": [
+            0.033601,
+            0.529691,
+            0.715702,
+            0.634204
+          ]
+        },
+        {
+          "p": 7,
+          "r": [
+            0.719062,
+            0.515439,
+            0.934108,
+            0.69715
+          ]
+        },
+        {
+          "p": 8,
+          "r": [
+            0.033601,
+            0.049881,
+            0.969759,
+            0.311164
+          ]
+        }
+      ]
     },
     "notes": "Source reviewed against the original paper and marking scheme, pages 10.",
     "kind": "rubric",
@@ -176731,7 +177117,18 @@
         6
       ],
       "attribution": "© State Examinations Commission.",
-      "presentationNote": "Read the complete printed source and instructions before answering."
+      "presentationNote": "Read the complete printed source and instructions before answering.",
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.033601,
+            0.030879,
+            0.969759,
+            0.931116
+          ]
+        }
+      ]
     },
     "notes": "Source reviewed against the original paper and marking scheme, pages 8, 9.",
     "kind": "rubric",
@@ -181224,7 +181621,18 @@
         5
       ],
       "attribution": "© State Examinations Commission.",
-      "presentationNote": "Read the complete printed source and instructions before answering."
+      "presentationNote": "Read the complete printed source and instructions before answering.",
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.033601,
+            0.460808,
+            0.969759,
+            0.605701
+          ]
+        }
+      ]
     },
     "notes": "Source reviewed against the original paper and marking scheme, pages 5.",
     "kind": "question",
@@ -183546,7 +183954,36 @@
         5
       ],
       "attribution": "© State Examinations Commission.",
-      "presentationNote": "Read the complete printed source and instructions before answering."
+      "presentationNote": "Read the complete printed source and instructions before answering.",
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.033601,
+            0.150831,
+            0.969759,
+            0.944181
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.033601,
+            0.440618,
+            0.969759,
+            0.463183
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.033601,
+            0.473872,
+            0.969759,
+            0.535629
+          ]
+        }
+      ]
     },
     "notes": "Source reviewed against the original paper and marking scheme, pages 5, 6.",
     "kind": "rubric",
@@ -185117,7 +185554,18 @@
         2
       ],
       "attribution": "© State Examinations Commission.",
-      "presentationNote": "Listen to the official recording and answer the printed question. The transcript is not shown before answering."
+      "presentationNote": "Listen to the official recording and answer the printed question. The transcript is not shown before answering.",
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.033601,
+            0.030879,
+            0.969759,
+            0.299287
+          ]
+        }
+      ]
     },
     "notes": "Source reviewed against the original paper and marking scheme, pages 16.",
     "kind": "question",
@@ -187571,11 +188019,39 @@
       "title": "2012 Higher Russian — C1",
       "pages": [
         2,
-        3,
-        4
+        3
       ],
       "attribution": "© State Examinations Commission.",
-      "presentationNote": "Read the complete printed source and instructions before answering."
+      "presentationNote": "Read the complete printed source and instructions before answering.",
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.033601,
+            0.162708,
+            0.969759,
+            0.946556
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0.033601,
+            0.030879,
+            0.969759,
+            0.070071
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0.033601,
+            0.505938,
+            0.969759,
+            0.608076
+          ]
+        }
+      ]
     },
     "notes": "Source reviewed against the original paper and marking scheme, pages 5, 6, 7.",
     "kind": "question",
@@ -219693,7 +220169,27 @@
         4
       ],
       "attribution": "© State Examinations Commission.",
-      "presentationNote": "Read the complete printed source and instructions before answering."
+      "presentationNote": "Read the complete printed source and instructions before answering.",
+      "regions": [
+        {
+          "p": 4,
+          "r": [
+            0.033601,
+            0.434679,
+            0.969759,
+            0.686461
+          ]
+        },
+        {
+          "p": 4,
+          "r": [
+            0.033601,
+            0.745843,
+            0.969759,
+            0.793349
+          ]
+        }
+      ]
     },
     "notes": "Source reviewed against the original paper and marking scheme, pages 7.",
     "kind": "rubric",
@@ -219769,7 +220265,27 @@
         4
       ],
       "attribution": "© State Examinations Commission.",
-      "presentationNote": "Read the complete printed source and instructions before answering."
+      "presentationNote": "Read the complete printed source and instructions before answering.",
+      "regions": [
+        {
+          "p": 4,
+          "r": [
+            0.033601,
+            0.434679,
+            0.969759,
+            0.686461
+          ]
+        },
+        {
+          "p": 4,
+          "r": [
+            0.033601,
+            0.795724,
+            0.969759,
+            0.84323
+          ]
+        }
+      ]
     },
     "notes": "Source reviewed against the original paper and marking scheme, pages 7.",
     "kind": "rubric",
@@ -219843,10 +220359,31 @@
       "label": "Official question and source",
       "title": "2011 Higher Russian — C2",
       "pages": [
+        6,
         7
       ],
       "attribution": "© State Examinations Commission.",
-      "presentationNote": "Read the complete printed source and instructions before answering."
+      "presentationNote": "Read the complete printed source and instructions before answering.",
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.033601,
+            0.119952,
+            0.969759,
+            0.25772
+          ]
+        },
+        {
+          "p": 7,
+          "r": [
+            0.033601,
+            0.030879,
+            0.969759,
+            0.93943
+          ]
+        }
+      ]
     },
     "notes": "Source reviewed against the original paper and marking scheme, pages 8, 9.",
     "kind": "rubric",
@@ -219963,10 +220500,31 @@
       "label": "Official question and source",
       "title": "2011 Higher Russian — C2",
       "pages": [
+        6,
         8
       ],
       "attribution": "© State Examinations Commission.",
-      "presentationNote": "Read the complete printed source and instructions before answering."
+      "presentationNote": "Read the complete printed source and instructions before answering.",
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.033601,
+            0.119952,
+            0.969759,
+            0.25772
+          ]
+        },
+        {
+          "p": 8,
+          "r": [
+            0.033601,
+            0.030879,
+            0.969759,
+            0.679335
+          ]
+        }
+      ]
     },
     "notes": "Source reviewed against the original paper and marking scheme, pages 8, 9.",
     "kind": "rubric",
@@ -220082,10 +220640,41 @@
       "label": "Official question and source",
       "title": "2011 Higher Russian — C2",
       "pages": [
+        6,
+        8,
         9
       ],
       "attribution": "© State Examinations Commission.",
-      "presentationNote": "Read the complete printed source and instructions before answering."
+      "presentationNote": "Read the complete printed source and instructions before answering.",
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.033601,
+            0.119952,
+            0.969759,
+            0.25772
+          ]
+        },
+        {
+          "p": 8,
+          "r": [
+            0.033601,
+            0.688836,
+            0.969759,
+            0.934679
+          ]
+        },
+        {
+          "p": 9,
+          "r": [
+            0.033601,
+            0.046318,
+            0.969759,
+            0.350356
+          ]
+        }
+      ]
     },
     "notes": "Source reviewed against the original paper and marking scheme, pages 8, 9.",
     "kind": "rubric",
@@ -220205,7 +220794,45 @@
         5
       ],
       "attribution": "© State Examinations Commission.",
-      "presentationNote": "Read the complete printed source and instructions before answering."
+      "presentationNote": "Read the complete printed source and instructions before answering.",
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.033601,
+            0.150831,
+            0.969759,
+            0.944181
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.033601,
+            0.440618,
+            0.969759,
+            0.463183
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.033601,
+            0.473872,
+            0.969759,
+            0.495249
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.033601,
+            0.546318,
+            0.969759,
+            0.584323
+          ]
+        }
+      ]
     },
     "notes": "Source reviewed against the original paper and marking scheme, pages 5, 6.",
     "kind": "rubric",
@@ -220275,7 +220902,36 @@
         5
       ],
       "attribution": "© State Examinations Commission.",
-      "presentationNote": "Read the complete printed source and instructions before answering."
+      "presentationNote": "Read the complete printed source and instructions before answering.",
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.033601,
+            0.150831,
+            0.969759,
+            0.944181
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.033601,
+            0.440618,
+            0.969759,
+            0.463183
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.033601,
+            0.611639,
+            0.969759,
+            0.673397
+          ]
+        }
+      ]
     },
     "notes": "Source reviewed against the original paper and marking scheme, pages 5, 6.",
     "kind": "rubric",
@@ -220345,7 +221001,45 @@
         5
       ],
       "attribution": "© State Examinations Commission.",
-      "presentationNote": "Read the complete printed source and instructions before answering."
+      "presentationNote": "Read the complete printed source and instructions before answering.",
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.033601,
+            0.150831,
+            0.969759,
+            0.944181
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.033601,
+            0.440618,
+            0.969759,
+            0.463183
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.033601,
+            0.611639,
+            0.969759,
+            0.634204
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.033601,
+            0.700713,
+            0.969759,
+            0.738717
+          ]
+        }
+      ]
     },
     "notes": "Source reviewed against the original paper and marking scheme, pages 5, 6.",
     "kind": "rubric",
@@ -220423,7 +221117,36 @@
         5
       ],
       "attribution": "© State Examinations Commission.",
-      "presentationNote": "Read the complete printed source and instructions before answering."
+      "presentationNote": "Read the complete printed source and instructions before answering.",
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.033601,
+            0.150831,
+            0.969759,
+            0.944181
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.033601,
+            0.440618,
+            0.969759,
+            0.463183
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.033601,
+            0.766033,
+            0.969759,
+            0.828979
+          ]
+        }
+      ]
     },
     "notes": "Source reviewed against the original paper and marking scheme, pages 5, 6.",
     "kind": "rubric",
@@ -220493,7 +221216,36 @@
         5
       ],
       "attribution": "© State Examinations Commission.",
-      "presentationNote": "Read the complete printed source and instructions before answering."
+      "presentationNote": "Read the complete printed source and instructions before answering.",
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.033601,
+            0.150831,
+            0.969759,
+            0.944181
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.033601,
+            0.440618,
+            0.969759,
+            0.463183
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.033601,
+            0.855107,
+            0.969759,
+            0.918052
+          ]
+        }
+      ]
     },
     "notes": "Source reviewed against the original paper and marking scheme, pages 5, 6.",
     "kind": "rubric",
