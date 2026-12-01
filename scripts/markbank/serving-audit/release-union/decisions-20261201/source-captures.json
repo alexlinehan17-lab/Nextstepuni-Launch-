@@ -1,0 +1,128 @@
+{
+  "captures": [
+    {
+      "file": "lcvp-2023-markingschemes-9.png",
+      "sha256": "8f2eff16e85bc228e572e7fb851ba3b14252f3be86f77fa787cb763970398920"
+    },
+    {
+      "file": "lcvp-2010-exampapers-13.png",
+      "sha256": "47c47733329e476edc863257080b334559205cce92903fd507fc28a9e8aec5c8"
+    },
+    {
+      "file": "lcvp-2010-paper-2.png",
+      "sha256": "a9d16919d1f2c890838ea357c5b36e5a8c5469c5e006dc40064528a2a1fdd151"
+    },
+    {
+      "file": "lcvp-2024-paper-22.png",
+      "sha256": "cd6e9286fe022f06158d56a9ba6e691793600f8313cb0f3e38e11ef467db0f8e"
+    },
+    {
+      "file": "lcvp-2021-markingschemes-15.png",
+      "sha256": "6399a690c895bbb5258c15ea3a87fdf6d759d521056c0bbc800bf2a62c522ca0"
+    },
+    {
+      "file": "lcvp-2024-paper-24.png",
+      "sha256": "ef581f726a7519c4627e21ceba7dd5a93ec08362770b8955e846e950b1f9c22c"
+    },
+    {
+      "file": "lcvp-2023-markingschemes-10.png",
+      "sha256": "eff3d11d97a637a9af292e50419ac66b327992f1ee46bf26489081b23c95e663"
+    },
+    {
+      "file": "lcvp-2010-paper-31.png",
+      "sha256": "a3f2d05ad21707001ce000108e0dec786dd780710ac68a64d6258b0c8f6460ce"
+    },
+    {
+      "file": "lcvp-2021-paper-25.png",
+      "sha256": "e92e18e7803b86bf16429161019e61305af00215d20d8ea745d4294ce8f6b316"
+    },
+    {
+      "file": "lcvp-2024-markingschemes-10.png",
+      "sha256": "010e433d44a0a960308f70cf6cc56817ef25c906471aee73a1ac450d5660ef04"
+    },
+    {
+      "file": "lcvp-2023-paper-17.png",
+      "sha256": "fcd2bd11574c3b5f71728f9301b0010adae0a016888bf93545f74b2d0d882277"
+    },
+    {
+      "file": "lcvp-2021-paper-24.png",
+      "sha256": "33259f4a72a3cd47bbe510c4c2189fb3ba2d22711576a974d3df7bd2f5b6876b"
+    },
+    {
+      "file": "lcvp-2020-paper-27.png",
+      "sha256": "9f44982c4ca2abed3f65c6116910bd7169c105ba9648a29e1f293b2849e744fc"
+    },
+    {
+      "file": "lcvp-2020-markingschemes-16.png",
+      "sha256": "0ad2bc29b5d9622814e6f88bf9574fdef72bcd2bc1129bda17ce2d5f326fe833"
+    },
+    {
+      "file": "lcvp-2023-markingschemes-5.png",
+      "sha256": "025c375f592f54a9d08d5c3e3cb25ba7c4a32ba559d879e9f1a2990c9133eb54"
+    }
+  ],
+  "localDirectory": "/tmp/serving-source-review-20261201",
+  "examPagesVisuallyInspected": [
+    "2010 paper13,31",
+    "2020 paper27, scheme16",
+    "2021 paper24,25",
+    "2023 paper17, scheme5,9,10",
+    "2024 paper22,24"
+  ],
+  "sourcePdfs": [
+    {
+      "file": "paper-trail-corpus/exampapers/2010/LC462CLP000EV.pdf",
+      "sha256": "4669535c42a2604efb2288fef4d1e814e52949af561cef5ee04f93b3e86935a7",
+      "physicalPagesViewed": [
+        13,
+        31
+      ]
+    },
+    {
+      "file": "paper-trail-corpus/exampapers/2020/LC462CLP000EV.pdf",
+      "sha256": "2834437686d332ead96ce729989f46b8018dd2b3348914b5e55c45a9beeeef37",
+      "physicalPagesViewed": [
+        27
+      ]
+    },
+    {
+      "file": "paper-trail-corpus/markingschemes/2020/LC462CLP000EV.pdf",
+      "sha256": "64a81c98ffb5ac3bd511c23e4f0215c8c5a06430c7332496123d8adcd9cf90c4",
+      "physicalPagesViewed": [
+        16
+      ]
+    },
+    {
+      "file": "paper-trail-corpus/exampapers/2021/LC462CLP000EV.pdf",
+      "sha256": "483769937547e57f5de2e552b0b850efb929cb1cfc3bf67fdc421665b6ea6445",
+      "physicalPagesViewed": [
+        24,
+        25
+      ]
+    },
+    {
+      "file": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "physicalPagesViewed": [
+        17
+      ]
+    },
+    {
+      "file": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "physicalPagesViewed": [
+        5,
+        9,
+        10
+      ]
+    },
+    {
+      "file": "paper-trail-corpus/exampapers/2024/LC462CLP000EV.pdf",
+      "sha256": "59764baea4b1a88cfbe2be04276a3be6b21ff324ae113ec6da6bf1c4e9fecf74",
+      "physicalPagesViewed": [
+        22,
+        24
+      ]
+    }
+  ]
+}

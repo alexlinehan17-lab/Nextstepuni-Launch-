@@ -1,0 +1,635 @@
+{
+  "branch": "codex/markbank-serving-design-qa-20261201",
+  "head": "2538c685104c5f0b18dd3d5b4cbfba75336389e8",
+  "run": 46752254036,
+  "designBase": "804cc0835",
+  "results": [
+    {
+      "subjectId": "accounting",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "accounting",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "biology",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "biology",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "chemistry",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "chemistry",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "physics",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "physics",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "agricultural-science",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "agricultural-science",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "business",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "business",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "home-economics",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "home-economics",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "economics",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "economics",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "construction-studies",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "construction-studies",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "maths",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "maths",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "maths",
+      "level": "foundation",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "english",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "english",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "irish",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "irish",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "irish",
+      "level": "foundation",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "art",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "art",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "geography",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "geography",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "politics-and-society",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "politics-and-society",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "computer-science",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "computer-science",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "engineering",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "engineering",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "religious-education",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "religious-education",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "lcvp",
+      "level": "common",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "technology",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "technology",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "physical-education",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "physical-education",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "history",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "history",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "french",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "french",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "german",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "german",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "applied-maths",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "applied-maths",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "spanish",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "spanish",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "italian",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "italian",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "russian",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "russian",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "japanese",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "japanese",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "polish",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "polish",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "portuguese",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "portuguese",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "romanian",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "dutch",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "lithuanian",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "lithuanian",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "latvian",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "czech",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "classical-studies",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "latin",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "latin",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "arabic",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "arabic",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "ancient-greek",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "ancient-greek",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "modern-greek",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "hungarian",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "bulgarian",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "slovakian",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "swedish",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "maltese",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "estonian",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "finnish",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "croatian",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "danish",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "slovenian",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "mandarin-chinese",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "mandarin-chinese",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "ukrainian",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "dcg",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "dcg",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "music",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "music",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "japanese",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "japanese",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "japanese",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "japanese",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "japanese",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "japanese",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "japanese",
+      "level": "higher",
+      "opened": true,
+      "started": true
+    },
+    {
+      "subjectId": "japanese",
+      "level": "ordinary",
+      "opened": true,
+      "started": true
+    }
+  ],
+  "errors": [],
+  "writes": [],
+  "visuallyInspected": [
+    "japanese-higher-1440-light-library.png",
+    "japanese-higher-390-dark-library.png",
+    "japanese-ordinary-1440-dark-practice.png",
+    "japanese-ordinary-390-light-practice.png"
+  ],
+  "verdict": "All 95 subject/level decks open and start; Japanese both levels at phone/laptop light/dark. Four representative captures visually checked: correct approved frame, readable level/count/topic/launch and question controls. This QA-only branch must never merge into main; #432 is separately gated."
+}

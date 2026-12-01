@@ -8600,11 +8600,11 @@
           2,
           3
         ],
-        "contextNote": "THREE distinct benefits. Literal allocation3x3marks(1m+(0/2)): each benefit1 plus explanation2or0; no1mark explanation step. Complete original pool: Less training required/reducing costs for the employer. | Competent employees lead to higher productivity/more efficient/less accidents. | Through training and education employees will have better teamwork skills/can upskill other employees. | Better quality products and services/satisfied customers/higher sales/profits/good reputation. | Up to date with technology/new production methods/new ideas/helps the business stay ahead of competitors.",
+        "contextNote": "Employers require a dynamic workforce to compete in today’s business world. Describe three benefits to the employer when they employ highly skilled and educated employees. Three valid benefits 3 x 3 marks (1m + (0/2)) 1. Less training required/reducing costs for the employer. 2. Competent employees lead to higher productivity/more efficient/less accidents. 3. Through training and education employees will have better teamwork skills/can upskill other employees. 4. Better quality products and services/satisfied customers/higher sales/profits/good reputation. 5. Up to date with technology/new production methods/new ideas/helps the business stay ahead of competitors.",
         "parts": [
           {
             "id": "benefit",
-            "verbatim": "Benefit",
+            "verbatim": "1m",
             "marks": 1,
             "permittedMarks": [
               0,
@@ -8613,7 +8613,7 @@
           },
           {
             "id": "explanation",
-            "verbatim": "Explanation",
+            "verbatim": "(0/2)",
             "marks": 2,
             "permittedMarks": [
               0,
@@ -8633,11 +8633,11 @@
           2,
           3
         ],
-        "contextNote": "Use a different benefit and its matching explanation, following1+(0/2).",
+        "contextNote": "Three valid benefits 3 x 3 marks (1m + (0/2))",
         "parts": [
           {
             "id": "benefit",
-            "verbatim": "Benefit",
+            "verbatim": "1m",
             "marks": 1,
             "permittedMarks": [
               0,
@@ -8646,7 +8646,7 @@
           },
           {
             "id": "explanation",
-            "verbatim": "Explanation",
+            "verbatim": "(0/2)",
             "marks": 2,
             "permittedMarks": [
               0,
@@ -8666,11 +8666,11 @@
           2,
           3
         ],
-        "contextNote": "Use a different benefit and its matching explanation, following1+(0/2).",
+        "contextNote": "Three valid benefits 3 x 3 marks (1m + (0/2))",
         "parts": [
           {
             "id": "benefit",
-            "verbatim": "Benefit",
+            "verbatim": "1m",
             "marks": 1,
             "permittedMarks": [
               0,
@@ -8679,7 +8679,7 @@
           },
           {
             "id": "explanation",
-            "verbatim": "Explanation",
+            "verbatim": "(0/2)",
             "marks": 2,
             "permittedMarks": [
               0,
@@ -17526,7 +17526,7 @@
           5,
           6
         ],
-        "contextNote": "Choose any 3 distinct responses across the full pool. Original allocation: Outline the benefits that entrepreneurs can bring to the local economy. No repetitions of expansions 6 marks 3 x 2 marks (1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Employment/ Improved standard of living | 2. Tax Revenue – e.g. commercial rates | 3. Improves local economy/community spirit | 4. Competition/Greater choice of goods and services | 5. Spin-off business- e.g. construction of housing for employees | 6. Encourage an enterprise culture – encourage others to set up businesses | 7. Sponsorship of local teams, events/invest in community projects | 8. Preparation for employment/work experience | 9. May lead to improved infrastructure in local area | 10. Provides a product or service to the local community No repetition of expansions.",
+        "contextNote": "Choose any 3 distinct responses across the full pool. Original allocation: Outline the benefits that entrepreneurs can bring to the local economy. No repetitions of expansions 6 marks 3 x 2 marks (1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Employment/ Improved standard of living | 2. Tax Revenue – e.g. commercial rates | 3. Improves local economy/community spirit | 4. Competition/Greater choice of goods and services | 5. Spin-off business- e.g. construction of housing for employees | 6. Encourage an enterprise culture – encourage others to set up businesses | 7. Sponsorship of local teams, events/invest in community projects | 8. Preparation for employment/work experience | 9. May lead to improved infrastructure in local area | 10. Provides a product or service to the local community No repetitions of expansions",
         "parts": [
           {
             "id": "response-1",
