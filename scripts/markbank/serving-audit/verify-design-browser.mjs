@@ -14,7 +14,7 @@ const server = spawn(process.execPath, ['node_modules/vite/bin/vite.js', '--host
 let serverOutput = '';
 for (const stream of [server.stdout, server.stderr]) stream.on('data', data => { serverOutput = (serverOutput + data).slice(-12000); });
 const browser = await chromium.launch({ headless: true });
-const results = [], errors = [], writes = [];
+const results = [], errors = [], writes = [], cardReviews = [], media = [];
 const origin = 'http://127.0.0.1:5271';
 let page;
 try {
@@ -92,6 +92,55 @@ try {
       await startAndLeave(deck,`${name}-practice.png`);
     }
   }
+  // Exact Topic Atlas practice links use the real app's existing entry path.
+  await page.route(`${origin}/__serving-card?*`, route => {
+    const id = new URL(route.request().url()).searchParams.get('id');
+    const params = new URLSearchParams({ view:'innovation-zone', tool:'mark-bank', mbsubject:'lcvp', mblevel:'common', cards:id });
+    return route.fulfill({ contentType:'text/html', body:`<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><style>html,body{margin:0;width:100%;height:100%}iframe{display:block;width:100%;height:100%;border:0}</style></head><body><iframe src="/?${params.toString().replaceAll('&','&amp;')}" title="Mark Bank exact source review" data-demo-account="true" data-app-preview="desktop"></iframe></body></html>` });
+  });
+  async function openCard(id, width, theme) {
+    await page.setViewportSize({width,height:1000});
+    await page.goto(`${origin}/__serving-card?id=${encodeURIComponent(id)}`);
+    const cardFrame = await (await page.locator('iframe').elementHandle()).contentFrame();
+    await cardFrame.getByTestId('mark-bank-question-pane').waitFor();
+    await cardFrame.evaluate(dark=>document.documentElement.classList.toggle('dark',dark),theme==='dark');
+    const geometry=await cardFrame.evaluate(()=>({viewport:window.innerWidth,scroll:document.documentElement.scrollWidth}));
+    assert.ok(geometry.scroll<=geometry.viewport+1,`${id}/${width}/${theme}: page overflow`);
+    return cardFrame;
+  }
+  for (const id of ['lcvp-2020-cl-c4d','lcvp-2023-cl-c1c']) for (const width of [1440,390]) for (const theme of ['light','dark']) {
+    const cardFrame = await openCard(id,width,theme);
+    const name=`${id}-${width}-${theme}`;
+    await page.screenshot({path:resolve(destination,`${name}-question.png`),animations:'disabled'});
+    await cardFrame.getByRole('button',{name:'Reveal the marking scheme',exact:true}).click();
+    const scheme=cardFrame.locator('.mb-scheme-reveal');
+    await scheme.waitFor();
+    if (id==='lcvp-2020-cl-c4d') assert.match(await scheme.innerText(),/1m/);
+    else assert.match(await scheme.innerText(),/No repetitions of expansions/);
+    await scheme.scrollIntoViewIfNeeded();
+    await page.screenshot({path:resolve(destination,`${name}-answer.png`),animations:'disabled'});
+    await scheme.screenshot({path:resolve(destination,`${name}-full-scheme.png`),animations:'disabled'});
+    cardReviews.push({id,width,theme,opened:true,revealed:true});
+  }
+  const videoFrame=await openCard('lcvp-2026-cl-a1',1440,'light');
+  const video=videoFrame.locator('video');
+  await video.waitFor();
+  assert.match(await video.getAttribute('src'),/firebasestorage\.googleapis\.com/);
+  const playback=await video.evaluate(async element=>{
+    element.muted=true;
+    await element.play();
+    return {src:element.currentSrc,duration:element.duration};
+  });
+  await videoFrame.waitForFunction(()=>document.querySelector('video')?.currentTime>1.5,undefined,{timeout:120000});
+  await video.evaluate(element=>{element.currentTime=120;});
+  await videoFrame.waitForFunction(()=>document.querySelector('video')?.currentTime>120.5,undefined,{timeout:120000});
+  const state=await video.evaluate(element=>({duration:element.duration,currentTime:element.currentTime,videoWidth:element.videoWidth,videoHeight:element.videoHeight,error:element.error?.message??null}));
+  assert.ok(state.duration>280&&state.duration<283,'complete source movie duration');
+  assert.ok(state.videoWidth>0&&state.videoHeight>0,'decoded video frames');
+  assert.equal(state.error,null);
+  await video.evaluate(element=>element.pause());
+  await page.screenshot({path:resolve(destination,'lcvp-2026-hosted-video.png'),animations:'disabled'});
+  media.push({id:'lcvp-2026-cl-a1',...playback,...state,played:true,seeked:true});
   assert.deepEqual(writes,[],'sample review must not write production student data');
   assert.deepEqual(errors,[],'uncaught browser errors');
 } catch (error) {
@@ -99,7 +148,7 @@ try {
   if (page) await page.screenshot({path:resolve(destination,'failure.png'),animations:'disabled'});
   throw error;
 } finally {
-  await writeFile(resolve(destination,'browser.json'),JSON.stringify({results,errors,writes,serverOutput},null,2)+'\n');
+  await writeFile(resolve(destination,'browser.json'),JSON.stringify({results,cardReviews,media,errors,writes,serverOutput},null,2)+'\n');
   await browser.close();
   server.kill('SIGTERM');
 }
