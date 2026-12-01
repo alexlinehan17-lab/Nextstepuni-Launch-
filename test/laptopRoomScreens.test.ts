@@ -132,3 +132,47 @@ describe('Future Finder (the survey\'s sections 15 and 16)', () => {
     expect(css).toMatch(/\.ff7-intro \{ display: grid; grid-template-columns: minmax\(0, 1fr\) 400px;/);
   });
 });
+
+describe('Coursework Studio (the survey\'s section 19)', () => {
+  test('the list of projects keeps its width; the page beside it uses the room with a readable line', () => {
+    const css = read('components/CourseworkStudio/coursework-7.css');
+    expect(css).toMatch(/\.cw7-layout \{ display: grid; grid-template-columns: 220px minmax\(0, 1fr\);/);
+    expect(ruleIn(css, '.frame-laptop-page .cw7-main')).toMatch(/padding-left:\s*64px/);
+    expect(ruleIn(css, '.frame-laptop-page .cw7-main .cw7-lead')).toMatch(/max-width:\s*64ch/);
+  });
+});
+
+describe('Command-Word Reflex (the survey\'s sections 21 and 22)', () => {
+  test('the opening\'s halves centred on each other; a question spans the page, its line about 80 characters', () => {
+    const css = read('components/CommandWordReflex/command-word-7.css');
+    expect(ruleIn(css, '.frame-laptop-page .cr7-home')).toMatch(/align-items:\s*center/);
+    expect(css).toMatch(/\.cr7-home \{ display: grid; grid-template-columns: minmax\(0, 1fr\) 380px;/);
+    expect(ruleIn(css, '.frame-laptop-page .cr7-play')).toMatch(/max-width:\s*none/);
+    expect(ruleIn(css, '.frame-laptop-page .cr7-play .cr7-stem')).toMatch(/max-width:\s*80ch/);
+  });
+});
+
+describe('Comeback Engine (the survey\'s sections 23 and 24)', () => {
+  test('a question step: two halves once the page has the room, the choices at today\'s 572px', () => {
+    const css = read('components/comeback/comeback-7.css');
+    expect(ruleIn(css, '.frame-laptop-page .cb7')).toMatch(/container:\s*cb7 \/ inline-size/);
+    expect(css).toMatch(/@container cb7 \(min-width: 1000px\) \{\s*\.frame-laptop-page \.cb7-step:has\(\.cb7-choices\) \{ display: grid; grid-template-columns: minmax\(0, 1fr\) 572px;/);
+    expect(ruleIn(css, '.frame-laptop-page .cb7-step:has(.cb7-choices) > .cb7-main')).toMatch(/display:\s*contents/);
+  });
+});
+
+describe('How They Did It (the survey\'s sections 25 and 26)', () => {
+  test('the story sheet up to 640px, "Another way in" the rest; a story spans the page, its words today\'s line', () => {
+    const css = read('components/HowTheyDidIt/how-they-did-it-7.css');
+    expect(ruleIn(css, '.frame-laptop-page .hw7-layout')).toMatch(/grid-template-columns:\s*minmax\(0, 640px\) minmax\(300px, 1fr\);\s*gap:\s*64px/);
+    expect(ruleIn(css, '.frame-laptop-page .hw7-read')).toMatch(/max-width:\s*none/);
+    expect(ruleIn(css, '.frame-laptop-page .hw7-read p')).toMatch(/max-width:\s*680px/);
+  });
+});
+
+describe('Listening Studio (the survey\'s section 20)', () => {
+  test('today\'s layout with the sidebar open; with it closed, up to the cap', () => {
+    expect(ruleIn(read('components/ListeningStudio/listening-studio.css'), '.ls7-host:not(.mobile-editorial) > main.launchpad-approved'))
+      .toMatch(/max-width:\s*max\(min\(1140px, 100%\), min\(100% - 36px, var\(--page-cap\) \+ 42px\)\) !important/);
+  });
+});

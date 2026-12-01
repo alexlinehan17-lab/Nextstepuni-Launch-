@@ -85,3 +85,18 @@
   .cb7-aside { display: flex; flex-direction: column; gap: 10px; padding-top: 34px; }
   .cb7-plan { display: grid; grid-template-columns: 300px minmax(0, 1fr); align-items: start; gap: var(--space-8); }
 }
+/* On the laptop page (the survey's sections 23 and 24): a question step is two halves centred on each other, the
+   question (its number, headline and line, and on the first step the note "One step at a time.") at the left, the
+   choices and Continue at the right at today's 572px. Only once the page has the room (1000px: 1440 with the
+   sidebar open or closed); on a narrower page, today's layout. Steps without choices (the diagnosis, the plan)
+   keep theirs. */
+.frame-laptop-page .cb7 { container: cb7 / inline-size; }
+@container cb7 (min-width: 1000px) {
+  .frame-laptop-page .cb7-step:has(.cb7-choices) { display: grid; grid-template-columns: minmax(0, 1fr) 572px; column-gap: 96px; row-gap: 0; align-content: center; min-height: calc(100dvh - 73px - 96px); }
+  .frame-laptop-page .cb7-step:has(.cb7-choices) > .cb7-main { display: contents; }
+  .frame-laptop-page .cb7-step:has(.cb7-choices) .cb7-top { grid-column: 1; grid-row: 1; align-self: end; }
+  .frame-laptop-page .cb7-step:has(.cb7-choices) .cb7-aside { grid-column: 1; grid-row: 2; align-self: start; max-width: 420px; padding-top: var(--space-6); }
+  .frame-laptop-page .cb7-step:has(.cb7-choices) .cb7-choices { grid-column: 2; grid-row: 1 / span 2; }
+  .frame-laptop-page .cb7-step:has(.cb7-choices) .cb7-anchor { grid-column: 2; }
+  .frame-laptop-page .cb7-step:has(.cb7-choices) .cb7-foot-wrap { grid-column: 2; margin-top: var(--space-6); }
+}

@@ -85,3 +85,12 @@
   .cr7-example--short { display: none; }
   .cr7-example--full { display: block; font-size: 34px; line-height: 43px; letter-spacing: -0.035em; text-wrap: pretty; }
 }
+/* On the laptop page (the survey's sections 21 and 22). The opening: the example question and the subject picker
+   are two halves centred on each other; the picker keeps today's 380px, so its subject boxes are no bigger, and
+   the question gets the room (96px between at 1440, less on a narrower page). A question: its progress line spans
+   the page and the question's line runs wider (about 80 characters at its large size). */
+@media (min-width: 1024px) {
+  .frame-laptop-page .cr7-home { gap: clamp(56px, 9%, 96px); align-items: center; }
+}
+.frame-laptop-page .cr7-play { max-width: none; }
+.frame-laptop-page .cr7-play .cr7-stem { max-width: 80ch; }
