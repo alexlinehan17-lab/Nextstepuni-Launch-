@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 
 import fitz
+from PIL import Image
 from maths_question_figures import Sitting
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -13,6 +14,18 @@ REVIEW = ROOT / 'scripts/markbank/authoring/reviews/maths-boundaries-20261201/re
 
 def sha(data):
     return hashlib.sha256(data).hexdigest()
+
+
+def verify_inspected_pixels(data, target, digest):
+    # PNG compression may differ by platform. Freeze the inspected asset bytes
+    # and require every decoded pixel of the fresh original-PDF render to match.
+    saved = target.read_bytes()
+    assert sha(saved) == digest, f'Inspected asset bytes changed: {target}'
+    with Image.open(io.BytesIO(data)) as fresh, Image.open(io.BytesIO(saved)) as inspected:
+        assert fresh.mode == inspected.mode and fresh.size == inspected.size, str(target)
+        assert fresh.tobytes() == inspected.tobytes(), f'Original pixels differ: {target}'
+    if data != saved:
+        print(f'PNG encoding differs, identical inspected pixels retained: {target.name}')
 
 
 def normalized(panel):
@@ -59,16 +72,13 @@ def apply(write=False):
     sitting.render_regions(crop['regions']).save(image, format='PNG', optimize=True)
     sitting.doc.close()
     data = image.getvalue()
-    assert sha(data) == crop['imageSha256'] and hashlib.md5(data).hexdigest() == crop['imageMd5'], 'Question pixels differ from inspected original'
     manifest = load(crop['manifestPath'])
     current = manifest[crop['key']]
     assert current in crop['manifestAccepted'] + [{**old, 'md5': crop['imageMd5']} for old in crop['manifestAccepted']], 'Unreviewed question-figure manifest'
     current['md5'] = crop['imageMd5']
     target = ROOT / 'public' / current['src'].lstrip('/')
-    if write:
-        target.write_bytes(data)
-    else:
-        assert target.read_bytes() == data
+    verify_inspected_pixels(data, target, crop['imageSha256'])
+    assert hashlib.md5(target.read_bytes()).hexdigest() == crop['imageMd5'], 'Inspected image digest changed'
     for path, data in loaded.items():
         target = ROOT / path
         # Preserve each established JSON encoding/indent style and final newline.
