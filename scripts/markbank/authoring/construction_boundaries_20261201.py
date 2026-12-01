@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 
 import fitz
+from PIL import Image
 
 from construction_figures import render
 
@@ -14,6 +15,18 @@ REVIEW = ROOT / 'scripts/markbank/authoring/reviews/construction-boundaries-2026
 
 def sha(data):
     return hashlib.sha256(data).hexdigest()
+
+
+def verify_inspected_pixels(data, target, digest):
+    # PNG compression may differ by platform. Freeze the inspected asset bytes
+    # and require every decoded pixel of the fresh original-PDF render to match.
+    saved = target.read_bytes()
+    assert sha(saved) == digest, f'Inspected asset bytes changed: {target}'
+    with Image.open(io.BytesIO(data)) as fresh, Image.open(io.BytesIO(saved)) as inspected:
+        assert fresh.mode == inspected.mode and fresh.size == inspected.size, str(target)
+        assert fresh.tobytes() == inspected.tobytes(), f'Original pixels differ: {target}'
+    if data != saved:
+        print(f'PNG encoding differs, identical inspected pixels retained: {target.name}')
 
 
 def assert_reviewed_overrides(overrides, prefix, filename):
@@ -45,12 +58,8 @@ def apply(write=False):
             assert loaded['figure'].get(solution['key']) in [None, solution['figure']], f'Unreviewed complete solution: {cid}'
             buffer = io.BytesIO()
             render([(p['source'], p['page'], p['rect']) for p in record['solutionPanels']]).save(buffer, format='PNG')
-            assert sha(buffer.getvalue()) == solution['sha256'], f'Complete guide differs from inspected pixels: {cid}'
             target = ROOT / 'public' / solution['figure']['src'].lstrip('/')
-            if write:
-                target.write_bytes(buffer.getvalue())
-            else:
-                assert target.read_bytes() == buffer.getvalue()
+            verify_inspected_pixels(buffer.getvalue(), target, solution['sha256'])
             loaded['figure'][solution['key']] = solution['figure']
         assert loaded['figure'][solution['key']] == solution['figure']
         assert sha((ROOT / 'public' / solution['figure']['src'].lstrip('/')).read_bytes()) == solution['sha256']
@@ -66,13 +75,8 @@ def apply(write=False):
         assert expected_regions == record['bindingAfter']['regions']
         image = io.BytesIO()
         render(panels).save(image, format='PNG')
-        assert sha(image.getvalue()) == record['imageSha256'], f'Pixels differ from inspected crop: {cid}'
         image_path = ROOT / 'public' / record['figureAfter']['src'].lstrip('/')
-        if write:
-            image_path.parent.mkdir(parents=True, exist_ok=True)
-            image_path.write_bytes(image.getvalue())
-        else:
-            assert image_path.read_bytes() == image.getvalue()
+        verify_inspected_pixels(image.getvalue(), image_path, record['imageSha256'])
         for name, _, subject, _ in files:
             records = loaded[name].setdefault(subject, {}) if subject else loaded[name]
             key = cid if subject else record['figureKey']
