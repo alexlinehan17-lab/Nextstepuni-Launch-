@@ -9,9 +9,11 @@ independent review, author new cards or change the subject denominator.
 the complete supporting page text and a proposed treatment or explicit open
 decision. [2021-source-pages.json](2021-source-pages.json) holds source and
 image hashes. [verify_2021.py](verify_2021.py) checks provenance, totals and
-preservation. Its run is currently queued behind the shared preview server;
-no integrity-pass claim is made for this preparation checkpoint. It writes
-`2021-integrity.json` after all checks pass.
+preservation. The queued run passed on 1 December 2026; its complete result is
+[2021-integrity.json](2021-integrity.json). It verifies all 26 page images,
+the 300 source marks, unchanged application inputs and frozen first readings,
+and the complete fifty-reference partition. This is integrity verification,
+not independent approval of the proposed boundaries or scoring assignments.
 
 | Existing reference | Proposed treatment | Printed allocation |
 | --- | --- | --- |
