@@ -4,7 +4,9 @@
  *
  * The two automatic checks of the single model (plan section 5, M5), across every subject:
  *   1. every card reaches a Topic Atlas question under the same topic;
- *   2. every Topic Atlas question in scope (2010-2026; the English papers, Irish's own papers) has a card.
+ *   2. every Topic Atlas question in scope (2010-2026; the English papers, Irish's own papers) has a card: the app
+ *      shows one on it (atlasModel.asksForQuestion, question aliases included), or, in the subjects whose counter
+ *      credits have not moved onto aliases yet, a card's credit names it (reported in `creditOnly`).
  * They return today's misses; test/atlasModelChecks.test.ts holds them to test/fixtures/atlasModelKnownMisses.json,
  * a list that may shrink and never grow.
  *
@@ -22,7 +24,7 @@ import { SUBJECTS, levelsFor, loadCards } from '../../components/MarkBank/deck';
 import {
   browseTopicIdsForQuestion, logicalQuestionIdentity, questionsForTopics, topicLabel, topicsForPaper,
 } from '../../components/PaperTrail/topics';
-import { askRecord, isModelSubject, loadAllAtlasModels } from '../../components/PaperTrail/atlasModel';
+import { askRecord, asksForQuestion, isModelSubject, loadAllAtlasModels } from '../../components/PaperTrail/atlasModel';
 import { physicalEducationTask } from '../../components/PaperTrail/physicalEducationTasks';
 import { curriculumNodeIdsForExamTopic, examTopicDefinition, examTopicTaxonomyFor } from '../../data/examTopics/registry';
 import { PAPER_TRAIL_SUBJECTS } from '../../paperTrailData';
@@ -52,6 +54,9 @@ export interface CheckResult {
   cards: Record<string, Partial<Record<CardMissReason, string[]>>>;
   /** Atlas subject -> question keys (year|level|booklet|n) with no card. */
   questions: Record<string, string[]>;
+  /** Atlas subject -> question keys counted as having a card only through a card's counter credit (`extraCredit`,
+   *  `extraPlacements`): the app shows no card on them. Reported, not gated; question aliases replace these. */
+  creditOnly: Record<string, string[]>;
   totals: { cards: number; cardsReaching: number; atlasQuestions: number; atlasQuestionsWithCard: number };
 }
 
@@ -76,7 +81,7 @@ function aliasExpander(bankId: string) {
 
 export async function runAtlasModelChecks(): Promise<CheckResult> {
   await loadAllAtlasModels();
-  const result: CheckResult = { cards: {}, questions: {}, totals: { cards: 0, cardsReaching: 0, atlasQuestions: 0, atlasQuestionsWithCard: 0 } };
+  const result: CheckResult = { cards: {}, questions: {}, creditOnly: {}, totals: { cards: 0, cardsReaching: 0, atlasQuestions: 0, atlasQuestionsWithCard: 0 } };
   const credited = new Map<string, Set<string>>(); // atlas subject -> logical identities with a card
   const credit = (atlas: string, identity: string) => { const s = credited.get(atlas) ?? new Set(); s.add(identity); credited.set(atlas, s); };
   for (const subject of SUBJECTS) {
@@ -163,13 +168,22 @@ export async function runAtlasModelChecks(): Promise<CheckResult> {
     if (!inScope.length) continue;
     const have = credited.get(s.id) ?? new Set();
     const missing: string[] = [];
+    const creditOnly: string[] = [];
     for (const q of inScope) {
       if (NOT_QUESTIONS.has(`${s.id}|${q.year}|${q.level}|${q.fileid}|${q.n}`)) continue;
       result.totals.atlasQuestions++;
-      if (have.has(logicalQuestionIdentity(q))) result.totals.atlasQuestionsWithCard++;
-      else missing.push(`${q.year}|${q.level}|${q.fileid}|${q.n}`);
+      // The question has a card when the app shows one on it: its own cards, or, on a question alias, the cards of
+      // the question it stands for (atlasModel.asksForQuestion). Until a subject's counter credits move onto
+      // aliases, a card's credit still counts, and is reported.
+      const shown = asksForQuestion(s.id, q.year, q.level, q.fileid, q.n).length > 0;
+      const key = `${q.year}|${q.level}|${q.fileid}|${q.n}`;
+      if (shown || have.has(logicalQuestionIdentity(q))) {
+        result.totals.atlasQuestionsWithCard++;
+        if (!shown) creditOnly.push(key);
+      } else missing.push(key);
     }
     if (missing.length) result.questions[s.id] = missing.sort();
+    if (creditOnly.length) result.creditOnly[s.id] = creditOnly.sort();
   }
   return result;
 }

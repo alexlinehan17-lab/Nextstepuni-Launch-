@@ -37,6 +37,9 @@ PAPERS = [
     (2024, 'LC550ALP000EV.pdf'), (2024, 'LC550ALP000IV.pdf'), (2024, 'LC550GLP000EV.pdf'),
     (2025, 'LC550ALP000EV.pdf'), (2025, 'LC550ALP000IV.pdf'),
 ]
+# The old examination (Higher 2010-2021): the maps of these years number the three parts (I, II, III DALIS),
+# where the Atlas lists I DALIS Q1-Q6 as rows 1-6, II DALIS as row 7 and III DALIS as row 8.
+OLD_PAPERS = [(2017, 'LC550ALP000EV.pdf'), (2016, 'LC550ALP000EV.pdf'), (2015, 'LC550ALP000EV.pdf')]
 ORDINALS = ['Pirma', 'Antra', 'Trečia', 'Ketvirta', 'Penkta']   # first .. fifth task, as printed
 HEAD = re.compile(r'^(Pirma|Antra|Trečia|Ketvirta|Penkta) užduot')
 LABEL = re.compile(r'(Reading Comprehension|Léamhthuiscint|Question|Ceist) (\d)\b')
@@ -98,11 +101,49 @@ def anchors(year, fileid):
             'copyright': '© State Examinations Commission', 'paperOnly': 1, 'q': q}
 
 
+OLD_Q = re.compile(r'^([1-6])\.(?:\s|$)')
+OLD_PART = re.compile(r'^(I{1,3}) DALIS\b')
+# the old papers' running footer: the page number, the exam name, the subject and level (2017 prints its last topic
+# line at 0.92 of the page, so a position band would cut it)
+FOOTER = re.compile(r'^(\d{1,2}|Leaving Certificate.*|Lithuanian\s*[–-].*)$')
+
+
+def old_anchors(year, fileid):
+    """I DALIS Q1-Q6 at their printed numbers (read only after the I DALIS head: the reading text above it numbers
+    its paragraphs the same way), II DALIS and III DALIS at their heads; III ends at its last printed line."""
+    doc = fitz.open(os.path.join(CORPUS, str(year), fileid))
+    rows, part, last = [], None, None
+    for i in range(len(doc)):
+        for text, y0, y1 in lines(doc[i]):
+            p = OLD_PART.match(text)
+            if p:
+                part = p.group(1)
+                if part in ('II', 'III'):
+                    rows.append((7 if part == 'II' else 8, f'{part} DALIS', i + 1, y0))
+                continue
+            q = OLD_Q.match(text)
+            if part == 'I' and q and int(q.group(1)) == len(rows) + 1:
+                rows.append((int(q.group(1)), f'I DALIS · Q{q.group(1)}', i + 1, y0))
+            if part == 'III' and y0 > FURNITURE_TOP and not FOOTER.match(text):
+                last = (i + 1, y1)
+    if [k for k, _, _, _ in rows] != [1, 2, 3, 4, 5, 6, 7, 8] or last is None:
+        raise SystemExit(f'{year} {fileid}: printed questions and parts read as {[(k, p, y) for k, _, p, y in rows]}')
+    q = []
+    for k, label, page, y in rows:
+        row = {'n': str(k), 'label': label, 'pP': page, 'pY': [round(y, 4), 1],
+               'region': [{'p': 1}], 'mode': 'pagejump', 'conf': 0.5}
+        if k == 8:
+            row['endP'], row['endY'] = last[0], round(min(1.0, last[1] + 0.01), 4)
+        q.append(row)
+    return {'v': 1, 'paperFileid': fileid, 'schemeFileid': '', 'component': '000', 'band': [1, 1],
+            'copyright': '© State Examinations Commission', 'paperOnly': 1, 'q': q}
+
+
 def main():
     check = '--check' in sys.argv
     stale = []
-    for year, fileid in PAPERS:
-        text = json.dumps(anchors(year, fileid), ensure_ascii=False, indent=1) + '\n'
+    for year, fileid, build in [(y, f, anchors) for y, f in PAPERS] + [(y, f, old_anchors) for y, f in OLD_PAPERS]:
+        text = json.dumps(build(year, fileid), ensure_ascii=False, indent=1) + '\n'
         path = os.path.join(OUT, str(year), f'{fileid}.json')
         if check:
             if not os.path.exists(path) or open(path, encoding='utf-8').read() != text:

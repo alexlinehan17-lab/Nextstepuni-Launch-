@@ -446,14 +446,17 @@ describe('Russian source directions visible in the practice session',()=>{
     expect(screen.getAllByRole('button',{name:/4m$/})).toHaveLength(10);
   });
 
-  it('shows the 2014 paper handwriting split and total-only classification limit',async()=>{
+  it('shows the 2014 paper handwriting split and whole-response classification guidance',async()=>{
     reveal('la1','ol',2014);
     await waitFor(()=>expect(screen.getByText(/The original paper supplies this 3 \+ 3 allocation/)).toBeVisible());
     expect(screen.getByText('Letter formation')).toBeVisible();
     expect(screen.getByText('Accurate transcription')).toBeVisible();
     cleanup();reveal('la2','ol',2014);
-    await waitFor(()=>expect(screen.getByText(/numeric self-scoring is unavailable/)).toBeVisible());
-    expect(screen.getByText(/The scheme gives 10 marks/)).toHaveTextContent('no per-word allocation');
+    await waitFor(()=>expect(screen.getByText(/Assess the whole response against the printed total/)).toBeVisible());
+    const guidance=screen.getByText(/The scheme gives 10 marks/);
+    expect(guidance).toHaveTextContent('no per-word allocation');
+    expect(guidance).toHaveTextContent('all ten answers');
+    expect(screen.queryByText(/numeric self-scoring is unavailable/)).not.toBeInTheDocument();
   });
   it('shows the 2014 explicit partial-answer guidance and scoped writing requirements',async()=>{
     reveal('sd','ol',2014);
