@@ -109,3 +109,9 @@ describe('Planner (the survey\'s sections 9 and 10)', () => {
     expect(css).toMatch(/@container pl7-week \(min-width: 700px\) \{\s*\.frame-laptop-page \.pl7-days \{ grid-template-columns: repeat\(3, minmax\(0, 1fr\)\); \}/);
   });
 });
+
+describe('Topic Atlas (the survey\'s sections 11 and 12; piece 4: its bar did not line up with its page)', () => {
+  test('Paper Trail\'s own atlas view does not add its 24px inside the laptop page', () => {
+    expect(ruleIn(read('components/PaperTrail/paper-kobra.css'), '.paper-trail-host:not(.mobile-editorial) .pt-study-surface')).toMatch(/padding-inline:\s*0/);
+  });
+});

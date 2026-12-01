@@ -144,11 +144,14 @@ describe('the Launchpad list', () => {
   });
 
   test('a tool moved onto the laptop page shares it with its bar; a tool not yet moved keeps its column', () => {
-    navigation.activeTool = 'paper-trail';
-    renderLaunchpad();
-    expect(document.querySelector('.lp-navigation-column')).toHaveClass('frame-laptop-page');
-    expect(document.querySelector('main[data-tool="paper-trail"]')).toHaveClass('frame-laptop-page');
-    cleanup();
+    for (const tool of ['paper-trail', 'topic-atlas']) {
+      navigation.activeTool = tool;
+      renderLaunchpad();
+      // A bar spans the same width as its page (Topic Atlas's bar ran 418-1276 over a page of 306-1398).
+      expect(document.querySelector('.lp-navigation-column')).toHaveClass('frame-laptop-page');
+      expect(document.querySelector(`main[data-tool="${tool}"]`)).toHaveClass('frame-laptop-page');
+      cleanup();
+    }
     navigation.activeTool = 'how-they-did-it';
     renderLaunchpad();
     expect(document.querySelector('.lp-navigation-column')).not.toHaveClass('frame-laptop-page');
