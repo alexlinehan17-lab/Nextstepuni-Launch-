@@ -6,6 +6,7 @@ import { createElement } from 'react';
 import { fireEvent, render, screen } from '@testing-library/react';
 import { describe, expect, it, vi } from 'vitest';
 import authored from '../components/MarkBank/cards/geography/authored.json';
+import auditRepairs from '../scripts/markbank/audit-20261130/geography-original-issues.json';
 import { CARDS as HIGHER } from '../components/MarkBank/cards/geography/higher';
 import { CARDS as ORDINARY } from '../components/MarkBank/cards/geography/ordinary';
 import { GEOGRAPHY_STRANDS } from '../components/MarkBank/deck';
@@ -355,6 +356,11 @@ describe('Geography prompt, source and marking integrity', () => {
       // Map (003), legend (C00) and aerial (004); 2010's legend sheet is the
       // common-level JPEG LC005CLP000EV.jpg; a deferred sitting's own companions are "-deferred".
       for (const source of card.additionalSourceMaterials ?? []) {
+        if (source.documentKind === 'scheme') {
+          const inspected = auditRepairs.cards.find(item => item.cardId === card.id);
+          expect(inspected?.after.additionalSourceMaterials, card.id).toContainEqual(source);
+          continue;
+        }
         expect(source.sourceFileid, card.id).toMatch(/^LC005CLP(?:C00|000|003|004)EV(?:-deferred)?(?:\.jpg)?$/);
         expect(source.pages, card.id).toEqual([1]);
         expect(source.attribution, card.id).toContain('State Examinations Commission');
@@ -1969,7 +1975,7 @@ describe('independently reviewed Geography sittings', () => {
       for (const id of task.cards) {
         const card = byId.get(id)!;
         const files = [card.sourceMaterial, ...(card.additionalSourceMaterials ?? [])]
-          .filter(Boolean)
+          .filter(source => source && source.documentKind !== 'scheme')
           .map(source => source!.sourceFileid ?? 'page');
         // A printed evidence route ("the aerial photograph OR the map") carries only its own evidence.
         const routeSources = ('routeSources' in task ? task.routeSources : {}) as Record<string, string[]>;
@@ -1982,6 +1988,9 @@ describe('independently reviewed Geography sittings', () => {
           page: 'page', map: map[review.year] ?? 'LC005CLP003EV', legend: legend[review.year] ?? 'LC005CLPC00EV',
           aerial: aerial[review.year],
         } as Record<string, string>)[source]);
+        const inspected = auditRepairs.cards.find(item => item.cardId === id);
+        // A newly attached task-only paper crop supplements a source-free ask.
+        if (inspected && !inspected.before.sourceMaterial && inspected.after.sourceMaterial) expected.unshift('page');
         expect(files, id).toEqual(expected);
         if (files.includes('page')) expect(card.sourceMaterial?.pages, id).toEqual([task.paperPage]);
       }

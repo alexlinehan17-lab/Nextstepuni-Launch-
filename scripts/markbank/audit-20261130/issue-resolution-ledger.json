@@ -1449,17 +1449,23 @@
       "categories": [
         "S4"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "geography-2013-ol-p1-q3",
           "snapshotFingerprint": "c313164e3f4bebc1c55cfdab229eb67ed9bc19d816606b456563d85c1b3a08f2",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": []
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "geography-original-issues.json",
+        "scripts/markbank/authoring/geography_audit_20261201.py",
+        "test/geographyAuditSources.test.tsx",
+        "test/markBankGeography.test.ts",
+        "design-review.md"
+      ],
+      "remaining": "Complete laptop/phone light/dark and signed-in review in the agreed frame. Safari accessibility confirms the exact Q3 page-3 reader; captures still omit card content. Wider Geography/category scope remains open."
     },
     {
       "id": "geography-issue-2",
@@ -1468,17 +1474,23 @@
       "categories": [
         "S2"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "geography-2013-ol-p1-q3",
           "snapshotFingerprint": "c313164e3f4bebc1c55cfdab229eb67ed9bc19d816606b456563d85c1b3a08f2",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": []
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "geography-original-issues.json",
+        "scripts/markbank/authoring/geography_audit_20261201.py",
+        "test/geographyAuditSources.test.tsx",
+        "test/markBankGeography.test.ts",
+        "design-review.md"
+      ],
+      "remaining": "Complete laptop/phone light/dark and signed-in review in the agreed frame. Safari accessibility confirms the exact Q3 page-3 reader; captures still omit card content. Wider Geography/category scope remains open."
     },
     {
       "id": "geography-issue-3",
@@ -1492,12 +1504,18 @@
         {
           "cardId": "geography-2011-ol-p2-q10a-ii",
           "snapshotFingerprint": "a193e284add7183f1675c3da4b0fbecc56b4133a16e424539b73225aaf70b816",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": []
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "geography-original-issues.json",
+        "scripts/markbank/authoring/geography_audit_20261201.py",
+        "test/geographyAuditSources.test.tsx",
+        "test/markBankGeography.test.ts",
+        "design-review.md"
+      ],
+      "remaining": "Original scheme prints only Country named, six marks. Fixed missing-answer wording, original map and marking guidance supplied. Fresh SEC archive access failed (403/unavailable), so R4 archive verification remains open; no model answer inferred. Full visual/live acceptance remains open."
     },
     {
       "id": "geography-issue-4",
@@ -1507,23 +1525,29 @@
         "S8",
         "S11"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "geography-2010-hl-p2-q7a-iii",
           "snapshotFingerprint": "36a8bc0eb47120ed95b951a4266cf3a93e66fd8d1054fe52516ef54d0dd85c31",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": []
         },
         {
           "cardId": "geography-2024-hl-deferred-p2-q5b",
           "snapshotFingerprint": "66dcb5f6542c8d546c7feb3808ab7646d50712e96c21d132505efd1a59b78f16",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": []
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "geography-original-issues.json",
+        "scripts/markbank/authoring/geography_audit_20261201.py",
+        "test/geographyAuditSources.test.tsx",
+        "test/markBankGeography.test.ts",
+        "design-review.md"
+      ],
+      "remaining": "Complete laptop/phone light/dark and signed-in review in the agreed frame. Safari accessibility confirms the exact Q3 page-3 reader; captures still omit card content. Wider Geography/category scope remains open."
     },
     {
       "id": "history-issue-1",
@@ -3009,7 +3033,8 @@
         }
       ],
       "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "remaining": "External owner reviewing all four Classical examples. Record its exact source evidence and final outcomes here; do not duplicate card edits. All visual/live acceptance remains open.",
+      "owner": "Classical authoring terminal, PR #462; STATUS.md 1 Dec 21:36"
     },
     {
       "id": "classical-studies-issue-2",
@@ -3036,7 +3061,8 @@
         }
       ],
       "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "remaining": "External owner reviewing all four Classical examples. Record its exact source evidence and final outcomes here; do not duplicate card edits. All visual/live acceptance remains open.",
+      "owner": "Classical authoring terminal, PR #462; STATUS.md 1 Dec 21:36"
     },
     {
       "id": "classical-studies-issue-3",
@@ -3069,7 +3095,8 @@
         }
       ],
       "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "remaining": "External owner reviewing all four Classical examples. Record its exact source evidence and final outcomes here; do not duplicate card edits. All visual/live acceptance remains open.",
+      "owner": "Classical authoring terminal, PR #462; STATUS.md 1 Dec 21:36"
     },
     {
       "id": "classical-studies-issue-4",
@@ -3095,7 +3122,8 @@
         }
       ],
       "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "remaining": "External owner reviewing all four Classical examples. Record its exact source evidence and final outcomes here; do not duplicate card edits. All visual/live acceptance remains open.",
+      "owner": "Classical authoring terminal, PR #462; STATUS.md 1 Dec 21:36"
     },
     {
       "id": "ancient-greek-issue-1",

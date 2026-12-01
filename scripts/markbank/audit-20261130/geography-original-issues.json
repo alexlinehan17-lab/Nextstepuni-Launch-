@@ -1,0 +1,940 @@
+{
+  "scope": "Four original Geography issues and four examples. The 2011 source-limitation case retains an open SEC archive recheck; wider category and device/theme reviews remain open.",
+  "cards": [
+    {
+      "cardId": "geography-2013-ol-p1-q3",
+      "reviewedAt": "2026-12-01",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2013/LC005GLP000EV.pdf",
+          "sha256": "9cfb53ce68ca6eb84d0fb239907e3ee9f3d6ec79b2244c56393b4ee4afbf8022",
+          "pdfPages": [
+            3
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2013/LC005GLP000EV.pdf",
+          "sha256": "d84d65bd6eaec3a4dcb3c414b524c5dca6e805ad2473702a7bcb955b2ff8a9a6",
+          "pdfPages": [
+            5
+          ]
+        }
+      ],
+      "before": {
+        "id": "geography-2013-ol-p1-q3",
+        "year": 2013,
+        "level": "ordinary",
+        "part": 1,
+        "questionRef": "2013 OL Part 1 Q3",
+        "stem": "Physical Processes",
+        "questionText": "Match each of the features below with the name of the process most associated with its formation, by writing the correct letter in each case, in the table below.",
+        "paperPage": 3,
+        "paperFileid": "LC005GLP000EV",
+        "totalMarks": 10,
+        "schemePage": 5,
+        "topicId": "geography-0-4",
+        "conceptId": "geography-0-4-physical-processes",
+        "taskRequirements": [],
+        "guidanceKind": "exact",
+        "schemeGuidance": [
+          "Freeze Thaw Action · D · 2 marks",
+          "River Erosion · A · 2 marks",
+          "Chemical Weathering · E · 2 marks",
+          "Plucking and Abrasion · C · 2 marks",
+          "Deposition · B · 2 marks"
+        ],
+        "criteria": [
+          {
+            "id": "c1",
+            "label": "Freeze Thaw Action",
+            "maxMarks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ],
+            "guidanceKind": "exact",
+            "guidance": [
+              "Freeze Thaw Action · D · 2 marks"
+            ]
+          },
+          {
+            "id": "c2",
+            "label": "River Erosion",
+            "maxMarks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ],
+            "guidanceKind": "exact",
+            "guidance": [
+              "River Erosion · A · 2 marks"
+            ]
+          },
+          {
+            "id": "c3",
+            "label": "Chemical Weathering",
+            "maxMarks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ],
+            "guidanceKind": "exact",
+            "guidance": [
+              "Chemical Weathering · E · 2 marks"
+            ]
+          },
+          {
+            "id": "c4",
+            "label": "Plucking and Abrasion",
+            "maxMarks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ],
+            "guidanceKind": "exact",
+            "guidance": [
+              "Plucking and Abrasion · C · 2 marks"
+            ]
+          },
+          {
+            "id": "c5",
+            "label": "Deposition",
+            "maxMarks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ],
+            "guidanceKind": "exact",
+            "guidance": [
+              "Deposition · B · 2 marks"
+            ]
+          }
+        ],
+        "directions": [],
+        "atlasTopicIds": [
+          "geography-ordinary-rocks-weathering-mass-movement",
+          "geography-ordinary-rivers",
+          "geography-ordinary-the-sea",
+          "geography-ordinary-glaciation"
+        ],
+        "reviewed": true,
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "PART 1 · Q3",
+          "title": "Official question page",
+          "pages": [
+            3
+          ],
+          "attribution": "State Examinations Commission Geography OL question paper 2013 — © State Examinations Commission.",
+          "presentationNote": "Official examination layout, reproduced page-for-page so every printed map, chart, photograph and source remains in context."
+        }
+      },
+      "after": {
+        "id": "geography-2013-ol-p1-q3",
+        "year": 2013,
+        "level": "ordinary",
+        "part": 1,
+        "questionRef": "2013 OL Part 1 Q3",
+        "stem": "Physical Processes",
+        "questionText": "Match each of the features below with the name of the process most associated with its formation, by writing the correct letter in each case, in the table below.",
+        "paperPage": 3,
+        "paperFileid": "LC005GLP000EV",
+        "totalMarks": 10,
+        "schemePage": 5,
+        "topicId": "geography-0-4",
+        "conceptId": "geography-0-4-physical-processes",
+        "taskRequirements": [],
+        "guidanceKind": "exact",
+        "schemeGuidance": [
+          "Freeze Thaw Action · D · 2 marks",
+          "River Erosion · A · 2 marks",
+          "Chemical Weathering · E · 2 marks",
+          "Plucking and Abrasion · C · 2 marks",
+          "Deposition · B · 2 marks"
+        ],
+        "criteria": [
+          {
+            "id": "c1",
+            "label": "Freeze Thaw Action",
+            "maxMarks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ],
+            "guidanceKind": "exact",
+            "guidance": [
+              "Freeze Thaw Action · D · 2 marks"
+            ]
+          },
+          {
+            "id": "c2",
+            "label": "River Erosion",
+            "maxMarks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ],
+            "guidanceKind": "exact",
+            "guidance": [
+              "River Erosion · A · 2 marks"
+            ]
+          },
+          {
+            "id": "c3",
+            "label": "Chemical Weathering",
+            "maxMarks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ],
+            "guidanceKind": "exact",
+            "guidance": [
+              "Chemical Weathering · E · 2 marks"
+            ]
+          },
+          {
+            "id": "c4",
+            "label": "Plucking and Abrasion",
+            "maxMarks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ],
+            "guidanceKind": "exact",
+            "guidance": [
+              "Plucking and Abrasion · C · 2 marks"
+            ]
+          },
+          {
+            "id": "c5",
+            "label": "Deposition",
+            "maxMarks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ],
+            "guidanceKind": "exact",
+            "guidance": [
+              "Deposition · B · 2 marks"
+            ]
+          }
+        ],
+        "directions": [],
+        "atlasTopicIds": [
+          "geography-ordinary-rocks-weathering-mass-movement",
+          "geography-ordinary-rivers",
+          "geography-ordinary-the-sea",
+          "geography-ordinary-glaciation"
+        ],
+        "reviewed": true,
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "PART 1 · Q3",
+          "title": "Official question page",
+          "pages": [
+            3
+          ],
+          "attribution": "State Examinations Commission Geography OL question paper 2013 — © State Examinations Commission.",
+          "presentationNote": "Exact official source. Original Question 3, including both complete matching tables.",
+          "regions": [
+            {
+              "p": 3,
+              "r": [
+                0.10920333,
+                0.46793349,
+                0.90554757,
+                0.90380048
+              ]
+            }
+          ],
+          "displayInline": true
+        }
+      },
+      "regions": [
+        {
+          "document": "paper",
+          "page": 3,
+          "rect": [
+            65,
+            394,
+            539,
+            761
+          ],
+          "region": {
+            "p": 3,
+            "r": [
+              0.10920333,
+              0.46793349,
+              0.90554757,
+              0.90380048
+            ]
+          }
+        }
+      ],
+      "finding": "Both required matching tables are absent from the typed card. Show the complete Q3 print inline and narrow the reader to it, excluding unrelated Q2. Preserve all five two-mark matches and the task wording."
+    },
+    {
+      "cardId": "geography-2011-ol-p2-q10a-ii",
+      "reviewedAt": "2026-12-01",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2011/LC005GLP000EV.pdf",
+          "sha256": "16ef540aa5f514bedaeeaa39580083437c1b10109c8cff7eb726c22ea771601c",
+          "pdfPages": [
+            24
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2011/LC005GLP000EV.pdf",
+          "sha256": "d103a12d62de6e5c1f5b8c5f7360e1aeb9c6e9143d6c2d2d650d891f741d4881",
+          "pdfPages": [
+            29
+          ]
+        }
+      ],
+      "before": {
+        "id": "geography-2011-ol-p2-q10a-ii",
+        "year": 2011,
+        "level": "ordinary",
+        "part": 2,
+        "questionRef": "2011 OL Part 2 Q10A(ii)",
+        "stem": "World Population — Study the map above showing world population density and answer the following questions:",
+        "questionText": "(ii) Name any one country in the 0-9 category of population density.",
+        "paperPage": 24,
+        "paperFileid": "LC005GLP000EV",
+        "totalMarks": 6,
+        "schemePage": 29,
+        "topicId": "geography-4-0",
+        "conceptId": "geography-4-0-world-population-ii",
+        "taskRequirements": [],
+        "guidanceKind": "exact",
+        "schemeGuidance": [
+          "Country named · 6 marks"
+        ],
+        "criteria": [
+          {
+            "id": "c1",
+            "label": "Country named",
+            "maxMarks": 6,
+            "permittedMarks": [
+              0,
+              6
+            ],
+            "guidanceKind": "exact",
+            "guidance": [
+              "Country named · 6 marks"
+            ]
+          }
+        ],
+        "directions": [],
+        "atlasTopicIds": [
+          "geography-ordinary-human-population",
+          "geography-ordinary-graph-style-questions"
+        ],
+        "reviewed": true,
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "PART 2 · Q10A",
+          "title": "Official question page",
+          "pages": [
+            24
+          ],
+          "attribution": "State Examinations Commission Geography OL question paper 2011 — © State Examinations Commission.",
+          "presentationNote": "Official examination layout, reproduced page-for-page so every printed map, chart, photograph and source remains in context."
+        }
+      },
+      "after": {
+        "id": "geography-2011-ol-p2-q10a-ii",
+        "year": 2011,
+        "level": "ordinary",
+        "part": 2,
+        "questionRef": "2011 OL Part 2 Q10A(ii)",
+        "stem": "World Population — Study the map above showing world population density and answer the following questions:",
+        "questionText": "(ii) Name any one country in the 0-9 category of population density.",
+        "paperPage": 24,
+        "paperFileid": "LC005GLP000EV",
+        "totalMarks": 6,
+        "schemePage": 29,
+        "topicId": "geography-4-0",
+        "conceptId": "geography-4-0-world-population-ii",
+        "taskRequirements": [],
+        "guidanceKind": "exact",
+        "schemeGuidance": [
+          "Country named · 6 marks"
+        ],
+        "criteria": [
+          {
+            "id": "c1",
+            "label": "Country named",
+            "maxMarks": 6,
+            "permittedMarks": [
+              0,
+              6
+            ],
+            "guidanceKind": "exact",
+            "guidance": [
+              "Country named · 6 marks"
+            ]
+          }
+        ],
+        "directions": [],
+        "atlasTopicIds": [
+          "geography-ordinary-human-population",
+          "geography-ordinary-graph-style-questions"
+        ],
+        "reviewed": true,
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "WORLD POPULATION DENSITY",
+          "title": "Original world population map and legend",
+          "pages": [
+            24
+          ],
+          "attribution": "State Examinations Commission Geography OL question paper 2011 — © State Examinations Commission.",
+          "presentationNote": "Exact official source. Original map and complete legend for Q10A(ii); this card asks for one country in the 0-9 category.",
+          "regions": [
+            {
+              "p": 24,
+              "r": [
+                0.10920333,
+                0.2304038,
+                0.86354629,
+                0.53562945
+              ]
+            }
+          ],
+          "displayInline": true
+        },
+        "additionalSourceMaterials": [
+          {
+            "kind": "marking-scheme",
+            "documentKind": "scheme",
+            "label": "ORIGINAL MARKING GUIDANCE",
+            "title": "Published guidance for this task",
+            "pages": [
+              29
+            ],
+            "regions": [
+              {
+                "p": 29,
+                "r": [
+                  0.16800512,
+                  0.31828979,
+                  0.75602302,
+                  0.39548694
+                ]
+              }
+            ],
+            "sourceFileid": "LC005GLP000EV",
+            "attribution": "State Examinations Commission Geography 2011 marking scheme - Copyright State Examinations Commission.",
+            "presentationNote": "The published task-specific wording and allocation."
+          }
+        ],
+        "note": "The scheme prints no answer for this part. Its published guidance is \"Country named\" for 6 marks. Answer verification is required; the original map and marking guidance are available on this card."
+      },
+      "regions": [
+        {
+          "document": "paper",
+          "page": 24,
+          "rect": [
+            65,
+            194,
+            514,
+            451
+          ],
+          "region": {
+            "p": 24,
+            "r": [
+              0.10920333,
+              0.2304038,
+              0.86354629,
+              0.53562945
+            ]
+          }
+        },
+        {
+          "document": "scheme",
+          "page": 29,
+          "rect": [
+            100,
+            268,
+            450,
+            333
+          ],
+          "region": {
+            "p": 29,
+            "r": [
+              0.16800512,
+              0.31828979,
+              0.75602302,
+              0.39548694
+            ]
+          }
+        }
+      ],
+      "finding": "The inspected scheme contains no country names, only Country named at six marks. Preserve the published six-mark award, expose the map/legend inline and provide the exact scheme extract. Do not invent an official answer.",
+      "archiveVerification": {
+        "checkedAt": "2026-12-01",
+        "status": "recheck_unavailable",
+        "attempts": [
+          {
+            "url": "https://www.examinations.ie/archive/markingschemes/2011/LC005GLP000EV.pdf",
+            "result": "Web open: URL not accessible"
+          },
+          {
+            "url": "https://www.examinations.ie/exammaterialarchive/",
+            "result": "HTTP 403 Forbidden"
+          }
+        ],
+        "remaining": "Recheck the current SEC archive for any further answer guidance before treating this as a final source-limitation disposition."
+      }
+    },
+    {
+      "cardId": "geography-2010-hl-p2-q7a-iii",
+      "reviewedAt": "2026-12-01",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2010/LC005ALP000EV.pdf",
+          "sha256": "fc3fc2af99d93bb1dc5a55a0bcf4396dba6ec138dabbba364b3a93ee5f58ee31",
+          "pdfPages": [
+            21
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2010/LC005ALP000EV.pdf",
+          "sha256": "ea055af995bed850c6e4ee0cff6d49560ec5ab5450ade930afea0c066b004eaa",
+          "pdfPages": [
+            20
+          ]
+        }
+      ],
+      "before": {
+        "id": "geography-2010-hl-p2-q7a-iii",
+        "year": 2010,
+        "level": "higher",
+        "part": 2,
+        "questionRef": "2010 HL Part 2 Q7A(iii)",
+        "stem": "Environmental Impact — Examine the graph above and answer the following questions in your answer book:",
+        "questionText": "(iii) What was the trend in Ireland’s emissions between 1990 and 2001?",
+        "paperPage": 21,
+        "paperFileid": "LC005ALP000EV",
+        "totalMarks": 5,
+        "schemePage": 20,
+        "topicId": "geography-2-0",
+        "conceptId": "geography-2-0-environmental-impact-iii",
+        "taskRequirements": [],
+        "guidanceKind": "exact",
+        "schemeGuidance": [
+          "Four answers @ 5 marks each:",
+          "(iii) Increasing / Rising / Growing / Upward"
+        ],
+        "criteria": [
+          {
+            "id": "c1",
+            "label": "Trend",
+            "maxMarks": 5,
+            "permittedMarks": [
+              0,
+              5
+            ],
+            "guidanceKind": "exact",
+            "guidance": [
+              "Four answers @ 5 marks each:",
+              "(iii) Increasing / Rising / Growing / Upward"
+            ]
+          }
+        ],
+        "directions": [],
+        "atlasTopicIds": [
+          "geography-higher-tablesgraphs-questions",
+          "geography-higher-economic-environmental-impact"
+        ],
+        "reviewed": true,
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "PART 2 · Q7A",
+          "title": "Official question page",
+          "pages": [
+            21
+          ],
+          "attribution": "State Examinations Commission Geography HL question paper 2010 — © State Examinations Commission.",
+          "presentationNote": "Official examination layout, reproduced page-for-page so every printed map, chart, photograph and source remains in context."
+        }
+      },
+      "after": {
+        "id": "geography-2010-hl-p2-q7a-iii",
+        "year": 2010,
+        "level": "higher",
+        "part": 2,
+        "questionRef": "2010 HL Part 2 Q7A(iii)",
+        "stem": "Environmental Impact — Examine the graph above and answer the following questions in your answer book:",
+        "questionText": "(iii) What was the trend in Ireland’s emissions between 1990 and 2001?",
+        "paperPage": 21,
+        "paperFileid": "LC005ALP000EV",
+        "totalMarks": 5,
+        "schemePage": 20,
+        "topicId": "geography-2-0",
+        "conceptId": "geography-2-0-environmental-impact-iii",
+        "taskRequirements": [],
+        "guidanceKind": "exact",
+        "schemeGuidance": [
+          "Four answers @ 5 marks each:",
+          "(iii) Increasing / Rising / Growing / Upward"
+        ],
+        "criteria": [
+          {
+            "id": "c1",
+            "label": "Trend",
+            "maxMarks": 5,
+            "permittedMarks": [
+              0,
+              5
+            ],
+            "guidanceKind": "exact",
+            "guidance": [
+              "Four answers @ 5 marks each:",
+              "(iii) Increasing / Rising / Growing / Upward"
+            ]
+          }
+        ],
+        "directions": [],
+        "atlasTopicIds": [
+          "geography-higher-tablesgraphs-questions",
+          "geography-higher-economic-environmental-impact"
+        ],
+        "reviewed": true,
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "GREENHOUSE GAS EMISSIONS",
+          "title": "Original emissions graph and legend",
+          "pages": [
+            21
+          ],
+          "attribution": "State Examinations Commission Geography HL question paper 2010 — © State Examinations Commission.",
+          "presentationNote": "Exact official source. Original graph, axes, units and legend for Q7A(iii); this card asks for the trend from 1990 to 2001.",
+          "regions": [
+            {
+              "p": 21,
+              "r": [
+                0.17640537,
+                0.195962,
+                0.6468197,
+                0.44774347
+              ]
+            }
+          ],
+          "displayInline": true
+        },
+        "note": "The heading \"Four answers @ 5 marks each\" prices all four parts of Q7A. This card asks part (iii) only. Increasing, Rising, Growing and Upward are alternative answers to the same five-mark question, not four separate marking points."
+      },
+      "regions": [
+        {
+          "document": "paper",
+          "page": 21,
+          "rect": [
+            105,
+            165,
+            385,
+            377
+          ],
+          "region": {
+            "p": 21,
+            "r": [
+              0.17640537,
+              0.195962,
+              0.6468197,
+              0.44774347
+            ]
+          }
+        }
+      ],
+      "finding": "The four-answers heading belongs to all of Q7A. Preserve the single five-mark trend criterion, its structured row identity, all four synonyms and the exact printed heading. Explain the scope and slash alternatives separately, and show the original graph inline."
+    },
+    {
+      "cardId": "geography-2024-hl-deferred-p2-q5b",
+      "reviewedAt": "2026-12-01",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/deferredexams/2024/LC005ALP043EV.pdf",
+          "sha256": "5598b7c85915d5977db7782ad65f6e5bcc2dfaf62bc4f4055ab00f22512f3458",
+          "pdfPages": [
+            7
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/deferredmarkingschemes/2024/LC005ALP000EV.pdf",
+          "sha256": "ed4b5146946305d7926e1e8dff0124c0de47603a344f74b87ff9ab8138bc0fc1",
+          "pdfPages": [
+            18
+          ]
+        }
+      ],
+      "before": {
+        "id": "geography-2024-hl-deferred-p2-q5b",
+        "year": 2024,
+        "level": "higher",
+        "part": 2,
+        "questionRef": "2024 HL Part 2 Q5B — Deferred sitting",
+        "stem": "Socio-Economic Regions",
+        "questionText": "Examine the causes and impacts of industrial decline with reference to any region(s) that you have studied.",
+        "paperPage": 7,
+        "paperFileid": "LC005ALP043EV-deferred",
+        "totalMarks": 30,
+        "schemePage": 18,
+        "topicId": "geography-1-1",
+        "conceptId": "geography-1-1-socio-economic-regions",
+        "taskRequirements": [],
+        "guidanceKind": "srp",
+        "schemeGuidance": [
+          "Cause identified · 2 marks",
+          "Impact identified · 2 marks",
+          "Examination of cause · 7/6 x SRP’s",
+          "Examination of impact · 6//7 x SRP’s"
+        ],
+        "criteria": [
+          {
+            "id": "c1",
+            "label": "Cause identified",
+            "maxMarks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ],
+            "guidanceKind": "exact",
+            "guidance": [
+              "Cause identified · 2 marks"
+            ]
+          },
+          {
+            "id": "c2",
+            "label": "Impact identified",
+            "maxMarks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ],
+            "guidanceKind": "exact",
+            "guidance": [
+              "Impact identified · 2 marks"
+            ]
+          },
+          {
+            "id": "c3",
+            "label": "Examination of cause and impact (7/6 and 6/7 SRPs)",
+            "maxMarks": 26,
+            "permittedMarks": [
+              0,
+              2,
+              4,
+              6,
+              8,
+              10,
+              12,
+              14,
+              16,
+              18,
+              20,
+              22,
+              24,
+              26
+            ],
+            "guidanceKind": "srp",
+            "guidance": [
+              "Examination of cause · 7/6 x SRP’s",
+              "Examination of impact · 6//7 x SRP’s"
+            ]
+          }
+        ],
+        "directions": [
+          "• Credit 1 x SRP for an example from examination.",
+          "• Max 7 x SRP’s if only causes or only impacts examined.",
+          "• A valid labelled sketch map can receive 1 x SRP from examination and if additional relevant information on the sketch not already in the written account it can receive a further 1 x SRP."
+        ],
+        "atlasTopicIds": [
+          "geography-higher-regions-ireland",
+          "geography-higher-regions-european"
+        ],
+        "reviewed": true
+      },
+      "after": {
+        "id": "geography-2024-hl-deferred-p2-q5b",
+        "year": 2024,
+        "level": "higher",
+        "part": 2,
+        "questionRef": "2024 HL Part 2 Q5B — Deferred sitting",
+        "stem": "Socio-Economic Regions",
+        "questionText": "Examine the causes and impacts of industrial decline with reference to any region(s) that you have studied.",
+        "paperPage": 7,
+        "paperFileid": "LC005ALP043EV-deferred",
+        "totalMarks": 30,
+        "schemePage": 18,
+        "topicId": "geography-1-1",
+        "conceptId": "geography-1-1-socio-economic-regions",
+        "taskRequirements": [],
+        "guidanceKind": "srp",
+        "schemeGuidance": [
+          "Cause identified · 2 marks",
+          "Impact identified · 2 marks",
+          "Examination of cause · 7/6 x SRP’s",
+          "Examination of impact · 6//7 x SRP’s"
+        ],
+        "criteria": [
+          {
+            "id": "c1",
+            "label": "Cause identified",
+            "maxMarks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ],
+            "guidanceKind": "exact",
+            "guidance": [
+              "Cause identified · 2 marks"
+            ]
+          },
+          {
+            "id": "c2",
+            "label": "Impact identified",
+            "maxMarks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ],
+            "guidanceKind": "exact",
+            "guidance": [
+              "Impact identified · 2 marks"
+            ]
+          },
+          {
+            "id": "c3",
+            "label": "Examination of cause and impact (7/6 and 6/7 SRPs)",
+            "maxMarks": 26,
+            "permittedMarks": [
+              0,
+              2,
+              4,
+              6,
+              8,
+              10,
+              12,
+              14,
+              16,
+              18,
+              20,
+              22,
+              24,
+              26
+            ],
+            "guidanceKind": "srp",
+            "guidance": [
+              "Examination of cause · 7/6 x SRP’s",
+              "Examination of impact · 6//7 x SRP’s"
+            ],
+            "allocationGuidance": [
+              "Examination of cause · 7/6 x SRP’s",
+              "Examination of impact · 6/7 x SRP’s"
+            ]
+          }
+        ],
+        "directions": [
+          "• Credit 1 x SRP for an example from examination.",
+          "• Max 7 x SRP’s if only causes or only impacts examined.",
+          "• A valid labelled sketch map can receive 1 x SRP from examination and if additional relevant information on the sketch not already in the written account it can receive a further 1 x SRP."
+        ],
+        "atlasTopicIds": [
+          "geography-higher-regions-ireland",
+          "geography-higher-regions-european"
+        ],
+        "reviewed": true,
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "PART 2 - Q5B",
+          "title": "Official question page",
+          "pages": [
+            7
+          ],
+          "attribution": "State Examinations Commission Geography HL question paper 2024, deferred examination - Copyright State Examinations Commission.",
+          "presentationNote": "Exact official source. The complete printed Q5B task.",
+          "regions": [
+            {
+              "p": 7,
+              "r": [
+                0.08400256,
+                0.59263658,
+                0.92402814,
+                0.68646081
+              ]
+            }
+          ]
+        },
+        "additionalSourceMaterials": [
+          {
+            "kind": "marking-scheme",
+            "documentKind": "scheme",
+            "label": "ORIGINAL MARKING GUIDANCE",
+            "title": "Published guidance for this task",
+            "pages": [
+              18
+            ],
+            "regions": [
+              {
+                "p": 18,
+                "r": [
+                  0.08400256,
+                  0.05700713,
+                  0.92402814,
+                  0.37410926
+                ]
+              }
+            ],
+            "sourceFileid": "LC005ALP000EV-deferred",
+            "attribution": "State Examinations Commission Geography 2024 marking scheme - Copyright State Examinations Commission.",
+            "presentationNote": "The published task-specific wording and allocation."
+          }
+        ],
+        "note": "An SRP is a significant relevant point. Each SRP is worth 2 marks. Identify a cause and an impact for 2 marks each. The examination earns up to 13 SRPs (26 marks): seven for causes and six for impacts, or six for causes and seven for impacts. If only causes or only impacts are examined, the examination is capped at seven SRPs (14 marks). Example and sketch-map credit comes from that examination allocation, not extra marks. The double slash in \"6//7\" is printed in the source; it denotes the paired six-or-seven allocation."
+      },
+      "regions": [
+        {
+          "document": "paper",
+          "page": 7,
+          "rect": [
+            50,
+            499,
+            550,
+            578
+          ],
+          "region": {
+            "p": 7,
+            "r": [
+              0.08400256,
+              0.59263658,
+              0.92402814,
+              0.68646081
+            ]
+          }
+        },
+        {
+          "document": "scheme",
+          "page": 18,
+          "rect": [
+            50,
+            48,
+            550,
+            315
+          ],
+          "region": {
+            "p": 18,
+            "r": [
+              0.08400256,
+              0.05700713,
+              0.92402814,
+              0.37410926
+            ]
+          }
+        }
+      ],
+      "finding": "The double slash is printed in the original, not an extraction artifact. Keep all official lines, criterion IDs, steps and directions unchanged. Feed the inspected reciprocal 6/7 form only to the allocation parser, so the existing cause/impact score keys permit 7/6 or 6/7 with a shared 13-SRP (26-mark) cap. Explain this separately and link to the original scheme."
+    }
+  ]
+}

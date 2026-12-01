@@ -9,7 +9,13 @@ Live review page: https://mark-bank-fix-progress.nextstepuniinfo.chatgpt.site �
 
 **Authority for this work:** the Mark Bank card audit and reviewed specification above govern technical fixes, source evidence, context, scoring, affected-card scope and regression checks. Claude’s agreed Mark Bank boards govern the design those fixes use. Alex explicitly confirmed this distinction on 30 November: "primary reference  - Design wise - We are still following the mark bank card audit technical fix wise". Both requirements apply; the design reference does not replace the audit.
 
-## Current checkpoint
+## Current release authority — 1 December
+
+Alex now authorizes Codex to merge its own checked batches and confirm each in the live app. Follow the newest `STATUS.md`: wait for #464 and Construction #453/#466, take main in once, regenerate generated files, pass latest-head required checks and use the serial MERGING/MERGED entries. Do not merge design #432. This supersedes older coordinator-only release notes below. The full goal remains all 203 issues across 25 categories, with approved-design and live acceptance.
+
+Current source checkpoint: 213 individual repairs, 45 original source/component dispositions plus three source/regression dispositions; 155 issues remain in review. Four Geography repairs follow Economics. Original scheme wording, identities and totals are preserved; the missing-country answer retains an explicit archive-verification follow-up. Geography’s 547 tests across seven files and 13 agreed-frame checks pass; final type/lint evidence is recorded in implementation.json. Full visual and live acceptance remains open.
+
+## Earlier checkpoint
 
 There are 206 individual card repairs in this review batch. All 125 original Accounting boundary candidates are source reviewed; 124 active whole-task source assessments are reviewed and intentionally manual. Eighteen completed multi-block answers retain the scheme’s prices. The original issue ledger has 38 source/component dispositions and three source/regression dispositions; 162 issues remain in review. Category membership is a candidate count, not an error count.
 

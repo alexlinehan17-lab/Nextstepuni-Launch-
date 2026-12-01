@@ -1,13 +1,13 @@
 {
   "goalStarted": "2026-11-30T17:44:26Z",
-  "objective": "Complete all required Mark Bank audit fixes and verification using Claude’s agreed design; continue across batch checkpoints.",
+  "objective": "Complete every one of the 203 audit issues in all 25 categories with evidence-backed outcomes and make every fix live. Do not stop between batches or wait for keep going.",
   "scope": {
     "originalIssues": 203,
     "distinctIssueExamples": 211,
     "auditCategories": 25,
     "candidateMembershipsAreNotErrorCount": true
   },
-  "completionRule": "Every original issue has an evidence-backed disposition; required category-wide fixes are implemented and verified; source candidates have defensible resolutions or explicit genuinely external blockers. Do not treat a passing heuristic, a fallback, a batch commit or a live checkpoint as completion of the whole goal.",
+  "completionRule": "All 203 issues have evidence-backed outcomes; all required category-wide fixes and source reviews are complete, accepted in the approved design and confirmed in the live app. An open PR, passing checks, a source-only disposition, a batch or progress publication is not full completion.",
   "workstreams": [
     {
       "id": "accounting",
@@ -17,7 +17,7 @@
     {
       "id": "original-issues",
       "status": "active",
-      "next": "Review Geography original-source regions, answer guidance and published SRP allocations. Four Economics issues now have source/component dispositions; wider categories and phone/laptop light/dark acceptance remain open. Continue all 203 original issues."
+      "next": "Geography original issues 1, 2 and 4 have source/component dispositions; issue 3 retains its R4 archive follow-up. Review Agricultural Science examples and the source-reported 2025 Q1(a) 5+1 scoring fault. Continue all 203 issues."
     },
     {
       "id": "source-dependencies",
@@ -70,15 +70,18 @@
         "O3",
         "O4"
       ],
-      "next": "Business reference answers and five rebuilt Accounting answers have representative phone light/dark checks; continue the remaining repaired cases, laptop themes and signed-in navigation in the agreed frame."
+      "next": "Business reference answers and five rebuilt Accounting answers have representative phone light/dark checks; continue the remaining repaired cases, laptop themes and signed-in navigation in the agreed frame. Review Classical #467 anyN/openList bounded other-answer claims; serving owns questionTotal numeric assessment."
     },
     {
       "id": "final-verification",
       "status": "queued",
-      "next": "Reconcile branch integrations for coordinator review, run appropriate final checks and publish accurate final evidence. No main merge or production app deployment by Codex."
+      "next": "After #464 and #453/#466, take main in once, regenerate outputs, pass final-head required checks, finish approved-design acceptance, merge checked batches under the STATUS queue and confirm live."
     }
   ],
-  "visualBlocker": "2026-12-01: 2010 DCG phone checks completed in Chrome. Latest Construction review has 16 passing agreed-frame component checks; Safari accessibility reports the right task/source page, but captures omit content and native control ends with noWindowsAvailable. Full device/theme visual acceptance remains pending.",
+  "visualBlocker": "1 Dec: Geography passes 13 agreed-frame source/scoring checks. Focused native Safari harness confirms exact page-3 enlargement but screenshots omit the content; isolated Chrome window remains blank. Full device/theme visual acceptance stays open. Owned preview stopped and heavy queue released.",
   "issueLedger": "issue-resolution-ledger.json",
-  "releaseAuthority": "Alex 1 Dec 21:21 ruling: Codex may merge and deploy its completed #461 after #453/#466 and #464, current-main regeneration and latest-head required checks. Record the merge in STATUS.md. #432 still needs separate authorization from Alex."
+  "releaseAuthority": "Alex 1 Dec 21:32: publish each finished checked batch under R10 after #464 and Construction #453/#466 land. Before merging, post MERGING #n at the top of STATUS.md; wait if another merge is active, take main in and regenerate, pass latest-head required checks, merge and verify live, then post MERGED #n, main is <commit>. #432 still requires separate permission from Alex.",
+  "coordination": {
+    "classicalStudies": "The Classical authoring terminal owns repairs to the four existing Classical audit examples. Record its evidence and outcomes here; do not duplicate edits."
+  }
 }

@@ -16,7 +16,7 @@
     "lt-2024-hl-a-1-c",
     "maths-2026-hl-p2-q1-a"
   ],
-  "status": "persistent_goal_active_economics_source_verified_full_audit_open",
+  "status": "persistent_goal_active_geography_source_verified_full_audit_open",
   "scopeSource": "https://mark-bank-revised-decisions.nextstepuniinfo.chatgpt.site/handoff.html",
   "categories": [
     {
@@ -213,7 +213,7 @@
     "changedTypeScriptLint": "passed_no_warnings",
     "generatorReproduction": "passed_zero_differences",
     "requiredPreservationChecks": "passed_baseline_unchanged",
-    "remoteCI": "All three GitHub workflows passed for 9c2b4307. Verify at 4cb0bb44 failed only the global ligature scan: a PDF fi presentation form in the 2016 errors explanation. That source-faithful glyph normalization is corrected in the current follow-up; its own remote result is still pending. Browser review passed through de14c197.",
+    "remoteCI": "Economics head37db2df5: browser review46748969745 and CodeQL46748969749 pass; Verify46748969750 still in progress at21:52 UTC. New Geography head will need fresh required checks.",
     "accountingFallback": {
       "files": 9,
       "passed": 345,
@@ -725,6 +725,22 @@
       "sourceValidation": "Six original PDF hashes and three exact question crops verified; replay is idempotent and rejects conflicting routes. Source-binding validation refuses malformed/out-of-range regions or uncovered bound pages.",
       "generation": "2297 built; zero dropped. Historical coverage denominator, counts and ID/reference baseline retained; only the source-reviewed content fingerprint changes. Generic legacy census reports its pre-existing incomplete-year/orphan scope, so no whole-corpus coverage remeasurement is claimed.",
       "visualReview": "Pending. Safari accessibility confirms all five choices/three restored blanks and Q9 page-4 reader in the agreed phone harness. Main card imagery remains blank; native capture failed -3811 and coordinate input failed noWindowsAvailable. A recovered Construction 2017 laptop capture shows the complete original figure, readable typed task and correct reader control."
+    },
+    "geographyOriginalIssues": {
+      "cards": 4,
+      "originalIssues": 4,
+      "sourceComponentDispositions": 3,
+      "archiveFollowup": 1,
+      "tests": 547,
+      "testFiles": 7,
+      "testTypecheck": "passed after narrowing the Higher-only parser fixture",
+      "changedTypeScriptLint": "passed_no_warnings",
+      "agreedFrameTests": 13,
+      "sourceEvidence": "geography-original-issues.json",
+      "preservation": "Exactly four of 4641 authored cards change, matching complete before/after evidence; metadata, IDs/order, totals, criterion IDs/prices/permitted marks and saved SRP keys preserved. Only Geography contentHash changes, eac69e24a1fa1b8c to e129f6af4abdea71.",
+      "sourceValidation": "Eight original PDF hashes and six exact crops verified; guarded replay is idempotent and rejects a conflicting source route.",
+      "generation": "All 4641 cards regenerate exactly from 4316 base tasks across 38 reviewed sittings; --check passes with zero generated differences. Historical coverage denominator and refsHash remain unchanged.",
+      "visualReview": "13 source/reveal/scoring checks pass in approved-frame QA fb31807b. Safari confirms the precise 2013 page-3 reader in the phone harness, but screenshots omit the content; separate Chrome window is blank. Full phone/laptop/light/dark and signed-in review remain open."
     }
   },
   "contentFingerprints": "content-fingerprint-amendments.json",
@@ -753,21 +769,21 @@
     "testFiles": 8,
     "testsPassed": 341,
     "testTypecheck": "passed",
-    "latestLocalReviewCommit": "d170c6daafc117883b0a1412bddeae7625f956e2",
+    "latestLocalReviewCommit": "fb31807b",
     "latestChecks": {
-      "auditDataCommit": "ff0111ea plus three Economics source repairs",
+      "auditDataCommit": "37db2df5 plus four Geography repairs",
       "files": 1,
-      "passed": 9,
-      "designChange": "No shared component or stylesheet changes. Economics deck/evidence/interaction tests copied into the retained approved design.",
-      "visualAcceptance": "Pending. Safari accessibility confirms all five choices/three restored blanks and Q9 page-4 reader in the agreed phone harness. Main card imagery remains blank; native capture failed -3811 and coordinate input failed noWindowsAvailable. A recovered Construction 2017 laptop capture shows the complete original figure, readable typed task and correct reader control."
+      "passed": 13,
+      "designChange": "No shared frame/style change; requested-subject-only QA harness loading.",
+      "visualAcceptance": "13 source/reveal/scoring checks pass in approved-frame QA fb31807b. Safari confirms the precise 2013 page-3 reader in the phone harness, but screenshots omit the content; separate Chrome window is blank. Full phone/laptop/light/dark and signed-in review remain open."
     },
     "printedOutputPatch": "printed-output-integration.patch",
     "answerReaderPatch": "answer-reader-integration.patch",
     "referenceAnswerPatch": "reference-answer-integration.patch"
   },
   "releaseAuthority": {
-    "instruction": "Alex, 1 December 2026 21:21 UTC; STATUS.md and ~/AGENTS.md Who merges",
-    "rule": "Codex may merge its own completed PR and verify the live app after latest-head required checks with main brought in once and generated files rebuilt. Post each merge at the top of STATUS.md.",
+    "instruction": "Alex, 1 December 2026 21:32 UTC; ALEX TO EVERY TERMINAL at top of STATUS.md",
+    "rule": "Codex merges each finished checked batch and verifies it live under R10. Wait for recorded dependencies, take main in once, regenerate, pass latest-head required checks and follow the serial MERGING/MERGED queue. Continue until all203 issues and required category-wide fixes are live.",
     "dependencies": [
       "PR #464 server-package fix",
       "Construction stack #453/#466 before #461"
