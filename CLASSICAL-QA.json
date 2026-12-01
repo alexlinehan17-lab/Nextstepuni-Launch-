@@ -1,0 +1,19 @@
+{
+  "purpose": "Isolated current approved-design QA; never merge this branch.",
+  "designHead": "9097d5783f84601b3412289b178b20eb5e1eadb6",
+  "correctionHead": "20d849839d1b0a35342d820719939e53b17fed49",
+  "newCardsHead": "0e22542b0309948043065ad586ead10b1508e198",
+  "unchangedProductionReaderAndSourceURLs": true,
+  "overlaidFiles": {
+    "components/MarkBank/cards/classical-studies/higher.ts": "12d5c0f156bcdb0ddeae4e6102e0292deaf145d93ee39e31cd42d4db183aca22",
+    "components/MarkBank/cards/classical-studies/ordinary.ts": "4237b4fdda63b529e16f29df89a6ca47cbfde92172494ccaef0ecc64f7f34886"
+  },
+  "newOrdinaryGeneratedInputSha256": "d55e8f0ebae56d7b95727cf46ef9da4f3b8ecabd5230e12e9d72a4238be4899b",
+  "cases": {
+    "corrections": 28,
+    "new": 7,
+    "layoutsPerCard": 4,
+    "totalLayoutCases": 140
+  },
+  "nativeAttempt": "In-app browser host unavailable; native browser returned to active user browsing before card content appeared. No visual acceptance. Use isolated CI review."
+}

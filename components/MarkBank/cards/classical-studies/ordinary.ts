@@ -1732,7 +1732,15 @@ export const CARDS: SecCard[] = [
           ],
           "attribution": "SEC Classical Studies 2021 Ordinary Level Paper X — © State Examinations Commission.",
           "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
-          "sourceFileid": "LC008GLP004EV"
+          "sourceFileid": "LC008GLP004EV",
+          "regions": [
+                [
+                      0.09,
+                      0.575,
+                      0.79,
+                      0.885
+                ]
+          ]
     },
   } as SecCard,
   {
@@ -1758,7 +1766,15 @@ export const CARDS: SecCard[] = [
           ],
           "attribution": "SEC Classical Studies 2021 Ordinary Level Paper X — © State Examinations Commission.",
           "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
-          "sourceFileid": "LC008GLP004EV"
+          "sourceFileid": "LC008GLP004EV",
+          "regions": [
+                [
+                      0.09,
+                      0.575,
+                      0.79,
+                      0.885
+                ]
+          ]
     },
   } as SecCard,
   {
@@ -1783,7 +1799,15 @@ export const CARDS: SecCard[] = [
           ],
           "attribution": "SEC Classical Studies 2021 Ordinary Level Paper X — © State Examinations Commission.",
           "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
-          "sourceFileid": "LC008GLP004EV"
+          "sourceFileid": "LC008GLP004EV",
+          "regions": [
+                [
+                      0.09,
+                      0.575,
+                      0.79,
+                      0.885
+                ]
+          ]
     },
   } as SecCard,
   {
@@ -1814,7 +1838,15 @@ export const CARDS: SecCard[] = [
           ],
           "attribution": "SEC Classical Studies 2021 Ordinary Level Paper X — © State Examinations Commission.",
           "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
-          "sourceFileid": "LC008GLP004EV"
+          "sourceFileid": "LC008GLP004EV",
+          "regions": [
+                [
+                      0.09,
+                      0.575,
+                      0.79,
+                      0.885
+                ]
+          ]
     },
   } as SecCard,
   {
@@ -3031,14 +3063,31 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2022 Ordinary Level — © State Examinations Commission.",
     id: "clas-2022-ol-t3ivb", topicId: "classical-studies-legacy-3", conceptId: "opinion-behaviour-pompey-battle",
     section: "Topic 3(iv)", questionRef: "2022 OL Topic 3(iv) Q(b)",
+    stem: "Context from part (a):\nthe Battle of Pharsalus in 48 BC in which the army of Julius Caesar defeated the army of Pompey.",
     questionText: "What is your opinion of the behaviour of Pompey in that battle?",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Plutarch paints a picture of a thoroughly disunited republican force with Pompey being the target of scorn and derision, already on the back foot after Dyrrachium, and more or less forced to fight", marks: null },
-    { id: "r-2", kind: "point", verbatim: "On the day, he was probably wrong (a) to put so much trust in an inexperienced cavalry and (b) to order his line not to advance at a run", marks: null },
-    { id: "r-3", kind: "point", verbatim: "Worst of all, he abandoned his men and left them to their fate", marks: null },
-    { id: "r-4", kind: "point", verbatim: "His leadership was weak and lacking in conviction", marks: null },
+    { id: "r-1", kind: "criterion", verbatim: "Plutarch paints a picture of a thoroughly disunited republican force with Pompey being the target of scorn and derision, already on the back foot after Dyrrachium, and more or less forced to fight. On the day, he was probably wrong (a) to put so much trust in an inexperienced cavalry and (b) to order his line not to advance at a run. Worst of all, he abandoned his men and left them to their fate. His leadership was weak and lacking in conviction.", marks: 10, contextNote: "One point. (10.) (10 marks)\nExaminers will make use of the full range of marks available for each question or sub-question.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
     ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "Topic 3(iv)(b)",
+          "title": "The printed question (b)",
+          "pages": [
+                3
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.373,
+                      0.92,
+                      0.391
+                ]
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Classical Studies 2022 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -4984,7 +5033,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2023 Ordinary Level — © State Examinations Commission.",
     id: "clas-2023-ol-q9a", topicId: "classical-studies-0-3", conceptId: "emotion-found-texts-list-phrase-text",
     section: "A", questionRef: "2023 OL Q9(a)",
-    stem: "Read Text A and Text B below, which are taken from the Odyssey and the Aeneid. Text A: The Odyssey, Book 5. Odysseus’ knees shook and his spirit failed. In anguish he reflected deeply: “Poor wretch that I am, what will become of me after all? …Three and four times blessed are those countrymen of mine who fell long ago on the broad plains of Troy in loyal service to the sons of Atreus. If only I too could have met my fate and died the day the Trojan hordes let fly at me with their bronze spears over Achilles’ corpse!” Text B: The Aeneid, Book 1. At once Aeneas, limbs limp in the chill of fear, ",
+    stem: "Read Text A and Text B below, which are taken from the Odyssey and the Aeneid. Text A: The Odyssey, Book 5. Odysseus’ knees shook and his spirit failed. In anguish he reflected deeply: “Poor wretch that I am, what will become of me after all? …Three and four times blessed are those countrymen of mine who fell long ago on the broad plains of Troy in loyal service to the sons of Atreus. If only I too could have met my fate and died the day the Trojan hordes let fly at me with their bronze spears over Achilles’ corpse!” Text B: The Aeneid, Book 1. At once Aeneas, limbs limp in the chill of fear, groaning and lifting both his palms toward the stars cries out: “Three and four times blessed, my comrades lucky to die beneath the soaring walls of Troy—before their parents’ eyes! If only I’d gone down under your right hand— Diomedes, strongest Greek afield—and poured out my life on the battlegrounds of Troy!”",
     questionText: "Identify one emotion found in both texts. List one phrase from each text that helped you decide on this emotion. Emotion: Text A: Text B:",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
@@ -4998,7 +5047,16 @@ export const CARDS: SecCard[] = [
                 12
           ],
           "attribution": "SEC Classical Studies 2023 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
+          "regions": [
+                [
+                      0.09,
+                      0.09,
+                      0.91,
+                      0.35
+                ]
+          ],
+          "sourceFileid": "LC008GLP000EV"
     },
   } as SecCard,
   {
@@ -5008,7 +5066,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2023 Ordinary Level — © State Examinations Commission.",
     id: "clas-2023-ol-q9c", topicId: "classical-studies-0-3", conceptId: "hero-odysseus-aeneas-better-overcoming-challenges",
     section: "A", questionRef: "2023 OL Q9(c)",
-    stem: "Read Text A and Text B below, which are taken from the Odyssey and the Aeneid. Text A: The Odyssey, Book 5. Odysseus’ knees shook and his spirit failed. In anguish he reflected deeply: “Poor wretch that I am, what will become of me after all? …Three and four times blessed are those countrymen of mine who fell long ago on the broad plains of Troy in loyal service to the sons of Atreus. If only I too could have met my fate and died the day the Trojan hordes let fly at me with their bronze spears over Achilles’ corpse!” Text B: The Aeneid, Book 1. At once Aeneas, limbs limp in the chill of fear, ",
+    stem: "Read Text A and Text B below, which are taken from the Odyssey and the Aeneid. Text A: The Odyssey, Book 5. Odysseus’ knees shook and his spirit failed. In anguish he reflected deeply: “Poor wretch that I am, what will become of me after all? …Three and four times blessed are those countrymen of mine who fell long ago on the broad plains of Troy in loyal service to the sons of Atreus. If only I too could have met my fate and died the day the Trojan hordes let fly at me with their bronze spears over Achilles’ corpse!” Text B: The Aeneid, Book 1. At once Aeneas, limbs limp in the chill of fear, groaning and lifting both his palms toward the stars cries out: “Three and four times blessed, my comrades lucky to die beneath the soaring walls of Troy—before their parents’ eyes! If only I’d gone down under your right hand— Diomedes, strongest Greek afield—and poured out my life on the battlegrounds of Troy!”",
     questionText: "Which hero, Odysseus or Aeneas, was better at overcoming challenges? Give reasons for your answer with reference to either the Odyssey or the Aeneid.",
     tariffModel: {"kind":"fixed"}, totalMarks: 13,
     rows: [
@@ -5022,7 +5080,16 @@ export const CARDS: SecCard[] = [
                 12
           ],
           "attribution": "SEC Classical Studies 2023 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
+          "regions": [
+                [
+                      0.09,
+                      0.09,
+                      0.91,
+                      0.35
+                ]
+          ],
+          "sourceFileid": "LC008GLP000EV"
     },
   } as SecCard,
   {
@@ -5365,7 +5432,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
     id: "clas-2024-ol-q7a", topicId: "classical-studies-0-4", conceptId: "text-text-reveal-relationship-between-dido",
     section: "A", questionRef: "2024 OL Q7(a)",
-    stem: "Read Text A and Text B, which both come from Virgil’s Aeneid. Text A: The Aeneid, Book 1. Sidonian Dido was first amazed at the hero’s good looks, then at his great misfortunes, and she spoke, saying: “Son of a goddess, what fate pursues you through all these dangers? What force drives you to these barbarous shores? Are you truly that Aeneas whom kindly Venus bore to Trojan Anchises?” Text B: The Aeneid, Book 4. Of her own accord Dido finally blames Aeneas with these words: “Faithless one, did you really think you could hide such wickedness, and vanish from my land in silence? Will my love not",
+    stem: "Read Text A and Text B, which both come from Virgil’s Aeneid. Text A: The Aeneid, Book 1. Sidonian Dido was first amazed at the hero’s good looks, then at his great misfortunes, and she spoke, saying: “Son of a goddess, what fate pursues you through all these dangers? What force drives you to these barbarous shores? Are you truly that Aeneas whom kindly Venus bore to Trojan Anchises?” Text B: The Aeneid, Book 4. Of her own accord Dido finally blames Aeneas with these words: “Faithless one, did you really think you could hide such wickedness, and vanish from my land in silence? Will my love not hold you, nor the pledge I once gave you, nor the promise that Dido will die a cruel death?”",
     questionText: "What do Text A and Text B reveal about the relationship between Dido and Aeneas? Support your answer with an example from Text A and Text B.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
@@ -5379,7 +5446,16 @@ export const CARDS: SecCard[] = [
                 10
           ],
           "attribution": "SEC Classical Studies 2024 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
+          "regions": [
+                [
+                      0.09,
+                      0.09,
+                      0.91,
+                      0.382
+                ]
+          ],
+          "sourceFileid": "LC008GLP000EV"
     },
   } as SecCard,
   {
@@ -5389,7 +5465,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
     id: "clas-2024-ol-q7b", topicId: "classical-studies-0-4", conceptId: "opinion-aeneas-responsible-happens-dido-reasons",
     section: "A", questionRef: "2024 OL Q7(b)",
-    stem: "Read Text A and Text B, which both come from Virgil’s Aeneid. Text A: The Aeneid, Book 1. Sidonian Dido was first amazed at the hero’s good looks, then at his great misfortunes, and she spoke, saying: “Son of a goddess, what fate pursues you through all these dangers? What force drives you to these barbarous shores? Are you truly that Aeneas whom kindly Venus bore to Trojan Anchises?” Text B: The Aeneid, Book 4. Of her own accord Dido finally blames Aeneas with these words: “Faithless one, did you really think you could hide such wickedness, and vanish from my land in silence? Will my love not",
+    stem: "Read Text A and Text B, which both come from Virgil’s Aeneid. Text A: The Aeneid, Book 1. Sidonian Dido was first amazed at the hero’s good looks, then at his great misfortunes, and she spoke, saying: “Son of a goddess, what fate pursues you through all these dangers? What force drives you to these barbarous shores? Are you truly that Aeneas whom kindly Venus bore to Trojan Anchises?” Text B: The Aeneid, Book 4. Of her own accord Dido finally blames Aeneas with these words: “Faithless one, did you really think you could hide such wickedness, and vanish from my land in silence? Will my love not hold you, nor the pledge I once gave you, nor the promise that Dido will die a cruel death?”",
     questionText: "In your opinion, is Aeneas responsible for what happens to Dido? Give reasons for your answer based on your study of the Aeneid.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 8,
     rows: [
@@ -5404,7 +5480,16 @@ export const CARDS: SecCard[] = [
                 10
           ],
           "attribution": "SEC Classical Studies 2024 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
+          "regions": [
+                [
+                      0.09,
+                      0.09,
+                      0.91,
+                      0.382
+                ]
+          ],
+          "sourceFileid": "LC008GLP000EV"
     },
   } as SecCard,
   {
@@ -5438,21 +5523,29 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
     id: "clas-2024-ol-q8c", topicId: "classical-studies-3-3", conceptId: "opinion-socrates-key-message-plato-crito",
     section: "A", questionRef: "2024 OL Q8(c)",
-    stem: "Read this extract from Horace’s Odes 1.11: Be truthful, strain the wine, and scale back your long hopes to a short period. While we speak, envious time will have already fled: seize the day, trusting as little as possible in the next day.",
     questionText: "In your opinion, what is Socrates’ key message in Plato’s Crito? Explain your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
     { id: "r-1", kind: "point", verbatim: "Key Message - duty to one’s-beliefs, duty of citizen to follow the law, good life means doing what is just", marks: 12 },
     ],
     sourceMaterial: {
-          "kind": "source-text",
-          "label": "OFFICIAL EXTRACT",
-          "title": "The printed passage",
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION",
+          "title": "Original question",
           "pages": [
                 12
           ],
           "attribution": "SEC Classical Studies 2024 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+          "presentationNote": "Open the original examination page to review this task in context.",
+          "regions": [
+                [
+                      0.09,
+                      0.645,
+                      0.91,
+                      0.665
+                ]
+          ],
+          "sourceFileid": "LC008GLP000EV"
     },
   } as SecCard,
   {
@@ -5487,12 +5580,11 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2025 Ordinary Level — © State Examinations Commission.",
     id: "clas-2025-ol-q10a", topicId: "classical-studies-1-2", conceptId: "character-who-speaking-chosen",
     section: "A", questionRef: "2025 OL Q10(a)",
-    stem: "Extract A is from Euripides’ Medea. Extract B is from Sophocles’ Philoctetes. Answer the questions about either Extract A or Extract B. Tick the box to indicate which extract you have chosen. Extract A: Euripides’ Medea This blow that has fallen on me was not to be expected. It has crushed my heart. Life has no pleasure left, dear friends. I want to die. Jason was my whole life; he knows that well. Now he has proved himself the most contemptible of men. Extract B: Sophocles’ Philoctetes Do not be frightened and shrink Away because of my wild appearance. No, Pity a miserable wretch – alone, aba",
+    stem: "Extract A is from Euripides’ Medea. Extract B is from Sophocles’ Philoctetes. Answer the questions about either Extract A or Extract B. Tick the box to indicate which extract you have chosen. Extract A: Euripides’ Medea This blow that has fallen on me was not to be expected. It has crushed my heart. Life has no pleasure left, dear friends. I want to die. Jason was my whole life; he knows that well. Now he has proved himself the most contemptible of men. Extract B: Sophocles’ Philoctetes Do not be frightened and shrink Away because of my wild appearance. No, Pity a miserable wretch – alone, abandoned, Severely injured, without a friend to help. I think you have come as friends. Say something to me.",
     questionText: "Give the name of the character who is speaking in your chosen extract.",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Medea or Philoctetes", marks: null },
-    { id: "r-2", kind: "point", verbatim: "for any valid lines", marks: null },
+    { id: "r-1", kind: "point", verbatim: "Medea or Philoctetes.", marks: 4 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -5502,7 +5594,16 @@ export const CARDS: SecCard[] = [
                 12
           ],
           "attribution": "SEC Classical Studies 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
+          "regions": [
+                [
+                      0.09,
+                      0.09,
+                      0.91,
+                      0.36
+                ]
+          ],
+          "sourceFileid": "LC008GLP000EV"
     },
   } as SecCard,
   {
@@ -5512,7 +5613,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2025 Ordinary Level — © State Examinations Commission.",
     id: "clas-2025-ol-q10c", topicId: "classical-studies-1-2", conceptId: "theme-message-chosen-important-play-theme",
     section: "A", questionRef: "2025 OL Q10(c)",
-    stem: "Extract A is from Euripides’ Medea. Extract B is from Sophocles’ Philoctetes. Answer the questions about either Extract A or Extract B. Tick the box to indicate which extract you have chosen. Extract A: Euripides’ Medea This blow that has fallen on me was not to be expected. It has crushed my heart. Life has no pleasure left, dear friends. I want to die. Jason was my whole life; he knows that well. Now he has proved himself the most contemptible of men. Extract B: Sophocles’ Philoctetes Do not be frightened and shrink Away because of my wild appearance. No, Pity a miserable wretch – alone, aba",
+    stem: "Extract A is from Euripides’ Medea. Extract B is from Sophocles’ Philoctetes. Answer the questions about either Extract A or Extract B. Tick the box to indicate which extract you have chosen. Extract A: Euripides’ Medea This blow that has fallen on me was not to be expected. It has crushed my heart. Life has no pleasure left, dear friends. I want to die. Jason was my whole life; he knows that well. Now he has proved himself the most contemptible of men. Extract B: Sophocles’ Philoctetes Do not be frightened and shrink Away because of my wild appearance. No, Pity a miserable wretch – alone, abandoned, Severely injured, without a friend to help. I think you have come as friends. Say something to me.",
     questionText: "Name a theme or message in your chosen extract and explain why it is important in the play. Theme/ Message: Importance:",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
@@ -5527,7 +5628,16 @@ export const CARDS: SecCard[] = [
                 12
           ],
           "attribution": "SEC Classical Studies 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
+          "regions": [
+                [
+                      0.09,
+                      0.09,
+                      0.91,
+                      0.36
+                ]
+          ],
+          "sourceFileid": "LC008GLP000EV"
     },
   } as SecCard,
   {
@@ -5537,7 +5647,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2025 Ordinary Level — © State Examinations Commission.",
     id: "clas-2025-ol-q10d", topicId: "classical-studies-1-2", conceptId: "feel-sympathy-character-euripides-medea-sophocles",
     section: "A", questionRef: "2025 OL Q10(d)",
-    stem: "Extract A is from Euripides’ Medea. Extract B is from Sophocles’ Philoctetes. Answer the questions about either Extract A or Extract B. Tick the box to indicate which extract you have chosen. Extract A: Euripides’ Medea This blow that has fallen on me was not to be expected. It has crushed my heart. Life has no pleasure left, dear friends. I want to die. Jason was my whole life; he knows that well. Now he has proved himself the most contemptible of men. Extract B: Sophocles’ Philoctetes Do not be frightened and shrink Away because of my wild appearance. No, Pity a miserable wretch – alone, aba",
+    stem: "Extract A is from Euripides’ Medea. Extract B is from Sophocles’ Philoctetes. Answer the questions about either Extract A or Extract B. Tick the box to indicate which extract you have chosen. Extract A: Euripides’ Medea This blow that has fallen on me was not to be expected. It has crushed my heart. Life has no pleasure left, dear friends. I want to die. Jason was my whole life; he knows that well. Now he has proved himself the most contemptible of men. Extract B: Sophocles’ Philoctetes Do not be frightened and shrink Away because of my wild appearance. No, Pity a miserable wretch – alone, abandoned, Severely injured, without a friend to help. I think you have come as friends. Say something to me.",
     questionText: "Do you feel sympathy for any character in Euripides’ Medea or Sophocles’ Philoctetes? Support your answer with examples from your chosen text and/ or other scenes in the play you studied.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
@@ -5551,7 +5661,16 @@ export const CARDS: SecCard[] = [
                 12
           ],
           "attribution": "SEC Classical Studies 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
+          "regions": [
+                [
+                      0.09,
+                      0.09,
+                      0.91,
+                      0.36
+                ]
+          ],
+          "sourceFileid": "LC008GLP000EV"
     },
   } as SecCard,
   {

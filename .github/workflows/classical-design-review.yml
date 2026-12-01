@@ -1,0 +1,43 @@
+name: Classical approved-design review
+permissions:
+  contents: read
+on:
+  push:
+    branches: [codex/classical-design-qa-20261201]
+jobs:
+  classical-review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Install isolated browser tools
+        run: |
+          npm install --prefix "$RUNNER_TEMP/classical-browser" --no-package-lock --ignore-scripts playwright@1.63.0
+          node "$RUNNER_TEMP/classical-browser/node_modules/playwright/cli.js" install --with-deps chromium
+      - name: Review the 28 corrected cards in the approved design
+        run: node classical-review-inputs/verify-browser.mjs
+        env:
+          PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/classical-browser/node_modules/playwright/index.mjs
+          CLASSICAL_BROWSER_OUTPUT: ${{ runner.temp }}/classical-review
+          CLASSICAL_BATCH: corrections
+      - name: Review the seven new cards using their exact generated deck
+        if: always()
+        run: |
+          cp classical-review-inputs/new-ordinary.ts.txt components/MarkBank/cards/classical-studies/ordinary.ts
+          node classical-review-inputs/verify-browser.mjs
+        env:
+          PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/classical-browser/node_modules/playwright/index.mjs
+          CLASSICAL_BROWSER_OUTPUT: ${{ runner.temp }}/classical-review
+          CLASSICAL_BATCH: new
+      - name: Upload screenshots and findings
+        if: always()
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        with:
+          name: classical-approved-design-review
+          path: ${{ runner.temp }}/classical-review
+          retention-days: 7
