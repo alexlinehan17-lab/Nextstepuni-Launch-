@@ -7,6 +7,7 @@ import StudySoundToggle from './StudySoundToggle';
 import StudyNotifyOffer from './StudyNotifyOffer';
 import { StudyFocusStatus } from './StudyFocusChoice';
 import { animateStudyChange, studyControlOrigin } from './studyMotion';
+import { placeFocus } from '../../hooks/useModal';
 import './study-motion.css';
 
 interface Props extends Omit<StudySessionTimerProps, 'onTogglePause' | 'soundControl'> {
@@ -47,7 +48,10 @@ export default function StudySessionRoom({ onPause, onResume, onLeave, paused, s
       if (!transition.toBreak) actions.current.onResume();
       busy.current = false;
       setTransition(null);
-      focusFrame.current = requestAnimationFrame(() => to.querySelector<HTMLButtonElement>(transition.toBreak ? '.crew-primary' : '.ss-timer-pause')?.focus({ preventScroll: true }));
+      focusFrame.current = requestAnimationFrame(() => {
+        const next = to.querySelector<HTMLButtonElement>(transition.toBreak ? '.crew-primary' : '.ss-timer-pause');
+        if (next) placeFocus(next, { preventScroll: true });
+      });
     } });
   }, [transition, reduced]);
   useLayoutEffect(() => {
@@ -66,7 +70,10 @@ export default function StudySessionRoom({ onPause, onResume, onLeave, paused, s
     return animateStudyChange({ from: timerPage.current, to, origin: studyControlOrigin(clock), reduced: Boolean(reduced) || document.hidden, fadeOut: true,
       onFinish: () => {
         setArriving(false);
-        focusFrame.current = requestAnimationFrame(() => to.querySelector<HTMLElement>('h1')?.focus({ preventScroll: true }));
+        focusFrame.current = requestAnimationFrame(() => {
+          const heading = to.querySelector<HTMLElement>('h1');
+          if (heading) placeFocus(heading, { preventScroll: true });
+        });
       },
     });
   }, [arriving, reduced]);

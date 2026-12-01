@@ -22,12 +22,13 @@ import { COLORS } from '../../design/tokens';
  */
 
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
-import { ArrowLeft, ArrowRight, Bookmark } from 'lucide-react';
-import { useMobileAppDesign } from '../../hooks/useMobileAppDesign';
-import ToolMasthead from '../launchpad/ToolMasthead';
+import { ArrowRight, Bookmark } from 'lucide-react';
+import { useBackStep, useOptionalNavigation } from '../../contexts/NavigationContext';
 import PaperSelection, { LEVEL_LABEL, paperLabel, type YearCell } from './PaperSelection';
 import KobraScope from '../approved-ui-runtime';
-import { PaperSubjects, PaperSubjectArtwork } from './PaperSubjects';
+import { PaperSubjects, PaperSubjectArtwork, PaperSubjectFinder } from './PaperSubjects';
+import { IconButton, TextButton } from '../ui/Button';
+import { List, Row } from '../ui/List';
 import './paper-kobra.css';
 import './archive.css';
 import { baseName, displayName } from '../shared/subjectNames';
@@ -59,7 +60,7 @@ import { pendingMilestones, acknowledgeMilestone, type Milestone } from './miles
 import { paperAnswersPath, paperStoragePath, paperUrl } from './storage';
 import { archiveHealth } from './archiveHealth';
 import { hostedAnchorsUrl, preferredAnswersUrl } from './vaultResolve';
-import { isPinned, listPins, listRecentOpens, recordRecentOpen, togglePin, type PaperRef } from './recentsStore';
+import { isPinned, listPins, listRecentOpens, recordRecentOpen, syncPins, togglePin, type PaperRef } from './recentsStore';
 import { recordVisit } from '../lastVisited';
 import {
   FORMULAE_BOOKLET_LIVE,
@@ -70,7 +71,7 @@ import {
   type FormulaeHandle,
 } from '../../data/paperTrailFormulae';
 import { usePaperFinder } from '../../hooks/usePaperFinder';
-import { getBootParam } from '../../utils/bootParams';
+import { getLinkParam, linkGeneration, linkOpenedInPlace } from '../../utils/inPlaceLink';
 import { resolvePaperDeepLink } from './paperDeepLink';
 import { findIndexedItem, yearEntryView } from './indexLookup';
 import { hasInitialVaultTopic } from './vaultDeepLink';
@@ -183,10 +184,11 @@ const syllabusSuffix = (subjectId: string, year: number) =>
 
 
 // Deep-link params are snapshotted at boot by utils/bootParams (this lazy
-// chunk loads long after NavigationContext rewrites the URL). Applied at most
-// once per page load, inside an effect (StrictMode-safe: state survives the
-// simulated remount, and the module flag stops a second application).
-let bootApplied = false;
+// chunk loads long after NavigationContext rewrites the URL), or held for a
+// link opened in place (utils/inPlaceLink). Each link is applied at most once,
+// inside an effect (StrictMode-safe: state survives the simulated remount, and
+// the module's record of the link generation stops a second application).
+let bootAppliedGeneration = -1;
 
 /** A Topic Vault feed launch origin — closing the viewer returns here instead
  *  of the subject paper list, so a "Full paper" round-trip keeps the feed. */
@@ -196,7 +198,7 @@ type View =
   | { v: 'home' }
   | { v: 'saved' }
   | { v: 'practice' }
-  | { v: 'revise'; restore?: VaultOrigin }
+  | { v: 'revise'; restore?: VaultOrigin; byLink?: boolean }
   | { v: 'review' }
   | { v: 'progress' }
   | { v: 'mock' }
@@ -220,6 +222,9 @@ type View =
        *  dumping them on the subject year-grid. Absent for the normal
        *  open-from-year-grid flow (openItem), which falls back to the grid. */
       returnTo?: View;
+      /** Opened by a link pressed in another tool (a Mark Bank card's "Open original paper"):
+       *  Close goes back there. */
+      byLink?: boolean;
     };
 
 interface PaperTrailProps {
@@ -251,22 +256,29 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
   onOpenTool,
   initialView,
 }) => {
-  const mobileAppDesign = useMobileAppDesign();
   const { state, isLoaded, recordRecent, updatePage, setFilters, finishReading } = usePaperFinder(uid);
   const profileExamYear = examinationYearFromDate(onboardingExamDate);
   const junior = studentCycle === 'junior-cycle';
 
   const [view, setView] = useState<View>(() => {
     const launch = peekTopicPractice(uid);
-    return launch ? { v: 'revise', restore: launch } : initialView === 'revise' ? { v: 'revise' } : { v: 'home' };
+    return launch ? { v: 'revise', restore: launch, ...(launch.byLink ? { byLink: true } : {}) } : initialView === 'revise' ? { v: 'revise' } : { v: 'home' };
   });
   useEffect(() => { clearTopicPractice(uid); }, [uid]);
-  const [paperEntryPending, setPaperEntryPending] = useState(() => !bootApplied && !!getBootParam('paper'));
+  const [paperEntryPending, setPaperEntryPending] = useState(() => bootAppliedGeneration !== linkGeneration() && !!getLinkParam('paper'));
   const [level, setLevel] = useState<PaperLevel | null>(null);
   const [lang, setLang] = useState<PaperLang | null>(null);
   const [year, setYear] = useState<number | null>(null);
-  const [desktopArchive, setDesktopArchive] = useState(() => typeof window !== 'undefined' && window.matchMedia('(min-width: 900px)').matches);
-  useEffect(() => {const media = window.matchMedia('(min-width: 900px)');const update = () => setDesktopArchive(media.matches);media.addEventListener('change', update);return () => media.removeEventListener('change',update);}, []);
+  // Inside Paper Trail a subject, Saved and the study screens are steps of the
+  // archive: the top bar's one Back returns to the archive's front page before
+  // it leaves the tool (navigation.md: Back returns to the screen you came from).
+  // The viewer comes up over the subject and has its own Close.
+  // A topic a link in another tool opened (a Mark Bank card's "In the Topic Atlas") is the first page of
+  // this visit: Back returns to the card, not to the archive's front page.
+  useBackStep(!initialView && view.v !== 'home' && view.v !== 'viewer' && !(view.v === 'revise' && view.byLink), () => { setView({ v: 'home' }); setYear(null); setAllYears(false); });
+  const nav = useOptionalNavigation();
+  // All years on a subject's page: held here so closing the reader returns to the list it was opened from.
+  const [allYears, setAllYears] = useState(false);
   const [scope, setScope] = useState<'mine' | 'all'>('mine');
   const [query, setQuery] = useState('');
   // Learning-milestone celebration — detected once at mount, shown one at a time.
@@ -413,24 +425,27 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
 
   // ── deep link (?tool=paper-trail&subject=…&year=…), applied once per load ──
   useEffect(() => {
-    if (bootApplied || !isLoaded) return;
-    bootApplied = true;
+    if (bootAppliedGeneration === linkGeneration() || !isLoaded) return;
+    bootAppliedGeneration = linkGeneration();
     setPaperEntryPending(false);
+    // A link pressed in another tool, opened in place: what it opens returns there (Back, Close).
+    const byLink = linkOpenedInPlace();
     // A shared Topic Vault link (?subject=…&topic=…) opens the vault feed; the
     // feed itself consumes the target subject/topic. Wins over the paper-list
     // deep link when a valid topic is present.
-    if (hasInitialVaultTopic()) { setView({ v: 'revise' }); return; }
-    const subjectId = getBootParam('subject');
+    if (hasInitialVaultTopic()) { setView(byLink ? { v: 'revise', byLink } : { v: 'revise' }); return; }
+    const subjectId = getLinkParam('subject');
     if (!subjectId || !subjectById.has(subjectId)) return;
     const subj = subjectById.get(subjectId)!;
     if (junior !== (subj.cycle === 'jc')) return; // cycle guard
-    const y = Number(getBootParam('year') ?? '');
+    const y = Number(getLinkParam('year') ?? '');
     if (Number.isFinite(y) && y > 1990) setYear(y);
-    const target = resolvePaperDeepLink(subjectId, getBootParam);
+    const target = resolvePaperDeepLink(subjectId, getLinkParam);
     if (target) {
       setLevel(target.entry.level);
       setLang(target.entry.lang);
       openItem(subj, target.entry, target.item, target.side);
+      if (byLink) setView(opened => (opened.v === 'viewer' ? { ...opened, byLink } : opened));
     } else {
       setView({ v: 'subject', subjectId });
     }
@@ -451,7 +466,7 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
     if (!item) return;
     setView(prev => {
       const returnTo: View = from
-        ? { v: 'revise', restore: from }
+        ? { v: 'revise', restore: from, ...(prev.v === 'revise' && prev.byLink ? { byLink: true } : {}) }
         : prev.v === 'viewer'
           ? prev.returnTo ?? { v: 'subject', subjectId: t.subjectId }
           : prev;
@@ -472,6 +487,12 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
   // ── local recents + pins (recentsStore) ──
   // Bumped whenever the localStorage-backed rails change, so home re-reads them.
   const [, bumpRails] = useState(0);
+  // Saved papers belong to the account: join this device's with the account's when Paper Trail opens.
+  useEffect(() => {
+    let current = true;
+    void syncPins(uid).then(list => { if (current && list) bumpRails(n => n + 1); });
+    return () => { current = false; };
+  }, [uid]);
 
   // Record a recent (and the cross-tool last-visit for the home resume card)
   // whenever a paper is ACTUALLY opened in the viewer — this catches openItem,
@@ -532,12 +553,13 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
     setYear(selectedYear ?? null);
     setLevel(selectedLevel ?? null);
     setLang(null);
+    setAllYears(false);
     setView({ v: 'subject', subjectId: id });
   };
 
   // Keep direct document entries covered during hydration and the first
   // commit, before the boot-link effect replaces the archive with the reader.
-  if (getBootParam('paper') && (!isLoaded || paperEntryPending)) {
+  if (getLinkParam('paper') && (!isLoaded || paperEntryPending)) {
     return <LoadingSpinner overlay label="Opening your paper" />;
   }
   if (!isLoaded) {
@@ -557,8 +579,11 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
         <ImageViewer
           title={`${paperTrailSubjectLabel(subj)} · ${viewerYearText(view.year, view.item)}`}
           subtitle={`${paperLabel(view.item.label)} · ${LEVEL_LABEL[view.level]}${view.lang === 'iv' ? ' · Gaeilge' : ''}${syllabusSuffix(subj.id, view.year)}`}
+          barName={paperTrailSubjectLabel(subj)}
+          barOver={`${viewerYearText(view.year, view.item)} · ${LEVEL_LABEL[view.level]} · ${paperLabel(view.item.label)}${view.lang === 'iv' ? ' · Gaeilge' : ''}${syllabusSuffix(subj.id, view.year)}`}
           url={url('paper', view.item.doc.f)}
           onClose={() => {
+            if (view.byLink && nav) { nav.goBack(); return; }
             setLevel(view.level);
             setLang(view.lang);
             setYear(view.year);
@@ -584,6 +609,10 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
     // Topic tags — present only when this exact paper is tagged (needs anchors,
     // so also gated on the answer map). The committed record carries a stable
     // paperKey, so pass it through by reference (keeps the viewer's memo stable).
+    // The bar names the subject, with the year, level and paper as its small line;
+    // Tools can save this paper under the same identity as the page's Save.
+    const barOver = `${viewerYearText(view.year, view.item)} · ${LEVEL_LABEL[view.level]} · ${paperLabel(view.item.label)}${view.lang === 'iv' ? ' · Gaeilge' : ''}${syllabusSuffix(subj.id, view.year)}`;
+    const saveRef: Omit<PaperRef, 'at'> = { key, subjectId: subj.id, year: view.year, level: view.level, lang: view.lang, fileid: view.item.doc.f, label: paperLabel(view.item.label), kind: 'paper' };
     const topics =
       (hasAnswers
         ? topicsForPaper(subj.id, view.year, view.level, view.lang, view.item.doc.f)
@@ -592,6 +621,10 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
       <Viewer
         title={`${paperTrailSubjectLabel(subj)} · ${viewerYearText(view.year, view.item)}`}
         subtitle={`${paperLabel(view.item.label)} · ${LEVEL_LABEL[view.level]}${view.lang === 'iv' ? ' · Gaeilge' : ''}${syllabusSuffix(subj.id, view.year)}`}
+        barName={paperTrailSubjectLabel(subj)}
+        barOver={barOver}
+        saved={isPinned(uid, key)}
+        onSave={() => handleTogglePin(saveRef)}
         paper={{ url: url('paper', view.item.doc.f), label: paperLabel(view.item.label), bytes: view.item.doc.b }}
         scheme={
           view.item.scheme
@@ -624,6 +657,8 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
         initialSchemePage={view.schemePage ?? 1}
         onClose={() => {
           finishReading();
+          // Opened by a link in another tool (a Mark Bank card): Close returns there, the run as it was.
+          if (view.byLink && nav) { nav.goBack(); return; }
           setLevel(view.level);
           setLang(view.lang);
           setYear(view.year);
@@ -659,6 +694,7 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
         uid={uid}
         subjectLabel={subjectLabelForId}
         restore={view.restore}
+        openedByLink={view.byLink}
         onOpenQuestion={openCrossYear}
         onBack={() => setView({ v: 'home' })}
       />
@@ -729,8 +765,10 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
   }
 
   // ═══════════════════════ SUBJECT ═══════════════════════
-  if (view.v === 'subject' || (desktopArchive && view.v === 'home' && subjects.length > 0)) {
-    const subj = subjectById.get(view.v === 'subject' ? view.subjectId : (visibleSubjects[0] ?? subjects[0]).id)!;
+  // On a laptop too, a subject opens its own page: the list of subjects is
+  // drawn on its own (r5-paper-trail, approved 26 Nov 2026).
+  if (view.v === 'subject') {
+    const subj = subjectById.get(view.subjectId)!;
     const entries = PAPER_TRAIL_INDEX[subj.id] ?? [];
     const activeLevel: PaperLevel =
       level && subj.levels.includes(level)
@@ -783,22 +821,17 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
     // June papers, then the deferred sitting's, in one list for the year.
     const entry = yearEntryView(subj.id, slice.filter(e => e.year === activeYear));
     const requestedMissing = year != null && !availableYears.includes(year) && availableYears.length > 0;
+    // Every year's papers at this level and language, newest first (All years).
+    const everyYear = availableYears
+      .map(y => yearEntryView(subj.id, slice.filter(e => e.year === y)))
+      .filter((e): e is PaperEntry => Boolean(e));
 
-    return <KobraScope className="pt-kobra"><section className="pt-archive pt-master-detail">
-      <nav className="pt-toolbar"><button className="pt-text-button" onClick={() => setView({v:'saved'})}><Bookmark size={18} /> Saved</button></nav>
-      <div className="pt-desktop-mast"><ToolMasthead tool="paper-trail" eyebrow="Your exam archive" title="Paper Trail." subtitle="Exam papers & marking schemes." /></div>
-      <div className="pt-master-grid">
-        <aside className="pt-subject-rail">
-          <PaperSubjects subjects={visibleSubjects} selected={subj.id} labelFor={paperTrailSubjectLabel}
-            levelFor={s => LEVEL_LABEL[profileLevelFor(s) ?? (state.lastLevel && s.levels.includes(state.lastLevel) ? state.lastLevel : s.levels[0])]}
-            scope={scope} onScope={setScope} query={query} onQuery={setQuery} suggestions={suggestions} onSelect={pickSubject} />
-          <button className="pt-topic-link" onClick={() => setView({v:'revise'})}>Topic Atlas <ArrowRight size={17} /></button>
-        </aside>
-        <PaperSelection
+    return <PaperSelection
       key={subj.id}
       uid={uid} subject={subj} label={paperTrailSubjectLabel(subj)}
       level={activeLevel} lang={activeLang} langs={langsAtLevel}
-      year={activeYear} years={yearCells} entry={entry}
+      year={activeYear} years={yearCells} entry={entry} everyYear={everyYear}
+      allYears={allYears} onAllYears={setAllYears}
       notice={requestedMissing ? `${year} isn’t available here — showing ${activeYear} instead.` : undefined}
       syllabusNote={entry ? earlierSyllabusNote(subj.id, subjectLabel, entry.year, latestExamYear) ?? undefined : undefined}
       gridNote={syllabusGridNote(subj.id, subjectLabel, latestExamYear) ?? undefined}
@@ -809,11 +842,9 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
       onYear={setYear}
       onOpen={(selectedEntry, item, side) => openItem(subj, selectedEntry, item, side)}
       onSave={handleTogglePin}
-      onBack={() => { setView({ v: 'home' }); setYear(null); }}
+      onBack={() => { setView({ v: 'home' }); setYear(null); setAllYears(false); }}
       onTopics={() => setView({ v: 'revise' })}
-    />
-      </div>
-    </section></KobraScope>;
+    />;
   }
 
   // Saved records always resolve against the live index before being offered.
@@ -834,28 +865,27 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
   const recents = [...mergedRecents.values()].filter(isAvailable).sort((a, b) => b.at - a.at).slice(0, 8);
   const pins = listPins(uid).filter(isAvailable);
   const lastOpened = recents[0];
-  const homeBack = <button className="pt-text-button" onClick={() => setView({ v: 'home' })}><ArrowLeft size={20} aria-hidden /> Paper Trail</button>;
+  // Saved and Practice tools return to the archive's front page through the
+  // top bar's one Back (useBackStep above); they carry no second "← Paper Trail".
 
   if (view.v === 'saved') {
     const row = (r: PaperRef) => {
       const saved = isPinned(uid, r.key);
       const position = state.recents.find(p => p.key === r.key);
       const page = r.kind === 'scheme' ? position?.schemePage : position?.paperPage;
-      return <article key={r.key} className="pt-saved-row">
-        <button onClick={() => openStoredRef(r)}>
-          <span className="pt-saved-title">{subjectLabelForId(r.subjectId)} · {r.label}</span>
-          <span>{r.year} · {LEVEL_LABEL[r.level]} level · {r.lang === 'ev' ? 'English' : 'Gaeilge'}{r.kind === 'scheme' ? ' · Marking scheme' : ''}{page && page > 1 ? ` · Page ${page}` : ''}</span>
-        </button>
-        <button className="pt-save" onClick={() => handleTogglePin(r)} aria-pressed={saved} aria-label={`${saved ? 'Remove saved' : 'Save'} ${subjectLabelForId(r.subjectId)} ${r.year} ${r.label}`}><Bookmark size={20} fill={saved ? 'currentColor' : 'none'} aria-hidden /></button>
-      </article>;
+      // A row that opens the paper, with its bookmark beside it (never inside it).
+      return <Row key={r.key} className="pt-saved-row" onPress={() => openStoredRef(r)}
+        title={`${subjectLabelForId(r.subjectId)} · ${r.label}`}
+        meta={`${r.year} · ${LEVEL_LABEL[r.level]} level · ${r.lang === 'ev' ? 'English' : 'Gaeilge'}${r.kind === 'scheme' ? ' · Marking scheme' : ''}${page && page > 1 ? ` · Page ${page}` : ''}`}
+        end={<IconButton className="pt-saved-mark" onClick={() => handleTogglePin(r)} aria-pressed={saved} label={`${saved ? 'Remove saved' : 'Save'} ${subjectLabelForId(r.subjectId)} ${r.year} ${r.label}`}
+          icon={<Bookmark className="ui-icon" width={20} height={20} strokeWidth={1.75} fill={saved ? 'currentColor' : 'none'} aria-hidden="true" focusable="false" />} />} />;
     };
     return <section className="pt-archive pt-saved">
-      <nav className="pt-toolbar" aria-label="Paper Trail">{homeBack}</nav>
       <h1 className="pt-title">Saved papers</h1>
       <p className="pt-page-intro">Your papers, ready when you are.</p>
-      {pins.length ? pins.map(row) : <p className="pt-notice">Tap the bookmark beside a paper to save it here.</p>}
+      {pins.length ? <List label="Saved papers">{pins.map(row)}</List> : <p className="pt-notice">Tap the bookmark beside a paper to save it here.</p>}
       <h2 className="pt-section-heading">Recently opened</h2>
-      {recents.length ? recents.map(row) : <p className="pt-notice">Papers you open will appear here so you can pick up where you left off.</p>}
+      {recents.length ? <List label="Recently opened">{recents.map(row)}</List> : <p className="pt-notice">Papers you open will appear here so you can pick up where you left off.</p>}
     </section>;
   }
 
@@ -873,7 +903,6 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
   ];
 
   if (view.v === 'practice') return <section className="pt-archive pt-practice">
-      <nav className="pt-toolbar" aria-label="Paper Trail">{homeBack}</nav>
       <h1 className="pt-title">Practice tools</h1>
       <p className="pt-page-intro">Build on every paper you practise.</p>
       <button className="pt-topic-link" onClick={() => setView({ v: 'progress' })}>Your progress <ArrowRight size={18} aria-hidden /></button>
@@ -967,28 +996,38 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
 
   </section>;
 
+  // Find your paper (c-papers-pick, r5-paper-trail): the big title beside the
+  // character of the student's first subject; search, Saved and which subjects;
+  // then one boxed list, a character on every subject. On a laptop the block
+  // sits at the left, halfway down, and the list beside it.
+  const heroSubject = visibleSubjects[0] ?? subjects[0];
+  const levelFor = (s: PaperTrailSubject) => LEVEL_LABEL[profileLevelFor(s) ?? (state.lastLevel && s.levels.includes(state.lastLevel) ? state.lastLevel : s.levels[0])];
   return <KobraScope className="pt-kobra"><section className="pt-archive pt-home" aria-label="Paper Trail archive">
     {milestone && <MilestoneCelebration milestone={milestone} dateIso={new Date().toISOString().slice(0, 10)} onClose={dismissMilestone} />}
-    <nav className="pt-toolbar" aria-label="Paper Trail">
-      {mobileAppDesign && <p className="pt-page-intro">Exam papers & marking schemes.</p>}
-      <button className="pt-text-button" onClick={() => setView({ v: 'saved' })}><Bookmark size={18} aria-hidden /> Saved</button>
-    </nav>
-    <header className="pt-find-heading">
-      {(visibleSubjects[0] ?? subjects[0]) && <PaperSubjectArtwork label={paperTrailSubjectLabel(visibleSubjects[0] ?? subjects[0])} />}
-      <p className="pt-eyebrow">Your exam archive</p><h1 className="pt-title">Find your paper.</h1>
-    </header>
-    {archiveDownBanner}
-    {lastOpened && <div className="pt-resume">
-      <div><p className="pt-eyebrow">Last opened</p><p className="pt-resume-name">{subjectLabelForId(lastOpened.subjectId)} · {lastOpened.label}</p><p>{lastOpened.year} · {LEVEL_LABEL[lastOpened.level]} level{lastOpened.kind === 'scheme' ? ' · Scheme' : ''}</p></div>
-      <button className="pt-continue" onClick={() => openStoredRef(lastOpened)}>Continue <ArrowRight size={18} aria-hidden /></button>
-    </div>}
-    <PaperSubjects subjects={visibleSubjects} labelFor={paperTrailSubjectLabel}
-      levelFor={s => LEVEL_LABEL[profileLevelFor(s) ?? (state.lastLevel && s.levels.includes(state.lastLevel) ? state.lastLevel : s.levels[0])]}
-      scope={scope} onScope={setScope} query={query} onQuery={setQuery} suggestions={suggestions} onSelect={pickSubject} />
-    <div className="pt-home-links">
-      <button onClick={() => setView({ v: 'revise' })}>Topic Atlas <ArrowRight size={18} aria-hidden /></button>
+    <div className="pt-cols">
+      <div className="pt-lead">
+        <header className="pt-top">
+          <div className="pt-top-copy"><h1 className="t-display">Find your paper.</h1><p className="t-sub">Exam papers & marking schemes.</p></div>
+          {heroSubject && <PaperSubjectArtwork label={paperTrailSubjectLabel(heroSubject)} className="pt-top-art" />}
+        </header>
+        {archiveDownBanner}
+        <PaperSubjectFinder subjects={visibleSubjects} labelFor={paperTrailSubjectLabel}
+          scope={scope} onScope={setScope} query={query} onQuery={setQuery} suggestions={suggestions} onSelect={pickSubject}
+          onSaved={() => setView({ v: 'saved' })} />
+      </div>
+      <div className="pt-side">
+        {lastOpened && <div className="pt-lastopened">
+          <div><p className="t-label">Last opened</p><p className="t-row">{subjectLabelForId(lastOpened.subjectId)} · {lastOpened.label}</p><p className="t-meta">{lastOpened.year} · {LEVEL_LABEL[lastOpened.level]} level{lastOpened.kind === 'scheme' ? ' · Scheme' : ''}</p></div>
+          <TextButton arrow="forward" onClick={() => openStoredRef(lastOpened)}>Continue</TextButton>
+        </div>}
+        <PaperSubjects subjects={visibleSubjects} labelFor={paperTrailSubjectLabel} levelFor={levelFor}
+          scope={scope} onScope={setScope} query={query} onQuery={setQuery} suggestions={suggestions} onSelect={pickSubject} />
+        <section className="pt-end">
+          <TextButton arrow="forward" onClick={() => setView({ v: 'revise' })}>Open Topic Atlas</TextButton>
+          <p className="t-meta">{junior ? 'Junior Cycle' : isLca ? 'Leaving Cert Applied' : 'Leaving Certificate'} · Your subjects, your levels</p>
+        </section>
+      </div>
     </div>
-    <p className="pt-context">{junior ? 'Junior Cycle' : isLca ? 'Leaving Cert Applied' : 'Leaving Certificate'} · Your subjects, your levels</p>
   </section></KobraScope>;
 };
 

@@ -540,6 +540,5 @@
 .study-receipt-topics li { display: flex; justify-content: space-between; gap: 1rem; }
 .topic-time-rows { display: grid; gap: 1.25rem; }
 .topic-time-rows > div { display: grid; grid-template-columns: 1fr 5.5rem 5.5rem; align-items: end; gap: .75rem; padding-bottom: 1rem; border-bottom: 1px solid var(--outline-soft); }
-.topic-time-rows label { display: grid; gap: .4rem; font-size: .8rem; }
-.topic-time-rows input { min-width: 0; width: 100%; padding: .65rem; border: 1px solid var(--outline-soft); border-radius: .4rem; background: var(--surface-paper); color: var(--ink-primary); }
+/* Minutes and Seconds are the shared Field since area 12 (29 Nov 2026); it draws its own label and box. */
 @media(max-width: 560px) { .topic-time-rows strong { grid-column: 1 / -1; } .topic-time-rows > div { grid-template-columns: 1fr 1fr; } }

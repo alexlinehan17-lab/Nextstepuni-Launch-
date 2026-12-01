@@ -1,6 +1,7 @@
 /* Figma V5: responsive archive surfaces. Shared product tokens own colour/type. */
 .paper-trail-host {
-  --pt-shell-top: var(--sat, 0px);
+  /* The Launchpad's top bar: 52px + its hairline, below the status bar; 72px on a laptop. */
+  --pt-shell-top: calc(53px + var(--safe-top));
   --pt-shell-bottom: calc(72px + var(--sab, 0px));
   padding-top: var(--pt-shell-top) !important;
   padding-bottom: var(--pt-shell-bottom) !important;
@@ -75,7 +76,6 @@
 .pt-year-tabs > button:last-child { flex: 1.275; }
 .pt-year-tabs > button:hover { color: var(--ink-secondary); }
 .pt-year-tabs > button[aria-pressed='true'] { border-color: var(--outline-strong); background: var(--surface-paper); color: var(--ink-primary); box-shadow: 0 1px 2px rgba(0, 0, 0, .06); }
-.pt-year-grid button[aria-pressed='true'] { background: var(--nsu-orange); color: #1A1A1A; }
 .pt-paper-list { border: 1px solid var(--outline-soft); border-radius: 8px; overflow: hidden; }
 .pt-paper-card { min-height: 216px; padding: 16px 16px 12px; display: flex; flex-direction: column; gap: 8px; }
 .pt-paper-card + .pt-paper-card { border-top: 1px solid var(--outline-soft); }
@@ -86,8 +86,6 @@
 .pt-paper-name { flex: 1; min-width: 0; }
 .pt-paper-name h3 { font-family: 'Source Serif 4', serif; font-size: 22px; line-height: 28px; font-weight: 600; letter-spacing: -.4px; overflow-wrap: anywhere; }
 .pt-paper-name p { margin-top: 4px; color: var(--ink-secondary); }
-.pt-save { display: flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; align-self: flex-start; flex-shrink: 0; }
-.pt-save[aria-pressed='true'] { color: var(--accent-text); }
 .pt-open-paper { display: flex; align-items: center; justify-content: center; min-height: 48px; width: 100%; border-radius: 4px; background: var(--ink-primary); color: var(--surface-paper); font-weight: 600; padding: 10px 16px; }
 .pt-scheme { display: flex; align-items: center; gap: 8px; min-height: 44px; width: 100%; color: var(--accent-text); font-weight: 600; text-align: left; }
 .pt-file-size { margin-left: auto; color: var(--ink-secondary); font-size: 12px; font-weight: 400; }
@@ -117,12 +115,8 @@
 .pt-page-intro { color: var(--ink-secondary); margin-block: 12px 24px; }
 .pt-section-heading { font-family: 'Source Serif 4', serif; font-size: 22px; font-weight: 600; line-height: 28px; }
 .pt-saved .pt-section-heading { margin-top: 32px; }
-.pt-saved-row { display: flex; align-items: center; border-bottom: 1px solid var(--outline-soft); padding-block: 16px; gap: 12px; }
-.pt-saved-row > button:first-child { flex: 1; min-width: 0; min-height: 44px; text-align: left; }
-.pt-saved-row span { display: block; color: var(--ink-secondary); font-size: 12px; }
-.pt-saved-row .pt-saved-title { font-size: 14px; font-weight: 600; color: var(--ink-primary); margin-bottom: 4px; }
 @media (min-width: 768px) {
-  .paper-trail-host { --pt-shell-top: calc(96px + var(--sat, 0px)); --pt-shell-bottom: 24px; }
+  .paper-trail-host { --pt-shell-top: 73px; --pt-shell-bottom: 24px; }
   .pt-home { max-height: none; }
   .pt-subject-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: minmax(168px, 1fr); }
   .pt-hero { min-height: 132px; }
@@ -138,7 +132,7 @@
   .pt-filters { gap: 12px; }
 }
 /* Approved Launchpad review: desktop archive and full-width mobile entries. */
-.pt-master-detail {max-width:1140px}.pt-master-grid {display:grid;grid-template-columns:250px minmax(0,1fr);gap:32px;align-items:start}.pt-master-grid>.pt-selection {max-width:none;padding:0}.pt-master-grid .pt-selection>.pt-toolbar {display:none}.pt-subject-rail {position:sticky;top:100px}.pt-rail-subjects {border:1px solid var(--outline-soft);border-radius:10px;overflow:hidden}.pt-rail-subjects>button {display:flex;width:100%;align-items:center;justify-content:space-between;gap:12px;text-align:left;padding:15px 14px;border-bottom:1px solid var(--outline-soft);font-size:14px}.pt-rail-subjects>button:last-child {border:0}.pt-rail-subjects>button[aria-pressed=true] {background:#1a1a1a;color:white}.pt-desktop-mast .lp-masthead {margin-bottom:26px}.pt-home {min-height:0}.pt-home .lp-masthead {margin-bottom:24px}.pt-subject-grid {display:block;border-top:1px solid var(--outline-soft)}.pt-subject-card {position:relative;width:100%;display:block;min-height:90px;padding:18px 44px 18px 0;border:0;border-bottom:1px solid var(--outline-soft);border-radius:0}.pt-subject-name {display:block;font-size:25px;line-height:1.15;overflow-wrap:normal}.pt-subject-detail {font-size:13px;margin-top:8px}.pt-subject-detail>svg {position:absolute;right:4px;top:50%;transform:translateY(-50%)}.pt-subject-card:hover {background:var(--surface-soft)}.pt-subject-card:focus-visible {outline-offset:-2px}.pt-resume {padding-block:16px 22px;min-height:0}.pt-filters label>svg {top:50%;transform:translateY(-50%)}.pt-filters select {border-radius:9px}.pt-open-paper {border-radius:9px}.pt-paper-card {min-height:200px}.pt-paper-list {border-radius:12px}
+.pt-master-detail {max-width:1140px}.pt-master-grid {display:grid;grid-template-columns:250px minmax(0,1fr);gap:32px;align-items:start}.pt-master-grid>.pt-selection {max-width:none;padding:0}.pt-master-grid .pt-selection>.pt-toolbar {display:none}.pt-subject-rail {position:sticky;top:100px}.pt-rail-subjects {border:1px solid var(--outline-soft);border-radius:10px;overflow:hidden}.pt-rail-subjects>button {display:flex;width:100%;align-items:center;justify-content:space-between;gap:12px;text-align:left;padding:15px 14px;border-bottom:1px solid var(--outline-soft);font-size:14px}.pt-rail-subjects>button:last-child {border:0}.pt-rail-subjects>button[aria-pressed=true] {background:#1a1a1a;color:white}.pt-desktop-mast .lp-masthead {margin-bottom:26px}.pt-home {min-height:0}.pt-home .lp-masthead {margin-bottom:24px}.pt-subject-grid {display:block;border-top:1px solid var(--outline-soft)}.pt-subject-card {position:relative;width:100%;display:block;min-height:90px;padding:18px 44px 18px 0;border:0;border-bottom:1px solid var(--outline-soft);border-radius:0}.pt-subject-name {display:block;font-size:25px;line-height:1.15;overflow-wrap:normal}.pt-subject-detail {font-size:13px;margin-top:8px}.pt-subject-detail>svg {position:absolute;right:4px;top:50%;transform:translateY(-50%)}.pt-subject-card:hover {background:var(--hover-tint)}.pt-subject-card:focus-visible {outline-offset:-2px}.pt-resume {padding-block:16px 22px;min-height:0}.pt-filters label>svg {top:50%;transform:translateY(-50%)}.pt-filters select {border-radius:9px}.pt-open-paper {border-radius:9px}.pt-paper-card {min-height:200px}.pt-paper-list {border-radius:12px}
 @media(max-width:899px){.pt-master-grid {display:block}.pt-subject-rail,.pt-desktop-mast {display:none}.pt-master-grid .pt-selection>.pt-toolbar {display:flex}.pt-master-detail>.pt-toolbar {display:none}.pt-master-detail {padding:20px}.pt-master-grid>.pt-selection {padding:0}.pt-home {padding:20px}.pt-home-links {font-size:13px;gap:18px}}
 
 /* The shared Launchpad header owns the tool exit. Keep Saved on the right. */
