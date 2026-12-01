@@ -3,7 +3,7 @@ permissions:
   contents: read
 on:
   push:
-    branches: [codex/construction-reader-corrections-20261201]
+    branches: [codex/construction-reader-corrections-20261201, claude/markbank-construction-rows-20261129]
 jobs:
   regenerate-and-check:
     runs-on: ubuntu-latest
@@ -16,6 +16,12 @@ jobs:
           cache: npm
       - run: npm ci
       - run: python3 -m pip install PyMuPDF==1.26.5
+      - name: Restore pinned source evidence
+        run: |
+          mkdir -p "$RUNNER_TEMP/reader-inputs" "$RUNNER_TEMP/card-text-review"
+          git fetch --no-tags --depth=1 origin dac4ccf0c0364f734cff4b802d172904a3ee3ca7
+          git archive dac4ccf0c0364f734cff4b802d172904a3ee3ca7 | tar -x -C "$RUNNER_TEMP/reader-inputs"
+          python3 scripts/markbank/restore-reader-inputs-20261201.py "$RUNNER_TEMP/reader-inputs"
       - name: Fetch the independently reviewed base
         run: |
           base=$(node -p "require('./scripts/markbank/authoring/reviews/construction-reader-corrections-20261201.json').base")
@@ -24,6 +30,7 @@ jobs:
         run: |
           mkdir -p "$RUNNER_TEMP/card-text-review"
           node scripts/markbank/build-deck.mjs scripts/markbank/authored/construction-studies.json > "$RUNNER_TEMP/card-text-review/build.log" 2>&1
+          python3 scripts/markbank/authoring/lift_construction_rows_20261129.py --check > "$RUNNER_TEMP/card-text-review/source-check.log" 2>&1
           node scripts/markbank/verify-reader-corrections-20261201.mjs construction-studies "$RUNNER_TEMP/card-text-review/preservation.json"
       - name: Required preservation and source consistency checks
         env:
