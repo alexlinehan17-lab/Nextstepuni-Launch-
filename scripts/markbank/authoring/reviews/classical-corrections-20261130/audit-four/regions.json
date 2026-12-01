@@ -1,0 +1,47 @@
+[
+  {
+    "cardId": "clas-2021-ol-t8iid",
+    "sourcePath": "paper-trail-corpus/exampapers/2021/LC008GLP004EV.pdf",
+    "pdfPage": 1,
+    "rect": [
+      0.09,
+      0.575,
+      0.79,
+      0.885
+    ],
+    "image": "clas-2021-ol-t8iid-region.png",
+    "imageSha256": "e43feb9d7b7e32ec5e4a245d54e65b53b09072f10e7e9f295080210fcde85431",
+    "visuallyChecked": true,
+    "visuallyCheckedAt": "2026-12-01T22:07:00Z"
+  },
+  {
+    "cardId": "clas-2022-hl-t10ivc",
+    "sourcePath": "paper-trail-corpus/exampapers/2022/LC008ALP004EV.pdf",
+    "pdfPage": 7,
+    "rect": [
+      0.09,
+      0.09,
+      0.9,
+      0.42
+    ],
+    "image": "clas-2022-hl-t10ivc-region.png",
+    "imageSha256": "72f1a230ce0b6ce5ffda068a1fe75a6904c9a8efe48211eeb97c3258c2073d3b",
+    "visuallyChecked": true,
+    "visuallyCheckedAt": "2026-12-01T22:07:00Z"
+  },
+  {
+    "cardId": "clas-2022-ol-t3ivb",
+    "sourcePath": "paper-trail-corpus/exampapers/2022/LC008GLP000EV.pdf",
+    "pdfPage": 3,
+    "rect": [
+      0.09,
+      0.33,
+      0.92,
+      0.388
+    ],
+    "image": "clas-2022-ol-t3ivb-region.png",
+    "imageSha256": "5b54ac1524ec55fa013e8c256c084063107209a021f7b71b4a67756a05774409",
+    "visuallyChecked": true,
+    "visuallyCheckedAt": "2026-12-01T22:07:00Z"
+  }
+]

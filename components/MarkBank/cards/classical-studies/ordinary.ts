@@ -1732,7 +1732,15 @@ export const CARDS: SecCard[] = [
           ],
           "attribution": "SEC Classical Studies 2021 Ordinary Level Paper X — © State Examinations Commission.",
           "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
-          "sourceFileid": "LC008GLP004EV"
+          "sourceFileid": "LC008GLP004EV",
+          "regions": [
+                [
+                      0.09,
+                      0.575,
+                      0.79,
+                      0.885
+                ]
+          ]
     },
   } as SecCard,
   {
@@ -1758,7 +1766,15 @@ export const CARDS: SecCard[] = [
           ],
           "attribution": "SEC Classical Studies 2021 Ordinary Level Paper X — © State Examinations Commission.",
           "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
-          "sourceFileid": "LC008GLP004EV"
+          "sourceFileid": "LC008GLP004EV",
+          "regions": [
+                [
+                      0.09,
+                      0.575,
+                      0.79,
+                      0.885
+                ]
+          ]
     },
   } as SecCard,
   {
@@ -1783,7 +1799,15 @@ export const CARDS: SecCard[] = [
           ],
           "attribution": "SEC Classical Studies 2021 Ordinary Level Paper X — © State Examinations Commission.",
           "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
-          "sourceFileid": "LC008GLP004EV"
+          "sourceFileid": "LC008GLP004EV",
+          "regions": [
+                [
+                      0.09,
+                      0.575,
+                      0.79,
+                      0.885
+                ]
+          ]
     },
   } as SecCard,
   {
@@ -1814,7 +1838,15 @@ export const CARDS: SecCard[] = [
           ],
           "attribution": "SEC Classical Studies 2021 Ordinary Level Paper X — © State Examinations Commission.",
           "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
-          "sourceFileid": "LC008GLP004EV"
+          "sourceFileid": "LC008GLP004EV",
+          "regions": [
+                [
+                      0.09,
+                      0.575,
+                      0.79,
+                      0.885
+                ]
+          ]
     },
   } as SecCard,
   {
@@ -3031,14 +3063,31 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2022 Ordinary Level — © State Examinations Commission.",
     id: "clas-2022-ol-t3ivb", topicId: "classical-studies-legacy-3", conceptId: "opinion-behaviour-pompey-battle",
     section: "Topic 3(iv)", questionRef: "2022 OL Topic 3(iv) Q(b)",
+    stem: "(a) Give an account of the Battle of Pharsalus in 48 BC in which the army of Julius Caesar defeated the army of Pompey.",
     questionText: "What is your opinion of the behaviour of Pompey in that battle?",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Plutarch paints a picture of a thoroughly disunited republican force with Pompey being the target of scorn and derision, already on the back foot after Dyrrachium, and more or less forced to fight", marks: null },
-    { id: "r-2", kind: "point", verbatim: "On the day, he was probably wrong (a) to put so much trust in an inexperienced cavalry and (b) to order his line not to advance at a run", marks: null },
-    { id: "r-3", kind: "point", verbatim: "Worst of all, he abandoned his men and left them to their fate", marks: null },
-    { id: "r-4", kind: "point", verbatim: "His leadership was weak and lacking in conviction", marks: null },
+    { id: "r-1", kind: "criterion", verbatim: "Plutarch paints a picture of a thoroughly disunited republican force with Pompey being the target of scorn and derision, already on the back foot after Dyrrachium, and more or less forced to fight. On the day, he was probably wrong (a) to put so much trust in an inexperienced cavalry and (b) to order his line not to advance at a run. Worst of all, he abandoned his men and left them to their fate. His leadership was weak and lacking in conviction.", marks: 10, contextNote: "One point. (10.) (10 marks)\nExaminers will make use of the full range of marks available for each question or sub-question.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
     ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "Topic 3(iv)",
+          "title": "The printed question",
+          "pages": [
+                3
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.33,
+                      0.92,
+                      0.388
+                ]
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Classical Studies 2022 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+    },
   } as SecCard,
   {
     ...base, kind: "question",

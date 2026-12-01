@@ -2508,7 +2508,7 @@ export const CARDS: SecCard[] = [
     id: "clas-2022-hl-t10ivc", topicId: "classical-studies-legacy-10", conceptId: "opinion-wheeler-justified-calling-painting-masterpiece",
     section: "Topic 10(iv)", questionRef: "2022 HL Topic 10(iv) Q(c)",
     stem: "Photograph I on Paper X shows a wall painting from Prima Porta.",
-    questionText: "In your opinion, is Wheeler justified in calling this painting a masterpiece? Give reasons for your answer. _____________________________________________________ Do not hand this up. This document will not be returned to the State Examinations Commission.",
+    questionText: "In your opinion, is Wheeler justified in calling this painting a masterpiece? Give reasons for your answer.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 25,
     rows: [
     { id: "r-1", kind: "point", verbatim: "If candidates agree, they might mention the love of landscape, especially of a garden", marks: null },
@@ -2530,7 +2530,15 @@ export const CARDS: SecCard[] = [
           ],
           "attribution": "SEC Classical Studies 2022 Higher Level Paper X — © State Examinations Commission.",
           "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
-          "sourceFileid": "LC008ALP004EV"
+          "sourceFileid": "LC008ALP004EV",
+          "regions": [
+                [
+                      0.09,
+                      0.09,
+                      0.9,
+                      0.42
+                ]
+          ]
     },
   } as SecCard,
   {
@@ -4136,11 +4144,11 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2023 Higher Level — © State Examinations Commission.",
     id: "clas-2023-hl-q10b", topicId: "classical-studies-0-3", conceptId: "other-storytelling-techniques-used-text-text",
     section: "A", questionRef: "2023 HL Q10(b)",
-    stem: "Read the opening lines of the Odyssey and the Aeneid in Text A and Text B below. Text A: The Odyssey Tell me, Muse, the story of that resourceful man who was driven to wander far and wide after he had sacked the holy citadel of Troy. He saw the cities of many people and he learnt their ways. He suffered great anguish on the high seas in his struggles to preserve his life and bring his comrades home. But he failed to save those comrades, in spite of all his efforts. It was their own transgression that brought them to their doom, for in their folly they devoured the oxen of Hyperion the sun God and he saw to it that day would never return. Tell us this story, goddess daughter of Zeus, beginning at whatever point you will. Text B: The Aeneid I sing of arms and of the man, fated to be an exile, who long since left the land of Troy and came to Italy to the shores of Lavinium; and a great pounding he took by land and sea at the hands of the heavenly gods because of the fierce and unforgetting anger of Juno. Great too were his sufferings in war before he could find his city and carry his gods into Latium. This was the beginning of the Latin race, the Alban fathers and the high walls of Rome. Tell me, muse, the causes of her anger. How did he violate the will of the queen of the gods? What was his offence? Why did she drive a man famous for his piety to such endless hardship and suffering? Can there be so much anger in the hearts of the heavenly gods?",
-    questionText: "What other storytelling techniques are used in Text A and Text B to engage the audience? Refer to one example from each text. Text A: Text B:",
+    stem: "Read the opening lines of the Odyssey and the Aeneid in Text A and Text B below. Text A: The Odyssey Tell me, Muse, the story of that resourceful man who was driven to wander far and wide after he had sacked the holy citadel of Troy. He saw the cities of many people and he learnt their ways. He suffered great anguish on the high seas in his struggles to preserve his life and bring his comrades home. But he failed to save those comrades, in spite of all his efforts. It was their own transgression that brought them to their doom, for in their folly they devoured the oxen of Hyperion the sun God and he saw to it that day would never return. Tell us this story, goddess daughter of Zeus, beginning at whatever point you will. Text B: The Aeneid I sing of arms and of the man, fated to be an exile, who long since left the land of Troy and came to Italy to the shores of Lavinium; and a great pounding he took by land and sea at the hands of the heavenly gods because of the fierce and unforgetting anger of Juno. Great too were his sufferings in war before he could find his city and carry his gods into Latium. This was the beginning of the Latin race, the Alban fathers and the high walls of Rome. Tell me, muse, the causes of her anger. How did he violate the will of the queen of the gods? What was his offence? Why did she drive a man famous for his piety to such endless hardship and suffering? Can there be so much anger in the hearts of the heavenly gods?\n\n(a) Name the feature of epic poetry found in both Text A and Text B.",
+    questionText: "What other storytelling techniques are used in Text A and Text B to engage the audience? Refer to one example from each text.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "foreshadowing, in medias res, asking questions, epithets, etc", marks: 6 },
+    { id: "r-1", kind: "criterion", verbatim: "Examples: foreshadowing, in medias res, asking questions, epithets, etc.", marks: 6, contextNote: "Two techniques to be referenced, one from each text: 1-3 marks each.\n*Inclusion of correct term for storytelling technique is not required for full marks.", permittedMarks: [0,6], parts: [{"id":"a","verbatim":"Text A:","marks":3,"permittedMarks":[0,1,2,3]},{"id":"b","verbatim":"Text B:","marks":3,"permittedMarks":[0,1,2,3]}] },
     ],
     sourceMaterial: {
           "kind": "source-text",

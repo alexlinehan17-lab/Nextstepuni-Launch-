@@ -1,4 +1,4 @@
-# Classical Studies: complete passages, question context and Q10(a) marks
+# Classical Studies: source passages, audit context and published assessment
 
 Twenty-one existing cards cut their source passage at 600 characters. Restore
 all ten complete source passages, including the second extract missing from
@@ -6,12 +6,14 @@ all ten complete source passages, including the second extract missing from
 own text. Also correct 2025 Ordinary Q10(a): its character-identification answer
 is four marks, not twenty, and its extra row and note belong to Q11(a).
 
-All 516 IDs, concepts, references, topic headings and source bindings remain.
-Twenty cards change only their stem. Q10(a) changes its stem and the answer and
-marks described below. One further card, 2024 Ordinary Q8(c), loses an unrelated
-Horace stem and its attachment is correctly described as the original question
-page. The other 494 authored and runtime cards are unchanged. No card boundaries
-or shared presentation/scoring code change.
+All 516 card IDs, concepts, references and topic headings remain. This draft
+now changes 28 complete card objects from main, preserving the other 488.
+The original 22-card passage/context correction is extended by seven audit
+repairs (Q10(b) is shared by the two sets), detailed in
+[audit-four/README.md](audit-four/README.md). These seven preserve every total:
+remove a paper footer, open at the correct photograph, restore the prior part
+needed to answer a question, and retain published partial assessment and full
+scheme qualifications. No shared presentation/scoring code changes.
 
 ## Complete source passages
 
@@ -70,16 +72,17 @@ listed in [full-stems/integrity.json](full-stems/integrity.json).
 python3 scripts/markbank/authoring/cl_source_corrections.py scripts/markbank/authored/classical-studies.json
 python3 scripts/markbank/authoring/cl_full_stems.py scripts/markbank/authored/classical-studies.json
 python3 scripts/markbank/authoring/cl_context_corrections.py scripts/markbank/authored/classical-studies.json
+python3 scripts/markbank/authoring/cl_audit_corrections.py scripts/markbank/authored/classical-studies.json
 bash /Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/heavy.sh node scripts/markbank/build-deck.mjs scripts/markbank/authored/classical-studies.json
 ```
 
 The rebuild retains 516 cards and drops none. Authored objects, generated card
 blocks and before/after legacy-generator output independently agree on the same
-22 changed IDs. All reviewed source PDFs and page-image hashes match the review.
+28 changed IDs. All reviewed source PDFs and page-image hashes match the review.
 
 Only Classical's content fingerprint changes, from the main-base
 `5329cf932e3d9e7c` (one-card revision `cb16196bdea4645b`) to
-`bd00ac45a662bb5d` (passage-only revision `2b32006008ef72ea`). [content-fingerprint.json](content-fingerprint.json)
+`aaec9460b3157233` (preceding head `bd00ac45a662bb5d`; passage-only revision `2b32006008ef72ea`). [content-fingerprint.json](content-fingerprint.json)
 records the narrow change. Coverage measurements, stored paper scope, reference
 hashes, preservation baseline and every other subject are unchanged.
 
@@ -91,37 +94,36 @@ independent denominator: PR #460 retains 2,750 first-reader candidate tasks in
 
 ## Validation and release
 
-The preceding 21-passage revision passed 439 required/targeted checks, lint,
-both type checks and the production build; all three GitHub workflows also
-passed at `0d7551960`. The Crito addition’s initial run
-passed 440 checks and failed one DOM text lookup because the app styles the
-follow-up instruction in a separate span. That assertion is corrected. Fresh
-verification is pending CI: local free disk fell to about 318 MiB, so no further
-heavy local checks or 2.5 GiB build were started. The lightweight context-helper
-checks pass. Details are in [integrity.json](integrity.json). Tests cover
-the actual session reveal and 0/4 or 4/4 scoring, obsolete saved row claims,
-complete long passages, correct extract-heading order, and guarded idempotent
-restoration which preserves manual scoring.
+The seven-card audit extension passes four regression tests, covering all 16
+Text A/B partial-mark combinations, actual reveal/grade interaction, invalid
+and obsolete claims, whole-answer Pompey scoring, guarded source corrections
+and photograph bindings. The preceding run passed the other 439 tests across
+six required/targeted files; its one failed new text lookup was corrected and
+all four new tests passed twice, including after the final crop adjustment.
+There are 443 unique passing focused tests. Lint and configured test type
+checking pass. The final rebuild retains 516 cards and drops none. Complete
+runtime/authored comparisons prove exactly seven changes and 509 unchanged
+objects from `152d69fa5`, or 28 changes and 488 unchanged from main. All fifteen
+full source pages and three source crops have been viewed. The generator
+reproduces these repairs while retaining its five pre-existing manual
+exceptions; it does not overwrite the authored manifest. Detailed evidence,
+initial failures and recovery logs are in `audit-four/`.
 
-The previous one-card revision passed 270 targeted/required checks, lint,
-application type checking and its recovered production build. Its full suite
-had 663 passing files, 12,448 passing tests and six skips; five files failed
-because of one changed-content fingerprint assertion and missing local Functions
-dependencies. After those causes were addressed, all five failed files plus the
-correction regression passed: six files, 197 tests. These historical logs are
-retained and are not presented as a fresh full-suite pass for the 21-card change.
+Current parser counts are not a completion claim. All 25 audit categories have
+an explicit batch disposition in [AUDIT-CHECKS.md](audit-four/AUDIT-CHECKS.md).
+The 9+8+8 painting and 10+10 sculpture assessments remain open with the audit
+lane's shared scoring work, as does the earlier Crito 2+10 assessment.
+Independent source review, actual source-reader operation and current approved
+design phone/laptop light/dark acceptance remain outstanding. Prior Safari
+accessibility checks are not visual acceptance. The earlier Computer Use
+denial applied to the Studyclix URL then open; it has not been retried.
 
-Native Safari previously confirmed one four-mark answer row and a 4/4 selection
-through accessibility controls. The original source reader cleared loading with
-a temporary local Vite allow-list configuration. Visual sign-off is still open:
-captures omitted the main card/source modal. Later browser inspection was stopped
-by automatic approval review because Computer Use was not allowed on the current
-URL. No browser retry or bypass was attempted. The owned preview is stopped.
-
-This is a proposed correction set, not subject completion. The broader boundary
-review, other card issues, missing source and uncarded tasks remain in PR #460.
-The coordinator owns merging. Because Q10(a)'s marks change to a part tariff
-printed only in the scheme, release awaits Alex's confirmation under
-CARD-STANDARD's live-card marks rule; the standing exception expressly names
-marks printed in the paper. Keep this PR draft pending visual review and release
-confirmation.
+Alex's 1 December ruling permits this terminal to merge its own checked work
+and verify it live. Release follows #464, current-main integration and required
+checks on the latest head, with the STATUS.md MERGING/MERGED protocol. The design
+branch #432 is excluded. Q10(a)'s proposed 20-to-4 correction still needs the
+specific live-mark confirmation recorded by CARD-STANDARD: the four-mark part
+allocation is printed in the scheme, while the standing exception names marks
+printed in the paper. Keep this PR draft until its outstanding checks and
+release conditions are satisfied. Neither the subject nor the four audit
+examples are claimed fully accepted or live.

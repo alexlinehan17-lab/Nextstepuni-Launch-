@@ -10137,7 +10137,16 @@
    ],
    "sourceLabel": "Picture/Illustration",
    "attribution": "SEC Classical Studies 2021 Ordinary Level Paper X — © State Examinations Commission.",
-   "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+   "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+   "sourceFileid": "LC008GLP004EV",
+   "regions": [
+    [
+     0.09,
+     0.575,
+     0.79,
+     0.885
+    ]
+   ]
   }
  },
  {
@@ -10179,7 +10188,16 @@
    ],
    "sourceLabel": "Picture/Illustration",
    "attribution": "SEC Classical Studies 2021 Ordinary Level Paper X — © State Examinations Commission.",
-   "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+   "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+   "sourceFileid": "LC008GLP004EV",
+   "regions": [
+    [
+     0.09,
+     0.575,
+     0.79,
+     0.885
+    ]
+   ]
   }
  },
  {
@@ -10215,7 +10233,16 @@
    ],
    "sourceLabel": "Picture/Illustration",
    "attribution": "SEC Classical Studies 2021 Ordinary Level Paper X — © State Examinations Commission.",
-   "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+   "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+   "sourceFileid": "LC008GLP004EV",
+   "regions": [
+    [
+     0.09,
+     0.575,
+     0.79,
+     0.885
+    ]
+   ]
   }
  },
  {
@@ -10287,7 +10314,16 @@
    ],
    "sourceLabel": "Picture/Illustration",
    "attribution": "SEC Classical Studies 2021 Ordinary Level Paper X — © State Examinations Commission.",
-   "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+   "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+   "sourceFileid": "LC008GLP004EV",
+   "regions": [
+    [
+     0.09,
+     0.575,
+     0.79,
+     0.885
+    ]
+   ]
   }
  },
  {
@@ -12279,7 +12315,7 @@
   "topicId": "classical-studies-legacy-10",
   "conceptId": "opinion-wheeler-justified-calling-painting-masterpiece",
   "questionRef": "2022 HL Topic 10(iv) Q(c)",
-  "questionText": "In your opinion, is Wheeler justified in calling this painting a masterpiece? Give reasons for your answer. _____________________________________________________ Do not hand this up. This document will not be returned to the State Examinations Commission.",
+  "questionText": "In your opinion, is Wheeler justified in calling this painting a masterpiece? Give reasons for your answer.",
   "tariffModel": {
    "kind": "questionTotal"
   },
@@ -12351,7 +12387,16 @@
    ],
    "sourceLabel": "Picture/Illustration",
    "attribution": "SEC Classical Studies 2022 Higher Level Paper X — © State Examinations Commission.",
-   "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+   "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+   "sourceFileid": "LC008ALP004EV",
+   "regions": [
+    [
+     0.09,
+     0.09,
+     0.9,
+     0.42
+    ]
+   ]
   }
  },
  {
@@ -19090,36 +19135,52 @@
   "questionRef": "2022 OL Topic 3(iv) Q(b)",
   "questionText": "What is your opinion of the behaviour of Pompey in that battle?",
   "tariffModel": {
-   "kind": "questionTotal"
+   "kind": "fixed"
   },
   "totalMarks": 10,
   "rows": [
    {
     "id": "r-1",
-    "kind": "point",
-    "verbatim": "Plutarch paints a picture of a thoroughly disunited republican force with Pompey being the target of scorn and derision, already on the back foot after Dyrrachium, and more or less forced to fight",
-    "marks": null
-   },
-   {
-    "id": "r-2",
-    "kind": "point",
-    "verbatim": "On the day, he was probably wrong (a) to put so much trust in an inexperienced cavalry and (b) to order his line not to advance at a run",
-    "marks": null
-   },
-   {
-    "id": "r-3",
-    "kind": "point",
-    "verbatim": "Worst of all, he abandoned his men and left them to their fate",
-    "marks": null
-   },
-   {
-    "id": "r-4",
-    "kind": "point",
-    "verbatim": "His leadership was weak and lacking in conviction",
-    "marks": null
+    "kind": "criterion",
+    "verbatim": "Plutarch paints a picture of a thoroughly disunited republican force with Pompey being the target of scorn and derision, already on the back foot after Dyrrachium, and more or less forced to fight. On the day, he was probably wrong (a) to put so much trust in an inexperienced cavalry and (b) to order his line not to advance at a run. Worst of all, he abandoned his men and left them to their fate. His leadership was weak and lacking in conviction.",
+    "marks": 10,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "contextNote": "One point. (10.) (10 marks)\nExaminers will make use of the full range of marks available for each question or sub-question."
    }
   ],
-  "notes": "The scheme prints 'One point. (10.) (10 marks)' for this ask."
+  "notes": "One point. (10.) (10 marks)",
+  "stem": "(a) Give an account of the Battle of Pharsalus in 48 BC in which the army of Julius Caesar defeated the army of Pompey.",
+  "sourceMaterial": {
+   "kind": "source-question",
+   "label": "Topic 3(iv)",
+   "title": "The printed question",
+   "pages": [
+    3
+   ],
+   "regions": [
+    [
+     0.09,
+     0.33,
+     0.92,
+     0.388
+    ]
+   ],
+   "sourceFileid": "LC008GLP000EV",
+   "attribution": "SEC Classical Studies 2022 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+  }
  },
  {
   "id": "clas-2022-ol-t3ivc",
@@ -22591,7 +22652,7 @@
   "topicId": "classical-studies-0-3",
   "conceptId": "other-storytelling-techniques-used-text-text",
   "questionRef": "2023 HL Q10(b)",
-  "questionText": "What other storytelling techniques are used in Text A and Text B to engage the audience? Refer to one example from each text. Text A: Text B:",
+  "questionText": "What other storytelling techniques are used in Text A and Text B to engage the audience? Refer to one example from each text.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -22599,13 +22660,42 @@
   "rows": [
    {
     "id": "r-1",
-    "kind": "point",
-    "verbatim": "foreshadowing, in medias res, asking questions, epithets, etc",
-    "marks": 6
+    "kind": "criterion",
+    "verbatim": "Examples: foreshadowing, in medias res, asking questions, epithets, etc.",
+    "marks": 6,
+    "permittedMarks": [
+     0,
+     6
+    ],
+    "contextNote": "Two techniques to be referenced, one from each text: 1-3 marks each.\n*Inclusion of correct term for storytelling technique is not required for full marks.",
+    "parts": [
+     {
+      "id": "a",
+      "verbatim": "Text A:",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "id": "b",
+      "verbatim": "Text B:",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ]
+     }
+    ]
    }
   ],
-  "notes": "The scheme prints 'Two techniques to be referenced, one from each text: 1-3 marks each. 6' for this ask.",
-  "stem": "Read the opening lines of the Odyssey and the Aeneid in Text A and Text B below. Text A: The Odyssey Tell me, Muse, the story of that resourceful man who was driven to wander far and wide after he had sacked the holy citadel of Troy. He saw the cities of many people and he learnt their ways. He suffered great anguish on the high seas in his struggles to preserve his life and bring his comrades home. But he failed to save those comrades, in spite of all his efforts. It was their own transgression that brought them to their doom, for in their folly they devoured the oxen of Hyperion the sun God and he saw to it that day would never return. Tell us this story, goddess daughter of Zeus, beginning at whatever point you will. Text B: The Aeneid I sing of arms and of the man, fated to be an exile, who long since left the land of Troy and came to Italy to the shores of Lavinium; and a great pounding he took by land and sea at the hands of the heavenly gods because of the fierce and unforgetting anger of Juno. Great too were his sufferings in war before he could find his city and carry his gods into Latium. This was the beginning of the Latin race, the Alban fathers and the high walls of Rome. Tell me, muse, the causes of her anger. How did he violate the will of the queen of the gods? What was his offence? Why did she drive a man famous for his piety to such endless hardship and suffering? Can there be so much anger in the hearts of the heavenly gods?",
+  "notes": "Two techniques to be referenced, one from each text: 1-3 marks each.",
+  "stem": "Read the opening lines of the Odyssey and the Aeneid in Text A and Text B below. Text A: The Odyssey Tell me, Muse, the story of that resourceful man who was driven to wander far and wide after he had sacked the holy citadel of Troy. He saw the cities of many people and he learnt their ways. He suffered great anguish on the high seas in his struggles to preserve his life and bring his comrades home. But he failed to save those comrades, in spite of all his efforts. It was their own transgression that brought them to their doom, for in their folly they devoured the oxen of Hyperion the sun God and he saw to it that day would never return. Tell us this story, goddess daughter of Zeus, beginning at whatever point you will. Text B: The Aeneid I sing of arms and of the man, fated to be an exile, who long since left the land of Troy and came to Italy to the shores of Lavinium; and a great pounding he took by land and sea at the hands of the heavenly gods because of the fierce and unforgetting anger of Juno. Great too were his sufferings in war before he could find his city and carry his gods into Latium. This was the beginning of the Latin race, the Alban fathers and the high walls of Rome. Tell me, muse, the causes of her anger. How did he violate the will of the queen of the gods? What was his offence? Why did she drive a man famous for his piety to such endless hardship and suffering? Can there be so much anger in the hearts of the heavenly gods?\n\n(a) Name the feature of epic poetry found in both Text A and Text B.",
   "sourceMaterial": {
    "kind": "source-text",
    "label": "OFFICIAL EXTRACT",

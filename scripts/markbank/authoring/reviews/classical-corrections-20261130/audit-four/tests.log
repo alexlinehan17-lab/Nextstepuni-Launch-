@@ -1,0 +1,169 @@
+RUN  v4.1.11 /Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130
+
+ ❯ test/classicalAuditExamples.test.tsx (4 tests | 1 failed) 211ms
+   × the storytelling task assesses one referenced technique from each text with published partial credit 182ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/classicalAuditExamples.test.tsx > the storytelling task assesses one referenced technique from each text with published partial credit
+TestingLibraryElementError: Unable to find an element with the text: You claimed 4 of 6 marks. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+<body>
+  <div />
+  <div
+    class="mark-bank-theme "
+    style="position: fixed; inset: 0px; z-index: 120; background: var(--mb-canvas); font-family: \"DM Sans\", system-ui, sans-serif; overflow-y: auto; overscroll-behavior: contain; padding-bottom: calc(132px + var(--sab, 0px));"
+  >
+    <div
+      style="position: sticky; top: 0px; z-index: 3; background: var(--mb-paper); border-bottom: 1px solid var(--mb-border);"
+    >
+      <div
+        class="mb-session-bar"
+        style="max-width: 664px; margin: 0px auto; padding: 0px 16px; height: 58px; display: flex; align-items: center; gap: 14px;"
+      >
+        <button
+          aria-label="Leave review"
+          class="product-action product-action--secondary mb-session-leave"
+          type="button"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-log-out"
+            fill="none"
+            height="16"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="16"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="m16 17 5-5-5-5"
+            />
+            <path
+              d="M21 12H9"
+            />
+            <path
+              d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"
+            />
+          </svg>
+          <span
+            class="mb-session-leave-label"
+          >
+            Leave review
+          </span>
+        </button>
+        <span
+          style="font: 500 13px / 1.5 \"DM Sans\", system-ui, sans-serif; color: var(--mb-ink-2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex-shrink: 1; min-width: 0px;"
+        >
+          <span
+            aria-hidden="true"
+            style="display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: rgb(184, 74, 12); margin-right: 7px;"
+          />
+          Classical Studies
+           ·
+          HL
+        </span>
+        <span
+          style="flex: 1 1 0%;"
+        />
+        <span
+          style="font: 700 11.5px / 1.5 \"Roboto Mono\", ui-monospace, monospace; color: var(--mb-muted); font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right;"
+        >
+          <span
+            style="display: block;"
+          >
+            <span
+              class="mb-session-count-long"
+            >
+              1
+               of
+              1
+               this review
+            </span>
+            <span
+              class="mb-session-count-short"
+            >
+              1
+               of
+              1
+            </span>
+          </span>
+        </span>
+      </div>
+      <div
+        aria-hidden="true"
+        style="display: flex; gap: 4px; width: 100%; padding: 0px 16px 10px; max-width: 1092px; margin: 0px auto;"
+      >
+        <div
+          style="height: 4px; flex: 1 1 0%; border-radius: 999px; background: rgb(235, 105, 42); transition: background 240ms;"
+        />
+      </div>
+    </div>
+    <div
+      class="mb-card-in mb-session-workspace"
+      data-focus="false"
+      style="max-width: 664px; margin: 0px auto; padding: 38px 16px 0px; display: flex; align-items: flex-start; gap: 0px; flex-direction: column;"
+    >
+      <div
+        data-testid="mark-bank-question-pane"
+        style="width: 100%; max-width: 100%; flex: 0 0 auto; position: static; top: 96px; scroll-margin-top: 74px;"
+      >
+        <div
+          class="mb-session-paper"
+          style="position: relative;"
+        >
+          <div
+            aria-hidden="true"
+            style="position: absolute; inset: 8px -8px -8px 8px; background: transparent; pointer-events: none;"
+          />
+          <div
+            aria-hidden="true"
+            style="position: absolute; background: transparent; pointer-events: none; top: -8px; left: -8px; right: 0px; height: 2px;"
+          />
+          <div
+            aria-hidden="true"
+            style="position: absolute; background: transparent; pointer-events: none; top: -8px; right: 0px; width: 2px; height: 8px;"
+          />
+          <div
+            aria-hidden="true"
+            style="position: absolute; background: transparent; pointer-events: none; top: -8px; left: -8px; bottom: 0px; width: 2px;"
+          />
+          <div
+            aria-hidden="true"
+            style="position: absolute; background: transparent; pointer-events: none; bottom: 0px; left: -8px; width: 8px; height: 2px;"
+          />
+          <div
+            class="mb-question-sheet"
+            style="position: relative; background: var(--mb-paper); overflow: hidden; border: 1.5px solid var(--mb-border); border-radius: 16px; box-shadow: 0 12px 28px rgba(38, 32, 27, .055);"
+          >
+            <div
+              style="padding: 16px 18px 18px;"
+            >
+              <div
+                style="display: flex; justify-content: space-between; align-items: baseline; gap: 10px;"
+              >
+                <span
+                  style="font: 700 9.5px / 1.5 \"DM Sans\", system-ui, sans...
+ ❯ Object.getElementError ../NextStepUni-MarkBank-Lanes-20261104/shared/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../NextStepUni-MarkBank-Lanes-20261104/shared/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../NextStepUni-MarkBank-Lanes-20261104/shared/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../NextStepUni-MarkBank-Lanes-20261104/shared/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ test/classicalAuditExamples.test.tsx:39:17
+     37|   fireEvent.click(within(a).getByRole('button', { name: /^Award 1 mark…
+     38|   fireEvent.click(within(b).getByRole('button', { name: /^Award 3 mark…
+     39|   expect(screen.getByText('You claimed 4 of 6 marks')).toBeInTheDocume…
+       |                 ^
+     40| });
+     41|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 6 passed (7)
+      Tests  1 failed | 442 passed (443)
+   Start at  21:53:08
+   Duration  69.88s (transform 22.04s, setup 186ms, import 33.76s, tests 33.63s, environment 1.85s)
