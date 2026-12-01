@@ -32,6 +32,7 @@ jobs:
           result = source.apply(source.lift(), False)
           assert not result['changed'], 'Reviewed stems differ from source'
           assert len(result['already']) == 500, len(result['already'])
+          result['missingLine'] = [{'paper': list(key), 'cards': value} for key, value in result['missingLine'].items()]
           print(json.dumps(result, indent=2, ensure_ascii=False))
           PY
       - name: Regenerate with every source guard enabled
