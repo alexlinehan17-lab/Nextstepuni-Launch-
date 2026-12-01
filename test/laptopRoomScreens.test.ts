@@ -132,3 +132,12 @@ describe('Future Finder (the survey\'s sections 15 and 16)', () => {
     expect(css).toMatch(/\.ff7-intro \{ display: grid; grid-template-columns: minmax\(0, 1fr\) 400px;/);
   });
 });
+
+describe('Coursework Studio (the survey\'s section 19)', () => {
+  test('the list of projects keeps its width; the page beside it uses the room with a readable line', () => {
+    const css = read('components/CourseworkStudio/coursework-7.css');
+    expect(css).toMatch(/\.cw7-layout \{ display: grid; grid-template-columns: 220px minmax\(0, 1fr\);/);
+    expect(ruleIn(css, '.frame-laptop-page .cw7-main')).toMatch(/padding-left:\s*64px/);
+    expect(ruleIn(css, '.frame-laptop-page .cw7-main .cw7-lead')).toMatch(/max-width:\s*64ch/);
+  });
+});

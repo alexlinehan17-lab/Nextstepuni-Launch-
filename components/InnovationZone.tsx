@@ -173,7 +173,7 @@ const LP7_COLUMN_TOOLS = new Set(['planner', 'future-finder-revamped', 'points-p
  * joins when its own page has been spread out to match (area 12d, group by group); until then it keeps its
  * own column. Phones and iPads never take it.
  */
-const LAPTOP_PAGE_TOOLS = new Set(['catalogue', 'paper-trail', 'mark-bank', 'planner', 'topic-atlas', 'points-passport', 'future-finder-revamped', 'college-compass']);
+const LAPTOP_PAGE_TOOLS = new Set(['catalogue', 'paper-trail', 'mark-bank', 'planner', 'topic-atlas', 'points-passport', 'future-finder-revamped', 'college-compass', 'coursework-companion']);
 /** The Launchpad's categories, in one menu (board c-launch-header: "All tools"). */
 const CATEGORY_OPTIONS = [
   { value: 'all', label: 'All tools' },

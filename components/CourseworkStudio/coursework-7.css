@@ -194,3 +194,8 @@
   .cw7-milestone { grid-template-columns: 44px 28px minmax(0, 1fr) auto; }
   .cw7-step-actions { grid-column: auto; }
 }
+/* On the laptop page (the survey's section 19): the list of projects keeps its width (220px, as the survey's note
+   says; its picture drew 260); the page beside it uses the room, 64px from the list's line, and its running text
+   keeps a readable line. */
+.frame-laptop-page .cw7-main { padding-left: 64px; }
+.frame-laptop-page .cw7-main .cw7-lead { max-width: 64ch; }
