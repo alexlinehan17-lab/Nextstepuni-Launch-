@@ -26,7 +26,11 @@ const schemeSources = task => task.schemePages
 // Atlas rows and answer maps onto the committed June output, which it leaves exactly as it is (the June ledgers'
 // card-correction guard reads hashes of deck blocks that later deck builds have since re-emitted).
 const DEFERRED_ONLY = process.argv.includes('--deferred');
-for (const filename of readdirSync(reviewDir).filter(name => name.endsWith('.json')).sort()) {
+// Match the existing June build followed by --deferred: a full regeneration
+// keeps that published order as well as each sitting's independent identities.
+const reviewFiles = readdirSync(reviewDir).filter(name => name.endsWith('.json')).sort((a, b) =>
+  Number(a.includes('-deferred')) - Number(b.includes('-deferred')) || a.localeCompare(b));
+for (const filename of reviewFiles) {
   const review = JSON.parse(readFileSync(resolve(reviewDir, filename)));
   if (DEFERRED_ONLY && review.sitting !== 'deferred') continue;
   // A deferred sitting's ledger ("sitting": "deferred") is its own edition: ids am-<year>-<lvl>-deferred-…, its paper
@@ -232,7 +236,8 @@ for (const filename of !DEFERRED_ONLY && existsSync(translatedDir) ? readdirSync
     if (JSON.stringify(validation.selections) !== JSON.stringify(paper.selectionDirectives.map(({ page, text }) => ({ page, text })))
       || paper.selectionDirectives.some(item => !item.classification || !item.reason))
       throw new Error(`${prefix}: unclassified or stale Irish selection directive`);
-    const canonicalCards = cards.filter(card => card.year === review.year && card.level === paper.level);
+    const canonicalCards = cards.filter(card => card.year === review.year && card.level === paper.level
+      && !card.id.startsWith(`am-${review.year}-${short}-deferred-`));
     const mappedIds = paper.questions.flatMap(question => question.canonicalTaskIds);
     if (canonicalCards.length !== paper.practiceTaskCount || new Set(mappedIds).size !== mappedIds.length
       || JSON.stringify([...mappedIds].sort()) !== JSON.stringify(canonicalCards.map(card => card.id).sort()))
