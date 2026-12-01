@@ -169,3 +169,10 @@ describe('How They Did It (the survey\'s sections 25 and 26)', () => {
     expect(ruleIn(css, '.frame-laptop-page .hw7-read p')).toMatch(/max-width:\s*680px/);
   });
 });
+
+describe('Listening Studio (the survey\'s section 20)', () => {
+  test('today\'s layout with the sidebar open; with it closed, up to the cap', () => {
+    expect(ruleIn(read('components/ListeningStudio/listening-studio.css'), '.ls7-host:not(.mobile-editorial) > main.launchpad-approved'))
+      .toMatch(/max-width:\s*max\(min\(1140px, 100%\), min\(100% - 36px, var\(--page-cap\) \+ 42px\)\) !important/);
+  });
+});
