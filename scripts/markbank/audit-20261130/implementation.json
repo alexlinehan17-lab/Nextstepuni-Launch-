@@ -16,7 +16,7 @@
     "lt-2024-hl-a-1-c",
     "maths-2026-hl-p2-q1-a"
   ],
-  "status": "persistent_goal_active_dcg_source_verified_full_audit_open",
+  "status": "persistent_goal_active_construction_source_verified_full_audit_open",
   "scopeSource": "https://mark-bank-revised-decisions.nextstepuniinfo.chatgpt.site/handoff.html",
   "categories": [
     {
@@ -692,7 +692,25 @@
       "agreedFrameTests": 146,
       "agreedFrameTestFiles": 6,
       "historyCIRepair": "Updated two strict History inventories for the source-verified Ricci six-option pool and Life cover positive/negative paragraph separation. No History runtime data changed.",
-      "visualReview": "Pending: native Chrome reports the current page but selecting the dedicated window times out. No new DCG device/theme acceptance claimed."
+      "visualReview": "2010 OL C1(c) reviewed in Chrome at 390 × 844 light/dark: original solution hidden before reveal, complete upright drawing after reveal/enlargement, 4/17 partial and 17/17 full awards. Other DCG cases and laptop review remain pending.",
+      "remoteChecks": "Commit 48c890b5 passed Verify and deploy, CodeQL, and Sidebar and module browser review; draft app deploy remains excluded."
+    },
+    "constructionOriginalIssues": {
+      "cards": 3,
+      "originalIssues": 4,
+      "tests": 386,
+      "testFiles": 7,
+      "sourceValidationTests": 6,
+      "testTypecheck": "passed",
+      "changedTypeScriptLint": "passed_no_warnings",
+      "agreedFrameTests": 16,
+      "agreedFrameTestFiles": 2,
+      "sourceEvidence": "construction-original-issues.json",
+      "preservation": "Exactly three authored/runtime cards change. All 1310 card identities/references, questions, rows, prices and original figures remain; 2020 paragraph breaks are restored by normal generation.",
+      "authoring": "Three exact inspected source regions and six original PDF hashes verified; replay is idempotent and rejects conflicting routes. Original validators pass for 2014, 2017 and 2020 Higher with source/figure and mutation checks.",
+      "reconciliation": "874/874 printed asks covered, 1310 cards, zero open, orphan, unparsed or excluded tasks.",
+      "visualReview": "Pending. Safari accessibility reports the complete typed task and page-5 reader for 2017 in both phone themes; native captures omit card content, then fail with noWindowsAvailable. This does not constitute visual acceptance.",
+      "coordination": "No answer rows or shared styles changed; retain Claude PR #453 answer-context improvements when integrating."
     }
   },
   "contentFingerprints": "content-fingerprint-amendments.json",
@@ -721,13 +739,13 @@
     "testFiles": 8,
     "testsPassed": 341,
     "testTypecheck": "passed",
-    "latestLocalReviewCommit": "7206c1a9a66722dac674f6e1ab489fcd8bfc8154",
+    "latestLocalReviewCommit": "57f30abd404aac61c758236be658bab2c30e0669",
     "latestChecks": {
-      "auditDataCommit": "506e0304daf83a79a7da9165bfbaf87fb53d6ed3 plus DCG source/prompt repairs and History inventory corrections",
-      "files": 6,
-      "passed": 146,
-      "designChange": "No shared component or stylesheet changes. Existing source reader and marking controls present the repaired DCG data.",
-      "visualAcceptance": "New DCG device/theme review pending after native Chrome control timeout. Previously verified visual checks remain recorded separately."
+      "auditDataCommit": "48c890b5 plus three Construction source repairs",
+      "files": 2,
+      "passed": 16,
+      "designChange": "No shared component or stylesheet changes. Latest design/screens fac154bc only adds French text-direction/Russian changes already present in the integration checkout.",
+      "visualAcceptance": "Pending. Safari accessibility reports the complete typed task and page-5 reader for 2017 in both phone themes; native captures omit card content, then fail with noWindowsAvailable. This does not constitute visual acceptance."
     },
     "printedOutputPatch": "printed-output-integration.patch",
     "answerReaderPatch": "answer-reader-integration.patch",

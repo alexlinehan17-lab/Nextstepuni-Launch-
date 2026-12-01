@@ -33,6 +33,7 @@ import fitz
 
 import construction_corrections
 import construction_figures
+import construction_audit_20261130
 
 R = Path(__file__).resolve().parents[3]
 FIGURE_DIR = R / 'public/exam-figures/construction-studies/markbank'
@@ -236,6 +237,7 @@ class Draft:
         label = (f"ORIGINAL QUESTION 10{' — ALTERNATIVE' if alt else ''}" if (q == '10' and self.alt) else f'ORIGINAL QUESTION {q}')
         card['sourceMaterial'] = dict(kind='source-illustration', label=label, title=meta['title'], pages=[1, meta['page']],
                                       attribution=self.ATTRIBUTION, presentationNote=meta['note'])
+        construction_audit_20261130.apply(card)
         if groups:
             card['taskGroups'] = groups
         self.tasks.append(dict(questionNumber=q, alternative=alt, correction=cid in self.legacy, card=card,
@@ -365,8 +367,9 @@ def validate(d, m, images=True, figure_dir=FIGURE_DIR, integrated=True):
         assert t['questionNumber'] == b['questionNumber'] == q and t.get('alternative', False) == (qk == '10-alt'), key
         assert (c['subjectId'], c['year'], c['level'], c['section']) == ('construction-studies', year, level, 'B')
         assert c['tariffModel'] == {'kind': 'fixed'} and c['questionRef'].startswith(f'{year} {CODE[level]} Q{qk}'), key
-        assert c['questionFigureKey'] == f'{FP}q{qk}-original' and c['questionFigureIncludesPrompt'] is True, key
-        assert c['sourceMaterial']['pages'] == [1, m.PAPER_PAGE[qk]] and t['requiredQuestionFigures'] == [c['questionFigureKey']], key
+        assert c['questionFigureKey'] == f'{FP}q{qk}-original' and t['requiredQuestionFigures'] == [c['questionFigureKey']], key
+        if not construction_audit_20261130.validate(c):
+            assert c['questionFigureIncludesPrompt'] is True and c['sourceMaterial']['pages'] == [1, m.PAPER_PAGE[qk]], key
         assert c.get('figureKey') == (FP + m.SOLUTION[key] if key in m.SOLUTION else None), key
         assert t['requiredSolutionFigures'] == ([FP + m.SOLUTION[key]] if key in m.SOLUTION else []), key
         assert figures[f'q{qk}-original']['solution'] is False and (key not in m.SOLUTION or figures[m.SOLUTION[key]]['solution'] is True), key

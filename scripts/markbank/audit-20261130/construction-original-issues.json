@@ -1,0 +1,1229 @@
+{
+  "scope": "Three original audit examples. Wider Construction part/reader candidates remain open. No answer-summary changes from PR #453 are included.",
+  "cards": [
+    {
+      "cardId": "cons-2017-hl-q9-c",
+      "before": {
+        "id": "cons-2017-hl-q9-c",
+        "subjectId": "construction-studies",
+        "year": 2017,
+        "level": "higher",
+        "section": "B",
+        "topicId": "cons-2-7",
+        "conceptId": "test-may-carried-out-measure-consistency",
+        "questionRef": "2017 HL Q9(c)",
+        "stem": "",
+        "questionText": "Using notes and freehand sketches, describe one test that may be carried out to measure consistency in the quality of all concrete delivered to a site.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 16,
+        "rows": [
+          {
+            "id": "note",
+            "kind": "criterion",
+            "verbatim": "Note",
+            "marks": 8,
+            "contextNote": "Slump Test\nProcedure:\n• clean the internal surface of the mould and apply oil\n• place the mould on a smooth horizontal non-porous base plate\n• fill the mould with the prepared concrete mix in 3 approximately equal layers\n• tamp each layer with 25 strokes of the rounded end of the tamping rod in a uniform manner over the cross section of the mould\n• for the subsequent layers, the tamping should penetrate into the underlying layer\n• remove the excess concrete and level the surface with a trowel\n• clean away the mortar or water leaked out between the mould and the base plate\n• raise the mould from the concrete immediately and slowly in vertical direction\n• measure the slump as the difference between the height of the mould and that of high point of the specimen being tested\n• the greater the slump, the weaker the concrete\n• batches for the same job, i.e. foundations - should have the same slump.\nCube Test\n• the cube test assesses the strength of concrete used in a structure, by selecting a sample cube of the concrete and by testing that sample\n• clean and lightly oil all surfaces of the steel cube mould\n• select a representative sample of concrete\n• place the concrete in the mould in three equal layers\n• tamp each layer 6 times with the tamping rod\n• clean off surplus concrete and rub exposed top surface smooth using a steel trowel\n• store the concrete cube overnight internally and ensure an ambient room temperature is maintained\n• strike the steel mould after 12 hours\n• record essential information-(date/ strength/ location) on the top surface of the cube using a waterproof marker\n• store the concrete cube in a designated heated water storage tank until collected and brought to the testing facility\n• cubes may be tested at 7 day intervals starting from the date of pouring (7, 14, 21, 28 days)\n• cubes are tested using Uniformly Distributed Loading, UDL applied at constant increasing pressure - to destruction\n• the crushing strength is recorded as N/mm².",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "id": "sketch",
+            "kind": "criterion",
+            "verbatim": "Sketch",
+            "marks": 8,
+            "contextNote": "Freehand sketches of the test, as in the scheme.",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ],
+        "questionFigureKey": "construction-studies-2017-HL-q9-original",
+        "questionFigureIncludesPrompt": true,
+        "figureKey": "construction-studies-2017-HL-q9-test",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "ORIGINAL QUESTION 9",
+          "title": "Reinforced strip foundation and concrete quality",
+          "pages": [
+            1,
+            5
+          ],
+          "attribution": "SEC Leaving Certificate Construction Studies 2017 Higher Level — © State Examinations Commission.",
+          "presentationNote": "Original sketch retained. All four printed stages in (b) are required, each separately marked; the scheme accepts either the slump test or the cube test in (c)."
+        }
+      },
+      "after": {
+        "id": "cons-2017-hl-q9-c",
+        "subjectId": "construction-studies",
+        "year": 2017,
+        "level": "higher",
+        "section": "B",
+        "topicId": "cons-2-7",
+        "conceptId": "test-may-carried-out-measure-consistency",
+        "questionRef": "2017 HL Q9(c)",
+        "stem": "",
+        "questionText": "Using notes and freehand sketches, describe one test that may be carried out to measure consistency in the quality of all concrete delivered to a site.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 16,
+        "rows": [
+          {
+            "id": "note",
+            "kind": "criterion",
+            "verbatim": "Note",
+            "marks": 8,
+            "contextNote": "Slump Test\nProcedure:\n• clean the internal surface of the mould and apply oil\n• place the mould on a smooth horizontal non-porous base plate\n• fill the mould with the prepared concrete mix in 3 approximately equal layers\n• tamp each layer with 25 strokes of the rounded end of the tamping rod in a uniform manner over the cross section of the mould\n• for the subsequent layers, the tamping should penetrate into the underlying layer\n• remove the excess concrete and level the surface with a trowel\n• clean away the mortar or water leaked out between the mould and the base plate\n• raise the mould from the concrete immediately and slowly in vertical direction\n• measure the slump as the difference between the height of the mould and that of high point of the specimen being tested\n• the greater the slump, the weaker the concrete\n• batches for the same job, i.e. foundations - should have the same slump.\nCube Test\n• the cube test assesses the strength of concrete used in a structure, by selecting a sample cube of the concrete and by testing that sample\n• clean and lightly oil all surfaces of the steel cube mould\n• select a representative sample of concrete\n• place the concrete in the mould in three equal layers\n• tamp each layer 6 times with the tamping rod\n• clean off surplus concrete and rub exposed top surface smooth using a steel trowel\n• store the concrete cube overnight internally and ensure an ambient room temperature is maintained\n• strike the steel mould after 12 hours\n• record essential information-(date/ strength/ location) on the top surface of the cube using a waterproof marker\n• store the concrete cube in a designated heated water storage tank until collected and brought to the testing facility\n• cubes may be tested at 7 day intervals starting from the date of pouring (7, 14, 21, 28 days)\n• cubes are tested using Uniformly Distributed Loading, UDL applied at constant increasing pressure - to destruction\n• the crushing strength is recorded as N/mm².",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "id": "sketch",
+            "kind": "criterion",
+            "verbatim": "Sketch",
+            "marks": 8,
+            "contextNote": "Freehand sketches of the test, as in the scheme.",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ],
+        "questionFigureKey": "construction-studies-2017-HL-q9-original",
+        "questionFigureIncludesPrompt": false,
+        "figureKey": "construction-studies-2017-HL-q9-test",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "ORIGINAL QUESTION 9",
+          "title": "Reinforced strip foundation and concrete quality",
+          "pages": [
+            5
+          ],
+          "attribution": "SEC Leaving Certificate Construction Studies 2017 Higher Level — © State Examinations Commission.",
+          "presentationNote": "Original sketch retained. All four printed stages in (b) are required, each separately marked; the scheme accepts either the slump test or the cube test in (c).",
+          "regions": [
+            {
+              "p": 5,
+              "r": [
+                0.05040153,
+                0.04631829,
+                0.97442967,
+                0.35866983
+              ]
+            }
+          ]
+        }
+      },
+      "questionFigure": {
+        "key": "construction-studies-2017-HL-q9-original",
+        "source": "paper-trail-corpus/exampapers/2017/LC029ALP000EV.pdf",
+        "page": 5,
+        "rect": [
+          30,
+          39,
+          580,
+          302
+        ],
+        "renderScale": 2,
+        "solution": false,
+        "sha256": "edbada276ae509da7ccae0a93e606f5d9d5bb1293cbb65fbaeca8feb008977ae",
+        "visuallyInspected": true
+      },
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2017/LC029ALP000EV.pdf",
+          "sha256": "3751ae5b7139751f60b07b1c367487cabe10aa77c7953d60b762787498cf8804"
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2017/LC029ALP000EV.pdf",
+          "sha256": "822396a75a761c0401757fdb5b6a7334fd49f049525c844b7b9437d8df9e299c"
+        }
+      ],
+      "finding": "Keep the existing typed assessed task visible beside the unchanged complete original question crop; open the source reader at that exact crop instead of the cover. The full shared question and all original solution figures remain.",
+      "scoring": "Every existing row, partial-credit step, task group and published total is unchanged."
+    },
+    {
+      "cardId": "cons-2014-hl-q3-b",
+      "before": {
+        "id": "cons-2014-hl-q3-b",
+        "subjectId": "construction-studies",
+        "year": 2014,
+        "level": "higher",
+        "section": "B",
+        "topicId": "cons-1-2",
+        "conceptId": "storeroom-study-b",
+        "questionRef": "2014 HL Q3(b)",
+        "stem": "The drawing shows the elevation, the ground floor plan and portion of the rear garden of a two-storey semi-detached house with an adjoining flat roofed storeroom. The storeroom wall A-A is south facing. The external walls are 350 mm concrete block walls with a full-fill insulated cavity. Planning permission is being sought to convert the storeroom to an attractive space suitable for use as a study.",
+        "questionText": "Using notes and freehand sketches, show a proposed design layout for the study incorporating each functional requirement you have specified.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 30,
+        "rows": [
+          {
+            "id": "requirement-1",
+            "kind": "criterion",
+            "verbatim": "Functional requirement 1",
+            "marks": 10,
+            "contextNote": "Note 5 and sketch 5, showing the first requirement in the layout. Such as: a light-drenched space with large south glazing, roof lights and brise-soleil.",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "parts": [
+              {
+                "id": "note",
+                "verbatim": "Note",
+                "marks": 5,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "id": "sketch",
+                "verbatim": "sketch",
+                "marks": 5,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "id": "requirement-2",
+            "kind": "criterion",
+            "verbatim": "Functional requirement 2",
+            "marks": 10,
+            "contextNote": "Note 5 and sketch 5, the second requirement. Such as: a sound-insulated wall and well-sealed glazed door to the kitchen.",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "parts": [
+              {
+                "id": "note",
+                "verbatim": "Note",
+                "marks": 5,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "id": "sketch",
+                "verbatim": "sketch",
+                "marks": 5,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "id": "requirement-3",
+            "kind": "criterion",
+            "verbatim": "Functional requirement 3",
+            "marks": 10,
+            "contextNote": "Note 5 and sketch 5, the third requirement. Such as: sliding or bi-fold doors to a patio bringing the garden in; a movable desk and fold-away bed.",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "parts": [
+              {
+                "id": "note",
+                "verbatim": "Note",
+                "marks": 5,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "id": "sketch",
+                "verbatim": "sketch",
+                "marks": 5,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ]
+          }
+        ],
+        "questionFigureKey": "construction-studies-2014-HL-q3-original",
+        "questionFigureIncludesPrompt": true,
+        "figureKey": "construction-studies-2014-HL-q3-layout",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "ORIGINAL QUESTION 3",
+          "title": "Converting a storeroom to a study",
+          "pages": [
+            1,
+            2
+          ],
+          "attribution": "SEC Leaving Certificate Construction Studies 2014 Higher Level — © State Examinations Commission.",
+          "presentationNote": "Original elevation and plan retained. The requirements, layout and external design are open responses; the scheme gives model designs."
+        }
+      },
+      "after": {
+        "id": "cons-2014-hl-q3-b",
+        "subjectId": "construction-studies",
+        "year": 2014,
+        "level": "higher",
+        "section": "B",
+        "topicId": "cons-1-2",
+        "conceptId": "storeroom-study-b",
+        "questionRef": "2014 HL Q3(b)",
+        "stem": "The drawing shows the elevation, the ground floor plan and portion of the rear garden of a two-storey semi-detached house with an adjoining flat roofed storeroom. The storeroom wall A-A is south facing. The external walls are 350 mm concrete block walls with a full-fill insulated cavity. Planning permission is being sought to convert the storeroom to an attractive space suitable for use as a study.",
+        "questionText": "Using notes and freehand sketches, show a proposed design layout for the study incorporating each functional requirement you have specified.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 30,
+        "rows": [
+          {
+            "id": "requirement-1",
+            "kind": "criterion",
+            "verbatim": "Functional requirement 1",
+            "marks": 10,
+            "contextNote": "Note 5 and sketch 5, showing the first requirement in the layout. Such as: a light-drenched space with large south glazing, roof lights and brise-soleil.",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "parts": [
+              {
+                "id": "note",
+                "verbatim": "Note",
+                "marks": 5,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "id": "sketch",
+                "verbatim": "sketch",
+                "marks": 5,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "id": "requirement-2",
+            "kind": "criterion",
+            "verbatim": "Functional requirement 2",
+            "marks": 10,
+            "contextNote": "Note 5 and sketch 5, the second requirement. Such as: a sound-insulated wall and well-sealed glazed door to the kitchen.",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "parts": [
+              {
+                "id": "note",
+                "verbatim": "Note",
+                "marks": 5,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "id": "sketch",
+                "verbatim": "sketch",
+                "marks": 5,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "id": "requirement-3",
+            "kind": "criterion",
+            "verbatim": "Functional requirement 3",
+            "marks": 10,
+            "contextNote": "Note 5 and sketch 5, the third requirement. Such as: sliding or bi-fold doors to a patio bringing the garden in; a movable desk and fold-away bed.",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "parts": [
+              {
+                "id": "note",
+                "verbatim": "Note",
+                "marks": 5,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "id": "sketch",
+                "verbatim": "sketch",
+                "marks": 5,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ]
+          }
+        ],
+        "questionFigureKey": "construction-studies-2014-HL-q3-original",
+        "questionFigureIncludesPrompt": false,
+        "figureKey": "construction-studies-2014-HL-q3-layout",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "ORIGINAL QUESTION 3",
+          "title": "Converting a storeroom to a study",
+          "pages": [
+            2
+          ],
+          "attribution": "SEC Leaving Certificate Construction Studies 2014 Higher Level — © State Examinations Commission.",
+          "presentationNote": "Original elevation and plan retained. The requirements, layout and external design are open responses; the scheme gives model designs.",
+          "regions": [
+            {
+              "p": 2,
+              "r": [
+                0.05040153,
+                0.59976247,
+                0.97442967,
+                0.93824228
+              ]
+            }
+          ]
+        }
+      },
+      "questionFigure": {
+        "key": "construction-studies-2014-HL-q3-original",
+        "source": "paper-trail-corpus/exampapers/2014/LC029ALP000EV.pdf",
+        "page": 2,
+        "rect": [
+          30,
+          505,
+          580,
+          790
+        ],
+        "renderScale": 2,
+        "solution": false,
+        "sha256": "1dd369f7d313b86850385d4459ed3c187a762941e4432ddcaebe3cc65f1cd96d",
+        "visuallyInspected": true
+      },
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2014/LC029ALP000EV.pdf",
+          "sha256": "fa69de01573c5b7504ed8b2cc76ae930be5d815c85febcb1a7c2e7d03d68e2d1"
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2014/LC029ALP000EV.pdf",
+          "sha256": "9673985bd87e5867668828d4f03244185b7cb75d0dbe70fa4f55ad819214608c"
+        }
+      ],
+      "finding": "Keep the existing typed assessed task visible beside the unchanged complete original question crop; open the source reader at that exact crop instead of the cover. The full shared question and all original solution figures remain.",
+      "scoring": "Every existing row, partial-credit step, task group and published total is unchanged."
+    },
+    {
+      "cardId": "cons-2020-hl-q3-complete",
+      "before": {
+        "id": "cons-2020-hl-q3-complete",
+        "subjectId": "construction-studies",
+        "year": 2020,
+        "level": "higher",
+        "section": "B",
+        "topicId": "cons-1-2",
+        "conceptId": "bungalow-adaptation-complete",
+        "questionRef": "2020 HL Q3 — complete",
+        "stem": "The drawing shows the floor plan and front elevation of a semi-detached bungalow. The internal wall A-A is load-bearing. The rear wall of the house is south facing. The owners intend to modify the internal layout to: make it fit for use by a person with limited mobility; create a bright open-plan kitchen/living space.",
+        "questionText": "(a) Discuss in detail, three design considerations necessary when modifying the internal layout of the house shown to meet the needs of a person with limited mobility.\n\n(b) Using notes and freehand sketches, show a revised internal layout that incorporates each of the design considerations you outlined at 3(a) above and include the open-plan kitchen/living space. Justify your choices.\n\n(c) Discuss two advantages and two disadvantages of open-plan living in a domestic house.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 60,
+        "rows": [
+          {
+            "id": "a-consideration-1",
+            "kind": "criterion",
+            "verbatim": "Design consideration 1 - (3 for point, 3 for discussion)",
+            "marks": 6,
+            "contextNote": "Point 3 and discussion 3. Such as: doors — a 300 mm clear space at the leading edge and 800 mm clear internal openings; corridors too narrow.",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "parts": [
+              {
+                "id": "point",
+                "verbatim": "point",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "id": "discussion",
+                "verbatim": "discussion",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "id": "a-consideration-2",
+            "kind": "criterion",
+            "verbatim": "Design consideration 2 - (3 for point, 3 for discussion)",
+            "marks": 6,
+            "contextNote": "A second, different consideration. Such as: living room and kitchen without an Ø1500 mm turning circle or room between table and units.",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "parts": [
+              {
+                "id": "point",
+                "verbatim": "point",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "id": "discussion",
+                "verbatim": "discussion",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "id": "a-consideration-3",
+            "kind": "criterion",
+            "verbatim": "Design consideration 3 - (3 for point, 3 for discussion)",
+            "marks": 6,
+            "contextNote": "A third, different consideration. Such as: a bathroom too small, with a bath unsuitable for limited mobility; a bedroom without turning space or en suite.",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "parts": [
+              {
+                "id": "point",
+                "verbatim": "point",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "id": "discussion",
+                "verbatim": "discussion",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "id": "b-layout",
+            "kind": "criterion",
+            "verbatim": "Revised internal layout (meet the needs of a person with limited mobility + open-plan kitchen/living space)",
+            "marks": 15,
+            "contextNote": "A revised layout with the open-plan kitchen/living space, as in the scheme’s model plan.",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ]
+          },
+          {
+            "id": "b-considerations",
+            "kind": "criterion",
+            "verbatim": "Note for design Consideration 1 Note for design Consideration 2 Note for design Consideration 3",
+            "marks": 9,
+            "contextNote": "Notes for the three considerations, 3 each. Such as: a 1500 mm hallway and 1050–1200 mm corridors; Ø1500–1800 mm turning circles; a 2400 × 2100 mm bathroom with a level-access shower and outward-opening door; 800 mm clear around the bed.",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "id": "b-open-plan",
+            "kind": "criterion",
+            "verbatim": "Note for Open-plan kitchen/living space",
+            "marks": 3,
+            "contextNote": "The open-plan kitchen/living space noted, such as bright and to the south.",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "b-justification",
+            "kind": "criterion",
+            "verbatim": "Note for justification",
+            "marks": 3,
+            "contextNote": "The choices justified.",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "c-c-advantages-advantage-1",
+            "kind": "criterion",
+            "verbatim": "Advantage 1",
+            "marks": 3,
+            "contextNote": "Such as: flexibility for lifetime use; daylight and sunlight throughout.",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "c-c-advantages-advantage-2",
+            "kind": "criterion",
+            "verbatim": "Advantage 2",
+            "marks": 3,
+            "contextNote": "A second, different advantage. Such as: more interaction between occupants; ease of movement; better air flow; added value.",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "c-c-disadvantages-disadvantage-1",
+            "kind": "criterion",
+            "verbatim": "Disadvantage 1",
+            "marks": 3,
+            "contextNote": "Such as: a larger volume to heat; less privacy.",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "c-c-disadvantages-disadvantage-2",
+            "kind": "criterion",
+            "verbatim": "Disadvantage 2",
+            "marks": 3,
+            "contextNote": "A second, different disadvantage. Such as: more noise; odours spreading through the space.",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "questionFigureKey": "construction-studies-2020-HL-q3-original",
+        "questionFigureIncludesPrompt": true,
+        "figureKey": "construction-studies-2020-HL-q3-layout",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "ORIGINAL QUESTION 3",
+          "title": "Adapting a bungalow for limited mobility and open-plan living",
+          "pages": [
+            1,
+            3
+          ],
+          "attribution": "SEC Leaving Certificate Construction Studies 2020 Higher Level — © State Examinations Commission.",
+          "presentationNote": "Original plan and elevation retained. Considerations and layouts are open responses; the scheme gives a model layout. Part (c) requires both two advantages and two disadvantages, separately marked."
+        },
+        "taskGroups": [
+          {
+            "sourceCardId": "cons-2020-hl-q3-a",
+            "label": "a",
+            "marks": 18,
+            "rowIds": [
+              "a-consideration-1",
+              "a-consideration-2",
+              "a-consideration-3"
+            ]
+          },
+          {
+            "sourceCardId": "cons-2020-hl-q3-b",
+            "label": "b",
+            "marks": 30,
+            "rowIds": [
+              "b-layout",
+              "b-considerations",
+              "b-open-plan",
+              "b-justification"
+            ]
+          },
+          {
+            "sourceCardId": "cons-2020-hl-q3-c",
+            "label": "c",
+            "marks": 12,
+            "rowIds": [
+              "c-c-advantages-advantage-1",
+              "c-c-advantages-advantage-2",
+              "c-c-disadvantages-disadvantage-1",
+              "c-c-disadvantages-disadvantage-2"
+            ]
+          }
+        ]
+      },
+      "after": {
+        "id": "cons-2020-hl-q3-complete",
+        "subjectId": "construction-studies",
+        "year": 2020,
+        "level": "higher",
+        "section": "B",
+        "topicId": "cons-1-2",
+        "conceptId": "bungalow-adaptation-complete",
+        "questionRef": "2020 HL Q3 — complete",
+        "stem": "The drawing shows the floor plan and front elevation of a semi-detached bungalow. The internal wall A-A is load-bearing. The rear wall of the house is south facing. The owners intend to modify the internal layout to: make it fit for use by a person with limited mobility; create a bright open-plan kitchen/living space.",
+        "questionText": "(a) Discuss in detail, three design considerations necessary when modifying the internal layout of the house shown to meet the needs of a person with limited mobility.\n\n(b) Using notes and freehand sketches, show a revised internal layout that incorporates each of the design considerations you outlined at 3(a) above and include the open-plan kitchen/living space. Justify your choices.\n\n(c) Discuss two advantages and two disadvantages of open-plan living in a domestic house.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 60,
+        "rows": [
+          {
+            "id": "a-consideration-1",
+            "kind": "criterion",
+            "verbatim": "Design consideration 1 - (3 for point, 3 for discussion)",
+            "marks": 6,
+            "contextNote": "Point 3 and discussion 3. Such as: doors — a 300 mm clear space at the leading edge and 800 mm clear internal openings; corridors too narrow.",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "parts": [
+              {
+                "id": "point",
+                "verbatim": "point",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "id": "discussion",
+                "verbatim": "discussion",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "id": "a-consideration-2",
+            "kind": "criterion",
+            "verbatim": "Design consideration 2 - (3 for point, 3 for discussion)",
+            "marks": 6,
+            "contextNote": "A second, different consideration. Such as: living room and kitchen without an Ø1500 mm turning circle or room between table and units.",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "parts": [
+              {
+                "id": "point",
+                "verbatim": "point",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "id": "discussion",
+                "verbatim": "discussion",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "id": "a-consideration-3",
+            "kind": "criterion",
+            "verbatim": "Design consideration 3 - (3 for point, 3 for discussion)",
+            "marks": 6,
+            "contextNote": "A third, different consideration. Such as: a bathroom too small, with a bath unsuitable for limited mobility; a bedroom without turning space or en suite.",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "parts": [
+              {
+                "id": "point",
+                "verbatim": "point",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "id": "discussion",
+                "verbatim": "discussion",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "id": "b-layout",
+            "kind": "criterion",
+            "verbatim": "Revised internal layout (meet the needs of a person with limited mobility + open-plan kitchen/living space)",
+            "marks": 15,
+            "contextNote": "A revised layout with the open-plan kitchen/living space, as in the scheme’s model plan.",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ]
+          },
+          {
+            "id": "b-considerations",
+            "kind": "criterion",
+            "verbatim": "Note for design Consideration 1 Note for design Consideration 2 Note for design Consideration 3",
+            "marks": 9,
+            "contextNote": "Notes for the three considerations, 3 each. Such as: a 1500 mm hallway and 1050–1200 mm corridors; Ø1500–1800 mm turning circles; a 2400 × 2100 mm bathroom with a level-access shower and outward-opening door; 800 mm clear around the bed.",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "id": "b-open-plan",
+            "kind": "criterion",
+            "verbatim": "Note for Open-plan kitchen/living space",
+            "marks": 3,
+            "contextNote": "The open-plan kitchen/living space noted, such as bright and to the south.",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "b-justification",
+            "kind": "criterion",
+            "verbatim": "Note for justification",
+            "marks": 3,
+            "contextNote": "The choices justified.",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "c-c-advantages-advantage-1",
+            "kind": "criterion",
+            "verbatim": "Advantage 1",
+            "marks": 3,
+            "contextNote": "Such as: flexibility for lifetime use; daylight and sunlight throughout.",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "c-c-advantages-advantage-2",
+            "kind": "criterion",
+            "verbatim": "Advantage 2",
+            "marks": 3,
+            "contextNote": "A second, different advantage. Such as: more interaction between occupants; ease of movement; better air flow; added value.",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "c-c-disadvantages-disadvantage-1",
+            "kind": "criterion",
+            "verbatim": "Disadvantage 1",
+            "marks": 3,
+            "contextNote": "Such as: a larger volume to heat; less privacy.",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "c-c-disadvantages-disadvantage-2",
+            "kind": "criterion",
+            "verbatim": "Disadvantage 2",
+            "marks": 3,
+            "contextNote": "A second, different disadvantage. Such as: more noise; odours spreading through the space.",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "questionFigureKey": "construction-studies-2020-HL-q3-original",
+        "questionFigureIncludesPrompt": false,
+        "figureKey": "construction-studies-2020-HL-q3-layout",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "ORIGINAL QUESTION 3",
+          "title": "Adapting a bungalow for limited mobility and open-plan living",
+          "pages": [
+            3
+          ],
+          "attribution": "SEC Leaving Certificate Construction Studies 2020 Higher Level — © State Examinations Commission.",
+          "presentationNote": "Original plan and elevation retained. Considerations and layouts are open responses; the scheme gives a model layout. Part (c) requires both two advantages and two disadvantages, separately marked.",
+          "regions": [
+            {
+              "p": 3,
+              "r": [
+                0.0756023,
+                0.06294537,
+                0.97442967,
+                0.50118765
+              ]
+            }
+          ]
+        },
+        "taskGroups": [
+          {
+            "sourceCardId": "cons-2020-hl-q3-a",
+            "label": "a",
+            "marks": 18,
+            "rowIds": [
+              "a-consideration-1",
+              "a-consideration-2",
+              "a-consideration-3"
+            ]
+          },
+          {
+            "sourceCardId": "cons-2020-hl-q3-b",
+            "label": "b",
+            "marks": 30,
+            "rowIds": [
+              "b-layout",
+              "b-considerations",
+              "b-open-plan",
+              "b-justification"
+            ]
+          },
+          {
+            "sourceCardId": "cons-2020-hl-q3-c",
+            "label": "c",
+            "marks": 12,
+            "rowIds": [
+              "c-c-advantages-advantage-1",
+              "c-c-advantages-advantage-2",
+              "c-c-disadvantages-disadvantage-1",
+              "c-c-disadvantages-disadvantage-2"
+            ]
+          }
+        ]
+      },
+      "questionFigure": {
+        "key": "construction-studies-2020-HL-q3-original",
+        "source": "paper-trail-corpus/exampapers/2020/LC029ALP000EV.pdf",
+        "page": 3,
+        "rect": [
+          45,
+          53,
+          580,
+          422
+        ],
+        "renderScale": 2,
+        "solution": false,
+        "sha256": "3b561c9a824b6db8dd6f586807c84da35a60eed1eb9a16cd533eeb2f07871e07",
+        "visuallyInspected": true
+      },
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2020/LC029ALP000EV.pdf",
+          "sha256": "22c84780da2ac7b0b034506068b6b35804d9b522dfffc51a340b0c80b5c006c5"
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2020/LC029ALP000EV.pdf",
+          "sha256": "74eaba480cdb9437c28084ac9707fc46bda4ba0fa321d275ce98fe9f8523ac8d"
+        }
+      ],
+      "finding": "Keep the existing typed assessed task visible beside the unchanged complete original question crop; open the source reader at that exact crop instead of the cover. The full shared question and all original solution figures remain.",
+      "scoring": "Every existing row, partial-credit step, task group and published total is unchanged."
+    }
+  ]
+}

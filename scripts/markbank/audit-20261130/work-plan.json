@@ -17,7 +17,7 @@
     {
       "id": "original-issues",
       "status": "active",
-      "next": "Continue Construction Studies original issues, preserving its reviewed source crops and Claude’s separate answer-row work. DCG typed prompts and two original drawings have source/component evidence; other DCG crop/context cases and full device/theme checks remain open. Continue all 203 original issues and wider category scope."
+      "next": "Continue Economics original-source readers, missing completion blanks and paragraph structure. Three Construction examples now have source/component verification; wider Construction/DCG scopes and device/theme acceptance remain open. Continue all 203 original issues and wider category scope."
     },
     {
       "id": "source-dependencies",
@@ -78,6 +78,6 @@
       "next": "Reconcile branch integrations for coordinator review, run appropriate final checks and publish accurate final evidence. No main merge or production app deployment by Codex."
     }
   ],
-  "visualBlocker": "2026-11-30: DCG and History follow-up passes 146 checks in Claude’s frame. Native Chrome reports its page, but selecting the dedicated review window times out. New DCG and French device/theme visual acceptance remains pending.",
+  "visualBlocker": "2026-12-01: 2010 DCG phone checks completed in Chrome. Latest Construction review has 16 passing agreed-frame component checks; Safari accessibility reports the right task/source page, but captures omit content and native control ends with noWindowsAvailable. Full device/theme visual acceptance remains pending.",
   "issueLedger": "issue-resolution-ledger.json"
 }

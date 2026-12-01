@@ -6171,18 +6171,28 @@
           }
         ],
         "questionFigureKey": "construction-studies-2017-HL-q9-original",
-        "questionFigureIncludesPrompt": true,
+        "questionFigureIncludesPrompt": false,
         "figureKey": "construction-studies-2017-HL-q9-test",
         "sourceMaterial": {
           "kind": "source-illustration",
           "label": "ORIGINAL QUESTION 9",
           "title": "Reinforced strip foundation and concrete quality",
           "pages": [
-            1,
             5
           ],
           "attribution": "SEC Leaving Certificate Construction Studies 2017 Higher Level — © State Examinations Commission.",
-          "presentationNote": "Original sketch retained. All four printed stages in (b) are required, each separately marked; the scheme accepts either the slump test or the cube test in (c)."
+          "presentationNote": "Original sketch retained. All four printed stages in (b) are required, each separately marked; the scheme accepts either the slump test or the cube test in (c).",
+          "regions": [
+            {
+              "p": 5,
+              "r": [
+                0.05040153,
+                0.04631829,
+                0.97442967,
+                0.35866983
+              ]
+            }
+          ]
         }
       },
       "sourceChecks": [
@@ -9734,14 +9744,15 @@
     {
       "cardId": "cons-2017-hl-q9-c",
       "priorSha256": "902131fb4b2be583e59d8342d72a51461f8d2efbdcf14306584f744d20441685",
-      "correctedSha256": "86a5cf2540f31a8890cf697ba88379916657ece7004c4a980d2d8dd18c28f6a1",
+      "correctedSha256": "ad89620ae5a4f9974a9cb82ae470ca0040b3b6baab02471f956a3668d6f87552",
       "priorTotalMarks": 16,
       "correctedTotalMarks": 16,
       "priorTopicId": "cons-1-1",
       "correctedTopicId": "cons-2-7",
       "reason": "Question wording lifted from the paper. Reshaped to the printed note 8 + sketch 8 for one test; tariff unchanged (16). 29 Nov 2026: the Note carried a summary written for the app, not the scheme's words (it also blurred the two tests: the scheme tamps the slump test 25 times and the cube test 6 times). Replaced by the scheme's own procedure lists for (c), word for word from the 2017 Higher Level marking scheme, PDF pages 20-21 (printed 18-19): \"Slump Test\", \"Procedure:\" and its eleven bullets, \"Cube Test\" and its thirteen bullets (lift_card_faults_20261129.py). Marks unchanged; found by the audit decisions page, 29 Nov 2026.",
       "supersededSha256": [
-        "d411eca79e0b78a619d25ef297dc2fb5b79496f54faa593462a6860379ae4c93"
+        "d411eca79e0b78a619d25ef297dc2fb5b79496f54faa593462a6860379ae4c93",
+        "86a5cf2540f31a8890cf697ba88379916657ece7004c4a980d2d8dd18c28f6a1"
       ]
     },
     {

@@ -5013,18 +5013,28 @@
       }
     ],
     "questionFigureKey": "construction-studies-2017-HL-q9-original",
-    "questionFigureIncludesPrompt": true,
+    "questionFigureIncludesPrompt": false,
     "figureKey": "construction-studies-2017-HL-q9-test",
     "sourceMaterial": {
       "kind": "source-illustration",
       "label": "ORIGINAL QUESTION 9",
       "title": "Reinforced strip foundation and concrete quality",
       "pages": [
-        1,
         5
       ],
       "attribution": "SEC Leaving Certificate Construction Studies 2017 Higher Level — © State Examinations Commission.",
-      "presentationNote": "Original sketch retained. All four printed stages in (b) are required, each separately marked; the scheme accepts either the slump test or the cube test in (c)."
+      "presentationNote": "Original sketch retained. All four printed stages in (b) are required, each separately marked; the scheme accepts either the slump test or the cube test in (c).",
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.05040153,
+            0.04631829,
+            0.97442967,
+            0.35866983
+          ]
+        }
+      ]
     }
   },
   {
@@ -92573,18 +92583,28 @@
       }
     ],
     "questionFigureKey": "construction-studies-2020-HL-q3-original",
-    "questionFigureIncludesPrompt": true,
+    "questionFigureIncludesPrompt": false,
     "figureKey": "construction-studies-2020-HL-q3-layout",
     "sourceMaterial": {
       "kind": "source-illustration",
       "label": "ORIGINAL QUESTION 3",
       "title": "Adapting a bungalow for limited mobility and open-plan living",
       "pages": [
-        1,
         3
       ],
       "attribution": "SEC Leaving Certificate Construction Studies 2020 Higher Level — © State Examinations Commission.",
-      "presentationNote": "Original plan and elevation retained. Considerations and layouts are open responses; the scheme gives a model layout. Part (c) requires both two advantages and two disadvantages, separately marked."
+      "presentationNote": "Original plan and elevation retained. Considerations and layouts are open responses; the scheme gives a model layout. Part (c) requires both two advantages and two disadvantages, separately marked.",
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.0756023,
+            0.06294537,
+            0.97442967,
+            0.50118765
+          ]
+        }
+      ]
     },
     "taskGroups": [
       {
@@ -119419,18 +119439,28 @@
       }
     ],
     "questionFigureKey": "construction-studies-2014-HL-q3-original",
-    "questionFigureIncludesPrompt": true,
+    "questionFigureIncludesPrompt": false,
     "figureKey": "construction-studies-2014-HL-q3-layout",
     "sourceMaterial": {
       "kind": "source-illustration",
       "label": "ORIGINAL QUESTION 3",
       "title": "Converting a storeroom to a study",
       "pages": [
-        1,
         2
       ],
       "attribution": "SEC Leaving Certificate Construction Studies 2014 Higher Level — © State Examinations Commission.",
-      "presentationNote": "Original elevation and plan retained. The requirements, layout and external design are open responses; the scheme gives model designs."
+      "presentationNote": "Original elevation and plan retained. The requirements, layout and external design are open responses; the scheme gives model designs.",
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.05040153,
+            0.59976247,
+            0.97442967,
+            0.93824228
+          ]
+        }
+      ]
     }
   },
   {

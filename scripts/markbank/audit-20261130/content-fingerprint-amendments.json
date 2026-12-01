@@ -1,6 +1,6 @@
 {
   "reason": "Fingerprints of source-reviewed content repairs. No coverage, identity, preservation, count or exclusion baseline changed.",
-  "verification": "All twelve changed subjects retain their original ID/reference hashes and counts. Source evidence is pinned in this audit directory; authored data changes are constrained to the reviewed cards and fields.",
+  "verification": "All changed subjects retain their original ID/reference hashes and counts. Source evidence is pinned in this audit directory; authored data changes are constrained to the reviewed cards and fields.",
   "remeasurement": "Accounting full reconciliation passed 20820 checks, 70 editions, 1442 tasks. Full Agricultural Science paper census could not be reproduced from the mounted partial local corpus (1039 of the baseline 2927 asks); its denominator, coverage and orphan baseline were deliberately not overwritten. No new whole-corpus completeness claim is made.",
   "subjects": [
     {
@@ -33,6 +33,16 @@
       "after": "d24704aebc5d2fc8"
     },
     {
+      "subject": "business",
+      "cardsUnchanged": 2163,
+      "refsHashUnchanged": "fe3ddea26ba3fb3e",
+      "before": "4baf895f016eba4a",
+      "after": "629925a09bb90e1b",
+      "sourceEvidence": "business-confirmed.json",
+      "change": "Three expected-answer objects corrected against task boundaries, including the missing fifth 2013 True/False answer. Published responses and allocations remain unchanged. The separate renderer rule preserves cumulative totals on 209 existing cards. Three further original source views now open at reviewed question regions; the table and graph render inline with explicit task scope. Original question fields, scoring and published response allocations remain unchanged.",
+      "additionalSourceEvidence": "business-original-source-presentation.json"
+    },
+    {
       "subject": "chemistry",
       "cardsUnchanged": 3655,
       "refsHashUnchanged": "d5b9f16a1e1b4af7",
@@ -40,11 +50,71 @@
       "after": "95feecba8da23790"
     },
     {
+      "subject": "computer-science",
+      "cardsUnchanged": 582,
+      "refsHashUnchanged": "6dcc84c8a1d24027",
+      "before": "023d1dc407016e6e",
+      "after": "300866392fbe9b64",
+      "sourceEvidence": "computer-science-original-issues.json",
+      "change": "Two source-reviewed cards preserve exact program output as preformatted text, separate published band paragraphs, expose original program/preceding-part pages and narrow one solution crop. The source builder still reconciles 620/620 asks into 582 cards. All card/criterion identities and permitted marks remain unchanged."
+    },
+    {
+      "subject": "construction-studies",
+      "cardsUnchanged": 1310,
+      "refsHashUnchanged": "90d2a0c7ad8fc3fb",
+      "before": "c95a458ba7823962",
+      "after": "ad66a9ffcbc3343e",
+      "followup": "Exactly three source-reviewed cards change only prompt visibility and the original question reader route. Generated 2020 task paragraph breaks are restored with identical wording. All other authored and runtime cards, IDs, tariffs, rows and coverage stay unchanged."
+    },
+    {
       "subject": "dcg",
       "cardsUnchanged": 1284,
       "refsHashUnchanged": "0ffa06bee95d8270",
       "before": "5c9495ca47f289d4",
       "after": "630d5f2eb39c5ca3"
+    },
+    {
+      "subject": "dcg",
+      "cardsUnchanged": 1284,
+      "refsHashUnchanged": "0ffa06bee95d8270",
+      "before": "630d5f2eb39c5ca3",
+      "after": "549fb4e341473556",
+      "sourceEvidence": "dcg-original-solutions.json",
+      "change": "All 1284 cards retain their typed assessed task beside the existing complete shared figure. Exactly two cards gain original completed solution drawings behind reveal. All prior authored fields are preserved; the original author also replays the earlier 15-mark 2018 correction."
+    },
+    {
+      "subject": "engineering",
+      "cardsUnchanged": 2269,
+      "refsHashUnchanged": "f8c5b0fdc8cb31f7",
+      "before": "23ab34d47c1060f6",
+      "after": "9c380767b104cf9c",
+      "followup": "Exactly six reviewed cards change: complete question/data bindings, source-priced alternative-route grouping and separated photovoltaic headings. Runtime IDs, references, counts and published task totals remain."
+    },
+    {
+      "subject": "french",
+      "cardsUnchanged": 2286,
+      "refsHashUnchanged": "a0bb78da2a557c0e",
+      "before": "b97f0df69723b1e5",
+      "after": "0646e705641395c8",
+      "sourceEvidence": "french-original-issues.json",
+      "change": "Exactly eight records: four complete ten-gap letters with source 0/2/3 scoring, one shared message guide, one identified single gap and two exact writing-task source regions. All identities and totals retained."
+    },
+    {
+      "subject": "history",
+      "cardsUnchanged": 4943,
+      "refsHashUnchanged": "1a23027de607a73b",
+      "before": "8802fc867bca0910",
+      "after": "e0ba39675f198b90",
+      "sourceEvidence": "history-original-issues.json",
+      "change": "Exactly four original-source cards change: isolate Picture Y, price any three novelties at two marks each, present two whole-response models as reference guidance and restore their original quality scales. All question identities, complete stems, task totals and reference fingerprints remain."
+    },
+    {
+      "subject": "home-economics",
+      "cardsUnchanged": 1953,
+      "refsHashUnchanged": "06b764f923a27680",
+      "before": "5568efefaf99e3e7",
+      "after": "31192cc2c1a85f17",
+      "followup": "Exactly four reviewed cards change: source answer tables once behind reveal and plain student instructions. Every row identity, price, partial-mark choice, group, task total and original question binding is preserved."
     },
     {
       "subject": "lithuanian",
@@ -61,68 +131,6 @@
       "after": "305fa339fe1ab434",
       "sourceEvidence": "source-followup.json",
       "change": "One original six-mark partial-credit alternative restored; existing rows, card fields and all other Physics cards byte-equivalent in authored data."
-    },
-    {
-      "subject": "business",
-      "cardsUnchanged": 2163,
-      "refsHashUnchanged": "fe3ddea26ba3fb3e",
-      "before": "4baf895f016eba4a",
-      "after": "629925a09bb90e1b",
-      "sourceEvidence": "business-confirmed.json",
-      "change": "Three expected-answer objects corrected against task boundaries, including the missing fifth 2013 True/False answer. Published responses and allocations remain unchanged. The separate renderer rule preserves cumulative totals on 209 existing cards. Three further original source views now open at reviewed question regions; the table and graph render inline with explicit task scope. Original question fields, scoring and published response allocations remain unchanged.",
-      "additionalSourceEvidence": "business-original-source-presentation.json"
-    },
-    {
-      "subject": "computer-science",
-      "cardsUnchanged": 582,
-      "refsHashUnchanged": "6dcc84c8a1d24027",
-      "before": "023d1dc407016e6e",
-      "after": "300866392fbe9b64",
-      "sourceEvidence": "computer-science-original-issues.json",
-      "change": "Two source-reviewed cards preserve exact program output as preformatted text, separate published band paragraphs, expose original program/preceding-part pages and narrow one solution crop. The source builder still reconciles 620/620 asks into 582 cards. All card/criterion identities and permitted marks remain unchanged."
-    },
-    {
-      "subject": "engineering",
-      "cardsUnchanged": 2269,
-      "refsHashUnchanged": "f8c5b0fdc8cb31f7",
-      "before": "23ab34d47c1060f6",
-      "after": "9c380767b104cf9c",
-      "followup": "Exactly six reviewed cards change: complete question/data bindings, source-priced alternative-route grouping and separated photovoltaic headings. Runtime IDs, references, counts and published task totals remain."
-    },
-    {
-      "subject": "home-economics",
-      "cardsUnchanged": 1953,
-      "refsHashUnchanged": "06b764f923a27680",
-      "before": "5568efefaf99e3e7",
-      "after": "31192cc2c1a85f17",
-      "followup": "Exactly four reviewed cards change: source answer tables once behind reveal and plain student instructions. Every row identity, price, partial-mark choice, group, task total and original question binding is preserved."
-    },
-    {
-      "subject": "history",
-      "cardsUnchanged": 4943,
-      "refsHashUnchanged": "1a23027de607a73b",
-      "before": "8802fc867bca0910",
-      "after": "e0ba39675f198b90",
-      "sourceEvidence": "history-original-issues.json",
-      "change": "Exactly four original-source cards change: isolate Picture Y, price any three novelties at two marks each, present two whole-response models as reference guidance and restore their original quality scales. All question identities, complete stems, task totals and reference fingerprints remain."
-    },
-    {
-      "subject": "french",
-      "cardsUnchanged": 2286,
-      "refsHashUnchanged": "a0bb78da2a557c0e",
-      "before": "b97f0df69723b1e5",
-      "after": "0646e705641395c8",
-      "sourceEvidence": "french-original-issues.json",
-      "change": "Exactly eight records: four complete ten-gap letters with source 0/2/3 scoring, one shared message guide, one identified single gap and two exact writing-task source regions. All identities and totals retained."
-    },
-    {
-      "subject": "dcg",
-      "cardsUnchanged": 1284,
-      "refsHashUnchanged": "0ffa06bee95d8270",
-      "before": "630d5f2eb39c5ca3",
-      "after": "549fb4e341473556",
-      "sourceEvidence": "dcg-original-solutions.json",
-      "change": "All 1284 cards retain their typed assessed task beside the existing complete shared figure. Exactly two cards gain original completed solution drawings behind reveal. All prior authored fields are preserved; the original author also replays the earlier 15-mark 2018 correction."
     }
   ]
 }

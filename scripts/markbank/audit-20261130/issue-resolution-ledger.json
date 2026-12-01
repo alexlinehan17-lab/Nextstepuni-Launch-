@@ -236,12 +236,12 @@
       "categories": [
         "S3"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "cons-2017-hl-q9-c",
           "snapshotFingerprint": "9a919d53070736e44ff6e36c00ba9ccba3afc8df96167bf8934c3665f43e2d14",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": [
             {
               "status": "proposal_regression",
@@ -258,8 +258,14 @@
           ]
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "construction-original-issues.json",
+        "scripts/markbank/authoring/construction_audit_20261130.py",
+        "test/constructionAuditSources.test.tsx",
+        "test/constructionParts.test.tsx",
+        "design-review.md"
+      ],
+      "remaining": "Complete phone/laptop light/dark visual acceptance in the agreed frame. Safari accessibility confirms the typed task and PDF page 5 reader, but captured content remained blank and the native server then reported noWindowsAvailable. Wider Construction prompt/source candidates remain open; preserve the separate answer-context repairs in PR #453."
     },
     {
       "id": "construction-studies-issue-2",
@@ -268,12 +274,12 @@
       "categories": [
         "S2"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "cons-2017-hl-q9-c",
           "snapshotFingerprint": "9a919d53070736e44ff6e36c00ba9ccba3afc8df96167bf8934c3665f43e2d14",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": [
             {
               "status": "proposal_regression",
@@ -290,8 +296,14 @@
           ]
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "construction-original-issues.json",
+        "scripts/markbank/authoring/construction_audit_20261130.py",
+        "test/constructionAuditSources.test.tsx",
+        "test/constructionParts.test.tsx",
+        "design-review.md"
+      ],
+      "remaining": "Complete phone/laptop light/dark visual acceptance in the agreed frame. Safari accessibility confirms the typed task and PDF page 5 reader, but captured content remained blank and the native server then reported noWindowsAvailable. Wider Construction prompt/source candidates remain open; preserve the separate answer-context repairs in PR #453."
     },
     {
       "id": "construction-studies-issue-3",
@@ -300,12 +312,12 @@
       "categories": [
         "S3"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "cons-2014-hl-q3-b",
           "snapshotFingerprint": "67edf081f5c2012f2b827c396cbba404243634e3919dd306166aaebd28407129",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": [
             {
               "status": "proposal_regression",
@@ -326,12 +338,18 @@
         {
           "cardId": "cons-2020-hl-q3-complete",
           "snapshotFingerprint": "d9b77cde7e7c24927c6e4669865538135d359d2f8c8660a47fe420aaa4d41659",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": []
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "construction-original-issues.json",
+        "scripts/markbank/authoring/construction_audit_20261130.py",
+        "test/constructionAuditSources.test.tsx",
+        "test/constructionParts.test.tsx",
+        "design-review.md"
+      ],
+      "remaining": "Complete phone/laptop light/dark visual acceptance in the agreed frame. Safari accessibility confirms the typed task and PDF page 5 reader, but captured content remained blank and the native server then reported noWindowsAvailable. Wider Construction prompt/source candidates remain open; preserve the separate answer-context repairs in PR #453."
     },
     {
       "id": "construction-studies-issue-4",
@@ -341,12 +359,12 @@
         "S11",
         "S12"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "cons-2017-hl-q9-c",
           "snapshotFingerprint": "9a919d53070736e44ff6e36c00ba9ccba3afc8df96167bf8934c3665f43e2d14",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": [
             {
               "status": "proposal_regression",
@@ -365,12 +383,18 @@
         {
           "cardId": "cons-2020-hl-q3-complete",
           "snapshotFingerprint": "d9b77cde7e7c24927c6e4669865538135d359d2f8c8660a47fe420aaa4d41659",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": []
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "construction-original-issues.json",
+        "scripts/markbank/authoring/construction_audit_20261130.py",
+        "test/constructionAuditSources.test.tsx",
+        "test/constructionParts.test.tsx",
+        "design-review.md"
+      ],
+      "remaining": "Complete phone/laptop light/dark visual acceptance in the agreed frame. Safari accessibility confirms the typed task and PDF page 5 reader, but captured content remained blank and the native server then reported noWindowsAvailable. Wider Construction prompt/source candidates remain open; preserve the separate answer-context repairs in PR #453."
     },
     {
       "id": "design-and-communication-graphics-issue-1",
