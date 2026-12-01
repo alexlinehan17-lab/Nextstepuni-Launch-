@@ -72,3 +72,17 @@ describe('My Progress (the survey\'s sections 3 and 4)', () => {
     expect(ruleIn(read('components/dashboard/progress/my-progress.css'), '.mp-page--desk .mp-col')).toMatch(/width:\s*var\(--page-w\)/);
   });
 });
+
+describe('a module world (the survey\'s section 5)', () => {
+  const css = read('components/module-cards.css');
+
+  test('on a laptop a world\'s page is the laptop page; the library keeps its own column', () => {
+    expect(ruleIn(css, '.mw-page--desk .mw-col')).toMatch(/width:\s*var\(--page-w\)/);
+    expect(ruleIn(css, '.modules-shell.mw-page--desk .mw-col')).toMatch(/width:\s*min\(1200px, 100% - 2 \* var\(--space-12\)\)/);
+  });
+
+  test('the drawing and words get a little more width, the modules beside them', () => {
+    expect(ruleIn(css, '.mw-world--desk .mw-wcols')).toMatch(/grid-template-columns:\s*clamp\(300px, 33\.3%, 360px\) minmax\(0, 1fr\);\s*column-gap:\s*clamp\(56px, 9%, 96px\)/);
+    expect(ruleIn(css, '.mw-world--desk .mw-wlead .mw-wlead-art')).toMatch(/margin-left:\s*0/);
+  });
+});

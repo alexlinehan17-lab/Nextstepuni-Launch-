@@ -4,8 +4,9 @@
 .mw-page { min-height: 100%; background: var(--surface-canvas); color: var(--ink-primary); font-family: var(--font-ui); }
 .mw-page--phone { padding-bottom: calc(var(--edge-bottom, 0px) + var(--space-12)); }
 .mw-page--phone .mw-col { padding: 0 var(--space-6); }
-.mw-page--desk .mw-col { width: min(904px, 100% - 2 * var(--space-12)); margin: 0 auto; padding-bottom: 64px; }
-/* the Modules page's column widens with the window (direction A); a world's page keeps its 904px */
+/* a world's page on a laptop: the laptop page (tokens.md; the survey's section 5) */
+.mw-page--desk .mw-col { width: var(--page-w); margin: 0 auto; padding-bottom: 64px; }
+/* the Modules page's column widens with the window (direction A, built 29 Nov; unchanged by the laptop page) */
 .modules-shell.mw-page--desk .mw-col { width: min(1200px, 100% - 2 * var(--space-12)); container: mw-col / inline-size; }
 .mw-sec { margin-top: var(--space-8); }
 .mw-sec.mw-top { margin-top: var(--space-2); }
@@ -162,9 +163,14 @@ b.mw-w-ink { font-weight: 400; }
 .mw-finished { margin-top: 0; }
 
 /* a laptop: the drawing and the world's words at the left, the modules beside them */
-.mw-world--desk .mw-wcols { display: grid; grid-template-columns: 300px minmax(0, 1fr); column-gap: 56px; align-items: start; padding-top: var(--space-8); }
+/* the world's drawing and words get a little more width on the laptop page, the modules still to read beside them:
+   a third of the page and 96px between at 1440 (the survey's picture), never less than today's 300px and 56px, so a
+   narrower page (1280, sidebar open) keeps today's room for the modules */
+.mw-world--desk .mw-wcols { display: grid; grid-template-columns: clamp(300px, 33.3%, 360px) minmax(0, 1fr); column-gap: clamp(56px, 9%, 96px); align-items: start; padding-top: var(--space-8); }
 .mw-wlead { position: sticky; top: 104px; display: flex; flex-direction: column; gap: 10px; }
 .mw-wlead .mw-wlead-art { margin: -10px 0 6px -12px; }
+/* on a laptop the drawing itself lines up with the words (its frame's clear edge sits in the page margin) */
+.mw-world--desk .mw-wlead .mw-wlead-art { margin-left: 0; }
 .mw-wlead-title { margin: 0 0 var(--space-1); }
 .mw-wlead .mw-whead-prog { margin-top: var(--space-2); }
 .mw-world--desk .mw-wsec--next { margin-top: 0; }
