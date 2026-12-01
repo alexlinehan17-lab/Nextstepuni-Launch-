@@ -284,6 +284,9 @@ if (DEFERRED_ONLY) {
   cards.unshift(...june);
   questionMappings.unshift(...juneRows);
 }
+// Keep the published June English/Irish rows followed by the deferred rows,
+// matching the existing June build then --deferred sequence.
+questionMappings.sort((a, b) => Number(a.fileid.endsWith('-deferred.pdf')) - Number(b.fileid.endsWith('-deferred.pdf')));
 if (new Set(cards.map(card => card.id)).size !== cards.length) throw new Error('Duplicate task ID');
 writeFileSync(REVIEWED_PATH, JSON.stringify(cards, null, 2) + '\n');
 writeFileSync(QUESTIONS_PATH, JSON.stringify(questionMappings, null, 2) + '\n');
