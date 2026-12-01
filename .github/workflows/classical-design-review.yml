@@ -5,6 +5,20 @@ on:
   push:
     branches: [codex/classical-design-qa-20261201]
 jobs:
+  release-deck-provenance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: 3044ca28b94d7ed244f43c130b29eddec2f39216
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Verify the exact release deck with the full source asset checkout
+        run: npx --no-install vitest run test/markBankDeck.test.ts --maxWorkers=1
   classical-review:
     runs-on: ubuntu-latest
     timeout-minutes: 40
