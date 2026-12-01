@@ -56803,7 +56803,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p1-project-q5-c", topicId: "maths-4-2", conceptId: "p1-project-q5-c",
     section: "A", questionRef: "2012 OL Paper 1 Q5(c) — Project Maths",
-    stem: "The diagram shows the graph of a function f. The functions g and f are defined for x ∈ ℝ by: g: x ↦ ax + b · f: x ↦ x² + px + q · where a, b, p, and q are constants. The graph of f crosses the x-axis at –1 and 3, as shown.",
+    stem: "The diagram shows the graph of a function f. The functions g and f are defined for x ∈ ℝ by: g: x ↦ ax + b\nf: x ↦ x² + px + q\nwhere a, b, p, and q are constants. The graph of f crosses the x-axis at –1 and 3, as shown.",
     questionText: "For x ∈ ℝ, g(x) = ax + b and f(x) = x² + px + q, where a, b, p, q are constants. The graph of f crosses the x-axis at −1 and 3. Find a, b, p, q and use algebra to solve g(x) = f(x).",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -56828,7 +56828,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p1-project-q5-c",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p1-project-q5-c.png",
           "srcHash": "998fc04abd6de60efa483d52e08a69f5",
-          "alt": "The question as printed on the paper — The diagram shows the graph of a function f. The functions g and f are defined for x ∈ ℝ by: g: x ↦ ax + b · f: x ↦ x² + px + q · where a, b, p, and q are constants. The graph of f crosses the x-axis at –1 and 3, as shown. For x ∈ ℝ, g(x) = ax + b and f(x) = x² + px + q, where a, b, p, q are constants. The graph of f crosses the x-axis at −1 and 3. Find a, b, p, q and use algebra to solve g(x) = f(x).",
+          "alt": "The question as printed on the paper — The diagram shows the graph of a function f. The functions g and f are defined for x ∈ ℝ by: g: x ↦ ax + b\nf: x ↦ x² + px + q\nwhere a, b, p, and q are constants. The graph of f crosses the x-axis at –1 and 3, as shown. For x ∈ ℝ, g(x) = ax + b and f(x) = x² + px + q, where a, b, p, q are constants. The graph of f crosses the x-axis at −1 and 3. Find a, b, p, q and use algebra to solve g(x) = f(x).",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -56988,7 +56988,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p1-project-q7-a", topicId: "maths-3-1", conceptId: "p1-project-q7-a",
     section: "B", questionRef: "2012 OL Paper 1 Q7(a) — Project Maths",
-    stem: "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. One rule for working out the child’s dose from the adult dose is called Clark’s rule. It is: C = (W/68) × A · where C is the child’s dose, A is the adult’s dose, and W is the child’s weight in kilograms. The adult dose of a certain medicine is 125 mg per day.",
+    stem: "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. One rule for working out the child’s dose from the adult dose is called Clark’s rule. It is: C = (W/68) × A\nwhere C is the child’s dose, A is the adult’s dose, and W is the child’s weight in kilograms. The adult dose of a certain medicine is 125 mg per day.",
     questionText: "The adult dose is 125 mg per day. Calculate the dose for a child weighing 30 kg using Clark’s rule, to the nearest 5 mg.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -57012,7 +57012,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p1-project-q7-a",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p1-project-q7-a.png",
           "srcHash": "e4554f0f58e53decea06e948b4ad4831",
-          "alt": "The question as printed on the paper — Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. One rule for working out the child’s dose from the adult dose is called Clark’s rule. It is: C = (W/68) × A · where C is the child’s dose, A is the adult’s dose, and W is the child’s weight in kilograms. The adult dose of a certain medicine is 125 mg per day. The adult dose is 125 mg per day. Calculate the dose for a child weighing 30 kg using Clark’s rule, to the nearest 5 mg.",
+          "alt": "The question as printed on the paper — Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. One rule for working out the child’s dose from the adult dose is called Clark’s rule. It is: C = (W/68) × A\nwhere C is the child’s dose, A is the adult’s dose, and W is the child’s weight in kilograms. The adult dose of a certain medicine is 125 mg per day. The adult dose is 125 mg per day. Calculate the dose for a child weighing 30 kg using Clark’s rule, to the nearest 5 mg.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -57306,7 +57306,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p1-project-q7-f", topicId: "maths-5-1", conceptId: "p1-project-q7-f",
     section: "B", questionRef: "2012 OL Paper 1 Q7(f) — Project Maths",
-    stem: "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. Another rule for working out a child’s dose is based on “body surface area” (BSA). The rule is: child's dose = (child's BSA in m²)/1·73 × adult dose · BSA is difficult to measure directly, but an estimate can be calculated from a person’s height and weight. The chart below allows you to read off the BSA for a given height and weight, by drawing a straight line from the height on the left scale to the weight on the right. For example, the dotted line shows that a person of height 100 cm and weight 16 kg has a BSA of 0·67 m². The correct adult dose of a certain medicine is 200 mg per day.",
+    stem: "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. Another rule for working out a child’s dose is based on “body surface area” (BSA). The rule is: child's dose = (child's BSA in m²)/1·73 × adult dose\nBSA is difficult to measure directly, but an estimate can be calculated from a person’s height and weight. The chart below allows you to read off the BSA for a given height and weight, by drawing a straight line from the height on the left scale to the weight on the right. For example, the dotted line shows that a person of height 100 cm and weight 16 kg has a BSA of 0·67 m². The correct adult dose of a certain medicine is 200 mg per day.",
     questionText: "The adult dose is 200 mg per day. Use the BSA rule to calculate the dose for a child of height 125 cm and weight 26 kg.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -57333,7 +57333,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p1-project-q7-f",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p1-project-q7-f.png",
           "srcHash": "8f902d2c06362ceaf7d39a0fda2242b1",
-          "alt": "The question as printed on the paper — Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. Another rule for working out a child’s dose is based on “body surface area” (BSA). The rule is: child's dose = (child's BSA in m²)/1·73 × adult dose · BSA is difficult to measure directly, but an estimate can be calculated from a person’s height and weight. The chart below allows you to read off the BSA for a given height and weight, by drawing a straight line from the height on the left scale to the weight on the right. For example, the dotted line shows that a person of height 100 cm and weight 16 kg has a BSA of 0·67 m². The correct adult dose of a certain medicine is 200 mg per day. The adult dose is 200 mg per day. Use the BSA rule to calculate the dose for a child of height 125 cm and weight 26 kg.",
+          "alt": "The question as printed on the paper — Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. Another rule for working out a child’s dose is based on “body surface area” (BSA). The rule is: child's dose = (child's BSA in m²)/1·73 × adult dose\nBSA is difficult to measure directly, but an estimate can be calculated from a person’s height and weight. The chart below allows you to read off the BSA for a given height and weight, by drawing a straight line from the height on the left scale to the weight on the right. For example, the dotted line shows that a person of height 100 cm and weight 16 kg has a BSA of 0·67 m². The correct adult dose of a certain medicine is 200 mg per day. The adult dose is 200 mg per day. Use the BSA rule to calculate the dose for a child of height 125 cm and weight 26 kg.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },

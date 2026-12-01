@@ -75,5 +75,11 @@
     "scripts/markbank/mathematics/reviews/2012-foundation-p1-project.json": 1,
     "scripts/markbank/mathematics/reviews/2012-ordinary-p1-project.json": 3
   },
-  "sourceLiftCheck": "{'target': 273, 'sibling-reworded': 79, 'sibling-no-stem': 23, 'sibling-verbatim': 7} changed 352 glyph-repaired 140\nindependent reading: Counter({'agrees': 320, 'explained': 32})\nevery listed card carries what its paper prints\n"
+  "sourceLiftCheck": "{'target': 273, 'sibling-reworded': 79, 'sibling-no-stem': 23, 'sibling-verbatim': 7} changed 352 glyph-repaired 140\nindependent reading: Counter({'agrees': 320, 'explained': 32})\nevery listed card carries what its paper prints\n",
+  "regeneration": {
+    "built": 5188,
+    "dropped": 0,
+    "reviewedSourceHashesPagesAndSelectionDecisions": "pass",
+    "fullInventoryAudit": "Existing non-blocking missing Irish-language source/association findings are retained in maths-build-deck.log; not a whole-inventory pass."
+  }
 }

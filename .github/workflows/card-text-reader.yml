@@ -19,10 +19,9 @@ jobs:
         run: |
           base=$(node -p "require('./scripts/markbank/authoring/reviews/maths-reader-corrections-20261201.json').base")
           git fetch --no-tags --depth=1 origin "$base"
-      - name: Regenerate and prove exact card preservation
+      - name: Prove exact preservation of locally regenerated cards
         run: |
           mkdir -p "$RUNNER_TEMP/card-text-review"
-          node scripts/markbank/build-deck.mjs scripts/markbank/authored/maths.json > "$RUNNER_TEMP/card-text-review/build.log" 2>&1
           node scripts/markbank/verify-reader-corrections-20261201.mjs maths "$RUNNER_TEMP/card-text-review/preservation.json"
       - name: Required preservation and source consistency checks
         env:

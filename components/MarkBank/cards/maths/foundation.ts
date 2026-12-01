@@ -25670,7 +25670,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p1-project-q6", topicId: "maths-5-1", conceptId: "p1-project-q6",
     section: "A", questionRef: "2012 FL Paper 1 Q6(a), (b), (c), (d), (e) — Project Maths",
-    stem: "The graphs of two functions f and g are shown on the next page. The functions are: f(x) = 8 + 3x − x² · g(x) = 2x² − 5x − 2 · Use the diagram to answer the questions below. Show your work on the diagram.",
+    stem: "The graphs of two functions f and g are shown on the next page. The functions are: f(x) = 8 + 3x − x²\ng(x) = 2x² − 5x − 2\nUse the diagram to answer the questions below. Show your work on the diagram.",
     questionText: "(a) Find f(2·6). (b) Find the maximum value of f. (c) Find the values of x for which g(x) = 11. (d) Find the range of x for which g(x) ≤ 0. (e) Solve 8 + 3x − x² = 2x² − 5x − 2.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 25,
     rows: [
@@ -25698,7 +25698,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p1-project-q6-a",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p1-project-q6-a.png",
           "srcHash": "cca091231b0f40d40641238945066d73",
-          "alt": "The question as printed on the paper — The graphs of two functions f and g are shown on the next page. The functions are: f(x) = 8 + 3x − x² · g(x) = 2x² − 5x − 2 · Use the diagram to answer the questions below. Show your work on the diagram. (a) Find f(2·6). (b) Find the maximum value of f. (c) Find the values of x for which g(x) = 11. (d) Find the range of x for which g(x) ≤ 0. (e) Solve 8 + 3x − x² = 2x² − 5x − 2.",
+          "alt": "The question as printed on the paper — The graphs of two functions f and g are shown on the next page. The functions are: f(x) = 8 + 3x − x²\ng(x) = 2x² − 5x − 2\nUse the diagram to answer the questions below. Show your work on the diagram. (a) Find f(2·6). (b) Find the maximum value of f. (c) Find the values of x for which g(x) = 11. (d) Find the range of x for which g(x) ≤ 0. (e) Solve 8 + 3x − x² = 2x² − 5x − 2.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level Project Maths Phase 3 — © State Examinations Commission"
     },
