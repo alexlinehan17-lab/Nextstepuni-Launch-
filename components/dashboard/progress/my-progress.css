@@ -8,7 +8,10 @@
 .mp-page { min-height: 100%; background: var(--surface-canvas); color: var(--ink-primary); font-family: var(--font-ui); }
 .mp-page--phone { padding-bottom: calc(var(--edge-bottom) + var(--space-12)); }
 .mp-page--phone .mp-col { padding: 0 var(--space-6); }
-.mp-page--desk .mp-col { width: min(920px, 100% - 2 * var(--space-12)); margin: 0 auto; padding: 40px 0 72px; }
+/* A laptop: the laptop page (tokens.md; the survey's sections 3 and 4): the points card, the graph of your time
+   and the pairs of sections below it widen with it. The desk layout is device-scoped, so phones and iPads never
+   take it. */
+.mp-page--desk .mp-col { width: var(--page-w); margin: 0 auto; padding: 40px 0 72px; }
 .mp-name { margin: var(--space-1) 0 0; color: var(--ink-primary); }
 .mp-page--desk .mp-head .ui-place-name { font-size: 35px; line-height: 39px; letter-spacing: -0.045em; }
 

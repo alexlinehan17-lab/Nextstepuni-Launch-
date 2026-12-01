@@ -66,3 +66,9 @@ describe('Paper Trail (the survey\'s sections 1 and 2)', () => {
     expect(ruleIn(css, '.paper-trail-host.mobile-editorial .lp-navigation-column')).toMatch(/868px/);
   });
 });
+
+describe('My Progress (the survey\'s sections 3 and 4)', () => {
+  test('on a laptop the column is the laptop page', () => {
+    expect(ruleIn(read('components/dashboard/progress/my-progress.css'), '.mp-page--desk .mp-col')).toMatch(/width:\s*var\(--page-w\)/);
+  });
+});
