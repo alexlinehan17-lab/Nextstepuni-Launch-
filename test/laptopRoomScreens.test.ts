@@ -200,3 +200,12 @@ describe('Your setup (the survey\'s section 28)', () => {
     expect(read('components/setup/YourSetupView.tsx')).toMatch(/nsu-your-setup\$\{mobileAppDesign \? '' : ' ys--desk'\}/);
   });
 });
+
+describe('My Direction (the survey\'s section 29)', () => {
+  test('on a laptop the bar and the page are one laptop page; phones and iPads keep the 1040px column', () => {
+    const css = read('components/my-direction.css');
+    expect(ruleIn(css, '.md-page--desk .md-bar')).toMatch(/padding-inline:\s*0/);
+    expect(ruleIn(css, '.md-page--desk .md-width')).toMatch(/max-width:\s*var\(--page-max\);\s*padding-inline:\s*var\(--page-m\)/);
+    expect(read('components/MyDirection.tsx')).toMatch(/const desk = !useMobileAppDesign\(\);[\s\S]*md-page\$\{desk \? ' md-page--desk' : ''\}/);
+  });
+});
