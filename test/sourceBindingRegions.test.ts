@@ -9,9 +9,12 @@ describe('inspected source binding regions', () => {
     const result = sourceBindingRegions(binding, 'reviewed');
     expect(result).toEqual({ regions: binding.regions });
     expect(result.regions).not.toBe(binding.regions);
+    expect(sourceBindingRegions({ ...binding, displayInline: true }, 'inline')).toEqual({ regions: binding.regions, displayInline: true });
   });
   it.each([
     { pages: [4], regions: [] },
+    { pages: [4], displayInline: true },
+    { pages: [4], regions: [{ p: 4, r: [0, 0, 1, 1] }], displayInline: 'true' },
     { pages: [4], regions: [{ p: 5, r: [0, 0, 1, 1] }] },
     { pages: [4, 5], regions: [{ p: 4, r: [0, 0, 1, 1] }] },
     { pages: [0], regions: [{ p: 0, r: [0, 0, 1, 1] }] },

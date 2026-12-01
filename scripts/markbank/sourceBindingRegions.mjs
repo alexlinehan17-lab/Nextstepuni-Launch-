@@ -1,7 +1,8 @@
 /** Only explicit, inspected regions may narrow an official-source binding. */
 export function sourceBindingRegions(binding, cardId) {
-  if (binding.regions === undefined) return {};
   const fail = () => { throw new Error(`${cardId}: invalid inspected source-binding regions`); };
+  if (binding.displayInline !== undefined && (typeof binding.displayInline !== 'boolean' || binding.regions === undefined)) fail();
+  if (binding.regions === undefined) return {};
   if (!Array.isArray(binding.pages) || !binding.pages.length
       || binding.pages.some(page => !Number.isInteger(page) || page < 1)
       || new Set(binding.pages).size !== binding.pages.length
@@ -14,5 +15,6 @@ export function sourceBindingRegions(binding, cardId) {
         || (region.rotate !== undefined && ![0, 90, 180, 270].includes(region.rotate))) fail();
   }
   if (binding.pages.some(page => !binding.regions.some(region => region.p === page))) fail();
-  return { regions: structuredClone(binding.regions) };
+  return { regions: structuredClone(binding.regions),
+    ...(binding.displayInline !== undefined ? { displayInline: binding.displayInline } : {}) };
 }

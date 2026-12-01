@@ -16,7 +16,9 @@
       "cardsUnchanged": 2549,
       "refsHashUnchanged": "fa2d8993a6e34b69",
       "before": "e66c6c9f2f9275d1",
-      "after": "af832e9d6e6daf9f"
+      "after": "181e51a7fef18f6b",
+      "sourceEvidence": "agricultural-science-original-issues.json",
+      "followup": "Exactly six generated cards change: complete report tables and exact question crops; one original health-plan pool with published 0/2/4/6 steps; reciprocal 5+1 breed scoring. All 2,549 IDs, concepts, references, question wording, totals and order retained. Retired wrongly priced/repeated row keys do not acquire a new meaning."
     },
     {
       "subject": "ancient-greek",

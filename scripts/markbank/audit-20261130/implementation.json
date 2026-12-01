@@ -16,7 +16,7 @@
     "lt-2024-hl-a-1-c",
     "maths-2026-hl-p2-q1-a"
   ],
-  "status": "persistent_goal_active_geography_source_verified_full_audit_open",
+  "status": "persistent_goal_active_agricultural_science_source_verified_full_audit_open",
   "scopeSource": "https://mark-bank-revised-decisions.nextstepuniinfo.chatgpt.site/handoff.html",
   "categories": [
     {
@@ -213,7 +213,7 @@
     "changedTypeScriptLint": "passed_no_warnings",
     "generatorReproduction": "passed_zero_differences",
     "requiredPreservationChecks": "passed_baseline_unchanged",
-    "remoteCI": "Economics head37db2df5: browser review46748969745 and CodeQL46748969749 pass; Verify46748969750 still in progress at21:52 UTC. New Geography head will need fresh required checks.",
+    "remoteCI": "Geography54eaf2: browser review46753813382 passes; CodeQL46753813324 and Verify46753813420 in progress at22:15. Agricultural Science head requires fresh checks.",
     "accountingFallback": {
       "files": 9,
       "passed": 345,
@@ -741,6 +741,21 @@
       "sourceValidation": "Eight original PDF hashes and six exact crops verified; guarded replay is idempotent and rejects a conflicting source route.",
       "generation": "All 4641 cards regenerate exactly from 4316 base tasks across 38 reviewed sittings; --check passes with zero generated differences. Historical coverage denominator and refsHash remain unchanged.",
       "visualReview": "13 source/reveal/scoring checks pass in approved-frame QA fb31807b. Safari confirms the precise 2013 page-3 reader in the phone harness, but screenshots omit the content; separate Chrome window is blank. Full phone/laptop/light/dark and signed-in review remain open."
+    },
+    "agriculturalScienceOriginalIssues": {
+      "cards": 6,
+      "originalIssues": 4,
+      "tests": 532,
+      "testFiles": 8,
+      "testTypecheck": "passed",
+      "changedTypeScriptLint": "passed_no_warnings",
+      "sourceEvidence": "agricultural-science-original-issues.json",
+      "preservation": "Exactly six of2549 generated cards change; every other generated card byte and all card IDs/concepts/references/typed questions/totals/order remain. Ordinary deck and raw authored inputs unchanged. Wrongly priced/repeated row keys retired; old claims cannot acquire a new meaning.",
+      "sourceValidation": "Six original PDF hashes, eleven full pages and nine distinct crops inspected; replay validates raw inputs and exact #442 predecessor, is idempotent and refuses conflicts.",
+      "generation": "2549 built, zero dropped. Historical coverage denominator/count/ref hash retained; only contentHash af832e9d6e6daf9f to181e51a7fef18f6b. Generic legacy census remains incomplete; no broader coverage remeasurement claimed.",
+      "standingBoundaryRule": "All six cards checked under section11: own question only, required report context retained, no neighbouring asks or response boxes in source crops.",
+      "validationRecovery": "Initial test assumptions corrected for unscored siblings, two-page reader and accessible original-print region name; all532 distinct tests pass across main run and final18-test rerun.",
+      "visualReview": "Current approved-frame CI review prepared; native capture remains unreliable. No visual or live acceptance claim."
     }
   },
   "contentFingerprints": "content-fingerprint-amendments.json",

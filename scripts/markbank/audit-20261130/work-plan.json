@@ -17,7 +17,7 @@
     {
       "id": "original-issues",
       "status": "active",
-      "next": "Geography original issues 1, 2 and 4 have source/component dispositions; issue 3 retains its R4 archive follow-up. Review Agricultural Science examples and the source-reported 2025 Q1(a) 5+1 scoring fault. Continue all 203 issues."
+      "next": "Agricultural Science four original issues now have source/component dispositions with six scoped repairs. Continue every original issue and section11 boundary faults across subjects; Geography issue3 retains its archive follow-up."
     },
     {
       "id": "source-dependencies",
@@ -70,7 +70,7 @@
         "O3",
         "O4"
       ],
-      "next": "Business reference answers and five rebuilt Accounting answers have representative phone light/dark checks; continue the remaining repaired cases, laptop themes and signed-in navigation in the agreed frame. Review Classical #467 anyN/openList bounded other-answer claims; serving owns questionTotal numeric assessment."
+      "next": "Business reference answers and five rebuilt Accounting answers have representative phone light/dark checks; continue the remaining repaired cases, laptop themes and signed-in navigation in the agreed frame. Review Classical #467 anyN/openList bounded other-answer claims. Serving released questionTotal ownership; preserve unresolved allocations as unscored practice. Also prevent failed/unavailable media from recording a wrong attempt (serving 22:05).."
     },
     {
       "id": "final-verification",
@@ -83,5 +83,11 @@
   "releaseAuthority": "Alex 1 Dec 21:32: publish each finished checked batch under R10 after #464 and Construction #453/#466 land. Before merging, post MERGING #n at the top of STATUS.md; wait if another merge is active, take main in and regenerate, pass latest-head required checks, merge and verify live, then post MERGED #n, main is <commit>. #432 still requires separate permission from Alex.",
   "coordination": {
     "classicalStudies": "The Classical authoring terminal owns repairs to the four existing Classical audit examples. Record its evidence and outcomes here; do not duplicate edits."
+  },
+  "standingCardBoundaryRule": {
+    "authority": "Alex 1 Dec 22:09 UTC, STATUS.md and CARD-STANDARD.md section 11",
+    "appliesTo": "Every existing repair and every newly discovered fault across all subjects, beyond the 203 original examples.",
+    "check": "Question text, printed crop, figure, marking rows and attached source reader contain only the filed question. Retain the shared stem/passage/table/diagram needed to answer it; exclude neighbouring questions and unrelated subparts.",
+    "currentBatch": "All six Agricultural Science repairs visually checked against original pages and final crops; report context retained for each dependent part. Earlier repairs and wider source bindings remain to recheck."
   }
 }
