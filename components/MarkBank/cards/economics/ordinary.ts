@@ -2263,16 +2263,16 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Economics 2011 Ordinary Level — © State Examinations Commission.",
     id: "econ-2011-ol-sb-q2-b", topicId: "economics-1-0", conceptId: "shifts-in-the-umbrella-market",
     section: "B", questionRef: "2011 OL Section B Q2(b)(i)–(iii)",
-    stem: "The demand curve for umbrellas OR the supply curve for umbrellas may shift to the right or to the left due to the following: • an unexpected heavy rainfall occurs during the Oxegen Music Festival; • breakdown of the main supply truck delivering umbrellas to the festival site.",
-    questionText: "In relation to each of the above statements, answer the three following questions: (i) state whether the demand curve or supply curve will shift; (ii) state whether the curve you mention will shift to the right or the left; (iii) explain why the curve has shifted in the direction you have stated.",
+    stem: "The demand curve for umbrellas OR the supply curve for umbrellas may shift to the right or to the left due to the following:\n\n• an unexpected heavy rainfall occurs during the Oxegen Music Festival;\n\n• breakdown of the main supply truck delivering umbrellas to the festival site.",
+    questionText: "In relation to each of the above statements, answer the three following questions:\n\n(i) state whether the demand curve or supply curve will shift;\n\n(ii) state whether the curve you mention will shift to the right or the left;\n\n(iii) explain why the curve has shifted in the direction you have stated.",
     tariffModel: {"kind":"fixed","notation":"(3 + 3 + 4) x 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 20,
     rows: [
     { id: "r-rain-curve", kind: "point", verbatim: "Unexpected heavy rainfall — Demand Curve", marks: 3, contextNote: "Heavy rainfall: (i) the demand curve, 3 marks.", openList: true },
     { id: "r-rain-direction", kind: "point", verbatim: "Unexpected heavy rainfall — Right", marks: 3, contextNote: "Heavy rainfall: (ii) to the right, 3 marks.", openList: true },
-    { id: "r-rain-why", kind: "point", verbatim: "More people will want / need umbrellas — so the demand will increase or — the D/C will shift to the right", marks: 4, contextNote: "Heavy rainfall: (iii) why, 4 marks: the scheme prints 2 beside each of its two points, the second put either way.", openList: true },
+    { id: "r-rain-why", kind: "criterion", verbatim: "More people will want / need umbrellas — so the demand will increase or — the D/C will shift to the right", marks: 4, contextNote: "Heavy rainfall: (iii) why, 4 marks: the scheme prints 2 beside each of its two points, the second put either way.", permittedMarks: [0,2,4], openList: true },
     { id: "r-truck-curve", kind: "point", verbatim: "Breakdown of the main supply truck — Supply Curve", marks: 3, contextNote: "The supply truck: (i) the supply curve, 3 marks.", openList: true },
     { id: "r-truck-direction", kind: "point", verbatim: "Breakdown of the main supply truck — Left", marks: 3, contextNote: "The supply truck: (ii) to the left, 3 marks.", openList: true },
-    { id: "r-truck-why", kind: "point", verbatim: "Less umbrellas will be supplied due to the breakdown — so the supply will fall or — the S/C will shift to the left.", marks: 4, contextNote: "The supply truck: (iii) why, 4 marks: 2 beside each of its two points, the second put either way.", openList: true },
+    { id: "r-truck-why", kind: "criterion", verbatim: "Less umbrellas will be supplied due to the breakdown — so the supply will fall or — the S/C will shift to the left.", marks: 4, contextNote: "The supply truck: (iii) why, 4 marks: 2 beside each of its two points, the second put either way.", permittedMarks: [0,2,4], openList: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2280,6 +2280,17 @@ export const CARDS: SecCard[] = [
           "title": "Official question page",
           "pages": [
                 5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.08736266,
+                            0.45130641,
+                            0.9492289,
+                            0.64489311
+                      ]
+                }
           ],
           "attribution": "SEC Economics 2011 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
@@ -15182,7 +15193,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Economics 2018 Ordinary Level — © State Examinations Commission.",
     id: "econ-2018-ol-sa-q9", topicId: "economics-0-1", conceptId: "economic-goods",
     section: "A", questionRef: "2018 OL Section A Q9",
-    questionText: "Use three of the five terms below to complete the explanation for economic goods. Utility Price Quantity Scarce resources Opportunity Cost Economic goods require the use of to produce them and so their use has an . Such goods command a in the marketplace.",
+    questionText: "Use three of the five terms below to complete the explanation for economic goods.\n\nUtility · Price · Quantity · Scarce resources · Opportunity Cost\n\nEconomic goods require the use of __________ to produce them and so their use has an __________. Such goods command a __________ in the marketplace.",
     tariffModel: {"kind":"fixed","notation":"1 x 9 & 2 x 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 17,
     rows: [
     { id: "r-1", kind: "anyN", verbatim: "Each term placed", marks: 17, contextNote: "The three terms in order: the first correct 9 marks, the other two 4 each. The scheme’s completed sentence: Economic goods require the use of scarce resources to produce them and so their use has an opportunity cost. Such goods command a price in the marketplace.", openList: true, group: {"claimMax":3,"perOption":9,"options":["scarce resources","opportunity cost","price"],"perOptionSteps":[9,4,4]} },
@@ -15193,6 +15204,17 @@ export const CARDS: SecCard[] = [
           "title": "Official question page",
           "pages": [
                 4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.08736266,
+                            0.67695962,
+                            0.92066803,
+                            0.85510689
+                      ]
+                }
           ],
           "attribution": "SEC Economics 2018 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
@@ -31799,9 +31821,18 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL QUESTION PAGE",
           "title": "Official question page",
           "pages": [
-                20,
-                21,
                 22
+          ],
+          "regions": [
+                {
+                      "p": 22,
+                      "r": [
+                            0.08736266,
+                            0.06175772,
+                            0.92066803,
+                            0.29453682
+                      ]
+                }
           ],
           "attribution": "SEC Economics 2026 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
