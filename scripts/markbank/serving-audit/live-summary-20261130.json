@@ -1,0 +1,3502 @@
+{
+  "capturedAt": "2026-11-30T22:22:45.113Z",
+  "base": "https://nextstepuni-app.web.app/",
+  "main": "/assets/main-BNnnqfKe.js",
+  "curriculumAsset": "assets/curriculum-COckKURO.js",
+  "atlasAsset": "assets/atlasModel-D1MtvKeZ.js",
+  "method": "Executed public production deck loaders and Atlas model in an isolated JS context. DOM bootstrap stubbed; no account or UI interaction. Actual UI and Listening Studio placement still require separate checks.",
+  "subjectsWithoutDecks": [
+    {
+      "id": "physics-and-chemistry",
+      "title": "Physics and Chemistry"
+    }
+  ],
+  "failures": [],
+  "sources": [
+    {
+      "url": "https://nextstepuni-app.web.app/assets/main-BNnnqfKe.js",
+      "bytes": 377800,
+      "sha256": "af698d335696f1ef323bf7b62fcb4c8287cca71627ea86167456a4bab5543f34"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/InnovationZone-fTNoDgXR.js",
+      "bytes": 93582,
+      "sha256": "980951de6c3ce40645897aca17138090515b8f2da93cd08eaaee8ad842a3f0fa"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/curriculum-COckKURO.js",
+      "bytes": 412291,
+      "sha256": "8548b531aab6789e8fd5ef76ea56104c56eee9fb28f64dadd8ea50abf3a93591"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/vendor-react-CrfVCe5O.js",
+      "bytes": 195574,
+      "sha256": "9648bbbaeb4b7029e43fc8026dacfd476b0265b98bc6abc6c68e98b69b8067ae"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlasModel-D1MtvKeZ.js",
+      "bytes": 10160,
+      "sha256": "e97cfad84458c9d361b2aed94f42cf17f6f5b7d9517023552b82b7fe02941073"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-model-headings-DkkBE5UI.js",
+      "bytes": 221331,
+      "sha256": "dbf9bb7b179a3148ef105be681f7c90cf773b71243e422d70cda4aa4d833c89d"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/studyQuizPlan-B6jOS9SZ.js",
+      "bytes": 76450,
+      "sha256": "51eb6d13538580e259a2b9c197f0a1524290bb4b587b44c2a6cfa8e03048ec53"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-jcp69jF4.js",
+      "bytes": 201,
+      "sha256": "328318e1de0990670aafcce9706b28282f02943151da92513d64fe7ebb33a6bc"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/factory-EHftcdS-.js",
+      "bytes": 1842749,
+      "sha256": "71e9b1d78f77b22cbb4707fb9b43d736ec91eb858c2071c947b11d682b065fd3"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-accounting-BjVaUKC9.js",
+      "bytes": 137622,
+      "sha256": "8fe3b9ebec314fdf27ed3588d2942620ec60b3071020d146dd0d111ea46a31aa"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/ordinary-CtFBvaAJ.js",
+      "bytes": 203,
+      "sha256": "a70adaff1ea1a290e3d954a39d9fa21d2f4cb76539d367c80805f940d3728816"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-BQ3zrYih.js",
+      "bytes": 3187764,
+      "sha256": "55a68a9b3790a4b1aea2cdcce23f916fab824d3442744e0c28c612b7617af810"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-biology-C-hdvpeW.js",
+      "bytes": 249013,
+      "sha256": "00ac7a5f05c7e30794c7ff61224b86cf98fcc26b538425694a7d93e42f9d5227"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/ordinary-DXZgN9D4.js",
+      "bytes": 3135718,
+      "sha256": "307d78f9f39369abcdd7fcdcfdca82d993d0094da8c75b77b8f1d9516cc1ff98"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-nRusWQ5_.js",
+      "bytes": 3180527,
+      "sha256": "f3188d91f63584e6d768d37d2e02db2166eee6761cc32d549e0030de4e218833"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-chemistry-8xsJp5I6.js",
+      "bytes": 139912,
+      "sha256": "2c18eb127308a54f1ee0c2ecfd3c36ab0cc7f17e7f1634cbe84b66c8f67890e0"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/ordinary-4mM6Het4.js",
+      "bytes": 2076289,
+      "sha256": "3c92baf50f52794f36475778c4a1e9c0fd870ae4a271941ab8b8f40bb5f6dcba"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-LbUbqQxl.js",
+      "bytes": 2496496,
+      "sha256": "169726af1dbc5a77f13ac06f6fa4ac2d20c7f7eb2bf30eecee04bb630edbbd0b"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-physics-DN9lh8bc.js",
+      "bytes": 160940,
+      "sha256": "adc3f12c479ad104c9c344520006d25305b748c8688ec5135944b90d5a300308"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/ordinary-BIxBYTjv.js",
+      "bytes": 2032227,
+      "sha256": "c0f8d6b25a4652a5938bf7409af0caa6291bdd8be554fe8e1110b5dd97671be6"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-lQuOzt0o.js",
+      "bytes": 2544810,
+      "sha256": "a644295fe2436e81033dedf41ce1f98e1b88b6b12fcec050a0be403bfcbc7d4b"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/cardCurriculum-bEerBBIk.js",
+      "bytes": 320,
+      "sha256": "55aa339b864fa91fbba52861c0b09f19dfd475fa42df55310c4968ab49a92ca0"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-agricultural-science-DicofKLq.js",
+      "bytes": 256284,
+      "sha256": "8d7a428e816e5a3532305830af6ad38432f18de7aeeb285037f74ed671bfb02c"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/ordinary-G7Rh1TCF.js",
+      "bytes": 2350479,
+      "sha256": "19413c852119e558629d5c20af9b8bd0d5d520bb6ae1184ab8ce54dfdade17ea"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-A4J0oUP2.js",
+      "bytes": 961,
+      "sha256": "db863057109cde4ac643f78665ee9f393204765e936703a866872bf85bf01d42"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/rubric-htc2NCYC.js",
+      "bytes": 5666955,
+      "sha256": "0caa8416617f0f46f49fc249d776c982ed0363c9ca275a360687d4a730152c98"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-business-BIdbetaa.js",
+      "bytes": 115131,
+      "sha256": "9d7f26879ba122a90e52e61759a9465f3ea1970419d7ab670d8e59aeafb37933"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/ordinary-Dvrhi9QC.js",
+      "bytes": 965,
+      "sha256": "ebc46559149ce9ca20edd53cc7d12b4b209161a7bbb5b67c143bbce7b2782830"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-Cd1dSALY.js",
+      "bytes": 2692382,
+      "sha256": "6ecde696b04fa4183c41f47cb3fba8a33e6080c5a723911737261eb5299424ce"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-home-economics-BoKFLyHP.js",
+      "bytes": 114776,
+      "sha256": "474dcea9fcfee6ef5be2e3edc95560adcdc965eff1aa04b4d85f19cfc1378faa"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/ordinary-CQFD7tnS.js",
+      "bytes": 1984647,
+      "sha256": "70928e54fcfb6fab98763c4592febed87fa284e774a2f7342e1f98a03cf07293"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-BGLaIEU5.js",
+      "bytes": 3051725,
+      "sha256": "73e928caa564300e2f69147c812e1858591cf7b6a496ebb957b728db7c8eb759"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-economics-tXKgkxXK.js",
+      "bytes": 109982,
+      "sha256": "df878f561c5d9de946a60ba40ea41e76e9def329b3a8e1a28c7bc98edf828894"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/ordinary-BUg-TWSg.js",
+      "bytes": 2241797,
+      "sha256": "bb9bad698e9b8317e2e413fc373244b8144f2f1005adcfc31c0cd2f3091bff34"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-DXDB_Hdd.js",
+      "bytes": 3044096,
+      "sha256": "7a69b42ed9e85ddb394be369f7d1bc78bdddcdcab7831d514363fbd6e13454f1"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-construction-studies-CYqdmPnu.js",
+      "bytes": 66835,
+      "sha256": "deec31bbe9f3aa7aa0f9c791ed9097c2ec3d7c0ddb689e8ee1c597bd39cfaa84"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/ordinary-BExqmqD1.js",
+      "bytes": 1786752,
+      "sha256": "7790362860e1844e258133051f935623cfd0935ba0821c617fba521eafa8bdd9"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-C6tSlfH3.js",
+      "bytes": 6879165,
+      "sha256": "32908686ece640da7d86bdc4e41098a257f58370083046409c84b13f644dd944"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-maths-DEQaFd3L.js",
+      "bytes": 259050,
+      "sha256": "7735b207cf5e0107d37bdc891b27a6dea756123b29d74efb5a51e39681f15efd"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/ordinary-DNNwYDR2.js",
+      "bytes": 7329191,
+      "sha256": "747bd16b0a21a03aab2c5b841e3b2ea91df7b0585776595ed1ff6abc3b04f4af"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/foundation-Ohw7p22B.js",
+      "bytes": 2738978,
+      "sha256": "7d0b6e8d6f30f0ed1291aece1120a9e436640383172060c5468aa030d5d7f616"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-jITzFL4F.js",
+      "bytes": 933778,
+      "sha256": "0023e93e191d86acd9e610e196e2ffa4d726cf7c0387537ed9a45fca963b64a3"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/factory-KFfKlXM3.js",
+      "bytes": 680669,
+      "sha256": "5af0d9bcef2eca3997215ea76f96d52228a3b01455bfdf36bcc1331576b2e5cb"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-english-CtVrIssk.js",
+      "bytes": 229016,
+      "sha256": "51c6d8b2a2252ae5a3ae5caac4b394bc4cbb5dcca2e512525549aeb91391174a"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/ordinary-Czg5RIwJ.js",
+      "bytes": 2210579,
+      "sha256": "14213c741455a9f663537e860ba82e0bb69bef8e4cf19f0fddd02cddfd856d35"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-BhvqTNab.js",
+      "bytes": 270,
+      "sha256": "2989b25d2178692e2ff5720f4b6622cb2c5d6601b2face54802cab9e95f778d4"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/factory-D5QWSWH9.js",
+      "bytes": 11971410,
+      "sha256": "cfd8a75f93a6006452d5766013a8fcc636a1e4081cb2a2f4a8e6e5b99c82f202"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/slashSplits-Bsg1geF2.js",
+      "bytes": 17812,
+      "sha256": "c173e8557252deb3ce1819a76a2f0a3ba7bd4bd271b1e8799716bb4f4db3ea26"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/irishScoring-CjDYnoyT.js",
+      "bytes": 1423,
+      "sha256": "4f3aadf7c75001dabd1d2aeeffcaa4b9c71b9e5fdb4be28560984a27e9b78e86"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-irish-BM7VVzDJ.js",
+      "bytes": 424503,
+      "sha256": "fe11a6e417d45f6a9be439dd47ac8fcd69401959f702795cb4c2f3005229e581"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/ordinary-BaGMnBP6.js",
+      "bytes": 272,
+      "sha256": "b767f3363b5cbdb3cf43139066526e31198a3f826fbde5bf41be0584a5b7f782"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/foundation-C-YHJ-WS.js",
+      "bytes": 1731539,
+      "sha256": "731fdae00580c7817820b9244554616022fc1fde01d779c622df7924eb822b57"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-2dKphc84.js",
+      "bytes": 133,
+      "sha256": "0c4d8df3c1e641be9aa22fb7b3d06ed6653229cd60fcd3f92c93adb50a7bd640"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/factory-D5YHEhrG.js",
+      "bytes": 2334811,
+      "sha256": "82ec814143380268de7591adecfadde9af176c0ca572b5b2e4493a73b1f5d156"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-art-DbJFAz6d.js",
+      "bytes": 100996,
+      "sha256": "9982f0f4da51d303435d369225ebec4dea3dc9203805900ce1398f221deed141"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/ordinary-BBPoL15M.js",
+      "bytes": 135,
+      "sha256": "707f75e6ff946548e45f517ebc36bb056fe7b4fcb1f65bfa3d8ec187f9932b4e"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-DXxl6Ld2.js",
+      "bytes": 172,
+      "sha256": "8dc4460249a9a160fcb7723a47455424eeb005585127dcb0b4fdeac8613ce916"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/factory-DtwWTulh.js",
+      "bytes": 7387385,
+      "sha256": "f765ac4efa705bb5ec8118de692a802c38fa284223a878fba784e9b05ed268f8"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/geographyScoring-C5sdycco.js",
+      "bytes": 2299,
+      "sha256": "6ad419326d4ac77c7f7859b438aedf38455ba7209e0ee946bb0425bd5d5c7be7"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-geography-UOpaVUPY.js",
+      "bytes": 251767,
+      "sha256": "ab0170ebc820f9954b3920630b695a743fbb6084be96a313772891b8eb775cc8"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/ordinary-ZuTl-NrV.js",
+      "bytes": 174,
+      "sha256": "ec4431d9e8c3113c6535e313fa6ce72ecadd76e011a7c074e6f2aac76e4bda91"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-BOJOJFlF.js",
+      "bytes": 201,
+      "sha256": "60d9ed5121dcd996b482c2f77444990caf0ba18882ee402d414731caedcba013"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/factory-lIkoF20t.js",
+      "bytes": 1733027,
+      "sha256": "447bb4465a1f99066e06541494e2da6ea8460ec8d1e006d132c699c7841907cb"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-politics-and-society-DHDgQtMU.js",
+      "bytes": 33042,
+      "sha256": "91b235f8c0c0d88ef880850a743b568b3f80ac51528aa90160f1600e6873f3b7"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/ordinary-DHuvQz_c.js",
+      "bytes": 203,
+      "sha256": "267930e82034c89eb080c7ef808754d26d45acf254d868f59949e2c3619389b0"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-DXuECBpJ.js",
+      "bytes": 754290,
+      "sha256": "d69da1f09e582d1e19bac0707df23725beb8549308e9ee9561650639d893103b"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-computer-science-BiqYkBvs.js",
+      "bytes": 34001,
+      "sha256": "45ee11a12859fb2bd90a86edece6b4dc50660fa0490f926923f65fa502bc5faa"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/ordinary-CZqR-UWP.js",
+      "bytes": 454614,
+      "sha256": "7c5dffa4ba85758fc2fcfd4ce817109a499c3b51db1227b10cf7920472ba7056"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-BOtZTZVa.js",
+      "bytes": 2017630,
+      "sha256": "c95c819bcecae464c9ef0ab8143a1e9ae4236dee15b933607cf864cbd6f901fb"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-engineering-C5z8tLXd.js",
+      "bytes": 83526,
+      "sha256": "740f53e8abd06c8389b8060a9d14334e879012da29f3a8ad7b4cf555f2cedb07"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/ordinary-QxNiBo-l.js",
+      "bytes": 1005065,
+      "sha256": "32879a4b6c901c8b5ef44710210dd29a65384c87caa8587cf67390c31a5de496"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-B83m5nlo.js",
+      "bytes": 1051,
+      "sha256": "d06c952160cc91f16b729902f363c712cd5a6b44170522edff5dc1e88a2667e8"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/rubric-B7QqZv3W.js",
+      "bytes": 2811241,
+      "sha256": "0c7f77d63ddb20e114b477984abd5e267be228b5f1e29f746cceb508b3291e9b"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-religious-education-CAYvKqWT.js",
+      "bytes": 38228,
+      "sha256": "a7394c6963588eb6dc19b1d068daf9cca6727f4d7877837b0040d9a1976051b6"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/ordinary-hD4ql5v2.js",
+      "bytes": 1055,
+      "sha256": "d369f24603aa38af10221ac2fb00dfca09765d9ed3c9aff1e3124e553eac37bc"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/common-D9xOy3iw.js",
+      "bytes": 1525779,
+      "sha256": "4703d1ae31afe0ed1de1dfe1c07f35c544e39db83faa01aac3c52c64011047b3"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-lcvp-Jf1NGSCh.js",
+      "bytes": 28612,
+      "sha256": "4782110a35a3da57043b98e7f6ce51ed626fa3854787703370b67b6ebab9eb98"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-Do3W41OA.js",
+      "bytes": 1745760,
+      "sha256": "0084ce64faebe0d878e2b65d7f45551283595c065384ad6e90975fc280aa3dab"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-technology-Dd1w23JB.js",
+      "bytes": 107754,
+      "sha256": "067cc551ee680d44328c118198c787c4919110d1f4dec6f86cbb3676af2addf3"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/ordinary-DrOcMbtP.js",
+      "bytes": 1414922,
+      "sha256": "118d587edb1977d751cf251fce799d358948171caf693150a38975211b303d80"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-BJIHXPzg.js",
+      "bytes": 153,
+      "sha256": "ba7684dea491d44ca1ad9ba6313d489ea4a351f866e4416b0a4c19336c35f86e"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/factory-DXDJRQ-f.js",
+      "bytes": 1865091,
+      "sha256": "84979231d5ebc565bf681699cb44a1c03bfbb0206b089b64b0f531d856b81620"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-physical-education-D3OZdPOj.js",
+      "bytes": 90053,
+      "sha256": "9639a186a61f1127deda2e4b207bc1ada328768373690d082dc264fb44075647"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/ordinary-B1uS7HfA.js",
+      "bytes": 155,
+      "sha256": "7b66ee2f6e62aca257cc6239a2b8cb3c8e5e6e856383ca94e7b3040ddf491a94"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-BXFcLbhl.js",
+      "bytes": 1631113,
+      "sha256": "48211e0ef81ecde2be091cb89485dba2653925452bd2bae4c1c6648950e1f1dc"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-history-B3MqFCMR.js",
+      "bytes": 233220,
+      "sha256": "8f1012bea5d5a31e1e39d7e9b42fdd0bf7074f48d3768fc59fb622ea0a10a772"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/ordinary-UZkxzQhh.js",
+      "bytes": 4346380,
+      "sha256": "9f98a522639fcef4fa2c0f49d7674a082b56618b1a1b36aaf1a23990f8fccf0f"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-Drp4REsd.js",
+      "bytes": 1324,
+      "sha256": "bec319a80513a8f18aa5ed810b4011ddea75c2daad0850dac787158d4b1e8eac"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/markbank-french-writing-DtjmRvyL.js",
+      "bytes": 938905,
+      "sha256": "95288ce5ba58d90099dc82a9c92e3e52474ec72ffb841c0d221882a798678c75"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/markbank-french-reading-BeSPtUka.js",
+      "bytes": 2655333,
+      "sha256": "c9e785ad8a16cd2ced69288b1e0f6bde624646bed88c5ad8acdcda41f45f8234"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/markbank-french-cloze-BFsCaYwb.js",
+      "bytes": 317951,
+      "sha256": "cda82314700e257a9730d14fce9692ac5a2d50729c385eb6b472a80315b0382d"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/markbank-french-listening-BoLTgjAF.js",
+      "bytes": 2324255,
+      "sha256": "604a9fa585feb5f9dc51384c241d9e6a62fb7eed9642ded3888afb7cecc74870"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/deferred-Xux4gLqQ.js",
+      "bytes": 468554,
+      "sha256": "63ac2ba53cae4f95e76f1c438ba214406dce39f9b0c3d1678049bff92165d5f8"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-french-Dy_85YDI.js",
+      "bytes": 216592,
+      "sha256": "3b92276a4b08ad93c9f199f9275920916e06d4eca66431278605ca3c5af9c7ed"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/ordinary-Do0DqZ1r.js",
+      "bytes": 10038,
+      "sha256": "9e7a17fdcc20c66d54ab5c8130459769fe8b7525e7f2e2156c00e1df4870f0dc"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-BDV70m0q.js",
+      "bytes": 1947226,
+      "sha256": "26ce21dfed6b848f6cef1564c9421577d86e5e2f44d80f23c0a444d33945db3d"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-german-DEbiMvU9.js",
+      "bytes": 86290,
+      "sha256": "c3cd1a3626d08237db55cce56d87319c5b65f2d55ab97615f08acac9750b3fd3"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/ordinary-CZdsEqnx.js",
+      "bytes": 1867683,
+      "sha256": "ec80eb3ac1ba7729485ae780e1f04c027ae003c19cabd1bc64ac380c2e146c40"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-Bs5Q7GjO.js",
+      "bytes": 299188,
+      "sha256": "62b6171882d23a991fb607fd42cb35a2579f57fd17d1f086953889684f153a5f"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/reviewed-BRxYQTGc.js",
+      "bytes": 3264663,
+      "sha256": "1755fe6bf87b2d4d29307e6e40b4a4b7ff48457086b24ad89dd15baa9401bc0f"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-applied-maths-CYpseicp.js",
+      "bytes": 69598,
+      "sha256": "3497af596434ad6556594f74a4d2a7530294f5c705b8ba6aa0575eae2399cff9"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/ordinary-teUjc2Ea.js",
+      "bytes": 324767,
+      "sha256": "e43c88f6959d21638ac1eb0c90393bdf86948e670c9e1b339c26fe47cb395523"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-DAXlPR8N.js",
+      "bytes": 2163720,
+      "sha256": "a28a6bc39bcbe95dc5a9479c26b7b6bfc06cf19820f6c9317525a4286c0591ff"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-spanish-BRBzrHPl.js",
+      "bytes": 100816,
+      "sha256": "e6777e8198d756000a3e2a444e5442f01302f89df0f3bc422d6a00c266149f35"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/ordinary-C5uCrZq5.js",
+      "bytes": 1530393,
+      "sha256": "271fbad60a03a3fbc0523500b160fd11bb79349d947591ff4655c3a9aa830862"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-DtYozVWM.js",
+      "bytes": 2001122,
+      "sha256": "0f7a917ccf80dda60549ee6ad9b7111300c20f4735824dd7e8243d1d23cbb770"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-italian-D2YJaW_S.js",
+      "bytes": 98770,
+      "sha256": "57a2993baf154154535e88220ffc5e811d8c17f828635b2e1e707342a18ccf88"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/ordinary-DosMDC11.js",
+      "bytes": 1666756,
+      "sha256": "a54b4c3a9c06cf03d71a8246dabd0c3857731e8dd505864e6bb608a50013f5c3"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-BO3Tn2DH.js",
+      "bytes": 144532,
+      "sha256": "66451237a88bdae384d2271d7efe9eef18abb1eafcce9e40cd538bb79552b508"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/reviewed-BjJ5FCdr.js",
+      "bytes": 5187976,
+      "sha256": "acaae66e66fa827a22cc30577248aeda1123a321ecd10b79169402c0997b6c0d"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-russian-DqQh91A2.js",
+      "bytes": 147625,
+      "sha256": "78503a528f2529a26eb7b2ca2c1655baabb1242c33856690fc719c129cce4f0f"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/ordinary-BGBLvtfw.js",
+      "bytes": 167705,
+      "sha256": "fd3fd6d4723fa3b05b267702312eabd6e934f7da6e5138d1839655eaba04a1de"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-DMC41KVx.js",
+      "bytes": 500775,
+      "sha256": "455048a9e281a6b8b61a063cc73d54c26fb4b147cbe07d1a49853c2f9c3d3292"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/reviewed-GO3fA-e7.js",
+      "bytes": 4491875,
+      "sha256": "8ac57abdacd1a8b45763e985c1840e0f1a81213009ef257cc2cc57518b45cec9"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/aliases-D2nseZ3U.js",
+      "bytes": 14492,
+      "sha256": "e58437d858853d24f86fc2eb83161bb78eecdbbbff1726abcd71c9a938b83233"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-japanese-Da48HyJ-.js",
+      "bytes": 104501,
+      "sha256": "567ebb4ab24de0b9685085ad581fc0876d86abc7ddac54b601f5c18337587122"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/ordinary-zK3JOLbp.js",
+      "bytes": 384854,
+      "sha256": "cc8b824b955bc2c8d9fc542577296dd125c4e730242d84a66f8ed7ed9d2293a1"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-BlR7f27j.js",
+      "bytes": 942146,
+      "sha256": "592a4944afd94ed491726ce9d7449ebf2ff9bfbdab75405643c5e7fa892840c9"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-polish-D4w1aSjL.js",
+      "bytes": 30309,
+      "sha256": "b3657f5a88d9f6a4b4ab370c5d4ce554b70e3428ed9876abe9c53b45f483bfa7"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/ordinary-tmDV5gwZ.js",
+      "bytes": 568731,
+      "sha256": "59fa8b75c801c8a0048474ecfc62bab4b47e73b33da06cf8793e098be9e7959f"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-BRHSxqqn.js",
+      "bytes": 849031,
+      "sha256": "134cc09ae0944e088f72703f75aa6cb3933b48c00655f12703a89761101ac07c"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-portuguese-DZlRaefq.js",
+      "bytes": 32014,
+      "sha256": "6a18bb3cc39db1bfc4b7954a1b97c5b9a98e773ec34b0b9e11a01eaefa932911"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/ordinary-Bx-ZCMmj.js",
+      "bytes": 560171,
+      "sha256": "e357cfc78ea135a3aca6d888c402aa2baacd67312fdd3ebe331ee8b5ae3af81a"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-Cf0CY7-Q.js",
+      "bytes": 399964,
+      "sha256": "855cbd8f57f7a66df23b992a7a245913a09e9f82d420a3167a45e105adb9824f"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-romanian-BFeIBoTk.js",
+      "bytes": 13630,
+      "sha256": "b681347dfa9d1ad0200a027ac86c58e7611930a5e7e32b5d2722da2854187729"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-CGt3mv-U.js",
+      "bytes": 313138,
+      "sha256": "8db3c2a3046cf18975cf83ccb693e603a71f9bf22da2f4bd873d4b278cd3ce01"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-dutch-DeduVkEz.js",
+      "bytes": 14004,
+      "sha256": "0ec959e399baf03824287c8c84d157ae66e797e0b906dc9137d8c8186d6aa95f"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-Czcjinb9.js",
+      "bytes": 798884,
+      "sha256": "e3beaeda55530556a95eb552451709d63b567788b19f95653ba303b8143ecd55"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-lithuanian-BtGkNLoE.js",
+      "bytes": 32187,
+      "sha256": "587e7e7e8da85af019347a28dcdb25ca601067a6a0ab286ee3db6232f5bc5c6e"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/ordinary-BWRqKo6q.js",
+      "bytes": 553325,
+      "sha256": "99301d9dd77e3ccecd852c610710c9fbe0cb6ba74ec947390aa7480c9a4773eb"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-CmWgcX8O.js",
+      "bytes": 294351,
+      "sha256": "db4d981de503b5a04190d3e5c9aba1d0b1bb05b882df0962152b42fe5afb358c"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-latvian-B--L6FGI.js",
+      "bytes": 12726,
+      "sha256": "a402c7142da7ce01c482d88431200acd6826bf9d8c69d969304184dabb8bac4f"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-yBZNRc-i.js",
+      "bytes": 289817,
+      "sha256": "deee8407ecea72b79d07fbf0376b1f60c7865f3881cb09e8dbc0465449738a58"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-czech-CD1AgkMW.js",
+      "bytes": 12104,
+      "sha256": "52b4c7b47e1c1080e965f824e3092a729a3070a6a52cff0742c734a09dcb7407"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-H853_0_z.js",
+      "bytes": 435315,
+      "sha256": "e4667fde03c22bada1e00a0be1d982f80789e71327ec0988d3b0d4fb6543edb9"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-classical-studies-eGdfNleZ.js",
+      "bytes": 22227,
+      "sha256": "527739ede5910ee8dd833edfd0edbde20a645aaf6fdf39c03a7d5e44f77dc8f9"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/ordinary-Ck9WQRF0.js",
+      "bytes": 395996,
+      "sha256": "0dac578c0abb84ed873a0fd303476aa580dafbaaaf057bc4d9065f757a2dfc48"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-BnKShHYo.js",
+      "bytes": 228642,
+      "sha256": "067c35b7a103989faf20acc081e2d75b3f37b936e42256f235cc3e0258addcbb"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-latin-DZA2oQQt.js",
+      "bytes": 12811,
+      "sha256": "3975ced1d83f9786bb095dd38bca634be467301e84738b3d573495229b38490b"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/ordinary-Zp2GM8uT.js",
+      "bytes": 104779,
+      "sha256": "d0eceb52f7d67714fedb57c75a5f7bb9fa1ee186cd0a7d10f42abc42203b8dfb"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-CwH0JIuT.js",
+      "bytes": 123222,
+      "sha256": "99851ca415a1267c2270b0940f9263dd6192ddb71a0151a758f7bf28317bd5f2"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-arabic-DVc-779e.js",
+      "bytes": 15351,
+      "sha256": "b263476ee4c92a0f43722f6e938935150cf83e5613f50484ec238bb24a9640f1"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/ordinary-Bedzhsdg.js",
+      "bytes": 116463,
+      "sha256": "fac9f2efc5c8e086b6738a8a8d756766fdb2a3c567d1976fabb9982aa76e4505"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-SefBcPzf.js",
+      "bytes": 381553,
+      "sha256": "12fbeb1f5c92468a1626cd415ffbe4f79dfd17115a1abcc505d30ac4a4e0e686"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-ancient-greek-CsEO7bfH.js",
+      "bytes": 19148,
+      "sha256": "fd4e83da60a9334d7c69b5abe69e5d0226b88b3b5a5044aba2b02c4730230fae"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/ordinary-CiMWmubt.js",
+      "bytes": 43271,
+      "sha256": "97d87f4110745a79c45db6d0e28bdf24ee2005de3f061b77c0a138b248ff709b"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-BFYnJAvb.js",
+      "bytes": 408271,
+      "sha256": "7f2f6d136b1e16f69bc13edb90429252571e32a1fe1984092044df7cd580e5fc"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-modern-greek-B4obOJUZ.js",
+      "bytes": 12448,
+      "sha256": "06d6b8405b8b2dac9ffbd7969614015c42babd388ce4e91f354f98b210148436"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-Dg5RBcO6.js",
+      "bytes": 402300,
+      "sha256": "049221218571795957c60885a4853a8639251be58dc56fa7024e9510815abfd9"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-hungarian-dR9Q7s0u.js",
+      "bytes": 14632,
+      "sha256": "5191b723a62d9d71afe5c07caeb719bbe12b2c75e3e4b90ada860a68abaaad55"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-CAFMibGM.js",
+      "bytes": 435461,
+      "sha256": "1fdc3948e79d5ead08edd96410d24a525f20ff118fa4e116fe25f77e225259d6"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-bulgarian-CdTNvVkZ.js",
+      "bytes": 14717,
+      "sha256": "ee84326b5aff69c1a7501ceb5a0eeb48d99e2e9a3965969477b2b5c700b2f05f"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-otT5KSTd.js",
+      "bytes": 335881,
+      "sha256": "d38fe7fdcae2e5d69a77701eced647895ba8d4b8065b3e379b2706c3de64e9dd"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-slovakian-C47lz7oj.js",
+      "bytes": 13811,
+      "sha256": "11233e3f8bec1a67c4cd8f81e260a274caa91acbef322e761b12987cf27c7e72"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-BcX1qOjC.js",
+      "bytes": 294977,
+      "sha256": "a05f70b6e83d3a79fab4617e3fcb5ce2fcd1d29afe746ae44331ab9e2178c0d3"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-swedish-Cr0r4Q7W.js",
+      "bytes": 13117,
+      "sha256": "1ddaa193c327b9a4a26ee8368941f95f95d05616e2c50b1d4d7716717bc3bd50"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-1LQIWgzn.js",
+      "bytes": 114535,
+      "sha256": "4c210ee7e0c918869f25c9cffd389d9ae46ef44e66b51c65d0d4f60a395621da"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-maltese-DInNRpi6.js",
+      "bytes": 5559,
+      "sha256": "ca9fd1dda6c7c47b9620147228547fe43de9be58dedc6b0e2f03555ba43a9de3"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-HPtWGJaq.js",
+      "bytes": 296830,
+      "sha256": "b914e551e3ed006fd5ec9d732b3013d898c0653608e1daa3545172f7e199d6e4"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-estonian-C64tSbCX.js",
+      "bytes": 12238,
+      "sha256": "54d40392bbde6b047373af86e0202b377bb0a2678395e16245a8e9ddba90e618"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-Dgv1bexH.js",
+      "bytes": 254532,
+      "sha256": "9f89c2ab9b5c3a5b4a083aba14c2e34a42a0f0bae07772a8101a2214cadcda8d"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-finnish-CF-zA3Ak.js",
+      "bytes": 11187,
+      "sha256": "be075c52c8890b92b4599985c52b6aabf6db7777407b9604953fb770bd5bb5b0"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-CUxLo0x3.js",
+      "bytes": 262024,
+      "sha256": "44999caf6779bd08c389115cef84f171c626b96f69c0575eb89d63b3f116dd59"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-croatian-BEG9fMF-.js",
+      "bytes": 10790,
+      "sha256": "353380e076a50952a648f229b92f52b90710da70b5c2af4d95cc612de0ebb593"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-RR4E8xRb.js",
+      "bytes": 213299,
+      "sha256": "08755a6d229be696f6f0f774f39ba334a04f2ca8229203a823790c57ef0676e6"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-danish-Dm5dSexY.js",
+      "bytes": 9391,
+      "sha256": "f7e91ddb75299d2aa0101a0ebc4569ea52791eb7934a6599ca5e704ebe100afa"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-UZpTF3ll.js",
+      "bytes": 95900,
+      "sha256": "6dd6d94bbc79c2b8463773f87b2f18de927854329ab16b316af8e1d2e10c6a2e"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-slovenian-BuFxHcNg.js",
+      "bytes": 4734,
+      "sha256": "769222d5cfeaf3620de2cfc53b988c0bdaf7a595012fda4ac509126be4545231"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-DMKW9ljy.js",
+      "bytes": 113653,
+      "sha256": "b2a20131f11b36b5f9cb46f5216147cbc2f78c403c935fdc7bc0f276f9a61a16"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-mandarin-chinese-C9bAB3pu.js",
+      "bytes": 13877,
+      "sha256": "d4bb7ad788b4736836cac209715b48145bdfff874ca032b47336fabc75001f4d"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/ordinary-DbqSmrK1.js",
+      "bytes": 84276,
+      "sha256": "47bb4d7bb6822211faf3f5ba78875f2783eb2e48afdb164f4171bd9065f65769"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-s9PAp5ob.js",
+      "bytes": 60931,
+      "sha256": "5c9fe18354e248c509bd5eebe1a81cf78cee6a7612ef3c0b4e38dfefb49e08d4"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-ukrainian-CzlQJyn7.js",
+      "bytes": 2473,
+      "sha256": "b3ca21461c951c8c488659211b9ec4b19c625789df6d653ba5faf470de67596b"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-CW8mx3_s.js",
+      "bytes": 1585521,
+      "sha256": "2c67449d020f1b8da9cc997d57270a20703da2761f7361180ce6113f77c55ee3"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-dcg-C3ZElzAG.js",
+      "bytes": 70029,
+      "sha256": "4bb339101586746972ecdc9e5f83b430b436aceb68b234df5abaadb9d409858d"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/ordinary-BBSvDLFY.js",
+      "bytes": 981080,
+      "sha256": "5ab86496ed305e46fbd9f2e46a339468c3f94632ae59cda293926618abf7a7c7"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/higher-CNidrSe8.js",
+      "bytes": 2294030,
+      "sha256": "6f193985e11c0cd5352cca77fc141dee290dad1cf4cbd3e4aee8b90f69708a8c"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/atlas-asks-music-BlrTSlH_.js",
+      "bytes": 77898,
+      "sha256": "35a90e6554720a4f33143d10a433b2b5cfb1dfbe9fc47c1c412a85bd4a7b5b48"
+    },
+    {
+      "url": "https://nextstepuni-app.web.app/assets/ordinary-CLDsUi7-.js",
+      "bytes": 1865753,
+      "sha256": "0d658885a5cbbd552978070008b4fdb45748fba5b0e634d0e48e8f100473e2b9"
+    }
+  ],
+  "totals": {
+    "subjects": 55,
+    "decks": 95,
+    "cards": 80983,
+    "failures": 0
+  },
+  "decks": [
+    {
+      "subjectId": "accounting",
+      "title": "Accounting",
+      "level": "higher",
+      "advertisedCount": 798,
+      "loadedCount": 798,
+      "writtenCount": 798,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "accounting-higher",
+          "label": "Higher Level",
+          "level": "higher",
+          "topics": 22
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "accounting",
+      "title": "Accounting",
+      "level": "ordinary",
+      "advertisedCount": 644,
+      "loadedCount": 644,
+      "writtenCount": 644,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "accounting-ordinary",
+          "label": "Ordinary Level",
+          "level": "ordinary",
+          "topics": 21
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "biology",
+      "title": "Biology",
+      "level": "higher",
+      "advertisedCount": 3392,
+      "loadedCount": 3396,
+      "writtenCount": 3396,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "biology-higher-new-course-strand-1-organisation-of-life",
+          "label": "Strand 1: Organisation of Life",
+          "level": "higher",
+          "topics": 8
+        },
+        {
+          "id": "biology-higher-new-course-strand-2-structures-and-processes-of-life",
+          "label": "Strand 2: Structures and Processes of Life",
+          "level": "higher",
+          "topics": 19
+        },
+        {
+          "id": "biology-higher-new-course-strand-3-interactions-of-life",
+          "label": "Strand 3: Interactions of Life",
+          "level": "higher",
+          "topics": 5
+        },
+        {
+          "id": "biology-higher-new-course-unifying-strand-nature-of-science",
+          "label": "Unifying Strand: Nature of Science",
+          "level": "higher",
+          "topics": 1
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "biology",
+      "title": "Biology",
+      "level": "ordinary",
+      "advertisedCount": 3205,
+      "loadedCount": 3205,
+      "writtenCount": 3205,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "biology-ordinary-new-course-strand-1-organisation-of-life",
+          "label": "Strand 1: Organisation of Life",
+          "level": "ordinary",
+          "topics": 8
+        },
+        {
+          "id": "biology-ordinary-new-course-strand-2-structures-and-processes-of-life",
+          "label": "Strand 2: Structures and Processes of Life",
+          "level": "ordinary",
+          "topics": 19
+        },
+        {
+          "id": "biology-ordinary-new-course-strand-3-interactions-of-life",
+          "label": "Strand 3: Interactions of Life",
+          "level": "ordinary",
+          "topics": 5
+        },
+        {
+          "id": "biology-ordinary-new-course-unifying-strand-nature-of-science",
+          "label": "Unifying Strand: Nature of Science",
+          "level": "ordinary",
+          "topics": 1
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "chemistry",
+      "title": "Chemistry",
+      "level": "higher",
+      "advertisedCount": 2083,
+      "loadedCount": 2083,
+      "writtenCount": 2083,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "chemistry-higher-new-course-strand-1-nature-of-matter",
+          "label": "Strand 1: Nature of Matter",
+          "level": "higher",
+          "topics": 4
+        },
+        {
+          "id": "chemistry-higher-new-course-strand-2-behaviour-of-matter",
+          "label": "Strand 2: Behaviour of Matter",
+          "level": "higher",
+          "topics": 4
+        },
+        {
+          "id": "chemistry-higher-new-course-strand-3-interactions-of-matter",
+          "label": "Strand 3: Interactions of Matter",
+          "level": "higher",
+          "topics": 5
+        },
+        {
+          "id": "chemistry-higher-new-course-strand-4-matter-in-our-world",
+          "label": "Strand 4: Matter in our World",
+          "level": "higher",
+          "topics": 3
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "chemistry",
+      "title": "Chemistry",
+      "level": "ordinary",
+      "advertisedCount": 1572,
+      "loadedCount": 1572,
+      "writtenCount": 1572,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "chemistry-ordinary-new-course-strand-1-nature-of-matter",
+          "label": "Strand 1: Nature of Matter",
+          "level": "ordinary",
+          "topics": 4
+        },
+        {
+          "id": "chemistry-ordinary-new-course-strand-2-behaviour-of-matter",
+          "label": "Strand 2: Behaviour of Matter",
+          "level": "ordinary",
+          "topics": 4
+        },
+        {
+          "id": "chemistry-ordinary-new-course-strand-3-interactions-of-matter",
+          "label": "Strand 3: Interactions of Matter",
+          "level": "ordinary",
+          "topics": 5
+        },
+        {
+          "id": "chemistry-ordinary-new-course-strand-4-matter-in-our-world",
+          "label": "Strand 4: Matter in our World",
+          "level": "ordinary",
+          "topics": 3
+        },
+        {
+          "id": "chemistry-ordinary-new-course-unifying-strand-the-nature-of-science",
+          "label": "Unifying Strand: The Nature of Science",
+          "level": "ordinary",
+          "topics": 2
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "physics",
+      "title": "Physics",
+      "level": "higher",
+      "advertisedCount": 2189,
+      "loadedCount": 2189,
+      "writtenCount": 2189,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "physics-higher-new-course-strand-1-forces-and-motion-kinematics-and-dynamics",
+          "label": "Strand 1: Forces and Motion: Kinematics and Dynamics",
+          "level": "higher",
+          "topics": 6
+        },
+        {
+          "id": "physics-higher-new-course-strand-2-wave-motion-and-energy-transfer",
+          "label": "Strand 2: Wave Motion and Energy Transfer",
+          "level": "higher",
+          "topics": 7
+        },
+        {
+          "id": "physics-higher-new-course-strand-3-electric-and-magnetic-fields-and-their-interactions",
+          "label": "Strand 3: Electric and Magnetic Fields and Their Interactions",
+          "level": "higher",
+          "topics": 6
+        },
+        {
+          "id": "physics-higher-new-course-strand-4-modern-physics-atomic-and-nuclear",
+          "label": "Strand 4: Modern Physics Atomic and Nuclear",
+          "level": "higher",
+          "topics": 6
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "physics",
+      "title": "Physics",
+      "level": "ordinary",
+      "advertisedCount": 1870,
+      "loadedCount": 1870,
+      "writtenCount": 1870,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "physics-ordinary-new-course-strand-1-forces-and-motion-kinematics-and-dynamics",
+          "label": "Strand 1: Forces and Motion: Kinematics and Dynamics",
+          "level": "ordinary",
+          "topics": 6
+        },
+        {
+          "id": "physics-ordinary-new-course-strand-2-wave-motion-and-energy-transfer",
+          "label": "Strand 2: Wave Motion and Energy Transfer",
+          "level": "ordinary",
+          "topics": 7
+        },
+        {
+          "id": "physics-ordinary-new-course-strand-3-electric-and-magnetic-fields-and-their-interactions",
+          "label": "Strand 3: Electric and Magnetic Fields and Their Interactions",
+          "level": "ordinary",
+          "topics": 6
+        },
+        {
+          "id": "physics-ordinary-new-course-strand-4-modern-physics-atomic-and-nuclear",
+          "label": "Strand 4: Modern Physics Atomic and Nuclear",
+          "level": "ordinary",
+          "topics": 6
+        },
+        {
+          "id": "physics-ordinary-new-course-unifying-strand-the-nature-of-science",
+          "label": "Unifying Strand: The Nature of Science",
+          "level": "ordinary",
+          "topics": 3
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "agricultural-science",
+      "title": "Agricultural Science",
+      "level": "higher",
+      "advertisedCount": 1292,
+      "loadedCount": 1292,
+      "writtenCount": 1292,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "agricultural-science-higher",
+          "label": "Higher Level",
+          "level": "higher",
+          "topics": 21
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "agricultural-science",
+      "title": "Agricultural Science",
+      "level": "ordinary",
+      "advertisedCount": 1257,
+      "loadedCount": 1257,
+      "writtenCount": 1257,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "agricultural-science-ordinary",
+          "label": "Ordinary Level",
+          "level": "ordinary",
+          "topics": 16
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "business",
+      "title": "Business",
+      "level": "higher",
+      "advertisedCount": 984,
+      "loadedCount": 984,
+      "writtenCount": 984,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "business-higher-new-course-strand-1-business-in-action",
+          "label": "Strand 1: Business in Action",
+          "level": "higher",
+          "topics": 5
+        },
+        {
+          "id": "business-higher-new-course-strand-2-understanding-enterprise",
+          "label": "Strand 2: Understanding enterprise",
+          "level": "higher",
+          "topics": 7
+        },
+        {
+          "id": "business-higher-new-course-strand-3-leading-in-business",
+          "label": "Strand 3: Leading in Business",
+          "level": "higher",
+          "topics": 4
+        },
+        {
+          "id": "business-higher-new-course-strand-4-being-informed-and-making-informed-decisions",
+          "label": "Strand 4: Being Informed and Making Informed Decisions",
+          "level": "higher",
+          "topics": 3
+        },
+        {
+          "id": "business-higher-new-course-unifying-strand-investigating-business",
+          "label": "Unifying Strand: Investigating Business",
+          "level": "higher",
+          "topics": 1
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "business",
+      "title": "Business",
+      "level": "ordinary",
+      "advertisedCount": 1179,
+      "loadedCount": 1179,
+      "writtenCount": 1179,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "business-ordinary-new-course-strand-1-business-in-action",
+          "label": "Strand 1: Business in Action",
+          "level": "ordinary",
+          "topics": 6
+        },
+        {
+          "id": "business-ordinary-new-course-strand-2-understanding-enterprise",
+          "label": "Strand 2: Understanding enterprise",
+          "level": "ordinary",
+          "topics": 8
+        },
+        {
+          "id": "business-ordinary-new-course-strand-3-leading-in-business",
+          "label": "Strand 3: Leading in Business",
+          "level": "ordinary",
+          "topics": 5
+        },
+        {
+          "id": "business-ordinary-new-course-strand-4-being-informed-and-making-informed-decisions",
+          "label": "Strand 4: Being Informed and Making Informed Decisions",
+          "level": "ordinary",
+          "topics": 3
+        },
+        {
+          "id": "business-ordinary-new-course-unifying-strand-investigating-business",
+          "label": "Unifying Strand: Investigating Business",
+          "level": "ordinary",
+          "topics": 4
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "home-economics",
+      "title": "Home Economics",
+      "level": "higher",
+      "advertisedCount": 1026,
+      "loadedCount": 1026,
+      "writtenCount": 1026,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "home-economics-s-and-s-higher",
+          "label": "Higher Level",
+          "level": "higher",
+          "topics": 26
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "home-economics",
+      "title": "Home Economics",
+      "level": "ordinary",
+      "advertisedCount": 927,
+      "loadedCount": 927,
+      "writtenCount": 927,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "home-economics-s-and-s-ordinary",
+          "label": "Ordinary Level",
+          "level": "ordinary",
+          "topics": 28
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "economics",
+      "title": "Economics",
+      "level": "higher",
+      "advertisedCount": 1214,
+      "loadedCount": 1214,
+      "writtenCount": 1214,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "economics-higher",
+          "label": "Higher Level",
+          "level": "higher",
+          "topics": 19
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "economics",
+      "title": "Economics",
+      "level": "ordinary",
+      "advertisedCount": 1083,
+      "loadedCount": 1083,
+      "writtenCount": 1083,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "economics-ordinary",
+          "label": "Ordinary Level",
+          "level": "ordinary",
+          "topics": 21
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "construction-studies",
+      "title": "Construction Studies",
+      "level": "higher",
+      "advertisedCount": 784,
+      "loadedCount": 784,
+      "writtenCount": 784,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "construction-studies-higher",
+          "label": "Outgoing Course",
+          "level": "higher",
+          "topics": 23
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "construction-studies",
+      "title": "Construction Studies",
+      "level": "ordinary",
+      "advertisedCount": 526,
+      "loadedCount": 526,
+      "writtenCount": 526,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "construction-studies-ordinary",
+          "label": "Outgoing Course",
+          "level": "ordinary",
+          "topics": 16
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "maths",
+      "title": "Mathematics",
+      "level": "higher",
+      "advertisedCount": 1917,
+      "loadedCount": 1917,
+      "writtenCount": 1917,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "mathematics-higher",
+          "label": "Higher Level",
+          "level": "higher",
+          "topics": 27
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "maths",
+      "title": "Mathematics",
+      "level": "ordinary",
+      "advertisedCount": 2134,
+      "loadedCount": 2134,
+      "writtenCount": 2134,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "mathematics-ordinary",
+          "label": "Ordinary Level",
+          "level": "ordinary",
+          "topics": 19
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "maths",
+      "title": "Mathematics",
+      "level": "foundation",
+      "advertisedCount": 1137,
+      "loadedCount": 1137,
+      "writtenCount": 1137,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "mathematics-foundation",
+          "label": "Foundation Level",
+          "level": "foundation",
+          "topics": 10
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "english",
+      "title": "English",
+      "level": "higher",
+      "advertisedCount": 917,
+      "loadedCount": 917,
+      "writtenCount": 917,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "english-higher",
+          "label": "Higher Level",
+          "level": "higher",
+          "topics": 28
+        },
+        {
+          "id": "english-higher-local-archive",
+          "label": "Historical local archive",
+          "level": "higher",
+          "topics": 39
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "english",
+      "title": "English",
+      "level": "ordinary",
+      "advertisedCount": 2188,
+      "loadedCount": 2188,
+      "writtenCount": 2188,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "english-ordinary",
+          "label": "Ordinary Level",
+          "level": "ordinary",
+          "topics": 58
+        },
+        {
+          "id": "english-ordinary-local-archive",
+          "label": "Historical local archive",
+          "level": "ordinary",
+          "topics": 74
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "irish",
+      "title": "Irish",
+      "level": "higher",
+      "advertisedCount": 1750,
+      "loadedCount": 1750,
+      "writtenCount": 1559,
+      "listeningCount": 191,
+      "modelGroups": [
+        {
+          "id": "irish-higher",
+          "label": "Higher Level",
+          "level": "higher",
+          "topics": 28
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "irish",
+      "title": "Irish",
+      "level": "ordinary",
+      "advertisedCount": 1481,
+      "loadedCount": 1481,
+      "writtenCount": 1335,
+      "listeningCount": 146,
+      "modelGroups": [
+        {
+          "id": "irish-ordinary",
+          "label": "Ordinary Level",
+          "level": "ordinary",
+          "topics": 28
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "art",
+      "title": "Art",
+      "level": "higher",
+      "advertisedCount": 990,
+      "loadedCount": 990,
+      "writtenCount": 990,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "art-higher-section-a-todays-world",
+          "label": "Section A: Today's World",
+          "level": "higher",
+          "topics": 5
+        },
+        {
+          "id": "art-higher-section-b-europe-and-the-world",
+          "label": "Section B: Europe and the World",
+          "level": "higher",
+          "topics": 7
+        },
+        {
+          "id": "art-higher-section-c-ireland-and-its-place-in-the-wider-world",
+          "label": "Section C: Ireland and Its Place in the Wider World",
+          "level": "higher",
+          "topics": 6
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "art",
+      "title": "Art",
+      "level": "ordinary",
+      "advertisedCount": 880,
+      "loadedCount": 880,
+      "writtenCount": 880,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "art-ordinary-section-a-todays-world",
+          "label": "Section A: Today's World",
+          "level": "ordinary",
+          "topics": 1
+        },
+        {
+          "id": "art-ordinary-section-b-europe-and-the-wider-world",
+          "label": "Section B: Europe and the Wider World",
+          "level": "ordinary",
+          "topics": 7
+        },
+        {
+          "id": "art-ordinary-section-c-ireland-and-its-place-in-the-wider-world",
+          "label": "Section C: Ireland and its Place in the Wider World",
+          "level": "ordinary",
+          "topics": 6
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "geography",
+      "title": "Geography",
+      "level": "higher",
+      "advertisedCount": 2495,
+      "loadedCount": 2495,
+      "writtenCount": 2495,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "geography-higher",
+          "label": "Outgoing Course",
+          "level": "higher",
+          "topics": 29
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "geography",
+      "title": "Geography",
+      "level": "ordinary",
+      "advertisedCount": 2146,
+      "loadedCount": 2146,
+      "writtenCount": 2146,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "geography-ordinary",
+          "label": "Outgoing Course",
+          "level": "ordinary",
+          "topics": 23
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "politics-and-society",
+      "title": "Politics and Society",
+      "level": "higher",
+      "advertisedCount": 263,
+      "loadedCount": 263,
+      "writtenCount": 263,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "politics-and-society-higher",
+          "label": "Higher Level",
+          "level": "higher",
+          "topics": 10
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "politics-and-society",
+      "title": "Politics and Society",
+      "level": "ordinary",
+      "advertisedCount": 360,
+      "loadedCount": 360,
+      "writtenCount": 360,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "politics-and-society-ordinary",
+          "label": "Ordinary Level",
+          "level": "ordinary",
+          "topics": 10
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "computer-science",
+      "title": "Computer Science",
+      "level": "higher",
+      "advertisedCount": 350,
+      "loadedCount": 350,
+      "writtenCount": 350,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "computer-science-higher",
+          "label": "Higher Level",
+          "level": "higher",
+          "topics": 21
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "computer-science",
+      "title": "Computer Science",
+      "level": "ordinary",
+      "advertisedCount": 232,
+      "loadedCount": 232,
+      "writtenCount": 232,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "computer-science-ordinary",
+          "label": "Ordinary Level",
+          "level": "ordinary",
+          "topics": 24
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "engineering",
+      "title": "Engineering",
+      "level": "higher",
+      "advertisedCount": 1452,
+      "loadedCount": 1452,
+      "writtenCount": 1452,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "engineering-higher",
+          "label": "Outgoing Course",
+          "level": "higher",
+          "topics": 20
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "engineering",
+      "title": "Engineering",
+      "level": "ordinary",
+      "advertisedCount": 817,
+      "loadedCount": 817,
+      "writtenCount": 817,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "engineering-ordinary",
+          "label": "Outgoing Course",
+          "level": "ordinary",
+          "topics": 16
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "religious-education",
+      "title": "Religious Education",
+      "level": "higher",
+      "advertisedCount": 377,
+      "loadedCount": 377,
+      "writtenCount": 377,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "religious-education-higher",
+          "label": "Higher Level",
+          "level": "higher",
+          "topics": 10
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "religious-education",
+      "title": "Religious Education",
+      "level": "ordinary",
+      "advertisedCount": 409,
+      "loadedCount": 409,
+      "writtenCount": 409,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "religious-education-ordinary",
+          "label": "Ordinary Level",
+          "level": "ordinary",
+          "topics": 10
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "lcvp",
+      "title": "Link Modules",
+      "level": "common",
+      "advertisedCount": 563,
+      "loadedCount": 563,
+      "writtenCount": 563,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "link-modules-common",
+          "label": "Common Level",
+          "level": "common",
+          "topics": 10
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "technology",
+      "title": "Technology",
+      "level": "higher",
+      "advertisedCount": 1239,
+      "loadedCount": 1239,
+      "writtenCount": 1239,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "technology-higher",
+          "label": "Higher Level",
+          "level": "higher",
+          "topics": 21
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "technology",
+      "title": "Technology",
+      "level": "ordinary",
+      "advertisedCount": 1101,
+      "loadedCount": 1101,
+      "writtenCount": 1101,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "technology-ordinary",
+          "label": "Ordinary Level",
+          "level": "ordinary",
+          "topics": 16
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "physical-education",
+      "title": "Physical Education",
+      "level": "higher",
+      "advertisedCount": 496,
+      "loadedCount": 496,
+      "writtenCount": 496,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "physical-education-higher",
+          "label": "Outgoing Course",
+          "level": "higher",
+          "topics": 14
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "physical-education",
+      "title": "Physical Education",
+      "level": "ordinary",
+      "advertisedCount": 390,
+      "loadedCount": 390,
+      "writtenCount": 390,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "physical-education-ordinary",
+          "label": "Outgoing Course",
+          "level": "ordinary",
+          "topics": 10
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "history",
+      "title": "History",
+      "level": "higher",
+      "advertisedCount": 1855,
+      "loadedCount": 1855,
+      "writtenCount": 1855,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "history-higher",
+          "label": "Higher Level",
+          "level": "higher",
+          "topics": 12
+        },
+        {
+          "id": "history-0",
+          "label": "Early Modern Field - Ireland, 1494-1815",
+          "level": "all",
+          "topics": 6
+        },
+        {
+          "id": "history-1",
+          "label": "Early Modern Field - Europe & the Wider World, 1492-1815",
+          "level": "all",
+          "topics": 6
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "history",
+      "title": "History",
+      "level": "ordinary",
+      "advertisedCount": 3088,
+      "loadedCount": 3088,
+      "writtenCount": 3088,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "history-ordinary",
+          "label": "Ordinary Level",
+          "level": "ordinary",
+          "topics": 12
+        },
+        {
+          "id": "history-0",
+          "label": "Early Modern Field - Ireland, 1494-1815",
+          "level": "all",
+          "topics": 6
+        },
+        {
+          "id": "history-1",
+          "label": "Early Modern Field - Europe & the Wider World, 1492-1815",
+          "level": "all",
+          "topics": 6
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "french",
+      "title": "French",
+      "level": "higher",
+      "advertisedCount": 942,
+      "loadedCount": 942,
+      "writtenCount": 567,
+      "listeningCount": 375,
+      "modelGroups": [
+        {
+          "id": "french-higher",
+          "label": "Higher Level",
+          "level": "higher",
+          "topics": 19
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "french",
+      "title": "French",
+      "level": "ordinary",
+      "advertisedCount": 1344,
+      "loadedCount": 1344,
+      "writtenCount": 1004,
+      "listeningCount": 340,
+      "modelGroups": [
+        {
+          "id": "french-ordinary",
+          "label": "Ordinary Level",
+          "level": "ordinary",
+          "topics": 14
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "german",
+      "title": "German",
+      "level": "higher",
+      "advertisedCount": 839,
+      "loadedCount": 839,
+      "writtenCount": 446,
+      "listeningCount": 393,
+      "modelGroups": [
+        {
+          "id": "german-higher-aural",
+          "label": "Aural",
+          "level": "higher",
+          "topics": 4
+        },
+        {
+          "id": "german-higher-written",
+          "label": "Written",
+          "level": "higher",
+          "topics": 6
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "german",
+      "title": "German",
+      "level": "ordinary",
+      "advertisedCount": 937,
+      "loadedCount": 937,
+      "writtenCount": 551,
+      "listeningCount": 386,
+      "modelGroups": [
+        {
+          "id": "german-ordinary-aural",
+          "label": "Aural",
+          "level": "ordinary",
+          "topics": 4
+        },
+        {
+          "id": "german-ordinary-written",
+          "label": "Written",
+          "level": "ordinary",
+          "topics": 11
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "applied-maths",
+      "title": "Applied Maths",
+      "level": "higher",
+      "advertisedCount": 811,
+      "loadedCount": 811,
+      "writtenCount": 811,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "applied-mathematics-higher",
+          "label": "Higher Level",
+          "level": "higher",
+          "topics": 21
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "applied-maths",
+      "title": "Applied Maths",
+      "level": "ordinary",
+      "advertisedCount": 770,
+      "loadedCount": 770,
+      "writtenCount": 770,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "applied-mathematics-ordinary",
+          "label": "Ordinary Level",
+          "level": "ordinary",
+          "topics": 18
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "spanish",
+      "title": "Spanish",
+      "level": "higher",
+      "advertisedCount": 1342,
+      "loadedCount": 1342,
+      "writtenCount": 861,
+      "listeningCount": 481,
+      "modelGroups": [
+        {
+          "id": "spanish-higher-aural",
+          "label": "Aural",
+          "level": "higher",
+          "topics": 5
+        },
+        {
+          "id": "spanish-higher-oral",
+          "label": "Oral",
+          "level": "higher",
+          "topics": 6
+        },
+        {
+          "id": "spanish-higher-written",
+          "label": "Written",
+          "level": "higher",
+          "topics": 8
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "spanish",
+      "title": "Spanish",
+      "level": "ordinary",
+      "advertisedCount": 926,
+      "loadedCount": 926,
+      "writtenCount": 548,
+      "listeningCount": 378,
+      "modelGroups": [
+        {
+          "id": "spanish-ordinary-aural",
+          "label": "Aural",
+          "level": "ordinary",
+          "topics": 5
+        },
+        {
+          "id": "spanish-ordinary-oral",
+          "label": "Oral",
+          "level": "ordinary",
+          "topics": 6
+        },
+        {
+          "id": "spanish-ordinary-written",
+          "label": "Written",
+          "level": "ordinary",
+          "topics": 4
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "italian",
+      "title": "Italian",
+      "level": "higher",
+      "advertisedCount": 1145,
+      "loadedCount": 1145,
+      "writtenCount": 737,
+      "listeningCount": 408,
+      "modelGroups": [
+        {
+          "id": "italian-higher",
+          "label": "Higher Level",
+          "level": "higher",
+          "topics": 13
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "italian",
+      "title": "Italian",
+      "level": "ordinary",
+      "advertisedCount": 1036,
+      "loadedCount": 1036,
+      "writtenCount": 652,
+      "listeningCount": 384,
+      "modelGroups": [
+        {
+          "id": "italian-ordinary",
+          "label": "Ordinary Level",
+          "level": "ordinary",
+          "topics": 12
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "russian",
+      "title": "Russian",
+      "level": "higher",
+      "advertisedCount": 704,
+      "loadedCount": 704,
+      "writtenCount": 350,
+      "listeningCount": 354,
+      "modelGroups": [
+        {
+          "id": "russian-0",
+          "label": "Basic Communicative Proficiency",
+          "level": "all",
+          "topics": 15
+        },
+        {
+          "id": "russian-1",
+          "label": "Language Awareness",
+          "level": "all",
+          "topics": 5
+        },
+        {
+          "id": "russian-2",
+          "label": "Cultural Awareness",
+          "level": "all",
+          "topics": 13
+        },
+        {
+          "id": "russian-3",
+          "label": "Written Paper \u2014 Task Types",
+          "level": "all",
+          "topics": 10
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "russian",
+      "title": "Russian",
+      "level": "ordinary",
+      "advertisedCount": 781,
+      "loadedCount": 781,
+      "writtenCount": 457,
+      "listeningCount": 324,
+      "modelGroups": [
+        {
+          "id": "russian-0",
+          "label": "Basic Communicative Proficiency",
+          "level": "all",
+          "topics": 15
+        },
+        {
+          "id": "russian-1",
+          "label": "Language Awareness",
+          "level": "all",
+          "topics": 5
+        },
+        {
+          "id": "russian-2",
+          "label": "Cultural Awareness",
+          "level": "all",
+          "topics": 13
+        },
+        {
+          "id": "russian-3",
+          "label": "Written Paper \u2014 Task Types",
+          "level": "all",
+          "topics": 10
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "japanese",
+      "title": "Japanese",
+      "level": "higher",
+      "advertisedCount": 1053,
+      "loadedCount": 1053,
+      "writtenCount": 637,
+      "listeningCount": 416,
+      "modelGroups": [],
+      "fallbackMenu": true,
+      "unfiled": [],
+      "missingFromModelMenuCount": 637
+    },
+    {
+      "subjectId": "japanese",
+      "title": "Japanese",
+      "level": "ordinary",
+      "advertisedCount": 888,
+      "loadedCount": 888,
+      "writtenCount": 429,
+      "listeningCount": 459,
+      "modelGroups": [],
+      "fallbackMenu": true,
+      "unfiled": [],
+      "missingFromModelMenuCount": 429
+    },
+    {
+      "subjectId": "polish",
+      "title": "Polish",
+      "level": "higher",
+      "advertisedCount": 468,
+      "loadedCount": 468,
+      "writtenCount": 339,
+      "listeningCount": 129,
+      "modelGroups": [
+        {
+          "id": "polish-0",
+          "label": "Communicative Language Competence",
+          "level": "all",
+          "topics": 4
+        },
+        {
+          "id": "polish-1",
+          "label": "Plurilingual & Pluricultural Competence",
+          "level": "all",
+          "topics": 3
+        },
+        {
+          "id": "polish-2",
+          "label": "Exam Components and Language Portfolio",
+          "level": "all",
+          "topics": 5
+        },
+        {
+          "id": "polish-3",
+          "label": "Written Paper \u2014 Task Types",
+          "level": "all",
+          "topics": 4
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "polish",
+      "title": "Polish",
+      "level": "ordinary",
+      "advertisedCount": 337,
+      "loadedCount": 337,
+      "writtenCount": 206,
+      "listeningCount": 131,
+      "modelGroups": [
+        {
+          "id": "polish-0",
+          "label": "Communicative Language Competence",
+          "level": "all",
+          "topics": 4
+        },
+        {
+          "id": "polish-1",
+          "label": "Plurilingual & Pluricultural Competence",
+          "level": "all",
+          "topics": 3
+        },
+        {
+          "id": "polish-2",
+          "label": "Exam Components and Language Portfolio",
+          "level": "all",
+          "topics": 5
+        },
+        {
+          "id": "polish-3",
+          "label": "Written Paper \u2014 Task Types",
+          "level": "all",
+          "topics": 4
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "portuguese",
+      "title": "Portuguese",
+      "level": "higher",
+      "advertisedCount": 450,
+      "loadedCount": 450,
+      "writtenCount": 297,
+      "listeningCount": 153,
+      "modelGroups": [
+        {
+          "id": "portuguese-0",
+          "label": "Communicative Language Competence (Reception, Interaction, Production, Mediation)",
+          "level": "all",
+          "topics": 5
+        },
+        {
+          "id": "portuguese-1",
+          "label": "Plurilingual & Pluricultural Competence",
+          "level": "all",
+          "topics": 2
+        },
+        {
+          "id": "portuguese-2",
+          "label": "Written Paper \u2014 Task Types",
+          "level": "all",
+          "topics": 6
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "portuguese",
+      "title": "Portuguese",
+      "level": "ordinary",
+      "advertisedCount": 294,
+      "loadedCount": 294,
+      "writtenCount": 148,
+      "listeningCount": 146,
+      "modelGroups": [
+        {
+          "id": "portuguese-0",
+          "label": "Communicative Language Competence (Reception, Interaction, Production, Mediation)",
+          "level": "all",
+          "topics": 5
+        },
+        {
+          "id": "portuguese-1",
+          "label": "Plurilingual & Pluricultural Competence",
+          "level": "all",
+          "topics": 2
+        },
+        {
+          "id": "portuguese-2",
+          "label": "Written Paper \u2014 Task Types",
+          "level": "all",
+          "topics": 6
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "romanian",
+      "title": "Romanian",
+      "level": "higher",
+      "advertisedCount": 187,
+      "loadedCount": 187,
+      "writtenCount": 187,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "romanian-0",
+          "label": "Part I \u2014 Reading Comprehension",
+          "level": "all",
+          "topics": 2
+        },
+        {
+          "id": "romanian-1",
+          "label": "Part II \u2014 Written Production",
+          "level": "all",
+          "topics": 2
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "dutch",
+      "title": "Dutch",
+      "level": "higher",
+      "advertisedCount": 219,
+      "loadedCount": 219,
+      "writtenCount": 219,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "dutch-0",
+          "label": "Part I \u2014 Reading Comprehension",
+          "level": "all",
+          "topics": 2
+        },
+        {
+          "id": "dutch-1",
+          "label": "Part II \u2014 Written Production",
+          "level": "all",
+          "topics": 2
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "lithuanian",
+      "title": "Lithuanian",
+      "level": "higher",
+      "advertisedCount": 440,
+      "loadedCount": 440,
+      "writtenCount": 304,
+      "listeningCount": 136,
+      "modelGroups": [
+        {
+          "id": "lithuanian-0",
+          "label": "Communicative Language Competence",
+          "level": "all",
+          "topics": 5
+        },
+        {
+          "id": "lithuanian-1",
+          "label": "Plurilingual & Pluricultural Competence",
+          "level": "all",
+          "topics": 2
+        },
+        {
+          "id": "lithuanian-2",
+          "label": "Written Paper \u2014 Task Types",
+          "level": "all",
+          "topics": 5
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "lithuanian",
+      "title": "Lithuanian",
+      "level": "ordinary",
+      "advertisedCount": 335,
+      "loadedCount": 335,
+      "writtenCount": 199,
+      "listeningCount": 136,
+      "modelGroups": [
+        {
+          "id": "lithuanian-0",
+          "label": "Communicative Language Competence",
+          "level": "all",
+          "topics": 5
+        },
+        {
+          "id": "lithuanian-1",
+          "label": "Plurilingual & Pluricultural Competence",
+          "level": "all",
+          "topics": 2
+        },
+        {
+          "id": "lithuanian-2",
+          "label": "Written Paper \u2014 Task Types",
+          "level": "all",
+          "topics": 5
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "latvian",
+      "title": "Latvian",
+      "level": "higher",
+      "advertisedCount": 167,
+      "loadedCount": 167,
+      "writtenCount": 167,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "latvian-0",
+          "label": "Part I \u2014 Reading Comprehension",
+          "level": "all",
+          "topics": 2
+        },
+        {
+          "id": "latvian-1",
+          "label": "Part II \u2014 Written Production",
+          "level": "all",
+          "topics": 2
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "czech",
+      "title": "Czech",
+      "level": "higher",
+      "advertisedCount": 155,
+      "loadedCount": 155,
+      "writtenCount": 155,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "czech-0",
+          "label": "Part I \u2014 Reading Comprehension",
+          "level": "all",
+          "topics": 2
+        },
+        {
+          "id": "czech-1",
+          "label": "Part II \u2014 Written Production",
+          "level": "all",
+          "topics": 2
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "classical-studies",
+      "title": "Classical Studies",
+      "level": "higher",
+      "advertisedCount": 240,
+      "loadedCount": 240,
+      "writtenCount": 240,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "classical-studies-higher",
+          "label": "Higher Level",
+          "level": "higher",
+          "topics": 8
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "classical-studies",
+      "title": "Classical Studies",
+      "level": "ordinary",
+      "advertisedCount": 276,
+      "loadedCount": 276,
+      "writtenCount": 276,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "classical-studies-ordinary",
+          "label": "Ordinary Level",
+          "level": "ordinary",
+          "topics": 8
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "latin",
+      "title": "Latin",
+      "level": "higher",
+      "advertisedCount": 149,
+      "loadedCount": 149,
+      "writtenCount": 149,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "latin-0",
+          "label": "Strand 1: Latin Language",
+          "level": "all",
+          "topics": 28
+        },
+        {
+          "id": "latin-1",
+          "label": "Strand 2: Literature in Context",
+          "level": "all",
+          "topics": 15
+        },
+        {
+          "id": "latin-2",
+          "label": "Capstone Text and Assessment",
+          "level": "all",
+          "topics": 4
+        },
+        {
+          "id": "latin-3",
+          "label": "Legacy Written Paper \u2014 Task Types",
+          "level": "all",
+          "topics": 7
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "latin",
+      "title": "Latin",
+      "level": "ordinary",
+      "advertisedCount": 82,
+      "loadedCount": 82,
+      "writtenCount": 82,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "latin-0",
+          "label": "Strand 1: Latin Language",
+          "level": "all",
+          "topics": 28
+        },
+        {
+          "id": "latin-1",
+          "label": "Strand 2: Literature in Context",
+          "level": "all",
+          "topics": 15
+        },
+        {
+          "id": "latin-2",
+          "label": "Capstone Text and Assessment",
+          "level": "all",
+          "topics": 4
+        },
+        {
+          "id": "latin-3",
+          "label": "Legacy Written Paper \u2014 Task Types",
+          "level": "all",
+          "topics": 7
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "arabic",
+      "title": "Arabic",
+      "level": "higher",
+      "advertisedCount": 125,
+      "loadedCount": 125,
+      "writtenCount": 125,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "arabic-0",
+          "label": "Strand 1: Communicative Language Competence",
+          "level": "all",
+          "topics": 4
+        },
+        {
+          "id": "arabic-1",
+          "label": "Strand 2: Plurilingual & Pluricultural",
+          "level": "all",
+          "topics": 2
+        },
+        {
+          "id": "arabic-2",
+          "label": "Assessment for Certification (New Spec, exam from 2027)",
+          "level": "all",
+          "topics": 6
+        },
+        {
+          "id": "arabic-3",
+          "label": "Interim: Reading & Directed Writing",
+          "level": "all",
+          "topics": 7
+        },
+        {
+          "id": "arabic-4",
+          "label": "Interim: Continuous Writing",
+          "level": "all",
+          "topics": 4
+        },
+        {
+          "id": "arabic-5",
+          "label": "Interim: Use of Language",
+          "level": "all",
+          "topics": 5
+        },
+        {
+          "id": "arabic-6",
+          "label": "Interim: Literature (Prescribed Texts)",
+          "level": "all",
+          "topics": 5
+        },
+        {
+          "id": "arabic-7",
+          "label": "Interim: Reading Comprehension",
+          "level": "all",
+          "topics": 2
+        },
+        {
+          "id": "arabic-8",
+          "label": "Interim: Assessment & Mark Allocation",
+          "level": "all",
+          "topics": 4
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "arabic",
+      "title": "Arabic",
+      "level": "ordinary",
+      "advertisedCount": 125,
+      "loadedCount": 125,
+      "writtenCount": 125,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "arabic-0",
+          "label": "Strand 1: Communicative Language Competence",
+          "level": "all",
+          "topics": 4
+        },
+        {
+          "id": "arabic-1",
+          "label": "Strand 2: Plurilingual & Pluricultural",
+          "level": "all",
+          "topics": 2
+        },
+        {
+          "id": "arabic-2",
+          "label": "Assessment for Certification (New Spec, exam from 2027)",
+          "level": "all",
+          "topics": 6
+        },
+        {
+          "id": "arabic-3",
+          "label": "Interim: Reading & Directed Writing",
+          "level": "all",
+          "topics": 7
+        },
+        {
+          "id": "arabic-4",
+          "label": "Interim: Continuous Writing",
+          "level": "all",
+          "topics": 4
+        },
+        {
+          "id": "arabic-5",
+          "label": "Interim: Use of Language",
+          "level": "all",
+          "topics": 5
+        },
+        {
+          "id": "arabic-6",
+          "label": "Interim: Literature (Prescribed Texts)",
+          "level": "all",
+          "topics": 5
+        },
+        {
+          "id": "arabic-7",
+          "label": "Interim: Reading Comprehension",
+          "level": "all",
+          "topics": 2
+        },
+        {
+          "id": "arabic-8",
+          "label": "Interim: Assessment & Mark Allocation",
+          "level": "all",
+          "topics": 4
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "ancient-greek",
+      "title": "Ancient Greek",
+      "level": "higher",
+      "advertisedCount": 369,
+      "loadedCount": 369,
+      "writtenCount": 369,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "ancient-greek-0",
+          "label": "Strand 1: Ancient Greek Language",
+          "level": "all",
+          "topics": 21
+        },
+        {
+          "id": "ancient-greek-1",
+          "label": "Strand 2: Literature in Context",
+          "level": "all",
+          "topics": 14
+        },
+        {
+          "id": "ancient-greek-2",
+          "label": "Capstone Text & Prescribed Material (examined in the Written Paper)",
+          "level": "all",
+          "topics": 3
+        },
+        {
+          "id": "ancient-greek-3",
+          "label": "Research Study: Text in Context (Additional Assessment Component, 40%)",
+          "level": "all",
+          "topics": 4
+        },
+        {
+          "id": "ancient-greek-4",
+          "label": "Legacy Written Paper \u2014 Task Types",
+          "level": "all",
+          "topics": 6
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "ancient-greek",
+      "title": "Ancient Greek",
+      "level": "ordinary",
+      "advertisedCount": 35,
+      "loadedCount": 35,
+      "writtenCount": 35,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "ancient-greek-0",
+          "label": "Strand 1: Ancient Greek Language",
+          "level": "all",
+          "topics": 21
+        },
+        {
+          "id": "ancient-greek-1",
+          "label": "Strand 2: Literature in Context",
+          "level": "all",
+          "topics": 14
+        },
+        {
+          "id": "ancient-greek-2",
+          "label": "Capstone Text & Prescribed Material (examined in the Written Paper)",
+          "level": "all",
+          "topics": 3
+        },
+        {
+          "id": "ancient-greek-3",
+          "label": "Research Study: Text in Context (Additional Assessment Component, 40%)",
+          "level": "all",
+          "topics": 4
+        },
+        {
+          "id": "ancient-greek-4",
+          "label": "Legacy Written Paper \u2014 Task Types",
+          "level": "all",
+          "topics": 6
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "modern-greek",
+      "title": "Modern Greek",
+      "level": "higher",
+      "advertisedCount": 142,
+      "loadedCount": 142,
+      "writtenCount": 142,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "modern-greek-0",
+          "label": "Part I \u2014 Reading Comprehension",
+          "level": "all",
+          "topics": 2
+        },
+        {
+          "id": "modern-greek-1",
+          "label": "Part II \u2014 Written Production",
+          "level": "all",
+          "topics": 2
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "hungarian",
+      "title": "Hungarian",
+      "level": "higher",
+      "advertisedCount": 219,
+      "loadedCount": 219,
+      "writtenCount": 219,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "hungarian-0",
+          "label": "Part I \u2014 Reading Comprehension",
+          "level": "all",
+          "topics": 2
+        },
+        {
+          "id": "hungarian-1",
+          "label": "Part II \u2014 Written Production",
+          "level": "all",
+          "topics": 2
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "bulgarian",
+      "title": "Bulgarian",
+      "level": "higher",
+      "advertisedCount": 219,
+      "loadedCount": 219,
+      "writtenCount": 219,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "bulgarian-0",
+          "label": "Part I \u2014 Reading Comprehension",
+          "level": "all",
+          "topics": 2
+        },
+        {
+          "id": "bulgarian-1",
+          "label": "Part II \u2014 Written Production",
+          "level": "all",
+          "topics": 2
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "slovakian",
+      "title": "Slovakian",
+      "level": "higher",
+      "advertisedCount": 206,
+      "loadedCount": 206,
+      "writtenCount": 206,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "slovakian-0",
+          "label": "Part I \u2014 Reading Comprehension",
+          "level": "all",
+          "topics": 2
+        },
+        {
+          "id": "slovakian-1",
+          "label": "Part II \u2014 Written Production",
+          "level": "all",
+          "topics": 2
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "swedish",
+      "title": "Swedish",
+      "level": "higher",
+      "advertisedCount": 191,
+      "loadedCount": 191,
+      "writtenCount": 191,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "swedish-0",
+          "label": "Part I \u2014 Reading Comprehension",
+          "level": "all",
+          "topics": 2
+        },
+        {
+          "id": "swedish-1",
+          "label": "Part II \u2014 Written Production",
+          "level": "all",
+          "topics": 2
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "maltese",
+      "title": "Maltese",
+      "level": "higher",
+      "advertisedCount": 77,
+      "loadedCount": 77,
+      "writtenCount": 77,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "maltese-0",
+          "label": "Part I \u2014 Reading Comprehension",
+          "level": "all",
+          "topics": 2
+        },
+        {
+          "id": "maltese-1",
+          "label": "Part II \u2014 Written Production",
+          "level": "all",
+          "topics": 2
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "estonian",
+      "title": "Estonian",
+      "level": "higher",
+      "advertisedCount": 172,
+      "loadedCount": 172,
+      "writtenCount": 172,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "estonian-0",
+          "label": "Part I \u2014 Reading Comprehension",
+          "level": "all",
+          "topics": 2
+        },
+        {
+          "id": "estonian-1",
+          "label": "Part II \u2014 Written Production",
+          "level": "all",
+          "topics": 2
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "finnish",
+      "title": "Finnish",
+      "level": "higher",
+      "advertisedCount": 168,
+      "loadedCount": 168,
+      "writtenCount": 168,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "finnish-0",
+          "label": "Part I \u2014 Reading Comprehension",
+          "level": "all",
+          "topics": 2
+        },
+        {
+          "id": "finnish-1",
+          "label": "Part II \u2014 Written Production",
+          "level": "all",
+          "topics": 2
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "croatian",
+      "title": "Croatian",
+      "level": "higher",
+      "advertisedCount": 151,
+      "loadedCount": 151,
+      "writtenCount": 151,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "croatian-0",
+          "label": "Part I \u2014 Reading Comprehension",
+          "level": "all",
+          "topics": 2
+        },
+        {
+          "id": "croatian-1",
+          "label": "Part II \u2014 Written Production",
+          "level": "all",
+          "topics": 2
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "danish",
+      "title": "Danish",
+      "level": "higher",
+      "advertisedCount": 126,
+      "loadedCount": 126,
+      "writtenCount": 126,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "danish-0",
+          "label": "Part I \u2014 Reading Comprehension",
+          "level": "all",
+          "topics": 2
+        },
+        {
+          "id": "danish-1",
+          "label": "Part II \u2014 Written Production",
+          "level": "all",
+          "topics": 2
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "slovenian",
+      "title": "Slovenian",
+      "level": "higher",
+      "advertisedCount": 60,
+      "loadedCount": 60,
+      "writtenCount": 60,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "slovenian-0",
+          "label": "Part I \u2014 Reading Comprehension",
+          "level": "all",
+          "topics": 2
+        },
+        {
+          "id": "slovenian-1",
+          "label": "Part II \u2014 Written Production",
+          "level": "all",
+          "topics": 2
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "mandarin-chinese",
+      "title": "Mandarin Chinese",
+      "level": "higher",
+      "advertisedCount": 114,
+      "loadedCount": 114,
+      "writtenCount": 114,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "mandarin-chinese-0",
+          "label": "Communicative Language Competence",
+          "level": "all",
+          "topics": 26
+        },
+        {
+          "id": "mandarin-chinese-1",
+          "label": "Plurilingual & Pluricultural Competence",
+          "level": "all",
+          "topics": 20
+        },
+        {
+          "id": "mandarin-chinese-2",
+          "label": "Assessment for Certification (Oral, Aural & Written)",
+          "level": "all",
+          "topics": 5
+        },
+        {
+          "id": "mandarin-chinese-3",
+          "label": "Written Paper \u2014 Task Types",
+          "level": "all",
+          "topics": 6
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "mandarin-chinese",
+      "title": "Mandarin Chinese",
+      "level": "ordinary",
+      "advertisedCount": 87,
+      "loadedCount": 87,
+      "writtenCount": 87,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "mandarin-chinese-0",
+          "label": "Communicative Language Competence",
+          "level": "all",
+          "topics": 26
+        },
+        {
+          "id": "mandarin-chinese-1",
+          "label": "Plurilingual & Pluricultural Competence",
+          "level": "all",
+          "topics": 20
+        },
+        {
+          "id": "mandarin-chinese-2",
+          "label": "Assessment for Certification (Oral, Aural & Written)",
+          "level": "all",
+          "topics": 5
+        },
+        {
+          "id": "mandarin-chinese-3",
+          "label": "Written Paper \u2014 Task Types",
+          "level": "all",
+          "topics": 6
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "ukrainian",
+      "title": "Ukrainian",
+      "level": "higher",
+      "advertisedCount": 26,
+      "loadedCount": 26,
+      "writtenCount": 26,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "ukrainian-0",
+          "label": "Part I \u2014 Reading Comprehension",
+          "level": "all",
+          "topics": 2
+        },
+        {
+          "id": "ukrainian-1",
+          "label": "Part II \u2014 Written Production",
+          "level": "all",
+          "topics": 2
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "dcg",
+      "title": "Design and Communication Graphics",
+      "level": "higher",
+      "advertisedCount": 767,
+      "loadedCount": 767,
+      "writtenCount": 767,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "design-and-communication-graphics-higher",
+          "label": "Higher Level",
+          "level": "higher",
+          "topics": 16
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "dcg",
+      "title": "Design and Communication Graphics",
+      "level": "ordinary",
+      "advertisedCount": 517,
+      "loadedCount": 517,
+      "writtenCount": 517,
+      "listeningCount": 0,
+      "modelGroups": [
+        {
+          "id": "design-and-communication-graphics-ordinary",
+          "label": "Ordinary Level",
+          "level": "ordinary",
+          "topics": 13
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "music",
+      "title": "Music",
+      "level": "higher",
+      "advertisedCount": 904,
+      "loadedCount": 904,
+      "writtenCount": 216,
+      "listeningCount": 688,
+      "modelGroups": [
+        {
+          "id": "music-higher",
+          "label": "Higher Level",
+          "level": "higher",
+          "topics": 26
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "music",
+      "title": "Music",
+      "level": "ordinary",
+      "advertisedCount": 804,
+      "loadedCount": 804,
+      "writtenCount": 155,
+      "listeningCount": 649,
+      "modelGroups": [
+        {
+          "id": "music-ordinary",
+          "label": "Ordinary Level",
+          "level": "ordinary",
+          "topics": 17
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    },
+    {
+      "subjectId": "irish",
+      "title": "Irish",
+      "level": "foundation",
+      "advertisedCount": 1006,
+      "loadedCount": 1006,
+      "writtenCount": 774,
+      "listeningCount": 232,
+      "modelGroups": [
+        {
+          "id": "irish-foundation",
+          "label": "Foundation Level",
+          "level": "foundation",
+          "topics": 12
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenuCount": 0
+    }
+  ]
+}
