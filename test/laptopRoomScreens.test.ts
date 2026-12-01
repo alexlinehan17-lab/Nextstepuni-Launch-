@@ -141,3 +141,13 @@ describe('Coursework Studio (the survey\'s section 19)', () => {
     expect(ruleIn(css, '.frame-laptop-page .cw7-main .cw7-lead')).toMatch(/max-width:\s*64ch/);
   });
 });
+
+describe('Command-Word Reflex (the survey\'s sections 21 and 22)', () => {
+  test('the opening\'s halves centred on each other; a question spans the page, its line about 80 characters', () => {
+    const css = read('components/CommandWordReflex/command-word-7.css');
+    expect(ruleIn(css, '.frame-laptop-page .cr7-home')).toMatch(/align-items:\s*center/);
+    expect(css).toMatch(/\.cr7-home \{ display: grid; grid-template-columns: minmax\(0, 1fr\) 380px;/);
+    expect(ruleIn(css, '.frame-laptop-page .cr7-play')).toMatch(/max-width:\s*none/);
+    expect(ruleIn(css, '.frame-laptop-page .cr7-play .cr7-stem')).toMatch(/max-width:\s*80ch/);
+  });
+});
