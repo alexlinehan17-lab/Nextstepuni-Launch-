@@ -34,6 +34,8 @@
 .grade-workspace .grade-value-target .setup-select-trigger { border-bottom: 2px solid var(--nsu-orange); }
 .grade-workspace .grade-level .setup-select-trigger { font-size: 14px; }
 .setup-field .setup-select-trigger { min-height: 48px; font-size: 16px; }
+/* Explore ideas (Picture your future): the group's name in the weight the board draws, as the select it replaced. */
+.setup-ideas-field .setup-select-trigger { font-weight: 700; }
 .nsu-kobra .setup-select-menu {
   --foreground: var(--ink-primary);
   --focus-ring: var(--ink-primary);

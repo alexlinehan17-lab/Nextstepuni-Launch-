@@ -85,8 +85,9 @@ describe('approved onboarding interactions', () => {
     expect(screen.queryByRole('img', { name: 'Keep Learning illustration' })).not.toBeInTheDocument();
     expect(screen.getByRole('img', { name: 'My Own Path illustration' })).toHaveAttribute('src', '/icons/north-star/my-own-path.png');
     fireEvent.click(screen.getByRole('button', { name: 'Continue' }));
-    expect(screen.getByLabelText('Explore ideas')).toHaveValue('independence');
-    expect(screen.getByRole('button', { name: 'My First Real Paycheck' })).toBeInTheDocument();
+    // The ideas' group is the set-up's own menu now, and the names are shown in sentence case (area 13, piece 2).
+    expect(screen.getByRole('combobox', { name: 'Explore ideas' })).toHaveTextContent('My own path');
+    expect(screen.getByRole('button', { name: 'My first real paycheck' })).toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: 'Back' }));
     expect(screen.getByRole('button', { name: 'My own path' })).toHaveAttribute('aria-pressed', 'true');
     expect(screen.getByRole('img', { name: 'My Own Path illustration' })).toBeInTheDocument();
