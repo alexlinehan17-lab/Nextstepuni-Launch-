@@ -32,9 +32,19 @@
       "sha256": "143e1f18e477dc166b40dadc43d26182e2172b6b01e4430b7adf88356898fb8c"
     },
     {
+      "path": "deferredexams/2023/LC003ALP100IV.pdf",
+      "bytes": 532916,
+      "sha256": "f320efb018a290267b1d8d0dbc2a713f72da5ab6d59d46ebbdc24bf4b4fc5e5b"
+    },
+    {
       "path": "deferredexams/2023/LC003ALP200EV.pdf",
       "bytes": 585692,
       "sha256": "79a36341a542a55e386009942f5b4e0b9bd95b84b03819c2e06b634cf0a9fbca"
+    },
+    {
+      "path": "deferredexams/2023/LC003ALP200IV.pdf",
+      "bytes": 539780,
+      "sha256": "7209b4f97240525937c056cad3771ca2403ea93e769dd530a0dd88e0627773e8"
     },
     {
       "path": "deferredexams/2023/LC003GLP100EV.pdf",
@@ -42,9 +52,19 @@
       "sha256": "9262fb1ba9abc922770885e9c2957414a9a36086adb04eea102f08f00a0787aa"
     },
     {
+      "path": "deferredexams/2023/LC003GLP100IV.pdf",
+      "bytes": 773710,
+      "sha256": "6cac28f86bf7038635473eef834ab4476f02feca1f229d34befdef7724f73a68"
+    },
+    {
       "path": "deferredexams/2023/LC003GLP200EV.pdf",
       "bytes": 631291,
       "sha256": "03fab7bb6c81f525fa03cd5fc51a6ce4b7ede2d90554d0ab930d9cb8dc9797e7"
+    },
+    {
+      "path": "deferredexams/2023/LC003GLP200IV.pdf",
+      "bytes": 569976,
+      "sha256": "05b0106e362308a85c38233bee0565bdf41a1f1eac7934cab34a550df401a468"
     },
     {
       "path": "deferredexams/2023/LC020ALP000EV.pdf",
@@ -57,9 +77,19 @@
       "sha256": "2b3251f7aa355f1bc2ddf0fa73b0640cf45947ef4fb7522a6066129532f225fa"
     },
     {
+      "path": "deferredexams/2024/LC003ALP100IV.pdf",
+      "bytes": 459803,
+      "sha256": "3e5d6fba690235c0f24d4d44b041c04d09516ce3438d7b9072137d1d835d5325"
+    },
+    {
       "path": "deferredexams/2024/LC003ALP200EV.pdf",
       "bytes": 474499,
       "sha256": "86a67c187032908f698ba3dd74a639dd49c5a01ce96a1dee72fd5feafc67ee78"
+    },
+    {
+      "path": "deferredexams/2024/LC003ALP200IV.pdf",
+      "bytes": 445867,
+      "sha256": "d94906bf2cc3b331ab1fc3874468d4f5388faa0e499b058c12821d7c7e481937"
     },
     {
       "path": "deferredexams/2024/LC003GLP100EV.pdf",
@@ -67,9 +97,19 @@
       "sha256": "0a794e0bcfef8d5d157d1fdbb0b08d5c8e7d0fdd5e68a60d04207593e251dc28"
     },
     {
+      "path": "deferredexams/2024/LC003GLP100IV.pdf",
+      "bytes": 468539,
+      "sha256": "667e6447c61a7bbaeb536839c49bfcd0225d75b24020a4b91e0b3d11e10f3152"
+    },
+    {
       "path": "deferredexams/2024/LC003GLP200EV.pdf",
       "bytes": 525767,
       "sha256": "016e2611958b0e83494d2b320f141ac81ac58694796b884a1795ad462331518b"
+    },
+    {
+      "path": "deferredexams/2024/LC003GLP200IV.pdf",
+      "bytes": 478881,
+      "sha256": "f7fa3a6cc9c5bc67a5bdceefc3142059e4245638a23414158b2b4838bf32bc04"
     },
     {
       "path": "deferredexams/2025/LC003ALP100EV.pdf",
@@ -77,9 +117,19 @@
       "sha256": "5d27ced5f822674331b23cb878b80de3ce33cf75224d3ca45b9733ebd55544ca"
     },
     {
+      "path": "deferredexams/2025/LC003ALP100IV.pdf",
+      "bytes": 435444,
+      "sha256": "4b0261683535814d4bf10f038cbde58a6c2e86e50543ccd27f923e09dd969fa0"
+    },
+    {
       "path": "deferredexams/2025/LC003ALP200EV.pdf",
       "bytes": 477691,
       "sha256": "e78fe93679d66a0b22221315e812d725d423155b340df1bd25574ae706ea7f4a"
+    },
+    {
+      "path": "deferredexams/2025/LC003ALP200IV.pdf",
+      "bytes": 451341,
+      "sha256": "2fd584c0479660e74954127cb97617c54c3aa59f3a7d0c5756acaff8976fbf9a"
     },
     {
       "path": "deferredexams/2025/LC003GLP100EV.pdf",
@@ -87,9 +137,19 @@
       "sha256": "f01f83c3007071466c3e543bbd7818590cff38248eef2e4997b954dce0f438d3"
     },
     {
+      "path": "deferredexams/2025/LC003GLP100IV.pdf",
+      "bytes": 445720,
+      "sha256": "7e69116733e1350d3bec0690519eb202d25c8a9d434b107730f8b8dce4f0892b"
+    },
+    {
       "path": "deferredexams/2025/LC003GLP200EV.pdf",
       "bytes": 561258,
       "sha256": "c7c88d7e0610e5ef32278e9ebb0ffab22c64a161e47cd0c87033c9b3bf66c227"
+    },
+    {
+      "path": "deferredexams/2025/LC003GLP200IV.pdf",
+      "bytes": 514788,
+      "sha256": "dcbeb88aa4ac8d090ea65ed82c6fe49af9ace278032df611d1fd8f88f6b89911"
     },
     {
       "path": "deferredmarkingschemes/2022/LC003ALP000EV.pdf",
@@ -132,9 +192,19 @@
       "sha256": "31d908ba92708efe218e3c0a6db29625513077ebbf18fea2721cd776a07d97cd"
     },
     {
+      "path": "deferredmarkingschemes/2024/LC003ALP000IV.pdf",
+      "bytes": 1215432,
+      "sha256": "092394a193c8074207e75b9ccbb384bde603e46d463ffdf18d25f36ac5a3b978"
+    },
+    {
       "path": "deferredmarkingschemes/2024/LC003GLP000EV.pdf",
       "bytes": 676868,
       "sha256": "34c9b0f4c918270f949fa811f2a2d92ddf146703c3003106f1304a228bac8ce3"
+    },
+    {
+      "path": "deferredmarkingschemes/2024/LC003GLP000IV.pdf",
+      "bytes": 691515,
+      "sha256": "d70886dea2c34ca57ae0fc09b7d76af55c96856fda654836ee6f1e1c2967bf11"
     },
     {
       "path": "deferredmarkingschemes/2025/LC003ALP000EV.pdf",
@@ -145,6 +215,41 @@
       "path": "deferredmarkingschemes/2025/LC003GLP000EV.pdf",
       "bytes": 847778,
       "sha256": "47a46a4fe30407c1e457cbe994409e8c3d51709cf7444d64c570d45840176df0"
+    },
+    {
+      "path": "deferredmarkingschemes/2025/LC003GLP000IV.pdf",
+      "bytes": 671988,
+      "sha256": "28c2cef3bfcf9f81e987112e49f4bb60f54c3976e51af6a7f4ee30de71c2e8a9"
+    },
+    {
+      "path": "exampapers/1996/LC003ALP100EV.pdf",
+      "bytes": 158064,
+      "sha256": "c46bbcddcb9cdde1a7fc2b94325a7c7c0473f606f264f903f61180b13c3f9cd2"
+    },
+    {
+      "path": "exampapers/1996/LC003ALP200EV.pdf",
+      "bytes": 220348,
+      "sha256": "6b0cd504f6d3dacc8a602590c2619414ccd312ca699ecb5e45206273e6d16faf"
+    },
+    {
+      "path": "exampapers/1996/LC003BLP100EV.pdf",
+      "bytes": 185470,
+      "sha256": "7d0be639a695db721f1addae27b0b5f1abff02942c5553b1cc331dc764381cef"
+    },
+    {
+      "path": "exampapers/1996/LC003BLP200EV.pdf",
+      "bytes": 238009,
+      "sha256": "f0b1dde2f978d01d28fd500632a70e94cfc60d421b9ebe1c6205832365ebfb4d"
+    },
+    {
+      "path": "exampapers/1996/LC003GLP100EV.pdf",
+      "bytes": 115731,
+      "sha256": "896d561cd762930a34adba5147b28105a1242e01ddde36c13caed65067e88989"
+    },
+    {
+      "path": "exampapers/1996/LC003GLP200EV.pdf",
+      "bytes": 219937,
+      "sha256": "49f8dfc045f9b2b57d3a563973d69f80caaabb64335165328a59c7daf457b112"
     },
     {
       "path": "exampapers/1996/LC011ALPO00EV.pdf",
@@ -162,6 +267,36 @@
       "sha256": "89a7ca279f41c4386b16bef8c5668b95fc9ff24e84b1aa2a620adc4268ce1baa"
     },
     {
+      "path": "exampapers/1997/LC003ALP100EV.pdf",
+      "bytes": 94848,
+      "sha256": "91b60a63108a3e94928d5478fb52afc1362b101ae9ef0feef2a69e545e4a78dd"
+    },
+    {
+      "path": "exampapers/1997/LC003ALP200EV.pdf",
+      "bytes": 149825,
+      "sha256": "9f33813c8e59666553a1e8e2fc626a4b50e6fe0b3ed59757ad0f760668d03447"
+    },
+    {
+      "path": "exampapers/1997/LC003BLP100EV.pdf",
+      "bytes": 118059,
+      "sha256": "ef3b6ea61f84c1b61acdee142124d70a4d976d5dac43d8aa307bb7d2986a317e"
+    },
+    {
+      "path": "exampapers/1997/LC003BLP200EV.pdf",
+      "bytes": 437244,
+      "sha256": "a408df5150b18189e0a3ae48751ee4d5416ecb0afc4d38e8545f5d8525b69edc"
+    },
+    {
+      "path": "exampapers/1997/LC003GLP100EV.pdf",
+      "bytes": 91611,
+      "sha256": "86bccea0776940f4135f7d31dfb460d04190af15ff80f26efeb417839ebd063d"
+    },
+    {
+      "path": "exampapers/1997/LC003GLP200EV.pdf",
+      "bytes": 172707,
+      "sha256": "5e85db5e40c5eb264034e6e18adc1f99c9adf0486a81b8be294ce8ccbe229d94"
+    },
+    {
       "path": "exampapers/1997/LC011ALPO00EV.pdf",
       "bytes": 1830364,
       "sha256": "b65541bfc82359f927d0b2a9f108462b281461ea1ea883364d4380523c4fa2ae"
@@ -175,6 +310,36 @@
       "path": "exampapers/1997/LC011GLPO00EV.pdf",
       "bytes": 1175704,
       "sha256": "f4c6da5856f31ef0640c96c2419c1fe053d73b36ab6d955e892acb07a34ddc28"
+    },
+    {
+      "path": "exampapers/1998/LC003ALP100EV.pdf",
+      "bytes": 192432,
+      "sha256": "5e50751f55e258c7820a00f9537c04f19d3f2692613d500e0ac5c1a7448d1f5d"
+    },
+    {
+      "path": "exampapers/1998/LC003ALP200EV.pdf",
+      "bytes": 272840,
+      "sha256": "2cbe94cc2c77f5dc8f9d035d025986d72c0ec93bb237deb69f501fae175987b5"
+    },
+    {
+      "path": "exampapers/1998/LC003BLP100EV.pdf",
+      "bytes": 163165,
+      "sha256": "65a8ced316fbd2ead1e105b0aaa2e276b7f2e2a630fa758517a24e104b1b3836"
+    },
+    {
+      "path": "exampapers/1998/LC003BLP200EV.pdf",
+      "bytes": 642395,
+      "sha256": "b69f1c37c3ea4114b21213d331fcf97d2467dc025ac828745f45d0170090f6c8"
+    },
+    {
+      "path": "exampapers/1998/LC003GLP100EV.pdf",
+      "bytes": 163297,
+      "sha256": "f9b3703866b579bffbd6f7ffdec65037cac855c228497f7836083533b5ad9728"
+    },
+    {
+      "path": "exampapers/1998/LC003GLP200EV.pdf",
+      "bytes": 314652,
+      "sha256": "73db127d2c22ba6f3daf4cde6d6d1724d13b8f993534aacf6f622bf17618b15a"
     },
     {
       "path": "exampapers/1998/LC011ALPA00EV.pdf",
@@ -197,6 +362,41 @@
       "sha256": "bbe6be6c87414510d5fc7d47545c6ba7f9016281e4265b9405d7e781bb95d051"
     },
     {
+      "path": "exampapers/1999/LC003BLP200EV.pdf",
+      "bytes": 390418,
+      "sha256": "ea881077eb9a91891ca42e2ac249108775c940c29eeb39bafbf451539be99e96"
+    },
+    {
+      "path": "exampapers/2000/LC003ALPO00EV.pdf",
+      "bytes": 70350,
+      "sha256": "358fe29a1a4b58c0f956b38ca9b3938ddb0cebfe27dc57e406f0a9d14547a4a6"
+    },
+    {
+      "path": "exampapers/2000/LC003ALPO00IV.pdf",
+      "bytes": 75908,
+      "sha256": "7bd92481c33b72609148f7e6030e97d27c6fc8eb27216c5fe3669943c595a1ab"
+    },
+    {
+      "path": "exampapers/2000/LC003BLPO00EV.pdf",
+      "bytes": 75885,
+      "sha256": "806375c72c200fe53faa34b39ad6b61b2e512c856c83e3e6716948956a7d52db"
+    },
+    {
+      "path": "exampapers/2000/LC003BLPO00IV.pdf",
+      "bytes": 76644,
+      "sha256": "3a9eb42c883859d25b0f2fb8adeb45803451814a913eba1e4f69c60df882a3cd"
+    },
+    {
+      "path": "exampapers/2000/LC003GLPO00EV.pdf",
+      "bytes": 135375,
+      "sha256": "826a0142de5535a295073bf250c6662927135f99ee8c1950d774774475dbf622"
+    },
+    {
+      "path": "exampapers/2000/LC003GLPO00IV.pdf",
+      "bytes": 130308,
+      "sha256": "c7a7dc8a7aea8941740f8d0550aa932817c76999dc25c3ec6265f82e4817287f"
+    },
+    {
       "path": "exampapers/2000/LC011ALPA00EV.pdf",
       "bytes": 1253630,
       "sha256": "4fd29cc7a369132d0857838de667c39f48a6972bb053e50ada794379b3ce3832"
@@ -215,6 +415,66 @@
       "path": "exampapers/2000/LC011GLPO00EV.pdf",
       "bytes": 786491,
       "sha256": "c99c36caba0ccf0a85236339d1ca615620ed626dd94f25d69e08b2e94dfb809a"
+    },
+    {
+      "path": "exampapers/2001/LC003ALP100EV.pdf",
+      "bytes": 167959,
+      "sha256": "bf3fa8cb5ad38b1895c25d7dd26127a60e5bb7fece3158922e597e4c9c615bba"
+    },
+    {
+      "path": "exampapers/2001/LC003ALP100IV.pdf",
+      "bytes": 182650,
+      "sha256": "4f0b5c9506681d40b096f39dcf9e303a6339511b1d4b6704b240d1902bc1a98a"
+    },
+    {
+      "path": "exampapers/2001/LC003ALP200EV.pdf",
+      "bytes": 252858,
+      "sha256": "88ac130a661aeddb7dc06e84b329d9b95ca9b9c1dcbf3f972d6db8ff62a2029e"
+    },
+    {
+      "path": "exampapers/2001/LC003ALP200IV.pdf",
+      "bytes": 255616,
+      "sha256": "f83482190f62045ae6eef1c77a570c0621e86ab0dc73713053b82991e857c778"
+    },
+    {
+      "path": "exampapers/2001/LC003BLP100EV.pdf",
+      "bytes": 215347,
+      "sha256": "2aba35216dd5f0fef19dd2e1a5e2b615fb354d90d9ae0ada0a814e98c526d807"
+    },
+    {
+      "path": "exampapers/2001/LC003BLP100IV.pdf",
+      "bytes": 210362,
+      "sha256": "88bc72909aaa070049d13c79b61d16043bb0f0bb0fe0c21e3c6c66d3dabbd32a"
+    },
+    {
+      "path": "exampapers/2001/LC003BLP200EV.pdf",
+      "bytes": 304054,
+      "sha256": "25ad69d5308d5c3ddbd638c4e06e876ed8d396ccc55afe99030190b3f95d9d93"
+    },
+    {
+      "path": "exampapers/2001/LC003BLP200IV.pdf",
+      "bytes": 297808,
+      "sha256": "5f877a27ab169204e93157f10f23f8339ba5987ea5d42ec50670b6ed9bebce09"
+    },
+    {
+      "path": "exampapers/2001/LC003GLP100EV.pdf",
+      "bytes": 169473,
+      "sha256": "86d9179560568b9f9e7acb655dc2ee3f86db18808e00cc57e8962f7ca6d8d029"
+    },
+    {
+      "path": "exampapers/2001/LC003GLP100IV.pdf",
+      "bytes": 165227,
+      "sha256": "12f3b12d09d30f4dafd477e9ee92fdabc1b15b3a352b1fcc432e4f97595bb497"
+    },
+    {
+      "path": "exampapers/2001/LC003GLP200EV.pdf",
+      "bytes": 223643,
+      "sha256": "2ba64b9e727b2640f0846ff5315da5a95413363bbb8b9ffeff846b052d8c51e9"
+    },
+    {
+      "path": "exampapers/2001/LC003GLP200IV.pdf",
+      "bytes": 229046,
+      "sha256": "4e1c985da05e2c04a5529ba5e81a38f39442db9c71caa19125c94ec54931cfe1"
     },
     {
       "path": "exampapers/2001/LC011ALPA00EV.pdf",
@@ -237,6 +497,66 @@
       "sha256": "4891d4879cb6c16c384f750988d94c6223134979a34cd98eaf3785fcad2f0591"
     },
     {
+      "path": "exampapers/2002/LC003ALP100EV.pdf",
+      "bytes": 181302,
+      "sha256": "ad28d07717d1cd583334da767375831f0412ceccbec38cd2467b66e90e0b4b22"
+    },
+    {
+      "path": "exampapers/2002/LC003ALP100IV.pdf",
+      "bytes": 178249,
+      "sha256": "a05cc9907a2b7f053187ff792eabcd84b34288e3ce9523139b327f0e9aa71f95"
+    },
+    {
+      "path": "exampapers/2002/LC003ALP200EV.pdf",
+      "bytes": 272076,
+      "sha256": "cb9f85b1e76a6c78aabd7c1798c265780674952b9b217e51276fbc0f70a5d20d"
+    },
+    {
+      "path": "exampapers/2002/LC003ALP200IV.pdf",
+      "bytes": 265544,
+      "sha256": "fce8eb1bd0e70cbb22a55f4b063c5096fd5ded9bc85c9aac3d9bbbaf0997506d"
+    },
+    {
+      "path": "exampapers/2002/LC003BLP100EV.pdf",
+      "bytes": 296086,
+      "sha256": "223761445ec1295c387256e2664e6599269b538aeafff2b0068754ab35ee21df"
+    },
+    {
+      "path": "exampapers/2002/LC003BLP100IV.pdf",
+      "bytes": 199365,
+      "sha256": "c732445c6db9ee0d2491dc45ea15b81cfda05cd903513f3d19fa2b533afdd727"
+    },
+    {
+      "path": "exampapers/2002/LC003BLP200EV.pdf",
+      "bytes": 253377,
+      "sha256": "3f9d587d8d11f1a340d0b4929435f18819c3b849f031c59a8a8a642793dedfb9"
+    },
+    {
+      "path": "exampapers/2002/LC003BLP200IV.pdf",
+      "bytes": 231405,
+      "sha256": "1969c2aa99f6750284dd020abc1ce776ff54300426a564602feee5d8a1679997"
+    },
+    {
+      "path": "exampapers/2002/LC003GLP100EV.pdf",
+      "bytes": 171897,
+      "sha256": "79cf18d40c202984c058f39615c9e93ee93ccc612af66251a1b25766ebf57c05"
+    },
+    {
+      "path": "exampapers/2002/LC003GLP100IV.pdf",
+      "bytes": 160608,
+      "sha256": "45d643d3e86da391e329d44b1feeae9dbcce974d1c49e8d006f7ae858c59b49d"
+    },
+    {
+      "path": "exampapers/2002/LC003GLP200EV.pdf",
+      "bytes": 256904,
+      "sha256": "773f6358ec23e26572bdd486a5eb323b1a56d7149ae2902a35cf9eb76f8bc1ae"
+    },
+    {
+      "path": "exampapers/2002/LC003GLP200IV.pdf",
+      "bytes": 251451,
+      "sha256": "be61d34063ad0b9a4b58a5d7d49ea34929f1dfbc721d8a52b8d909179ad5ba9d"
+    },
+    {
       "path": "exampapers/2002/LC011ALPA00EV.pdf",
       "bytes": 258341,
       "sha256": "a0772db91f6280c26936dc1289c446841e321415f4b44f8c6b79e82701147bb2"
@@ -255,6 +575,66 @@
       "path": "exampapers/2002/LC011GLPO00EV.pdf",
       "bytes": 734421,
       "sha256": "926fdba61388d2713e9a370bfd96c2832e08f6408a5246b01bb729b71a42a018"
+    },
+    {
+      "path": "exampapers/2003/LC003ALP100EV.pdf",
+      "bytes": 119774,
+      "sha256": "3839f6ebfb84cd75ceebad80845a21170218b4985aae8bb85aa8a9aee0711e92"
+    },
+    {
+      "path": "exampapers/2003/LC003ALP100IV.pdf",
+      "bytes": 110365,
+      "sha256": "0720b90a361a283f66a70a7a8437c4183a01902fcff3f10353946efcb896a6ea"
+    },
+    {
+      "path": "exampapers/2003/LC003ALP200EV.pdf",
+      "bytes": 134886,
+      "sha256": "df729fc4aa128381f2d544c0ad0df7ec2643267feb5b999d9190643dbca84e75"
+    },
+    {
+      "path": "exampapers/2003/LC003ALP200IV.pdf",
+      "bytes": 127561,
+      "sha256": "136ef9a4f88eb4a16e86d002e1ae40853199d28a8d66e20e2314a8b3ec6c0702"
+    },
+    {
+      "path": "exampapers/2003/LC003BLP100EV.pdf",
+      "bytes": 130215,
+      "sha256": "496066392b0d8fdd898c96264f3c34563dbc276d1e5c87a2122e385e1b2c0497"
+    },
+    {
+      "path": "exampapers/2003/LC003BLP100IV .pdf",
+      "bytes": 121102,
+      "sha256": "07efb036cc4085dd0e3a5cf5b2b8a7ebca9e9b765b73079ec91477064d911da6"
+    },
+    {
+      "path": "exampapers/2003/LC003BLP200EV.pdf",
+      "bytes": 145683,
+      "sha256": "65fbf87b9beeff981d8904a585eccadb4d593aad33351a70789e03c84a1ad668"
+    },
+    {
+      "path": "exampapers/2003/LC003BLP200IV.pdf",
+      "bytes": 139390,
+      "sha256": "4b038e1a021a3ffdd600b9b307f0911cfe271aea62bb1db06b5033bee74b13d6"
+    },
+    {
+      "path": "exampapers/2003/LC003GLP100EV.pdf",
+      "bytes": 123783,
+      "sha256": "578543efa79bf21c15b9d9f894d987b0eba2dddedb53994652db7d382b802fa2"
+    },
+    {
+      "path": "exampapers/2003/LC003GLP100IV.pdf",
+      "bytes": 116922,
+      "sha256": "b89f82768a2a9149fd5555bd867c6a4651f2724787fb4dba1d423f4349206fd1"
+    },
+    {
+      "path": "exampapers/2003/LC003GLP200EV.pdf",
+      "bytes": 175633,
+      "sha256": "7a18c40b430c85f1165900684ca903f5ba804bd3b2b5a8d9a55918fe1d8ab0d3"
+    },
+    {
+      "path": "exampapers/2003/LC003GLP200IV.pdf",
+      "bytes": 176837,
+      "sha256": "f36376ec36bcb4ab873c34e18a25a225c8e2ed182a30a175b92ca9cf9030468a"
     },
     {
       "path": "exampapers/2003/LC011ALPA00EV.pdf",
@@ -277,6 +657,66 @@
       "sha256": "31eef5082285293d1da28cf14b97ef61fcf677940da4a9835fcd025799cc2b81"
     },
     {
+      "path": "exampapers/2004/LC003ALP100EV.pdf",
+      "bytes": 129219,
+      "sha256": "b534242699500db0065bfa312d94529e1ef476dff2236d9869b5fdf1b5610ae6"
+    },
+    {
+      "path": "exampapers/2004/LC003ALP100IV.pdf",
+      "bytes": 129913,
+      "sha256": "97b2ac3b0e82ce5df31073de2afa9081123445093b26a386cbed874b1a1a74ab"
+    },
+    {
+      "path": "exampapers/2004/LC003ALP200EV.pdf",
+      "bytes": 152702,
+      "sha256": "52c65affb87853ef4e1f6d2a50451bd181ca8c855974b53aa69c679e203e9fde"
+    },
+    {
+      "path": "exampapers/2004/LC003ALP200IV.pdf",
+      "bytes": 153495,
+      "sha256": "86fd0e30de9f153efbd34634a48853c6733bc69b69df97cdf849cb4eaade61f0"
+    },
+    {
+      "path": "exampapers/2004/LC003BLP100EV.pdf",
+      "bytes": 139743,
+      "sha256": "860d6a2171d924fa9b7c468ee55125e07e78c29615b7d6ab0c55ef445e619e21"
+    },
+    {
+      "path": "exampapers/2004/LC003BLP100IV.pdf",
+      "bytes": 133931,
+      "sha256": "0aea7bff5c0207dbd4e34e0d745c9c8b1c433354d0fec47985cf1c05b0f4ff23"
+    },
+    {
+      "path": "exampapers/2004/LC003BLP200EV.pdf",
+      "bytes": 183192,
+      "sha256": "1df38031aaf8e7250d9ade45fdfcd164fff658cfb02634b71caa7b3248a758a3"
+    },
+    {
+      "path": "exampapers/2004/LC003BLP200IV.pdf",
+      "bytes": 146723,
+      "sha256": "ef33b3fdc5b0b06a880b98381411625124cc72aca749c418199b9403da0462f1"
+    },
+    {
+      "path": "exampapers/2004/LC003GLP100EV.pdf",
+      "bytes": 147676,
+      "sha256": "7d1b7084ee3b9823d301ca6d36e62694498b23d024872bc1abf797fc4405672c"
+    },
+    {
+      "path": "exampapers/2004/LC003GLP100IV.pdf",
+      "bytes": 131884,
+      "sha256": "3883660d0b417cec3ccf6637db16743ade602f3b670b365fe52c8f7ad0f26799"
+    },
+    {
+      "path": "exampapers/2004/LC003GLP200EV.pdf",
+      "bytes": 155585,
+      "sha256": "a5cad333bcce7ad7440145b972aead1f437efae8f59e090c5d0e7bf8a8b1183c"
+    },
+    {
+      "path": "exampapers/2004/LC003GLP200IV.pdf",
+      "bytes": 135502,
+      "sha256": "a269e8e35cd826efab629b3f10d45fe1171f1088e9d842ebc66f620dfc30050f"
+    },
+    {
       "path": "exampapers/2004/LC011ALP000EV.pdf",
       "bytes": 3445429,
       "sha256": "ae86c9818202018fda881a1a68657cb01c0d18e8c82e756ad1c3c9d68d8d9f48"
@@ -295,6 +735,51 @@
       "path": "exampapers/2004/LC011GLPOOOEV.pdf",
       "bytes": 1018416,
       "sha256": "1d0cc80ba3e66023f099ec05e14d4cf576c4e8b8ab165f5d92ab77a6035a0e66"
+    },
+    {
+      "path": "exampapers/2005/LC003ALP100EV.pdf",
+      "bytes": 138173,
+      "sha256": "796ee93818684c51040866d25749b79f5c2f94d0896a05f4ba3d9cbf42c77486"
+    },
+    {
+      "path": "exampapers/2005/LC003ALP200EV.pdf",
+      "bytes": 185959,
+      "sha256": "815ff94586a1ffc93a750e9c624defaab8fcefb154ac01de9cd52eac8b639b2c"
+    },
+    {
+      "path": "exampapers/2005/LC003ALP200IV.pdf",
+      "bytes": 180994,
+      "sha256": "9846863e012984b277ebb463d39613fa7c9f37fa530a2114e519364eb4645458"
+    },
+    {
+      "path": "exampapers/2005/LC003BLP100EV.pdf",
+      "bytes": 166600,
+      "sha256": "b7d89439ff4610e93f0bd57dfcfeab094a8a10d4195d9d74577e6dfae3b28955"
+    },
+    {
+      "path": "exampapers/2005/LC003BLP200EV.pdf",
+      "bytes": 152938,
+      "sha256": "0a6a0552aad6120444823ec2e7024b0388bb57b111e3170221d7e48c4435d3e6"
+    },
+    {
+      "path": "exampapers/2005/LC003BLP200IV.pdf",
+      "bytes": 133754,
+      "sha256": "42f4b9825bf1d152b638ef6be01e072507cdf3a3e49a41f6c5c4ba5699126baa"
+    },
+    {
+      "path": "exampapers/2005/LC003GLP100EV.pdf",
+      "bytes": 163303,
+      "sha256": "04622146e9f0d24da08ba609e14e3930724bf90ef55a30ef7cdbda35e849eba7"
+    },
+    {
+      "path": "exampapers/2005/LC003GLP200EV.pdf",
+      "bytes": 164684,
+      "sha256": "8be740817f0a340ba39f0af076382a5e31a6e6817b8d4741b02dd4a08b0a9f8f"
+    },
+    {
+      "path": "exampapers/2005/LC003GLP200IV.pdf",
+      "bytes": 153287,
+      "sha256": "56f200655131519e6e4239758673e472097625c65df1a4abe28c7c48e067f0d4"
     },
     {
       "path": "exampapers/2005/LC011ALPA00EV.pdf",
@@ -337,6 +822,71 @@
       "sha256": "86b16e8471c059b95f7d1909ee9b028a156cd6b882cd28235f1d2687a9e068c1"
     },
     {
+      "path": "exampapers/2006/LC003ALP100EV.pdf",
+      "bytes": 170416,
+      "sha256": "56f60ff25c29c64c72da9e5817289401e4203c9853a194c8da00cb007479c668"
+    },
+    {
+      "path": "exampapers/2006/LC003ALP100IV.pdf",
+      "bytes": 176112,
+      "sha256": "6f59e892874a0fa53ec79b205845bfadf945379ef3697fc4413c7d74019e8db9"
+    },
+    {
+      "path": "exampapers/2006/LC003ALP200EV.pdf",
+      "bytes": 220689,
+      "sha256": "d4e895c37bdd47111cf0ac9b5fddddd8b1b5bf34d32b3b63e710fa8b0cf89a00"
+    },
+    {
+      "path": "exampapers/2006/LC003ALP200IV.pdf",
+      "bytes": 238388,
+      "sha256": "ca640cae04a26c3527cbfcc146ed4d143ca4107a4bc0b1cb265bb1efe21afc17"
+    },
+    {
+      "path": "exampapers/2006/LC003BLP100EV.pdf",
+      "bytes": 189056,
+      "sha256": "9bfa3bd1c30f812a7ecf1c719e200707faebbe8c014d50f926719a70dcca4998"
+    },
+    {
+      "path": "exampapers/2006/LC003BLP200EV.pdf",
+      "bytes": 195167,
+      "sha256": "ecfb8221a2e6cc7fc1837666e0a4d65782c7db577c9726f9d8acf3d3a8b79d77"
+    },
+    {
+      "path": "exampapers/2006/LC003BLP200IV.pdf",
+      "bytes": 193706,
+      "sha256": "29511920e203509be0cab9a57dd6e1f41d581d4edbb24f5ccf38255832dfec6b"
+    },
+    {
+      "path": "exampapers/2006/LC003BLPO00IV.pdf",
+      "bytes": 195425,
+      "sha256": "bacdfb58582296991d43b95d087697259e4cf8728434c9074fe0310a68ed2439"
+    },
+    {
+      "path": "exampapers/2006/LC003GLP100EV.pdf",
+      "bytes": 202812,
+      "sha256": "330e658349c2de8f55424b01af09cb2ac9de416e8e7f2749b4c223afc59d39b5"
+    },
+    {
+      "path": "exampapers/2006/LC003GLP100IV.pdf",
+      "bytes": 159235,
+      "sha256": "07e95aee5674d26811dee7d1fe8633e9b9dfa42b78e0dafba9747c236a447b76"
+    },
+    {
+      "path": "exampapers/2006/LC003GLP200EV.pdf",
+      "bytes": 166809,
+      "sha256": "b17aaaef4258d47b7d925a4f70f83479478ef19a49e5dd6c1e395204b57ec6a3"
+    },
+    {
+      "path": "exampapers/2006/LC003GLP200IV.pdf",
+      "bytes": 171880,
+      "sha256": "ecaf7041570c550b3169aa5a91454bbd320037459cf822afe6269f922f554d5b"
+    },
+    {
+      "path": "exampapers/2006/LC003GLPO00EV.pdf",
+      "bytes": 709514,
+      "sha256": "361589b36c7368bc69e6645ab86fea56d75918a8f21d3e8423ff21615df06b2e"
+    },
+    {
       "path": "exampapers/2006/LC011ALPA08EV.pdf",
       "bytes": 208691,
       "sha256": "430d73944ee4d2e0bf8a169247522994142be5f45a244d9eb7767ae714d5e008"
@@ -377,6 +927,66 @@
       "sha256": "b42841c6261bdd264aceca2d9bdb441f290c25cb0b2780bda98211362a5d33da"
     },
     {
+      "path": "exampapers/2007/LC003ALP100EV.pdf",
+      "bytes": 155451,
+      "sha256": "6fca73b58fa2544cf77299ffd6cf59d0952205ea285cced0e5f4166dfa8b3284"
+    },
+    {
+      "path": "exampapers/2007/LC003ALP100IV.pdf",
+      "bytes": 132808,
+      "sha256": "8fa62cbbaea682948130734c1aced9656d5a6b5fe74ff5a9e6032b0a492b3a48"
+    },
+    {
+      "path": "exampapers/2007/LC003ALP200EV.pdf",
+      "bytes": 198202,
+      "sha256": "15f29489f09095310b37041afe1f381d94300e8af48375a060018252b81f3801"
+    },
+    {
+      "path": "exampapers/2007/LC003ALP200IV.pdf",
+      "bytes": 186014,
+      "sha256": "37ec616f956cb5527e9a77c98adc2c09d5dc099c27575f3be9247cad1fdd8711"
+    },
+    {
+      "path": "exampapers/2007/LC003BLP100EV.pdf",
+      "bytes": 144371,
+      "sha256": "dbac422061ee61eb9f4080cf16a741f346a3baeb29476dd779205f358bdf3add"
+    },
+    {
+      "path": "exampapers/2007/LC003BLP100IV.pdf",
+      "bytes": 148671,
+      "sha256": "8c9e83cb6263d3caf610c0c21ac1a6a1e43047263c4baed99cf0eeb35745dd76"
+    },
+    {
+      "path": "exampapers/2007/LC003BLP200EV.pdf",
+      "bytes": 172993,
+      "sha256": "db356b2bd57bb102ea349d8e9a383496b16cd39f53978d9c524f0b5aeb483697"
+    },
+    {
+      "path": "exampapers/2007/LC003BLP200IV.pdf",
+      "bytes": 149146,
+      "sha256": "dd0ce2b66d8bca074172a45609f4adee4e299a2d3af96041c468d5963b91feb4"
+    },
+    {
+      "path": "exampapers/2007/LC003GLP100EV.pdf",
+      "bytes": 185323,
+      "sha256": "345dd1b8729a2edbaacbe15508e6d9908b2ce354c6834f245ca95d9ab704aec9"
+    },
+    {
+      "path": "exampapers/2007/LC003GLP100IV.pdf",
+      "bytes": 159466,
+      "sha256": "b014ca741f3389075981b7f0090d0a58c22b4dbc124d6c55909b5125bf63fa00"
+    },
+    {
+      "path": "exampapers/2007/LC003GLP200EV.pdf",
+      "bytes": 196808,
+      "sha256": "b264ba5b3b219aee1e659d72dd3a7992963770413941d355dcc069f839a96b00"
+    },
+    {
+      "path": "exampapers/2007/LC003GLP200IV.pdf",
+      "bytes": 186056,
+      "sha256": "3c46161109d177eb6b84be0fce5899f3e75bfdf82c7837867e95bff950d554d9"
+    },
+    {
       "path": "exampapers/2007/LC011ALP000EV.pdf",
       "bytes": 478749,
       "sha256": "e97b4cf6a9655f5a5769f4589be4045e2d250899948a2d9da315b86eba07313e"
@@ -415,6 +1025,66 @@
       "path": "exampapers/2007/LC058GLPA00EV.pdf",
       "bytes": 163233,
       "sha256": "79e8b116cb8389823022acb2d25a9eb7aa4986df775e960cb35f08e57b9f40ad"
+    },
+    {
+      "path": "exampapers/2008/LC003ALP100EV.pdf",
+      "bytes": 136342,
+      "sha256": "1a110bcef3bface1b0f334cb80aaffafc79a622e43e183b031a42fc64a0f0a92"
+    },
+    {
+      "path": "exampapers/2008/LC003ALP100IV.pdf",
+      "bytes": 127531,
+      "sha256": "8e672de1e767b4fcce4d719fdffb1c22f60f89c17c4509bc52d8654ef7429cdb"
+    },
+    {
+      "path": "exampapers/2008/LC003ALP200EV.pdf",
+      "bytes": 160539,
+      "sha256": "9a97b82cd7ed0fc9086531c92aebd0fcb2f31dc3b7ba39f15c29aaf93863e3e4"
+    },
+    {
+      "path": "exampapers/2008/LC003ALP200IV.pdf",
+      "bytes": 153298,
+      "sha256": "307d34586453ccb5dd1963bad94e27327ccf7c19a84fcc73ef3f5d137f18488c"
+    },
+    {
+      "path": "exampapers/2008/LC003BLP100EV.pdf",
+      "bytes": 177239,
+      "sha256": "1c963dca95c1d355b3907c0e0958e6983c4688a1fff56bb1fafd0a05503080bf"
+    },
+    {
+      "path": "exampapers/2008/LC003BLP100IV.pdf",
+      "bytes": 171931,
+      "sha256": "b0e0f9f99c595a0b9a42b6e294e746b7e47d2f00006f57f479a03399f3b52160"
+    },
+    {
+      "path": "exampapers/2008/LC003BLP200EV.pdf",
+      "bytes": 174399,
+      "sha256": "f9937333f0d21a65d4426e0601663f7b0353649c4008f80bd5e50bb222478e3a"
+    },
+    {
+      "path": "exampapers/2008/LC003BLP200IV.pdf",
+      "bytes": 164268,
+      "sha256": "c39db7af39c26eae785f1c581b4d62632a9be20325dae9c05b5b0bc5845ddc8f"
+    },
+    {
+      "path": "exampapers/2008/LC003GLP100EV.pdf",
+      "bytes": 133163,
+      "sha256": "78a71cec7c1dd92743279409009e9cd62a48800066f5ea0113658a52c4bfaf86"
+    },
+    {
+      "path": "exampapers/2008/LC003GLP100IV.pdf",
+      "bytes": 125922,
+      "sha256": "a63938177f74b8635cc968a4628fb56428ff7be75b51c710467c12878ab248c6"
+    },
+    {
+      "path": "exampapers/2008/LC003GLP200EV.pdf",
+      "bytes": 148554,
+      "sha256": "be0928ad5647c281cf9b18a820ecc91d8b7a3a96b605032bd68e115d181baf80"
+    },
+    {
+      "path": "exampapers/2008/LC003GLP200IV.pdf",
+      "bytes": 137818,
+      "sha256": "a524b19fdf760cb66dd765a3f0f114e3a1db50677aec470a39cc7b5eb20ab0ba"
     },
     {
       "path": "exampapers/2008/LC011ALP000EV.pdf",
@@ -475,6 +1145,66 @@
       "path": "exampapers/2008/LC058GLP002IV.pdf",
       "bytes": 151992,
       "sha256": "59710a4b812627ab26a9452b745cc4575838822428c66f365ef4a982dd9a1414"
+    },
+    {
+      "path": "exampapers/2009/LC003ALP100EV.pdf",
+      "bytes": 134577,
+      "sha256": "5472ce5a754790f1006a03e6d151b8366f8ccae5f5b552ce7a1ef33177ad92a9"
+    },
+    {
+      "path": "exampapers/2009/LC003ALP100IV.pdf",
+      "bytes": 122393,
+      "sha256": "f9a78bdc97cec43a8ba513a21639921832d8ffd4f0574904a7414d875d7b7a31"
+    },
+    {
+      "path": "exampapers/2009/LC003ALP200EV.pdf",
+      "bytes": 147967,
+      "sha256": "a6ec6983384fb5417704325b608f08bb7c98007b51c3dd51b26a8b6cfcfb476f"
+    },
+    {
+      "path": "exampapers/2009/LC003ALP200IV.pdf",
+      "bytes": 141594,
+      "sha256": "ff4c48e630ecdd548c6e99b8dad998e359a9625ee747c2fee1694c4a5fd32ab1"
+    },
+    {
+      "path": "exampapers/2009/LC003BLP100EV.pdf",
+      "bytes": 157932,
+      "sha256": "165410b1cb677450635259e102844380f4a1446fe29e36ee51842269beccdebd"
+    },
+    {
+      "path": "exampapers/2009/LC003BLP100IV.pdf",
+      "bytes": 150779,
+      "sha256": "3c8e023bd8b19e4c904119926da47584cece677c7113222cabf5dfc56b929e51"
+    },
+    {
+      "path": "exampapers/2009/LC003BLP200EV.pdf",
+      "bytes": 142553,
+      "sha256": "73256580fc7212c86f4f50a6b3637bb2a8683fc6fd7879ac0ecb4927e6f136e6"
+    },
+    {
+      "path": "exampapers/2009/LC003BLP200IV.pdf",
+      "bytes": 134097,
+      "sha256": "f3a1d6ea8cd2cefea14b58b5c9666599ec0de4efd6f8f84cd4bda212fd6eb75e"
+    },
+    {
+      "path": "exampapers/2009/LC003GLP100EV.pdf",
+      "bytes": 140257,
+      "sha256": "ba471ba94db2c8d593684c9380aa20dd243763bda1ca943035efde5120f9df1f"
+    },
+    {
+      "path": "exampapers/2009/LC003GLP100IV.pdf",
+      "bytes": 130663,
+      "sha256": "58c6e9d627c652ac77fc973a793de946b30c05d09c91e5e52f0a5c34c9fa253b"
+    },
+    {
+      "path": "exampapers/2009/LC003GLP200EV.pdf",
+      "bytes": 178409,
+      "sha256": "3e950cf8c70768cc6cd633333098b1b86c084bc0ec1d9e66daff81a2ab45f7f3"
+    },
+    {
+      "path": "exampapers/2009/LC003GLP200IV.pdf",
+      "bytes": 170361,
+      "sha256": "89a671a5ecafea0d7580c9c16c9cf87d79e49d7c92e08e29726b9643ef1fab13"
     },
     {
       "path": "exampapers/2009/LC011ALP000EV.pdf",
@@ -542,9 +1272,19 @@
       "sha256": "029b85227378acea8dc9da0840c7867e5976921e4bdf20f396a1c9b33e53cd34"
     },
     {
+      "path": "exampapers/2010/LC003ALP100IV.pdf",
+      "bytes": 140198,
+      "sha256": "1daf440503f0aef3f14968f04b8b52cbc5afeaebc3aacc89207d6e5689233955"
+    },
+    {
       "path": "exampapers/2010/LC003ALP200EV.pdf",
       "bytes": 186286,
       "sha256": "6e18df8f849496174453b0f1717354a8e459895627c08849311e70cb62979f85"
+    },
+    {
+      "path": "exampapers/2010/LC003ALP200IV.pdf",
+      "bytes": 168353,
+      "sha256": "7076750738f7bc9b7c24b37a0169a722e614e5deb2df2a223bf77f17190296d6"
     },
     {
       "path": "exampapers/2010/LC003ALP230EV.pdf",
@@ -552,9 +1292,19 @@
       "sha256": "2c8dd9f3c69edb29535eb8911f3743c5212775d143c12f4fb7ff5fb3615f6264"
     },
     {
+      "path": "exampapers/2010/LC003ALP230IV.pdf",
+      "bytes": 526621,
+      "sha256": "254e227ea351344a82fe5f5b4ed62802069f77255d10de1a0e6819d91be1bccd"
+    },
+    {
       "path": "exampapers/2010/LC003BLP100EV.pdf",
       "bytes": 164275,
       "sha256": "1cba1963083dae0a12f231d6054dd0488d50988ef2a56f5e7134bbf43bff030c"
+    },
+    {
+      "path": "exampapers/2010/LC003BLP100IV.pdf",
+      "bytes": 159049,
+      "sha256": "3a07bf6ba43db2685f1d26d7372d919a30cd997abb4a66042718d7548d72d1fc"
     },
     {
       "path": "exampapers/2010/LC003BLP200EV.pdf",
@@ -562,9 +1312,19 @@
       "sha256": "6e759cfaeaca42b317ec1bd38d68c6153a316cf6b52b27525ff567026f9ea0c5"
     },
     {
+      "path": "exampapers/2010/LC003BLP200IV.pdf",
+      "bytes": 158992,
+      "sha256": "27dbfb8e09a10e03b8634b3adb37caf46aeadaf00b1842061951c1433f7d9fc2"
+    },
+    {
       "path": "exampapers/2010/LC003BLP230EV.pdf",
       "bytes": 205831,
       "sha256": "7c9c642b9d8adbeb7d02d1cb739e097ec49851961ecd374e4f41245c6057f554"
+    },
+    {
+      "path": "exampapers/2010/LC003BLP230IV.pdf",
+      "bytes": 285261,
+      "sha256": "50c073f197417a7926a4517b7e49f1968272dd24e30a09f0e26f600a590b992d"
     },
     {
       "path": "exampapers/2010/LC003GLP100EV.pdf",
@@ -572,14 +1332,29 @@
       "sha256": "60ccb687344900365668df1048d8ff3ad0b49d71638199ccbc3b66544fbdc0fb"
     },
     {
+      "path": "exampapers/2010/LC003GLP100IV.pdf",
+      "bytes": 140866,
+      "sha256": "bf4e7c8c29bfeca52c558d03516336d0adb1e298b9eecfcaee53a771350ad553"
+    },
+    {
       "path": "exampapers/2010/LC003GLP200EV.pdf",
       "bytes": 184465,
       "sha256": "d2b7007bd828b6f9975f68bafeaeda008a251eba7373a5de252fbd504ecec186"
     },
     {
+      "path": "exampapers/2010/LC003GLP200IV.pdf",
+      "bytes": 167407,
+      "sha256": "9494681cb6ab939bf92f4065cea38d07baf6a8b5b4902edb02b5d0dae318df02"
+    },
+    {
       "path": "exampapers/2010/LC003GLP230EV.pdf",
       "bytes": 1162263,
       "sha256": "7c5a248842a404ad94346adf12a267d207ae60e57b9602fa9ebaae5f3d0cb935"
+    },
+    {
+      "path": "exampapers/2010/LC003GLP230IV.pdf",
+      "bytes": 1370506,
+      "sha256": "ebee8eeb3a80966c247e7eaf69571717700b08ece878193145c749839de41a8e"
     },
     {
       "path": "exampapers/2010/LC011ALP000EV.pdf",
@@ -667,9 +1442,19 @@
       "sha256": "87970b2f2ba02d53410ad692a82a91d3ca6a8273e4288825f18ffa6c8a6cac03"
     },
     {
+      "path": "exampapers/2011/LC003ALP100IV.pdf",
+      "bytes": 139843,
+      "sha256": "767279161c9713a945b9113ba12931b7b4dc938cf67f40e82afefe9d80e9d4bb"
+    },
+    {
       "path": "exampapers/2011/LC003ALP130EV.pdf",
       "bytes": 362452,
       "sha256": "7b0e3d7dc40a193d03ee20c70e31d17f63fca1b683e751f75bce6cdc22674d65"
+    },
+    {
+      "path": "exampapers/2011/LC003ALP130IV.pdf",
+      "bytes": 357938,
+      "sha256": "0bef0e59ace8b6d6357af702271c978ca8c02de0aa89a5ad92c17ca9bbcae651"
     },
     {
       "path": "exampapers/2011/LC003ALP200EV.pdf",
@@ -677,9 +1462,19 @@
       "sha256": "96436c3a82db0f6c14263a46b0c054fd2ccf51cbd110a8d29afbc0fe16d7a142"
     },
     {
+      "path": "exampapers/2011/LC003ALP200IV.pdf",
+      "bytes": 161556,
+      "sha256": "3953fb064ec7bfbb85c18a1512acaef3128f53b9b7ed7265727a21b732dc7a21"
+    },
+    {
       "path": "exampapers/2011/LC003ALP230EV.pdf",
       "bytes": 284532,
       "sha256": "591e89aca36f8f78d50319633b4041c726954108d26d7448e42e392fa8eaeb52"
+    },
+    {
+      "path": "exampapers/2011/LC003ALP230IV.pdf",
+      "bytes": 200228,
+      "sha256": "a1d57e76b9145581052ea53a02aa13974e51ae5093cef1cfee856c0a7c8d1429"
     },
     {
       "path": "exampapers/2011/LC003BLP000EV.pdf",
@@ -687,9 +1482,19 @@
       "sha256": "fb962d9db838b8c7114ed45842072b84f13516b83e1bde21edb8b4e996324cfa"
     },
     {
+      "path": "exampapers/2011/LC003BLP000IV.pdf",
+      "bytes": 401843,
+      "sha256": "247936c155ec6b212dc9664c9e41d36b4471c288e912fd09e79172118c4dc08a"
+    },
+    {
       "path": "exampapers/2011/LC003BLP130EV.pdf",
       "bytes": 236341,
       "sha256": "34cb934f1c7d1314c9d434816c64ef4267d524b61e79b403b346ef5b0965f0a8"
+    },
+    {
+      "path": "exampapers/2011/LC003BLP130IV.pdf",
+      "bytes": 232523,
+      "sha256": "b867620bcf565a9eecf42d9ad129f1f4f4ee54dabbc9c4b40d66c205ed27d732"
     },
     {
       "path": "exampapers/2011/LC003BLP200EV.pdf",
@@ -697,9 +1502,19 @@
       "sha256": "0f213c9d9a75a2e4c0da54e6ebb00020852e7e93917c19de0838d1c2cedae492"
     },
     {
+      "path": "exampapers/2011/LC003BLP200IV.pdf",
+      "bytes": 592860,
+      "sha256": "9030628912d2fdd310cf20114f8cdda2c8307ac7d44f6a6523875ef96764628a"
+    },
+    {
       "path": "exampapers/2011/LC003BLP230EV.pdf",
       "bytes": 178271,
       "sha256": "ee66546ab03fb4fb2377d7f7007ff44dded91af9441b76fa442e0d83f38ce616"
+    },
+    {
+      "path": "exampapers/2011/LC003BLP230IV.pdf",
+      "bytes": 138068,
+      "sha256": "551ddf0a59888f84e181fd66004484f6d5b1bd25ce4c840b2eb59ab382dfcff0"
     },
     {
       "path": "exampapers/2011/LC003GLP000EV.pdf",
@@ -707,9 +1522,19 @@
       "sha256": "18584915e15074062f0a225445ff9eaf69dba4f59de153132d9b139a573a73a3"
     },
     {
+      "path": "exampapers/2011/LC003GLP000IV.pdf",
+      "bytes": 136061,
+      "sha256": "0f29983b4aa32e05ab7c70e1b213015b39cc5f4c316be80b328aac75da69b3c0"
+    },
+    {
       "path": "exampapers/2011/LC003GLP130EV.pdf",
       "bytes": 882836,
       "sha256": "ebba67d4c3862b342b30e9a70ff62f5f251c461a3ba7d329161828d0dcc0142b"
+    },
+    {
+      "path": "exampapers/2011/LC003GLP130IV.pdf",
+      "bytes": 880034,
+      "sha256": "d044b9a0875e0e91ed13cbc67cdc1211d9b213feceab51ec99f4f6454515e050"
     },
     {
       "path": "exampapers/2011/LC003GLP200EV.pdf",
@@ -717,9 +1542,19 @@
       "sha256": "ea6d881eaa63e040a8d6091e0415147a488468363738af0fe92ce5eb73aacdc0"
     },
     {
+      "path": "exampapers/2011/LC003GLP200IV.pdf",
+      "bytes": 165196,
+      "sha256": "8a3618967fa91eec30cbb049afa1483ba6ca2cdbb1c1963766e805fc7848fbd1"
+    },
+    {
       "path": "exampapers/2011/LC003GLP230EV.pdf",
       "bytes": 481406,
       "sha256": "eefed571c26566544ec1f7e65b3fcdc5fd3baa07aebf7077be4fdeb685138c31"
+    },
+    {
+      "path": "exampapers/2011/LC003GLP230IV.pdf",
+      "bytes": 495399,
+      "sha256": "747d2d0f4fe75cf8c1e9ed0dbdc8be7fd45c062bd7d4234e3dab38dd147d9d00"
     },
     {
       "path": "exampapers/2011/LC011ALP000EV.pdf",
@@ -807,9 +1642,19 @@
       "sha256": "040e00606c29237589045572c093f9075120dbd38ba367916f3892b2dbff7d1a"
     },
     {
+      "path": "exampapers/2012/LC003ALP100IV.pdf",
+      "bytes": 134467,
+      "sha256": "525e2193c372c3967fd39eedd32a87073baa4a3b242ba07ba3c88797aed8aa6a"
+    },
+    {
       "path": "exampapers/2012/LC003ALP130EV.pdf",
       "bytes": 179124,
       "sha256": "9d57d3a997b8fbebbfd92448f902e65e70bc5d26f3ee76f676db1b4093ec55ea"
+    },
+    {
+      "path": "exampapers/2012/LC003ALP130IV.pdf",
+      "bytes": 165808,
+      "sha256": "a69530b1ba45df15b716794f1e1f093a3ae64b672ec72313b442d1584cceed2a"
     },
     {
       "path": "exampapers/2012/LC003ALP200EV.pdf",
@@ -817,9 +1662,19 @@
       "sha256": "472f497e414a29cec4c855bed37d840e89ab417466a50958c93516508775a066"
     },
     {
+      "path": "exampapers/2012/LC003ALP200IV.pdf",
+      "bytes": 219242,
+      "sha256": "1c492704b0b7cabc60bf97f088e55e3d6b1f5de3eea4718404bb7fe40ad0fc75"
+    },
+    {
       "path": "exampapers/2012/LC003ALP230EV.pdf",
       "bytes": 234975,
       "sha256": "a64ea9fcb9c23814b967c07d4f4afe351742662ea9643c3a08ef9d65a27a2071"
+    },
+    {
+      "path": "exampapers/2012/LC003ALP230IV.pdf",
+      "bytes": 219265,
+      "sha256": "bea4b7edf5978f3f9c26a8193117010917966d66f5db0d9af40b5b6bd3f74c03"
     },
     {
       "path": "exampapers/2012/LC003BLP100EV.pdf",
@@ -827,9 +1682,19 @@
       "sha256": "91042f4a57b70562bc157a6657c899395a286fb9756f7ea2178fd9f332ba1339"
     },
     {
+      "path": "exampapers/2012/LC003BLP100IV.pdf",
+      "bytes": 54426,
+      "sha256": "852773df09ea2cd57d6fc8e0ab1e9d8e46fe00b7a7a9c335c44aabbd6a3cffbb"
+    },
+    {
       "path": "exampapers/2012/LC003BLP130EV.pdf",
       "bytes": 174849,
       "sha256": "308d4051b5e9ccdbf3688dd72a468b99c1b47fe53dd18123404ef42ab42f63a4"
+    },
+    {
+      "path": "exampapers/2012/LC003BLP130IV.pdf",
+      "bytes": 150714,
+      "sha256": "c01404d77ecdab175ec0d545cd070423809999a675f972a3623eb93ac8da3a64"
     },
     {
       "path": "exampapers/2012/LC003BLP200EV.pdf",
@@ -837,9 +1702,19 @@
       "sha256": "00bb1f29194a39f9612caf8a876b5b883bac53459e0be4c0f4d522006d34ab37"
     },
     {
+      "path": "exampapers/2012/LC003BLP200IV.pdf",
+      "bytes": 638759,
+      "sha256": "1484a808b466a54c8d6f9f003de94b052ceab198c2637a0895d68dd155521eb0"
+    },
+    {
       "path": "exampapers/2012/LC003BLP230EV.pdf",
       "bytes": 856097,
       "sha256": "edbcdaee32a729d630d3f45eaeaa7e041eb89adabde3e5f738994f4439500e55"
+    },
+    {
+      "path": "exampapers/2012/LC003BLP230IV.pdf",
+      "bytes": 642504,
+      "sha256": "b63bdfcb7609e10aea9ed076a11b7bacb587d15f457319c544ca9a212c99862a"
     },
     {
       "path": "exampapers/2012/LC003GLP100EV.pdf",
@@ -847,9 +1722,19 @@
       "sha256": "d74bdb89dff343ca00bf9c7ba01137502567e0e61ab8a39be6b5cdad36e89aa3"
     },
     {
+      "path": "exampapers/2012/LC003GLP100IV.pdf",
+      "bytes": 148648,
+      "sha256": "92c8038ca3ef402f94f9224ca9d42ad6197c5b34fe7bddbe2e25aa8d1d46bf20"
+    },
+    {
       "path": "exampapers/2012/LC003GLP130EV.pdf",
       "bytes": 258937,
       "sha256": "3b3d2bbace29e65578cd80c2040d84bb66a6fb75f9a581490f1f9e57e6882ae2"
+    },
+    {
+      "path": "exampapers/2012/LC003GLP130IV.pdf",
+      "bytes": 433192,
+      "sha256": "ff0cc8b9507b7d190791e89174f2a303bfcad2f90f564efe48cb4726235d072a"
     },
     {
       "path": "exampapers/2012/LC003GLP200EV.pdf",
@@ -857,9 +1742,19 @@
       "sha256": "47c0ff2c6be7913b56a5860df7f1c4c45cb46eadb6c4669534f709fa2327a15a"
     },
     {
+      "path": "exampapers/2012/LC003GLP200IV.pdf",
+      "bytes": 335985,
+      "sha256": "301d721c66d346f9bac7bd52e67a8c7a81c278e62fd8a498e30ca3ed961a0a09"
+    },
+    {
       "path": "exampapers/2012/LC003GLP230EV.pdf",
       "bytes": 326964,
       "sha256": "a00eced9ae5939af1c3ef0947391079dcd03309cd35ca9c9c2febf4bc67c1e5e"
+    },
+    {
+      "path": "exampapers/2012/LC003GLP230IV.pdf",
+      "bytes": 335679,
+      "sha256": "b2f6fd381cc7cbf6fe7309df85bf03939716a1c80a30f5aa65ab1c2a495ed8c8"
     },
     {
       "path": "exampapers/2012/LC011ALP000EV.pdf",
@@ -947,9 +1842,19 @@
       "sha256": "43e3bf152395f9b748ffb500d8b7eb6c89342082b3b35846f8d55ff21e1589e3"
     },
     {
+      "path": "exampapers/2013/LC003ALP100IV.pdf",
+      "bytes": 250086,
+      "sha256": "aaa870e4ccfe7c1887bf1c7e724883664c4f10d15b5312eab2dfef9e1deff826"
+    },
+    {
       "path": "exampapers/2013/LC003ALP130EV.pdf",
       "bytes": 352217,
       "sha256": "99f456958b9b733612d9f62ff336f5e3871d18bfaa22770f825a2c8f2bc43088"
+    },
+    {
+      "path": "exampapers/2013/LC003ALP130IV.pdf",
+      "bytes": 347057,
+      "sha256": "6eb64f42df17c74fe9a3ee74f873e0b629cb84b28672552aba7c0c69ebbf9d83"
     },
     {
       "path": "exampapers/2013/LC003ALP200EV.pdf",
@@ -957,9 +1862,19 @@
       "sha256": "74c22ae557aafa3ecb9b30d62db179a697e06f8ff99d1c2702f9cf02c62564dd"
     },
     {
+      "path": "exampapers/2013/LC003ALP200IV.pdf",
+      "bytes": 202000,
+      "sha256": "e26f7ba69da36d709eca055ae1caa963d59342c2eadb9bd51d871c12c9103da7"
+    },
+    {
       "path": "exampapers/2013/LC003ALP230EV.pdf",
       "bytes": 218832,
       "sha256": "8ca3d3121b469bc15cfedb4113f990ebced0d76b43c515124767ff5dbb3ecbc9"
+    },
+    {
+      "path": "exampapers/2013/LC003ALP230IV.pdf",
+      "bytes": 202001,
+      "sha256": "2bde024c28f43f035825013134276f72e648fae1591276df6fb6a6a99e68e1df"
     },
     {
       "path": "exampapers/2013/LC003BLP100EV.pdf",
@@ -967,9 +1882,19 @@
       "sha256": "11283c9d846e0a1f78b5b1c60fb37d0417bbc00e7f144bcda06beb415f106045"
     },
     {
+      "path": "exampapers/2013/LC003BLP100IV.pdf",
+      "bytes": 198814,
+      "sha256": "789d77e3a024501547da61005b45b33fc05d041099e4142ab86eda30583404a1"
+    },
+    {
       "path": "exampapers/2013/LC003BLP130EV.pdf",
       "bytes": 222658,
       "sha256": "6249d913fc51322b63fbc1ebd4ae9797af4c40d7e83243cd6ae4fd7ce60d8f18"
+    },
+    {
+      "path": "exampapers/2013/LC003BLP130IV.pdf",
+      "bytes": 199206,
+      "sha256": "7b26523934a2557dd1e22cb2a61cd854f9c82fb99f999981fd60b6591dfc3b0c"
     },
     {
       "path": "exampapers/2013/LC003BLP200EV.pdf",
@@ -977,9 +1902,19 @@
       "sha256": "640cc065ff71ca3478f7c2b8cfb1aba82b8f33175d14bebc5178e1361677dde6"
     },
     {
+      "path": "exampapers/2013/LC003BLP200IV.pdf",
+      "bytes": 373175,
+      "sha256": "f054712189ac8d6bf888c675a12e0c77cbe0f1031678d9f450bace114a9303ca"
+    },
+    {
       "path": "exampapers/2013/LC003BLP230EV.pdf",
       "bytes": 362523,
       "sha256": "d817d19ad6ab18d03cf702a887428031e35b7250af8252917cf1485241c32406"
+    },
+    {
+      "path": "exampapers/2013/LC003BLP230IV.pdf",
+      "bytes": 372947,
+      "sha256": "c32308e80396f5c709ec4913bbb798e88ed93a00642505dc914b664dcc9c63ad"
     },
     {
       "path": "exampapers/2013/LC003GLP100EV.pdf",
@@ -987,9 +1922,19 @@
       "sha256": "16e56e945f78cad47a24068ea0e10966e2ca4e25f4008e68580cf07b4017aa8b"
     },
     {
+      "path": "exampapers/2013/LC003GLP100IV.pdf",
+      "bytes": 165963,
+      "sha256": "55512a9a3f02ccaf73223d9aa18c86100ea0ee65e269e4c4731031fd997a946c"
+    },
+    {
       "path": "exampapers/2013/LC003GLP130EV.pdf",
       "bytes": 188172,
       "sha256": "ec53f277e0f60bad8db3900a9f68aae962d383c89365631aaec3687393f63abe"
+    },
+    {
+      "path": "exampapers/2013/LC003GLP130IV.pdf",
+      "bytes": 165111,
+      "sha256": "bce2da8cac1a629b2d4525a0711ac38228c11e5f3910de6e4d8478b87be52939"
     },
     {
       "path": "exampapers/2013/LC003GLP200EV.pdf",
@@ -997,9 +1942,19 @@
       "sha256": "c86dc2625fdfb3f94aebf825fdb5f98b4cbed045756e09277480cc33d26060a7"
     },
     {
+      "path": "exampapers/2013/LC003GLP200IV.pdf",
+      "bytes": 170206,
+      "sha256": "dd73907a6e0f12792ca87a226cd3d697f48437a3783afce4f8c781f23d5bb823"
+    },
+    {
       "path": "exampapers/2013/LC003GLP230EV.pdf",
       "bytes": 183510,
       "sha256": "56e32fa82276d5ecc54b693426336cfa4ba99112a2b03745acd4ebaa56d50efc"
+    },
+    {
+      "path": "exampapers/2013/LC003GLP230IV.pdf",
+      "bytes": 170181,
+      "sha256": "c5371f4cd3260464ba8b7d0362868e99ac4d8f0b6deddb9ea973c58bab0edd19"
     },
     {
       "path": "exampapers/2013/LC011ALP000EV.pdf",
@@ -1087,9 +2042,19 @@
       "sha256": "0368af40821f6f704c2e273c1608588039dcc292741b9348d72be30cdc7f635b"
     },
     {
+      "path": "exampapers/2014/LC003ALP130IV.pdf",
+      "bytes": 391376,
+      "sha256": "b9e39bc52110f5f5baf2a48552621be0b8fa49fc6dc713159a1b70b4569a2ba5"
+    },
+    {
       "path": "exampapers/2014/LC003ALP230EV.pdf",
       "bytes": 228639,
       "sha256": "4737941ac1a250ce967663e7768ab0e10c10ee9bf208831a2145bfdba100ce74"
+    },
+    {
+      "path": "exampapers/2014/LC003ALP230IV.pdf",
+      "bytes": 214762,
+      "sha256": "3e85afb71dd0405e845df59a66df56b5b4a6a19701081d73d27182835664b0d2"
     },
     {
       "path": "exampapers/2014/LC003BLP130EV.pdf",
@@ -1097,9 +2062,19 @@
       "sha256": "d79f02b0e3ddf8bdcd64c389d19726513a5b7b3c2d2104d4cd8d0a4f2460a008"
     },
     {
+      "path": "exampapers/2014/LC003BLP130IV.pdf",
+      "bytes": 183863,
+      "sha256": "cc98022b890e0a6892d48e84f077a4039efc17782f913ae73021d46c735d5df2"
+    },
+    {
       "path": "exampapers/2014/LC003BLP230EV.pdf",
       "bytes": 275484,
       "sha256": "0ec292d4c6fd8f04b33c3c7666e349f68d544578b5648b272d2b2556a265a57f"
+    },
+    {
+      "path": "exampapers/2014/LC003BLP230IV.pdf",
+      "bytes": 242510,
+      "sha256": "9865296b6f2096d5e238d070a7864de06ae30a1a4f8ac8c508c24f85d97007ac"
     },
     {
       "path": "exampapers/2014/LC003GLP130EV.pdf",
@@ -1107,9 +2082,19 @@
       "sha256": "51033cc87aa054096d303bab1f9446c0fd4132dc9b8db78b6046bb0462c29a6a"
     },
     {
+      "path": "exampapers/2014/LC003GLP130IV.pdf",
+      "bytes": 170749,
+      "sha256": "c40aed052f5d5b658d735df61e3753fa1026e8eaff1de404f93e69813f7b2ab8"
+    },
+    {
       "path": "exampapers/2014/LC003GLP230EV.pdf",
       "bytes": 298411,
       "sha256": "26c71c6dd6bca8bccc38e69eaedb48230c74df040e3fc5587f950065efba891c"
+    },
+    {
+      "path": "exampapers/2014/LC003GLP230IV.pdf",
+      "bytes": 302296,
+      "sha256": "affd73ae8a3d08f2cd3e44474e745256ac667439c0e392f28a8d8afd3fac91c5"
     },
     {
       "path": "exampapers/2014/LC011ALP000EV.pdf",
@@ -1197,9 +2182,19 @@
       "sha256": "328c12b10f16618bab448c41329fa8e7187ab9054cb13204e9352f97360e21ec"
     },
     {
+      "path": "exampapers/2015/LC003ALP100IV.pdf",
+      "bytes": 200399,
+      "sha256": "300d8c3df0777a4fbc055fd478180284f3e1c66cbbde1bb907c03370cbd7a0a1"
+    },
+    {
       "path": "exampapers/2015/LC003ALP200EV.pdf",
       "bytes": 290444,
       "sha256": "f1b4ca2e64a7867477f6a8f7eba01d189337c116aab0cc78b120552492cfe250"
+    },
+    {
+      "path": "exampapers/2015/LC003ALP200IV.pdf",
+      "bytes": 264444,
+      "sha256": "15115a9d5453b5caf6983721438947ba7e9a362df5f751bd8000ad9d9e74051a"
     },
     {
       "path": "exampapers/2015/LC003BLP100EV.pdf",
@@ -1207,14 +2202,29 @@
       "sha256": "38daa4146887166c843e0430e088e121c3020936d12627789bb29f1432cb202a"
     },
     {
+      "path": "exampapers/2015/LC003BLP100IV.pdf",
+      "bytes": 186831,
+      "sha256": "75058227e93211bbeeac52a2e1a7743b91bc9bfdbf81a568162af63371426460"
+    },
+    {
       "path": "exampapers/2015/LC003GLP100EV.pdf",
       "bytes": 230410,
       "sha256": "8e3213ac6a5a7d7a15d6e9166f8d9adb589623ed4a9436c3ff9d8d6329c5256f"
     },
     {
+      "path": "exampapers/2015/LC003GLP100IV.pdf",
+      "bytes": 199660,
+      "sha256": "2f5a9f0bb88b84aec73de771c3518e1eae95faa9b27679185f3e5b1763e4e31a"
+    },
+    {
       "path": "exampapers/2015/LC003GLP200EV.pdf",
       "bytes": 313845,
       "sha256": "a5e648187aab74c8107d4812fc6fbc97ab9758802e56210ee939686773924003"
+    },
+    {
+      "path": "exampapers/2015/LC003GLP200IV.pdf",
+      "bytes": 283083,
+      "sha256": "d78923c73fbc531c8d0a9d911ced8d13b30267a8f1e5e2c33d3061e486698d18"
     },
     {
       "path": "exampapers/2015/LC011ALP000EV.pdf",
@@ -1302,9 +2312,19 @@
       "sha256": "ba817e630bde1b93536569b974600274337d61379f6e52c4fee2a4b84cdd1b24"
     },
     {
+      "path": "exampapers/2016/LC003ALP100IV.pdf",
+      "bytes": 299846,
+      "sha256": "96a15177655392d35a07f5f88c4dfc66d9539ea911b979293cd1806bd9a8308c"
+    },
+    {
       "path": "exampapers/2016/LC003ALP200EV.pdf",
       "bytes": 259049,
       "sha256": "60c143ed2b2eaae3311340cbdc2e4e52790ff82287aab2fd7dc8c2e62c642775"
+    },
+    {
+      "path": "exampapers/2016/LC003ALP200IV.pdf",
+      "bytes": 303850,
+      "sha256": "d2d152221a009c29e271997fd3a9fa54032dec65e76bf6cb77160204b1e926fa"
     },
     {
       "path": "exampapers/2016/LC003BLP100EV.pdf",
@@ -1312,14 +2332,29 @@
       "sha256": "01465b2d5c3e1cc649bfdfb6e955eb4f6399ef0abcdb26a18285cc65d919e3da"
     },
     {
+      "path": "exampapers/2016/LC003BLP100IV.pdf",
+      "bytes": 517737,
+      "sha256": "5bcf3322da0f6fa23cd0e6c8eb76617e31cfd5d6b32a34f6f9ab1427daf0bb0b"
+    },
+    {
       "path": "exampapers/2016/LC003GLP100EV.pdf",
       "bytes": 249608,
       "sha256": "c8d59c42675118a8833e29cbb28cb0ca281dff789c13f42604925f4659f87b42"
     },
     {
+      "path": "exampapers/2016/LC003GLP100IV.pdf",
+      "bytes": 217975,
+      "sha256": "17e38ea26bdf89c0a651bc005e0fcc4f679917dcb7589d122b54c492d46382fb"
+    },
+    {
       "path": "exampapers/2016/LC003GLP200EV.pdf",
       "bytes": 651009,
       "sha256": "1b2a8e18961715e01e15d7221d346ac1bc516f54b36d0423d15b450cf815783a"
+    },
+    {
+      "path": "exampapers/2016/LC003GLP200IV.pdf",
+      "bytes": 754227,
+      "sha256": "b086dfa03d4ebbe5f84fb8268f91add0355bb1795efabbde10384ea2c5bea5cc"
     },
     {
       "path": "exampapers/2016/LC011ALP000EV.pdf",
@@ -1407,9 +2442,19 @@
       "sha256": "47c99aa9efecdc588240b765bc473fcaf08e9a35ca746743fd4525293dcffda4"
     },
     {
+      "path": "exampapers/2017/LC003ALP100IV.pdf",
+      "bytes": 287530,
+      "sha256": "ce881cd755886cb1a4cd38c01ec2d1f81a2d6449a90e27cdae4cc68dcbf0ba5d"
+    },
+    {
       "path": "exampapers/2017/LC003ALP200EV.pdf",
       "bytes": 251591,
       "sha256": "bbb81c9ff2b8ae69239c7b71cab442fcd5472030780b53a066c87a6594b458ba"
+    },
+    {
+      "path": "exampapers/2017/LC003ALP200IV.pdf",
+      "bytes": 246800,
+      "sha256": "80aa4e2d76e102dcc1ae4a934002a69468efe7bd9be1767b304c069bdbeffcec"
     },
     {
       "path": "exampapers/2017/LC003BLP100EV.pdf",
@@ -1417,14 +2462,29 @@
       "sha256": "f5b13d8e633368fd8df1fee8fa947f51380a2c46578b08c7c3445436a9a66120"
     },
     {
+      "path": "exampapers/2017/LC003BLP100IV.pdf",
+      "bytes": 399595,
+      "sha256": "80b41d16b5fc6423ea401a9a5f64c54b152320bd6822d00ea0174ab2f5b7ea60"
+    },
+    {
       "path": "exampapers/2017/LC003GLP100EV.pdf",
       "bytes": 224069,
       "sha256": "c19363c2d76d651c52ea9e1f17915f2295cffd8e9f36da2c24fc95be571a7f69"
     },
     {
+      "path": "exampapers/2017/LC003GLP100IV.pdf",
+      "bytes": 218894,
+      "sha256": "16d1e26a7202e18c08ba6e7383106d0c0a6bbff5a63b1fae82c29f05771c7b8e"
+    },
+    {
       "path": "exampapers/2017/LC003GLP200EV.pdf",
       "bytes": 1180107,
       "sha256": "b083dcd43dcc7cdcda77697d3a9f82f839a6f2c01902046d5ba3654e19c06319"
+    },
+    {
+      "path": "exampapers/2017/LC003GLP200IV.pdf",
+      "bytes": 1224497,
+      "sha256": "1c68944c47c2bc66ecbba42bfb8f7c8fe01775c35ec57218927e4c0fafc7ca48"
     },
     {
       "path": "exampapers/2017/LC011ALP000EV.pdf",
@@ -1507,9 +2567,19 @@
       "sha256": "43d7a0ad113882b491b3729cf47b3084b9efb200921efba9623ee58410b8cbb0"
     },
     {
+      "path": "exampapers/2018/LC003ALP100IV.pdf",
+      "bytes": 233351,
+      "sha256": "375c26400b7ddcf860a2f54964216aea39217989228994bd2dbc14021759fdf4"
+    },
+    {
       "path": "exampapers/2018/LC003ALP200EV.pdf",
       "bytes": 268671,
       "sha256": "e97364da60d959b8ad88acac343fc864dd1d189795b883cbf421b1dbe3f38402"
+    },
+    {
+      "path": "exampapers/2018/LC003ALP200IV.pdf",
+      "bytes": 295045,
+      "sha256": "4891aa7bab91decc2c2f03dae702cb1dafcd8a2d43a34d690fb2663fe51bc47e"
     },
     {
       "path": "exampapers/2018/LC003BLP100EV.pdf",
@@ -1517,14 +2587,29 @@
       "sha256": "882170d5b1bf391b70dab57bb6855df407b281e852ead7f936bc1329ab86f71b"
     },
     {
+      "path": "exampapers/2018/LC003BLP100IV.pdf",
+      "bytes": 266926,
+      "sha256": "4256af67717a1216348c714725549398b3d6110d6128db9be891e8d0038e3557"
+    },
+    {
       "path": "exampapers/2018/LC003GLP100EV.pdf",
       "bytes": 225246,
       "sha256": "defe64f7981f7184f494e0540de12d96be3fe4ddb548200dbed8309b7f0120f4"
     },
     {
+      "path": "exampapers/2018/LC003GLP100IV.pdf",
+      "bytes": 221298,
+      "sha256": "2a172e476cf39d264df9cdf395937d14bf93076104a870120b6743ba0545f7cb"
+    },
+    {
       "path": "exampapers/2018/LC003GLP200EV.pdf",
       "bytes": 245054,
       "sha256": "8e27c5ce1db0a1e9777ddd26bd37689a6f3c074c83d39754dafd762b6d2f4431"
+    },
+    {
+      "path": "exampapers/2018/LC003GLP200IV.pdf",
+      "bytes": 233924,
+      "sha256": "4b36a03918897f19e22b38fd1e2271d4c9cc0afb0cc2cb6128973e048746c04d"
     },
     {
       "path": "exampapers/2018/LC011ALP000EV.pdf",
@@ -1612,9 +2697,19 @@
       "sha256": "0957e7caac5f7827a7abcd9a6101ae4b4bb73b9d8a4bb6d5d5662b667767ef33"
     },
     {
+      "path": "exampapers/2019/LC003ALP100IV.pdf",
+      "bytes": 1488403,
+      "sha256": "fb9bc1d28d43d6aa7647540c95527d0dde5ef9d0a96504e91126f72df4691f35"
+    },
+    {
       "path": "exampapers/2019/LC003ALP200EV.pdf",
       "bytes": 1364669,
       "sha256": "0d5bce2d1d9586738606e06a17a91ab9b380682d04449836ef17af32db6b0926"
+    },
+    {
+      "path": "exampapers/2019/LC003ALP200IV.pdf",
+      "bytes": 1359873,
+      "sha256": "79dba05c1b8c0db985a8ddb1483354a7df006604f3acca2c1e01365f8abb73b2"
     },
     {
       "path": "exampapers/2019/LC003BLP000EV.pdf",
@@ -1622,14 +2717,29 @@
       "sha256": "11a9288b8480b2303e8144fd5c7704323b4e3e7e361133e80db95c6070b8565b"
     },
     {
+      "path": "exampapers/2019/LC003BLP000IV.pdf",
+      "bytes": 959746,
+      "sha256": "9b6755a4f784b1fdf5849df4cb43a136594c3645dfd926e26d4ef0e24faee7f6"
+    },
+    {
       "path": "exampapers/2019/LC003GLP100EV.pdf",
       "bytes": 1349134,
       "sha256": "6db649d8584db4fe7421bcfaefe595f22b4981ac3e28ae3eeee6cefdf004a02c"
     },
     {
+      "path": "exampapers/2019/LC003GLP100IV.pdf",
+      "bytes": 1295825,
+      "sha256": "e0f4b82e8159920ad5e02a5e4bd3b2bdb9c25c76be436429059284da75f896ca"
+    },
+    {
       "path": "exampapers/2019/LC003GLP200EV.pdf",
       "bytes": 1451064,
       "sha256": "6f8e60a3058fbbc61d7ab2bef5f61f8a66cad37342bde4c0fa7899cf34ec3334"
+    },
+    {
+      "path": "exampapers/2019/LC003GLP200IV.pdf",
+      "bytes": 1432268,
+      "sha256": "0556d3ede04fff90c93c60714c5b00dc0c56492af3218e643ead178657cf7fce"
     },
     {
       "path": "exampapers/2019/LC020ALP000EV.pdf",
@@ -1677,9 +2787,19 @@
       "sha256": "b37788585cff1a1768470f7572c02b8ff7fc9fd6627d9dc1e345917d21e51044"
     },
     {
+      "path": "exampapers/2020/LC003ALP100IV.pdf",
+      "bytes": 409609,
+      "sha256": "5002e0f3208c4bc0c158216e8f7698ad71479306970720d6f070e16f446643b0"
+    },
+    {
       "path": "exampapers/2020/LC003ALP200EV.pdf",
       "bytes": 447189,
       "sha256": "047919572be81c9ce54a4b55078737f238cc2001900f494e66e58a2a4f40d559"
+    },
+    {
+      "path": "exampapers/2020/LC003ALP200IV.pdf",
+      "bytes": 431438,
+      "sha256": "e79b5da0d001f60643f86f1a0f247eafb4425ccb375ae39d9788d3bade8575d4"
     },
     {
       "path": "exampapers/2020/LC003BLP000EV.pdf",
@@ -1687,14 +2807,29 @@
       "sha256": "f0b52c31fb99a16008f8b4a69439e214ba4cba3b9579df8617a5b71de3dd7ab8"
     },
     {
+      "path": "exampapers/2020/LC003BLP000IV.pdf",
+      "bytes": 469808,
+      "sha256": "2405fbd522fe8ac557b422be251ff959e83c8e7a757caaebbf46f9dec7e24ffe"
+    },
+    {
       "path": "exampapers/2020/LC003GLP100EV.pdf",
       "bytes": 587836,
       "sha256": "9fefccdb002cdf45601ad1ea15fe3077f2379cb120f3ee38b62ee9cb9230d001"
     },
     {
+      "path": "exampapers/2020/LC003GLP100IV.pdf",
+      "bytes": 563788,
+      "sha256": "bd699e8d8310b593c40ccb7e53b34a8440f3330d1bfe8034a39f82275491a112"
+    },
+    {
       "path": "exampapers/2020/LC003GLP200EV.pdf",
       "bytes": 501428,
       "sha256": "d4f6a42b0c2022c20fa9f71fd6dbf153333b0218e6eb9bbe23192522e715c995"
+    },
+    {
+      "path": "exampapers/2020/LC003GLP200IV.pdf",
+      "bytes": 486176,
+      "sha256": "51b4913856cd2b688995e534a0d509fd6eaaffbae85a06348587651104fd0d85"
     },
     {
       "path": "exampapers/2020/LC020ALP000EV.pdf",
@@ -1722,9 +2857,19 @@
       "sha256": "33115ccba18b6973ee31c4aba967a0971755974e8c236734e3aeb575694eb9ef"
     },
     {
+      "path": "exampapers/2021/LC003ALP100IV.pdf",
+      "bytes": 948981,
+      "sha256": "4cbbdff412346717000ab6f72e89b73341a490974c60f71c56d8845b8e6c820f"
+    },
+    {
       "path": "exampapers/2021/LC003ALP200EV.pdf",
       "bytes": 636970,
       "sha256": "5e406fc416cdfb662cfb21d0c128aef93669a14daac02e275187b7c9139f2196"
+    },
+    {
+      "path": "exampapers/2021/LC003ALP200IV.pdf",
+      "bytes": 528759,
+      "sha256": "13c205a84fde2534070dc1cad0944efe8608d57c4a52b6b7c425b70a48f1b420"
     },
     {
       "path": "exampapers/2021/LC003BLP000EV.pdf",
@@ -1732,14 +2877,29 @@
       "sha256": "26ca2e3155a686aa63690cebc120d03479e78d04a833fd6f640d35684a359d17"
     },
     {
+      "path": "exampapers/2021/LC003BLP000IV.pdf",
+      "bytes": 835432,
+      "sha256": "97c186d81c22b6b3ea7c2804fa070c3ed04357b9dacb401a89f7702f5f382a39"
+    },
+    {
       "path": "exampapers/2021/LC003GLP100EV.pdf",
       "bytes": 510131,
       "sha256": "60dfb68b828f2be13f31d2b42f4f863043c86139830c895e5cbfa64a8878903e"
     },
     {
+      "path": "exampapers/2021/LC003GLP100IV.pdf",
+      "bytes": 503174,
+      "sha256": "12aa2348865316a2a70fbe89bf2acfa0ac0b3b8881154c37afa42c8ad3cc74d6"
+    },
+    {
       "path": "exampapers/2021/LC003GLP200EV.pdf",
       "bytes": 651984,
       "sha256": "db2e8cb1b7c5c4121f01256705397f290972254aebb0ded154e3050fdef77924"
+    },
+    {
+      "path": "exampapers/2021/LC003GLP200IV.pdf",
+      "bytes": 642161,
+      "sha256": "ef36b0f425d86dcab2bb50ee077033fbbff616229db46b461d817d3691cfea6c"
     },
     {
       "path": "exampapers/2021/LC020ALP000EV.pdf",
@@ -1787,9 +2947,19 @@
       "sha256": "8f5a3cd78f91b3b133886c00c8b7edf5d2e75580abe2aa047f672c2636dfee33"
     },
     {
+      "path": "exampapers/2022/LC003ALP100IV.pdf",
+      "bytes": 519732,
+      "sha256": "6e68c2af3809dfe6fb6c06e429930950b8c0bdd9229ad82cc9d63bb996f1c2c7"
+    },
+    {
       "path": "exampapers/2022/LC003ALP200EV.pdf",
       "bytes": 627722,
       "sha256": "e0e4d90375d23ccfebf9106b31036dd4748d835378a252782ee653b3126cd7f7"
+    },
+    {
+      "path": "exampapers/2022/LC003ALP200IV.pdf",
+      "bytes": 609433,
+      "sha256": "a6dc7a953a01fdd3e48c5abc5480f56d0a57ae0ac0b1145f88ed6c2c0ce54e3c"
     },
     {
       "path": "exampapers/2022/LC003BLP000EV.pdf",
@@ -1797,14 +2967,29 @@
       "sha256": "a12a51e477e1929c5f9f9d75934220b23458798268bd16f73a39060fa5d448b5"
     },
     {
+      "path": "exampapers/2022/LC003BLP000IV.pdf",
+      "bytes": 522608,
+      "sha256": "7d220329abb7c1231dc23ae2e21268de753aa627ef1f8b6f6a2c425c641bdfb9"
+    },
+    {
       "path": "exampapers/2022/LC003GLP100EV.pdf",
       "bytes": 546095,
       "sha256": "a8fdc57bf929cd908e008de43c018aa83a185c2412f32923786c9b21f1a24d08"
     },
     {
+      "path": "exampapers/2022/LC003GLP100IV.pdf",
+      "bytes": 514705,
+      "sha256": "0b3618313231b67cee1184f28bfe6dc198add8b1460fcf3ac3b0a490ccccb7d6"
+    },
+    {
       "path": "exampapers/2022/LC003GLP200EV.pdf",
       "bytes": 815557,
       "sha256": "daf5686ae18857574dd291f0e4221e7a934e893d4940531640c083f2bcf569d1"
+    },
+    {
+      "path": "exampapers/2022/LC003GLP200IV.pdf",
+      "bytes": 859765,
+      "sha256": "2d5400fa22104a14ca8e2d0f8f01625c164ca47d60324bec7039a96d46185d3c"
     },
     {
       "path": "exampapers/2022/LC020ALP000EV.pdf",
@@ -1852,9 +3037,19 @@
       "sha256": "af21cc5d0b4d5e249ca9e43f1dc9a8071c56eb6c4aa019a0fe7847dfd95e74f5"
     },
     {
+      "path": "exampapers/2023/LC003ALP100IV.pdf",
+      "bytes": 600941,
+      "sha256": "6ff5917b2021cc5331c6860b622f5ffda65ee305400997a3787fee10d33ad23a"
+    },
+    {
       "path": "exampapers/2023/LC003ALP200EV.pdf",
       "bytes": 1226313,
       "sha256": "24cf8105f917e43e030199c988c831ecf461514b88e19bc715d0677a0977cd18"
+    },
+    {
+      "path": "exampapers/2023/LC003ALP200IV.pdf",
+      "bytes": 1160629,
+      "sha256": "856db086077d8329d071dc70dfcd5ec154bfea02783b90e66d4e83f494981e5b"
     },
     {
       "path": "exampapers/2023/LC003BLP000EV.pdf",
@@ -1862,14 +3057,29 @@
       "sha256": "9052b555ed7c67b31ab4999b72ba6d093a2bb6e436121ede930cafeda11a989e"
     },
     {
+      "path": "exampapers/2023/LC003BLP000IV.pdf",
+      "bytes": 563799,
+      "sha256": "1ebdcfe3217f78a10d3f02312bc84384f875accbcf2a8f29cb1eea183ca3cdb3"
+    },
+    {
       "path": "exampapers/2023/LC003GLP100EV.pdf",
       "bytes": 746581,
       "sha256": "26642151d3386f62adf452b67b2560e260074f177626db4577af383772762cfc"
     },
     {
+      "path": "exampapers/2023/LC003GLP100IV.pdf",
+      "bytes": 568031,
+      "sha256": "69e3e06ce9267b752850c02d6f0a6aa09036af55fa39b169437e54093d1a5516"
+    },
+    {
       "path": "exampapers/2023/LC003GLP200EV.pdf",
       "bytes": 877470,
       "sha256": "7c9d02e9e6ba0850a757864cd26854b97bcd2df54cc1e4659511f702f44d6034"
+    },
+    {
+      "path": "exampapers/2023/LC003GLP200IV.pdf",
+      "bytes": 990545,
+      "sha256": "31e1f540c96085b6acff21b84a2512ad62ff4438676921acac5b1b2d505fe8b6"
     },
     {
       "path": "exampapers/2023/LC020ALP000EV.pdf",
@@ -1917,9 +3127,19 @@
       "sha256": "6180e1eacc53dc6270605ccf1f15fd29f6d51ffc3896c66af5287acd2e4c513f"
     },
     {
+      "path": "exampapers/2024/LC003ALP100IV.pdf",
+      "bytes": 1219913,
+      "sha256": "5bbdf9bc581850a7d64c41deabe3c479c14ee5bbe8ef34b226b451b2ac632bc6"
+    },
+    {
       "path": "exampapers/2024/LC003ALP200EV.pdf",
       "bytes": 569333,
       "sha256": "e8c02b04f4d8e834c7d0acfae79764bb34782d5156c6cef02fca82a656c47ade"
+    },
+    {
+      "path": "exampapers/2024/LC003ALP200IV.pdf",
+      "bytes": 536858,
+      "sha256": "49a00507a56bde7c136c5711443d3d54eef520bc204ab65a0c279541bfdf0035"
     },
     {
       "path": "exampapers/2024/LC003BLP000EV.pdf",
@@ -1927,14 +3147,29 @@
       "sha256": "a886180db7838c215bc02331bda7b2fd63a05cf6e0823a26fb09abb45e4bc637"
     },
     {
+      "path": "exampapers/2024/LC003BLP000IV.pdf",
+      "bytes": 603073,
+      "sha256": "7e655d7d7e3340a66a95e289f7367e522e55c3b5fb8e0cc36cc448ebc6f6219c"
+    },
+    {
       "path": "exampapers/2024/LC003GLP100EV.pdf",
       "bytes": 656884,
       "sha256": "416ebb5f564b8dae7a603ceae9db02e50c45d6423da031b6d96f817c69415a6e"
     },
     {
+      "path": "exampapers/2024/LC003GLP100IV.pdf",
+      "bytes": 632775,
+      "sha256": "f6dfc786b05d54f49c4373cceb1759445b895f63740e976458d4c8832eafd07c"
+    },
+    {
       "path": "exampapers/2024/LC003GLP200EV.pdf",
       "bytes": 663708,
       "sha256": "89b5eb1d5f5bc1e53ef27ab61b4fe6b467306dd837182a2ca9f2e9403bf638fe"
+    },
+    {
+      "path": "exampapers/2024/LC003GLP200IV.pdf",
+      "bytes": 672876,
+      "sha256": "0674691f279c36d4871b148d42b0323574f8602a727fdbf20bf3c352c5d85220"
     },
     {
       "path": "exampapers/2024/LC020ALP000EV.pdf",
@@ -1982,9 +3217,19 @@
       "sha256": "3c15ee1315f9ba1361beb82828fa41fdad72ca36b5dc28105fd5f7c1e1179b2a"
     },
     {
+      "path": "exampapers/2025/LC003ALP100IV.pdf",
+      "bytes": 615041,
+      "sha256": "3e0820c9e09a155334bcd7ff818696b0019529ab6fcd0f4ae12a0e71aaaa912e"
+    },
+    {
       "path": "exampapers/2025/LC003ALP200EV.pdf",
       "bytes": 783764,
       "sha256": "97a7d90c0e81133588c5243731d7ffeeab46b7be6763dce324c165a5d2ae860b"
+    },
+    {
+      "path": "exampapers/2025/LC003ALP200IV.pdf",
+      "bytes": 768289,
+      "sha256": "82e08de042f99c6a173caeb0f64f821c487064fe5abfc51d340e4bf8b788e530"
     },
     {
       "path": "exampapers/2025/LC003BLP000EV.pdf",
@@ -1992,14 +3237,29 @@
       "sha256": "f3fc247f41a9db18814b230777beb2f24e8600e5423d17926636a04840a38f72"
     },
     {
+      "path": "exampapers/2025/LC003BLP000IV.pdf",
+      "bytes": 613156,
+      "sha256": "60d33cec9bd1306a4234a2a58c04506a944ebce48556719302ad0b13adda80dd"
+    },
+    {
       "path": "exampapers/2025/LC003GLP100EV.pdf",
       "bytes": 691441,
       "sha256": "87d6150ff7077495daa46d127be7445effa1ada6e5b02d9d118e5d98533be636"
     },
     {
+      "path": "exampapers/2025/LC003GLP100IV.pdf",
+      "bytes": 700264,
+      "sha256": "f7dae10c7aaa81d8b562c52e1ff23a4c512d5c88258e9673b785f741b4cafc29"
+    },
+    {
       "path": "exampapers/2025/LC003GLP200EV.pdf",
       "bytes": 649100,
       "sha256": "58a2a8296cf1d19e1a9c4bbd603e71da36a1c5c613fbf44161aee5e4c7719498"
+    },
+    {
+      "path": "exampapers/2025/LC003GLP200IV.pdf",
+      "bytes": 591881,
+      "sha256": "b81c6af1f5b5c6863ecf6591a1aac179e2e75ab46d7d7e3907c1fbdcacd562a2"
     },
     {
       "path": "exampapers/2025/LC020ALP000EV.pdf",
@@ -2052,9 +3312,19 @@
       "sha256": "02988125c4daf498f8a0b90f5b51c53df2b7ce1b89a64c64f84028435c668820"
     },
     {
+      "path": "exampapers/2026/LC003ALP100IV.pdf",
+      "bytes": 573889,
+      "sha256": "0a3d26b5adafd2e6a2ddc9a529dd3b84191b611345fc621d60b04abd91669bc1"
+    },
+    {
       "path": "exampapers/2026/LC003ALP200EV.pdf",
       "bytes": 542917,
       "sha256": "15dc629eb04c0b751e218b5dfa8324eab688fc75ae4d804cc414dfb241b90dba"
+    },
+    {
+      "path": "exampapers/2026/LC003ALP200IV.pdf",
+      "bytes": 505101,
+      "sha256": "1abcda78a8c85ab45149da210e16dc49643784744ba5b84f8e2b65ab73704555"
     },
     {
       "path": "exampapers/2026/LC003BLP000EV.pdf",
@@ -2062,14 +3332,29 @@
       "sha256": "b4c21ebd58e6cea814ea3005dde000bf420020a0b051ba5c130938977cfb9a0f"
     },
     {
+      "path": "exampapers/2026/LC003BLP000IV.pdf",
+      "bytes": 605716,
+      "sha256": "1a87639321de72954c02ed11ae4a5cad287d51dd6f2a0066596a21d16996343b"
+    },
+    {
       "path": "exampapers/2026/LC003GLP100EV.pdf",
       "bytes": 598060,
       "sha256": "654bc1d7c23510347caed2216feb32859bc621cedee7d4e22400b927d17d2178"
     },
     {
+      "path": "exampapers/2026/LC003GLP100IV.pdf",
+      "bytes": 562369,
+      "sha256": "92b366b5014b3e260f3653eb1f5e3f14869e30dc70b11524348e87c40cb7315c"
+    },
+    {
       "path": "exampapers/2026/LC003GLP200EV.pdf",
       "bytes": 582474,
       "sha256": "e069a3f0153e768707271a20a5202730a111eb7f28e75b95da0abfa2378a2f7e"
+    },
+    {
+      "path": "exampapers/2026/LC003GLP200IV.pdf",
+      "bytes": 548808,
+      "sha256": "95626993ba62987e2835f4d2a28a133f0abe253b92a67b043c287596836021ce"
     },
     {
       "path": "exampapers/2026/LC020ALP000EV.pdf",
@@ -2112,6 +3397,21 @@
       "sha256": "19c7f71b7308c47f20207f7f90845456ea9c445e5e64e6ba1e72f56a878181d1"
     },
     {
+      "path": "markingschemes/2001/LC003ALP1EV.pdf",
+      "bytes": 1559428,
+      "sha256": "8248405fd4848249eaa0d8734c12a3f302176a6e23b7907cddf11eae864a4ae6"
+    },
+    {
+      "path": "markingschemes/2001/LC003BLP1EV.pdf",
+      "bytes": 1262686,
+      "sha256": "89fb15940a0248b46eeefef492df753f4b8cca81fd145809864dcee2ad5d413f"
+    },
+    {
+      "path": "markingschemes/2001/LC003GLP1EV.pdf",
+      "bytes": 1686308,
+      "sha256": "21f028c651559d635b983ac91cb37124a7bb835acc36b646a08f111ab9e258d6"
+    },
+    {
       "path": "markingschemes/2001/LC011ALP1EV.pdf",
       "bytes": 1298301,
       "sha256": "50d1510c68eec41f2093933a5d552eb01a798714aa8dfd35941a4c5584497d11"
@@ -2120,6 +3420,31 @@
       "path": "markingschemes/2001/LC011GLP1EV.pdf",
       "bytes": 497507,
       "sha256": "17fdba566af6c71b50fcc2677c787922be74b4e3c41c2ddbcb82a334d68c3b14"
+    },
+    {
+      "path": "markingschemes/2002/LC003ALP1EV.pdf",
+      "bytes": 952388,
+      "sha256": "2b320d26ee59d855928f54f034d9da866cf660e9f01b40889154f677a9b0aee3"
+    },
+    {
+      "path": "markingschemes/2002/LC003ALP1IV.pdf",
+      "bytes": 178249,
+      "sha256": "a05cc9907a2b7f053187ff792eabcd84b34288e3ce9523139b327f0e9aa71f95"
+    },
+    {
+      "path": "markingschemes/2002/LC003BLP1EV.pdf",
+      "bytes": 56280,
+      "sha256": "fc46f7ef9ffeccfac48936df2356b900591a1dafbf24d8b450b87535710d40a2"
+    },
+    {
+      "path": "markingschemes/2002/LC003BLP2EV.pdf",
+      "bytes": 187068,
+      "sha256": "6976a166e2a86f936376d4a3e52cddc345de14091ac3889b8e5ef45613114b4e"
+    },
+    {
+      "path": "markingschemes/2002/LC003GLP1EV.pdf",
+      "bytes": 1930087,
+      "sha256": "b8b2d27468b7c55d56479e5f4d29601557fe10909e84b8d1ea7e24be072e06d4"
     },
     {
       "path": "markingschemes/2002/LC011ALP1EV.pdf",
@@ -2137,6 +3462,21 @@
       "sha256": "afa38d2dbbd650f5c4161910e1830aa0c801f9fb88dff495b638e8f9d0f60fc1"
     },
     {
+      "path": "markingschemes/2004/LC003ALP1EV.pdf",
+      "bytes": 535341,
+      "sha256": "15535abc73d0c7fe969e601639ac0e13ed6623cd7b41c8bbe10f82d8aea459a1"
+    },
+    {
+      "path": "markingschemes/2004/LC003BLP1EV.pdf",
+      "bytes": 314100,
+      "sha256": "0525a098880f74c552410e5033bafb383002b94873110a9061fd7f505dbab1d2"
+    },
+    {
+      "path": "markingschemes/2004/LC003GLP1EV.pdf",
+      "bytes": 780727,
+      "sha256": "456c8b1162e567c916daa57bdb7eeffc07572fc177b60f890acf4e7d635bf79e"
+    },
+    {
       "path": "markingschemes/2004/LC011ALP1EV.pdf",
       "bytes": 242985,
       "sha256": "1c95dd929f67b4eeba587594b13b859ae43af687b3c6125740d41f0a202678a7"
@@ -2145,6 +3485,36 @@
       "path": "markingschemes/2004/LC011GLP1EV.pdf",
       "bytes": 256341,
       "sha256": "5d191b7b6af40026cd6ca7bd43f28de692606fe70eaa985b0edbb3990b5815e4"
+    },
+    {
+      "path": "markingschemes/2005/LC003ALP100IV.pdf",
+      "bytes": 128401,
+      "sha256": "2a7571a3635f76deee42de9153cf1331e15bafb1374524eca16bc16bce0ec2f5"
+    },
+    {
+      "path": "markingschemes/2005/LC003ALP1EV.pdf",
+      "bytes": 1289131,
+      "sha256": "e88c28dbc5ef86fdbf244c1c0d995f63e1a2fad09d0d587e975df297cd932b49"
+    },
+    {
+      "path": "markingschemes/2005/LC003ALP2EV.pdf",
+      "bytes": 1291634,
+      "sha256": "892283364d8896e17949762b46e941dee59df8d39bba1d296f5b5ccbb1e5784c"
+    },
+    {
+      "path": "markingschemes/2005/LC003BLP1EV.pdf",
+      "bytes": 1491023,
+      "sha256": "9bc90117686a45f0298fc0ea08b3fe995594c5947d210d98a29bece2892cc352"
+    },
+    {
+      "path": "markingschemes/2005/LC003GLP100EV.pdf",
+      "bytes": 505248,
+      "sha256": "3f8b0552528b82cd00a5f3d92227710007df3fb9b83e46bc42f08881b99fd4db"
+    },
+    {
+      "path": "markingschemes/2005/LC003GLP200EV.pdf",
+      "bytes": 622645,
+      "sha256": "d4a4699a8c8c4db87776b144d213f1f0bba88188d5b6490aedbdab2205059b7f"
     },
     {
       "path": "markingschemes/2005/LC011ALP1EV.pdf",
@@ -2167,6 +3537,21 @@
       "sha256": "09172a994eeada321e81117907f8689557756186ec0e7568f14032336e8841bb"
     },
     {
+      "path": "markingschemes/2006/LC003ALPO00EV.pdf",
+      "bytes": 1100204,
+      "sha256": "1869a6cfd081d89af68ffd62e18a257b0b4eb3ae7e0dfe6e9619136ed5b8ce1c"
+    },
+    {
+      "path": "markingschemes/2006/LC003BLPO00EV.pdf",
+      "bytes": 443969,
+      "sha256": "1085069845b3f957ade5b5713d71f6c790b1576b583ed731ef92774ba0179c0e"
+    },
+    {
+      "path": "markingschemes/2006/LC003GLPO00EV.pdf",
+      "bytes": 709514,
+      "sha256": "361589b36c7368bc69e6645ab86fea56d75918a8f21d3e8423ff21615df06b2e"
+    },
+    {
       "path": "markingschemes/2006/LC011ALPO00EV.pdf",
       "bytes": 235029,
       "sha256": "c90377f8f12f69f7b53c0675bdebc718ec9a0a3733abddd7134ae7f3f0773f2f"
@@ -2187,6 +3572,21 @@
       "sha256": "a4a21acba7d4a7a1463a06e5a6ec34a2e958a7300e0b94830438762fcaabc2f3"
     },
     {
+      "path": "markingschemes/2007/LC003ALPO00EV.pdf",
+      "bytes": 473648,
+      "sha256": "337551311d91162d51bdb1cc4731f3da5cf633d942e6ae92e3b12ea9a15756f6"
+    },
+    {
+      "path": "markingschemes/2007/LC003BLPO00EV.pdf",
+      "bytes": 380859,
+      "sha256": "4bbba88b203914f49ad408f060bd65f8cef92a08b4047a39aa33701c08542b1d"
+    },
+    {
+      "path": "markingschemes/2007/LC003GPO00EV.pdf",
+      "bytes": 470135,
+      "sha256": "3122f9d67dc6db107655304b6553ed1a05015d3db02eb0d2cc74d0b6be0d611d"
+    },
+    {
       "path": "markingschemes/2007/LC011ALPO00EV.pdf",
       "bytes": 368451,
       "sha256": "022687c3fc1b430ca21f2e71189934fc935c712337eb98c6c64fdef6ce3671a6"
@@ -2200,6 +3600,36 @@
       "path": "markingschemes/2007/LC058GLPO00Ev.pdf",
       "bytes": 128437,
       "sha256": "cc3c400bd55e7043ee43e39b82b800e35ff51d277db3ff0f67fa6bd764b9001b"
+    },
+    {
+      "path": "markingschemes/2008/LC003ALP000EV.pdf",
+      "bytes": 815565,
+      "sha256": "413814f52f8cec9ab18ba243f8136caefe2d21f3db25c6e3666fdc0dc184c931"
+    },
+    {
+      "path": "markingschemes/2008/LC003ALP000IV.pdf",
+      "bytes": 847065,
+      "sha256": "f2d383ae08add9e1587e4ebcc5e6609e372dfefc252324b0bcbd6ed39e6e02fe"
+    },
+    {
+      "path": "markingschemes/2008/LC003BLP000EV.pdf",
+      "bytes": 404541,
+      "sha256": "724097f7bdbbf20ba1ac493168bb260f4e8b7df0a45c889d6d4a56eccf8fa59a"
+    },
+    {
+      "path": "markingschemes/2008/LC003BLP000IV.pdf",
+      "bytes": 374470,
+      "sha256": "6e9216c8bf141f135ac75bffe86080b433871dae7368e55c9cbd6805163a8f93"
+    },
+    {
+      "path": "markingschemes/2008/LC003GLP000EV.pdf",
+      "bytes": 814657,
+      "sha256": "27dd713b45b77b248337f873b56107ecda2bc683bb49ace542e6e12689341b43"
+    },
+    {
+      "path": "markingschemes/2008/LC003GLP000IV.pdf",
+      "bytes": 688225,
+      "sha256": "f05a6ee56faf453075cd578d14a2c3e3bc7d22fa7b693d3a705e1de1dd2ea68a"
     },
     {
       "path": "markingschemes/2008/LC011ALP000EV.pdf",
@@ -2220,6 +3650,36 @@
       "path": "markingschemes/2008/LC058GLP000EV.pdf",
       "bytes": 120891,
       "sha256": "ffe9256025405469565ad1bb3c5dad94c10f09d62ab19b8b352fc59f4ff16e9c"
+    },
+    {
+      "path": "markingschemes/2009/LC003ALP000EV.pdf",
+      "bytes": 524812,
+      "sha256": "85153e6c3cba26f39a996016d9aab3ab07c0ca64d38405aa88337d4bd60b5596"
+    },
+    {
+      "path": "markingschemes/2009/LC003ALP000IV.pdf",
+      "bytes": 532347,
+      "sha256": "1df078e2b2eb98d3d87991bb08272ebaf3d96e49c4b9c4471834b2b74fcf09dd"
+    },
+    {
+      "path": "markingschemes/2009/LC003BLP000EV.pdf",
+      "bytes": 521563,
+      "sha256": "89c71fe5fd321cd7eb223a5ef1acaf6f462acac2a8d7ef462ecc0d8f3ef3ee13"
+    },
+    {
+      "path": "markingschemes/2009/LC003BLP000IV.pdf",
+      "bytes": 400608,
+      "sha256": "1a4976648499bf77db64874351a4d5fc37466ef9f82adae5fa12e4312cc0043a"
+    },
+    {
+      "path": "markingschemes/2009/LC003GLP000EV.pdf",
+      "bytes": 561727,
+      "sha256": "5fce7b0a6ad937d27e29bcd559451b29d5fff8def4b5ebf3fcbbfda03111684d"
+    },
+    {
+      "path": "markingschemes/2009/LC003GLP000IV.pdf",
+      "bytes": 611857,
+      "sha256": "a54ce90cab773d0d304aa373382282b766b0ffb238b6e12b3a9dfb299c3f6e14"
     },
     {
       "path": "markingschemes/2009/LC011ALP000EV.pdf",
@@ -2247,9 +3707,19 @@
       "sha256": "84f3dd87a2646101fe9e8501a2ff6cb66398de011f571c60743cc5238414b0f9"
     },
     {
+      "path": "markingschemes/2010/LC003ALP000IV.pdf",
+      "bytes": 970287,
+      "sha256": "3f32ea8775adb548c28cdf9db2e8c3b40652266acc0aee183b696625548737d8"
+    },
+    {
       "path": "markingschemes/2010/LC003ALP030EV.pdf",
       "bytes": 2023279,
       "sha256": "cd4089ad0834d23f9b7596ca2d1418ec38a138ac7fe56f94a3bf59d84e2bd9b0"
+    },
+    {
+      "path": "markingschemes/2010/LC003ALP030IV.pdf",
+      "bytes": 1955611,
+      "sha256": "633c7b0966398acf095b621ff6cb46433562c3fdd70ee8b59bb817bfda02015a"
     },
     {
       "path": "markingschemes/2010/LC003BLP000EV.pdf",
@@ -2257,9 +3727,19 @@
       "sha256": "f3339a79a05a6c1a6146d970ed58173dfbaa3550dab2a6522dc43fb93b89d134"
     },
     {
+      "path": "markingschemes/2010/LC003BLP000IV.pdf",
+      "bytes": 400288,
+      "sha256": "99f7298f2360a0d6018f4588d36f300545fbb1a489792aa3610344ed21ac80e0"
+    },
+    {
       "path": "markingschemes/2010/LC003BLP030EV.pdf",
       "bytes": 1170378,
       "sha256": "e06adaa097e7951bb41ab89d8ad0881c07ab43db3e17418111b03eea9d070848"
+    },
+    {
+      "path": "markingschemes/2010/LC003BLP030iV.pdf",
+      "bytes": 1070995,
+      "sha256": "c2787f7a9b4312446481b2b627803c64f6d2900c19cc0bc5daecbc2920c56b08"
     },
     {
       "path": "markingschemes/2010/LC003GLP000EV.pdf",
@@ -2267,9 +3747,19 @@
       "sha256": "de7c4cc69647e882150104e1585ddc68cb957a4d616fe1f7abc51313d29e8735"
     },
     {
+      "path": "markingschemes/2010/LC003GLP000IV.pdf",
+      "bytes": 820240,
+      "sha256": "090df1a3cfca0a587673e3225eaf16d910caa9184d236dc2632d9293c6e6a9fa"
+    },
+    {
       "path": "markingschemes/2010/LC003GLP030EV.pdf",
       "bytes": 2475514,
       "sha256": "70d0865498a3dc161c0b2b514d12ab434947bddacf3bce027829e7a5dc21d159"
+    },
+    {
+      "path": "markingschemes/2010/LC003GLP030IV.pdf",
+      "bytes": 2416138,
+      "sha256": "9dbb54353cdd97cd61b5310f1da0ca48299d3b58f1258caf589416f7ba693807"
     },
     {
       "path": "markingschemes/2010/LC011ALP000EV.pdf",
@@ -2337,9 +3827,19 @@
       "sha256": "cd69d31b3c60b729b8de0886ec7271ce3a08ac39ffe77e2f025b2422239c850e"
     },
     {
+      "path": "markingschemes/2011/LC003ALP000IV.pdf",
+      "bytes": 984159,
+      "sha256": "44b6354e0598bde059ec9a7877041ddf147b637cc5a8079282023a6c0988b282"
+    },
+    {
       "path": "markingschemes/2011/LC003ALP030EV.pdf",
       "bytes": 959267,
       "sha256": "cfcb62282992ce772d9b15856459dbb762078690bac621878466813c12a7e671"
+    },
+    {
+      "path": "markingschemes/2011/LC003ALP030IV.pdf",
+      "bytes": 769686,
+      "sha256": "595accea71cb12a02a4f845b6bdf98eea0360de04eaf0b802df194c3df434612"
     },
     {
       "path": "markingschemes/2011/LC003BLP000EV.pdf",
@@ -2347,9 +3847,19 @@
       "sha256": "71489d15294f23003a621f7c6dd2bdb950c50a03504467f97f0bbda68558ecd5"
     },
     {
+      "path": "markingschemes/2011/LC003BLP000IV.pdf",
+      "bytes": 890825,
+      "sha256": "c89a8ba3c19fb737f9b16e9677478a2d39c6b967fef3624d628084b3b72bde54"
+    },
+    {
       "path": "markingschemes/2011/LC003BLP030EV.pdf",
       "bytes": 445831,
       "sha256": "1141518171373aa02df40f492f62691bc5538258a0d9f1d69d6e943f0d9a874b"
+    },
+    {
+      "path": "markingschemes/2011/LC003BLP030IV.pdf",
+      "bytes": 435395,
+      "sha256": "59dd23e63e45ab1eeca1ac25cde4095a5928d367b5d4ebe4439dbf0bc4b5d281"
     },
     {
       "path": "markingschemes/2011/LC003GLP000EV.pdf",
@@ -2357,9 +3867,19 @@
       "sha256": "0550df820b59db17845b1b21c0e7700ee8d435d76d18fef4cb916dcd07137b56"
     },
     {
+      "path": "markingschemes/2011/LC003GLP000IV.pdf",
+      "bytes": 2071407,
+      "sha256": "659cc9b8763515af0944252e9bf00034eb4799445d67956cc0ba46ea9c0be616"
+    },
+    {
       "path": "markingschemes/2011/LC003GLP030EV.pdf",
       "bytes": 893215,
       "sha256": "8f5f26d039d785de5584b6f8ee8fe6f601529c33e97f7df0afb76a8537631d7c"
+    },
+    {
+      "path": "markingschemes/2011/LC003GLP030IV.pdf",
+      "bytes": 793428,
+      "sha256": "0ea974675a72aa1f9629bd4a82fb1acb4242a92cc8bfd0241572d443cbeec4b3"
     },
     {
       "path": "markingschemes/2011/LC011ALP000EV.pdf",
@@ -2422,9 +3942,19 @@
       "sha256": "577ad1539a1f3b470b715047d5e4643171b6130cb4bba23ffa90579976540876"
     },
     {
+      "path": "markingschemes/2012/LC003ALP000IV.pdf",
+      "bytes": 923101,
+      "sha256": "691695b06a5121a067e6d518ccf9cdf5a3897861ccb12a91c104c207f73853d1"
+    },
+    {
       "path": "markingschemes/2012/LC003ALP030EV.pdf",
       "bytes": 839469,
       "sha256": "d034ecd07854cd1ae60fe78514ae6436cbc48618f46272b932a1d56870df67a9"
+    },
+    {
+      "path": "markingschemes/2012/LC003ALP030IV.pdf",
+      "bytes": 825461,
+      "sha256": "be4a7d7476852d57513348e909f7cfb76c0784c38837073be115f075466b9f17"
     },
     {
       "path": "markingschemes/2012/LC003BLP000EV.pdf",
@@ -2432,9 +3962,19 @@
       "sha256": "a2c36474eef909e0348c0533b379f4f34d56fa99b0f92ec09b25da5812680459"
     },
     {
+      "path": "markingschemes/2012/LC003BLP000IV.pdf",
+      "bytes": 1347932,
+      "sha256": "eb0bba68e145743ccf8eff67e27621a3b6967024e268b3b60d2537b01604486c"
+    },
+    {
       "path": "markingschemes/2012/LC003BLP030EV.pdf",
       "bytes": 1302841,
       "sha256": "047f5c5418eb5d73363129903e695845d10722144ed7715fcc5731219f55b862"
+    },
+    {
+      "path": "markingschemes/2012/LC003BLP030IV.pdf",
+      "bytes": 1402897,
+      "sha256": "d0a2136636160ded5f72edc94db031bd00178dd8c31016163a77975304af53df"
     },
     {
       "path": "markingschemes/2012/LC003GLP000EV.pdf",
@@ -2442,9 +3982,19 @@
       "sha256": "e85db588977d87d8b54f14af6f0cc92754bfa7c01417284023937d2e08903cbd"
     },
     {
+      "path": "markingschemes/2012/LC003GLP000IV.pdf",
+      "bytes": 1031781,
+      "sha256": "1c8e2447a38aa2a9275c3f4796fe61a0457066676fdbb71e359c92332a8a18ce"
+    },
+    {
       "path": "markingschemes/2012/LC003GLP030EV.pdf",
       "bytes": 1007679,
       "sha256": "cd5eb0637449f098575ff73ce6eaaf3cbaf355c099f08cbae2a32cd9053bd7d0"
+    },
+    {
+      "path": "markingschemes/2012/LC003GLP030IV.pdf",
+      "bytes": 1046888,
+      "sha256": "7410a2513eed082284eb92bc98f620863ee0216098d448feac2f0bd12e961f0a"
     },
     {
       "path": "markingschemes/2012/LC011ALP000EV.pdf",
@@ -2512,9 +4062,19 @@
       "sha256": "28ce10519d9169f602714dc9fa5651fa9a8b6836d3ea88787a50bd703fa761af"
     },
     {
+      "path": "markingschemes/2013/LC003ALP000IV.pdf",
+      "bytes": 1070018,
+      "sha256": "400a8583656f2720380102c85962b4774f771c717f2286f34d49eeebe75e96c9"
+    },
+    {
       "path": "markingschemes/2013/LC003ALP030EV.pdf",
       "bytes": 1073498,
       "sha256": "2f5b71e54351b0169be01c61f2a5c8cd37d80d99252dafbbe13d9b779ac6cd93"
+    },
+    {
+      "path": "markingschemes/2013/LC003ALP030IV.pdf",
+      "bytes": 1122364,
+      "sha256": "3bc340314a307429bc31371b7b97338e3ef4ee6b5547ea28f256452e79d91454"
     },
     {
       "path": "markingschemes/2013/LC003BLP000EV.pdf",
@@ -2522,9 +4082,19 @@
       "sha256": "447394dc691d39b689cec19197a926131ec7ab7b8a5efc88ecc545bebda06c45"
     },
     {
+      "path": "markingschemes/2013/LC003BLP000IV.pdf",
+      "bytes": 885537,
+      "sha256": "0e5dc2b2f1b1db46b18d0f4a9301360543e19ee69cf8493bcbc312fa24540644"
+    },
+    {
       "path": "markingschemes/2013/LC003BLP030EV.pdf",
       "bytes": 880996,
       "sha256": "7aa5be97a6ef2b1fe03a5b0bae65515e1be52c20dbf4fd8958ef51e772ae4060"
+    },
+    {
+      "path": "markingschemes/2013/LC003BLP030IV.pdf",
+      "bytes": 876574,
+      "sha256": "a8d9a0fc92017f88c6c41e9dbee9b8979e2459b137f407b00f3b808206c861a3"
     },
     {
       "path": "markingschemes/2013/LC003GLP000EV.pdf",
@@ -2532,9 +4102,19 @@
       "sha256": "4319204ecd7c5e2156e0d66eba5c5df4eff752e799521130b2c114e1a8f732ac"
     },
     {
+      "path": "markingschemes/2013/LC003GLP000IV.pdf",
+      "bytes": 839674,
+      "sha256": "585ab87d1bad05dc48115603995639228319e5678b17a5b4a24f35cafba9ebc8"
+    },
+    {
       "path": "markingschemes/2013/LC003GLP030EV.pdf",
       "bytes": 809349,
       "sha256": "cb68c49b5d520486f0b4d01eb6b7074747b5b9275eb86436271d1b49c6849abf"
+    },
+    {
+      "path": "markingschemes/2013/LC003GLP030IV.pdf",
+      "bytes": 838098,
+      "sha256": "958e46b4403061da3a62176a3849e61fd271ca40cfbc127646a4595de15a5a60"
     },
     {
       "path": "markingschemes/2013/LC011ALP000EV.pdf",
@@ -2677,14 +4257,29 @@
       "sha256": "01da919c931eb4b0872f69fad0e769f421412b0144892871c39b9759ebe0d0d2"
     },
     {
+      "path": "markingschemes/2015/LC003ALP000IV.pdf",
+      "bytes": 931532,
+      "sha256": "491544604a71deeecc531bcb87b8bc8b52ea0035f8ff7d63b4fe1563afb93130"
+    },
+    {
       "path": "markingschemes/2015/LC003BLP000EV.pdf",
       "bytes": 561071,
       "sha256": "3db3b8b683bb2b94627308f4ca082fdc9e798e0e03f7d414f2018780f24c39b8"
     },
     {
+      "path": "markingschemes/2015/LC003BLP000IV.pdf",
+      "bytes": 577025,
+      "sha256": "062bb3548119dadb582ba3f66c637f698a00c72cc6640c9790825e1060f464a7"
+    },
+    {
       "path": "markingschemes/2015/LC003GLP000EV.pdf",
       "bytes": 1010471,
       "sha256": "86b89801484ce73748748443123dfbfec6da6b6297cd3623b29c02101f61ed01"
+    },
+    {
+      "path": "markingschemes/2015/LC003GLP000IV.pdf",
+      "bytes": 995268,
+      "sha256": "a6628a9329fae2abc31d13b35163e5f143728cbe0475e7668ddbb322092aebdd"
     },
     {
       "path": "markingschemes/2015/LC011ALP000EV.pdf",
@@ -2747,14 +4342,29 @@
       "sha256": "c561278937b118aa0b39c59dc2f147f4d440fff2fe6a5fe741411c070c030f41"
     },
     {
+      "path": "markingschemes/2016/LC003ALP000IV.pdf",
+      "bytes": 1291606,
+      "sha256": "e10db59109c78873eb86d1307d1b8a65c73cf66bb5eadacfe10078b8cc4095f6"
+    },
+    {
       "path": "markingschemes/2016/LC003BLP000EV.pdf",
       "bytes": 665402,
       "sha256": "87f2de002bafee374e87f00bd29e8fd6fc7b50932b86c57934f6f25f2562ed0c"
     },
     {
+      "path": "markingschemes/2016/LC003BLP000IV.pdf",
+      "bytes": 797627,
+      "sha256": "bb322eb30634185d4c72326291c799dc3fbbfbdb2ace7f77062d37ec2cada157"
+    },
+    {
       "path": "markingschemes/2016/LC003GLP000EV.pdf",
       "bytes": 1126176,
       "sha256": "646321674a62752356d9a6fd253ea56e667334201c6405e1cf47e306e353e90a"
+    },
+    {
+      "path": "markingschemes/2016/LC003GLP000IV.pdf",
+      "bytes": 1388205,
+      "sha256": "00c3e1ee7a28459c3e42df0566d988094fd35648ebf178176ca58dbae453d4b9"
     },
     {
       "path": "markingschemes/2016/LC011ALP000EV.pdf",
@@ -2822,14 +4432,29 @@
       "sha256": "0bb64df5a2421450f158c6421586cd522c112d2dfa2b449bc9fe1f58e1bf175a"
     },
     {
+      "path": "markingschemes/2017/LC003ALP000IV.pdf",
+      "bytes": 825474,
+      "sha256": "682044a179e185f84daf35a77fe638ed0797cdc2cc7ef3273692707b16858892"
+    },
+    {
       "path": "markingschemes/2017/LC003BLP000EV.pdf",
       "bytes": 829374,
       "sha256": "e6760035ff910f74b2ce52089b45ebfc088ef18bfc0454f5bcd51647570ce6e1"
     },
     {
+      "path": "markingschemes/2017/LC003BLP000IV.pdf",
+      "bytes": 546414,
+      "sha256": "e6c40bb702ea9971d5ee96a54cb885abd219ad83f834f5eaec944ec503eab16a"
+    },
+    {
       "path": "markingschemes/2017/LC003GLP000EV.pdf",
       "bytes": 1545113,
       "sha256": "690a3906d4a062d85e6d70258c22aeaced2e5c710da01a35d5930f0aa3a7e7c8"
+    },
+    {
+      "path": "markingschemes/2017/LC003GLP000IV.pdf",
+      "bytes": 1360192,
+      "sha256": "fb7e176f1ae522a2a1aa5e285b5a2aec6982d0109c6a688ef33898f0e43bca7f"
     },
     {
       "path": "markingschemes/2017/LC011ALP000EV.pdf",
@@ -2897,14 +4522,29 @@
       "sha256": "1354489bd33b201bd6ad9ac559575df63d6a3561747f6ad1b1dd902c1cacf3cc"
     },
     {
+      "path": "markingschemes/2018/LC003ALP000IV.pdf",
+      "bytes": 890984,
+      "sha256": "60db19549813cd5a9cd72135847ff18e06645639a7717945ea76a64f799602ee"
+    },
+    {
       "path": "markingschemes/2018/LC003BLP000EV.pdf",
       "bytes": 675401,
       "sha256": "cfc0df10990f34fef1264c6ff6b51ace7e6b6e6c9e8adf478109848cc1050804"
     },
     {
+      "path": "markingschemes/2018/LC003BLP000IV.pdf",
+      "bytes": 838750,
+      "sha256": "cde739c57b7fa1c5bed4162d291555a751e7809f8e83353afd7ee6893e838245"
+    },
+    {
       "path": "markingschemes/2018/LC003GLP000EV.pdf",
       "bytes": 862783,
       "sha256": "3e24b6941a9023945287286d086d781523098bccd55969d390cca3d308c9c368"
+    },
+    {
+      "path": "markingschemes/2018/LC003GLP000IV.pdf",
+      "bytes": 1003180,
+      "sha256": "b5ca3cb8a8610f8475e64ff716a41bc89e69ac16659240b35949f18d260687ee"
     },
     {
       "path": "markingschemes/2018/LC011ALP000EV.pdf",
@@ -2972,14 +4612,29 @@
       "sha256": "939dabdcff1d17b57e98911cb035dd928e1c997b235d4479029438c61fe34383"
     },
     {
+      "path": "markingschemes/2019/LC003ALP000IV.pdf",
+      "bytes": 722506,
+      "sha256": "c86351cc58f8f1146e5adf3d24f09e428e5bc3ba035cfdec0404b7ce2b1b57d8"
+    },
+    {
       "path": "markingschemes/2019/LC003BLP000EV.pdf",
       "bytes": 630536,
       "sha256": "7e608632e3c7a227ef7b47d640652d57e0fd44695a51be38f5f6540c53e69d8b"
     },
     {
+      "path": "markingschemes/2019/LC003BLP000IV.pdf",
+      "bytes": 661410,
+      "sha256": "0657e81ad4d7085bd104c59de2a709ac7eb6922fa7a54202d2d324ed83e7e2f5"
+    },
+    {
       "path": "markingschemes/2019/LC003GLP000EV.pdf",
       "bytes": 1867534,
       "sha256": "c2a41dfed8a8c56058f8d36ffd2e0facb8ea06ce8c4a65345634c709caf89b7e"
+    },
+    {
+      "path": "markingschemes/2019/LC003GLP000IV.pdf",
+      "bytes": 1641360,
+      "sha256": "20651be352e70ac664bc764dbbaa2e68bb6416a44fcd009b93aa4690b0c20bdc"
     },
     {
       "path": "markingschemes/2019/LC011ALP000EV.pdf",
@@ -3037,6 +4692,11 @@
       "sha256": "6626b366d885fd127e00d38737223dcda09da805980f8a126b0cf251e6da6365"
     },
     {
+      "path": "markingschemes/2020/LC003ALP000IV.pdf",
+      "bytes": 865339,
+      "sha256": "c413f0ad3044f1e8eee2b5a4fb829efa49bdf1d81e90f39bdeed628acb2bacfb"
+    },
+    {
       "path": "markingschemes/2020/LC003BLP000EV.pdf",
       "bytes": 366735,
       "sha256": "98ed2d1aff6c81696fd0327323aaf1e1e211fc6c1ff0e6aa7835105234f8839d"
@@ -3045,6 +4705,11 @@
       "path": "markingschemes/2020/LC003GLP000EV.pdf",
       "bytes": 752683,
       "sha256": "39ca5c244b17af1edbdc6b4edd50b851afd84c56f102677220c76e00396a874d"
+    },
+    {
+      "path": "markingschemes/2020/LC003GLP000IV.pdf",
+      "bytes": 742895,
+      "sha256": "e68f23834cce5acb6cdaa65185e616270ef6f1a66a44a844ad1810cd3893d042"
     },
     {
       "path": "markingschemes/2020/LC011ALP000EV.pdf",
@@ -3087,14 +4752,29 @@
       "sha256": "922339c8452f8bb99b2fc80718df5e397ef7a7742e22c1abdf6945cb98b9d830"
     },
     {
+      "path": "markingschemes/2021/LC003ALP000IV.pdf",
+      "bytes": 643897,
+      "sha256": "b82afaa3e1b56fa82cf3fa5bd0e114b8c10b0efbcf366cdb3d5f871c2fe88ed8"
+    },
+    {
       "path": "markingschemes/2021/LC003BLP000EV.pdf",
       "bytes": 403643,
       "sha256": "1e4cc8ae7b0bcf3666f8efbc854166fd34b7cedd66f30a6dc22cdc5b284820f6"
     },
     {
+      "path": "markingschemes/2021/LC003BLP000IV.pdf",
+      "bytes": 524560,
+      "sha256": "80057b2734575ec8309a16cb10b9095b49e877abaf47705a935a4c81a78b2b4e"
+    },
+    {
       "path": "markingschemes/2021/LC003GLP000EV.pdf",
       "bytes": 1022909,
       "sha256": "47f1e8757908dfd55fa946d1fca4b7c3e338cebc3f2d8ed4e0ba9f68dc467eee"
+    },
+    {
+      "path": "markingschemes/2021/LC003GLP000IV.pdf",
+      "bytes": 872342,
+      "sha256": "3180a4ae273c4d74e7fe1f6b213928e03756a4d783f528b35f142ad87e5ffcec"
     },
     {
       "path": "markingschemes/2021/LC011ALP000EV.pdf",
@@ -3152,14 +4832,29 @@
       "sha256": "e29a0c5bbc7174e05070790de76ff1438f52441bfc3b2325ed28aad4f51d1ce0"
     },
     {
+      "path": "markingschemes/2022/LC003ALP000IV.pdf",
+      "bytes": 681195,
+      "sha256": "f32cf6ea284c4f5808c26ed512472a0f520cf6f0da0fa4979974885694f1413d"
+    },
+    {
       "path": "markingschemes/2022/LC003BLP000EV.pdf",
       "bytes": 423782,
       "sha256": "a785fcbc44dfc8bb803aae76d7d5c98f27f0549a2cd698a44f6c6c47a1e6b8be"
     },
     {
+      "path": "markingschemes/2022/LC003BLP000IV.pdf",
+      "bytes": 508580,
+      "sha256": "4a5a2910228623cbd4fbde9699f4e127bfb5020eab4f5b5ed915e9108db52908"
+    },
+    {
       "path": "markingschemes/2022/LC003GLP000EV.pdf",
       "bytes": 707207,
       "sha256": "03b6d60f182e4ec188d889171b072c463e7c1731b865c3c7f0f7fe1c57c73ab2"
+    },
+    {
+      "path": "markingschemes/2022/LC003GLP000IV.pdf",
+      "bytes": 860376,
+      "sha256": "51d7631c645a8f81ae76f42ae00bb12b2543327a66d8720372d53b24103a6c90"
     },
     {
       "path": "markingschemes/2022/LC011ALP000EV.pdf",
@@ -3217,14 +4912,29 @@
       "sha256": "c552c4050776073e91027ecfb5199ad66805464119c425592bfff463a357e130"
     },
     {
+      "path": "markingschemes/2023/LC003ALP000IV.pdf",
+      "bytes": 725916,
+      "sha256": "8e390fbea6f0fab1f082c59cd87d161022ef546c4957c93c73be93745033f7fd"
+    },
+    {
       "path": "markingschemes/2023/LC003BLP000EV.pdf",
       "bytes": 571850,
       "sha256": "93ff918688f035f8913891baa00334849135b724b07faccd04345e104c960437"
     },
     {
+      "path": "markingschemes/2023/LC003BLP000IV.pdf",
+      "bytes": 472440,
+      "sha256": "c1dd3e58e62414c21be9a8a2081fdc490c85fe145a2edddd556a82674e3af652"
+    },
+    {
       "path": "markingschemes/2023/LC003GLP000EV.pdf",
       "bytes": 554530,
       "sha256": "f002a1a1573c51aa6c33a551b33c93eaa654ae9d4b764fd942a131ed7fc8a9ca"
+    },
+    {
+      "path": "markingschemes/2023/LC003GLP000IV.pdf",
+      "bytes": 815731,
+      "sha256": "99bc6783388f939d1ad0ab7e794b5132e0063ebbd5bc043ea2d8358f306d12e5"
     },
     {
       "path": "markingschemes/2023/LC011ALP000EV.pdf",
@@ -3282,14 +4992,29 @@
       "sha256": "4f0b93a5830b420ab1773579f411f044d8a068791ae911864a5b01a45b1fdd97"
     },
     {
+      "path": "markingschemes/2024/LC003ALP000IV.pdf",
+      "bytes": 844408,
+      "sha256": "f290b7b0cfcf0e59b30be3e75366ba74684fd8be8ecd4b09c3f74e30f9c6511e"
+    },
+    {
       "path": "markingschemes/2024/LC003BLP000EV.pdf",
       "bytes": 563481,
       "sha256": "ad568384c881bf0bece817a006fb9e88551c4c1e6581c45713993917436d7e71"
     },
     {
+      "path": "markingschemes/2024/LC003BLP000IV.pdf",
+      "bytes": 559164,
+      "sha256": "be04bdf61aa1b1743718c9b6be64a3f710d7cdd69cfc09cd2a808716bbadb14a"
+    },
+    {
       "path": "markingschemes/2024/LC003GLP000EV.pdf",
       "bytes": 660069,
       "sha256": "c856460b3a5a9b69a4ee84eb9661cfc32a76489fc5dc5c9a52b6dfc7176490d3"
+    },
+    {
+      "path": "markingschemes/2024/LC003GLP000IV.pdf",
+      "bytes": 776418,
+      "sha256": "cb8afbd4691f2c4ccfffabb11fbca9e91dbfa7e3a12e7beb9ea39fabcc55741c"
     },
     {
       "path": "markingschemes/2024/LC011ALP000EV.pdf",
@@ -3347,14 +5072,29 @@
       "sha256": "c929568eaab7745c3601b9c694059a019b3c80319f398604f6960e9b7ef8fae2"
     },
     {
+      "path": "markingschemes/2025/LC003ALP000IV.pdf",
+      "bytes": 803472,
+      "sha256": "b490ebc0c682eb072b215a57995f4071226322921a1adbe8e3d931e9a3c11427"
+    },
+    {
       "path": "markingschemes/2025/LC003BLP000EV.pdf",
       "bytes": 592175,
       "sha256": "4058b676021b54d13aff5f81bb1a19f86d70fc81563cc8b38ab69d05bc23c53c"
     },
     {
+      "path": "markingschemes/2025/LC003BLP000IV.pdf",
+      "bytes": 690091,
+      "sha256": "a826bfa5b924bb518e85f4b830bf98a4178f3907337af662ef7b017e5194439f"
+    },
+    {
       "path": "markingschemes/2025/LC003GLP000EV.pdf",
       "bytes": 861704,
       "sha256": "c1fda1631ad49b1d83dfd60605c5c296f5627e5bd5790f7c9aec3af45b51daab"
+    },
+    {
+      "path": "markingschemes/2025/LC003GLP000IV.pdf",
+      "bytes": 928494,
+      "sha256": "c0be48440ead3fc79d05e1371f58393ac960175643db7b5ff4c11051627e413d"
     },
     {
       "path": "markingschemes/2025/LC011ALP000EV.pdf",
@@ -3417,14 +5157,29 @@
       "sha256": "4855c3b6f5672316c570a084bb835955e8fea2dbbb492a18e7520b882e0fa701"
     },
     {
+      "path": "markingschemes/2026/LC003ALP000IV.pdf",
+      "bytes": 981397,
+      "sha256": "5c80a94e2b36c345609aecd2fc708bd60b2b2f816fe219857f0ef39c653db6fa"
+    },
+    {
       "path": "markingschemes/2026/LC003BLP000EV.pdf",
       "bytes": 475221,
       "sha256": "ae403d3e36d6470345bee460684aa3ec9576679ffdea06f75e25e6eecdad5e97"
     },
     {
+      "path": "markingschemes/2026/LC003BLP000IV.pdf",
+      "bytes": 470972,
+      "sha256": "4bc6fa5c3942012acc656c2c8cb9044acb2a4eac2b319641236e4cdecd604ec2"
+    },
+    {
       "path": "markingschemes/2026/LC003GLP000EV.pdf",
       "bytes": 732484,
       "sha256": "c35c102a77955cf6ad3c07360458296d69338cc5388d3c871d63754514e38d2a"
+    },
+    {
+      "path": "markingschemes/2026/LC003GLP000IV.pdf",
+      "bytes": 784923,
+      "sha256": "a545f09f776854921daad38e831f2e6522ea5aa2a1693d868bdb176ee3ec1277"
     },
     {
       "path": "markingschemes/2026/LC011ALP000EV.pdf",
@@ -3583,6 +5338,30 @@
       "bytes": 7069332,
       "sha256": "a0475a605b5ad7eaff9bdd3c327025ab840a7824f2c151c093e7cd30d9794e2a",
       "files": 7
+    },
+    {
+      "path": "source-17.tar.gz",
+      "bytes": 37667270,
+      "sha256": "261fd669d28014d3e69012819830808c4a5714a6ec590400525dd72fa36cbc58",
+      "files": 183
+    },
+    {
+      "path": "source-18.tar.gz",
+      "bytes": 36634826,
+      "sha256": "a809027dab1cfe19f1b6a3af13d2f44422f83d6341b53ebc81f9ed8b7c790949",
+      "files": 77
+    },
+    {
+      "path": "source-19.tar.gz",
+      "bytes": 32130607,
+      "sha256": "94a53deb238814e1d627e09e1bc24eef7f5a7ffa3a633d09d5478368ba50d5a7",
+      "files": 52
+    },
+    {
+      "path": "source-20.tar.gz",
+      "bytes": 26640942,
+      "sha256": "6bc2708f3cdd3a04c5018db99fea8935bed4f4d1e5f7c11060af42dcc4b49992",
+      "files": 39
     }
   ],
   "sourceAliases": [
