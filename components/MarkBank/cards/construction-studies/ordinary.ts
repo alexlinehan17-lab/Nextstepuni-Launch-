@@ -2338,20 +2338,48 @@ export const CARDS: SecCard[] = [
     ],
     sourceMaterial: {
           "kind": "source-illustration",
-          "label": "ORIGINAL QUESTION 2",
-          "title": "External insulation of a hollow block wall",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
           "pages": [
-                1,
                 2
           ],
-          "attribution": "SEC Leaving Certificate Construction Studies 2018 Ordinary Level — © State Examinations Commission.",
-          "presentationNote": "Original sketch retained. The method, the finish and the advantage and disadvantage are open responses; the scheme lists typical examples."
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.06384194,
+                            0.37767221,
+                            0.93242839,
+                            0.43467933
+                      ]
+                },
+                {
+                      "p": 2,
+                      "r": [
+                            0.6535399,
+                            0.43349169,
+                            0.92402814,
+                            0.58788599
+                      ]
+                },
+                {
+                      "p": 2,
+                      "r": [
+                            0.11256343,
+                            0.59144893,
+                            0.93242839,
+                            0.63301663
+                      ]
+                }
+          ],
+          "attribution": "SEC Construction Studies 2018 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
     },
     questionFigure: {
-          "candId": "construction-studies-2018-OL-q2-original",
-          "src": "/exam-figures/construction-studies/markbank/construction-studies-2018-OL-q2-original.png",
-          "srcHash": "e8602127bb3528503a165610329c399b",
-          "alt": "Original SEC 2018 Ordinary Construction Studies Question 2: the printed question with a sketch of a plastered hollow block wall.",
+          "candId": "construction-studies-2018-OL-q2-c-only-20261201",
+          "src": "/exam-figures/construction-studies/markbank/construction-studies-2018-OL-q2-c-only-20261201.png",
+          "srcHash": "a84e2e8b8be3fc174847229e11818ec5",
+          "alt": "Original 1960s hollow-block-wall stem, complete wall illustration and Q2(c), asking for one advantage and one disadvantage of external insulation.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Construction Studies 2018 Ordinary Level — © State Examinations Commission.",
           "includesPrompt": true
