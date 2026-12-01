@@ -154,7 +154,9 @@ describe('LCVP 2018: source asks, preserved identities and approved marketing gu
       expect(row.group).toBeUndefined();
     }
     for (const text of ['2 points under each heading', 'No marks for headings', '4@2(1+1)', 'Assess the complete response against the printed total of 8 marks']) expect(card.rows[0].contextNote).toContain(text);
-    expect(card.sourceMaterial?.pages).toEqual([32]);
+    // Its common activity stem is on p31; its own part is on p32.
+    expect(card.sourceMaterial?.pages).toEqual([31, 32]);
+    expect(card.sourceMaterial?.regions?.map(region => Array.isArray(region) ? undefined : region.p)).toEqual([31, 32]);
     expect(card.rows.at(-1)).toMatchObject({ verbatim: 'The scheme prints no answer for this part.', marks: null, unprinted: true });
     // This verifies source guidance only. Shared confidence-only scoring is still unresolved.
   });

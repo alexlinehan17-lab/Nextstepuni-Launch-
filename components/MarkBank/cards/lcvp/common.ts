@@ -363,7 +363,18 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -384,7 +395,18 @@ export const CARDS: SecCard[] = [
                       3
                 ],
                 "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0,
+                                  0.091543,
+                                  1,
+                                  0.254917
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -445,7 +467,18 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.121846,
+                            1,
+                            0.806104
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -456,7 +489,18 @@ export const CARDS: SecCard[] = [
                       11
                 ],
                 "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 11,
+                            "r": [
+                                  0,
+                                  0.087577,
+                                  1,
+                                  0.121591
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -661,10 +705,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                16,
                 17
           ],
           "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                },
+                {
+                      "p": 17,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -685,10 +750,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                16,
                 18
           ],
           "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                },
+                {
+                      "p": 18,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.121591
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -712,7 +798,27 @@ export const CARDS: SecCard[] = [
                 19
           ],
           "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.121591
+                      ]
+                },
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.137434,
+                            1,
+                            0.173824
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -805,10 +911,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                19,
                 21
           ],
           "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.121591
+                      ]
+                },
+                {
+                      "p": 21,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -860,7 +987,27 @@ export const CARDS: SecCard[] = [
                 22
           ],
           "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 22,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                },
+                {
+                      "p": 22,
+                      "r": [
+                            0,
+                            0.317705,
+                            1,
+                            0.36323
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -1001,10 +1148,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                25,
                 26
           ],
           "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.085202,
+                            1,
+                            0.128717
+                      ]
+                },
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -1203,10 +1371,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                31,
                 32
           ],
           "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 31,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.11133
+                      ]
+                },
+                {
+                      "p": 32,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -1228,10 +1417,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                31,
                 33
           ],
           "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 31,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.11133
+                      ]
+                },
+                {
+                      "p": 33,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -1804,7 +2014,18 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.114108,
+                            1,
+                            0.886484
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -1815,7 +2036,27 @@ export const CARDS: SecCard[] = [
                       12
                 ],
                 "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 12,
+                            "r": [
+                                  0,
+                                  0.067814,
+                                  1,
+                                  0.086817
+                            ]
+                      },
+                      {
+                            "p": 12,
+                            "r": [
+                                  0,
+                                  0.087577,
+                                  1,
+                                  0.104204
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -1840,7 +2081,18 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.114108,
+                            1,
+                            0.886484
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -1851,7 +2103,36 @@ export const CARDS: SecCard[] = [
                       12
                 ],
                 "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 12,
+                            "r": [
+                                  0,
+                                  0.067814,
+                                  1,
+                                  0.086817
+                            ]
+                      },
+                      {
+                            "p": 12,
+                            "r": [
+                                  0,
+                                  0.087577,
+                                  1,
+                                  0.104204
+                            ]
+                      },
+                      {
+                            "p": 12,
+                            "r": [
+                                  0,
+                                  0.104964,
+                                  1,
+                                  0.886556
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -1876,7 +2157,27 @@ export const CARDS: SecCard[] = [
                 16
           ],
           "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.086817
+                      ]
+                },
+                {
+                      "p": 16,
+                      "r": [
+                            0,
+                            0.093895,
+                            1,
+                            0.411188
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -2290,7 +2591,27 @@ export const CARDS: SecCard[] = [
                 25
           ],
           "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.086817
+                      ]
+                },
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.093895,
+                            1,
+                            0.39095
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -2481,10 +2802,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                28,
                 30
           ],
           "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 28,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.086817
+                      ]
+                },
+                {
+                      "p": 30,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.897387
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -2561,10 +2903,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                31,
                 32
           ],
           "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 31,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                },
+                {
+                      "p": 32,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.892898
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -3108,7 +3471,18 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC LCVP Link Modules 2020 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.064679,
+                            1,
+                            0.894465
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -3119,7 +3493,18 @@ export const CARDS: SecCard[] = [
                       10
                 ],
                 "attribution": "SEC LCVP Link Modules 2020 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 10,
+                            "r": [
+                                  0,
+                                  0.104926,
+                                  1,
+                                  0.899097
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -3691,7 +4076,27 @@ export const CARDS: SecCard[] = [
                 25
           ],
           "attribution": "SEC LCVP Link Modules 2020 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                },
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.111282,
+                            1,
+                            0.147672
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -3786,10 +4191,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                25,
                 27
           ],
           "attribution": "SEC LCVP Link Modules 2020 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                },
+                {
+                      "p": 27,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.897387
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -4290,7 +4716,27 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.086817
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0,
+                            0.102589,
+                            1,
+                            0.121591
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -4311,7 +4757,18 @@ export const CARDS: SecCard[] = [
                       3
                 ],
                 "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0,
+                                  0.065463,
+                                  1,
+                                  0.878931
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -4336,7 +4793,36 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.086817
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0,
+                            0.102589,
+                            1,
+                            0.121591
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0,
+                            0.122351,
+                            1,
+                            0.883207
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -4357,7 +4843,18 @@ export const CARDS: SecCard[] = [
                       3
                 ],
                 "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0,
+                                  0.065463,
+                                  1,
+                                  0.878931
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -4517,7 +5014,18 @@ export const CARDS: SecCard[] = [
                 10
           ],
           "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0,
+                            0.064252,
+                            1,
+                            0.883491
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -4528,7 +5036,18 @@ export const CARDS: SecCard[] = [
                       11
                 ],
                 "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 11,
+                            "r": [
+                                  0,
+                                  0.100579,
+                                  1,
+                                  0.882423
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -4625,7 +5144,18 @@ export const CARDS: SecCard[] = [
                 10
           ],
           "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0,
+                            0.064252,
+                            1,
+                            0.883491
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -4636,7 +5166,18 @@ export const CARDS: SecCard[] = [
                       13
                 ],
                 "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 13,
+                            "r": [
+                                  0,
+                                  0.067814,
+                                  1,
+                                  0.104204
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -4817,7 +5358,27 @@ export const CARDS: SecCard[] = [
                 21
           ],
           "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 21,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 21,
+                      "r": [
+                            0,
+                            0.11881,
+                            1,
+                            0.13215
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -4942,7 +5503,27 @@ export const CARDS: SecCard[] = [
                 24
           ],
           "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 24,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 24,
+                      "r": [
+                            0,
+                            0.461235,
+                            1,
+                            0.882351
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -5402,10 +5983,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                36,
                 38
           ],
           "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 36,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.115819
+                      ]
+                },
+                {
+                      "p": 38,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.879929
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -5825,7 +6427,18 @@ export const CARDS: SecCard[] = [
                 10
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0,
+                            0.064252,
+                            1,
+                            0.839453
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -5836,7 +6449,18 @@ export const CARDS: SecCard[] = [
                       12
                 ],
                 "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 12,
+                            "r": [
+                                  0,
+                                  0.067814,
+                                  1,
+                                  0.086817
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -6142,7 +6766,27 @@ export const CARDS: SecCard[] = [
                 21
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 21,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 21,
+                      "r": [
+                            0,
+                            0.121472,
+                            1,
+                            0.140475
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -6168,7 +6812,27 @@ export const CARDS: SecCard[] = [
                 21
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 21,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 21,
+                      "r": [
+                            0,
+                            0.518883,
+                            1,
+                            0.882351
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -6507,10 +7171,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                30,
                 32
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 30,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 32,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.867102
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -6707,10 +7392,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                36,
                 37
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 36,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.115819
+                      ]
+                },
+                {
+                      "p": 37,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.879929
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -7261,7 +7967,18 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.064252,
+                            1,
+                            0.841164
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -7272,7 +7989,18 @@ export const CARDS: SecCard[] = [
                       12
                 ],
                 "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 12,
+                            "r": [
+                                  0,
+                                  0.067814,
+                                  1,
+                                  0.121591
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -7414,10 +8142,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                16,
                 17
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 17,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.879929
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -7492,7 +8241,27 @@ export const CARDS: SecCard[] = [
                 19
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.130285
+                      ]
+                },
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.461235,
+                            1,
+                            0.882351
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -7514,10 +8283,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                19,
                 20
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.130285
+                      ]
+                },
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.88285
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -7709,10 +8499,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                25,
                 26
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.865606
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -7735,10 +8546,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                25,
                 27
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 27,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.867102
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -7857,10 +8689,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                28,
                 30
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 28,
+                      "r": [
+                            0,
+                            0.085202,
+                            1,
+                            0.138978
+                      ]
+                },
+                {
+                      "p": 30,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.879929
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -7884,7 +8737,27 @@ export const CARDS: SecCard[] = [
                 31
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 31,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.115819
+                      ]
+                },
+                {
+                      "p": 31,
+                      "r": [
+                            0,
+                            0.131591,
+                            1,
+                            0.423515
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -7909,7 +8782,27 @@ export const CARDS: SecCard[] = [
                 31
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 31,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.115819
+                      ]
+                },
+                {
+                      "p": 31,
+                      "r": [
+                            0,
+                            0.441852,
+                            1,
+                            0.883349
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -8005,7 +8898,27 @@ export const CARDS: SecCard[] = [
                 34
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 34,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                },
+                {
+                      "p": 34,
+                      "r": [
+                            0,
+                            0.435083,
+                            1,
+                            0.863539
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -8302,7 +9215,18 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.086817
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -8323,7 +9247,18 @@ export const CARDS: SecCard[] = [
                       3
                 ],
                 "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0,
+                                  0.065463,
+                                  1,
+                                  0.274156
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -8439,7 +9374,18 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.064252,
+                            1,
+                            0.819145
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -8450,7 +9396,18 @@ export const CARDS: SecCard[] = [
                       10
                 ],
                 "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 10,
+                            "r": [
+                                  0,
+                                  0.090318,
+                                  1,
+                                  0.11133
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -8619,7 +9576,18 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.064252,
+                            1,
+                            0.819145
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -8630,7 +9598,18 @@ export const CARDS: SecCard[] = [
                       12
                 ],
                 "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 12,
+                            "r": [
+                                  0,
+                                  0.11684,
+                                  1,
+                                  0.170689
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -8679,7 +9658,36 @@ export const CARDS: SecCard[] = [
                 16
           ],
           "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.11133
+                      ]
+                },
+                {
+                      "p": 16,
+                      "r": [
+                            0,
+                            0.349786,
+                            1,
+                            0.463563
+                      ]
+                },
+                {
+                      "p": 16,
+                      "r": [
+                            0,
+                            0.468432,
+                            1,
+                            0.487434
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -8773,10 +9781,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                16,
                 18
           ],
           "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.11133
+                      ]
+                },
+                {
+                      "p": 18,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.086817
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -8800,7 +9829,27 @@ export const CARDS: SecCard[] = [
                 19
           ],
           "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.118456
+                      ]
+                },
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.131092,
+                            1,
+                            0.150095
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -8873,10 +9922,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                19,
                 21
           ],
           "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.118456
+                      ]
+                },
+                {
+                      "p": 21,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -8924,7 +9994,36 @@ export const CARDS: SecCard[] = [
                 22
           ],
           "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 22,
+                      "r": [
+                            0,
+                            0.065805,
+                            1,
+                            0.11133
+                      ]
+                },
+                {
+                      "p": 22,
+                      "r": [
+                            0,
+                            0.11684,
+                            1,
+                            0.135843
+                      ]
+                },
+                {
+                      "p": 22,
+                      "r": [
+                            0,
+                            0.411567,
+                            1,
+                            0.447957
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -8971,10 +10070,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                22,
                 24
           ],
           "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 22,
+                      "r": [
+                            0,
+                            0.065805,
+                            1,
+                            0.11133
+                      ]
+                },
+                {
+                      "p": 24,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -9093,10 +10213,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                25,
                 27
           ],
           "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.11133
+                      ]
+                },
+                {
+                      "p": 27,
+                      "r": [
+                            0,
+                            0.092327,
+                            1,
+                            0.128717
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -9167,10 +10308,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                28,
                 29
           ],
           "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 28,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.11133
+                      ]
+                },
+                {
+                      "p": 29,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -9315,7 +10477,36 @@ export const CARDS: SecCard[] = [
                 34
           ],
           "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 34,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.11133
+                      ]
+                },
+                {
+                      "p": 34,
+                      "r": [
+                            0,
+                            0.11684,
+                            1,
+                            0.135843
+                      ]
+                },
+                {
+                      "p": 34,
+                      "r": [
+                            0,
+                            0.141354,
+                            1,
+                            0.160356
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -9892,7 +11083,18 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.064679,
+                            1,
+                            0.883491
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -9903,7 +11105,18 @@ export const CARDS: SecCard[] = [
                       11
                 ],
                 "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 11,
+                            "r": [
+                                  0,
+                                  0.092327,
+                                  1,
+                                  0.128717
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -10000,7 +11213,18 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.064679,
+                            1,
+                            0.883491
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -10011,7 +11235,18 @@ export const CARDS: SecCard[] = [
                       12
                 ],
                 "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 12,
+                            "r": [
+                                  0,
+                                  0.109715,
+                                  1,
+                                  0.163563
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -10097,7 +11332,27 @@ export const CARDS: SecCard[] = [
                 16
           ],
           "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.11133
+                      ]
+                },
+                {
+                      "p": 16,
+                      "r": [
+                            0,
+                            0.473349,
+                            1,
+                            0.509738
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -10118,10 +11373,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                16,
                 17
           ],
           "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.11133
+                      ]
+                },
+                {
+                      "p": 17,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.121591
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -10181,7 +11457,27 @@ export const CARDS: SecCard[] = [
                 19
           ],
           "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.11133
+                      ]
+                },
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.116841,
+                            1,
+                            0.135843
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -10205,7 +11501,27 @@ export const CARDS: SecCard[] = [
                 19
           ],
           "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.11133
+                      ]
+                },
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.428954,
+                            1,
+                            0.465344
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -10253,10 +11569,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                19,
                 21
           ],
           "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.11133
+                      ]
+                },
+                {
+                      "p": 21,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -10376,7 +11713,27 @@ export const CARDS: SecCard[] = [
                 25
           ],
           "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.11133
+                      ]
+                },
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.116841,
+                            1,
+                            0.15323
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -10400,7 +11757,27 @@ export const CARDS: SecCard[] = [
                 25
           ],
           "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.11133
+                      ]
+                },
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.487173,
+                            1,
+                            0.506175
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -10447,10 +11824,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                25,
                 27
           ],
           "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.11133
+                      ]
+                },
+                {
+                      "p": 27,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -10545,10 +11943,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                28,
                 30
           ],
           "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 28,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.11133
+                      ]
+                },
+                {
+                      "p": 30,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -10617,10 +12036,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                31,
                 32
           ],
           "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 31,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.115819
+                      ]
+                },
+                {
+                      "p": 32,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -11105,7 +12545,18 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.086817
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -11126,7 +12577,18 @@ export const CARDS: SecCard[] = [
                       3
                 ],
                 "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0,
+                                  0.065463,
+                                  1,
+                                  0.274156
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -11224,7 +12686,18 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.064252,
+                            1,
+                            0.886983
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -11235,7 +12708,18 @@ export const CARDS: SecCard[] = [
                       11
                 ],
                 "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 11,
+                            "r": [
+                                  0,
+                                  0.092327,
+                                  1,
+                                  0.128717
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -11368,7 +12852,18 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.064252,
+                            1,
+                            0.886983
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -11379,7 +12874,18 @@ export const CARDS: SecCard[] = [
                       12
                 ],
                 "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 12,
+                            "r": [
+                                  0,
+                                  0.134228,
+                                  1,
+                                  0.170689
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -11573,7 +13079,27 @@ export const CARDS: SecCard[] = [
                 19
           ],
           "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.11133
+                      ]
+                },
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.497078,
+                            1,
+                            0.51608
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -11596,10 +13122,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                19,
                 20
           ],
           "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.11133
+                      ]
+                },
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -11769,7 +13316,27 @@ export const CARDS: SecCard[] = [
                 25
           ],
           "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.11133
+                      ]
+                },
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.528717,
+                            1,
+                            0.565107
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -11798,10 +13365,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                25,
                 26
           ],
           "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.11133
+                      ]
+                },
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -11822,10 +13410,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                25,
                 27
           ],
           "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.11133
+                      ]
+                },
+                {
+                      "p": 27,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -11849,7 +13458,27 @@ export const CARDS: SecCard[] = [
                 28
           ],
           "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 28,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.11133
+                      ]
+                },
+                {
+                      "p": 28,
+                      "r": [
+                            0,
+                            0.11684,
+                            1,
+                            0.135843
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -11896,10 +13525,49 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                28,
                 29
           ],
           "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 28,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.11133
+                      ]
+                },
+                {
+                      "p": 28,
+                      "r": [
+                            0,
+                            0.141354,
+                            1,
+                            0.160356
+                      ]
+                },
+                {
+                      "p": 28,
+                      "r": [
+                            0,
+                            0.11684,
+                            1,
+                            0.135843
+                      ]
+                },
+                {
+                      "p": 29,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -11910,7 +13578,18 @@ export const CARDS: SecCard[] = [
                       28
                 ],
                 "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 28,
+                            "r": [
+                                  0,
+                                  0.11684,
+                                  1,
+                                  0.160356
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -12360,7 +14039,27 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0,
+                            0.719976,
+                            1,
+                            0.738978
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0,
+                            0.354133,
+                            1,
+                            0.373135
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -12381,7 +14080,18 @@ export const CARDS: SecCard[] = [
                       2
                 ],
                 "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0,
+                                  0.09981,
+                                  1,
+                                  0.271591
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -12762,7 +14472,27 @@ export const CARDS: SecCard[] = [
                 14
           ],
           "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.11057,
+                            1,
+                            0.129572
+                      ]
+                },
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.138931,
+                            1,
+                            0.541235
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -12788,7 +14518,45 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.11057,
+                            1,
+                            0.129572
+                      ]
+                },
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.138931,
+                            1,
+                            0.541235
+                      ]
+                },
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.544109,
+                            1,
+                            0.56532
+                      ]
+                },
+                {
+                      "p": 15,
+                      "r": [
+                            0,
+                            0.29456,
+                            1,
+                            0.313563
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -12836,10 +14604,40 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                14,
                 16
           ],
           "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.11057,
+                            1,
+                            0.129572
+                      ]
+                },
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.138931,
+                            1,
+                            0.541235
+                      ]
+                },
+                {
+                      "p": 16,
+                      "r": [
+                            0,
+                            0.075582,
+                            1,
+                            0.944916
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -12963,7 +14761,27 @@ export const CARDS: SecCard[] = [
                 20
           ],
           "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.109857,
+                            1,
+                            0.128859
+                      ]
+                },
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.143634,
+                            1,
+                            0.425154
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -13059,7 +14877,27 @@ export const CARDS: SecCard[] = [
                 23
           ],
           "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.109857,
+                            1,
+                            0.128859
+                      ]
+                },
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.137434,
+                            1,
+                            0.498551
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -13228,10 +15066,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                26,
                 28
           ],
           "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.10943,
+                            1,
+                            0.128432
+                      ]
+                },
+                {
+                      "p": 28,
+                      "r": [
+                            0,
+                            0.07209,
+                            1,
+                            0.953824
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -13752,7 +15611,18 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.110078,
+                            1,
+                            0.901748
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -13760,11 +15630,40 @@ export const CARDS: SecCard[] = [
                 "label": "OFFICIAL SOURCE",
                 "title": "Original question",
                 "pages": [
-                      10,
-                      11
+                      9,
+                      10
                 ],
                 "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 9,
+                            "r": [
+                                  0,
+                                  0.142337,
+                                  1,
+                                  0.945715
+                            ]
+                      },
+                      {
+                            "p": 10,
+                            "r": [
+                                  0,
+                                  0.100294,
+                                  1,
+                                  0.119059
+                            ]
+                      },
+                      {
+                            "p": 10,
+                            "r": [
+                                  0,
+                                  0.119059,
+                                  1,
+                                  0.135448
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -13863,7 +15762,18 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.110078,
+                            1,
+                            0.901748
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -13875,7 +15785,27 @@ export const CARDS: SecCard[] = [
                       12
                 ],
                 "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 11,
+                            "r": [
+                                  0,
+                                  0.509772,
+                                  1,
+                                  0.544313
+                            ]
+                      },
+                      {
+                            "p": 12,
+                            "r": [
+                                  0,
+                                  0.929677,
+                                  1,
+                                  0.950204
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -13950,7 +15880,36 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.108632,
+                            1,
+                            0.129159
+                      ]
+                },
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.519168,
+                            1,
+                            0.539895
+                      ]
+                },
+                {
+                      "p": 15,
+                      "r": [
+                            0,
+                            0.250935,
+                            1,
+                            0.271463
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -14193,10 +16152,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                20,
                 22
           ],
           "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.107563,
+                            1,
+                            0.144479
+                      ]
+                },
+                {
+                      "p": 22,
+                      "r": [
+                            0,
+                            0.06951,
+                            1,
+                            0.951843
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -14330,7 +16310,18 @@ export const CARDS: SecCard[] = [
                 23
           ],
           "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context. The four underlined terms are interpersonal skills, covering letter, references and Personnel Manager."
+          "presentationNote": "Read the complete original source and question in context. The four underlined terms are interpersonal skills, covering letter, references and Personnel Manager.",
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.100437,
+                            1,
+                            0.303814
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -14338,10 +16329,31 @@ export const CARDS: SecCard[] = [
                 "label": "OFFICIAL SOURCE",
                 "title": "Original question",
                 "pages": [
+                      23,
                       25
                 ],
                 "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 23,
+                            "r": [
+                                  0,
+                                  0.100437,
+                                  1,
+                                  0.303814
+                            ]
+                      },
+                      {
+                            "p": 25,
+                            "r": [
+                                  0,
+                                  0.06951,
+                                  1,
+                                  0.918209
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -14489,7 +16501,27 @@ export const CARDS: SecCard[] = [
                 29
           ],
           "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 29,
+                      "r": [
+                            0,
+                            0.109059,
+                            1,
+                            0.129586
+                      ]
+                },
+                {
+                      "p": 29,
+                      "r": [
+                            0,
+                            0.134712,
+                            1,
+                            0.373933
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -14676,7 +16708,18 @@ export const CARDS: SecCard[] = [
                 3
           ],
           "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0,
+                            0.610817,
+                            1,
+                            0.953981
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -14697,7 +16740,18 @@ export const CARDS: SecCard[] = [
                       2
                 ],
                 "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0,
+                                  0.103373,
+                                  1,
+                                  0.271178
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -14857,7 +16911,18 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0,
+                            0.115472,
+                            1,
+                            0.947069
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -14878,7 +16943,18 @@ export const CARDS: SecCard[] = [
                       2
                 ],
                 "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0,
+                                  0.103373,
+                                  1,
+                                  0.271178
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -15134,7 +17210,18 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context. Preserve the original Social Entrepreneurs Ireland logo and full five-paragraph context."
+          "presentationNote": "Read the complete original source and question in context. Preserve the original Social Entrepreneurs Ireland logo and full five-paragraph context.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.08932,
+                            1,
+                            0.929111
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -15146,7 +17233,27 @@ export const CARDS: SecCard[] = [
                       12
                 ],
                 "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 11,
+                            "r": [
+                                  0,
+                                  0.494593,
+                                  1,
+                                  0.512745
+                            ]
+                      },
+                      {
+                            "p": 12,
+                            "r": [
+                                  0,
+                                  0.935092,
+                                  1,
+                                  0.95562
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -15171,7 +17278,27 @@ export const CARDS: SecCard[] = [
                 14
           ],
           "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.108632,
+                            1,
+                            0.129159
+                      ]
+                },
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.142337,
+                            1,
+                            0.440703
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -15270,7 +17397,27 @@ export const CARDS: SecCard[] = [
                 17
           ],
           "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0,
+                            0.108632,
+                            1,
+                            0.129159
+                      ]
+                },
+                {
+                      "p": 17,
+                      "r": [
+                            0,
+                            0.137491,
+                            1,
+                            0.156256
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -15659,7 +17806,27 @@ export const CARDS: SecCard[] = [
                 26
           ],
           "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.108489,
+                            1,
+                            0.129016
+                      ]
+                },
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.308394,
+                            1,
+                            0.324783
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -15704,10 +17871,40 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                26,
                 27
           ],
           "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.108489,
+                            1,
+                            0.129016
+                      ]
+                },
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.308394,
+                            1,
+                            0.324783
+                      ]
+                },
+                {
+                      "p": 27,
+                      "r": [
+                            0,
+                            0.06951,
+                            1,
+                            0.64999
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -15730,11 +17927,50 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                26,
                 27,
                 28
           ],
           "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.108489,
+                            1,
+                            0.129016
+                      ]
+                },
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.308394,
+                            1,
+                            0.324783
+                      ]
+                },
+                {
+                      "p": 27,
+                      "r": [
+                            0,
+                            0.654688,
+                            1,
+                            0.675216
+                      ]
+                },
+                {
+                      "p": 28,
+                      "r": [
+                            0,
+                            0.925116,
+                            1,
+                            0.945643
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -17209,7 +19445,18 @@ export const CARDS: SecCard[] = [
                 3
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0,
+                            0.162147,
+                            1,
+                            0.35961
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -17230,7 +19477,18 @@ export const CARDS: SecCard[] = [
                       2
                 ],
                 "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0,
+                                  0.118978,
+                                  1,
+                                  0.27923
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -17254,7 +19512,18 @@ export const CARDS: SecCard[] = [
                 3
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0,
+                            0.364166,
+                            1,
+                            0.561629
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -17275,7 +19544,18 @@ export const CARDS: SecCard[] = [
                       2
                 ],
                 "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0,
+                                  0.118978,
+                                  1,
+                                  0.27923
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -17299,7 +19579,18 @@ export const CARDS: SecCard[] = [
                 3
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0,
+                            0.59989,
+                            1,
+                            0.953358
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -17320,7 +19611,18 @@ export const CARDS: SecCard[] = [
                       2
                 ],
                 "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0,
+                                  0.118978,
+                                  1,
+                                  0.27923
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -17344,7 +19646,18 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0,
+                            0.125021,
+                            1,
+                            0.524432
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -17365,7 +19678,18 @@ export const CARDS: SecCard[] = [
                       2
                 ],
                 "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0,
+                                  0.118978,
+                                  1,
+                                  0.27923
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -17390,7 +19714,18 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0,
+                            0.529059,
+                            1,
+                            0.935168
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -17411,7 +19746,18 @@ export const CARDS: SecCard[] = [
                       2
                 ],
                 "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0,
+                                  0.118978,
+                                  1,
+                                  0.27923
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -17435,7 +19781,18 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0,
+                            0.091387,
+                            1,
+                            0.928541
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -17456,7 +19813,18 @@ export const CARDS: SecCard[] = [
                       2
                 ],
                 "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0,
+                                  0.118978,
+                                  1,
+                                  0.27923
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -17482,7 +19850,18 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0,
+                            0.129368,
+                            1,
+                            0.932888
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -17503,7 +19882,18 @@ export const CARDS: SecCard[] = [
                       2
                 ],
                 "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0,
+                                  0.118978,
+                                  1,
+                                  0.27923
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -17528,7 +19918,18 @@ export const CARDS: SecCard[] = [
                 7
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0,
+                            0.09267,
+                            1,
+                            0.937805
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -17549,7 +19950,18 @@ export const CARDS: SecCard[] = [
                       2
                 ],
                 "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0,
+                                  0.118978,
+                                  1,
+                                  0.27923
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -17574,7 +19986,18 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.131976,
+                            1,
+                            0.779681
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -17585,7 +20008,18 @@ export const CARDS: SecCard[] = [
                       9
                 ],
                 "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 9,
+                            "r": [
+                                  0,
+                                  0.122479,
+                                  1,
+                                  0.155259
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -17610,7 +20044,18 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.131976,
+                            1,
+                            0.779681
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -17621,7 +20066,27 @@ export const CARDS: SecCard[] = [
                       9
                 ],
                 "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 9,
+                            "r": [
+                                  0,
+                                  0.122479,
+                                  1,
+                                  0.155259
+                            ]
+                      },
+                      {
+                            "p": 9,
+                            "r": [
+                                  0,
+                                  0.155259,
+                                  1,
+                                  0.937377
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -17646,7 +20111,18 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.131976,
+                            1,
+                            0.779681
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -17657,7 +20133,18 @@ export const CARDS: SecCard[] = [
                       10
                 ],
                 "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 10,
+                            "r": [
+                                  0,
+                                  0.093738,
+                                  1,
+                                  0.128821
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -17682,7 +20169,18 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.131976,
+                            1,
+                            0.779681
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -17693,7 +20191,18 @@ export const CARDS: SecCard[] = [
                       10
                 ],
                 "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 10,
+                            "r": [
+                                  0,
+                                  0.093738,
+                                  1,
+                                  0.128821
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -17718,7 +20227,18 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.131976,
+                            1,
+                            0.779681
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -17729,7 +20249,18 @@ export const CARDS: SecCard[] = [
                       10
                 ],
                 "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 10,
+                            "r": [
+                                  0,
+                                  0.128821,
+                                  1,
+                                  0.945358
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -17755,7 +20286,18 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.131976,
+                            1,
+                            0.779681
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -17766,7 +20308,18 @@ export const CARDS: SecCard[] = [
                       10
                 ],
                 "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 10,
+                            "r": [
+                                  0,
+                                  0.128821,
+                                  1,
+                                  0.945358
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -17791,7 +20344,18 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.131976,
+                            1,
+                            0.779681
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -17802,7 +20366,18 @@ export const CARDS: SecCard[] = [
                       11
                 ],
                 "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 11,
+                            "r": [
+                                  0,
+                                  0.105235,
+                                  1,
+                                  0.138014
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -17827,7 +20402,18 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.131976,
+                            1,
+                            0.779681
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -17838,7 +20424,18 @@ export const CARDS: SecCard[] = [
                       11
                 ],
                 "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 11,
+                            "r": [
+                                  0,
+                                  0.105235,
+                                  1,
+                                  0.138014
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -17863,7 +20460,18 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.131976,
+                            1,
+                            0.779681
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -17874,7 +20482,18 @@ export const CARDS: SecCard[] = [
                       11
                 ],
                 "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 11,
+                            "r": [
+                                  0,
+                                  0.138014,
+                                  1,
+                                  0.170793
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -17901,7 +20520,18 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.131976,
+                            1,
+                            0.779681
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -17913,7 +20543,27 @@ export const CARDS: SecCard[] = [
                       12
                 ],
                 "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 11,
+                            "r": [
+                                  0,
+                                  0.170793,
+                                  1,
+                                  0.221724
+                            ]
+                      },
+                      {
+                            "p": 12,
+                            "r": [
+                                  0,
+                                  0.90666,
+                                  1,
+                                  0.927187
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -17938,7 +20588,27 @@ export const CARDS: SecCard[] = [
                 14
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.09495,
+                            1,
+                            0.115477
+                      ]
+                },
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.128441,
+                            1,
+                            0.258565
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -17965,7 +20635,36 @@ export const CARDS: SecCard[] = [
                 14
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.09495,
+                            1,
+                            0.115477
+                      ]
+                },
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.128441,
+                            1,
+                            0.258565
+                      ]
+                },
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.263121,
+                            1,
+                            0.931962
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -17975,7 +20674,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2010 Common Level — © State Examinations Commission.",
     id: "lcvp-2010-cl-c1c", topicId: "lcvp-link-modules-1-0", conceptId: "c1c-2010-source",
     section: "C", questionRef: "2010 CL Section C Q1(c)",
-    stem: "Enterprise is essential for progress. Consider a business/enterprise familiar to you. State the product/service provided by this business/enterprise.",
+    stem: "Enterprise is essential for progress. Consider a business/enterprise familiar to you.",
     questionText: "Explain three personal characteristics of a successful entrepreneur in your locality.",
     tariffModel: {"kind":"fixed","notation":"Original 2010 marking scheme allocation."}, totalMarks: 6,
     rows: [
@@ -17987,10 +20686,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                14,
                 15
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.09495,
+                            1,
+                            0.115477
+                      ]
+                },
+                {
+                      "p": 15,
+                      "r": [
+                            0,
+                            0.057468,
+                            1,
+                            0.928327
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -18000,7 +20720,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2010 Common Level — © State Examinations Commission.",
     id: "lcvp-2010-cl-c1d", topicId: "lcvp-link-modules-1-0", conceptId: "c1d-2010-source",
     section: "C", questionRef: "2010 CL Section C Q1(d)",
-    stem: "Enterprise is essential for progress. Consider a business/enterprise familiar to you. State the product/service provided by this business/enterprise.",
+    stem: "Enterprise is essential for progress. Consider a business/enterprise familiar to you.",
     questionText: "How does the role of the entrepreneur differ from that of the manager in a business?",
     tariffModel: {"kind":"fixed","notation":"Original 2010 marking scheme allocation."}, totalMarks: 9,
     rows: [
@@ -18013,10 +20733,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                14,
                 16
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.09495,
+                            1,
+                            0.115477
+                      ]
+                },
+                {
+                      "p": 16,
+                      "r": [
+                            0,
+                            0.057468,
+                            1,
+                            0.928327
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -18040,7 +20781,27 @@ export const CARDS: SecCard[] = [
                 17
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0,
+                            0.086612,
+                            1,
+                            0.10714
+                      ]
+                },
+                {
+                      "p": 17,
+                      "r": [
+                            0,
+                            0.120104,
+                            1,
+                            0.393244
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -18064,7 +20825,27 @@ export const CARDS: SecCard[] = [
                 17
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0,
+                            0.086612,
+                            1,
+                            0.10714
+                      ]
+                },
+                {
+                      "p": 17,
+                      "r": [
+                            0,
+                            0.120104,
+                            1,
+                            0.393244
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -18090,7 +20871,36 @@ export const CARDS: SecCard[] = [
                 17
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0,
+                            0.086612,
+                            1,
+                            0.10714
+                      ]
+                },
+                {
+                      "p": 17,
+                      "r": [
+                            0,
+                            0.120104,
+                            1,
+                            0.393244
+                      ]
+                },
+                {
+                      "p": 17,
+                      "r": [
+                            0,
+                            0.3978,
+                            1,
+                            0.931962
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -18100,7 +20910,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2010 Common Level — © State Examinations Commission.",
     id: "lcvp-2010-cl-c2c", topicId: "lcvp-link-modules-1-0", conceptId: "c2c-2010-source",
     section: "C", questionRef: "2010 CL Section C Q2(c)",
-    stem: "Planning an event is an essential part of the LCVP programme. Identify one teamwork activity in which you have been involved. Indicate clearly your role in this activity.",
+    stem: "Planning an event is an essential part of the LCVP programme.",
     questionText: "What makes a person a good team member?",
     tariffModel: {"kind":"fixed","notation":"Original 2010 marking scheme allocation."}, totalMarks: 6,
     rows: [
@@ -18111,10 +20921,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                17,
                 18
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0,
+                            0.086612,
+                            1,
+                            0.10714
+                      ]
+                },
+                {
+                      "p": 18,
+                      "r": [
+                            0,
+                            0.057468,
+                            1,
+                            0.928327
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -18124,7 +20955,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2010 Common Level — © State Examinations Commission.",
     id: "lcvp-2010-cl-c2d", topicId: "lcvp-link-modules-1-0", conceptId: "c2d-2010-source",
     section: "C", questionRef: "2010 CL Section C Q2(d)",
-    stem: "Planning an event is an essential part of the LCVP programme. Identify one teamwork activity in which you have been involved. Indicate clearly your role in this activity.",
+    stem: "Planning an event is an essential part of the LCVP programme.",
     questionText: "Describe three ways a team can evaluate its group performance.",
     tariffModel: {"kind":"fixed","notation":"Original 2010 marking scheme allocation."}, totalMarks: 9,
     rows: [
@@ -18138,10 +20969,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                17,
                 19
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0,
+                            0.086612,
+                            1,
+                            0.10714
+                      ]
+                },
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.057468,
+                            1,
+                            0.928327
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -18165,7 +21017,27 @@ export const CARDS: SecCard[] = [
                 20
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.103002,
+                            1,
+                            0.385741
+                      ]
+                },
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.439914,
+                            1,
+                            0.94037
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -18189,7 +21061,27 @@ export const CARDS: SecCard[] = [
                 20
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.103002,
+                            1,
+                            0.385741
+                      ]
+                },
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.439914,
+                            1,
+                            0.94037
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -18213,7 +21105,27 @@ export const CARDS: SecCard[] = [
                 20
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.103002,
+                            1,
+                            0.385741
+                      ]
+                },
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.439914,
+                            1,
+                            0.94037
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -18236,10 +21148,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                20,
                 21
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.103002,
+                            1,
+                            0.385741
+                      ]
+                },
+                {
+                      "p": 21,
+                      "r": [
+                            0,
+                            0.059962,
+                            1,
+                            0.529206
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -18250,7 +21183,18 @@ export const CARDS: SecCard[] = [
                       20
                 ],
                 "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 20,
+                            "r": [
+                                  0,
+                                  0.103002,
+                                  1,
+                                  0.385741
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -18275,11 +21219,41 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                20,
                 21,
                 22
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.103002,
+                            1,
+                            0.385741
+                      ]
+                },
+                {
+                      "p": 21,
+                      "r": [
+                            0,
+                            0.533762,
+                            1,
+                            0.554289
+                      ]
+                },
+                {
+                      "p": 22,
+                      "r": [
+                            0,
+                            0.384831,
+                            1,
+                            0.405358
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -18290,7 +21264,18 @@ export const CARDS: SecCard[] = [
                       20
                 ],
                 "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 20,
+                            "r": [
+                                  0,
+                                  0.103002,
+                                  1,
+                                  0.385741
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -18315,10 +21300,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                20,
                 22
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.103002,
+                            1,
+                            0.385741
+                      ]
+                },
+                {
+                      "p": 22,
+                      "r": [
+                            0,
+                            0.418394,
+                            1,
+                            0.927187
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -18329,7 +21335,18 @@ export const CARDS: SecCard[] = [
                       20
                 ],
                 "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 20,
+                            "r": [
+                                  0,
+                                  0.103002,
+                                  1,
+                                  0.385741
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -18354,7 +21371,27 @@ export const CARDS: SecCard[] = [
                 23
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.085496,
+                            1,
+                            0.136427
+                      ]
+                },
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.141054,
+                            1,
+                            0.506831
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -18378,7 +21415,27 @@ export const CARDS: SecCard[] = [
                 23
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.085496,
+                            1,
+                            0.136427
+                      ]
+                },
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.141054,
+                            1,
+                            0.506831
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -18388,7 +21445,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2010 Common Level — © State Examinations Commission.",
     id: "lcvp-2010-cl-c4b", topicId: "lcvp-link-modules-1-0", conceptId: "c4b-2010-source",
     section: "C", questionRef: "2010 CL Section C Q4(b)",
-    stem: "Leadership and communication skills are important for people in businesses and community organisations. Consider an LCVP activity where you had a leadership role. Name the activity. Was the activity successful? Explain.",
+    stem: "Leadership and communication skills are important for people in businesses and community organisations. Consider an LCVP activity where you had a leadership role.",
     questionText: "What makes for a successful/effective leader in any organisation?",
     tariffModel: {"kind":"fixed","notation":"Original 2010 marking scheme allocation."}, totalMarks: 6,
     rows: [
@@ -18404,7 +21461,27 @@ export const CARDS: SecCard[] = [
                 23
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.085496,
+                            1,
+                            0.136427
+                      ]
+                },
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.511458,
+                            1,
+                            0.910869
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -18414,7 +21491,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2010 Common Level — © State Examinations Commission.",
     id: "lcvp-2010-cl-c4c", topicId: "lcvp-link-modules-1-0", conceptId: "c4c-2010-source",
     section: "C", questionRef: "2010 CL Section C Q4(c)",
-    stem: "Leadership and communication skills are important for people in businesses and community organisations. Consider an LCVP activity where you had a leadership role. Name the activity. Was the activity successful? Explain.",
+    stem: "Leadership and communication skills are important for people in businesses and community organisations. Consider an LCVP activity where you had a leadership role.",
     questionText: "How can an organisation benefit from effective leadership?",
     tariffModel: {"kind":"fixed","notation":"Original 2010 marking scheme allocation."}, totalMarks: 6,
     rows: [
@@ -18427,10 +21504,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                23,
                 24
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.085496,
+                            1,
+                            0.136427
+                      ]
+                },
+                {
+                      "p": 24,
+                      "r": [
+                            0,
+                            0.05818,
+                            1,
+                            0.491938
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -18440,7 +21538,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2010 Common Level — © State Examinations Commission.",
     id: "lcvp-2010-cl-c4di", topicId: "lcvp-link-modules-1-0", conceptId: "c4di-2010-source",
     section: "C", questionRef: "2010 CL Section C Q4(d)(i)",
-    stem: "Leadership and communication skills are important for people in businesses and community organisations. Consider an LCVP activity where you had a leadership role. Name the activity. Was the activity successful? Explain.",
+    stem: "Leadership and communication skills are important for people in businesses and community organisations. Consider an LCVP activity where you had a leadership role.",
     questionText: "Explain what is meant by the term “good communicator”.",
     tariffModel: {"kind":"fixed","notation":"Original 2010 marking scheme allocation."}, totalMarks: 2,
     rows: [
@@ -18451,10 +21549,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                23,
                 24
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.085496,
+                            1,
+                            0.136427
+                      ]
+                },
+                {
+                      "p": 24,
+                      "r": [
+                            0,
+                            0.496565,
+                            1,
+                            0.517092
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -18464,7 +21583,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2010 Common Level — © State Examinations Commission.",
     id: "lcvp-2010-cl-c4dii", topicId: "lcvp-link-modules-1-0", conceptId: "c4dii-2010-source",
     section: "C", questionRef: "2010 CL Section C Q4(d)(ii)",
-    stem: "Leadership and communication skills are important for people in businesses and community organisations. Consider an LCVP activity where you had a leadership role. Name the activity. Was the activity successful? Explain.",
+    stem: "Leadership and communication skills are important for people in businesses and community organisations. Consider an LCVP activity where you had a leadership role.",
     questionText: "Outline three ways of improving your communication skills?",
     tariffModel: {"kind":"fixed","notation":"Original 2010 marking scheme allocation."}, totalMarks: 6,
     rows: [
@@ -18477,10 +21596,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                23,
                 25
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.085496,
+                            1,
+                            0.136427
+                      ]
+                },
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.05818,
+                            1,
+                            0.929681
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -18506,7 +21646,27 @@ export const CARDS: SecCard[] = [
                 26
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.091458,
+                            1,
+                            0.111985
+                      ]
+                },
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.125021,
+                            1,
+                            0.490798
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -18532,7 +21692,27 @@ export const CARDS: SecCard[] = [
                 26
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.091458,
+                            1,
+                            0.111985
+                      ]
+                },
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.495354,
+                            1,
+                            0.92847
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -18554,10 +21734,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                26,
                 27
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.091458,
+                            1,
+                            0.111985
+                      ]
+                },
+                {
+                      "p": 27,
+                      "r": [
+                            0,
+                            0.057468,
+                            1,
+                            0.523026
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -18580,11 +21781,41 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                26,
                 27,
                 28
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.091458,
+                            1,
+                            0.111985
+                      ]
+                },
+                {
+                      "p": 27,
+                      "r": [
+                            0,
+                            0.523026,
+                            1,
+                            0.557567
+                      ]
+                },
+                {
+                      "p": 28,
+                      "r": [
+                            0,
+                            0.9078,
+                            1,
+                            0.928327
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -18609,7 +21840,27 @@ export const CARDS: SecCard[] = [
                 29
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 29,
+                      "r": [
+                            0,
+                            0.085639,
+                            1,
+                            0.12018
+                      ]
+                },
+                {
+                      "p": 29,
+                      "r": [
+                            0,
+                            0.125021,
+                            1,
+                            0.490798
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -18635,7 +21886,27 @@ export const CARDS: SecCard[] = [
                 29
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 29,
+                      "r": [
+                            0,
+                            0.085639,
+                            1,
+                            0.12018
+                      ]
+                },
+                {
+                      "p": 29,
+                      "r": [
+                            0,
+                            0.495354,
+                            1,
+                            0.92847
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -18656,10 +21927,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                29,
                 30
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 29,
+                      "r": [
+                            0,
+                            0.085639,
+                            1,
+                            0.12018
+                      ]
+                },
+                {
+                      "p": 30,
+                      "r": [
+                            0,
+                            0.04913,
+                            1,
+                            0.928897
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -18680,10 +21972,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                29,
                 30
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 29,
+                      "r": [
+                            0,
+                            0.085639,
+                            1,
+                            0.12018
+                      ]
+                },
+                {
+                      "p": 30,
+                      "r": [
+                            0,
+                            0.04913,
+                            1,
+                            0.928897
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -18707,10 +22020,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                29,
                 31
           ],
           "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 29,
+                      "r": [
+                            0,
+                            0.085639,
+                            1,
+                            0.12018
+                      ]
+                },
+                {
+                      "p": 31,
+                      "r": [
+                            0,
+                            0.049358,
+                            1,
+                            0.928897
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -18733,7 +22067,18 @@ export const CARDS: SecCard[] = [
                 3
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0,
+                            0.159154,
+                            1,
+                            0.348209
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -18754,7 +22099,18 @@ export const CARDS: SecCard[] = [
                       2
                 ],
                 "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0,
+                                  0.118978,
+                                  1,
+                                  0.283292
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -18778,7 +22134,18 @@ export const CARDS: SecCard[] = [
                 3
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0,
+                            0.361173,
+                            1,
+                            0.583862
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -18799,7 +22166,18 @@ export const CARDS: SecCard[] = [
                       2
                 ],
                 "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0,
+                                  0.118978,
+                                  1,
+                                  0.283292
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -18823,7 +22201,18 @@ export const CARDS: SecCard[] = [
                 3
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0,
+                            0.596897,
+                            1,
+                            0.92056
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -18844,7 +22233,18 @@ export const CARDS: SecCard[] = [
                       2
                 ],
                 "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0,
+                                  0.118978,
+                                  1,
+                                  0.283292
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -18868,7 +22268,18 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0,
+                            0.140413,
+                            1,
+                            0.54638
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -18889,7 +22300,18 @@ export const CARDS: SecCard[] = [
                       2
                 ],
                 "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0,
+                                  0.118978,
+                                  1,
+                                  0.283292
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -18913,7 +22335,18 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0,
+                            0.559415,
+                            1,
+                            0.916783
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -18934,7 +22367,18 @@ export const CARDS: SecCard[] = [
                       2
                 ],
                 "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0,
+                                  0.118978,
+                                  1,
+                                  0.283292
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -18958,7 +22402,18 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0,
+                            0.088679,
+                            1,
+                            0.930679
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -18979,7 +22434,18 @@ export const CARDS: SecCard[] = [
                       2
                 ],
                 "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0,
+                                  0.118978,
+                                  1,
+                                  0.283292
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -19004,7 +22470,18 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0,
+                            0.122598,
+                            1,
+                            0.913791
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -19025,7 +22502,18 @@ export const CARDS: SecCard[] = [
                       2
                 ],
                 "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0,
+                                  0.118978,
+                                  1,
+                                  0.283292
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -19050,7 +22538,18 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0,
+                            0.122598,
+                            1,
+                            0.913791
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -19071,7 +22570,18 @@ export const CARDS: SecCard[] = [
                       2
                 ],
                 "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0,
+                                  0.118978,
+                                  1,
+                                  0.283292
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -19098,7 +22608,18 @@ export const CARDS: SecCard[] = [
                 7
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0,
+                            0.088608,
+                            1,
+                            0.930608
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -19119,7 +22640,18 @@ export const CARDS: SecCard[] = [
                       2
                 ],
                 "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0,
+                                  0.118978,
+                                  1,
+                                  0.283292
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -19145,7 +22677,18 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.099938,
+                            1,
+                            0.816442
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -19156,7 +22699,18 @@ export const CARDS: SecCard[] = [
                       9
                 ],
                 "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 9,
+                            "r": [
+                                  0,
+                                  0.125449,
+                                  1,
+                                  0.920489
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -19181,7 +22735,18 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.099938,
+                            1,
+                            0.816442
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -19192,7 +22757,18 @@ export const CARDS: SecCard[] = [
                       10
                 ],
                 "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 10,
+                            "r": [
+                                  0,
+                                  0.084047,
+                                  1,
+                                  0.102812
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -19217,7 +22793,18 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.099938,
+                            1,
+                            0.816442
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -19228,7 +22815,18 @@ export const CARDS: SecCard[] = [
                       10
                 ],
                 "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 10,
+                            "r": [
+                                  0,
+                                  0.102812,
+                                  1,
+                                  0.920489
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -19253,7 +22851,18 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.099938,
+                            1,
+                            0.816442
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -19264,7 +22873,27 @@ export const CARDS: SecCard[] = [
                       11
                 ],
                 "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 11,
+                            "r": [
+                                  0,
+                                  0.0978,
+                                  1,
+                                  0.116365
+                            ]
+                      },
+                      {
+                            "p": 11,
+                            "r": [
+                                  0,
+                                  0.119928,
+                                  1,
+                                  0.132755
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -19289,7 +22918,18 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.099938,
+                            1,
+                            0.816442
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -19297,11 +22937,30 @@ export const CARDS: SecCard[] = [
                 "label": "OFFICIAL SOURCE",
                 "title": "Original question",
                 "pages": [
-                      11,
-                      12
+                      11
                 ],
                 "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 11,
+                            "r": [
+                                  0,
+                                  0.0978,
+                                  1,
+                                  0.116365
+                            ]
+                      },
+                      {
+                            "p": 11,
+                            "r": [
+                                  0,
+                                  0.132755,
+                                  1,
+                                  0.165534
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -19326,7 +22985,18 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.099938,
+                            1,
+                            0.816442
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -19338,7 +23008,36 @@ export const CARDS: SecCard[] = [
                       12
                 ],
                 "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 11,
+                            "r": [
+                                  0,
+                                  0.0978,
+                                  1,
+                                  0.116365
+                            ]
+                      },
+                      {
+                            "p": 11,
+                            "r": [
+                                  0,
+                                  0.169097,
+                                  1,
+                                  0.183886
+                            ]
+                      },
+                      {
+                            "p": 12,
+                            "r": [
+                                  0,
+                                  0.91457,
+                                  1,
+                                  0.935097
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -19363,7 +23062,27 @@ export const CARDS: SecCard[] = [
                 14
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.091886,
+                            1,
+                            0.112413
+                      ]
+                },
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.125449,
+                            1,
+                            0.247092
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -19388,7 +23107,36 @@ export const CARDS: SecCard[] = [
                 14
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.091886,
+                            1,
+                            0.112413
+                      ]
+                },
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.125449,
+                            1,
+                            0.247092
+                      ]
+                },
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.260128,
+                            1,
+                            0.920489
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -19411,10 +23159,40 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                14,
                 15
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.091886,
+                            1,
+                            0.112413
+                      ]
+                },
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.125449,
+                            1,
+                            0.247092
+                      ]
+                },
+                {
+                      "p": 15,
+                      "r": [
+                            0,
+                            0.054332,
+                            1,
+                            0.930038
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -19424,7 +23202,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2011 Common Level — © State Examinations Commission.",
     id: "lcvp-2011-cl-c1d", topicId: "lcvp-link-modules-0-1", conceptId: "c1d-2011-source",
     section: "C", questionRef: "2011 CL Section C Q1(d)",
-    stem: "A career investigation is helpful when making a career choice. Name the career you investigated as part of your LCVP Link Modules.",
+    stem: "A career investigation is helpful when making a career choice.",
     questionText: "What advice would you give to a recently qualified person who is finding it difficult to get a job in their chosen career area?",
     tariffModel: {"kind":"fixed","notation":"Original 2011 marking scheme allocation."}, totalMarks: 9,
     rows: [
@@ -19437,10 +23215,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                14,
                 16
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.091886,
+                            1,
+                            0.112413
+                      ]
+                },
+                {
+                      "p": 16,
+                      "r": [
+                            0,
+                            0.053192,
+                            1,
+                            0.927686
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -19464,7 +23263,27 @@ export const CARDS: SecCard[] = [
                 17
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0,
+                            0.091886,
+                            1,
+                            0.112413
+                      ]
+                },
+                {
+                      "p": 17,
+                      "r": [
+                            0,
+                            0.125449,
+                            1,
+                            0.247092
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -19488,7 +23307,36 @@ export const CARDS: SecCard[] = [
                 17
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0,
+                            0.091886,
+                            1,
+                            0.112413
+                      ]
+                },
+                {
+                      "p": 17,
+                      "r": [
+                            0,
+                            0.125449,
+                            1,
+                            0.247092
+                      ]
+                },
+                {
+                      "p": 17,
+                      "r": [
+                            0,
+                            0.260128,
+                            1,
+                            0.920489
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -19511,10 +23359,40 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                17,
                 18
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0,
+                            0.091886,
+                            1,
+                            0.112413
+                      ]
+                },
+                {
+                      "p": 17,
+                      "r": [
+                            0,
+                            0.125449,
+                            1,
+                            0.247092
+                      ]
+                },
+                {
+                      "p": 18,
+                      "r": [
+                            0,
+                            0.057539,
+                            1,
+                            0.919919
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -19524,7 +23402,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2011 Common Level — © State Examinations Commission.",
     id: "lcvp-2011-cl-c2di", topicId: "lcvp-link-modules-1-0", conceptId: "c2di-2011-source",
     section: "C", questionRef: "2011 CL Section C Q2(d)(i)",
-    stem: "A visit-out to a local business enterprise is very beneficial as a class activity. Name the business enterprise your class visited.",
+    stem: "A visit-out to a local business enterprise is very beneficial as a class activity.",
     questionText: "Explain what is meant by evaluation.",
     tariffModel: {"kind":"fixed","notation":"Original 2011 marking scheme allocation."}, totalMarks: 4,
     rows: [
@@ -19535,10 +23413,40 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                17,
                 19
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0,
+                            0.091886,
+                            1,
+                            0.112413
+                      ]
+                },
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.056256,
+                            1,
+                            0.074821
+                      ]
+                },
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.074821,
+                            1,
+                            0.091211
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -19559,10 +23467,49 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                17,
                 19
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0,
+                            0.091886,
+                            1,
+                            0.112413
+                      ]
+                },
+                {
+                      "p": 17,
+                      "r": [
+                            0,
+                            0.125449,
+                            1,
+                            0.247092
+                      ]
+                },
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.056256,
+                            1,
+                            0.074821
+                      ]
+                },
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.094774,
+                            1,
+                            0.91657
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -19583,10 +23530,49 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                17,
                 19
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0,
+                            0.091886,
+                            1,
+                            0.112413
+                      ]
+                },
+                {
+                      "p": 17,
+                      "r": [
+                            0,
+                            0.125449,
+                            1,
+                            0.247092
+                      ]
+                },
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.056256,
+                            1,
+                            0.074821
+                      ]
+                },
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.094774,
+                            1,
+                            0.91657
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -19610,7 +23596,27 @@ export const CARDS: SecCard[] = [
                 20
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.091957,
+                            1,
+                            0.112484
+                      ]
+                },
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.12552,
+                            1,
+                            0.280869
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -19634,7 +23640,27 @@ export const CARDS: SecCard[] = [
                 20
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.091957,
+                            1,
+                            0.112484
+                      ]
+                },
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.290698,
+                            1,
+                            0.935596
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -19658,7 +23684,27 @@ export const CARDS: SecCard[] = [
                 20
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.091957,
+                            1,
+                            0.112484
+                      ]
+                },
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.290698,
+                            1,
+                            0.935596
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -19679,10 +23725,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                20,
                 21
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.091957,
+                            1,
+                            0.112484
+                      ]
+                },
+                {
+                      "p": 21,
+                      "r": [
+                            0,
+                            0.070793,
+                            1,
+                            0.914004
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -19704,10 +23771,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                20,
                 21
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.091957,
+                            1,
+                            0.112484
+                      ]
+                },
+                {
+                      "p": 21,
+                      "r": [
+                            0,
+                            0.070793,
+                            1,
+                            0.914004
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -19731,10 +23819,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                20,
                 22
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.091957,
+                            1,
+                            0.112484
+                      ]
+                },
+                {
+                      "p": 22,
+                      "r": [
+                            0,
+                            0.052693,
+                            1,
+                            0.892983
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -19758,7 +23867,27 @@ export const CARDS: SecCard[] = [
                 23
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.113976,
+                            1,
+                            0.150893
+                      ]
+                },
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.161007,
+                            1,
+                            0.282722
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -19783,7 +23912,27 @@ export const CARDS: SecCard[] = [
                 23
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.113976,
+                            1,
+                            0.150893
+                      ]
+                },
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.295686,
+                            1,
+                            0.922413
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -19804,10 +23953,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                23,
                 24
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.113976,
+                            1,
+                            0.150893
+                      ]
+                },
+                {
+                      "p": 24,
+                      "r": [
+                            0,
+                            0.092313,
+                            1,
+                            0.9217
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -19828,10 +23998,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                23,
                 24
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.113976,
+                            1,
+                            0.150893
+                      ]
+                },
+                {
+                      "p": 24,
+                      "r": [
+                            0,
+                            0.092313,
+                            1,
+                            0.9217
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -19854,10 +24045,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                23,
                 25
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.113976,
+                            1,
+                            0.150893
+                      ]
+                },
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.05114,
+                            1,
+                            0.923909
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -19881,7 +24093,27 @@ export const CARDS: SecCard[] = [
                 26
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.087111,
+                            1,
+                            0.124028
+                      ]
+                },
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.132147,
+                            1,
+                            0.463168
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -19905,7 +24137,27 @@ export const CARDS: SecCard[] = [
                 26
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.087111,
+                            1,
+                            0.124028
+                      ]
+                },
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.463168,
+                            1,
+                            0.893553
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -19932,10 +24184,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                26,
                 27
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.087111,
+                            1,
+                            0.124028
+                      ]
+                },
+                {
+                      "p": 27,
+                      "r": [
+                            0,
+                            0.049344,
+                            1,
+                            0.886285
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -19960,10 +24233,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                26,
                 28
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.087111,
+                            1,
+                            0.124028
+                      ]
+                },
+                {
+                      "p": 28,
+                      "r": [
+                            0,
+                            0.052693,
+                            1,
+                            0.926617
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -19987,7 +24281,27 @@ export const CARDS: SecCard[] = [
                 29
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 29,
+                      "r": [
+                            0,
+                            0.082622,
+                            1,
+                            0.119539
+                      ]
+                },
+                {
+                      "p": 29,
+                      "r": [
+                            0,
+                            0.129439,
+                            1,
+                            0.385762
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -20011,7 +24325,27 @@ export const CARDS: SecCard[] = [
                 29
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 29,
+                      "r": [
+                            0,
+                            0.082622,
+                            1,
+                            0.119539
+                      ]
+                },
+                {
+                      "p": 29,
+                      "r": [
+                            0,
+                            0.390603,
+                            1,
+                            0.924479
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -20032,10 +24366,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                29,
                 30
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 29,
+                      "r": [
+                            0,
+                            0.082622,
+                            1,
+                            0.119539
+                      ]
+                },
+                {
+                      "p": 30,
+                      "r": [
+                            0,
+                            0.057539,
+                            1,
+                            0.886285
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -20056,10 +24411,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                29,
                 31
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 29,
+                      "r": [
+                            0,
+                            0.082622,
+                            1,
+                            0.119539
+                      ]
+                },
+                {
+                      "p": 31,
+                      "r": [
+                            0,
+                            0.054546,
+                            1,
+                            0.913149
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -20080,10 +24456,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                29,
                 31
           ],
           "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 29,
+                      "r": [
+                            0,
+                            0.082622,
+                            1,
+                            0.119539
+                      ]
+                },
+                {
+                      "p": 31,
+                      "r": [
+                            0,
+                            0.054546,
+                            1,
+                            0.913149
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -20106,7 +24503,18 @@ export const CARDS: SecCard[] = [
                 3
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0,
+                            0.175544,
+                            1,
+                            0.33923
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -20127,7 +24535,18 @@ export const CARDS: SecCard[] = [
                       2
                 ],
                 "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0,
+                                  0.103373,
+                                  1,
+                                  0.271178
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -20151,7 +24570,18 @@ export const CARDS: SecCard[] = [
                 3
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0,
+                            0.343928,
+                            1,
+                            0.574955
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -20172,7 +24602,18 @@ export const CARDS: SecCard[] = [
                       2
                 ],
                 "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0,
+                                  0.103373,
+                                  1,
+                                  0.271178
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -20196,7 +24637,18 @@ export const CARDS: SecCard[] = [
                 3
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0,
+                            0.579581,
+                            1,
+                            0.947282
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -20217,7 +24669,18 @@ export const CARDS: SecCard[] = [
                       2
                 ],
                 "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0,
+                                  0.103373,
+                                  1,
+                                  0.271178
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -20241,7 +24704,18 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0,
+                            0.142337,
+                            1,
+                            0.710061
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -20262,7 +24736,18 @@ export const CARDS: SecCard[] = [
                       2
                 ],
                 "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0,
+                                  0.103373,
+                                  1,
+                                  0.271178
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -20287,7 +24772,27 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0,
+                            0.714688,
+                            1,
+                            0.735216
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0,
+                            0.420175,
+                            1,
+                            0.440703
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -20308,7 +24813,18 @@ export const CARDS: SecCard[] = [
                       2
                 ],
                 "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0,
+                                  0.103373,
+                                  1,
+                                  0.271178
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -20333,7 +24849,18 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0,
+                            0.44533,
+                            1,
+                            0.945715
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -20354,7 +24881,18 @@ export const CARDS: SecCard[] = [
                       2
                 ],
                 "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0,
+                                  0.103373,
+                                  1,
+                                  0.271178
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -20378,7 +24916,18 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0,
+                            0.116969,
+                            1,
+                            0.933601
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -20399,7 +24948,18 @@ export const CARDS: SecCard[] = [
                       2
                 ],
                 "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0,
+                                  0.103373,
+                                  1,
+                                  0.271178
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -20424,7 +24984,18 @@ export const CARDS: SecCard[] = [
                 7
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0,
+                            0.103786,
+                            1,
+                            0.952413
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -20445,7 +25016,18 @@ export const CARDS: SecCard[] = [
                       2
                 ],
                 "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0,
+                                  0.103373,
+                                  1,
+                                  0.271178
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -20470,7 +25052,18 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.102332,
+                            1,
+                            0.920204
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -20481,7 +25074,18 @@ export const CARDS: SecCard[] = [
                       9
                 ],
                 "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 9,
+                            "r": [
+                                  0,
+                                  0.137491,
+                                  1,
+                                  0.953054
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -20506,7 +25110,18 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.102332,
+                            1,
+                            0.920204
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -20517,7 +25132,18 @@ export const CARDS: SecCard[] = [
                       10
                 ],
                 "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 10,
+                            "r": [
+                                  0,
+                                  0.118859,
+                                  1,
+                                  0.151639
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -20542,7 +25168,18 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.102332,
+                            1,
+                            0.920204
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -20553,7 +25190,18 @@ export const CARDS: SecCard[] = [
                       10
                 ],
                 "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 10,
+                            "r": [
+                                  0,
+                                  0.151639,
+                                  1,
+                                  0.184418
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -20578,7 +25226,18 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.102332,
+                            1,
+                            0.920204
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -20586,10 +25245,31 @@ export const CARDS: SecCard[] = [
                 "label": "OFFICIAL SOURCE",
                 "title": "Original question",
                 "pages": [
-                      10
+                      10,
+                      11
                 ],
                 "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 10,
+                            "r": [
+                                  0,
+                                  0.187981,
+                                  1,
+                                  0.219159
+                            ]
+                      },
+                      {
+                            "p": 11,
+                            "r": [
+                                  0,
+                                  0.554855,
+                                  1,
+                                  0.575382
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -20614,7 +25294,18 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.102332,
+                            1,
+                            0.920204
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -20622,10 +25313,31 @@ export const CARDS: SecCard[] = [
                 "label": "OFFICIAL SOURCE",
                 "title": "Original question",
                 "pages": [
-                      10
+                      10,
+                      11
                 ],
                 "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 10,
+                            "r": [
+                                  0,
+                                  0.187981,
+                                  1,
+                                  0.219159
+                            ]
+                      },
+                      {
+                            "p": 11,
+                            "r": [
+                                  0,
+                                  0.554855,
+                                  1,
+                                  0.575382
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -20650,7 +25362,18 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.102332,
+                            1,
+                            0.920204
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -20661,7 +25384,18 @@ export const CARDS: SecCard[] = [
                       11
                 ],
                 "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 11,
+                            "r": [
+                                  0,
+                                  0.594156,
+                                  1,
+                                  0.610546
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -20686,7 +25420,18 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.102332,
+                            1,
+                            0.920204
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -20698,7 +25443,27 @@ export const CARDS: SecCard[] = [
                       12
                 ],
                 "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 11,
+                            "r": [
+                                  0,
+                                  0.610546,
+                                  1,
+                                  0.645287
+                            ]
+                      },
+                      {
+                            "p": 12,
+                            "r": [
+                                  0,
+                                  0.925187,
+                                  1,
+                                  0.945715
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -20723,7 +25488,27 @@ export const CARDS: SecCard[] = [
                 14
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.112907,
+                            1,
+                            0.270536
+                      ]
+                },
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.307102,
+                            1,
+                            0.470988
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -20734,7 +25519,18 @@ export const CARDS: SecCard[] = [
                       14
                 ],
                 "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 14,
+                            "r": [
+                                  0,
+                                  0.112907,
+                                  1,
+                                  0.270536
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -20759,7 +25555,27 @@ export const CARDS: SecCard[] = [
                 14
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.112907,
+                            1,
+                            0.270536
+                      ]
+                },
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.471933,
+                            1,
+                            0.504712
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -20770,7 +25586,18 @@ export const CARDS: SecCard[] = [
                       14
                 ],
                 "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 14,
+                            "r": [
+                                  0,
+                                  0.112907,
+                                  1,
+                                  0.270536
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -20795,7 +25622,27 @@ export const CARDS: SecCard[] = [
                 14
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.112907,
+                            1,
+                            0.270536
+                      ]
+                },
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.504712,
+                            1,
+                            0.945715
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -20806,7 +25653,18 @@ export const CARDS: SecCard[] = [
                       14
                 ],
                 "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 14,
+                            "r": [
+                                  0,
+                                  0.112907,
+                                  1,
+                                  0.270536
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -20828,10 +25686,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                14,
                 15
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.112907,
+                            1,
+                            0.270536
+                      ]
+                },
+                {
+                      "p": 15,
+                      "r": [
+                            0,
+                            0.074356,
+                            1,
+                            0.945145
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -20842,7 +25721,18 @@ export const CARDS: SecCard[] = [
                       14
                 ],
                 "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 14,
+                            "r": [
+                                  0,
+                                  0.112907,
+                                  1,
+                                  0.270536
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -20864,10 +25754,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                14,
                 16
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.112907,
+                            1,
+                            0.270536
+                      ]
+                },
+                {
+                      "p": 16,
+                      "r": [
+                            0,
+                            0.06951,
+                            1,
+                            0.918209
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -20878,7 +25789,18 @@ export const CARDS: SecCard[] = [
                       14
                 ],
                 "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 14,
+                            "r": [
+                                  0,
+                                  0.112907,
+                                  1,
+                                  0.270536
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -20903,7 +25825,27 @@ export const CARDS: SecCard[] = [
                 17
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0,
+                            0.103928,
+                            1,
+                            0.140703
+                      ]
+                },
+                {
+                      "p": 17,
+                      "r": [
+                            0,
+                            0.149035,
+                            1,
+                            0.447401
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -20928,7 +25870,27 @@ export const CARDS: SecCard[] = [
                 17
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0,
+                            0.103928,
+                            1,
+                            0.140703
+                      ]
+                },
+                {
+                      "p": 17,
+                      "r": [
+                            0,
+                            0.448893,
+                            1,
+                            0.928897
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -20949,10 +25911,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                17,
                 18
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0,
+                            0.103928,
+                            1,
+                            0.140703
+                      ]
+                },
+                {
+                      "p": 18,
+                      "r": [
+                            0,
+                            0.06951,
+                            1,
+                            0.918209
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -20975,10 +25958,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                17,
                 19
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0,
+                            0.103928,
+                            1,
+                            0.140703
+                      ]
+                },
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.071221,
+                            1,
+                            0.921558
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -21002,7 +26006,27 @@ export const CARDS: SecCard[] = [
                 20
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.111981,
+                            1,
+                            0.132508
+                      ]
+                },
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.149035,
+                            1,
+                            0.245382
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -21026,7 +26050,36 @@ export const CARDS: SecCard[] = [
                 20
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.111981,
+                            1,
+                            0.132508
+                      ]
+                },
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.149035,
+                            1,
+                            0.245382
+                      ]
+                },
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.250009,
+                            1,
+                            0.952413
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -21047,10 +26100,40 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                20,
                 21
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.111981,
+                            1,
+                            0.132508
+                      ]
+                },
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.149035,
+                            1,
+                            0.245382
+                      ]
+                },
+                {
+                      "p": 21,
+                      "r": [
+                            0,
+                            0.074356,
+                            1,
+                            0.945145
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -21071,10 +26154,40 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                20,
                 22
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.111981,
+                            1,
+                            0.132508
+                      ]
+                },
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.149035,
+                            1,
+                            0.245382
+                      ]
+                },
+                {
+                      "p": 22,
+                      "r": [
+                            0,
+                            0.06951,
+                            1,
+                            0.088275
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -21095,10 +26208,49 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                20,
                 22
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.111981,
+                            1,
+                            0.132508
+                      ]
+                },
+                {
+                      "p": 22,
+                      "r": [
+                            0,
+                            0.06951,
+                            1,
+                            0.088275
+                      ]
+                },
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.149035,
+                            1,
+                            0.245382
+                      ]
+                },
+                {
+                      "p": 22,
+                      "r": [
+                            0,
+                            0.088275,
+                            1,
+                            0.951843
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -21122,7 +26274,27 @@ export const CARDS: SecCard[] = [
                 23
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.108917,
+                            1,
+                            0.129444
+                      ]
+                },
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.142907,
+                            1,
+                            0.407639
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -21146,7 +26318,27 @@ export const CARDS: SecCard[] = [
                 23
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.108917,
+                            1,
+                            0.129444
+                      ]
+                },
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.40913,
+                            1,
+                            0.956166
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -21170,7 +26362,27 @@ export const CARDS: SecCard[] = [
                 23
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.108917,
+                            1,
+                            0.129444
+                      ]
+                },
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.40913,
+                            1,
+                            0.956166
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -21191,10 +26403,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                23,
                 24
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.108917,
+                            1,
+                            0.129444
+                      ]
+                },
+                {
+                      "p": 24,
+                      "r": [
+                            0,
+                            0.068156,
+                            1,
+                            0.679776
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -21215,10 +26448,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                23,
                 24
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.108917,
+                            1,
+                            0.129444
+                      ]
+                },
+                {
+                      "p": 24,
+                      "r": [
+                            0,
+                            0.068156,
+                            1,
+                            0.679776
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -21239,11 +26493,40 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
-                24,
-                25
+                23,
+                24
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.108917,
+                            1,
+                            0.129444
+                      ]
+                },
+                {
+                      "p": 24,
+                      "r": [
+                            0,
+                            0.681482,
+                            1,
+                            0.700247
+                      ]
+                },
+                {
+                      "p": 24,
+                      "r": [
+                            0,
+                            0.700247,
+                            1,
+                            0.716636
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -21265,11 +26548,59 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                23,
                 24,
                 25
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.108917,
+                            1,
+                            0.129444
+                      ]
+                },
+                {
+                      "p": 24,
+                      "r": [
+                            0,
+                            0.681482,
+                            1,
+                            0.700247
+                      ]
+                },
+                {
+                      "p": 24,
+                      "r": [
+                            0,
+                            0.700247,
+                            1,
+                            0.716636
+                      ]
+                },
+                {
+                      "p": 24,
+                      "r": [
+                            0,
+                            0.720199,
+                            1,
+                            0.734788
+                      ]
+                },
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.924617,
+                            1,
+                            0.945145
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -21293,7 +26624,27 @@ export const CARDS: SecCard[] = [
                 26
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.103857,
+                            1,
+                            0.140631
+                      ]
+                },
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.144332,
+                            1,
+                            0.319634
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -21317,7 +26668,27 @@ export const CARDS: SecCard[] = [
                 26
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.103857,
+                            1,
+                            0.140631
+                      ]
+                },
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.144332,
+                            1,
+                            0.319634
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -21341,7 +26712,27 @@ export const CARDS: SecCard[] = [
                 26
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.103857,
+                            1,
+                            0.140631
+                      ]
+                },
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.321791,
+                            1,
+                            0.934313
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -21367,7 +26758,27 @@ export const CARDS: SecCard[] = [
                 26
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.103857,
+                            1,
+                            0.140631
+                      ]
+                },
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.321791,
+                            1,
+                            0.934313
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -21391,10 +26802,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                26,
                 27
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.103857,
+                            1,
+                            0.140631
+                      ]
+                },
+                {
+                      "p": 27,
+                      "r": [
+                            0,
+                            0.069867,
+                            1,
+                            0.953054
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -21415,10 +26847,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                26,
                 28
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.103857,
+                            1,
+                            0.140631
+                      ]
+                },
+                {
+                      "p": 28,
+                      "r": [
+                            0,
+                            0.0859,
+                            1,
+                            0.104665
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -21440,10 +26893,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                26,
                 28
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.103857,
+                            1,
+                            0.140631
+                      ]
+                },
+                {
+                      "p": 28,
+                      "r": [
+                            0,
+                            0.108228,
+                            1,
+                            0.934598
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -21467,7 +26941,27 @@ export const CARDS: SecCard[] = [
                 29
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 29,
+                      "r": [
+                            0,
+                            0.108917,
+                            1,
+                            0.129444
+                      ]
+                },
+                {
+                      "p": 29,
+                      "r": [
+                            0,
+                            0.138061,
+                            1,
+                            0.380632
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -21492,7 +26986,27 @@ export const CARDS: SecCard[] = [
                 29
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 29,
+                      "r": [
+                            0,
+                            0.108917,
+                            1,
+                            0.129444
+                      ]
+                },
+                {
+                      "p": 29,
+                      "r": [
+                            0,
+                            0.38533,
+                            1,
+                            0.954978
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -21513,10 +27027,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                29,
                 30
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 29,
+                      "r": [
+                            0,
+                            0.108917,
+                            1,
+                            0.129444
+                      ]
+                },
+                {
+                      "p": 30,
+                      "r": [
+                            0,
+                            0.071506,
+                            1,
+                            0.922627
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -21537,10 +27072,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                29,
                 31
           ],
           "attribution": "SEC LCVP Link Modules 2012 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 29,
+                      "r": [
+                            0,
+                            0.108917,
+                            1,
+                            0.129444
+                      ]
+                },
+                {
+                      "p": 31,
+                      "r": [
+                            0,
+                            0.06951,
+                            1,
+                            0.934741
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -21563,7 +27119,18 @@ export const CARDS: SecCard[] = [
                 3
           ],
           "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0,
+                            0.159154,
+                            1,
+                            0.356546
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -21584,7 +27151,18 @@ export const CARDS: SecCard[] = [
                       2
                 ],
                 "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0,
+                                  0.102589,
+                                  1,
+                                  0.26676
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -21608,7 +27186,18 @@ export const CARDS: SecCard[] = [
                 3
           ],
           "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0,
+                            0.358703,
+                            1,
+                            0.598969
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -21629,7 +27218,18 @@ export const CARDS: SecCard[] = [
                       2
                 ],
                 "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0,
+                                  0.102589,
+                                  1,
+                                  0.26676
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -21653,7 +27253,18 @@ export const CARDS: SecCard[] = [
                 3
           ],
           "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0,
+                            0.603596,
+                            1,
+                            0.935667
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -21674,7 +27285,18 @@ export const CARDS: SecCard[] = [
                       2
                 ],
                 "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0,
+                                  0.102589,
+                                  1,
+                                  0.26676
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -21698,7 +27320,18 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0,
+                            0.135068,
+                            1,
+                            0.669159
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -21719,7 +27352,18 @@ export const CARDS: SecCard[] = [
                       2
                 ],
                 "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0,
+                                  0.102589,
+                                  1,
+                                  0.26676
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -21744,7 +27388,27 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0,
+                            0.671315,
+                            1,
+                            0.705857
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0,
+                            0.336019,
+                            1,
+                            0.356546
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -21765,7 +27429,18 @@ export const CARDS: SecCard[] = [
                       2
                 ],
                 "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0,
+                                  0.102589,
+                                  1,
+                                  0.26676
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -21789,7 +27464,18 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0,
+                            0.361173,
+                            1,
+                            0.928897
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -21810,7 +27496,18 @@ export const CARDS: SecCard[] = [
                       2
                 ],
                 "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0,
+                                  0.102589,
+                                  1,
+                                  0.26676
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -21834,7 +27531,18 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0,
+                            0.122384,
+                            1,
+                            0.939016
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -21855,7 +27563,18 @@ export const CARDS: SecCard[] = [
                       2
                 ],
                 "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0,
+                                  0.102589,
+                                  1,
+                                  0.26676
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -21879,7 +27598,18 @@ export const CARDS: SecCard[] = [
                 7
           ],
           "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0,
+                            0.088608,
+                            1,
+                            0.938945
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -21900,7 +27630,18 @@ export const CARDS: SecCard[] = [
                       2
                 ],
                 "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0,
+                                  0.102589,
+                                  1,
+                                  0.26676
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -21925,7 +27666,18 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.092598,
+                            1,
+                            0.861985
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -21936,7 +27688,18 @@ export const CARDS: SecCard[] = [
                       9
                 ],
                 "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 9,
+                            "r": [
+                                  0,
+                                  0.140841,
+                                  1,
+                                  0.948565
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -21961,7 +27724,18 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.092598,
+                            1,
+                            0.861985
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -21969,11 +27743,21 @@ export const CARDS: SecCard[] = [
                 "label": "OFFICIAL SOURCE",
                 "title": "Original question",
                 "pages": [
-                      10,
-                      11
+                      10
                 ],
                 "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 10,
+                            "r": [
+                                  0,
+                                  0.129548,
+                                  1,
+                                  0.162327
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -21999,7 +27783,18 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.092598,
+                            1,
+                            0.861985
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -22007,11 +27802,30 @@ export const CARDS: SecCard[] = [
                 "label": "OFFICIAL SOURCE",
                 "title": "Original question",
                 "pages": [
-                      10,
-                      11
+                      10
                 ],
                 "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 10,
+                            "r": [
+                                  0,
+                                  0.129548,
+                                  1,
+                                  0.162327
+                            ]
+                      },
+                      {
+                            "p": 10,
+                            "r": [
+                                  0,
+                                  0.162327,
+                                  1,
+                                  0.195106
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -22036,7 +27850,18 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.092598,
+                            1,
+                            0.861985
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -22048,7 +27873,27 @@ export const CARDS: SecCard[] = [
                       11
                 ],
                 "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 10,
+                            "r": [
+                                  0,
+                                  0.195106,
+                                  1,
+                                  0.213458
+                            ]
+                      },
+                      {
+                            "p": 11,
+                            "r": [
+                                  0,
+                                  0.510247,
+                                  1,
+                                  0.530774
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -22073,7 +27918,18 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.092598,
+                            1,
+                            0.861985
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -22081,11 +27937,21 @@ export const CARDS: SecCard[] = [
                 "label": "OFFICIAL SOURCE",
                 "title": "Original question",
                 "pages": [
-                      11,
-                      12
+                      11
                 ],
                 "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 11,
+                            "r": [
+                                  0,
+                                  0.551957,
+                                  1,
+                                  0.584536
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -22111,7 +27977,18 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.092598,
+                            1,
+                            0.861985
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -22123,7 +28000,27 @@ export const CARDS: SecCard[] = [
                       12
                 ],
                 "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 11,
+                            "r": [
+                                  0,
+                                  0.588099,
+                                  1,
+                                  0.619277
+                            ]
+                      },
+                      {
+                            "p": 12,
+                            "r": [
+                                  0,
+                                  0.911791,
+                                  1,
+                                  0.932318
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -22148,7 +28045,27 @@ export const CARDS: SecCard[] = [
                 14
           ],
           "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.108133,
+                            1,
+                            0.12866
+                      ]
+                },
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.141838,
+                            1,
+                            0.440204
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -22172,7 +28089,27 @@ export const CARDS: SecCard[] = [
                 14
           ],
           "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.108133,
+                            1,
+                            0.12866
+                      ]
+                },
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.444831,
+                            1,
+                            0.952484
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -22196,7 +28133,27 @@ export const CARDS: SecCard[] = [
                 14
           ],
           "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.108133,
+                            1,
+                            0.12866
+                      ]
+                },
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.444831,
+                            1,
+                            0.952484
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -22217,10 +28174,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                14,
                 15
           ],
           "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.108133,
+                            1,
+                            0.12866
+                      ]
+                },
+                {
+                      "p": 15,
+                      "r": [
+                            0,
+                            0.054118,
+                            1,
+                            0.920133
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -22241,10 +28219,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                14,
                 16
           ],
           "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.108133,
+                            1,
+                            0.12866
+                      ]
+                },
+                {
+                      "p": 16,
+                      "r": [
+                            0,
+                            0.054332,
+                            1,
+                            0.938375
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -22265,10 +28264,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                14,
                 16
           ],
           "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.108133,
+                            1,
+                            0.12866
+                      ]
+                },
+                {
+                      "p": 16,
+                      "r": [
+                            0,
+                            0.054332,
+                            1,
+                            0.938375
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -22292,7 +28312,27 @@ export const CARDS: SecCard[] = [
                 17
           ],
           "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0,
+                            0.091743,
+                            1,
+                            0.11227
+                      ]
+                },
+                {
+                      "p": 17,
+                      "r": [
+                            0,
+                            0.125449,
+                            1,
+                            0.524147
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -22316,7 +28356,27 @@ export const CARDS: SecCard[] = [
                 17
           ],
           "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0,
+                            0.091743,
+                            1,
+                            0.11227
+                      ]
+                },
+                {
+                      "p": 17,
+                      "r": [
+                            0,
+                            0.525924,
+                            1,
+                            0.955121
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -22340,10 +28400,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                17,
                 18
           ],
           "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0,
+                            0.091743,
+                            1,
+                            0.11227
+                      ]
+                },
+                {
+                      "p": 18,
+                      "r": [
+                            0,
+                            0.054332,
+                            1,
+                            0.938375
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -22364,10 +28445,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                17,
                 19
           ],
           "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0,
+                            0.091743,
+                            1,
+                            0.11227
+                      ]
+                },
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.057539,
+                            1,
+                            0.928256
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -22391,7 +28493,27 @@ export const CARDS: SecCard[] = [
                 20
           ],
           "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.092099,
+                            1,
+                            0.112627
+                      ]
+                },
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.126019,
+                            1,
+                            0.373648
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -22415,7 +28537,18 @@ export const CARDS: SecCard[] = [
                 20
           ],
           "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original pie chart, its title, legend, percentages and question before answering."
+          "presentationNote": "Read the complete original pie chart, its title, legend, percentages and question before answering.",
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.092099,
+                            1,
+                            0.112627
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -22436,10 +28569,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                20,
                 21
           ],
           "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.092099,
+                            1,
+                            0.112627
+                      ]
+                },
+                {
+                      "p": 21,
+                      "r": [
+                            0,
+                            0.054403,
+                            1,
+                            0.939586
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -22460,10 +28614,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                20,
                 21
           ],
           "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.092099,
+                            1,
+                            0.112627
+                      ]
+                },
+                {
+                      "p": 21,
+                      "r": [
+                            0,
+                            0.054403,
+                            1,
+                            0.939586
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -22484,10 +28659,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                20,
                 22
           ],
           "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.092099,
+                            1,
+                            0.112627
+                      ]
+                },
+                {
+                      "p": 22,
+                      "r": [
+                            0,
+                            0.054332,
+                            1,
+                            0.904669
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -22511,7 +28707,27 @@ export const CARDS: SecCard[] = [
                 23
           ],
           "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.113976,
+                            1,
+                            0.15075
+                      ]
+                },
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.157871,
+                            1,
+                            0.267472
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -22536,7 +28752,36 @@ export const CARDS: SecCard[] = [
                 23
           ],
           "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.113976,
+                            1,
+                            0.15075
+                      ]
+                },
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.157871,
+                            1,
+                            0.267472
+                      ]
+                },
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.268964,
+                            1,
+                            0.950988
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -22557,10 +28802,40 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                23,
                 24
           ],
           "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.113976,
+                            1,
+                            0.15075
+                      ]
+                },
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.157871,
+                            1,
+                            0.267472
+                      ]
+                },
+                {
+                      "p": 24,
+                      "r": [
+                            0,
+                            0.054332,
+                            1,
+                            0.941724
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -22570,7 +28845,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2013 Common Level — © State Examinations Commission.",
     id: "lcvp-2013-cl-c4d", topicId: "lcvp-link-modules-1-1", conceptId: "lcvp-2013-c4d",
     section: "C", questionRef: "2013 CL Section C Q4(d)",
-    stem: "Learning about the businesses operating in your local area is a core part of the Leaving Certificate Vocational Programme. Name a business you have visited as part of your Leaving Certificate Vocational Programme.",
+    stem: "Learning about the businesses operating in your local area is a core part of the Leaving Certificate Vocational Programme.",
     questionText: "Many businesses have been affected by the current economic recession. Describe some of the strategies businesses could use to overcome the effects of this recession.",
     tariffModel: {"kind":"fixed","notation":"Original 2013 marking scheme allocation."}, totalMarks: 8,
     rows: [
@@ -22581,10 +28856,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                23,
                 25
           ],
           "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.113976,
+                            1,
+                            0.15075
+                      ]
+                },
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.054332,
+                            1,
+                            0.911439
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -22608,7 +28904,27 @@ export const CARDS: SecCard[] = [
                 26
           ],
           "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.110627,
+                            1,
+                            0.14733
+                      ]
+                },
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.154308,
+                            1,
+                            0.385335
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -22632,7 +28948,27 @@ export const CARDS: SecCard[] = [
                 26
           ],
           "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.110627,
+                            1,
+                            0.14733
+                      ]
+                },
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.389962,
+                            1,
+                            0.956166
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -22663,10 +28999,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                26,
                 27
           ],
           "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.110627,
+                            1,
+                            0.14733
+                      ]
+                },
+                {
+                      "p": 27,
+                      "r": [
+                            0,
+                            0.059463,
+                            1,
+                            0.925477
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -22688,10 +29045,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                26,
                 28
           ],
           "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.110627,
+                            1,
+                            0.14733
+                      ]
+                },
+                {
+                      "p": 28,
+                      "r": [
+                            0,
+                            0.069154,
+                            1,
+                            0.953482
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -22715,7 +29093,27 @@ export const CARDS: SecCard[] = [
                 29
           ],
           "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 29,
+                      "r": [
+                            0,
+                            0.090745,
+                            1,
+                            0.127662
+                      ]
+                },
+                {
+                      "p": 29,
+                      "r": [
+                            0,
+                            0.129938,
+                            1,
+                            0.438494
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -22739,7 +29137,27 @@ export const CARDS: SecCard[] = [
                 29
           ],
           "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 29,
+                      "r": [
+                            0,
+                            0.090745,
+                            1,
+                            0.127662
+                      ]
+                },
+                {
+                      "p": 29,
+                      "r": [
+                            0,
+                            0.439985,
+                            1,
+                            0.953624
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -22766,10 +29184,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                29,
                 30
           ],
           "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 29,
+                      "r": [
+                            0,
+                            0.090745,
+                            1,
+                            0.127662
+                      ]
+                },
+                {
+                      "p": 30,
+                      "r": [
+                            0,
+                            0.054332,
+                            1,
+                            0.938375
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -22792,10 +29231,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                29,
                 31
           ],
           "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 29,
+                      "r": [
+                            0,
+                            0.090745,
+                            1,
+                            0.127662
+                      ]
+                },
+                {
+                      "p": 31,
+                      "r": [
+                            0,
+                            0.051339,
+                            1,
+                            0.912864
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -22818,7 +29278,18 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0,
+                            0.119335,
+                            1,
+                            0.247506
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -22829,7 +29300,18 @@ export const CARDS: SecCard[] = [
                       3
                 ],
                 "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0,
+                                  0.065463,
+                                  1,
+                                  0.878931
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -22853,7 +29335,18 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0,
+                            0.290213,
+                            1,
+                            0.46677
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -22864,7 +29357,18 @@ export const CARDS: SecCard[] = [
                       3
                 ],
                 "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0,
+                                  0.065463,
+                                  1,
+                                  0.878931
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -22888,7 +29392,18 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0,
+                            0.505686,
+                            1,
+                            0.87829
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -22899,7 +29414,18 @@ export const CARDS: SecCard[] = [
                       3
                 ],
                 "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0,
+                                  0.065463,
+                                  1,
+                                  0.878931
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -22923,7 +29449,18 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0,
+                            0.096104,
+                            1,
+                            0.466698
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -22934,7 +29471,18 @@ export const CARDS: SecCard[] = [
                       3
                 ],
                 "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0,
+                                  0.065463,
+                                  1,
+                                  0.878931
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -22958,7 +29506,18 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0,
+                            0.49571,
+                            1,
+                            0.882779
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -22969,7 +29528,18 @@ export const CARDS: SecCard[] = [
                       3
                 ],
                 "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0,
+                                  0.065463,
+                                  1,
+                                  0.878931
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -22993,7 +29563,18 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.879929
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -23004,7 +29585,18 @@ export const CARDS: SecCard[] = [
                       3
                 ],
                 "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0,
+                                  0.065463,
+                                  1,
+                                  0.878931
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -23028,7 +29620,18 @@ export const CARDS: SecCard[] = [
                 7
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0,
+                            0.094095,
+                            1,
+                            0.882352
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -23039,7 +29642,18 @@ export const CARDS: SecCard[] = [
                       3
                 ],
                 "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0,
+                                  0.065463,
+                                  1,
+                                  0.878931
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -23063,7 +29677,18 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.88285
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -23074,7 +29699,18 @@ export const CARDS: SecCard[] = [
                       3
                 ],
                 "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0,
+                                  0.065463,
+                                  1,
+                                  0.878931
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -23099,7 +29735,18 @@ export const CARDS: SecCard[] = [
                 10
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0,
+                            0.064252,
+                            1,
+                            0.839453
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -23110,7 +29757,18 @@ export const CARDS: SecCard[] = [
                       11
                 ],
                 "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 11,
+                            "r": [
+                                  0,
+                                  0.094807,
+                                  1,
+                                  0.879002
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -23135,7 +29793,18 @@ export const CARDS: SecCard[] = [
                 10
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0,
+                            0.064252,
+                            1,
+                            0.839453
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -23146,7 +29815,18 @@ export const CARDS: SecCard[] = [
                       12
                 ],
                 "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 12,
+                            "r": [
+                                  0,
+                                  0.067814,
+                                  1,
+                                  0.086817
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -23171,7 +29851,18 @@ export const CARDS: SecCard[] = [
                 10
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0,
+                            0.064252,
+                            1,
+                            0.839453
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -23182,7 +29873,18 @@ export const CARDS: SecCard[] = [
                       12
                 ],
                 "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 12,
+                            "r": [
+                                  0,
+                                  0.087577,
+                                  1,
+                                  0.104204
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -23207,7 +29909,18 @@ export const CARDS: SecCard[] = [
                 10
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0,
+                            0.064252,
+                            1,
+                            0.839453
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -23218,7 +29931,18 @@ export const CARDS: SecCard[] = [
                       12
                 ],
                 "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 12,
+                            "r": [
+                                  0,
+                                  0.104964,
+                                  1,
+                                  0.884418
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -23243,7 +29967,18 @@ export const CARDS: SecCard[] = [
                 10
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0,
+                            0.064252,
+                            1,
+                            0.839453
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -23251,11 +29986,21 @@ export const CARDS: SecCard[] = [
                 "label": "OFFICIAL SOURCE",
                 "title": "Original deferred question",
                 "pages": [
-                      13,
-                      14
+                      13
                 ],
                 "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 13,
+                            "r": [
+                                  0,
+                                  0.067814,
+                                  1,
+                                  0.086817
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -23280,7 +30025,18 @@ export const CARDS: SecCard[] = [
                 10
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0,
+                            0.064252,
+                            1,
+                            0.839453
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -23288,11 +30044,21 @@ export const CARDS: SecCard[] = [
                 "label": "OFFICIAL SOURCE",
                 "title": "Original deferred question",
                 "pages": [
-                      13,
-                      14
+                      13
                 ],
                 "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 13,
+                            "r": [
+                                  0,
+                                  0.067814,
+                                  1,
+                                  0.086817
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -23317,7 +30083,18 @@ export const CARDS: SecCard[] = [
                 10
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0,
+                            0.064252,
+                            1,
+                            0.839453
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -23325,11 +30102,21 @@ export const CARDS: SecCard[] = [
                 "label": "OFFICIAL SOURCE",
                 "title": "Original deferred question",
                 "pages": [
-                      13,
-                      14
+                      13
                 ],
                 "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 13,
+                            "r": [
+                                  0,
+                                  0.093895,
+                                  1,
+                                  0.88734
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -23354,7 +30141,27 @@ export const CARDS: SecCard[] = [
                 18
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.181306
+                      ]
+                },
+                {
+                      "p": 18,
+                      "r": [
+                            0,
+                            0.199572,
+                            1,
+                            0.526983
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -23378,7 +30185,27 @@ export const CARDS: SecCard[] = [
                 18
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.181306
+                      ]
+                },
+                {
+                      "p": 18,
+                      "r": [
+                            0,
+                            0.555083,
+                            1,
+                            0.882494
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -23407,10 +30234,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original deferred question",
           "pages": [
+                18,
                 19
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.181306
+                      ]
+                },
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.88285
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -23431,10 +30279,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original deferred question",
           "pages": [
+                18,
                 20
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.181306
+                      ]
+                },
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.869952
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -23458,7 +30327,27 @@ export const CARDS: SecCard[] = [
                 21
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 21,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.118741
+                      ]
+                },
+                {
+                      "p": 21,
+                      "r": [
+                            0,
+                            0.131591,
+                            1,
+                            0.308931
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -23482,7 +30371,36 @@ export const CARDS: SecCard[] = [
                 21
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 21,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.118741
+                      ]
+                },
+                {
+                      "p": 21,
+                      "r": [
+                            0,
+                            0.131591,
+                            1,
+                            0.308931
+                      ]
+                },
+                {
+                      "p": 21,
+                      "r": [
+                            0,
+                            0.341805,
+                            1,
+                            0.881283
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -23503,10 +30421,49 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original deferred question",
           "pages": [
+                21,
                 22
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 21,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.118741
+                      ]
+                },
+                {
+                      "p": 21,
+                      "r": [
+                            0,
+                            0.131591,
+                            1,
+                            0.308931
+                      ]
+                },
+                {
+                      "p": 22,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                },
+                {
+                      "p": 22,
+                      "r": [
+                            0,
+                            0.111282,
+                            1,
+                            0.130285
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -23527,10 +30484,49 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original deferred question",
           "pages": [
+                21,
                 22
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 21,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.118741
+                      ]
+                },
+                {
+                      "p": 21,
+                      "r": [
+                            0,
+                            0.131591,
+                            1,
+                            0.308931
+                      ]
+                },
+                {
+                      "p": 22,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                },
+                {
+                      "p": 22,
+                      "r": [
+                            0,
+                            0.131045,
+                            1,
+                            0.880285
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -23551,10 +30547,40 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original deferred question",
           "pages": [
+                21,
                 23
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 21,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.118741
+                      ]
+                },
+                {
+                      "p": 21,
+                      "r": [
+                            0,
+                            0.131591,
+                            1,
+                            0.308931
+                      ]
+                },
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.881425
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -23578,7 +30604,27 @@ export const CARDS: SecCard[] = [
                 24
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 24,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 24,
+                      "r": [
+                            0,
+                            0.12867,
+                            1,
+                            0.486366
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -23602,7 +30648,27 @@ export const CARDS: SecCard[] = [
                 24
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 24,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 24,
+                      "r": [
+                            0,
+                            0.520309,
+                            1,
+                            0.878005
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -23625,10 +30691,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original deferred question",
           "pages": [
+                24,
                 25
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 24,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.88285
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -23650,10 +30737,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original deferred question",
           "pages": [
+                24,
                 26
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 24,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.88285
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -23677,7 +30785,27 @@ export const CARDS: SecCard[] = [
                 27
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 27,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.115819
+                      ]
+                },
+                {
+                      "p": 27,
+                      "r": [
+                            0,
+                            0.125819,
+                            1,
+                            0.477672
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -23701,7 +30829,27 @@ export const CARDS: SecCard[] = [
                 27
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 27,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.115819
+                      ]
+                },
+                {
+                      "p": 27,
+                      "r": [
+                            0,
+                            0.521092,
+                            1,
+                            0.878789
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -23722,10 +30870,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original deferred question",
           "pages": [
+                27,
                 28
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 27,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.115819
+                      ]
+                },
+                {
+                      "p": 28,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.865606
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -23746,10 +30915,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original deferred question",
           "pages": [
+                27,
                 28
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 27,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.115819
+                      ]
+                },
+                {
+                      "p": 28,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.865606
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -23770,10 +30960,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original deferred question",
           "pages": [
+                27,
                 29
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 27,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.115819
+                      ]
+                },
+                {
+                      "p": 29,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.882993
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -23794,10 +31005,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original deferred question",
           "pages": [
+                27,
                 29
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 27,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.115819
+                      ]
+                },
+                {
+                      "p": 29,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.882993
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -23821,7 +31053,27 @@ export const CARDS: SecCard[] = [
                 30
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 30,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.128717
+                      ]
+                },
+                {
+                      "p": 30,
+                      "r": [
+                            0,
+                            0.134228,
+                            1,
+                            0.30715
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -23845,7 +31097,27 @@ export const CARDS: SecCard[] = [
                 30
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 30,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.128717
+                      ]
+                },
+                {
+                      "p": 30,
+                      "r": [
+                            0,
+                            0.345938,
+                            1,
+                            0.882494
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -23866,10 +31138,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original deferred question",
           "pages": [
+                30,
                 31
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 30,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.128717
+                      ]
+                },
+                {
+                      "p": 31,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.879929
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -23891,10 +31184,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original deferred question",
           "pages": [
+                30,
                 32
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 30,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.128717
+                      ]
+                },
+                {
+                      "p": 32,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.877078
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -23918,7 +31232,27 @@ export const CARDS: SecCard[] = [
                 33
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 33,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 33,
+                      "r": [
+                            0,
+                            0.119976,
+                            1,
+                            0.138978
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -23942,7 +31276,36 @@ export const CARDS: SecCard[] = [
                 33
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 33,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 33,
+                      "r": [
+                            0,
+                            0.119976,
+                            1,
+                            0.138978
+                      ]
+                },
+                {
+                      "p": 33,
+                      "r": [
+                            0,
+                            0.13981,
+                            1,
+                            0.310356
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -23966,7 +31329,36 @@ export const CARDS: SecCard[] = [
                 33
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 33,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 33,
+                      "r": [
+                            0,
+                            0.119976,
+                            1,
+                            0.138978
+                      ]
+                },
+                {
+                      "p": 33,
+                      "r": [
+                            0,
+                            0.34323,
+                            1,
+                            0.881496
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -23987,10 +31379,40 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original deferred question",
           "pages": [
+                33,
                 34
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 33,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 33,
+                      "r": [
+                            0,
+                            0.119976,
+                            1,
+                            0.138978
+                      ]
+                },
+                {
+                      "p": 34,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.882565
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -24012,10 +31434,40 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original deferred question",
           "pages": [
+                33,
                 34
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 33,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 33,
+                      "r": [
+                            0,
+                            0.119976,
+                            1,
+                            0.138978
+                      ]
+                },
+                {
+                      "p": 34,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.882565
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -24037,10 +31489,40 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original deferred question",
           "pages": [
+                33,
                 35
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 33,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 33,
+                      "r": [
+                            0,
+                            0.119976,
+                            1,
+                            0.138978
+                      ]
+                },
+                {
+                      "p": 35,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.88285
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -24064,7 +31546,27 @@ export const CARDS: SecCard[] = [
                 36
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 36,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 36,
+                      "r": [
+                            0,
+                            0.119905,
+                            1,
+                            0.480309
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -24088,7 +31590,27 @@ export const CARDS: SecCard[] = [
                 36
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 36,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 36,
+                      "r": [
+                            0,
+                            0.51418,
+                            1,
+                            0.874513
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -24110,10 +31632,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original deferred question",
           "pages": [
+                36,
                 37
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 36,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 37,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.879929
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -24134,10 +31677,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original deferred question",
           "pages": [
+                36,
                 38
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 36,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 38,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.867102
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -24160,7 +31724,18 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0,
+                            0.101235,
+                            1,
+                            0.20924
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -24181,7 +31756,18 @@ export const CARDS: SecCard[] = [
                       3
                 ],
                 "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0,
+                                  0.065463,
+                                  1,
+                                  0.878931
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -24205,7 +31791,18 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0,
+                            0.224441,
+                            1,
+                            0.395154
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -24226,7 +31823,18 @@ export const CARDS: SecCard[] = [
                       3
                 ],
                 "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0,
+                                  0.065463,
+                                  1,
+                                  0.878931
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -24250,7 +31858,18 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0,
+                            0.410071,
+                            1,
+                            0.883135
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -24271,7 +31890,18 @@ export const CARDS: SecCard[] = [
                       3
                 ],
                 "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0,
+                                  0.065463,
+                                  1,
+                                  0.878931
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -24295,7 +31925,18 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0,
+                            0.096104,
+                            1,
+                            0.484086
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -24316,7 +31957,18 @@ export const CARDS: SecCard[] = [
                       3
                 ],
                 "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0,
+                                  0.065463,
+                                  1,
+                                  0.878931
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -24340,7 +31992,18 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0,
+                            0.491947,
+                            1,
+                            0.879929
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -24361,7 +32024,18 @@ export const CARDS: SecCard[] = [
                       3
                 ],
                 "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0,
+                                  0.065463,
+                                  1,
+                                  0.878931
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -24386,7 +32060,18 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.883207
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -24407,7 +32092,18 @@ export const CARDS: SecCard[] = [
                       3
                 ],
                 "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0,
+                                  0.065463,
+                                  1,
+                                  0.878931
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -24431,7 +32127,18 @@ export const CARDS: SecCard[] = [
                 7
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0,
+                            0.096104,
+                            1,
+                            0.882637
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -24452,7 +32159,18 @@ export const CARDS: SecCard[] = [
                       3
                 ],
                 "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0,
+                                  0.065463,
+                                  1,
+                                  0.878931
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -24476,7 +32194,18 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.879929
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -24497,7 +32226,18 @@ export const CARDS: SecCard[] = [
                       3
                 ],
                 "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0,
+                                  0.065463,
+                                  1,
+                                  0.878931
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -24522,7 +32262,18 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.064252,
+                            1,
+                            0.834394
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -24533,7 +32284,18 @@ export const CARDS: SecCard[] = [
                       10
                 ],
                 "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 10,
+                            "r": [
+                                  0,
+                                  0.087838,
+                                  1,
+                                  0.865891
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -24558,7 +32320,18 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.064252,
+                            1,
+                            0.834394
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -24569,7 +32342,18 @@ export const CARDS: SecCard[] = [
                       11
                 ],
                 "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 11,
+                            "r": [
+                                  0,
+                                  0.067814,
+                                  1,
+                                  0.104204
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -24594,7 +32378,18 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.064252,
+                            1,
+                            0.834394
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -24605,7 +32400,18 @@ export const CARDS: SecCard[] = [
                       11
                 ],
                 "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 11,
+                            "r": [
+                                  0,
+                                  0.104964,
+                                  1,
+                                  0.874228
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -24630,7 +32436,18 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.064252,
+                            1,
+                            0.834394
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -24641,7 +32458,18 @@ export const CARDS: SecCard[] = [
                       11
                 ],
                 "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 11,
+                            "r": [
+                                  0,
+                                  0.104964,
+                                  1,
+                                  0.874228
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -24666,7 +32494,18 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.064252,
+                            1,
+                            0.834394
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -24677,7 +32516,18 @@ export const CARDS: SecCard[] = [
                       12
                 ],
                 "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 12,
+                            "r": [
+                                  0,
+                                  0.067814,
+                                  1,
+                                  0.104204
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -24702,7 +32552,18 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.064252,
+                            1,
+                            0.834394
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -24713,7 +32574,18 @@ export const CARDS: SecCard[] = [
                       12
                 ],
                 "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 12,
+                            "r": [
+                                  0,
+                                  0.104964,
+                                  1,
+                                  0.138978
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -24738,7 +32610,18 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.064252,
+                            1,
+                            0.834394
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -24746,11 +32629,21 @@ export const CARDS: SecCard[] = [
                 "label": "OFFICIAL SOURCE",
                 "title": "Original deferred question",
                 "pages": [
-                      12,
-                      13
+                      12
                 ],
                 "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 12,
+                            "r": [
+                                  0,
+                                  0.13981,
+                                  1,
+                                  0.873943
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -24775,7 +32668,27 @@ export const CARDS: SecCard[] = [
                 16
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.121591
+                      ]
+                },
+                {
+                      "p": 16,
+                      "r": [
+                            0,
+                            0.137434,
+                            1,
+                            0.42658
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -24799,7 +32712,27 @@ export const CARDS: SecCard[] = [
                 16
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.121591
+                      ]
+                },
+                {
+                      "p": 16,
+                      "r": [
+                            0,
+                            0.137434,
+                            1,
+                            0.42658
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -24823,7 +32756,36 @@ export const CARDS: SecCard[] = [
                 16
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.121591
+                      ]
+                },
+                {
+                      "p": 16,
+                      "r": [
+                            0,
+                            0.137434,
+                            1,
+                            0.42658
+                      ]
+                },
+                {
+                      "p": 16,
+                      "r": [
+                            0,
+                            0.463444,
+                            1,
+                            0.864323
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -24844,10 +32806,40 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original deferred question",
           "pages": [
+                16,
                 17
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.121591
+                      ]
+                },
+                {
+                      "p": 16,
+                      "r": [
+                            0,
+                            0.137434,
+                            1,
+                            0.42658
+                      ]
+                },
+                {
+                      "p": 17,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.874157
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -24868,10 +32860,40 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original deferred question",
           "pages": [
+                16,
                 18
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.121591
+                      ]
+                },
+                {
+                      "p": 16,
+                      "r": [
+                            0,
+                            0.137434,
+                            1,
+                            0.42658
+                      ]
+                },
+                {
+                      "p": 18,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.086817
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -24892,10 +32914,40 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original deferred question",
           "pages": [
+                16,
                 18
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.121591
+                      ]
+                },
+                {
+                      "p": 16,
+                      "r": [
+                            0,
+                            0.137434,
+                            1,
+                            0.42658
+                      ]
+                },
+                {
+                      "p": 18,
+                      "r": [
+                            0,
+                            0.087577,
+                            1,
+                            0.867102
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -24916,10 +32968,40 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original deferred question",
           "pages": [
+                16,
                 18
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.121591
+                      ]
+                },
+                {
+                      "p": 16,
+                      "r": [
+                            0,
+                            0.137434,
+                            1,
+                            0.42658
+                      ]
+                },
+                {
+                      "p": 18,
+                      "r": [
+                            0,
+                            0.087577,
+                            1,
+                            0.867102
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -24943,7 +33025,27 @@ export const CARDS: SecCard[] = [
                 19
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.119976,
+                            1,
+                            0.411544
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -24967,7 +33069,27 @@ export const CARDS: SecCard[] = [
                 19
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.119976,
+                            1,
+                            0.411544
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -24991,7 +33113,36 @@ export const CARDS: SecCard[] = [
                 19
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.119976,
+                            1,
+                            0.411544
+                      ]
+                },
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.441211,
+                            1,
+                            0.859477
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -25015,7 +33166,36 @@ export const CARDS: SecCard[] = [
                 19
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.119976,
+                            1,
+                            0.411544
+                      ]
+                },
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.441211,
+                            1,
+                            0.859477
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -25036,10 +33216,40 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original deferred question",
           "pages": [
+                19,
                 20
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.119976,
+                            1,
+                            0.411544
+                      ]
+                },
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.879929
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -25060,10 +33270,40 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original deferred question",
           "pages": [
+                19,
                 21
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.119976,
+                            1,
+                            0.411544
+                      ]
+                },
+                {
+                      "p": 21,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.879929
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -25087,7 +33327,27 @@ export const CARDS: SecCard[] = [
                 22
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 22,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 22,
+                      "r": [
+                            0,
+                            0.12867,
+                            1,
+                            0.408337
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -25111,7 +33371,27 @@ export const CARDS: SecCard[] = [
                 22
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 22,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 22,
+                      "r": [
+                            0,
+                            0.424964,
+                            1,
+                            0.866318
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -25135,7 +33415,27 @@ export const CARDS: SecCard[] = [
                 22
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 22,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 22,
+                      "r": [
+                            0,
+                            0.424964,
+                            1,
+                            0.866318
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -25159,10 +33459,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original deferred question",
           "pages": [
+                22,
                 23
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 22,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.865463
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -25186,10 +33507,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original deferred question",
           "pages": [
+                22,
                 24
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 22,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 24,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.879929
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -25213,7 +33555,27 @@ export const CARDS: SecCard[] = [
                 25
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.121591
+                      ]
+                },
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.137434,
+                            1,
+                            0.484798
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -25237,7 +33599,27 @@ export const CARDS: SecCard[] = [
                 25
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.121591
+                      ]
+                },
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.493444,
+                            1,
+                            0.877221
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -25261,7 +33643,27 @@ export const CARDS: SecCard[] = [
                 25
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.121591
+                      ]
+                },
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.493444,
+                            1,
+                            0.877221
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -25285,7 +33687,27 @@ export const CARDS: SecCard[] = [
                 25
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.121591
+                      ]
+                },
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.493444,
+                            1,
+                            0.877221
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -25306,10 +33728,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original deferred question",
           "pages": [
+                25,
                 26
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.121591
+                      ]
+                },
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.87209
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -25330,10 +33773,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original deferred question",
           "pages": [
+                25,
                 27
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.121591
+                      ]
+                },
+                {
+                      "p": 27,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.854632
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -25357,7 +33821,27 @@ export const CARDS: SecCard[] = [
                 28
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 28,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 28,
+                      "r": [
+                            0,
+                            0.122897,
+                            1,
+                            0.419953
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -25387,7 +33871,27 @@ export const CARDS: SecCard[] = [
                 28
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 28,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 28,
+                      "r": [
+                            0,
+                            0.436579,
+                            1,
+                            0.873587
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -25408,10 +33912,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original deferred question",
           "pages": [
+                28,
                 29
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 28,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 29,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.862542
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -25432,10 +33957,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original deferred question",
           "pages": [
+                28,
                 30
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 28,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 30,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.867102
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -25459,7 +34005,27 @@ export const CARDS: SecCard[] = [
                 31
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 31,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.121591
+                      ]
+                },
+                {
+                      "p": 31,
+                      "r": [
+                            0,
+                            0.131591,
+                            1,
+                            0.4719
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -25483,7 +34049,27 @@ export const CARDS: SecCard[] = [
                 31
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 31,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.121591
+                      ]
+                },
+                {
+                      "p": 31,
+                      "r": [
+                            0,
+                            0.488456,
+                            1,
+                            0.876366
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -25507,7 +34093,27 @@ export const CARDS: SecCard[] = [
                 31
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 31,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.121591
+                      ]
+                },
+                {
+                      "p": 31,
+                      "r": [
+                            0,
+                            0.488456,
+                            1,
+                            0.876366
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -25528,10 +34134,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original deferred question",
           "pages": [
+                31,
                 32
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 31,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.121591
+                      ]
+                },
+                {
+                      "p": 32,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.864964
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -25552,10 +34179,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original deferred question",
           "pages": [
+                31,
                 33
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 31,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.121591
+                      ]
+                },
+                {
+                      "p": 33,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.878147
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -25579,7 +34227,27 @@ export const CARDS: SecCard[] = [
                 34
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 34,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.133206
+                      ]
+                },
+                {
+                      "p": 34,
+                      "r": [
+                            0,
+                            0.148978,
+                            1,
+                            0.443183
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -25603,7 +34271,27 @@ export const CARDS: SecCard[] = [
                 34
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 34,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.133206
+                      ]
+                },
+                {
+                      "p": 34,
+                      "r": [
+                            0,
+                            0.449477,
+                            1,
+                            0.883064
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -25624,10 +34312,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original deferred question",
           "pages": [
+                34,
                 35
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 34,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.133206
+                      ]
+                },
+                {
+                      "p": 35,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.87209
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -25648,10 +34357,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original deferred question",
           "pages": [
+                34,
                 36
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 34,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.133206
+                      ]
+                },
+                {
+                      "p": 36,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.864109
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -25675,7 +34405,18 @@ export const CARDS: SecCard[] = [
                 3
           ],
           "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0,
+                            0.610817,
+                            1,
+                            0.953981
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -25696,7 +34437,18 @@ export const CARDS: SecCard[] = [
                       2
                 ],
                 "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0,
+                                  0.103373,
+                                  1,
+                                  0.271178
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -25721,7 +34473,18 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0,
+                            0.115472,
+                            1,
+                            0.947069
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -25742,7 +34505,18 @@ export const CARDS: SecCard[] = [
                       2
                 ],
                 "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0,
+                                  0.103373,
+                                  1,
+                                  0.271178
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -25767,7 +34541,27 @@ export const CARDS: SecCard[] = [
                 14
           ],
           "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.108632,
+                            1,
+                            0.129159
+                      ]
+                },
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.142337,
+                            1,
+                            0.440703
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -25788,10 +34582,40 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                26,
                 27
           ],
           "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.108489,
+                            1,
+                            0.129016
+                      ]
+                },
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.308394,
+                            1,
+                            0.324783
+                      ]
+                },
+                {
+                      "p": 27,
+                      "r": [
+                            0,
+                            0.06951,
+                            1,
+                            0.64999
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -25815,7 +34639,18 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.110078,
+                            1,
+                            0.901748
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -25823,11 +34658,40 @@ export const CARDS: SecCard[] = [
                 "label": "OFFICIAL SOURCE",
                 "title": "Original question",
                 "pages": [
-                      10,
-                      11
+                      9,
+                      10
                 ],
                 "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 9,
+                            "r": [
+                                  0,
+                                  0.142337,
+                                  1,
+                                  0.945715
+                            ]
+                      },
+                      {
+                            "p": 10,
+                            "r": [
+                                  0,
+                                  0.100294,
+                                  1,
+                                  0.119059
+                            ]
+                      },
+                      {
+                            "p": 10,
+                            "r": [
+                                  0,
+                                  0.139011,
+                                  1,
+                                  0.168227
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -25852,7 +34716,18 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.110078,
+                            1,
+                            0.901748
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -25864,7 +34739,27 @@ export const CARDS: SecCard[] = [
                       12
                 ],
                 "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 11,
+                            "r": [
+                                  0,
+                                  0.509772,
+                                  1,
+                                  0.544313
+                            ]
+                      },
+                      {
+                            "p": 12,
+                            "r": [
+                                  0,
+                                  0.929677,
+                                  1,
+                                  0.950204
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -25889,7 +34784,18 @@ export const CARDS: SecCard[] = [
                 23
           ],
           "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context. The four underlined terms are interpersonal skills, covering letter, references and Personnel Manager."
+          "presentationNote": "Read the complete original source and question in context. The four underlined terms are interpersonal skills, covering letter, references and Personnel Manager.",
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.100437,
+                            1,
+                            0.303814
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -25897,10 +34803,31 @@ export const CARDS: SecCard[] = [
                 "label": "OFFICIAL SOURCE",
                 "title": "Original question",
                 "pages": [
+                      23,
                       25
                 ],
                 "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 23,
+                            "r": [
+                                  0,
+                                  0.100437,
+                                  1,
+                                  0.303814
+                            ]
+                      },
+                      {
+                            "p": 25,
+                            "r": [
+                                  0,
+                                  0.06951,
+                                  1,
+                                  0.918209
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -25925,7 +34852,18 @@ export const CARDS: SecCard[] = [
                 23
           ],
           "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context. The four underlined terms are interpersonal skills, covering letter, references and Personnel Manager."
+          "presentationNote": "Read the complete original source and question in context. The four underlined terms are interpersonal skills, covering letter, references and Personnel Manager.",
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.100437,
+                            1,
+                            0.303814
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -25933,10 +34871,31 @@ export const CARDS: SecCard[] = [
                 "label": "OFFICIAL SOURCE",
                 "title": "Original question",
                 "pages": [
+                      23,
                       25
                 ],
                 "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 23,
+                            "r": [
+                                  0,
+                                  0.100437,
+                                  1,
+                                  0.303814
+                            ]
+                      },
+                      {
+                            "p": 25,
+                            "r": [
+                                  0,
+                                  0.06951,
+                                  1,
+                                  0.918209
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -25961,7 +34920,27 @@ export const CARDS: SecCard[] = [
                 29
           ],
           "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 29,
+                      "r": [
+                            0,
+                            0.109059,
+                            1,
+                            0.129586
+                      ]
+                },
+                {
+                      "p": 29,
+                      "r": [
+                            0,
+                            0.134712,
+                            1,
+                            0.373933
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -25986,7 +34965,27 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0,
+                            0.719976,
+                            1,
+                            0.738978
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0,
+                            0.354133,
+                            1,
+                            0.373135
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -26007,7 +35006,18 @@ export const CARDS: SecCard[] = [
                       2
                 ],
                 "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0,
+                                  0.09981,
+                                  1,
+                                  0.271591
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -26032,7 +35042,27 @@ export const CARDS: SecCard[] = [
                 14
           ],
           "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.11057,
+                            1,
+                            0.129572
+                      ]
+                },
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.138931,
+                            1,
+                            0.541235
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -26058,7 +35088,45 @@ export const CARDS: SecCard[] = [
                 15
           ],
           "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.11057,
+                            1,
+                            0.129572
+                      ]
+                },
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.138931,
+                            1,
+                            0.541235
+                      ]
+                },
+                {
+                      "p": 14,
+                      "r": [
+                            0,
+                            0.544109,
+                            1,
+                            0.56532
+                      ]
+                },
+                {
+                      "p": 15,
+                      "r": [
+                            0,
+                            0.29456,
+                            1,
+                            0.313563
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -26082,7 +35150,27 @@ export const CARDS: SecCard[] = [
                 20
           ],
           "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.109857,
+                            1,
+                            0.128859
+                      ]
+                },
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.143634,
+                            1,
+                            0.425154
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -26106,7 +35194,27 @@ export const CARDS: SecCard[] = [
                 23
           ],
           "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.109857,
+                            1,
+                            0.128859
+                      ]
+                },
+                {
+                      "p": 23,
+                      "r": [
+                            0,
+                            0.137434,
+                            1,
+                            0.498551
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -26130,7 +35238,18 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -26151,7 +35270,18 @@ export const CARDS: SecCard[] = [
                       3
                 ],
                 "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0,
+                                  0.091543,
+                                  1,
+                                  0.254917
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -26176,7 +35306,18 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.121846,
+                            1,
+                            0.806104
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -26187,7 +35328,18 @@ export const CARDS: SecCard[] = [
                       11
                 ],
                 "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 11,
+                            "r": [
+                                  0,
+                                  0.087577,
+                                  1,
+                                  0.121591
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -26211,10 +35363,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                16,
                 17
           ],
           "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                },
+                {
+                      "p": 17,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -26235,10 +35408,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                16,
                 18
           ],
           "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                },
+                {
+                      "p": 18,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.121591
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -26259,10 +35453,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                16,
                 18
           ],
           "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                },
+                {
+                      "p": 18,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.121591
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -26286,7 +35501,27 @@ export const CARDS: SecCard[] = [
                 19
           ],
           "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.121591
+                      ]
+                },
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.137434,
+                            1,
+                            0.173824
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -26307,10 +35542,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                19,
                 21
           ],
           "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.121591
+                      ]
+                },
+                {
+                      "p": 21,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -26331,10 +35587,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                25,
                 26
           ],
           "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.085202,
+                            1,
+                            0.128717
+                      ]
+                },
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -26358,7 +35635,18 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.114108,
+                            1,
+                            0.886484
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -26369,7 +35657,27 @@ export const CARDS: SecCard[] = [
                       12
                 ],
                 "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 12,
+                            "r": [
+                                  0,
+                                  0.067814,
+                                  1,
+                                  0.086817
+                            ]
+                      },
+                      {
+                            "p": 12,
+                            "r": [
+                                  0,
+                                  0.087577,
+                                  1,
+                                  0.104204
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -26394,7 +35702,27 @@ export const CARDS: SecCard[] = [
                 16
           ],
           "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.086817
+                      ]
+                },
+                {
+                      "p": 16,
+                      "r": [
+                            0,
+                            0.093895,
+                            1,
+                            0.411188
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -26418,7 +35746,27 @@ export const CARDS: SecCard[] = [
                 25
           ],
           "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.086817
+                      ]
+                },
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.093895,
+                            1,
+                            0.39095
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -26439,10 +35787,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                28,
                 30
           ],
           "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 28,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.086817
+                      ]
+                },
+                {
+                      "p": 30,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.897387
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -26466,7 +35835,27 @@ export const CARDS: SecCard[] = [
                 25
           ],
           "attribution": "SEC LCVP Link Modules 2020 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                },
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.111282,
+                            1,
+                            0.147672
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -26491,7 +35880,27 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.086817
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0,
+                            0.102589,
+                            1,
+                            0.121591
+                      ]
+                }
+          ]
     },
     videoMaterial: {
           "kind": "source-video",
@@ -26512,7 +35921,18 @@ export const CARDS: SecCard[] = [
                       3
                 ],
                 "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0,
+                                  0.065463,
+                                  1,
+                                  0.878931
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -26537,7 +35957,18 @@ export const CARDS: SecCard[] = [
                 10
           ],
           "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0,
+                            0.064252,
+                            1,
+                            0.883491
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -26548,7 +35979,18 @@ export const CARDS: SecCard[] = [
                       13
                 ],
                 "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 13,
+                            "r": [
+                                  0,
+                                  0.067814,
+                                  1,
+                                  0.104204
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -26573,7 +36015,36 @@ export const CARDS: SecCard[] = [
                 21
           ],
           "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 21,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 21,
+                      "r": [
+                            0,
+                            0.11881,
+                            1,
+                            0.13215
+                      ]
+                },
+                {
+                      "p": 21,
+                      "r": [
+                            0,
+                            0.138088,
+                            1,
+                            0.434489
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -26597,7 +36068,27 @@ export const CARDS: SecCard[] = [
                 24
           ],
           "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 24,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 24,
+                      "r": [
+                            0,
+                            0.461235,
+                            1,
+                            0.882351
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -26621,7 +36112,18 @@ export const CARDS: SecCard[] = [
                 10
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0,
+                            0.064252,
+                            1,
+                            0.839453
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -26632,7 +36134,18 @@ export const CARDS: SecCard[] = [
                       12
                 ],
                 "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 12,
+                            "r": [
+                                  0,
+                                  0.067814,
+                                  1,
+                                  0.086817
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -26657,7 +36170,36 @@ export const CARDS: SecCard[] = [
                 21
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 21,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 21,
+                      "r": [
+                            0,
+                            0.121472,
+                            1,
+                            0.140475
+                      ]
+                },
+                {
+                      "p": 21,
+                      "r": [
+                            0,
+                            0.141235,
+                            1,
+                            0.490713
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -26680,10 +36222,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                30,
                 32
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 30,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 32,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.867102
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -26704,10 +36267,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                36,
                 37
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 36,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.115819
+                      ]
+                },
+                {
+                      "p": 37,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.879929
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -26732,7 +36316,18 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.064252,
+                            1,
+                            0.841164
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -26743,7 +36338,18 @@ export const CARDS: SecCard[] = [
                       12
                 ],
                 "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 12,
+                            "r": [
+                                  0,
+                                  0.067814,
+                                  1,
+                                  0.121591
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -26768,7 +36374,18 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.064252,
+                            1,
+                            0.841164
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -26779,7 +36396,18 @@ export const CARDS: SecCard[] = [
                       12
                 ],
                 "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 12,
+                            "r": [
+                                  0,
+                                  0.067814,
+                                  1,
+                                  0.121591
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -26801,10 +36429,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                25,
                 26
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.865606
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -26825,10 +36474,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                25,
                 26
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.865606
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -26849,10 +36519,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                25,
                 26
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 26,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.865606
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -26873,10 +36564,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                25,
                 27
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.112897
+                      ]
+                },
+                {
+                      "p": 27,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.867102
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -26898,10 +36610,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                28,
                 30
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 28,
+                      "r": [
+                            0,
+                            0.085202,
+                            1,
+                            0.138978
+                      ]
+                },
+                {
+                      "p": 30,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.879929
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -26925,7 +36658,27 @@ export const CARDS: SecCard[] = [
                 31
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 31,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.115819
+                      ]
+                },
+                {
+                      "p": 31,
+                      "r": [
+                            0,
+                            0.131591,
+                            1,
+                            0.423515
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -26949,7 +36702,27 @@ export const CARDS: SecCard[] = [
                 34
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 34,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                },
+                {
+                      "p": 34,
+                      "r": [
+                            0,
+                            0.435083,
+                            1,
+                            0.863539
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -26973,7 +36746,18 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.064252,
+                            1,
+                            0.819145
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -26984,7 +36768,18 @@ export const CARDS: SecCard[] = [
                       12
                 ],
                 "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 12,
+                            "r": [
+                                  0,
+                                  0.11684,
+                                  1,
+                                  0.170689
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -27009,7 +36804,36 @@ export const CARDS: SecCard[] = [
                 16
           ],
           "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.11133
+                      ]
+                },
+                {
+                      "p": 16,
+                      "r": [
+                            0,
+                            0.349786,
+                            1,
+                            0.463563
+                      ]
+                },
+                {
+                      "p": 16,
+                      "r": [
+                            0,
+                            0.468432,
+                            1,
+                            0.487434
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -27033,7 +36857,36 @@ export const CARDS: SecCard[] = [
                 19
           ],
           "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.118456
+                      ]
+                },
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.131092,
+                            1,
+                            0.150095
+                      ]
+                },
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.155605,
+                            1,
+                            0.192066
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -27056,10 +36909,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                19,
                 21
           ],
           "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.118456
+                      ]
+                },
+                {
+                      "p": 21,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -27083,10 +36957,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                22,
                 24
           ],
           "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 22,
+                      "r": [
+                            0,
+                            0.065805,
+                            1,
+                            0.11133
+                      ]
+                },
+                {
+                      "p": 24,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -27110,10 +37005,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                28,
                 29
           ],
           "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 28,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.11133
+                      ]
+                },
+                {
+                      "p": 29,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -27137,7 +37053,27 @@ export const CARDS: SecCard[] = [
                 34
           ],
           "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 34,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.11133
+                      ]
+                },
+                {
+                      "p": 34,
+                      "r": [
+                            0,
+                            0.11684,
+                            1,
+                            0.135843
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -27161,7 +37097,18 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.064679,
+                            1,
+                            0.883491
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -27172,7 +37119,18 @@ export const CARDS: SecCard[] = [
                       12
                 ],
                 "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 12,
+                            "r": [
+                                  0,
+                                  0.109715,
+                                  1,
+                                  0.163563
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
@@ -27197,7 +37155,36 @@ export const CARDS: SecCard[] = [
                 19
           ],
           "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.11133
+                      ]
+                },
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.116841,
+                            1,
+                            0.135843
+                      ]
+                },
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.141354,
+                            1,
+                            0.160356
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -27222,7 +37209,27 @@ export const CARDS: SecCard[] = [
                 19
           ],
           "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.11133
+                      ]
+                },
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.428954,
+                            1,
+                            0.465344
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -27246,10 +37253,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                19,
                 21
           ],
           "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.11133
+                      ]
+                },
+                {
+                      "p": 21,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -27273,7 +37301,27 @@ export const CARDS: SecCard[] = [
                 25
           ],
           "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.11133
+                      ]
+                },
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.116841,
+                            1,
+                            0.15323
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -27296,10 +37344,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                25,
                 27
           ],
           "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 25,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.11133
+                      ]
+                },
+                {
+                      "p": 27,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -27320,10 +37389,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                31,
                 32
           ],
           "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 31,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.115819
+                      ]
+                },
+                {
+                      "p": 32,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -27346,10 +37436,31 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                19,
                 20
           ],
           "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.11133
+                      ]
+                },
+                {
+                      "p": 20,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -27373,7 +37484,36 @@ export const CARDS: SecCard[] = [
                 28
           ],
           "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 28,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.11133
+                      ]
+                },
+                {
+                      "p": 28,
+                      "r": [
+                            0,
+                            0.11684,
+                            1,
+                            0.135843
+                      ]
+                },
+                {
+                      "p": 28,
+                      "r": [
+                            0,
+                            0.141354,
+                            1,
+                            0.160356
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -27394,10 +37534,49 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL SOURCE",
           "title": "Original question",
           "pages": [
+                28,
                 29
           ],
           "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+                {
+                      "p": 28,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.11133
+                      ]
+                },
+                {
+                      "p": 28,
+                      "r": [
+                            0,
+                            0.141354,
+                            1,
+                            0.160356
+                      ]
+                },
+                {
+                      "p": 28,
+                      "r": [
+                            0,
+                            0.11684,
+                            1,
+                            0.135843
+                      ]
+                },
+                {
+                      "p": 29,
+                      "r": [
+                            0,
+                            0.067814,
+                            1,
+                            0.104204
+                      ]
+                }
+          ]
     },
     additionalSourceMaterials: [
           {
@@ -27408,7 +37587,18 @@ export const CARDS: SecCard[] = [
                       28
                 ],
                 "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "Read the complete original source and question in context.",
+                "regions": [
+                      {
+                            "p": 28,
+                            "r": [
+                                  0,
+                                  0.11684,
+                                  1,
+                                  0.160356
+                            ]
+                      }
+                ]
           }
     ],
   } as SecCard,
