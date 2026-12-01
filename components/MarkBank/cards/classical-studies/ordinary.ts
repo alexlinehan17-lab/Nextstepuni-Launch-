@@ -6077,14 +6077,22 @@ export const CARDS: SecCard[] = [
     ],
     sourceMaterial: {
           "kind": "source-illustration",
-          "label": "PAPER X — Question 1",
-          "title": "Paper X — the printed images",
+          "label": "Image A",
+          "title": "Image A",
           "pages": [
                 1
           ],
           "sourceFileid": "LC008GLP004BV",
           "attribution": "SEC Classical Studies 2026 Ordinary Level Paper X — © State Examinations Commission.",
-          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+          "presentationNote": "The original printed material required for this question.",
+          "regions": [
+                [
+                      0.09,
+                      0.4,
+                      0.91,
+                      0.82
+                ]
+          ]
     },
   } as SecCard,
   {
@@ -6102,14 +6110,22 @@ export const CARDS: SecCard[] = [
     ],
     sourceMaterial: {
           "kind": "source-illustration",
-          "label": "PAPER X — Question 1",
-          "title": "Paper X — the printed images",
+          "label": "Image A",
+          "title": "Image A",
           "pages": [
                 1
           ],
           "sourceFileid": "LC008GLP004BV",
           "attribution": "SEC Classical Studies 2026 Ordinary Level Paper X — © State Examinations Commission.",
-          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+          "presentationNote": "The original printed material required for this question.",
+          "regions": [
+                [
+                      0.09,
+                      0.4,
+                      0.91,
+                      0.82
+                ]
+          ]
     },
   } as SecCard,
   {
@@ -6119,7 +6135,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
     id: "clas-2026-ol-q3b", topicId: "classical-studies-3-1", conceptId: "list-architectural-features-temple-shown-image",
     section: "A", questionRef: "2026 OL Q3(b)",
-    stem: "Image D and Image E relate to the worship of the same goddess in ancient Rome.",
     questionText: "List three architectural features of the temple shown in Image D.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
@@ -6127,14 +6142,22 @@ export const CARDS: SecCard[] = [
     ],
     sourceMaterial: {
           "kind": "source-illustration",
-          "label": "PAPER X — Question 3",
-          "title": "Paper X — the printed images",
+          "label": "Image D",
+          "title": "Image D",
           "pages": [
                 3
           ],
           "sourceFileid": "LC008GLP004BV",
           "attribution": "SEC Classical Studies 2026 Ordinary Level Paper X — © State Examinations Commission.",
-          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+          "presentationNote": "The original printed material required for this question.",
+          "regions": [
+                [
+                      0.12,
+                      0.11,
+                      0.71,
+                      0.515
+                ]
+          ]
     },
   } as SecCard,
   {
@@ -6153,14 +6176,22 @@ export const CARDS: SecCard[] = [
     ],
     sourceMaterial: {
           "kind": "source-question",
-          "label": "Question 4",
-          "title": "The printed question",
+          "label": "Question 4(b)",
+          "title": "Question 4(b)",
           "pages": [
                 6
           ],
           "sourceFileid": "LC008GLP000EV",
           "attribution": "SEC Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
-          "presentationNote": "The question page, exactly as it was printed for the examination."
+          "presentationNote": "The original printed material required for this question.",
+          "regions": [
+                [
+                      0.09,
+                      0.415,
+                      0.91,
+                      0.53
+                ]
+          ]
     },
   } as SecCard,
   {
@@ -6178,14 +6209,22 @@ export const CARDS: SecCard[] = [
     ],
     sourceMaterial: {
           "kind": "source-illustration",
-          "label": "PAPER X — Question 6",
-          "title": "Paper X — the printed images",
+          "label": "Image I",
+          "title": "Image I",
           "pages": [
                 5
           ],
           "sourceFileid": "LC008GLP004BV",
           "attribution": "SEC Classical Studies 2026 Ordinary Level Paper X — © State Examinations Commission.",
-          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+          "presentationNote": "The original printed material required for this question.",
+          "regions": [
+                [
+                      0.09,
+                      0.485,
+                      0.92,
+                      0.9
+                ]
+          ]
     },
   } as SecCard,
   {
@@ -6195,7 +6234,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
     id: "clas-2026-ol-q7a", topicId: "classical-studies-1-3", conceptId: "event-took-place-colosseum-ancient-rome",
     section: "A", questionRef: "2026 OL Q7(a)",
-    stem: "Image J shows a reconstruction of the Colosseum in Rome. Image K shows a photograph of the Aviva Stadium in Dublin.",
+    stem: "Image J shows a reconstruction of the Colosseum in Rome.",
     questionText: "Name one event that took place in the Colosseum in ancient Rome.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
@@ -6203,14 +6242,22 @@ export const CARDS: SecCard[] = [
     ],
     sourceMaterial: {
           "kind": "source-illustration",
-          "label": "PAPER X — Question 7",
-          "title": "Paper X — the printed images",
+          "label": "Image J",
+          "title": "Image J",
           "pages": [
                 6
           ],
           "sourceFileid": "LC008GLP004BV",
           "attribution": "SEC Classical Studies 2026 Ordinary Level Paper X — © State Examinations Commission.",
-          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+          "presentationNote": "The original printed material required for this question.",
+          "regions": [
+                [
+                      0.115,
+                      0.115,
+                      0.87,
+                      0.512
+                ]
+          ]
     },
   } as SecCard,
   {
@@ -6228,14 +6275,22 @@ export const CARDS: SecCard[] = [
     ],
     sourceMaterial: {
           "kind": "source-illustration",
-          "label": "PAPER X — Question 7",
-          "title": "Paper X — the printed images",
+          "label": "Images J and K",
+          "title": "Images J and K",
           "pages": [
                 6
           ],
           "sourceFileid": "LC008GLP004BV",
           "attribution": "SEC Classical Studies 2026 Ordinary Level Paper X — © State Examinations Commission.",
-          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+          "presentationNote": "The original printed material required for this question.",
+          "regions": [
+                [
+                      0.115,
+                      0.115,
+                      0.87,
+                      0.905
+                ]
+          ]
     },
   } as SecCard,
 ];

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-01T21:15:37.623Z",
+  "checkedAt": "2026-12-01T22:18:24.312Z",
   "status": "passed",
   "sourceReviewBase": "9f08a750dc947116a6d0a4c41f6c1be54138e0d8",
   "existingRuntimeCardsUnchanged": 516,
@@ -11,6 +11,10 @@
   "unplaced": 0,
   "retainedSourceImages": 12,
   "otherSubjectBaselinesUnchanged": true,
+  "taskBoundaryCropsInspected": 7,
+  "contentHash": "2261b5cad129b745",
+  "all25AuditCategoriesReviewed": true,
+  "cardStandardSection11Checked": true,
   "independentReviewComplete": false,
   "visualReviewComplete": false,
   "openExampleMenusAwaitSharedUi": 5

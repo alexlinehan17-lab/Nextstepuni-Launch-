@@ -28577,14 +28577,22 @@
     "stem": "Image A shows an Olympian god who plays a key role in Homer’s Odyssey.",
     "sourceMaterial": {
       "kind": "source-illustration",
-      "label": "PAPER X — Question 1",
-      "title": "Paper X — the printed images",
+      "label": "Image A",
+      "title": "Image A",
       "pages": [
         1
       ],
       "sourceFileid": "LC008GLP004BV",
       "attribution": "SEC Classical Studies 2026 Ordinary Level Paper X — © State Examinations Commission.",
-      "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+      "presentationNote": "The original printed material required for this question.",
+      "regions": [
+        [
+          0.09,
+          0.4,
+          0.91,
+          0.82
+        ]
+      ]
     }
   },
   {
@@ -28625,14 +28633,22 @@
     "stem": "Image A shows an Olympian god who plays a key role in Homer’s Odyssey.",
     "sourceMaterial": {
       "kind": "source-illustration",
-      "label": "PAPER X — Question 1",
-      "title": "Paper X — the printed images",
+      "label": "Image A",
+      "title": "Image A",
       "pages": [
         1
       ],
       "sourceFileid": "LC008GLP004BV",
       "attribution": "SEC Classical Studies 2026 Ordinary Level Paper X — © State Examinations Commission.",
-      "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+      "presentationNote": "The original printed material required for this question.",
+      "regions": [
+        [
+          0.09,
+          0.4,
+          0.91,
+          0.82
+        ]
+      ]
     }
   },
   {
@@ -28670,17 +28686,24 @@
       }
     ],
     "coversAsks": 1,
-    "stem": "Image D and Image E relate to the worship of the same goddess in ancient Rome.",
     "sourceMaterial": {
       "kind": "source-illustration",
-      "label": "PAPER X — Question 3",
-      "title": "Paper X — the printed images",
+      "label": "Image D",
+      "title": "Image D",
       "pages": [
         3
       ],
       "sourceFileid": "LC008GLP004BV",
       "attribution": "SEC Classical Studies 2026 Ordinary Level Paper X — © State Examinations Commission.",
-      "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+      "presentationNote": "The original printed material required for this question.",
+      "regions": [
+        [
+          0.12,
+          0.11,
+          0.71,
+          0.515
+        ]
+      ]
     }
   },
   {
@@ -28721,14 +28744,22 @@
     "coversAsks": 1,
     "sourceMaterial": {
       "kind": "source-question",
-      "label": "Question 4",
-      "title": "The printed question",
+      "label": "Question 4(b)",
+      "title": "Question 4(b)",
       "pages": [
         6
       ],
       "sourceFileid": "LC008GLP000EV",
       "attribution": "SEC Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
-      "presentationNote": "The question page, exactly as it was printed for the examination."
+      "presentationNote": "The original printed material required for this question.",
+      "regions": [
+        [
+          0.09,
+          0.415,
+          0.91,
+          0.53
+        ]
+      ]
     }
   },
   {
@@ -28774,14 +28805,22 @@
     "stem": "Image I shows a reconstruction of the ancient Greek theatre of Dionysus in Athens.",
     "sourceMaterial": {
       "kind": "source-illustration",
-      "label": "PAPER X — Question 6",
-      "title": "Paper X — the printed images",
+      "label": "Image I",
+      "title": "Image I",
       "pages": [
         5
       ],
       "sourceFileid": "LC008GLP004BV",
       "attribution": "SEC Classical Studies 2026 Ordinary Level Paper X — © State Examinations Commission.",
-      "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+      "presentationNote": "The original printed material required for this question.",
+      "regions": [
+        [
+          0.09,
+          0.485,
+          0.92,
+          0.9
+        ]
+      ]
     }
   },
   {
@@ -28819,17 +28858,25 @@
       }
     ],
     "coversAsks": 1,
-    "stem": "Image J shows a reconstruction of the Colosseum in Rome. Image K shows a photograph of the Aviva Stadium in Dublin.",
+    "stem": "Image J shows a reconstruction of the Colosseum in Rome.",
     "sourceMaterial": {
       "kind": "source-illustration",
-      "label": "PAPER X — Question 7",
-      "title": "Paper X — the printed images",
+      "label": "Image J",
+      "title": "Image J",
       "pages": [
         6
       ],
       "sourceFileid": "LC008GLP004BV",
       "attribution": "SEC Classical Studies 2026 Ordinary Level Paper X — © State Examinations Commission.",
-      "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+      "presentationNote": "The original printed material required for this question.",
+      "regions": [
+        [
+          0.115,
+          0.115,
+          0.87,
+          0.512
+        ]
+      ]
     }
   },
   {
@@ -28869,14 +28916,22 @@
     "stem": "Image J shows a reconstruction of the Colosseum in Rome. Image K shows a photograph of the Aviva Stadium in Dublin.",
     "sourceMaterial": {
       "kind": "source-illustration",
-      "label": "PAPER X — Question 7",
-      "title": "Paper X — the printed images",
+      "label": "Images J and K",
+      "title": "Images J and K",
       "pages": [
         6
       ],
       "sourceFileid": "LC008GLP004BV",
       "attribution": "SEC Classical Studies 2026 Ordinary Level Paper X — © State Examinations Commission.",
-      "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+      "presentationNote": "The original printed material required for this question.",
+      "regions": [
+        [
+          0.115,
+          0.115,
+          0.87,
+          0.905
+        ]
+      ]
     }
   }
 ]

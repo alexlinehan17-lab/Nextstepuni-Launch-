@@ -63,4 +63,24 @@ describe('Classical Studies 2026 Ordinary priced additions', () => {
     expect(additions.reduce((n, c) => n + c.totalMarks, 0)).toBe(55);
     for (const c of additions) expect(tariffReconciles(c), c.id).toBe(true);
   });
+
+  it('keeps neighbouring parts and their images outside each card boundary', () => {
+    for (const c of CARDS.filter(c => c.year === 2026)) {
+      expect(c.sourceMaterial?.regions).toHaveLength(1);
+    }
+    // Source page 5's upper panel belongs to Q5 (Crito); Q6 needs only I below.
+    expect(card('q6a').sourceMaterial!.regions![0][1]).toBeGreaterThan(0.47);
+    // Q3(b) asks about D alone; the lower Image E belongs to other parts.
+    expect(card('q3b').stem).toBeUndefined();
+    expect(card('q3b').sourceMaterial!.regions![0][3]).toBeLessThan(0.54);
+    // Only the comparison needs K. Never strip it from the comparison itself.
+    expect(card('q7a').stem).toBe('Image J shows a reconstruction of the Colosseum in Rome.');
+    expect(card('q7a').sourceMaterial!.regions![0][3]).toBeLessThan(0.53);
+    expect(card('q7b').sourceMaterial!.regions![0][3]).toBeGreaterThan(0.89);
+    // The full true/false grid sits between the unrelated (a) and (c) prompts.
+    const table = card('q4b').sourceMaterial!.regions![0];
+    expect(table[1]).toBeGreaterThan(0.41);
+    expect(table[3]).toBeLessThan(0.54);
+    expect(card('q4b').questionText).not.toMatch(/grief of the mourners|most interesting/);
+  });
 });

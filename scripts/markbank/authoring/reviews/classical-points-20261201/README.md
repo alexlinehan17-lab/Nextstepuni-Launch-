@@ -5,7 +5,7 @@ Q1(a), Q1(b), Q3(b), Q4(b), Q6(a), Q7(a) and Q7(b). The other 34 remain in
 scope. This is a partial authoring batch, not sitting or subject completion.
 The 516 prior authored/runtime card objects, identities, concepts and Atlas
 joins are preserved. No existing correction from PR #462 is replaced by this
-branch; the coordinator must integrate that separate repair before release.
+branch; this terminal must integrate that separately reviewed repair before release.
 
 The source-review base is PR #460 at `9f08a750d`. The addition branch is based
 on main and carries only the five unchanged source-reading files it uses,
@@ -38,10 +38,20 @@ reviewable addition set. Only empty numbered answer spaces are omitted. The
 true/false tick uses the existing glyph map's U+F0FC → U+2713 repair, confirmed
 against the printed page. All three statement labels and statements survive.
 
-Q1 opens Paper X page 1, Q3 page 3, Q6 page 5 and Q7 page 6, with the explicit
-illustration document ID. The Q7 comparison retains both buildings. Q4(b) is
-self-contained and keeps a link to the full question page. Its unrelated
-image lead-in is unnecessary for answering those three statements.
+Q1 opens only Image A on Paper X page 1; Q3 only D on page 3; Q6 only I on
+page 5, excluding the neighbouring Crito cartoon; Q7(a) only J on page 6.
+The Q7(b) comparison retains both J and K, with both complete buildings and
+labels. Q4(b)'s source region contains only its complete three-row true/false
+grid, excluding (a), (c) and their answer boxes. Its unrelated image lead-in
+is unnecessary. Q3(b)'s D/E lead-in is removed and Q7(a) keeps only the exact
+sentence about J. Every attachment has a verified region and explicit source
+file. These changes apply Alex's 1 December CARD-STANDARD section 11.
+
+[The batch audit](AUDIT-CHECKS.md) records all 25 category checks and section 11.
+[boundaries.json](boundaries.json) retains each source region, source/image
+hash and inspected crop, with a per-card reason in `source-records.json`.
+The rendered crops contain no neighbouring question; this source-image check
+is separate from actual app reader/design acceptance.
 
 `verify.mjs` compares complete before/after runtime objects, new authored versus
 runtime fields, all 516 prior Atlas joins, all seven new joins, source image
@@ -73,6 +83,8 @@ preserving each task's limit and the 4+3+3 order-independent allocation. Do
 not convert the example list into an exhaustive answer key, invent answer
 options, or turn the cards into confidence-only holds.
 
+The current menu also repeats its full e.g. list across the heading/options/guidance; shared S9/T1 must present that pool once without losing its qualification.
+
 Q6(a)'s terms are reproduced as printed. The independent scorer should also
 review when descriptions overlap (for example a feature and its Greek name)
 so the same architectural feature is not credited twice. No unstated
@@ -82,3 +94,8 @@ No shared UI, scoring implementation or stylesheet is changed. No old-frame
 capture is offered as approved-design acceptance, and no browser retry or
 bypass of the earlier Computer Use rejection was attempted. Nothing is merged
 or deployed. These dependencies are follow-up work, not exclusions.
+
+Alex's 1 December ruling permits this terminal to merge its own completed
+work after #464, current-main integration/regeneration and latest-head required
+checks. Use STATUS.md's MERGING/MERGED protocol, then verify live. The #432
+design branch is excluded. No obsolete coordinator merge permission applies.

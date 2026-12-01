@@ -9,3 +9,9 @@
 - ESLint reports no errors in the new regression test. The review verifier is excluded by the repository’s lint ignore pattern; its executed integrity check passes (`lint.log`).
 - No local production build: the Mac is on battery and shared resource limits apply. Full lint/types/build/test CI belongs to the draft PR's exact head; do not infer a green result before observing it.
 - Independent source approval and approved-design visual acceptance remain open. Five open example menus still need the shared renderer/scorer change described in README.md; these checks do not certify that missing interaction.
+
+## Section 11 boundary revision
+
+All seven draft cards were checked for their own question boundary. Seven source crops have been rendered and visually inspected (Q1(a)/(b) share identical Image A bytes). Automated PDF text checks exclude the neighbouring image/question labels and retain the complete T/F grid. The exact publication text, task totals, IDs and original 516 cards remain unchanged, with only two unnecessary lead-in dependencies removed.
+
+The boundary rebuild retains 523 cards, zero dropped. All six source/scoring/boundary tests pass. Complete runtime and all 516 prior Atlas joins remain identical; seven new joins remain placed. The scoped content fingerprint changes from f82e071a505f259d to 2261b5cad129b745; all coverage measurements are unchanged. Configured test type checking and lint pass. The three preservation/coverage/curriculum files pass all 319 tests. Results are retained in boundary-*.log. The prior deck-invariant pass remains historical; the final-head full CI must rerun it with the complete figure corpus. Independent review, shared open-example/duplicate-meaning behavior, source-reader and current-design acceptance remain open. Full current-head CI and live release are still required.

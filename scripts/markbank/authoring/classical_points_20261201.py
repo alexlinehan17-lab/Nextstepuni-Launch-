@@ -20,6 +20,18 @@ REVIEW = ROOT / "scripts/markbank/authoring/reviews/classical-points-20261201"
 AUTHORED = "scripts/markbank/authored/classical-studies.json"
 FILING = "scripts/atlas-model/filings/classical-studies.json"
 
+# CARD-STANDARD section 11 (Alex, 1 Dec): every attachment is bounded to
+# this task. Coordinates are left/top/right/bottom fractions of the PDF.
+BOUNDARIES = {
+    'Q1(a)': ([0.09, 0.40, 0.91, 0.82], 'Image A', 'The complete Image A and its label; no cover furniture.'),
+    'Q1(b)': ([0.09, 0.40, 0.91, 0.82], 'Image A', 'The same Image A is required to identify the god whose symbols are asked for.'),
+    'Q3(b)': ([0.12, 0.11, 0.71, 0.515], 'Image D', 'Only temple D is asked for; Image E and the shared D/E lead-in are unnecessary.'),
+    'Q4(b)': ([0.09, 0.415, 0.91, 0.53], 'Question 4(b)', 'All three true/false statements and both headings; neither neighbouring part nor its answer lines.'),
+    'Q6(a)': ([0.09, 0.485, 0.92, 0.90], 'Image I', 'The complete theatre image I; exclude Question 5 and its Crito cartoon on the same page.'),
+    'Q7(a)': ([0.115, 0.115, 0.87, 0.512], 'Image J', 'Only the Colosseum image and its exact lead-in sentence; Image K is for the comparison task.'),
+    'Q7(b)': ([0.115, 0.115, 0.87, 0.905], 'Images J and K', 'Both complete buildings are required for this comparison; retain both labels and the shared stem.'),
+}
+
 
 def norm(text):
     return " ".join(text.split())
@@ -99,6 +111,13 @@ def build():
                 "tariffModel": {"kind": "fixed"}, "totalMarks": marks, "rows": rows, "coversAsks": 1}
         if image_page:
             card["stem"] = norm(qblock.split("(a)", 1)[0])
+            if address == 'Q3(b)':
+                del card['stem']
+            elif address == 'Q7(a)':
+                full_stem = card['stem']
+                first, separator, unused = full_stem.partition(' Image K')
+                assert separator and unused and first.endswith('Rome.')
+                card['stem'] = first
             card["sourceMaterial"] = {
                 "kind": "source-illustration", "label": f"PAPER X — Question {q}",
                 "title": "Paper X — the printed images", "pages": [image_page],
@@ -113,11 +132,18 @@ def build():
                 "attribution": "SEC Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
                 "presentationNote": "The question page, exactly as it was printed for the examination."
             }
+        region, source_label, boundary_reason = BOUNDARIES[address]
+        card['sourceMaterial']['regions'] = [region]
+        card['sourceMaterial']['label'] = source_label
+        card['sourceMaterial']['title'] = source_label
+        card['sourceMaterial']['presentationNote'] = 'The original printed material required for this question.'
         # The part's own topic has one level-specific crosswalk heading ('x').
         filings[card_id] = [[f"classical-studies-ordinary-{heading}"], "x"]
         records.append({"id": card_id, "candidate": ask, "rawQuestionSlice": raw_question,
                         "schemeEntry": entry, "paperPage": pp, "schemePdfPage": sp,
                         "illustrationPage": image_page, "filing": filings[card_id],
+                        "questionBoundary": {"region": region, "reason": boundary_reason,
+                                             "rule": "CARD-STANDARD section 11, 1 December 2026"},
                         "openExampleMenuNeedsSharedUiReview": steps is not None})
         cards.append(card)
     assert len(cards) == 7 and sum(c["totalMarks"] for c in cards) == 55

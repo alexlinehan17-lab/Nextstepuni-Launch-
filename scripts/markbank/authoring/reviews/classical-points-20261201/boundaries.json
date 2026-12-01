@@ -1,0 +1,128 @@
+[
+  {
+    "cardId": "clas-2026-ol-q1a",
+    "pdfPage": 1,
+    "region": [
+      0.09,
+      0.4,
+      0.91,
+      0.82
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP004BV.pdf",
+    "sourceSha256": "fb9db94d528998b75b022dedb7e5dbe195940911c2625af7503932c39bb7b01e",
+    "image": "pages/clas-2026-ol-q1a-region.png",
+    "imageSha256": "de9e2472c34fe39fd514dbb5b7beb4293a6a65491572979ef7fca049b1cdc477",
+    "printedText": "A \n",
+    "neighbouringLabelsExcluded": true,
+    "visuallyChecked": true,
+    "visuallyCheckedAt": "2026-12-01T22:17:00Z"
+  },
+  {
+    "cardId": "clas-2026-ol-q1b",
+    "pdfPage": 1,
+    "region": [
+      0.09,
+      0.4,
+      0.91,
+      0.82
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP004BV.pdf",
+    "sourceSha256": "fb9db94d528998b75b022dedb7e5dbe195940911c2625af7503932c39bb7b01e",
+    "image": "pages/clas-2026-ol-q1b-region.png",
+    "imageSha256": "de9e2472c34fe39fd514dbb5b7beb4293a6a65491572979ef7fca049b1cdc477",
+    "printedText": "A \n",
+    "neighbouringLabelsExcluded": true,
+    "visuallyChecked": true,
+    "visuallyCheckedAt": "2026-12-01T22:17:00Z"
+  },
+  {
+    "cardId": "clas-2026-ol-q3b",
+    "pdfPage": 3,
+    "region": [
+      0.12,
+      0.11,
+      0.71,
+      0.515
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP004BV.pdf",
+    "sourceSha256": "fb9db94d528998b75b022dedb7e5dbe195940911c2625af7503932c39bb7b01e",
+    "image": "pages/clas-2026-ol-q3b-region.png",
+    "imageSha256": "85599efe84d07381612c0201a640bf69d6c2e3b532e8e2bd6d98791dd0118f50",
+    "printedText": "D \n",
+    "neighbouringLabelsExcluded": true,
+    "visuallyChecked": true,
+    "visuallyCheckedAt": "2026-12-01T22:17:00Z"
+  },
+  {
+    "cardId": "clas-2026-ol-q4b",
+    "pdfPage": 6,
+    "region": [
+      0.09,
+      0.415,
+      0.91,
+      0.53
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+    "sourceSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+    "image": "pages/clas-2026-ol-q4b-region.png",
+    "imageSha256": "c2de34ed23b399b0fec518399dfcbee3d369683130282194bdfc178851f56b51",
+    "printedText": "(b)  Answer these true or false questions by ticking () the correct box for each one.        \n True    False \n \n(i) \nA stele is a carved piece of stone used to identify a grave.   \n \n(ii) \nMale relatives were responsible for preparing the corpse for burial.  \n \n(iii) A lekythos is a type of vase used in funerary rites.  \n",
+    "neighbouringLabelsExcluded": true,
+    "visuallyChecked": true,
+    "visuallyCheckedAt": "2026-12-01T22:17:00Z"
+  },
+  {
+    "cardId": "clas-2026-ol-q6a",
+    "pdfPage": 5,
+    "region": [
+      0.09,
+      0.485,
+      0.92,
+      0.9
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP004BV.pdf",
+    "sourceSha256": "fb9db94d528998b75b022dedb7e5dbe195940911c2625af7503932c39bb7b01e",
+    "image": "pages/clas-2026-ol-q6a-region.png",
+    "imageSha256": "72c7e266ba06aa18bd13ae22286b40c2e0a8d725e5a9d871440b6077cb7f6768",
+    "printedText": " I \n",
+    "neighbouringLabelsExcluded": true,
+    "visuallyChecked": true,
+    "visuallyCheckedAt": "2026-12-01T22:17:00Z"
+  },
+  {
+    "cardId": "clas-2026-ol-q7a",
+    "pdfPage": 6,
+    "region": [
+      0.115,
+      0.115,
+      0.87,
+      0.512
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP004BV.pdf",
+    "sourceSha256": "fb9db94d528998b75b022dedb7e5dbe195940911c2625af7503932c39bb7b01e",
+    "image": "pages/clas-2026-ol-q7a-region.png",
+    "imageSha256": "42b1659bee5a90702d521743db9fb883b4c19d22cebb5250f7e17315259c9d93",
+    "printedText": "J \n",
+    "neighbouringLabelsExcluded": true,
+    "visuallyChecked": true,
+    "visuallyCheckedAt": "2026-12-01T22:17:00Z"
+  },
+  {
+    "cardId": "clas-2026-ol-q7b",
+    "pdfPage": 6,
+    "region": [
+      0.115,
+      0.115,
+      0.87,
+      0.905
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP004BV.pdf",
+    "sourceSha256": "fb9db94d528998b75b022dedb7e5dbe195940911c2625af7503932c39bb7b01e",
+    "image": "pages/clas-2026-ol-q7b-region.png",
+    "imageSha256": "c9759d034fb69b9c36f4ffe4bdbfeb5da8a78b7d0fa680e7b25b3eab8a25bc5d",
+    "printedText": "J \nK \n",
+    "neighbouringLabelsExcluded": true,
+    "visuallyChecked": true,
+    "visuallyCheckedAt": "2026-12-01T22:17:00Z"
+  }
+]

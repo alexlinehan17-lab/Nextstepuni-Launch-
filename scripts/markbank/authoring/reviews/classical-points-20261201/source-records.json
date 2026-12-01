@@ -20,6 +20,16 @@
       ],
       "x"
     ],
+    "questionBoundary": {
+      "region": [
+        0.09,
+        0.4,
+        0.91,
+        0.82
+      ],
+      "reason": "The complete Image A and its label; no cover furniture.",
+      "rule": "CARD-STANDARD section 11, 1 December 2026"
+    },
     "openExampleMenuNeedsSharedUiReview": false
   },
   {
@@ -43,6 +53,16 @@
       ],
       "x"
     ],
+    "questionBoundary": {
+      "region": [
+        0.09,
+        0.4,
+        0.91,
+        0.82
+      ],
+      "reason": "The same Image A is required to identify the god whose symbols are asked for.",
+      "rule": "CARD-STANDARD section 11, 1 December 2026"
+    },
     "openExampleMenuNeedsSharedUiReview": true
   },
   {
@@ -66,6 +86,16 @@
       ],
       "x"
     ],
+    "questionBoundary": {
+      "region": [
+        0.12,
+        0.11,
+        0.71,
+        0.515
+      ],
+      "reason": "Only temple D is asked for; Image E and the shared D/E lead-in are unnecessary.",
+      "rule": "CARD-STANDARD section 11, 1 December 2026"
+    },
     "openExampleMenuNeedsSharedUiReview": true
   },
   {
@@ -90,6 +120,16 @@
       ],
       "x"
     ],
+    "questionBoundary": {
+      "region": [
+        0.09,
+        0.415,
+        0.91,
+        0.53
+      ],
+      "reason": "All three true/false statements and both headings; neither neighbouring part nor its answer lines.",
+      "rule": "CARD-STANDARD section 11, 1 December 2026"
+    },
     "openExampleMenuNeedsSharedUiReview": false
   },
   {
@@ -118,6 +158,16 @@
       ],
       "x"
     ],
+    "questionBoundary": {
+      "region": [
+        0.09,
+        0.485,
+        0.92,
+        0.9
+      ],
+      "reason": "The complete theatre image I; exclude Question 5 and its Crito cartoon on the same page.",
+      "rule": "CARD-STANDARD section 11, 1 December 2026"
+    },
     "openExampleMenuNeedsSharedUiReview": true
   },
   {
@@ -141,6 +191,16 @@
       ],
       "x"
     ],
+    "questionBoundary": {
+      "region": [
+        0.115,
+        0.115,
+        0.87,
+        0.512
+      ],
+      "reason": "Only the Colosseum image and its exact lead-in sentence; Image K is for the comparison task.",
+      "rule": "CARD-STANDARD section 11, 1 December 2026"
+    },
     "openExampleMenuNeedsSharedUiReview": true
   },
   {
@@ -164,6 +224,16 @@
       ],
       "x"
     ],
+    "questionBoundary": {
+      "region": [
+        0.115,
+        0.115,
+        0.87,
+        0.905
+      ],
+      "reason": "Both complete buildings are required for this comparison; retain both labels and the shared stem.",
+      "rule": "CARD-STANDARD section 11, 1 December 2026"
+    },
     "openExampleMenuNeedsSharedUiReview": true
   }
 ]

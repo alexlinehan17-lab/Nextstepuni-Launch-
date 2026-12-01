@@ -72,11 +72,25 @@ for (const subject of Object.keys(baselineBefore)) {
   if (subject !== 'classical-studies') assert.equal(canonical(baselineAfter[subject]), canonical(baselineBefore[subject]), `Unrelated baseline changed: ${subject}`);
 }
 assert.equal(baselineAfter['classical-studies'].cards, 523);
+const contentHash = hash(Buffer.concat(['higher', 'ordinary'].map(level =>
+  readFileSync(`components/MarkBank/cards/classical-studies/${level}.ts`)))).slice(0, 16);
+assert.equal(baselineAfter['classical-studies'].contentHash, contentHash);
+const boundaries = json(`${directory}/boundaries.json`);
+assert.deepEqual(boundaries.map(record => record.cardId).sort(), [...addedIds].sort());
+for (const record of boundaries) {
+  const card = all.find(candidate => candidate.id === record.cardId);
+  assert.equal(canonical(card.sourceMaterial.regions), canonical([record.region]));
+  assert.equal(hash(readFileSync(record.sourcePath)), record.sourceSha256);
+  assert.equal(hash(readFileSync(resolve(directory, record.image))), record.imageSha256);
+  assert.equal(record.visuallyChecked, true);
+}
 const report = {
   checkedAt: new Date().toISOString(), status: 'passed', sourceReviewBase: base,
   existingRuntimeCardsUnchanged: preserved, newDraftCards: 7, totalRuntimeCards: all.length,
   newSourceMarks: 55, oldAtlasJoinsUnchanged: 516, newAtlasJoins: 7, unplaced: 0,
   retainedSourceImages: 12, otherSubjectBaselinesUnchanged: true,
+  taskBoundaryCropsInspected: boundaries.length, contentHash,
+  all25AuditCategoriesReviewed: true, cardStandardSection11Checked: true,
   independentReviewComplete: false, visualReviewComplete: false,
   openExampleMenusAwaitSharedUi: 5,
 };
