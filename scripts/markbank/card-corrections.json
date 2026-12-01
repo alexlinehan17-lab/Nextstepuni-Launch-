@@ -521,7 +521,77 @@
    }
   }
  },
- "construction-studies": {},
+ "construction-studies": {
+  "cons-2012-hl-q5-c": {
+   "reason": "1 Dec 2026 source review; CARD-STANDARD section 11. Q5(c) is self-contained: the 1970s uninsulated floor, thermal data and parts(a)/(b) are not needed.",
+   "set": {
+    "questionFigureKey": "construction-studies-2012-HL-q5-c-only-20261201",
+    "questionFigureIncludesPrompt": true,
+    "stem": null
+   }
+  },
+  "cons-2013-hl-q4-c": {
+   "reason": "1 Dec 2026 source review; CARD-STANDARD section 11. Shared heating-system description and collector illustration retained; separately priced(a)/(b) asks excluded.",
+   "set": {
+    "questionFigureKey": "construction-studies-2013-HL-q4-c-only-20261201",
+    "questionFigureIncludesPrompt": true
+   }
+  },
+  "cons-2018-ol-q2-c": {
+   "reason": "1 Dec 2026 source review; CARD-STANDARD section 11. Shared wall/insulation description and wall illustration retained; separately priced(a)/(b) asks excluded.",
+   "set": {
+    "questionFigureKey": "construction-studies-2018-OL-q2-c-only-20261201",
+    "questionFigureIncludesPrompt": true
+   }
+  },
+  "cons-2011-hl-q3-b": {
+   "reason": "1 Dec 2026 source review; CARD-STANDARD section 11. Both printed aims and full plan/elevation retained. Part(a) requests notes/sketches; its separate instruction is unnecessary to practise(b) and is excluded. No preceding Q1/Q2 or cover page. The complete original part(b) guide remains once in its existing solution figure. Remove per-row illustrative excerpts: the prior layout list borrowed three bullets from part(a), and the published part(b) guide is not partitioned into priced examples. Retain the published external-envelope and layout criteria at 10 each (scheme PDF32).",
+   "set": {
+    "questionFigureKey": "construction-studies-2011-HL-q3-b-only-20261201",
+    "questionFigureIncludesPrompt": true,
+    "rows": [
+     {
+      "id": "envelope-reasons",
+      "kind": "criterion",
+      "verbatim": "Reason - external envelope",
+      "marks": 10,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ]
+     },
+     {
+      "id": "layout-reasons",
+      "kind": "criterion",
+      "verbatim": "Reason - layout",
+      "marks": 10,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ]
+     }
+    ]
+   }
+  }
+ },
  "home-economics": {
   "he-2024-hl-sc-q2b-wool": {
    "reason": "Full 2024 Higher C source review: complete required prompts, all continued guidance, exact allocations and whole open profiles.",

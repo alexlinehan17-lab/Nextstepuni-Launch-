@@ -7411,5 +7411,33 @@
     "alt": "SEC marking-scheme notes and sketches for Question 10: building form, continuity of insulation, windows and glazing, orientation and sun path, and overheating (four pages).",
     "attribution": "SEC Leaving Certificate Construction Studies 2022 Higher Level, deferred examination — © State Examinations Commission.",
     "solution": true
+  },
+  "construction-studies-2012-HL-q5-c-only-20261201": {
+    "src": "/exam-figures/construction-studies/markbank/construction-studies-2012-HL-q5-c-only-20261201.png",
+    "md5": "e8ab274c214faff1c78c5e16dfb87d9b",
+    "alt": "Complete printed Q5(c): design an insulated concrete ground floor that excludes radon and meets the Passive House standard.",
+    "attribution": "SEC Leaving Certificate Construction Studies 2012 Higher Level — © State Examinations Commission.",
+    "solution": false
+  },
+  "construction-studies-2013-HL-q4-c-only-20261201": {
+    "src": "/exam-figures/construction-studies/markbank/construction-studies-2013-HL-q4-c-only-20261201.png",
+    "md5": "67d42f060bbe6f82d923db65da85b2b8",
+    "alt": "Original wood-burning stove and solar-collector heating stem, complete collector illustration and Q4(c), asking for two advantages and two disadvantages.",
+    "attribution": "SEC Leaving Certificate Construction Studies 2013 Higher Level — © State Examinations Commission.",
+    "solution": false
+  },
+  "construction-studies-2018-OL-q2-c-only-20261201": {
+    "src": "/exam-figures/construction-studies/markbank/construction-studies-2018-OL-q2-c-only-20261201.png",
+    "md5": "a84e2e8b8be3fc174847229e11818ec5",
+    "alt": "Original 1960s hollow-block-wall stem, complete wall illustration and Q2(c), asking for one advantage and one disadvantage of external insulation.",
+    "attribution": "SEC Leaving Certificate Construction Studies 2018 Ordinary Level — © State Examinations Commission.",
+    "solution": false
+  },
+  "construction-studies-2011-HL-q3-b-only-20261201": {
+    "src": "/exam-figures/construction-studies/markbank/construction-studies-2011-HL-q3-b-only-20261201.png",
+    "md5": "6215ca43e43897bf7d01926d1fba8331",
+    "alt": "Original house-renovation stem, both solar-gain aims, complete elevation and floor plan with wall A-A, and Q3(b), asking for reasons for the proposed designs.",
+    "attribution": "SEC Leaving Certificate Construction Studies 2011 Higher Level — © State Examinations Commission.",
+    "solution": false
   }
 }

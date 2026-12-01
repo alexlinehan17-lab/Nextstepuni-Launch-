@@ -13,6 +13,7 @@ import type { SecCard, SecQuestionCard } from '../types/markBank';
 import { CARD_ID_ALIASES } from '../components/MarkBank/cardAliases';
 import { CONSTRUCTION_REVIEWED_PAPERS } from './fixtures/constructionReviewedPapers';
 import { hasConstructionSources } from './fixtures/constructionSources';
+import ownQuestionBoundaries from '../scripts/markbank/authoring/reviews/construction-boundaries-20261201/review.json';
 
 const FILEID = { higher: 'LC029ALP000EV.pdf', ordinary: 'LC029GLP000EV.pdf' } as const;
 
@@ -80,12 +81,20 @@ for (const paper of CONSTRUCTION_REVIEWED_PAPERS) {
         const card = cards.get(source.id)!;
         if (card.kind !== 'question') throw new Error(`Expected a question card: ${card.id}`);
         const binding = review.bindings.find(b => b.cardId === card.id)!;
+        // The later source review narrows only these four tasks. The original
+        // authoring/identity checks above remain pinned to their historical inputs.
+        const boundary = ownQuestionBoundaries.records.find(record => record.cardId === card.id);
         expect(card.totalMarks).toBe(source.totalMarks);
-        expect(card.rows).toEqual(source.rows);
+        expect(card.rows).toEqual(boundary?.correctionAfter.set.rows ?? source.rows);
         expect(card.questionBonus).toEqual(source.questionBonus);
-        expect(card.stem).toBe(source.stem || undefined);
-        expect(card.sourceMaterial?.label).toBe(source.sourceMaterial?.label);
-        expect(card.questionFigure?.src).toContain(`${source.questionFigureKey}.png`);
+        expect(card.stem).toBe(boundary?.correctionAfter.set.stem === null ? undefined : source.stem || undefined);
+        expect(card.sourceMaterial?.label).toBe(boundary ? 'OFFICIAL QUESTION PAGE' : source.sourceMaterial?.label);
+        expect(card.questionFigure?.src).toContain(`${boundary?.figureKey ?? source.questionFigureKey}.png`);
+        if (boundary) {
+          expect(card.sourceMaterial?.pages).toEqual(boundary.bindingAfter.pages);
+          expect(card.sourceMaterial?.regions).toEqual(boundary.bindingAfter.regions);
+          expect(card.questionFigure?.includesPrompt).toBe(true);
+        }
         if (source.figureKey) {
           expect(card.figure?.src).toContain(`${source.figureKey}.png`);
           expect(card.figure?.solution).toBe(true);

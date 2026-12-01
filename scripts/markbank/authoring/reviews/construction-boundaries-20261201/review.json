@@ -1,0 +1,1124 @@
+{
+  "authority": "CARD-STANDARD section11 and original SEC sources; portable boundary dependency for reader #453/#466 before audit#461.",
+  "base": "174ac40951c23102069369a76031d70987ee84db",
+  "readerSource": "acfa5ceeb",
+  "renderScale": 2,
+  "panelGap": 24,
+  "sources": [
+    {
+      "path": "paper-trail-corpus/exampapers/2012/LC029ALP000EV.pdf",
+      "sha256": "2a13b942b63a681f24f3a0a146afdd78e3020e620a3c63dac93a1c822d5bef20",
+      "reviewedPages": [
+        3
+      ]
+    },
+    {
+      "path": "paper-trail-corpus/markingschemes/2012/LC029ALP000EV.pdf",
+      "sha256": "1d92d18557cfb807abeb7d938cf5baac82f061135cb8a6f755e2c1d607c93995",
+      "reviewedPages": [
+        9
+      ]
+    },
+    {
+      "path": "paper-trail-corpus/exampapers/2013/LC029ALP000EV.pdf",
+      "sha256": "ae15d2922194ca980c0f2cd89d011a1f8f54b26f2c9ef75a75538d84808b5693",
+      "reviewedPages": [
+        3
+      ]
+    },
+    {
+      "path": "paper-trail-corpus/markingschemes/2013/LC029ALP000EV.pdf",
+      "sha256": "1c269d4c127339d06f4efe11b0d4cfcd0126230fde3aab345f89839aaf1abba3",
+      "reviewedPages": [
+        9
+      ]
+    },
+    {
+      "path": "paper-trail-corpus/exampapers/2018/LC029GLP000EV.pdf",
+      "sha256": "ed26d3fbdb863826bd485e22ece6b7aeabc53e70ff7dce447d623b75c98352c3",
+      "reviewedPages": [
+        2
+      ]
+    },
+    {
+      "path": "paper-trail-corpus/markingschemes/2018/LC029GLP000EV.pdf",
+      "sha256": "7344fc028e7e7588c55886d87002958a42fe5b79a47980256560228d44000f9c",
+      "reviewedPages": [
+        6
+      ]
+    },
+    {
+      "path": "paper-trail-corpus/exampapers/2011/LC029ALP000EV.pdf",
+      "sha256": "d02fe420b8c4aabdf284fc4551d08af11e98fc0b3447a29f8b98ecf78e7f2be8",
+      "reviewedPages": [
+        2
+      ]
+    },
+    {
+      "path": "paper-trail-corpus/markingschemes/2011/LC029ALP000EV.pdf",
+      "sha256": "d71697473ec9446fc95f06bb2c855e31c25047b741324af6f7a2c8b6f5ea8bef",
+      "reviewedPages": [
+        10,
+        11,
+        32
+      ]
+    }
+  ],
+  "records": [
+    {
+      "cardId": "cons-2012-hl-q5-c",
+      "rawAccepted": [
+        {
+          "id": "cons-2012-hl-q5-c",
+          "subjectId": "construction-studies",
+          "year": 2012,
+          "level": "higher",
+          "section": "B",
+          "topicId": "cons-4-2",
+          "conceptId": "uninsulated-floor-u-value-c",
+          "questionRef": "2012 HL Q5(c)",
+          "stem": "A house built in the 1970s has an un-insulated solid concrete ground floor with a sand/cement fine screed finish.",
+          "questionText": "An insulated concrete ground floor is designed to prevent the penetration of radon gas through the floor and to meet the Passive House standard. Using notes and freehand sketches, show the typical design detailing for such a floor.",
+          "tariffModel": {
+            "kind": "fixed"
+          },
+          "totalMarks": 15,
+          "rows": [
+            {
+              "id": "notes",
+              "kind": "criterion",
+              "verbatim": "Passive insulated ground floor with radon barrier Notes",
+              "marks": 5,
+              "contextNote": "Such as: 25 mm screed on a 75 mm slab; 250–400 mm expanded polystyrene for U ≤ 0.15 W/m²K; a radon barrier; sand blinding and hardcore; a low-conductivity thermal block in the inner leaf; 300 mm cavity insulation.",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "id": "sketches",
+              "kind": "criterion",
+              "verbatim": "Sketches",
+              "marks": 10,
+              "contextNote": "A sketch of the floor and its junction with the wall, as in the scheme’s model detail.",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            }
+          ],
+          "questionFigureKey": "construction-studies-2012-HL-q5-original",
+          "questionFigureIncludesPrompt": true,
+          "figureKey": "construction-studies-2012-HL-q5-floor",
+          "sourceMaterial": {
+            "kind": "source-illustration",
+            "label": "ORIGINAL QUESTION 5",
+            "title": "Uninsulated ground floor U-value, heat-loss cost and a Passive floor",
+            "pages": [
+              1,
+              3
+            ],
+            "attribution": "SEC Leaving Certificate Construction Studies 2012 Higher Level — © State Examinations Commission.",
+            "presentationNote": "All printed data are retained in the original question. Part (b) uses the U-value from (a); the scheme’s worked answers are U = 0.704 W/m²K and an annual cost of €183.13."
+          }
+        },
+        {
+          "id": "cons-2012-hl-q5-c",
+          "subjectId": "construction-studies",
+          "year": 2012,
+          "level": "higher",
+          "section": "B",
+          "topicId": "cons-4-2",
+          "conceptId": "uninsulated-floor-u-value-c",
+          "questionRef": "2012 HL Q5(c)",
+          "stem": "A house built in the 1970s has an un-insulated solid concrete ground floor with a sand/cement fine screed finish.",
+          "questionText": "An insulated concrete ground floor is designed to prevent the penetration of radon gas through the floor and to meet the Passive House standard. Using notes and freehand sketches, show the typical design detailing for such a floor.",
+          "tariffModel": {
+            "kind": "fixed"
+          },
+          "totalMarks": 15,
+          "rows": [
+            {
+              "id": "notes",
+              "kind": "criterion",
+              "verbatim": "Passive insulated ground floor with radon barrier Notes",
+              "marks": 5,
+              "contextNote": "• 25 mm fine screed\n• 75 mm floor slab\n• Min 250 mm to 400 mm expanded polystyrene in floor U-value ≤ 0.15W/m²K\n• Radon barrier\n• Sand blinding – 3 to 8 mm diameter\n• Hardcore – 15 to 35 mm diameter\n• Low conductivity thermal block to inner leaf - and tanked\n• 300 mm insulation in cavity of wall.",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "id": "sketches",
+              "kind": "criterion",
+              "verbatim": "Sketches",
+              "marks": 10,
+              "contextNote": "A sketch of the floor and its junction with the wall, as in the scheme’s model detail.",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            }
+          ],
+          "questionFigureKey": "construction-studies-2012-HL-q5-original",
+          "questionFigureIncludesPrompt": true,
+          "figureKey": "construction-studies-2012-HL-q5-floor",
+          "sourceMaterial": {
+            "kind": "source-illustration",
+            "label": "ORIGINAL QUESTION 5",
+            "title": "Uninsulated ground floor U-value, heat-loss cost and a Passive floor",
+            "pages": [
+              1,
+              3
+            ],
+            "attribution": "SEC Leaving Certificate Construction Studies 2012 Higher Level — © State Examinations Commission.",
+            "presentationNote": "All printed data are retained in the original question. Part (b) uses the U-value from (a); the scheme’s worked answers are U = 0.704 W/m²K and an annual cost of €183.13."
+          }
+        }
+      ],
+      "rawAcceptedSha256": [
+        "6d006491223a81fa8c00ea6cc1902373750433633967ae785be622414dd4f126",
+        "5a68a31225c440b680ae1f257691d277a487944b9f1ded24e464d4e7e77d15e5"
+      ],
+      "sourceVerdict": "Q5(c) is self-contained: the 1970s uninsulated floor, thermal data and parts(a)/(b) are not needed.",
+      "panels": [
+        {
+          "source": "paper-trail-corpus/exampapers/2012/LC029ALP000EV.pdf",
+          "page": 3,
+          "rect": [
+            80,
+            737,
+            554,
+            782
+          ]
+        }
+      ],
+      "imageSha256": "f8c1dcd00008292c216597dc0aacb69bf62f3dca3c79bd342b16e5243a7fda8c",
+      "figureKey": "construction-studies-2012-HL-q5-c-only-20261201",
+      "figureBefore": null,
+      "figureAfter": {
+        "src": "/exam-figures/construction-studies/markbank/construction-studies-2012-HL-q5-c-only-20261201.png",
+        "md5": "e8ab274c214faff1c78c5e16dfb87d9b",
+        "alt": "Complete printed Q5(c): design an insulated concrete ground floor that excludes radon and meets the Passive House standard.",
+        "attribution": "SEC Leaving Certificate Construction Studies 2012 Higher Level — © State Examinations Commission.",
+        "solution": false
+      },
+      "bindingBefore": null,
+      "bindingAfter": {
+        "pages": [
+          3
+        ],
+        "regions": [
+          {
+            "p": 3,
+            "r": [
+              0.13440409,
+              0.87529691,
+              0.93074834,
+              0.92874109
+            ]
+          }
+        ],
+        "stripStem": true
+      },
+      "correctionBefore": null,
+      "correctionAfter": {
+        "reason": "1 Dec 2026 source review; CARD-STANDARD section 11. Q5(c) is self-contained: the 1970s uninsulated floor, thermal data and parts(a)/(b) are not needed.",
+        "set": {
+          "questionFigureKey": "construction-studies-2012-HL-q5-c-only-20261201",
+          "questionFigureIncludesPrompt": true,
+          "stem": null
+        }
+      },
+      "visuallyInspected": true,
+      "retainedSolution": {
+        "key": "construction-studies-2012-HL-q5-floor",
+        "figure": {
+          "src": "/exam-figures/construction-studies/markbank/construction-studies-2012-HL-q5-floor.png",
+          "md5": "9aec9237aebcd99763d6e23f42f42555",
+          "alt": "SEC model detail of a Passive standard insulated ground floor with a radon barrier.",
+          "attribution": "SEC Leaving Certificate Construction Studies 2012 Higher Level — © State Examinations Commission.",
+          "solution": true
+        },
+        "sha256": "4e5d7361e078fe4c484d2489751457db437d94316dd6c5e07b1dbdaa9093f86a"
+      },
+      "inspection": "1 Dec 2026: original full paper and scheme pages, final image and exact reader rectangles visually inspected; complete own ask and necessary context, no sibling asks. 2013 drawing starts at104 to exclude a text descender from(a); 2018 stem ends366 to avoid duplicating the wall drawing."
+    },
+    {
+      "cardId": "cons-2013-hl-q4-c",
+      "rawAccepted": [
+        {
+          "id": "cons-2013-hl-q4-c",
+          "subjectId": "construction-studies",
+          "year": 2013,
+          "level": "higher",
+          "section": "B",
+          "topicId": "cons-5-3",
+          "conceptId": "stove-solar-heating-c",
+          "questionRef": "2013 HL Q4(c)",
+          "stem": "It is proposed to use a wood-burning stove combined with a solar collector to provide central heating and hot water for a two-storey house.",
+          "questionText": "Discuss in detail two advantages and two disadvantages of the heating system outlined at 4 above.",
+          "tariffModel": {
+            "kind": "fixed"
+          },
+          "totalMarks": 8,
+          "rows": [
+            {
+              "id": "advantage-1",
+              "kind": "criterion",
+              "verbatim": "Advantage 1",
+              "marks": 2,
+              "contextNote": "Such as: solar power is renewable and silent, with less CO₂; up to 60% of hot water demand.",
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "advantage-2",
+              "kind": "criterion",
+              "verbatim": "Advantage 2",
+              "marks": 2,
+              "contextNote": "A second, different advantage. Such as: wood is a renewable, carbon-neutral fuel; stoves are over 70% efficient; easy installation and grants available.",
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "disadvantage-1",
+              "kind": "criterion",
+              "verbatim": "Disadvantage 1",
+              "marks": 2,
+              "contextNote": "Such as: weather dependent, with less sunlight further north; a significant initial cost.",
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "disadvantage-2",
+              "kind": "criterion",
+              "verbatim": "Disadvantage 2",
+              "marks": 2,
+              "contextNote": "A second, different disadvantage. Such as: disposal of the glycol solar fluid; stoves lit and cleaned by hand; dry storage needed for wood pellets.",
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ]
+            }
+          ],
+          "questionFigureKey": "construction-studies-2013-HL-q4-original",
+          "questionFigureIncludesPrompt": true,
+          "figureKey": "construction-studies-2013-HL-q4-advantages",
+          "sourceMaterial": {
+            "kind": "source-illustration",
+            "label": "ORIGINAL QUESTION 4",
+            "title": "Wood-burning stove and solar collector heating",
+            "pages": [
+              1,
+              3
+            ],
+            "attribution": "SEC Leaving Certificate Construction Studies 2013 Higher Level — © State Examinations Commission.",
+            "presentationNote": "Original sketch retained. The listed components are a marking menu, not a printed choice."
+          }
+        },
+        {
+          "id": "cons-2013-hl-q4-c",
+          "subjectId": "construction-studies",
+          "year": 2013,
+          "level": "higher",
+          "section": "B",
+          "topicId": "cons-5-3",
+          "conceptId": "stove-solar-heating-c",
+          "questionRef": "2013 HL Q4(c)",
+          "stem": "It is proposed to use a wood-burning stove combined with a solar collector to provide central heating and hot water for a two-storey house.",
+          "questionText": "Discuss in detail two advantages and two disadvantages of the heating system outlined at 4 above.",
+          "tariffModel": {
+            "kind": "fixed"
+          },
+          "totalMarks": 8,
+          "rows": [
+            {
+              "id": "advantage-1",
+              "kind": "criterion",
+              "verbatim": "Advantage 1",
+              "marks": 2,
+              "contextNote": "• Solar power is a renewable and natural resource.\n• Reduction in CO₂ emissions.\n• Solar power is silent.\n• Can provide up to 60% of hot water demand",
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "advantage-2",
+              "kind": "criterion",
+              "verbatim": "Advantage 2",
+              "marks": 2,
+              "contextNote": "A second, different advantage. Such as: wood is a renewable, carbon-neutral fuel; stoves are over 70% efficient; easy installation and grants available.",
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "disadvantage-1",
+              "kind": "criterion",
+              "verbatim": "Disadvantage 1",
+              "marks": 2,
+              "contextNote": "• Geographic limitations – further north less sunlight\n• Weather dependent\n• Initial capital cost significant\nAny other relevant information",
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "disadvantage-2",
+              "kind": "criterion",
+              "verbatim": "Disadvantage 2",
+              "marks": 2,
+              "contextNote": "A second, different disadvantage. Such as: disposal of the glycol solar fluid; stoves lit and cleaned by hand; dry storage needed for wood pellets.",
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ]
+            }
+          ],
+          "questionFigureKey": "construction-studies-2013-HL-q4-original",
+          "questionFigureIncludesPrompt": true,
+          "figureKey": "construction-studies-2013-HL-q4-advantages",
+          "sourceMaterial": {
+            "kind": "source-illustration",
+            "label": "ORIGINAL QUESTION 4",
+            "title": "Wood-burning stove and solar collector heating",
+            "pages": [
+              1,
+              3
+            ],
+            "attribution": "SEC Leaving Certificate Construction Studies 2013 Higher Level — © State Examinations Commission.",
+            "presentationNote": "Original sketch retained. The listed components are a marking menu, not a printed choice."
+          }
+        }
+      ],
+      "rawAcceptedSha256": [
+        "b413346a54911d6754703769805e5098b6914de2aec1198a35bc192c9352ceb1",
+        "510b868b02472e54494475a45f1a158c718f79f3aec5c0703a3a6cc46a811165"
+      ],
+      "sourceVerdict": "Shared heating-system description and collector illustration retained; separately priced(a)/(b) asks excluded.",
+      "panels": [
+        {
+          "source": "paper-trail-corpus/exampapers/2013/LC029ALP000EV.pdf",
+          "page": 3,
+          "rect": [
+            52,
+            54,
+            554,
+            85
+          ]
+        },
+        {
+          "source": "paper-trail-corpus/exampapers/2013/LC029ALP000EV.pdf",
+          "page": 3,
+          "rect": [
+            425,
+            104,
+            552,
+            197
+          ]
+        },
+        {
+          "source": "paper-trail-corpus/exampapers/2013/LC029ALP000EV.pdf",
+          "page": 3,
+          "rect": [
+            80,
+            199,
+            554,
+            217
+          ]
+        }
+      ],
+      "imageSha256": "71fc5caa47561be14952253ec19179e5010a95d2f61991b1715fd996c9456482",
+      "figureKey": "construction-studies-2013-HL-q4-c-only-20261201",
+      "figureBefore": null,
+      "figureAfter": {
+        "src": "/exam-figures/construction-studies/markbank/construction-studies-2013-HL-q4-c-only-20261201.png",
+        "md5": "67d42f060bbe6f82d923db65da85b2b8",
+        "alt": "Original wood-burning stove and solar-collector heating stem, complete collector illustration and Q4(c), asking for two advantages and two disadvantages.",
+        "attribution": "SEC Leaving Certificate Construction Studies 2013 Higher Level — © State Examinations Commission.",
+        "solution": false
+      },
+      "bindingBefore": null,
+      "bindingAfter": {
+        "pages": [
+          3
+        ],
+        "regions": [
+          {
+            "p": 3,
+            "r": [
+              0.08736266,
+              0.06413302,
+              0.93074834,
+              0.10095012
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.71402174,
+              0.12351544,
+              0.92738824,
+              0.23396675
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.13440409,
+              0.23634204,
+              0.93074834,
+              0.25771971
+            ]
+          }
+        ]
+      },
+      "correctionBefore": null,
+      "correctionAfter": {
+        "reason": "1 Dec 2026 source review; CARD-STANDARD section 11. Shared heating-system description and collector illustration retained; separately priced(a)/(b) asks excluded.",
+        "set": {
+          "questionFigureKey": "construction-studies-2013-HL-q4-c-only-20261201",
+          "questionFigureIncludesPrompt": true
+        }
+      },
+      "visuallyInspected": true,
+      "retainedSolution": {
+        "key": "construction-studies-2013-HL-q4-advantages",
+        "figure": {
+          "src": "/exam-figures/construction-studies/markbank/construction-studies-2013-HL-q4-advantages.png",
+          "md5": "12fcb9bd266b51b9346a133d10061d01",
+          "alt": "SEC 2013 Higher marking scheme notes on the advantages and disadvantages of the stove and solar heating system.",
+          "attribution": "SEC Leaving Certificate Construction Studies 2013 Higher Level — © State Examinations Commission.",
+          "solution": true
+        },
+        "sha256": "6a578a51f78ab69362a87890f8840f10400dfe78f4f3a80d2f3065b24a3f9979"
+      },
+      "inspection": "1 Dec 2026: original full paper and scheme pages, final image and exact reader rectangles visually inspected; complete own ask and necessary context, no sibling asks. 2013 drawing starts at104 to exclude a text descender from(a); 2018 stem ends366 to avoid duplicating the wall drawing."
+    },
+    {
+      "cardId": "cons-2018-ol-q2-c",
+      "rawAccepted": [
+        {
+          "id": "cons-2018-ol-q2-c",
+          "subjectId": "construction-studies",
+          "year": 2018,
+          "level": "ordinary",
+          "section": "B",
+          "topicId": "cons-6-2",
+          "conceptId": "advantage-disadvantage-applying-external-system-insulation",
+          "questionRef": "2018 OL Q2(c)",
+          "stem": "The external wall of a house built in the 1960s is of 215 mm single-leaf hollow block construction. The wall is plastered on both sides, as shown. It is proposed to improve the insulation properties of the house by fixing an external system of expanded polystyrene to the wall.",
+          "questionText": "Discuss one advantage and one disadvantage of applying an external system of insulation to the walls of a house.",
+          "tariffModel": {
+            "kind": "fixed"
+          },
+          "totalMarks": 10,
+          "rows": [
+            {
+              "id": "advantage",
+              "kind": "criterion",
+              "verbatim": "Advantage",
+              "marks": 5,
+              "contextNote": "Such as: lower energy bills and heat loss; a better BER and U-value; no loss of internal floor area; an improved appearance.",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "id": "disadvantage",
+              "kind": "criterion",
+              "verbatim": "Disadvantage",
+              "marks": 5,
+              "contextNote": "Such as: expensive; window cills, downpipes, fascia and soffit may need altering; the finish needs maintenance.",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+              ]
+            }
+          ],
+          "questionFigureKey": "construction-studies-2018-OL-q2-original",
+          "questionFigureIncludesPrompt": true,
+          "figureKey": "construction-studies-2018-OL-q2-advantages",
+          "sourceMaterial": {
+            "kind": "source-illustration",
+            "label": "ORIGINAL QUESTION 2",
+            "title": "External insulation of a hollow block wall",
+            "pages": [
+              1,
+              2
+            ],
+            "attribution": "SEC Leaving Certificate Construction Studies 2018 Ordinary Level — © State Examinations Commission.",
+            "presentationNote": "Original sketch retained. The method, the finish and the advantage and disadvantage are open responses; the scheme lists typical examples."
+          }
+        },
+        {
+          "id": "cons-2018-ol-q2-c",
+          "subjectId": "construction-studies",
+          "year": 2018,
+          "level": "ordinary",
+          "section": "B",
+          "topicId": "cons-6-2",
+          "conceptId": "advantage-disadvantage-applying-external-system-insulation",
+          "questionRef": "2018 OL Q2(c)",
+          "stem": "The external wall of a house built in the 1960s is of 215 mm single-leaf hollow block construction. The wall is plastered on both sides, as shown. It is proposed to improve the insulation properties of the house by fixing an external system of expanded polystyrene to the wall.",
+          "questionText": "Discuss one advantage and one disadvantage of applying an external system of insulation to the walls of a house.",
+          "tariffModel": {
+            "kind": "fixed"
+          },
+          "totalMarks": 10,
+          "rows": [
+            {
+              "id": "advantage",
+              "kind": "criterion",
+              "verbatim": "Advantage",
+              "marks": 5,
+              "contextNote": "• Energy bills are reduced\n• Heat loss through external walls is reduced\n• Improves the BER rating\n• Improves the U-value\n• No loss of internal floor area\n• Improves the appearance of the house and looks well when complete",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "id": "disadvantage",
+              "kind": "criterion",
+              "verbatim": "Disadvantage",
+              "marks": 5,
+              "contextNote": "• It is an expensive method of adding insulation to a house\n• Changes are made to window cills to avoid cold bridge effect\n• Rainwater downpipes must be refitted\n• Fascia an soffit may need to be relocated\n• Maintenance is needed.",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+              ]
+            }
+          ],
+          "questionFigureKey": "construction-studies-2018-OL-q2-original",
+          "questionFigureIncludesPrompt": true,
+          "figureKey": "construction-studies-2018-OL-q2-advantages",
+          "sourceMaterial": {
+            "kind": "source-illustration",
+            "label": "ORIGINAL QUESTION 2",
+            "title": "External insulation of a hollow block wall",
+            "pages": [
+              1,
+              2
+            ],
+            "attribution": "SEC Leaving Certificate Construction Studies 2018 Ordinary Level — © State Examinations Commission.",
+            "presentationNote": "Original sketch retained. The method, the finish and the advantage and disadvantage are open responses; the scheme lists typical examples."
+          }
+        }
+      ],
+      "rawAcceptedSha256": [
+        "2b314f7655c07c51000aeab69ab3fcefca6ec74f842c004db1de4b22e4fddf37",
+        "76135749d53ef238434baab20a9b1c0ce7a66bd62e6a1526f6458ee8b95a4b20"
+      ],
+      "sourceVerdict": "Shared wall/insulation description and wall illustration retained; separately priced(a)/(b) asks excluded.",
+      "panels": [
+        {
+          "source": "paper-trail-corpus/exampapers/2018/LC029GLP000EV.pdf",
+          "page": 2,
+          "rect": [
+            38,
+            318,
+            555,
+            366
+          ]
+        },
+        {
+          "source": "paper-trail-corpus/exampapers/2018/LC029GLP000EV.pdf",
+          "page": 2,
+          "rect": [
+            389,
+            365,
+            550,
+            495
+          ]
+        },
+        {
+          "source": "paper-trail-corpus/exampapers/2018/LC029GLP000EV.pdf",
+          "page": 2,
+          "rect": [
+            67,
+            498,
+            555,
+            533
+          ]
+        }
+      ],
+      "imageSha256": "f94bd0a7b19807751cdf6bdba92d17087849fdee4828412083d634944fe47cee",
+      "figureKey": "construction-studies-2018-OL-q2-c-only-20261201",
+      "figureBefore": null,
+      "figureAfter": {
+        "src": "/exam-figures/construction-studies/markbank/construction-studies-2018-OL-q2-c-only-20261201.png",
+        "md5": "a84e2e8b8be3fc174847229e11818ec5",
+        "alt": "Original 1960s hollow-block-wall stem, complete wall illustration and Q2(c), asking for one advantage and one disadvantage of external insulation.",
+        "attribution": "SEC Leaving Certificate Construction Studies 2018 Ordinary Level — © State Examinations Commission.",
+        "solution": false
+      },
+      "bindingBefore": null,
+      "bindingAfter": {
+        "pages": [
+          2
+        ],
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.06384194,
+              0.37767221,
+              0.93242839,
+              0.43467933
+            ]
+          },
+          {
+            "p": 2,
+            "r": [
+              0.6535399,
+              0.43349169,
+              0.92402814,
+              0.58788599
+            ]
+          },
+          {
+            "p": 2,
+            "r": [
+              0.11256343,
+              0.59144893,
+              0.93242839,
+              0.63301663
+            ]
+          }
+        ]
+      },
+      "correctionBefore": null,
+      "correctionAfter": {
+        "reason": "1 Dec 2026 source review; CARD-STANDARD section 11. Shared wall/insulation description and wall illustration retained; separately priced(a)/(b) asks excluded.",
+        "set": {
+          "questionFigureKey": "construction-studies-2018-OL-q2-c-only-20261201",
+          "questionFigureIncludesPrompt": true
+        }
+      },
+      "visuallyInspected": true,
+      "retainedSolution": {
+        "key": "construction-studies-2018-OL-q2-advantages",
+        "figure": {
+          "src": "/exam-figures/construction-studies/markbank/construction-studies-2018-OL-q2-advantages.png",
+          "md5": "01271cb12103cf278429dd20739d64d6",
+          "alt": "SEC 2018 Ordinary marking scheme notes on advantages and disadvantages of external insulation.",
+          "attribution": "SEC Leaving Certificate Construction Studies 2018 Ordinary Level — © State Examinations Commission.",
+          "solution": true
+        },
+        "sha256": "0a66b18e5ab14a2d085c77d793d522b3d7437284d2b20c21b756f0330dc91e0b"
+      },
+      "inspection": "1 Dec 2026: original full paper and scheme pages, final image and exact reader rectangles visually inspected; complete own ask and necessary context, no sibling asks. 2013 drawing starts at104 to exclude a text descender from(a); 2018 stem ends366 to avoid duplicating the wall drawing."
+    },
+    {
+      "cardId": "cons-2011-hl-q3-b",
+      "rawAccepted": [
+        {
+          "id": "cons-2011-hl-q3-b",
+          "subjectId": "construction-studies",
+          "year": 2011,
+          "level": "higher",
+          "section": "B",
+          "topicId": "cons-6-4",
+          "conceptId": "solar-renovation-b",
+          "questionRef": "2011 HL Q3(b)",
+          "stem": "The plan and elevation of a house built thirty years ago are shown in the accompanying drawing. The house is of traditional construction with a slated cut roof and a 300 mm external cavity wall of concrete block construction. The internal walls are of 100 mm solid block construction and the internal wall A-A is a load bearing wall. The front elevation is south facing. It has been decided to renovate the house to improve its thermal performance by: redesigning the external envelope to allow the increased penetration of sunlight into the interior of the house and redesigning the layout of the interior to optimise solar gain.",
+          "questionText": "For each of the above, discuss in detail the reasons for your proposed design choices when redesigning the house shown.",
+          "tariffModel": {
+            "kind": "fixed"
+          },
+          "totalMarks": 20,
+          "rows": [
+            {
+              "id": "envelope-reasons",
+              "kind": "criterion",
+              "verbatim": "Reason - external envelope",
+              "marks": 10,
+              "contextNote": "Such as: south and west glazing admits more sunlight and heat; tall windows give deeper penetration; low-e, argon-filled glazing and thermally broken frames keep the heat; walls upgraded to the regulations and every leakage route sealed.",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            },
+            {
+              "id": "layout-reasons",
+              "kind": "criterion",
+              "verbatim": "Reason - layout",
+              "marks": 10,
+              "contextNote": "Such as: living rooms on the sunny south side gain morning and day-long sun; open plan lets heated air move freely; rooflights with a raised ceiling let sunlight in deeper; thermal mass stores the heat.",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            }
+          ],
+          "questionFigureKey": "construction-studies-2011-HL-q3-original",
+          "questionFigureIncludesPrompt": true,
+          "figureKey": "construction-studies-2011-HL-q3-reasons",
+          "sourceMaterial": {
+            "kind": "source-illustration",
+            "label": "ORIGINAL QUESTION 3",
+            "title": "Renovating a house for solar gain",
+            "pages": [
+              1,
+              2
+            ],
+            "attribution": "SEC Leaving Certificate Construction Studies 2011 Higher Level — © State Examinations Commission.",
+            "presentationNote": "Original plan and elevation retained. Both printed aims are required; the designs are open responses."
+          }
+        },
+        {
+          "id": "cons-2011-hl-q3-b",
+          "subjectId": "construction-studies",
+          "year": 2011,
+          "level": "higher",
+          "section": "B",
+          "topicId": "cons-6-4",
+          "conceptId": "solar-renovation-b",
+          "questionRef": "2011 HL Q3(b)",
+          "stem": "The plan and elevation of a house built thirty years ago are shown in the accompanying drawing. The house is of traditional construction with a slated cut roof and a 300 mm external cavity wall of concrete block construction. The internal walls are of 100 mm solid block construction and the internal wall A-A is a load bearing wall. The front elevation is south facing. It has been decided to renovate the house to improve its thermal performance by: redesigning the external envelope to allow the increased penetration of sunlight into the interior of the house and redesigning the layout of the interior to optimise solar gain.",
+          "questionText": "For each of the above, discuss in detail the reasons for your proposed design choices when redesigning the house shown.",
+          "tariffModel": {
+            "kind": "fixed"
+          },
+          "totalMarks": 20,
+          "rows": [
+            {
+              "id": "envelope-reasons",
+              "kind": "criterion",
+              "verbatim": "Reason - external envelope",
+              "marks": 10,
+              "contextNote": "• As front of house is south facing, increasing glazing to south and west will allow more sunlight and heat into house\n• Tall windows allow deeper heat penetration into room\n• Low-e soft coat glazing to retain heat gained during the day\n• Use high performance thermally broken frames for windows and doors to reduce heat loss\n• Argon or krypton filled double or triple glazed units\n• Thermal performance of walls needs to be up graded to meet current building regulations\n• All air leakage routes need to be taped and sealed ( outlet pipes etc, window and door openings)",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            },
+            {
+              "id": "layout-reasons",
+              "kind": "criterion",
+              "verbatim": "Reason - layout",
+              "marks": 10,
+              "contextNote": "• Dining room moved to front /south of house to avail of morning and day long sunshine\n• Open plan on southern elevation to allow free movement of heated air\n• Tiled floor in kitchen area to increase thermal mass\n• Rooflight windows inserted into roof\n• Ceiling raised above rooflights to allow greater sunlight penetration",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            }
+          ],
+          "questionFigureKey": "construction-studies-2011-HL-q3-original",
+          "questionFigureIncludesPrompt": true,
+          "figureKey": "construction-studies-2011-HL-q3-reasons",
+          "sourceMaterial": {
+            "kind": "source-illustration",
+            "label": "ORIGINAL QUESTION 3",
+            "title": "Renovating a house for solar gain",
+            "pages": [
+              1,
+              2
+            ],
+            "attribution": "SEC Leaving Certificate Construction Studies 2011 Higher Level — © State Examinations Commission.",
+            "presentationNote": "Original plan and elevation retained. Both printed aims are required; the designs are open responses."
+          }
+        }
+      ],
+      "rawAcceptedSha256": [
+        "3f6e9a49c0dec8d27b94f473acb4616e3c87a128feb0c3ab896efc193733c056",
+        "7c913292c57ca2c5f60b881f2dcb127b055bf3b7a301dfd350d72577152f772f"
+      ],
+      "sourceVerdict": "Both printed aims and full plan/elevation retained. Part(a) requests notes/sketches; its separate instruction is unnecessary to practise(b) and is excluded. No preceding Q1/Q2 or cover page.",
+      "panels": [
+        {
+          "source": "paper-trail-corpus/exampapers/2011/LC029ALP000EV.pdf",
+          "page": 2,
+          "rect": [
+            59,
+            430,
+            550,
+            447
+          ]
+        },
+        {
+          "source": "paper-trail-corpus/exampapers/2011/LC029ALP000EV.pdf",
+          "page": 2,
+          "rect": [
+            88,
+            446,
+            315,
+            640
+          ]
+        },
+        {
+          "source": "paper-trail-corpus/exampapers/2011/LC029ALP000EV.pdf",
+          "page": 2,
+          "rect": [
+            318,
+            447,
+            550,
+            707
+          ]
+        },
+        {
+          "source": "paper-trail-corpus/exampapers/2011/LC029ALP000EV.pdf",
+          "page": 2,
+          "rect": [
+            87,
+            709,
+            550,
+            741
+          ]
+        }
+      ],
+      "imageSha256": "341a2b363a5195c2cb1700b8d153d6e376e8df257aac1d6bbdd75db8423e7518",
+      "figureKey": "construction-studies-2011-HL-q3-b-only-20261201",
+      "figureBefore": null,
+      "figureAfter": {
+        "src": "/exam-figures/construction-studies/markbank/construction-studies-2011-HL-q3-b-only-20261201.png",
+        "md5": "6215ca43e43897bf7d01926d1fba8331",
+        "alt": "Original house-renovation stem, both solar-gain aims, complete elevation and floor plan with wall A-A, and Q3(b), asking for reasons for the proposed designs.",
+        "attribution": "SEC Leaving Certificate Construction Studies 2011 Higher Level — © State Examinations Commission.",
+        "solution": false
+      },
+      "bindingBefore": null,
+      "bindingAfter": {
+        "pages": [
+          2
+        ],
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.09912302,
+              0.51068884,
+              0.92402814,
+              0.53087886
+            ]
+          },
+          {
+            "p": 2,
+            "r": [
+              0.1478445,
+              0.52969121,
+              0.52921611,
+              0.76009501
+            ]
+          },
+          {
+            "p": 2,
+            "r": [
+              0.53425627,
+              0.53087886,
+              0.92402814,
+              0.83966746
+            ]
+          },
+          {
+            "p": 2,
+            "r": [
+              0.14616445,
+              0.84204276,
+              0.92402814,
+              0.88004751
+            ]
+          }
+        ]
+      },
+      "correctionBefore": null,
+      "correctionAfter": {
+        "reason": "1 Dec 2026 source review; CARD-STANDARD section 11. Both printed aims and full plan/elevation retained. Part(a) requests notes/sketches; its separate instruction is unnecessary to practise(b) and is excluded. No preceding Q1/Q2 or cover page. The complete original part(b) guide remains once in its existing solution figure. Remove per-row illustrative excerpts: the prior layout list borrowed three bullets from part(a), and the published part(b) guide is not partitioned into priced examples. Retain the published external-envelope and layout criteria at 10 each (scheme PDF32).",
+        "set": {
+          "questionFigureKey": "construction-studies-2011-HL-q3-b-only-20261201",
+          "questionFigureIncludesPrompt": true,
+          "rows": [
+            {
+              "id": "envelope-reasons",
+              "kind": "criterion",
+              "verbatim": "Reason - external envelope",
+              "marks": 10,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            },
+            {
+              "id": "layout-reasons",
+              "kind": "criterion",
+              "verbatim": "Reason - layout",
+              "marks": 10,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            }
+          ]
+        }
+      },
+      "visuallyInspected": true,
+      "retainedSolution": {
+        "key": "construction-studies-2011-HL-q3-reasons",
+        "figure": {
+          "src": "/exam-figures/construction-studies/markbank/construction-studies-2011-HL-q3-reasons.png",
+          "md5": "cd8b3f592c7367a3e199393d1d811924",
+          "alt": "SEC 2011 Higher marking scheme notes on the reasons for the window, wall and roof changes (two pages).",
+          "attribution": "SEC Leaving Certificate Construction Studies 2011 Higher Level — © State Examinations Commission.",
+          "solution": true
+        },
+        "sha256": "bbb2b80ec18b0a962272d3a1cd231f024fcab967831537a10cf833049d8be22a"
+      },
+      "inspection": "1 Dec 2026: original full paper and scheme pages, final image and exact reader rectangles visually inspected; complete own ask and necessary context, no sibling asks. 2013 drawing starts at104 to exclude a text descender from(a); 2018 stem ends366 to avoid duplicating the wall drawing."
+    }
+  ],
+  "preservation": {
+    "cards": 1310,
+    "exactChangedRecords": [
+      "cons-2013-hl-q4-c",
+      "cons-2012-hl-q5-c",
+      "cons-2011-hl-q3-b",
+      "cons-2018-ol-q2-c"
+    ],
+    "unchangedRecords": 1306,
+    "generated": [
+      {
+        "path": "components/MarkBank/cards/construction-studies/higher.ts",
+        "beforeSha256": "8a1d5662887d53b70c91dd8d3ee0d2a2a26e59c08009fe734ef256b3ad4f0963",
+        "afterSha256": "48218bd9f3534ded152d7a44504aeff05f102308ce51df87e87eddb99dbe33b9",
+        "cards": 784
+      },
+      {
+        "path": "components/MarkBank/cards/construction-studies/ordinary.ts",
+        "beforeSha256": "fbfac001220ab110feca72a8576eca6b48a1b2987af1d52a34308a408c0a1ce6",
+        "afterSha256": "fc714fb3fd2800b913c85a12b2826b50409bba111c12ce3a3524790a21e37e9e",
+        "cards": 526
+      }
+    ],
+    "contentHashBefore": "c95a458ba7823962",
+    "contentHashAfter": "e61250d4d0f7f95f",
+    "retained": "All IDs, concepts, references, typed questions, totals and order; untouched records byte-identical. Raw authored cards and existing solution figures unchanged. Three part(c) rows are inherited unchanged, including reader-restored bullets."
+  },
+  "validation": {
+    "distinctTests": 377,
+    "testFiles": 6,
+    "historicalSourceTests": 101,
+    "finalInteractionRerun": 7,
+    "configuredTestTypes": "pass",
+    "targetedLint": "pass",
+    "sourceReplay": "pass",
+    "invalidOverlayMutationsRejected": 6,
+    "designAndLive": "pending"
+  }
+}
