@@ -115,3 +115,11 @@ describe('Topic Atlas (the survey\'s sections 11 and 12; piece 4: its bar did no
     expect(ruleIn(read('components/PaperTrail/paper-kobra.css'), '.paper-trail-host:not(.mobile-editorial) .pt-study-surface')).toMatch(/padding-inline:\s*0/);
   });
 });
+
+describe('Points Passport (the survey\'s sections 13 and 14)', () => {
+  test('the table and the note share the page; the points card\'s bar takes the wider half', () => {
+    const css = read('components/points-passport-7.css');
+    expect(ruleIn(css, '.frame-laptop-page .pp7-split')).toMatch(/grid-template-columns:\s*minmax\(0, 1fr\) clamp\(270px, 31\.5%, 340px\);\s*gap:\s*clamp\(56px, 9%, 96px\)/);
+    expect(ruleIn(css, '.frame-laptop-page .pp7-hero .ui-paper-face')).toMatch(/grid-template-columns:\s*minmax\(0, 1fr\) minmax\(400px, 1\.3fr\);\s*gap:\s*64px/);
+  });
+});

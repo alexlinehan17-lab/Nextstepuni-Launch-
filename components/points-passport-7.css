@@ -116,6 +116,12 @@
   .pp7-wi { top: 73px; margin: 0; padding: var(--space-3) 0; }
   .pp7-slots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-6); }
 }
+/* On the laptop page (the survey's sections 13 and 14): the points card and the table of subjects use the column;
+   the note at the right ("What would one grade change?") gets more width, and the points card's bar to your
+   target takes the wider half, so the card has no empty band. At 1440 the survey's 340px and 96px; on a narrower
+   page (1280, sidebar open) they give way so the table keeps about today's room. */
+.frame-laptop-page .pp7-split { grid-template-columns: minmax(0, 1fr) clamp(270px, 31.5%, 340px); gap: clamp(56px, 9%, 96px); }
+.frame-laptop-page .pp7-hero .ui-paper-face { grid-template-columns: minmax(0, 1fr) minmax(400px, 1.3fr); gap: 64px; }
 @media (prefers-reduced-motion: reduce) {
   .pp7-bar > span { transition: none; }
 }
