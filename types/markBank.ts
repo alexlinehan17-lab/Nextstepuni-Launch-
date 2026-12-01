@@ -626,6 +626,8 @@ export interface SecPointCardBase extends SecCardBase {
     fullCreditMinusOne: boolean;
     schemeFileid: string;
     schemePages: number[];
+    /** Inspected task-only regions; general marking pages are attached separately. */
+    schemeRegions?: Array<{ p: number; r: [number, number, number, number]; rotate?: 0 | 90 | 180 | 270 }>;
     generalNotesPages: number[];
   } & ({ code: string; marks: number[]; components?: never; methods?: never }
     | { code?: never; marks?: never; methods?: never; components: { id: string; label: string; code: string; marks: number[]; fullCreditMinusOne?: boolean }[] }

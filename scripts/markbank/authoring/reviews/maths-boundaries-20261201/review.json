@@ -1,0 +1,1139 @@
+{
+  "rule": "CARD-STANDARD section 11; retain necessary S4 context and complete own published scoring guidance",
+  "sources": [
+    {
+      "path": "paper-trail-corpus/exampapers/2012/LC003GLP130EV.pdf",
+      "sha256": "3b3d2bbace29e65578cd80c2040d84bb66a6fb75f9a581490f1f9e57e6882ae2"
+    },
+    {
+      "path": "paper-trail-corpus/markingschemes/2012/LC003GLP030EV.pdf",
+      "sha256": "cd5eb0637449f098575ff73ce6eaaf3cbaf355c099f08cbae2a32cd9053bd7d0"
+    },
+    {
+      "path": "paper-trail-corpus/markingschemes/2012/LC003BLP030EV.pdf",
+      "sha256": "047f5c5418eb5d73363129903e695845d10722144ed7715fcc5731219f55b862"
+    },
+    {
+      "path": "paper-trail-corpus/exampapers/2012/LC003BLP130EV.pdf",
+      "sha256": "308d4051b5e9ccdbf3688dd72a468b99c1b47fe53dd18123404ef42ab42f63a4"
+    }
+  ],
+  "records": [
+    {
+      "cardId": "maths-2012-ol-p1-project-q5-c",
+      "sourceReview": "scripts/markbank/authoring/maths/2012-ol-p1-project-source-review.json",
+      "review": "scripts/markbank/mathematics/reviews/2012-ordinary-p1-project.json",
+      "suffix": "5-c",
+      "fields": {
+        "schemeRegions": [
+          {
+            "p": 11,
+            "r": [
+              0.08735444,
+              0.35990449,
+              0.92058138,
+              0.89322832
+            ]
+          },
+          {
+            "p": 29,
+            "r": [
+              0.08735444,
+              0.43473612,
+              0.92058138,
+              0.57608475
+            ]
+          }
+        ],
+        "generalNotesPages": [
+          24
+        ],
+        "sourceRegions": [
+          {
+            "p": 7,
+            "r": [
+              0.08736266,
+              0.08788599,
+              0.5124156,
+              0.11163895
+            ]
+          },
+          {
+            "p": 7,
+            "r": [
+              0.13776419,
+              0.12114014,
+              0.5124156,
+              0.18408551
+            ]
+          },
+          {
+            "p": 7,
+            "r": [
+              0.51913581,
+              0.09501188,
+              0.90722762,
+              0.35748219
+            ]
+          },
+          {
+            "p": 7,
+            "r": [
+              0.08736266,
+              0.47030879,
+              0.92066803,
+              0.59619952
+            ]
+          }
+        ]
+      },
+      "accepted": {
+        "source": [
+          {
+            "suffix": "5-c",
+            "printedParts": [
+              "Q5(c)"
+            ],
+            "scale": "5C",
+            "schemePages": [
+              11,
+              29
+            ],
+            "sourcePages": [
+              7
+            ],
+            "questionText": "For x ∈ ℝ, g(x) = ax + b and f(x) = x² + px + q, where a, b, p, q are constants. The graph of f crosses the x-axis at −1 and 3. Find a, b, p, q and use algebra to solve g(x) = f(x).",
+            "stem": "Use the original graph of f. The graph of g is a straight line with g(−1) = −6 and g(3) = 6."
+          },
+          {
+            "suffix": "5-c",
+            "printedParts": [
+              "Q5(c)"
+            ],
+            "scale": "5C",
+            "schemePages": [
+              11,
+              29
+            ],
+            "sourcePages": [
+              7
+            ],
+            "questionText": "For x ∈ ℝ, g(x) = ax + b and f(x) = x² + px + q, where a, b, p, q are constants. The graph of f crosses the x-axis at −1 and 3. Find a, b, p, q and use algebra to solve g(x) = f(x).",
+            "stem": "The diagram shows the graph of a function f. The functions g and f are defined for x ∈ ℝ by: g: x ↦ ax + b\nf: x ↦ x² + px + q\nwhere a, b, p, and q are constants. The graph of f crosses the x-axis at –1 and 3, as shown."
+          }
+        ],
+        "review": [
+          {
+            "id": "maths-2012-ol-p1-project-q5-c",
+            "printedParts": [
+              "Q5(c)"
+            ],
+            "totalMarks": 5,
+            "scale": "5C",
+            "permittedMarks": [
+              0,
+              3,
+              4,
+              5
+            ],
+            "schemePages": [
+              11,
+              29
+            ],
+            "topicId": "maths-4-2",
+            "sourcePages": [
+              7
+            ],
+            "examTopicIds": [
+              "mathematics-ordinary-algebra-equations",
+              "mathematics-ordinary-graphing-functions"
+            ],
+            "stem": "Use the original graph of f. The graph of g is a straight line with g(−1) = −6 and g(3) = 6.",
+            "questionText": "For x ∈ ℝ, g(x) = ax + b and f(x) = x² + px + q, where a, b, p, q are constants. The graph of f crosses the x-axis at −1 and 3. Find a, b, p, q and use algebra to solve g(x) = f(x)."
+          },
+          {
+            "id": "maths-2012-ol-p1-project-q5-c",
+            "printedParts": [
+              "Q5(c)"
+            ],
+            "totalMarks": 5,
+            "scale": "5C",
+            "permittedMarks": [
+              0,
+              3,
+              4,
+              5
+            ],
+            "schemePages": [
+              11,
+              29
+            ],
+            "topicId": "maths-4-2",
+            "sourcePages": [
+              7
+            ],
+            "examTopicIds": [
+              "mathematics-ordinary-algebra-equations",
+              "mathematics-ordinary-graphing-functions"
+            ],
+            "stem": "The diagram shows the graph of a function f. The functions g and f are defined for x ∈ ℝ by: g: x ↦ ax + b\nf: x ↦ x² + px + q\nwhere a, b, p, and q are constants. The graph of f crosses the x-axis at –1 and 3, as shown.",
+            "questionText": "For x ∈ ℝ, g(x) = ax + b and f(x) = x² + px + q, where a, b, p, q are constants. The graph of f crosses the x-axis at −1 and 3. Find a, b, p, q and use algebra to solve g(x) = f(x)."
+          }
+        ]
+      },
+      "questionPanels": [
+        {
+          "source": "paper-trail-corpus/exampapers/2012/LC003GLP130EV.pdf",
+          "page": 7,
+          "rect": [
+            52,
+            74,
+            305,
+            94
+          ]
+        },
+        {
+          "source": "paper-trail-corpus/exampapers/2012/LC003GLP130EV.pdf",
+          "page": 7,
+          "rect": [
+            82,
+            102,
+            305,
+            155
+          ]
+        },
+        {
+          "source": "paper-trail-corpus/exampapers/2012/LC003GLP130EV.pdf",
+          "page": 7,
+          "rect": [
+            309,
+            80,
+            540,
+            301
+          ]
+        },
+        {
+          "source": "paper-trail-corpus/exampapers/2012/LC003GLP130EV.pdf",
+          "page": 7,
+          "rect": [
+            52,
+            396,
+            548,
+            502
+          ]
+        }
+      ],
+      "schemePanels": [
+        {
+          "source": "paper-trail-corpus/markingschemes/2012/LC003GLP030EV.pdf",
+          "page": 11,
+          "rect": [
+            52,
+            303,
+            548,
+            752
+          ]
+        },
+        {
+          "source": "paper-trail-corpus/markingschemes/2012/LC003GLP030EV.pdf",
+          "page": 29,
+          "rect": [
+            52,
+            366,
+            548,
+            485
+          ]
+        }
+      ],
+      "visuallyInspected": true
+    },
+    {
+      "cardId": "maths-2012-ol-p1-project-q7-a",
+      "sourceReview": "scripts/markbank/authoring/maths/2012-ol-p1-project-source-review.json",
+      "review": "scripts/markbank/mathematics/reviews/2012-ordinary-p1-project.json",
+      "suffix": "7-a",
+      "fields": {
+        "schemeRegions": [
+          {
+            "p": 14,
+            "r": [
+              0.13439144,
+              0.42523369,
+              0.9138618,
+              0.58915059
+            ]
+          },
+          {
+            "p": 31,
+            "r": [
+              0.08735444,
+              0.10333891,
+              0.92058138,
+              0.22449488
+            ]
+          }
+        ],
+        "generalNotesPages": [
+          24
+        ],
+        "sourceRegions": [
+          {
+            "p": 10,
+            "r": [
+              0.08736266,
+              0.25178147,
+              0.68546087,
+              0.38004751
+            ]
+          },
+          {
+            "p": 10,
+            "r": [
+              0.08736266,
+              0.38004751,
+              0.92066803,
+              0.4216152
+            ]
+          }
+        ]
+      },
+      "accepted": {
+        "source": [
+          {
+            "suffix": "7-a",
+            "printedParts": [
+              "Q7(a)"
+            ],
+            "scale": "10B",
+            "schemePages": [
+              14,
+              31
+            ],
+            "sourcePages": [
+              10
+            ],
+            "questionText": "The adult dose is 125 mg per day. Calculate the dose for a child weighing 30 kg using Clark’s rule, to the nearest 5 mg.",
+            "stem": "In the examination model, Clark’s rule is C = (W/68) × A, where C is the child’s dose, A the adult dose and W the child’s weight in kg.",
+            "fullCreditMinusOne": true
+          },
+          {
+            "suffix": "7-a",
+            "printedParts": [
+              "Q7(a)"
+            ],
+            "scale": "10B",
+            "schemePages": [
+              14,
+              31
+            ],
+            "sourcePages": [
+              10
+            ],
+            "questionText": "The adult dose is 125 mg per day. Calculate the dose for a child weighing 30 kg using Clark’s rule, to the nearest 5 mg.",
+            "stem": "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. One rule for working out the child’s dose from the adult dose is called Clark’s rule. It is: C = (W/68) × A\nwhere C is the child’s dose, A is the adult’s dose, and W is the child’s weight in kilograms. The adult dose of a certain medicine is 125 mg per day.",
+            "fullCreditMinusOne": true
+          }
+        ],
+        "review": [
+          {
+            "id": "maths-2012-ol-p1-project-q7-a",
+            "printedParts": [
+              "Q7(a)"
+            ],
+            "totalMarks": 10,
+            "scale": "10B",
+            "permittedMarks": [
+              0,
+              6,
+              10
+            ],
+            "schemePages": [
+              14,
+              31
+            ],
+            "topicId": "maths-3-1",
+            "sourcePages": [
+              10
+            ],
+            "examTopicIds": [
+              "mathematics-ordinary-number-systems"
+            ],
+            "stem": "In the examination model, Clark’s rule is C = (W/68) × A, where C is the child’s dose, A the adult dose and W the child’s weight in kg.",
+            "questionText": "The adult dose is 125 mg per day. Calculate the dose for a child weighing 30 kg using Clark’s rule, to the nearest 5 mg.",
+            "fullCreditMinusOne": true
+          },
+          {
+            "id": "maths-2012-ol-p1-project-q7-a",
+            "printedParts": [
+              "Q7(a)"
+            ],
+            "totalMarks": 10,
+            "scale": "10B",
+            "permittedMarks": [
+              0,
+              6,
+              10
+            ],
+            "schemePages": [
+              14,
+              31
+            ],
+            "topicId": "maths-3-1",
+            "sourcePages": [
+              10
+            ],
+            "examTopicIds": [
+              "mathematics-ordinary-number-systems"
+            ],
+            "stem": "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. One rule for working out the child’s dose from the adult dose is called Clark’s rule. It is: C = (W/68) × A\nwhere C is the child’s dose, A is the adult’s dose, and W is the child’s weight in kilograms. The adult dose of a certain medicine is 125 mg per day.",
+            "questionText": "The adult dose is 125 mg per day. Calculate the dose for a child weighing 30 kg using Clark’s rule, to the nearest 5 mg.",
+            "fullCreditMinusOne": true
+          }
+        ]
+      },
+      "questionPanels": [
+        {
+          "source": "paper-trail-corpus/exampapers/2012/LC003GLP130EV.pdf",
+          "page": 10,
+          "rect": [
+            52,
+            212,
+            408,
+            320
+          ]
+        },
+        {
+          "source": "paper-trail-corpus/exampapers/2012/LC003GLP130EV.pdf",
+          "page": 10,
+          "rect": [
+            52,
+            320,
+            548,
+            355
+          ]
+        }
+      ],
+      "schemePanels": [
+        {
+          "source": "paper-trail-corpus/markingschemes/2012/LC003GLP030EV.pdf",
+          "page": 14,
+          "rect": [
+            80,
+            358,
+            544,
+            496
+          ]
+        },
+        {
+          "source": "paper-trail-corpus/markingschemes/2012/LC003GLP030EV.pdf",
+          "page": 31,
+          "rect": [
+            52,
+            87,
+            548,
+            189
+          ]
+        }
+      ],
+      "visuallyInspected": true
+    },
+    {
+      "cardId": "maths-2012-ol-p1-project-q7-f",
+      "sourceReview": "scripts/markbank/authoring/maths/2012-ol-p1-project-source-review.json",
+      "review": "scripts/markbank/mathematics/reviews/2012-ordinary-p1-project.json",
+      "suffix": "7-f",
+      "fields": {
+        "schemeRegions": [
+          {
+            "p": 16,
+            "r": [
+              0.13439144,
+              0.67586026,
+              0.9138618,
+              0.84927958
+            ]
+          },
+          {
+            "p": 31,
+            "r": [
+              0.08735444,
+              0.75069188,
+              0.92058138,
+              0.89441612
+            ]
+          },
+          {
+            "p": 31,
+            "r": [
+              0.16294962,
+              0.18410956,
+              0.92058138,
+              0.22449488
+            ]
+          }
+        ],
+        "generalNotesPages": [
+          24
+        ]
+      },
+      "accepted": {
+        "source": [
+          {
+            "suffix": "7-f",
+            "printedParts": [
+              "Q7(f)"
+            ],
+            "scale": "5C",
+            "schemePages": [
+              16,
+              31
+            ],
+            "sourcePages": [
+              12
+            ],
+            "questionText": "The adult dose is 200 mg per day. Use the BSA rule to calculate the dose for a child of height 125 cm and weight 26 kg.",
+            "stem": "Use the original BSA chart and the examination rule: child’s dose = (child’s BSA in m² / 1·73) × adult dose. Join height on the left scale to weight on the right to read the BSA.",
+            "fullCreditMinusOne": true,
+            "measurementRequired": true
+          },
+          {
+            "suffix": "7-f",
+            "printedParts": [
+              "Q7(f)"
+            ],
+            "scale": "5C",
+            "schemePages": [
+              16,
+              31
+            ],
+            "sourcePages": [
+              12
+            ],
+            "questionText": "The adult dose is 200 mg per day. Use the BSA rule to calculate the dose for a child of height 125 cm and weight 26 kg.",
+            "stem": "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. Another rule for working out a child’s dose is based on “body surface area” (BSA). The rule is: child's dose = (child's BSA in m²)/1·73 × adult dose\nBSA is difficult to measure directly, but an estimate can be calculated from a person’s height and weight. The chart below allows you to read off the BSA for a given height and weight, by drawing a straight line from the height on the left scale to the weight on the right. For example, the dotted line shows that a person of height 100 cm and weight 16 kg has a BSA of 0·67 m². The correct adult dose of a certain medicine is 200 mg per day.",
+            "fullCreditMinusOne": true,
+            "measurementRequired": true
+          }
+        ],
+        "review": [
+          {
+            "id": "maths-2012-ol-p1-project-q7-f",
+            "printedParts": [
+              "Q7(f)"
+            ],
+            "totalMarks": 5,
+            "scale": "5C",
+            "permittedMarks": [
+              0,
+              3,
+              4,
+              5
+            ],
+            "schemePages": [
+              16,
+              31
+            ],
+            "topicId": "maths-5-1",
+            "sourcePages": [
+              12
+            ],
+            "examTopicIds": [
+              "mathematics-ordinary-graphing-functions"
+            ],
+            "stem": "Use the original BSA chart and the examination rule: child’s dose = (child’s BSA in m² / 1·73) × adult dose. Join height on the left scale to weight on the right to read the BSA.",
+            "questionText": "The adult dose is 200 mg per day. Use the BSA rule to calculate the dose for a child of height 125 cm and weight 26 kg.",
+            "fullCreditMinusOne": true,
+            "measurementRequired": true
+          },
+          {
+            "id": "maths-2012-ol-p1-project-q7-f",
+            "printedParts": [
+              "Q7(f)"
+            ],
+            "totalMarks": 5,
+            "scale": "5C",
+            "permittedMarks": [
+              0,
+              3,
+              4,
+              5
+            ],
+            "schemePages": [
+              16,
+              31
+            ],
+            "topicId": "maths-5-1",
+            "sourcePages": [
+              12
+            ],
+            "examTopicIds": [
+              "mathematics-ordinary-graphing-functions"
+            ],
+            "stem": "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. Another rule for working out a child’s dose is based on “body surface area” (BSA). The rule is: child's dose = (child's BSA in m²)/1·73 × adult dose\nBSA is difficult to measure directly, but an estimate can be calculated from a person’s height and weight. The chart below allows you to read off the BSA for a given height and weight, by drawing a straight line from the height on the left scale to the weight on the right. For example, the dotted line shows that a person of height 100 cm and weight 16 kg has a BSA of 0·67 m². The correct adult dose of a certain medicine is 200 mg per day.",
+            "questionText": "The adult dose is 200 mg per day. Use the BSA rule to calculate the dose for a child of height 125 cm and weight 26 kg.",
+            "fullCreditMinusOne": true,
+            "measurementRequired": true
+          }
+        ]
+      },
+      "questionPanels": [],
+      "schemePanels": [
+        {
+          "source": "paper-trail-corpus/markingschemes/2012/LC003GLP030EV.pdf",
+          "page": 16,
+          "rect": [
+            80,
+            569,
+            544,
+            715
+          ]
+        },
+        {
+          "source": "paper-trail-corpus/markingschemes/2012/LC003GLP030EV.pdf",
+          "page": 31,
+          "rect": [
+            52,
+            632,
+            548,
+            753
+          ]
+        },
+        {
+          "source": "paper-trail-corpus/markingschemes/2012/LC003GLP030EV.pdf",
+          "page": 31,
+          "rect": [
+            97,
+            155,
+            548,
+            189
+          ]
+        }
+      ],
+      "visuallyInspected": true
+    },
+    {
+      "cardId": "maths-2012-fl-p1-project-q6",
+      "sourceReview": "scripts/markbank/authoring/maths/2012-fl-p1-project-source-review.json",
+      "review": "scripts/markbank/mathematics/reviews/2012-foundation-p1-project.json",
+      "suffix": "6",
+      "fields": {
+        "schemeRegions": [
+          {
+            "p": 12,
+            "r": [
+              0.08735444,
+              0.06176579,
+              0.92058138,
+              0.89204051
+            ]
+          },
+          {
+            "p": 13,
+            "r": [
+              0.10079358,
+              0.0653292,
+              0.88866341,
+              0.89204051
+            ]
+          },
+          {
+            "p": 26,
+            "r": [
+              0.08399465,
+              0.63309933,
+              0.92562105,
+              0.87303565
+            ]
+          }
+        ],
+        "generalNotesPages": [
+          21
+        ]
+      },
+      "accepted": {
+        "source": [
+          {
+            "suffix": "6",
+            "printedParts": [
+              "Q6(a)",
+              "Q6(b)",
+              "Q6(c)",
+              "Q6(d)",
+              "Q6(e)"
+            ],
+            "scale": "25D",
+            "totalMarks": 25,
+            "sourcePages": [
+              8,
+              9
+            ],
+            "schemePages": [
+              12,
+              13,
+              26
+            ],
+            "questionText": "(a) Find f(2·6). (b) Find the maximum value of f. (c) Find the values of x for which g(x) = 11. (d) Find the range of x for which g(x) ≤ 0. (e) Solve 8 + 3x − x² = 2x² − 5x − 2.",
+            "stem": "The original graphs show f(x) = 8 + 3x − x² and g(x) = 2x² − 5x − 2. Use the diagram and show your work on it.",
+            "measurementRequired": true
+          },
+          {
+            "suffix": "6",
+            "printedParts": [
+              "Q6(a)",
+              "Q6(b)",
+              "Q6(c)",
+              "Q6(d)",
+              "Q6(e)"
+            ],
+            "scale": "25D",
+            "totalMarks": 25,
+            "sourcePages": [
+              8,
+              9
+            ],
+            "schemePages": [
+              12,
+              13,
+              26
+            ],
+            "questionText": "(a) Find f(2·6). (b) Find the maximum value of f. (c) Find the values of x for which g(x) = 11. (d) Find the range of x for which g(x) ≤ 0. (e) Solve 8 + 3x − x² = 2x² − 5x − 2.",
+            "stem": "The graphs of two functions f and g are shown on the next page. The functions are: f(x) = 8 + 3x − x²\ng(x) = 2x² − 5x − 2\nUse the diagram to answer the questions below. Show your work on the diagram.",
+            "measurementRequired": true
+          }
+        ],
+        "review": [
+          {
+            "id": "maths-2012-fl-p1-project-q6",
+            "printedParts": [
+              "Q6(a)",
+              "Q6(b)",
+              "Q6(c)",
+              "Q6(d)",
+              "Q6(e)"
+            ],
+            "totalMarks": 25,
+            "scale": "25D",
+            "permittedMarks": [
+              0,
+              15,
+              19,
+              22,
+              25
+            ],
+            "schemePages": [
+              12,
+              13,
+              26
+            ],
+            "topicId": "maths-5-1",
+            "sourcePages": [
+              8,
+              9
+            ],
+            "examTopicIds": [
+              "mathematics-foundation-graphs-of-functions"
+            ],
+            "stem": "The original graphs show f(x) = 8 + 3x − x² and g(x) = 2x² − 5x − 2. Use the diagram and show your work on it.",
+            "questionText": "(a) Find f(2·6). (b) Find the maximum value of f. (c) Find the values of x for which g(x) = 11. (d) Find the range of x for which g(x) ≤ 0. (e) Solve 8 + 3x − x² = 2x² − 5x − 2.",
+            "measurementRequired": true
+          },
+          {
+            "id": "maths-2012-fl-p1-project-q6",
+            "printedParts": [
+              "Q6(a)",
+              "Q6(b)",
+              "Q6(c)",
+              "Q6(d)",
+              "Q6(e)"
+            ],
+            "totalMarks": 25,
+            "scale": "25D",
+            "permittedMarks": [
+              0,
+              15,
+              19,
+              22,
+              25
+            ],
+            "schemePages": [
+              12,
+              13,
+              26
+            ],
+            "topicId": "maths-5-1",
+            "sourcePages": [
+              8,
+              9
+            ],
+            "examTopicIds": [
+              "mathematics-foundation-graphs-of-functions"
+            ],
+            "stem": "The graphs of two functions f and g are shown on the next page. The functions are: f(x) = 8 + 3x − x²\ng(x) = 2x² − 5x − 2\nUse the diagram to answer the questions below. Show your work on the diagram.",
+            "questionText": "(a) Find f(2·6). (b) Find the maximum value of f. (c) Find the values of x for which g(x) = 11. (d) Find the range of x for which g(x) ≤ 0. (e) Solve 8 + 3x − x² = 2x² − 5x − 2.",
+            "measurementRequired": true
+          }
+        ]
+      },
+      "questionPanels": [],
+      "schemePanels": [
+        {
+          "source": "paper-trail-corpus/markingschemes/2012/LC003BLP030EV.pdf",
+          "page": 12,
+          "rect": [
+            52,
+            52,
+            548,
+            751
+          ]
+        },
+        {
+          "source": "paper-trail-corpus/markingschemes/2012/LC003BLP030EV.pdf",
+          "page": 13,
+          "rect": [
+            60,
+            55,
+            529,
+            751
+          ]
+        },
+        {
+          "source": "paper-trail-corpus/markingschemes/2012/LC003BLP030EV.pdf",
+          "page": 26,
+          "rect": [
+            50,
+            533,
+            551,
+            735
+          ]
+        }
+      ],
+      "visuallyInspected": true
+    }
+  ],
+  "questionCrop": {
+    "cardId": "maths-2012-ol-p1-project-q5-c",
+    "key": "maths-2012-OL-ask-p1-project-q5-c",
+    "overridePath": "scripts/markbank/authoring/maths_qfig_overrides.json",
+    "manifestPath": "components/MarkBank/figures.json",
+    "overrideAccepted": [
+      {
+        "regions": [
+          {
+            "page": 7,
+            "top": 74,
+            "bottom": 177,
+            "x0": 52,
+            "x1": 305
+          },
+          {
+            "page": 7,
+            "top": 80,
+            "bottom": 301,
+            "x0": 309,
+            "x1": 540
+          },
+          {
+            "page": 7,
+            "top": 396,
+            "bottom": 502,
+            "x0": 52,
+            "x1": 548
+          }
+        ],
+        "description": "Use the original graph of f. The graph of g is a straight line with g(−1) = −6 and g(3) = 6. For x ∈ ℝ, g(x) = ax + b and f(x) = x² + px + q, where a, b, p, q are constants. The graph of f crosses the x-axis at −1 and 3. Find a, b, p, q and use algebra to solve g(x) = f(x)."
+      },
+      {
+        "regions": [
+          {
+            "page": 7,
+            "top": 74,
+            "bottom": 177,
+            "x0": 52,
+            "x1": 305
+          },
+          {
+            "page": 7,
+            "top": 80,
+            "bottom": 301,
+            "x0": 309,
+            "x1": 540
+          },
+          {
+            "page": 7,
+            "top": 396,
+            "bottom": 502,
+            "x0": 52,
+            "x1": 548
+          }
+        ],
+        "description": "The diagram shows the graph of a function f. The functions g and f are defined for x ∈ ℝ by: g: x ↦ ax + b\nf: x ↦ x² + px + q\nwhere a, b, p, and q are constants. The graph of f crosses the x-axis at –1 and 3, as shown. For x ∈ ℝ, g(x) = ax + b and f(x) = x² + px + q, where a, b, p, q are constants. The graph of f crosses the x-axis at −1 and 3. Find a, b, p, q and use algebra to solve g(x) = f(x)."
+      }
+    ],
+    "manifestAccepted": [
+      {
+        "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p1-project-q5-c.png",
+        "md5": "998fc04abd6de60efa483d52e08a69f5",
+        "alt": "The question as printed on the paper — Use the original graph of f. The graph of g is a straight line with g(−1) = −6 and g(3) = 6. For x ∈ ℝ, g(x) = ax + b and f(x) = x² + px + q, where a, b, p, q are constants. The graph of f crosses the x-axis at −1 and 3. Find a, b, p, q and use algebra to solve g(x) = f(x).",
+        "lettersVisible": [],
+        "labelMeanings": [],
+        "questionRef": "2012 OL Paper 1 Q5(c)",
+        "year": 2012,
+        "level": "ordinary",
+        "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
+      },
+      {
+        "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p1-project-q5-c.png",
+        "md5": "998fc04abd6de60efa483d52e08a69f5",
+        "alt": "The question as printed on the paper — The diagram shows the graph of a function f. The functions g and f are defined for x ∈ ℝ by: g: x ↦ ax + b\nf: x ↦ x² + px + q\nwhere a, b, p, and q are constants. The graph of f crosses the x-axis at –1 and 3, as shown. For x ∈ ℝ, g(x) = ax + b and f(x) = x² + px + q, where a, b, p, q are constants. The graph of f crosses the x-axis at −1 and 3. Find a, b, p, q and use algebra to solve g(x) = f(x).",
+        "lettersVisible": [],
+        "labelMeanings": [],
+        "questionRef": "2012 OL Paper 1 Q5(c)",
+        "year": 2012,
+        "level": "ordinary",
+        "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
+      }
+    ],
+    "regions": [
+      {
+        "page": 7,
+        "top": 74,
+        "bottom": 94,
+        "x0": 52,
+        "x1": 305
+      },
+      {
+        "page": 7,
+        "top": 102,
+        "bottom": 155,
+        "x0": 82,
+        "x1": 305
+      },
+      {
+        "page": 7,
+        "top": 80,
+        "bottom": 301,
+        "x0": 309,
+        "x1": 540
+      },
+      {
+        "page": 7,
+        "top": 396,
+        "bottom": 502,
+        "x0": 52,
+        "x1": 548
+      }
+    ],
+    "imageSha256": "df77a3a672ea6cf5f6a40ab8db0f7678473b556f68ff5a5093a47e5106212b2b",
+    "imageMd5": "f71e37a381222e13d9d6de31c5c73751"
+  },
+  "inspectedImages": [
+    {
+      "path": "/tmp/markbank-maths-boundaries/B-scheme-12.png",
+      "sha256": "0fc82648d8911389fe5b88e71603a23745980af7b2d3e833ac12592ebcc6559b",
+      "visuallyInspected": true,
+      "disposition": "Inspected source or final crop; source inventory pages are not released."
+    },
+    {
+      "path": "/tmp/markbank-maths-boundaries/B-scheme-13.png",
+      "sha256": "6dd73f3550d6dc00ab15541d853bf53e8c16b28bd4704eb1cdef1f98e340ce37",
+      "visuallyInspected": true,
+      "disposition": "Inspected source or final crop; source inventory pages are not released."
+    },
+    {
+      "path": "/tmp/markbank-maths-boundaries/B-scheme-21.png",
+      "sha256": "421e397f514a473b46d9b293b04641bef8a91fcdcf368aadeb49e1d2f9303258",
+      "visuallyInspected": true,
+      "disposition": "Inspected source or final crop; source inventory pages are not released."
+    },
+    {
+      "path": "/tmp/markbank-maths-boundaries/B-scheme-22.png",
+      "sha256": "240d408c6cdd45dacff27876c25cf66abf4ef897a9100151717dc2abf9cdd93a",
+      "visuallyInspected": true,
+      "disposition": "Inspected source or final crop; source inventory pages are not released."
+    },
+    {
+      "path": "/tmp/markbank-maths-boundaries/B-scheme-26.png",
+      "sha256": "9e1c6cfb711f80d3e543d97efd95adb387f28ec128ad7ab228259f6a77e10f2a",
+      "visuallyInspected": true,
+      "disposition": "Inspected source or final crop; source inventory pages are not released."
+    },
+    {
+      "path": "/tmp/markbank-maths-boundaries/G-scheme-16.png",
+      "sha256": "ae87b33efadf9cbea8797130b75f6bc10d780109e619a2d993a0c32f9f0d744c",
+      "visuallyInspected": true,
+      "disposition": "Inspected source or final crop; source inventory pages are not released."
+    },
+    {
+      "path": "/tmp/markbank-maths-boundaries/G-scheme-24.png",
+      "sha256": "349cd5abc8a7d4d534dfd8df091456fc8dc1462c1239378f4b01c84e31cef008",
+      "visuallyInspected": true,
+      "disposition": "Inspected source or final crop; source inventory pages are not released."
+    },
+    {
+      "path": "/tmp/markbank-maths-boundaries/G-scheme-25.png",
+      "sha256": "6e58dea3013451667191a0e2681267ed5cd1086b28af4dccee4b08cacdee99f6",
+      "visuallyInspected": true,
+      "disposition": "Inspected source or final crop; source inventory pages are not released."
+    },
+    {
+      "path": "/tmp/markbank-maths-boundaries/crop-0-G-11.png",
+      "sha256": "6fe75f072447e2361e98c5b697dc36dec5f35a7fbcf14aa494a639dc62474584",
+      "visuallyInspected": true,
+      "disposition": "Inspected source or final crop; source inventory pages are not released."
+    },
+    {
+      "path": "/tmp/markbank-maths-boundaries/crop-1-G-29.png",
+      "sha256": "c9f2af37e36cc641f586a65cb514a9140e63002c534f263f709253e86c1cd4ae",
+      "visuallyInspected": true,
+      "disposition": "Inspected source or final crop; source inventory pages are not released."
+    },
+    {
+      "path": "/tmp/markbank-maths-boundaries/crop-2-G-14.png",
+      "sha256": "e48521bfa05300eb2ff0ac4c074ee4333d9b8788619df72df3b3532434105a46",
+      "visuallyInspected": true,
+      "disposition": "Inspected source or final crop; source inventory pages are not released."
+    },
+    {
+      "path": "/tmp/markbank-maths-boundaries/crop-3-G-31.png",
+      "sha256": "2978302258ed623d92a2edcb130a40eeac0874c4d69b56ba5d65655a6cb38ee6",
+      "visuallyInspected": true,
+      "disposition": "Superseded: increased bottom to189 to retain complete descenders."
+    },
+    {
+      "path": "/tmp/markbank-maths-boundaries/crop-4-G-16.png",
+      "sha256": "f971bb69336b199eed5d3f0c9fcf300b39a2e3d46d212fc799915bf96e5fe009",
+      "visuallyInspected": true,
+      "disposition": "Inspected source or final crop; source inventory pages are not released."
+    },
+    {
+      "path": "/tmp/markbank-maths-boundaries/crop-5-G-31.png",
+      "sha256": "4417c1223372449f52f60c2d783ba7a1d17fc38df6983f2e440c5b8f7de93905",
+      "visuallyInspected": true,
+      "disposition": "Inspected source or final crop; source inventory pages are not released."
+    },
+    {
+      "path": "/tmp/markbank-maths-boundaries/crop-6-B-12.png",
+      "sha256": "cc4c665de0862a2b884e29075439c7ffe3481d2b54f384ef5b093905dbcb03f7",
+      "visuallyInspected": true,
+      "disposition": "Inspected source or final crop; source inventory pages are not released."
+    },
+    {
+      "path": "/tmp/markbank-maths-boundaries/crop-7-B-13.png",
+      "sha256": "462866c0cf7d1dd6db17a7fff6e669907c02cb6031248e0a84a321513137bbb2",
+      "visuallyInspected": true,
+      "disposition": "Inspected source or final crop; source inventory pages are not released."
+    },
+    {
+      "path": "/tmp/markbank-maths-boundaries/crop-8-B-26.png",
+      "sha256": "8127ffeef55ba9674c60281104e19d6b3fc9a78547a3d7f5c49ee0878653e58a",
+      "visuallyInspected": true,
+      "disposition": "Inspected source or final crop; source inventory pages are not released."
+    },
+    {
+      "path": "/tmp/markbank-maths-boundaries/crop-shared-deduction.png",
+      "sha256": "66559ca4da2d68bd1de4fb058dce34f9db184461741855453a9a680f51e13495",
+      "visuallyInspected": true,
+      "disposition": "Superseded: increased bottom to189 to retain complete descenders."
+    },
+    {
+      "path": "/tmp/markbank-maths-boundaries/final-q5c.png",
+      "sha256": "df77a3a672ea6cf5f6a40ab8db0f7678473b556f68ff5a5093a47e5106212b2b",
+      "visuallyInspected": true,
+      "disposition": "Inspected source or final crop; source inventory pages are not released."
+    },
+    {
+      "path": "/tmp/markbank-maths-boundaries/final-q7a-ask.png",
+      "sha256": "8b18a611e7003813af472430076bad77c194b0f4afe79f2636ad7f0678f25d8c",
+      "visuallyInspected": true,
+      "disposition": "Inspected source or final crop; source inventory pages are not released."
+    },
+    {
+      "path": "/tmp/markbank-maths-boundaries/final-q7a-context.png",
+      "sha256": "8ab6873ac726a24f56ee4ff4902f291f221232ba98bc43b2203551fa8894d8f7",
+      "visuallyInspected": true,
+      "disposition": "Inspected source or final crop; source inventory pages are not released."
+    },
+    {
+      "path": "/tmp/markbank-maths-boundaries/final-q7a-notes.png",
+      "sha256": "12a90059e5373f05770bcbf79e0aefb89a9feea4136d23cb98a90350c2b6b708",
+      "visuallyInspected": true,
+      "disposition": "Inspected source or final crop; source inventory pages are not released."
+    },
+    {
+      "path": "/tmp/markbank-maths-boundaries/final-shared-deduction.png",
+      "sha256": "e6c4a54f0b104f801101535ee5cf1104a4e1d014918a837195759215cb18ef74",
+      "visuallyInspected": true,
+      "disposition": "Inspected source or final crop; source inventory pages are not released."
+    },
+    {
+      "path": "/tmp/markbank-maths-boundaries/scheme-11.png",
+      "sha256": "6a501d111661e77393294e61ce066f88c9c6e361442dc49623c6f8f942f16f8b",
+      "visuallyInspected": true,
+      "disposition": "Inspected source or final crop; source inventory pages are not released."
+    },
+    {
+      "path": "/tmp/markbank-maths-boundaries/scheme-14.png",
+      "sha256": "b67c704f699e5c8e328252779f600c08275a82fdfda21623cdbf86856139a165",
+      "visuallyInspected": true,
+      "disposition": "Inspected source or final crop; source inventory pages are not released."
+    },
+    {
+      "path": "/tmp/markbank-maths-boundaries/scheme-29.png",
+      "sha256": "b466c6e1e373c7e4d1fb2b64c0a8b19f9113c43bc1a7a22f01e3eca2f30bbf51",
+      "visuallyInspected": true,
+      "disposition": "Inspected source or final crop; source inventory pages are not released."
+    },
+    {
+      "path": "/tmp/markbank-maths-boundaries/scheme-31.png",
+      "sha256": "8d8b308a8a706a2570ed3d609141e4f79333e449a08f35cda4dfb3198d1d3691",
+      "visuallyInspected": true,
+      "disposition": "Inspected source or final crop; source inventory pages are not released."
+    }
+  ],
+  "scope": "Two question attachments, one question figure and four scheme readers; no changes to task wording, identity, score controls, marks or existing solution figures.",
+  "pending": [
+    "Final restored-reader regeneration and latest-main checks",
+    "Approved-frame visual acceptance on final reader inputs",
+    "Main and live verification"
+  ],
+  "preservation": {
+    "base": "758b1c7f9370ded21682be6ba686dbbbdfbb4209",
+    "count": 5188,
+    "unchanged": 5184,
+    "changed": [
+      {
+        "id": "maths-2012-ol-p1-project-q5-c",
+        "before": "20ef10e3bedc86da555ce42e40b302a4c63a4aaa023696fe1dd85ddd58a4300d",
+        "after": "4ae23f3b0b2a4bc35b1364fc09a5901820d1645b080b716d7155a073d12f3336"
+      },
+      {
+        "id": "maths-2012-ol-p1-project-q7-a",
+        "before": "3de95f23677253f3db1c92c056e7f980aa876c16a7b2f7ca085d1763a3857d55",
+        "after": "19d179bfe6bbf0a1c518da1dac8697b43ea606785863cac45232c93894af9da3"
+      },
+      {
+        "id": "maths-2012-ol-p1-project-q7-f",
+        "before": "512d264ed47b8caaeac2523be0f80fe86c0b568b8b4c376ffadcdfc41bd80ce7",
+        "after": "faf9aac004309073736eff5532b75b6697741cd9071505b812bd39c5e456eea3"
+      },
+      {
+        "id": "maths-2012-fl-p1-project-q6",
+        "before": "fd34827bdd01c9c5742dd1f04508c8a433cb30c41248098c99f91b97821ce5ad",
+        "after": "3da1295969620e9b00deca15fd52ba6a591b70b92db8a6e3df1083bc07c8dc3e"
+      }
+    ]
+  },
+  "validation": {
+    "cardsBuilt": 5188,
+    "dropped": 0,
+    "distinctTestsPassed": 294,
+    "testFiles": 7,
+    "newReaderTests": 8,
+    "configuredTestTypes": "pass",
+    "targetedLint": "pass",
+    "guardedSourceReplay": "pass",
+    "sourceDeclarationReplay": "all35Ordinary and27Foundation review records exactly reproduced",
+    "firstRun": "Five new assertions used an incorrect trigger name; corrected to the actual accessible name. Second run correctly revealed all pages and found multiple crops; scoped assertions to each page region. All8 now pass. No production change required by either test correction.",
+    "inventoryReport": "The older portable base reports existing Paper Trail source-association warnings after the successful deck build. Final reader branch already restores that source inventory; regenerate there."
+  }
+}
