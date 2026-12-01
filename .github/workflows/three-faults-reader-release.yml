@@ -27,6 +27,7 @@ jobs:
         run: |
           python3 scripts/markbank/authoring/lift_card_faults_2_20261129.py > "$RUNNER_TEMP/reader-release/source-lift.json"
           python3 scripts/markbank/authoring/ja_reviewed_2011_ol.py --write > "$RUNNER_TEMP/reader-release/japanese-source.log" 2>&1
+          python3 scripts/markbank/authoring/reader_source_boundaries_20261201.py > "$RUNNER_TEMP/reader-release/reader-boundaries.log" 2>&1
       - name: Regenerate served cards and prove exact preservation
         run: |
           node scripts/markbank/japanese-reviewed.mjs > "$RUNNER_TEMP/reader-release/japanese-build.log" 2>&1

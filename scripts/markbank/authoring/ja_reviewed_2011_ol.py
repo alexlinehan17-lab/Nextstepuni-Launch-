@@ -14,6 +14,7 @@ from pathlib import Path
 import fitz
 from ja_text import page_rows
 from ja_topics import FURIGANA_NOTE, concept_for
+from reader_source_boundaries_20261201 import apply_to_card
 
 ROOT = Path(__file__).resolve().parents[3]
 PATHS = {
@@ -297,6 +298,7 @@ def reading_q3():
         if i==4:note+=' — The scheme prints this answer as '+answer+'; on the paper で is option b, and there is no option d.'
         rows.append(point(answer,2,contextNote=note))
     c=add('3B',1,instruction+'\n'+'\n'.join(p(10,r) for r in range(3,9)),rows,'japanese-5-5',[10],[10],reading=[8],figure=crop('ja-2011-ol-3b-1',10,[.065,.025,.97,.325],instruction))
+    apply_to_card(c)
     group_rows(c,[(str(i+1),p(10,4+i),i,i+1) for i in range(5)])
     instruction=p(10,10)
     rows=[point(re.sub(r'^\([ivx]+\)\.?\s*','',s(10,9+i)),m,contextNote=p(10,12+i,0)) for i,m in enumerate([2,2,2,2,1])]

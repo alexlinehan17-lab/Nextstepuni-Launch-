@@ -15,3 +15,11 @@ The Agricultural Science card fixes A=5 and B=1, whereas the scheme places 5+1 a
 ## Release gates
 
 Runner regeneration, current-main integration after #464, required latest-head CI and approved-design laptop/phone/light/dark review must pass before this release merges. #432 is not part of this release. The source-packet history is input only and must never merge to main.
+
+## Source reader boundaries — 1 December, Alex’s section 11 ruling
+
+Original Japanese paper pages8/10 and German pages10/11 were independently viewed. Japanese2011OL3B1 wrongly opened the home-stay passage onp8; its reader now uses only the complete particle task onp10, with the same inspected region as its existing question image. German2014OLAT(b) formerly included option(a) onp10; its reader now uses only its own task onp11, retaining both language versions of the instructions, all five points, the word limit, full job advertisement and email headings. The two rendered reader crops were inspected and are retained beside this report with SHA256 digests.
+
+`source-reader-boundaries.json` pins the exact original/after authored and runtime sourceMaterial objects and original PDF hashes. The source generators apply guarded replacements; the complete6,266-card runtime proof permits only the original three text changes plus these two reader fields. It preserves all questions, rows, IDs, order, totals and scoring. Historical coverage/count/address measurements remain frozen; only the affected content fingerprints refresh after the full proof passes.
+
+The Agricultural Science image/scoring correction remains with audit#461 for a portable handoff. These two source bindings do not certify its current5+1 row assignment or wider image boundary. Approved-design device/theme and live acceptance remain outstanding.

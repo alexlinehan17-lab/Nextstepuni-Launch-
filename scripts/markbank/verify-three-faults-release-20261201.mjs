@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { relative, resolve } from 'node:path';
 import { runInNewContext } from 'node:vm';
 import { build } from 'esbuild';
@@ -44,15 +44,58 @@ const german = expected[2].find(card => card.id === 'de-2014-ol-at-b').rubric.cr
 assert.equal(german[1], 'Ich bin ... Jahre alt. Ich komme aus Irland.');
 german[1] = 'Ich heiβe .... Ich bin ... Jahre alt. Ich komme aus Irland.';
 assert.deepEqual(accepted, expected, 'Original PR changes fields beyond the three source-reviewed corrections');
-assert.deepEqual(current, accepted, 'Regeneration changes source-reviewed runtime cards');
+const boundaries = JSON.parse(readFileSync('scripts/markbank/authoring/reviews/three-faults-reader-20261201/source-reader-boundaries.json')).fixes;
+const withBoundaries = structuredClone(accepted);
+for (const fix of boundaries) {
+  const card = withBoundaries.flat().find(item => item.id === fix.id);
+  assert.deepEqual(card.sourceMaterial, fix.runtimeBefore, `${fix.id}: original reader binding`);
+  card.sourceMaterial = fix.runtimeAfter;
+}
+assert.deepEqual(current, withBoundaries, 'Regeneration changes fields beyond the reviewed wording and two source-reader bindings');
 for (const path of ['scripts/markbank/authored/german.json', 'scripts/markbank/authoring/reviews/japanese-2011-ol.json']) {
-  assert.deepEqual(JSON.parse(readFileSync(path)), JSON.parse(at(reviewed, path)), `Authored record changed: ${path}`);
+  const original = JSON.parse(at(reviewed, path));
+  for (const fix of boundaries) {
+    const card = (Array.isArray(original) ? original : original.cards).find(item => item.id === fix.id);
+    if (!card) continue;
+    assert.deepEqual(card.sourceMaterial, fix.authoredBefore, `${fix.id}: original authored binding`);
+    card.sourceMaterial = fix.authoredAfter;
+  }
+  assert.deepEqual(JSON.parse(readFileSync(path)), original, `Authored record changed beyond the two source bindings: ${path}`);
 }
-for (const path of ['components/MarkBank/cards/sizes.json', 'scripts/markbank/coverage-baseline.json']) {
-  const baseline = JSON.parse(at(reviewed, path)), actual = JSON.parse(readFileSync(path));
-  for (const subject of subjects) assert.deepEqual(actual[subject], baseline[subject], `${subject} baseline changed`);
+const sizesPath = 'components/MarkBank/cards/sizes.json';
+const sizesBefore = JSON.parse(at(reviewed, sizesPath)), sizesAfter = JSON.parse(readFileSync(sizesPath));
+for (const subject of subjects) assert.deepEqual(sizesAfter[subject], sizesBefore[subject], `${subject} deck count changed`);
+
+// Only refresh content fingerprints after the complete runtime and authored
+// comparisons above. Every historical measurement remains frozen.
+const baselinePath = 'scripts/markbank/coverage-baseline.json';
+let baselineRaw = readFileSync(baselinePath, 'utf8');
+const baselineBefore = JSON.parse(at(reviewed, baselinePath));
+const baselineAfter = JSON.parse(baselineRaw);
+const fingerprints = {};
+for (const subject of subjects) {
+  const measured = structuredClone(baselineBefore[subject]);
+  measured.contentHash = baselineAfter[subject].contentHash;
+  assert.deepEqual(baselineAfter[subject], measured, `${subject}: historical coverage changed`);
+  const digest = createHash('sha256');
+  for (const name of ['higher.ts', 'ordinary.ts', 'common.ts', ...(subject === 'japanese' ? ['reviewed.ts', 'reviewed.json'] : [])]) {
+    const path = `components/MarkBank/cards/${subject}/${name}`;
+    if (existsSync(path)) digest.update(readFileSync(path));
+  }
+  const fingerprint = digest.digest('hex').slice(0, 16);
+  fingerprints[subject] = fingerprint;
+  const oldFingerprint = baselineAfter[subject].contentHash;
+  if (oldFingerprint === fingerprint) continue;
+  const start = baselineRaw.indexOf(`"${subject}": {`);
+  const index = baselineRaw.indexOf(`"contentHash": "${oldFingerprint}"`, start);
+  assert(start >= 0 && index > start);
+  baselineRaw = baselineRaw.slice(0, index) + baselineRaw.slice(index).replace(`"contentHash": "${oldFingerprint}"`, `"contentHash": "${fingerprint}"`);
+  baselineAfter[subject].contentHash = fingerprint;
 }
+assert.deepEqual(JSON.parse(baselineRaw), baselineAfter, 'Unrelated baseline changes');
+writeFileSync(baselinePath, baselineRaw);
 const proof = { reviewedHead: reviewed, originalBase: beforeFixes, idsOrderMarksAndAllOtherFieldsPreserved: true,
+  reviewedReaderBindingIds: boundaries.map(fix => fix.id), fingerprints,
   subjects: subjects.map((subject, i) => ({ subject, count: current[i].length, beforeSha256: hash(old[i]), afterSha256: hash(current[i]),
     changedIds: current[i].filter((card, j) => hash(card) !== hash(old[i][j])).map(card => card.id) })) };
 console.log(JSON.stringify(proof, null, 2));

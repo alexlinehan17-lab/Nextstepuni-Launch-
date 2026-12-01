@@ -25,6 +25,7 @@ sys.path.insert(0, HERE)
 
 from de_paper import DePaper                       # noqa: E402
 from de_scheme import DeScheme                     # noqa: E402
+from reader_source_boundaries_20261201 import apply_to_card  # noqa: E402
 
 LEVEL_WORD = {'hl': 'higher', 'ol': 'ordinary'}
 LEVEL_TITLE = {'hl': 'Higher', 'ol': 'Ordinary'}
@@ -859,6 +860,7 @@ def cards(year, level, card_id, question_ref, concept_for, sitting=None):
         for c in out:
             if c['id'] in SCHEME_CROPS:
                 c['figureKey'] = SCHEME_CROPS[c['id']]
+            apply_to_card(c)
         return out
     # A deferred sitting's cards are "de-2022-hl-deferred-…", cited "… —
     # Deferred sitting", on the deferred booklet.
