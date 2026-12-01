@@ -29,30 +29,50 @@ The report records every fetched JavaScript asset's SHA-256.
 - Physics and Chemistry is present in the subject catalog without a deck. The
   branch/source inventory must establish whether completed work exists for it.
 
-## Changes in this branch
+## Visibility fixes in #463
 
-The menu accepts shared Atlas heading groups at Higher and Ordinary while retaining
-the cards' actual levels. Its label is Topics rather than Common Level when used
-for a Higher or Ordinary deck. LCVP's actual Common deck remains Common.
+Shared Atlas heading groups now appear at Higher and Ordinary while retaining the
+cards' actual exam levels. Their label is Topics; the actual LCVP Common deck still
+says Common. The library selects a populated topic when cards arrive and retains
+subsequent deliberate student selections. Foundation quizzes use the available
+Foundation decks for Mathematics and Irish. Card-to-Atlas links preserve the exact
+booklet file ID and prioritize the requested question, including deferred papers
+whose year and question number overlap the main sitting.
 
-The library derives its initial populated topic when questions arrive, and retains
-subsequent deliberate student selections. No card content, marks, IDs, concept IDs,
-curriculum metadata, topic filings, CSS or layout is changed.
+No exam text, marks, card IDs or design styles change in #463. Tests cover every
+shipped card's menu/Listening Studio route, both Japanese levels, actual Common
+LCVP, asynchronous arrival, Foundation quizzes and exact booklet/question focus.
 
-Regression coverage checks both Japanese levels, actual Common LCVP, every shipped
-card's menu/Listening Studio route, and the library's asynchronous arrival state.
-Remote CI and approved-design browser acceptance are pending. Nothing is live yet.
+## Review evidence and releases
 
-## Remaining work
+Source and production match exactly at the baseline: 80,983 full card objects in
+95 decks across 55 subjects. The existing app UI opened and started all 95 decks.
+An isolated approved-design branch also passed all 95 deck openings/starts and
+Japanese Higher/Ordinary at phone/laptop widths in light/dark (run46752254036 at
+2538c6851); representative screenshots were visually inspected. That QA branch
+contains #432 and must never merge into main. The design release remains separately
+authorized by Alex. The original #463 head9d6bbd4ca passed all required CI checks;
+latest-head checks must be rerun after #464 is merged and main is brought in.
 
-- Finish the full local/fetched-branch and worktree inventory; compare candidate
-  card IDs and content, not counts alone. Distinguish superseded drafts from
-  completed work awaiting release.
-- Review existing Russian and LCVP release PRs and overlapping source-audit PRs.
-- Check the actual subject access/picker, menu opening and question-start routes,
-  both levels and themes, including the approved design branch.
-- Resolve any further serving failures, complete required checks, release through
-  the authorized process, and rerun production verification for every subject.
+Completed-work discovery inspected 1,013 refs (701 distinct tips), all 55 subject
+trees and 37 worktrees. Current source/runtime IDs, full hashes and reviewed source
+PRs identify 462 additional completed cards: Russian10, LCVP342, Arabic110. They
+are prepared in separate #468 with canonical combined regeneration, provenance,
+source decisions and the full subject ledger. Older drafts, split/replaced IDs and
+aliases are not automatically additional finished work. Physics and Chemistry,
+Hebrew Studies and the Climate Action/Drama2027 samples have no completed authored
+deck in that inventory; Agricultural Economics was intentionally removed by Alex.
+
+## Work still required
+
+Merge #463 only after #464, current-main integration and green latest-head checks,
+then verify the deployed Japanese headings and practice routes. Release #468 and
+verify the exact production card union. Refresh active worktree/PR readiness,
+including the 12 uncommitted Arabic2024 Ordinary candidates and other terminals'
+finished card repairs; confirm each release against live loaders. Recording access
+is separately tracked: the verified 2026 LCVP original is hosted for #468, while
+remaining recordings still need verification. No source or pre-release browser
+check here is described as a completed production deployment.
 
 ## Reproduction
 
