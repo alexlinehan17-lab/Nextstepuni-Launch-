@@ -1,0 +1,52 @@
+{
+ "year": 2024,
+ "paperFileid": "LC550GLP000EV.pdf",
+ "schemeFileid": "LC550GLP000EV.pdf",
+ "questions": [
+  {
+   "label": "Reading Comprehension 1",
+   "paperPage": 4,
+   "paperY": 0.1375,
+   "schemeStartPage": 4,
+   "schemeStartY": 0.1286,
+   "schemeEndPage": 5,
+   "schemeEndY": 1.0
+  },
+  {
+   "label": "Reading Comprehension 2",
+   "paperPage": 7,
+   "paperY": 0.0702,
+   "schemeStartPage": 6,
+   "schemeStartY": 0.0658,
+   "schemeEndPage": 7,
+   "schemeEndY": 1.0
+  },
+  {
+   "label": "Reading Comprehension 3",
+   "paperPage": 10,
+   "paperY": 0.0702,
+   "schemeStartPage": 8,
+   "schemeStartY": 0.0658,
+   "schemeEndPage": 9,
+   "schemeEndY": 1.0
+  },
+  {
+   "label": "Question 4",
+   "paperPage": 13,
+   "paperY": 0.1214,
+   "schemeStartPage": 10,
+   "schemeStartY": 0.0657,
+   "schemeEndPage": 11,
+   "schemeEndY": 1.0
+  },
+  {
+   "label": "Question 5",
+   "paperPage": 16,
+   "paperY": 0.0702,
+   "schemeStartPage": 12,
+   "schemeStartY": 0.066,
+   "schemeEndPage": 12,
+   "schemeEndY": 1.0
+  }
+ ]
+}

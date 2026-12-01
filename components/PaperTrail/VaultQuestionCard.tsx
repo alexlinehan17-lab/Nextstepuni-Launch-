@@ -35,7 +35,7 @@ const PhysicalEducationTaskCard = lazy(() => import('./PhysicalEducationTaskCard
 import { audioForPaper } from './paperRecording';
 import FrenchPaperAudio from './FrenchPaperAudio';
 import AudioSourcePlayer from '../MarkBank/AudioSourcePlayer';
-import { asksForQuestion, isModelSubject, markBankLinkForCards } from './atlasModel';
+import { asksForQuestion, isModelSubject, isQuestionAlias, markBankLinkForCards } from './atlasModel';
 import { isUnpricedSectionCard, unpricedSectionChip, type SecCard } from '../../types/markBank';
 
 const INK = '#1a1a1a';
@@ -226,12 +226,13 @@ const PartsOnThisTopic: React.FC<{ sibling: TopicSibling; topicId: string; onOpe
 
 const LegacyVaultQuestionCard: React.FC<Props> = ({ sibling, saved, onToggleReview, onOpenInPaper, topicId, onOpenTopic }) => {
   // The single model: when this question's parts sit under several headings, the card leads with the parts filed
-  // under this one and keeps the whole printed question one tap away.
+  // under this one and keeps the whole printed question one tap away. So does an older row that lists a question
+  // again (a question alias): its cards are filed on the question it stands for.
   const splitParts = useMemo(() => {
     if (!topicId || !isModelSubject(sibling.subjectId)) return false;
     const asks = asksForQuestion(sibling.subjectId, sibling.year, sibling.level, sibling.fileid, sibling.n);
     const here = asks.filter(a => a.topics.some(t => t.id === topicId)).length;
-    return here > 0 && here < asks.length;
+    return here > 0 && (here < asks.length || isQuestionAlias(sibling.subjectId, sibling.year, sibling.level, sibling.fileid, sibling.n));
   }, [sibling, topicId]);
   const [wholeOpen, setWholeOpen] = useState(false);
   const [visible, setVisible] = useState(false);
