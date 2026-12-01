@@ -129,7 +129,11 @@ test('the Crito question no longer asks students to read the neighbouring Horace
   if (!isPointCard(crito)) throw new Error('Expected the retained point card');
   expect(crito.questionText).toBe(critoReview.before.questionText);
   expect(crito.stem).toBeUndefined();
-  expect(crito.sourceMaterial).toEqual(critoReview.after.sourceMaterial);
+  expect(crito.sourceMaterial).toEqual({
+    ...critoReview.after.sourceMaterial,
+    regions: [[0.09, 0.645, 0.91, 0.665]],
+    sourceFileid: 'LC008GLP000EV',
+  });
   expect(crito.sourceMaterial?.pages).toEqual([12]);
   expect(crito.paperFileid).toBe('LC008GLP000EV');
   expect(crito.totalMarks).toBe(critoReview.before.totalMarks);

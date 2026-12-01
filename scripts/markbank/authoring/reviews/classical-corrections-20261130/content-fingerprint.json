@@ -1,6 +1,6 @@
 {
   "oldContentHash": "5329cf932e3d9e7c",
-  "reviewedContentHash": "aaec9460b3157233",
+  "reviewedContentHash": "cfe044c6c6999bd6",
   "refsHashUnchanged": true,
   "preservationBaselineUnchanged": true,
   "coverageMeasurementsToPreserve": {
@@ -17,10 +17,11 @@
     },
     "refsHash": "d22e9502e212efb6"
   },
-  "reason": "Twenty-eight corrected cards from main, including seven audit-example/sibling repairs from152d69fa5. All516 IDs/references retained; other488 full objects unchanged. Only the content fingerprint refreshed; no coverage measurements or paper scope changed.",
+  "reason": "Twenty-eight corrected cards from main, now with 23 source attachments bounded under section 11. All 516 IDs/references retained; other 488 full objects unchanged. This source-only extension preserves every question, answer row, mark and tariff. Only the content fingerprint refreshed; coverage measurements and paper scope unchanged.",
   "status": "Applied after authored/runtime preservation and generator comparison; existing historical coverage measurements retained, not remeasured.",
   "notACompletenessClaim": true,
   "previousCorrectionContentHash": "cb16196bdea4645b",
   "passageRestorationContentHash": "2b32006008ef72ea",
-  "previousAuditHeadContentHash": "bd00ac45a662bb5d"
+  "previousAuditHeadContentHash": "bd00ac45a662bb5d",
+  "previousBoundaryHeadContentHash": "aaec9460b3157233"
 }

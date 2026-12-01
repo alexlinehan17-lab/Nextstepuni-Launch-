@@ -91,6 +91,7 @@ from cl_source_corrections import apply_source_corrections     # noqa: E402
 from cl_full_stems import restore_source_stems                 # noqa: E402
 from cl_context_corrections import apply_context_corrections   # noqa: E402
 from cl_audit_corrections import apply_audit_corrections        # noqa: E402
+from cl_boundary_corrections import apply_boundary_corrections # noqa: E402
 
 YEARS = (2021, 2022, 2023, 2024, 2025)
 LEVELS = ('hl', 'ol')
@@ -704,8 +705,8 @@ def build():
                 card['coversAsks'] = len(asks)
                 cards.append(card)
                 stats['carded'] += 1
-    cards = apply_audit_corrections(apply_context_corrections(
-        restore_source_stems(apply_source_corrections(cards))))
+    cards = apply_boundary_corrections(apply_audit_corrections(apply_context_corrections(
+        restore_source_stems(apply_source_corrections(cards)))))
     return cards, exclusions, refused, examples, stats, joins
 
 

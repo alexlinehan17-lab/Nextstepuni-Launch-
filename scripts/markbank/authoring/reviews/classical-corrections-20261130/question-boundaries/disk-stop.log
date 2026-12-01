@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-corrections-20261130/question-boundaries/render_and_check.py", line 11, in <module>
+    assert shutil.disk_usage('.').free >= 8 * 1024 ** 3, 'Below plan disk floor'
+AssertionError: Below plan disk floor

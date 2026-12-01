@@ -3063,7 +3063,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2022 Ordinary Level — © State Examinations Commission.",
     id: "clas-2022-ol-t3ivb", topicId: "classical-studies-legacy-3", conceptId: "opinion-behaviour-pompey-battle",
     section: "Topic 3(iv)", questionRef: "2022 OL Topic 3(iv) Q(b)",
-    stem: "(a) Give an account of the Battle of Pharsalus in 48 BC in which the army of Julius Caesar defeated the army of Pompey.",
+    stem: "Context from part (a):\nthe Battle of Pharsalus in 48 BC in which the army of Julius Caesar defeated the army of Pompey.",
     questionText: "What is your opinion of the behaviour of Pompey in that battle?",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
@@ -3071,17 +3071,17 @@ export const CARDS: SecCard[] = [
     ],
     sourceMaterial: {
           "kind": "source-question",
-          "label": "Topic 3(iv)",
-          "title": "The printed question",
+          "label": "Topic 3(iv)(b)",
+          "title": "The printed question (b)",
           "pages": [
                 3
           ],
           "regions": [
                 [
                       0.09,
-                      0.33,
+                      0.373,
                       0.92,
-                      0.388
+                      0.391
                 ]
           ],
           "sourceFileid": "LC008GLP000EV",
@@ -5047,7 +5047,16 @@ export const CARDS: SecCard[] = [
                 12
           ],
           "attribution": "SEC Classical Studies 2023 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
+          "regions": [
+                [
+                      0.09,
+                      0.09,
+                      0.91,
+                      0.35
+                ]
+          ],
+          "sourceFileid": "LC008GLP000EV"
     },
   } as SecCard,
   {
@@ -5071,7 +5080,16 @@ export const CARDS: SecCard[] = [
                 12
           ],
           "attribution": "SEC Classical Studies 2023 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
+          "regions": [
+                [
+                      0.09,
+                      0.09,
+                      0.91,
+                      0.35
+                ]
+          ],
+          "sourceFileid": "LC008GLP000EV"
     },
   } as SecCard,
   {
@@ -5428,7 +5446,16 @@ export const CARDS: SecCard[] = [
                 10
           ],
           "attribution": "SEC Classical Studies 2024 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
+          "regions": [
+                [
+                      0.09,
+                      0.09,
+                      0.91,
+                      0.382
+                ]
+          ],
+          "sourceFileid": "LC008GLP000EV"
     },
   } as SecCard,
   {
@@ -5453,7 +5480,16 @@ export const CARDS: SecCard[] = [
                 10
           ],
           "attribution": "SEC Classical Studies 2024 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
+          "regions": [
+                [
+                      0.09,
+                      0.09,
+                      0.91,
+                      0.382
+                ]
+          ],
+          "sourceFileid": "LC008GLP000EV"
     },
   } as SecCard,
   {
@@ -5500,7 +5536,16 @@ export const CARDS: SecCard[] = [
                 12
           ],
           "attribution": "SEC Classical Studies 2024 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the original examination page to review this task in context."
+          "presentationNote": "Open the original examination page to review this task in context.",
+          "regions": [
+                [
+                      0.09,
+                      0.645,
+                      0.91,
+                      0.665
+                ]
+          ],
+          "sourceFileid": "LC008GLP000EV"
     },
   } as SecCard,
   {
@@ -5549,7 +5594,16 @@ export const CARDS: SecCard[] = [
                 12
           ],
           "attribution": "SEC Classical Studies 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
+          "regions": [
+                [
+                      0.09,
+                      0.09,
+                      0.91,
+                      0.36
+                ]
+          ],
+          "sourceFileid": "LC008GLP000EV"
     },
   } as SecCard,
   {
@@ -5574,7 +5628,16 @@ export const CARDS: SecCard[] = [
                 12
           ],
           "attribution": "SEC Classical Studies 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
+          "regions": [
+                [
+                      0.09,
+                      0.09,
+                      0.91,
+                      0.36
+                ]
+          ],
+          "sourceFileid": "LC008GLP000EV"
     },
   } as SecCard,
   {
@@ -5598,7 +5661,16 @@ export const CARDS: SecCard[] = [
                 12
           ],
           "attribution": "SEC Classical Studies 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
+          "regions": [
+                [
+                      0.09,
+                      0.09,
+                      0.91,
+                      0.36
+                ]
+          ],
+          "sourceFileid": "LC008GLP000EV"
     },
   } as SecCard,
   {

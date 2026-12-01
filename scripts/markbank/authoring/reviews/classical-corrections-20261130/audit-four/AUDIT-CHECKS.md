@@ -38,3 +38,6 @@ still apply. This table distinguishes source findings from runtime acceptance.
 No detector-zero, independent-review, visual-acceptance, merge or live claim is
 made by this checklist. The seven new #467 cards have their own batch checklist
 still to complete before release.
+
+
+Section 11 update: question-boundaries/ retains the later exact source-only overlay. The original seven-card proof above is pinned to 7d4f7c02f. The final source bindings preserve full passages while excluding adjacent assessed prompts; Pompey and epic “other” retain exact necessary prior-part facts under a separate app context label. All 28 changed cards in the draft were checked for this rule. Twelve distinct final regions are visually inspected, in addition to the already bounded photograph crops. This is source-image verification; current app reader/design acceptance remains pending.

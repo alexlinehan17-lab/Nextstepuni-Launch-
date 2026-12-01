@@ -18,7 +18,8 @@ const find = (id: string) => {
 test('the storytelling task assesses one referenced technique from each text with published partial credit', () => {
   const card = find('clas-2023-hl-q10b');
   expect(card.stem).toContain('Can there be so much anger in the hearts of the heavenly gods?');
-  expect(card.stem).toMatch(/\(a\) Name the feature of epic poetry found in both Text A and Text B\.$/);
+  expect(card.stem).toMatch(/Context from part \(a\):\nthe feature of epic poetry found in both Text A and Text B\.$/);
+  expect(card.stem).not.toContain('Name the feature');
   expect(card.questionText).toMatch(/Refer to one example from each text\.$/);
   expect(card.rows[0].contextNote).toContain('Two techniques to be referenced, one from each text: 1-3 marks each.');
   expect(card.rows[0].contextNote).toContain('correct term for storytelling technique is not required for full marks.');
@@ -44,7 +45,8 @@ test('the storytelling task assesses one referenced technique from each text wit
 
 test('the Pompey task includes the missing battle context and keeps the analytical answer whole', () => {
   const card = find('clas-2022-ol-t3ivb');
-  expect(card.stem).toBe('(a) Give an account of the Battle of Pharsalus in 48 BC in which the army of Julius Caesar defeated the army of Pompey.');
+  expect(card.stem).toBe('Context from part (a):\nthe Battle of Pharsalus in 48 BC in which the army of Julius Caesar defeated the army of Pompey.');
+  expect(card.stem).not.toContain('Give an account');
   expect(card.rows).toHaveLength(1);
   expect(card.rows[0].verbatim).toMatch(/^Plutarch paints a picture/);
   expect(card.rows[0].verbatim).toMatch(/His leadership was weak and lacking in conviction\.$/);

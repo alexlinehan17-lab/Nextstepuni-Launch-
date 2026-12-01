@@ -68,13 +68,26 @@ Do not regenerate the entire manifest from `cl_all.py`: five pre-existing manual
 differences remain between the generator and manifest. They are preserved and
 listed in [full-stems/integrity.json](full-stems/integrity.json).
 
+The earlier helpers retain their historical before/after guards. Do not replay
+those older source corrections against later boundary-adjusted records. From
+`7d4f7c02f`, apply the final source-only overlay, then rebuild:
+
 ```sh
-python3 scripts/markbank/authoring/cl_source_corrections.py scripts/markbank/authored/classical-studies.json
-python3 scripts/markbank/authoring/cl_full_stems.py scripts/markbank/authored/classical-studies.json
-python3 scripts/markbank/authoring/cl_context_corrections.py scripts/markbank/authored/classical-studies.json
-python3 scripts/markbank/authoring/cl_audit_corrections.py scripts/markbank/authored/classical-studies.json
+python3 scripts/markbank/authoring/cl_boundary_corrections.py scripts/markbank/authored/classical-studies.json
 bash /Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/heavy.sh node scripts/markbank/build-deck.mjs scripts/markbank/authored/classical-studies.json
+node scripts/markbank/authoring/reviews/classical-corrections-20261130/question-boundaries/verify.mjs
 ```
+
+[The section 11 review](question-boundaries/README.md) records 23 bounded
+attachments on 12 fully inspected source regions. The five photograph bindings
+already met the new boundary rule. Complete shared passages and required
+prior-part facts remain; neighbouring assessed prompts are excluded. The latter
+facts are exact source substrings with an explicit app context label, not a
+second task. Every question, answer row, total, tariff and identity is unchanged
+from the preceding head. Eleven targeted tests pass after this extension;
+latest required checks remain separate. Earlier scripts/evidence are pinned
+historical proofs, not current-head acceptance.
+
 
 The rebuild retains 516 cards and drops none. Authored objects, generated card
 blocks and before/after legacy-generator output independently agree on the same
@@ -82,7 +95,7 @@ blocks and before/after legacy-generator output independently agree on the same
 
 Only Classical's content fingerprint changes, from the main-base
 `5329cf932e3d9e7c` (one-card revision `cb16196bdea4645b`) to
-`aaec9460b3157233` (preceding head `bd00ac45a662bb5d`; passage-only revision `2b32006008ef72ea`). [content-fingerprint.json](content-fingerprint.json)
+`cfe044c6c6999bd6` (audit extension `aaec9460b3157233`; preceding head `bd00ac45a662bb5d`; passage-only revision `2b32006008ef72ea`). [content-fingerprint.json](content-fingerprint.json)
 records the narrow change. Coverage measurements, stored paper scope, reference
 hashes, preservation baseline and every other subject are unchanged.
 

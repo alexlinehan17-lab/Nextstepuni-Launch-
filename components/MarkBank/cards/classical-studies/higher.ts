@@ -4134,7 +4134,16 @@ export const CARDS: SecCard[] = [
                 12
           ],
           "attribution": "SEC Classical Studies 2023 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
+          "regions": [
+                [
+                      0.09,
+                      0.09,
+                      0.91,
+                      0.465
+                ]
+          ],
+          "sourceFileid": "LC008ALP000EV"
     },
   } as SecCard,
   {
@@ -4144,7 +4153,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2023 Higher Level — © State Examinations Commission.",
     id: "clas-2023-hl-q10b", topicId: "classical-studies-0-3", conceptId: "other-storytelling-techniques-used-text-text",
     section: "A", questionRef: "2023 HL Q10(b)",
-    stem: "Read the opening lines of the Odyssey and the Aeneid in Text A and Text B below. Text A: The Odyssey Tell me, Muse, the story of that resourceful man who was driven to wander far and wide after he had sacked the holy citadel of Troy. He saw the cities of many people and he learnt their ways. He suffered great anguish on the high seas in his struggles to preserve his life and bring his comrades home. But he failed to save those comrades, in spite of all his efforts. It was their own transgression that brought them to their doom, for in their folly they devoured the oxen of Hyperion the sun God and he saw to it that day would never return. Tell us this story, goddess daughter of Zeus, beginning at whatever point you will. Text B: The Aeneid I sing of arms and of the man, fated to be an exile, who long since left the land of Troy and came to Italy to the shores of Lavinium; and a great pounding he took by land and sea at the hands of the heavenly gods because of the fierce and unforgetting anger of Juno. Great too were his sufferings in war before he could find his city and carry his gods into Latium. This was the beginning of the Latin race, the Alban fathers and the high walls of Rome. Tell me, muse, the causes of her anger. How did he violate the will of the queen of the gods? What was his offence? Why did she drive a man famous for his piety to such endless hardship and suffering? Can there be so much anger in the hearts of the heavenly gods?\n\n(a) Name the feature of epic poetry found in both Text A and Text B.",
+    stem: "Read the opening lines of the Odyssey and the Aeneid in Text A and Text B below. Text A: The Odyssey Tell me, Muse, the story of that resourceful man who was driven to wander far and wide after he had sacked the holy citadel of Troy. He saw the cities of many people and he learnt their ways. He suffered great anguish on the high seas in his struggles to preserve his life and bring his comrades home. But he failed to save those comrades, in spite of all his efforts. It was their own transgression that brought them to their doom, for in their folly they devoured the oxen of Hyperion the sun God and he saw to it that day would never return. Tell us this story, goddess daughter of Zeus, beginning at whatever point you will. Text B: The Aeneid I sing of arms and of the man, fated to be an exile, who long since left the land of Troy and came to Italy to the shores of Lavinium; and a great pounding he took by land and sea at the hands of the heavenly gods because of the fierce and unforgetting anger of Juno. Great too were his sufferings in war before he could find his city and carry his gods into Latium. This was the beginning of the Latin race, the Alban fathers and the high walls of Rome. Tell me, muse, the causes of her anger. How did he violate the will of the queen of the gods? What was his offence? Why did she drive a man famous for his piety to such endless hardship and suffering? Can there be so much anger in the hearts of the heavenly gods?\n\nContext from part (a):\nthe feature of epic poetry found in both Text A and Text B.",
     questionText: "What other storytelling techniques are used in Text A and Text B to engage the audience? Refer to one example from each text.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -4158,7 +4167,16 @@ export const CARDS: SecCard[] = [
                 12
           ],
           "attribution": "SEC Classical Studies 2023 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
+          "regions": [
+                [
+                      0.09,
+                      0.09,
+                      0.91,
+                      0.465
+                ]
+          ],
+          "sourceFileid": "LC008ALP000EV"
     },
   } as SecCard,
   {
@@ -4186,7 +4204,16 @@ export const CARDS: SecCard[] = [
                 12
           ],
           "attribution": "SEC Classical Studies 2023 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
+          "regions": [
+                [
+                      0.09,
+                      0.09,
+                      0.91,
+                      0.465
+                ]
+          ],
+          "sourceFileid": "LC008ALP000EV"
     },
   } as SecCard,
   {
@@ -4757,7 +4784,16 @@ export const CARDS: SecCard[] = [
                 11
           ],
           "attribution": "SEC Classical Studies 2023 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
+          "regions": [
+                [
+                      0.09,
+                      0.09,
+                      0.91,
+                      0.31
+                ]
+          ],
+          "sourceFileid": "LC008ALP000EV"
     },
   } as SecCard,
   {
@@ -4783,7 +4819,16 @@ export const CARDS: SecCard[] = [
                 11
           ],
           "attribution": "SEC Classical Studies 2023 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
+          "regions": [
+                [
+                      0.09,
+                      0.09,
+                      0.91,
+                      0.31
+                ]
+          ],
+          "sourceFileid": "LC008ALP000EV"
     },
   } as SecCard,
   {
@@ -5604,7 +5649,16 @@ export const CARDS: SecCard[] = [
                 16
           ],
           "attribution": "SEC Classical Studies 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
+          "regions": [
+                [
+                      0.09,
+                      0.14,
+                      0.91,
+                      0.495
+                ]
+          ],
+          "sourceFileid": "LC008ALP000EV"
     },
   } as SecCard,
   {
@@ -5629,7 +5683,16 @@ export const CARDS: SecCard[] = [
                 16
           ],
           "attribution": "SEC Classical Studies 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
+          "regions": [
+                [
+                      0.09,
+                      0.14,
+                      0.91,
+                      0.495
+                ]
+          ],
+          "sourceFileid": "LC008ALP000EV"
     },
   } as SecCard,
   {
@@ -5703,7 +5766,16 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC Classical Studies 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
+          "regions": [
+                [
+                      0.09,
+                      0.09,
+                      0.91,
+                      0.255
+                ]
+          ],
+          "sourceFileid": "LC008ALP000EV"
     },
   } as SecCard,
   {
@@ -5728,7 +5800,16 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC Classical Studies 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
+          "regions": [
+                [
+                      0.09,
+                      0.09,
+                      0.91,
+                      0.255
+                ]
+          ],
+          "sourceFileid": "LC008ALP000EV"
     },
   } as SecCard,
   {
@@ -5752,7 +5833,16 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC Classical Studies 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
+          "regions": [
+                [
+                      0.09,
+                      0.09,
+                      0.91,
+                      0.33
+                ]
+          ],
+          "sourceFileid": "LC008ALP000EV"
     },
   } as SecCard,
   {
@@ -5776,7 +5866,16 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC Classical Studies 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
+          "regions": [
+                [
+                      0.09,
+                      0.09,
+                      0.91,
+                      0.33
+                ]
+          ],
+          "sourceFileid": "LC008ALP000EV"
     },
   } as SecCard,
   {
@@ -5800,7 +5899,16 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC Classical Studies 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
+          "regions": [
+                [
+                      0.09,
+                      0.09,
+                      0.91,
+                      0.25
+                ]
+          ],
+          "sourceFileid": "LC008ALP000EV"
     },
   } as SecCard,
   {
@@ -5824,7 +5932,16 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC Classical Studies 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
+          "regions": [
+                [
+                      0.09,
+                      0.09,
+                      0.91,
+                      0.25
+                ]
+          ],
+          "sourceFileid": "LC008ALP000EV"
     },
   } as SecCard,
   {
@@ -5848,7 +5965,16 @@ export const CARDS: SecCard[] = [
                 10
           ],
           "attribution": "SEC Classical Studies 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
+          "regions": [
+                [
+                      0.09,
+                      0.09,
+                      0.92,
+                      0.63
+                ]
+          ],
+          "sourceFileid": "LC008ALP000EV"
     },
   } as SecCard,
   {
