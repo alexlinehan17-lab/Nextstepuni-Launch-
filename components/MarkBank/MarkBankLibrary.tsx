@@ -54,18 +54,21 @@ export default function MarkBankLibrary({examDate,subjectId,level,cards,state,no
    const grouped=new Map<string,SecCard[]>();
    for(const card of cards)for(const id of menuTopicIds(card,menu)){const list=grouped.get(id) ?? [];list.push(card);grouped.set(id,list);}
    return grouped;
- },[cards,menu.spec]);
+ },[cards,menu]);
  const subject={...base,groups};
  const availableSubjects=SUBJECTS.filter(item=>canSelectSubject(item.title));
  const subjectLevels=levelsFor(subjectId);
- const [groupId,setGroupId]=useState(groups.find(g=>g.topics.some(t=>cardsByTopic.has(t.id)))?.id ?? groups[0]?.id ?? '');
- const [selectedId,setSelectedId]=useState(groups.flatMap(g=>g.topics).find(t=>cardsByTopic.has(t.id))?.id ?? groups[0]?.topics[0]?.id ?? '');
+ // Keep an explicit student choice; derive the initial choice from the cards
+ // that arrive asynchronously instead of freezing an empty topic at mount.
+ const [groupId,setGroupId]=useState('');
+ const [selectedId,setSelectedId]=useState('');
  const [query,setQuery]=useState(''); const [availableOnly,setAvailableOnly]=useState(false); const [amount,setAmount]=useState(6);
  const searchRef=useRef<HTMLInputElement>(null); const detailRef=useRef<HTMLElement>(null);
  const subjectRef=useRef<HTMLDivElement>(null); const levelRef=useRef<HTMLDivElement>(null);
  const allTopics=useMemo(()=>groups.flatMap(group=>group.topics.map(topic=>({...topic,group}))),[groups]);
- const group=groups.find(item=>item.id===groupId) ?? groups[0];
- const selected=allTopics.find(item=>item.id===selectedId) ?? allTopics[0];
+ const firstAvailable=allTopics.find(item=>cardsByTopic.has(item.id)) ?? allTopics[0];
+ const selected=allTopics.find(item=>item.id===selectedId) ?? firstAvailable;
+ const group=groups.find(item=>item.id===groupId) ?? selected?.group ?? groups[0];
  const deck=useMemo(()=>({topics:allTopics.map(topic=>{const list=cardsByTopic.get(topic.id) ?? [];return {id:topic.id,count:list.length,years:[...new Set(list.map(c=>c.year))].sort()};})}),[allTopics,cardsByTopic]);
  const selectedCards=useMemo(()=>cardsByTopic.get(selected?.id ?? '') ?? [],[cardsByTopic,selected?.id]);
  const selectedData=deck.topics.find(item=>item.id===selected?.id) ?? {count:0,years:[]};
