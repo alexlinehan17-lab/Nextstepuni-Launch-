@@ -25681,7 +25681,7 @@ export const CARDS: SecCard[] = [
     { id: "maths-2012-fl-p1-project-q6-solution-4", kind: "point", verbatim: "High Partial Credit — 2 parts correct + work of merit in two other parts.", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
     { id: "maths-2012-fl-p1-project-q6-solution-5", kind: "point", verbatim: "Note — Accept use of candidates’ values from their work on the graph. Allow tolerance of ± 0·2.", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
     ],
-    mathematicsScale: {"code":"25D","marks":[0,15,19,22,25],"fullCreditMinusOne":false,"schemeFileid":"LC003BLP030EV.pdf","schemePages":[12,13,26],"generalNotesPages":[21,22]},
+    mathematicsScale: {"code":"25D","marks":[0,15,19,22,25],"fullCreditMinusOne":false,"schemeFileid":"LC003BLP030EV.pdf","schemePages":[12,13,26],"schemeRegions":[{"p":12,"r":[0.08735444,0.06176579,0.92058138,0.89204051]},{"p":13,"r":[0.10079358,0.0653292,0.88866341,0.89204051]},{"p":26,"r":[0.08399465,0.63309933,0.92562105,0.87303565]}],"generalNotesPages":[21]},
     sourceMaterial: {
           "kind": "source-question",
           "label": "OFFICIAL QUESTION PAGES",
