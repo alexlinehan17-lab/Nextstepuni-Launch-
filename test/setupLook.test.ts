@@ -50,3 +50,20 @@ describe('the last page: "Choose your view." and the two little pictures of the 
     expect(tsx).not.toMatch(/ArrowUpRight/);
   });
 });
+
+describe('set-up\'s first page on a laptop: MAKE / YOUR / MARK. stacked at every width (area 13, piece 1)', () => {
+  // His words (26 Nov): "we should hav th same txt layout" as the old app, which stacks the three words at 1280,
+  // 1440 and 1728 wide. The breaks come from the layout (the title as wide as its longest word), never from
+  // typed line breaks, and the words do not change.
+  test('the laptop title is as wide as its longest word; the phone\'s title is untouched', () => {
+    const css = readFileSync(join(process.cwd(), 'components/onboarding/desktop.css'), 'utf8');
+    expect(css).toMatch(/\.desk-flow h1\.setup-welcome-title\{[^}]*width:min-content;/);
+    const onboarding = readFileSync(join(process.cwd(), 'components/onboarding/onboarding.css'), 'utf8');
+    expect(onboarding).not.toMatch(/setup-welcome-title\{[^}]*min-content/);
+  });
+
+  test('the words stay "Make your mark." with no typed break', () => {
+    const flow = readFileSync(join(process.cwd(), 'components/onboarding/useSetupFlow.tsx'), 'utf8');
+    expect(flow).toMatch(/welcome: "Make your mark\.",/);
+  });
+});

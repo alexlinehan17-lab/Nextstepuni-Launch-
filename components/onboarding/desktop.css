@@ -10,7 +10,8 @@
 .desk-story{min-width:0;position:sticky;top:28px;align-self:start}
 .desk-flow h1{font:700 clamp(56px,5.75vw,86px)/.96 var(--font-ui);letter-spacing:-.05em;overflow-wrap:normal;margin:0 0 26px;max-width:600px;text-wrap:balance}
 .desk-flow .setup-eyebrow{font-size:11px;font-weight:400;letter-spacing:.1em;margin-bottom:22px}
-.desk-flow h1.setup-welcome-title{font-size:104px;line-height:92px;letter-spacing:-.05em;max-width:620px;margin:0 0 30px -4px}
+/* MAKE / YOUR / MARK. stacked at every laptop width, as the old app and his ruling (26 Nov 2026): the title is as wide as its longest word, so each word takes its own line, by the layout and not typed breaks. */
+.desk-flow h1.setup-welcome-title{font-size:104px;line-height:92px;letter-spacing:-.05em;max-width:620px;width:min-content;margin:0 0 30px -4px}
 .desk-welcome-lead{font:400 27px/37px var(--font-ui);letter-spacing:-.02em;margin:0 0 var(--space-6);color:var(--ink-primary)}
 .desk-introduction{font-size:15px;line-height:1.7;max-width:38ch;color:var(--setup-muted);margin:0 0 28px}
 .desk-flow[data-step=welcome] .desk-story{align-self:center}
