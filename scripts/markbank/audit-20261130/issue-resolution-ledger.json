@@ -777,12 +777,12 @@
       "categories": [
         "S2"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "econ-2018-ol-sa-q9",
           "snapshotFingerprint": "4da70db00932cdbda5c5c768d3856efacdcb433a2df2027b3538f4e084ee04a4",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": [
             {
               "status": "proposal_regression",
@@ -793,8 +793,15 @@
           ]
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "economics-original-issues.json",
+        "scripts/markbank/authoring/economics_audit_20261201.py",
+        "scripts/markbank/sourceBindingRegions.mjs",
+        "test/economicsAuditSources.test.tsx",
+        "test/sourceBindingRegions.test.ts",
+        "design-review.md"
+      ],
+      "remaining": "Complete laptop/phone light/dark visual acceptance in the agreed frame. Safari accessibility confirms the restored blanks and exact Q9 page-4 reader; captures still omit card content and native input fails with noWindowsAvailable. Wider Economics/category candidates remain open."
     },
     {
       "id": "economics-issue-2",
@@ -803,12 +810,12 @@
       "categories": [
         "S6"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "econ-2018-ol-sa-q9",
           "snapshotFingerprint": "4da70db00932cdbda5c5c768d3856efacdcb433a2df2027b3538f4e084ee04a4",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": [
             {
               "status": "proposal_regression",
@@ -819,8 +826,15 @@
           ]
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "economics-original-issues.json",
+        "scripts/markbank/authoring/economics_audit_20261201.py",
+        "scripts/markbank/sourceBindingRegions.mjs",
+        "test/economicsAuditSources.test.tsx",
+        "test/sourceBindingRegions.test.ts",
+        "design-review.md"
+      ],
+      "remaining": "Complete laptop/phone light/dark visual acceptance in the agreed frame. Safari accessibility confirms the restored blanks and exact Q9 page-4 reader; captures still omit card content and native input fails with noWindowsAvailable. Wider Economics/category candidates remain open."
     },
     {
       "id": "economics-issue-3",
@@ -829,17 +843,24 @@
       "categories": [
         "S2"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "econ-2026-ol-q14-c-i",
           "snapshotFingerprint": "084deedc32b057e22b7e6a3e2a676d855538a421643b76a4436b3f3b5ee51fc9",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": []
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "economics-original-issues.json",
+        "scripts/markbank/authoring/economics_audit_20261201.py",
+        "scripts/markbank/sourceBindingRegions.mjs",
+        "test/economicsAuditSources.test.tsx",
+        "test/sourceBindingRegions.test.ts",
+        "design-review.md"
+      ],
+      "remaining": "Complete laptop/phone light/dark visual acceptance in the agreed frame. Safari accessibility confirms the restored blanks and exact Q9 page-4 reader; captures still omit card content and native input fails with noWindowsAvailable. Wider Economics/category candidates remain open."
     },
     {
       "id": "economics-issue-4",
@@ -848,12 +869,12 @@
       "categories": [
         "S5"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "econ-2011-ol-sb-q2-b",
           "snapshotFingerprint": "c4e18d209391c6e34006b44c553b13a6bfb26b16f7c00a7d015eaac9b618c3d1",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": [
             {
               "status": "proposal_regression",
@@ -876,8 +897,15 @@
           ]
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "economics-original-issues.json",
+        "scripts/markbank/authoring/economics_audit_20261201.py",
+        "scripts/markbank/sourceBindingRegions.mjs",
+        "test/economicsAuditSources.test.tsx",
+        "test/sourceBindingRegions.test.ts",
+        "design-review.md"
+      ],
+      "remaining": "Complete laptop/phone light/dark visual acceptance in the agreed frame. Safari accessibility confirms the restored blanks and exact Q9 page-4 reader; captures still omit card content and native input fails with noWindowsAvailable. Wider Economics/category candidates remain open."
     },
     {
       "id": "business-issue-1",

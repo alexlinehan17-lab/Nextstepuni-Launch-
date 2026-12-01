@@ -83,6 +83,15 @@
       "change": "All 1284 cards retain their typed assessed task beside the existing complete shared figure. Exactly two cards gain original completed solution drawings behind reveal. All prior authored fields are preserved; the original author also replays the earlier 15-mark 2018 correction."
     },
     {
+      "subject": "economics",
+      "cardsUnchanged": 2297,
+      "refsHashUnchanged": "503f614d5e735dc3",
+      "before": "ac3c362030d1724a",
+      "after": "8b08438015cfea8b",
+      "sourceEvidence": "economics-original-issues.json",
+      "change": "Three source readers open exact task regions. Restore three semantic blanks, all five word-bank choices and two scenario bullets/three numbered actions. Expose only published 0/2/4 steps for two existing four-mark explanation rows; preserve their IDs and legacy full-row claims. Exactly three generated records change; all card IDs, references and totals remain."
+    },
+    {
       "subject": "engineering",
       "cardsUnchanged": 2269,
       "refsHashUnchanged": "f8c5b0fdc8cb31f7",

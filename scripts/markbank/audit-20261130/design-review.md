@@ -147,3 +147,12 @@ The resumed Chrome review of `dcg-2010-ol-c1c` at 390 × 844 confirmed both ligh
 Local integration `57f30abd404aac61c758236be658bab2c30e0669` adds only the three Construction cards, their evidence and regression tests; shared frame/styles stay unchanged. All 16 Construction source/parts checks pass. Latest design/screens `fac154bc` was fetched: its only Mark Bank changes beyond `c975e6b7` are French line direction and Russian data already present here. A full metadata merge was refused by the review checkout’s deliberate corpus symlinks; no design changes were lost.
 
 Safari accessibility confirms the 2017 typed task and page-5-only reader in light/dark phone harnesses. Its captures show the frame but omit the content (including an opened reader); later native control reports `noWindowsAvailable`. Chrome also reports external user control. These observations are not visual acceptance. The owned preview server was stopped, and source work continued. Construction phone/laptop, light/dark and signed-in review remains required.
+
+
+## 1 December - Economics source/layout and scoring
+
+Three reviewed Economics records are applied to the retained approved-frame checkout without changing shared components/styles. All nine source-reader, completion-blank, paragraph and scoring interactions pass. Audit validation passes 578 tests in eight files, configured type checking and lint. The 2018 9/4/4 ladder is unchanged; 2011 explanations expose only the source's 0/2/4 steps, preserve row IDs and accept saved full-row claims.
+
+Safari's 390x844 light/dark accessibility trees show the five word-bank choices and three blanks; opening the reader reaches only PDF page 4. Visual acceptance remains open: captured main content is blank despite complete accessibility content, and native capture/input intermittently returns -3811/noWindowsAvailable. No phone image success is inferred from the passing interaction tests. A recovered full laptop capture of Construction 2017 Q9(c) does show its complete original figure, typed task and correct reader control; the remaining Construction views stay open.
+
+Alex's 1 December 21:21 ruling supersedes older coordinator-only release notes: Codex may merge #461 and verify live after #453/#466, #464, current-main regeneration and final-head required checks. The separate design-system PR #432 still needs Alex's say-so.

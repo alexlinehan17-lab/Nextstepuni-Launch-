@@ -652,5 +652,10 @@ for c in cards:
     if _asked.count(' '.join(c['questionText'].split()).lower()) > 1 and c.get('stem'):
         c['questionText'], c['stem'] = f"{c['stem']} {c['questionText']}", ''
 
+# Replay the source-inspected layout and published partial awards.
+from economics_audit_20261201 import apply as apply_audit_repair
+for card_to_review in cards:
+    apply_audit_repair(card_to_review)
+
 if __name__ == '__main__':
     emit(cards)

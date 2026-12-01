@@ -17,7 +17,7 @@
     {
       "id": "original-issues",
       "status": "active",
-      "next": "Continue Economics original-source readers, missing completion blanks and paragraph structure. Three Construction examples now have source/component verification; wider Construction/DCG scopes and device/theme acceptance remain open. Continue all 203 original issues and wider category scope."
+      "next": "Review Geography original-source regions, answer guidance and published SRP allocations. Four Economics issues now have source/component dispositions; wider categories and phone/laptop light/dark acceptance remain open. Continue all 203 original issues."
     },
     {
       "id": "source-dependencies",
@@ -79,5 +79,6 @@
     }
   ],
   "visualBlocker": "2026-12-01: 2010 DCG phone checks completed in Chrome. Latest Construction review has 16 passing agreed-frame component checks; Safari accessibility reports the right task/source page, but captures omit content and native control ends with noWindowsAvailable. Full device/theme visual acceptance remains pending.",
-  "issueLedger": "issue-resolution-ledger.json"
+  "issueLedger": "issue-resolution-ledger.json",
+  "releaseAuthority": "Alex 1 Dec 21:21 ruling: Codex may merge and deploy its completed #461 after #453/#466 and #464, current-main regeneration and latest-head required checks. Record the merge in STATUS.md. #432 still needs separate authorization from Alex."
 }

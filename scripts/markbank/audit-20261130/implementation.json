@@ -16,7 +16,7 @@
     "lt-2024-hl-a-1-c",
     "maths-2026-hl-p2-q1-a"
   ],
-  "status": "persistent_goal_active_construction_source_verified_full_audit_open",
+  "status": "persistent_goal_active_economics_source_verified_full_audit_open",
   "scopeSource": "https://mark-bank-revised-decisions.nextstepuniinfo.chatgpt.site/handoff.html",
   "categories": [
     {
@@ -711,6 +711,20 @@
       "reconciliation": "874/874 printed asks covered, 1310 cards, zero open, orphan, unparsed or excluded tasks.",
       "visualReview": "Pending. Safari accessibility reports the complete typed task and page-5 reader for 2017 in both phone themes; native captures omit card content, then fail with noWindowsAvailable. This does not constitute visual acceptance.",
       "coordination": "No answer rows or shared styles changed; retain Claude PR #453 answer-context improvements when integrating."
+    },
+    "economicsOriginalIssues": {
+      "cards": 3,
+      "originalIssues": 4,
+      "tests": 578,
+      "testFiles": 8,
+      "testTypecheck": "passed",
+      "changedTypeScriptLint": "passed_no_warnings",
+      "agreedFrameTests": 9,
+      "sourceEvidence": "economics-original-issues.json",
+      "preservation": "Exactly three runtime records and two authored records changed. All 2297 card identities/references/totals and row IDs remain; 2011 explanation rows become explicit criteria with published 0/2/4 steps and retain saved full-row claims. 2011/2018 generators reproduce all 143 authored records.",
+      "sourceValidation": "Six original PDF hashes and three exact question crops verified; replay is idempotent and rejects conflicting routes. Source-binding validation refuses malformed/out-of-range regions or uncovered bound pages.",
+      "generation": "2297 built; zero dropped. Historical coverage denominator, counts and ID/reference baseline retained; only the source-reviewed content fingerprint changes. Generic legacy census reports its pre-existing incomplete-year/orphan scope, so no whole-corpus coverage remeasurement is claimed.",
+      "visualReview": "Pending. Safari accessibility confirms all five choices/three restored blanks and Q9 page-4 reader in the agreed phone harness. Main card imagery remains blank; native capture failed -3811 and coordinate input failed noWindowsAvailable. A recovered Construction 2017 laptop capture shows the complete original figure, readable typed task and correct reader control."
     }
   },
   "contentFingerprints": "content-fingerprint-amendments.json",
@@ -739,16 +753,25 @@
     "testFiles": 8,
     "testsPassed": 341,
     "testTypecheck": "passed",
-    "latestLocalReviewCommit": "57f30abd404aac61c758236be658bab2c30e0669",
+    "latestLocalReviewCommit": "d170c6daafc117883b0a1412bddeae7625f956e2",
     "latestChecks": {
-      "auditDataCommit": "48c890b5 plus three Construction source repairs",
-      "files": 2,
-      "passed": 16,
-      "designChange": "No shared component or stylesheet changes. Latest design/screens fac154bc only adds French text-direction/Russian changes already present in the integration checkout.",
-      "visualAcceptance": "Pending. Safari accessibility reports the complete typed task and page-5 reader for 2017 in both phone themes; native captures omit card content, then fail with noWindowsAvailable. This does not constitute visual acceptance."
+      "auditDataCommit": "ff0111ea plus three Economics source repairs",
+      "files": 1,
+      "passed": 9,
+      "designChange": "No shared component or stylesheet changes. Economics deck/evidence/interaction tests copied into the retained approved design.",
+      "visualAcceptance": "Pending. Safari accessibility confirms all five choices/three restored blanks and Q9 page-4 reader in the agreed phone harness. Main card imagery remains blank; native capture failed -3811 and coordinate input failed noWindowsAvailable. A recovered Construction 2017 laptop capture shows the complete original figure, readable typed task and correct reader control."
     },
     "printedOutputPatch": "printed-output-integration.patch",
     "answerReaderPatch": "answer-reader-integration.patch",
     "referenceAnswerPatch": "reference-answer-integration.patch"
+  },
+  "releaseAuthority": {
+    "instruction": "Alex, 1 December 2026 21:21 UTC; STATUS.md and ~/AGENTS.md Who merges",
+    "rule": "Codex may merge its own completed PR and verify the live app after latest-head required checks with main brought in once and generated files rebuilt. Post each merge at the top of STATUS.md.",
+    "dependencies": [
+      "PR #464 server-package fix",
+      "Construction stack #453/#466 before #461"
+    ],
+    "designRule": "PR #432 still merges only with separate authorization from Alex; card fixes use the approved design."
   }
 }

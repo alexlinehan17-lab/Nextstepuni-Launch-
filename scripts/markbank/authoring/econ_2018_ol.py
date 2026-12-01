@@ -547,5 +547,10 @@ pick('sb-q8-c-ii', '3-1', 'reducing-homelessness', ref('B', 8, '(c)(ii)'),
               'New regulations introduced in December 2015', 'Introduce legislation to reduce interest', 'Incentivise investors']),
      2, 7, 'Two measures, 7 marks each (4 + 3).', stem=q8c, **B)
 
+# Replay the source-inspected layout and published partial awards.
+from economics_audit_20261201 import apply as apply_audit_repair
+for card_to_review in cards:
+    apply_audit_repair(card_to_review)
+
 if __name__ == '__main__':
     emit(cards)

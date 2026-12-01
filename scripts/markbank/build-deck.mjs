@@ -40,6 +40,7 @@ import { deferredCard } from './deferredIds.mjs';
 import { audioMaterialFault, audioQuestionPaperFileid } from './audioMaterial.mjs';
 import { videoMaterialFault } from './videoMaterial.mjs';
 import { withLiveConceptId } from './liveConceptIds.mjs';
+import { sourceBindingRegions } from './sourceBindingRegions.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 
@@ -1431,6 +1432,7 @@ for (const raw of rawCards) {
       label: sourceKind === 'source-text' ? 'OFFICIAL SOURCE' : 'OFFICIAL QUESTION PAGE',
       title: sourceTitle,
       pages,
+      ...sourceBindingRegions(binding, raw.id),
       ...(!Array.isArray(binding) && binding.sourceFileid
         ? { sourceFileid: binding.sourceFileid }
         : {}),

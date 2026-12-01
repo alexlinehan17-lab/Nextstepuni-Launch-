@@ -1,0 +1,24 @@
+import { describe, expect, it } from 'vitest';
+import { sourceBindingRegions } from '../scripts/markbank/sourceBindingRegions.mjs';
+
+describe('inspected source binding regions', () => {
+  it('preserves existing whole-page bindings and forwards exact inspected crops', () => {
+    expect(sourceBindingRegions([4], 'legacy')).toEqual({});
+    expect(sourceBindingRegions({ pages: [4] }, 'whole-page')).toEqual({});
+    const binding = { pages: [4], regions: [{ p: 4, r: [0.1, 0.2, 0.9, 0.8], rotate: 90 }] };
+    const result = sourceBindingRegions(binding, 'reviewed');
+    expect(result).toEqual({ regions: binding.regions });
+    expect(result.regions).not.toBe(binding.regions);
+  });
+  it.each([
+    { pages: [4], regions: [] },
+    { pages: [4], regions: [{ p: 5, r: [0, 0, 1, 1] }] },
+    { pages: [4, 5], regions: [{ p: 4, r: [0, 0, 1, 1] }] },
+    { pages: [0], regions: [{ p: 0, r: [0, 0, 1, 1] }] },
+    { pages: [4, 4], regions: [{ p: 4, r: [0, 0, 1, 1] }] },
+    ...[[0, 0, 2, 1], [0.5, 0, 0.5, 1], [0, 1, 1, 0], [0, 0, NaN, 1], [0, 0, 1]].map(r => ({ pages: [4], regions: [{ p: 4, r }] })),
+    { pages: [4], regions: [{ p: 4, r: [0, 0, 1, 1], rotate: 45 }] },
+  ])('rejects invalid or incomplete routes: %j', binding => {
+    expect(() => sourceBindingRegions(binding, 'broken-card')).toThrow('broken-card: invalid inspected source-binding regions');
+  });
+});
