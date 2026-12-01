@@ -55942,22 +55942,33 @@
    }
   },
   "agsci-2025-hl-q1a": {
-   "reason": "29 Nov 2026: the \"A: Aberdeen Angus\" row carried a description of both bull photographs written for the app (\"Two bulls photographed side by side. A is solid black ...\"), which the scheme does not print. The rows are now the scheme's own lines only, from the 2025 Higher Level marking scheme, page 12, Q1(a): \"A: Aberdeen Angus\", \"B: Hereford\", marked \"5+1\" (lift_card_faults_2_20261129.py). The photographs still ship as the card's figure with their own description; marks unchanged. Found by the audit decisions page; Alex approved 29 Nov 2026.",
+   "reason": "29 Nov 2026: the \"A: Aberdeen Angus\" row carried a description of both bull photographs written for the app (\"Two bulls photographed side by side. A is solid black ...\"), which the scheme does not print. The rows are now the scheme's own lines only, from the 2025 Higher Level marking scheme, page 12, Q1(a): \"A: Aberdeen Angus\", \"B: Hereford\", marked \"5+1\" (lift_card_faults_2_20261129.py). The photographs still ship as the card's figure with their own description; marks unchanged. Found by the audit decisions page; Alex approved 29 Nov 2026. 1 Dec source review: isolate the complete printed Q1(a), retain its two photographs, and apply the general first-correct 5+1 rule. The old static row keys retire; no existing saved claim changes meaning.",
    "set": {
     "rows": [
      {
-      "id": "r-1",
-      "kind": "point",
-      "verbatim": "A: Aberdeen Angus",
-      "marks": 5
-     },
-     {
-      "id": "r-2",
-      "kind": "point",
-      "verbatim": "B: Hereford",
-      "marks": 1
+      "id": "breeds-5-plus-1",
+      "kind": "anyN",
+      "verbatim": "A: Aberdeen Angus / B: Hereford",
+      "marks": 6,
+      "group": {
+       "claimMax": 2,
+       "perOption": 5,
+       "perOptionSteps": [
+        5,
+        1
+       ],
+       "options": [
+        "A: Aberdeen Angus",
+        "B: Hereford"
+       ]
+      },
+      "contextNote": "The first correct breed earns 5 marks; the second earns 1 more (6 in total). Either correctly labelled breed can earn the first 5 marks. The scheme’s general instructions apply this order to correct answers, not to named positions."
      }
-    ]
+    ],
+    "figureKey": null,
+    "labelKey": null,
+    "questionFigureKey": "agricultural-science-2025-HL-q1a-only-20261201",
+    "questionFigureIncludesPrompt": true
    }
   }
  },
