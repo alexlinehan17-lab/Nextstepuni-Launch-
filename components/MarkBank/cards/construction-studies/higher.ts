@@ -29388,35 +29388,46 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "a-envelope", kind: "criterion", verbatim: "Design detailing :- External envelope", marks: 20, contextNote: "Note 10 and sketch 10. Such as: more high-performance low-e glazing on the south and west in thermally broken frames, sealed airtight; walls insulated to 0.21 W/m²K by external insulation, cavity fill or dry lining; more attic insulation; an insulated floor with upstands at the walls; rooflights or a sky tunnel.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20], parts: [{"id":"note","verbatim":"Note","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"sketch","verbatim":"sketch","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}] },
     { id: "a-layout", kind: "criterion", verbatim: "Design detailing :- Layout", marks: 20, contextNote: "Note 10 and sketch 10. Such as: rarely used rooms, the bathroom and a bedroom moved to the north; the dining room moved to the south; open plan on the south side, with lintels in wall A-A; a tiled kitchen floor for thermal mass.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20], parts: [{"id":"note","verbatim":"Note","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"sketch","verbatim":"sketch","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}] },
-    { id: "b-envelope-reasons", kind: "criterion", verbatim: "Reason - external envelope", marks: 10, contextNote: "Such as: south and west glazing admits more sunlight and heat; tall windows give deeper penetration; low-e, argon-filled glazing and thermally broken frames keep the heat; walls upgraded to the regulations and every leakage route sealed.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
-    { id: "b-layout-reasons", kind: "criterion", verbatim: "Reason - layout", marks: 10, contextNote: "Such as: living rooms on the sunny south side gain morning and day-long sun; open plan lets heated air move freely; rooflights with a raised ceiling let sunlight in deeper; thermal mass stores the heat.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
+    { id: "b-envelope-reasons", kind: "criterion", verbatim: "Reason - external envelope", marks: 10, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
+    { id: "b-layout-reasons", kind: "criterion", verbatim: "Reason - layout", marks: 10, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
     ],
     taskGroups: [{"sourceCardId":"cons-2011-hl-q3-a","label":"a","marks":40,"rowIds":["a-envelope","a-layout"]},{"sourceCardId":"cons-2011-hl-q3-b","label":"b","marks":20,"rowIds":["b-envelope-reasons","b-layout-reasons"]}],
     sourceMaterial: {
           "kind": "source-illustration",
-          "label": "ORIGINAL QUESTION 3",
-          "title": "Renovating a house for solar gain",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
           "pages": [
-                1,
                 2
           ],
-          "attribution": "SEC Leaving Certificate Construction Studies 2011 Higher Level — © State Examinations Commission.",
-          "presentationNote": "Original plan and elevation retained. Both printed aims are required; the designs are open responses."
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.09912302,
+                            0.51068884,
+                            0.92402814,
+                            0.88004751
+                      ]
+                }
+          ],
+          "sourceFileid": "LC029ALP000EV.pdf",
+          "attribution": "SEC Construction Studies 2011 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
     },
     questionFigure: {
-          "candId": "construction-studies-2011-HL-q3-original",
-          "src": "/exam-figures/construction-studies/markbank/construction-studies-2011-HL-q3-original.png",
-          "srcHash": "f624327bf686b35fe1d3698036b95ff9",
-          "alt": "Original SEC 2011 Higher Construction Studies Question 3: the printed question with the elevation and plan of the thirty-year-old house, wall A-A marked.",
+          "candId": "construction-studies-2011-HL-q3-complete-only-20261201",
+          "src": "/exam-figures/construction-studies/markbank/construction-studies-2011-HL-q3-complete-only-20261201.png",
+          "srcHash": "ba86e8de1b70d01b6015025619071898",
+          "alt": "Original Question 3: complete house description, both renovation aims, plan and elevation, and parts (a) and (b).",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Construction Studies 2011 Higher Level — © State Examinations Commission.",
           "includesPrompt": true
     },
     figure: {
-          "candId": "construction-studies-2011-HL-q3-design",
-          "src": "/exam-figures/construction-studies/markbank/construction-studies-2011-HL-q3-design.png",
-          "srcHash": "a37bbba30b66a0396c36a82f500187f2",
-          "alt": "SEC 2011 Higher marking scheme notes and sketches on redesigning the envelope — windows, walls, roof and floor — and the layout (three pages).",
+          "candId": "construction-studies-2011-HL-q3-complete-guide-20261201",
+          "src": "/exam-figures/construction-studies/markbank/construction-studies-2011-HL-q3-complete-guide-20261201.png",
+          "srcHash": "f685985b0e0da48fd5e1d04d35e35367",
+          "alt": "Complete original Question 3 marking guide: part (a) design notes and sketches, followed by part (b) discussion of the reasons.",
           "attribution": "SEC Leaving Certificate Construction Studies 2011 Higher Level — © State Examinations Commission.",
           "solution": true,
           "lettersVisible": []
