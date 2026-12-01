@@ -4996,14 +4996,27 @@
       "reviewed": true,
       "sourceMaterial": {
         "kind": "source-illustration",
-        "label": "PART 2 · Q7A",
-        "title": "Official question page",
+        "label": "GREENHOUSE GAS EMISSIONS",
+        "title": "Original emissions graph and legend",
         "pages": [
           21
         ],
         "attribution": "State Examinations Commission Geography HL question paper 2010 — © State Examinations Commission.",
-        "presentationNote": "Official examination layout, reproduced page-for-page so every printed map, chart, photograph and source remains in context."
-      }
+        "presentationNote": "Exact official source. Original graph, axes, units and legend for Q7A(iii); this card asks for the trend from 1990 to 2001.",
+        "regions": [
+          {
+            "p": 21,
+            "r": [
+              0.17640537,
+              0.195962,
+              0.6468197,
+              0.44774347
+            ]
+          }
+        ],
+        "displayInline": true
+      },
+      "note": "The heading \"Four answers @ 5 marks each\" prices all four parts of Q7A. This card asks part (iii) only. Increasing, Rising, Growing and Upward are alternative answers to the same five-mark question, not four separate marking points."
     },
     {
       "id": "geography-2010-hl-p2-q7a-iv",
@@ -31888,14 +31901,52 @@
       "reviewed": true,
       "sourceMaterial": {
         "kind": "source-illustration",
-        "label": "PART 2 · Q10A",
-        "title": "Official question page",
+        "label": "WORLD POPULATION DENSITY",
+        "title": "Original world population map and legend",
         "pages": [
           24
         ],
         "attribution": "State Examinations Commission Geography OL question paper 2011 — © State Examinations Commission.",
-        "presentationNote": "Official examination layout, reproduced page-for-page so every printed map, chart, photograph and source remains in context."
-      }
+        "presentationNote": "Exact official source. Original map and complete legend for Q10A(ii); this card asks for one country in the 0-9 category.",
+        "regions": [
+          {
+            "p": 24,
+            "r": [
+              0.10920333,
+              0.2304038,
+              0.86354629,
+              0.53562945
+            ]
+          }
+        ],
+        "displayInline": true
+      },
+      "additionalSourceMaterials": [
+        {
+          "kind": "marking-scheme",
+          "documentKind": "scheme",
+          "label": "ORIGINAL MARKING GUIDANCE",
+          "title": "Published guidance for this task",
+          "pages": [
+            29
+          ],
+          "regions": [
+            {
+              "p": 29,
+              "r": [
+                0.16800512,
+                0.31828979,
+                0.75602302,
+                0.39548694
+              ]
+            }
+          ],
+          "sourceFileid": "LC005GLP000EV",
+          "attribution": "State Examinations Commission Geography 2011 marking scheme - Copyright State Examinations Commission.",
+          "presentationNote": "The published task-specific wording and allocation."
+        }
+      ],
+      "note": "The scheme prints no answer for this part. Its published guidance is \"Country named\" for 6 marks. Answer verification is required; the original map and marking guidance are available on this card."
     },
     {
       "id": "geography-2011-ol-p2-q10a-iii",
@@ -58567,7 +58618,19 @@
           3
         ],
         "attribution": "State Examinations Commission Geography OL question paper 2013 — © State Examinations Commission.",
-        "presentationNote": "Official examination layout, reproduced page-for-page so every printed map, chart, photograph and source remains in context."
+        "presentationNote": "Exact official source. Original Question 3, including both complete matching tables.",
+        "regions": [
+          {
+            "p": 3,
+            "r": [
+              0.10920333,
+              0.46793349,
+              0.90554757,
+              0.90380048
+            ]
+          }
+        ],
+        "displayInline": true
       }
     },
     {
@@ -316944,6 +317007,10 @@
           "guidance": [
             "Examination of cause · 7/6 x SRP’s",
             "Examination of impact · 6//7 x SRP’s"
+          ],
+          "allocationGuidance": [
+            "Examination of cause · 7/6 x SRP’s",
+            "Examination of impact · 6/7 x SRP’s"
           ]
         }
       ],
@@ -316956,7 +317023,54 @@
         "geography-higher-regions-ireland",
         "geography-higher-regions-european"
       ],
-      "reviewed": true
+      "reviewed": true,
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "PART 2 - Q5B",
+        "title": "Official question page",
+        "pages": [
+          7
+        ],
+        "attribution": "State Examinations Commission Geography HL question paper 2024, deferred examination - Copyright State Examinations Commission.",
+        "presentationNote": "Exact official source. The complete printed Q5B task.",
+        "regions": [
+          {
+            "p": 7,
+            "r": [
+              0.08400256,
+              0.59263658,
+              0.92402814,
+              0.68646081
+            ]
+          }
+        ]
+      },
+      "additionalSourceMaterials": [
+        {
+          "kind": "marking-scheme",
+          "documentKind": "scheme",
+          "label": "ORIGINAL MARKING GUIDANCE",
+          "title": "Published guidance for this task",
+          "pages": [
+            18
+          ],
+          "regions": [
+            {
+              "p": 18,
+              "r": [
+                0.08400256,
+                0.05700713,
+                0.92402814,
+                0.37410926
+              ]
+            }
+          ],
+          "sourceFileid": "LC005ALP000EV-deferred",
+          "attribution": "State Examinations Commission Geography 2024 marking scheme - Copyright State Examinations Commission.",
+          "presentationNote": "The published task-specific wording and allocation."
+        }
+      ],
+      "note": "An SRP is a significant relevant point. Each SRP is worth 2 marks. Identify a cause and an impact for 2 marks each. The examination earns up to 13 SRPs (26 marks): seven for causes and six for impacts, or six for causes and seven for impacts. If only causes or only impacts are examined, the examination is capped at seven SRPs (14 marks). Example and sketch-map credit comes from that examination allocation, not extra marks. The double slash in \"6//7\" is printed in the source; it denotes the paired six-or-seven allocation."
     },
     {
       "id": "geography-2024-hl-deferred-p2-q5c",
