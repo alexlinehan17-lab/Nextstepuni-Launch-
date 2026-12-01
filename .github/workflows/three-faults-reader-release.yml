@@ -22,7 +22,7 @@ jobs:
           git fetch --no-tags --depth=1 origin fb3bc852c66d10f7ea004c51433106137cbdc5dc
           git archive fb3bc852c66d10f7ea004c51433106137cbdc5dc | tar -x -C "$RUNNER_TEMP/reader-inputs"
           python3 scripts/markbank/restore-reader-inputs-20261201.py "$RUNNER_TEMP/reader-inputs"
-          git fetch --no-tags --depth=1 origin b6866d4b2d95e44e4ca028f0527583318727cd2e 08a85f916420d1e4b6c7c9588e29c1e9cc0623de
+          git fetch --no-tags --depth=1 origin b6866d4b2d95e44e4ca028f0527583318727cd2e 08a85f916420d1e4b6c7c9588e29c1e9cc0623de 9982663b9905af3d594f9a719f0e83c4ca95fff0
       - name: Recheck original source lifts and regenerate Japanese record
         run: |
           python3 scripts/markbank/authoring/lift_card_faults_2_20261129.py > "$RUNNER_TEMP/reader-release/source-lift.json"
