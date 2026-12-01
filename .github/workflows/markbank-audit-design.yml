@@ -1,0 +1,36 @@
+name: Mark Bank audit approved-design review
+permissions:
+  contents: read
+on:
+  push:
+    branches: [codex/markbank-audit-design-qa-20261201]
+jobs:
+  card-review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Verify source-reader and scoring interactions in the approved frame
+        run: npx --no-install vitest run test/agriculturalScienceAuditSources.test.tsx --maxWorkers=1
+      - name: Install isolated browser tools
+        run: |
+          npm install --prefix "$RUNNER_TEMP/audit-browser" --no-package-lock --ignore-scripts playwright@1.63.0
+          node "$RUNNER_TEMP/audit-browser/node_modules/playwright/cli.js" install --with-deps chromium
+      - name: Inspect repaired cards at phone and laptop sizes in both themes
+        run: node scripts/markbank/audit-20261130/verify-design-browser.mjs
+        env:
+          PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/audit-browser/node_modules/playwright/index.mjs
+          AUDIT_BROWSER_OUTPUT: ${{ runner.temp }}/audit-review
+      - name: Upload source, layout and screenshot evidence
+        if: always()
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        with:
+          name: markbank-audit-approved-design
+          path: ${{ runner.temp }}/audit-review
+          if-no-files-found: warn
+          retention-days: 7
