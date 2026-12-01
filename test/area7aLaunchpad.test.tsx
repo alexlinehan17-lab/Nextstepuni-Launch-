@@ -144,7 +144,7 @@ describe('the Launchpad list', () => {
   });
 
   test('a tool moved onto the laptop page shares it with its bar; a tool not yet moved keeps its column', () => {
-    for (const tool of ['paper-trail', 'topic-atlas']) {
+    for (const tool of ['paper-trail', 'topic-atlas', 'college-compass']) {
       navigation.activeTool = tool;
       renderLaunchpad();
       // A bar spans the same width as its page (Topic Atlas's bar ran 418-1276 over a page of 306-1398).
