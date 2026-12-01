@@ -14,7 +14,7 @@ const server = spawn(process.execPath, ['node_modules/vite/bin/vite.js', '--host
 let serverOutput = '';
 for (const stream of [server.stdout, server.stderr]) stream.on('data', data => { serverOutput = (serverOutput + data).slice(-12000); });
 const browser = await chromium.launch({ headless: true });
-const results = [], errors = [], writes = [], cardReviews = [], media = [];
+const results = [], errors = [], writes = [], cardReviews = [], media = [], sourceReviews = [];
 const origin = 'http://127.0.0.1:5271';
 let page;
 try {
@@ -95,7 +95,7 @@ try {
   // Exact Topic Atlas practice links use the real app's existing entry path.
   await page.route(`${origin}/__serving-card?*`, route => {
     const id = new URL(route.request().url()).searchParams.get('id');
-    const params = new URLSearchParams({ view:'innovation-zone', tool:'mark-bank', mbsubject:'lcvp', mblevel:'common', cards:id });
+    const params = new URLSearchParams({ view:'innovation-zone', tool:'mark-bank', mbsubject:id.startsWith('ara-')?'arabic':'lcvp', mblevel:id.startsWith('ara-')?(id.includes('-hl-')?'higher':'ordinary'):'common', cards:id });
     return route.fulfill({ contentType:'text/html', body:`<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><style>html,body{margin:0;width:100%;height:100%}iframe{display:block;width:100%;height:100%;border:0}</style></head><body><iframe src="/?${params.toString().replaceAll('&','&amp;')}" title="Mark Bank exact source review" data-demo-account="true" data-app-preview="desktop"></iframe></body></html>` });
   });
   async function openCard(id, width, theme) {
@@ -141,6 +141,27 @@ try {
   await video.evaluate(element=>element.pause());
   await page.screenshot({path:resolve(destination,'lcvp-2026-hosted-video.png'),animations:'disabled'});
   media.push({id:'lcvp-2026-cl-a1',...playback,...state,played:true,seeked:true});
+  const arabicProof=JSON.parse(await readFile('scripts/markbank/serving-audit/release-union/boundaries-20261201/arabic-preservation-proposal.json','utf8'));
+  const arabicBoundaries=JSON.parse(await readFile('scripts/markbank/serving-audit/release-union/boundaries-20261201/arabic-source-boundaries.json','utf8')).cards;
+  for (const change of arabicProof.changes) for (const width of [1440,390]) for (const theme of ['light','dark']) {
+    const id=change.id, cardFrame=await openCard(id,width,theme), name=`${id}-${width}-${theme}`;
+    await page.screenshot({path:resolve(destination,`${name}-question.png`),animations:'disabled'});
+    const trigger=cardFrame.locator('button.mb-source-material').first();
+    await trigger.click();
+    const dialog=cardFrame.locator('.mb-source-reader-dialog');
+    await dialog.waitFor();
+    const boundary=arabicBoundaries[id], ownPage=boundary.ownHead.page;
+    const ownIndex=boundary.pages.indexOf(ownPage);
+    assert.ok(ownIndex>=0,`${id}: question page remains attached`);
+    if (boundary.pages.length>1) await dialog.getByRole('button',{name:`Go to source page ${ownIndex+1}`,exact:true}).click();
+    const slide=dialog.locator('.mb-source-reader-slide').nth(ownIndex);
+    await slide.locator('canvas').first().waitFor({state:'attached'});
+    await cardFrame.waitForFunction(()=>[...document.querySelectorAll('.mb-source-reader-slide canvas')].some(c=>c.width>0&&c.height>0));
+    assert.equal(await dialog.locator('.mb-source-reader-failed').count(),0,`${id}: original PDF loads`);
+    await page.screenshot({path:resolve(destination,`${name}-own-source.png`),animations:'disabled'});
+    sourceReviews.push({id,width,theme,ownPage,regions:boundary.regions.length,originalLoaded:true});
+    console.log(`SOURCE ${id} ${width} ${theme}: question and exact PDF regions rendered`);
+  }
   assert.deepEqual(writes,[],'sample review must not write production student data');
   assert.deepEqual(errors,[],'uncaught browser errors');
 } catch (error) {
@@ -148,7 +169,7 @@ try {
   if (page) await page.screenshot({path:resolve(destination,'failure.png'),animations:'disabled'});
   throw error;
 } finally {
-  await writeFile(resolve(destination,'browser.json'),JSON.stringify({results,cardReviews,media,errors,writes,serverOutput},null,2)+'\n');
+  await writeFile(resolve(destination,'browser.json'),JSON.stringify({results,cardReviews,media,sourceReviews,errors,writes,serverOutput},null,2)+'\n');
   await browser.close();
   server.kill('SIGTERM');
 }
