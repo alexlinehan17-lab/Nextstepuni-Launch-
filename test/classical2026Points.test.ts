@@ -1,0 +1,66 @@
+import { describe, expect, it } from 'vitest';
+import { CARDS } from '../components/MarkBank/cards/classical-studies/ordinary';
+import { isPointCard, tariffReconciles } from '../types/markBank';
+import { marksClaimed } from '../components/MarkBank/SessionScreen';
+
+const card = (part: string) => {
+  const found = CARDS.find(c => c.id === `clas-2026-ol-${part}`);
+  if (!found || !isPointCard(found)) throw new Error(`Missing point card: ${part}`);
+  return found;
+};
+
+describe('Classical Studies 2026 Ordinary priced additions', () => {
+  it('keeps the complete true/false question and binds all three four-mark verdicts', () => {
+    const c = card('q4b');
+    expect(c.questionText).toContain('(i) A stele is a carved piece of stone used to identify a grave.');
+    expect(c.questionText).toContain('(ii) Male relatives were responsible for preparing the corpse for burial.');
+    expect(c.questionText).toContain('(iii) A lekythos is a type of vase used in funerary rites.');
+    expect(c.questionText).toContain('ticking (✓)');
+    expect(c.rows.map(r => [r.verbatim, r.marks])).toEqual([
+      ['(i) True', 4], ['(ii) False', 4], ['(iii) True', 4],
+    ]);
+    expect(marksClaimed(c, { 'r-i': 'yes', 'r-iii': 'yes' })).toBe(8);
+    expect(marksClaimed(c, { 'r-i': 'yes', 'r-ii': 'yes', 'r-iii': 'yes' })).toBe(12);
+  });
+
+  it('pays theatre features 4, then 3, then 3 without binding four marks to a named feature', () => {
+    const c = card('q6a');
+    expect(c.rows[0].group?.perOptionSteps).toEqual([4, 3, 3]);
+    for (let i = 0; i < 4; i++) expect(marksClaimed(c, {}, { 'r-1': [i] })).toBe(4);
+    expect(marksClaimed(c, {}, { 'r-1': [3, 0] })).toBe(7);
+    expect(marksClaimed(c, {}, { 'r-1': [3, 0, 1] })).toBe(10);
+    expect(marksClaimed(c, {}, { 'r-1': [3, 0, 1, 2] })).toBe(10);
+    expect(marksClaimed(c, {}, { 'r-1': [3, 3] })).toBe(4);
+  });
+
+  it('retains the scheme’s non-exhaustive examples and their distinct limits', () => {
+    for (const [part, count, marks] of [
+      ['q1b', 2, 4], ['q3b', 3, 3], ['q6a', 3, 4], ['q7a', 1, 4], ['q7b', 2, 4],
+    ] as const) {
+      const row = card(part).rows[0];
+      expect(row.openList).toBe(true);
+      expect(row.verbatim).toMatch(/^e\.g\.:/);
+      expect(row.group?.claimMax).toBe(count);
+      expect(row.group?.perOption).toBe(marks);
+    }
+    // This metadata check does not claim that the current menu UI supports
+    // unlisted responses. The shared renderer's open-list gap remains a release dependency.
+  });
+
+  it('uses the inspected Paper X pages, including both buildings in the comparison', () => {
+    for (const [part, page] of [['q1a', 1], ['q1b', 1], ['q3b', 3], ['q6a', 5], ['q7a', 6], ['q7b', 6]] as const) {
+      expect(card(part).sourceMaterial?.sourceFileid).toBe('LC008GLP004BV');
+      expect(card(part).sourceMaterial?.pages).toEqual([page]);
+    }
+    expect(card('q7b').stem).toContain('Image K shows a photograph of the Aviva Stadium in Dublin.');
+    expect(card('q4b').sourceMaterial?.sourceFileid).toBe('LC008GLP000EV');
+    expect(card('q4b').sourceMaterial?.pages).toEqual([6]);
+  });
+
+  it('reconciles all seven printed totals', () => {
+    const additions = CARDS.filter(c => c.year === 2026);
+    expect(additions).toHaveLength(7);
+    expect(additions.reduce((n, c) => n + c.totalMarks, 0)).toBe(55);
+    for (const c of additions) expect(tariffReconciles(c), c.id).toBe(true);
+  });
+});

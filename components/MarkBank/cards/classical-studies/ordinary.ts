@@ -6062,4 +6062,180 @@ export const CARDS: SecCard[] = [
           "sourceFileid": "LC008GLP004BV"
     },
   } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2026-ol-q1a", topicId: "classical-studies-3-0", conceptId: "greek-god-shown-image",
+    section: "A", questionRef: "2026 OL Q1(a)",
+    stem: "Image A shows an Olympian god who plays a key role in Homer’s Odyssey.",
+    questionText: "Name the Greek god shown in Image A.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "alt", verbatim: "Poseidon/ Neptune", marks: 4, contextNote: "4 marks: Poseidon/ Neptune" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PAPER X — Question 1",
+          "title": "Paper X — the printed images",
+          "pages": [
+                1
+          ],
+          "sourceFileid": "LC008GLP004BV",
+          "attribution": "SEC Classical Studies 2026 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2026-ol-q1b", topicId: "classical-studies-3-0", conceptId: "list-symbols-god-image",
+    section: "A", questionRef: "2026 OL Q1(b)",
+    stem: "Image A shows an Olympian god who plays a key role in Homer’s Odyssey.",
+    questionText: "List two symbols of the god in image A.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "e.g.: sea, trident, horses, dolphins.", marks: null, contextNote: "8 marks: 4 marks each for valid symbol, e.g.: sea, trident, horses, dolphins.", openList: true, group: {"claimMax":2,"perOption":4,"options":["sea","trident","horses","dolphins"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PAPER X — Question 1",
+          "title": "Paper X — the printed images",
+          "pages": [
+                1
+          ],
+          "sourceFileid": "LC008GLP004BV",
+          "attribution": "SEC Classical Studies 2026 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2026-ol-q3b", topicId: "classical-studies-3-1", conceptId: "list-architectural-features-temple-shown-image",
+    section: "A", questionRef: "2026 OL Q3(b)",
+    stem: "Image D and Image E relate to the worship of the same goddess in ancient Rome.",
+    questionText: "List three architectural features of the temple shown in Image D.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "e.g.: columns, podium, frieze, circular shape, etc.", marks: null, contextNote: "9 marks: 3 marks each feature, e.g.: columns, podium, frieze, circular shape, etc.", openList: true, group: {"claimMax":3,"perOption":3,"options":["columns","podium","frieze","circular shape"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PAPER X — Question 3",
+          "title": "Paper X — the printed images",
+          "pages": [
+                3
+          ],
+          "sourceFileid": "LC008GLP004BV",
+          "attribution": "SEC Classical Studies 2026 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2026-ol-q4b", topicId: "classical-studies-3-2", conceptId: "these-true-false-questions-ticking-correct",
+    section: "A", questionRef: "2026 OL Q4(b)",
+    questionText: "Answer these true or false questions by ticking (✓) the correct box for each one. True False\n(i) A stele is a carved piece of stone used to identify a grave.\n(ii) Male relatives were responsible for preparing the corpse for burial.\n(iii) A lekythos is a type of vase used in funerary rites.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "r-i", kind: "point", verbatim: "(i) True", marks: 4, contextNote: "12 marks, 4 marks each. (i) True (ii) False (iii) True" },
+    { id: "r-ii", kind: "point", verbatim: "(ii) False", marks: 4 },
+    { id: "r-iii", kind: "point", verbatim: "(iii) True", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "Question 4",
+          "title": "The printed question",
+          "pages": [
+                6
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The question page, exactly as it was printed for the examination."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2026-ol-q6a", topicId: "classical-studies-1-1", conceptId: "list-architectural-features-theatre",
+    section: "A", questionRef: "2026 OL Q6(a)",
+    stem: "Image I shows a reconstruction of the ancient Greek theatre of Dionysus in Athens.",
+    questionText: "List three architectural features of the theatre.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "e.g.: tiered seats, theatron, stage, skene, etc.", marks: null, contextNote: "10 marks: marks for each feature identified (4+3+3 marks, in any order), e.g.: tiered seats, theatron, stage, skene, etc.", openList: true, group: {"claimMax":3,"perOption":4,"options":["tiered seats","theatron","stage","skene"],"perOptionSteps":[4,3,3]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PAPER X — Question 6",
+          "title": "Paper X — the printed images",
+          "pages": [
+                5
+          ],
+          "sourceFileid": "LC008GLP004BV",
+          "attribution": "SEC Classical Studies 2026 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2026-ol-q7a", topicId: "classical-studies-1-3", conceptId: "event-took-place-colosseum-ancient-rome",
+    section: "A", questionRef: "2026 OL Q7(a)",
+    stem: "Image J shows a reconstruction of the Colosseum in Rome. Image K shows a photograph of the Aviva Stadium in Dublin.",
+    questionText: "Name one event that took place in the Colosseum in ancient Rome.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "e.g.: gladiator combat, wild animal hunts, public executions, re-enactments of battles.", marks: null, contextNote: "4 marks, any valid answer, e.g.: gladiator combat, wild animal hunts, public executions, re-enactments of battles.", openList: true, group: {"claimMax":1,"perOption":4,"options":["gladiator combat","wild animal hunts","public executions","re-enactments of battles"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PAPER X — Question 7",
+          "title": "Paper X — the printed images",
+          "pages": [
+                6
+          ],
+          "sourceFileid": "LC008GLP004BV",
+          "attribution": "SEC Classical Studies 2026 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2026-ol-q7b", topicId: "classical-studies-1-3", conceptId: "list-similarities-between-buildings-image-image",
+    section: "A", questionRef: "2026 OL Q7(b)",
+    stem: "Image J shows a reconstruction of the Colosseum in Rome. Image K shows a photograph of the Aviva Stadium in Dublin.",
+    questionText: "List two similarities between the two buildings in Image J and Image K.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "e.g.: shape, tiered seating, outdoors.", marks: null, contextNote: "8 marks, 4 marks each: any valid point, e.g.: shape, tiered seating, outdoors.", openList: true, group: {"claimMax":2,"perOption":4,"options":["shape","tiered seating","outdoors"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PAPER X — Question 7",
+          "title": "Paper X — the printed images",
+          "pages": [
+                6
+          ],
+          "sourceFileid": "LC008GLP004BV",
+          "attribution": "SEC Classical Studies 2026 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+    },
+  } as SecCard,
 ];

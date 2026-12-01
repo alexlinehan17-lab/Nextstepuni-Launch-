@@ -1,0 +1,163 @@
+#!/usr/bin/env python3
+"""Lift seven priced 2026 Ordinary tasks. Never regenerate the preserved deck.
+
+Run with --write once, then --check. The source review is in PR #460. These
+additions remain draft pending independent/visual review and open-list support.
+"""
+import argparse
+import hashlib
+import json
+import re
+import subprocess
+from pathlib import Path
+
+from hist_topics import concept_for
+
+ROOT = Path(__file__).resolve().parents[3]
+BASE = "9f08a750dc947116a6d0a4c41f6c1be54138e0d8"
+SOURCE = ROOT / "scripts/markbank/authoring/reviews/classical-studies-20261130/2026-ol"
+REVIEW = ROOT / "scripts/markbank/authoring/reviews/classical-points-20261201"
+AUTHORED = "scripts/markbank/authored/classical-studies.json"
+FILING = "scripts/atlas-model/filings/classical-studies.json"
+
+
+def norm(text):
+    return " ".join(text.split())
+
+
+def original(path):
+    return subprocess.check_output(["git", "show", f"{BASE}:{path}"], cwd=ROOT, text=True)
+
+
+def build():
+    sources = json.loads((SOURCE / "sources.json").read_text())
+    for source in sources:
+        assert hashlib.sha256((ROOT / source["path"]).read_bytes()).hexdigest() == source["sha256"]
+    pages = {
+        role: {p["pdfPage"]: p["text"] for p in json.loads((SOURCE / f"{role}-pages.json").read_text())}
+        for role in ("paper", "scheme", "illustrations")
+    }
+    glyphs = json.loads((ROOT / "scripts/markbank/authoring/glyphmap.json").read_text())
+    assert glyphs["\uf0fc"] == "✓"
+    ledger = {a["address"]: a for a in json.loads((SOURCE / "reading.json").read_text())["asks"]}
+    # Page/price/topic decisions after full-page visual review; text below is
+    # sliced from those pages, not retyped. Five menus are deliberately open.
+    specs = [
+        (1, "a", 3, 7, 4, "3-0", "mythology", 1, None),
+        (1, "b", 3, 7, 8, "3-0", "mythology", 1, [4, 4]),
+        (3, "b", 5, 8, 9, "3-1", "temples", 3, [3, 3, 3]),
+        (4, "b", 6, 8, 12, "3-2", "funerary-practices", None, None),
+        (6, "a", 8, 9, 10, "1-1", "greek-drama", 5, [4, 3, 3]),
+        (7, "a", 9, 9, 4, "1-3", "roman-spectacle", 6, [4]),
+        (7, "b", 9, 9, 8, "1-3", "roman-spectacle", 6, [4, 4]),
+    ]
+    cards, records, filings = [], [], {}
+    for q, part, pp, sp, marks, topic, heading, image_page, steps in specs:
+        address = f"Q{q}({part})"
+        ask = ledger[address]
+        assert (ask["paperPage"], ask["schemePage"], ask["marks"]) == (pp, sp, marks)
+        paper = pages["paper"][pp]
+        qblock = re.split(rf"Question\s+{q}\s+\(30 marks\)", paper, maxsplit=1)[1]
+        raw_question = re.split(rf"\({part}\)\s+", qblock, maxsplit=1)[1]
+        next_part = chr(ord(part) + 1)
+        raw_question = re.split(rf"\n\s*\({next_part}\)\s+|Leaving Certificate Examination", raw_question, maxsplit=1)[0]
+        # Empty numbered answer boxes are layout, not additional questions.
+        raw_question = re.sub(r"(?m)^\s*[1-3]\.\s*$", "", raw_question).strip()
+        question = norm(raw_question).replace("\uf0fc", glyphs["\uf0fc"])
+        if q == 4:
+            for label in ("(i)", "(ii)", "(iii)"):
+                assert label in question
+                question = question.replace(" " + label, "\n" + label)
+        scheme = re.split(rf"Question\s+{q}\.\s+30 marks", pages["scheme"][sp], maxsplit=1)[1]
+        scheme = re.split(r"\n\s*Question\s+\d+\.", scheme, maxsplit=1)[0]
+        entry = norm(re.split(rf"\({part}\)\s+", scheme, maxsplit=1)[1].split(f"({chr(ord(part)+1)})", 1)[0])
+        assert re.match(rf"{marks} marks\b", entry), entry
+        if q == 1 and part == "a":
+            answer = entry.split(":", 1)[1].strip()
+            rows = [{"id": "r-1", "kind": "alt", "verbatim": answer, "marks": marks}]
+        elif q == 4:
+            pairs = re.findall(r"\((i{1,3})\)\s*(True|False)", entry)
+            assert pairs == [("i", "True"), ("ii", "False"), ("iii", "True")]
+            rows = [{"id": f"r-{label}", "kind": "point", "verbatim": f"({label}) {answer}", "marks": 4}
+                    for label, answer in pairs]
+        else:
+            assert steps and sum(steps) == marks
+            example_text = entry[entry.index("e.g.:"):]
+            options = [v.strip() for v in example_text.split("e.g.:", 1)[1].rstrip(".").split(",")]
+            options = [v for v in options if v != "etc"]
+            assert len(options) >= len(steps)
+            group = {"claimMax": len(steps), "perOption": steps[0], "options": options}
+            if len(set(steps)) > 1:
+                group["perOptionSteps"] = steps
+            rows = [{"id": "r-1", "kind": "anyN", "verbatim": example_text,
+                     "marks": None, "openList": True, "group": group}]
+        rows[0]["contextNote"] = entry
+        card_id = f"clas-2026-ol-q{q}{part}"
+        card = {"id": card_id, "subjectId": "classical-studies", "level": "ordinary", "year": 2026,
+                "section": "A", "topicId": f"classical-studies-{topic}", "conceptId": concept_for(question),
+                "questionRef": f"2026 OL {address}", "questionText": question,
+                "tariffModel": {"kind": "fixed"}, "totalMarks": marks, "rows": rows, "coversAsks": 1}
+        if image_page:
+            card["stem"] = norm(qblock.split("(a)", 1)[0])
+            card["sourceMaterial"] = {
+                "kind": "source-illustration", "label": f"PAPER X — Question {q}",
+                "title": "Paper X — the printed images", "pages": [image_page],
+                "sourceFileid": sources[1]["officialFileid"].removesuffix(".pdf"),
+                "attribution": "SEC Classical Studies 2026 Ordinary Level Paper X — © State Examinations Commission.",
+                "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+            }
+        else:
+            card["sourceMaterial"] = {
+                "kind": "source-question", "label": f"Question {q}", "title": "The printed question",
+                "pages": [pp], "sourceFileid": sources[0]["officialFileid"].removesuffix(".pdf"),
+                "attribution": "SEC Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+                "presentationNote": "The question page, exactly as it was printed for the examination."
+            }
+        # The part's own topic has one level-specific crosswalk heading ('x').
+        filings[card_id] = [[f"classical-studies-ordinary-{heading}"], "x"]
+        records.append({"id": card_id, "candidate": ask, "rawQuestionSlice": raw_question,
+                        "schemeEntry": entry, "paperPage": pp, "schemePdfPage": sp,
+                        "illustrationPage": image_page, "filing": filings[card_id],
+                        "openExampleMenuNeedsSharedUiReview": steps is not None})
+        cards.append(card)
+    assert len(cards) == 7 and sum(c["totalMarks"] for c in cards) == 55
+    return cards, filings, records
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--write", action="store_true")
+    parser.add_argument("--check", action="store_true")
+    args = parser.parse_args()
+    cards, additions, records = build()
+    before_raw = original(AUTHORED)
+    before = json.loads(before_raw)
+    assert len(before) == 516 and not ({c["id"] for c in before} & {c["id"] for c in cards})
+    before_filing = json.loads(original(FILING))
+    filing = json.loads(json.dumps(before_filing))
+    filing["asks"].update(additions)
+    if args.write:
+        actual = json.loads((ROOT / AUTHORED).read_text())
+        prior_draft = json.loads((REVIEW / "cards.json").read_text()) if (REVIEW / "cards.json").exists() else cards
+        assert actual in (before, before + cards, before + prior_draft), "Existing cards drifted; refuse overwrite"
+        actual_filing = json.loads((ROOT / FILING).read_text())
+        assert actual_filing in (before_filing, filing), "Existing filings drifted; refuse overwrite"
+        # Keep every existing authored byte; append only the seven new objects.
+        prefix = before_raw.rstrip()
+        assert prefix.endswith("]")
+        suffix = json.dumps(cards, indent=2, ensure_ascii=False)[1:-1].strip("\n")
+        (ROOT / AUTHORED).write_text(prefix[:-1].rstrip() + ",\n" + suffix + "\n]\n")
+        (ROOT / FILING).write_text(json.dumps(filing, ensure_ascii=False, separators=(",", ":")) + "\n")
+        REVIEW.mkdir(exist_ok=True)
+        (REVIEW / "cards.json").write_text(json.dumps(cards, indent=2, ensure_ascii=False) + "\n")
+        (REVIEW / "source-records.json").write_text(json.dumps(records, indent=2, ensure_ascii=False) + "\n")
+    assert json.loads((ROOT / AUTHORED).read_text()) == before + cards
+    assert json.loads((ROOT / FILING).read_text()) == filing
+    print(json.dumps({"newDraftCards": 7, "sourceMarks": 55, "unchangedExistingCards": 516,
+                      "unchangedExistingFilings": len(before_filing["asks"]),
+                      "sourceReviewBase": BASE, "independentReviewComplete": False,
+                      "visualReviewComplete": False, "openExampleMenusPendingSharedUi": 5}))
+
+
+if __name__ == "__main__":
+    main()

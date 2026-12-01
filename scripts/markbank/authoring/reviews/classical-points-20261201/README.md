@@ -1,0 +1,80 @@
+# Classical Studies: seven priced 2026 Ordinary draft cards
+
+Seven of the sitting's 41 frozen first-reader candidates now have draft cards:
+Q1(a), Q1(b), Q3(b), Q4(b), Q6(a), Q7(a) and Q7(b). The other 34 remain in
+scope. This is a partial authoring batch, not sitting or subject completion.
+The 516 prior authored/runtime card objects, identities, concepts and Atlas
+joins are preserved. No existing correction from PR #462 is replaced by this
+branch; the coordinator must integrate that separate repair before release.
+
+The source-review base is PR #460 at `9f08a750d`. This branch adds seven cards
+(55 marks), bringing the stored deck to 523: 240 Higher and 283 Ordinary.
+All seven have an Atlas question under their part's own heading. The topic
+crosswalk gives one Ordinary heading for each selected curriculum topic, so
+the filings use `x`, not a claim of independent reader agreement.
+
+| Task | Source marks | Treatment | Heading |
+| --- | ---: | --- | --- |
+| Q1(a) | 4 | One identification; both printed names accepted | Mythology |
+| Q1(b) | 8 | Two symbols, 4 each; examples remain non-exhaustive | Mythology |
+| Q3(b) | 9 | Three features, 3 each; non-exhaustive | Temples |
+| Q4(b) | 12 | One complete true/false question; three verdicts, 4 each | Funerary practices |
+| Q6(a) | 10 | Three features; 4+3+3 in any order | Greek drama |
+| Q7(a) | 4 | One event; non-exhaustive | Roman spectacle |
+| Q7(b) | 8 | Two similarities, 4 each; non-exhaustive | Roman spectacle |
+
+## Source and preservation checks
+
+`classical_points_20261201.py` lifts each prompt, necessary lead-in, answer,
+allocation and example directly from the frozen source text, with PDF hashes
+checked against the saved originals. Full paper, scheme and Paper X pages
+were visually rechecked: 12 pages, retained here with hashes. `source-records.json`
+retains the exact slices and original first-reader task; `cards.json` is the
+reviewable addition set. Only empty numbered answer spaces are omitted. The
+true/false tick uses the existing glyph map's U+F0FC → U+2713 repair, confirmed
+against the printed page. All three statement labels and statements survive.
+
+Q1 opens Paper X page 1, Q3 page 3, Q6 page 5 and Q7 page 6, with the explicit
+illustration document ID. The Q7 comparison retains both buildings. Q4(b) is
+self-contained and keeps a link to the full question page. Its unrelated
+image lead-in is unnecessary for answering those three statements.
+
+`verify.mjs` compares complete before/after runtime objects, new authored versus
+runtime fields, all 516 prior Atlas joins, all seven new joins, source image
+hashes and other subjects' coverage records. It writes `integrity.json` only
+after passing. The preservation pin is refreshed only after confirming that
+all 276 previous Ordinary IDs remain. The Higher pin is unchanged.
+
+The parser measurement is retained separately. It reports 534 covered parser
+leaves, 1,950 open, 115 excluded, 1,072 flags and zero orphans/unparsed citations.
+Its covered count rises by nine while seven cards are added because it counts
+Q4(b)'s three true/false rows separately. The source reading treats that printed
+question as one candidate. These figures are maintenance measurements, not an
+approved denominator or completion claim. The measurement writes the scoped
+baseline and exits 120 because the subject still has open tasks; that is not
+reported as a complete reconciliation pass.
+
+## Release dependencies
+
+Keep this batch draft. Independent boundary/category/scoring review and the
+approved laptop/phone design checks in light/dark remain outstanding.
+
+Five cards have open example menus: Q1(b), Q3(b), Q6(a), Q7(a), Q7(b). Their
+`openList: true` and exact guidance are retained, but the current shared
+`SessionScreen.tsx` anyN renderer returns before its synonym/other-answer
+control. Its score also accepts only published option indices. A student with
+a valid unlisted answer therefore cannot claim it through that menu. The
+shared-code owner must provide bounded claims for unlisted valid answers,
+preserving each task's limit and the 4+3+3 order-independent allocation. Do
+not convert the example list into an exhaustive answer key, invent answer
+options, or turn the cards into confidence-only holds.
+
+Q6(a)'s terms are reproduced as printed. The independent scorer should also
+review when descriptions overlap (for example a feature and its Greek name)
+so the same architectural feature is not credited twice. No unstated
+equivalence rule or named four-mark feature has been invented here.
+
+No shared UI, scoring implementation or stylesheet is changed. No old-frame
+capture is offered as approved-design acceptance, and no browser retry or
+bypass of the earlier Computer Use rejection was attempted. Nothing is merged
+or deployed. These dependencies are follow-up work, not exclusions.

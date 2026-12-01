@@ -1,0 +1,169 @@
+[
+  {
+    "id": "clas-2026-ol-q1a",
+    "candidate": {
+      "address": "Q1(a)",
+      "question": 1,
+      "part": "a",
+      "paperPage": 3,
+      "schemePage": 7,
+      "marks": 4
+    },
+    "rawQuestionSlice": "Name the Greek god shown in Image A.",
+    "schemeEntry": "4 marks: Poseidon/ Neptune",
+    "paperPage": 3,
+    "schemePdfPage": 7,
+    "illustrationPage": 1,
+    "filing": [
+      [
+        "classical-studies-ordinary-mythology"
+      ],
+      "x"
+    ],
+    "openExampleMenuNeedsSharedUiReview": false
+  },
+  {
+    "id": "clas-2026-ol-q1b",
+    "candidate": {
+      "address": "Q1(b)",
+      "question": 1,
+      "part": "b",
+      "paperPage": 3,
+      "schemePage": 7,
+      "marks": 8
+    },
+    "rawQuestionSlice": "List two symbols of the god in image A.",
+    "schemeEntry": "8 marks: 4 marks each for valid symbol, e.g.: sea, trident, horses, dolphins.",
+    "paperPage": 3,
+    "schemePdfPage": 7,
+    "illustrationPage": 1,
+    "filing": [
+      [
+        "classical-studies-ordinary-mythology"
+      ],
+      "x"
+    ],
+    "openExampleMenuNeedsSharedUiReview": true
+  },
+  {
+    "id": "clas-2026-ol-q3b",
+    "candidate": {
+      "address": "Q3(b)",
+      "question": 3,
+      "part": "b",
+      "paperPage": 5,
+      "schemePage": 8,
+      "marks": 9
+    },
+    "rawQuestionSlice": "List three architectural features of the temple shown in Image D.",
+    "schemeEntry": "9 marks: 3 marks each feature, e.g.: columns, podium, frieze, circular shape, etc.",
+    "paperPage": 5,
+    "schemePdfPage": 8,
+    "illustrationPage": 3,
+    "filing": [
+      [
+        "classical-studies-ordinary-temples"
+      ],
+      "x"
+    ],
+    "openExampleMenuNeedsSharedUiReview": true
+  },
+  {
+    "id": "clas-2026-ol-q4b",
+    "candidate": {
+      "address": "Q4(b)",
+      "question": 4,
+      "part": "b",
+      "paperPage": 6,
+      "schemePage": 8,
+      "marks": 12,
+      "trueFalseRows": 3
+    },
+    "rawQuestionSlice": "Answer these true or false questions by ticking () the correct box for each one.\n                                                                            True  False\n        (i)   A stele is a carved piece of stone used to identify a grave.\n\n        (ii)  Male relatives were responsible for preparing the corpse for burial.\n\n         (iii)  A lekythos is a type of vase used in funerary rites.",
+    "schemeEntry": "12 marks, 4 marks each. (i) True (ii) False (iii) True",
+    "paperPage": 6,
+    "schemePdfPage": 8,
+    "illustrationPage": null,
+    "filing": [
+      [
+        "classical-studies-ordinary-funerary-practices"
+      ],
+      "x"
+    ],
+    "openExampleMenuNeedsSharedUiReview": false
+  },
+  {
+    "id": "clas-2026-ol-q6a",
+    "candidate": {
+      "address": "Q6(a)",
+      "question": 6,
+      "part": "a",
+      "paperPage": 8,
+      "schemePage": 9,
+      "marks": 10,
+      "printedSplit": [
+        4,
+        3,
+        3
+      ]
+    },
+    "rawQuestionSlice": "List three architectural features of the theatre.",
+    "schemeEntry": "10 marks: marks for each feature identified (4+3+3 marks, in any order), e.g.: tiered seats, theatron, stage, skene, etc.",
+    "paperPage": 8,
+    "schemePdfPage": 9,
+    "illustrationPage": 5,
+    "filing": [
+      [
+        "classical-studies-ordinary-greek-drama"
+      ],
+      "x"
+    ],
+    "openExampleMenuNeedsSharedUiReview": true
+  },
+  {
+    "id": "clas-2026-ol-q7a",
+    "candidate": {
+      "address": "Q7(a)",
+      "question": 7,
+      "part": "a",
+      "paperPage": 9,
+      "schemePage": 9,
+      "marks": 4
+    },
+    "rawQuestionSlice": "Name one event that took place in the Colosseum in ancient Rome.",
+    "schemeEntry": "4 marks, any valid answer, e.g.: gladiator combat, wild animal hunts, public executions, re-enactments of battles.",
+    "paperPage": 9,
+    "schemePdfPage": 9,
+    "illustrationPage": 6,
+    "filing": [
+      [
+        "classical-studies-ordinary-roman-spectacle"
+      ],
+      "x"
+    ],
+    "openExampleMenuNeedsSharedUiReview": true
+  },
+  {
+    "id": "clas-2026-ol-q7b",
+    "candidate": {
+      "address": "Q7(b)",
+      "question": 7,
+      "part": "b",
+      "paperPage": 9,
+      "schemePage": 9,
+      "marks": 8
+    },
+    "rawQuestionSlice": "List two similarities between the two buildings in Image J and Image K.",
+    "schemeEntry": "8 marks, 4 marks each: any valid point, e.g.: shape, tiered seating, outdoors.",
+    "paperPage": 9,
+    "schemePdfPage": 9,
+    "illustrationPage": 6,
+    "filing": [
+      [
+        "classical-studies-ordinary-roman-spectacle"
+      ],
+      "x"
+    ],
+    "openExampleMenuNeedsSharedUiReview": true
+  }
+]

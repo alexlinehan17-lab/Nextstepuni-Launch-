@@ -1,0 +1,17 @@
+{
+  "checkedAt": "2026-12-01T21:15:37.623Z",
+  "status": "passed",
+  "sourceReviewBase": "9f08a750dc947116a6d0a4c41f6c1be54138e0d8",
+  "existingRuntimeCardsUnchanged": 516,
+  "newDraftCards": 7,
+  "totalRuntimeCards": 523,
+  "newSourceMarks": 55,
+  "oldAtlasJoinsUnchanged": 516,
+  "newAtlasJoins": 7,
+  "unplaced": 0,
+  "retainedSourceImages": 12,
+  "otherSubjectBaselinesUnchanged": true,
+  "independentReviewComplete": false,
+  "visualReviewComplete": false,
+  "openExampleMenusAwaitSharedUi": 5
+}
