@@ -191,6 +191,12 @@
   .ff7-sheet.ui-sheet { width: min(100%, 720px); }
   .ff7-compare.ui-sheet { width: min(100%, 960px); }
 }
+/* On the laptop page (the survey's sections 15 and 16): two halves centred on each other. The opening words and
+   the choice of route; a question's list of the three parts and its card. The choices and the question's card
+   keep today's size (400px and 628px); 96px between at 1440, less on a narrower page so the left half keeps
+   today's room. */
+.frame-laptop-page .ff7-intro { gap: clamp(56px, 9%, 96px); align-items: center; }
+.frame-laptop-page .ff7-discovery { grid-template-columns: minmax(220px, 1fr) 628px; gap: clamp(56px, 100% - 628px - 220px, 96px); align-items: center; }
 @media (prefers-reduced-motion: reduce) {
   .ff7-steps-bar b { transition: none; }
 }

@@ -123,3 +123,12 @@ describe('Points Passport (the survey\'s sections 13 and 14)', () => {
     expect(ruleIn(css, '.frame-laptop-page .pp7-hero .ui-paper-face')).toMatch(/grid-template-columns:\s*minmax\(0, 1fr\) minmax\(400px, 1\.3fr\);\s*gap:\s*64px/);
   });
 });
+
+describe('Future Finder (the survey\'s sections 15 and 16)', () => {
+  test('two halves centred on each other; the route choices and the question\'s card keep today\'s size', () => {
+    const css = read('components/future-finder-7.css');
+    expect(ruleIn(css, '.frame-laptop-page .ff7-intro')).toMatch(/align-items:\s*center/);
+    expect(ruleIn(css, '.frame-laptop-page .ff7-discovery')).toMatch(/grid-template-columns:\s*minmax\(220px, 1fr\) 628px;[^}]*align-items:\s*center/);
+    expect(css).toMatch(/\.ff7-intro \{ display: grid; grid-template-columns: minmax\(0, 1fr\) 400px;/);
+  });
+});
