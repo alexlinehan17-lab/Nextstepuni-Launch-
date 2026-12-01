@@ -7,7 +7,11 @@ The 516 prior authored/runtime card objects, identities, concepts and Atlas
 joins are preserved. No existing correction from PR #462 is replaced by this
 branch; the coordinator must integrate that separate repair before release.
 
-The source-review base is PR #460 at `9f08a750d`. This branch adds seven cards
+The source-review base is PR #460 at `9f08a750d`. The addition branch is based
+on main and carries only the five unchanged source-reading files it uses,
+alongside this batch’s evidence. The broader review stays in #460. To rerun
+the preservation helper in a shallow clone, fetch that source branch first
+(`git fetch origin codex/classical-studies-20261130`). This branch adds seven cards
 (55 marks), bringing the stored deck to 523: 240 Higher and 283 Ordinary.
 All seven have an Atlas question under their part's own heading. The topic
 crosswalk gives one Ordinary heading for each selected curriculum topic, so
