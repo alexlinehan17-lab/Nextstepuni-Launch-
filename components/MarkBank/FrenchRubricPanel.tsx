@@ -106,7 +106,7 @@ const GuideList: React.FC<{ lines: readonly string[] }> = ({ lines }) => (
       const marker = MARKER.exec(line);
       return marker
         ? <li key={index} className="mb-french-guide-answer"><span aria-hidden="true">{marker[0].trim()}</span><span dir="auto">{line.slice(marker[0].length)}</span></li>
-        : <li key={index} className="mb-french-guide-note">{line}</li>;
+        : <li key={index} className="mb-french-guide-note" dir="auto">{line}</li>;
     })}
   </ul>
 );
@@ -194,7 +194,7 @@ export default function FrenchRubricPanel({ card, scores, onScore }: {
     <p className="mb-french-eyebrow">SEC {rubricLanguage(card.subjectId)} marking scheme</p>
     <h3>{allocation ? 'Claim each answer you gave, as the scheme prices it.' : 'Assess your response'}</h3>
     {!guided && rubric.taskRequirements.length > 0 && <ul className="mb-french-requirements">
-      {rubric.taskRequirements.map((text, index) => <li key={index}>{text}</li>)}
+      {rubric.taskRequirements.map((text, index) => <li key={index} dir="auto">{text}</li>)}
     </ul>}
     {allocation && <FrenchAnswerRows allocation={allocation} scores={scores} onScore={onScore} />}
     {!allocation && rubric.answerGuide && <section className="mb-french-answer-guide" aria-label="Accepted answers and partial credit">
@@ -237,7 +237,7 @@ export default function FrenchRubricPanel({ card, scores, onScore }: {
       const wordsOnly = !!lower && lower.contentCriteria.length === 0;
       return <section key={criterion.id} className="mb-french-criterion">
         <div className="mb-french-criterion-heading"><h4>{criterion.label}</h4><span>/ {scale.maxMarks}</span></div>
-        {criterion.guidance.map((text, index) => <p key={index}>{text}</p>)}
+        {criterion.guidance.map((text, index) => <p key={index} dir="auto">{text}</p>)}
         {attemptBlocked && <p>Language marks require an attempted communicative task.</p>}
         {gated && !attemptBlocked && <p>{criterion.label} marks require a {gate!.label} mark above 0.</p>}
         {lower && <div className="mb-french-lower" aria-live="polite">
@@ -256,7 +256,7 @@ export default function FrenchRubricPanel({ card, scores, onScore }: {
         </div>}
         {scale.bands?.map(band => <div key={band.label + band.marks[0]} className="mb-french-band">
           <strong>{band.label} · {band.marks[0]}–{band.marks.at(-1)} marks</strong>
-          <ul>{band.guidance.map((text, index) => <li key={index}>{text}</li>)}</ul>
+          <ul>{band.guidance.map((text, index) => <li key={index} dir="auto">{text}</li>)}</ul>
         </div>)}
         <div className="mb-french-score">
           <span>{criterion.counted ? 'Count the items you got right' : `${criterion.label} mark`}</span>
@@ -268,7 +268,7 @@ export default function FrenchRubricPanel({ card, scores, onScore }: {
     })}
     {guided && rubric.taskRequirements.length > 0 && <details className="mb-french-rules">
       <summary>Scheme rules for this section</summary>
-      <ul>{rubric.taskRequirements.map((text, index) => <li key={index}>{text}</li>)}</ul>
+      <ul>{rubric.taskRequirements.map((text, index) => <li key={index} dir="auto">{text}</li>)}</ul>
     </details>}
     <div className="mb-french-total"><span>Your placement</span><strong>{frenchMarks(card, scores)} / {card.totalMarks}</strong></div>
     {rubric.markingGuideNote && <p className="mb-french-note">{rubric.markingGuideNote}</p>}

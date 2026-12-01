@@ -365,6 +365,7 @@ def build():
     assert sum(bool(c.get('answerLanguageRule')) for c in cards)==22
     for doc in docs.values():doc.close()
     from ru_summary_language_rules import attach_reviewed_summary_language_exceptions
-    return attach_reviewed_summary_language_exceptions(cards)
+    from ru_no_answer import annotate_no_answers
+    return annotate_no_answers(attach_reviewed_summary_language_exceptions(cards))
 
 if __name__=='__main__':save_reviewed(build())

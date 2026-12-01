@@ -1,0 +1,10 @@
+test_all_original_sources_and_independent_census (test_ru_2016_hl_sources.Original2016Sources) ... ok
+test_alternative_rule_must_use_declared_original_page (test_ru_2016_hl_sources.Original2016Sources) ... ok
+test_invented_grouped_detail_guidance_fails (test_ru_2016_hl_sources.Original2016Sources) ... ok
+test_single_smoking_event_is_bound_to_original_passage (test_ru_2016_hl_sources.Original2016Sources) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.780s
+
+OK
+40 Russian cards: 413 answer/guidance slices verified against their original scheme pages and explicitly accepted paper bindings.
