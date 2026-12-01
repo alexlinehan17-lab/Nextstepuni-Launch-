@@ -5240,6 +5240,26 @@
       "path": "markingschemes/2026/LC058GLP000IV.pdf",
       "bytes": 1407450,
       "sha256": "0ac484f2bf3ef64f246934ec4811e2a9ce07c38bb3a3388f18f073779cd643cd"
+    },
+    {
+      "path": "exampapers/2012/LC029ALP000EV.pdf",
+      "bytes": 776126,
+      "sha256": "2a13b942b63a681f24f3a0a146afdd78e3020e620a3c63dac93a1c822d5bef20"
+    },
+    {
+      "path": "exampapers/2013/LC029ALP000EV.pdf",
+      "bytes": 988184,
+      "sha256": "ae15d2922194ca980c0f2cd89d011a1f8f54b26f2c9ef75a75538d84808b5693"
+    },
+    {
+      "path": "exampapers/2018/LC029GLP000EV.pdf",
+      "bytes": 1952027,
+      "sha256": "ed26d3fbdb863826bd485e22ece6b7aeabc53e70ff7dce447d623b75c98352c3"
+    },
+    {
+      "path": "exampapers/2011/LC029ALP000EV.pdf",
+      "bytes": 1626919,
+      "sha256": "d02fe420b8c4aabdf284fc4551d08af11e98fc0b3447a29f8b98ecf78e7f2be8"
     }
   ],
   "archives": [
@@ -5362,6 +5382,11 @@
       "bytes": 26640942,
       "sha256": "6bc2708f3cdd3a04c5018db99fea8935bed4f4d1e5f7c11060af42dcc4b49992",
       "files": 39
+    },
+    {
+      "path": "construction-question-inputs-20261201.tar",
+      "bytes": 5355520,
+      "sha256": "35fd4f5e655ad8f5f0fd62558cb8c46f34b5e8885dbf3ca1e0ec9c6d90cf68ba"
     }
   ],
   "sourceAliases": [
