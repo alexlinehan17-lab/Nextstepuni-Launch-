@@ -73,7 +73,7 @@ try {
 
     const trigger = frame.locator('.mb-source-material-trigger').first();
     await trigger.click();
-    const dialog = frame.getByRole('dialog');
+    const dialog = frame.locator('[role="dialog"][aria-labelledby="mb-source-reader-title"]');
     await dialog.locator('canvas[role="img"], .mb-source-reader-paper img').first().waitFor({ timeout: 90000 });
     assert.equal(await dialog.locator('.mb-source-reader-failed').count(), 0, `${name}: source rendered`);
     const renderedPages = await dialog.locator('canvas[role="img"], .mb-source-reader-paper img').evaluateAll(elements => elements.map(element => ({
@@ -82,7 +82,7 @@ try {
     })));
     assert.ok(renderedPages.every(item => item.width > 0 && item.height > 0), `${name}: non-empty source`);
     await page.screenshot({ path: resolve(output, `${name}-reader.png`), animations: 'disabled' });
-    await dialog.getByRole('button', { name: /^Close / }).click();
+    await dialog.locator('.mb-source-reader-close').click();
 
     await frame.getByRole('button', { name: 'Reveal the marking scheme', exact: true }).click();
     const scheme = frame.locator('.mb-scheme-reveal');
