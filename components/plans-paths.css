@@ -56,3 +56,15 @@
   .pp-item--current, .pp-item + .pp-item--current { margin: 0; }
   .pp-grid--paths > .pp-item:nth-child(-n + 2):not(.pp-item--current) { border-top: 0; padding-top: 0; }
 }
+/* On a laptop, the laptop page (the survey's sections 30 and 31, approved 29 Nov 2026: "implement that"): the
+   bar and the page one column, the room less 48px at each side, up to 1280px, centred. Year Plans shows its
+   years three to a row once the page has the room (1000px and up; a narrower page keeps today's two); the
+   paths keep two to a row. Phones and iPads (no pp-page--desk) keep the columns above. */
+@media (min-width: 768px) {
+  .pp-page--desk .pp-bar { padding-inline: 0; }
+  .pp-page--desk .pp-width { max-width: var(--page-max); padding-inline: var(--page-m); }
+  .pp-page--desk .pp-body { container: pp-body / inline-size; }
+}
+@container pp-body (min-width: 1000px) {
+  .pp-page--desk .pp-grid:not(.pp-grid--paths) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}

@@ -209,3 +209,15 @@ describe('My Direction (the survey\'s section 29)', () => {
     expect(read('components/MyDirection.tsx')).toMatch(/const desk = !useMobileAppDesign\(\);[\s\S]*md-page\$\{desk \? ' md-page--desk' : ''\}/);
   });
 });
+
+describe('Year Plans and Learning paths (the survey\'s sections 30 and 31)', () => {
+  const css = read('components/plans-paths.css');
+
+  test('on a laptop the bar and the page are one laptop page; the years three to a row once the page has the room', () => {
+    expect(ruleIn(css, '.pp-page--desk .pp-bar')).toMatch(/padding-inline:\s*0/);
+    expect(ruleIn(css, '.pp-page--desk .pp-width')).toMatch(/max-width:\s*var\(--page-max\);\s*padding-inline:\s*var\(--page-m\)/);
+    expect(ruleIn(css, '.pp-page--desk .pp-body')).toMatch(/container:\s*pp-body \/ inline-size/);
+    expect(css).toMatch(/@container pp-body \(min-width: 1000px\) \{\s*\.pp-page--desk \.pp-grid:not\(\.pp-grid--paths\) \{ grid-template-columns: repeat\(3, minmax\(0, 1fr\)\); \}/);
+    expect(read('components/YearPlansView.tsx')).toMatch(/const desk = !useMobileAppDesign\(\);[\s\S]*pp-page\$\{desk \? ' pp-page--desk' : ''\}/);
+  });
+});
