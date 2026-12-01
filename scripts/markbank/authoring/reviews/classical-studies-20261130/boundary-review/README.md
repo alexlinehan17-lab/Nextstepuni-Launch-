@@ -1,11 +1,24 @@
 # Existing-card boundary review
 
-Three batches check 35 of the 50 multi-task references against 69 full paper,
-scheme and relevant illustration pages. The remaining fifteen references are
-from 2021; two 2022 allocation decisions also remain unresolved. These are
-same-reader rechecks; independent review and implementation remain
-outstanding. [progress.json](progress.json) is the current worklist; each
-batch retains its original snapshot.
+Four batches now check all 50 multi-task references against 95 full paper,
+scheme and relevant illustration pages. This completes the focused source
+recheck, not independent review or implementation. Seven allocation decisions
+and one unpriced-demand boundary remain explicit. [progress.json](progress.json)
+is the current worklist; each earlier batch retains its original snapshot.
+
+The [2021 review](2021-README.md) completes the remaining fifteen references.
+It proposes four splits, four retained responses and one diagram; five
+allocations and one unpriced activity boundary need a decision. A comparison's
+required headings stay within the comparison. Two names consume the vase
+question's full tariff, but its separately requested activity must survive.
+
+Across all four batches, 27 references have proposed splits, eleven retain
+whole responses and four retain diagrams. Those 42 proposed groupings would
+form 85 practice units. Eight references have no proposed final grouping, so
+there is no whole-batch unit total or new denominator. All 132 overlapping
+first-reader candidates stay frozen. Every proposed grouping and scoring
+shape still needs independent review, including the unequal component values
+within retained responses.
 
 The [2022 review](2022-README.md) covers thirteen references: ten proposed
 splits, one retained diagram and two unequal allocations that cannot safely

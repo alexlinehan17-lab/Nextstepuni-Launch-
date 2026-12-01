@@ -1,43 +1,41 @@
 {
-  "sourceReviewBase": "9bce54988ac4e396644b5b659fc1141dfa63d030",
+  "sourceReviewBase": "f763c7dc5282d400086516ef0827f991c1e171c8",
   "batches": [
     "2024-2025.json",
     "2023.json",
-    "2022.json"
+    "2022.json",
+    "2021.json"
   ],
   "multiTaskReferences": 50,
-  "reviewedReferences": 35,
-  "remainingReferences": 15,
-  "remainingCardIds": [
-    "clas-2021-hl-t10ia",
-    "clas-2021-hl-t10ib",
-    "clas-2021-hl-t10iia",
-    "clas-2021-hl-t10iiia",
-    "clas-2021-hl-t10ivc",
-    "clas-2021-hl-t5iiic",
-    "clas-2021-hl-t8iia",
-    "clas-2021-hl-t8iib",
-    "clas-2021-hl-t8iiia",
-    "clas-2021-ol-t10ic",
-    "clas-2021-ol-t4iib",
-    "clas-2021-ol-t5ia",
-    "clas-2021-ol-t5iib",
-    "clas-2021-ol-t9iia",
-    "clas-2021-ol-t9iiia"
-  ],
-  "sourcePagesReviewed": 69,
-  "proposedSplitReferences": 23,
-  "proposedRetainedOpenResponses": 7,
-  "proposedRetainedDiagrams": 3,
-  "firstReaderCandidateTasksAtReviewedReferences": 94,
+  "reviewedReferences": 50,
+  "remainingReferences": 0,
+  "remainingCardIds": [],
+  "sourcePagesReviewed": 95,
+  "proposedSplitReferences": 27,
+  "proposedRetainedOpenResponses": 11,
+  "proposedRetainedDiagrams": 4,
+  "firstReaderCandidateTasksAtReviewedReferences": 132,
   "proposedPracticeUnitsAtReviewedReferences": null,
   "appliedCardChanges": 0,
   "independentReviewComplete": false,
   "completionClaim": false,
-  "referencesWithAllocationUnresolved": 2,
+  "referencesWithAllocationUnresolved": 7,
   "allocationUnresolvedIds": [
     "clas-2022-hl-t9iiia",
-    "clas-2022-ol-t5iiic"
+    "clas-2022-ol-t5iiic",
+    "clas-2021-hl-t10ib",
+    "clas-2021-ol-t10ic",
+    "clas-2021-ol-t4iib",
+    "clas-2021-ol-t5ia",
+    "clas-2021-ol-t9iiia"
   ],
-  "proposedPracticeUnitsAtResolvedReferences": 71
+  "proposedPracticeUnitsAtResolvedReferences": 85,
+  "focusedSourceRecheckComplete": true,
+  "referencesWithUnpricedBoundaryUnresolved": 1,
+  "unpricedBoundaryUnresolvedIds": [
+    "clas-2021-hl-t8iib"
+  ],
+  "referencesWithBoundaryOrAllocationUnresolved": 8,
+  "referencesWithProposedGrouping": 42,
+  "retainedResponseScoringCaveat": "Proposed single responses retain their printed component allocations; unlabelled component assignment and all scoring shapes still need independent review."
 }
