@@ -19,22 +19,7 @@ jobs:
         run: |
           npm install --prefix "$RUNNER_TEMP/classical-browser" --no-package-lock --ignore-scripts playwright@1.63.0
           node "$RUNNER_TEMP/classical-browser/node_modules/playwright/cli.js" install --with-deps chromium
-      - name: Review the 28 corrected cards in the approved design
-        run: node classical-review-inputs/verify-browser.mjs
-        env:
-          PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/classical-browser/node_modules/playwright/index.mjs
-          CLASSICAL_BROWSER_OUTPUT: ${{ runner.temp }}/classical-review
-          CLASSICAL_BATCH: corrections
-      - name: Review the seven new cards using their exact generated deck
-        if: always()
-        run: |
-          cp classical-review-inputs/new-ordinary.ts.txt components/MarkBank/cards/classical-studies/ordinary.ts
-          node classical-review-inputs/verify-browser.mjs
-        env:
-          PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/classical-browser/node_modules/playwright/index.mjs
-          CLASSICAL_BROWSER_OUTPUT: ${{ runner.temp }}/classical-review
-          CLASSICAL_BATCH: new
-      - name: Review the two Higher tasks and their exact printed figures
+      - name: Review the six Higher tasks, figure order and actual scoring
         if: always()
         run: |
           cp classical-review-inputs/new-higher.ts.txt components/MarkBank/cards/classical-studies/higher.ts

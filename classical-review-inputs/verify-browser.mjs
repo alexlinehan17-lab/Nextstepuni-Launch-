@@ -71,17 +71,24 @@ try {
     await page.screenshot({ path: resolve(output, `${name}-question.png`), animations: 'disabled' });
     await pane.screenshot({ path: resolve(output, `${name}-full-question.png`), animations: 'disabled' });
 
-    let figureEnlarged = false;
-    if (card.questionFigureKey) {
-      await pane.getByRole('button', { name: 'Enlarge: Figure', exact: true }).click();
+    let figureEnlarged = 0;
+    const figureCount = Number(Boolean(card.questionFigureKey)) + Number(Boolean(card.figureKey));
+    if (card.id === 'clas-2026-hl-q3b') {
+      const prompt = await pane.getByTestId('mark-bank-question-text').boundingBox();
+      const table = await pane.locator('img[src*="matching-table"]').boundingBox();
+      assert.ok(prompt && table && table.y >= prompt.y + prompt.height, 'Table is below its complete instruction');
+      assert.equal(await pane.locator('img[src*="image-c"]').count(), 1, 'Required Image C is inline');
+    }
+    for (let figureIndex = 0; figureIndex < figureCount; figureIndex++) {
+      await pane.getByRole('button', { name: 'Enlarge: Figure', exact: true }).nth(figureIndex).click();
       const enlarged = frame.locator('.mb-figzoom-dialog');
       await enlarged.waitFor();
-      await page.screenshot({ path: resolve(output, `${name}-enlarged.png`), animations: 'disabled' });
+      await page.screenshot({ path: resolve(output, `${name}-figure-${figureIndex + 1}-enlarged.png`), animations: 'disabled' });
       const zoom = enlarged.getByRole('button', { name: 'Zoom in', exact: true });
       for (let n = 0; n < 2; n++) if (await zoom.isEnabled()) await zoom.click();
-      await page.screenshot({ path: resolve(output, `${name}-zoomed.png`), animations: 'disabled' });
+      await page.screenshot({ path: resolve(output, `${name}-figure-${figureIndex + 1}-zoomed.png`), animations: 'disabled' });
       await enlarged.getByRole('button', { name: 'Close enlarged figure', exact: true }).click();
-      figureEnlarged = true;
+      figureEnlarged++;
     }
 
     const trigger = frame.locator('.mb-source-material-trigger').first();
@@ -103,7 +110,28 @@ try {
     await scheme.scrollIntoViewIfNeeded();
     await page.screenshot({ path: resolve(output, `${name}-answer.png`), animations: 'disabled' });
     await scheme.screenshot({ path: resolve(output, `${name}-full-answer.png`), animations: 'disabled' });
-    results.push({ id: card.id, width, theme, exactQuestion: true, geometry, renderedPages, source: card.sourceMaterial, figureEnlarged, revealed: true });
+    const claims = [];
+    if (batch === 'higher') {
+      let total = 0;
+      for (const row of card.rows) {
+        const escaped = row.verbatim.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        const button = scheme.getByRole('button', { name: new RegExp(`^${escaped}(?:\\s|$)`) });
+        assert.equal(await button.getAttribute('aria-pressed'), 'false');
+        await button.click();
+        total += row.marks;
+        assert.equal(await button.getAttribute('aria-pressed'), 'true');
+        const guidance = await frame.locator('#mark-bank-grade-guidance').innerText();
+        assert.ok(guidance.includes(`You claimed ${total} of ${card.totalMarks} marks`), guidance);
+        claims.push(total);
+      }
+      await scheme.screenshot({ path: resolve(output, `${name}-selected-answer.png`), animations: 'disabled' });
+      for (const row of card.rows) {
+        const escaped = row.verbatim.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        await scheme.getByRole('button', { name: new RegExp(`^${escaped}(?:\\s|$)`) }).click();
+      }
+      assert.equal(await scheme.locator('button[aria-pressed="true"]').count(), 0);
+    }
+    results.push({ id: card.id, width, theme, exactQuestion: true, geometry, renderedPages, source: card.sourceMaterial, figureEnlarged, revealed: true, claims });
     console.log(`CLASSICAL ${name}: exact question, real source reader and marking scheme opened`);
   }
   assert.equal(results.length, cases.length * 4);

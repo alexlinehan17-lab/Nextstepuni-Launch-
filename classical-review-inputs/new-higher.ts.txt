@@ -5948,13 +5948,171 @@ export const CARDS: SecCard[] = [
           "presentationNote": "The original printed image required for this question."
     },
     questionFigure: {
+          "candId": "classical-studies-2026-hl-paper-x-p03-image-c",
+          "src": "/exam-figures/classical-studies/classical-studies-2026-hl-paper-x-p03-image-c.png",
+          "srcHash": "cf543a6d349bd4bf3ade611d66622bef",
+          "alt": "Image C: a mosaic showing a wolf standing over two small boys, with inscriptions beside the figures.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+          "includesPrompt": false
+    },
+    figure: {
           "candId": "classical-studies-2026-hl-q3b-matching-table",
           "src": "/exam-figures/classical-studies/classical-studies-2026-hl-q3b-matching-table.png",
           "srcHash": "ea8ef931bd40ddf62ccd1ae4f463b757",
           "alt": "A table headed Description and Roman Name. The four Roman Name cells are blank. Descriptions: The god who fathered the boys in Image C.; Aeneas’ greatest divine enemy; she hates the Trojans.; Aeneas’ mother.; The Sybil of Cumae is this god’s priestess.",
-          "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q2a-feature", topicId: "classical-studies-3-1", conceptId: "architectural-feature-image",
+    section: "A", questionRef: "2026 HL Q2(a) — Feature",
+    stem: "Image B shows the front and back of an architectural feature from a Greek temple.",
+    questionText: "State the name of the architectural feature in Image B",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Caryatid", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image B",
+          "title": "Image B",
+          "pages": [
+                2
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.115,
+                      0.89,
+                      0.825
+                ]
+          ],
+          "sourceFileid": "LC008ALP004BV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+    questionFigure: {
+          "candId": "classical-studies-2026-hl-paper-x-p02-image-b",
+          "src": "/exam-figures/classical-studies/classical-studies-2026-hl-paper-x-p02-image-b.png",
+          "srcHash": "05e7e6671b82d31291c9c919b9a1da3e",
+          "alt": "Image B: front and back views of the same architectural feature, showing a standing sculpted female figure.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
           "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q2a-temple", topicId: "classical-studies-3-1", conceptId: "temple-comes",
+    section: "A", questionRef: "2026 HL Q2(a) — Temple",
+    stem: "Image B shows the front and back of an architectural feature from a Greek temple.",
+    questionText: "State the name of the temple it comes from.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Erechtheion", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image B",
+          "title": "Image B",
+          "pages": [
+                2
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.115,
+                      0.89,
+                      0.825
+                ]
+          ],
+          "sourceFileid": "LC008ALP004BV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+    questionFigure: {
+          "candId": "classical-studies-2026-hl-paper-x-p02-image-b",
+          "src": "/exam-figures/classical-studies/classical-studies-2026-hl-paper-x-p02-image-b.png",
+          "srcHash": "05e7e6671b82d31291c9c919b9a1da3e",
+          "alt": "Image B: front and back views of the same architectural feature, showing a standing sculpted female figure.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q4a-speaker", topicId: "classical-studies-0-3", conceptId: "who-speaker-passage",
+    section: "A", questionRef: "2026 HL Q4(a) — Speaker",
+    stem: "Read the passage below from Book 11 of the Odyssey.\n\n‘Don’t say a word,’ he answered, ‘in death's favour; I would rather be a paid servant in a poor man's house and be above ground than king of kings among the dead. But give me news about my son; is he gone to the wars and will he be a great soldier, or not? Tell me also if you have heard anything about my father Peleus – does he still rule among the Myrmidons, or do they show him no respect throughout Hellas and Phthia now that he is old and his limbs fail him? Could I but stand by his side, in the light of day, with the same strength that I had when I killed the bravest of our foes upon the plain of Troy – could I but be as I then was and go even for a short time to my father's house, any one who tried to do him violence or supersede him would soon have me to deal with.’",
+    questionText: "Who is the speaker of this passage",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Achilles", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The printed passage",
+          "pages": [
+                6
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.09,
+                      0.91,
+                      0.305
+                ]
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q4a-addressee", topicId: "classical-studies-0-3", conceptId: "who-being-addressed",
+    section: "A", questionRef: "2026 HL Q4(a) — Addressee",
+    stem: "Read the passage below from Book 11 of the Odyssey.\n\n‘Don’t say a word,’ he answered, ‘in death's favour; I would rather be a paid servant in a poor man's house and be above ground than king of kings among the dead. But give me news about my son; is he gone to the wars and will he be a great soldier, or not? Tell me also if you have heard anything about my father Peleus – does he still rule among the Myrmidons, or do they show him no respect throughout Hellas and Phthia now that he is old and his limbs fail him? Could I but stand by his side, in the light of day, with the same strength that I had when I killed the bravest of our foes upon the plain of Troy – could I but be as I then was and go even for a short time to my father's house, any one who tried to do him violence or supersede him would soon have me to deal with.’",
+    questionText: "who is being addressed?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Odysseus", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The printed passage",
+          "pages": [
+                6
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.09,
+                      0.91,
+                      0.305
+                ]
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
     },
   } as SecCard,
 ];

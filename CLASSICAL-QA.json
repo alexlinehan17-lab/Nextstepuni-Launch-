@@ -13,12 +13,17 @@
     "corrections": 28,
     "new": 7,
     "layoutsPerCard": 4,
-    "totalLayoutCases": 148,
-    "higher": 2
+    "totalLayoutCases": 164,
+    "higher": 6
   },
   "nativeAttempt": "In-app browser host unavailable; native browser returned to active user browsing before card content appeared. No visual acceptance. Use isolated CI review.",
-  "higherCardsHead": "9e1eb6c9e11c90b50ab6a6d113c8ab09b929ac3f",
-  "higherGeneratedInputSha256": "88564ecb2be55d80189e59383d25f0a6aee1c114c89bcbfde91c95f9aa822635",
-  "currentDesignCheckedThrough": "35d642236",
-  "currentDesignNote": "No Mark Bank, App or global stylesheet changes after design9097d5783; only other-room screens and their tests differ."
+  "higherCardsHead": "3044ca28b94d7ed244f43c130b29eddec2f39216",
+  "higherGeneratedInputSha256": "53dce713acea5817872a92f904dd86f94ae818bca106cfd8ba4bfbdcc250ee50",
+  "currentDesignCheckedThrough": "14ddc4eccfbdd0eba0c535bb539eb769dd955a43",
+  "currentDesignNote": "No Mark Bank, App, styles or index.css changes after design9097d5783; intervening changes are other-room/onboarding screens and their tests.",
+  "currentRunBatches": [
+    "higher"
+  ],
+  "currentRunLayoutCases": 24,
+  "priorCompletedRun": 46766945787
 }
