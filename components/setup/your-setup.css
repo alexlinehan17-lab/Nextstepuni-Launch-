@@ -12,6 +12,13 @@
   .nsu-your-setup .ys-topbar .ui-bar { border-bottom: 1px solid var(--hairline); }
   .nsu-your-setup .ys-main { padding: var(--space-8) var(--space-12) var(--space-12); }
 }
+/* On a laptop, the laptop page (the survey's section 28, approved 29 Nov 2026: "implement that"): the bar and
+   the page one column, the room less 48px at each side, up to 1280px, centred; the two halves and the table
+   of subjects widen with it. Phones and iPads (no ys--desk) keep the column above. */
+@media (min-width: 768px) {
+  .nsu-your-setup.ys--desk .ys-topbar { padding-inline: 0; }
+  .nsu-your-setup.ys--desk .ys-width { max-width: var(--page-max); padding-inline: var(--page-m); }
+}
 
 /* The opening: the character, the label, the headline, its line. */
 .nsu-your-setup .ys-hero { display: flex; flex-direction: column-reverse; align-items: flex-start; gap: var(--space-3); padding-bottom: 28px; }

@@ -191,3 +191,12 @@ describe('Settings (the survey\'s sections 27 and 35)', () => {
     expect(css).toMatch(/\.nsu-settings \{ max-width: 640px; margin: 0 auto;/);
   });
 });
+
+describe('Your setup (the survey\'s section 28)', () => {
+  test('on a laptop the bar and the page are one laptop page; phones and iPads keep the 1040px column', () => {
+    const css = read('components/setup/your-setup.css');
+    expect(ruleIn(css, '.nsu-your-setup.ys--desk .ys-topbar')).toMatch(/padding-inline:\s*0/);
+    expect(ruleIn(css, '.nsu-your-setup.ys--desk .ys-width')).toMatch(/max-width:\s*var\(--page-max\);\s*padding-inline:\s*var\(--page-m\)/);
+    expect(read('components/setup/YourSetupView.tsx')).toMatch(/nsu-your-setup\$\{mobileAppDesign \? '' : ' ys--desk'\}/);
+  });
+});
