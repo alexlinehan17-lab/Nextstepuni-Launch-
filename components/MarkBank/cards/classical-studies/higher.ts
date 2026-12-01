@@ -5869,4 +5869,92 @@ export const CARDS: SecCard[] = [
           "sourceFileid": "LC008ALP004BV"
     },
   } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q3a", topicId: "classical-studies-3-0", conceptId: "boys-shown-image",
+    section: "A", questionRef: "2026 HL Q3(a)",
+    stem: "Image C shows a mosaic of a famous Roman myth.",
+    questionText: "Name the two boys shown in Image C.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Romulus", marks: 1 },
+    { id: "r-2", kind: "point", verbatim: "Remus", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image C",
+          "title": "Image C",
+          "pages": [
+                3
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.175,
+                      0.915,
+                      0.63
+                ]
+          ],
+          "sourceFileid": "LC008ALP004BV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The original printed image required for this question."
+    },
+    questionFigure: {
+          "candId": "classical-studies-2026-hl-paper-x-p03-image-c",
+          "src": "/exam-figures/classical-studies/classical-studies-2026-hl-paper-x-p03-image-c.png",
+          "srcHash": "cf543a6d349bd4bf3ade611d66622bef",
+          "alt": "Image C: a mosaic showing a wolf standing over two small boys, with inscriptions beside the figures.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q3b", topicId: "classical-studies-3-0", conceptId: "write-roman-god-goddess-next-description",
+    section: "A", questionRef: "2026 HL Q3(b)",
+    stem: "Image C shows a mosaic of a famous Roman myth.",
+    questionText: "Write the Roman name of each god/ goddess next to their description in the table below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Mars", marks: 1, contextNote: "The god who fathered the boys in Image C." },
+    { id: "r-2", kind: "point", verbatim: "Juno", marks: 1, contextNote: "Aeneas’ greatest divine enemy; she hates the Trojans." },
+    { id: "r-3", kind: "point", verbatim: "Venus", marks: 1, contextNote: "Aeneas’ mother." },
+    { id: "r-4", kind: "point", verbatim: "Apollo", marks: 1, contextNote: "The Sybil of Cumae is this god’s priestess." },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image C",
+          "title": "Image C",
+          "pages": [
+                3
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.175,
+                      0.915,
+                      0.63
+                ]
+          ],
+          "sourceFileid": "LC008ALP004BV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The original printed image required for this question."
+    },
+    questionFigure: {
+          "candId": "classical-studies-2026-hl-q3b-matching-table",
+          "src": "/exam-figures/classical-studies/classical-studies-2026-hl-q3b-matching-table.png",
+          "srcHash": "ea8ef931bd40ddf62ccd1ae4f463b757",
+          "alt": "A table headed Description and Roman Name. The four Roman Name cells are blank. Descriptions: The god who fathered the boys in Image C.; Aeneas’ greatest divine enemy; she hates the Trojans.; Aeneas’ mother.; The Sybil of Cumae is this god’s priestess.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+          "includesPrompt": false
+    },
+  } as SecCard,
 ];

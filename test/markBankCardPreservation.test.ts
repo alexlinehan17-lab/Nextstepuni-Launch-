@@ -1226,7 +1226,8 @@ const decks = [
    * 2023-2025 the specification first examined in 2023 — and 271 of its cards
    * bind an official SEC source, most of them the accompanying Paper X of
    * photographs and images. */
-  ['classical-studies:higher', CLAS_HIGHER, 240, 'c7ef8e6be63fdd3108213d5f94333eff67b067893036821eb3164bbedffe0c66'],
+  // 1 Dec 2026: add the two Q3(a/b) tasks; all 240 prior Higher IDs retained.
+  ['classical-studies:higher', CLAS_HIGHER, 242, '726c2fcc5e8d446be5a80096448b24b28e52cfb94312ad06b472b838b082c15d'],
   ['classical-studies:ordinary', CLAS_ORDINARY, 276, '363ae6d0a26308e5c8b7459143bdbfa9c66c07f203c4125a03b67dc319ebd211'],
   /* Latin, added 10 September 2026 — the twenty-second subject, and the
    * seventh language. Every card is new; none replaces anything. Its 227
@@ -3822,10 +3823,10 @@ describe('Mark Bank card preservation', () => {
     expect(decks.reduce((total, [name, cards]) => (
       total + cards.length - businessAdded(name, cards) + economicsFrozenDelta(name, cards)
     ), 0)).toBe(24_087 + frenchAdditionIds.size + artNet + russianAdditionIds.size + accountingDeferredTotal
-      + appliedMathsDeferredTotal + peDeferredTotal);
+      + appliedMathsDeferredTotal + peDeferredTotal + 2); // Two priced Classical 2026 Higher additions, 1 Dec 2026.
     expect(decks.reduce((total, [, cards]) => total + cards.length, 0))
       .toBe(24_087 + frenchAdditionIds.size + businessAdditionIds.size + technologyAddedCount + dcgAddedCount
-        + russianAdditionIds.size
+        + russianAdditionIds.size + 2 // Two priced Classical 2026 Higher additions, 1 Dec 2026.
         + economicsAdditionIds.size - economicsAliasIds.length + artNet + agriNet
         + constructionAdditionIds.size - constructionAliasIds.length
         + geographyAdditionIds.size - geographyAliasedIds.length

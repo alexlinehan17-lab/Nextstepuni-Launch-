@@ -1,0 +1,20 @@
+{
+  "rawQuestionA": "  Name the two boys shown in Image C.\n\n   https://en.wikipedia.org/wiki/Romulus_and_Remus#/media/File:Lupa_Capitolina,_Rome.jpg\n\n\n",
+  "rawQuestionB": "   Write the Roman name of each god/ goddess next to their description in the table below.\n                     Description                         Roman Name\n\n The god who fathered the boys in Image C.\n\n Aeneas’ greatest divine enemy; she hates the Trojans.\n\n Aeneas’ mother.\n\n The Sybil of Cumae is this god’s priestess.\n\n\n",
+  "schemeA": "2 marks, 1 mark each: Romulus, Remus",
+  "schemeB": "4 marks, 1 mark each: Mars, Juno, Venus, Apollo",
+  "hiddenHyperlinkExcluded": true,
+  "matchingHeadings": [
+    "Description",
+    "Roman Name"
+  ],
+  "matchingDescriptions": [
+    "The god who fathered the boys in Image C.",
+    "Aeneas’ greatest divine enemy; she hates the Trojans.",
+    "Aeneas’ mother.",
+    "The Sybil of Cumae is this god’s priestess."
+  ],
+  "paperPdfPage": 5,
+  "schemePdfPage": 8,
+  "imagePdfPage": 3
+}
