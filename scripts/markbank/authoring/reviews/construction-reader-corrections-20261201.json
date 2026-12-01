@@ -86,5 +86,17 @@
       "sourceSha256": "7344fc028e7e7588c55886d87002958a42fe5b79a47980256560228d44000f9c"
     }
   ],
-  "sourceLiftCheck": "checked: 355 rows hold the lift\n"
+  "sourceLiftCheck": "checked: 355 rows hold the lift\n",
+  "runnerValidation": {
+    "runId": 46744984010,
+    "sourceHead": "33775ef4ec87b9e6263e83d440d7e9be893fae28",
+    "built": 1310,
+    "dropped": 0,
+    "testsPassed": 502,
+    "testsSkipped": 25,
+    "filesPassed": 5,
+    "generatedArtifactId": 15538999838,
+    "artifactSha256": "b937d375334582cad14215e1456fdded6535c5a4a92d9991b10a95ccbba166b5",
+    "artifactImported": true
+  }
 }
