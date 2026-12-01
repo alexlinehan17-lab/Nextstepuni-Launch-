@@ -81,7 +81,7 @@ for (const paper of CONSTRUCTION_REVIEWED_PAPERS) {
         const card = cards.get(source.id)!;
         if (card.kind !== 'question') throw new Error(`Expected a question card: ${card.id}`);
         const binding = review.bindings.find(b => b.cardId === card.id)!;
-        // The later source review narrows only these four tasks. The original
+        // The later source review narrows only these reviewed tasks. The original
         // authoring/identity checks above remain pinned to their historical inputs.
         const boundary = ownQuestionBoundaries.records.find(record => record.cardId === card.id);
         expect(card.totalMarks).toBe(source.totalMarks);
@@ -96,7 +96,7 @@ for (const paper of CONSTRUCTION_REVIEWED_PAPERS) {
           expect(card.questionFigure?.includesPrompt).toBe(true);
         }
         if (source.figureKey) {
-          expect(card.figure?.src).toContain(`${source.figureKey}.png`);
+          expect(card.figure?.src).toContain(`${boundary?.retainedSolution.key ?? source.figureKey}.png`);
           expect(card.figure?.solution).toBe(true);
         } else {
           expect(card.figure).toBeUndefined();

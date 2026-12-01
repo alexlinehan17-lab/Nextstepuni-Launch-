@@ -590,6 +590,190 @@
      }
     ]
    }
+  },
+  "cons-2011-hl-q3-complete": {
+   "reason": "Original scheme PDF8–11 and tariff grid32: the complete card needs both its design guide and discussion guide. Remove the mirrored part(b) excerpts that misattribute part(a) layout examples; retain the complete original part(b) guidance once in the full-question solution image. Both20-mark design criteria, their10+10subparts and both10-mark reasons remain. Narrow the question reader to its complete Q3; omit Q1/Q2 and the cover. CARD-STANDARD section11.",
+   "set": {
+    "questionFigureKey": "construction-studies-2011-HL-q3-complete-only-20261201",
+    "questionFigureIncludesPrompt": true,
+    "figureKey": "construction-studies-2011-HL-q3-complete-guide-20261201",
+    "rows": [
+     {
+      "id": "a-envelope",
+      "kind": "criterion",
+      "verbatim": "Design detailing :- External envelope",
+      "marks": 20,
+      "contextNote": "Note 10 and sketch 10. Such as: more high-performance low-e glazing on the south and west in thermally broken frames, sealed airtight; walls insulated to 0.21 W/m²K by external insulation, cavity fill or dry lining; more attic insulation; an insulated floor with upstands at the walls; rooflights or a sky tunnel.",
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ],
+      "parts": [
+       {
+        "id": "note",
+        "verbatim": "Note",
+        "marks": 10,
+        "permittedMarks": [
+         0,
+         1,
+         2,
+         3,
+         4,
+         5,
+         6,
+         7,
+         8,
+         9,
+         10
+        ]
+       },
+       {
+        "id": "sketch",
+        "verbatim": "sketch",
+        "marks": 10,
+        "permittedMarks": [
+         0,
+         1,
+         2,
+         3,
+         4,
+         5,
+         6,
+         7,
+         8,
+         9,
+         10
+        ]
+       }
+      ]
+     },
+     {
+      "id": "a-layout",
+      "kind": "criterion",
+      "verbatim": "Design detailing :- Layout",
+      "marks": 20,
+      "contextNote": "Note 10 and sketch 10. Such as: rarely used rooms, the bathroom and a bedroom moved to the north; the dining room moved to the south; open plan on the south side, with lintels in wall A-A; a tiled kitchen floor for thermal mass.",
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ],
+      "parts": [
+       {
+        "id": "note",
+        "verbatim": "Note",
+        "marks": 10,
+        "permittedMarks": [
+         0,
+         1,
+         2,
+         3,
+         4,
+         5,
+         6,
+         7,
+         8,
+         9,
+         10
+        ]
+       },
+       {
+        "id": "sketch",
+        "verbatim": "sketch",
+        "marks": 10,
+        "permittedMarks": [
+         0,
+         1,
+         2,
+         3,
+         4,
+         5,
+         6,
+         7,
+         8,
+         9,
+         10
+        ]
+       }
+      ]
+     },
+     {
+      "id": "b-envelope-reasons",
+      "kind": "criterion",
+      "verbatim": "Reason - external envelope",
+      "marks": 10,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ]
+     },
+     {
+      "id": "b-layout-reasons",
+      "kind": "criterion",
+      "verbatim": "Reason - layout",
+      "marks": 10,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ]
+     }
+    ]
+   }
   }
  },
  "home-economics": {

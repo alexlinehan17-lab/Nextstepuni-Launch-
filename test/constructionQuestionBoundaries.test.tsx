@@ -40,7 +40,7 @@ describe('Construction own-question release boundaries', () => {
 
   it('does not replace the three reader-restored answer rows', () => {
     const raw = JSON.parse(readFileSync(resolve('scripts/markbank/authored/construction-studies.json'), 'utf8')) as Array<{ id: string; rows: Array<{ id: string; contextNote?: string }> }>;
-    for (const record of review.records.filter(r => r.cardId !== 'cons-2011-hl-q3-b')) {
+    for (const record of review.records.filter(r => !r.cardId.startsWith('cons-2011-hl-q3-'))) {
       expect(record.correctionAfter.set).not.toHaveProperty('rows');
       const current = raw.find(c => c.id === record.cardId)!;
       expect(byId(record.cardId).rows.map(r => [r.id, r.contextNote])).toEqual(current.rows.map(r => [r.id, r.contextNote]));
@@ -62,5 +62,21 @@ describe('Construction own-question release boundaries', () => {
     expect(card.rows.every(r => JSON.stringify(r.permittedMarks) === JSON.stringify([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]))).toBe(true);
     expect(marksClaimed(card, { 'envelope-reasons': 7, 'layout-reasons': 5 })).toBe(12);
     expect(marksClaimed(card, { 'envelope-reasons': 10, 'layout-reasons': 10 })).toBe(20);
+  });
+
+  it('keeps the complete-question mirror at 40+20 with both original guides and unchanged design criteria', () => {
+    const card = byId('cons-2011-hl-q3-complete');
+    const record = review.records.find(r => r.cardId === card.id)!;
+    const raw = record.rawAccepted.at(-1)!;
+    expect(card.totalMarks).toBe(60);
+    expect(card.taskGroups?.map(group => group.marks)).toEqual([40, 20]);
+    expect(card.rows.filter(row => row.id.startsWith('a-'))).toEqual(raw.rows.filter(row => row.id.startsWith('a-')));
+    expect(card.rows.filter(row => row.id.startsWith('b-')).map(row => [row.id, row.marks, row.contextNote])).toEqual([
+      ['b-envelope-reasons', 10, undefined], ['b-layout-reasons', 10, undefined],
+    ]);
+    expect(card.figure?.candId).toBe('construction-studies-2011-HL-q3-complete-guide-20261201');
+    expect(record.solutionPanels?.map(panel => panel.page)).toEqual([8, 9, 10, 11]);
+    expect(marksClaimed(card, { 'a-envelope:note': 10, 'a-envelope:sketch': 10,
+      'a-layout:note': 10, 'a-layout:sketch': 10, 'b-envelope-reasons': 10, 'b-layout-reasons': 10 })).toBe(60);
   });
 });
