@@ -7439,5 +7439,19 @@
     "alt": "Original house-renovation stem, both solar-gain aims, complete elevation and floor plan with wall A-A, and Q3(b), asking for reasons for the proposed designs.",
     "attribution": "SEC Leaving Certificate Construction Studies 2011 Higher Level — © State Examinations Commission.",
     "solution": false
+  },
+  "construction-studies-2011-HL-q3-complete-guide-20261201": {
+    "src": "/exam-figures/construction-studies/markbank/construction-studies-2011-HL-q3-complete-guide-20261201.png",
+    "md5": "f685985b0e0da48fd5e1d04d35e35367",
+    "alt": "Complete original Question 3 marking guide: part (a) design notes and sketches, followed by part (b) discussion of the reasons.",
+    "attribution": "SEC Leaving Certificate Construction Studies 2011 Higher Level — © State Examinations Commission.",
+    "solution": true
+  },
+  "construction-studies-2011-HL-q3-complete-only-20261201": {
+    "src": "/exam-figures/construction-studies/markbank/construction-studies-2011-HL-q3-complete-only-20261201.png",
+    "md5": "ba86e8de1b70d01b6015025619071898",
+    "alt": "Original Question 3: complete house description, both renovation aims, plan and elevation, and parts (a) and (b).",
+    "attribution": "SEC Leaving Certificate Construction Studies 2011 Higher Level — © State Examinations Commission.",
+    "solution": false
   }
 }

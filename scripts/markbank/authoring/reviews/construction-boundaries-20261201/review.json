@@ -58,6 +58,8 @@
       "path": "paper-trail-corpus/markingschemes/2011/LC029ALP000EV.pdf",
       "sha256": "d71697473ec9446fc95f06bb2c855e31c25047b741324af6f7a2c8b6f5ea8bef",
       "reviewedPages": [
+        8,
+        9,
         10,
         11,
         32
@@ -1081,6 +1083,761 @@
         "sha256": "bbb2b80ec18b0a962272d3a1cd231f024fcab967831537a10cf833049d8be22a"
       },
       "inspection": "1 Dec 2026: original full paper and scheme pages, final image and exact reader rectangles visually inspected; complete own ask and necessary context, no sibling asks. 2013 drawing starts at104 to exclude a text descender from(a); 2018 stem ends366 to avoid duplicating the wall drawing."
+    },
+    {
+      "cardId": "cons-2011-hl-q3-complete",
+      "visuallyInspected": true,
+      "rawAccepted": [
+        {
+          "id": "cons-2011-hl-q3-complete",
+          "subjectId": "construction-studies",
+          "year": 2011,
+          "level": "higher",
+          "section": "B",
+          "topicId": "cons-6-4",
+          "conceptId": "solar-renovation-complete",
+          "questionRef": "2011 HL Q3 — complete",
+          "stem": "The plan and elevation of a house built thirty years ago are shown in the accompanying drawing. The house is of traditional construction with a slated cut roof and a 300 mm external cavity wall of concrete block construction. The internal walls are of 100 mm solid block construction and the internal wall A-A is a load bearing wall. The front elevation is south facing. It has been decided to renovate the house to improve its thermal performance by: redesigning the external envelope to allow the increased penetration of sunlight into the interior of the house and redesigning the layout of the interior to optimise solar gain.",
+          "questionText": "(a) For each of the above, show using notes and freehand sketches, a revised design detailing that will improve the thermal performance of the dwelling house.\n\n(b) For each of the above, discuss in detail the reasons for your proposed design choices when redesigning the house shown.",
+          "tariffModel": {
+            "kind": "fixed"
+          },
+          "totalMarks": 60,
+          "rows": [
+            {
+              "id": "a-envelope",
+              "kind": "criterion",
+              "verbatim": "Design detailing :- External envelope",
+              "marks": 20,
+              "contextNote": "Note 10 and sketch 10. Such as: more high-performance low-e glazing on the south and west in thermally broken frames, sealed airtight; walls insulated to 0.21 W/m²K by external insulation, cavity fill or dry lining; more attic insulation; an insulated floor with upstands at the walls; rooflights or a sky tunnel.",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "parts": [
+                {
+                  "id": "note",
+                  "verbatim": "Note",
+                  "marks": 10,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10
+                  ]
+                },
+                {
+                  "id": "sketch",
+                  "verbatim": "sketch",
+                  "marks": 10,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "a-layout",
+              "kind": "criterion",
+              "verbatim": "Design detailing :- Layout",
+              "marks": 20,
+              "contextNote": "Note 10 and sketch 10. Such as: rarely used rooms, the bathroom and a bedroom moved to the north; the dining room moved to the south; open plan on the south side, with lintels in wall A-A; a tiled kitchen floor for thermal mass.",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "parts": [
+                {
+                  "id": "note",
+                  "verbatim": "Note",
+                  "marks": 10,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10
+                  ]
+                },
+                {
+                  "id": "sketch",
+                  "verbatim": "sketch",
+                  "marks": 10,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "b-envelope-reasons",
+              "kind": "criterion",
+              "verbatim": "Reason - external envelope",
+              "marks": 10,
+              "contextNote": "Such as: south and west glazing admits more sunlight and heat; tall windows give deeper penetration; low-e, argon-filled glazing and thermally broken frames keep the heat; walls upgraded to the regulations and every leakage route sealed.",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            },
+            {
+              "id": "b-layout-reasons",
+              "kind": "criterion",
+              "verbatim": "Reason - layout",
+              "marks": 10,
+              "contextNote": "Such as: living rooms on the sunny south side gain morning and day-long sun; open plan lets heated air move freely; rooflights with a raised ceiling let sunlight in deeper; thermal mass stores the heat.",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            }
+          ],
+          "questionFigureKey": "construction-studies-2011-HL-q3-original",
+          "questionFigureIncludesPrompt": true,
+          "figureKey": "construction-studies-2011-HL-q3-design",
+          "sourceMaterial": {
+            "kind": "source-illustration",
+            "label": "ORIGINAL QUESTION 3",
+            "title": "Renovating a house for solar gain",
+            "pages": [
+              1,
+              2
+            ],
+            "attribution": "SEC Leaving Certificate Construction Studies 2011 Higher Level — © State Examinations Commission.",
+            "presentationNote": "Original plan and elevation retained. Both printed aims are required; the designs are open responses."
+          },
+          "taskGroups": [
+            {
+              "sourceCardId": "cons-2011-hl-q3-a",
+              "label": "a",
+              "marks": 40,
+              "rowIds": [
+                "a-envelope",
+                "a-layout"
+              ]
+            },
+            {
+              "sourceCardId": "cons-2011-hl-q3-b",
+              "label": "b",
+              "marks": 20,
+              "rowIds": [
+                "b-envelope-reasons",
+                "b-layout-reasons"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cons-2011-hl-q3-complete",
+          "subjectId": "construction-studies",
+          "year": 2011,
+          "level": "higher",
+          "section": "B",
+          "topicId": "cons-6-4",
+          "conceptId": "solar-renovation-complete",
+          "questionRef": "2011 HL Q3 — complete",
+          "stem": "The plan and elevation of a house built thirty years ago are shown in the accompanying drawing. The house is of traditional construction with a slated cut roof and a 300 mm external cavity wall of concrete block construction. The internal walls are of 100 mm solid block construction and the internal wall A-A is a load bearing wall. The front elevation is south facing. It has been decided to renovate the house to improve its thermal performance by: redesigning the external envelope to allow the increased penetration of sunlight into the interior of the house and redesigning the layout of the interior to optimise solar gain.",
+          "questionText": "(a) For each of the above, show using notes and freehand sketches, a revised design detailing that will improve the thermal performance of the dwelling house.\n\n(b) For each of the above, discuss in detail the reasons for your proposed design choices when redesigning the house shown.",
+          "tariffModel": {
+            "kind": "fixed"
+          },
+          "totalMarks": 60,
+          "rows": [
+            {
+              "id": "a-envelope",
+              "kind": "criterion",
+              "verbatim": "Design detailing :- External envelope",
+              "marks": 20,
+              "contextNote": "Note 10 and sketch 10. Such as: more high-performance low-e glazing on the south and west in thermally broken frames, sealed airtight; walls insulated to 0.21 W/m²K by external insulation, cavity fill or dry lining; more attic insulation; an insulated floor with upstands at the walls; rooflights or a sky tunnel.",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "parts": [
+                {
+                  "id": "note",
+                  "verbatim": "Note",
+                  "marks": 10,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10
+                  ]
+                },
+                {
+                  "id": "sketch",
+                  "verbatim": "sketch",
+                  "marks": 10,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "a-layout",
+              "kind": "criterion",
+              "verbatim": "Design detailing :- Layout",
+              "marks": 20,
+              "contextNote": "Note 10 and sketch 10. Such as: rarely used rooms, the bathroom and a bedroom moved to the north; the dining room moved to the south; open plan on the south side, with lintels in wall A-A; a tiled kitchen floor for thermal mass.",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "parts": [
+                {
+                  "id": "note",
+                  "verbatim": "Note",
+                  "marks": 10,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10
+                  ]
+                },
+                {
+                  "id": "sketch",
+                  "verbatim": "sketch",
+                  "marks": 10,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "b-envelope-reasons",
+              "kind": "criterion",
+              "verbatim": "Reason - external envelope",
+              "marks": 10,
+              "contextNote": "• As front of house is south facing, increasing glazing to south and west will allow more sunlight and heat into house\n• Tall windows allow deeper heat penetration into room\n• Low-e soft coat glazing to retain heat gained during the day\n• Use high performance thermally broken frames for windows and doors to reduce heat loss\n• Argon or krypton filled double or triple glazed units\n• Thermal performance of walls needs to be up graded to meet current building regulations\n• All air leakage routes need to be taped and sealed ( outlet pipes etc, window and door openings)",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            },
+            {
+              "id": "b-layout-reasons",
+              "kind": "criterion",
+              "verbatim": "Reason - layout",
+              "marks": 10,
+              "contextNote": "• Dining room moved to front /south of house to avail of morning and day long sunshine\n• Open plan on southern elevation to allow free movement of heated air\n• Tiled floor in kitchen area to increase thermal mass\n• Rooflight windows inserted into roof\n• Ceiling raised above rooflights to allow greater sunlight penetration",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            }
+          ],
+          "questionFigureKey": "construction-studies-2011-HL-q3-original",
+          "questionFigureIncludesPrompt": true,
+          "figureKey": "construction-studies-2011-HL-q3-design",
+          "sourceMaterial": {
+            "kind": "source-illustration",
+            "label": "ORIGINAL QUESTION 3",
+            "title": "Renovating a house for solar gain",
+            "pages": [
+              1,
+              2
+            ],
+            "attribution": "SEC Leaving Certificate Construction Studies 2011 Higher Level — © State Examinations Commission.",
+            "presentationNote": "Original plan and elevation retained. Both printed aims are required; the designs are open responses."
+          },
+          "taskGroups": [
+            {
+              "sourceCardId": "cons-2011-hl-q3-a",
+              "label": "a",
+              "marks": 40,
+              "rowIds": [
+                "a-envelope",
+                "a-layout"
+              ]
+            },
+            {
+              "sourceCardId": "cons-2011-hl-q3-b",
+              "label": "b",
+              "marks": 20,
+              "rowIds": [
+                "b-envelope-reasons",
+                "b-layout-reasons"
+              ]
+            }
+          ]
+        }
+      ],
+      "rawAcceptedSha256": [
+        "cb32214e857778ba452f1ef4e0a1bc21ca776252ce0f97536f885055dfc72195",
+        "d674323bdc0a0147d631be16f7be78a21c0aa6e81686bb25e3fde6dae1fe4465"
+      ],
+      "panels": [
+        {
+          "source": "paper-trail-corpus/exampapers/2011/LC029ALP000EV.pdf",
+          "page": 2,
+          "rect": [
+            59,
+            430,
+            550,
+            741
+          ]
+        }
+      ],
+      "bindingBefore": null,
+      "bindingAfter": {
+        "pages": [
+          2
+        ],
+        "sourceFileid": "LC029ALP000EV.pdf",
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.09912302,
+              0.51068884,
+              0.92402814,
+              0.88004751
+            ]
+          }
+        ]
+      },
+      "correctionBefore": null,
+      "correctionAfter": {
+        "reason": "Original scheme PDF8–11 and tariff grid32: the complete card needs both its design guide and discussion guide. Remove the mirrored part(b) excerpts that misattribute part(a) layout examples; retain the complete original part(b) guidance once in the full-question solution image. Both20-mark design criteria, their10+10subparts and both10-mark reasons remain. Narrow the question reader to its complete Q3; omit Q1/Q2 and the cover. CARD-STANDARD section11.",
+        "set": {
+          "questionFigureKey": "construction-studies-2011-HL-q3-complete-only-20261201",
+          "questionFigureIncludesPrompt": true,
+          "figureKey": "construction-studies-2011-HL-q3-complete-guide-20261201",
+          "rows": [
+            {
+              "id": "a-envelope",
+              "kind": "criterion",
+              "verbatim": "Design detailing :- External envelope",
+              "marks": 20,
+              "contextNote": "Note 10 and sketch 10. Such as: more high-performance low-e glazing on the south and west in thermally broken frames, sealed airtight; walls insulated to 0.21 W/m²K by external insulation, cavity fill or dry lining; more attic insulation; an insulated floor with upstands at the walls; rooflights or a sky tunnel.",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "parts": [
+                {
+                  "id": "note",
+                  "verbatim": "Note",
+                  "marks": 10,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10
+                  ]
+                },
+                {
+                  "id": "sketch",
+                  "verbatim": "sketch",
+                  "marks": 10,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "a-layout",
+              "kind": "criterion",
+              "verbatim": "Design detailing :- Layout",
+              "marks": 20,
+              "contextNote": "Note 10 and sketch 10. Such as: rarely used rooms, the bathroom and a bedroom moved to the north; the dining room moved to the south; open plan on the south side, with lintels in wall A-A; a tiled kitchen floor for thermal mass.",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "parts": [
+                {
+                  "id": "note",
+                  "verbatim": "Note",
+                  "marks": 10,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10
+                  ]
+                },
+                {
+                  "id": "sketch",
+                  "verbatim": "sketch",
+                  "marks": 10,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "b-envelope-reasons",
+              "kind": "criterion",
+              "verbatim": "Reason - external envelope",
+              "marks": 10,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            },
+            {
+              "id": "b-layout-reasons",
+              "kind": "criterion",
+              "verbatim": "Reason - layout",
+              "marks": 10,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            }
+          ]
+        }
+      },
+      "figureKey": "construction-studies-2011-HL-q3-complete-only-20261201",
+      "figureBefore": null,
+      "figureAfter": {
+        "src": "/exam-figures/construction-studies/markbank/construction-studies-2011-HL-q3-complete-only-20261201.png",
+        "md5": "ba86e8de1b70d01b6015025619071898",
+        "alt": "Original Question 3: complete house description, both renovation aims, plan and elevation, and parts (a) and (b).",
+        "attribution": "SEC Leaving Certificate Construction Studies 2011 Higher Level — © State Examinations Commission.",
+        "solution": false
+      },
+      "imageSha256": "8c5b6b057228cda8f4ee51ff3e61557433223e24649a10da60601ac6932b37e8",
+      "retainedSolution": {
+        "key": "construction-studies-2011-HL-q3-complete-guide-20261201",
+        "figure": {
+          "src": "/exam-figures/construction-studies/markbank/construction-studies-2011-HL-q3-complete-guide-20261201.png",
+          "md5": "f685985b0e0da48fd5e1d04d35e35367",
+          "alt": "Complete original Question 3 marking guide: part (a) design notes and sketches, followed by part (b) discussion of the reasons.",
+          "attribution": "SEC Leaving Certificate Construction Studies 2011 Higher Level — © State Examinations Commission.",
+          "solution": true
+        },
+        "sha256": "c17caabe29fd0873c988c03bf0f63a1effbd86e85b7d74f24b35b10392721669"
+      },
+      "solutionPanels": [
+        {
+          "source": "paper-trail-corpus/markingschemes/2011/LC029ALP000EV.pdf",
+          "page": 8,
+          "rect": [
+            25,
+            60,
+            585,
+            780
+          ]
+        },
+        {
+          "source": "paper-trail-corpus/markingschemes/2011/LC029ALP000EV.pdf",
+          "page": 9,
+          "rect": [
+            40,
+            60,
+            585,
+            780
+          ]
+        },
+        {
+          "source": "paper-trail-corpus/markingschemes/2011/LC029ALP000EV.pdf",
+          "page": 10,
+          "rect": [
+            40,
+            60,
+            585,
+            780
+          ]
+        },
+        {
+          "source": "paper-trail-corpus/markingschemes/2011/LC029ALP000EV.pdf",
+          "page": 11,
+          "rect": [
+            40,
+            60,
+            585,
+            220
+          ]
+        }
+      ],
+      "previousSolution": {
+        "key": "construction-studies-2011-HL-q3-design",
+        "figure": {
+          "src": "/exam-figures/construction-studies/markbank/construction-studies-2011-HL-q3-design.png",
+          "md5": "a37bbba30b66a0396c36a82f500187f2",
+          "alt": "SEC 2011 Higher marking scheme notes and sketches on redesigning the envelope — windows, walls, roof and floor — and the layout (three pages).",
+          "attribution": "SEC Leaving Certificate Construction Studies 2011 Higher Level — © State Examinations Commission.",
+          "solution": true
+        }
+      },
+      "reviewNote": "Five final panels inspected separately at full size. The complete task retains both parts, unlike standalone Q3(b). Part(b) is fully present exactly once in the complete guide. No marks/criteria/taskGroups change; part(a) authored rows preserved. Page8 crop widened to25pt to retain the complete left-hand roof sketch."
     }
   ],
   "preservation": {
@@ -1120,5 +1877,35 @@
     "sourceReplay": "pass",
     "invalidOverlayMutationsRejected": 6,
     "designAndLive": "pending"
+  },
+  "mirrorFollowup": {
+    "reason": "Recovered reader23:09 found the same association fault in the complete-question mirror.",
+    "pending": [
+      "Final restored-reader regeneration and latest-main checks",
+      "Approved-design and live acceptance"
+    ],
+    "preservation": {
+      "base": "f37b168186cff6f1b71a1604f70cf867b8c0cefa",
+      "count": 1310,
+      "unchanged": 1309,
+      "changed": [
+        {
+          "id": "cons-2011-hl-q3-complete",
+          "before": "081535ca2401659f18ba87a8120cdb8fc76e6515a32b86d3d45aa73099488f8d",
+          "after": "de5a19d44dabf866323af457cb06599b0f1d21d2675cc0bf73a3d815d6f64621"
+        }
+      ]
+    },
+    "validation": {
+      "cardsBuilt": 1310,
+      "dropped": 0,
+      "testsPassed": 369,
+      "testFiles": 5,
+      "configuredTestTypes": "pass",
+      "targetedLint": "pass",
+      "guardedSourcePixelReplay": "pass",
+      "unchangedPreviousBoundaryRecords": 4,
+      "unchangedOtherRecords": 1309
+    }
   }
 }

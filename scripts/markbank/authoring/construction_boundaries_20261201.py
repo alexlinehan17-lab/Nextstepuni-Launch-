@@ -1,4 +1,4 @@
-"""Reproduce four reviewed Construction question boundaries without changing siblings."""
+"""Reproduce reviewed Construction question boundaries without changing siblings."""
 import hashlib
 import io
 import json
@@ -41,6 +41,17 @@ def apply(write=False):
         assert record['visuallyInspected'], f'Unreviewed crop: {cid}'
         assert authored[cid] in record['rawAccepted'], f'Later authored review needs reconciliation: {cid}'
         solution = record['retainedSolution']
+        if record.get('solutionPanels'):
+            assert loaded['figure'].get(solution['key']) in [None, solution['figure']], f'Unreviewed complete solution: {cid}'
+            buffer = io.BytesIO()
+            render([(p['source'], p['page'], p['rect']) for p in record['solutionPanels']]).save(buffer, format='PNG')
+            assert sha(buffer.getvalue()) == solution['sha256'], f'Complete guide differs from inspected pixels: {cid}'
+            target = ROOT / 'public' / solution['figure']['src'].lstrip('/')
+            if write:
+                target.write_bytes(buffer.getvalue())
+            else:
+                assert target.read_bytes() == buffer.getvalue()
+            loaded['figure'][solution['key']] = solution['figure']
         assert loaded['figure'][solution['key']] == solution['figure']
         assert sha((ROOT / 'public' / solution['figure']['src'].lstrip('/')).read_bytes()) == solution['sha256']
         for raw, digest in zip(record['rawAccepted'], record['rawAcceptedSha256']):
@@ -74,7 +85,7 @@ def apply(write=False):
             path.write_text(expected)
         else:
             assert path.read_text() == expected, f'Regeneration differs: {file}'
-    print('Four Construction boundaries: source hashes, inspected pixels, exact regions and overlays verified.')
+    print(f'{len(review["records"])} Construction boundaries: source hashes, inspected pixels, exact regions and overlays verified.')
 
 
 if __name__ == '__main__':
