@@ -204,12 +204,17 @@ export function modelHeadings(subjectId: string): ModelHeading[] | null {
   return id ? bySubject.get(id)!.headings : null;
 }
 
-/** The Mark Bank's heading groups at one level ('all' groups too), in list order. */
+/** Heading lists can be shared by exam levels. An Atlas 'common' topic list
+ *  (Japanese) is not a Common-level exam deck: Higher and Ordinary keep their
+ *  own cards. Match the topic-level rule below at the group boundary too. */
 export function modelHeadingGroups(subjectId: string, level: string): ModelHeadingGroup[] {
   const id = modelSubjectOf(subjectId);
   if (!id) return [];
-  return bySubject.get(id)!.groups.filter(g => g.level === level || g.level === 'all')
-    .map(g => ({ ...g, topics: g.topics.filter(t => t.level === level || t.level === 'all' || t.level === 'common' || level === 'common') }))
+  return bySubject.get(id)!.groups.filter(g => g.level === level || g.level === 'all' || g.level === 'common')
+    .map(g => ({ ...g,
+      label: g.level === 'common' && level !== 'common' && g.label === 'Common Level' ? 'Topics' : g.label,
+      topics: g.topics.filter(t => t.level === level || t.level === 'all' || t.level === 'common' || level === 'common'),
+    }))
     .filter(g => g.topics.length);
 }
 
@@ -237,6 +242,9 @@ export function atlasLinkForCard(cardId: string): { href: string; heading: Model
   if (!ask || !ask.topics.length || !ask.n) return null;
   const heading = ask.topics[0];
   const p = new URLSearchParams({ view: 'innovation-zone', tool: 'paper-trail', subject: ask.atlasSubjectId, topic: heading.id, year: String(ask.year), level: ask.level, q: ask.n });
+  // June and deferred papers can reuse the same year, level and question
+  // number. Carry the exact booklet so the Atlas can open the right one.
+  if (ask.fileid) p.set('fileid', ask.fileid);
   // Some Atlas lists number a paper's questions or parts in their own way (Agricultural Science 1001, 1002…;
   // Russian c1-1-i): name the printed question only when the Atlas number is one, the card shows its own citation.
   // A 2010-2019 Geography booklet files Part One as 1000 + its printed number (topics.ts questionLabel).
