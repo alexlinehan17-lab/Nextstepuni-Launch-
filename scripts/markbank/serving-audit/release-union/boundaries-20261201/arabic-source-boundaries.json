@@ -2642,6 +2642,46 @@
         "text": "١٥. اكتب ما بين ٣٠٠- ٤٠٠ كلمة في أحد الموضوعات التالية مع مراعاة الاستخدام"
       },
       "pdf": "examiner-reports/arabic/papers/2026-ol-paper.pdf"
+    },
+    "ara-2024-hl-q2": {
+      "pages": [
+        3,
+        4
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0,
+            0.084388,
+            1,
+            0.854832
+          ]
+        },
+        {
+          "p": 4,
+          "r": [
+            0,
+            0.083551,
+            1,
+            0.414745
+          ]
+        },
+        {
+          "p": 4,
+          "r": [
+            0,
+            0.674212,
+            1,
+            0.875439
+          ]
+        }
+      ],
+      "ownHead": {
+        "page": 4,
+        "text": "٢. أنشأت هند نوفل..."
+      },
+      "pdf": "examiner-reports/arabic/papers/2024-hl-paper.pdf"
     }
   },
   "reviewStatus": "All118 unique original-PDF regions visually inspected across final29 sheets on1December2026. Runtime/current-design integration checks remain required."

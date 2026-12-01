@@ -4269,7 +4269,7 @@
   "topicId": "arabic-3-2",
   "conceptId": "ara-comprehension-2",
   "questionRef": "2024 HL Q2",
-  "questionText": "أنشأت هند نوفل... Leaving Certificat Examination 2024 4\n(أ) مجلة \"السيدات\" (١٩٣٠-١٩٠٣).\n(ب) أول دورية نسائية في العالم العربي.\n(ج) مجلة تهتم بالعادات الأوروبية.\n(د) أول دورية نسائية في العالم.",
+  "questionText": "أنشأت هند نوفل...\n(أ) مجلة \"السيدات\" (١٩٣٠-١٩٠٣).\n(ب) أول دورية نسائية في العالم العربي.\n(ج) مجلة تهتم بالعادات الأوروبية.\n(د) أول دورية نسائية في العالم.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -4290,11 +4290,39 @@
    "title": "Part 1 reading passage — answer in Arabic",
    "pages": [
     3,
-    4,
-    5
+    4
    ],
    "attribution": "SEC Arabic 2024 Higher Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left."
+   "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left.",
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0,
+      0.084388,
+      1,
+      0.854832
+     ]
+    },
+    {
+     "p": 4,
+     "r": [
+      0,
+      0.083551,
+      1,
+      0.414745
+     ]
+    },
+    {
+     "p": 4,
+     "r": [
+      0,
+      0.674212,
+      1,
+      0.875439
+     ]
+    }
+   ]
   }
  },
  {
@@ -4513,7 +4541,7 @@
   "topicId": "arabic-3-6",
   "conceptId": "ara-directed-writing-6",
   "questionRef": "2024 HL Q6",
-  "questionText": "ما المعلومات الجديدة التي عرفتها عن الصحافة النسائية العربية من هذا النص؟ اكتب بما يقارب أربعين كلمة مفسراً أهمية الصحافة النسائية. Leaving Certificat Examination 2024 5",
+  "questionText": "ما المعلومات الجديدة التي عرفتها عن الصحافة النسائية العربية من هذا النص؟ اكتب بما يقارب أربعين كلمة مفسراً أهمية الصحافة النسائية.",
   "totalMarks": 30,
   "rubric": {
    "system": "french",
@@ -4901,7 +4929,7 @@
   "topicId": "arabic-6-0",
   "conceptId": "ara-literature-7-c",
   "questionRef": "2024 HL Q7(c)",
-  "questionText": "ما هي صفات المتقين حسب ما جاء في الآيات الكريمة أعلاه؟ وما معنى قول الله تعالى: \"الذين ينفقون في السراء والضراء\". اكتب ٥٠ كلمة عن ذلك. Leaving Certificat Examination 2024 7",
+  "questionText": "ما هي صفات المتقين حسب ما جاء في الآيات الكريمة أعلاه؟ وما معنى قول الله تعالى: \"الذين ينفقون في السراء والضراء\". اكتب ٥٠ كلمة عن ذلك.",
   "stem": "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
   "totalMarks": 35,
   "rubric": {
@@ -5282,7 +5310,7 @@
   "topicId": "arabic-6-1",
   "conceptId": "ara-literature-8-c",
   "questionRef": "2024 HL Q8(c)",
-  "questionText": "اكتب حوالي ٥٠ كلمة عما تعرفه عن الشاعر وعن المقصود بشعر الرثاء وعن أشهر شعرائه. Leaving Certificat Examination 2024 8",
+  "questionText": "اكتب حوالي ٥٠ كلمة عما تعرفه عن الشاعر وعن المقصود بشعر الرثاء وعن أشهر شعرائه.",
   "stem": "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
   "totalMarks": 35,
   "rubric": {
@@ -6017,7 +6045,7 @@
   "topicId": "arabic-5-0",
   "conceptId": "ara-grammar-11-e",
   "questionRef": "2024 HL Q11(e)",
-  "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(ه) ليس كلّ ما يُكتَب صحيح. Leaving Certificat Examination 2024 10",
+  "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(ه) ليس كلّ ما يُكتَب صحيح.",
   "questionFigureKey": "ara-2024-hl-q11-e-line",
   "questionFigureIncludesPrompt": false,
   "tariffModel": {
@@ -6294,7 +6322,7 @@
   "topicId": "arabic-5-0",
   "conceptId": "ara-parsing-2024-hl",
   "questionRef": "2024 HL Q14",
-  "questionText": "أعرب الجملة التالية: \"زرتُ المتاحف ما عدا متحفَين\" Leaving Certificat Examination 2024 11",
+  "questionText": "أعرب الجملة التالية: \"زرتُ المتاحف ما عدا متحفَين\"",
   "tariffModel": {
    "kind": "fixed"
   },

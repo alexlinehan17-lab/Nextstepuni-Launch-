@@ -5,7 +5,7 @@ import { describe, expect, it } from 'vitest';
 const folder = 'scripts/markbank/serving-audit/release-union/boundaries-20261201/';
 
 describe('Arabic printed question boundaries', () => {
-  it.each([[2024, 'ol'], [2026, 'hl']])('ends literature questions before the next section in %s %s', (year, level) => {
+  it.each([[2024, 'ol'], [2024, 'hl'], [2026, 'hl']])('retains the original asks without page furniture or the next section in %s %s', (year, level) => {
     // Frozen original decoded lines: the real walker runs without the ignored
     // PDF corpus. Only PyMuPDF extraction is replaced, not question parsing.
     const result = JSON.parse(execFileSync('python3', ['-c', `
@@ -21,6 +21,9 @@ p._walk()
 print(json.dumps({'count': len(p.leaves), 'asks': {str(a.question) + (a.letter or ''): {'text': a.text, 'marks': a.marks} for a in p.asks}}, ensure_ascii=False))
 `], { encoding: 'utf8' }));
     expect(result.count).toBe(37);
+    for (const ask of Object.values(result.asks) as { text: string }[]) {
+      expect(ask.text).not.toContain('Leaving Certificat');
+    }
     for (const q of ['7c', '8c']) {
       expect(result.asks[q].text).not.toContain('القسم');
       expect(result.asks[q].text.length).toBeLessThan(250);
@@ -38,7 +41,7 @@ print(json.dumps({'count': len(p.leaves), 'asks': {str(a.question) + (a.letter o
     const byId = new Map(cards.map((card: { id: string }) => [card.id, card]));
     expect(cards).toHaveLength(360);
     expect(byId.size).toBe(360);
-    expect(proof.changes).toHaveLength(68);
+    expect(proof.changes).toHaveLength(71);
     for (const change of proof.changes) {
       expect(byId.get(change.id)).toEqual(change.after);
       const { sourceMaterial: _oldSource, questionText: _oldText, rubric: _oldRubric, ...before } = change.before;
