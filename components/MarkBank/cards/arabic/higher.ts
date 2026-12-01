@@ -1454,7 +1454,36 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC Arabic 2024 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left."
+          "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left.",
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0,
+                            0.084388,
+                            1,
+                            0.854832
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0,
+                            0.083551,
+                            1,
+                            0.349141
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0,
+                            0.62845,
+                            1,
+                            0.736427
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -1515,7 +1544,36 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC Arabic 2024 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left."
+          "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left.",
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0,
+                            0.084388,
+                            1,
+                            0.854832
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0,
+                            0.083551,
+                            1,
+                            0.349141
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0,
+                            0.744417,
+                            1,
+                            0.810699
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -1534,7 +1592,7 @@ export const CARDS: SecCard[] = [
                 "تجدر الإشارة إلى:",
                 "• عهد الله.",
                 "• حبل النجاة.",
-                "• الثقة با�.",
+                "• الثقة بالله.",
                 "• الرجوع إلى الله.",
                 "(Responses require appropriate development or elaboration beyond mere textual transcription)"
           ],
@@ -1576,7 +1634,27 @@ export const CARDS: SecCard[] = [
                 7
           ],
           "attribution": "SEC Arabic 2024 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0,
+                            0.125871,
+                            1,
+                            0.878694
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0,
+                            0.125865,
+                            1,
+                            0.201457
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -1637,7 +1715,27 @@ export const CARDS: SecCard[] = [
                 7
           ],
           "attribution": "SEC Arabic 2024 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0,
+                            0.125871,
+                            1,
+                            0.878694
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0,
+                            0.209787,
+                            1,
+                            0.275729
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -1648,7 +1746,7 @@ export const CARDS: SecCard[] = [
     id: "ara-2024-hl-q7-c", topicId: "arabic-6-0", conceptId: "ara-literature-7-c",
     section: "2", questionRef: "2024 HL Q7(c)",
     stem: "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
-    questionText: "ما هي صفات المتقين حسب ما جاء في الآيات الكريمة أعلاه؟ وما معنى قول الله تعالى: \"الذين ينفقون في السراء والضراء\". اكتب ٥٠ كلمة عن ذلك. Leaving Certificat Examination 2024 7 القسم الثاني: الشعر قال جرير بن عطية في رثاء زوجته: لولا الحياء لهاجني استعبارُ ولزرت قبركِ والحبيب يزارُ ولقد نظرت وما تمتع نظرةٍ في اللحد حيث تمكن المِحفارُ فجزاكِ ربُكِ في عشيركِ نظرةٍ وسقى صداك مجلجل مدرارُ ولهت قلبي إذ علتني كَبرةٌ وذوو التمائم من بينك صغارُ أرعى النجوم وقد مضت غوريةً عصبُ النجوم كأنهن صوارُ نعم القرينُ وكنتِ علق مضنة وأرى بنعف بُلية الأحجارُ كانت مكرمة العشير ولم يكن يخشى غوائل أم حزرة جارُ ولقد أراك كُسيت أجمل منظرٍ ومع الجمال سكينةُ ووقارُ والريح طيبةٌ إذا استقبلتهِا والعرض لا دنسُ ولا خَوارُ وإذا سريت رأيت ناركِ نورت وجهًا أغر يزينه الإسفارُ صلى الملائكة الذين تخُيرُوا والصالحون عليكِ والأبرارُ وعليك من صلوات ربكِ كلما نصِب الحجيج ملبدين وغاروا",
+    questionText: "ما هي صفات المتقين حسب ما جاء في الآيات الكريمة أعلاه؟ وما معنى قول الله تعالى: \"الذين ينفقون في السراء والضراء\". اكتب ٥٠ كلمة عن ذلك. Leaving Certificat Examination 2024 7",
     totalMarks: 35,
     rubric: {
           "system": "french",
@@ -1698,7 +1796,27 @@ export const CARDS: SecCard[] = [
                 7
           ],
           "attribution": "SEC Arabic 2024 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0,
+                            0.125871,
+                            1,
+                            0.878694
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0,
+                            0.325761,
+                            1,
+                            0.391886
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -1757,7 +1875,27 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC Arabic 2024 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.125871,
+                            1,
+                            0.704046
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.754089,
+                            1,
+                            0.787785
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -1817,7 +1955,27 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC Arabic 2024 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.125871,
+                            1,
+                            0.704046
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.795984,
+                            1,
+                            0.82968
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -1828,7 +1986,7 @@ export const CARDS: SecCard[] = [
     id: "ara-2024-hl-q8-c", topicId: "arabic-6-1", conceptId: "ara-literature-8-c",
     section: "2", questionRef: "2024 HL Q8(c)",
     stem: "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
-    questionText: "اكتب حوالي ٥٠ كلمة عما تعرفه عن الشاعر وعن المقصود بشعر الرثاء وعن أشهر شعرائه. Leaving Certificat Examination 2024 8 القسم الثالث: الأدب المعاصر وكذلك اتصلت أيام الصبي بين البيت والكتاب والمحكمة والمسجد وبيت المفتش ومجالس العلماء وحلقات الذكر٬ لا هي بالحلوة ولا هي بالمرة٬ ولكنها تحلو حينًا وتمر حينًا آخر٬ وتمضي فيما بين ذلك فاترة سخيفة. حتى كان يوم من الأيام ذاق الصبي فيه الألم حقًا٬ وعرف منذ ذلك أن تلك الآلام التي كان يشقى بها ويكره من أجلها الحياة لم تكن شيئًا. وأن الدهر قادر على أن يؤلم الناس ويؤذيهم٬ ويحبب إليهم الحياة ويهون من أمرها على نفوسهم في وقت واحد. كانت للصبي أخت هي صغرى أبناء الأسرة كانت في الرابعة من عمرها. كانت خفيفة الروح طلقة الوجه فصيحة اللسان عذبة الحديث قوية الخيال٬ كانت لهو الأسرة كلها٬ كانت تخلو إلى نفسها ساعات طوالاً في لهو وعبث٬ تجلس إلى الحائط فتتحدث إليه كما تتحدث أمها إلى زائراتها٬ وتبعث في كل اللعب التي كانت بين يديها روحًا قوياً وتُسبغ عليها شخصية. فهذه اللعبة امرأة٬ وهذه اللعبة رجل٬ وهذه اللعبة فتى٬ وهذه اللعبة فتاة٬ والطفلة بين هؤلاء الأشخاص جميعًا تذهب وتجيئ٬ وتصل بينها الأحاديث مرة في لهو وعبث٬ وأخرى في غيظ وغضب٬ ومرة ثالثة في هدوء واطمئنان. وكانت الأسرة كلها تجد لذة قوية في الاستماع إلى هذه الأحاديث والنظر تستمع إلى هذه الألوان من اللعب دون أن ترى الطفلة أو أو تحس أن أحدًا يرقبها. فما هي إلا أن أقبلت بوادر عيد الأضحى في سنة من السنين٬ وأخذت أم الصبي تستعد لهذا العيد٬ تهيئ له الدار وتعد له الخبز والوان الفطير. وأخذ إخوة الصبي يستعدون لهذا العيد٬ يختلف كبارهم إلى الخياط حينًا٬ وإلى الحذاء حينًا آخر٬ ويلهو صغارهم بهذه الحركة الطارئة على الدار. فينظر صبينا إلى أولئك وهؤلاء في شيء من الفلسفة كان قد تعودّه٬ فلم يكن في حاجة إلى أن يختلف إلى خياط أو حذاء٬ وما كان ميالاً إلى اللهو بمثل هذه الحركات الطارئة. للدكتور طه حسين في رواية \"الأيام\"",
+    questionText: "اكتب حوالي ٥٠ كلمة عما تعرفه عن الشاعر وعن المقصود بشعر الرثاء وعن أشهر شعرائه. Leaving Certificat Examination 2024 8",
     totalMarks: 35,
     rubric: {
           "system": "french",
@@ -1874,7 +2032,27 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC Arabic 2024 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.125871,
+                            1,
+                            0.704046
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.83788,
+                            1,
+                            0.903926
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -1934,7 +2112,27 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC Arabic 2024 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.125871,
+                            1,
+                            0.78908
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.795349,
+                            1,
+                            0.829045
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -1994,7 +2192,27 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC Arabic 2024 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.125871,
+                            1,
+                            0.78908
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.836742,
+                            1,
+                            0.870883
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -2051,7 +2269,27 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC Arabic 2024 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.125871,
+                            1,
+                            0.78908
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.879082,
+                            1,
+                            0.912779
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -2424,7 +2662,27 @@ export const CARDS: SecCard[] = [
                 13
           ],
           "attribution": "SEC Arabic 2024 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The composition titles exactly as the examination printed them, with the picture the sixth title is written from. Arabic reads right to left."
+          "presentationNote": "The composition titles exactly as the examination printed them, with the picture the sixth title is written from. Arabic reads right to left.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0,
+                            0.084388,
+                            1,
+                            0.563288
+                      ]
+                },
+                {
+                      "p": 13,
+                      "r": [
+                            0,
+                            0.081663,
+                            1,
+                            0.845729
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -2584,7 +2842,36 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC Arabic 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left."
+          "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left.",
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0,
+                            0.084388,
+                            1,
+                            0.892724
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0,
+                            0.083551,
+                            1,
+                            0.326267
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0,
+                            0.586141,
+                            1,
+                            0.652736
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -2647,7 +2934,36 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC Arabic 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left."
+          "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left.",
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0,
+                            0.084388,
+                            1,
+                            0.892724
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0,
+                            0.083551,
+                            1,
+                            0.326267
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0,
+                            0.660595,
+                            1,
+                            0.726955
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -2709,7 +3025,27 @@ export const CARDS: SecCard[] = [
                 7
           ],
           "attribution": "SEC Arabic 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0,
+                            0.08397,
+                            1,
+                            0.844276
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0,
+                            0.084388,
+                            1,
+                            0.117666
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -2770,7 +3106,27 @@ export const CARDS: SecCard[] = [
                 7
           ],
           "attribution": "SEC Arabic 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0,
+                            0.08397,
+                            1,
+                            0.844276
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0,
+                            0.125865,
+                            1,
+                            0.233807
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -2781,7 +3137,7 @@ export const CARDS: SecCard[] = [
     id: "ara-2025-hl-q7-c", topicId: "arabic-6-0", conceptId: "ara-literature-7-c",
     section: "2", questionRef: "2025 HL Q7(c)",
     stem: "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
-    questionText: "لماذا برأيك تكررت كلمة صبرًا أكثر من مرة في الآيات الكريمة أعلاه؟ اكتب ٥٠ كلمة عن ذلك مبينًا وظيفة هذا التكرار مستعينًا بأمثلة من النص. القسم الثاني: الشعر قال الشاعر زهير بن أبي سلمى في الحكم: سئمتُ تكاليفَ الحياة ومن يعش ثمانين حولاً- لا أبا لكَ- يسأم وأعلم ما في اليوم والأمس قبله ولكنني عن علم ما في غدٍ عمِ رأيتُ المنايا خبطَ عشواءَ من تصِب تمته ومَن تخطئ يُعمّر فيهرم ومن لا يُصانع في أمور كثيرة يضرّس بأنياب ويوطأ بمنسم ومن يجعل المعروف من دون عرضه يفره ومن لا يتق الشتم يشتم ومن هاب أسباب المنايا ينلنه وإن يرق أسباب السماء بسلم ومن يجعل المعروف في غير أهله يكن حمده ذمًا عليه ويندم ومن يعص أطراف الزجاج فإنه يطيع العوالي كربّت كلّ لهذم ومن لم يذد عن حوضه بسلاحه بهدم ومن لا يظلم الناس يظلم ومن يغترب يحسب غدوًا صديقه ومن لا يكرم نفسه لا يكرم ومهما تكن عند امرئ من خليقة وإن خالها تخفى على الناس تعلم وكائن ترى من صامت لك معجب زيادته أو نقصه في التكلم لسان الفتى نصف٬ ونصف فؤاده فلم يبق إلا صورة اللحم والدم",
+    questionText: "لماذا برأيك تكررت كلمة صبرًا أكثر من مرة في الآيات الكريمة أعلاه؟ اكتب ٥٠ كلمة عن ذلك مبينًا وظيفة هذا التكرار مستعينًا بأمثلة من النص.",
     totalMarks: 35,
     rubric: {
           "system": "french",
@@ -2832,7 +3188,27 @@ export const CARDS: SecCard[] = [
                 7
           ],
           "attribution": "SEC Arabic 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0,
+                            0.08397,
+                            1,
+                            0.844276
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0,
+                            0.242007,
+                            1,
+                            0.350017
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -2893,7 +3269,27 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC Arabic 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.08397,
+                            1,
+                            0.704056
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.712176,
+                            1,
+                            0.745873
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -2952,7 +3348,27 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC Arabic 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.08397,
+                            1,
+                            0.704056
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.754072,
+                            1,
+                            0.820223
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -2963,7 +3379,7 @@ export const CARDS: SecCard[] = [
     id: "ara-2025-hl-q8-c", topicId: "arabic-6-1", conceptId: "ara-literature-8-c",
     section: "2", questionRef: "2025 HL Q8(c)",
     stem: "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
-    questionText: "كيف يثبت لك شعر زهير بن أبي سلمى أنه رجل حكيم وصادق. اكتب ٥٠ كلمة عن ذلك؟ القسم الثالث: الأدب المعاصر وكان الرجل سعيدًا بهذا البصيص الضئيل وكان يخدع نفسه ويظن أنه من المبصرين ولكن ذلك لم يكن يمنعه من أن يعتمد في طريقه إلى الكتّاب وإلى البيت على إثنين من تلاميذه يبسط ذراعيه على كتفي كل واحد منهما ويمشي الثلاثة في الطريق هكذا! قد أخذوها على المارة حتى إنهم ليتنحون لهم عنها. وكان منظر سيدنا عجبًا في طريقه إلى الكتّاب وإلى البيت صباحًا ومساءً. كان ضخمًا بادناً وكانت دفتيه تزيد في ضخامته. وكان كما قدمنا يبسط ذراعيه على كتفي رفيقيه. وكانوا ثلاثتهم يمشون وإنهم ليضربون الأرض بأقدامهم ضرباً. وكان سيدنا يتخيرّ من تلامذته لهذه المهمة أنجبهم وأحسنهم صوتاً. ذلك أنه كان يحب الغناء وكان يحب أن يعلم تلاميذه الغناء وكان يتخير الطريق لهذا الدرس. فكان يغني ويأخذ رفيقيه بمصاحبته حينًا والاستماع له حينًا آخر أو يأخذ واحدًا منهما بالغناء على أن يصاحبه هو والرفيق الآخر. وكان سيدنا لا يغني بصوته ولسانه وحدهما وإنما يغني برأسه وبدنه أيضًا. فكان رأسه يهبط ويصعد وكان رأسه يلتفت يمينًا وشمالاً. وكان سيدنا يغني بيديه أيضًا. فكان يوقّع الأنغام على صدر رفيقه بأصابعه. وكان سيدنا يعجبه \"الدور\" أحياناً ويرى أن المشي لا يلائمه فيقف حتى يتمه. وأبدع من هذا كله أن سيدنا كان يرى صوتاً جميلاً وما يظن صاحبنا أن الله خلق صوتاً أقبح من صوته. وما قرأ صاحبنا قول الله عز وجل: \"إن أنكر الأصوات لصوت الحمير\". إلا ذكر سيدنا وهو يوقع أبياتاً من \"البردة\" في طريقه إلى الجامع منطلقًا لصلاة الظهر أو في طريقه إلى البيت منصرفًا من الكتّاب. يرى صاحبنا نفسه كما قدمنا جالسًا على الأرض يعبث بالنعال من حوله وسيدنا يقرئه سورة الرحمن ولكنه لا يذكر أكان يقرأها بادئًا أم معيدًا. (\"الأيام\" لطه حسين٬ الجزء الأول٬ بيروت)",
+    questionText: "كيف يثبت لك شعر زهير بن أبي سلمى أنه رجل حكيم وصادق. اكتب ٥٠ كلمة عن ذلك؟",
     totalMarks: 35,
     rubric: {
           "system": "french",
@@ -3011,7 +3427,27 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC Arabic 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.08397,
+                            1,
+                            0.704056
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.828125,
+                            1,
+                            0.894485
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -3071,7 +3507,27 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC Arabic 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.08397,
+                            1,
+                            0.70528
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.711547,
+                            1,
+                            0.777593
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -3128,7 +3584,27 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC Arabic 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.08397,
+                            1,
+                            0.70528
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.785793,
+                            1,
+                            0.819489
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -3185,7 +3661,27 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC Arabic 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.08397,
+                            1,
+                            0.70528
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.827276,
+                            1,
+                            0.861417
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -3558,7 +4054,27 @@ export const CARDS: SecCard[] = [
                 13
           ],
           "attribution": "SEC Arabic 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The composition titles exactly as the examination printed them, with the picture the sixth title is written from. Arabic reads right to left."
+          "presentationNote": "The composition titles exactly as the examination printed them, with the picture the sixth title is written from. Arabic reads right to left.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0,
+                            0.084388,
+                            1,
+                            0.475675
+                      ]
+                },
+                {
+                      "p": 13,
+                      "r": [
+                            0,
+                            0.081663,
+                            1,
+                            0.853378
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -3579,11 +4095,39 @@ export const CARDS: SecCard[] = [
           "title": "Part 1 reading passage — answer in Arabic",
           "pages": [
                 3,
-                4,
-                5
+                4
           ],
           "attribution": "SEC Arabic 2026 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left."
+          "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left.",
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0,
+                            0.084199,
+                            1,
+                            0.854279
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0,
+                            0.083754,
+                            1,
+                            0.422857
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0,
+                            0.430505,
+                            1,
+                            0.632147
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -3604,11 +4148,39 @@ export const CARDS: SecCard[] = [
           "title": "Part 1 reading passage — answer in Arabic",
           "pages": [
                 3,
-                4,
-                5
+                4
           ],
           "attribution": "SEC Arabic 2026 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left."
+          "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left.",
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0,
+                            0.084199,
+                            1,
+                            0.854279
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0,
+                            0.083754,
+                            1,
+                            0.422857
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0,
+                            0.639742,
+                            1,
+                            0.841358
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -3633,7 +4205,36 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC Arabic 2026 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left."
+          "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left.",
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0,
+                            0.084199,
+                            1,
+                            0.854279
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0,
+                            0.083754,
+                            1,
+                            0.422857
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0,
+                            0.083754,
+                            1,
+                            0.285396
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -3658,7 +4259,36 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC Arabic 2026 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left."
+          "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left.",
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0,
+                            0.084199,
+                            1,
+                            0.854279
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0,
+                            0.083754,
+                            1,
+                            0.422857
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0,
+                            0.334897,
+                            1,
+                            0.53646
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -3716,7 +4346,36 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC Arabic 2026 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left."
+          "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left.",
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0,
+                            0.084199,
+                            1,
+                            0.854279
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0,
+                            0.083754,
+                            1,
+                            0.382676
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0,
+                            0.582482,
+                            1,
+                            0.684854
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -3780,7 +4439,36 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC Arabic 2026 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left."
+          "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left.",
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0,
+                            0.084199,
+                            1,
+                            0.854279
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0,
+                            0.083754,
+                            1,
+                            0.382676
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0,
+                            0.733858,
+                            1,
+                            0.800917
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -3839,7 +4527,27 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC Arabic 2026 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0,
+                            0.083754,
+                            1,
+                            0.714091
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0,
+                            0.715779,
+                            1,
+                            0.78582
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -3898,7 +4606,27 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC Arabic 2026 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0,
+                            0.083754,
+                            1,
+                            0.714091
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0,
+                            0.793521,
+                            1,
+                            0.827647
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -3909,7 +4637,7 @@ export const CARDS: SecCard[] = [
     id: "ara-2026-hl-q7-c", topicId: "arabic-6-0", conceptId: "ara-literature-7-c",
     section: "2", questionRef: "2026 HL Q7(c)",
     stem: "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
-    questionText: "كيف تطبّق الآيات الكريمة أعلاه في حياتك اليومية بما لا يقل عن ٥٠ كلمة. أعط أمثلة عن ذلك. القسم الثاني: الشعر قال الشاعر الشنفرى الأزدي في الحماسة: أقيموا بني أمي صدورَ مَطيكم فإني إلى قومٍ سِواكم لأميلُ! فقد حمت الحاجاتُ والليلُ مقمرٌ وشُدت لِطياتٍ مطايا وأرحُلُ وفي الأرض مَنأي للكريم عن الأذى وفيها لمن خاف القِلى مُتعزَّلُ لَعَمرُكَ ما بالأرض ضيقٌ على أمرئٍ سرى راغبًا أو راهبًا وهو يعقلُ ولي دونكم أهلونَ: سيدٌ عمَلَّسٌ وأرقطَ زهلول وَعَرفاءُ جيألُ هم الأهلُ. لا مستودعُ السرِّ ذائعٌ لديهم ولا الجاني بما جَرَّ يخُذَلُ وكلٌّ ابيُّ باسلٌ. غير أنني إذا عرضت أولى الطرائدِ أبسَلُ وإن مدت الأيدي إلى الزاد لم أكن بأعجلهم إذ أجشَعُ القومِ أعجل وما ذاك إلا بَسطةٌ عن تفضلٍ عليهم وكان الأفضل المتفضِّلُ وإني كفاني فَقدُ من ليس جازياً بحُِسنى ولا في قربه مُتَعَلَّلُ أقيموا بني أمي صدورَ مَطيكم فإني إلى قومٍ سواكم لأميلُ! فقد حمت الحاجاتُ والليل مقمرٌ وشُدت لِطياتٍ مطايا وأرحُلُ وفي الأرض مَنأي للكريم عن الأذى وفيها لمن خاف القِلى مُتعزَّلُ",
+    questionText: "كيف تطبّق الآيات الكريمة أعلاه في حياتك اليومية بما لا يقل عن ٥٠ كلمة. أعط أمثلة عن ذلك.",
     totalMarks: 35,
     rubric: {
           "system": "french",
@@ -3954,7 +4682,27 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC Arabic 2026 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0,
+                            0.083754,
+                            1,
+                            0.714091
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0,
+                            0.835347,
+                            1,
+                            0.901857
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -4012,7 +4760,27 @@ export const CARDS: SecCard[] = [
                 7
           ],
           "attribution": "SEC Arabic 2026 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0,
+                            0.083754,
+                            1,
+                            0.703792
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0,
+                            0.753398,
+                            1,
+                            0.787576
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -4069,7 +4837,27 @@ export const CARDS: SecCard[] = [
                 7
           ],
           "attribution": "SEC Arabic 2026 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0,
+                            0.083754,
+                            1,
+                            0.703792
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0,
+                            0.794989,
+                            1,
+                            0.829403
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -4125,7 +4913,27 @@ export const CARDS: SecCard[] = [
                 7
           ],
           "attribution": "SEC Arabic 2026 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0,
+                            0.083754,
+                            1,
+                            0.703792
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0,
+                            0.836554,
+                            1,
+                            0.871229
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -4184,7 +4992,27 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC Arabic 2026 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.083754,
+                            1,
+                            0.687145
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.693148,
+                            1,
+                            0.759684
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -4242,7 +5070,27 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC Arabic 2026 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.083754,
+                            1,
+                            0.687145
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.767384,
+                            1,
+                            0.833842
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -4300,7 +5148,27 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC Arabic 2026 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.083754,
+                            1,
+                            0.687145
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.841045,
+                            1,
+                            0.875773
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -4673,7 +5541,27 @@ export const CARDS: SecCard[] = [
                 12
           ],
           "attribution": "SEC Arabic 2026 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The composition titles exactly as the examination printed them, with the picture the sixth title is written from. Arabic reads right to left."
+          "presentationNote": "The composition titles exactly as the examination printed them, with the picture the sixth title is written from. Arabic reads right to left.",
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0,
+                            0.084199,
+                            1,
+                            0.530731
+                      ]
+                },
+                {
+                      "p": 12,
+                      "r": [
+                            0,
+                            0.081742,
+                            1,
+                            0.464254
+                      ]
+                }
+          ]
     },
   } as SecCard,
 ];
