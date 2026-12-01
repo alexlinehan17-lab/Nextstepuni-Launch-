@@ -143,7 +143,7 @@ try {
   media.push({id:'lcvp-2026-cl-a1',...playback,...state,played:true,seeked:true});
   const arabicProof=JSON.parse(await readFile('scripts/markbank/serving-audit/release-union/boundaries-20261201/arabic-preservation-proposal.json','utf8'));
   const arabicBoundaries=JSON.parse(await readFile('scripts/markbank/serving-audit/release-union/boundaries-20261201/arabic-source-boundaries.json','utf8')).cards;
-  for (const change of arabicProof.changes) for (const width of [1440,390]) for (const theme of ['light','dark']) {
+  for (const change of (process.env.SKIP_ARABIC_REVIEW ? [] : arabicProof.changes)) for (const width of [1440,390]) for (const theme of ['light','dark']) {
     const id=change.id, cardFrame=await openCard(id,width,theme), name=`${id}-${width}-${theme}`;
     await page.screenshot({path:resolve(destination,`${name}-question.png`),animations:'disabled'});
     const trigger=cardFrame.locator('button.mb-source-material-trigger').first();

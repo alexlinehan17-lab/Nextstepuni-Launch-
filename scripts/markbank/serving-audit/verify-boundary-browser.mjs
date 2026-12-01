@@ -11,9 +11,10 @@ assert.ok([390,1440].includes(width));assert.ok(['light','dark'].includes(theme)
 const folder='scripts/markbank/serving-audit/release-union/boundaries-20261201/';
 const lcvp=JSON.parse(await readFile(folder+'lcvp-source-boundaries.json','utf8')).cards;
 const russian=JSON.parse(await readFile(folder+'russian-source-boundaries.json','utf8')).cards;
-const allAuthored=[...JSON.parse(await readFile('scripts/markbank/authored/lcvp.json','utf8')),...JSON.parse(await readFile('scripts/markbank/authored/russian-reviewed.json','utf8'))];
-const cases=allAuthored.filter(c=>lcvp[c.id]||russian[c.id]);
-assert.equal(cases.length,484);
+const arabic=JSON.parse(await readFile(folder+'arabic-preservation-proposal.json','utf8')).changes.map(c=>c.id);
+const allAuthored=[...JSON.parse(await readFile('scripts/markbank/authored/lcvp.json','utf8')),...JSON.parse(await readFile('scripts/markbank/authored/russian-reviewed.json','utf8')),...JSON.parse(await readFile('scripts/markbank/authored/arabic.json','utf8'))];
+const cases=allAuthored.filter(c=>lcvp[c.id]||russian[c.id]||arabic.includes(c.id));
+assert.equal(cases.length,552);
 const server=spawn(process.execPath,['node_modules/vite/bin/vite.js','--host','127.0.0.1','--port','5271','--strictPort'],{stdio:['ignore','pipe','pipe']});
 let serverOutput='';for(const stream of [server.stdout,server.stderr])stream.on('data',d=>serverOutput=(serverOutput+d).slice(-6000));
 const browser=await chromium.launch({headless:true}),results=[],errors=[],writes=[],pdfEvidence=[];let page;
@@ -46,7 +47,8 @@ try {
    for(let index=0;index<binding.pages.length;index++){
     if(binding.pages.length>1)await dialog.getByRole('button',{name:`Go to source page ${index+1}`,exact:true}).click();
     const slide=dialog.locator('.mb-source-reader-slide').nth(index);await slide.locator('canvas').first().waitFor({state:'attached'});
-    await slide.locator('canvas').first().evaluate(async canvas=>{for(let n=0;n<100&&(!canvas.width||!canvas.height);n++)await new Promise(r=>setTimeout(r,50));if(!canvas.width||!canvas.height)throw new Error('Empty original PDF canvas');});
+    const expected=binding.regions?.filter(r=>r.p===binding.pages[index]).length||1;
+    await slide.evaluate(async(el,count)=>{for(let n=0;n<150;n++){const canvases=[...el.querySelectorAll('canvas')];if(canvases.length===count&&canvases.every(c=>c.width>0&&c.height>0))return;await new Promise(r=>setTimeout(r,50));}throw new Error('Not every original PDF region rendered');},expected);
     assert.equal(await dialog.locator('.mb-source-reader-failed').count(),0,`${card.id}/${n}: source load`);
    }
    await page.screenshot({path:resolve(destination,`${card.id}-source-${n}.png`),animations:'disabled'});
