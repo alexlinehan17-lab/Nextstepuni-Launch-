@@ -909,5 +909,14 @@
     "sourceAndComponent": "verified: own first Greek line; original6+4split; completeABC and printed any-two5+(5+5)assessment.405cards/drop0,404oldIDs/order preserved,402otherfullobjects exact.",
     "checks": "277unique required/focused/Atlas checks pass after9-test Atlas rerun,167coverage checks, configuredtypes, TS test lint and source replay pass. Source gate syntax checked; ESLint excludes the .mjs file by repo config. Canonical27paper remeasurement zeroopen/zeroorphans retains350historicexclusions.",
     "browserAndRelease": "12-mode approved-design review prepared; no visual acceptance or release claim."
+  },
+  "physics2013OwnQuestion": {
+    "cardId": "phys-2013-ol-q3-ii",
+    "evidence": [
+      "physics-2013-own-question-20261202.json",
+      "physics-2013-preservation-20261202.json"
+    ],
+    "checks": "597tests/6suites, configuredtypes, scopedlint and source replay pass.4059IDs/order/totals/tariffs/rows retained;4058otherobjects exact. Bothoriginal/publicPDFhashes and3owncrops verified.",
+    "remaining": "Approved four-mode actual image review, final-main narrow release and live verification."
   }
 }

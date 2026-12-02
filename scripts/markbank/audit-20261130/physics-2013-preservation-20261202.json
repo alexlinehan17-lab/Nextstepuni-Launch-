@@ -1,0 +1,21 @@
+{
+  "base": "ce640a036e3182be75a613cb39b0bd7a8722719a",
+  "cards": 4059,
+  "cardIdsAndOrder": "unchanged",
+  "changed": [
+    {
+      "cardId": "phys-2013-ol-q3-ii",
+      "fields": [
+        "additionalSourceMaterials",
+        "sourceMaterial"
+      ]
+    }
+  ],
+  "otherFullObjects": 4058,
+  "allQuestionWordingRowsTotalsAndTariffs": "unchanged",
+  "fingerprint": {
+    "before": "1372bdf8976f9af1",
+    "after": "c4d62e46be529c42"
+  },
+  "checks": "597 tests across6 suites, configuredtesttypes, scopedlint and original source replay pass. Replay verifies100source-derived cards, three rejected invalid routes and allthree own-task crops/bindings."
+}

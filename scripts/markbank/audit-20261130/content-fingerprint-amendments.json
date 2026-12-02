@@ -188,7 +188,7 @@
       "cardsUnchanged": 4059,
       "refsHashUnchanged": "c8412e48ab29b939",
       "before": "70f52ffc394db870",
-      "after": "1372bdf8976f9af1",
+      "after": "c4d62e46be529c42",
       "sourceEvidence": "source-followup.json",
       "change": "One original six-mark partial-credit alternative restored; existing rows, card fields and all other Physics cards byte-equivalent in authored data.",
       "originalIssuesFollowup": {
@@ -196,6 +196,12 @@
         "after": "1372bdf8976f9af1",
         "evidence": "physics-preservation.json",
         "reason": "Five source-bound repairs; all 4059 identities/order/totals/tariffs/questions and 4054 other complete objects preserved."
+      },
+      "ownQuestionFollowup": {
+        "before": "1372bdf8976f9af1",
+        "after": "c4d62e46be529c42",
+        "evidence": "physics-2013-own-question-20261202.json",
+        "reason": "Only original Q3(ii), its common stem and own scheme readers added; all4059IDs/order/totals/tariffs/rows retained,4058otherobjects exact."
       }
     },
     {
