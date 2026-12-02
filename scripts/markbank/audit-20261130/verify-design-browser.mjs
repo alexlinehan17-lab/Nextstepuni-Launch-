@@ -250,7 +250,7 @@ try {
       if (id === 'ara-2021-ol-q10-d') assert.ok((await question.textContent()).includes('(فنجانَ - فنجانِ - فنجانُ)'));
       await captureScrolls(name, 'question');
       await captureReader(page.getByRole('button', { name: /Read OFFICIAL SOURCE/i }), `${name}-question`, item.binding, viewport.width === 390 ? 200 : 100);
-      if (id === 'ara-2023-ol-q12-b') await captureFigure(page.getByRole('button', { name: 'Enlarge: Printed question', exact: true }), `${name}-question`);
+      if (id === 'ara-2023-ol-q12-b') await captureFigure(page.getByRole('button', { name: 'Enlarge: Figure', exact: true }), `${name}-question`);
       await page.getByRole('button', { name: 'Reveal the marking scheme', exact: true }).click();
       await captureScrolls(name, 'answer-untouched');
       const answer = item.correction.set.rows?.[0].verbatim ?? item.authoredBefore.rows[0].verbatim;
