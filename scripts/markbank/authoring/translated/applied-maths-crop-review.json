@@ -19,126 +19,126 @@
     {
       "year": 2011,
       "level": "higher",
-      "ledgerSha256": "815b9191caf737d43fb5801040806b9df5483377247d27afc197262f935e2681",
+      "ledgerSha256": "c86f02c7105564b5cca70ca44989bd06a6fcd2ee5554e141198403a1e2816286",
       "paperRegions": 10,
       "review": "Actual rendered question crops inspected"
     },
     {
       "year": 2011,
       "level": "ordinary",
-      "ledgerSha256": "815b9191caf737d43fb5801040806b9df5483377247d27afc197262f935e2681",
+      "ledgerSha256": "c86f02c7105564b5cca70ca44989bd06a6fcd2ee5554e141198403a1e2816286",
       "paperRegions": 9,
       "review": "Actual rendered question crops inspected"
     },
     {
       "year": 2012,
       "level": "higher",
-      "ledgerSha256": "f896232059d93d5f286262600d3014035ff0ef37e82f8c8f15f81bde00abdbb3",
+      "ledgerSha256": "82d75b80db51da2584ef64532d86874682379ab7fbc321afe881889ebc134a3f",
       "paperRegions": 10,
       "review": "Actual rendered question crops inspected"
     },
     {
       "year": 2012,
       "level": "ordinary",
-      "ledgerSha256": "f896232059d93d5f286262600d3014035ff0ef37e82f8c8f15f81bde00abdbb3",
+      "ledgerSha256": "82d75b80db51da2584ef64532d86874682379ab7fbc321afe881889ebc134a3f",
       "paperRegions": 9,
       "review": "Actual rendered question crops inspected"
     },
     {
       "year": 2013,
       "level": "higher",
-      "ledgerSha256": "320f376318fa928522488201804355882421365e45e6ba8be136b5d033f50899",
+      "ledgerSha256": "0a49d8bc0a6be232952e98822a78708487c0f30ae8c173d88de9b586218dbd7b",
       "paperRegions": 10,
       "review": "Actual rendered question crops inspected"
     },
     {
       "year": 2013,
       "level": "ordinary",
-      "ledgerSha256": "320f376318fa928522488201804355882421365e45e6ba8be136b5d033f50899",
+      "ledgerSha256": "0a49d8bc0a6be232952e98822a78708487c0f30ae8c173d88de9b586218dbd7b",
       "paperRegions": 9,
       "review": "Actual rendered question crops inspected"
     },
     {
       "year": 2014,
       "level": "higher",
-      "ledgerSha256": "4fcd79c5eb2e4aa7434c8b945ea76c62dcfdce80fee6f2c5c45c1bf41ccda9a0",
+      "ledgerSha256": "223a82807d829df5ada72b84021a4e547c974cb05d3826c687c5122e8f131d12",
       "paperRegions": 10,
       "review": "Actual rendered question crops inspected"
     },
     {
       "year": 2014,
       "level": "ordinary",
-      "ledgerSha256": "4fcd79c5eb2e4aa7434c8b945ea76c62dcfdce80fee6f2c5c45c1bf41ccda9a0",
+      "ledgerSha256": "223a82807d829df5ada72b84021a4e547c974cb05d3826c687c5122e8f131d12",
       "paperRegions": 9,
       "review": "Actual rendered question crops inspected"
     },
     {
       "year": 2015,
       "level": "higher",
-      "ledgerSha256": "33c3237bfcf3eec5819bffd97eba09e6ea8209bdd1a67af48e0705dbae797e33",
+      "ledgerSha256": "8a9dee2ad89fd1a2c707793a858dbbea78dd560c831ad778e0c79c2ee0b19a92",
       "paperRegions": 11,
       "review": "Actual rendered question crops inspected"
     },
     {
       "year": 2015,
       "level": "ordinary",
-      "ledgerSha256": "33c3237bfcf3eec5819bffd97eba09e6ea8209bdd1a67af48e0705dbae797e33",
+      "ledgerSha256": "8a9dee2ad89fd1a2c707793a858dbbea78dd560c831ad778e0c79c2ee0b19a92",
       "paperRegions": 9,
       "review": "Actual rendered question crops inspected"
     },
     {
       "year": 2016,
       "level": "higher",
-      "ledgerSha256": "da716c7a939df0d85943ec3c8c5abcf88596802deb2450933f28439d895dcd62",
+      "ledgerSha256": "c352ff3f4a3278f20c8fc44dfdbb6f5935a7a99a7b952e289fc692727f687f67",
       "paperRegions": 10,
       "review": "Actual rendered question crops inspected"
     },
     {
       "year": 2016,
       "level": "ordinary",
-      "ledgerSha256": "da716c7a939df0d85943ec3c8c5abcf88596802deb2450933f28439d895dcd62",
+      "ledgerSha256": "c352ff3f4a3278f20c8fc44dfdbb6f5935a7a99a7b952e289fc692727f687f67",
       "paperRegions": 9,
       "review": "Actual rendered question crops inspected"
     },
     {
       "year": 2017,
       "level": "higher",
-      "ledgerSha256": "1c236c026bf53fe150b5c27d3be78001965781cab1b2ca5b5526588a92577831",
+      "ledgerSha256": "9c623d8a7c3d506d41f180dde4b24a38cd2ef272675a5a0f399bf62955d8769d",
       "paperRegions": 10,
       "review": "Actual rendered question crops inspected"
     },
     {
       "year": 2017,
       "level": "ordinary",
-      "ledgerSha256": "1c236c026bf53fe150b5c27d3be78001965781cab1b2ca5b5526588a92577831",
+      "ledgerSha256": "9c623d8a7c3d506d41f180dde4b24a38cd2ef272675a5a0f399bf62955d8769d",
       "paperRegions": 9,
       "review": "Actual rendered question crops inspected"
     },
     {
       "year": 2018,
       "level": "higher",
-      "ledgerSha256": "cbcd0c57f19b18202a3ee507f0054ade824afe4b36c927943f09d3906a9a6322",
+      "ledgerSha256": "0fb5abba648b0a2fbee7bc6db11505194149f3ef4907657fc09f7a737e5a1241",
       "paperRegions": 10,
       "review": "Actual rendered question crops inspected"
     },
     {
       "year": 2018,
       "level": "ordinary",
-      "ledgerSha256": "cbcd0c57f19b18202a3ee507f0054ade824afe4b36c927943f09d3906a9a6322",
+      "ledgerSha256": "0fb5abba648b0a2fbee7bc6db11505194149f3ef4907657fc09f7a737e5a1241",
       "paperRegions": 9,
       "review": "Actual rendered question crops inspected"
     },
     {
       "year": 2019,
       "level": "higher",
-      "ledgerSha256": "0cc06d1f781432adebf9141aa8230a83530ab0b0c5566b6086e11411f2fd19de",
+      "ledgerSha256": "20e65892c278a79e2b0ddecd6afefa2a5d85d4091adc230f47ed486b59011f79",
       "paperRegions": 10,
       "review": "Actual rendered question crops inspected"
     },
     {
       "year": 2019,
       "level": "ordinary",
-      "ledgerSha256": "0cc06d1f781432adebf9141aa8230a83530ab0b0c5566b6086e11411f2fd19de",
+      "ledgerSha256": "20e65892c278a79e2b0ddecd6afefa2a5d85d4091adc230f47ed486b59011f79",
       "paperRegions": 9,
       "review": "Actual rendered question crops inspected"
     },
@@ -152,70 +152,70 @@
     {
       "year": 2021,
       "level": "higher",
-      "ledgerSha256": "f42dc4469cc637f1f83abd42475d753b6bf5d37ae2bb63c900e21bc1315a3d28",
+      "ledgerSha256": "b5bba40011bbc119e8b94f51c3e0901bc3aa3769d416def264efad661e4945c5",
       "paperRegions": 10,
       "review": "Actual rendered question crops inspected"
     },
     {
       "year": 2021,
       "level": "ordinary",
-      "ledgerSha256": "f42dc4469cc637f1f83abd42475d753b6bf5d37ae2bb63c900e21bc1315a3d28",
+      "ledgerSha256": "b5bba40011bbc119e8b94f51c3e0901bc3aa3769d416def264efad661e4945c5",
       "paperRegions": 9,
       "review": "Actual rendered question crops inspected"
     },
     {
       "year": 2022,
       "level": "higher",
-      "ledgerSha256": "14b73a28d35568dc33ba032eec5eb4242cf19735f7ddf12b4215fc7e07ae899f",
+      "ledgerSha256": "d8aaf595c1164ed58900f51b7a76594ffa27379d51f54d964138512fcda25e88",
       "paperRegions": 10,
       "review": "Actual rendered question crops inspected"
     },
     {
       "year": 2022,
       "level": "ordinary",
-      "ledgerSha256": "14b73a28d35568dc33ba032eec5eb4242cf19735f7ddf12b4215fc7e07ae899f",
+      "ledgerSha256": "d8aaf595c1164ed58900f51b7a76594ffa27379d51f54d964138512fcda25e88",
       "paperRegions": 10,
       "review": "Actual rendered question crops inspected"
     },
     {
       "year": 2023,
       "level": "higher",
-      "ledgerSha256": "8548d8920b6c8a8762a846cdf6b671c17da68de95c7af1adf415f5a04a060911",
+      "ledgerSha256": "49d89449b3f1652f9d7e099b2182444987e73c7cde2b015a55e9d7dde7896aec",
       "paperRegions": 35,
       "review": "Full-page question regions inspected during complete booklet visual sweep"
     },
     {
       "year": 2023,
       "level": "ordinary",
-      "ledgerSha256": "8548d8920b6c8a8762a846cdf6b671c17da68de95c7af1adf415f5a04a060911",
+      "ledgerSha256": "49d89449b3f1652f9d7e099b2182444987e73c7cde2b015a55e9d7dde7896aec",
       "paperRegions": 35,
       "review": "Full-page question regions inspected during complete booklet visual sweep"
     },
     {
       "year": 2024,
       "level": "higher",
-      "ledgerSha256": "298b33c39f2c8f308fca07177b5144ed5e18a74cdf40505a39ee1cfafc3c7e2e",
+      "ledgerSha256": "a6fc1c1a7519500bd23a6431288a4cf0af1fbafea1f01a78d4793930bef94e3b",
       "paperRegions": 37,
       "review": "Full-page question regions inspected during complete booklet visual sweep"
     },
     {
       "year": 2024,
       "level": "ordinary",
-      "ledgerSha256": "298b33c39f2c8f308fca07177b5144ed5e18a74cdf40505a39ee1cfafc3c7e2e",
+      "ledgerSha256": "a6fc1c1a7519500bd23a6431288a4cf0af1fbafea1f01a78d4793930bef94e3b",
       "paperRegions": 34,
       "review": "Full-page question regions inspected during complete booklet visual sweep"
     },
     {
       "year": 2025,
       "level": "higher",
-      "ledgerSha256": "1cb25b3b853af1571ebbc5ed7ac272263950135d755a2b36a0032872dc8e96ee",
+      "ledgerSha256": "84206f1a2006cacf86e519b4680f629da88fae21133da1ce47616b90c175c497",
       "paperRegions": 37,
       "review": "Full-page question regions inspected during complete booklet visual sweep"
     },
     {
       "year": 2025,
       "level": "ordinary",
-      "ledgerSha256": "1cb25b3b853af1571ebbc5ed7ac272263950135d755a2b36a0032872dc8e96ee",
+      "ledgerSha256": "84206f1a2006cacf86e519b4680f629da88fae21133da1ce47616b90c175c497",
       "paperRegions": 35,
       "review": "Full-page question regions inspected during complete booklet visual sweep"
     },
