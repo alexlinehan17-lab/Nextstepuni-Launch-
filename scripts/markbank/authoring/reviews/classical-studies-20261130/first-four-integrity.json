@@ -1,0 +1,111 @@
+{
+  "at": "2026-11-30T12:44:17.440836+00:00",
+  "purpose": "Integrity of four independent source-reading records, not application coverage or completion",
+  "sittings": [
+    {
+      "sitting": "2026-hl",
+      "asks": 33,
+      "readerRows": 34,
+      "readerUniqueKeys": 34,
+      "sectionAMarks": 200,
+      "sources": [
+        {
+          "role": "paper",
+          "sha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+          "pdfPages": 32
+        },
+        {
+          "role": "illustrations",
+          "sha256": "bea6c17118f9026a036136a7e8132dc355038929bc223ec0f6e6ceb21707e2bb",
+          "pdfPages": 8
+        },
+        {
+          "role": "scheme",
+          "sha256": "10c44004ee415e7918ee760f5ab3d9032238ceef7b89aedc13232a25c9e2e9cc",
+          "pdfPages": 16
+        }
+      ]
+    },
+    {
+      "sitting": "2026-ol",
+      "asks": 41,
+      "readerRows": 45,
+      "readerUniqueKeys": 44,
+      "sectionAMarks": 300,
+      "sources": [
+        {
+          "role": "paper",
+          "sha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+          "pdfPages": 28
+        },
+        {
+          "role": "illustrations",
+          "sha256": "fb9db94d528998b75b022dedb7e5dbe195940911c2625af7503932c39bb7b01e",
+          "pdfPages": 12
+        },
+        {
+          "role": "scheme",
+          "sha256": "d69ab0fd3a3059e3874f72bf344cbd21cab9070789505f00546378cd3dfc8c8e",
+          "pdfPages": 13
+        }
+      ]
+    },
+    {
+      "sitting": "2025-hl",
+      "asks": 33,
+      "readerRows": 37,
+      "readerUniqueKeys": 37,
+      "sectionAMarks": 200,
+      "sources": [
+        {
+          "role": "paper",
+          "sha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+          "pdfPages": 32
+        },
+        {
+          "role": "illustrations",
+          "sha256": "aa65cbcd4f3d8d47b59c44e429012aa54921cdce3eea4dafa68ba41179ef3bfa",
+          "pdfPages": 8
+        },
+        {
+          "role": "scheme",
+          "sha256": "2338e1ec70bdaf769914c5566d7a46ff95cf81693bbf15cc3f2893ca35fb9e47",
+          "pdfPages": 14
+        }
+      ]
+    },
+    {
+      "sitting": "2025-ol",
+      "asks": 49,
+      "readerRows": 43,
+      "readerUniqueKeys": 43,
+      "sectionAMarks": 300,
+      "sources": [
+        {
+          "role": "paper",
+          "sha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+          "pdfPages": 28
+        },
+        {
+          "role": "illustrations",
+          "sha256": "ae187a2ab46c9dc44364dca42f596e62699f60ce5fac3a2f8f2cb76e82ac2306",
+          "pdfPages": 8
+        },
+        {
+          "role": "scheme",
+          "sha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+          "pdfPages": 16
+        }
+      ]
+    }
+  ],
+  "asksCounted": 156,
+  "readerRows": 159,
+  "readerUniqueKeys": 158,
+  "papersStillUnread": 29,
+  "newCardsAuthored": 0,
+  "allTrackedChangesWithinReviewFolder": true,
+  "applicationAndSharedReaderChanged": false,
+  "sourcePdfHashesVerified": 12,
+  "result": "pass"
+}

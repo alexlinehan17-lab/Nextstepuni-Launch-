@@ -1,0 +1,719 @@
+{
+  "sitting": "2023-ol",
+  "readAt": "2026-11-30T13:27:23.208952+00:00",
+  "method": "Independent visual paper reading plus scheme cross-check, recorded before existing-reader output",
+  "asksCounted": 54,
+  "newCardsAuthored": 0,
+  "questionPagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28
+  ],
+  "paperXPagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "schemePagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "individualQuestionRendersInspected": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    21
+  ],
+  "individualWrittenSchemeRendersInspected": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "individualIllustrationRendersInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "inspectionNote": "All source overviews inspected and full question and written-scheme text read. Question-bearing paper pages and written marking pages inspected individually. RSR scheme pages 4-5 are outside this written-examination ledger. Paper p17 inspected in both PyMuPDF and PDFium; the same purple image region appears in both.",
+  "asks": [
+    {
+      "address": "Q1(a)",
+      "question": 1,
+      "part": "a",
+      "paperPage": 3,
+      "schemePage": 6,
+      "marks": 6,
+      "choice": {
+        "answer": 1,
+        "options": [
+          "A",
+          "B",
+          "C"
+        ],
+        "keepTogether": true
+      },
+      "markingComponents": {
+        "GreekName": 2,
+        "RomanName": 2,
+        "Role": 2
+      },
+      "note": "One selected goddess grid, all three images retained. Scheme supplies Greek names only; no invented Roman names or roles."
+    },
+    {
+      "address": "Q1(b)",
+      "question": 1,
+      "part": "b",
+      "paperPage": 3,
+      "schemePage": 6,
+      "marks": 5,
+      "markingComponents": {
+        "detail": 3,
+        "explanation": 2
+      },
+      "note": "One coherent request to explain how a detail helped identification; no separately printed identification request."
+    },
+    {
+      "address": "Q1(c)",
+      "question": 1,
+      "part": "c",
+      "paperPage": 3,
+      "schemePage": 6,
+      "marks": 10
+    },
+    {
+      "address": "Q1(d-opinion)",
+      "question": 1,
+      "part": "d-opinion",
+      "paperPage": 3,
+      "schemePage": 6,
+      "marks": 3,
+      "note": "The paper explicitly requests an opinion and then an explanation; the scheme gives separate marks. Preserve the full question and paired explanation context."
+    },
+    {
+      "address": "Q1(d-explanation)",
+      "question": 1,
+      "part": "d-explanation",
+      "paperPage": 3,
+      "schemePage": 6,
+      "marks": 6,
+      "note": "Separately requested and marked explanation. Preserve the opinion prompt and all required evidence/context; no invented wording."
+    },
+    {
+      "address": "Q2(a)",
+      "question": 2,
+      "part": "a",
+      "paperPage": 4,
+      "schemePage": 6,
+      "marks": 2
+    },
+    {
+      "address": "Q2(b)",
+      "question": 2,
+      "part": "b",
+      "paperPage": 4,
+      "schemePage": 6,
+      "marks": 12
+    },
+    {
+      "address": "Q2(c)",
+      "question": 2,
+      "part": "c",
+      "paperPage": 4,
+      "schemePage": 6,
+      "marks": 10
+    },
+    {
+      "address": "Q2(d)",
+      "question": 2,
+      "part": "d",
+      "paperPage": 4,
+      "schemePage": 6,
+      "marks": 6
+    },
+    {
+      "address": "Q3(a)",
+      "question": 3,
+      "part": "a",
+      "paperPage": 5,
+      "schemePage": 7,
+      "marks": 3
+    },
+    {
+      "address": "Q3(b)",
+      "question": 3,
+      "part": "b",
+      "paperPage": 5,
+      "schemePage": 7,
+      "marks": 6
+    },
+    {
+      "address": "Q3(c)",
+      "question": 3,
+      "part": "c",
+      "paperPage": 5,
+      "schemePage": 7,
+      "marks": 3
+    },
+    {
+      "address": "Q3(d)",
+      "question": 3,
+      "part": "d",
+      "paperPage": 5,
+      "schemePage": 7,
+      "marks": 6
+    },
+    {
+      "address": "Q3(e-opinion)",
+      "question": 3,
+      "part": "e-opinion",
+      "paperPage": 5,
+      "schemePage": 7,
+      "marks": 4,
+      "note": "The paper explicitly requests an opinion and then an explanation; the scheme gives separate marks. Preserve the full question and paired explanation context."
+    },
+    {
+      "address": "Q3(e-explanation)",
+      "question": 3,
+      "part": "e-explanation",
+      "paperPage": 5,
+      "schemePage": 7,
+      "marks": 8,
+      "note": "Separately requested and marked explanation. Preserve the opinion prompt and all required evidence/context; no invented wording."
+    },
+    {
+      "address": "Q4(a-i)",
+      "question": 4,
+      "part": "a-i",
+      "paperPage": 6,
+      "schemePage": 7,
+      "marks": 8,
+      "note": "Choose phalanx or legion, two selected features. One task, 1-4 marks each; keep both alternatives."
+    },
+    {
+      "address": "Q4(a-ii)",
+      "question": 4,
+      "part": "a-ii",
+      "paperPage": 6,
+      "schemePage": 7,
+      "marks": 5,
+      "note": "Distinct printed question about military culture; retain the chosen formation context."
+    },
+    {
+      "address": "Q4(b)",
+      "question": 4,
+      "part": "b",
+      "paperPage": 7,
+      "schemePage": 7,
+      "marks": 4,
+      "note": "Retain the chosen military event and relevant earlier context."
+    },
+    {
+      "address": "Q4(c)",
+      "question": 4,
+      "part": "c",
+      "paperPage": 7,
+      "schemePage": 7,
+      "marks": 5,
+      "note": "Retain the chosen military event and relevant earlier context."
+    },
+    {
+      "address": "Q4(d)",
+      "question": 4,
+      "part": "d",
+      "paperPage": 7,
+      "schemePage": 7,
+      "marks": 8,
+      "note": "Retain the chosen military event and relevant earlier context."
+    },
+    {
+      "address": "Q5(a)",
+      "question": 5,
+      "part": "a",
+      "paperPage": 8,
+      "schemePage": 8,
+      "marks": 10,
+      "taskType": "matching",
+      "responseCount": 4,
+      "markingComponents": [
+        3,
+        3,
+        2,
+        2
+      ],
+      "note": "Choose four of six terms; one matching task, allocation in any order. All six definitions and scheme matches retained."
+    },
+    {
+      "address": "Q5(b)",
+      "question": 5,
+      "part": "b",
+      "paperPage": 8,
+      "schemePage": 8,
+      "marks": 12,
+      "note": "Choose Image H or I and describe, one task retaining both images."
+    },
+    {
+      "address": "Q5(c)",
+      "question": 5,
+      "part": "c",
+      "paperPage": 8,
+      "schemePage": 8,
+      "marks": 8
+    },
+    {
+      "address": "Q6(a)",
+      "question": 6,
+      "part": "a",
+      "paperPage": 9,
+      "schemePage": 8,
+      "marks": 20,
+      "responseCount": 2,
+      "markingPerResponse": {
+        "name": 1,
+        "description": 9
+      },
+      "note": "Any two tragedy characters, one open-choice task. Scheme accepts Chorus."
+    },
+    {
+      "address": "Q6(b)",
+      "question": 6,
+      "part": "b",
+      "paperPage": 9,
+      "schemePage": 8,
+      "marks": 3,
+      "taskType": "true-false",
+      "responseCount": 3,
+      "marksPerResponse": 1,
+      "note": "One true/false task despite printed (i)-(iii), CARD-STANDARD 10c."
+    },
+    {
+      "address": "Q6(c)",
+      "question": 6,
+      "part": "c",
+      "paperPage": 9,
+      "schemePage": 8,
+      "marks": 7
+    },
+    {
+      "address": "Q7(a)",
+      "question": 7,
+      "part": "a",
+      "paperPage": 10,
+      "schemePage": 9,
+      "marks": 15
+    },
+    {
+      "address": "Q7(b)",
+      "question": 7,
+      "part": "b",
+      "paperPage": 10,
+      "schemePage": 9,
+      "marks": 6,
+      "responseCount": 2,
+      "markingComponents": [
+        4,
+        2
+      ],
+      "note": "Two chosen differences, one comparison task."
+    },
+    {
+      "address": "Q7(c-opinion)",
+      "question": 7,
+      "part": "c-opinion",
+      "paperPage": 10,
+      "schemePage": 9,
+      "marks": 2,
+      "note": "The paper explicitly requests an opinion and then an explanation; the scheme gives separate marks. Preserve the full question and paired explanation context."
+    },
+    {
+      "address": "Q7(c-explanation)",
+      "question": 7,
+      "part": "c-explanation",
+      "paperPage": 10,
+      "schemePage": 9,
+      "marks": 7,
+      "note": "Separately requested and marked explanation. Preserve the opinion prompt and all required evidence/context; no invented wording."
+    },
+    {
+      "address": "Q8(a)",
+      "question": 8,
+      "part": "a",
+      "paperPage": 11,
+      "schemePage": 9,
+      "marks": 8,
+      "taskType": "matching",
+      "responseCount": 4,
+      "marksPerResponse": 2,
+      "note": "One matching task under 10c."
+    },
+    {
+      "address": "Q8(b)",
+      "question": 8,
+      "part": "b",
+      "paperPage": 11,
+      "schemePage": 9,
+      "marks": 12
+    },
+    {
+      "address": "Q8(c)",
+      "question": 8,
+      "part": "c",
+      "paperPage": 11,
+      "schemePage": 9,
+      "marks": 10,
+      "responseCount": 2,
+      "marksPerResponse": 5,
+      "note": "Two candidate-selected moments, one task; 1-5 marks each."
+    },
+    {
+      "address": "Q9(a-emotion)",
+      "question": 9,
+      "part": "a-emotion",
+      "paperPage": 12,
+      "schemePage": 9,
+      "marks": 4,
+      "note": "Distinct labelled response with separately printed marks; preserve both full extracts and shared emotion context."
+    },
+    {
+      "address": "Q9(a-text-a-phrase)",
+      "question": 9,
+      "part": "a-text-a-phrase",
+      "paperPage": 12,
+      "schemePage": 9,
+      "marks": 3,
+      "note": "Distinct labelled response with separately printed marks; preserve both full extracts and shared emotion context."
+    },
+    {
+      "address": "Q9(a-text-b-phrase)",
+      "question": 9,
+      "part": "a-text-b-phrase",
+      "paperPage": 12,
+      "schemePage": 9,
+      "marks": 3,
+      "note": "Distinct labelled response with separately printed marks; preserve both full extracts and shared emotion context."
+    },
+    {
+      "address": "Q9(b)",
+      "question": 9,
+      "part": "b",
+      "paperPage": 12,
+      "schemePage": 9,
+      "marks": 7,
+      "note": "Describe either Text A or B; one choice retaining both."
+    },
+    {
+      "address": "Q9(c-opinion)",
+      "question": 9,
+      "part": "c-opinion",
+      "paperPage": 13,
+      "schemePage": 10,
+      "marks": 1,
+      "note": "The paper explicitly requests an opinion and then an explanation; the scheme gives separate marks. Preserve the full question and paired explanation context."
+    },
+    {
+      "address": "Q9(c-explanation)",
+      "question": 9,
+      "part": "c-explanation",
+      "paperPage": 13,
+      "schemePage": 10,
+      "marks": 12,
+      "note": "Separately requested and marked explanation. Preserve the opinion prompt and all required evidence/context; no invented wording."
+    },
+    {
+      "address": "Q10(a)",
+      "question": 10,
+      "part": "a",
+      "paperPage": 14,
+      "schemePage": 10,
+      "marks": 10,
+      "note": "Explain either Text A or B; retain both poems and actual indicative answers."
+    },
+    {
+      "address": "Q10(b-opinion)",
+      "question": 10,
+      "part": "b-opinion",
+      "paperPage": 14,
+      "schemePage": 10,
+      "marks": 2,
+      "note": "The paper explicitly requests an opinion and then an explanation; the scheme gives separate marks. Preserve the full question and paired explanation context."
+    },
+    {
+      "address": "Q10(b-explanation)",
+      "question": 10,
+      "part": "b-explanation",
+      "paperPage": 14,
+      "schemePage": 10,
+      "marks": 10,
+      "note": "Separately requested and marked explanation. Preserve the opinion prompt and all required evidence/context; no invented wording."
+    },
+    {
+      "address": "Q10(c)",
+      "question": 10,
+      "part": "c",
+      "paperPage": 15,
+      "schemePage": 10,
+      "marks": 8,
+      "responseCount": 2,
+      "marksPerResponse": 4,
+      "note": "At least two chosen life points, one task; 1-4 marks each."
+    },
+    {
+      "address": "Q11(a)",
+      "question": 11,
+      "part": "a",
+      "paperPage": 16,
+      "schemePage": 11,
+      "marks": 20,
+      "paperContinuationPages": [
+        17
+      ],
+      "choice": {
+        "answer": 1,
+        "options": [
+          "i: Image Y",
+          "ii: Image Z"
+        ],
+        "keepTogether": true
+      },
+      "responseCount": 4,
+      "marksPerResponse": 5,
+      "note": "One printed choice of building, all four labels. Retain both full diagrams and all eight scheme answers."
+    },
+    {
+      "address": "Q11(b)",
+      "question": 11,
+      "part": "b",
+      "paperPage": 18,
+      "schemePage": 11,
+      "marks": 30,
+      "choice": {
+        "answer": 1,
+        "options": [
+          "i",
+          "ii",
+          "iii"
+        ],
+        "keepTogether": true
+      },
+      "markingComponents": {
+        "development": 10,
+        "overallQuality": 20
+      },
+      "note": "Three alternative prompts, same marking. This year uses 10 development plus 20 quality. Keep the source descriptor-heading conflict."
+    },
+    {
+      "address": "Q12(a)",
+      "question": 12,
+      "part": "a",
+      "paperPage": 21,
+      "schemePage": 12,
+      "marks": null,
+      "sharedQuestionMarks": {
+        "label": "Question 12",
+        "totalMarks": 50,
+        "schemePage": 12
+      },
+      "schemeContinuationPages": [
+        13
+      ],
+      "note": "Separate printed part without allocated marks; retain shared whole-question conditions and never invent 25/25."
+    },
+    {
+      "address": "Q12(b)",
+      "question": 12,
+      "part": "b",
+      "paperPage": 21,
+      "schemePage": 12,
+      "marks": null,
+      "sharedQuestionMarks": {
+        "label": "Question 12",
+        "totalMarks": 50,
+        "schemePage": 12
+      },
+      "schemeContinuationPages": [
+        13
+      ],
+      "note": "Separate printed part without allocated marks; retain shared whole-question conditions and never invent 25/25."
+    },
+    {
+      "address": "Q13(a)",
+      "question": 13,
+      "part": "a",
+      "paperPage": 21,
+      "schemePage": 12,
+      "marks": null,
+      "sharedQuestionMarks": {
+        "label": "Question 13",
+        "totalMarks": 50,
+        "schemePage": 12
+      },
+      "schemeContinuationPages": [
+        13
+      ],
+      "note": "Separate printed part without allocated marks; retain shared whole-question conditions and never invent 25/25."
+    },
+    {
+      "address": "Q13(b)",
+      "question": 13,
+      "part": "b",
+      "paperPage": 21,
+      "schemePage": 12,
+      "marks": null,
+      "sharedQuestionMarks": {
+        "label": "Question 13",
+        "totalMarks": 50,
+        "schemePage": 12
+      },
+      "schemeContinuationPages": [
+        13
+      ],
+      "note": "Separate printed part without allocated marks; retain shared whole-question conditions and never invent 25/25."
+    },
+    {
+      "address": "Q14(a)",
+      "question": 14,
+      "part": "a",
+      "paperPage": 21,
+      "schemePage": 12,
+      "marks": null,
+      "sharedQuestionMarks": {
+        "label": "Question 14",
+        "totalMarks": 50,
+        "schemePage": 12
+      },
+      "schemeContinuationPages": [
+        13
+      ],
+      "note": "Separate printed part without allocated marks; retain shared whole-question conditions and never invent 25/25."
+    },
+    {
+      "address": "Q14(b)",
+      "question": 14,
+      "part": "b",
+      "paperPage": 21,
+      "schemePage": 12,
+      "marks": null,
+      "sharedQuestionMarks": {
+        "label": "Question 14",
+        "totalMarks": 50,
+        "schemePage": 12
+      },
+      "schemeContinuationPages": [
+        13
+      ],
+      "note": "Separate printed part without allocated marks; retain shared whole-question conditions and never invent 25/25."
+    },
+    {
+      "address": "Q15",
+      "question": 15,
+      "part": "",
+      "paperPage": 21,
+      "schemePage": 12,
+      "marks": 50,
+      "schemeContinuationPages": [
+        13
+      ],
+      "markingComponents": {
+        "development": 30,
+        "overallQuality": 20
+      }
+    },
+    {
+      "address": "Q16(a)",
+      "question": 16,
+      "part": "a",
+      "paperPage": 21,
+      "schemePage": 12,
+      "marks": null,
+      "sharedQuestionMarks": {
+        "label": "Question 16",
+        "totalMarks": 50,
+        "schemePage": 12
+      },
+      "schemeContinuationPages": [
+        13
+      ],
+      "note": "Separate printed part without allocated marks; retain shared whole-question conditions and never invent 25/25. For Q16(a) choose one temple; Q16(b) requires both."
+    },
+    {
+      "address": "Q16(b)",
+      "question": 16,
+      "part": "b",
+      "paperPage": 21,
+      "schemePage": 12,
+      "marks": null,
+      "sharedQuestionMarks": {
+        "label": "Question 16",
+        "totalMarks": 50,
+        "schemePage": 12
+      },
+      "schemeContinuationPages": [
+        13
+      ],
+      "note": "Separate printed part without allocated marks; retain shared whole-question conditions and never invent 25/25. For Q16(a) choose one temple; Q16(b) requires both."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "readerPath": "scripts/markbank/authoring/cl_paper.py",
+  "readerSha256": "728548820a996266f2002037ff3aa00e315556c1d8b1e1ffa9e6e853c2cc87f1",
+  "readerRows": 88,
+  "readerUniqueKeys": 88,
+  "independentAsks": 99,
+  "difference": 11,
+  "changes": [
+    {
+      "address": "T5 Q(iii)(a)",
+      "delta": 1,
+      "paperPage": 4,
+      "schemePage": 16,
+      "reason": "Separate place and jailors\u2019 attitudes; scheme 5+10+10, first-reader interpretation 5+20."
+    },
+    {
+      "address": "T6 Q(i)(a)",
+      "delta": 1,
+      "paperPage": 4,
+      "schemePage": 18,
+      "reason": "Fixed Odysseus and Aeneas reasons, five marks each."
+    },
+    {
+      "address": "T6 Q(ii)(a)",
+      "delta": 1,
+      "paperPage": 4,
+      "schemePage": 19,
+      "reason": "Fixed Poseidon and Athena explanations, ten each."
+    },
+    {
+      "address": "T8 Q(iv)(a)",
+      "delta": 1,
+      "paperPage": 6,
+      "schemePage": 27,
+      "reason": "Statue identity and place, five each."
+    },
+    {
+      "address": "T9 Q(i)(a)",
+      "delta": 1,
+      "paperPage": 7,
+      "schemePage": 28,
+      "reason": "Two named simile accounts, fifteen each."
+    },
+    {
+      "address": "T9 Q(i)(b)",
+      "delta": 1,
+      "paperPage": 7,
+      "schemePage": 29,
+      "reason": "Each named simile\u2019s democratic meaning, ten each."
+    },
+    {
+      "address": "T9 Q(iii)(a)",
+      "delta": 1,
+      "paperPage": 7,
+      "schemePage": 30,
+      "reason": "Wealth and poverty explicitly marked 13+12; retain combined potter-related cap and independent-review interpretation."
+    },
+    {
+      "address": "T10 Q(i)(a)",
+      "delta": 4,
+      "paperPage": 8,
+      "schemePage": 32,
+      "reason": "Five named plan features, three marks each; repeated labels do not add targets."
+    }
+  ],
+  "pageFaults": [],
+  "printedPartMarksAndPagesMatched": 88,
+  "textFaults": [
+    "T4(iv) absorbs Turn Over and GROUP II footer.",
+    "T9(iv)(b) absorbs Topic 10 / Turn Over footer.",
+    "T10(iv)(c) absorbs Do not hand this up and return instructions."
+  ],
+  "printedDiscrepancies": [
+    {
+      "address": "T8 Q(iii)(d)",
+      "paperPage": 6,
+      "schemePage": 27,
+      "reason": "Paper prints 15; scheme prints (8, 7.) then (20 marks). Keep 15 and both scheme lines."
+    }
+  ],
+  "sharedReaderChanged": false
+}

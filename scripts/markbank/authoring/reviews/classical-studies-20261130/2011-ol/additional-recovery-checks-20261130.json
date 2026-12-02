@@ -1,0 +1,38 @@
+{
+  "checkedAt": "2026-11-30T20:27:04.617465+00:00",
+  "checks": [
+    {
+      "url": "https://www.leaving-cert-grinds.com/exampapers/classical-studies",
+      "method": "Public HTML GET and ordinary Safari UI",
+      "htmlBytes": 1400010,
+      "htmlSha256": "65d74a43e7f86cbc6103dbf3968c0614ea5bca2b7bfeebbbd6fe6b765a82792a",
+      "result": "Lists 2011 Ordinary scheme 158KB. No direct file URL in rendered HTML. Two AX button attempts yielded no download; coordinate attempt failed with noWindowsAvailable. No file obtained or validated. Owned source tab closed; original audit tab restored."
+    },
+    {
+      "url": "https://theleavingcert.com/exam-papers/classical-studies/",
+      "method": "Public web page read",
+      "result": "2011 Ordinary scheme link points to examinations.ie; not followed while SEC terms confirmation is pending."
+    },
+    {
+      "url": "https://stikleaf.com/past-papers/leaving-cert/classical-studies/ordinary/2011",
+      "method": "Web open",
+      "result": "URL not accessible via tool; no PDF validated."
+    },
+    {
+      "url": "https://www.studyclix.ie/papers",
+      "method": "Public HTML GET",
+      "htmlBytes": 226759,
+      "htmlSha256": "d3ee9c867c95c8b2d315d693d2d9cfe6d6211497e1ea2369ef3a7d38e90b4adf",
+      "result": "Public page exposes the site frontend paper-list endpoint through its shipped JS; no PDF URL in HTML."
+    },
+    {
+      "url": "https://bff.studyclix.ie/api/api/exampapers?subject=1042712",
+      "method": "Unauthenticated GET to frontend endpoint used by public website; subject ID from public Ordinary page",
+      "httpStatus": 401,
+      "result": "Requires authenticated access. No cookie/token extraction, no alternate backend, no bypass attempted. Logged-in browser host remains unavailable."
+    }
+  ],
+  "validSchemeRecovered": false,
+  "officialNonpublicationEstablished": false,
+  "recordingsDownloaded": 0
+}

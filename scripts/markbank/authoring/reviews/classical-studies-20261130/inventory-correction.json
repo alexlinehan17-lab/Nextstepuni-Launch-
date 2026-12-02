@@ -1,0 +1,6 @@
+{
+  "failedCheck": "Alias SHA mismatch at 2024-ol-000-paper.pdf",
+  "cause": "2024 Ordinary illustration file LC008GLP0004BV.pdf has no Picture/Illustration label. Initial label-only role detection incorrectly used the main-paper alias.",
+  "correction": "Use exact LC component filename pattern including the extra zero; explicitly select Leaving Certificate records. Remove only the local alias created by this failed inventory if it targets the misclassified illustration.",
+  "applicationDataChanged": false
+}

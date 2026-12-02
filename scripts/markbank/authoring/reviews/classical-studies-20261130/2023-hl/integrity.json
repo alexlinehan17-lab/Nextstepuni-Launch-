@@ -1,0 +1,16 @@
+{
+  "at": "2026-11-30T13:12:19.155853+00:00",
+  "sitting": "2023-hl",
+  "sourcePdfHashesVerified": 3,
+  "asksCounted": 53,
+  "readerRows": 37,
+  "sectionAMarks": 200,
+  "result": "pass",
+  "scope": "Source-record integrity, not independent proof of count correctness or application coverage.",
+  "existingRequiredCheckResult": {
+    "files": 3,
+    "checks": 259,
+    "log": "../first-four-required-checks.log",
+    "applicationFilesUnchangedSinceRun": true
+  }
+}

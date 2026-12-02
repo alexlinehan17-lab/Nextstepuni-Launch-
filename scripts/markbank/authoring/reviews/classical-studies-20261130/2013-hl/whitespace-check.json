@@ -1,0 +1,7 @@
+{
+  "command": "git diff --cached --check",
+  "exitCode": 2,
+  "output": "scripts/markbank/authoring/reviews/classical-studies-20261130/2013-hl/scheme.txt:1257: new blank line at EOF.\n",
+  "exception": "Raw scheme text preserves the exact extraction, including final blank lines. Do not edit source evidence to satisfy whitespace style.",
+  "excludingRawSourceExitCode": 0
+}

@@ -1,0 +1,52 @@
+{
+  "at": "2026-11-30T13:36:50.252077+00:00",
+  "result": "pass",
+  "independentAsks": 99,
+  "readerRows": 88,
+  "printedPartMarksAndPagesMatched": 88,
+  "questionGroupsChecked": 40,
+  "marksPerQuestion": 50,
+  "totalOfferedMarks": 2000,
+  "candidateMaximum": 200,
+  "allReadingSourceHashesVerified": 27,
+  "allReadingAsksCounted": 453,
+  "previousReadingLedgersUnchanged": [
+    {
+      "sitting": "2026-ol",
+      "sha256": "876a64417fc24327c04ad568e67027a2167813be760b0accb8f0bbc8ef47fa05"
+    },
+    {
+      "sitting": "2023-ol",
+      "sha256": "fe8bfc3d8f6c1e5edaf554ae719844586d60afec3d56b34452d9a828b8b4fd08"
+    },
+    {
+      "sitting": "2023-hl",
+      "sha256": "5619881f3dd740a3e86127ca185c27ffcc350ab398361ca62ab856378c42733e"
+    },
+    {
+      "sitting": "2026-hl",
+      "sha256": "fea53b75eb82adc804ecceb342bb8932e7c345263438299871688968932ea0e8"
+    },
+    {
+      "sitting": "2025-hl",
+      "sha256": "8568daa0451a7066ea817d25fc4f413ee052c4ad2689f75ba9556e6d1f8f815f"
+    },
+    {
+      "sitting": "2024-hl",
+      "sha256": "ce4efc5046df6d1212bdf4b0c445274072f8fd203c75d0ecdce502f0dd1ee1ed"
+    },
+    {
+      "sitting": "2024-ol",
+      "sha256": "4b9015a97b3207b243a31abdebd6688dc7e7d3fb08ac10db375774c006620687"
+    },
+    {
+      "sitting": "2025-ol",
+      "sha256": "5991ccb093413fad0b8d9229f67b4a46541b183049bc903d8b29429efaa30a99"
+    }
+  ],
+  "applicationOrSharedReaderChanged": false,
+  "requiredCheckEvidenceReused": "../first-four-required-checks.log",
+  "requiredChecks": 259,
+  "reviewOnlyHelperChange": "Support explicit topic/question total checks for the older structure; later-year Section A checks retained.",
+  "scope": "Evidence integrity, not an independent second reading or application/live coverage."
+}
