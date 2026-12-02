@@ -197,3 +197,72 @@
 .journey-paper.journey-paper.jm-frame .jm-page .year-classmate-card:hover { background: var(--surface-paper); border-color: var(--outline-soft); box-shadow: none; transform: none; }
 .journey-paper.journey-paper.jm-frame .jm-page .year-classmate-avatar { overflow: visible; border: 0; border-radius: 0; background: none; }
 .journey-paper.journey-paper.jm-frame .jm-page .year-classmate-avatar > :is(img, .star-crew-avatar) { border: 0; border-radius: 0; background: transparent; object-fit: contain; mix-blend-mode: normal; }
+
+/* ── My Island's visitors: the visitors' book, the Wonder tiles and a visitor's card (area 12d piece 3). Alex,
+   29 Nov 2026, of Wisp's card: "This feels AI and looks wrong in dark mode, like I think we missed these cards
+   in the first design pass." The frame only, as Your year and Stories were brought in: one typeface (no serif);
+   a name in the title style keeping its orange full stop (the island's one live mark, as the wordmark's); labels
+   in the small capitals style in ink-muted (orange is not a label colour); counters in the readout mono;
+   nothing boxed that cannot be pressed (the wish lies on the sheet under a hairline); one surface (no darker
+   block inside the sheet); the charcoal main action with the forward arrow; a box you press has a thin line
+   and no shadow or lift. Each visitor's drawing, the island tiles and the wonder's drawing keep their sizes,
+   bare; every word stays. ── */
+.journey-paper.journey-paper.jm-frame .jm-page .visitors-book { padding: 0; background: none; color: var(--ink-primary); font-family: var(--font-ui); }
+.journey-paper.journey-paper.jm-frame .jm-page .visitors-book :is(.eyebrow, .visitor-card-role),
+.island-sheet .journey-paper.jm-sheet-inner .visitor-panel :is(.eyebrow, .visitor-role, .visitor-wonder-preview small, .visitor-gift-includes, .crew-sticker > small) {
+  color: var(--ink-muted); font: 400 11px/14px var(--font-ui); letter-spacing: 0.1em; text-transform: uppercase;
+}
+.journey-paper.journey-paper.jm-frame .jm-page :is(.visitors-book-heading h2, .visitor-card-name),
+.island-sheet .journey-paper.jm-sheet-inner .visitor-panel :is(h2, h3, .visitor-letter-signature, .crew-sticker > span, .visitor-wonder-preview strong) { font-family: var(--font-ui); font-weight: 400; color: var(--ink-primary); }
+.journey-paper.journey-paper.jm-frame .jm-page .visitors-book-heading h2 { margin-top: var(--space-2); font-size: 29px; line-height: 33px; letter-spacing: -0.04em; }
+.journey-paper.journey-paper.jm-frame .jm-page .visitors-book-heading > p { margin-top: var(--space-3); color: var(--ink-secondary); font-size: 15px; line-height: 21px; }
+.journey-paper.journey-paper.jm-frame .jm-page .visitors-book-count { margin-top: var(--space-4); color: var(--ink-muted); font: 400 13px/16px "Departure Mono", "Apercu Mono Pro", ui-monospace, monospace; letter-spacing: 0.02em; }
+.journey-paper.journey-paper.jm-frame .jm-page .visitor-filters button[aria-pressed=true] { color: var(--ink-primary); }
+/* the chosen filter is the ink outline (the button's face is painted on ::before) */
+.journey-paper.journey-paper.jm-frame .jm-page .visitor-filters button[aria-pressed=true]::before { background: var(--surface-paper); border-color: var(--ink-primary); box-shadow: inset 0 0 0 1px var(--ink-primary); }
+.journey-paper.journey-paper.jm-frame .jm-page .visitor-filter-empty { color: var(--ink-secondary); font-size: 15px; line-height: 21px; }
+.journey-paper.journey-paper.jm-frame .jm-page .visitor-collection-card,
+.journey-paper.journey-paper.jm-frame .jm-page .visitor-collection-card:hover { background: var(--surface-paper); border: 1px solid var(--outline-soft); border-radius: var(--r-box); box-shadow: none; transform: none; }
+.journey-paper.journey-paper.jm-frame .jm-page .visitor-card-name { font-size: 28px; line-height: 32px; letter-spacing: -0.04em; }
+.journey-paper.journey-paper.jm-frame .jm-page .wonder-collection-card > .visitor-card-name { font-size: 21px; line-height: 26px; letter-spacing: -0.03em; }
+.journey-paper.journey-paper.jm-frame .jm-page .visitor-card-role { margin-top: var(--space-2); }
+.journey-paper.journey-paper.jm-frame .jm-page .visitor-card-status { color: var(--ink-muted); font-size: 13px; line-height: 18px; }
+.journey-paper.journey-paper.jm-frame .jm-page .visitor-card-arrow { color: var(--ink-primary); }
+.journey-paper.journey-paper.jm-frame .jm-page .visitors-book-foot { border-top: 1px solid var(--hairline); color: var(--ink-muted); font-size: 13px; line-height: 18px; }
+@media (max-width: 700px) {
+  .journey-paper.journey-paper.jm-frame .jm-page .visitor-card-name { font-size: 21px; line-height: 26px; letter-spacing: -0.03em; }
+  .journey-paper.journey-paper.jm-frame .jm-page .wonder-collection-card > .visitor-card-name { font-size: 17px; line-height: 22px; letter-spacing: -0.015em; }
+}
+
+/* A visitor's card: on the sheet's own surface, the sheet's own spacing. */
+.island-sheet .journey-paper.jm-sheet-inner .visitor-panel { padding: 0; background: none; color: var(--ink-primary); font-family: var(--font-ui); }
+.island-sheet .journey-paper.jm-sheet-inner .visitor-panel h2 { margin-top: var(--space-2); font-size: 29px; line-height: 33px; letter-spacing: -0.04em; }
+.island-sheet .journey-paper.jm-sheet-inner .visitor-panel .visitor-portrait h2 { margin-top: var(--space-2); }
+.island-sheet .journey-paper.jm-sheet-inner .visitor-panel .visitor-role { margin-top: var(--space-2); }
+.island-sheet .journey-paper.jm-sheet-inner .visitor-panel .visitor-introduction-copy > p:not(.visitor-quote),
+.island-sheet .journey-paper.jm-sheet-inner .visitor-panel:is(.visitor-gift, .visitor-wonder-panel) > p:not(.visitor-quote):not(.visitor-saved-note):not(.visitor-wonder-detail),
+.island-sheet .journey-paper.jm-sheet-inner .visitor-panel.visitor-sticker-panel > p { color: var(--ink-secondary); font-size: 15px; line-height: 21px; }
+.island-sheet .journey-paper.jm-sheet-inner .visitor-panel .visitor-quote { color: var(--ink-primary); font-size: 21px; line-height: 28px; letter-spacing: -0.03em; }
+.island-sheet .journey-paper.jm-sheet-inner .visitor-panel .visitor-wonder-detail { color: var(--ink-secondary); font-size: 15px; line-height: 21px; }
+/* Their little wish: on the sheet under a hairline, not in a box. */
+.island-sheet .journey-paper.jm-sheet-inner .visitor-panel .visitor-wish { margin-top: var(--space-6); padding: var(--space-6) 0 0; background: none; border: 0; border-top: 1px solid var(--hairline); border-radius: 0; }
+.island-sheet .journey-paper.jm-sheet-inner .visitor-panel .visitor-wish-tiles > div > span { color: var(--ink-muted); font-size: 13px; line-height: 18px; }
+.island-sheet .journey-paper.jm-sheet-inner .visitor-panel :is(.visitor-wish-plus, .visitor-wish-check) { color: var(--ink-muted); }
+.island-sheet .journey-paper.jm-sheet-inner .visitor-panel .visitor-wish > p { color: var(--ink-primary); font-size: 15px; line-height: 21px; }
+/* The wonder they bring: a row you press, between hairlines. */
+.island-sheet .journey-paper.jm-sheet-inner .visitor-panel .visitor-wonder-preview { margin-top: var(--space-6); border-top: 1px solid var(--hairline); border-bottom: 1px solid var(--hairline); color: var(--ink-primary); }
+.island-sheet .journey-paper.jm-sheet-inner .visitor-panel .visitor-wonder-preview strong { margin-top: var(--space-1); font-size: 21px; line-height: 26px; letter-spacing: -0.03em; }
+.island-sheet .journey-paper.jm-sheet-inner .visitor-panel .visitor-wonder-preview > span > span { color: var(--ink-muted); font-size: 13px; line-height: 18px; }
+/* The one main action: charcoal (white in dark), the forward arrow; the text actions in ink. */
+.island-sheet .journey-paper.jm-sheet-inner .visitor-panel .visitor-action { min-height: 48px; border: 0; border-radius: var(--r-ctl); background: var(--action); color: var(--action-ink); box-shadow: none; filter: none; font: 400 15px/20px var(--font-ui); }
+.island-sheet .journey-paper.jm-sheet-inner .visitor-panel .visitor-action:disabled { background: var(--surface-soft); color: var(--ink-muted); }
+.island-sheet .journey-paper.jm-sheet-inner .visitor-panel .visitor-text-action { border-bottom: 1px solid var(--outline-strong); color: var(--ink-primary); font: 400 15px/20px var(--font-ui); }
+.island-sheet .journey-paper.jm-sheet-inner .visitor-panel .visitor-saved-note { color: var(--ink-muted); font-size: 13px; line-height: 18px; }
+.island-sheet .journey-paper.jm-sheet-inner .visitor-panel .visitor-save-error { color: var(--ink-primary); font-size: 15px; line-height: 21px; }
+.island-sheet .journey-paper.jm-sheet-inner .visitor-panel .visitor-gift-includes { border-color: var(--hairline); }
+.island-sheet .journey-paper.jm-sheet-inner .visitor-panel.visitor-gift > h3 { font-size: 21px; line-height: 26px; letter-spacing: -0.03em; }
+/* The letter and its signature, and the sticker: the one typeface, ink on the theme's own paper. */
+.island-sheet .journey-paper.jm-sheet-inner .visitor-panel .visitor-letter { color: var(--ink-primary); font: 400 21px/30px var(--font-ui); letter-spacing: -0.02em; }
+.island-sheet .journey-paper.jm-sheet-inner .visitor-panel .visitor-letter-signature { font-size: 28px; line-height: 32px; letter-spacing: -0.04em; }
+.island-sheet .journey-paper.jm-sheet-inner .visitor-panel .crew-sticker { background: var(--surface-paper); border: 1px solid var(--outline-soft); border-radius: var(--r-box); box-shadow: none; }
+.island-sheet .journey-paper.jm-sheet-inner .visitor-panel .crew-sticker > span { font-size: 28px; line-height: 32px; letter-spacing: -0.04em; }

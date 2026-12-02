@@ -32,10 +32,6 @@
 .study-breathe-toggle{display:block;margin:24px auto 0}
 .study-breath-prompt{min-height:25px;margin:12px 0}
 .study-break-leave{color:#6a7164;font-size:11px;margin-top:12px}
-.study-break-art.is-breathing{animation:study-breathe 8s ease-in-out infinite}
-@keyframes study-breathe{0%,100%{transform:scale(.92)}
-50%{transform:scale(1.04)}
-}
 @keyframes study-receipt-arrive{from{opacity:0;translate:0 22px;rotate:-3deg}
 to{opacity:1;translate:0 0;rotate:0deg}
 }
@@ -44,7 +40,7 @@ to{opacity:1;translate:0 0;rotate:0deg}
 .study-break{padding:28px 18px}
 .study-break-art,.study-break-art .crew-illustration{width:190px;height:190px}
 }
-@media(prefers-reduced-motion:reduce){.study-receipt,.study-break-art.is-breathing{animation:none}
+@media(prefers-reduced-motion:reduce){.study-receipt{animation:none}
 }
 
 /* The break and the receipt follow the timer's appearance. */
