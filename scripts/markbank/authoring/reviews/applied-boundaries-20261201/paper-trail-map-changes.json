@@ -13,15 +13,51 @@
   },
   {
     "file": "public/paper-answers/2015/LC020GLP000EV.pdf.json",
+    "pointer": "/q/1/paperRegion/0/r/0",
+    "before": 0.05,
+    "after": 0.11424348
+  },
+  {
+    "file": "public/paper-answers/2015/LC020GLP000EV.pdf.json",
     "pointer": "/q/1/paperRegion/0/r/1",
     "before": 0.484,
     "after": 0.48218527
   },
   {
     "file": "public/paper-answers/2015/LC020GLP000EV.pdf.json",
+    "pointer": "/q/1/paperRegion/0/r/2",
+    "before": 0.96,
+    "after": 0.92402814
+  },
+  {
+    "file": "public/paper-answers/2015/LC020GLP000EV.pdf.json",
+    "pointer": "/q/1/paperRegion/0/r/3",
+    "before": 0.772,
+    "after": 0.77434679
+  },
+  {
+    "file": "public/paper-answers/2015/LC020GLP000EV.pdf.json",
+    "pointer": "/q/1/schemeRegion/0/r/0",
+    "before": 0.05,
+    "after": 0.08735444
+  },
+  {
+    "file": "public/paper-answers/2015/LC020GLP000EV.pdf.json",
     "pointer": "/q/1/schemeRegion/0/r/1",
     "before": 0.33815,
     "after": 0.33733623
+  },
+  {
+    "file": "public/paper-answers/2015/LC020GLP000EV.pdf.json",
+    "pointer": "/q/1/schemeRegion/0/r/2",
+    "before": 0.96,
+    "after": 0.80634865
+  },
+  {
+    "file": "public/paper-answers/2015/LC020GLP000EV.pdf.json",
+    "pointer": "/q/1/schemeRegion/0/r/3",
+    "before": 0.82,
+    "after": 0.80651865
   },
   {
     "file": "public/paper-answers/2019/LC020GLP000EV.pdf.json",

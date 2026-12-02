@@ -1,6 +1,6 @@
 {
   "rule": "CARD-STANDARD section11; retain exact own ask, required shared stem/diagram/matrix/graph and native general instructions.",
-  "scope": "15confirmed question faults in the17-card reader sample plus2015Q2(i) velocity-B mirror; five solution-boundary repairs. Two sampled controls already bounded. This does not certify the other changed cards.",
+  "scope": "Nineteen Applied Maths own-question readers and eight own-answer solution boundaries, including all 2015 Ordinary Q2 tasks.",
   "sources": [
     {
       "path": "paper-trail-corpus/exampapers/2011/LC020GLP000EV.pdf",
@@ -2368,6 +2368,567 @@
           }
         }
       ]
+    },
+    {
+      "cardId": "am-2015-ol-2-ii",
+      "year": 2015,
+      "level": "ordinary",
+      "idSuffix": "2-ii",
+      "reviewFile": "scripts/markbank/authoring/reviewed/applied-maths/2015.json",
+      "source": "paper-trail-corpus/exampapers/2015/LC020GLP000EV.pdf",
+      "page": 2,
+      "rects": [
+        [
+          68,
+          406,
+          550,
+          523
+        ],
+        [
+          100,
+          564,
+          550,
+          590
+        ]
+      ],
+      "paperRegions": [
+        {
+          "p": 2,
+          "r": [
+            0.11424348,
+            0.48218527,
+            0.92402814,
+            0.62114014
+          ]
+        },
+        {
+          "p": 2,
+          "r": [
+            0.16800512,
+            0.66983373,
+            0.92402814,
+            0.70071259
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "ref": "Q2(ii)",
+          "idSuffix": "2-ii",
+          "questionText": "Find the velocity of A relative to B in terms of i⃗ and j⃗.",
+          "topicId": "applied-mathematics-2-9",
+          "examTopicIds": [
+            "applied-mathematics-ordinary-relative-velocity"
+          ],
+          "paperPages": [
+            2
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.484,
+              0.96,
+              0.772
+            ]
+          ],
+          "schemePage": 5,
+          "schemeRegion": [
+            0.05,
+            0.46,
+            0.96,
+            0.526
+          ],
+          "allocations": [
+            {
+              "label": "Published step 1",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            },
+            {
+              "label": "Published step 2",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            }
+          ],
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are perpendicular unit vectors: horizontal and vertical, or east and north, as appropriate."
+        },
+        {
+          "ref": "Q2(ii)",
+          "idSuffix": "2-ii",
+          "questionText": "Find the velocity of A relative to B in terms of i⃗ and j⃗.",
+          "topicId": "applied-mathematics-2-9",
+          "examTopicIds": [
+            "applied-mathematics-ordinary-relative-velocity"
+          ],
+          "paperPages": [
+            2
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.484,
+              0.96,
+              0.772
+            ]
+          ],
+          "schemePage": 5,
+          "schemeRegion": [
+            0.05,
+            0.46,
+            0.96,
+            0.526
+          ],
+          "allocations": [
+            {
+              "label": "Published step 1",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            },
+            {
+              "label": "Published step 2",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            }
+          ],
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+        }
+      ],
+      "visuallyInspected": true,
+      "inspectedPanels": [
+        {
+          "dpi": 120,
+          "sha256": "d1aabfa1dc92754252d165023a095c3bf05e5f5af295aaccb5445b038c36d625",
+          "pixels": {
+            "width": 804,
+            "height": 196,
+            "channels": 3,
+            "sha256": "15dde055d12a68a621b01334127ba492f6e9bde43eb0f4a5855ce728e798d334"
+          }
+        },
+        {
+          "dpi": 120,
+          "sha256": "a6b5794ea64d051de4b2f19e9b1842af1976940aa02c950793b8d539e7e0c69a",
+          "pixels": {
+            "width": 751,
+            "height": 44,
+            "channels": 3,
+            "sha256": "63061c6126afad8ccc031fb362d39919c580125cc977f0fcb00babf0e3d04de9"
+          }
+        }
+      ],
+      "solutionBoundary": {
+        "source": "paper-trail-corpus/markingschemes/2015/LC020GLP000EV.pdf",
+        "page": 5,
+        "rect": [
+          52,
+          387,
+          475,
+          445
+        ],
+        "region": [
+          0.08735444,
+          0.45968,
+          0.79794919,
+          0.52857261
+        ],
+        "inspectedPanel": {
+          "dpi": 120,
+          "sha256": "6e08da7a8a9bca2e3ecd1a93e2f90993b0a79a31c10b25dda504b39dec1198fd",
+          "pixels": {
+            "width": 706,
+            "height": 97,
+            "channels": 3,
+            "sha256": "a81df20eae8fcda532f464b3527352a829bb102e50b042b13a5c6412fcb46f69"
+          }
+        },
+        "visuallyInspected": true
+      }
+    },
+    {
+      "cardId": "am-2015-ol-2-iii",
+      "year": 2015,
+      "level": "ordinary",
+      "idSuffix": "2-iii",
+      "reviewFile": "scripts/markbank/authoring/reviewed/applied-maths/2015.json",
+      "source": "paper-trail-corpus/exampapers/2015/LC020GLP000EV.pdf",
+      "page": 2,
+      "rects": [
+        [
+          68,
+          406,
+          550,
+          523
+        ],
+        [
+          100,
+          594,
+          550,
+          613
+        ]
+      ],
+      "paperRegions": [
+        {
+          "p": 2,
+          "r": [
+            0.11424348,
+            0.48218527,
+            0.92402814,
+            0.62114014
+          ]
+        },
+        {
+          "p": 2,
+          "r": [
+            0.16800512,
+            0.70546318,
+            0.92402814,
+            0.7280285
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "ref": "Q2(iii)",
+          "idSuffix": "2-iii",
+          "questionText": "Calculate the shortest distance between the ships in their subsequent motion.",
+          "topicId": "applied-mathematics-2-9",
+          "examTopicIds": [
+            "applied-mathematics-ordinary-relative-velocity"
+          ],
+          "paperPages": [
+            2
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.484,
+              0.96,
+              0.772
+            ]
+          ],
+          "schemePage": 5,
+          "schemeRegion": [
+            0.05,
+            0.553,
+            0.96,
+            0.64
+          ],
+          "allocations": [
+            {
+              "label": "Published step 1",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            },
+            {
+              "label": "Published step 2",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            }
+          ],
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are perpendicular unit vectors: horizontal and vertical, or east and north, as appropriate."
+        },
+        {
+          "ref": "Q2(iii)",
+          "idSuffix": "2-iii",
+          "questionText": "Calculate the shortest distance between the ships in their subsequent motion.",
+          "topicId": "applied-mathematics-2-9",
+          "examTopicIds": [
+            "applied-mathematics-ordinary-relative-velocity"
+          ],
+          "paperPages": [
+            2
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.484,
+              0.96,
+              0.772
+            ]
+          ],
+          "schemePage": 5,
+          "schemeRegion": [
+            0.05,
+            0.553,
+            0.96,
+            0.64
+          ],
+          "allocations": [
+            {
+              "label": "Published step 1",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            },
+            {
+              "label": "Published step 2",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            }
+          ],
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+        }
+      ],
+      "visuallyInspected": true,
+      "inspectedPanels": [
+        {
+          "dpi": 120,
+          "sha256": "d1aabfa1dc92754252d165023a095c3bf05e5f5af295aaccb5445b038c36d625",
+          "pixels": {
+            "width": 804,
+            "height": 196,
+            "channels": 3,
+            "sha256": "15dde055d12a68a621b01334127ba492f6e9bde43eb0f4a5855ce728e798d334"
+          }
+        },
+        {
+          "dpi": 120,
+          "sha256": "9dd17e619e616862a69f1ef8079c32300e74e12cf76b100d7f05e5be28dd93a9",
+          "pixels": {
+            "width": 751,
+            "height": 32,
+            "channels": 3,
+            "sha256": "486bb3cf63530cb6daa21e9fc7077d108ba4b560d3955c7de407a3fe258076df"
+          }
+        }
+      ],
+      "solutionBoundary": {
+        "source": "paper-trail-corpus/markingschemes/2015/LC020GLP000EV.pdf",
+        "page": 5,
+        "rect": [
+          52,
+          465,
+          475,
+          537
+        ],
+        "region": [
+          0.08735444,
+          0.55232868,
+          0.79794919,
+          0.63785054
+        ],
+        "inspectedPanel": {
+          "dpi": 120,
+          "sha256": "212d9cb1883dae8062e88abcd6b65aece59bfe9002f71b3e8d70ac8e28b18a14",
+          "pixels": {
+            "width": 706,
+            "height": 120,
+            "channels": 3,
+            "sha256": "85a35d0ef342a01a37f800bdc2a6e4b1d502ea3c40ae506bfb22a3f69ecdb2e2"
+          }
+        },
+        "visuallyInspected": true
+      }
+    },
+    {
+      "cardId": "am-2015-ol-2-iv",
+      "year": 2015,
+      "level": "ordinary",
+      "idSuffix": "2-iv",
+      "reviewFile": "scripts/markbank/authoring/reviewed/applied-maths/2015.json",
+      "source": "paper-trail-corpus/exampapers/2015/LC020GLP000EV.pdf",
+      "page": 2,
+      "rects": [
+        [
+          68,
+          406,
+          550,
+          523
+        ],
+        [
+          100,
+          616,
+          550,
+          652
+        ]
+      ],
+      "paperRegions": [
+        {
+          "p": 2,
+          "r": [
+            0.11424348,
+            0.48218527,
+            0.92402814,
+            0.62114014
+          ]
+        },
+        {
+          "p": 2,
+          "r": [
+            0.16800512,
+            0.73159145,
+            0.92402814,
+            0.77434679
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "ref": "Q2(iv)",
+          "idSuffix": "2-iv",
+          "questionText": "Find the distance between the ships one hour after the instant that they were closest together.",
+          "topicId": "applied-mathematics-2-9",
+          "examTopicIds": [
+            "applied-mathematics-ordinary-relative-velocity"
+          ],
+          "paperPages": [
+            2
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.484,
+              0.96,
+              0.772
+            ]
+          ],
+          "schemePage": 5,
+          "schemeRegion": [
+            0.05,
+            0.666,
+            0.96,
+            0.82
+          ],
+          "allocations": [
+            {
+              "label": "Published step 1",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            },
+            {
+              "label": "Published step 2",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            }
+          ],
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are perpendicular unit vectors: horizontal and vertical, or east and north, as appropriate."
+        },
+        {
+          "ref": "Q2(iv)",
+          "idSuffix": "2-iv",
+          "questionText": "Find the distance between the ships one hour after the instant that they were closest together.",
+          "topicId": "applied-mathematics-2-9",
+          "examTopicIds": [
+            "applied-mathematics-ordinary-relative-velocity"
+          ],
+          "paperPages": [
+            2
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.484,
+              0.96,
+              0.772
+            ]
+          ],
+          "schemePage": 5,
+          "schemeRegion": [
+            0.05,
+            0.666,
+            0.96,
+            0.82
+          ],
+          "allocations": [
+            {
+              "label": "Published step 1",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            },
+            {
+              "label": "Published step 2",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            }
+          ],
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+        }
+      ],
+      "visuallyInspected": true,
+      "inspectedPanels": [
+        {
+          "dpi": 120,
+          "sha256": "d1aabfa1dc92754252d165023a095c3bf05e5f5af295aaccb5445b038c36d625",
+          "pixels": {
+            "width": 804,
+            "height": 196,
+            "channels": 3,
+            "sha256": "15dde055d12a68a621b01334127ba492f6e9bde43eb0f4a5855ce728e798d334"
+          }
+        },
+        {
+          "dpi": 120,
+          "sha256": "f73366a9effbdec5283357e495d3de2f7d926ef50727dcc35490344b4e204066",
+          "pixels": {
+            "width": 751,
+            "height": 61,
+            "channels": 3,
+            "sha256": "70dbe323dcb06b8ca8868df691583f8c8bd177d03522fcef3370f6e97f0e2a5a"
+          }
+        }
+      ],
+      "solutionBoundary": {
+        "source": "paper-trail-corpus/markingschemes/2015/LC020GLP000EV.pdf",
+        "page": 5,
+        "rect": [
+          52,
+          559,
+          475,
+          679
+        ],
+        "region": [
+          0.08735444,
+          0.66398222,
+          0.79794919,
+          0.80651865
+        ],
+        "inspectedPanel": {
+          "dpi": 120,
+          "sha256": "bf7d88dafe3125c3b494072dbdab52a8e29bf9f3b67b45348d0c8e8f0329a64c",
+          "pixels": {
+            "width": 706,
+            "height": 201,
+            "channels": 3,
+            "sha256": "dda6c025c9f8fc57a39189fbd407fa71b3c77011c5fed734efbf75c159531c36"
+          }
+        },
+        "visuallyInspected": true
+      }
     }
   ],
   "controls": [
@@ -2377,7 +2938,6 @@
   "sourceReview": "All17 full original pages and19 final task/context panels inspected.2014top widened for complete speed exponent;2017diagram separated to retain L without(ii);2019diagram clipped separately above the question heading;2021shared diagram separated from its own ask to exclude(ii)/(iii) and unrelated airport(b).",
   "pending": [
     "Final restored-reader integration",
-    "Three newly observed 2015 Q2(ii/iii/iv) wide readers need source follow-up",
     "Approved-design/main/live acceptance"
   ],
   "sourceSolutionReview": [
@@ -2938,6 +3498,7 @@
     "testTypes": "pass",
     "eslint": "pass",
     "originalSourceAndPixelReplay": "pass",
-    "preservation": "1581 IDs/order, 1565 full objects unchanged; exact 16 boundary changes only"
+    "preservation": "1581 IDs/order, 1565 full objects unchanged; exact 16 boundary changes only",
+    "followup": "Three additional 2015 Q2(ii/iii/iv) source/solution bindings pass canonical1581/zero-residue and357tests/sevenfiles. Reconciliation1581/1581,zeroopen/orphan/unparsed/flags."
   }
 }
