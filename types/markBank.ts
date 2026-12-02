@@ -215,6 +215,11 @@ export interface MarkRow {
      * answers. Requires openList and an empty options array; verbatim retains
      * the complete printed requirement. Never inferred from a missing list. */
     unlistedAnswersOnly?: true;
+    /** Reviewed scheme prices distinct responses but its conditional prose is
+     * not a priced list of example answers. Keep that prose in verbatim and
+     * offer neutral response slots, never selectable sentence fragments.
+     * Requires openList, empty options, and no unlistedAnswersOnly flag. */
+    responseSlotsOnly?: true;
     /**
      * Ordered per-option values, where the scheme does not pay the same for
      * every option claimed. Preserve their printed order: Agricultural Science
