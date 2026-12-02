@@ -84,7 +84,7 @@ const StudyPassportModal: React.FC<StudyPassportModalProps> = ({
             transition={{ duration: 1, delay: 0.3, ease: 'easeOut' }}
           />
         </span>
-        <HorizontalTabs variant="pill" fill label="Filter passport stamps" value={filter} options={filters} onChange={setFilter} />
+        <HorizontalTabs<typeof filter> variant="pill" fill label="Filter passport stamps" value={filter} options={filters} onChange={setFilter} />
       </div>
 
       {/* Stamp grid by category */}
