@@ -47,6 +47,9 @@ export const hostedAnchorsUrl = (year: number, fileid: string) =>
  * Storage object is live, an entry can be removed without changing callers.
  */
 export const HOSTED_ANSWER_OVERRIDES = new Set([
+  // Written questions have separate legacy-paragraph and Atlas identities.
+  'portuguese|2022|LC018GLP000EV.pdf',
+  'portuguese|2022|LC018GLP000IV.pdf',
   // Keep the 21 shipped reading-part identities and add the three written tasks.
   'lithuanian|2024|LC550ALP000EV.pdf',
   'lithuanian|2024|LC550ALP000IV.pdf',
@@ -497,6 +500,9 @@ export const hostedAnswersUrl = (year: number, fileid: string) =>
  * The reviewed whole-question maps serve Atlas cards and their focused reader;
  * the full-paper maps retain every reading part plus the three written tasks. */
 export const HOSTED_TOPIC_ANSWER_OVERRIDES = new Set([
+  // Written questions have separate legacy-paragraph and Atlas identities.
+  'portuguese|2022|LC018GLP000EV.pdf',
+  'portuguese|2022|LC018GLP000IV.pdf',
   'lithuanian|2024|LC550ALP000EV.pdf',
   'lithuanian|2024|LC550ALP000IV.pdf',
   'lithuanian|2025|LC550ALP000EV.pdf',
