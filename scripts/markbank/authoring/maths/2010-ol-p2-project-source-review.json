@@ -199,7 +199,7 @@
         63
       ],
       "questionText": "Find the perimeter of the square.",
-      "stem": "A circle of radius 9 cm is inscribed in the square shown.",
+      "stem": "A circle is inscribed in a square as shown. The radius of the circle is 9 cm.",
       "methods": [
         {
           "id": "published-allocation",
@@ -239,7 +239,7 @@
         63
       ],
       "questionText": "Calculate the area of the square.",
-      "stem": "A circle of radius 9 cm is inscribed in the square shown.",
+      "stem": "A circle is inscribed in a square as shown. The radius of the circle is 9 cm.",
       "methods": [
         {
           "id": "published-allocation",
@@ -280,7 +280,7 @@
         65
       ],
       "questionText": "Use Simpson’s rule to estimate the area of the field.",
-      "stem": "The original field diagram gives perpendicular measurements at equal intervals of 5 m.",
+      "stem": "The diagram shows a sketch of a field ABCD that has one uneven edge. At equal intervals of 5 m along [BC], perpendicular measurements are made to the uneven edge, as shown on the sketch.",
       "methods": [
         {
           "id": "published-allocation",
@@ -335,7 +335,7 @@
         65
       ],
       "questionText": "The actual area of the field is 200 m². Find the percentage error in the estimate.",
-      "stem": "Part (i) asks for a Simpson’s-rule estimate using the original field diagram.",
+      "stem": "The diagram shows a sketch of a field ABCD that has one uneven edge. At equal intervals of 5 m along [BC], perpendicular measurements are made to the uneven edge, as shown on the sketch.",
       "methods": [
         {
           "id": "published-allocation",
@@ -375,7 +375,7 @@
         66
       ],
       "questionText": "Calculate the volume of the metal sphere, in terms of π.",
-      "stem": "The metal sphere has diameter 9 cm.",
+      "stem": "The diameter of a solid metal sphere is 9 cm.",
       "methods": [
         {
           "id": "published-allocation",
@@ -418,7 +418,7 @@
         66
       ],
       "questionText": "Calculate r, correct to one decimal place.",
-      "stem": "The 9 cm diameter sphere is melted into a right circular cone and a right circular cylinder, each of height 8 cm and base radius r cm. Part (i) asks for the sphere’s volume.",
+      "stem": "The sphere is melted down. All of the metal is used to make a solid shape which consists of a cone on top of a cylinder, as shown in the diagram. The cone and the cylinder both have height 8 cm. The cylinder and the base of the cone both have radius r cm.",
       "methods": [
         {
           "id": "published-allocation",
@@ -579,7 +579,6 @@
         71
       ],
       "questionText": "Find the mean and standard deviation of the data in the frequency table.",
-      "stem": "Values x: 20, 30, 40, 50; frequencies f: 16, 38, 26, 20.",
       "scale": "5C",
       "totalMarks": 5,
       "markingNote": "Give both the mean and standard deviation. The model solution accepts population or sample standard deviation.",
@@ -601,7 +600,7 @@
         71
       ],
       "questionText": "How many students are in the group?",
-      "stem": "Use the original split stem-and-leaf plot of student heights; 13 | 3 means 133 cm.",
+      "stem": "Below is a stem-and-leaf plot of the heights of a group of students, in centimetres. Key: 13 | 3 means 133 cm.",
       "scale": "10B",
       "totalMarks": 10,
       "fullCreditMinusOne": true,
@@ -624,7 +623,7 @@
         71
       ],
       "questionText": "What is the range of heights in the group?",
-      "stem": "Use the original split stem-and-leaf plot of student heights; 13 | 3 means 133 cm.",
+      "stem": "Below is a stem-and-leaf plot of the heights of a group of students, in centimetres. Key: 13 | 3 means 133 cm.",
       "scale": "5C",
       "totalMarks": 5,
       "fullCreditMinusOne": true,
@@ -646,7 +645,7 @@
         71
       ],
       "questionText": "What percentage of the students are between 145 cm and 154 cm in height?",
-      "stem": "Use the original split stem-and-leaf plot of student heights; 13 | 3 means 133 cm.",
+      "stem": "Below is a stem-and-leaf plot of the heights of a group of students, in centimetres. Key: 13 | 3 means 133 cm.",
       "scale": "5C",
       "totalMarks": 5,
       "generalNotesPages": [
@@ -950,7 +949,7 @@
         74
       ],
       "questionText": "Show that ∠ABC = 60°.",
-      "stem": "In the pointed-arch window, arc AB has centre C and arc AC has centre B. |BD| = 2.4 m and |DE| = 1.8 m. Use the original labelled diagram.",
+      "stem": "Windows are sometimes in the shape of a pointed arch, like the one shown in the picture. A person is designing such an arched window. The outline is shown in the diagram below the picture. The centre for the arc AB is C and the centre for the arc AC is B. |BD| = 2·4 metres and |DE| = 1·8 metres.",
       "scale": "10C",
       "totalMarks": 10,
       "generalNotesPages": [
@@ -971,7 +970,7 @@
         74
       ],
       "questionText": "Find the length of arc AB in metres, correct to three decimal places.",
-      "stem": "In the pointed-arch window, arc AB has centre C and arc AC has centre B. |BD| = 2.4 m and |DE| = 1.8 m. Use the original labelled diagram.",
+      "stem": "Windows are sometimes in the shape of a pointed arch, like the one shown in the picture. A person is designing such an arched window. The outline is shown in the diagram below the picture. The centre for the arc AB is C and the centre for the arc AC is B. |BD| = 2·4 metres and |DE| = 1·8 metres.",
       "scale": "5C",
       "totalMarks": 5,
       "fullCreditMinusOne": true,
@@ -993,7 +992,7 @@
         74
       ],
       "questionText": "Find the perimeter of the window in metres, correct to two decimal places.",
-      "stem": "In the pointed-arch window, arc AB has centre C and arc AC has centre B. |BD| = 2.4 m and |DE| = 1.8 m. Use the original labelled diagram.",
+      "stem": "Windows are sometimes in the shape of a pointed arch, like the one shown in the picture. A person is designing such an arched window. The outline is shown in the diagram below the picture. The centre for the arc AB is C and the centre for the arc AC is B. |BD| = 2·4 metres and |DE| = 1·8 metres.",
       "scale": "10C",
       "totalMarks": 10,
       "fullCreditMinusOne": true,
@@ -1016,7 +1015,7 @@
         74
       ],
       "questionText": "Find the height of the window in metres, correct to two decimal places.",
-      "stem": "In the pointed-arch window, arc AB has centre C and arc AC has centre B. |BD| = 2.4 m and |DE| = 1.8 m. Use the original labelled diagram.",
+      "stem": "Windows are sometimes in the shape of a pointed arch, like the one shown in the picture. A person is designing such an arched window. The outline is shown in the diagram below the picture. The centre for the arc AB is C and the centre for the arc AC is B. |BD| = 2·4 metres and |DE| = 1·8 metres.",
       "scale": "5C",
       "totalMarks": 5,
       "fullCreditMinusOne": true,
@@ -1039,7 +1038,7 @@
         74
       ],
       "questionText": "Make an accurate drawing of the window outline at scale 1:30: 1 cm represents 30 cm.",
-      "stem": "In the pointed-arch window, arc AB has centre C and arc AC has centre B. |BD| = 2.4 m and |DE| = 1.8 m. Use the original labelled diagram.",
+      "stem": "Windows are sometimes in the shape of a pointed arch, like the one shown in the picture. A person is designing such an arched window. The outline is shown in the diagram below the picture. The centre for the arc AB is C and the centre for the arc AC is B. |BD| = 2·4 metres and |DE| = 1·8 metres.",
       "scale": "10C",
       "totalMarks": 10,
       "markingNote": "Use 8 cm for the straight vertical sides and 6 cm for the width. The accepted construction tolerance is ±3 mm.",
@@ -1199,7 +1198,7 @@
         76
       ],
       "questionText": "Find the area of this side of the building.",
-      "stem": "The original photo and diagram show the Dockland building in Hamburg. Its side is a parallelogram, 29 m high, with top and bottom edges 88 m long.",
+      "stem": "The photograph shows the Dockland building in Hamburg, Germany. The diagram below is a side view of the building. It is a parallelogram. The parallelogram is 29 metres high. The top and bottom edges are 88 metres long.",
       "scale": "15C",
       "totalMarks": 15,
       "fullCreditMinusOne": true,
@@ -1221,7 +1220,7 @@
         76
       ],
       "questionText": "If |BD| = |AD|, find |BC|.",
-      "stem": "The original photo and diagram show the Dockland building in Hamburg. Its side is a parallelogram, 29 m high, with top and bottom edges 88 m long.",
+      "stem": "The photograph shows the Dockland building in Hamburg, Germany. The diagram below is a side view of the building. It is a parallelogram. The parallelogram is 29 metres high. The top and bottom edges are 88 metres long.",
       "scale": "5C",
       "totalMarks": 5,
       "fullCreditMinusOne": true,
@@ -1244,7 +1243,7 @@
         76
       ],
       "questionText": "Find the distance between the parallel lines BC and AD.",
-      "stem": "The original photo and diagram show the Dockland building in Hamburg. Its side is a parallelogram, 29 m high, with top and bottom edges 88 m long. Use |BD| = |AD| from part (ii).",
+      "stem": "The photograph shows the Dockland building in Hamburg, Germany. The diagram below is a side view of the building. It is a parallelogram. The parallelogram is 29 metres high. The top and bottom edges are 88 metres long. The lines BC and AD are parallel.",
       "scale": "5C",
       "totalMarks": 5,
       "fullCreditMinusOne": true,
@@ -1299,7 +1298,7 @@
         76
       ],
       "questionText": "Find the values of x, y and z.",
-      "stem": "Line l is tangent to the circle in the original diagram; the marked angle is 42°.",
+      "stem": "In the diagram, the line l is a tangent to the circle.",
       "scale": "10C",
       "totalMarks": 10,
       "markingNote": "Give all three angles. Two correct angles earn high partial credit; one earns low partial credit.",
