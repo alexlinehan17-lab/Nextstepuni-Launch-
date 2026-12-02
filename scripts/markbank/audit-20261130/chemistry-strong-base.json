@@ -1,0 +1,189 @@
+{
+  "scope": "One confirmed Chemistry route repair; the other three original issues remain separate.",
+  "base": "1b9ab8a39fbeb27d5db82712fb530e9ba3246d26",
+  "cardId": "chem-2024-ol-q9-a-i",
+  "authoredBefore": {
+    "id": "chem-2024-ol-q9-a-i",
+    "topicId": "chem-3-4",
+    "conceptId": "strong-base-definition",
+    "level": "ordinary",
+    "year": 2024,
+    "subjectId": "chemistry",
+    "section": "B",
+    "questionRef": "2024 OL Q9(a)(i)",
+    "questionText": "What is a strong base?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r-1",
+        "kind": "point",
+        "verbatim": "good tendency to // fully dissociates (in water)",
+        "marks": 3,
+        "openList": true,
+        "contextNote": ""
+      },
+      {
+        "id": "r-2",
+        "kind": "point",
+        "verbatim": "accept H⁺ // to produce OH⁻",
+        "marks": 3,
+        "openList": true,
+        "contextNote": ""
+      }
+    ]
+  },
+  "correction": {
+    "reason": "2024 Ordinary scheme PDF14 prints two mutually exclusive6mark definitions, each with two3mark units; general rule3 on PDF3 forbids combining opposite sides of //. Retire both conflated row IDs so old mixed selections cannot award marks. Question, total, tariff, topic and identity unchanged. Original own-task paper/scheme regions inspected.",
+    "set": {
+      "rows": [
+        {
+          "id": "proton-tendency",
+          "kind": "point",
+          "verbatim": "good tendency to",
+          "marks": 3,
+          "route": "a",
+          "openList": true,
+          "contextNote": "Use one definition. Do not combine parts from the two routes."
+        },
+        {
+          "id": "proton-acceptance",
+          "kind": "point",
+          "verbatim": "accept H⁺",
+          "marks": 3,
+          "route": "a",
+          "openList": true
+        },
+        {
+          "id": "hydroxide-dissociation",
+          "kind": "point",
+          "verbatim": "fully dissociates (in water)",
+          "marks": 3,
+          "route": "b",
+          "openList": true
+        },
+        {
+          "id": "hydroxide-production",
+          "kind": "point",
+          "verbatim": "to produce OH⁻",
+          "marks": 3,
+          "route": "b",
+          "openList": true
+        }
+      ],
+      "additionalSourceMaterials": [
+        {
+          "kind": "marking-scheme",
+          "documentKind": "scheme",
+          "displayInline": true,
+          "label": "ORIGINAL MARKING GUIDANCE",
+          "title": "Q9(a)(i) — strong base",
+          "pages": [
+            14
+          ],
+          "regions": [
+            {
+              "p": 14,
+              "r": [
+                0.04031445,
+                0.06413911,
+                0.91547402,
+                0.12946599
+              ]
+            }
+          ],
+          "sourceFileid": "LC022GLP000EV",
+          "attribution": "SEC Chemistry 2024 Ordinary Level marking scheme — © State Examinations Commission.",
+          "presentationNote": "The two definitions are alternative routes to the same six marks."
+        }
+      ]
+    }
+  },
+  "binding": {
+    "kind": "text",
+    "pages": [
+      10
+    ],
+    "regions": [
+      {
+        "p": 10,
+        "r": [
+          0.04032123,
+          0.06413302,
+          0.91562788,
+          0.08669834
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "name": "2024-strong-base-exampapers.png",
+      "source": "paper-trail-corpus/exampapers/2024/LC022GLP000EV.pdf",
+      "sha256": "09de68c4df1481e3224f99ba1bd038f46e7e91c7633a3071e0faff193da2cf6d",
+      "page": 10,
+      "rect": [
+        24,
+        54,
+        545,
+        73
+      ],
+      "region": {
+        "p": 10,
+        "r": [
+          0.04032123,
+          0.06413302,
+          0.91562788,
+          0.08669834
+        ]
+      },
+      "text": "9. \n(a) \n(i) \nWhat is a strong base? \n",
+      "imageSha256": "b44db42dc468310b4c411cd79a09649cf4491f044f56bb16fc143fa7e9de08ba",
+      "visuallyInspected": true
+    },
+    {
+      "name": "2024-strong-base-markingschemes.png",
+      "source": "paper-trail-corpus/markingschemes/2024/LC022GLP000EV.pdf",
+      "sha256": "6cb25a4e31afe376e58b2537e69af82edfdcc6510a547838d4f942f37495ac71",
+      "page": 14,
+      "rect": [
+        24,
+        54,
+        545,
+        109
+      ],
+      "region": {
+        "p": 14,
+        "r": [
+          0.04031445,
+          0.06413911,
+          0.91547402,
+          0.12946599
+        ]
+      },
+      "text": "9. \n(a) \n(i) \nWhat is a strong base? \ngood tendency to \n// fully dissociates (in water) \n(3) \naccept H+ \n// to produce OH– \n(3) \n",
+      "imageSha256": "447c73a3f416938abd4ac4eced7d2d26afce7bfafde61a5fba59ae0461223b1c",
+      "visuallyInspected": true
+    }
+  ],
+  "sourceGeneralRule": {
+    "path": "paper-trail-corpus/markingschemes/2024/LC022GLP000EV.pdf",
+    "sha256": "6cb25a4e31afe376e58b2537e69af82edfdcc6510a547838d4f942f37495ac71",
+    "page": 3,
+    "rules": [
+      2,
+      3,
+      4
+    ],
+    "readVisually": true
+  },
+  "sourceInspection": "Both complete source pages and exact final crops opened/read. Question excludes9(a)(ii), all9(b) and water-treatment table. Scheme excludes every later award.",
+  "retiredRowIds": [
+    "r-1",
+    "r-2"
+  ],
+  "preservation": "chemistry-preservation.json: all3655 IDs/order/marks retained;3654 full objects unchanged.",
+  "validation": "Four source/scoring/render tests PASS after correcting only the source-reader close-button test locator. Required preservation/curriculum/deck tests passed in preceding273-test run; approved-frame and live checks pending."
+}

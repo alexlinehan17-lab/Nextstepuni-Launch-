@@ -1,0 +1,4476 @@
+{
+  "reviewedAt": "2026-12-02T15:49:18.522559+00:00",
+  "sourceHead": "48f3bb43960e854b0051cf566e18195011a334eb",
+  "decision": "An existing parent or duplicate row navigates to the reviewed cards it covers, and uses those cards’ single canonical topic records. Retain every existing row ID and each card’s own question/deep link.",
+  "authority": "Alex assigned the outstanding coordinator questions to the serving review on1December; planR8/R9 requires MarkBank andTopicAtlas to use the same per-part headings.",
+  "sourceScope": "Reuse the existing reviewed Accounting questionNumber/taskKey, AgriculturalScience question refs/runtime join, French reviewed-task parent relations, Irish generated section-credit/ancestor relations, and Maths printed option refs. No card wording, mark, scope or filing is changed.",
+  "identityEvidence": {
+    "rows": 2448,
+    "links": 11324,
+    "uniqueCards": 9531,
+    "sameSubjectYearLevelBookletMismatches": 0,
+    "numericPrintedParentMismatchesAccountingAgSciMaths": 0
+  },
+  "headingPolicy": "A parent is navigation to its children, not an independently re-filed task. Its headings are the union of the existing canonical child filings. Coarse legacy tags cannot supply a competing topic list. Every existing topic list, filing, own question and card remains exact.",
+  "headingChangedRows": {
+    "accounting": 34,
+    "agricultural-science": 325,
+    "french": 1,
+    "irish": 240,
+    "maths": 6
+  },
+  "irishDecision": "Resolve the deferred parent-heading decision through the existing canonical child filings. The generic Foundation story heading must not claim writing containers whose actual reviewed cards are filed under picture writing, notices, letters or forms. No story card or canonical filing is removed.",
+  "languageGuidanceRows": "The16 Irish accuracy rows remain existing navigation rows and may point to their related reading tasks; they do not become separately authored questions or awards. Their row IDs and recorded progress remain intact.",
+  "excludedRows": "Seventeen French2015/2017Ordinary page-counter rows remain excluded as previously ruled nonquestions; no alias is created for them.",
+  "optionalAnchors": "46full-paper anchor files are absent from Git. Their453parent rows use existing reviewed tag/task records and original-booklet identity; no anchor is fabricated. This is not a new paper-completeness or source-content audit.",
+  "acceptanceStillRequired": [
+    "Final-head browser cases and actual screenshot inspection",
+    "Required CI on latest main integration",
+    "Production capture and native verification"
+  ],
+  "inventorySha256": "d8eb171ab275ae9c47b05fcb5b1bc29b7f5c7256276ec9fc54bfecabf6ea4c54",
+  "studyclixReconciliation": {
+    "at": "2026-12-02T15:57:15.751Z",
+    "status": "PASS_EXPLICIT_PARENT_RELATION_RECONCILIATION",
+    "scope": "Every newly differing and resolved StudyClix association is traced to one reviewed parent row and its unchanged canonical child filings. Existing pinned pre-change model reproduced exactly. No unrelated growth permitted.",
+    "counts": {
+      "accounting": {
+        "newlyDifferent": 8,
+        "resolved": 0
+      },
+      "agricultural-science": {
+        "newlyDifferent": 134,
+        "resolved": 0
+      },
+      "irish": {
+        "newlyDifferent": 24,
+        "resolved": 0
+      },
+      "mathematics": {
+        "newlyDifferent": 3,
+        "resolved": 0
+      }
+    },
+    "changed": [
+      {
+        "key": "accounting|accounting-higher-fixed-assets-valuation|2017|main|3|LC032ALP000EV.pdf|Q3",
+        "subject": "accounting",
+        "year": 2017,
+        "level": "higher",
+        "fileid": "LC032ALP000EV.pdf",
+        "n": "3",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "accounting-higher-fixed-assets-valuation",
+          "accounting-higher-revaluation-of-fixed-assets"
+        ],
+        "newTopics": [
+          "accounting-higher-revaluation-of-fixed-assets"
+        ],
+        "cardIds": [
+          "acc-2017-hl-q3(a)(i)",
+          "acc-2017-hl-q3(a)(ii)",
+          "acc-2017-hl-q3(b)"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "accounting|accounting-higher-fixed-assets-valuation|2015|main|2|LC032ALP000EV.pdf|Q2",
+        "subject": "accounting",
+        "year": 2015,
+        "level": "higher",
+        "fileid": "LC032ALP000EV.pdf",
+        "n": "2",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "accounting-higher-depreciation-of-fixed-assets",
+          "accounting-higher-fixed-assets-valuation"
+        ],
+        "newTopics": [
+          "accounting-higher-depreciation-of-fixed-assets"
+        ],
+        "cardIds": [
+          "acc-2015-hl-q2(a)",
+          "acc-2015-hl-q2(b)",
+          "acc-2015-hl-q2(c)",
+          "acc-2015-hl-q2(d)(i)",
+          "acc-2015-hl-q2(d)(ii)"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "accounting|accounting-higher-fixed-assets-valuation|2015|main|8|LC032ALP000EV.pdf|Q8",
+        "subject": "accounting",
+        "year": 2015,
+        "level": "higher",
+        "fileid": "LC032ALP000EV.pdf",
+        "n": "8",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "accounting-higher-budgeting-flexible",
+          "accounting-higher-costing-job-product-stock-valuation-oh-apportionment",
+          "accounting-higher-fixed-assets-valuation"
+        ],
+        "newTopics": [
+          "accounting-higher-budgeting-flexible",
+          "accounting-higher-costing-job-product-stock-valuation-oh-apportionment"
+        ],
+        "cardIds": [
+          "acc-2015-hl-q8(a)(i)",
+          "acc-2015-hl-q8(a)(ii)",
+          "acc-2015-hl-q8(a)(iii)",
+          "acc-2015-hl-q8(b)(i)-production",
+          "acc-2015-hl-q8(b)(i)-other",
+          "acc-2015-hl-q8(b)(ii)",
+          "acc-2015-hl-q8(b)(iii)"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "accounting|accounting-higher-fixed-assets-valuation|2013|main|2|LC032ALP000EV.pdf|Q2",
+        "subject": "accounting",
+        "year": 2013,
+        "level": "higher",
+        "fileid": "LC032ALP000EV.pdf",
+        "n": "2",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "accounting-higher-depreciation-of-fixed-assets",
+          "accounting-higher-fixed-assets-valuation"
+        ],
+        "newTopics": [
+          "accounting-higher-depreciation-of-fixed-assets"
+        ],
+        "cardIds": [
+          "acc-2013-hl-q2(a)",
+          "acc-2013-hl-q2(b)",
+          "acc-2013-hl-q2(c)",
+          "acc-2013-hl-q2(d)(i)",
+          "acc-2013-hl-q2(d)(ii)"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "accounting|accounting-higher-fixed-assets-valuation|2012|main|3|LC032ALP000EV.pdf|Q3",
+        "subject": "accounting",
+        "year": 2012,
+        "level": "higher",
+        "fileid": "LC032ALP000EV.pdf",
+        "n": "3",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "accounting-higher-fixed-assets-valuation",
+          "accounting-higher-revaluation-of-fixed-assets"
+        ],
+        "newTopics": [
+          "accounting-higher-depreciation-of-fixed-assets",
+          "accounting-higher-revaluation-of-fixed-assets"
+        ],
+        "cardIds": [
+          "acc-2012-hl-q3(a)-land-buildings",
+          "acc-2012-hl-q3(a)-depreciation",
+          "acc-2012-hl-q3(a)-land-disposal",
+          "acc-2012-hl-q3(a)-buildings-disposal",
+          "acc-2012-hl-q3(a)-revaluation-reserve",
+          "acc-2012-hl-q3(a)-revenue-reserve",
+          "acc-2012-hl-q3(b)(i)",
+          "acc-2012-hl-q3(b)(ii)"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "accounting|accounting-higher-fixed-assets-valuation|2010|main|3|LC032ALP000EV.pdf|Q3",
+        "subject": "accounting",
+        "year": 2010,
+        "level": "higher",
+        "fileid": "LC032ALP000EV.pdf",
+        "n": "3",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "accounting-higher-depreciation-of-fixed-assets",
+          "accounting-higher-fixed-assets-valuation"
+        ],
+        "newTopics": [
+          "accounting-higher-depreciation-of-fixed-assets"
+        ],
+        "cardIds": [
+          "acc-2010-hl-q3(a)",
+          "acc-2010-hl-q3(b)",
+          "acc-2010-hl-q3(c)",
+          "acc-2010-hl-q3(d)(i)",
+          "acc-2010-hl-q3(d)(ii)"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "accounting|accounting-higher-incomplete-records-a|2025|main|6|LC032ALP000EV.pdf|Q6",
+        "subject": "accounting",
+        "year": 2025,
+        "level": "higher",
+        "fileid": "LC032ALP000EV.pdf",
+        "n": "6",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "accounting-higher-incomplete-records-a"
+        ],
+        "newTopics": [
+          "accounting-higher-incomplete-records-b"
+        ],
+        "cardIds": [
+          "acc-2025-hl-q6(a)",
+          "acc-2025-hl-q6(b)",
+          "acc-2025-hl-q6(c)"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "accounting|accounting-ordinary-interpretation-of-accounts|2017|main|1|LC032GLP000EV.pdf|Q1",
+        "subject": "accounting",
+        "year": 2017,
+        "level": "ordinary",
+        "fileid": "LC032GLP000EV.pdf",
+        "n": "1",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "accounting-ordinary-final-accounts-manufacturing",
+          "accounting-ordinary-interpretation-of-accounts"
+        ],
+        "newTopics": [
+          "accounting-ordinary-final-accounts-manufacturing"
+        ],
+        "cardIds": [
+          "acc-2017-ol-q1(a)",
+          "acc-2017-ol-q1(b)",
+          "acc-2017-ol-q1(c)"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-animal-physiology-digestive-system|2025 - Paper - Section A - Question 5 - Part B|LC024ALP000EV.pdf|Q5",
+        "subject": "agricultural-science",
+        "year": 2025,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "5",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-animal-physiology-digestive-system",
+          "agricultural-science-higher-beef-cattle"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-beef-cattle"
+        ],
+        "cardIds": [
+          "agsci-2025-hl-q5a",
+          "agsci-2025-hl-q5b",
+          "agsci-2025-hl-q5c"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-animal-physiology-digestive-system|2025 - Paper - Section B - Question 16 - Part A|LC024ALP000EV.pdf|Q16",
+        "subject": "agricultural-science",
+        "year": 2025,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "16",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-animal-physiology-digestive-system",
+          "agricultural-science-higher-beef-cattle",
+          "agricultural-science-higher-dairy-cattle",
+          "agricultural-science-higher-grassland"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-beef-cattle",
+          "agricultural-science-higher-grassland",
+          "agricultural-science-higher-scientific-practices-experiments-investigations"
+        ],
+        "cardIds": [
+          "agsci-2025-hl-q16ai",
+          "agsci-2025-hl-q16aii",
+          "agsci-2025-hl-q16aiii",
+          "agsci-2025-hl-q16aiv",
+          "agsci-2025-hl-q16av",
+          "agsci-2025-hl-q16avi",
+          "agsci-2025-hl-q16b",
+          "agsci-2025-hl-q16ci",
+          "agsci-2025-hl-q16cii",
+          "agsci-2025-hl-q16ciii",
+          "agsci-2025-hl-q16civ"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-animal-physiology-digestive-system|2024 - Paper - Question 15 - Part A - (ii)|LC024ALP000EV.pdf|Q15",
+        "subject": "agricultural-science",
+        "year": 2024,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "15",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-animal-physiology-digestive-system",
+          "agricultural-science-higher-beef-cattle",
+          "agricultural-science-higher-genetics"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-animal-diseases",
+          "agricultural-science-higher-beef-cattle"
+        ],
+        "cardIds": [
+          "agsci-2024-hl-q15ai",
+          "agsci-2024-hl-q15aii",
+          "agsci-2024-hl-q15aiv",
+          "agsci-2024-hl-q15av",
+          "agsci-2024-hl-q15bi",
+          "agsci-2024-hl-q15bii",
+          "agsci-2024-hl-q15cii",
+          "agsci-2024-hl-q15ci",
+          "agsci-2024-hl-q15aiii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-beef-cattle|2025 - Paper - Section B - Question 13 - Part A - (i)|LC024ALP000EV.pdf|Q13",
+        "subject": "agricultural-science",
+        "year": 2025,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "13",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-animal-physiology-reproductive-systems",
+          "agricultural-science-higher-beef-cattle",
+          "agricultural-science-higher-dairy-cattle"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-animal-physiology-reproductive-systems",
+          "agricultural-science-higher-dairy-cattle"
+        ],
+        "cardIds": [
+          "agsci-2025-hl-q13ai",
+          "agsci-2025-hl-q13aii",
+          "agsci-2025-hl-q13aiii",
+          "agsci-2025-hl-q13aiv",
+          "agsci-2025-hl-q13av",
+          "agsci-2025-hl-q13avi",
+          "agsci-2025-hl-q13avii",
+          "agsci-2025-hl-q13bi",
+          "agsci-2025-hl-q13bii",
+          "agsci-2025-hl-q13biii",
+          "agsci-2025-hl-q13ci",
+          "agsci-2025-hl-q13cii",
+          "agsci-2025-hl-q13dii",
+          "agsci-2025-hl-q13di"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-beef-cattle|2025 - Paper - Section B - Question 13 - Part A - (iv),(v)|LC024ALP000EV.pdf|Q13",
+        "subject": "agricultural-science",
+        "year": 2025,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "13",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-animal-physiology-reproductive-systems",
+          "agricultural-science-higher-beef-cattle",
+          "agricultural-science-higher-dairy-cattle"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-animal-physiology-reproductive-systems",
+          "agricultural-science-higher-dairy-cattle"
+        ],
+        "cardIds": [
+          "agsci-2025-hl-q13ai",
+          "agsci-2025-hl-q13aii",
+          "agsci-2025-hl-q13aiii",
+          "agsci-2025-hl-q13aiv",
+          "agsci-2025-hl-q13av",
+          "agsci-2025-hl-q13avi",
+          "agsci-2025-hl-q13avii",
+          "agsci-2025-hl-q13bi",
+          "agsci-2025-hl-q13bii",
+          "agsci-2025-hl-q13biii",
+          "agsci-2025-hl-q13ci",
+          "agsci-2025-hl-q13cii",
+          "agsci-2025-hl-q13dii",
+          "agsci-2025-hl-q13di"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-beef-cattle|2022 - Paper - Section 1 - Question 12 - Part A|LC024ALP000EV.pdf|Q12",
+        "subject": "agricultural-science",
+        "year": 2022,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "12",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-beef-cattle",
+          "agricultural-science-higher-scientific-practices-experiments-investigations"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-grassland"
+        ],
+        "cardIds": [
+          "agsci-2022-hl-q12ai",
+          "agsci-2022-hl-q12aii",
+          "agsci-2022-hl-q12aiii",
+          "agsci-2022-hl-q12bi",
+          "agsci-2022-hl-q12bii",
+          "agsci-2022-hl-q12biii",
+          "agsci-2022-hl-q12biv"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-beef-cattle|2021 - Paper - Section B - Question 15 - Part b (i-ii)|LC024ALP000EV.pdf|Q15",
+        "subject": "agricultural-science",
+        "year": 2021,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "15",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-beef-cattle",
+          "agricultural-science-higher-fertilisers-pollution-environment-cycles",
+          "agricultural-science-higher-scientific-practices-experiments-investigations"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-fertilisers-pollution-environment-cycles",
+          "agricultural-science-higher-scientific-practices-experiments-investigations"
+        ],
+        "cardIds": [
+          "agsci-2021-hl-q15aiii",
+          "agsci-2021-hl-q15aiv",
+          "agsci-2021-hl-q15av",
+          "agsci-2021-hl-q15ai",
+          "agsci-2021-hl-q15aii",
+          "agsci-2021-hl-q15bi",
+          "agsci-2021-hl-q15bii",
+          "agsci-2021-hl-q15biii",
+          "agsci-2021-hl-q15biv"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-classification-of-animals-plants|2024 - Paper - Question 2 - Part A|LC024ALP000EV.pdf|Q2",
+        "subject": "agricultural-science",
+        "year": 2024,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "2",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-beef-cattle",
+          "agricultural-science-higher-classification-of-animals-plants",
+          "agricultural-science-higher-dairy-cattle",
+          "agricultural-science-higher-genetics",
+          "agricultural-science-higher-innovation-and-biotechnology-in-agriculture",
+          "agricultural-science-higher-sheep"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-beef-cattle",
+          "agricultural-science-higher-sheep"
+        ],
+        "cardIds": [
+          "agsci-2024-hl-q2bi",
+          "agsci-2024-hl-q2bii",
+          "agsci-2024-hl-q2biii",
+          "agsci-2024-hl-q2aii",
+          "agsci-2024-hl-q2ai",
+          "agsci-2024-hl-q2aiii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-classification-of-animals-plants|2023 - Paper - Section 1 - Question 1 - Part A|LC024ALP000EV.pdf|Q1",
+        "subject": "agricultural-science",
+        "year": 2023,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "1",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-beef-cattle",
+          "agricultural-science-higher-classification-of-animals-plants",
+          "agricultural-science-higher-dairy-cattle"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-beef-cattle",
+          "agricultural-science-higher-dairy-cattle",
+          "agricultural-science-higher-sheep"
+        ],
+        "cardIds": [
+          "agsci-2023-hl-q1aiii",
+          "agsci-2023-hl-q1bii",
+          "agsci-2023-hl-q1ai",
+          "agsci-2023-hl-q1bi",
+          "agsci-2023-hl-q1aii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-classification-of-animals-plants|2023 - Paper - Section 1 - Question 1 - Part B - (i)|LC024ALP000EV.pdf|Q1",
+        "subject": "agricultural-science",
+        "year": 2023,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "1",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-beef-cattle",
+          "agricultural-science-higher-classification-of-animals-plants",
+          "agricultural-science-higher-dairy-cattle"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-beef-cattle",
+          "agricultural-science-higher-dairy-cattle",
+          "agricultural-science-higher-sheep"
+        ],
+        "cardIds": [
+          "agsci-2023-hl-q1aiii",
+          "agsci-2023-hl-q1bii",
+          "agsci-2023-hl-q1ai",
+          "agsci-2023-hl-q1bi",
+          "agsci-2023-hl-q1aii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-classification-of-animals-plants|2021 - Paper - Section 2 - Question 14 - Part b (i)|LC024ALP000EV.pdf|Q14",
+        "subject": "agricultural-science",
+        "year": 2021,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "14",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-animal-diseases",
+          "agricultural-science-higher-beef-cattle",
+          "agricultural-science-higher-classification-of-animals-plants",
+          "agricultural-science-higher-pigs"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-animal-diseases",
+          "agricultural-science-higher-beef-cattle",
+          "agricultural-science-higher-dairy-cattle",
+          "agricultural-science-higher-pigs",
+          "agricultural-science-higher-sheep"
+        ],
+        "cardIds": [
+          "agsci-2021-hl-q14biii",
+          "agsci-2021-hl-q14ci",
+          "agsci-2021-hl-q14civ",
+          "agsci-2021-hl-q14a-housing",
+          "agsci-2021-hl-q14a-nutrition",
+          "agsci-2021-hl-q14a-production-targets",
+          "agsci-2021-hl-q14bi",
+          "agsci-2021-hl-q14bii",
+          "agsci-2021-hl-q14cii",
+          "agsci-2021-hl-q14ciii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-classification-of-animals-plants|2019 - Section 1 - Question 8 - Part A|LC024ALP000EV.pdf|Q8",
+        "subject": "agricultural-science",
+        "year": 2019,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "8",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-classification-of-animals-plants",
+          "agricultural-science-higher-fertilisers-pollution-environment-cycles",
+          "agricultural-science-higher-plant-physiology"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-animal-diseases",
+          "agricultural-science-higher-animal-physiology-digestive-system",
+          "agricultural-science-higher-plant-physiology"
+        ],
+        "cardIds": [
+          "agsci-2019-hl-q8a",
+          "agsci-2019-hl-q8bi",
+          "agsci-2019-hl-q8bii",
+          "agsci-2019-hl-q8c"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-coursework-project-2025|2025 - Coursework Project - Section 1 - Question 1|LC024ALP000EV.pdf|Q1",
+        "subject": "agricultural-science",
+        "year": 2025,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "1",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-beef-cattle",
+          "agricultural-science-higher-coursework-project-2025"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-beef-cattle",
+          "agricultural-science-higher-classification-of-animals-plants"
+        ],
+        "cardIds": [
+          "agsci-2025-hl-q1a",
+          "agsci-2025-hl-q1c",
+          "agsci-2025-hl-q1b"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-coursework-project-2026|2026 - Coursework project - Question 1|LC024ALP000EV.pdf|Q1",
+        "subject": "agricultural-science",
+        "year": 2026,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "1",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-coursework-project-2026",
+          "agricultural-science-higher-crop-production"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-crop-production"
+        ],
+        "cardIds": [
+          "agsci-2026-hl-q1a",
+          "agsci-2026-hl-q1b"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-crop-production|2025 - Paper - Section A - Question 2 - Part A|LC024ALP000EV.pdf|Q2",
+        "subject": "agricultural-science",
+        "year": 2025,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "2",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-crop-production",
+          "agricultural-science-higher-dairy-cattle"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-beef-cattle",
+          "agricultural-science-higher-classification-of-animals-plants",
+          "agricultural-science-higher-dairy-cattle"
+        ],
+        "cardIds": [
+          "agsci-2025-hl-q2bi",
+          "agsci-2025-hl-q2biii",
+          "agsci-2025-hl-q2a",
+          "agsci-2025-hl-q2bii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-crop-production|2025 - Paper - Section A - Question 9 - Part A|LC024ALP000EV.pdf|Q9",
+        "subject": "agricultural-science",
+        "year": 2025,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "9",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-crop-production",
+          "agricultural-science-higher-soil-science"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-scientific-practices-experiments-investigations",
+          "agricultural-science-higher-soil-science"
+        ],
+        "cardIds": [
+          "agsci-2025-hl-q9a",
+          "agsci-2025-hl-q9bi",
+          "agsci-2025-hl-q9bii",
+          "agsci-2025-hl-q9biii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-crop-production|2025 - Paper - Section A - Question 9 - Part B|LC024ALP000EV.pdf|Q9",
+        "subject": "agricultural-science",
+        "year": 2025,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "9",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-crop-production",
+          "agricultural-science-higher-soil-science"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-scientific-practices-experiments-investigations",
+          "agricultural-science-higher-soil-science"
+        ],
+        "cardIds": [
+          "agsci-2025-hl-q9a",
+          "agsci-2025-hl-q9bi",
+          "agsci-2025-hl-q9bii",
+          "agsci-2025-hl-q9biii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-crop-production|2025 - Paper - Section B - Question 17 - Part C|LC024ALP000EV.pdf|Q17",
+        "subject": "agricultural-science",
+        "year": 2025,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "17",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-crop-production",
+          "agricultural-science-higher-sheep"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-energy-crop-catch-crop",
+          "agricultural-science-higher-scientific-practices-experiments-investigations",
+          "agricultural-science-higher-sheep"
+        ],
+        "cardIds": [
+          "agsci-2025-hl-q17ai",
+          "agsci-2025-hl-q17aii",
+          "agsci-2025-hl-q17aiii",
+          "agsci-2025-hl-q17aiv",
+          "agsci-2025-hl-q17av",
+          "agsci-2025-hl-q17bi",
+          "agsci-2025-hl-q17bii",
+          "agsci-2025-hl-q17ci",
+          "agsci-2025-hl-q17cii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-crop-production|2023 - Paper - Section 1 - Question 9 - Part A - (i)|LC024ALP000EV.pdf|Q9",
+        "subject": "agricultural-science",
+        "year": 2023,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "9",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-beef-cattle",
+          "agricultural-science-higher-crop-production",
+          "agricultural-science-higher-dairy-cattle",
+          "agricultural-science-higher-fertilisers-pollution-environment-cycles",
+          "agricultural-science-higher-innovation-and-biotechnology-in-agriculture"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-animal-physiology-reproductive-systems",
+          "agricultural-science-higher-beef-cattle",
+          "agricultural-science-higher-innovation-and-biotechnology-in-agriculture"
+        ],
+        "cardIds": [
+          "agsci-2023-hl-q9ai",
+          "agsci-2023-hl-q9aiii",
+          "agsci-2023-hl-q9bii",
+          "agsci-2023-hl-q9aii",
+          "agsci-2023-hl-q9bi"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-crop-production|2023 - Paper - Section 1 - Question 2 - Part A|LC024ALP000EV.pdf|Q2",
+        "subject": "agricultural-science",
+        "year": 2023,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "2",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-classification-of-animals-plants",
+          "agricultural-science-higher-crop-production"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-classification-of-animals-plants",
+          "agricultural-science-higher-plant-physiology"
+        ],
+        "cardIds": [
+          "agsci-2023-hl-q2b",
+          "agsci-2023-hl-q2a"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-crop-production|2023 - Paper - Section 2 - Question 17 - Part A|LC024ALP000EV.pdf|Q17",
+        "subject": "agricultural-science",
+        "year": 2023,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "17",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-classification-of-animals-plants",
+          "agricultural-science-higher-crop-production",
+          "agricultural-science-higher-grassland",
+          "agricultural-science-higher-plant-physiology"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-classification-of-animals-plants",
+          "agricultural-science-higher-grassland",
+          "agricultural-science-higher-plant-physiology"
+        ],
+        "cardIds": [
+          "agsci-2023-hl-q17ai",
+          "agsci-2023-hl-q17aii",
+          "agsci-2023-hl-q17bi",
+          "agsci-2023-hl-q17bii",
+          "agsci-2023-hl-q17c",
+          "agsci-2023-hl-q17biii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-crop-production|2021 - Paper - Section 2 - Question 13 - Part c|LC024ALP000EV.pdf|Q13",
+        "subject": "agricultural-science",
+        "year": 2021,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "13",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-crop-production",
+          "agricultural-science-higher-fertilisers-pollution-environment-cycles",
+          "agricultural-science-higher-grassland"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-fertilisers-pollution-environment-cycles",
+          "agricultural-science-higher-grassland",
+          "agricultural-science-higher-scientific-practices-experiments-investigations"
+        ],
+        "cardIds": [
+          "agsci-2021-hl-q13ai",
+          "agsci-2021-hl-q13aii",
+          "agsci-2021-hl-q13aiii-name",
+          "agsci-2021-hl-q13aiii-adv",
+          "agsci-2021-hl-q13aiv",
+          "agsci-2021-hl-q13av",
+          "agsci-2021-hl-q13b",
+          "agsci-2021-hl-q13c"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-crop-production|2019 - Section 1 - Question 4 - Part A|LC024ALP000EV.pdf|Q4",
+        "subject": "agricultural-science",
+        "year": 2019,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "4",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-crop-production",
+          "agricultural-science-higher-dairy-cattle",
+          "agricultural-science-higher-grassland"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-grassland",
+          "agricultural-science-higher-plant-physiology",
+          "agricultural-science-higher-scientific-practices-experiments-investigations",
+          "agricultural-science-higher-soil-science"
+        ],
+        "cardIds": [
+          "agsci-2019-hl-q4a",
+          "agsci-2019-hl-q4b",
+          "agsci-2019-hl-q4c",
+          "agsci-2019-hl-q4d"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-crop-production|2014 - Question 1 - Part j|LC024ALP000EV.pdf|Q1",
+        "subject": "agricultural-science",
+        "year": 2014,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "1",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-animal-diseases",
+          "agricultural-science-higher-crop-production",
+          "agricultural-science-higher-fertilisers-pollution-environment-cycles",
+          "agricultural-science-higher-plant-physiology",
+          "agricultural-science-higher-soil-science"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-animal-diseases",
+          "agricultural-science-higher-animal-physiology-circulatory-system",
+          "agricultural-science-higher-animal-physiology-digestive-system",
+          "agricultural-science-higher-classification-of-animals-plants",
+          "agricultural-science-higher-dairy-cattle",
+          "agricultural-science-higher-fertilisers-pollution-environment-cycles",
+          "agricultural-science-higher-plant-physiology",
+          "agricultural-science-higher-scientific-practices-experiments-investigations",
+          "agricultural-science-higher-soil-science"
+        ],
+        "cardIds": [
+          "agsci-2014-hl-q1a",
+          "agsci-2014-hl-q1b",
+          "agsci-2014-hl-q1c",
+          "agsci-2014-hl-q1d",
+          "agsci-2014-hl-q1e",
+          "agsci-2014-hl-q1f",
+          "agsci-2014-hl-q1g",
+          "agsci-2014-hl-q1h",
+          "agsci-2014-hl-q1ii",
+          "agsci-2014-hl-q1iii",
+          "agsci-2014-hl-q1ji",
+          "agsci-2014-hl-q1jii",
+          "agsci-2014-hl-q1jiii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-dairy-cattle|2025 - Paper - Section A - Question 12 - Part A|LC024ALP000EV.pdf|Q12",
+        "subject": "agricultural-science",
+        "year": 2025,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "12",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-dairy-cattle",
+          "agricultural-science-higher-fertilisers-pollution-environment-cycles",
+          "agricultural-science-higher-plant-physiology",
+          "agricultural-science-higher-sheep"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-plant-physiology"
+        ],
+        "cardIds": [
+          "agsci-2025-hl-q12a"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-dairy-cattle|2025 - Paper - Section B - Question 16 - Part A|LC024ALP000EV.pdf|Q16",
+        "subject": "agricultural-science",
+        "year": 2025,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "16",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-animal-physiology-digestive-system",
+          "agricultural-science-higher-beef-cattle",
+          "agricultural-science-higher-dairy-cattle",
+          "agricultural-science-higher-grassland"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-beef-cattle",
+          "agricultural-science-higher-grassland",
+          "agricultural-science-higher-scientific-practices-experiments-investigations"
+        ],
+        "cardIds": [
+          "agsci-2025-hl-q16ai",
+          "agsci-2025-hl-q16aii",
+          "agsci-2025-hl-q16aiii",
+          "agsci-2025-hl-q16aiv",
+          "agsci-2025-hl-q16av",
+          "agsci-2025-hl-q16avi",
+          "agsci-2025-hl-q16b",
+          "agsci-2025-hl-q16ci",
+          "agsci-2025-hl-q16cii",
+          "agsci-2025-hl-q16ciii",
+          "agsci-2025-hl-q16civ"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-dairy-cattle|2024 - Paper - Question 2 - Part B - (i)|LC024ALP000EV.pdf|Q2",
+        "subject": "agricultural-science",
+        "year": 2024,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "2",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-beef-cattle",
+          "agricultural-science-higher-classification-of-animals-plants",
+          "agricultural-science-higher-dairy-cattle",
+          "agricultural-science-higher-genetics",
+          "agricultural-science-higher-innovation-and-biotechnology-in-agriculture",
+          "agricultural-science-higher-sheep"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-beef-cattle",
+          "agricultural-science-higher-sheep"
+        ],
+        "cardIds": [
+          "agsci-2024-hl-q2bi",
+          "agsci-2024-hl-q2bii",
+          "agsci-2024-hl-q2biii",
+          "agsci-2024-hl-q2aii",
+          "agsci-2024-hl-q2ai",
+          "agsci-2024-hl-q2aiii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-dairy-cattle|2023 - Paper - Section 1 - Question 9 - Part B|LC024ALP000EV.pdf|Q9",
+        "subject": "agricultural-science",
+        "year": 2023,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "9",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-beef-cattle",
+          "agricultural-science-higher-crop-production",
+          "agricultural-science-higher-dairy-cattle",
+          "agricultural-science-higher-fertilisers-pollution-environment-cycles",
+          "agricultural-science-higher-innovation-and-biotechnology-in-agriculture"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-animal-physiology-reproductive-systems",
+          "agricultural-science-higher-beef-cattle",
+          "agricultural-science-higher-innovation-and-biotechnology-in-agriculture"
+        ],
+        "cardIds": [
+          "agsci-2023-hl-q9ai",
+          "agsci-2023-hl-q9aiii",
+          "agsci-2023-hl-q9bii",
+          "agsci-2023-hl-q9aii",
+          "agsci-2023-hl-q9bi"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-dairy-cattle|2020 - Paper - Section A - Question 1 - Part h|LC024ALP000EV.pdf|Q1",
+        "subject": "agricultural-science",
+        "year": 2020,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "1",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-animal-physiology-reproductive-systems",
+          "agricultural-science-higher-classification-of-animals-plants",
+          "agricultural-science-higher-crop-production",
+          "agricultural-science-higher-dairy-cattle",
+          "agricultural-science-higher-pigs",
+          "agricultural-science-higher-plant-physiology",
+          "agricultural-science-higher-sheep",
+          "agricultural-science-higher-soil-science"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-animal-physiology-digestive-system",
+          "agricultural-science-higher-animal-physiology-reproductive-systems",
+          "agricultural-science-higher-classification-of-animals-plants",
+          "agricultural-science-higher-crop-production",
+          "agricultural-science-higher-plant-physiology",
+          "agricultural-science-higher-sheep",
+          "agricultural-science-higher-soil-science"
+        ],
+        "cardIds": [
+          "agsci-2020-hl-q1ai",
+          "agsci-2020-hl-q1aii",
+          "agsci-2020-hl-q1bi",
+          "agsci-2020-hl-q1bii",
+          "agsci-2020-hl-q1c",
+          "agsci-2020-hl-q1d",
+          "agsci-2020-hl-q1e",
+          "agsci-2020-hl-q1f",
+          "agsci-2020-hl-q1g",
+          "agsci-2020-hl-q1h",
+          "agsci-2020-hl-q1i",
+          "agsci-2020-hl-q1j"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-dairy-cattle|2020 - Paper - Section A - Question 1 - Part j|LC024ALP000EV.pdf|Q1",
+        "subject": "agricultural-science",
+        "year": 2020,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "1",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-animal-physiology-reproductive-systems",
+          "agricultural-science-higher-classification-of-animals-plants",
+          "agricultural-science-higher-crop-production",
+          "agricultural-science-higher-dairy-cattle",
+          "agricultural-science-higher-pigs",
+          "agricultural-science-higher-plant-physiology",
+          "agricultural-science-higher-sheep",
+          "agricultural-science-higher-soil-science"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-animal-physiology-digestive-system",
+          "agricultural-science-higher-animal-physiology-reproductive-systems",
+          "agricultural-science-higher-classification-of-animals-plants",
+          "agricultural-science-higher-crop-production",
+          "agricultural-science-higher-plant-physiology",
+          "agricultural-science-higher-sheep",
+          "agricultural-science-higher-soil-science"
+        ],
+        "cardIds": [
+          "agsci-2020-hl-q1ai",
+          "agsci-2020-hl-q1aii",
+          "agsci-2020-hl-q1bi",
+          "agsci-2020-hl-q1bii",
+          "agsci-2020-hl-q1c",
+          "agsci-2020-hl-q1d",
+          "agsci-2020-hl-q1e",
+          "agsci-2020-hl-q1f",
+          "agsci-2020-hl-q1g",
+          "agsci-2020-hl-q1h",
+          "agsci-2020-hl-q1i",
+          "agsci-2020-hl-q1j"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-dairy-cattle|2019 - Section 1 - Question 4 - Part B|LC024ALP000EV.pdf|Q4",
+        "subject": "agricultural-science",
+        "year": 2019,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "4",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-crop-production",
+          "agricultural-science-higher-dairy-cattle",
+          "agricultural-science-higher-grassland"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-grassland",
+          "agricultural-science-higher-plant-physiology",
+          "agricultural-science-higher-scientific-practices-experiments-investigations",
+          "agricultural-science-higher-soil-science"
+        ],
+        "cardIds": [
+          "agsci-2019-hl-q4a",
+          "agsci-2019-hl-q4b",
+          "agsci-2019-hl-q4c",
+          "agsci-2019-hl-q4d"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-fertilisers-pollution-environment-cycles|2025 - Paper - Section A - Question 12 - Part B|LC024ALP000EV.pdf|Q12",
+        "subject": "agricultural-science",
+        "year": 2025,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "12",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-dairy-cattle",
+          "agricultural-science-higher-fertilisers-pollution-environment-cycles",
+          "agricultural-science-higher-plant-physiology",
+          "agricultural-science-higher-sheep"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-plant-physiology"
+        ],
+        "cardIds": [
+          "agsci-2025-hl-q12a"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-fertilisers-pollution-environment-cycles|2024 - Paper - Question 8|LC024ALP000EV.pdf|Q8",
+        "subject": "agricultural-science",
+        "year": 2024,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "8",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-fertilisers-pollution-environment-cycles",
+          "agricultural-science-higher-grassland"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-crop-production",
+          "agricultural-science-higher-grassland"
+        ],
+        "cardIds": [
+          "agsci-2024-hl-q8a",
+          "agsci-2024-hl-q8b",
+          "agsci-2024-hl-q8c"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-fertilisers-pollution-environment-cycles|2024 - Paper - Question 3 - Part B|LC024ALP000EV.pdf|Q3",
+        "subject": "agricultural-science",
+        "year": 2024,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "3",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-fertilisers-pollution-environment-cycles",
+          "agricultural-science-higher-grassland"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-grassland"
+        ],
+        "cardIds": [
+          "agsci-2024-hl-q3ai",
+          "agsci-2024-hl-q3aii",
+          "agsci-2024-hl-q3aiii",
+          "agsci-2024-hl-q3b"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-fertilisers-pollution-environment-cycles|2024 - Paper - Question 18 - Part C|LC024ALP000EV.pdf|Q18",
+        "subject": "agricultural-science",
+        "year": 2024,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "18",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-fertilisers-pollution-environment-cycles",
+          "agricultural-science-higher-genetics"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-crop-production",
+          "agricultural-science-higher-dairy-cattle",
+          "agricultural-science-higher-genetics",
+          "agricultural-science-higher-innovation-and-biotechnology-in-agriculture"
+        ],
+        "cardIds": [
+          "agsci-2024-hl-q18ai",
+          "agsci-2024-hl-q18bi",
+          "agsci-2024-hl-q18bii",
+          "agsci-2024-hl-q18aii",
+          "agsci-2024-hl-q18aiii",
+          "agsci-2024-hl-q18biii",
+          "agsci-2024-hl-q18c"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-fertilisers-pollution-environment-cycles|2023 - Paper - Section 1 - Question 9 - Part A - (ii)|LC024ALP000EV.pdf|Q9",
+        "subject": "agricultural-science",
+        "year": 2023,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "9",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-beef-cattle",
+          "agricultural-science-higher-crop-production",
+          "agricultural-science-higher-dairy-cattle",
+          "agricultural-science-higher-fertilisers-pollution-environment-cycles",
+          "agricultural-science-higher-innovation-and-biotechnology-in-agriculture"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-animal-physiology-reproductive-systems",
+          "agricultural-science-higher-beef-cattle",
+          "agricultural-science-higher-innovation-and-biotechnology-in-agriculture"
+        ],
+        "cardIds": [
+          "agsci-2023-hl-q9ai",
+          "agsci-2023-hl-q9aiii",
+          "agsci-2023-hl-q9bii",
+          "agsci-2023-hl-q9aii",
+          "agsci-2023-hl-q9bi"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-fertilisers-pollution-environment-cycles|2021 - Paper - Section 1 - Question 3 - Part a|LC024ALP000EV.pdf|Q3",
+        "subject": "agricultural-science",
+        "year": 2021,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "3",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-fertilisers-pollution-environment-cycles",
+          "agricultural-science-higher-innovation-and-biotechnology-in-agriculture"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-beef-cattle",
+          "agricultural-science-higher-crop-production",
+          "agricultural-science-higher-grassland"
+        ],
+        "cardIds": [
+          "agsci-2021-hl-q3biv",
+          "agsci-2021-hl-q3bi",
+          "agsci-2021-hl-q3ai",
+          "agsci-2021-hl-q3aii",
+          "agsci-2021-hl-q3aiii",
+          "agsci-2021-hl-q3bii",
+          "agsci-2021-hl-q3biii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-fertilisers-pollution-environment-cycles|2019 - Section 1 - Question H|LC024ALP000EV.pdf|Q1",
+        "subject": "agricultural-science",
+        "year": 2019,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "1",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-animal-diseases",
+          "agricultural-science-higher-animal-physiology-digestive-system",
+          "agricultural-science-higher-crop-production",
+          "agricultural-science-higher-fertilisers-pollution-environment-cycles",
+          "agricultural-science-higher-plant-physiology",
+          "agricultural-science-higher-sheep",
+          "agricultural-science-higher-soil-science"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-animal-diseases",
+          "agricultural-science-higher-animal-physiology-circulatory-system",
+          "agricultural-science-higher-animal-physiology-digestive-system",
+          "agricultural-science-higher-crop-production",
+          "agricultural-science-higher-plant-physiology",
+          "agricultural-science-higher-scientific-practices-experiments-investigations",
+          "agricultural-science-higher-sheep",
+          "agricultural-science-higher-soil-science"
+        ],
+        "cardIds": [
+          "agsci-2019-hl-q1a",
+          "agsci-2019-hl-q1b",
+          "agsci-2019-hl-q1c",
+          "agsci-2019-hl-q1d",
+          "agsci-2019-hl-q1e",
+          "agsci-2019-hl-q1f",
+          "agsci-2019-hl-q1g",
+          "agsci-2019-hl-q1hi",
+          "agsci-2019-hl-q1hii",
+          "agsci-2019-hl-q1i",
+          "agsci-2019-hl-q1j"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-fertilisers-pollution-environment-cycles|2019 - Section 1 - Question 5 - Part c|LC024ALP000EV.pdf|Q5",
+        "subject": "agricultural-science",
+        "year": 2019,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "5",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-energy-crop-catch-crop",
+          "agricultural-science-higher-fertilisers-pollution-environment-cycles"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-crop-production",
+          "agricultural-science-higher-energy-crop-catch-crop"
+        ],
+        "cardIds": [
+          "agsci-2019-hl-q5ai",
+          "agsci-2019-hl-q5aii",
+          "agsci-2019-hl-q5aiii",
+          "agsci-2019-hl-q5aiv",
+          "agsci-2019-hl-q5bi",
+          "agsci-2019-hl-q5bii",
+          "agsci-2019-hl-q5biii",
+          "agsci-2019-hl-q5ci",
+          "agsci-2019-hl-q5cii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-fertilisers-pollution-environment-cycles|2019 - Section 1 - Question 8 - Part C|LC024ALP000EV.pdf|Q8",
+        "subject": "agricultural-science",
+        "year": 2019,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "8",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-classification-of-animals-plants",
+          "agricultural-science-higher-fertilisers-pollution-environment-cycles",
+          "agricultural-science-higher-plant-physiology"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-animal-diseases",
+          "agricultural-science-higher-animal-physiology-digestive-system",
+          "agricultural-science-higher-plant-physiology"
+        ],
+        "cardIds": [
+          "agsci-2019-hl-q8a",
+          "agsci-2019-hl-q8bi",
+          "agsci-2019-hl-q8bii",
+          "agsci-2019-hl-q8c"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-genetics|2025 - Paper - Section A - Question 10 - Part B|LC024ALP000EV.pdf|Q10",
+        "subject": "agricultural-science",
+        "year": 2025,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "10",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-genetics",
+          "agricultural-science-higher-sheep"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-sheep"
+        ],
+        "cardIds": [
+          "agsci-2025-hl-q10a",
+          "agsci-2025-hl-q10b"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-genetics|2024 - Paper - Question 15 - Part A - (i)|LC024ALP000EV.pdf|Q15",
+        "subject": "agricultural-science",
+        "year": 2024,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "15",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-animal-physiology-digestive-system",
+          "agricultural-science-higher-beef-cattle",
+          "agricultural-science-higher-genetics"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-animal-diseases",
+          "agricultural-science-higher-beef-cattle"
+        ],
+        "cardIds": [
+          "agsci-2024-hl-q15ai",
+          "agsci-2024-hl-q15aii",
+          "agsci-2024-hl-q15aiv",
+          "agsci-2024-hl-q15av",
+          "agsci-2024-hl-q15bi",
+          "agsci-2024-hl-q15bii",
+          "agsci-2024-hl-q15cii",
+          "agsci-2024-hl-q15ci",
+          "agsci-2024-hl-q15aiii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-genetics|2024 - Paper - Question 2 - Part A|LC024ALP000EV.pdf|Q2",
+        "subject": "agricultural-science",
+        "year": 2024,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "2",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-beef-cattle",
+          "agricultural-science-higher-classification-of-animals-plants",
+          "agricultural-science-higher-dairy-cattle",
+          "agricultural-science-higher-genetics",
+          "agricultural-science-higher-innovation-and-biotechnology-in-agriculture",
+          "agricultural-science-higher-sheep"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-beef-cattle",
+          "agricultural-science-higher-sheep"
+        ],
+        "cardIds": [
+          "agsci-2024-hl-q2bi",
+          "agsci-2024-hl-q2bii",
+          "agsci-2024-hl-q2biii",
+          "agsci-2024-hl-q2aii",
+          "agsci-2024-hl-q2ai",
+          "agsci-2024-hl-q2aiii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-grassland|2024 - Paper - Question 1|LC024ALP000EV.pdf|Q1",
+        "subject": "agricultural-science",
+        "year": 2024,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "1",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-grassland",
+          "agricultural-science-higher-sheep"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-sheep"
+        ],
+        "cardIds": [
+          "agsci-2024-hl-q1a",
+          "agsci-2024-hl-q1b"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-grassland|2024 - Paper - Question 13 - Part A - (i)|LC024ALP000EV.pdf|Q13",
+        "subject": "agricultural-science",
+        "year": 2024,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "13",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-classification-of-animals-plants",
+          "agricultural-science-higher-fertilisers-pollution-environment-cycles",
+          "agricultural-science-higher-grassland",
+          "agricultural-science-higher-innovation-and-biotechnology-in-agriculture",
+          "agricultural-science-higher-soil-science"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-classification-of-animals-plants",
+          "agricultural-science-higher-fertilisers-pollution-environment-cycles",
+          "agricultural-science-higher-scientific-practices-experiments-investigations",
+          "agricultural-science-higher-soil-science"
+        ],
+        "cardIds": [
+          "agsci-2024-hl-q13ai",
+          "agsci-2024-hl-q13aiii",
+          "agsci-2024-hl-q13bi",
+          "agsci-2024-hl-q13bii",
+          "agsci-2024-hl-q13c",
+          "agsci-2024-hl-q13d",
+          "agsci-2024-hl-q13aii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-grassland|2024 - Paper - Question 13 - Part A - (iii)|LC024ALP000EV.pdf|Q13",
+        "subject": "agricultural-science",
+        "year": 2024,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "13",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-classification-of-animals-plants",
+          "agricultural-science-higher-fertilisers-pollution-environment-cycles",
+          "agricultural-science-higher-grassland",
+          "agricultural-science-higher-innovation-and-biotechnology-in-agriculture",
+          "agricultural-science-higher-soil-science"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-classification-of-animals-plants",
+          "agricultural-science-higher-fertilisers-pollution-environment-cycles",
+          "agricultural-science-higher-scientific-practices-experiments-investigations",
+          "agricultural-science-higher-soil-science"
+        ],
+        "cardIds": [
+          "agsci-2024-hl-q13ai",
+          "agsci-2024-hl-q13aiii",
+          "agsci-2024-hl-q13bi",
+          "agsci-2024-hl-q13bii",
+          "agsci-2024-hl-q13c",
+          "agsci-2024-hl-q13d",
+          "agsci-2024-hl-q13aii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-grassland|2010 - Section 1 - Question 6|LC024ALP000EV.pdf|Q6",
+        "subject": "agricultural-science",
+        "year": 2010,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "6",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-crop-production",
+          "agricultural-science-higher-grassland"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-crop-production",
+          "agricultural-science-higher-fertilisers-pollution-environment-cycles",
+          "agricultural-science-higher-scientific-practices-experiments-investigations",
+          "agricultural-science-higher-soil-science"
+        ],
+        "cardIds": [
+          "agsci-2010-hl-q6a",
+          "agsci-2010-hl-q6b",
+          "agsci-2010-hl-q6ci",
+          "agsci-2010-hl-q6cii",
+          "agsci-2010-hl-q6d"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-innovation-and-biotechnology-in-agriculture|2024 - Paper - Question 2 - Part B - (ii)|LC024ALP000EV.pdf|Q2",
+        "subject": "agricultural-science",
+        "year": 2024,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "2",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-beef-cattle",
+          "agricultural-science-higher-classification-of-animals-plants",
+          "agricultural-science-higher-dairy-cattle",
+          "agricultural-science-higher-genetics",
+          "agricultural-science-higher-innovation-and-biotechnology-in-agriculture",
+          "agricultural-science-higher-sheep"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-beef-cattle",
+          "agricultural-science-higher-sheep"
+        ],
+        "cardIds": [
+          "agsci-2024-hl-q2bi",
+          "agsci-2024-hl-q2bii",
+          "agsci-2024-hl-q2biii",
+          "agsci-2024-hl-q2aii",
+          "agsci-2024-hl-q2ai",
+          "agsci-2024-hl-q2aiii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-innovation-and-biotechnology-in-agriculture|2024 - Paper - Question 13 - Part D|LC024ALP000EV.pdf|Q13",
+        "subject": "agricultural-science",
+        "year": 2024,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "13",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-classification-of-animals-plants",
+          "agricultural-science-higher-fertilisers-pollution-environment-cycles",
+          "agricultural-science-higher-grassland",
+          "agricultural-science-higher-innovation-and-biotechnology-in-agriculture",
+          "agricultural-science-higher-soil-science"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-classification-of-animals-plants",
+          "agricultural-science-higher-fertilisers-pollution-environment-cycles",
+          "agricultural-science-higher-scientific-practices-experiments-investigations",
+          "agricultural-science-higher-soil-science"
+        ],
+        "cardIds": [
+          "agsci-2024-hl-q13ai",
+          "agsci-2024-hl-q13aiii",
+          "agsci-2024-hl-q13bi",
+          "agsci-2024-hl-q13bii",
+          "agsci-2024-hl-q13c",
+          "agsci-2024-hl-q13d",
+          "agsci-2024-hl-q13aii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-innovation-and-biotechnology-in-agriculture|2021 - Paper - Section 1 - Question 3 - Part b|LC024ALP000EV.pdf|Q3",
+        "subject": "agricultural-science",
+        "year": 2021,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "3",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-fertilisers-pollution-environment-cycles",
+          "agricultural-science-higher-innovation-and-biotechnology-in-agriculture"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-beef-cattle",
+          "agricultural-science-higher-crop-production",
+          "agricultural-science-higher-grassland"
+        ],
+        "cardIds": [
+          "agsci-2021-hl-q3biv",
+          "agsci-2021-hl-q3bi",
+          "agsci-2021-hl-q3ai",
+          "agsci-2021-hl-q3aii",
+          "agsci-2021-hl-q3aiii",
+          "agsci-2021-hl-q3bii",
+          "agsci-2021-hl-q3biii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-pigs|2022 - Paper - Section 1 - Question 2|LC024ALP000EV.pdf|Q2",
+        "subject": "agricultural-science",
+        "year": 2022,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "2",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-genetics",
+          "agricultural-science-higher-pigs",
+          "agricultural-science-higher-sheep"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-classification-of-animals-plants",
+          "agricultural-science-higher-genetics"
+        ],
+        "cardIds": [
+          "agsci-2022-hl-q2a",
+          "agsci-2022-hl-q2b"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-pigs|2021 - Paper - Section 1 - Question 12|LC024ALP000EV.pdf|Q12",
+        "subject": "agricultural-science",
+        "year": 2021,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "12",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-pigs"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-animal-diseases"
+        ],
+        "cardIds": [
+          "agsci-2021-hl-q12a",
+          "agsci-2021-hl-q12b",
+          "agsci-2021-hl-q12c",
+          "agsci-2021-hl-q12d"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-pigs|2020 - Paper - Section A - Question 1 - Part h|LC024ALP000EV.pdf|Q1",
+        "subject": "agricultural-science",
+        "year": 2020,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "1",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-animal-physiology-reproductive-systems",
+          "agricultural-science-higher-classification-of-animals-plants",
+          "agricultural-science-higher-crop-production",
+          "agricultural-science-higher-dairy-cattle",
+          "agricultural-science-higher-pigs",
+          "agricultural-science-higher-plant-physiology",
+          "agricultural-science-higher-sheep",
+          "agricultural-science-higher-soil-science"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-animal-physiology-digestive-system",
+          "agricultural-science-higher-animal-physiology-reproductive-systems",
+          "agricultural-science-higher-classification-of-animals-plants",
+          "agricultural-science-higher-crop-production",
+          "agricultural-science-higher-plant-physiology",
+          "agricultural-science-higher-sheep",
+          "agricultural-science-higher-soil-science"
+        ],
+        "cardIds": [
+          "agsci-2020-hl-q1ai",
+          "agsci-2020-hl-q1aii",
+          "agsci-2020-hl-q1bi",
+          "agsci-2020-hl-q1bii",
+          "agsci-2020-hl-q1c",
+          "agsci-2020-hl-q1d",
+          "agsci-2020-hl-q1e",
+          "agsci-2020-hl-q1f",
+          "agsci-2020-hl-q1g",
+          "agsci-2020-hl-q1h",
+          "agsci-2020-hl-q1i",
+          "agsci-2020-hl-q1j"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-pigs|2016 - Section 1 - Question 1 - Part j|LC024ALP000EV.pdf|Q1",
+        "subject": "agricultural-science",
+        "year": 2016,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "1",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-animal-diseases",
+          "agricultural-science-higher-animal-physiology-digestive-system",
+          "agricultural-science-higher-animal-physiology-reproductive-systems",
+          "agricultural-science-higher-classification-of-animals-plants",
+          "agricultural-science-higher-crop-production",
+          "agricultural-science-higher-energy-crop-catch-crop",
+          "agricultural-science-higher-fertilisers-pollution-environment-cycles",
+          "agricultural-science-higher-pigs",
+          "agricultural-science-higher-plant-physiology",
+          "agricultural-science-higher-soil-science"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-animal-diseases",
+          "agricultural-science-higher-animal-physiology-digestive-system",
+          "agricultural-science-higher-animal-physiology-reproductive-systems",
+          "agricultural-science-higher-classification-of-animals-plants",
+          "agricultural-science-higher-crop-production",
+          "agricultural-science-higher-energy-crop-catch-crop",
+          "agricultural-science-higher-fertilisers-pollution-environment-cycles",
+          "agricultural-science-higher-plant-physiology",
+          "agricultural-science-higher-soil-science"
+        ],
+        "cardIds": [
+          "agsci-2016-hl-q1a",
+          "agsci-2016-hl-q1bi",
+          "agsci-2016-hl-q1bii",
+          "agsci-2016-hl-q1c",
+          "agsci-2016-hl-q1di",
+          "agsci-2016-hl-q1dii",
+          "agsci-2016-hl-q1e",
+          "agsci-2016-hl-q1f",
+          "agsci-2016-hl-q1g",
+          "agsci-2016-hl-q1hi",
+          "agsci-2016-hl-q1hii",
+          "agsci-2016-hl-q1i",
+          "agsci-2016-hl-q1j"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-pigs|2010 - Section 1 - Question 1 - Part g|LC024ALP000EV.pdf|Q1",
+        "subject": "agricultural-science",
+        "year": 2010,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "1",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-animal-physiology-reproductive-systems",
+          "agricultural-science-higher-classification-of-animals-plants",
+          "agricultural-science-higher-crop-production",
+          "agricultural-science-higher-fertilisers-pollution-environment-cycles",
+          "agricultural-science-higher-pigs",
+          "agricultural-science-higher-plant-physiology"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-animal-physiology-digestive-system",
+          "agricultural-science-higher-animal-physiology-reproductive-systems",
+          "agricultural-science-higher-classification-of-animals-plants",
+          "agricultural-science-higher-crop-production",
+          "agricultural-science-higher-fertilisers-pollution-environment-cycles",
+          "agricultural-science-higher-plant-physiology",
+          "agricultural-science-higher-scientific-practices-experiments-investigations",
+          "agricultural-science-higher-soil-science"
+        ],
+        "cardIds": [
+          "agsci-2010-hl-q1a",
+          "agsci-2010-hl-q1b",
+          "agsci-2010-hl-q1c",
+          "agsci-2010-hl-q1di",
+          "agsci-2010-hl-q1dii",
+          "agsci-2010-hl-q1e",
+          "agsci-2010-hl-q1f",
+          "agsci-2010-hl-q1g",
+          "agsci-2010-hl-q1h",
+          "agsci-2010-hl-q1i",
+          "agsci-2010-hl-q1j"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-plant-physiology|2023 - Paper - Section 1 - Question 3 - Part A,B|LC024ALP000EV.pdf|Q3",
+        "subject": "agricultural-science",
+        "year": 2023,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "3",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-animal-diseases",
+          "agricultural-science-higher-plant-physiology"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-animal-diseases",
+          "agricultural-science-higher-soil-science"
+        ],
+        "cardIds": [
+          "agsci-2023-hl-q3a",
+          "agsci-2023-hl-q3b",
+          "agsci-2023-hl-q3c"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-plant-physiology|2015 - Section 1 - Question 1 - Part e|LC024ALP000EV.pdf|Q1",
+        "subject": "agricultural-science",
+        "year": 2015,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "1",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-classification-of-animals-plants",
+          "agricultural-science-higher-crop-production",
+          "agricultural-science-higher-fertilisers-pollution-environment-cycles",
+          "agricultural-science-higher-pigs",
+          "agricultural-science-higher-plant-physiology",
+          "agricultural-science-higher-soil-science"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-animal-physiology-circulatory-system",
+          "agricultural-science-higher-classification-of-animals-plants",
+          "agricultural-science-higher-crop-production",
+          "agricultural-science-higher-fertilisers-pollution-environment-cycles",
+          "agricultural-science-higher-pigs",
+          "agricultural-science-higher-soil-science"
+        ],
+        "cardIds": [
+          "agsci-2015-hl-q1a",
+          "agsci-2015-hl-q1b",
+          "agsci-2015-hl-q1c",
+          "agsci-2015-hl-q1d",
+          "agsci-2015-hl-q1e",
+          "agsci-2015-hl-q1f",
+          "agsci-2015-hl-q1g",
+          "agsci-2015-hl-q1h",
+          "agsci-2015-hl-q1i",
+          "agsci-2015-hl-q1j"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-plant-physiology|2015 - Section 1 - Question 1 - Part f|LC024ALP000EV.pdf|Q1",
+        "subject": "agricultural-science",
+        "year": 2015,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "1",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-classification-of-animals-plants",
+          "agricultural-science-higher-crop-production",
+          "agricultural-science-higher-fertilisers-pollution-environment-cycles",
+          "agricultural-science-higher-pigs",
+          "agricultural-science-higher-plant-physiology",
+          "agricultural-science-higher-soil-science"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-animal-physiology-circulatory-system",
+          "agricultural-science-higher-classification-of-animals-plants",
+          "agricultural-science-higher-crop-production",
+          "agricultural-science-higher-fertilisers-pollution-environment-cycles",
+          "agricultural-science-higher-pigs",
+          "agricultural-science-higher-soil-science"
+        ],
+        "cardIds": [
+          "agsci-2015-hl-q1a",
+          "agsci-2015-hl-q1b",
+          "agsci-2015-hl-q1c",
+          "agsci-2015-hl-q1d",
+          "agsci-2015-hl-q1e",
+          "agsci-2015-hl-q1f",
+          "agsci-2015-hl-q1g",
+          "agsci-2015-hl-q1h",
+          "agsci-2015-hl-q1i",
+          "agsci-2015-hl-q1j"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-scientific-practices-experiments-investigations|2023 - Paper - Section 2 - Question 18 - Part A - (v)|LC024ALP000EV.pdf|Q18",
+        "subject": "agricultural-science",
+        "year": 2023,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "18",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-animal-diseases",
+          "agricultural-science-higher-dairy-cattle",
+          "agricultural-science-higher-scientific-practices-experiments-investigations"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-animal-diseases",
+          "agricultural-science-higher-dairy-cattle"
+        ],
+        "cardIds": [
+          "agsci-2023-hl-q18aii",
+          "agsci-2023-hl-q18aiii",
+          "agsci-2023-hl-q18aiv",
+          "agsci-2023-hl-q18bi",
+          "agsci-2023-hl-q18ai",
+          "agsci-2023-hl-q18av",
+          "agsci-2023-hl-q18bii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-scientific-practices-experiments-investigations|2022 - Paper - Section 1 - Question 7|LC024ALP000EV.pdf|Q7",
+        "subject": "agricultural-science",
+        "year": 2022,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "7",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-scientific-practices-experiments-investigations"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-beef-cattle"
+        ],
+        "cardIds": [
+          "agsci-2022-hl-q7a",
+          "agsci-2022-hl-q7b",
+          "agsci-2022-hl-q7c"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-scientific-practices-experiments-investigations|2022 - Paper - Section 1 - Question 12 - Part B|LC024ALP000EV.pdf|Q12",
+        "subject": "agricultural-science",
+        "year": 2022,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "12",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-beef-cattle",
+          "agricultural-science-higher-scientific-practices-experiments-investigations"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-grassland"
+        ],
+        "cardIds": [
+          "agsci-2022-hl-q12ai",
+          "agsci-2022-hl-q12aii",
+          "agsci-2022-hl-q12aiii",
+          "agsci-2022-hl-q12bi",
+          "agsci-2022-hl-q12bii",
+          "agsci-2022-hl-q12biii",
+          "agsci-2022-hl-q12biv"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-scientific-practices-experiments-investigations|2022 - Paper - Section 2 - Question 18 - Part C|LC024ALP000EV.pdf|Q18",
+        "subject": "agricultural-science",
+        "year": 2022,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "18",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-crop-production",
+          "agricultural-science-higher-fertilisers-pollution-environment-cycles",
+          "agricultural-science-higher-scientific-practices-experiments-investigations"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-animal-diseases",
+          "agricultural-science-higher-beef-cattle",
+          "agricultural-science-higher-crop-production",
+          "agricultural-science-higher-dairy-cattle",
+          "agricultural-science-higher-fertilisers-pollution-environment-cycles"
+        ],
+        "cardIds": [
+          "agsci-2022-hl-q18ai",
+          "agsci-2022-hl-q18aii",
+          "agsci-2022-hl-q18bi",
+          "agsci-2022-hl-q18ci",
+          "agsci-2022-hl-q18cii",
+          "agsci-2022-hl-q18bii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-sheep|2025 - Paper - Section A - Question 12 - Part D|LC024ALP000EV.pdf|Q12",
+        "subject": "agricultural-science",
+        "year": 2025,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "12",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-dairy-cattle",
+          "agricultural-science-higher-fertilisers-pollution-environment-cycles",
+          "agricultural-science-higher-plant-physiology",
+          "agricultural-science-higher-sheep"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-plant-physiology"
+        ],
+        "cardIds": [
+          "agsci-2025-hl-q12a"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-sheep|2022 - Paper - Section 1 - Question 2|LC024ALP000EV.pdf|Q2",
+        "subject": "agricultural-science",
+        "year": 2022,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "2",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-genetics",
+          "agricultural-science-higher-pigs",
+          "agricultural-science-higher-sheep"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-classification-of-animals-plants",
+          "agricultural-science-higher-genetics"
+        ],
+        "cardIds": [
+          "agsci-2022-hl-q2a",
+          "agsci-2022-hl-q2b"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-sheep|2022 - Paper - Section 2 - Question 14 - Part D|LC024ALP000EV.pdf|Q14",
+        "subject": "agricultural-science",
+        "year": 2022,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "14",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-animal-diseases",
+          "agricultural-science-higher-dairy-cattle",
+          "agricultural-science-higher-sheep"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-animal-diseases",
+          "agricultural-science-higher-dairy-cattle"
+        ],
+        "cardIds": [
+          "agsci-2022-hl-q14ai",
+          "agsci-2022-hl-q14aii",
+          "agsci-2022-hl-q14aiii",
+          "agsci-2022-hl-q14aiv",
+          "agsci-2022-hl-q14av",
+          "agsci-2022-hl-q14bi",
+          "agsci-2022-hl-q14bii",
+          "agsci-2022-hl-q14di",
+          "agsci-2022-hl-q14dii",
+          "agsci-2022-hl-q14diii",
+          "agsci-2022-hl-q14ci",
+          "agsci-2022-hl-q14cii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-higher-soil-science|2025 - Paper - Section A - Question 8|LC024ALP000EV.pdf|Q8",
+        "subject": "agricultural-science",
+        "year": 2025,
+        "level": "higher",
+        "fileid": "LC024ALP000EV.pdf",
+        "n": "8",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-higher-fertilisers-pollution-environment-cycles",
+          "agricultural-science-higher-soil-science"
+        ],
+        "newTopics": [
+          "agricultural-science-higher-fertilisers-pollution-environment-cycles"
+        ],
+        "cardIds": [
+          "agsci-2025-hl-q8a"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-animal-diseases|2021 - Paper - Section A - Question 8 - Part a (iv)|LC024GLP000EV.pdf|Q8",
+        "subject": "agricultural-science",
+        "year": 2021,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "8",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-diseases",
+          "agricultural-science-ordinary-crop-production",
+          "agricultural-science-ordinary-fertilisers-pollution-the-environment",
+          "agricultural-science-ordinary-health-safety"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-health-safety"
+        ],
+        "cardIds": [
+          "agsci-2021-ol-q8a-i",
+          "agsci-2021-ol-q8a-ii",
+          "agsci-2021-ol-q8bi",
+          "agsci-2021-ol-q8a-iii",
+          "agsci-2021-ol-q8a-iv",
+          "agsci-2021-ol-q8b-ii",
+          "agsci-2021-ol-q8b-iii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-animal-physiology|2025 - Section B - Question 15 - Part D|LC024GLP000EV.pdf|Q15",
+        "subject": "agricultural-science",
+        "year": 2025,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "15",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-physiology",
+          "agricultural-science-ordinary-animal-production",
+          "agricultural-science-ordinary-innovation-and-biotechnology-in-agriculture",
+          "agricultural-science-ordinary-scientific-practices-experiments-investigations"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-animal-diseases",
+          "agricultural-science-ordinary-animal-production",
+          "agricultural-science-ordinary-fertilisers-pollution-the-environment",
+          "agricultural-science-ordinary-scientific-practices-experiments-investigations"
+        ],
+        "cardIds": [
+          "agsci-2025-ol-q15a-i",
+          "agsci-2025-ol-q15a-ii",
+          "agsci-2025-ol-q15a-iii",
+          "agsci-2025-ol-q15b-i",
+          "agsci-2025-ol-q15b-ii",
+          "agsci-2025-ol-q15c",
+          "agsci-2025-ol-q15d-ii",
+          "agsci-2025-ol-q15b-iii",
+          "agsci-2025-ol-q15di"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-animal-physiology|2025 - Section B - Question 18 - Part B|LC024GLP000EV.pdf|Q18",
+        "subject": "agricultural-science",
+        "year": 2025,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "18",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-physiology",
+          "agricultural-science-ordinary-animal-production",
+          "agricultural-science-ordinary-innovation-and-biotechnology-in-agriculture"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-animal-production",
+          "agricultural-science-ordinary-grassland"
+        ],
+        "cardIds": [
+          "agsci-2025-ol-q18ai",
+          "agsci-2025-ol-q18aii",
+          "agsci-2025-ol-q18aiii",
+          "agsci-2025-ol-q18bi",
+          "agsci-2025-ol-q18bii",
+          "agsci-2025-ol-q18biii",
+          "agsci-2025-ol-q18ciii",
+          "agsci-2025-ol-q18ci",
+          "agsci-2025-ol-q18cii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-animal-physiology|2024 - Question 18|LC024GLP000EV.pdf|Q18",
+        "subject": "agricultural-science",
+        "year": 2024,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "18",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-physiology",
+          "agricultural-science-ordinary-animal-production"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-animal-production"
+        ],
+        "cardIds": [
+          "agsci-2024-ol-q18ai",
+          "agsci-2024-ol-q18aii",
+          "agsci-2024-ol-q18b",
+          "agsci-2024-ol-q18c",
+          "agsci-2024-ol-q18d",
+          "agsci-2024-ol-q18aiii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-animal-physiology|2024 - Question 10 - Part C|LC024GLP000EV.pdf|Q10",
+        "subject": "agricultural-science",
+        "year": 2024,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "10",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-physiology",
+          "agricultural-science-ordinary-innovation-and-biotechnology-in-agriculture"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-animal-production"
+        ],
+        "cardIds": [
+          "agsci-2024-ol-q10a",
+          "agsci-2024-ol-q10b",
+          "agsci-2024-ol-q10ci",
+          "agsci-2024-ol-q10cii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-animal-physiology|2022 - Paper - Section 1 - Question 2 - Part b|LC024GLP000EV.pdf|Q2",
+        "subject": "agricultural-science",
+        "year": 2022,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "2",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-physiology",
+          "agricultural-science-ordinary-animal-production",
+          "agricultural-science-ordinary-genetics"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-animal-production"
+        ],
+        "cardIds": [
+          "agsci-2022-ol-q2biii",
+          "agsci-2022-ol-q2bi",
+          "agsci-2022-ol-q2bii",
+          "agsci-2022-ol-q2ai",
+          "agsci-2022-ol-q2aii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-animal-physiology|2022 - Paper - Section 2 - Question 11 - Part b|LC024GLP000EV.pdf|Q11",
+        "subject": "agricultural-science",
+        "year": 2022,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "11",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-diseases",
+          "agricultural-science-ordinary-animal-physiology"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-animal-diseases",
+          "agricultural-science-ordinary-animal-production"
+        ],
+        "cardIds": [
+          "agsci-2022-ol-q11ai",
+          "agsci-2022-ol-q11aii",
+          "agsci-2022-ol-q11aiv",
+          "agsci-2022-ol-q11av",
+          "agsci-2022-ol-q11bi",
+          "agsci-2022-ol-q11bii",
+          "agsci-2022-ol-q11biii",
+          "agsci-2022-ol-q11biv",
+          "agsci-2022-ol-q11aiii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-animal-physiology|2019 - Section 1 - Question 3 - Part F|LC024GLP000EV.pdf|Q3",
+        "subject": "agricultural-science",
+        "year": 2019,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "3",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-physiology",
+          "agricultural-science-ordinary-animal-production",
+          "agricultural-science-ordinary-crop-production",
+          "agricultural-science-ordinary-fertilisers-pollution-the-environment",
+          "agricultural-science-ordinary-plant-physiology",
+          "agricultural-science-ordinary-soil-science"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-animal-production"
+        ],
+        "cardIds": [
+          "agsci-2019-ol-q3"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-animal-production|2025 - Section A - Question 2 - Part A|LC024GLP000EV.pdf|Q2",
+        "subject": "agricultural-science",
+        "year": 2025,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "2",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-diseases",
+          "agricultural-science-ordinary-animal-physiology",
+          "agricultural-science-ordinary-animal-production"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-animal-diseases",
+          "agricultural-science-ordinary-animal-physiology"
+        ],
+        "cardIds": [
+          "agsci-2025-ol-q2"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-animal-production|2025 - Section A - Question 2 - Part E|LC024GLP000EV.pdf|Q2",
+        "subject": "agricultural-science",
+        "year": 2025,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "2",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-diseases",
+          "agricultural-science-ordinary-animal-physiology",
+          "agricultural-science-ordinary-animal-production"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-animal-diseases",
+          "agricultural-science-ordinary-animal-physiology"
+        ],
+        "cardIds": [
+          "agsci-2025-ol-q2"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-animal-production|2024 - Question 17 - Part A|LC024GLP000EV.pdf|Q17",
+        "subject": "agricultural-science",
+        "year": 2024,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "17",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-production",
+          "agricultural-science-ordinary-crop-production"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-crop-production",
+          "agricultural-science-ordinary-genetics",
+          "agricultural-science-ordinary-health-safety"
+        ],
+        "cardIds": [
+          "agsci-2024-ol-q17ai",
+          "agsci-2024-ol-q17aii",
+          "agsci-2024-ol-q17aiii",
+          "agsci-2024-ol-q17bi",
+          "agsci-2024-ol-q17bii",
+          "agsci-2024-ol-q17biii",
+          "agsci-2024-ol-q17c"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-animal-production|2023 - Paper - Section 1 - Question 5|LC024GLP000EV.pdf|Q5",
+        "subject": "agricultural-science",
+        "year": 2023,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "5",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-production"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-animal-diseases"
+        ],
+        "cardIds": [
+          "agsci-2023-ol-q5"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-animal-production|2023 - Paper - Section 1 - Question 8 - Part a|LC024GLP000EV.pdf|Q8",
+        "subject": "agricultural-science",
+        "year": 2023,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "8",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-production"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-animal-diseases"
+        ],
+        "cardIds": [
+          "agsci-2023-ol-q8b-i",
+          "agsci-2023-ol-q8b-ii",
+          "agsci-2023-ol-q8a"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-animal-production|2023 - Paper - Section 1 - Question 8 - Part b|LC024GLP000EV.pdf|Q8",
+        "subject": "agricultural-science",
+        "year": 2023,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "8",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-production"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-animal-diseases"
+        ],
+        "cardIds": [
+          "agsci-2023-ol-q8b-i",
+          "agsci-2023-ol-q8b-ii",
+          "agsci-2023-ol-q8a"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-animal-production|2022 - Paper - Section 1 - Question 4 - Part b|LC024GLP000EV.pdf|Q4",
+        "subject": "agricultural-science",
+        "year": 2022,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "4",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-physiology",
+          "agricultural-science-ordinary-animal-production",
+          "agricultural-science-ordinary-fertilisers-pollution-the-environment"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-animal-physiology",
+          "agricultural-science-ordinary-fertilisers-pollution-the-environment"
+        ],
+        "cardIds": [
+          "agsci-2022-ol-q4ai",
+          "agsci-2022-ol-q4aii",
+          "agsci-2022-ol-q4aiii",
+          "agsci-2022-ol-q4b"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-animal-production|2021 - Paper - Section A - Question 2|LC024GLP000EV.pdf|Q2",
+        "subject": "agricultural-science",
+        "year": 2021,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "2",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-production"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-animal-physiology"
+        ],
+        "cardIds": [
+          "agsci-2021-ol-q2b",
+          "agsci-2021-ol-q2a"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-animal-production|2020 - Paper - Section 1 - Question 5|LC024GLP000EV.pdf|Q5",
+        "subject": "agricultural-science",
+        "year": 2020,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "5",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-production"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-fertilisers-pollution-the-environment"
+        ],
+        "cardIds": [
+          "agsci-2020-ol-q5"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-animal-production|2020 - Paper - Section 2 - Question 9 - Part c|LC024GLP000EV.pdf|Q9",
+        "subject": "agricultural-science",
+        "year": 2020,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "9",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-production",
+          "agricultural-science-ordinary-plant-physiology",
+          "agricultural-science-ordinary-soil-science"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-fertilisers-pollution-the-environment",
+          "agricultural-science-ordinary-health-safety",
+          "agricultural-science-ordinary-scientific-practices-experiments-investigations",
+          "agricultural-science-ordinary-soil-science"
+        ],
+        "cardIds": [
+          "agsci-2020-ol-q9ai",
+          "agsci-2020-ol-q9aii",
+          "agsci-2020-ol-q9aiii",
+          "agsci-2020-ol-q9bi",
+          "agsci-2020-ol-q9bii",
+          "agsci-2020-ol-q9ci",
+          "agsci-2020-ol-q9cii",
+          "agsci-2020-ol-q9ciii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-animal-production|2019 - Section 1 - Question 2|LC024GLP000EV.pdf|Q2",
+        "subject": "agricultural-science",
+        "year": 2019,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "2",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-production",
+          "agricultural-science-ordinary-grassland"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-crop-production",
+          "agricultural-science-ordinary-grassland"
+        ],
+        "cardIds": [
+          "agsci-2019-ol-q2"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-animal-production|2018 - Section 1 - Question 7|LC024GLP000EV.pdf|Q7",
+        "subject": "agricultural-science",
+        "year": 2018,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "7",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-production",
+          "agricultural-science-ordinary-crop-production",
+          "agricultural-science-ordinary-grassland"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-animal-diseases",
+          "agricultural-science-ordinary-grassland"
+        ],
+        "cardIds": [
+          "agsci-2018-ol-q7"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-classification-of-organisms|2026 - Section A - Question 5|LC024GLP000EV.pdf|Q5",
+        "subject": "agricultural-science",
+        "year": 2026,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "5",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-classification-of-organisms"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-animal-production"
+        ],
+        "cardIds": [
+          "agsci-2026-ol-q5a",
+          "agsci-2026-ol-q5b"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-classification-of-organisms|2025 - Section A - Question 1 - Part A - (i)|LC024GLP000EV.pdf|Q1",
+        "subject": "agricultural-science",
+        "year": 2025,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "1",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-production",
+          "agricultural-science-ordinary-classification-of-organisms"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-animal-production"
+        ],
+        "cardIds": [
+          "agsci-2025-ol-q1bi",
+          "agsci-2025-ol-q1bii",
+          "agsci-2025-ol-q1biii",
+          "agsci-2025-ol-q1aii",
+          "agsci-2025-ol-q1ai"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-classification-of-organisms|2025 - Section A - Question 7 - Part A|LC024GLP000EV.pdf|Q7",
+        "subject": "agricultural-science",
+        "year": 2025,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "7",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-classification-of-organisms",
+          "agricultural-science-ordinary-grassland"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-grassland"
+        ],
+        "cardIds": [
+          "agsci-2025-ol-q7a",
+          "agsci-2025-ol-q7b"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-classification-of-organisms|2024 - Question 13 - Part A - (ii)|LC024GLP000EV.pdf|Q13",
+        "subject": "agricultural-science",
+        "year": 2024,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "13",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-classification-of-organisms",
+          "agricultural-science-ordinary-scientific-practices-experiments-investigations",
+          "agricultural-science-ordinary-soil-science"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-grassland",
+          "agricultural-science-ordinary-scientific-practices-experiments-investigations"
+        ],
+        "cardIds": [
+          "agsci-2024-ol-q13ai",
+          "agsci-2024-ol-q13bii",
+          "agsci-2024-ol-q13biv",
+          "agsci-2024-ol-q13aii",
+          "agsci-2024-ol-q13bi",
+          "agsci-2024-ol-q13biii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-classification-of-organisms|2023 - Paper - Section 1 - Question 2 - Part b|LC024GLP000EV.pdf|Q2",
+        "subject": "agricultural-science",
+        "year": 2023,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "2",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-production",
+          "agricultural-science-ordinary-classification-of-organisms"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-animal-production",
+          "agricultural-science-ordinary-health-safety"
+        ],
+        "cardIds": [
+          "agsci-2023-ol-q2b",
+          "agsci-2023-ol-q2a"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-classification-of-organisms|2023 - Paper - Section 2 - Question 13 - Part a - (ii)|LC024GLP000EV.pdf|Q13",
+        "subject": "agricultural-science",
+        "year": 2023,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "13",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-classification-of-organisms",
+          "agricultural-science-ordinary-grassland"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-grassland"
+        ],
+        "cardIds": [
+          "agsci-2023-ol-q13a-i",
+          "agsci-2023-ol-q13a-iii",
+          "agsci-2023-ol-q13b-iii",
+          "agsci-2023-ol-q13c-i",
+          "agsci-2023-ol-q13c-ii",
+          "agsci-2023-ol-q13d",
+          "agsci-2023-ol-q13b-i",
+          "agsci-2023-ol-q13aii",
+          "agsci-2023-ol-q13bii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-classification-of-organisms|2021 - Paper - Section A - Question 12|LC024GLP000EV.pdf|Q12",
+        "subject": "agricultural-science",
+        "year": 2021,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "12",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-classification-of-organisms"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-animal-production"
+        ],
+        "cardIds": [
+          "agsci-2021-ol-q12a",
+          "agsci-2021-ol-q12b"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-classification-of-organisms|2019 - Section 1 - Question 1|LC024GLP000EV.pdf|Q1",
+        "subject": "agricultural-science",
+        "year": 2019,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "1",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-classification-of-organisms"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-scientific-practices-experiments-investigations",
+          "agricultural-science-ordinary-soil-science"
+        ],
+        "cardIds": [
+          "agsci-2019-ol-q1"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-coursework-project-2021|2021 - Coursework Project - 2021 - Section 1 - Question 1|LC024GLP000EV.pdf|Q1",
+        "subject": "agricultural-science",
+        "year": 2021,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "1",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-classification-of-organisms",
+          "agricultural-science-ordinary-coursework-project-2021"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-classification-of-organisms",
+          "agricultural-science-ordinary-grassland"
+        ],
+        "cardIds": [
+          "agsci-2021-ol-q1a-iv",
+          "agsci-2021-ol-q1b-i",
+          "agsci-2021-ol-q1b-ii",
+          "agsci-2021-ol-q1a"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-coursework-project-2022|2022 - Coursework Project - 2022 - Section 1 - Question 1|LC024GLP000EV.pdf|Q1",
+        "subject": "agricultural-science",
+        "year": 2022,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "1",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-coursework-project-2022",
+          "agricultural-science-ordinary-innovation-and-biotechnology-in-agriculture"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-fertilisers-pollution-the-environment",
+          "agricultural-science-ordinary-health-safety"
+        ],
+        "cardIds": [
+          "agsci-2022-ol-q1b",
+          "agsci-2022-ol-q1a"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-coursework-project-2023|2023 - Coursework Project - 2023 - Section 1 - Question 1|LC024GLP000EV.pdf|Q1",
+        "subject": "agricultural-science",
+        "year": 2023,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "1",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-coursework-project-2023",
+          "agricultural-science-ordinary-scientific-practices-experiments-investigations",
+          "agricultural-science-ordinary-soil-science"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-scientific-practices-experiments-investigations",
+          "agricultural-science-ordinary-soil-science"
+        ],
+        "cardIds": [
+          "agsci-2023-ol-q1c",
+          "agsci-2023-ol-q1a",
+          "agsci-2023-ol-q1b"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-crop-production|2025 - Section A - Question 5 - Part C|LC024GLP000EV.pdf|Q5",
+        "subject": "agricultural-science",
+        "year": 2025,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "5",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-crop-production",
+          "agricultural-science-ordinary-soil-science"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-plant-physiology",
+          "agricultural-science-ordinary-soil-science"
+        ],
+        "cardIds": [
+          "agsci-2025-ol-q5c",
+          "agsci-2025-ol-q5a",
+          "agsci-2025-ol-q5b"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-crop-production|2024 - Question 7 - Part A|LC024GLP000EV.pdf|Q7",
+        "subject": "agricultural-science",
+        "year": 2024,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "7",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-crop-production",
+          "agricultural-science-ordinary-soil-science"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-soil-science"
+        ],
+        "cardIds": [
+          "agsci-2024-ol-q7a",
+          "agsci-2024-ol-q7b"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-crop-production|2021 - Paper - Section A - Question 8 - Part a (iii)|LC024GLP000EV.pdf|Q8",
+        "subject": "agricultural-science",
+        "year": 2021,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "8",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-diseases",
+          "agricultural-science-ordinary-crop-production",
+          "agricultural-science-ordinary-fertilisers-pollution-the-environment",
+          "agricultural-science-ordinary-health-safety"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-health-safety"
+        ],
+        "cardIds": [
+          "agsci-2021-ol-q8a-i",
+          "agsci-2021-ol-q8a-ii",
+          "agsci-2021-ol-q8bi",
+          "agsci-2021-ol-q8a-iii",
+          "agsci-2021-ol-q8a-iv",
+          "agsci-2021-ol-q8b-ii",
+          "agsci-2021-ol-q8b-iii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-crop-production|2019 - Section 1 - Question 3 - Part G|LC024GLP000EV.pdf|Q3",
+        "subject": "agricultural-science",
+        "year": 2019,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "3",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-physiology",
+          "agricultural-science-ordinary-animal-production",
+          "agricultural-science-ordinary-crop-production",
+          "agricultural-science-ordinary-fertilisers-pollution-the-environment",
+          "agricultural-science-ordinary-plant-physiology",
+          "agricultural-science-ordinary-soil-science"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-animal-production"
+        ],
+        "cardIds": [
+          "agsci-2019-ol-q3"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-crop-production|2018 - Section 1 - Question 7|LC024GLP000EV.pdf|Q7",
+        "subject": "agricultural-science",
+        "year": 2018,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "7",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-production",
+          "agricultural-science-ordinary-crop-production",
+          "agricultural-science-ordinary-grassland"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-animal-diseases",
+          "agricultural-science-ordinary-grassland"
+        ],
+        "cardIds": [
+          "agsci-2018-ol-q7"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-crop-production|2018 - Section 2 - Question 8|LC024GLP000EV.pdf|Q8",
+        "subject": "agricultural-science",
+        "year": 2018,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "8",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-crop-production",
+          "agricultural-science-ordinary-fertilisers-pollution-the-environment"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-fertilisers-pollution-the-environment",
+          "agricultural-science-ordinary-scientific-practices-experiments-investigations"
+        ],
+        "cardIds": [
+          "agsci-2018-ol-q8ai",
+          "agsci-2018-ol-q8aii",
+          "agsci-2018-ol-q8bi",
+          "agsci-2018-ol-q8bii",
+          "agsci-2018-ol-q8biii",
+          "agsci-2018-ol-q8c"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-fertilisers-pollution-the-environment|2025 - Section A - Question 3 - Part B|LC024GLP000EV.pdf|Q3",
+        "subject": "agricultural-science",
+        "year": 2025,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "3",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-crop-production",
+          "agricultural-science-ordinary-fertilisers-pollution-the-environment",
+          "agricultural-science-ordinary-grassland",
+          "agricultural-science-ordinary-health-safety"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-crop-production",
+          "agricultural-science-ordinary-grassland"
+        ],
+        "cardIds": [
+          "agsci-2025-ol-q3"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-fertilisers-pollution-the-environment|2025 - Section A - Question 4 - Part A,B|LC024GLP000EV.pdf|Q4",
+        "subject": "agricultural-science",
+        "year": 2025,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "4",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-fertilisers-pollution-the-environment",
+          "agricultural-science-ordinary-grassland",
+          "agricultural-science-ordinary-health-safety"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-animal-production",
+          "agricultural-science-ordinary-grassland"
+        ],
+        "cardIds": [
+          "agsci-2025-ol-q4a",
+          "agsci-2025-ol-q4b",
+          "agsci-2025-ol-q4c"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-fertilisers-pollution-the-environment|2025 - Section A - Question 8 - Part A|LC024GLP000EV.pdf|Q8",
+        "subject": "agricultural-science",
+        "year": 2025,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "8",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-fertilisers-pollution-the-environment",
+          "agricultural-science-ordinary-health-safety"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-health-safety"
+        ],
+        "cardIds": [
+          "agsci-2025-ol-q8a",
+          "agsci-2025-ol-q8b"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-fertilisers-pollution-the-environment|2025 - Section A - Question 9 - Part B|LC024GLP000EV.pdf|Q9",
+        "subject": "agricultural-science",
+        "year": 2025,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "9",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-production",
+          "agricultural-science-ordinary-fertilisers-pollution-the-environment"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-animal-production"
+        ],
+        "cardIds": [
+          "agsci-2025-ol-q9aii",
+          "agsci-2025-ol-q9bii",
+          "agsci-2025-ol-q9biv",
+          "agsci-2025-ol-q9ai",
+          "agsci-2025-ol-q9bi-ii",
+          "agsci-2025-ol-q9biii-iv"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-fertilisers-pollution-the-environment|2022 - Paper - Section 1 - Question 6|LC024GLP000EV.pdf|Q6",
+        "subject": "agricultural-science",
+        "year": 2022,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "6",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-fertilisers-pollution-the-environment"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-crop-production",
+          "agricultural-science-ordinary-health-safety"
+        ],
+        "cardIds": [
+          "agsci-2022-ol-q6a",
+          "agsci-2022-ol-q6c",
+          "agsci-2022-ol-q6b"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-fertilisers-pollution-the-environment|2021 - Paper - Section A - Question 8 - Part b iii|LC024GLP000EV.pdf|Q8",
+        "subject": "agricultural-science",
+        "year": 2021,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "8",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-diseases",
+          "agricultural-science-ordinary-crop-production",
+          "agricultural-science-ordinary-fertilisers-pollution-the-environment",
+          "agricultural-science-ordinary-health-safety"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-health-safety"
+        ],
+        "cardIds": [
+          "agsci-2021-ol-q8a-i",
+          "agsci-2021-ol-q8a-ii",
+          "agsci-2021-ol-q8bi",
+          "agsci-2021-ol-q8a-iii",
+          "agsci-2021-ol-q8a-iv",
+          "agsci-2021-ol-q8b-ii",
+          "agsci-2021-ol-q8b-iii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-fertilisers-pollution-the-environment|2019 - Section 1 - Question 3 - Part E|LC024GLP000EV.pdf|Q3",
+        "subject": "agricultural-science",
+        "year": 2019,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "3",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-physiology",
+          "agricultural-science-ordinary-animal-production",
+          "agricultural-science-ordinary-crop-production",
+          "agricultural-science-ordinary-fertilisers-pollution-the-environment",
+          "agricultural-science-ordinary-plant-physiology",
+          "agricultural-science-ordinary-soil-science"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-animal-production"
+        ],
+        "cardIds": [
+          "agsci-2019-ol-q3"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-fertilisers-pollution-the-environment|2017 - Section 1 - Question 2|LC024GLP000EV.pdf|Q2",
+        "subject": "agricultural-science",
+        "year": 2017,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "2",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-crop-production",
+          "agricultural-science-ordinary-fertilisers-pollution-the-environment",
+          "agricultural-science-ordinary-grassland"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-crop-production",
+          "agricultural-science-ordinary-grassland"
+        ],
+        "cardIds": [
+          "agsci-2017-ol-q2"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-fertilisers-pollution-the-environment|2015 - Section 1 - Question 7 - Part e|LC024GLP000EV.pdf|Q7",
+        "subject": "agricultural-science",
+        "year": 2015,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "7",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-production",
+          "agricultural-science-ordinary-fertilisers-pollution-the-environment",
+          "agricultural-science-ordinary-soil-science"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-animal-production",
+          "agricultural-science-ordinary-soil-science"
+        ],
+        "cardIds": [
+          "agsci-2015-ol-q7"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-fertilisers-pollution-the-environment|2010 - Section 2 - Question 9|LC024GLP000EV.pdf|Q9",
+        "subject": "agricultural-science",
+        "year": 2010,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "9",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-crop-production",
+          "agricultural-science-ordinary-fertilisers-pollution-the-environment"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-crop-production",
+          "agricultural-science-ordinary-scientific-practices-experiments-investigations",
+          "agricultural-science-ordinary-soil-science"
+        ],
+        "cardIds": [
+          "agsci-2010-ol-q9a",
+          "agsci-2010-ol-q9b",
+          "agsci-2010-ol-q9c",
+          "agsci-2010-ol-q9d",
+          "agsci-2010-ol-q9ei",
+          "agsci-2010-ol-q9eii",
+          "agsci-2010-ol-q9eiii",
+          "agsci-2010-ol-q9eiv",
+          "agsci-2010-ol-q9ev",
+          "agsci-2010-ol-q9evi",
+          "agsci-2010-ol-q9f"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-genetics|2022 - Paper - Section 1 - Question 2 - Part b|LC024GLP000EV.pdf|Q2",
+        "subject": "agricultural-science",
+        "year": 2022,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "2",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-physiology",
+          "agricultural-science-ordinary-animal-production",
+          "agricultural-science-ordinary-genetics"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-animal-production"
+        ],
+        "cardIds": [
+          "agsci-2022-ol-q2biii",
+          "agsci-2022-ol-q2bi",
+          "agsci-2022-ol-q2bii",
+          "agsci-2022-ol-q2ai",
+          "agsci-2022-ol-q2aii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-genetics|2017 - Section 1 - Question 3 - Part a-j|LC024GLP000EV.pdf|Q3",
+        "subject": "agricultural-science",
+        "year": 2017,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "3",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-physiology",
+          "agricultural-science-ordinary-animal-production",
+          "agricultural-science-ordinary-genetics",
+          "agricultural-science-ordinary-grassland",
+          "agricultural-science-ordinary-plant-physiology"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-animal-physiology",
+          "agricultural-science-ordinary-animal-production"
+        ],
+        "cardIds": [
+          "agsci-2017-ol-q3"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-grassland|2024 - Question 2 - Part A|LC024GLP000EV.pdf|Q2",
+        "subject": "agricultural-science",
+        "year": 2024,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "2",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-grassland",
+          "agricultural-science-ordinary-health-safety"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-animal-production",
+          "agricultural-science-ordinary-crop-production",
+          "agricultural-science-ordinary-health-safety"
+        ],
+        "cardIds": [
+          "agsci-2024-ol-q2a",
+          "agsci-2024-ol-q2bi",
+          "agsci-2024-ol-q2biv",
+          "agsci-2024-ol-q2bii",
+          "agsci-2024-ol-q2biii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-grassland|2017 - Section 1 - Question 3 - Part a-j|LC024GLP000EV.pdf|Q3",
+        "subject": "agricultural-science",
+        "year": 2017,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "3",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-physiology",
+          "agricultural-science-ordinary-animal-production",
+          "agricultural-science-ordinary-genetics",
+          "agricultural-science-ordinary-grassland",
+          "agricultural-science-ordinary-plant-physiology"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-animal-physiology",
+          "agricultural-science-ordinary-animal-production"
+        ],
+        "cardIds": [
+          "agsci-2017-ol-q3"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-grassland|2010 - Section 1 - Question 5|LC024GLP000EV.pdf|Q5",
+        "subject": "agricultural-science",
+        "year": 2010,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "5",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-crop-production",
+          "agricultural-science-ordinary-grassland"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-classification-of-organisms",
+          "agricultural-science-ordinary-crop-production"
+        ],
+        "cardIds": [
+          "agsci-2010-ol-q5"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-health-safety|2025 - Section A - Question 3 - Part B|LC024GLP000EV.pdf|Q3",
+        "subject": "agricultural-science",
+        "year": 2025,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "3",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-crop-production",
+          "agricultural-science-ordinary-fertilisers-pollution-the-environment",
+          "agricultural-science-ordinary-grassland",
+          "agricultural-science-ordinary-health-safety"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-crop-production",
+          "agricultural-science-ordinary-grassland"
+        ],
+        "cardIds": [
+          "agsci-2025-ol-q3"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-health-safety|2025 - Section A - Question 4 - Part A,B|LC024GLP000EV.pdf|Q4",
+        "subject": "agricultural-science",
+        "year": 2025,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "4",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-fertilisers-pollution-the-environment",
+          "agricultural-science-ordinary-grassland",
+          "agricultural-science-ordinary-health-safety"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-animal-production",
+          "agricultural-science-ordinary-grassland"
+        ],
+        "cardIds": [
+          "agsci-2025-ol-q4a",
+          "agsci-2025-ol-q4b",
+          "agsci-2025-ol-q4c"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-innovation-and-biotechnology-in-agriculture|2025 - Section A - Question 6|LC024GLP000EV.pdf|Q6",
+        "subject": "agricultural-science",
+        "year": 2025,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "6",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-innovation-and-biotechnology-in-agriculture"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-crop-production",
+          "agricultural-science-ordinary-fertilisers-pollution-the-environment"
+        ],
+        "cardIds": [
+          "agsci-2025-ol-q6a",
+          "agsci-2025-ol-q6b"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-innovation-and-biotechnology-in-agriculture|2025 - Section A - Question 11 - Part B|LC024GLP000EV.pdf|Q11",
+        "subject": "agricultural-science",
+        "year": 2025,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "11",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-diseases",
+          "agricultural-science-ordinary-animal-production",
+          "agricultural-science-ordinary-innovation-and-biotechnology-in-agriculture"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-animal-diseases",
+          "agricultural-science-ordinary-animal-production"
+        ],
+        "cardIds": [
+          "agsci-2025-ol-q11ai",
+          "agsci-2025-ol-q11aii",
+          "agsci-2025-ol-q11aiii",
+          "agsci-2025-ol-q11bi",
+          "agsci-2025-ol-q11bii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-innovation-and-biotechnology-in-agriculture|2025 - Section B - Question 15 - Part A - (i),(ii)|LC024GLP000EV.pdf|Q15",
+        "subject": "agricultural-science",
+        "year": 2025,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "15",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-physiology",
+          "agricultural-science-ordinary-animal-production",
+          "agricultural-science-ordinary-innovation-and-biotechnology-in-agriculture",
+          "agricultural-science-ordinary-scientific-practices-experiments-investigations"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-animal-diseases",
+          "agricultural-science-ordinary-animal-production",
+          "agricultural-science-ordinary-fertilisers-pollution-the-environment",
+          "agricultural-science-ordinary-scientific-practices-experiments-investigations"
+        ],
+        "cardIds": [
+          "agsci-2025-ol-q15a-i",
+          "agsci-2025-ol-q15a-ii",
+          "agsci-2025-ol-q15a-iii",
+          "agsci-2025-ol-q15b-i",
+          "agsci-2025-ol-q15b-ii",
+          "agsci-2025-ol-q15c",
+          "agsci-2025-ol-q15d-ii",
+          "agsci-2025-ol-q15b-iii",
+          "agsci-2025-ol-q15di"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-innovation-and-biotechnology-in-agriculture|2025 - Section B - Question 18 - Part C|LC024GLP000EV.pdf|Q18",
+        "subject": "agricultural-science",
+        "year": 2025,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "18",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-physiology",
+          "agricultural-science-ordinary-animal-production",
+          "agricultural-science-ordinary-innovation-and-biotechnology-in-agriculture"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-animal-production",
+          "agricultural-science-ordinary-grassland"
+        ],
+        "cardIds": [
+          "agsci-2025-ol-q18ai",
+          "agsci-2025-ol-q18aii",
+          "agsci-2025-ol-q18aiii",
+          "agsci-2025-ol-q18bi",
+          "agsci-2025-ol-q18bii",
+          "agsci-2025-ol-q18biii",
+          "agsci-2025-ol-q18ciii",
+          "agsci-2025-ol-q18ci",
+          "agsci-2025-ol-q18cii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-innovation-and-biotechnology-in-agriculture|2024 - Question 10 - Part A,B|LC024GLP000EV.pdf|Q10",
+        "subject": "agricultural-science",
+        "year": 2024,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "10",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-physiology",
+          "agricultural-science-ordinary-innovation-and-biotechnology-in-agriculture"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-animal-production"
+        ],
+        "cardIds": [
+          "agsci-2024-ol-q10a",
+          "agsci-2024-ol-q10b",
+          "agsci-2024-ol-q10ci",
+          "agsci-2024-ol-q10cii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-innovation-and-biotechnology-in-agriculture|2022 - Paper - Section 1 - Question 1|LC024GLP000EV.pdf|Q1",
+        "subject": "agricultural-science",
+        "year": 2022,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "1",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-coursework-project-2022",
+          "agricultural-science-ordinary-innovation-and-biotechnology-in-agriculture"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-fertilisers-pollution-the-environment",
+          "agricultural-science-ordinary-health-safety"
+        ],
+        "cardIds": [
+          "agsci-2022-ol-q1b",
+          "agsci-2022-ol-q1a"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-plant-physiology|2020 - Paper - Section 2 - Question 9 - Part b|LC024GLP000EV.pdf|Q9",
+        "subject": "agricultural-science",
+        "year": 2020,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "9",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-production",
+          "agricultural-science-ordinary-plant-physiology",
+          "agricultural-science-ordinary-soil-science"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-fertilisers-pollution-the-environment",
+          "agricultural-science-ordinary-health-safety",
+          "agricultural-science-ordinary-scientific-practices-experiments-investigations",
+          "agricultural-science-ordinary-soil-science"
+        ],
+        "cardIds": [
+          "agsci-2020-ol-q9ai",
+          "agsci-2020-ol-q9aii",
+          "agsci-2020-ol-q9aiii",
+          "agsci-2020-ol-q9bi",
+          "agsci-2020-ol-q9bii",
+          "agsci-2020-ol-q9ci",
+          "agsci-2020-ol-q9cii",
+          "agsci-2020-ol-q9ciii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-plant-physiology|2019 - Section 1 - Question 3 - Part B|LC024GLP000EV.pdf|Q3",
+        "subject": "agricultural-science",
+        "year": 2019,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "3",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-physiology",
+          "agricultural-science-ordinary-animal-production",
+          "agricultural-science-ordinary-crop-production",
+          "agricultural-science-ordinary-fertilisers-pollution-the-environment",
+          "agricultural-science-ordinary-plant-physiology",
+          "agricultural-science-ordinary-soil-science"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-animal-production"
+        ],
+        "cardIds": [
+          "agsci-2019-ol-q3"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-plant-physiology|2019 - Section 1 - Question 3 - Part J|LC024GLP000EV.pdf|Q3",
+        "subject": "agricultural-science",
+        "year": 2019,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "3",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-physiology",
+          "agricultural-science-ordinary-animal-production",
+          "agricultural-science-ordinary-crop-production",
+          "agricultural-science-ordinary-fertilisers-pollution-the-environment",
+          "agricultural-science-ordinary-plant-physiology",
+          "agricultural-science-ordinary-soil-science"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-animal-production"
+        ],
+        "cardIds": [
+          "agsci-2019-ol-q3"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-plant-physiology|2017 - Section 1 - Question 3 - Part a-j|LC024GLP000EV.pdf|Q3",
+        "subject": "agricultural-science",
+        "year": 2017,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "3",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-physiology",
+          "agricultural-science-ordinary-animal-production",
+          "agricultural-science-ordinary-genetics",
+          "agricultural-science-ordinary-grassland",
+          "agricultural-science-ordinary-plant-physiology"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-animal-physiology",
+          "agricultural-science-ordinary-animal-production"
+        ],
+        "cardIds": [
+          "agsci-2017-ol-q3"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-soil-science|2024 - Question 13 - Part A - (i)|LC024GLP000EV.pdf|Q13",
+        "subject": "agricultural-science",
+        "year": 2024,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "13",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-classification-of-organisms",
+          "agricultural-science-ordinary-scientific-practices-experiments-investigations",
+          "agricultural-science-ordinary-soil-science"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-grassland",
+          "agricultural-science-ordinary-scientific-practices-experiments-investigations"
+        ],
+        "cardIds": [
+          "agsci-2024-ol-q13ai",
+          "agsci-2024-ol-q13bii",
+          "agsci-2024-ol-q13biv",
+          "agsci-2024-ol-q13aii",
+          "agsci-2024-ol-q13bi",
+          "agsci-2024-ol-q13biii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-soil-science|2023 - Paper - Section 1 - Question 11|LC024GLP000EV.pdf|Q11",
+        "subject": "agricultural-science",
+        "year": 2023,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "11",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-scientific-practices-experiments-investigations",
+          "agricultural-science-ordinary-soil-science"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-scientific-practices-experiments-investigations"
+        ],
+        "cardIds": [
+          "agsci-2023-ol-q11"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-soil-science|2019 - Section 1 - Question 3 - Part C|LC024GLP000EV.pdf|Q3",
+        "subject": "agricultural-science",
+        "year": 2019,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "3",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-physiology",
+          "agricultural-science-ordinary-animal-production",
+          "agricultural-science-ordinary-crop-production",
+          "agricultural-science-ordinary-fertilisers-pollution-the-environment",
+          "agricultural-science-ordinary-plant-physiology",
+          "agricultural-science-ordinary-soil-science"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-animal-production"
+        ],
+        "cardIds": [
+          "agsci-2019-ol-q3"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "agricultural-science|agricultural-science-ordinary-soil-science|2019 - Section 1 - Question 3 - Part D|LC024GLP000EV.pdf|Q3",
+        "subject": "agricultural-science",
+        "year": 2019,
+        "level": "ordinary",
+        "fileid": "LC024GLP000EV.pdf",
+        "n": "3",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "agricultural-science-ordinary-animal-physiology",
+          "agricultural-science-ordinary-animal-production",
+          "agricultural-science-ordinary-crop-production",
+          "agricultural-science-ordinary-fertilisers-pollution-the-environment",
+          "agricultural-science-ordinary-plant-physiology",
+          "agricultural-science-ordinary-soil-science"
+        ],
+        "newTopics": [
+          "agricultural-science-ordinary-animal-production"
+        ],
+        "cardIds": [
+          "agsci-2019-ol-q3"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "irish|irish-higher-aural-piosa-nuachta-news-pieces|2011 - Section B - Question B|LC001ALPA00IV.pdf|Q2",
+        "subject": "irish",
+        "year": 2011,
+        "level": "higher",
+        "fileid": "LC001ALPA00IV.pdf",
+        "n": "2",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "irish-higher-aural-comhra-conversation",
+          "irish-higher-aural-piosa-nuachta-news-pieces"
+        ],
+        "newTopics": [
+          "irish-higher-aural-comhra-conversation"
+        ],
+        "cardIds": [
+          "irish-2011-hl-listening-b-c1-first",
+          "irish-2011-hl-listening-b-c1-second",
+          "irish-2011-hl-listening-b-c2-first",
+          "irish-2011-hl-listening-b-c2-second",
+          "irish-2011-hl-listening-b-c3-first",
+          "irish-2011-hl-listening-b-c3-second"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "irish|irish-higher-write-a-newsmagazine-article|2025 - Paper One - Section 2 - Question A|LC001ALP100IV.pdf|QW-A",
+        "subject": "irish",
+        "year": 2025,
+        "level": "higher",
+        "fileid": "LC001ALP100IV.pdf",
+        "n": "W-A",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "irish-higher-write-a-newsmagazine-article",
+          "irish-higher-write-an-essay"
+        ],
+        "newTopics": [
+          "irish-higher-write-an-essay"
+        ],
+        "cardIds": [
+          "irish-2025-hl-p1-composition-a-a",
+          "irish-2025-hl-p1-composition-a-b",
+          "irish-2025-hl-p1-composition-a-c",
+          "irish-2025-hl-p1-composition-a-d",
+          "irish-2025-hl-p1-composition-a-e"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "irish|irish-higher-write-a-newsmagazine-article|2024 - Paper One - Section 2 - Question A|LC001ALP100IV.pdf|QW-A",
+        "subject": "irish",
+        "year": 2024,
+        "level": "higher",
+        "fileid": "LC001ALP100IV.pdf",
+        "n": "W-A",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "irish-higher-write-a-newsmagazine-article",
+          "irish-higher-write-an-essay"
+        ],
+        "newTopics": [
+          "irish-higher-write-an-essay"
+        ],
+        "cardIds": [
+          "irish-2024-hl-p1-composition-a-a",
+          "irish-2024-hl-p1-composition-a-b",
+          "irish-2024-hl-p1-composition-a-c",
+          "irish-2024-hl-p1-composition-a-d",
+          "irish-2024-hl-p1-composition-a-e"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "irish|irish-higher-write-a-newsmagazine-article|2022 - Paper One - Section 2 - Question A|LC001ALP100IV.pdf|QW-A",
+        "subject": "irish",
+        "year": 2022,
+        "level": "higher",
+        "fileid": "LC001ALP100IV.pdf",
+        "n": "W-A",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "irish-higher-write-a-newsmagazine-article",
+          "irish-higher-write-an-essay"
+        ],
+        "newTopics": [
+          "irish-higher-write-an-essay"
+        ],
+        "cardIds": [
+          "irish-2022-hl-p1-composition-a-a",
+          "irish-2022-hl-p1-composition-a-b",
+          "irish-2022-hl-p1-composition-a-c",
+          "irish-2022-hl-p1-composition-a-d",
+          "irish-2022-hl-p1-composition-a-e"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "irish|irish-higher-write-a-newsmagazine-article|2021 - Paper One - Section 2 - Question A|LC001ALP100IV.pdf|QW-A",
+        "subject": "irish",
+        "year": 2021,
+        "level": "higher",
+        "fileid": "LC001ALP100IV.pdf",
+        "n": "W-A",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "irish-higher-write-a-newsmagazine-article",
+          "irish-higher-write-an-essay"
+        ],
+        "newTopics": [
+          "irish-higher-write-an-essay"
+        ],
+        "cardIds": [
+          "irish-2021-hl-p1-composition-a-a",
+          "irish-2021-hl-p1-composition-a-b",
+          "irish-2021-hl-p1-composition-a-c",
+          "irish-2021-hl-p1-composition-a-d",
+          "irish-2021-hl-p1-composition-a-e"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "irish|irish-higher-write-a-newsmagazine-article|2019 - Paper One - Section 2 - Question A|LC001ALP100IV.pdf|QW-A",
+        "subject": "irish",
+        "year": 2019,
+        "level": "higher",
+        "fileid": "LC001ALP100IV.pdf",
+        "n": "W-A",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "irish-higher-write-a-newsmagazine-article",
+          "irish-higher-write-an-essay"
+        ],
+        "newTopics": [
+          "irish-higher-write-an-essay"
+        ],
+        "cardIds": [
+          "irish-2019-hl-p1-composition-a-a",
+          "irish-2019-hl-p1-composition-a-b",
+          "irish-2019-hl-p1-composition-a-c",
+          "irish-2019-hl-p1-composition-a-d",
+          "irish-2019-hl-p1-composition-a-e"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "irish|irish-higher-write-a-newsmagazine-article|2018 - Paper One - Section 2 - Question A|LC001ALP100IV.pdf|QW-A",
+        "subject": "irish",
+        "year": 2018,
+        "level": "higher",
+        "fileid": "LC001ALP100IV.pdf",
+        "n": "W-A",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "irish-higher-write-a-newsmagazine-article",
+          "irish-higher-write-an-essay"
+        ],
+        "newTopics": [
+          "irish-higher-write-an-essay"
+        ],
+        "cardIds": [
+          "irish-2018-hl-p1-composition-a-a",
+          "irish-2018-hl-p1-composition-a-b",
+          "irish-2018-hl-p1-composition-a-c",
+          "irish-2018-hl-p1-composition-a-d",
+          "irish-2018-hl-p1-composition-a-e"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "irish|irish-higher-write-a-newsmagazine-article|2017 - Paper One - Section 2 - Question A|LC001ALP100IV.pdf|QW-A",
+        "subject": "irish",
+        "year": 2017,
+        "level": "higher",
+        "fileid": "LC001ALP100IV.pdf",
+        "n": "W-A",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "irish-higher-write-a-newsmagazine-article",
+          "irish-higher-write-an-essay"
+        ],
+        "newTopics": [
+          "irish-higher-write-an-essay"
+        ],
+        "cardIds": [
+          "irish-2017-hl-p1-composition-a-a",
+          "irish-2017-hl-p1-composition-a-b",
+          "irish-2017-hl-p1-composition-a-c",
+          "irish-2017-hl-p1-composition-a-d",
+          "irish-2017-hl-p1-composition-a-e"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "irish|irish-higher-write-a-newsmagazine-article|2016 - Paper One - Section 2 - Question A|LC001ALP100IV.pdf|QW-A",
+        "subject": "irish",
+        "year": 2016,
+        "level": "higher",
+        "fileid": "LC001ALP100IV.pdf",
+        "n": "W-A",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "irish-higher-write-a-newsmagazine-article",
+          "irish-higher-write-an-essay"
+        ],
+        "newTopics": [
+          "irish-higher-write-an-essay"
+        ],
+        "cardIds": [
+          "irish-2016-hl-p1-composition-a-a",
+          "irish-2016-hl-p1-composition-a-b",
+          "irish-2016-hl-p1-composition-a-c",
+          "irish-2016-hl-p1-composition-a-d",
+          "irish-2016-hl-p1-composition-a-e"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "irish|irish-higher-write-a-newsmagazine-article|2015 - Paper One - Section 2 - Question A|LC001ALP100IV.pdf|QW-A",
+        "subject": "irish",
+        "year": 2015,
+        "level": "higher",
+        "fileid": "LC001ALP100IV.pdf",
+        "n": "W-A",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "irish-higher-write-a-newsmagazine-article",
+          "irish-higher-write-an-essay"
+        ],
+        "newTopics": [
+          "irish-higher-write-an-essay"
+        ],
+        "cardIds": [
+          "irish-2015-hl-p1-composition-a-a",
+          "irish-2015-hl-p1-composition-a-b",
+          "irish-2015-hl-p1-composition-a-c",
+          "irish-2015-hl-p1-composition-a-d",
+          "irish-2015-hl-p1-composition-a-e"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "irish|irish-higher-write-a-newsmagazine-article|2014 - Paper One - Section 2 - Question A|LC001ALP100IV.pdf|QW-A",
+        "subject": "irish",
+        "year": 2014,
+        "level": "higher",
+        "fileid": "LC001ALP100IV.pdf",
+        "n": "W-A",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "irish-higher-write-a-newsmagazine-article",
+          "irish-higher-write-an-essay"
+        ],
+        "newTopics": [
+          "irish-higher-write-an-essay"
+        ],
+        "cardIds": [
+          "irish-2014-hl-p1-composition-a-a",
+          "irish-2014-hl-p1-composition-a-b",
+          "irish-2014-hl-p1-composition-a-c",
+          "irish-2014-hl-p1-composition-a-d",
+          "irish-2014-hl-p1-composition-a-e"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "irish|irish-higher-write-a-newsmagazine-article|2013 - Paper One - Section 2 - Question A|LC001ALP100IV.pdf|QW-A",
+        "subject": "irish",
+        "year": 2013,
+        "level": "higher",
+        "fileid": "LC001ALP100IV.pdf",
+        "n": "W-A",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "irish-higher-write-a-newsmagazine-article",
+          "irish-higher-write-an-essay"
+        ],
+        "newTopics": [
+          "irish-higher-write-an-essay"
+        ],
+        "cardIds": [
+          "irish-2013-hl-p1-composition-a-a",
+          "irish-2013-hl-p1-composition-a-b",
+          "irish-2013-hl-p1-composition-a-c",
+          "irish-2013-hl-p1-composition-a-d",
+          "irish-2013-hl-p1-composition-a-e"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "irish|irish-ordinary-write-a-conversation|2016 - Paper One - Section 2 - Question C|LC001GLP100IV.pdf|QW-C",
+        "subject": "irish",
+        "year": 2016,
+        "level": "ordinary",
+        "fileid": "LC001GLP100IV.pdf",
+        "n": "W-C",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "irish-ordinary-write-a-conversation",
+          "irish-ordinary-write-a-letteremail"
+        ],
+        "newTopics": [
+          "irish-ordinary-write-a-letteremail"
+        ],
+        "cardIds": [
+          "irish-2016-ol-p1-composition-c-i",
+          "irish-2016-ol-p1-composition-c-ii"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "irish|irish-ordinary-write-about-a-studied-folktale|2024 - Paper Two - Section 2 - Question 2B - Part B|LC001GLP200IV.pdf|QP-B",
+        "subject": "irish",
+        "year": 2024,
+        "level": "ordinary",
+        "fileid": "LC001GLP200IV.pdf",
+        "n": "P-B",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "irish-ordinary-write-about-a-studied-folktale",
+          "irish-ordinary-write-about-a-studied-prose-optional"
+        ],
+        "newTopics": [
+          "irish-ordinary-write-about-a-studied-prose-optional"
+        ],
+        "cardIds": [
+          "irish-2024-ol-p2-prose-2b-a",
+          "irish-2024-ol-p2-prose-2b-b",
+          "irish-2024-ol-p2-prose-2b-c"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "irish|irish-ordinary-write-about-a-studied-folktale|2023 - Paper Two - Section 2 - Question 2B - Option B|LC001GLP200IV.pdf|QP-B",
+        "subject": "irish",
+        "year": 2023,
+        "level": "ordinary",
+        "fileid": "LC001GLP200IV.pdf",
+        "n": "P-B",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "irish-ordinary-write-about-a-studied-folktale",
+          "irish-ordinary-write-about-a-studied-prose-optional"
+        ],
+        "newTopics": [
+          "irish-ordinary-write-about-a-studied-prose-optional"
+        ],
+        "cardIds": [
+          "irish-2023-ol-p2-prose-2b-a",
+          "irish-2023-ol-p2-prose-2b-b",
+          "irish-2023-ol-p2-prose-2b-c"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "irish|irish-ordinary-write-about-a-studied-folktale|2021 - Paper Two - Section 2 - Question B - Part a|LC001GLP200IV.pdf|QP-B",
+        "subject": "irish",
+        "year": 2021,
+        "level": "ordinary",
+        "fileid": "LC001GLP200IV.pdf",
+        "n": "P-B",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "irish-ordinary-write-about-a-studied-folktale",
+          "irish-ordinary-write-about-a-studied-prose-optional"
+        ],
+        "newTopics": [
+          "irish-ordinary-write-about-a-studied-prose-optional"
+        ],
+        "cardIds": [
+          "irish-2021-ol-p2-prose-2b-a",
+          "irish-2021-ol-p2-prose-2b-b",
+          "irish-2021-ol-p2-prose-2b-c"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "irish|irish-ordinary-write-about-a-studied-folktale|2020 - Paper Two - Section 2 - Question B - Part b|LC001GLP200IV.pdf|QP-B",
+        "subject": "irish",
+        "year": 2020,
+        "level": "ordinary",
+        "fileid": "LC001GLP200IV.pdf",
+        "n": "P-B",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "irish-ordinary-write-about-a-studied-folktale",
+          "irish-ordinary-write-about-a-studied-prose-optional"
+        ],
+        "newTopics": [
+          "irish-ordinary-write-about-a-studied-prose-optional"
+        ],
+        "cardIds": [
+          "irish-2020-ol-p2-prose-2b-a",
+          "irish-2020-ol-p2-prose-2b-b"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "irish|irish-foundation-reading-extract|2023 - Section 2 - Question 3 - Part A|LC001BLP000IV.pdf|QR-3A",
+        "subject": "irish",
+        "year": 2023,
+        "level": "foundation",
+        "fileid": "LC001BLP000IV.pdf",
+        "n": "R-3A",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "irish-foundation-reading-extract",
+          "irish-foundation-reading-newspaper-article"
+        ],
+        "newTopics": [
+          "irish-foundation-reading-newspaper-article"
+        ],
+        "cardIds": [
+          "irish-2023-fl-r-3a-1",
+          "irish-2023-fl-r-3a-2",
+          "irish-2023-fl-r-3a-3",
+          "irish-2023-fl-r-3a-4",
+          "irish-2023-fl-r-3a-5"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "irish|irish-foundation-reading-extract|2017 - Section 2 - Question 3 - Part a|LC001BLP000IV.pdf|QR-3A",
+        "subject": "irish",
+        "year": 2017,
+        "level": "foundation",
+        "fileid": "LC001BLP000IV.pdf",
+        "n": "R-3A",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "irish-foundation-reading-extract",
+          "irish-foundation-reading-newspaper-article"
+        ],
+        "newTopics": [
+          "irish-foundation-reading-newspaper-article"
+        ],
+        "cardIds": [
+          "irish-2017-fl-r-3a-1",
+          "irish-2017-fl-r-3a-2",
+          "irish-2017-fl-r-3a-3",
+          "irish-2017-fl-r-3a-4",
+          "irish-2017-fl-r-3a-5"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "irish|irish-foundation-reading-extract|2016 - Section 2 - Question 3 - Part a|LC001BLP000IV.pdf|QR-3A",
+        "subject": "irish",
+        "year": 2016,
+        "level": "foundation",
+        "fileid": "LC001BLP000IV.pdf",
+        "n": "R-3A",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "irish-foundation-reading-extract",
+          "irish-foundation-reading-newspaper-article"
+        ],
+        "newTopics": [
+          "irish-foundation-reading-newspaper-article"
+        ],
+        "cardIds": [
+          "irish-2016-fl-r-3a-1",
+          "irish-2016-fl-r-3a-2",
+          "irish-2016-fl-r-3a-3",
+          "irish-2016-fl-r-3a-4",
+          "irish-2016-fl-r-3a-5"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "irish|irish-foundation-reading-extract|2015 - Section 2 - Question 3 - Part a|LC001BLP000IV.pdf|QR-3A",
+        "subject": "irish",
+        "year": 2015,
+        "level": "foundation",
+        "fileid": "LC001BLP000IV.pdf",
+        "n": "R-3A",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "irish-foundation-reading-extract",
+          "irish-foundation-reading-newspaper-article"
+        ],
+        "newTopics": [
+          "irish-foundation-reading-newspaper-article"
+        ],
+        "cardIds": [
+          "irish-2015-fl-r-3a-1",
+          "irish-2015-fl-r-3a-2",
+          "irish-2015-fl-r-3a-3",
+          "irish-2015-fl-r-3a-4",
+          "irish-2015-fl-r-3a-5"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "irish|irish-foundation-reading-extract|2014 - Section 2 - Question 3 - Part a|LC001BLP000IV.pdf|QR-3A",
+        "subject": "irish",
+        "year": 2014,
+        "level": "foundation",
+        "fileid": "LC001BLP000IV.pdf",
+        "n": "R-3A",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "irish-foundation-reading-extract",
+          "irish-foundation-reading-newspaper-article"
+        ],
+        "newTopics": [
+          "irish-foundation-reading-newspaper-article"
+        ],
+        "cardIds": [
+          "irish-2014-fl-r-3a-1",
+          "irish-2014-fl-r-3a-2",
+          "irish-2014-fl-r-3a-3",
+          "irish-2014-fl-r-3a-4",
+          "irish-2014-fl-r-3a-5"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "irish|irish-foundation-reading-extract|2012 - Paper - Section 3 - Question a|LC001BLP000IV.pdf|QR-3A",
+        "subject": "irish",
+        "year": 2012,
+        "level": "foundation",
+        "fileid": "LC001BLP000IV.pdf",
+        "n": "R-3A",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "irish-foundation-reading-extract",
+          "irish-foundation-reading-newspaper-article"
+        ],
+        "newTopics": [
+          "irish-foundation-reading-newspaper-article"
+        ],
+        "cardIds": [
+          "irish-2012-fl-r-3a-1",
+          "irish-2012-fl-r-3a-2",
+          "irish-2012-fl-r-3a-3",
+          "irish-2012-fl-r-3a-4",
+          "irish-2012-fl-r-3a-5"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "irish|irish-foundation-reading-extract|2010 - Section 1 - Question 3 - Part a|LC001BLP100IV.pdf|QR-3A",
+        "subject": "irish",
+        "year": 2010,
+        "level": "foundation",
+        "fileid": "LC001BLP100IV.pdf",
+        "n": "R-3A",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "irish-foundation-reading-extract",
+          "irish-foundation-reading-newspaper-article"
+        ],
+        "newTopics": [
+          "irish-foundation-reading-newspaper-article"
+        ],
+        "cardIds": [
+          "irish-2010-fl-r-3a-1",
+          "irish-2010-fl-r-3a-2",
+          "irish-2010-fl-r-3a-3",
+          "irish-2010-fl-r-3a-4",
+          "irish-2010-fl-r-3a-5"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "mathematics|mathematics-higher-geometry|2012 - Paper Two- Project Maths - Section A - Question 6 - Part B|LC003ALP230EV.pdf|Q6",
+        "subject": "mathematics",
+        "year": 2012,
+        "level": "higher",
+        "fileid": "LC003ALP230EV.pdf",
+        "n": "6",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "mathematics-higher-geometry",
+          "mathematics-higher-geometry-constructions-proofs"
+        ],
+        "newTopics": [
+          "mathematics-higher-geometry-constructions-proofs"
+        ],
+        "cardIds": [
+          "maths-2012-hl-p2-project-q6a-a-i",
+          "maths-2012-hl-p2-project-q6a-a-ii",
+          "maths-2012-hl-p2-project-q6a-b",
+          "maths-2012-hl-p2-project-q6b"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "mathematics|mathematics-ordinary-co-ordinate-geometry-the-circle|2014 - Paper Two - Project Maths - Section A - Question 6B|LC003GLP230EV.pdf|Q6",
+        "subject": "mathematics",
+        "year": 2014,
+        "level": "ordinary",
+        "fileid": "LC003GLP230EV.pdf",
+        "n": "6",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "mathematics-ordinary-co-ordinate-geometry-the-circle",
+          "mathematics-ordinary-geometry"
+        ],
+        "newTopics": [
+          "mathematics-ordinary-geometry",
+          "mathematics-ordinary-geometry-proofs-and-constructions"
+        ],
+        "cardIds": [
+          "maths-2014-ol-p2-q6a-a-i",
+          "maths-2014-ol-p2-q6a-a-ii",
+          "maths-2014-ol-p2-q6a-b",
+          "maths-2014-ol-p2-q6b"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      },
+      {
+        "key": "mathematics|mathematics-ordinary-co-ordinate-geometry-the-circle|2014 - Paper Two - Project Maths - Section A - Question 6A - Part b|LC003GLP230EV.pdf|Q6",
+        "subject": "mathematics",
+        "year": 2014,
+        "level": "ordinary",
+        "fileid": "LC003GLP230EV.pdf",
+        "n": "6",
+        "kind": "newlyDifferent",
+        "oldTopics": [
+          "mathematics-ordinary-co-ordinate-geometry-the-circle",
+          "mathematics-ordinary-geometry"
+        ],
+        "newTopics": [
+          "mathematics-ordinary-geometry",
+          "mathematics-ordinary-geometry-proofs-and-constructions"
+        ],
+        "cardIds": [
+          "maths-2014-ol-p2-q6a-a-i",
+          "maths-2014-ol-p2-q6a-a-ii",
+          "maths-2014-ol-p2-q6a-b",
+          "maths-2014-ol-p2-q6b"
+        ],
+        "decision": "Parent uses exact existing canonical child headings; no card, own-row link, or card filing changes."
+      }
+    ]
+  },
+  "runtimeAcceptance": {
+    "tests": 284,
+    "suites": 7,
+    "configuredTypes": "PASS",
+    "allPreviousFullCardsAndOrder": 81572,
+    "sourceDecks": 95,
+    "subjects": 55,
+    "canonicalRegeneration": "All five model hashes byte-exact; headings file unchanged.",
+    "scope": "Parent navigation only. No card content, scoring, existing model question/topic/group, card filing, own question, or deep link changes."
+  },
+  "globalCoverageGuard": {
+    "checkedAt": "2026-12-02T16:11:36.946303+00:00",
+    "status": "PASS",
+    "checks": 9,
+    "suites": 2,
+    "rule": "Every active subject must have zero Atlas rows credited as covered without cards visible through the actual app resolver.",
+    "comparisonFixture": "All old StudyClix keys retain their original ordering; only169 reviewed additions in4subjects."
+  }
+}

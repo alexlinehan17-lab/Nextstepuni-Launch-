@@ -1,0 +1,135 @@
+{
+  "at": "2026-12-02T19:42:27.540Z",
+  "status": "ALL_81586_SOURCE_OBJECTS_AND_SERVING_ROUTES_PASS",
+  "main": "3239605362342327df026204d2abb7a2f20f3e8f",
+  "incoming": "00fcd1f03785359bc4cdce1d3f2041460f801fe1",
+  "serving": "7b63df50937861948ee74d3bb7410828a89aa034",
+  "subjects": 55,
+  "decks": 95,
+  "cards": 81586,
+  "previousCompleteObjectsAndOrderExact": 81573,
+  "changedExisting": [],
+  "removed": [],
+  "added": [
+    "clas-2010-ol-t8ia-identify",
+    "clas-2010-ol-t8ia-location",
+    "clas-2010-ol-t8ib",
+    "clas-2010-ol-t8ic",
+    "clas-2010-ol-t8id",
+    "clas-2010-ol-t8iiia",
+    "clas-2010-ol-t8iiic",
+    "clas-2010-ol-t8iiid",
+    "clas-2010-ol-t10iib",
+    "clas-2010-ol-t10iiia",
+    "clas-2010-ol-t10iiib",
+    "clas-2010-ol-t10iiid",
+    "clas-2010-ol-t10iva"
+  ],
+  "all644ClassicalFullObjectsAndOrderExactIncoming": true,
+  "addedObjectHashes": {
+    "clas-2010-ol-t8ia-identify": "dbddb18240c94f4edba453efc3118f217f1474fc5b22e12f3d789f692f334230",
+    "clas-2010-ol-t8ia-location": "7d37b29c4bdfd742853411da2a9cd731020a38095e79e09f8c24de38520b33f0",
+    "clas-2010-ol-t8ib": "627b2ee4a03bf22509caba8ea0e103f9bd3c84275c93688043558872bf11f9b9",
+    "clas-2010-ol-t8ic": "8249b68197f305051d3d322a961eb89b2cc950c80cf214e8979038b413d3979d",
+    "clas-2010-ol-t8id": "657c8c620ecc615fb588cb6424d0baa6c7f9363d6a4e81501f44778e6f8d9cd4",
+    "clas-2010-ol-t8iiia": "5321f2b23435a2117ca5aec56cc50642703ea2ca6e93034bd9484d5980ee6b6b",
+    "clas-2010-ol-t8iiic": "e7be6e24f3bc410f06a98d613dc969bcef38f8a4a88349eadc13b1fc304c10da",
+    "clas-2010-ol-t8iiid": "5ac2fee65da92888001861edc2408336f1f6acfa6e3887b996bb2bbbc71b99dd",
+    "clas-2010-ol-t10iib": "191d32d4183261755d4e70475192f1339731aeaa4c34d09f7e46f9ed0d027e6e",
+    "clas-2010-ol-t10iiia": "fbcc79454fa66a41d8aa74427c33c790daf139ffd513de005719b0becc0af7bd",
+    "clas-2010-ol-t10iiib": "962e5bd9902d9a96c2e317565d47d50f17cd9240933b11b73d331af2caa70114",
+    "clas-2010-ol-t10iiid": "49de2f1b7f2a30da16d3def3a57c4a29cdd5924f8e4851cd74c74ed9efa38aaf",
+    "clas-2010-ol-t10iva": "9c69f17cfd4559cd4b2b7af881d0053f046fa409ef5be7ebe7bef9996a5fa5b3"
+  },
+  "classicalCounts": {
+    "higher": 281,
+    "ordinary": 363
+  },
+  "fiveAtlasModelsExactReviewedServing": true,
+  "classicalAtlasAndAuthoredAndFilingsExactIncoming": true,
+  "allAdvertisedCountsMenusStudioComplete": true,
+  "sourceSha256": "dc6e641a05982f55177d937f9b38c6256f93e3a9171ac82abdaf64dde74e31b4",
+  "approvedClassicalProofs": [
+    {
+      "qa": "e922dcfa7225c285d855b7e46bd6a66fbc9535aa",
+      "receipt": "approved-visual-46915152224.json",
+      "receiptSha256": "78141ff725e6bf340d4799530e8780eb178ea4a334e860944bb407aa3e8d0766",
+      "cards": [
+        "clas-2010-ol-t8ia-identify",
+        "clas-2010-ol-t8ia-location",
+        "clas-2010-ol-t8ib",
+        "clas-2010-ol-t8ic",
+        "clas-2010-ol-t8id",
+        "clas-2010-ol-t8iiia",
+        "clas-2010-ol-t8iiic",
+        "clas-2010-ol-t8iiid"
+      ],
+      "allAcceptedFullObjectsExact": true,
+      "sourceReaderAndCssExactApproved901": true
+    },
+    {
+      "qa": "0b9b582155ad9936b41ef002fb042479e50b72a1",
+      "receipt": "approved-visual-46925191787.json",
+      "receiptSha256": "98cbe000eade5149832cc6490c271792824bff7ba9adfaa7da46870ddf2a4518",
+      "cards": [
+        "clas-2010-ol-t10iib",
+        "clas-2010-ol-t10iiia",
+        "clas-2010-ol-t10iiib",
+        "clas-2010-ol-t10iiid",
+        "clas-2010-ol-t10iva"
+      ],
+      "allAcceptedFullObjectsExact": true,
+      "sourceReaderAndCssExactApproved901": true
+    }
+  ],
+  "approvedDesignAccepted": false,
+  "productionAccepted": false,
+  "focusFix": "7dd2f9d9be1ccdb96b5fb7a3055ff4f12b4a6a42",
+  "integrationCommit": "f376f8a06",
+  "canonical": {
+    "at": "2026-12-02T19:41:52.555596+00:00",
+    "status": "PASS_EXACT_DETERMINISTIC_REGENERATION",
+    "generated": {
+      "components/MarkBank/cards/classical-studies/higher.ts": "e737a18cb43f3bd9372bf1bd3d9bd8dd56ac8323da5d5bdb43f25eeee4addf78",
+      "components/MarkBank/cards/classical-studies/ordinary.ts": "0768af8fbc9c5c2c9425b9693e3cad748fff1f52a108e454076341ee767e1059",
+      "components/MarkBank/cards/sizes.json": "005d4c5df8575390f0de6fe2095fea327350f2e8e356e599410baf9b829a9121",
+      "components/landing/subjectShowcase.json": "37b62455ca435b923072decd229e488c8246bdf88d2b4a87a693515e094ea78e",
+      "data/atlasModel/headings.json": "29433859133ab48f286165286aa3a8dbed9b668de7ee604c113953aee9c5c08a",
+      "data/atlasModel/accounting.json": "fc25cf61bc0a9254d9b7247556f210f03872e0c95c3e698fe633895dee69d874",
+      "data/atlasModel/agricultural-science.json": "07a523000bbd21da779cec112c5267f4e8419a1a638b0065f47ad08d055d5ec5",
+      "data/atlasModel/french.json": "09026c023e96530fbe3112ace9dd546f2d9fad0342dc7d922f4b37f7a333f68b",
+      "data/atlasModel/irish.json": "36a8d388ed7707f55a17de085d36446084b11db5d8bd49b7cb538fb4a8c7907e",
+      "data/atlasModel/maths.json": "25950e056547f7a1f175fc1d6837b6e8292e3dee73dfd3fc8f07202f249409cf",
+      "data/atlasModel/classical-studies.json": "fe77593b23c0b02045b0cc90eea39230ebb84ee639a0c3f3633fe411d55b07e9"
+    }
+  },
+  "checks": {
+    "initialUnionTests": {
+      "passed": 760,
+      "skipped": 70,
+      "suites": 22
+    },
+    "afterFocusFix": {
+      "passed": 299,
+      "suites": 8
+    },
+    "applicationTypes": "PASS",
+    "testTypes": "PASS",
+    "configuredScopedLint": "PASS",
+    "scriptSyntax": "PASS",
+    "diffCheck": "PASS",
+    "coverage": "Existing incomplete authoring measured unchanged;644 cards, no orphan/unparsed; expected120 retained, no subject-completion claim."
+  },
+  "retainedFindings": [
+    "Sparse checkout originally lacked source figures and census PDFs; restored exact indexed assets and verified original corpus alias; all final outputs regenerated exactly.",
+    "Initial lint invocation included a configured ignored generator file; corrected scope without changing lint configuration.",
+    "An orchestration script was edited while a check was running and stopped after299 tests passed; remaining checks were run from a separate fixed script.",
+    "Approved design predecessor showed2026 instead of linked2024; actual StrictMode regression reproduced failure, bounded focus repair passes. Final24case approved browser review remains required."
+  ],
+  "releaseGates": [
+    "Required exact final-head CI",
+    "Approved Atlas24case screenshots and actual in-place Practice navigation",
+    "Preceding495 deploy/live slot release",
+    "All95decks full live parity and2448 parent rows; native signed-in check remains separate"
+  ]
+}

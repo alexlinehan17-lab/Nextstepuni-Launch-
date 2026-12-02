@@ -193,10 +193,10 @@ const PartsOnThisTopic: React.FC<{ sibling: TopicSibling; topicId: string; onOpe
             <li key={card.id}>
               {stem && <p className="text-[12.5px] italic mb-1" style={{ color: '#5a5550' }}>{stem}</p>}
 
-              <div className="flex items-baseline gap-3">
-                <span className="shrink-0 text-[12px] font-bold tabular-nums" style={{ color: INK, minWidth: 64 }}>{card.questionRef.replace(/^\d{4} [A-Z]{2} /, '')}</span>
-                <span className="flex-1 text-[13.5px] leading-snug" style={{ color: INK }}>{card.questionText}</span>
-                <span className="shrink-0 text-[12px] font-semibold tabular-nums" style={{ color: '#7a7068' }}>{isUnpricedSectionCard(card) ? unpricedSectionChip(card.unpricedSection) : `${card.totalMarks}m`}</span>
+              <div className="grid grid-cols-[minmax(0,1fr)_auto] items-baseline gap-x-3 gap-y-1 sm:grid-cols-[auto_minmax(0,1fr)_auto]">
+                <span className="min-w-0 text-[12px] font-bold tabular-nums sm:min-w-16" style={{ color: INK }}>{card.questionRef.replace(/^\d{4} [A-Z]{2} /, '')}</span>
+                <span data-testid="atlas-part-question" className="col-span-2 row-start-2 min-w-0 text-[13.5px] leading-snug sm:col-span-1 sm:col-start-2 sm:row-start-1" style={{ color: INK }}>{card.questionText}</span>
+                <span className="col-start-2 row-start-1 text-[12px] font-semibold tabular-nums sm:col-start-3" style={{ color: '#7a7068' }}>{isUnpricedSectionCard(card) ? unpricedSectionChip(card.unpricedSection) : `${card.totalMarks}m`}</span>
               </div>
             </li>
           );

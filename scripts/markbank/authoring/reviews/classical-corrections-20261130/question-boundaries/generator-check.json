@@ -1,0 +1,14 @@
+{
+  "generatedCards": 516,
+  "manifestNotReplaced": true,
+  "preExistingManualDifferencesPreserved": [
+    "clas-2023-hl-q1b",
+    "clas-2023-hl-q8b",
+    "clas-2023-hl-q9b",
+    "clas-2024-ol-q1c",
+    "clas-2025-ol-q10c"
+  ],
+  "sourceRegionsRendered": 12,
+  "cardsWithBoundedSource": 23,
+  "guardedIdempotentOverlayPreservesManualFields": true
+}

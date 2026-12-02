@@ -1,0 +1,1112 @@
+{
+  "reviewedAt": "2026-12-02T11:06:46.548697+00:00",
+  "run": 46860961615,
+  "qaHead": "ac64f489932267d48e77946208d5e75e58863adc",
+  "sourceHead": "534a24e3cd67ea1e873d36ab79cd478f42ee8ff0",
+  "noteOnlySuccessor": "a84760dab1f93da2da4370118636fd900d6a3fe6",
+  "runtimeHashesExactQA": {
+    "higher": "872640a2da6f5970f91125d51d9bf16f60250f41ce172277dc6e6a055a9e3ceb",
+    "ordinary": "3db774219792013f70eed69dbb50c16a1393a3a95c7f3ee7b90a9030480815b6"
+  },
+  "artifact": {
+    "artifact": 15595290321,
+    "run": 46860961615,
+    "qaHead": "ac64f489932267d48e77946208d5e75e58863adc",
+    "source": "534a24e3cd67ea1e873d36ab79cd478f42ee8ff0",
+    "noteOnlySuccessor": "a84760dab1f93da2da4370118636fd900d6a3fe6",
+    "noteOnlySuccessorRuntimeExact": true,
+    "sha256": "737dbf993f189f49ead24fd296eda64ab7328bdfa4c07e447e78cb813703d6f0",
+    "bytes": 153818380,
+    "crcVerified": true,
+    "completedCases": 112,
+    "errors": 0,
+    "writes": 0,
+    "visualAcceptance": false
+  },
+  "currentDesign": {
+    "checkedAt": "2026-12-02T10:40:10.526422+00:00",
+    "design": "3e227117463e6c8666a04333b2b43d923e6a51eb",
+    "qa": "ac64f489932267d48e77946208d5e75e58863adc",
+    "priorDesign": "360a867dfe58cfad74ede05dcf837b8531704f68",
+    "all26FrameReaderStyleFilesExact": true,
+    "bothPracticeRouteFilesExact": true,
+    "markBankSessionUnchangedSince360a": true,
+    "diffScope": "New design commit integrates Lithuanian Paper Trail routing/maps and serving test. No Classical session/reader/style mutation.",
+    "neverMergeQA": true
+  },
+  "modes": [
+    "1280 light",
+    "390 light",
+    "1280 dark",
+    "390 dark"
+  ],
+  "automatedCases": 112,
+  "errors": 0,
+  "studentWrites": 0,
+  "comparisonRecords": 216,
+  "acceptedComparisonRecords": 99,
+  "predecessorExactByteCarries": 14,
+  "freshComparisonSheetsActuallyViewed": 85,
+  "stemSheetsActuallyViewed": 39,
+  "unviewedComparisons": [
+    "2021-ol-t8iia-selected-answer-viewport.png",
+    "2021-ol-t8iia-answer-bottom.png",
+    "2021-ol-t8iia-question-tail-visible.png",
+    "2021-ol-t8iib-selected-answer-viewport.png",
+    "2021-ol-t8iib-answer-bottom.png",
+    "2021-ol-t8iib-question-tail-visible.png",
+    "2021-ol-t8iic-selected-answer-viewport.png",
+    "2021-ol-t8iic-answer-bottom.png",
+    "2021-ol-t8iic-question-tail-visible.png",
+    "2021-ol-t8iic-reader-1-phone-edges.png",
+    "2021-ol-t8iid-answer-bottom.png",
+    "2021-ol-t8iid-question-tail-visible.png",
+    "2021-ol-t8iid-points-quality-band-1.png",
+    "2021-ol-t8iid-points-quality-band-2.png",
+    "2021-ol-t8iid-points-quality-band-3.png",
+    "2021-ol-t8iid-points-quality-band-4.png",
+    "2021-ol-t8iid-selected-group-1.png",
+    "2022-hl-t10ivc-selected-answer-viewport.png",
+    "2022-hl-t10ivc-answer-bottom.png",
+    "2022-hl-t10ivc-question-tail-visible.png",
+    "2022-hl-t10ivc-reader-1-phone-edges.png",
+    "2022-hl-t10ivc-reasons-quality-band-1.png",
+    "2022-hl-t10ivc-reasons-quality-band-2.png",
+    "2022-hl-t10ivc-reasons-quality-band-3.png",
+    "2022-hl-t10ivc-reasons-quality-band-4.png",
+    "2022-hl-t10ivc-selected-group-1.png",
+    "2022-ol-t3ivb-answer-bottom.png",
+    "2022-ol-t3ivb-question-tail-visible.png",
+    "2022-ol-t3ivb-reader-1-phone-edges.png",
+    "2023-hl-q10a-selected-answer-viewport.png",
+    "2023-hl-q10a-answer-bottom.png",
+    "2023-hl-q10a-question-tail-visible.png",
+    "2023-hl-q10b-selected-answer-viewport.png",
+    "2023-hl-q10b-answer-bottom.png",
+    "2023-hl-q10c-answer-bottom.png",
+    "2023-hl-q10c-epic-explanation-quality-band-1.png",
+    "2023-hl-q10c-selected-group-1.png",
+    "2023-hl-q9a-selected-answer-viewport.png",
+    "2023-hl-q9a-answer-bottom.png",
+    "2023-hl-q9a-question-tail-visible.png",
+    "2023-hl-q9a-reader-1-phone-edges.png",
+    "2023-hl-q9b-full-question.png",
+    "2023-hl-q9b-selected-answer-viewport.png",
+    "2023-hl-q9b-answer-bottom.png",
+    "2023-hl-q9b-selected-group-1.png",
+    "2023-ol-q9a-full-question.png",
+    "2023-ol-q9a-answer-bottom.png",
+    "2023-ol-q9a-question-tail-visible.png",
+    "2023-ol-q9a-reader-1-phone-edges.png",
+    "2023-ol-q9a-selected-group-1.png",
+    "2023-ol-q9c-full-question.png",
+    "2023-ol-q9c-answer-bottom.png",
+    "2023-ol-q9c-selected-group-1.png",
+    "2024-ol-q7a-full-question.png",
+    "2024-ol-q7a-selected-answer-viewport.png",
+    "2024-ol-q7a-answer-bottom.png",
+    "2024-ol-q7a-question-tail-visible.png",
+    "2024-ol-q7a-reader-1-phone-edges.png",
+    "2024-ol-q7b-full-question.png",
+    "2024-ol-q7b-answer-bottom.png",
+    "2024-ol-q7b-selected-group-1.png",
+    "2024-ol-q8c-selected-answer-viewport.png",
+    "2024-ol-q8c-answer-bottom.png",
+    "2024-ol-q8c-question-tail-visible.png",
+    "2025-hl-q11ai-full-question.png",
+    "2025-hl-q11ai-answer-bottom.png",
+    "2025-hl-q11ai-question-tail-visible.png",
+    "2025-hl-q11ai-selected-group-1.png",
+    "2025-hl-q11aii-full-question.png",
+    "2025-hl-q11aii-answer-bottom.png",
+    "2025-hl-q11aii-selected-group-1.png",
+    "2025-hl-q3a-full-question.png",
+    "2025-hl-q3a-selected-answer-viewport.png",
+    "2025-hl-q3a-answer-bottom.png",
+    "2025-hl-q3a-question-tail-visible.png",
+    "2025-hl-q3a-reader-1-phone-edges.png",
+    "2025-hl-q3c-full-question.png",
+    "2025-hl-q3c-selected-answer-viewport.png",
+    "2025-hl-q3c-answer-bottom.png",
+    "2025-hl-q3c-selected-group-1.png",
+    "2025-hl-q4a-full-question.png",
+    "2025-hl-q4a-answer-bottom.png",
+    "2025-hl-q4a-question-tail-visible.png",
+    "2025-hl-q4a-selected-group-1.png",
+    "2025-hl-q4b-full-question.png",
+    "2025-hl-q4b-answer-bottom.png",
+    "2025-hl-q4b-character-insight-quality-band-2.png",
+    "2025-hl-q4b-character-insight-quality-band-3.png",
+    "2025-hl-q4b-selected-group-1.png",
+    "2025-hl-q4b-selected-group-2.png",
+    "2025-hl-q6a-full-question.png",
+    "2025-hl-q6a-answer-bottom.png",
+    "2025-hl-q6a-question-tail-visible.png",
+    "2025-hl-q6a-reader-1-phone-edges.png",
+    "2025-hl-q6a-selected-group-1.png",
+    "2025-hl-q6b-full-question.png",
+    "2025-hl-q6b-answer-bottom.png",
+    "2025-hl-q6b-selected-group-1.png",
+    "2025-hl-q8a-full-question.png",
+    "2025-hl-q8a-answer-bottom.png",
+    "2025-hl-q8a-question-tail-visible.png",
+    "2025-hl-q8a-characteristics-quality-band-1.png",
+    "2025-hl-q8a-characteristics-quality-band-2.png",
+    "2025-hl-q8a-characteristics-quality-band-3.png",
+    "2025-hl-q8a-selected-group-1.png",
+    "2025-ol-q10a-full-question.png",
+    "2025-ol-q10a-selected-answer-viewport.png",
+    "2025-ol-q10a-answer-bottom.png",
+    "2025-ol-q10a-question-tail-visible.png",
+    "2025-ol-q10a-reader-1-phone-edges.png",
+    "2025-ol-q10c-full-question.png",
+    "2025-ol-q10c-selected-answer-viewport.png",
+    "2025-ol-q10c-answer-bottom.png",
+    "2025-ol-q10d-full-question.png",
+    "2025-ol-q10d-answer-bottom.png",
+    "2025-ol-q10d-reader-1-phone-edges.png",
+    "2025-ol-q10d-selected-group-1.png"
+  ],
+  "limitations": [
+    "Full-question element screenshots can clip the start of tall passages. They are not used as whole-passage acceptance; all39 actual viewport chunks for ten exact shared-passage representatives are separately viewed.",
+    "Phone fitted source images may be small; readable default card text, original source preservation and representative200%pan views are separately checked.",
+    "Selected-state review is scoped to the listed views; automated cases exercise all named controls without submitting a grade.",
+    "The pending two live total changes still need their specific final confirmation. No production deployment or whole-subject completion claimed."
+  ],
+  "cards": [
+    {
+      "id": "clas-2021-ol-t8iia",
+      "ownQuestionViews": [
+        "2021-ol-t8iia-full-question.png"
+      ],
+      "fullPassageRepresentative": null,
+      "fullPassageViews": [],
+      "sourceReaderViews": [
+        "2021-ol-t8iia-reader.png"
+      ],
+      "answerViews": [
+        "2021-ol-t8iia-full-answer.png"
+      ],
+      "otherInspectedViews": [
+        "2021-ol-t8iia-reader-1-phone-edges.png"
+      ],
+      "exactDuplicateViews": [],
+      "sourceScope": "Only own question and necessary context; full original source independently reviewed.",
+      "disposition": "PASS for the named approved-design source/wording/scoring scopes; live verification separate."
+    },
+    {
+      "id": "clas-2021-ol-t8iib",
+      "ownQuestionViews": [
+        "2021-ol-t8iib-full-question.png"
+      ],
+      "fullPassageRepresentative": null,
+      "fullPassageViews": [],
+      "sourceReaderViews": [
+        "2021-ol-t8iib-reader.png"
+      ],
+      "answerViews": [
+        "2021-ol-t8iib-full-answer.png"
+      ],
+      "otherInspectedViews": [],
+      "exactDuplicateViews": [
+        {
+          "card": "clas-2021-ol-t8iib",
+          "stage": "reader-1-phone-edges",
+          "identicalTo": "2021-ol-t8iia-reader-1-phone-edges.png",
+          "inputs": [
+            {
+              "file": "clas-2021-ol-t8iib-390-light-reader-page-1-200-left-top.png",
+              "sha256": "45375f1d56007523114d4d05dc47e48412ec383458012457d6a77d8184b2c8e3"
+            },
+            {
+              "file": "clas-2021-ol-t8iib-390-dark-reader-page-1-200-left-top.png",
+              "sha256": "de3c1f81717add842aaf0583405ee799d670c87c6f53b02e8ff0077168e402d9"
+            },
+            {
+              "file": "clas-2021-ol-t8iib-390-light-reader-page-1-200-right-bottom.png",
+              "sha256": "c34805e0c581f2eadabf7f48c665125af209d78ded97ac9be54c7a038414aa9b"
+            },
+            {
+              "file": "clas-2021-ol-t8iib-390-dark-reader-page-1-200-right-bottom.png",
+              "sha256": "6488d27545c29afd436cbdf61e4bee33daf92e8555fa96acbb86384c27bbe366"
+            }
+          ]
+        }
+      ],
+      "sourceScope": "Only own question and necessary context; full original source independently reviewed.",
+      "disposition": "PASS for the named approved-design source/wording/scoring scopes; live verification separate."
+    },
+    {
+      "id": "clas-2021-ol-t8iic",
+      "ownQuestionViews": [
+        "2021-ol-t8iic-full-question.png"
+      ],
+      "fullPassageRepresentative": null,
+      "fullPassageViews": [],
+      "sourceReaderViews": [
+        "2021-ol-t8iib-reader.png"
+      ],
+      "answerViews": [
+        "2021-ol-t8iic-full-answer.png"
+      ],
+      "otherInspectedViews": [],
+      "exactDuplicateViews": [
+        {
+          "card": "clas-2021-ol-t8iic",
+          "stage": "reader",
+          "identicalTo": "2021-ol-t8iib-reader.png",
+          "inputs": [
+            {
+              "file": "clas-2021-ol-t8iic-1280-light-reader.png",
+              "sha256": "f87169cf693427c3b173fdb21b4f4c6a859e2e1cec245620a240efdccd5eea4c"
+            },
+            {
+              "file": "clas-2021-ol-t8iic-390-light-reader.png",
+              "sha256": "a1a87ad9ed41f719d4ab2944651f034ecc3b24f92674667de57fbcc964338c96"
+            },
+            {
+              "file": "clas-2021-ol-t8iic-1280-dark-reader.png",
+              "sha256": "9f5dfcb74f0ffde434345ade0c06f3b8b867f90a0325dd98e09620aa90a83b94"
+            },
+            {
+              "file": "clas-2021-ol-t8iic-390-dark-reader.png",
+              "sha256": "196216a37af1e486a1aee54feb3e7d04f03a85c5f21593ad340225e96edb8487"
+            }
+          ]
+        }
+      ],
+      "sourceScope": "Only own question and necessary context; full original source independently reviewed.",
+      "disposition": "PASS for the named approved-design source/wording/scoring scopes; live verification separate."
+    },
+    {
+      "id": "clas-2021-ol-t8iid",
+      "ownQuestionViews": [
+        "2021-ol-t8iid-full-question.png"
+      ],
+      "fullPassageRepresentative": null,
+      "fullPassageViews": [],
+      "sourceReaderViews": [
+        "2021-ol-t8iid-reader.png"
+      ],
+      "answerViews": [
+        "2021-ol-t8iid-full-answer.png"
+      ],
+      "otherInspectedViews": [
+        "2021-ol-t8iid-selected-answer-viewport.png"
+      ],
+      "exactDuplicateViews": [
+        {
+          "card": "clas-2021-ol-t8iid",
+          "stage": "reader-1-phone-edges",
+          "identicalTo": "2021-ol-t8iia-reader-1-phone-edges.png",
+          "inputs": [
+            {
+              "file": "clas-2021-ol-t8iid-390-light-reader-page-1-200-left-top.png",
+              "sha256": "45375f1d56007523114d4d05dc47e48412ec383458012457d6a77d8184b2c8e3"
+            },
+            {
+              "file": "clas-2021-ol-t8iid-390-dark-reader-page-1-200-left-top.png",
+              "sha256": "de3c1f81717add842aaf0583405ee799d670c87c6f53b02e8ff0077168e402d9"
+            },
+            {
+              "file": "clas-2021-ol-t8iid-390-light-reader-page-1-200-right-bottom.png",
+              "sha256": "c34805e0c581f2eadabf7f48c665125af209d78ded97ac9be54c7a038414aa9b"
+            },
+            {
+              "file": "clas-2021-ol-t8iid-390-dark-reader-page-1-200-right-bottom.png",
+              "sha256": "6488d27545c29afd436cbdf61e4bee33daf92e8555fa96acbb86384c27bbe366"
+            }
+          ]
+        }
+      ],
+      "sourceScope": "Only own question and necessary context; full original source independently reviewed.",
+      "disposition": "PASS for the named approved-design source/wording/scoring scopes; live verification separate."
+    },
+    {
+      "id": "clas-2022-hl-t10ivc",
+      "ownQuestionViews": [
+        "2022-hl-t10ivc-full-question.png"
+      ],
+      "fullPassageRepresentative": null,
+      "fullPassageViews": [],
+      "sourceReaderViews": [
+        "2022-hl-t10ivc-reader.png"
+      ],
+      "answerViews": [
+        "2022-hl-t10ivc-full-answer.png"
+      ],
+      "otherInspectedViews": [],
+      "exactDuplicateViews": [],
+      "sourceScope": "Only own question and necessary context; full original source independently reviewed.",
+      "disposition": "PASS for the named approved-design source/wording/scoring scopes; live verification separate."
+    },
+    {
+      "id": "clas-2022-ol-t3ivb",
+      "ownQuestionViews": [
+        "2022-ol-t3ivb-full-question.png"
+      ],
+      "fullPassageRepresentative": null,
+      "fullPassageViews": [],
+      "sourceReaderViews": [
+        "2022-ol-t3ivb-reader.png"
+      ],
+      "answerViews": [
+        "2022-ol-t3ivb-full-answer.png"
+      ],
+      "otherInspectedViews": [
+        "2022-ol-t3ivb-selected-answer-viewport.png"
+      ],
+      "exactDuplicateViews": [
+        {
+          "card": "clas-2022-ol-t3ivb",
+          "stage": "selected-group-1",
+          "identicalTo": "2022-ol-t3ivb-selected-answer-viewport.png",
+          "inputs": [
+            {
+              "file": "clas-2022-ol-t3ivb-1280-light-selected-group-1.png",
+              "sha256": "6be4e4f4747ece1f882bee2eb9196740371d21d0a29b0d0aa9269f15d47a3a6e"
+            },
+            {
+              "file": "clas-2022-ol-t3ivb-390-light-selected-group-1.png",
+              "sha256": "be967414eb787a8f0018d436e2612111b73d2db0cb34f69f7f5dc11fcba76a18"
+            },
+            {
+              "file": "clas-2022-ol-t3ivb-1280-dark-selected-group-1.png",
+              "sha256": "acd77fede4b17637de8f3e099a60d906f340eb508b2022cf7ff8f07b036ddd29"
+            },
+            {
+              "file": "clas-2022-ol-t3ivb-390-dark-selected-group-1.png",
+              "sha256": "6df887d98a23c7e2b114115a55ae38fade45f96dd78e2a5d67ab8737bdbaea73"
+            }
+          ]
+        },
+        {
+          "card": "clas-2022-ol-t3ivb",
+          "stage": "selected-group-2",
+          "identicalTo": "2022-ol-t3ivb-selected-answer-viewport.png",
+          "inputs": [
+            {
+              "file": "clas-2022-ol-t3ivb-1280-light-selected-group-2.png",
+              "sha256": "6be4e4f4747ece1f882bee2eb9196740371d21d0a29b0d0aa9269f15d47a3a6e"
+            },
+            {
+              "file": "clas-2022-ol-t3ivb-390-light-selected-group-2.png",
+              "sha256": "be967414eb787a8f0018d436e2612111b73d2db0cb34f69f7f5dc11fcba76a18"
+            },
+            {
+              "file": "clas-2022-ol-t3ivb-1280-dark-selected-group-2.png",
+              "sha256": "acd77fede4b17637de8f3e099a60d906f340eb508b2022cf7ff8f07b036ddd29"
+            },
+            {
+              "file": "clas-2022-ol-t3ivb-390-dark-selected-group-2.png",
+              "sha256": "6df887d98a23c7e2b114115a55ae38fade45f96dd78e2a5d67ab8737bdbaea73"
+            }
+          ]
+        }
+      ],
+      "sourceScope": "Only own question and necessary context; full original source independently reviewed.",
+      "disposition": "PASS for the named approved-design source/wording/scoring scopes; live verification separate."
+    },
+    {
+      "id": "clas-2023-hl-q10a",
+      "ownQuestionViews": [
+        "2023-hl-q10a-full-question.png"
+      ],
+      "fullPassageRepresentative": "clas-2023-hl-q10a",
+      "fullPassageViews": [
+        "2023-hl-q10a-stem-chunk-1.png",
+        "2023-hl-q10a-stem-chunk-2.png",
+        "2023-hl-q10a-stem-chunk-3.png",
+        "2023-hl-q10a-stem-chunk-4.png",
+        "2023-hl-q10a-stem-chunk-5.png"
+      ],
+      "sourceReaderViews": [
+        "2023-hl-q10a-reader.png"
+      ],
+      "answerViews": [
+        "2023-hl-q10a-full-answer.png"
+      ],
+      "otherInspectedViews": [
+        "2023-hl-q10a-reader-1-phone-edges.png"
+      ],
+      "exactDuplicateViews": [],
+      "sourceScope": "Only own question and necessary context; full original source independently reviewed.",
+      "disposition": "PASS for the named approved-design source/wording/scoring scopes; live verification separate."
+    },
+    {
+      "id": "clas-2023-hl-q10b",
+      "ownQuestionViews": [
+        "2023-hl-q10b-full-question.png",
+        "2023-hl-q10b-question-tail-visible.png"
+      ],
+      "fullPassageRepresentative": "clas-2023-hl-q10a",
+      "fullPassageViews": [
+        "2023-hl-q10a-stem-chunk-1.png",
+        "2023-hl-q10a-stem-chunk-2.png",
+        "2023-hl-q10a-stem-chunk-3.png",
+        "2023-hl-q10a-stem-chunk-4.png",
+        "2023-hl-q10a-stem-chunk-5.png"
+      ],
+      "sourceReaderViews": [
+        "2023-hl-q10a-reader.png"
+      ],
+      "answerViews": [
+        "2023-hl-q10b-full-answer.png"
+      ],
+      "otherInspectedViews": [],
+      "exactDuplicateViews": [
+        {
+          "card": "clas-2023-hl-q10b",
+          "stage": "reader",
+          "identicalTo": "2023-hl-q10a-reader.png",
+          "inputs": [
+            {
+              "file": "clas-2023-hl-q10b-1280-light-reader.png",
+              "sha256": "f5f18b3e17013f2e14d2ad5924ce573e28549a6afa46dceebe33b7a83d6ed1f5"
+            },
+            {
+              "file": "clas-2023-hl-q10b-390-light-reader.png",
+              "sha256": "4476a9ba3f8adbcf074caa89cbcc248f01a6eb4c394b28415e82614e31fb54d3"
+            },
+            {
+              "file": "clas-2023-hl-q10b-1280-dark-reader.png",
+              "sha256": "820c39498c40db28b628f8027dc444dac97978466781f85b6875cccaf1b80795"
+            },
+            {
+              "file": "clas-2023-hl-q10b-390-dark-reader.png",
+              "sha256": "fad222dc16752d77d1c7771e40836301e7df80459c58bf8fb83a849166a49b49"
+            }
+          ]
+        },
+        {
+          "card": "clas-2023-hl-q10b",
+          "stage": "reader-1-phone-edges",
+          "identicalTo": "2023-hl-q10a-reader-1-phone-edges.png",
+          "inputs": [
+            {
+              "file": "clas-2023-hl-q10b-390-light-reader-page-1-200-left-top.png",
+              "sha256": "5cbc6b6060ee70b7e33f702eed4bcb777b85ccb2854387d8d6ebeaf761d2eaf1"
+            },
+            {
+              "file": "clas-2023-hl-q10b-390-dark-reader-page-1-200-left-top.png",
+              "sha256": "17b44b5f8a83a94b69a11e74dbb92f5b76cfd24a3b11ed56af08eddce1841325"
+            },
+            {
+              "file": "clas-2023-hl-q10b-390-light-reader-page-1-200-right-bottom.png",
+              "sha256": "67c56ea7e308fc38318bc6ad579ded20d2897689ec5899ea6adab702f2555160"
+            },
+            {
+              "file": "clas-2023-hl-q10b-390-dark-reader-page-1-200-right-bottom.png",
+              "sha256": "bcfc1dc2256763520a9d534e5bbb1668c92fc0fb278b6c47af8105ac24bcf48d"
+            }
+          ]
+        }
+      ],
+      "sourceScope": "Only own question and necessary context; full original source independently reviewed.",
+      "disposition": "PASS for the named approved-design source/wording/scoring scopes; live verification separate."
+    },
+    {
+      "id": "clas-2023-hl-q10c",
+      "ownQuestionViews": [
+        "2023-hl-q10c-full-question.png",
+        "2023-hl-q10c-question-tail-visible.png"
+      ],
+      "fullPassageRepresentative": "clas-2023-hl-q10a",
+      "fullPassageViews": [
+        "2023-hl-q10a-stem-chunk-1.png",
+        "2023-hl-q10a-stem-chunk-2.png",
+        "2023-hl-q10a-stem-chunk-3.png",
+        "2023-hl-q10a-stem-chunk-4.png",
+        "2023-hl-q10a-stem-chunk-5.png"
+      ],
+      "sourceReaderViews": [
+        "2023-hl-q10a-reader.png"
+      ],
+      "answerViews": [
+        "2023-hl-q10c-full-answer.png"
+      ],
+      "otherInspectedViews": [
+        "2023-hl-q10c-selected-answer-viewport.png"
+      ],
+      "exactDuplicateViews": [
+        {
+          "card": "clas-2023-hl-q10c",
+          "stage": "reader",
+          "identicalTo": "2023-hl-q10a-reader.png",
+          "inputs": [
+            {
+              "file": "clas-2023-hl-q10c-1280-light-reader.png",
+              "sha256": "f5f18b3e17013f2e14d2ad5924ce573e28549a6afa46dceebe33b7a83d6ed1f5"
+            },
+            {
+              "file": "clas-2023-hl-q10c-390-light-reader.png",
+              "sha256": "4476a9ba3f8adbcf074caa89cbcc248f01a6eb4c394b28415e82614e31fb54d3"
+            },
+            {
+              "file": "clas-2023-hl-q10c-1280-dark-reader.png",
+              "sha256": "820c39498c40db28b628f8027dc444dac97978466781f85b6875cccaf1b80795"
+            },
+            {
+              "file": "clas-2023-hl-q10c-390-dark-reader.png",
+              "sha256": "fad222dc16752d77d1c7771e40836301e7df80459c58bf8fb83a849166a49b49"
+            }
+          ]
+        },
+        {
+          "card": "clas-2023-hl-q10c",
+          "stage": "reader-1-phone-edges",
+          "identicalTo": "2023-hl-q10a-reader-1-phone-edges.png",
+          "inputs": [
+            {
+              "file": "clas-2023-hl-q10c-390-light-reader-page-1-200-left-top.png",
+              "sha256": "5cbc6b6060ee70b7e33f702eed4bcb777b85ccb2854387d8d6ebeaf761d2eaf1"
+            },
+            {
+              "file": "clas-2023-hl-q10c-390-dark-reader-page-1-200-left-top.png",
+              "sha256": "17b44b5f8a83a94b69a11e74dbb92f5b76cfd24a3b11ed56af08eddce1841325"
+            },
+            {
+              "file": "clas-2023-hl-q10c-390-light-reader-page-1-200-right-bottom.png",
+              "sha256": "67c56ea7e308fc38318bc6ad579ded20d2897689ec5899ea6adab702f2555160"
+            },
+            {
+              "file": "clas-2023-hl-q10c-390-dark-reader-page-1-200-right-bottom.png",
+              "sha256": "bcfc1dc2256763520a9d534e5bbb1668c92fc0fb278b6c47af8105ac24bcf48d"
+            }
+          ]
+        }
+      ],
+      "sourceScope": "Only own question and necessary context; full original source independently reviewed.",
+      "disposition": "PASS for the named approved-design source/wording/scoring scopes; live verification separate."
+    },
+    {
+      "id": "clas-2023-hl-q9a",
+      "ownQuestionViews": [
+        "2023-hl-q9a-full-question.png"
+      ],
+      "fullPassageRepresentative": "clas-2023-hl-q9a",
+      "fullPassageViews": [
+        "2023-hl-q9a-stem-chunk-1.png",
+        "2023-hl-q9a-stem-chunk-2.png",
+        "2023-hl-q9a-stem-chunk-3.png",
+        "2023-hl-q9a-stem-chunk-4.png"
+      ],
+      "sourceReaderViews": [
+        "2023-hl-q9a-reader.png"
+      ],
+      "answerViews": [
+        "2023-hl-q9a-full-answer.png"
+      ],
+      "otherInspectedViews": [],
+      "exactDuplicateViews": [],
+      "sourceScope": "Only own question and necessary context; full original source independently reviewed.",
+      "disposition": "PASS for the named approved-design source/wording/scoring scopes; live verification separate."
+    },
+    {
+      "id": "clas-2023-hl-q9b",
+      "ownQuestionViews": [
+        "2023-hl-q9b-question-tail-visible.png"
+      ],
+      "fullPassageRepresentative": "clas-2023-hl-q9a",
+      "fullPassageViews": [
+        "2023-hl-q9a-stem-chunk-1.png",
+        "2023-hl-q9a-stem-chunk-2.png",
+        "2023-hl-q9a-stem-chunk-3.png",
+        "2023-hl-q9a-stem-chunk-4.png"
+      ],
+      "sourceReaderViews": [
+        "2023-hl-q9b-reader.png"
+      ],
+      "answerViews": [
+        "2023-hl-q9b-full-answer.png"
+      ],
+      "otherInspectedViews": [],
+      "exactDuplicateViews": [],
+      "sourceScope": "Only own question and necessary context; full original source independently reviewed.",
+      "disposition": "PASS for the named approved-design source/wording/scoring scopes; live verification separate."
+    },
+    {
+      "id": "clas-2023-ol-q9a",
+      "ownQuestionViews": [
+        "2023-ol-q9a-stem-chunk-4.png"
+      ],
+      "fullPassageRepresentative": "clas-2023-ol-q9a",
+      "fullPassageViews": [
+        "2023-ol-q9a-stem-chunk-1.png",
+        "2023-ol-q9a-stem-chunk-2.png",
+        "2023-ol-q9a-stem-chunk-3.png",
+        "2023-ol-q9a-stem-chunk-4.png"
+      ],
+      "sourceReaderViews": [
+        "2023-ol-q9a-reader.png"
+      ],
+      "answerViews": [
+        "2023-ol-q9a-full-answer.png"
+      ],
+      "otherInspectedViews": [
+        "2023-ol-q9a-selected-answer-viewport.png"
+      ],
+      "exactDuplicateViews": [],
+      "sourceScope": "Only own question and necessary context; full original source independently reviewed.",
+      "disposition": "PASS for the named approved-design source/wording/scoring scopes; live verification separate."
+    },
+    {
+      "id": "clas-2023-ol-q9c",
+      "ownQuestionViews": [
+        "2023-ol-q9c-question-tail-visible.png"
+      ],
+      "fullPassageRepresentative": "clas-2023-ol-q9a",
+      "fullPassageViews": [
+        "2023-ol-q9a-stem-chunk-1.png",
+        "2023-ol-q9a-stem-chunk-2.png",
+        "2023-ol-q9a-stem-chunk-3.png",
+        "2023-ol-q9a-stem-chunk-4.png"
+      ],
+      "sourceReaderViews": [
+        "2023-ol-q9a-reader.png"
+      ],
+      "answerViews": [
+        "2023-ol-q9c-full-answer.png"
+      ],
+      "otherInspectedViews": [
+        "2023-ol-q9c-selected-answer-viewport.png"
+      ],
+      "exactDuplicateViews": [
+        {
+          "card": "clas-2023-ol-q9c",
+          "stage": "reader",
+          "identicalTo": "2023-ol-q9a-reader.png",
+          "inputs": [
+            {
+              "file": "clas-2023-ol-q9c-1280-light-reader.png",
+              "sha256": "ccc36672d9a9f76cfa5376571414eac9a2541baea679549c5fefa77d8e564f1a"
+            },
+            {
+              "file": "clas-2023-ol-q9c-390-light-reader.png",
+              "sha256": "dff4c9c3f1ac9afc9545bc63af740d986e6344e7307fc6af747d9d931a951362"
+            },
+            {
+              "file": "clas-2023-ol-q9c-1280-dark-reader.png",
+              "sha256": "85e70f3bfe41cc2279e4b8d50a1bf43894d5367ac31b3987954ff158f619e374"
+            },
+            {
+              "file": "clas-2023-ol-q9c-390-dark-reader.png",
+              "sha256": "71d2042d9def7863d8b4411a4ce1fc41c851788aa10082a98aa15d9fbfadca45"
+            }
+          ]
+        }
+      ],
+      "sourceScope": "Only own question and necessary context; full original source independently reviewed.",
+      "disposition": "PASS for the named approved-design source/wording/scoring scopes; live verification separate."
+    },
+    {
+      "id": "clas-2024-ol-q7a",
+      "ownQuestionViews": [
+        "2024-ol-q7a-stem-chunk-3.png"
+      ],
+      "fullPassageRepresentative": "clas-2024-ol-q7a",
+      "fullPassageViews": [
+        "2024-ol-q7a-stem-chunk-1.png",
+        "2024-ol-q7a-stem-chunk-2.png",
+        "2024-ol-q7a-stem-chunk-3.png"
+      ],
+      "sourceReaderViews": [
+        "2024-ol-q7a-reader.png"
+      ],
+      "answerViews": [
+        "2024-ol-q7a-full-answer.png"
+      ],
+      "otherInspectedViews": [],
+      "exactDuplicateViews": [],
+      "sourceScope": "Only own question and necessary context; full original source independently reviewed.",
+      "disposition": "PASS for the named approved-design source/wording/scoring scopes; live verification separate."
+    },
+    {
+      "id": "clas-2024-ol-q7b",
+      "ownQuestionViews": [
+        "2024-ol-q7b-question-tail-visible.png"
+      ],
+      "fullPassageRepresentative": "clas-2024-ol-q7a",
+      "fullPassageViews": [
+        "2024-ol-q7a-stem-chunk-1.png",
+        "2024-ol-q7a-stem-chunk-2.png",
+        "2024-ol-q7a-stem-chunk-3.png"
+      ],
+      "sourceReaderViews": [
+        "2024-ol-q7b-reader.png"
+      ],
+      "answerViews": [
+        "2024-ol-q7b-full-answer.png"
+      ],
+      "otherInspectedViews": [
+        "2024-ol-q7b-selected-answer-viewport.png"
+      ],
+      "exactDuplicateViews": [],
+      "sourceScope": "Only own question and necessary context; full original source independently reviewed.",
+      "disposition": "PASS for the named approved-design source/wording/scoring scopes; live verification separate."
+    },
+    {
+      "id": "clas-2024-ol-q8c",
+      "ownQuestionViews": [
+        "2024-ol-q8c-full-question.png"
+      ],
+      "fullPassageRepresentative": null,
+      "fullPassageViews": [],
+      "sourceReaderViews": [
+        "2024-ol-q8c-reader.png"
+      ],
+      "answerViews": [
+        "2024-ol-q8c-full-answer.png"
+      ],
+      "otherInspectedViews": [
+        "2024-ol-q8c-reader-1-phone-edges.png"
+      ],
+      "exactDuplicateViews": [],
+      "sourceScope": "Only own question and necessary context; full original source independently reviewed.",
+      "disposition": "PASS for the named approved-design source/wording/scoring scopes; live verification separate."
+    },
+    {
+      "id": "clas-2025-hl-q11ai",
+      "ownQuestionViews": [
+        "2025-hl-q11ai-stem-chunk-3.png"
+      ],
+      "fullPassageRepresentative": "clas-2025-hl-q11ai",
+      "fullPassageViews": [
+        "2025-hl-q11ai-stem-chunk-1.png",
+        "2025-hl-q11ai-stem-chunk-2.png",
+        "2025-hl-q11ai-stem-chunk-3.png"
+      ],
+      "sourceReaderViews": [
+        "2025-hl-q11ai-reader.png"
+      ],
+      "answerViews": [
+        "2025-hl-q11ai-full-answer.png"
+      ],
+      "otherInspectedViews": [
+        "2025-hl-q11ai-selected-answer-viewport.png",
+        "2025-hl-q11ai-reader-1-phone-edges.png",
+        "2025-hl-q11ai-horace-descriptors-quality-band-1.png",
+        "2025-hl-q11ai-horace-descriptors-quality-band-2.png",
+        "2025-hl-q11ai-horace-descriptors-quality-band-3.png",
+        "2025-hl-q11ai-horace-descriptors-quality-band-4.png"
+      ],
+      "exactDuplicateViews": [],
+      "sourceScope": "Only own question and necessary context; full original source independently reviewed.",
+      "disposition": "PASS for the named approved-design source/wording/scoring scopes; live verification separate."
+    },
+    {
+      "id": "clas-2025-hl-q11aii",
+      "ownQuestionViews": [
+        "2025-hl-q11aii-question-tail-visible.png"
+      ],
+      "fullPassageRepresentative": "clas-2025-hl-q11ai",
+      "fullPassageViews": [
+        "2025-hl-q11ai-stem-chunk-1.png",
+        "2025-hl-q11ai-stem-chunk-2.png",
+        "2025-hl-q11ai-stem-chunk-3.png"
+      ],
+      "sourceReaderViews": [
+        "2025-hl-q11aii-reader.png"
+      ],
+      "answerViews": [
+        "2025-hl-q11aii-full-answer.png"
+      ],
+      "otherInspectedViews": [
+        "2025-hl-q11aii-selected-answer-viewport.png"
+      ],
+      "exactDuplicateViews": [
+        {
+          "card": "clas-2025-hl-q11aii",
+          "stage": "reader-1-phone-edges",
+          "identicalTo": "2025-hl-q11ai-reader-1-phone-edges.png",
+          "inputs": [
+            {
+              "file": "clas-2025-hl-q11aii-390-light-reader-page-1-200-left-top.png",
+              "sha256": "1c38f1a3d9fb455a80c9433ce46ddded69442cead7702d245fc26ea12f8c2de8"
+            },
+            {
+              "file": "clas-2025-hl-q11aii-390-dark-reader-page-1-200-left-top.png",
+              "sha256": "e18d5035680190b69fd774bf0680414ba4eacb96f04f5feebc5c3e4ecac66f87"
+            },
+            {
+              "file": "clas-2025-hl-q11aii-390-light-reader-page-1-200-right-bottom.png",
+              "sha256": "8dd5515ef70d16adce060ac287017093c66d18c93dfe7aa0a74c75be93892021"
+            },
+            {
+              "file": "clas-2025-hl-q11aii-390-dark-reader-page-1-200-right-bottom.png",
+              "sha256": "665ca58a672914d933f5bcc28b5f39d0ef77f8965adc56ce75cc7d64440fe8ca"
+            }
+          ]
+        }
+      ],
+      "sourceScope": "Only own question and necessary context; full original source independently reviewed.",
+      "disposition": "PASS for the named approved-design source/wording/scoring scopes; live verification separate."
+    },
+    {
+      "id": "clas-2025-hl-q3a",
+      "ownQuestionViews": [
+        "2025-hl-q3a-stem-chunk-3.png"
+      ],
+      "fullPassageRepresentative": "clas-2025-hl-q3a",
+      "fullPassageViews": [
+        "2025-hl-q3a-stem-chunk-1.png",
+        "2025-hl-q3a-stem-chunk-2.png",
+        "2025-hl-q3a-stem-chunk-3.png"
+      ],
+      "sourceReaderViews": [
+        "2025-hl-q3a-reader.png"
+      ],
+      "answerViews": [
+        "2025-hl-q3a-full-answer.png"
+      ],
+      "otherInspectedViews": [],
+      "exactDuplicateViews": [],
+      "sourceScope": "Only own question and necessary context; full original source independently reviewed.",
+      "disposition": "PASS for the named approved-design source/wording/scoring scopes; live verification separate."
+    },
+    {
+      "id": "clas-2025-hl-q3c",
+      "ownQuestionViews": [
+        "2025-hl-q3c-question-tail-visible.png"
+      ],
+      "fullPassageRepresentative": "clas-2025-hl-q3a",
+      "fullPassageViews": [
+        "2025-hl-q3a-stem-chunk-1.png",
+        "2025-hl-q3a-stem-chunk-2.png",
+        "2025-hl-q3a-stem-chunk-3.png"
+      ],
+      "sourceReaderViews": [
+        "2025-hl-q3c-reader.png"
+      ],
+      "answerViews": [
+        "2025-hl-q3c-full-answer.png"
+      ],
+      "otherInspectedViews": [],
+      "exactDuplicateViews": [],
+      "sourceScope": "Only own question and necessary context; full original source independently reviewed.",
+      "disposition": "PASS for the named approved-design source/wording/scoring scopes; live verification separate."
+    },
+    {
+      "id": "clas-2025-hl-q4a",
+      "ownQuestionViews": [
+        "2025-hl-q4a-stem-chunk-3.png"
+      ],
+      "fullPassageRepresentative": "clas-2025-hl-q4a",
+      "fullPassageViews": [
+        "2025-hl-q4a-stem-chunk-1.png",
+        "2025-hl-q4a-stem-chunk-2.png",
+        "2025-hl-q4a-stem-chunk-3.png"
+      ],
+      "sourceReaderViews": [
+        "2025-hl-q4a-reader.png"
+      ],
+      "answerViews": [
+        "2025-hl-q4a-full-answer.png"
+      ],
+      "otherInspectedViews": [
+        "2025-hl-q4a-selected-answer-viewport.png",
+        "2025-hl-q4a-reader-1-phone-edges.png"
+      ],
+      "exactDuplicateViews": [],
+      "sourceScope": "Only own question and necessary context; full original source independently reviewed.",
+      "disposition": "PASS for the named approved-design source/wording/scoring scopes; live verification separate."
+    },
+    {
+      "id": "clas-2025-hl-q4b",
+      "ownQuestionViews": [
+        "2025-hl-q4b-question-tail-visible.png"
+      ],
+      "fullPassageRepresentative": "clas-2025-hl-q4a",
+      "fullPassageViews": [
+        "2025-hl-q4a-stem-chunk-1.png",
+        "2025-hl-q4a-stem-chunk-2.png",
+        "2025-hl-q4a-stem-chunk-3.png"
+      ],
+      "sourceReaderViews": [
+        "2025-hl-q4b-reader.png"
+      ],
+      "answerViews": [
+        "2025-hl-q4b-full-answer.png"
+      ],
+      "otherInspectedViews": [
+        "2025-hl-q4b-selected-answer-viewport.png"
+      ],
+      "exactDuplicateViews": [
+        {
+          "card": "clas-2025-hl-q4b",
+          "stage": "reader-1-phone-edges",
+          "identicalTo": "2025-hl-q4a-reader-1-phone-edges.png",
+          "inputs": [
+            {
+              "file": "clas-2025-hl-q4b-390-light-reader-page-1-200-left-top.png",
+              "sha256": "3978ba367c5af189644b890d04b7b7f6de7d7054586b5c6d166f900628993f00"
+            },
+            {
+              "file": "clas-2025-hl-q4b-390-dark-reader-page-1-200-left-top.png",
+              "sha256": "47f52326bed499ce1477a9781eed6c359fa7712227d2089efece9d7fc7d95b81"
+            },
+            {
+              "file": "clas-2025-hl-q4b-390-light-reader-page-1-200-right-bottom.png",
+              "sha256": "0172a9b3aa027929efc0af523742fd897c40c0c445229ec441770915db7a695a"
+            },
+            {
+              "file": "clas-2025-hl-q4b-390-dark-reader-page-1-200-right-bottom.png",
+              "sha256": "fb398be59413e128d2f4e13f2104eaa789eccfc60cfab2d2a94c49fa6db2c6ea"
+            }
+          ]
+        }
+      ],
+      "sourceScope": "Only own question and necessary context; full original source independently reviewed.",
+      "disposition": "PASS for the named approved-design source/wording/scoring scopes; live verification separate."
+    },
+    {
+      "id": "clas-2025-hl-q6a",
+      "ownQuestionViews": [
+        "2025-hl-q6a-stem-chunk-3.png"
+      ],
+      "fullPassageRepresentative": "clas-2025-hl-q6a",
+      "fullPassageViews": [
+        "2025-hl-q6a-stem-chunk-1.png",
+        "2025-hl-q6a-stem-chunk-2.png",
+        "2025-hl-q6a-stem-chunk-3.png"
+      ],
+      "sourceReaderViews": [
+        "2025-hl-q6a-reader.png"
+      ],
+      "answerViews": [
+        "2025-hl-q6a-full-answer.png"
+      ],
+      "otherInspectedViews": [
+        "2025-hl-q6a-selected-answer-viewport.png"
+      ],
+      "exactDuplicateViews": [],
+      "sourceScope": "Only own question and necessary context; full original source independently reviewed.",
+      "disposition": "PASS for the named approved-design source/wording/scoring scopes; live verification separate."
+    },
+    {
+      "id": "clas-2025-hl-q6b",
+      "ownQuestionViews": [
+        "2025-hl-q6b-question-tail-visible.png"
+      ],
+      "fullPassageRepresentative": "clas-2025-hl-q6a",
+      "fullPassageViews": [
+        "2025-hl-q6a-stem-chunk-1.png",
+        "2025-hl-q6a-stem-chunk-2.png",
+        "2025-hl-q6a-stem-chunk-3.png"
+      ],
+      "sourceReaderViews": [
+        "2025-hl-q6b-reader.png"
+      ],
+      "answerViews": [
+        "2025-hl-q6b-full-answer.png"
+      ],
+      "otherInspectedViews": [
+        "2025-hl-q6b-selected-answer-viewport.png"
+      ],
+      "exactDuplicateViews": [],
+      "sourceScope": "Only own question and necessary context; full original source independently reviewed.",
+      "disposition": "PASS for the named approved-design source/wording/scoring scopes; live verification separate."
+    },
+    {
+      "id": "clas-2025-hl-q8a",
+      "ownQuestionViews": [
+        "2025-hl-q8a-stem-chunk-8.png"
+      ],
+      "fullPassageRepresentative": "clas-2025-hl-q8a",
+      "fullPassageViews": [
+        "2025-hl-q8a-stem-chunk-1.png",
+        "2025-hl-q8a-stem-chunk-2.png",
+        "2025-hl-q8a-stem-chunk-3.png",
+        "2025-hl-q8a-stem-chunk-4.png",
+        "2025-hl-q8a-stem-chunk-5.png",
+        "2025-hl-q8a-stem-chunk-6.png",
+        "2025-hl-q8a-stem-chunk-7.png",
+        "2025-hl-q8a-stem-chunk-8.png"
+      ],
+      "sourceReaderViews": [
+        "2025-hl-q8a-reader.png"
+      ],
+      "answerViews": [
+        "2025-hl-q8a-full-answer.png"
+      ],
+      "otherInspectedViews": [
+        "2025-hl-q8a-selected-answer-viewport.png",
+        "2025-hl-q8a-reader-bottom.png",
+        "2025-hl-q8a-reader-1-phone-edges.png"
+      ],
+      "exactDuplicateViews": [],
+      "sourceScope": "Only own question and necessary context; full original source independently reviewed.",
+      "disposition": "PASS for the named approved-design source/wording/scoring scopes; live verification separate."
+    },
+    {
+      "id": "clas-2025-ol-q10a",
+      "ownQuestionViews": [
+        "2025-ol-q10a-stem-chunk-3.png"
+      ],
+      "fullPassageRepresentative": "clas-2025-ol-q10a",
+      "fullPassageViews": [
+        "2025-ol-q10a-stem-chunk-1.png",
+        "2025-ol-q10a-stem-chunk-2.png",
+        "2025-ol-q10a-stem-chunk-3.png"
+      ],
+      "sourceReaderViews": [
+        "2025-ol-q10a-reader.png"
+      ],
+      "answerViews": [
+        "2025-ol-q10a-full-answer.png"
+      ],
+      "otherInspectedViews": [],
+      "exactDuplicateViews": [],
+      "sourceScope": "Only own question and necessary context; full original source independently reviewed.",
+      "disposition": "PASS for the named approved-design source/wording/scoring scopes; live verification separate."
+    },
+    {
+      "id": "clas-2025-ol-q10c",
+      "ownQuestionViews": [
+        "2025-ol-q10c-question-tail-visible.png"
+      ],
+      "fullPassageRepresentative": "clas-2025-ol-q10a",
+      "fullPassageViews": [
+        "2025-ol-q10a-stem-chunk-1.png",
+        "2025-ol-q10a-stem-chunk-2.png",
+        "2025-ol-q10a-stem-chunk-3.png"
+      ],
+      "sourceReaderViews": [
+        "2025-ol-q10c-reader.png"
+      ],
+      "answerViews": [
+        "2025-ol-q10c-full-answer.png"
+      ],
+      "otherInspectedViews": [],
+      "exactDuplicateViews": [],
+      "sourceScope": "Only own question and necessary context; full original source independently reviewed.",
+      "disposition": "PASS for the named approved-design source/wording/scoring scopes; live verification separate."
+    },
+    {
+      "id": "clas-2025-ol-q10d",
+      "ownQuestionViews": [
+        "2025-ol-q10d-question-tail-visible.png"
+      ],
+      "fullPassageRepresentative": "clas-2025-ol-q10a",
+      "fullPassageViews": [
+        "2025-ol-q10a-stem-chunk-1.png",
+        "2025-ol-q10a-stem-chunk-2.png",
+        "2025-ol-q10a-stem-chunk-3.png"
+      ],
+      "sourceReaderViews": [
+        "2025-ol-q10d-reader.png"
+      ],
+      "answerViews": [
+        "2025-ol-q10d-full-answer.png"
+      ],
+      "otherInspectedViews": [
+        "2025-ol-q10d-selected-answer-viewport.png"
+      ],
+      "exactDuplicateViews": [],
+      "sourceScope": "Only own question and necessary context; full original source independently reviewed.",
+      "disposition": "PASS for the named approved-design source/wording/scoring scopes; live verification separate."
+    }
+  ],
+  "approvedDesignVisualAcceptance": true,
+  "liveVerified": false
+}

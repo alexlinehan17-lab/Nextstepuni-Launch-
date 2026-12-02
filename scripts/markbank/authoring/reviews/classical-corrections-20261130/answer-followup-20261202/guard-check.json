@@ -1,0 +1,12 @@
+{
+  "idempotent": true,
+  "exactBeforeAfter": true,
+  "coversAsksPreserved": true,
+  "rejected": [
+    "missing",
+    "duplicate",
+    "question drift",
+    "answer drift",
+    "identity drift"
+  ]
+}

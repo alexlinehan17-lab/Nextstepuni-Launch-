@@ -34,7 +34,7 @@ import { reviewedHomeEconomicsSourceMetadata } from '../scripts/markbank/homeEco
 // hashes remain mandatory in authoring; optional corpus tests verify those bytes.
 import { createHash } from 'node:crypto';
 
-import { STRANDS, CHEMISTRY_STRANDS, PHYSICS_STRANDS, ALL_TOPICS, SUBJECTS, BLOCKED_FIGURES, deckSize } from '../components/MarkBank/deck';
+import { STRANDS, CHEMISTRY_STRANDS, PHYSICS_STRANDS, ALL_TOPICS, SUBJECTS, BLOCKED_FIGURES, deckSize, loadCards } from '../components/MarkBank/deck';
 import { CARDS as BIO_HIGHER } from '../components/MarkBank/cards/biology/higher';
 import { CARDS as BIO_ORDINARY } from '../components/MarkBank/cards/biology/ordinary';
 import { CARDS as CHEM_HIGHER } from '../components/MarkBank/cards/chemistry/higher';
@@ -777,8 +777,10 @@ describe('the size manifest matches the decks it describes', () => {
     ['arabic', 'ordinary', ARABIC_ORDINARY],
     ['applied-maths', 'higher', AM_HIGHER],
     ['applied-maths', 'ordinary', AM_ORDINARY],
-  ] as const)('%s %s', (subjectId, level, cards) => {
-    expect(deckSize(subjectId, level)).toBe(cards.length);
+  ] as const)('%s %s', async (subjectId, level, cards) => {
+    // Biology includes retained original cards appended by the public loader.
+    const served = subjectId === 'biology' ? await loadCards(subjectId, level) : cards;
+    expect(deckSize(subjectId, level)).toBe(served.length);
   });
 });
 

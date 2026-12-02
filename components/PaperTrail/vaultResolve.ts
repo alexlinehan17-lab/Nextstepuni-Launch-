@@ -47,6 +47,13 @@ export const hostedAnchorsUrl = (year: number, fileid: string) =>
  * Storage object is live, an entry can be removed without changing callers.
  */
 export const HOSTED_ANSWER_OVERRIDES = new Set([
+  // Written questions have separate legacy-paragraph and Atlas identities.
+  'portuguese|2023|LC018ALP000EV.pdf',
+  'portuguese|2023|LC018ALP000IV.pdf',
+  'portuguese|2023|LC018GLP000IV.pdf',
+  'portuguese|2025|LC018GLP000IV.pdf',
+  'portuguese|2022|LC018GLP000EV.pdf',
+  'portuguese|2022|LC018GLP000IV.pdf',
   // Keep the 21 shipped reading-part identities and add the three written tasks.
   'lithuanian|2024|LC550ALP000EV.pdf',
   'lithuanian|2024|LC550ALP000IV.pdf',
@@ -128,6 +135,8 @@ export const HOSTED_ANSWER_OVERRIDES = new Set([
   // Reviewed English B/C booklet: preserve Section B and append Section C.
   'home-economics-s-and-s|2023|LC098ALP039EV.pdf',
   'home-economics-s-and-s|2023|LC098GLP039EV.pdf',
+  // Full-paper 2012 Ordinary links predate the Atlas's completed numbering.
+  'home-economics-s-and-s|2012|LC098GLP000EV.pdf',
   'home-economics-s-and-s|2022|LC098ALP014EV-deferred.pdf',
   'home-economics-s-and-s|2022|LC098ALP039EV-deferred.pdf',
   'home-economics-s-and-s|2023|LC098ALP014EV-deferred.pdf',
@@ -492,11 +501,20 @@ export const HOSTED_ANSWER_OVERRIDES = new Set([
 export const hostedAnswersUrl = (year: number, fileid: string) =>
   `/paper-answers/${year}/${encodeURIComponent(fileid)}.json`;
 
-/** These four papers have two established numbering systems: 21 full-paper
- * reading-part links, and five printed Atlas questions. Keep both identities.
+/** These papers have two established numbering systems. Keep both identities.
+ * Lithuanian retains 21 full-paper reading parts and five Atlas questions;
+ * 2012 Ordinary Home Economics retains its earlier Section C link numbers.
  * The reviewed whole-question maps serve Atlas cards and their focused reader;
  * the full-paper maps retain every reading part plus the three written tasks. */
 export const HOSTED_TOPIC_ANSWER_OVERRIDES = new Set([
+  // Written questions have separate legacy-paragraph and Atlas identities.
+  'portuguese|2023|LC018ALP000EV.pdf',
+  'portuguese|2023|LC018ALP000IV.pdf',
+  'portuguese|2023|LC018GLP000IV.pdf',
+  'portuguese|2025|LC018GLP000IV.pdf',
+  'portuguese|2022|LC018GLP000EV.pdf',
+  'portuguese|2022|LC018GLP000IV.pdf',
+  'home-economics-s-and-s|2012|LC098GLP000EV.pdf',
   'lithuanian|2024|LC550ALP000EV.pdf',
   'lithuanian|2024|LC550ALP000IV.pdf',
   'lithuanian|2025|LC550ALP000EV.pdf',

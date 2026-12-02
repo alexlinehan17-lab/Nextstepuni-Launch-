@@ -1,0 +1,36 @@
+{
+  "scope": "Physics2013Q3(ii) source partial-credit repair only",
+  "cards": [
+    {
+      "cardId": "phys-2013-ol-q3-ii",
+      "category": "T3",
+      "disposition": "trigger_not_a_defect_separate_partial_credit_repaired",
+      "finding": "Inferred describes measurements shown by a diagram, not an invented allocation. The same source review found a separate omission: partial answer e.g. angles / height is explicitly worth 6 marks but was only present in a context note. Added a separately claimable lower-credit route, retaining all existing row IDs, the complete 12-mark routes, question wording and task identity.",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2013/LC021GLP000EV.pdf",
+          "pages": [
+            3
+          ],
+          "sha256": "323bea11e3f2ea2598ecd62bde828d0d17215042f19f860ece9f3d8a08b1f6c0",
+          "visuallyRead": true
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2013/LC021GLP000EV.pdf",
+          "pages": [
+            6
+          ],
+          "sha256": "8b7d03ed3157d70986acf9946532b71b55453917fbbc0f0530271c6b18ed8eb8",
+          "visuallyRead": true
+        }
+      ],
+      "repair": {
+        "rowId": "r6",
+        "marks": 6,
+        "route": "partial",
+        "alone": true,
+        "taskTotalUnchanged": 12
+      }
+    }
+  ]
+}

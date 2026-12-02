@@ -15,6 +15,7 @@ import japaneseAtlas from '../markbank/authoring/japanese-atlas.json';
 import italianAtlas from '../markbank/authoring/italian-atlas.json';
 import irishSectionCredit from './irish-section-credit.json';
 import russianAliases from './question-aliases/russian.json';
+import coveredParents from './question-aliases/covered-parents.json';
 import physicalEducationTasks from '../../data/paperTrail/physicalEducationTasks.json';
 import accountingAuthored from '../../components/MarkBank/cards/accounting/authored.json';
 import agsciRuntime from '../../data/examTopics/agricultural-science-question-runtime.json';
@@ -92,6 +93,18 @@ const SMALL_LANGUAGE_WHOLE_PART: Record<string, string> = {
 const pdf = (f: unknown) => `${String(f).replace(/\.pdf$/i, '')}.pdf`;
 const qnum = (ref: string) => (/\bQ\s*(\d+)/.exec(ref) ?? [])[1];
 
+// Only reviewed existing rows become navigation aliases. In particular, the
+// obsolete French page-counter rows are not printed parent questions.
+const coveredParentRows = new Set(coveredParents.rows.map(row => row.join('|')));
+function parentRows(card: SecCard, fileid: string, rows: string[]) {
+  return {
+    extraCredit: rows,
+    aliases: rows.filter(n => coveredParentRows.has(
+      [card.subjectId, card.year, card.level, pdf(fileid), n].join('|'),
+    )),
+  };
+}
+
 /** Per-subject context read off the subject's own cards (German's straight-through counts, RE's printed sections). */
 export function addressContext(cards: SecCard[]) {
   const GERMAN_TEXT: Record<string, string> = { T1: 'I', T2: 'II', T3: 'III' };
@@ -146,11 +159,11 @@ export function atlasAddress(c: SecCard, atlas: string, ctx: ReturnType<typeof a
     case 'physical-education': { const t = peByCard.get(c.id); return t ? { fileid: t.fileid, cands: [t.n], cls: 'join', peTask: true } : { fail: 'no-join-entry', cls: 'join' }; }
     case 'accounting': {
       const a = accByCard.get(c.id); if (!a) return { fail: 'no-join-entry', cls: 'join' };
-      return { fileid: pdf(a.paperFileid), cands: [String(a.taskKey)], cls: 'join', extraCredit: [String(a.questionNumber)] };
+      return { fileid: pdf(a.paperFileid), cands: [String(a.taskKey)], cls: 'join', ...parentRows(c, pdf(a.paperFileid), [String(a.questionNumber)]) };
     }
     case 'agricultural-science': {
       const a = agsciByCard.get(c.id); if (!a) return { fail: 'no-join-entry', cls: 'join' };
-      return { fileid: pdf(a.fileid), cands: [String(a.n)], cls: 'join', extraCredit: [qnum(ref) ?? ''] };
+      return { fileid: pdf(a.fileid), cands: [String(a.n)], cls: 'join', ...parentRows(c, pdf(a.fileid), [qnum(ref) ?? '']) };
     }
     case 'english': {
       const r = englishByCard.get(c.id) as { atlas?: { fileid: string; n: string }; atlasPlacements?: Array<{ fileid: string; n: string }> } | undefined;
@@ -166,7 +179,7 @@ export function atlasAddress(c: SecCard, atlas: string, ctx: ReturnType<typeof a
         if (!m) return { fail: 'no-join-entry', cls: 'join' };
         return { fileid: fid, cands: [`${m[1]}${m[2]}${m[3].toUpperCase()}`], cls: 'inferred' };
       }
-      return { fileid: pdf(t.fileid), cands: [String(t.n)], cls: 'join', extraCredit: t.parent && t.parent !== t.n ? [String(t.parent)] : [] };
+      return { fileid: pdf(t.fileid), cands: [String(t.n)], cls: 'join', ...parentRows(c, pdf(t.fileid), t.parent && t.parent !== t.n ? [String(t.parent)] : []) };
     }
     case 'irish': {
       const a = irishByCard.get(c.id) as { atlasQuestionId?: string } | undefined;
@@ -174,7 +187,7 @@ export function atlasAddress(c: SecCard, atlas: string, ctx: ReturnType<typeof a
       const parts = a.atlasQuestionId.split('-'); const chain: string[] = [];
       for (let i = parts.length - 1; i > 0; i--) chain.push(parts.slice(0, i).join('-'));
       const covering = irishCredit[`${c.year}|${fid}`]?.[a.atlasQuestionId] ?? [];
-      return { fileid: fid, cands: [a.atlasQuestionId], cls: 'join', extraCredit: [...new Set([...chain, ...covering])] };
+      return { fileid: fid, cands: [a.atlasQuestionId], cls: 'join', ...parentRows(c, fid, [...new Set([...chain, ...covering])]) };
     }
     case 'economics': {
       const e = econByCard.get(c.id); if (e) return { fileid: fid, cands: [e.n], cls: 'join' };
@@ -320,7 +333,7 @@ export function atlasAddress(c: SecCard, atlas: string, ctx: ReturnType<typeof a
       const q = qnum(ref); if (!q) return { fail: 'unreadable-ref', cls: 'inferred' };
       const option = /\bQ\s*(\d+)([AB])\b/.exec(ref);
       return option
-        ? { fileid: fid, cands: [`${option[1]}${option[2]}`, q], cls: 'inferred', extraCredit: [q] }
+        ? { fileid: fid, cands: [`${option[1]}${option[2]}`, q], cls: 'inferred', ...parentRows(c, fid, [q]) }
         : { fileid: fid, cands: [q], cls: 'inferred' };
     }
     default: {

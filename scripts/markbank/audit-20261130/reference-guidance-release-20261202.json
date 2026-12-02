@@ -32,8 +32,10 @@
   "visual": {
     "qaHead": "d324ca2be6d2b5164b31d9ce3ddbac028550de0c",
     "cases": 8,
-    "status": "pending remote run and actual inspection",
-    "frame": "Existing approved QA frame retained; only reference study footer changed. QA never merges."
+    "status": "PASS: all18unscaled sheets/58distinct captures actually inspected",
+    "frame": "Existing approved QA frame retained; only reference study footer changed. QA never merges.",
+    "run": 46913186884,
+    "evidence": "reference-guidance-visual-20261202.json"
   },
   "release": "pending combined audit release after Serving490"
 }

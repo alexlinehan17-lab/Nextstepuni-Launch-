@@ -1,0 +1,300 @@
+{
+  "scope": "One actual Chemistry soap task, normal practice and study review, phone390/laptop1280 in light/dark. Shared reference-answer support only; not all-card or production acceptance.",
+  "run": 46913186884,
+  "qaHead": "d324ca2be6d2b5164b31d9ce3ddbac028550de0c",
+  "artifactId": 15623749289,
+  "artifactSha256": "089239705e75e43f5237cd99f8507ea95207f0b8b3ff32af67e9120bb0a71125",
+  "actualInspection": {
+    "at": "2026-12-02T15:36:01.664660+00:00",
+    "unscaledSheets": 18,
+    "uniqueCaptures": 58,
+    "allCaptures": 76,
+    "exactDuplicates": 18,
+    "result": "PASS",
+    "findings": [
+      "Complete four-part question and necessary reflux/distillation context retained.",
+      "Only own Q2(b) question/scheme and applicable original general rules; no Q2(a)/(c).",
+      "Complete readable unchanged answer guidance, including mutually exclusive brine/filtration alternatives. No claim controls or calculated score.",
+      "Printed15total remains context; normal confidence and study summary both report0/0. Study footer does not show0/15.",
+      "Phone200percent original reader pans show complete left/right edges; laptop100percent original print readable. No loading/error or blank required image in inspected captures.",
+      "Existing approved light/dark frame retained; no layout or design branch copied into the release."
+    ]
+  },
+  "automated": {
+    "cases": 8,
+    "errors": [],
+    "productionWrites": [],
+    "wholeGuidanceText": true,
+    "bothModesResult": [
+      0,
+      0
+    ]
+  },
+  "sheets": [
+    {
+      "path": "/tmp/markbank-reference-visual-20261202/390-01.jpg",
+      "files": [
+        "chem-2026-hl-q2-b-i-iv-390-dark-practice-answer-0.png",
+        "chem-2026-hl-q2-b-i-iv-390-dark-practice-answer-1.png",
+        "chem-2026-hl-q2-b-i-iv-390-dark-practice-answer-2.png",
+        "chem-2026-hl-q2-b-i-iv-390-dark-practice-answer-3.png",
+        "chem-2026-hl-q2-b-i-iv-390-dark-practice-answer-reader-200-page1-0-left.png",
+        "chem-2026-hl-q2-b-i-iv-390-dark-practice-answer-reader-200-page1-0-right.png"
+      ],
+      "sha256": "8f565a95062efc9b042a7235b0a1910078b7a86dbf7d5aa643ce04869fe99dbd"
+    },
+    {
+      "path": "/tmp/markbank-reference-visual-20261202/390-02.jpg",
+      "files": [
+        "chem-2026-hl-q2-b-i-iv-390-dark-practice-question-0.png",
+        "chem-2026-hl-q2-b-i-iv-390-dark-practice-question-1.png",
+        "chem-2026-hl-q2-b-i-iv-390-dark-practice-question-reader-200-page1-0-left.png",
+        "chem-2026-hl-q2-b-i-iv-390-dark-practice-question-reader-200-page1-0-right.png",
+        "chem-2026-hl-q2-b-i-iv-390-dark-practice-rules-reader-200-page1-0-left.png",
+        "chem-2026-hl-q2-b-i-iv-390-dark-practice-rules-reader-200-page1-0-right.png"
+      ],
+      "sha256": "53ab06d06a68f5eb55b57d7e4d7b564113c2272b24303c7fd461ec9401185938"
+    },
+    {
+      "path": "/tmp/markbank-reference-visual-20261202/390-03.jpg",
+      "files": [
+        "chem-2026-hl-q2-b-i-iv-390-dark-study-answer-0.png",
+        "chem-2026-hl-q2-b-i-iv-390-dark-study-answer-1.png",
+        "chem-2026-hl-q2-b-i-iv-390-dark-study-answer-2.png",
+        "chem-2026-hl-q2-b-i-iv-390-dark-study-question-0.png",
+        "chem-2026-hl-q2-b-i-iv-390-dark-study-question-1.png",
+        "chem-2026-hl-q2-b-i-iv-390-light-practice-answer-0.png"
+      ],
+      "sha256": "2947c78b594588da8ab71dcbb23b09905d7b9fc662a6e8bda00aa97016997a38"
+    },
+    {
+      "path": "/tmp/markbank-reference-visual-20261202/390-04.jpg",
+      "files": [
+        "chem-2026-hl-q2-b-i-iv-390-light-practice-answer-1.png",
+        "chem-2026-hl-q2-b-i-iv-390-light-practice-answer-2.png",
+        "chem-2026-hl-q2-b-i-iv-390-light-practice-answer-3.png",
+        "chem-2026-hl-q2-b-i-iv-390-light-practice-answer-reader-200-page1-0-left.png",
+        "chem-2026-hl-q2-b-i-iv-390-light-practice-answer-reader-200-page1-0-right.png",
+        "chem-2026-hl-q2-b-i-iv-390-light-practice-question-0.png"
+      ],
+      "sha256": "b9ef3ce8f84071c7713277cfb15ce6fcb0aefc3daf4757cb9f7394448c0abaaf"
+    },
+    {
+      "path": "/tmp/markbank-reference-visual-20261202/390-05.jpg",
+      "files": [
+        "chem-2026-hl-q2-b-i-iv-390-light-practice-question-1.png",
+        "chem-2026-hl-q2-b-i-iv-390-light-practice-question-reader-200-page1-0-left.png",
+        "chem-2026-hl-q2-b-i-iv-390-light-practice-question-reader-200-page1-0-right.png",
+        "chem-2026-hl-q2-b-i-iv-390-light-practice-rules-reader-200-page1-0-left.png",
+        "chem-2026-hl-q2-b-i-iv-390-light-practice-rules-reader-200-page1-0-right.png",
+        "chem-2026-hl-q2-b-i-iv-390-light-study-answer-0.png"
+      ],
+      "sha256": "ef30d8efb42bb3d3217fff0aaefda61a367650bb895bc004d2cc36abc3b2534a"
+    },
+    {
+      "path": "/tmp/markbank-reference-visual-20261202/390-06.jpg",
+      "files": [
+        "chem-2026-hl-q2-b-i-iv-390-light-study-answer-1.png",
+        "chem-2026-hl-q2-b-i-iv-390-light-study-answer-2.png",
+        "chem-2026-hl-q2-b-i-iv-390-light-study-question-0.png",
+        "chem-2026-hl-q2-b-i-iv-390-light-study-question-1.png"
+      ],
+      "sha256": "dfb24ffbaa623d416ed9c73c3c00ac8aab8c6402330d5012397bd835f265fd76"
+    },
+    {
+      "path": "/tmp/markbank-reference-visual-20261202/1280-01.jpg",
+      "files": [
+        "chem-2026-hl-q2-b-i-iv-1280-dark-practice-answer-0.png",
+        "chem-2026-hl-q2-b-i-iv-1280-dark-practice-answer-1.png"
+      ],
+      "sha256": "fbe8c85c4889f6ccffea4382f37da0b1bff785a361188c2138407720b690083e"
+    },
+    {
+      "path": "/tmp/markbank-reference-visual-20261202/1280-02.jpg",
+      "files": [
+        "chem-2026-hl-q2-b-i-iv-1280-dark-practice-answer-reader-100-page1-0-left.png",
+        "chem-2026-hl-q2-b-i-iv-1280-dark-practice-question-0.png"
+      ],
+      "sha256": "dae2b01f7da8c995a98f8c62640c329233928d04da1dd06310109e6c5443ee89"
+    },
+    {
+      "path": "/tmp/markbank-reference-visual-20261202/1280-03.jpg",
+      "files": [
+        "chem-2026-hl-q2-b-i-iv-1280-dark-practice-question-1.png",
+        "chem-2026-hl-q2-b-i-iv-1280-dark-practice-question-reader-100-page1-0-left.png"
+      ],
+      "sha256": "65a3bc111cb92f590abaf5a1c7cc78a9917666163bfb1516818cad351d3a1c5d"
+    },
+    {
+      "path": "/tmp/markbank-reference-visual-20261202/1280-04.jpg",
+      "files": [
+        "chem-2026-hl-q2-b-i-iv-1280-dark-practice-rules-reader-100-page1-0-left.png",
+        "chem-2026-hl-q2-b-i-iv-1280-dark-study-answer-0.png"
+      ],
+      "sha256": "c13ee758ba2281aea5daecfe75877586c25675c73b8c112f7ae6510b90e50e98"
+    },
+    {
+      "path": "/tmp/markbank-reference-visual-20261202/1280-05.jpg",
+      "files": [
+        "chem-2026-hl-q2-b-i-iv-1280-dark-study-answer-1.png",
+        "chem-2026-hl-q2-b-i-iv-1280-dark-study-question-0.png"
+      ],
+      "sha256": "4725a8153688532f05afa527f1fc0a451b40749f312db7329d6cef23c4618e3f"
+    },
+    {
+      "path": "/tmp/markbank-reference-visual-20261202/1280-06.jpg",
+      "files": [
+        "chem-2026-hl-q2-b-i-iv-1280-dark-study-question-1.png",
+        "chem-2026-hl-q2-b-i-iv-1280-light-practice-answer-0.png"
+      ],
+      "sha256": "358ecf56d3fdc4716eb49a9ad495f0a017e5469769e9ebfb83658e4a23bd2d52"
+    },
+    {
+      "path": "/tmp/markbank-reference-visual-20261202/1280-07.jpg",
+      "files": [
+        "chem-2026-hl-q2-b-i-iv-1280-light-practice-answer-1.png",
+        "chem-2026-hl-q2-b-i-iv-1280-light-practice-answer-2.png"
+      ],
+      "sha256": "4d06028d32b4541e830a8bcbd24e2e4d8a5bb849ca134465e1fb23a08d27db68"
+    },
+    {
+      "path": "/tmp/markbank-reference-visual-20261202/1280-08.jpg",
+      "files": [
+        "chem-2026-hl-q2-b-i-iv-1280-light-practice-answer-reader-100-page1-0-left.png",
+        "chem-2026-hl-q2-b-i-iv-1280-light-practice-question-0.png"
+      ],
+      "sha256": "e9b307900ef2d1c094bb9e013e39e9be5020c5ca6da103a5ccbffb89fb84adc8"
+    },
+    {
+      "path": "/tmp/markbank-reference-visual-20261202/1280-09.jpg",
+      "files": [
+        "chem-2026-hl-q2-b-i-iv-1280-light-practice-question-1.png",
+        "chem-2026-hl-q2-b-i-iv-1280-light-practice-question-reader-100-page1-0-left.png"
+      ],
+      "sha256": "9830758861da11c28e77097776feeef280317c1228377224ae2334b17f0076b9"
+    },
+    {
+      "path": "/tmp/markbank-reference-visual-20261202/1280-10.jpg",
+      "files": [
+        "chem-2026-hl-q2-b-i-iv-1280-light-practice-rules-reader-100-page1-0-left.png",
+        "chem-2026-hl-q2-b-i-iv-1280-light-study-answer-0.png"
+      ],
+      "sha256": "9469963cf5cd6c456cb96aa460c47f4c33c906c81844689b779cf67ce3faaa6a"
+    },
+    {
+      "path": "/tmp/markbank-reference-visual-20261202/1280-11.jpg",
+      "files": [
+        "chem-2026-hl-q2-b-i-iv-1280-light-study-answer-1.png",
+        "chem-2026-hl-q2-b-i-iv-1280-light-study-answer-2.png"
+      ],
+      "sha256": "79698b6fa21baa3e9a49c3c3e03f4aa91820eb6fbb9a3a42305addef5bd35d87"
+    },
+    {
+      "path": "/tmp/markbank-reference-visual-20261202/1280-12.jpg",
+      "files": [
+        "chem-2026-hl-q2-b-i-iv-1280-light-study-question-0.png",
+        "chem-2026-hl-q2-b-i-iv-1280-light-study-question-1.png"
+      ],
+      "sha256": "5a60f84516bda606c503015f3e61ad0d6a168d158b0045e5b3963117d30cf088"
+    }
+  ],
+  "duplicates": [
+    {
+      "file": "chem-2026-hl-q2-b-i-iv-390-dark-practice-answer-reader-200-page1-1-left.png",
+      "identicalTo": "chem-2026-hl-q2-b-i-iv-390-dark-practice-answer-reader-200-page1-0-left.png",
+      "sha256": "7e6daa0e62b3a83411343f0d6da9c69a66e8da47b98d99f0da28e8bd91d21ec6"
+    },
+    {
+      "file": "chem-2026-hl-q2-b-i-iv-390-dark-practice-answer-reader-200-page1-1-right.png",
+      "identicalTo": "chem-2026-hl-q2-b-i-iv-390-dark-practice-answer-reader-200-page1-0-right.png",
+      "sha256": "9bffcc5a5e482bd32139cfc1a3b6a9e3d25c246d6f1eb8ef14c0a27398b6e4e3"
+    },
+    {
+      "file": "chem-2026-hl-q2-b-i-iv-390-dark-practice-question-reader-200-page1-1-left.png",
+      "identicalTo": "chem-2026-hl-q2-b-i-iv-390-dark-practice-question-reader-200-page1-0-left.png",
+      "sha256": "d05f81a2361d537b4fc759c270544d5bd87f150d7a9859765d28e7156fc63294"
+    },
+    {
+      "file": "chem-2026-hl-q2-b-i-iv-390-dark-practice-question-reader-200-page1-1-right.png",
+      "identicalTo": "chem-2026-hl-q2-b-i-iv-390-dark-practice-question-reader-200-page1-0-right.png",
+      "sha256": "7471081db415b6fc64f054cb0a7134bfdcfa74f099d71b15b363de00360014f3"
+    },
+    {
+      "file": "chem-2026-hl-q2-b-i-iv-390-dark-practice-rules-reader-200-page1-1-left.png",
+      "identicalTo": "chem-2026-hl-q2-b-i-iv-390-dark-practice-rules-reader-200-page1-0-left.png",
+      "sha256": "d4ced28554aa89e12e5926c639ab92076d159da6c11c79fe1e9ca7a83718882d"
+    },
+    {
+      "file": "chem-2026-hl-q2-b-i-iv-390-dark-practice-rules-reader-200-page1-1-right.png",
+      "identicalTo": "chem-2026-hl-q2-b-i-iv-390-dark-practice-rules-reader-200-page1-0-right.png",
+      "sha256": "3b6214c627a0e0248b8166e89fb6f5db26725a76c903ed5d6f601d53b508dcb3"
+    },
+    {
+      "file": "chem-2026-hl-q2-b-i-iv-390-light-practice-answer-reader-200-page1-1-left.png",
+      "identicalTo": "chem-2026-hl-q2-b-i-iv-390-light-practice-answer-reader-200-page1-0-left.png",
+      "sha256": "396735e999ba683306aefe8aac43db5b28ef5bfcdcafc8878adfb7631635b762"
+    },
+    {
+      "file": "chem-2026-hl-q2-b-i-iv-390-light-practice-answer-reader-200-page1-1-right.png",
+      "identicalTo": "chem-2026-hl-q2-b-i-iv-390-light-practice-answer-reader-200-page1-0-right.png",
+      "sha256": "f94164756fa0af33154252a007d868a90556d69e4498375099073a1782cda678"
+    },
+    {
+      "file": "chem-2026-hl-q2-b-i-iv-390-light-practice-question-reader-200-page1-1-left.png",
+      "identicalTo": "chem-2026-hl-q2-b-i-iv-390-light-practice-question-reader-200-page1-0-left.png",
+      "sha256": "7b740735a00644aa8f92bc8207a10859a010632e7f01e29c48138e5e643da5ff"
+    },
+    {
+      "file": "chem-2026-hl-q2-b-i-iv-390-light-practice-question-reader-200-page1-1-right.png",
+      "identicalTo": "chem-2026-hl-q2-b-i-iv-390-light-practice-question-reader-200-page1-0-right.png",
+      "sha256": "c4fee193969dbe6b2f34f8395e020b48c24bfd1f5330fbf424acd4182a87f745"
+    },
+    {
+      "file": "chem-2026-hl-q2-b-i-iv-390-light-practice-rules-reader-200-page1-1-left.png",
+      "identicalTo": "chem-2026-hl-q2-b-i-iv-390-light-practice-rules-reader-200-page1-0-left.png",
+      "sha256": "6b3a44beb97c9ec920fef8d901f57eae7f327f8ed23599e1f2af9d4df8cf61e7"
+    },
+    {
+      "file": "chem-2026-hl-q2-b-i-iv-390-light-practice-rules-reader-200-page1-1-right.png",
+      "identicalTo": "chem-2026-hl-q2-b-i-iv-390-light-practice-rules-reader-200-page1-0-right.png",
+      "sha256": "a2643802f9ba46869c81b81643f34c910bb8632dfd93ee33f2d29167b6e5e8f1"
+    },
+    {
+      "file": "chem-2026-hl-q2-b-i-iv-1280-dark-practice-answer-reader-100-page1-1-left.png",
+      "identicalTo": "chem-2026-hl-q2-b-i-iv-1280-dark-practice-answer-reader-100-page1-0-left.png",
+      "sha256": "cb576a476c4fab7bcc14b033b353f1bde72f46d181dd167d0e1cdcb16cf93f54"
+    },
+    {
+      "file": "chem-2026-hl-q2-b-i-iv-1280-dark-practice-question-reader-100-page1-1-left.png",
+      "identicalTo": "chem-2026-hl-q2-b-i-iv-1280-dark-practice-question-reader-100-page1-0-left.png",
+      "sha256": "81342869b2631c6290d3373f98e3632d4706f8af605143ca1bc435ccf8f5107e"
+    },
+    {
+      "file": "chem-2026-hl-q2-b-i-iv-1280-dark-practice-rules-reader-100-page1-1-left.png",
+      "identicalTo": "chem-2026-hl-q2-b-i-iv-1280-dark-practice-rules-reader-100-page1-0-left.png",
+      "sha256": "44b3e680171247998bd08af1bbf4378828550b97673fb076cc9845a44cead94b"
+    },
+    {
+      "file": "chem-2026-hl-q2-b-i-iv-1280-light-practice-answer-reader-100-page1-1-left.png",
+      "identicalTo": "chem-2026-hl-q2-b-i-iv-1280-light-practice-answer-reader-100-page1-0-left.png",
+      "sha256": "b406f46b670c9f1a2565532d638cf2e3f8259433e848009d3c6d137d01f8fb30"
+    },
+    {
+      "file": "chem-2026-hl-q2-b-i-iv-1280-light-practice-question-reader-100-page1-1-left.png",
+      "identicalTo": "chem-2026-hl-q2-b-i-iv-1280-light-practice-question-reader-100-page1-0-left.png",
+      "sha256": "036964e71cb7df9a97e97f631638ede75d0c31adaa0a6c11960d87cc96b8b7d0"
+    },
+    {
+      "file": "chem-2026-hl-q2-b-i-iv-1280-light-practice-rules-reader-100-page1-1-left.png",
+      "identicalTo": "chem-2026-hl-q2-b-i-iv-1280-light-practice-rules-reader-100-page1-0-left.png",
+      "sha256": "771efcf7670efef4eff34472c16a7d5cb8f213fdd876ad10ecb3f51c4a1a44af"
+    }
+  ],
+  "frameProvenance": "a9fbd6b6 current-approved-frame proof retained; d324 changes only the reference study footer in app files. The other three changed files are review harness/workflow/runner.",
+  "priorChemistryAcceptance": [
+    "chemistry-strong-base-visual-20261202.json",
+    "chemistry-readable-visual-20261202.json",
+    "chemistry-scoring-fit-visual-20261202.json"
+  ],
+  "production": "pending combined checked release after Serving490"
+}

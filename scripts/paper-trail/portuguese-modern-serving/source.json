@@ -1,0 +1,2161 @@
+{
+  "sourceMain": "6f71917154833a229d3119e27b0e4a9aa0149f14",
+  "baseCandidate": "b4940ba49b28445243b417abad008ed1d445386b",
+  "scope": "Four written paper maps: preserve every shipped paragraph address, add five complete printed-question links, and use only their own written marking guidance. No new card authoring or topic tags.",
+  "fullPageReviewSha256": "2f60ccc0de99a74095b4f48b2d4e22c920584ceb07586390b22d69f52dbffa96",
+  "cropReviewSha256": "20a40b9387309f18bd55cf4e02d22d20fdbc0e81dc9be6d5d074168a071a7e9b",
+  "papers": [
+    {
+      "year": 2023,
+      "fileid": "LC018ALP000EV.pdf",
+      "reviewStatus": "accepted",
+      "legacyFile": "2023-LC018ALP000EV.pdf.legacy.json",
+      "legacySha256": "48f5b852d38612b464419586284876bc68db7a54810c1f4dc52042af3b9f31c5",
+      "sourcePDFs": {
+        "exampapers": {
+          "path": "exampapers/2023/LC018ALP000EV.pdf",
+          "sha256": "d4da77e8451250ad0246b179335f938ec66739afeab9334f17aa69e27632f38c",
+          "publicBytesExact": true
+        },
+        "markingschemes": {
+          "path": "markingschemes/2023/LC018ALP000EV.pdf",
+          "sha256": "e6afef15ed1ac50471046616a985192440b8b3c2a0525c5f6004f4033435c96a",
+          "publicBytesExact": true
+        }
+      },
+      "legacyContainingQuestion": {
+        "1": "1",
+        "2": "1",
+        "3": "1",
+        "4": "1",
+        "5": "1",
+        "6": "1",
+        "7": "1",
+        "8": "1"
+      },
+      "maxCropPages": 8,
+      "schemeBand": [
+        2,
+        14
+      ],
+      "anchorBand": [
+        1,
+        19
+      ],
+      "questions": [
+        {
+          "n": "1",
+          "label": "Questão 1 · Leitura",
+          "pP": 3,
+          "pY": [
+            0.12,
+            1
+          ],
+          "paperRegion": [
+            {
+              "p": 3,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 4,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 5,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 6,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ],
+          "region": [
+            {
+              "p": 2,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 3,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 4,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 5,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 6,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "n": "2",
+          "label": "Questão 2 · Leitura",
+          "pP": 7,
+          "pY": [
+            0.06,
+            1
+          ],
+          "paperRegion": [
+            {
+              "p": 3,
+              "r": [
+                0,
+                0.06,
+                1,
+                0.11
+              ]
+            },
+            {
+              "p": 7,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 8,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 9,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 10,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 11,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ],
+          "region": [
+            {
+              "p": 2,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 3,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 7,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 8,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 9,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "n": "3",
+          "label": "Questão 3 · Escrita",
+          "pP": 12,
+          "pY": [
+            0.2,
+            1
+          ],
+          "paperRegion": [
+            {
+              "p": 12,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 13,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 14,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ],
+          "region": [
+            {
+              "p": 2,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 3,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 10,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 11,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "n": "4",
+          "label": "Questão 4 · Escrita",
+          "pP": 15,
+          "pY": [
+            0.06,
+            1
+          ],
+          "paperRegion": [
+            {
+              "p": 12,
+              "r": [
+                0,
+                0.06,
+                1,
+                0.183
+              ]
+            },
+            {
+              "p": 15,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 16,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ],
+          "region": [
+            {
+              "p": 2,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 3,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 10,
+              "r": [
+                0,
+                0.065,
+                1,
+                0.255
+              ]
+            },
+            {
+              "p": 12,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "n": "5",
+          "label": "Questão 5 · Escrita",
+          "pP": 17,
+          "pY": [
+            0.06,
+            1
+          ],
+          "paperRegion": [
+            {
+              "p": 12,
+              "r": [
+                0,
+                0.06,
+                1,
+                0.183
+              ]
+            },
+            {
+              "p": 17,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 18,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ],
+          "region": [
+            {
+              "p": 2,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 3,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 10,
+              "r": [
+                0,
+                0.065,
+                1,
+                0.255
+              ]
+            },
+            {
+              "p": 13,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sourceFindings": {
+        "paperPages": {
+          "1": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "2": [
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "3": [
+            12,
+            13,
+            14
+          ],
+          "4": [
+            15,
+            16
+          ],
+          "5": [
+            17,
+            18
+          ]
+        },
+        "schemePages": {
+          "1": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "2": [
+            2,
+            3,
+            7,
+            8,
+            9
+          ],
+          "3": [
+            2,
+            3,
+            10,
+            11
+          ],
+          "4": [
+            2,
+            3,
+            12
+          ],
+          "5": [
+            2,
+            3,
+            13
+          ]
+        },
+        "sharedContextToBoundAndInspect": [
+          "Question2 PartA heading on paper3 only",
+          "Questions4/5 full PartB THREE-answer instruction on paper12, before Question3",
+          "Questions4/5 writing deductions on scheme10, before Question3"
+        ],
+        "findings": [
+          "Old n1-8 are passage paragraphs, not printed questions.",
+          "Question2 continues onto paper11 (h)-(j); must not truncate at10.",
+          "Writing30+30+20 uses200/200/150words respectively; all three options/images retained.",
+          "Source scheme Q2(f)(iv) paragraph5 label differs from printed paragraph7; original retained, not silently rewritten."
+        ]
+      }
+    },
+    {
+      "year": 2023,
+      "fileid": "LC018ALP000IV.pdf",
+      "reviewStatus": "accepted",
+      "legacyFile": "2023-LC018ALP000IV.pdf.legacy.json",
+      "legacySha256": "47785d16df0ef78dae0f49dc092baceaf7a9d62bef69909ab6152c12be633dfb",
+      "sourcePDFs": {
+        "exampapers": {
+          "path": "exampapers/2023/LC018ALP000IV.pdf",
+          "sha256": "de341da9ae257c945c162622be9c652f3910eebf048e23dae8284f7fcda99c2c",
+          "publicBytesExact": true
+        },
+        "markingschemes": {
+          "path": "markingschemes/2023/LC018ALP000IV.pdf",
+          "sha256": "68031923ec7243569e42b4e378ef45bebd716acb7f92e1bc475af1c92536eee8",
+          "publicBytesExact": true
+        }
+      },
+      "legacyContainingQuestion": {
+        "1": "1",
+        "2": "1",
+        "3": "1",
+        "4": "1",
+        "5": "1",
+        "6": "1",
+        "7": "1",
+        "8": "1"
+      },
+      "maxCropPages": 8,
+      "schemeBand": [
+        2,
+        14
+      ],
+      "anchorBand": [
+        1,
+        19
+      ],
+      "questions": [
+        {
+          "n": "1",
+          "label": "Questão 1 · Leitura",
+          "pP": 3,
+          "pY": [
+            0.12,
+            1
+          ],
+          "paperRegion": [
+            {
+              "p": 3,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 4,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 5,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 6,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ],
+          "region": [
+            {
+              "p": 2,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 3,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 4,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 5,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 6,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "n": "2",
+          "label": "Questão 2 · Leitura",
+          "pP": 7,
+          "pY": [
+            0.06,
+            1
+          ],
+          "paperRegion": [
+            {
+              "p": 3,
+              "r": [
+                0,
+                0.06,
+                1,
+                0.11
+              ]
+            },
+            {
+              "p": 7,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 8,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 9,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 10,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 11,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ],
+          "region": [
+            {
+              "p": 2,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 3,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 7,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 8,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 9,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "n": "3",
+          "label": "Questão 3 · Escrita",
+          "pP": 12,
+          "pY": [
+            0.17,
+            1
+          ],
+          "paperRegion": [
+            {
+              "p": 12,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 13,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 14,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ],
+          "region": [
+            {
+              "p": 2,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 3,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 10,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 11,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "n": "4",
+          "label": "Questão 4 · Escrita",
+          "pP": 15,
+          "pY": [
+            0.06,
+            1
+          ],
+          "paperRegion": [
+            {
+              "p": 12,
+              "r": [
+                0,
+                0.06,
+                1,
+                0.165
+              ]
+            },
+            {
+              "p": 15,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 16,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ],
+          "region": [
+            {
+              "p": 2,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 3,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 10,
+              "r": [
+                0,
+                0.065,
+                1,
+                0.247
+              ]
+            },
+            {
+              "p": 12,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "n": "5",
+          "label": "Questão 5 · Escrita",
+          "pP": 17,
+          "pY": [
+            0.06,
+            1
+          ],
+          "paperRegion": [
+            {
+              "p": 12,
+              "r": [
+                0,
+                0.06,
+                1,
+                0.165
+              ]
+            },
+            {
+              "p": 17,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 18,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ],
+          "region": [
+            {
+              "p": 2,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 3,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 10,
+              "r": [
+                0,
+                0.065,
+                1,
+                0.247
+              ]
+            },
+            {
+              "p": 13,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sourceFindings": {
+        "paperPages": {
+          "1": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "2": [
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "3": [
+            12,
+            13,
+            14
+          ],
+          "4": [
+            15,
+            16
+          ],
+          "5": [
+            17,
+            18
+          ]
+        },
+        "schemePages": {
+          "1": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "2": [
+            2,
+            3,
+            7,
+            8,
+            9
+          ],
+          "3": [
+            2,
+            3,
+            10,
+            11
+          ],
+          "4": [
+            2,
+            3,
+            12
+          ],
+          "5": [
+            2,
+            3,
+            13
+          ]
+        },
+        "sharedContextToBoundAndInspect": [
+          "Question2 PartA heading on paper3 only",
+          "Questions4/5 full PartB THREE-answer instruction on paper12, before Question3",
+          "Questions4/5 writing deductions on scheme10, before Question3"
+        ],
+        "findings": [
+          "Old n1-8 are passage paragraphs, not printed questions.",
+          "Question2 continues onto paper11 (h)-(j); must not truncate at10.",
+          "Writing30+30+20 uses200/200/150words respectively; all three options/images retained.",
+          "Source scheme Q2(f)(iv) paragraph5 label differs from printed paragraph7; original retained, not silently rewritten.",
+          "Irish original separately inspected: same page extents, own Irish answers/instructions retained; layout offsets differ and shared crops must be independently bounded."
+        ]
+      }
+    },
+    {
+      "year": 2023,
+      "fileid": "LC018GLP000IV.pdf",
+      "reviewStatus": "accepted",
+      "legacyFile": "2023-LC018GLP000IV.pdf.legacy.json",
+      "legacySha256": "6702364181545ae5f544bbca230fad84d2479cb16accf5fbf58d6d1299f562db",
+      "sourcePDFs": {
+        "exampapers": {
+          "path": "exampapers/2023/LC018GLP000IV.pdf",
+          "sha256": "bce34e1c157474806559bb73d3b2f2b38879e4e1071b705cd476b4f7ffdcc680",
+          "publicBytesExact": true
+        },
+        "markingschemes": {
+          "path": "markingschemes/2023/LC018GLP000IV.pdf",
+          "sha256": "79d75066359498121c93b9e58b5039b73be7a8abdecd7c25eb4e0bc460b4d9e7",
+          "publicBytesExact": true
+        }
+      },
+      "legacyContainingQuestion": {
+        "1": "1",
+        "2": "1",
+        "3": "1",
+        "4": "1",
+        "5": "1",
+        "6": "2"
+      },
+      "maxCropPages": 8,
+      "schemeBand": [
+        2,
+        13
+      ],
+      "anchorBand": [
+        1,
+        17
+      ],
+      "questions": [
+        {
+          "n": "1",
+          "label": "Questão 1 · Leitura",
+          "pP": 3,
+          "pY": [
+            0.11,
+            1
+          ],
+          "paperRegion": [
+            {
+              "p": 3,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 4,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 5,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ],
+          "region": [
+            {
+              "p": 2,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 3,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 4,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 5,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "n": "2",
+          "label": "Questão 2 · Leitura",
+          "pP": 6,
+          "pY": [
+            0.06,
+            1
+          ],
+          "paperRegion": [
+            {
+              "p": 3,
+              "r": [
+                0,
+                0.045,
+                1,
+                0.09
+              ]
+            },
+            {
+              "p": 6,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 7,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 8,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ],
+          "region": [
+            {
+              "p": 2,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 3,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 6,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 7,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "n": "3",
+          "label": "Questão 3 · Leitura",
+          "pP": 9,
+          "pY": [
+            0.06,
+            1
+          ],
+          "paperRegion": [
+            {
+              "p": 3,
+              "r": [
+                0,
+                0.045,
+                1,
+                0.09
+              ]
+            },
+            {
+              "p": 9,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 10,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 11,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ],
+          "region": [
+            {
+              "p": 2,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 3,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 8,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 9,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "n": "4",
+          "label": "Questão 4 · Escrita",
+          "pP": 12,
+          "pY": [
+            0.13,
+            1
+          ],
+          "paperRegion": [
+            {
+              "p": 12,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 13,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 14,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ],
+          "region": [
+            {
+              "p": 2,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 3,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 10,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 11,
+              "r": [
+                0,
+                0.08,
+                1,
+                0.58
+              ]
+            }
+          ]
+        },
+        {
+          "n": "5",
+          "label": "Questão 5 · Escrita",
+          "pP": 15,
+          "pY": [
+            0.06,
+            1
+          ],
+          "paperRegion": [
+            {
+              "p": 12,
+              "r": [
+                0,
+                0.045,
+                1,
+                0.129
+              ]
+            },
+            {
+              "p": 15,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 16,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ],
+          "region": [
+            {
+              "p": 2,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 3,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 10,
+              "r": [
+                0,
+                0.08,
+                1,
+                0.262
+              ]
+            },
+            {
+              "p": 11,
+              "r": [
+                0,
+                0.595,
+                1,
+                0.94
+              ]
+            },
+            {
+              "p": 12,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sourceFindings": {
+        "paperPages": {
+          "1": [
+            3,
+            4,
+            5
+          ],
+          "2": [
+            6,
+            7,
+            8
+          ],
+          "3": [
+            9,
+            10,
+            11
+          ],
+          "4": [
+            12,
+            13,
+            14
+          ],
+          "5": [
+            15,
+            16
+          ]
+        },
+        "schemePages": {
+          "1": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "2": [
+            2,
+            3,
+            6,
+            7
+          ],
+          "3": [
+            2,
+            3,
+            8,
+            9
+          ],
+          "4": [
+            2,
+            3,
+            10,
+            11
+          ],
+          "5": [
+            2,
+            3,
+            10,
+            11,
+            12
+          ]
+        },
+        "sharedContextToBoundAndInspect": [
+          "Question2/3 PartA heading paper3 only",
+          "Question5 shared TWO-answer instruction on paper12, before Question4",
+          "Question4 scheme11 top language table only, excludes Question5",
+          "Question5 scheme10 shared writing deduction table only; scheme11 from Question5 heading to bottom, plus complete12"
+        ],
+        "findings": [
+          "Question4 and5 each30marks,4content+13communication+13language. Never truncate Question4 afterscheme10 or Question5 after11.",
+          "PaperQ4 all three email/chat/postcard choices retained. PaperQ5 all three original images/100word instruction retained.",
+          "All three comprehension passages and images required for their own questions are present."
+        ]
+      }
+    },
+    {
+      "year": 2025,
+      "fileid": "LC018GLP000IV.pdf",
+      "reviewStatus": "accepted",
+      "legacyFile": "2025-LC018GLP000IV.pdf.legacy.json",
+      "legacySha256": "b31ee6ef93e7592e370b9bc86ed379a48fe9cd89537cf62ba056424c26529dd7",
+      "sourcePDFs": {
+        "exampapers": {
+          "path": "exampapers/2025/LC018GLP000IV.pdf",
+          "sha256": "8f75d4d07deff8edfe9af555b3103cf9cc3be03c831df2e0fdc20fb0aff8a216",
+          "publicBytesExact": true
+        },
+        "markingschemes": {
+          "path": "markingschemes/2025/LC018GLP000IV.pdf",
+          "sha256": "db04c50d360ce777c66917b56df3a0d5a7f483eff68b27189a11b9566ad05817",
+          "publicBytesExact": true
+        }
+      },
+      "legacyContainingQuestion": {
+        "1": "1",
+        "2": "1",
+        "3": "1",
+        "4": "1",
+        "5": "1"
+      },
+      "maxCropPages": 8,
+      "schemeBand": [
+        2,
+        12
+      ],
+      "anchorBand": [
+        1,
+        17
+      ],
+      "questions": [
+        {
+          "n": "1",
+          "label": "Questão 1 · Leitura",
+          "pP": 3,
+          "pY": [
+            0.11,
+            1
+          ],
+          "paperRegion": [
+            {
+              "p": 3,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 4,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 5,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ],
+          "region": [
+            {
+              "p": 2,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 3,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 4,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 5,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 6,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "n": "2",
+          "label": "Questão 2 · Leitura",
+          "pP": 6,
+          "pY": [
+            0.06,
+            1
+          ],
+          "paperRegion": [
+            {
+              "p": 3,
+              "r": [
+                0,
+                0.06,
+                1,
+                0.105
+              ]
+            },
+            {
+              "p": 6,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 7,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 8,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ],
+          "region": [
+            {
+              "p": 2,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 3,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 4,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 7,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 8,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "n": "3",
+          "label": "Questão 3 · Leitura",
+          "pP": 9,
+          "pY": [
+            0.06,
+            1
+          ],
+          "paperRegion": [
+            {
+              "p": 3,
+              "r": [
+                0,
+                0.06,
+                1,
+                0.105
+              ]
+            },
+            {
+              "p": 9,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 10,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 11,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ],
+          "region": [
+            {
+              "p": 2,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 3,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 4,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 9,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 10,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "n": "4",
+          "label": "Questão 4 · Escrita",
+          "pP": 12,
+          "pY": [
+            0.12,
+            1
+          ],
+          "paperRegion": [
+            {
+              "p": 12,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 13,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 14,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ],
+          "region": [
+            {
+              "p": 2,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 3,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 4,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 11,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "n": "5",
+          "label": "Questão 5 · Escrita",
+          "pP": 15,
+          "pY": [
+            0.06,
+            1
+          ],
+          "paperRegion": [
+            {
+              "p": 12,
+              "r": [
+                0,
+                0.06,
+                1,
+                0.105
+              ]
+            },
+            {
+              "p": 15,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 16,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ],
+          "region": [
+            {
+              "p": 2,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 3,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 4,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 11,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sourceFindings": {
+        "paperPages": {
+          "1": [
+            3,
+            4,
+            5
+          ],
+          "2": [
+            6,
+            7,
+            8
+          ],
+          "3": [
+            9,
+            10,
+            11
+          ],
+          "4": [
+            12,
+            13,
+            14
+          ],
+          "5": [
+            15,
+            16
+          ]
+        },
+        "schemePages": {
+          "1": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "2": [
+            2,
+            3,
+            4,
+            7,
+            8
+          ],
+          "3": [
+            2,
+            3,
+            4,
+            9,
+            10
+          ],
+          "4": [
+            2,
+            3,
+            4,
+            11
+          ],
+          "5": [
+            2,
+            3,
+            4,
+            11
+          ]
+        },
+        "sharedContextToBoundAndInspect": [
+          "Question2/3 PartA heading paper3 only",
+          "Question5 shared PartB heading paper12 only; own choice and100word instruction printed on15"
+        ],
+        "findings": [
+          "Scheme11 is complete shared Question4/5 grid:30full scale with15content/communication+15language; under60words20scale with10+10.",
+          "Scheme12 starts listening; must not appear in writing routes.",
+          "All three comprehension passages and original pictures, three writing choices, all three picture prompts retained."
+        ]
+      }
+    }
+  ],
+  "preservedFilesSha256": {
+    "scripts/markbank/authored/portuguese.json": "f3b8c2d8c4251b56ea540df1fcafb72088e8fab89313fc2fd7363cde1efc9f42",
+    "components/MarkBank/cards/portuguese/higher.ts": "3ebcefadd39ab0c591a316d51877dbeb2f741229065faa878cfb5f4bf4559d25",
+    "components/MarkBank/cards/portuguese/ordinary.ts": "281d32071174d59015ec70a95d6fe61df18b58fad70b664b438973401d3637e0",
+    "scripts/paper-trail/topic-tags/tags/portuguese.json": "ac35506146a021d1c5d7fd33ffa4553e7b8de678cac03175f04fe0d569601005"
+  }
+}
