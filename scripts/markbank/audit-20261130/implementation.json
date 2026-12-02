@@ -489,7 +489,7 @@
       "changedTypeScriptLint": "passed_no_warnings",
       "testTypecheck": "passed",
       "authoredBuild": "passed; the correspondence fingerprint was refreshed only after checking that the unpriced source-note field is the sole amendment, with source hashes, tasks and bindings unchanged",
-      "visualReview": "Original sources read; 2020 Higher Q5(b) revealed at 390×844 in light/dark in retained agreed frame a55347a8. Opening be/not-be award gives 2/40 with agreed selected outline. All seven blocks and unpriced guidance exposed in accessibility tree. Later-block scroll/full-app acceptance remains open after Chrome changed to another active task."
+      "visualReview": "Original sources read; 2020 Higher Q5(b) revealed at 390\u00d7844 in light/dark in retained agreed frame a55347a8. Opening be/not-be award gives 2/40 with agreed selected outline. All seven blocks and unpriced guidance exposed in accessibility tree. Later-block scroll/full-app acceptance remains open after Chrome changed to another active task."
     },
     "accounting2021BoundaryReview": {
       "cards": 4,
@@ -643,7 +643,7 @@
         "engineering-original-issues.json",
         "home-economics-original-issues.json"
       ],
-      "visualReview": "2018 Higher flooring question, original paper reader at 125%, single two-page scheme table and 5/18 scoring visibly checked in Chrome at 390 × 844 in both themes. Other repaired cards, laptop review and signed-in navigation remain open.",
+      "visualReview": "2018 Higher flooring question, original paper reader at 125%, single two-page scheme table and 5/18 scoring visibly checked in Chrome at 390 \u00d7 844 in both themes. Other repaired cards, laptop review and signed-in navigation remain open.",
       "finalFollowup": "42 Engineering/shared-reader checks pass after removing duplicated question figures already included in the complete source crops. All 181 final fingerprint/Engineering checks pass; exact runtime comparison confirms only the six Engineering and four Home Economics cards change, with all counts, IDs and references retained."
     },
     "historyOriginalIssues": {
@@ -658,7 +658,7 @@
       "sourceEvidence": "history-original-issues.json",
       "sourceRoutes": "The 2016 Early Modern paper, 2016 scheme, 2013 Later Modern paper and 2022 deferred scheme return HTTP 200 application/pdf at their exact reader URLs.",
       "agreedFrame": "75 distinct checks across four History, stem, essay and Home Economics files pass; the final 30-test repeat verifies the corrected footer and manual confidence grading.",
-      "visualReview": "Picture Y appears complete, without Picture X or neighbouring questions, in both 390 × 844 phone themes. The 2022 deferred model paragraphs are plain reading material in both themes; its published scale opens in the light reader, and the corrected whole-response footer is visible in both themes. Final Calvin-reader, Ricci scoring, laptop and signed-in checks remain open after ScreenCaptureKit failure -3811.",
+      "visualReview": "Picture Y appears complete, without Picture X or neighbouring questions, in both 390 \u00d7 844 phone themes. The 2022 deferred model paragraphs are plain reading material in both themes; its published scale opens in the light reader, and the corrected whole-response footer is visible in both themes. Final Calvin-reader, Ricci scoring, laptop and signed-in checks remain open after ScreenCaptureKit failure -3811.",
       "testTypecheck": "passed",
       "changedTypeScriptLint": "passed_no_warnings"
     },
@@ -692,7 +692,7 @@
       "agreedFrameTests": 146,
       "agreedFrameTestFiles": 6,
       "historyCIRepair": "Updated two strict History inventories for the source-verified Ricci six-option pool and Life cover positive/negative paragraph separation. No History runtime data changed.",
-      "visualReview": "2010 OL C1(c) reviewed in Chrome at 390 × 844 light/dark: original solution hidden before reveal, complete upright drawing after reveal/enlargement, 4/17 partial and 17/17 full awards. Other DCG cases and laptop review remain pending.",
+      "visualReview": "2010 OL C1(c) reviewed in Chrome at 390 \u00d7 844 light/dark: original solution hidden before reveal, complete upright drawing after reveal/enlargement, 4/17 partial and 17/17 full awards. Other DCG cases and laptop review remain pending.",
       "remoteChecks": "Commit 48c890b5 passed Verify and deploy, CodeQL, and Sidebar and module browser review; draft app deploy remains excluded."
     },
     "constructionOriginalIssues": {
@@ -970,5 +970,21 @@
     "status": "OPEN_REVIEW_REQUIRED",
     "receipt": "source-reader-frame-qualification-20261202.json",
     "meaning": "Earlier affected source-reader modal design acceptance is qualified; independently verified content/scoring/live proofs retained. Fresh corrected actual visual review pending."
+  },
+  "latestVerifiedRelease": {
+    "pr": 495,
+    "main": "3239605362342327df026204d2abb7a2f20f3e8f",
+    "productionRun": 46947049278,
+    "status": "LIVE_PUBLIC_READBACK_PASS",
+    "receipt": "reference-release-live-20261202.json",
+    "scope": "All8119Physics/Greek/Chemistry full objects/IDs/order and original KcPNG on apex/Firebase, independently all81573 on apex plus affectedwww byServing. Native and earlier reader qualifications remain separate."
+  },
+  "latestTwelveCardRelease": {
+    "pr": 499,
+    "head": "6b666998",
+    "currentMain": "d035d854aa86ca4ea223fa2be41b0b92b8cedcf2",
+    "checks": "569tests/21suites,configuredtypes,scopedlint,canonical4outputs,2812IDs/order,2800otherobjects exact,12targets exactQA",
+    "status": "CI_AND_POLITICS_ACTUAL_REVIEW_PENDING",
+    "visual": "LCVP/DCG/Chemistryreference scoped accepted; earlier116 reader inspection pending."
   }
 }

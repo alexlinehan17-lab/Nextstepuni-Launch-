@@ -82,5 +82,15 @@
   "recheckPlan": "Existing56case LCVP/DCG/reference-guidance/Politics run in progress. Targeted earlier29card/116mode/188reader recheck prepared from hash-pinned unchanged source evidence, with actual computed frame and full pan/page screenshots. Actual inspection, not screenshot existence, is acceptance.",
   "production": "495 already merged; release pipeline/live pending. No source-reader design branch changes will merge to main.",
   "status": "OPEN_REVIEW_REQUIRED",
-  "neverMergeQaOr432": true
+  "neverMergeQaOr432": true,
+  "scopedFollowup": {
+    "at": "2026-12-02T22:01:04.501605+00:00",
+    "sourceFrame": "26229830 exact approved901 import/close restoration",
+    "lcvp": "lcvp-approved-reader-review-20261202.json",
+    "dcg": "dcg-approved-reader-review-20261202.json",
+    "chemistrySoap": "reference-approved-reader-review-20261202.json",
+    "earlier29Cards": "Run46957333628 passed116cases/188readers with0errors/writes; actual screenshot inspection pending.",
+    "politics": "Harness-only3d149a77 run46979828316 pending; no application change.",
+    "remainingQualification": "All other affected reader-family acceptance remains qualified."
+  }
 }

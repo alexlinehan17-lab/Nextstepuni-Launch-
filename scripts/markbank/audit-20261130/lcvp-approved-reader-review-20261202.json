@@ -1,0 +1,28 @@
+{
+  "at": "2026-12-02T21:48:52.000879+00:00",
+  "status": "PASS_SCOPED_APPROVED_DESIGN",
+  "qaHead": "2cdf4aab",
+  "run": 46954981353,
+  "runOverall": "failure in separate Politics harness; LCVP16 cases completed successfully",
+  "artifact": 15645469644,
+  "artifactSha256": "41a1f21e59c534c6cf5bb3d83c18d9627119778262618c24957d90edeb9d55a5",
+  "cases": 16,
+  "errors": [],
+  "writes": [],
+  "rawScreenshots": 372,
+  "actuallyViewedNewSheets": 39,
+  "newDistinctPixels": 113,
+  "exactMatchToPreviouslyActuallyViewedCardPixels": 179,
+  "exactDuplicates": 80,
+  "manifestSha256": "39a209f702b1d6da55df10f7ccd51e9f78fd52380dee63ddac0f2f54eebc33e6",
+  "scope": [
+    "lcvp-2020-cl-b1",
+    "lcvp-2021-cl-c6d",
+    "lcvp-2023-cl-a6",
+    "lcvp-2026-cl-a6"
+  ],
+  "finding": "All new card and reader sheets actually inspected at native capture resolution. Previous card captures are reused only by exact pixel hash and actual-inspection manifest. Original complete case study, own task, necessary shared leadership/viewing context and complete original guidance remain bounded to this question. Approved neutral ABC reader and top-left close in both sizes/themes. Phone200% reader pans/tails are legible. No neighbouring task. Existing canonical published choices/tariffs preserved.",
+  "media": "2026 original MOV actually advanced in all four cases; 2023 original SEC archive remained unavailable, honestly reported with grade blocked and skip saving no attempt. This does not claim the 2023 media is repaired.",
+  "qualificationClosed": "LCVP reader-frame styling only; no blanket closure for other families or all audit issues.",
+  "live": false
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-02T22:01:04.414940+00:00",
+  "status": "PASS_SCOPED_APPROVED_DESIGN",
+  "qaHead": "2cdf4aab",
+  "run": 46954981353,
+  "runOverall": "Separate Politics harness failed; DCG12 completed successfully",
+  "artifact": 15645469644,
+  "artifactSha256": "41a1f21e59c534c6cf5bb3d83c18d9627119778262618c24957d90edeb9d55a5",
+  "cases": 12,
+  "errors": [],
+  "writes": [],
+  "rawScreenshots": 322,
+  "actuallyViewedNewSheets": 89,
+  "newDistinctPixels": 255,
+  "exactMatchToPreviouslyActuallyViewedCardPixels": 27,
+  "exactDuplicates": 40,
+  "manifestSha256": "f321f2a1061429ecb1750121c53069e2688cbca668c8e93cca543c9c7bbc218b",
+  "scope": [
+    "dcg-2017-hl-c5a-7",
+    "dcg-2018-ol-a4a",
+    "dcg-2024-hl-c2d"
+  ],
+  "findings": [
+    "LCD bracket: own 3-mark component explicitly identified; necessary complete assembly, dimensions and parts table retained. Only hinged1/faceplate2 guidance and bracket solution displayed.",
+    "Concertina: part(a) own end-view task, drawing and completed solution; 8+3+2+2=15. Whole-question presentation2 excluded and explicitly explained.",
+    "Golf net: only(d) task with necessary shared projections/photo; own curvature solution and2+3+4+3=12 rows. Curvature permits0/1/3, and actual untouched/one-mark/partial/full states are legible.",
+    "All phone and laptop light/dark new captures inspected, including phone200% pan edges/scroll tails and laptop100% original-source tails. Retained previous card evidence only by exact screenshot hash; no old reader styling inherited.",
+    "Approved neutral ABC reader, top-left close, complete accessible task and scheme text. No adjacent question wording or unrelated scheme rows observed."
+  ],
+  "qualificationClosed": "Only these three DCG cards and readers. Wider shared-figure inventory and other audit families remain open.",
+  "live": false
+}

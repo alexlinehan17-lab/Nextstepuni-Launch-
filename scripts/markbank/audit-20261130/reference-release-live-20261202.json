@@ -1,0 +1,246 @@
+{
+  "verifiedAt": "2026-12-02T21:44:05.908Z",
+  "pr": 495,
+  "checkedHead": "87f2b6cfa0bf826ab27531689c31ca1a848ee56b",
+  "mergedMain": "3239605362342327df026204d2abb7a2f20f3e8f",
+  "productionWorkflow": 46947049278,
+  "workflowConclusion": "success",
+  "method": "Executed the deployed public loader, identified by inspected unique signature and actual consumer import. Every full object, ID and order across three complete subjects and the published Kc image path compared with checked source on both production domains. No account data or writes.",
+  "domains": [
+    {
+      "base": "https://nextstepuni.com/",
+      "main": "/assets/main-BsyyS8OO.js",
+      "entrySha256": "5a2e78a7e59da35a75db3ff185ce7cc6a997bc4391fadd5ca7f6fcd2e6481201",
+      "loaderAsset": "assets/curriculum-DoCRNIvM.js",
+      "loaderExport": "h",
+      "actualConsumer": "assets/studyQuizPlan-BrmFLJn2.js",
+      "decks": [
+        {
+          "subject": "physics",
+          "level": "higher",
+          "cards": 2189,
+          "fullObjectsIdsAndOrderExact": true,
+          "sha256": "b7a37f5f2f1ed1cc2b7f38820d63cfffab05af56e9332947e80a222eaca46665"
+        },
+        {
+          "subject": "physics",
+          "level": "ordinary",
+          "cards": 1870,
+          "fullObjectsIdsAndOrderExact": true,
+          "sha256": "a7fc8f179b908f257dcc05a020e48ada92b173f8b306c8799c63f199ede82d08"
+        },
+        {
+          "subject": "ancient-greek",
+          "level": "higher",
+          "cards": 370,
+          "fullObjectsIdsAndOrderExact": true,
+          "sha256": "01dbe0453f3f6ed66e8d8f283f5450172b5822771bbd3b1fbc870dca776e4d71"
+        },
+        {
+          "subject": "ancient-greek",
+          "level": "ordinary",
+          "cards": 35,
+          "fullObjectsIdsAndOrderExact": true,
+          "sha256": "5bd0e77c5d4a6fb0b2a566f49bda9cc2cc31ff87b34807ec5cfe16f825f019d9"
+        },
+        {
+          "subject": "chemistry",
+          "level": "higher",
+          "cards": 2083,
+          "fullObjectsIdsAndOrderExact": true,
+          "sha256": "aea182a7cf0e96eb2fff21d143f27658c71cca9b5edff3e9b3d42497ff7ff5e8"
+        },
+        {
+          "subject": "chemistry",
+          "level": "ordinary",
+          "cards": 1572,
+          "fullObjectsIdsAndOrderExact": true,
+          "sha256": "05107165c3d0fe2af3032518fc0fc0f05bcfea36d46d67e63e6a399320ff78b4"
+        }
+      ],
+      "assets": [
+        {
+          "path": "/exam-figures/chemistry/markbank/chemistry-2015-OL-scheme-q11b-kc-fraction.png",
+          "status": 200,
+          "bytes": 6895,
+          "sha256": "93280df5e9384a08b0825ac506beea7ebc03ef83dc2afdc0bb79cf0d1b40e2cf"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://nextstepuni.com/assets/main-BsyyS8OO.js",
+          "bytes": 377800,
+          "sha256": "5a2e78a7e59da35a75db3ff185ce7cc6a997bc4391fadd5ca7f6fcd2e6481201"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/curriculum-DoCRNIvM.js",
+          "bytes": 412540,
+          "sha256": "d28d15b17cdf072f40e3f85b1c856865f87526104f697ec4623dd8cc55d90718"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/vendor-react-CrfVCe5O.js",
+          "bytes": 195574,
+          "sha256": "9648bbbaeb4b7029e43fc8026dacfd476b0265b98bc6abc6c68e98b69b8067ae"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/InnovationZone-B_j6MQwn.js",
+          "bytes": 93585,
+          "sha256": "0e87fc2d2ed5d55ca1b89760dac4ec0dc5720a8b1e6238fdc317be26d2b424ca"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/studyQuizPlan-BrmFLJn2.js",
+          "bytes": 76560,
+          "sha256": "5a4e9edc9b4d4922adae95c637ce261fc754a1c908864f10f4e55015d053874a"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/higher-HvCBgvbI.js",
+          "bytes": 2499540,
+          "sha256": "5d60d1bf27cfeb639855da465f66271add646acb55d7d792e59d226dee1690a7"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/ordinary-Bc0FUYsV.js",
+          "bytes": 2035945,
+          "sha256": "42eebc491cdab52928d00197abab2439d52a415db8a1e096b7b84676b81204e3"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/higher-BUdBnpKm.js",
+          "bytes": 387060,
+          "sha256": "3a625034973e45b4dec2609ea16ee0c864ba28bd066d9d482a919f45b009d3f4"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/ordinary-CiMWmubt.js",
+          "bytes": 43271,
+          "sha256": "97d87f4110745a79c45db6d0e28bdf24ee2005de3f061b77c0a138b248ff709b"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/higher-BALsRpj3.js",
+          "bytes": 3182594,
+          "sha256": "0ab5408f9920cbd0c426e49de1fb45307af202ab6d022d8cf7d5c05ac61c5a8d"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/ordinary-CEfbRL83.js",
+          "bytes": 2077915,
+          "sha256": "265e02b584ac7e764b75323dc4a998e545cbec4c4111941f1ae645166d56f6bf"
+        }
+      ]
+    },
+    {
+      "base": "https://nextstepuni-app.web.app/",
+      "main": "/assets/main-BsyyS8OO.js",
+      "entrySha256": "5a2e78a7e59da35a75db3ff185ce7cc6a997bc4391fadd5ca7f6fcd2e6481201",
+      "loaderAsset": "assets/curriculum-DoCRNIvM.js",
+      "loaderExport": "h",
+      "actualConsumer": "assets/studyQuizPlan-BrmFLJn2.js",
+      "decks": [
+        {
+          "subject": "physics",
+          "level": "higher",
+          "cards": 2189,
+          "fullObjectsIdsAndOrderExact": true,
+          "sha256": "b7a37f5f2f1ed1cc2b7f38820d63cfffab05af56e9332947e80a222eaca46665"
+        },
+        {
+          "subject": "physics",
+          "level": "ordinary",
+          "cards": 1870,
+          "fullObjectsIdsAndOrderExact": true,
+          "sha256": "a7fc8f179b908f257dcc05a020e48ada92b173f8b306c8799c63f199ede82d08"
+        },
+        {
+          "subject": "ancient-greek",
+          "level": "higher",
+          "cards": 370,
+          "fullObjectsIdsAndOrderExact": true,
+          "sha256": "01dbe0453f3f6ed66e8d8f283f5450172b5822771bbd3b1fbc870dca776e4d71"
+        },
+        {
+          "subject": "ancient-greek",
+          "level": "ordinary",
+          "cards": 35,
+          "fullObjectsIdsAndOrderExact": true,
+          "sha256": "5bd0e77c5d4a6fb0b2a566f49bda9cc2cc31ff87b34807ec5cfe16f825f019d9"
+        },
+        {
+          "subject": "chemistry",
+          "level": "higher",
+          "cards": 2083,
+          "fullObjectsIdsAndOrderExact": true,
+          "sha256": "aea182a7cf0e96eb2fff21d143f27658c71cca9b5edff3e9b3d42497ff7ff5e8"
+        },
+        {
+          "subject": "chemistry",
+          "level": "ordinary",
+          "cards": 1572,
+          "fullObjectsIdsAndOrderExact": true,
+          "sha256": "05107165c3d0fe2af3032518fc0fc0f05bcfea36d46d67e63e6a399320ff78b4"
+        }
+      ],
+      "assets": [
+        {
+          "path": "/exam-figures/chemistry/markbank/chemistry-2015-OL-scheme-q11b-kc-fraction.png",
+          "status": 200,
+          "bytes": 6895,
+          "sha256": "93280df5e9384a08b0825ac506beea7ebc03ef83dc2afdc0bb79cf0d1b40e2cf"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://nextstepuni-app.web.app/assets/main-BsyyS8OO.js",
+          "bytes": 377800,
+          "sha256": "5a2e78a7e59da35a75db3ff185ce7cc6a997bc4391fadd5ca7f6fcd2e6481201"
+        },
+        {
+          "url": "https://nextstepuni-app.web.app/assets/curriculum-DoCRNIvM.js",
+          "bytes": 412540,
+          "sha256": "d28d15b17cdf072f40e3f85b1c856865f87526104f697ec4623dd8cc55d90718"
+        },
+        {
+          "url": "https://nextstepuni-app.web.app/assets/vendor-react-CrfVCe5O.js",
+          "bytes": 195574,
+          "sha256": "9648bbbaeb4b7029e43fc8026dacfd476b0265b98bc6abc6c68e98b69b8067ae"
+        },
+        {
+          "url": "https://nextstepuni-app.web.app/assets/InnovationZone-B_j6MQwn.js",
+          "bytes": 93585,
+          "sha256": "0e87fc2d2ed5d55ca1b89760dac4ec0dc5720a8b1e6238fdc317be26d2b424ca"
+        },
+        {
+          "url": "https://nextstepuni-app.web.app/assets/studyQuizPlan-BrmFLJn2.js",
+          "bytes": 76560,
+          "sha256": "5a4e9edc9b4d4922adae95c637ce261fc754a1c908864f10f4e55015d053874a"
+        },
+        {
+          "url": "https://nextstepuni-app.web.app/assets/higher-HvCBgvbI.js",
+          "bytes": 2499540,
+          "sha256": "5d60d1bf27cfeb639855da465f66271add646acb55d7d792e59d226dee1690a7"
+        },
+        {
+          "url": "https://nextstepuni-app.web.app/assets/ordinary-Bc0FUYsV.js",
+          "bytes": 2035945,
+          "sha256": "42eebc491cdab52928d00197abab2439d52a415db8a1e096b7b84676b81204e3"
+        },
+        {
+          "url": "https://nextstepuni-app.web.app/assets/higher-BUdBnpKm.js",
+          "bytes": 387060,
+          "sha256": "3a625034973e45b4dec2609ea16ee0c864ba28bd066d9d482a919f45b009d3f4"
+        },
+        {
+          "url": "https://nextstepuni-app.web.app/assets/ordinary-CiMWmubt.js",
+          "bytes": 43271,
+          "sha256": "97d87f4110745a79c45db6d0e28bdf24ee2005de3f061b77c0a138b248ff709b"
+        },
+        {
+          "url": "https://nextstepuni-app.web.app/assets/higher-BALsRpj3.js",
+          "bytes": 3182594,
+          "sha256": "0ab5408f9920cbd0c426e49de1fb45307af202ab6d022d8cf7d5c05ac61c5a8d"
+        },
+        {
+          "url": "https://nextstepuni-app.web.app/assets/ordinary-CEfbRL83.js",
+          "bytes": 2077915,
+          "sha256": "265e02b584ac7e764b75323dc4a998e545cbec4c4111941f1ae645166d56f6bf"
+        }
+      ]
+    }
+  ],
+  "nativeReview": "pending"
+}

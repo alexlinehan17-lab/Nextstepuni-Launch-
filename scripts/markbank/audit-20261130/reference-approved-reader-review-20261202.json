@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-02T20:07:43.373056+00:00",
+  "status": "PASS_SCOPED_APPROVED_DESIGN",
+  "scope": "Chemistry2026HLQ2(b)(i)\u2013(iv), normal and study at390/1280, light/dark. This closes only this task\u2019s prior reader-frame qualification.",
+  "qaHead": "2cdf4aab",
+  "workflow": 46954981353,
+  "overallWorkflow": "FAILED_ONLY_SUBSEQUENT_POLITICS_SELECTOR",
+  "thisFamily": {
+    "cases": 8,
+    "errors": 0,
+    "writes": 0,
+    "fullSources": "PASS",
+    "normalAndStudyResults": "0/0 unscored",
+    "actualReaderFrameAssertions": "PASS"
+  },
+  "actuallyViewedNewSheets": 12,
+  "actuallyViewedNewDistinctRaw": 32,
+  "exactOldActuallyViewedCardCaptures": 26,
+  "exactDuplicates": 18,
+  "rawCaptures": 76,
+  "manifestSha256": "ebfe1a2bcc1e89c0e78b3f4710cea31328f1ecfae3c3c9c342d9c932ebc6aa49",
+  "finding": "Original whole15mark task and contradictory5printedawards retained as unpriced guidance; no invented slots, marks or0/15. Original // rule visible. Own sources exclude neighbouring assessed questions. All12new sheets actually inspected;26old card captures are byte-exact to actually-viewed originals. Reader styling is now approved; no legacy reader acceptance reused.",
+  "live": "495 production Hosting still pending",
+  "neverMergeQa": true
+}
