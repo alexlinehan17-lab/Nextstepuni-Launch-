@@ -316,8 +316,14 @@ try {
       : row.permittedMarks ? [{ ...row, groupLabel: `Marks for ${row.verbatim}` }] : []);
     if (criteria.length) {
       let total = 0;
+      const occurrences = new Map();
       for (const criterion of criteria) {
-        const group = scheme.getByRole('group', { name: criterion.groupLabel, exact: true });
+        const matches = scheme.getByRole('group', { name: criterion.groupLabel, exact: true });
+        const expectedMatches = criteria.filter(other => other.groupLabel === criterion.groupLabel).length;
+        assert.equal(await matches.count(), expectedMatches, `${name}: independently priced repeated components`);
+        const occurrence = occurrences.get(criterion.groupLabel) ?? 0;
+        occurrences.set(criterion.groupLabel, occurrence + 1);
+        const group = matches.nth(occurrence);
         assert.equal(await group.locator('button[aria-pressed="true"]').count(), 0, `${name}: untouched is not zero`);
         assert.equal(await group.getByRole('button').count(), criterion.permittedMarks.length);
         const selected = [];

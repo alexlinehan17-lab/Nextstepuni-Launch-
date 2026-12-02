@@ -1,0 +1,10 @@
+{
+  "failedRun": 46846429167,
+  "qaHead": "e06efbfc2111538119cf692a92956f73bdf444f1",
+  "job": 143339799301,
+  "artifact": 15587192034,
+  "artifactSha256": "efb713115979f7caf3e1c71953817416151dad50850934170cd097f625acebb8",
+  "failure": "Q9b has two distinct7mark criterion rows, each with point/example/analysis components. Their published names are identical. The unscoped label locator counted both rows(6buttons instead of3).",
+  "correction": "Assert the exact number of independently priced matching components, then target each occurrence in source order. Every permitted choice and accumulated score remains checked. No application/card or validation expectation changed.",
+  "visualAcceptance": false
+}
