@@ -12,7 +12,7 @@ jobs:
       fail-fast: false
       max-parallel: 4
       matrix:
-        width: [1440]
+        width: [1440, 390]
         theme: [light, dark]
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
@@ -27,12 +27,11 @@ jobs:
         run: |
           npm install --prefix "$RUNNER_TEMP/serving-browser" --no-package-lock --ignore-scripts playwright@1.63.0
           node "$RUNNER_TEMP/serving-browser/node_modules/playwright/cli.js" install --with-deps chromium
-      - name: Inspect real open-answer, required-media and enlarged Arabic source behavior
+      - name: Inspect final LCVP guidance and settled Arabic source pages
         run: node scripts/markbank/serving-audit/verify-assessment-browser.mjs
         env:
           PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/serving-browser/node_modules/playwright/index.mjs
           SERVING_BROWSER_OUTPUT: ${{ runner.temp }}/assessment-review
-          SOURCE_ONLY: 'true'
           REVIEW_WIDTH: ${{ matrix.width }}
           REVIEW_THEME: ${{ matrix.theme }}
       - name: Upload real assessment evidence

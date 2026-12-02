@@ -41,7 +41,7 @@ describe('LCVP 2023: complete tasks and source-specific allocations', () => {
     expect(c.rows[0].verbatim).toContain('Award 6 marks to all candidates');
     expect(c.rows[0].verbatim).toContain('Part 2 rather than for Part 3.');
     expect(c.rows[0].verbatim).toContain('Three valid reasons 2 x 3 marks (0/3)');
-    expect(c.rows[0].contextNote).toContain('confidence only');
+    expect(c.rows[0].contextNote).toContain('This practice question is unscored');
     expect(c.rows[1].verbatim).toContain('Sending on Job spec');
     expect(c.rows[8].verbatim).toContain('broaden the experience');
     expect(all.filter(c => c.kind === 'question' && c.tariffModel.kind === 'fixed').reduce((sum, c) => sum + c.totalMarks, 0)).toBe(229);
@@ -122,7 +122,7 @@ describe('LCVP 2023: complete tasks and source-specific allocations', () => {
     expect(get('c5cii').rows[0].group?.options).toHaveLength(13);
     expect(get('c5cii').rows[0].group?.claimMax).toBe(3);
     expect(['c6a', 'c6a-2'].map(s => get(s).rows[0].parts?.map(p => p.marks))).toEqual([[1, 1], [1, 1]]);
-    expect(get('c6a').rows[0].contextNote).toContain('the same two chosen subjects on the second part');
+    expect(get('c6a').rows[0].contextNote).toContain('the same two subjects for both parts');
     expect(get('c7a').rows[0].parts).toHaveLength(4);
     expect(['c7b', 'c7b-2'].map(s => get(s).totalMarks)).toEqual([1, 6]);
     expect(get('c7b').rows[0].contextNote).toContain('SAME enterprise');

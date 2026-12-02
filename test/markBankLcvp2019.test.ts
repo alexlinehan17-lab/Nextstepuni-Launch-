@@ -145,7 +145,7 @@ describe('LCVP 2019: complete original tasks and unresolved ICT allocation', () 
       expect(row.group).toBeUndefined();
     }
     expect(card.rows[0].contextNote).toContain('Two relevant answers; 4 x 1 mark');
-    expect(card.rows[0].contextNote).toContain('confidence review only');
+    expect(card.rows[0].contextNote).toContain('Unscored practice');
   });
 
   it('preserves all 17 original Atlas identities and memberships while linking final canonical topics', () => {

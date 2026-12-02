@@ -71,7 +71,7 @@ describe('LCVP 2024: complete source tasks and required components', () => {
     expect(get('b3iii-2').totalMarks).toBe(3);
     expect(c.rows[0].contextNote).toContain('ONE of the two');
     expect(get('b3iii-2').rows[0].parts?.map(p => p.permittedMarks)).toEqual([[0, 1], [0, 1], [0, 1]]);
-    const pools = get('b3iii-2').rows[0].contextNote!.split('preserved: ')[1].split(' | ');
+    const pools = get('b3iii-2').rows[0].contextNote!.match(/Option 1 - [\s\S]*$/)![0].split(' | ');
     expect(pools).toHaveLength(2);
     expect(pools[0]).toContain('Sell Babyboo to Zebra');
     expect(pools[0]).toContain('€1 million');

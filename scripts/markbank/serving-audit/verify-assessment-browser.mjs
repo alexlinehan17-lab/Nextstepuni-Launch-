@@ -9,8 +9,8 @@ const width=Number(process.env.REVIEW_WIDTH),theme=process.env.REVIEW_THEME;
 assert.ok([390,1440].includes(width));assert.ok(['light','dark'].includes(theme));
 const dest=resolve(process.env.SERVING_BROWSER_OUTPUT);await mkdir(dest,{recursive:true});
 const all=[...JSON.parse(await readFile('scripts/markbank/authored/lcvp.json','utf8')),...JSON.parse(await readFile('scripts/markbank/authored/russian-reviewed.json','utf8')),...JSON.parse(await readFile('scripts/markbank/authored/arabic.json','utf8'))];
-const requested=['lcvp-2010-cl-b2ii','lcvp-2016-cl-c4d','lcvp-2026-cl-a1','ru-2010-hl-l1-1-i','ara-2024-ol-q9-a','ara-2024-ol-q15'];
-const reviewIds=process.env.SOURCE_ONLY==='true'?requested.filter(id=>id.startsWith('ara-')):requested;
+const requested=['lcvp-2016-cl-c4d','lcvp-2018-cl-c1c','lcvp-2023-cl-a6','lcvp-2024-cl-b3iii-2','lcvp-2025-cl-c4d-2','lcvp-2026-cl-c2c-2','ara-2024-ol-q9-a','ara-2024-ol-q15'];
+const reviewIds=requested;
 const cards=reviewIds.map(id=>{const c=all.find(c=>c.id===id);assert.ok(c,id);return c;});
 const server=spawn(process.execPath,['node_modules/vite/bin/vite.js','--host','127.0.0.1','--port','5271','--strictPort'],{stdio:['ignore','pipe','pipe']});
 let serverOutput='';for(const s of [server.stdout,server.stderr])s.on('data',d=>serverOutput=(serverOutput+d).slice(-6000));
@@ -45,6 +45,7 @@ try{
    }
    for(let index=0;index<c.sourceMaterial.pages.length;index++){
     if(c.sourceMaterial.pages.length>1)await dialog.getByRole('button',{name:`Go to source page ${index+1}`,exact:true}).click();
+    await dialog.locator('.mb-source-reader-track').evaluate(async(el,index)=>{for(let n=0;n<200;n++){if(Math.abs(el.scrollLeft-index*el.clientWidth)<=1)return;await new Promise(r=>setTimeout(r,25));}throw new Error('Reader page did not settle');},index);
     const slide=dialog.locator('.mb-source-reader-slide').nth(index),expected=c.sourceMaterial.regions?.filter(r=>r.p===c.sourceMaterial.pages[index]).length||1;
     await slide.evaluate(async(el,count)=>{for(let n=0;n<150;n++){const cs=[...el.querySelectorAll('canvas')];if(cs.length===count&&cs.every(c=>c.width>0&&c.height>0))return;await new Promise(r=>setTimeout(r,50));}throw new Error('All source regions must render');},expected);
     const pan=slide.locator('.mb-source-reader-page-pan');
@@ -55,6 +56,18 @@ try{
     await pan.evaluate(el=>{el.scrollTop=el.scrollHeight;});await page.screenshot({path:resolve(dest,`${c.id}-page-${index}-${sourceScale}-bottom.png`),animations:'disabled'});
    }
    result.sourceZoom=`${sourceScale}%, every page/region, left/right/bottom`;await dialog.locator('button.mb-source-reader-close').click();
+  }else if(c.subjectId==='lcvp'||c.subjectId==='link-modules'){
+   await frame.getByRole('button',{name:'Reveal the marking scheme',exact:true}).click();
+   const reveal=frame.locator('.mb-scheme-reveal');await reveal.waitFor();
+   const visible=(await reveal.innerText()).replace(/\s+/g,' ');
+   for(const row of c.rows){if(row.contextNote)assert.ok(visible.includes(row.contextNote.replace(/\s+/g,' ')),c.id+' complete guidance: '+row.id);}
+   for(const internal of ['Retain every original model','through2then1response slots','scope the fixed notice','Automatic historical-award support is a separate follow-up'])assert.ok(!visible.includes(internal));
+   await reveal.evaluate(el=>{for(let p=el;p;p=p.parentElement){if(p.scrollHeight>p.clientHeight+1&&/auto|scroll/.test(getComputedStyle(p).overflowY))p.scrollTop=0;}});
+   await page.screenshot({path:resolve(dest,c.id+'-guidance-viewport-top.png'),animations:'disabled'});
+   const notes=c.rows.filter(r=>r.contextNote);if(notes.length)await frame.getByText(notes.at(-1).contextNote,{exact:true}).last().scrollIntoViewIfNeeded();
+   await page.screenshot({path:resolve(dest,c.id+'-guidance-viewport-bottom.png'),animations:'disabled'});
+   await reveal.screenshot({path:resolve(dest,c.id+'-complete-guidance.png'),animations:'disabled'});
+   result.guidance={completeNotes:notes.length,unscored:c.tariffModel.kind==='questionTotal',marks:c.totalMarks};
   }else if(c.id==='ru-2010-hl-l1-1-i'){
    await frame.getByText('The required recording is unavailable.',{exact:false}).waitFor();
    assert.equal(await frame.locator('button.mb-source-material-trigger').count(),1);
