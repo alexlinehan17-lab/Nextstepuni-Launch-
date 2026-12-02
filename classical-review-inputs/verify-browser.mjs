@@ -66,10 +66,11 @@ try {
     const tour = frame.getByRole('dialog', { name: 'Quick tour', exact: true });
     if (await tour.isVisible()) await tour.getByRole('button', { name: 'Skip', exact: true }).click();
     if (card.questionFigureIncludesPrompt === true) {
-      const printed = pane.locator('img[src*="true-false"]');
+      const printed = pane.locator(`img[src*="${card.questionFigureKey}"]`);
       await printed.waitFor();
       assert.ok(await printed.evaluate(img => img.complete && img.naturalWidth > 0), `${name}: exact printed grid loaded`);
-      assert.ok((await printed.getAttribute('alt')).includes('six blank answer boxes'));
+      if (card.reviewPrintedAlt) assert.equal(await printed.getAttribute('alt'), card.reviewPrintedAlt);
+      else assert.ok((await printed.getAttribute('alt')).includes('six blank answer boxes'));
     } else assert.ok(normal(await pane.innerText()).includes(normal(card.questionText)), `${name}: exact question present`);
     if (card.stem?.includes('\n\n')) {
       const stemState = await pane.evaluate((el, stem) => {
@@ -113,7 +114,7 @@ try {
       const zoom = enlarged.getByRole('button', { name: 'Zoom in', exact: true });
       for (let n = 0; n < 2; n++) if (await zoom.isEnabled()) await zoom.click();
       await page.screenshot({ path: resolve(output, `${name}-figure-${figureIndex + 1}-zoomed.png`), animations: 'disabled' });
-      if (width === 390 && ((card.id === 'clas-2026-hl-q3b' && figureIndex === 1) || card.id === 'clas-2026-ol-q4b')) {
+      if (width === 390 && ((card.id === 'clas-2026-hl-q3b' && figureIndex === 1) || ['clas-2026-ol-q4b', 'clas-2026-ol-q3a'].includes(card.id))) {
         const stage = enlarged.locator('.mb-figzoom-stage');
         for (let n = 0; n < 10; n++) await page.keyboard.press('Shift+ArrowLeft');
         const left = await stage.evaluate(el => el.scrollLeft);
@@ -132,7 +133,13 @@ try {
     const trigger = frame.locator('.mb-source-material-trigger').first();
     await trigger.click();
     const dialog = frame.locator('[role="dialog"][aria-labelledby="mb-source-reader-title"]');
-    await dialog.locator('canvas[role="img"], .mb-source-reader-paper img').first().waitFor({ timeout: 90000 });
+    const sourceCount = card.sourceMaterial.pages.length;
+    const waitForSources = () => frame.waitForFunction(count => {
+      const dialog = document.querySelector('[role="dialog"][aria-labelledby="mb-source-reader-title"]');
+      const renders = [...(dialog?.querySelectorAll('canvas[role="img"], .mb-source-reader-paper img') ?? [])];
+      return renders.length === count && renders.every(el => el.width > 0 && el.height > 0 && (el.tagName !== 'IMG' || el.complete));
+    }, sourceCount, { timeout: 90000 });
+    await waitForSources();
     assert.equal(await dialog.locator('.mb-source-reader-failed').count(), 0, `${name}: source rendered`);
     const renderedPages = await dialog.locator('canvas[role="img"], .mb-source-reader-paper img').evaluateAll(elements => elements.map(element => ({
       label: element.getAttribute('aria-label') || element.getAttribute('alt'),
@@ -144,6 +151,43 @@ try {
     const readerBottom = await readerPan.evaluate(el => { el.scrollTop = el.scrollHeight; return { top: el.scrollTop, maximum: el.scrollHeight - el.clientHeight }; });
     assert.ok(Math.abs(readerBottom.top - readerBottom.maximum) <= 1, `${name}: complete source bottom reachable`);
     await page.screenshot({ path: resolve(output, `${name}-reader-bottom.png`), animations: 'disabled' });
+    const readerPages = [];
+    const goToSource = async index => {
+      if (sourceCount > 1) {
+        await dialog.getByRole('button', { name: `Go to source page ${index + 1}`, exact: true }).click();
+        await frame.waitForFunction(i => {
+          const track = document.querySelector('.mb-source-reader-track');
+          return track && Math.abs(track.scrollLeft - i * track.clientWidth) <= 1;
+        }, index);
+      }
+      return dialog.locator('.mb-source-reader-page-pan').nth(index);
+    };
+    for (let index = 0; index < sourceCount; index++) {
+      const pan = await goToSource(index);
+      if (sourceCount > 1) {
+        await pan.evaluate(el => { el.scrollTop = 0; el.scrollLeft = 0; });
+        await page.screenshot({ path: resolve(output, `${name}-reader-page-${index + 1}.png`), animations: 'disabled' });
+        const bottom = await pan.evaluate(el => { el.scrollTop = el.scrollHeight; return { top: el.scrollTop, maximum: el.scrollHeight - el.clientHeight }; });
+        assert.ok(Math.abs(bottom.top - bottom.maximum) <= 1, `${name}: page ${index + 1} bottom reachable`);
+        await page.screenshot({ path: resolve(output, `${name}-reader-page-${index + 1}-bottom.png`), animations: 'disabled' });
+        readerPages.push({ page: card.sourceMaterial.pages[index], bottom });
+      }
+    }
+    if (width === 390 && card.reviewReaderZoom) {
+      const zoom = dialog.getByRole('button', { name: 'Zoom in', exact: true });
+      while (await zoom.isEnabled()) await zoom.click();
+      await waitForSources();
+      for (let index = 0; index < sourceCount; index++) {
+        const pan = await goToSource(index);
+        const start = await pan.evaluate(el => { el.scrollTop = 0; el.scrollLeft = 0; return { x: el.scrollLeft, y: el.scrollTop }; });
+        assert.deepEqual(start, { x: 0, y: 0 });
+        await page.screenshot({ path: resolve(output, `${name}-reader-page-${index + 1}-200-left-top.png`), animations: 'disabled' });
+        const end = await pan.evaluate(el => { el.scrollTop = el.scrollHeight; el.scrollLeft = el.scrollWidth; return { x: el.scrollLeft, y: el.scrollTop, maxX: el.scrollWidth - el.clientWidth, maxY: el.scrollHeight - el.clientHeight }; });
+        assert.ok(Math.abs(end.x - end.maxX) <= 1 && Math.abs(end.y - end.maxY) <= 1, `${name}: page ${index + 1} 200% far edges reachable`);
+        await page.screenshot({ path: resolve(output, `${name}-reader-page-${index + 1}-200-right-bottom.png`), animations: 'disabled' });
+        readerPages.push({ page: card.sourceMaterial.pages[index], zoom: 2, start, end });
+      }
+    }
     await dialog.locator('.mb-source-reader-close').click();
 
     await frame.getByRole('button', { name: 'Reveal the marking scheme', exact: true }).click();
@@ -263,7 +307,7 @@ try {
       }
       assert.equal(await scheme.locator('button[aria-pressed="true"]').count(), 0);
     }
-    results.push({ id: card.id, width, theme, exactQuestion: true, geometry, renderedPages, source: card.sourceMaterial, figureEnlarged, panning, readerBottom, revealed: true, claims, assessmentChecks });
+    results.push({ id: card.id, width, theme, exactQuestion: true, geometry, renderedPages, source: card.sourceMaterial, figureEnlarged, panning, readerBottom, readerPages, revealed: true, claims, assessmentChecks });
     console.log(`CLASSICAL ${name}: exact question, real source reader and marking scheme opened`);
   }
   assert.equal(results.length, cases.length * 4);
