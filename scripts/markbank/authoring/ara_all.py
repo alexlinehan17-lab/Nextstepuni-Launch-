@@ -92,6 +92,7 @@ LANE_SITTINGS = (
     (2025, 'hl'),
     (2025, 'ol'),
     (2024, 'hl'),
+    (2024, 'ol'),
 ) + tuple(
     # A review build may name more ("2026-hl,2026-ol"); never committed so.
     (int(y), l) for y, l in (x.split('-') for x in

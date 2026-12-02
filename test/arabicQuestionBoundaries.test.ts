@@ -39,8 +39,8 @@ print(json.dumps({'count': len(p.leaves), 'asks': {str(a.question) + (a.letter o
     const proof = JSON.parse(readFileSync(`${folder}arabic-preservation-proposal.json`, 'utf8'));
     const cards = JSON.parse(readFileSync('scripts/markbank/authored/arabic.json', 'utf8'));
     const byId = new Map(cards.map((card: { id: string }) => [card.id, card]));
-    expect(cards).toHaveLength(360);
-    expect(byId.size).toBe(360);
+    expect(cards).toHaveLength(372);
+    expect(byId.size).toBe(372);
     expect(proof.changes).toHaveLength(71);
     for (const change of proof.changes) {
       expect(byId.get(change.id)).toEqual(change.after);

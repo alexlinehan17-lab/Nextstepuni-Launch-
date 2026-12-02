@@ -6692,6 +6692,1394 @@
   }
  },
  {
+  "id": "ara-2024-ol-q5",
+  "kind": "rubric",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2024,
+  "section": "1",
+  "topicId": "arabic-3-6",
+  "conceptId": "ara-directed-writing-5",
+  "questionRef": "2024 OL Q5",
+  "questionText": "تحدث عن مفهوم الصداقة معتمدًا على أفكار النص أعلاه. اكتب حوالي ٤٠ كلمة عن ذلك.",
+  "totalMarks": 30,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [
+    "تجدر الإشارة إلى:",
+    "• الصداقة علاقة معروفة منذ القدم.",
+    "• مشاركة الصديق الهموم والأفكار."
+   ],
+   "criteria": [
+    {
+     "id": "communication",
+     "label": "Communication and Content",
+     "maxMarks": 20,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ],
+     "guidance": []
+    },
+    {
+     "id": "knowledge",
+     "label": "Knowledge and Application of Language",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": []
+    },
+    {
+     "id": "accuracy",
+     "label": "Accuracy of Language",
+     "maxMarks": 4,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "guidance": []
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+    "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+   ]
+  },
+  "schemePages": [
+   4
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "الجزء الأول — PART 1",
+   "title": "Part 1 reading passage — answer in Arabic",
+   "pages": [
+    3,
+    4,
+    5
+   ],
+   "attribution": "SEC Arabic 2024 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left.",
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0,
+      0.084388,
+      1,
+      0.875275
+     ]
+    },
+    {
+     "p": 4,
+     "r": [
+      0,
+      0.083761,
+      1,
+      0.282443
+     ]
+    },
+    {
+     "p": 5,
+     "r": [
+      0,
+      0.578504,
+      1,
+      0.65726
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "ara-2024-ol-q6",
+  "kind": "rubric",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2024,
+  "section": "1",
+  "topicId": "arabic-3-6",
+  "conceptId": "ara-directed-writing-6",
+  "questionRef": "2024 OL Q6",
+  "questionText": "بينّ من خلال النص أعلاه عن أهمية الصداقة في حياة الإنسان في حوالي ٤٠ كلمة واعط أمثلة من حياتك اليومية.",
+  "totalMarks": 30,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [
+    "تجدر الإشارة إلى:",
+    "• تعزيز الصداقة للصحة العقلية.",
+    "• تعزيز الصداقة للصحة النفسية.",
+    "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+   ],
+   "criteria": [
+    {
+     "id": "communication",
+     "label": "Communication and Content",
+     "maxMarks": 20,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ],
+     "guidance": []
+    },
+    {
+     "id": "knowledge",
+     "label": "Knowledge and Application of Language",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": []
+    },
+    {
+     "id": "accuracy",
+     "label": "Accuracy of Language",
+     "maxMarks": 4,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "guidance": []
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+    "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+   ]
+  },
+  "schemePages": [
+   5
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "الجزء الأول — PART 1",
+   "title": "Part 1 reading passage — answer in Arabic",
+   "pages": [
+    3,
+    4,
+    5
+   ],
+   "attribution": "SEC Arabic 2024 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left.",
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0,
+      0.084388,
+      1,
+      0.875275
+     ]
+    },
+    {
+     "p": 4,
+     "r": [
+      0,
+      0.083761,
+      1,
+      0.282443
+     ]
+    },
+    {
+     "p": 5,
+     "r": [
+      0,
+      0.665098,
+      1,
+      0.730778
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "ara-2024-ol-q7-a",
+  "kind": "rubric",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2024,
+  "section": "2",
+  "topicId": "arabic-6-0",
+  "conceptId": "ara-literature-7-a",
+  "questionRef": "2024 OL Q7(a)",
+  "questionText": "اشرح بحوالي ٤٠ كلمة ٣ وصايا من الوصايا التي أوصى بها الله سبحانه وتعالى في آياته الكريمة أعلاه.",
+  "stem": "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+  "totalMarks": 35,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [
+    "تجدر الإشارة إلى:",
+    "• لا تقربوا مال اليتيم.",
+    "• اوفوا الكيل والميزان.",
+    "• لا تشركوا بالله شيئًا بالوالدين احساناً.",
+    "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+   ],
+   "criteria": [
+    {
+     "id": "communication",
+     "label": "Communication and Content",
+     "maxMarks": 24,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ],
+     "guidance": []
+    },
+    {
+     "id": "knowledge",
+     "label": "Knowledge and Application of Language",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": []
+    },
+    {
+     "id": "accuracy",
+     "label": "Accuracy of Language",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "guidance": []
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+    "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+   ]
+  },
+  "schemePages": [
+   6
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "الجزء الثاني — PART 2",
+   "title": "Question 7 — answer in Arabic",
+   "pages": [
+    6,
+    7
+   ],
+   "attribution": "SEC Arabic 2024 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0,
+      0.125447,
+      1,
+      0.86829
+     ]
+    },
+    {
+     "p": 7,
+     "r": [
+      0,
+      0.08397,
+      1,
+      0.14965
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "ara-2024-ol-q7-b",
+  "kind": "rubric",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2024,
+  "section": "2",
+  "topicId": "arabic-6-0",
+  "conceptId": "ara-literature-7-b",
+  "questionRef": "2024 OL Q7(b)",
+  "questionText": "ما هو موقف الإسلام تجاه العدل في الآيات الكريمة أعلاه. أكتب ٤٠ كلمة عن ذلك.",
+  "stem": "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+  "totalMarks": 35,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [
+    "تجدر الإشارة إلى التكلم عن:",
+    "• العدل بين الناس.",
+    "• قول الحق حتى وإن كان الحكم ضد القريب.",
+    "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+   ],
+   "criteria": [
+    {
+     "id": "communication",
+     "label": "Communication and Content",
+     "maxMarks": 24,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ],
+     "guidance": []
+    },
+    {
+     "id": "knowledge",
+     "label": "Knowledge and Application of Language",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": []
+    },
+    {
+     "id": "accuracy",
+     "label": "Accuracy of Language",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "guidance": []
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+    "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+   ]
+  },
+  "schemePages": [
+   7
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "الجزء الثاني — PART 2",
+   "title": "Question 7 — answer in Arabic",
+   "pages": [
+    6,
+    7
+   ],
+   "attribution": "SEC Arabic 2024 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0,
+      0.125447,
+      1,
+      0.86829
+     ]
+    },
+    {
+     "p": 7,
+     "r": [
+      0,
+      0.198986,
+      1,
+      0.274238
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "ara-2024-ol-q7-c",
+  "kind": "rubric",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2024,
+  "section": "2",
+  "topicId": "arabic-6-0",
+  "conceptId": "ara-literature-7-c",
+  "questionRef": "2024 OL Q7(c)",
+  "questionText": "حدد بأسلوبك الخاص وبما يعادل ٤٠ كلمة كيف يمكن للفرد أن يطبق هذه الوصايا في حياته اليومية.",
+  "stem": "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+  "totalMarks": 35,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [
+    "تجدر الإشارة إلى أن:ّ",
+    "• اتباع هذه الوصايا في حياتنا اليومية من اجل تطوّر المجتمع وازدهاره.",
+    "• اعتبار هذه الوصايا أساس ومرجع لتعامل الناس في المجتمع.",
+    "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+   ],
+   "criteria": [
+    {
+     "id": "communication",
+     "label": "Communication and Content",
+     "maxMarks": 24,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ],
+     "guidance": []
+    },
+    {
+     "id": "knowledge",
+     "label": "Knowledge and Application of Language",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": []
+    },
+    {
+     "id": "accuracy",
+     "label": "Accuracy of Language",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "guidance": []
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+    "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+   ]
+  },
+  "schemePages": [
+   8
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "الجزء الثاني — PART 2",
+   "title": "Question 7 — answer in Arabic",
+   "pages": [
+    6,
+    7
+   ],
+   "attribution": "SEC Arabic 2024 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0,
+      0.125447,
+      1,
+      0.86829
+     ]
+    },
+    {
+     "p": 7,
+     "r": [
+      0,
+      0.281998,
+      1,
+      0.347679
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "ara-2024-ol-q8-a",
+  "kind": "rubric",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2024,
+  "section": "2",
+  "topicId": "arabic-6-1",
+  "conceptId": "ara-literature-8-a",
+  "questionRef": "2024 OL Q8(a)",
+  "questionText": "وضح بما يقارب ٤٠ كلمة كيف وصفت الخنساء أخاها في الأبيات أعلاه.",
+  "stem": "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+  "totalMarks": 35,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [
+    "تجدر الإشارة إلى:",
+    "• الوصف بالشجاعة والهمة والقيادة.",
+    "• كونه مقدام لا يخشى الموت.",
+    "• الدفاع عن أهله بكل ما به من قوة.",
+    "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+   ],
+   "criteria": [
+    {
+     "id": "communication",
+     "label": "Communication and Content",
+     "maxMarks": 24,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ],
+     "guidance": []
+    },
+    {
+     "id": "knowledge",
+     "label": "Knowledge and Application of Language",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": []
+    },
+    {
+     "id": "accuracy",
+     "label": "Accuracy of Language",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "guidance": []
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+    "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+   ]
+  },
+  "schemePages": [
+   9
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "الجزء الثاني — PART 2",
+   "title": "Question 8 — answer in Arabic",
+   "pages": [
+    8
+   ],
+   "attribution": "SEC Arabic 2024 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0,
+      0.08397,
+      1,
+      0.615782
+     ]
+    },
+    {
+     "p": 8,
+     "r": [
+      0,
+      0.664909,
+      1,
+      0.698841
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "ara-2024-ol-q8-b",
+  "kind": "rubric",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2024,
+  "section": "2",
+  "topicId": "arabic-6-1",
+  "conceptId": "ara-literature-8-b",
+  "questionRef": "2024 OL Q8(b)",
+  "questionText": "اكتب ٤٠ كلمة عن حسرة الخنساء ودور العين كوصف أدبي في شعرها.",
+  "stem": "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+  "totalMarks": 35,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [
+    "تجدر الإشارة إلى:",
+    "• تصوير العين لحالة الحزن الشديد والولع لفقدان الاخ.",
+    "• فيض الدموع من العيون لشدة الحزن.",
+    "• تكرار كلمة العين للتعبير عن ذلك.",
+    "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+   ],
+   "criteria": [
+    {
+     "id": "communication",
+     "label": "Communication and Content",
+     "maxMarks": 24,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ],
+     "guidance": []
+    },
+    {
+     "id": "knowledge",
+     "label": "Knowledge and Application of Language",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": []
+    },
+    {
+     "id": "accuracy",
+     "label": "Accuracy of Language",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "guidance": []
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+    "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+   ]
+  },
+  "schemePages": [
+   10
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "الجزء الثاني — PART 2",
+   "title": "Question 8 — answer in Arabic",
+   "pages": [
+    8
+   ],
+   "attribution": "SEC Arabic 2024 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0,
+      0.08397,
+      1,
+      0.615782
+     ]
+    },
+    {
+     "p": 8,
+     "r": [
+      0,
+      0.706354,
+      1,
+      0.740286
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "ara-2024-ol-q8-c",
+  "kind": "rubric",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2024,
+  "section": "2",
+  "topicId": "arabic-6-1",
+  "conceptId": "ara-literature-8-c",
+  "questionRef": "2024 OL Q8(c)",
+  "questionText": "تعدّ الخنساء من أبرز الشعراء العرب في العصر الجاهلي. صف بما يقارب ٤٠ كلمة خصائص الندب في مراثي الخنساء مستعينًا بالأبيات أعلاه.",
+  "stem": "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+  "totalMarks": 35,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [
+    "تعتمد على دراسة الطالب لشعر الخنساء بشكل عام.",
+    "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+   ],
+   "criteria": [
+    {
+     "id": "communication",
+     "label": "Communication and Content",
+     "maxMarks": 24,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ],
+     "guidance": []
+    },
+    {
+     "id": "knowledge",
+     "label": "Knowledge and Application of Language",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": []
+    },
+    {
+     "id": "accuracy",
+     "label": "Accuracy of Language",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "guidance": []
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+    "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+   ]
+  },
+  "schemePages": [
+   11
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "الجزء الثاني — PART 2",
+   "title": "Question 8 — answer in Arabic",
+   "pages": [
+    8
+   ],
+   "attribution": "SEC Arabic 2024 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0,
+      0.08397,
+      1,
+      0.615782
+     ]
+    },
+    {
+     "p": 8,
+     "r": [
+      0,
+      0.747936,
+      1,
+      0.813904
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "ara-2024-ol-q9-a",
+  "kind": "rubric",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2024,
+  "section": "2",
+  "topicId": "arabic-6-2",
+  "conceptId": "ara-literature-9-a",
+  "questionRef": "2024 OL Q9(a)",
+  "questionText": "ما مدى أهمية الخبر الذي جاءت به الطفلة في النص؟ اكتب ٤٠ كلمة عن ذلك.",
+  "stem": "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+  "totalMarks": 35,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [
+    "تجدر الإشارة إلى:",
+    "• الخبر عن ابن محجوب.",
+    "• انتظار محجوب أي خبر عن ابنه.",
+    "• شعوره بالأمل واليأس في الوقت نفسه.",
+    "• عدم التفريق بين الطلاب.",
+    "(Accept 4)"
+   ],
+   "criteria": [
+    {
+     "id": "communication",
+     "label": "Communication and Content",
+     "maxMarks": 24,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ],
+     "guidance": []
+    },
+    {
+     "id": "knowledge",
+     "label": "Knowledge and Application of Language",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": []
+    },
+    {
+     "id": "accuracy",
+     "label": "Accuracy of Language",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "guidance": []
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+    "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+   ]
+  },
+  "schemePages": [
+   12
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "الجزء الثاني — PART 2",
+   "title": "Question 9 — answer in Arabic",
+   "pages": [
+    9
+   ],
+   "attribution": "SEC Arabic 2024 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0,
+      0.08397,
+      1,
+      0.419959
+     ]
+    },
+    {
+     "p": 9,
+     "r": [
+      0,
+      0.426013,
+      1,
+      0.501264
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "ara-2024-ol-q9-b",
+  "kind": "rubric",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2024,
+  "section": "2",
+  "topicId": "arabic-6-2",
+  "conceptId": "ara-literature-9-b",
+  "questionRef": "2024 OL Q9(b)",
+  "questionText": "صف شعور محجوب عند استلامه الخبر. اكتب ٤٠ كلمة عن ذلك.",
+  "stem": "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+  "totalMarks": 35,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [
+    "• الاعتماد على قراءة الطالب.",
+    "(Accept 4)",
+    "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+   ],
+   "criteria": [
+    {
+     "id": "communication",
+     "label": "Communication and Content",
+     "maxMarks": 24,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ],
+     "guidance": []
+    },
+    {
+     "id": "knowledge",
+     "label": "Knowledge and Application of Language",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": []
+    },
+    {
+     "id": "accuracy",
+     "label": "Accuracy of Language",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "guidance": []
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+    "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+   ]
+  },
+  "schemePages": [
+   13
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "الجزء الثاني — PART 2",
+   "title": "Question 9 — answer in Arabic",
+   "pages": [
+    9
+   ],
+   "attribution": "SEC Arabic 2024 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0,
+      0.08397,
+      1,
+      0.419959
+     ]
+    },
+    {
+     "p": 9,
+     "r": [
+      0,
+      0.509045,
+      1,
+      0.542742
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "ara-2024-ol-q9-c",
+  "kind": "rubric",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2024,
+  "section": "2",
+  "topicId": "arabic-6-2",
+  "conceptId": "ara-literature-9-c",
+  "questionRef": "2024 OL Q9(c)",
+  "questionText": "يتألم محجوب من معاملة ابنه له في القصة. تكلم عن ذلك بما يقارب ٤٠ كلمة.",
+  "stem": "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+  "totalMarks": 35,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [
+    "• الاعتماد على قراءة الطالب.",
+    "(Accept 4)",
+    "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+   ],
+   "criteria": [
+    {
+     "id": "communication",
+     "label": "Communication and Content",
+     "maxMarks": 24,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ],
+     "guidance": []
+    },
+    {
+     "id": "knowledge",
+     "label": "Knowledge and Application of Language",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": []
+    },
+    {
+     "id": "accuracy",
+     "label": "Accuracy of Language",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "guidance": []
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+    "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+   ]
+  },
+  "schemePages": [
+   13
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "الجزء الثاني — PART 2",
+   "title": "Question 9 — answer in Arabic",
+   "pages": [
+    9
+   ],
+   "attribution": "SEC Arabic 2024 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0,
+      0.08397,
+      1,
+      0.419959
+     ]
+    },
+    {
+     "p": 9,
+     "r": [
+      0,
+      0.550573,
+      1,
+      0.625747
+     ]
+    }
+   ]
+  }
+ },
+ {
   "id": "ara-2024-ol-q10-a",
   "subjectId": "arabic",
   "level": "ordinary",
@@ -7246,6 +8634,190 @@
    }
   ],
   "notes": "The scheme splits this ask’s 20 marks over 4 marking points, at 8/4/4/4. The paper prints it on page 11 of the question booklet."
+ },
+ {
+  "id": "ara-2024-ol-q15",
+  "kind": "rubric",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2024,
+  "section": "4",
+  "topicId": "arabic-4-0",
+  "conceptId": "ara-composition",
+  "questionRef": "2024 OL Q15",
+  "questionText": "اكتب ما بين ٣٠٠- ٤٠٠ كلمة في أحد الموضوعات التالية مع مراعاة الاستخدام السليم لعلامات الترقيم، والإملاء، والخط:\n١. \"إن غاب القط العب يا فار!\". اكتب قصة يتناسب مضمونها مع فكرة هذا المثل.\n٢. اكتب عن أجمل برنامج أو مسلسل تلفزيوني شاهدته وصف مشاعرك.\n٣. اكتب ملخصًا لقصة قرأتها ووضح رأيك فيها.\n٤. اكتب موضوعًا تشرح فيه كيف يمكن أن تتطور الفنون في بلدك موضحًا تأثيرها الإيجابي على الفرد والمجتمع.\n٥. تعلمّ اللغات أساس النجاح في الحياة. ناقش هذا الموضوع.\n٦.اكتب بالطريقة التي ترغب فيها مستخدماً عناصر الصورة في الصفحة التالية واصفاً الشخص الذي تراه والنشاط الذي يقوم به.",
+  "totalMarks": 100,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "communication",
+     "label": "Communication and Content",
+     "maxMarks": 60,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60
+     ],
+     "guidance": []
+    },
+    {
+     "id": "knowledge",
+     "label": "Knowledge and Application of Language",
+     "maxMarks": 30,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ],
+     "guidance": []
+    },
+    {
+     "id": "accuracy",
+     "label": "Accuracy of Language",
+     "maxMarks": 10,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "guidance": []
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language."
+   ]
+  },
+  "schemePages": [
+   16
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "الجزء الرابع — PART 4",
+   "title": "Question 15 — answer in Arabic",
+   "pages": [
+    12,
+    13
+   ],
+   "attribution": "SEC Arabic 2024 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "The composition titles exactly as the examination printed them, with the picture the sixth title is written from. Arabic reads right to left.",
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0,
+      0.125865,
+      1,
+      0.568282
+     ]
+    },
+    {
+     "p": 13,
+     "r": [
+      0,
+      0.123278,
+      1,
+      0.511832
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "ara-2025-hl-q1",
