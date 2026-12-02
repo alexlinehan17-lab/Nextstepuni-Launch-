@@ -1,0 +1,53 @@
+{
+  "base": "eb96c1971bf16efe5b6e7ea3334e6c432519dc35",
+  "cards": 372,
+  "changed": 2,
+  "fullObjectsUnchanged": 370,
+  "cardIdsAndOrder": "unchanged",
+  "allPublishedTotalsAndTariffs": "unchanged",
+  "originalUnderline": {
+    "path": "public/exam-figures/arabic/ara-2023-ol-q12-b-line.png",
+    "sha256": "f83e959271d304b024a1ef149fc23be5a7bfc835e0b66599d0322ab494efe591",
+    "unchanged": true
+  },
+  "differences": [
+    {
+      "cardId": "ara-2021-ol-q10-d",
+      "fields": [
+        "questionText",
+        "rows",
+        "sourceMaterial",
+        "additionalSourceMaterials"
+      ],
+      "beforeSha256": "68979c849b0a7f18a2335f0594c5367284b8aafcb18d8934670a8c2e2272b389",
+      "afterSha256": "9cfc80855371d1edc577f67dedf93d925849be428f885ced584ef8e719e96996"
+    },
+    {
+      "cardId": "ara-2023-ol-q12-b",
+      "fields": [
+        "sourceMaterial",
+        "additionalSourceMaterials"
+      ],
+      "beforeSha256": "ff84d8842b1cbddf27ffcae3448f0ce799d66aead9df8ab925e0ae0e9a06148c",
+      "afterSha256": "44165dad4ce86e7c448158dc7e15caa1b08b30012e208f66030b1b662c004104"
+    }
+  ],
+  "approvedFrame": {
+    "runId": 46868709674,
+    "qaHead": "0067fa0d9b4511703d5a86fd6d44f3da1fe2830d",
+    "receipt": "arabic-visual-20261202.json",
+    "equivalence": [
+      {
+        "cardId": "ara-2021-ol-q10-d",
+        "allContentAndRulesExactAcceptedQa": true,
+        "fullRuntimeObjectExact": true
+      },
+      {
+        "cardId": "ara-2023-ol-q12-b",
+        "allContentAndRulesExactAcceptedQa": true,
+        "fullRuntimeObjectExact": true
+      }
+    ]
+  },
+  "release": "Pending current-head tests, CI, merge and live verification"
+}
