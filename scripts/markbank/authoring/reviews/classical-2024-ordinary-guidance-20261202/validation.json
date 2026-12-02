@@ -1,0 +1,71 @@
+{
+  "pipeline": [
+    {
+      "step": "author",
+      "exitCode": 0
+    },
+    {
+      "step": "build",
+      "exitCode": 0
+    },
+    {
+      "step": "atlas",
+      "exitCode": 0
+    },
+    {
+      "step": "reconcile",
+      "exitCode": 120
+    },
+    {
+      "step": "verify",
+      "exitCode": 0
+    },
+    {
+      "step": "atlas-presence",
+      "exitCode": 0
+    },
+    {
+      "step": "showcase",
+      "exitCode": 0
+    },
+    {
+      "step": "tests",
+      "exitCode": 0
+    },
+    {
+      "step": "types",
+      "exitCode": 0
+    },
+    {
+      "step": "lint",
+      "exitCode": 0
+    }
+  ],
+  "tests": {
+    "suites": 10,
+    "passed": 370
+  },
+  "canonicalCards": 625,
+  "dropped": 0,
+  "unplaced": 0,
+  "fullDeckAndCurriculum": "Prior1e486 passed280 exact-source tests; corrected source successor CI pending.",
+  "independentReview": "Pending",
+  "approvedFrameReview": "Pending",
+  "live": false,
+  "zeroLegendCorrection": {
+    "status": "LOCAL_PASS_REPLAY_PENDING",
+    "canonicalCards": 625,
+    "dropped": 0,
+    "unplaced": 0,
+    "tests": 371,
+    "suites": 10,
+    "configuredTypes": "PASS",
+    "lint": "PASS",
+    "prior602Preserved": true,
+    "redRegression": "EXPECTED_FAIL",
+    "firstRetryFailure": "test caller omitted .claims; corrected; no scoring-code change",
+    "correctedExactSourceCI": "pending",
+    "correctedBrowserReplay": "pending",
+    "pipeline": "zero-legend-exits.jsonl; zero-legend-retry-exits.jsonl"
+  }
+}

@@ -7805,4 +7805,959 @@ export const CARDS: SecCard[] = [
           "presentationNote": "The original printed source required for this question."
     },
   } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2024-ol-q1a", topicId: "classical-studies-3-0", conceptId: "complete-table-based-image-image",
+    section: "A", questionRef: "2024 OL Q1(a)",
+    stem: "Image A shows an Olympian god and Image B shows an Olympian goddess.",
+    questionText: "Complete the table below based on Image A and Image B.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 10, contextNote: "The scheme reads: “10 marks, 2 marks each”", permittedMarks: [0,2,4,6,8,10], parts: [{"id":"a-greek","verbatim":"Image A — Greek Name","marks":2,"permittedMarks":[0,2]},{"id":"a-symbol","verbatim":"Image A — Symbol","marks":2,"permittedMarks":[0,2]},{"id":"b-greek","verbatim":"Image B — Greek Name","marks":2,"permittedMarks":[0,2]},{"id":"b-roman","verbatim":"Image B — Roman Name","marks":2,"permittedMarks":[0,2]},{"id":"b-symbol","verbatim":"Image B — Symbol","marks":2,"permittedMarks":[0,2]}], unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Images A and B",
+          "title": "Images A and B",
+          "pages": [
+                1
+          ],
+          "regions": [
+                {
+                      "p": 1,
+                      "r": [
+                            0.125,
+                            0.411,
+                            0.909,
+                            0.9
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008GLP0004BV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Ordinary Level, Paper X — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+    questionFigure: {
+          "candId": "classical-studies-2024-ol-q1a-question-grid",
+          "src": "/exam-figures/classical-studies/2024/ordinary/guidance-q1a-question-grid.png",
+          "srcHash": "e5a4e48477f174c61d499d118e8dce7c",
+          "alt": "The original introduction, question and table, with Mercury already supplied and five blank cells.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+          "includesPrompt": true
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2024-ol-q1b", topicId: "classical-studies-3-0", conceptId: "image-like-more-reasons-based-details",
+    section: "A", questionRef: "2024 OL Q1(b)",
+    stem: "Image A shows an Olympian god and Image B shows an Olympian goddess.",
+    questionText: "Which image do you like more? Give reasons for your answer based on details from Image A or Image B.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "10 marks, banded: 1-5: very basic/basic (general); 6-10: partial/full (specific details).", marks: 10, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Images A and B",
+          "title": "Images A and B",
+          "pages": [
+                1
+          ],
+          "regions": [
+                {
+                      "p": 1,
+                      "r": [
+                            0.125,
+                            0.411,
+                            0.909,
+                            0.9
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008GLP0004BV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Ordinary Level, Paper X — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+    questionFigure: {
+          "candId": "classical-studies-2024-ol-images-a-b",
+          "src": "/exam-figures/classical-studies/2024/ordinary/guidance-images-a-b.png",
+          "srcHash": "7d001c8df61537a868472df877c29655",
+          "alt": "Images A and B: the original Olympian god and goddess.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Ordinary Level, Paper X — © State Examinations Commission.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2024-ol-q2a", topicId: "classical-studies-3-1", conceptId: "architectural-features-temple-image-support-diagram",
+    section: "A", questionRef: "2024 OL Q2(a)",
+    stem: "Image C shows a reconstruction of a Greek temple.",
+    questionText: "Describe any two architectural features of the temple in Image C. You may support your answer with a diagram.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "10 marks, 1 mark for each feature, 1-4 marks for each description (based on level of detail)", marks: 10, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10], parts: [{"id":"feature-1","verbatim":"Name of Feature 1","marks":1,"permittedMarks":[0,1]},{"id":"description-1","verbatim":"Description 1","marks":4,"permittedMarks":[0,1,2,3,4]},{"id":"feature-2","verbatim":"Name of Feature 2","marks":1,"permittedMarks":[0,1]},{"id":"description-2","verbatim":"Description 2","marks":4,"permittedMarks":[0,1,2,3,4]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "Printed Question",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.09,
+                            0.091,
+                            0.91,
+                            0.875
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+    questionFigure: {
+          "candId": "classical-studies-2024-ol-image-c",
+          "src": "/exam-figures/classical-studies/2024/ordinary/guidance-image-c.png",
+          "srcHash": "444f561047f880c426cb9c213e07fcad",
+          "alt": "Image C: the complete Greek temple reconstruction.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Ordinary Level, Paper X — © State Examinations Commission.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2024-ol-q3a", topicId: "classical-studies-1-0", conceptId: "chorus-doing-image",
+    section: "A", questionRef: "2024 OL Q3(a)",
+    stem: "Image D is vase painting of a Chorus in a Greek Tragedy.",
+    questionText: "What is the Chorus doing in Image D?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "1-4 marks (based on level of detail): any one valid point", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image D",
+          "title": "Image D",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.12,
+                            0.514,
+                            0.869,
+                            0.901
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008GLP0004BV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Ordinary Level, Paper X — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+    questionFigure: {
+          "candId": "classical-studies-2024-ol-image-d",
+          "src": "/exam-figures/classical-studies/2024/ordinary/guidance-image-d.png",
+          "srcHash": "94f7a97e3a3dc149048555bdce35f2dc",
+          "alt": "Image D: the complete vase painting of a Chorus.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Ordinary Level, Paper X — © State Examinations Commission.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2024-ol-q4a", topicId: "classical-studies-1-1", conceptId: "list-similarities-design-theatres-image-image",
+    section: "A", questionRef: "2024 OL Q4(a)",
+    stem: "Image E is a reconstruction of the Theatre of Dionysus in Athens. Image F is a photograph of The Everyman Theatre in Cork.",
+    questionText: "List three similarities in the design of the theatres in Image E and Image F.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "6 marks, 2 marks each valid point.", marks: 6, permittedMarks: [0,2,4,6], parts: [{"id":"point-1","verbatim":"Similarity 1","marks":2,"permittedMarks":[0,2]},{"id":"point-2","verbatim":"Similarity 2","marks":2,"permittedMarks":[0,2]},{"id":"point-3","verbatim":"Similarity 3","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Images E and F",
+          "title": "Images E and F",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.04,
+                            0.108,
+                            0.96,
+                            0.83
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008GLP0004BV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Ordinary Level, Paper X — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+    questionFigure: {
+          "candId": "classical-studies-2024-ol-images-e-f",
+          "src": "/exam-figures/classical-studies/2024/ordinary/guidance-images-e-f.png",
+          "srcHash": "d882703e8a8f630ec05bc3a3380c5f28",
+          "alt": "Images E and F: the complete Theatre of Dionysus reconstruction and Everyman Theatre photograph.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Ordinary Level, Paper X — © State Examinations Commission.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2024-ol-q5a", topicId: "classical-studies-0-3", conceptId: "agree-artist-portrayed-odysseus-image-reasons",
+    section: "A", questionRef: "2024 OL Q5(a)",
+    stem: "Image G shows Odysseus and Calypso in a scene from Homer’s Odyssey.",
+    questionText: "Do you agree with how the artist has portrayed Odysseus in Image G? Give reasons for your answer based on Image G and your study of the Odyssey.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "10 marks, banded: 1-5: very basic/basic (general); 6-10: partial/full (specific details).", marks: 10, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image G",
+          "title": "Image G",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.13,
+                            0.109,
+                            0.845,
+                            0.885
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008GLP0004BV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Ordinary Level, Paper X — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+    questionFigure: {
+          "candId": "classical-studies-2024-ol-image-g",
+          "src": "/exam-figures/classical-studies/2024/ordinary/guidance-image-g.png",
+          "srcHash": "80612ed6b5ba8a6149c34d441c3ad1ac",
+          "alt": "Image G: all three panels showing Odysseus and Calypso.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Ordinary Level, Paper X — © State Examinations Commission.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2024-ol-q5b", topicId: "classical-studies-0-3", conceptId: "calypso-helps-odysseus-odyssey",
+    section: "A", questionRef: "2024 OL Q5(b)",
+    questionText: "Explain how Calypso helps Odysseus in the Odyssey.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "5 marks, any valid point, fully correct, or 2 marks for an inaccurate or partially valid.", marks: 5, permittedMarks: [0,2,5] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "Printed Question",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.09,
+                            0.357,
+                            0.91,
+                            0.374
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2024-ol-q7c-i", topicId: "classical-studies-0-4", conceptId: "where-does-dido-live-carthage-rome",
+    section: "A", questionRef: "2024 OL Q7(c)(i)",
+    questionText: "Where does Dido live? ☐ Carthage ☐ Rome ☐ Troy",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 2, contextNote: "The scheme reads: “10 marks, 2 marks each.”", permittedMarks: [0,2], unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "Printed Question",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.135,
+                            0.4,
+                            0.85,
+                            0.456
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+    questionFigure: {
+          "candId": "classical-studies-2024-ol-q7c-i-question",
+          "src": "/exam-figures/classical-studies/2024/ordinary/guidance-q7c-i-question.png",
+          "srcHash": "ec7995f173a4b19c1d63059978ff8b7f",
+          "alt": "The original q7c-i task and its three unselected answer boxes.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+          "includesPrompt": true
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2024-ol-q7c-ii", topicId: "classical-studies-0-4", conceptId: "who-dido-queen-maid-mother-queen",
+    section: "A", questionRef: "2024 OL Q7(c)(ii)",
+    questionText: "Who is Dido? ☐ the queen’s maid ☐ mother of the queen ☐ the queen",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 2, contextNote: "The scheme reads: “10 marks, 2 marks each.”", permittedMarks: [0,2], unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "Printed Question",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.135,
+                            0.47,
+                            0.85,
+                            0.523
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+    questionFigure: {
+          "candId": "classical-studies-2024-ol-q7c-ii-question",
+          "src": "/exam-figures/classical-studies/2024/ordinary/guidance-q7c-ii-question.png",
+          "srcHash": "65c46bb70bb564ef29179922517dc5e8",
+          "alt": "The original q7c-ii task and its three unselected answer boxes.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+          "includesPrompt": true
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2024-ol-q7c-iii", topicId: "classical-studies-0-4", conceptId: "goddess-supports-dido-diana-juno-venus",
+    section: "A", questionRef: "2024 OL Q7(c)(iii)",
+    questionText: "Which goddess supports Dido? ☐ Diana ☐ Juno ☐ Venus",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 2, contextNote: "The scheme reads: “10 marks, 2 marks each.”", permittedMarks: [0,2], unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "Printed Question",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.135,
+                            0.54,
+                            0.85,
+                            0.591
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+    questionFigure: {
+          "candId": "classical-studies-2024-ol-q7c-iii-question",
+          "src": "/exam-figures/classical-studies/2024/ordinary/guidance-q7c-iii-question.png",
+          "srcHash": "8b19bf6a8013b6155bf3a16d9c2eb865",
+          "alt": "The original q7c-iii task and its three unselected answer boxes.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+          "includesPrompt": true
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2024-ol-q7c-iv", topicId: "classical-studies-0-4", conceptId: "who-dido-sister-lavinia-anna-creusa",
+    section: "A", questionRef: "2024 OL Q7(c)(iv)",
+    questionText: "Who is Dido’s sister? ☐ Lavinia ☐ Anna ☐ Creusa",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 2, contextNote: "The scheme reads: “10 marks, 2 marks each.”", permittedMarks: [0,2], unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "Printed Question",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.135,
+                            0.608,
+                            0.85,
+                            0.66
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+    questionFigure: {
+          "candId": "classical-studies-2024-ol-q7c-iv-question",
+          "src": "/exam-figures/classical-studies/2024/ordinary/guidance-q7c-iv-question.png",
+          "srcHash": "21532589e47c891265e0374f3ec96806",
+          "alt": "The original q7c-iv task and its three unselected answer boxes.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+          "includesPrompt": true
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2024-ol-q7c-v", topicId: "classical-studies-0-4", conceptId: "does-dido-die-childbirth-drowning-suicide",
+    section: "A", questionRef: "2024 OL Q7(c)(v)",
+    questionText: "How does Dido die? ☐ childbirth ☐ drowning ☐ suicide",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 2, contextNote: "The scheme reads: “10 marks, 2 marks each.”", permittedMarks: [0,2], unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "Printed Question",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.135,
+                            0.678,
+                            0.85,
+                            0.727
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+    questionFigure: {
+          "candId": "classical-studies-2024-ol-q7c-v-question",
+          "src": "/exam-figures/classical-studies/2024/ordinary/guidance-q7c-v-question.png",
+          "srcHash": "927ba3174d72148919a4cbf93e004aa3",
+          "alt": "The original q7c-v task and its three unselected answer boxes.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+          "includesPrompt": true
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2024-ol-q8a", topicId: "classical-studies-3-3", conceptId: "list-pieces-advice-horace-gives",
+    section: "A", questionRef: "2024 OL Q8(a)",
+    stem: "Read this extract from Horace’s Odes 1.11:\nBe truthful, strain the wine, and scale back your long hopes to a short period.\nWhile we speak, envious time will have already fled:\nseize the day, trusting as little as possible in the next day.",
+    questionText: "List three pieces of advice that Horace gives in this extract.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 6, contextNote: "The scheme reads: “6 marks, 2 marks each”", permittedMarks: [0,2,4,6], parts: [{"id":"advice-1","verbatim":"Piece of advice 1","marks":2,"permittedMarks":[0,2]},{"id":"advice-2","verbatim":"Piece of advice 2","marks":2,"permittedMarks":[0,2]},{"id":"advice-3","verbatim":"Piece of advice 3","marks":2,"permittedMarks":[0,2]}], unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "Printed Question",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.09,
+                            0.091,
+                            0.91,
+                            0.181
+                      ]
+                },
+                {
+                      "p": 12,
+                      "r": [
+                            0.09,
+                            0.194,
+                            0.91,
+                            0.21
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2024-ol-q9a", topicId: "classical-studies-2-4", conceptId: "own-words-these-opening-lines-mean",
+    section: "A", questionRef: "2024 OL Q9(a)",
+    stem: "Read this extract from the opening of Plutarch’s The Age of Alexander:\n\nFor it is not Histories that I am writing, but Lives; and in the most illustrious deeds there is not always a manifestation of virtue or vice. A slight thing like a phrase or a jest often makes a greater revelation of character than battles when thousands fall.",
+    questionText: "In your own words, explain what these opening lines mean.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "8 marks, banded: 1-4: very basic/basic (general); 5-8: partial/full (specific details, link to wider context of biography vs history).", marks: 8, permittedMarks: [0,1,2,3,4,5,6,7,8] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "Printed Question",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.09,
+                            0.091,
+                            0.91,
+                            0.182
+                      ]
+                },
+                {
+                      "p": 13,
+                      "r": [
+                            0.09,
+                            0.192,
+                            0.91,
+                            0.206
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2024-ol-q9b", topicId: "classical-studies-2-2", conceptId: "brief-account-non-military-event-life",
+    section: "A", questionRef: "2024 OL Q9(b)",
+    questionText: "Give a brief account of a non-military event in the life of Julius Caesar or Alexander the Great.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "15 marks, banded: 1-6: very basic; 7-11: basic/incomplete; 12-15: partial/full (based on level of detail, amount of knowledge/ quality of understanding)", marks: 15, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "Printed Question",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.09,
+                            0.34,
+                            0.91,
+                            0.362
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2024-ol-q9c", topicId: "classical-studies-2-2", conceptId: "did-learn-caesar-alexander-event-answered",
+    section: "A", questionRef: "2024 OL Q9(c)",
+    stem: "Event from part (b): a non-military event in the life of Julius Caesar or Alexander the Great.",
+    questionText: "What did you learn about Caesar or Alexander from the event you answered for part (b)?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "4 marks: any one valid point", marks: 4, permittedMarks: [0,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "Printed Question",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.09,
+                            0.678,
+                            0.91,
+                            0.695
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2024-ol-q9d", topicId: "classical-studies-2-4", conceptId: "write-type-text-next-its-definition",
+    section: "A", questionRef: "2024 OL Q9(d)",
+    questionText: "Write the name of each type of text next to its definition below: Biography, Epic, History. A narrative of past events about a particular region, period, person, etc. A long poem, usually centred upon a hero, narrated in an elevated style. A detailed account of a person’s life.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 3, contextNote: "The scheme reads: “3 marks, 1 mark each”", permittedMarks: [0,1,2,3], parts: [{"id":"definition-1","verbatim":"Definition 1","marks":1,"permittedMarks":[0,1]},{"id":"definition-2","verbatim":"Definition 2","marks":1,"permittedMarks":[0,1]},{"id":"definition-3","verbatim":"Definition 3","marks":1,"permittedMarks":[0,1]}], unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "Printed Question",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.09,
+                            0.773,
+                            0.91,
+                            0.883
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+    questionFigure: {
+          "candId": "classical-studies-2024-ol-q9d-question-grid",
+          "src": "/exam-figures/classical-studies/2024/ordinary/guidance-q9d-question-grid.png",
+          "srcHash": "05dce065adce2eb131190931bf1d4e30",
+          "alt": "The original question, three text types and all three definitions with blank answer cells.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+          "includesPrompt": true
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2024-ol-q11a", topicId: "classical-studies-1-3", conceptId: "choose-image-image-four-architectural-elements",
+    section: "B", questionRef: "2024 OL Q11(a)",
+    questionText: "Choose Image Y or Image Z.\n\n(i) Name any four architectural elements in Image Y.\n\nOR\n\n(ii) Name any four architectural elements in Image Z.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "20 marks, 5 marks each term in (i) or (ii) - any valid term or accurate description of architectural element, e.g. (i) arch, arcade, velarium, arena, emperor’s box, etc. (ii) spina, obelisk, carceres, turning post, etc.", marks: 20, permittedMarks: [0,5,10,15,20], parts: [{"id":"element-1","verbatim":"Architectural element 1","marks":5,"permittedMarks":[0,5]},{"id":"element-2","verbatim":"Architectural element 2","marks":5,"permittedMarks":[0,5]},{"id":"element-3","verbatim":"Architectural element 3","marks":5,"permittedMarks":[0,5]},{"id":"element-4","verbatim":"Architectural element 4","marks":5,"permittedMarks":[0,5]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Images Y and Z",
+          "title": "Images Y and Z",
+          "pages": [
+                16,
+                17
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.09,
+                            0.189,
+                            0.91,
+                            0.815
+                      ]
+                },
+                {
+                      "p": 17,
+                      "r": [
+                            0.09,
+                            0.066,
+                            0.91,
+                            0.825
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2024-ol-q11b", topicId: "classical-studies-1-3", conceptId: "these-questions-audience-experience-colosseum-circus",
+    section: "B", questionRef: "2024 OL Q11(b)",
+    questionText: "Answer one of these questions.\n\n(i) Discuss the audience experience in the Colosseum or the Circus Maximus. You may use headings, such as the ones below. • design of the building; seating arrangements; types of entertainment.\n\nOR\n\n(ii) Discuss how written sources shed light on the audience experience in the Colosseum or the Circus Maximus. In your answer refer to at least one text which you studied.\n\nOR\n\n(iii) How do modern forms of entertainment compare to spectacle in ancient Rome? You may discuss examples of events, where they are held, their significance, etc.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
+    rows: [
+    { id: "development", kind: "criterion", verbatim: "Development of material required to fully answer the question", marks: 20, contextNote: "• 10 marks for each unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes some development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on the level of development:\n\n• 8-10 marks for a developed point\n\n• 5-7 marks for a basic point\n\n• 1-4 marks for a very basic point", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20], parts: [{"id":"unit-1","verbatim":"Unit of development 1","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"unit-2","verbatim":"Unit of development 2","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}] },
+    { id: "quality", kind: "criterion", verbatim: "Overall quality of the answer", marks: 10, contextNote: "• Overall engagement with question and overall understanding of associated material\n\n8-10 marks: Good Quality Focuses on the question; points are structured and supported by relevant and accurate evidence.\n\n1-7 marks: Low Quality Limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "Printed Question",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.09,
+                            0.066,
+                            0.91,
+                            0.326
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2024-ol-q12", topicId: "classical-studies-2-1", conceptId: "military-operation-alexander-great-julius-caesar",
+    section: "B", questionRef: "2024 OL Q12",
+    questionText: "Discuss the military operation of Alexander the Great or Julius Caesar during one major military event. Include a description of the military tactics in your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 50,
+    rows: [
+    { id: "development", kind: "criterion", verbatim: "Development of material required to fully answer the question", marks: 30, contextNote: "• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes some development of the point (analysis/elaboration/discussion).\n\n• Indicative structure of units: (15 + 15), (10+10+10), (8+8+7+7)\n\n• Each unit of development is marked based on the level of development:\n\n11-15 marks for a well-developed point\n\n8-10 marks for a developed point\n\n1-7 marks for a basic point", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30] },
+    { id: "quality", kind: "criterion", verbatim: "Overall quality of the answer", marks: 20, contextNote: "• Overall engagement with question and overall understanding of associated material\n\n15-20 marks: Good Quality Focuses on the question; points are structured and supported by relevant and accurate evidence.\n\n1-14 marks: Low Quality Limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\nGuidance for the combined total: 50 marks across development and quality.\n\nDescriptors for overall marks awarded to Questions 12-16\n\n41-50 marks: Very Good/Full\nDemonstrates a good knowledge of the material, but not all is relevant. Selects very good evidence to support their points. Addresses the question asked, but not always in a sustained and coherent manner. Most ideas and/or points are purposeful and relevant.\n\n31-40 marks: Good/Partial\nDemonstrates a good knowledge of the material, but some is not relevant. Selects good evidence, but not all is supportive of their points. Some aspects of the question are not addressed. Some ideas and/or points are purposeful and relevant.\n\n21-30 marks: Basic\nDemonstrates some knowledge of the material, but many details are irrelevant. Selects evidence, though does not adequately support points or opinions. Many aspects of the question are not addressed. Few ideas and/or points are purposeful and relevant.\n\n1-20 marks: Very Basic\nDemonstrates limited knowledge or understanding of the material. Selects few/no evidence to support points. Most or all aspects of the question are not addressed. Most or all ideas and/or points lack purpose and relevance.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "Printed Question",
+          "pages": [
+                21
+          ],
+          "regions": [
+                {
+                      "p": 21,
+                      "r": [
+                            0.09,
+                            0.129,
+                            0.91,
+                            0.16
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2024-ol-q14", topicId: "classical-studies-1-2", conceptId: "least-theme-euripides-medea-sophocles-philoctetes",
+    section: "B", questionRef: "2024 OL Q14",
+    questionText: "Discuss at least one theme in Euripides’ Medea or Sophocles’ Philoctetes. Support your answer with examples from the text.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 50,
+    rows: [
+    { id: "development", kind: "criterion", verbatim: "Development of material required to fully answer the question", marks: 30, contextNote: "• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes some development of the point (analysis/elaboration/discussion).\n\n• Indicative structure of units: (15 + 15), (10+10+10), (8+8+7+7)\n\n• Each unit of development is marked based on the level of development:\n\n11-15 marks for a well-developed point\n\n8-10 marks for a developed point\n\n1-7 marks for a basic point", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30] },
+    { id: "quality", kind: "criterion", verbatim: "Overall quality of the answer", marks: 20, contextNote: "• Overall engagement with question and overall understanding of associated material\n\n15-20 marks: Good Quality Focuses on the question; points are structured and supported by relevant and accurate evidence.\n\n1-14 marks: Low Quality Limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\nGuidance for the combined total: 50 marks across development and quality.\n\nDescriptors for overall marks awarded to Questions 12-16\n\n41-50 marks: Very Good/Full\nDemonstrates a good knowledge of the material, but not all is relevant. Selects very good evidence to support their points. Addresses the question asked, but not always in a sustained and coherent manner. Most ideas and/or points are purposeful and relevant.\n\n31-40 marks: Good/Partial\nDemonstrates a good knowledge of the material, but some is not relevant. Selects good evidence, but not all is supportive of their points. Some aspects of the question are not addressed. Some ideas and/or points are purposeful and relevant.\n\n21-30 marks: Basic\nDemonstrates some knowledge of the material, but many details are irrelevant. Selects evidence, though does not adequately support points or opinions. Many aspects of the question are not addressed. Few ideas and/or points are purposeful and relevant.\n\n1-20 marks: Very Basic\nDemonstrates limited knowledge or understanding of the material. Selects few/no evidence to support points. Most or all aspects of the question are not addressed. Most or all ideas and/or points lack purpose and relevance.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "Printed Question",
+          "pages": [
+                21
+          ],
+          "regions": [
+                {
+                      "p": 21,
+                      "r": [
+                            0.09,
+                            0.372,
+                            0.91,
+                            0.409
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2024-ol-q15", topicId: "classical-studies-3-3", conceptId: "does-crito-show-his-care-his",
+    section: "B", questionRef: "2024 OL Q15",
+    questionText: "How does Crito show his care for his friend Socrates in Plato’s Crito? Discuss at least two examples from the text.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 50,
+    rows: [
+    { id: "development", kind: "criterion", verbatim: "Development of material required to fully answer the question", marks: 30, contextNote: "• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes some development of the point (analysis/elaboration/discussion).\n\n• Indicative structure of units: (15 + 15), (10+10+10), (8+8+7+7)\n\n• Each unit of development is marked based on the level of development:\n\n11-15 marks for a well-developed point\n\n8-10 marks for a developed point\n\n1-7 marks for a basic point", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30] },
+    { id: "quality", kind: "criterion", verbatim: "Overall quality of the answer", marks: 20, contextNote: "• Overall engagement with question and overall understanding of associated material\n\n15-20 marks: Good Quality Focuses on the question; points are structured and supported by relevant and accurate evidence.\n\n1-14 marks: Low Quality Limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\nGuidance for the combined total: 50 marks across development and quality.\n\nDescriptors for overall marks awarded to Questions 12-16\n\n41-50 marks: Very Good/Full\nDemonstrates a good knowledge of the material, but not all is relevant. Selects very good evidence to support their points. Addresses the question asked, but not always in a sustained and coherent manner. Most ideas and/or points are purposeful and relevant.\n\n31-40 marks: Good/Partial\nDemonstrates a good knowledge of the material, but some is not relevant. Selects good evidence, but not all is supportive of their points. Some aspects of the question are not addressed. Some ideas and/or points are purposeful and relevant.\n\n21-30 marks: Basic\nDemonstrates some knowledge of the material, but many details are irrelevant. Selects evidence, though does not adequately support points or opinions. Many aspects of the question are not addressed. Few ideas and/or points are purposeful and relevant.\n\n1-20 marks: Very Basic\nDemonstrates limited knowledge or understanding of the material. Selects few/no evidence to support points. Most or all aspects of the question are not addressed. Most or all ideas and/or points lack purpose and relevance.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "Printed Question",
+          "pages": [
+                21
+          ],
+          "regions": [
+                {
+                      "p": 21,
+                      "r": [
+                            0.09,
+                            0.493,
+                            0.91,
+                            0.529
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2024-ol-q16", topicId: "classical-studies-3-0", additionalTopicIds: ["classical-studies-0-2","classical-studies-1-2","classical-studies-1-3","classical-studies-2-0","classical-studies-3-1","classical-studies-3-2","classical-studies-3-3"], conceptId: "myths-teach-values-ancient-greeks-romans",
+    section: "B", questionRef: "2024 OL Q16",
+    questionText: "What do myths teach us about the values of the ancient Greeks and/ or Romans? In your answer discuss two myths from any Strand(s) on your course.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 50,
+    rows: [
+    { id: "development", kind: "criterion", verbatim: "Development of material required to fully answer the question", marks: 30, contextNote: "• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes some development of the point (analysis/elaboration/discussion).\n\n• Indicative structure of units: (15 + 15), (10+10+10), (8+8+7+7)\n\n• Each unit of development is marked based on the level of development:\n\n11-15 marks for a well-developed point\n\n8-10 marks for a developed point\n\n1-7 marks for a basic point", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30] },
+    { id: "quality", kind: "criterion", verbatim: "Overall quality of the answer", marks: 20, contextNote: "• Overall engagement with question and overall understanding of associated material\n\n15-20 marks: Good Quality Focuses on the question; points are structured and supported by relevant and accurate evidence.\n\n1-14 marks: Low Quality Limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\nGuidance for the combined total: 50 marks across development and quality.\n\nDescriptors for overall marks awarded to Questions 12-16\n\n41-50 marks: Very Good/Full\nDemonstrates a good knowledge of the material, but not all is relevant. Selects very good evidence to support their points. Addresses the question asked, but not always in a sustained and coherent manner. Most ideas and/or points are purposeful and relevant.\n\n31-40 marks: Good/Partial\nDemonstrates a good knowledge of the material, but some is not relevant. Selects good evidence, but not all is supportive of their points. Some aspects of the question are not addressed. Some ideas and/or points are purposeful and relevant.\n\n21-30 marks: Basic\nDemonstrates some knowledge of the material, but many details are irrelevant. Selects evidence, though does not adequately support points or opinions. Many aspects of the question are not addressed. Few ideas and/or points are purposeful and relevant.\n\n1-20 marks: Very Basic\nDemonstrates limited knowledge or understanding of the material. Selects few/no evidence to support points. Most or all aspects of the question are not addressed. Most or all ideas and/or points lack purpose and relevance.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "Printed Question",
+          "pages": [
+                21
+          ],
+          "regions": [
+                {
+                      "p": 21,
+                      "r": [
+                            0.09,
+                            0.598,
+                            0.91,
+                            0.634
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+  } as SecCard,
 ];
