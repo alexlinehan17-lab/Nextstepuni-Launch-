@@ -1,0 +1,356 @@
+{
+  "scope": "Two original Arabic audit examples; exact own-task boundaries and source vowel/underline preservation. No new cards or assessment-price changes.",
+  "base": "cecddcf5ad0ea447c9ee3b48157801233b2a636b",
+  "cards": [
+    {
+      "cardId": "ara-2021-ol-q10-d",
+      "authoredBefore": {
+        "id": "ara-2021-ol-q10-d",
+        "subjectId": "arabic",
+        "level": "ordinary",
+        "year": 2021,
+        "section": "3",
+        "topicId": "arabic-5-0",
+        "conceptId": "ara-grammar-10-d",
+        "questionRef": "2021 OL Q10(d)",
+        "questionText": "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(د) يشربُ أحمد ..............القهوة. (فنجانَ - فنجان- فنجان)",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 3,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "فنجان",
+            "marks": 3,
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
+          }
+        ],
+        "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 10 of the question booklet."
+      },
+      "correction": {
+        "reason": "Restore the three distinct printed vowel endings and the published answer vowel from the inspected 2021 originals. Keep the three-mark task, row identity and all other words unchanged. Own reader carries only the common instruction and Q10(d), excluding the four neighbouring choices.",
+        "set": {
+          "additionalSourceMaterials": [
+            {
+              "kind": "marking-scheme",
+              "documentKind": "scheme",
+              "displayInline": false,
+              "label": "ORIGINAL MARKING GUIDANCE",
+              "title": "2021 OL Q10(d)",
+              "pages": [
+                10
+              ],
+              "regions": [
+                {
+                  "p": 10,
+                  "r": [
+                    0.62351544,
+                    0.2167266,
+                    0.73990499,
+                    0.25200767
+                  ]
+                }
+              ],
+              "sourceFileid": "LC059GLP000EV",
+              "attribution": "SEC Arabic 2021 Ordinary Level marking scheme — © State Examinations Commission.",
+              "presentationNote": "This original row gives three marks for this part."
+            }
+          ],
+          "questionText": "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(د) يشربُ أحمد ..............القهوة. (فنجانَ - فنجانِ - فنجانُ)",
+          "rows": [
+            {
+              "id": "r-1",
+              "kind": "point",
+              "verbatim": "فنجانَ",
+              "marks": 3,
+              "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
+            }
+          ]
+        }
+      },
+      "binding": {
+        "kind": "text",
+        "displayInline": false,
+        "pages": [
+          10
+        ],
+        "regions": [
+          {
+            "p": 10,
+            "r": [
+              0.30240921,
+              0.16508314,
+              0.89042711,
+              0.20071259
+            ]
+          },
+          {
+            "p": 10,
+            "r": [
+              0.12432379,
+              0.31591449,
+              0.8702665,
+              0.35391924
+            ]
+          }
+        ],
+        "sourceFileid": "LC059GLP000EV"
+      },
+      "regions": [
+        {
+          "name": "2021-rubric",
+          "source": "paper-trail-corpus/exampapers/2021/LC059GLP000EV.pdf",
+          "sha256": "4e974805e3ee8ab2435b3d84234da9ba573ce585fee301ebebb2d5a1cabb2815",
+          "page": 10,
+          "rect": [
+            180,
+            139,
+            530,
+            169
+          ],
+          "pdfRotation": 0,
+          "region": {
+            "p": 10,
+            "r": [
+              0.30240921,
+              0.16508314,
+              0.89042711,
+              0.20071259
+            ]
+          },
+          "text": "ا .  ٠١\n˭ﱰ ا̦ﳫﻤﺔ اﳌﻨﺎﺳ̑ﺒﺔ ﻣﻦ ﺑﲔ اﻟﻘﻮﺳﲔ، ﰒ ﺿﻌﻬﺎ ﰲ اﻟﻔﺮاغ اﳌﻨﺎﺳﺐ:\n  \n",
+          "dpi": 200,
+          "imageSha256": "3f3e00ca8de8d5d2e6f56ad3398aedb52034851b7319bcdf98d347cd22f9a41d",
+          "visuallyInspected": true
+        },
+        {
+          "name": "2021-own-d",
+          "source": "paper-trail-corpus/exampapers/2021/LC059GLP000EV.pdf",
+          "sha256": "4e974805e3ee8ab2435b3d84234da9ba573ce585fee301ebebb2d5a1cabb2815",
+          "page": 10,
+          "rect": [
+            74,
+            266,
+            518,
+            298
+          ],
+          "pdfRotation": 0,
+          "region": {
+            "p": 10,
+            "r": [
+              0.12432379,
+              0.31591449,
+              0.8702665,
+              0.35391924
+            ]
+          },
+          "text": ")ﻓ̲ˤﺎنَ - \n ِﻓ̲ˤﺎن- \n(ُﻓ̲ˤﺎن\n̼ﴩبُ ǫٔﲪﺪ .............\n.اﻟﻘﻬﻮة.\n \n)د(\n",
+          "dpi": 200,
+          "imageSha256": "468e5aa1fca6e4753d2e1e44a9463ec953b6cb39c1decdbf80420c1c20167b81",
+          "visuallyInspected": true
+        },
+        {
+          "name": "2021-guidance",
+          "source": "paper-trail-corpus/markingschemes/2021/LC059GLP000EV.pdf",
+          "sha256": "ef504cb74b11cd6fc667d1e57b09b4fd794f1414fe6b8157e703bc760a54d334",
+          "page": 10,
+          "rect": [
+            525,
+            129,
+            623,
+            150
+          ],
+          "pdfRotation": 90,
+          "region": {
+            "p": 10,
+            "r": [
+              0.62351544,
+              0.2167266,
+              0.73990499,
+              0.25200767
+            ]
+          },
+          "text": "د- \n َﻓ̲ˤﺎن\n  3 marks \n",
+          "dpi": 200,
+          "imageSha256": "31b84158d7de4e753bb7c81b8d327484dbe380b80f32603dc2378096b4302b82",
+          "visuallyInspected": true
+        }
+      ],
+      "sourceFinding": "Restore the three distinct printed vowel endings and the published answer vowel from the inspected 2021 originals. Keep the three-mark task, row identity and all other words unchanged. Own reader carries only the common instruction and Q10(d), excluding the four neighbouring choices."
+    },
+    {
+      "cardId": "ara-2023-ol-q12-b",
+      "authoredBefore": {
+        "id": "ara-2023-ol-q12-b",
+        "subjectId": "arabic",
+        "level": "ordinary",
+        "year": 2023,
+        "section": "3",
+        "topicId": "arabic-5-0",
+        "conceptId": "ara-grammar-12-b",
+        "questionRef": "2023 OL Q12(b)",
+        "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(ب) صار القمح خبز.",
+        "questionFigureKey": "ara-2023-ol-q12-b-line",
+        "questionFigureIncludesPrompt": false,
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 3,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "خبزاً: خبر صار منصوب",
+            "marks": 3,
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
+          }
+        ],
+        "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 10 of the question booklet."
+      },
+      "correction": {
+        "reason": "The existing original Q12(b) image already preserves the underlined خبز. Retain it byte-for-byte and attach only the shared instruction, own sentence and its complete three-mark scheme row; exclude all neighbouring parts.",
+        "set": {
+          "additionalSourceMaterials": [
+            {
+              "kind": "marking-scheme",
+              "documentKind": "scheme",
+              "displayInline": false,
+              "label": "ORIGINAL MARKING GUIDANCE",
+              "title": "2023 OL Q12(b)",
+              "pages": [
+                15
+              ],
+              "regions": [
+                {
+                  "p": 15,
+                  "r": [
+                    0.52731591,
+                    0.19320588,
+                    0.79928741,
+                    0.23688721
+                  ]
+                }
+              ],
+              "sourceFileid": "LC059GLP000EV",
+              "attribution": "SEC Arabic 2023 Ordinary Level marking scheme — © State Examinations Commission.",
+              "presentationNote": "This original row gives three marks for this part."
+            }
+          ]
+        }
+      },
+      "binding": {
+        "kind": "text",
+        "displayInline": false,
+        "pages": [
+          10
+        ],
+        "regions": [
+          {
+            "p": 10,
+            "r": [
+              0.31915608,
+              0.08076777,
+              0.89531679,
+              0.11877613
+            ]
+          },
+          {
+            "p": 10,
+            "r": [
+              0.70046361,
+              0.16509883,
+              0.88859772,
+              0.20310719
+            ]
+          }
+        ],
+        "sourceFileid": "LC059GLP000EV"
+      },
+      "regions": [
+        {
+          "name": "2023-rubric",
+          "source": "paper-trail-corpus/exampapers/2023/LC059GLP000EV.pdf",
+          "sha256": "c5e1f09a98fc5c8d64bc58ae92b0efb0afa2db427b417af215feb902812a42c5",
+          "page": 10,
+          "rect": [
+            190,
+            68,
+            533,
+            100
+          ],
+          "pdfRotation": 0,
+          "region": {
+            "p": 10,
+            "r": [
+              0.31915608,
+              0.08076777,
+              0.89531679,
+              0.11877613
+            ]
+          },
+          "text": ".  ٢١ اﺿﺒﻂ Դﻟﺸﲁ آﺧﺮ ﻣﺎ ﲢﺘﻪ ﺧﻂ ﰲ اﶺﻞ اﻟﺘﺎﻟﻴﺔ ﰒ\nا:ذ̠ﺮ اﻟﺴبﺐ \n",
+          "dpi": 200,
+          "imageSha256": "e342ce8f6b95f1b95e0f14591e47ad0ce38cdbac4f7c67cfbdc91151ac81c6d8",
+          "visuallyInspected": true
+        },
+        {
+          "name": "2023-own-b",
+          "source": "paper-trail-corpus/exampapers/2023/LC059GLP000EV.pdf",
+          "sha256": "c5e1f09a98fc5c8d64bc58ae92b0efb0afa2db427b417af215feb902812a42c5",
+          "page": 10,
+          "rect": [
+            417,
+            139,
+            529,
+            171
+          ],
+          "pdfRotation": 0,
+          "region": {
+            "p": 10,
+            "r": [
+              0.70046361,
+              0.16509883,
+              0.88859772,
+              0.20310719
+            ]
+          },
+          "text": ".)ب( ﺻﺎر اﻟﻘﻤﺢ ˭ﱫ\n",
+          "dpi": 200,
+          "imageSha256": "187c8aa3748a391dfd5e5077e60cf5e8c94084efde5ee02e07d8cd6888a58008",
+          "visuallyInspected": true
+        },
+        {
+          "name": "2023-guidance",
+          "source": "paper-trail-corpus/markingschemes/2023/LC059GLP000EV.pdf",
+          "sha256": "9ea0dd475c5f4f83ad4dfdba6fdbcca0ee96a8aa109187fb7f0ee9daf9144de6",
+          "page": 15,
+          "rect": [
+            444,
+            115,
+            673,
+            141
+          ],
+          "pdfRotation": 90,
+          "region": {
+            "p": 15,
+            "r": [
+              0.52731591,
+              0.19320588,
+              0.79928741,
+              0.23688721
+            ]
+          },
+          "text": " – ب  \nﺧﱫاً: ﺧﱪ ﺻﺎر ﻣﻨﺼﻮب\n 3 marks \n \n",
+          "dpi": 200,
+          "imageSha256": "2f008ef92a2a0df989ca17ea146a5a610fac2d4d259b435b408be3377e3b1859",
+          "visuallyInspected": true
+        }
+      ],
+      "sourceFinding": "The existing original Q12(b) image already preserves the underlined خبز. Retain it byte-for-byte and attach only the shared instruction, own sentence and its complete three-mark scheme row; exclude all neighbouring parts."
+    }
+  ],
+  "sourceInspection": "Both complete paper pages, both complete scheme pages and all six final crops actually opened and read. The first 2021 scheme crop included the tail of Q10(c); moved its top boundary from126 to129 points and inspected the corrected crop. Native scheme rotation is90 degrees; regions use the displayed page coordinates, text checks use the inverse rotation.",
+  "validation": "Canonical generation:372 cards, zero drops. All372 identities/order/totals/tariffs retained;370 other complete objects and the existing original underline PNG unchanged.432 tests across five suites including the required three and coverage, configured test types, scoped lint and six-region source replay PASS. Initial generation rejected missing reader presentation metadata; metadata supplied and guard retained. Approved-frame review and release pending."
+}
