@@ -89,11 +89,20 @@ try {
     if (width === 390) {
       const zoom = dialog.getByRole('button', { name: 'Zoom in', exact: true });
       while (await zoom.isEnabled()) await zoom.click();
-      await frame.waitForFunction(() => [...document.querySelectorAll('[role="dialog"][aria-labelledby="mb-source-reader-title"] canvas[role="img"]')].every(el => el.width >= 700));
+      assert.ok((await dialog.locator('.mb-source-reader-tools').innerText()).includes('200%'));
+      await frame.waitForFunction(() => {
+        const images = [...document.querySelectorAll('[role="dialog"][aria-labelledby="mb-source-reader-title"] canvas[role="img"]')];
+        return images.length === 4 && images.every(el => el.width > 0 && el.height > 0);
+      });
       for (let i = 0; i < 3; i++) {
         await dialog.getByRole('button', { name: `Go to source page ${i + 1}`, exact: true }).click();
         await frame.waitForFunction(index => { const t = document.querySelector('.mb-source-reader-track'); return t && Math.abs(t.scrollLeft - index * t.clientWidth) <= 1; }, i);
         const pan = dialog.locator('.mb-source-reader-page-pan').nth(i);
+        const geometry = await pan.evaluate(el => ({ viewport: el.clientWidth, paper: el.querySelector('.mb-source-reader-paper').getBoundingClientRect().width,
+          canvases: [...el.querySelectorAll('canvas')].map(canvas => ({ pixels: canvas.width, css: canvas.getBoundingClientRect().width })) }));
+        assert.ok(geometry.paper >= geometry.viewport * 1.9, `${name}: 200% page is twice the viewport width`);
+        assert.ok(geometry.canvases.every(canvas => canvas.css > geometry.viewport), `${name}: every question/source crop is visibly enlarged`);
+        pages.push({ page: card.sourceMaterial.pages[i], zoom: 2, geometry });
         for (const edge of ['left-top', 'right-bottom']) {
           const position = await pan.evaluate((el, edge) => {
             el.scrollTop = edge === 'left-top' ? 0 : el.scrollHeight;
