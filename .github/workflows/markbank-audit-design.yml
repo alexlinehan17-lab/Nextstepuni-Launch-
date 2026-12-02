@@ -15,6 +15,7 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - run: npm ci --prefix functions
       - name: Verify source-reader and scoring interactions in the approved frame
         run: npx --no-install vitest run test/agriculturalScienceAuditSources.test.tsx test/markBankMediaAvailability.test.tsx test/markBankAssessmentStates.test.tsx test/markBankOpenAnswers.test.tsx test/biologyAuditSources.test.tsx test/frenchRubricAssessmentStates.test.tsx --maxWorkers=1
       - name: Check review fixture types
