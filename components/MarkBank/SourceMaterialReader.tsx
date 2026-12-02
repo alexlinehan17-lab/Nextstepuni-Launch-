@@ -506,6 +506,7 @@ const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
                       rotation={source.pageRotations?.[page] ?? 0}
                       ariaLabel={pageAriaLabel}
                       maxWidth={isAccounting ? 3300 : isMathematicsPage ? 2400 : 900}
+                      maxScale={source.regions?.length ? 1.75 * zoom : undefined}
                       failText="This printed page could not be rendered. Open the original paper below."
                     />
                     )
@@ -581,6 +582,7 @@ const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
                 : isImage ? <img key={loadAttempt} src={url} alt={pageAriaLabel(page)} style={{ width: '100%', height: 'auto' }} onError={() => setFailed(true)} />
                 : pdf ? <CropView pdf={pdf} region={regions[index]} rotation={source.pageRotations?.[page] ?? 0}
                     ariaLabel={pageAriaLabel} responsive maxWidth={1200}
+                    maxScale={source.regions?.length && !source.measurementRequired ? 1.75 : undefined}
                     failText="This page could not be rendered. Use Enlarge printed pages to retry." />
                 : <p role="status">Loading printed page…</p>}
               {pageTexts[index] && <details className="mb-printed-source-transcript" open={source.transcriptInitiallyOpen}>

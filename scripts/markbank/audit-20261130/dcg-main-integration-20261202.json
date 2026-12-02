@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-02T19:15:07.454584+00:00",
+  "predecessor": "76b48f803cd3c4af8239ced198cccb5bde09e4ae",
+  "previousBase": "87f2b6cfa0bf826ab27531689c31ca1a848ee56b",
+  "mergedMain": "3239605362342327df026204d2abb7a2f20f3e8f",
+  "mergedMainAndPreviousBaseTreeIdentical": true,
+  "mergeTree": "1fec848679e67fcdde90b5e96aab15ba271ae290",
+  "mergeCommit": "b5126331ebd044bce03ca040d3ab49f3bd90af33",
+  "completeTreeUnchangedFromCheckedPredecessor": true,
+  "resolvedHistoryConflicts": [
+    "scripts/markbank/build-deck.mjs",
+    "scripts/markbank/card-corrections.json"
+  ],
+  "resolution": "Actualmain tree is byte-identical to checked previousbase87f. Existing DCG tree therefore contains exactly allmain plus the already checked narrow16filedelta. Retain that tree in a two-parent merge, without repeated shared-source changes caused by squash ancestry.",
+  "retainedValidation": "448 tests/7 suites,types/lint/source/canonical replay and approved12-case four-mode scoped visual acceptance. No source changes and no redundant local tests.",
+  "method": "Normal worktree merge could not create internal safety stash through retained read-only source aliases. Pure Git merge-tree identified only two shared-file ancestry conflicts. Commit-tree and atomic expected-old branch update recorded the mathematically exact union; no alias/sharedtarget changed.",
+  "release": "Current-main CI still required; no main merge/live claim."
+}

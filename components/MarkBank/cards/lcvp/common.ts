@@ -3457,54 +3457,83 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2020 Common Level — © State Examinations Commission.",
     id: "lcvp-2020-cl-b1", topicId: "lcvp-link-modules-1-1", conceptId: "following-terms-6-marks-i-mentor",
     section: "B", questionRef: "2020 CL Section B Q1",
-    stem: "Climate Entrepreneur In June 2019, the Government of Ireland launched the Climate Action Plan to address the impacts of the climate emergency on Ireland’s environment, society, economic and natural resources. Jim, a resident of Ballyglas, recently attended a meeting of his Local Community Group which has recently joined the Sustainable Energy Community Network and is working on an Energy Master Plan in partnership with Sustainable Energy Authority Ireland (SEAI). While sitting at this meeting, Jim realised that there were business opportunities involved in increasing the energy efficiency in homes. He learned that a key aim of the Climate Action Plan is to reduce Ireland’s dependency on fossil fuels. To achieve this, the installation of oil boilers will be banned by 2022 and gas boilers by 2025. In order to move from fossil fuels to renewable energy heating systems, 600,000 heat pumps will be installed by 2030, of which 400,000 will be retrofitted into existing buildings. Jim has worked as a qualified plumber for the last ten years. He enjoyed the job security that came with being an employee but has always aspired to setting up his own business one day. He believes he has the necessary skills to become an entrepreneur. After the meeting, he researched the new air to water heat pumps. He researched their sources, costs and installation criteria. He discovered he would need to upskill himself in order to meet the SEAI criteria to register as someone who can install heat pumps. He visited a house that had recently installed an air to water heat pump and spoke with the owners regarding their experience of this heating system. He met with a Technical Advisor from SEAI who recommended that Jim would attend a SEAI workshop on renewable energy heating systems. Jim made an appointment with the Local Enterprise Office to discuss the risks, challenges and benefits of setting up his own company. He was assigned a business mentor who discussed the different options for establishing himself as a sole-trader, a partnership or setting up a public limited company. He learned about professional indemnity; employers insurance; health and safety legislation. They discussed location, staff requirements and promoting his business. Jim’s mentor made him realise that preparation is the single most important thing he could do to ensure his business gets off the ground. His mentor suggested that Jim should sign up to the Local Enterprise Office Start Your Own Business programme. This programme guides potential entrepreneurs through the various aspects of business planning. In particular, Jim should attend the module dealing with basic bookkeeping as this is something he is not familiar with. Jim decided he was willing to take a risk and launched Jim’s Green Heating. He invested his personal savings in the business along with securing a small business loan from his local bank. Initially, he decided that he would set up as a sole-trader with a view to expansion if the business grows.",
     questionText: "Explain three of the following terms.\n(i) mentor\n(ii) bookkeeping\n(iii) sole trader\n(iv) upskill",
     tariffModel: {"kind":"fixed","notation":"Original 2020 allocation; conflicting quotas explicitly held"}, totalMarks: 6,
     rows: [
-    { id: "definitions", kind: "criterion", verbatim: "Explain three of the following terms", marks: 6, contextNote: "Choose THREE of FOUR original terms,1+1each; all four labels/models remain available. Complete original models: Mentor: A mentor is a person who provides advice, guidance and support to a person while they are setting up and running their business. Where the knowledge, skills, insights and entrepreneurial capability of experienced business practitioners is matched with small business owner/managers who need practical and strategic one to one advice and guidance. The mentor contributes independent, informed observations and advice to aid decision making over a period of time. A free, trusted confidante. A mentor may be provided by the Local Enterprise Office. | Bookkeeping: It involves recording on a daily basis the financial transactions of the business. Transactions (debits and credits) include purchases, sales, receipts, and payments by an individual person or an organisation/corporation. Bookkeeping is the term used to refer to the preparation of accounts for a business. It is part of the accounting process. | Sole trader: A sole trader is a person who owns and runs their own business. Sole trader refers to the legal structure of the business, rather than the number of employees. As such, while a business registered as a sole trader might only consist of the owner, it might also consist of the owner and additional employees. They keep all the profits (if any). They make all the decisions but have unlimited liability, which means they could lose everything they have invested in the business, including personal assets if the business fails to succeed. | Upskill: To learn new skills or to teach workers new skills. It focuses more on improving/updating worker’s skills so they can work within the same job. Upskilling requires an employee to enhance their value to his/her organisation by improving their current skill set.", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"response-1","verbatim":"Response 1","marks":2,"permittedMarks":[0,1,2]},{"id":"response-2","verbatim":"Response 2","marks":2,"permittedMarks":[0,1,2]},{"id":"response-3","verbatim":"Response 3","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "definitions", kind: "criterion", verbatim: "Explain three of the following terms", marks: 6, contextNote: "Mentor: A mentor is a person who provides advice, guidance and support to a person while they are setting up and running their business. Where the knowledge, skills, insights and entrepreneurial capability of experienced business practitioners is matched with small business owner/managers who need practical and strategic one to one advice and guidance. The mentor contributes independent, informed observations and advice to aid decision making over a period of time. A free, trusted confidante. A mentor may be provided by the Local Enterprise Office.\n\nBookkeeping: It involves recording on a daily basis the financial transactions of the business. Transactions (debits and credits) include purchases, sales, receipts, and payments by an individual person or an organisation/corporation. Bookkeeping is the term used to refer to the preparation of accounts for a business. It is part of the accounting process.\n\nSole trader: A sole trader is a person who owns and runs their own business. Sole trader refers to the legal structure of the business, rather than the number of employees. As such, while a business registered as a sole trader might only consist of the owner, it might also consist of the owner and additional employees. They keep all the profits (if any). They make all the decisions but have unlimited liability, which means they could lose everything they have invested in the business, including personal assets if the business fails to succeed.\n\nUpskill: To learn new skills or to teach workers new skills. It focuses more on improving/updating worker’s skills so they can work within the same job. Upskilling requires an employee to enhance their value to his/her organisation by improving their current skill set.", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"response-1","verbatim":"Response 1","marks":2,"permittedMarks":[0,1,2]},{"id":"response-2","verbatim":"Response 2","marks":2,"permittedMarks":[0,1,2]},{"id":"response-3","verbatim":"Response 3","marks":2,"permittedMarks":[0,1,2]}] },
     ],
     sourceMaterial: {
           "kind": "source-text",
-          "label": "OFFICIAL SOURCE",
+          "label": "CASE STUDY",
           "title": "Climate Entrepreneur — complete case study",
           "pages": [
                 9
           ],
-          "attribution": "SEC LCVP Link Modules 2020 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context.",
           "regions": [
                 {
                       "p": 9,
                       "r": [
-                            0,
-                            0.064679,
-                            1,
-                            0.894465
+                            0.08400256,
+                            0.11995249,
+                            0.91562788,
+                            0.89667458
                       ]
                 }
-          ]
+          ],
+          "sourceFileid": "LC462CLP000EV",
+          "attribution": "SEC LCVP Link Modules 2020 Common Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question.",
+          "transcripts": {
+                "9": "Climate Entrepreneur\n\nIn June 2019, the Government of Ireland launched the Climate Action Plan to address the impacts of the climate emergency on Ireland’s environment, society, economic and natural resources. Jim, a resident of Ballyglas, recently attended a meeting of his Local Community Group which has recently joined the Sustainable Energy Community Network and is working on an Energy Master Plan in partnership with Sustainable Energy Authority Ireland (SEAI).\n\nWhile sitting at this meeting, Jim realised that there were business opportunities involved in increasing the energy efficiency in homes. He learned that a key aim of the Climate Action Plan is to reduce Ireland’s dependency on fossil fuels. To achieve this, the installation of oil boilers will be banned by 2022 and gas boilers by 2025. In order to move from fossil fuels to renewable energy heating systems, 600,000 heat pumps will be installed by 2030, of which 400,000 will be retrofitted into existing buildings.\n\nJim has worked as a qualified plumber for the last ten years. He enjoyed the job security that came with being an employee but has always aspired to setting up his own business one day. He believes he has the necessary skills to become an entrepreneur. After the meeting, he researched the new air to water heat pumps. He researched their sources, costs and installation criteria. He discovered he would need to upskill himself in order to meet the SEAI criteria to register as someone who can install heat pumps. He visited a house that had recently installed an air to water heat pump and spoke with the owners regarding their experience of this heating system. He met with a Technical Advisor from SEAI who recommended that Jim would attend a SEAI workshop on renewable energy heating systems.\n\nJim made an appointment with the Local Enterprise Office to discuss the risks, challenges and benefits of setting up his own company. He was assigned a business mentor who discussed the different options for establishing himself as a sole-trader, a partnership or setting up a public limited company. He learned about professional indemnity; employers insurance; health and safety legislation. They discussed location, staff requirements and promoting his business.\n\nJim’s mentor made him realise that preparation is the single most important thing he could do to ensure his business gets off the ground. His mentor suggested that Jim should sign up to the Local Enterprise Office Start Your Own Business programme. This programme guides potential entrepreneurs through the various aspects of business planning. In particular, Jim should attend the module dealing with basic bookkeeping as this is something he is not familiar with.\n\nJim decided he was willing to take a risk and launched Jim’s Green Heating. He invested his personal savings in the business along with securing a small business loan from his local bank. Initially, he decided that he would set up as a sole-trader with a view to expansion if the business grows."
+          },
+          "transcriptInitiallyOpen": true,
+          "displayInline": true
     },
     additionalSourceMaterials: [
           {
                 "kind": "source-question",
-                "label": "OFFICIAL SOURCE",
-                "title": "Original question",
+                "label": "PRINTED QUESTION",
+                "title": "The printed question",
                 "pages": [
                       10
                 ],
-                "attribution": "SEC LCVP Link Modules 2020 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context.",
                 "regions": [
                       {
                             "p": 10,
                             "r": [
-                                  0,
-                                  0.104926,
-                                  1,
-                                  0.899097
+                                  0.08400256,
+                                  0.10213777,
+                                  0.91562788,
+                                  0.18171021
                             ]
                       }
-                ]
+                ],
+                "sourceFileid": "LC462CLP000EV",
+                "attribution": "SEC LCVP Link Modules 2020 Common Level — © State Examinations Commission.",
+                "presentationNote": "The original printed material required for this question."
+          },
+          {
+                "kind": "marking-scheme",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      7
+                ],
+                "regions": [
+                      {
+                            "p": 7,
+                            "r": [
+                                  0.08400256,
+                                  0.11995249,
+                                  0.91562788,
+                                  0.84085511
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC462CLP000EV",
+                "attribution": "SEC LCVP Link Modules 2020 Common Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance for this question.",
+                "documentKind": "scheme"
           }
     ],
   } as SecCard,
@@ -5879,18 +5908,65 @@ export const CARDS: SecCard[] = [
     questionText: "Describe three challenges facing an organisation as a result of poor leadership.",
     tariffModel: {"kind":"fixed","notation":"Original 2021 allocation; complete source guidance retained"}, totalMarks: 9,
     rows: [
-    { id: "responses", kind: "criterion", verbatim: "Describe three challenges facing an organisation as a result of poor leadership. Three valid challenges 3 x 3marks (1+1+1)", marks: 9, contextNote: "Choose any 3 distinct responses across the full pool. Original allocation: Describe three challenges facing an organisation as a result of poor leadership. Three valid challenges 3 x 3marks (1+1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Loss of profits/decline in turnover/less successful/unmet targets. | 2. Reputation is affected/loss of customers/bad experience/contact media/bad reviews online. | 3. Workers are not happy/poor morale/high staff turnover/poor industrial relations/absenteeism. | 4. Staff are demotivated/less productive/don’t know their roles. | 5. Lack of direction – employees are not aware of the goals of the company and the plans for the future. | 6. Lack of transparency and trust in the leadership leading to lack of respect. | 7. Lack of authority – inability to make decisions. | 8. Lack of communication within the workplace meaning jobs don’t get done. | 9. Lack of creativity/innovation.", permittedMarks: [0,1,2,3,4,5,6,7,8,9], parts: [{"id":"response-1","verbatim":"Response 1","marks":3,"permittedMarks":[0,1,2,3]},{"id":"response-2","verbatim":"Response 2","marks":3,"permittedMarks":[0,1,2,3]},{"id":"response-3","verbatim":"Response 3","marks":3,"permittedMarks":[0,1,2,3]}] },
+    { id: "responses", kind: "criterion", verbatim: "Describe three challenges facing an organisation as a result of poor leadership. Three valid challenges 3 x 3marks (1+1+1)", marks: 9, contextNote: "1. Loss of profits/decline in turnover/less successful/unmet targets.\n\n2. Reputation is affected/loss of customers/bad experience/contact media/bad reviews online.\n\n3. Workers are not happy/poor morale/high staff turnover/poor industrial relations/absenteeism.\n\n4. Staff are demotivated/less productive/don’t know their roles.\n\n5. Lack of direction – employees are not aware of the goals of the company and the plans for the future.\n\n6. Lack of transparency and trust in the leadership leading to lack of respect.\n\n7. Lack of authority – inability to make decisions.\n\n8. Lack of communication within the workplace meaning jobs don’t get done.\n\n9. Lack of creativity/innovation.", permittedMarks: [0,1,2,3,4,5,6,7,8,9], parts: [{"id":"response-1","verbatim":"Response 1","marks":3,"permittedMarks":[0,1,2,3]},{"id":"response-2","verbatim":"Response 2","marks":3,"permittedMarks":[0,1,2,3]},{"id":"response-3","verbatim":"Response 3","marks":3,"permittedMarks":[0,1,2,3]}] },
     ],
     sourceMaterial: {
           "kind": "source-question",
-          "label": "OFFICIAL SOURCE",
-          "title": "Original question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
           "pages": [
+                33,
                 35
           ],
+          "regions": [
+                {
+                      "p": 33,
+                      "r": [
+                            0.08400256,
+                            0.09976247,
+                            0.91562788,
+                            0.12351544
+                      ]
+                },
+                {
+                      "p": 35,
+                      "r": [
+                            0.08400256,
+                            0.06413302,
+                            0.91562788,
+                            0.10332542
+                      ]
+                }
+          ],
+          "sourceFileid": "LC462CLP000EV",
           "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "The original printed material required for this question."
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      21
+                ],
+                "regions": [
+                      {
+                            "p": 21,
+                            "r": [
+                                  0.08400256,
+                                  0.04750594,
+                                  0.91562788,
+                                  0.33491686
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC462CLP000EV",
+                "attribution": "SEC LCVP Link Modules 2021 Common Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance for this question.",
+                "documentKind": "scheme"
+          }
+    ],
   } as SecCard,
   {
     ...base, kind: "question",
@@ -7700,9 +7776,10 @@ export const CARDS: SecCard[] = [
     id: "lcvp-2023-cl-a6", topicId: "lcvp-link-modules-0-3", conceptId: "will-odhran-ensure-molly-s-work",
     section: "A", questionRef: "2023 CL Section A Q6",
     questionText: "How will Odhran ensure that Molly’s work placement is meaningful? Give reasons for your answers.",
+    answerPresentation: "reference",
     tariffModel: {"kind":"questionTotal","notation":"Original 2023 allocation; historical universal award retained for A6"}, totalMarks: 6,
     rows: [
-    { id: "historical-award", kind: "point", verbatim: "Award 6 marks to all candidates due to the incorrect positioning of this question under the heading for Part 2 rather than for Part 3. 6 marks Three valid reasons 2 x 3 marks (0/3)", marks: null, contextNote: "The final scheme awarded SIX marks to ALL candidates for a misplaced question. This historical award is not an answer-dependent practice tariff. The same block also prints Three valid reasons beside 2 x 3 marks (0/3). Compare your complete answer with the marking guidance. This practice question is unscored." },
+    { id: "historical-award", kind: "point", verbatim: "Award 6 marks to all candidates due to the incorrect positioning of this question under the heading for Part 2 rather than for Part 3.\n\n6 marks\nThree valid reasons\n2 x 3 marks (0/3)", marks: null, contextNote: "Everyone received six marks in the original exam because this question was misplaced. Compare your answer with the original guidance. This practice question is unscored." },
     { id: "model-1", kind: "point", verbatim: "Sending on Job spec/ Job description/what the work involves", marks: null },
     { id: "model-2", kind: "point", verbatim: "Schedule for the week", marks: null },
     { id: "model-3", kind: "point", verbatim: "Training given in a variety of tasks", marks: null },
@@ -7714,13 +7791,25 @@ export const CARDS: SecCard[] = [
     ],
     sourceMaterial: {
           "kind": "source-question",
-          "label": "OFFICIAL SOURCE",
-          "title": "Original question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question",
           "pages": [
                 6
           ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.08400256,
+                            0.08194774,
+                            0.91562788,
+                            0.12470309
+                      ]
+                }
+          ],
+          "sourceFileid": "LC462CLP000EV",
           "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "The original printed material required for this question."
     },
     videoMaterial: {
           "kind": "source-video",
@@ -7735,13 +7824,48 @@ export const CARDS: SecCard[] = [
     additionalSourceMaterials: [
           {
                 "kind": "source-question",
-                "label": "OFFICIAL SOURCE",
-                "title": "Original audiovisual instructions",
+                "label": "VIEWING INSTRUCTIONS",
+                "title": "The original audiovisual instructions",
                 "pages": [
                       3
                 ],
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.08400256,
+                                  0.13539192,
+                                  0.91562788,
+                                  0.26009501
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC462CLP000EV",
                 "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "The original printed material required for this question."
+          },
+          {
+                "kind": "marking-scheme",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      5
+                ],
+                "regions": [
+                      {
+                            "p": 5,
+                            "r": [
+                                  0.08398844,
+                                  0.06532687,
+                                  0.91547402,
+                                  0.34563855
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC462CLP000EV",
+                "attribution": "SEC LCVP Link Modules 2023 Common Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance for this question.",
+                "documentKind": "scheme"
           }
     ],
   } as SecCard,
@@ -12448,13 +12572,25 @@ export const CARDS: SecCard[] = [
     ],
     sourceMaterial: {
           "kind": "source-question",
-          "label": "OFFICIAL SOURCE",
-          "title": "Original question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question",
           "pages": [
                 6
           ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.08400256,
+                            0.06413302,
+                            0.91562788,
+                            0.09026128
+                      ]
+                }
+          ],
+          "sourceFileid": "LC462CLP000EV",
           "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
-          "presentationNote": "Read the complete original source and question in context."
+          "presentationNote": "The original printed material required for this question."
     },
     videoMaterial: {
           "kind": "source-video",
@@ -12469,13 +12605,48 @@ export const CARDS: SecCard[] = [
     additionalSourceMaterials: [
           {
                 "kind": "source-question",
-                "label": "OFFICIAL SOURCE",
-                "title": "Original audiovisual instructions",
+                "label": "VIEWING INSTRUCTIONS",
+                "title": "The original audiovisual instructions",
                 "pages": [
                       3
                 ],
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.08400256,
+                                  0.11163895,
+                                  0.91562788,
+                                  0.25059382
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC462CLP000EV",
                 "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
-                "presentationNote": "Read the complete original source and question in context."
+                "presentationNote": "The original printed material required for this question."
+          },
+          {
+                "kind": "marking-scheme",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      5
+                ],
+                "regions": [
+                      {
+                            "p": 5,
+                            "r": [
+                                  0.12094336,
+                                  0.06057583,
+                                  0.91547402,
+                                  0.2826872
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC462CLP000EV",
+                "attribution": "SEC LCVP Link Modules 2026 Common Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance for this question.",
+                "documentKind": "scheme"
           }
     ],
   } as SecCard,

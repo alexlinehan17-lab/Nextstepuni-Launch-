@@ -1,0 +1,133 @@
+{
+  "at": "2026-12-02T20:00:58.219599+00:00",
+  "sourceBase": "3239605362342327df026204d2abb7a2f20f3e8f",
+  "priorReleaseHead": "d9f6627097a7c0c8372be9b05637a63a3009af70",
+  "inputs": {
+    "dcg": "9985d7c5516d2faa63866ec30c251a94d7f1d094",
+    "lcvp": "58fc275346c364b1a4dad52e1025fb895c22fa5b",
+    "politics": "1c2eaaee4ee029294e8232294b2d5ebd525a34a9",
+    "politicsCallbacks": "5d5a88264b51e3d32da972331086879e16535bf4",
+    "exactSourceFragmentScale": "a1bd4c66ad717e1f87616ca618f0bf3589725e0f"
+  },
+  "scope": "Twelve source-reviewed repairs:3DCG+4LCVP+5Politics. No design branch or approved-frame markup/style import. Only equivalent checked Politics callback hunks ported to current production footer; no Classical allocation dependency.",
+  "preservation": "own-union-preservation-20261202.json",
+  "checks": {
+    "all2812IdsOrder": true,
+    "other2800FullObjectsExactMain": true,
+    "twelveCompleteObjectsEqualActualQa": true,
+    "threeOriginalSourceReplays": "PASS",
+    "canonicalRebuildFourOutputs": "BYTE_EXACT",
+    "initialTests": {
+      "passed": 396,
+      "failed": 1,
+      "suites": 19
+    },
+    "focusedResolution": {
+      "passed": 22,
+      "suites": 2,
+      "overlapWithInitial": true
+    },
+    "applicationAndTestTypes": "PASS",
+    "scopedLint": "PASS",
+    "sourceReaderScaleRegression": "PASS",
+    "unrelatedCorrectionBytes": "EXACT"
+  },
+  "findingsRetained": [
+    "Canonical snapshot first assumed per-subject index/sizes files; corrected to actual global sizes.json and three generated card modules. No source changes resulted.",
+    "Politics question test initially queried only a direct text node, but current main splits emphasis into spans. Use the actual question container and assert its complete textContent exactly before testing document order. No runtime change or relaxed text assertion.",
+    "The requested broad DCG audit-solutions test is absent from this narrow source release. Actual DCG own-question/Atlas suites passed; existing dcgStepScoring was additionally run with the focused Politics successor. Missing requested suite paths now fail before invocation.",
+    "An initial serialization reformatted unrelated correction text. Replaced with a byte-preserving append of the LCVP block; parsed object remained identical throughout.",
+    "Predecessor full CI46958657683 passed12824appchecks and failed one stale Politics content fingerprint. Added ownQuestions.ts/json to both canonical reconciler and coverage test fingerprint, then rebuilt the baseline from the original17PDFinventory hash6c53167dc5584a52:623/623,zeroopen/orphan/unparsed. Only Politics contentHash changes. No thresholds or assertions weakened.",
+    "Current-main test types first reported eight missing-module diagnostics for seven tracked source-review fixtures omitted by this sparse checkout. Restored exact committed HEAD bytes; identical configured typecheck then passes. No test/app source changed to hide the failure."
+  ],
+  "logs": [
+    {
+      "path": "/tmp/markbank-499-union-dcg-source.log",
+      "sha256": "24ff28dfe2be22112ff670421b07e1b9224586b1a76152c476710fa266af2b6d"
+    },
+    {
+      "path": "/tmp/markbank-499-union-lcvp-source.log",
+      "sha256": "ac0a0937d2bd241fe2f307af0c2ad73f24713c9267b56e34dbf18f9ea8439b2e"
+    },
+    {
+      "path": "/tmp/markbank-499-union-politics-source.log",
+      "sha256": "64d701b46a69cddbb689cef797dbf22386f81220433ffc83c7277fd9aef30b59"
+    },
+    {
+      "path": "/tmp/markbank-499-union-lcvp-preservation.log",
+      "sha256": "1df12db838200ec9fc1d809f6cf2fcc1dabdcf0ef15ea75a4e88dade8b9963c7"
+    },
+    {
+      "path": "/tmp/markbank-499-union-lcvp-build.log",
+      "sha256": "f752d2fbf82ac7f6d68835b83e0a5b85daa6e2a63f06ac5a5d2303a3cb9d9aeb"
+    },
+    {
+      "path": "/tmp/markbank-499-union-dcg-build.log",
+      "sha256": "efb32c33e19fe2c86b82d83c735b900fde0385096209a91e1938b2cc973dd664"
+    },
+    {
+      "path": "/tmp/markbank-499-union-tests.log",
+      "sha256": "cb4eeabb371f1f9cb0af4db513b24a020170d30f986c558d2f29315e6c377d6a"
+    },
+    {
+      "path": "/tmp/markbank-499-union-tests2.log",
+      "sha256": "b87e30c2cd50a58592add01e01728ddd356fdae76663f345fd60880a923a23b3"
+    },
+    {
+      "path": "/tmp/markbank-499-union-types2.log",
+      "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+    },
+    {
+      "path": "/tmp/markbank-499-union-lint2.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/tmp/markbank-499-union-fullobjects.log",
+      "sha256": "061c198aab8a579a19cbcd621c9a643592706d4fa5706f8ff89d4eb849ae5b41"
+    },
+    {
+      "path": "/tmp/markbank-499-union-main-tests.log",
+      "sha256": "33e2bd4874d5dd06cd8dc040a49b0d8e82ece7a57d740b2d589e6f2c0ea2a298"
+    },
+    {
+      "path": "/tmp/markbank-499-union-main-types.log",
+      "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+    },
+    {
+      "path": "/tmp/markbank-499-union-main-lint.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/tmp/markbank-499-union-main-fullobjects.log",
+      "sha256": "37d7e313df7d4768790d1fe10bf4d7a8275c6acf689b493f9faadc0571ecca9f"
+    }
+  ],
+  "visual": {
+    "fresh56CaseRun": 46954981353,
+    "earlier116CaseRun": 46957333628,
+    "status": "LCVP_AND_CHEMISTRY_SCOPED_PASS_DCG_READER_AND_POLITICS_ACTUAL_REVIEW_PENDING",
+    "priorAffectedReaderAcceptance": "QUALIFIED_NOT_ACCEPTED"
+  },
+  "currentMainIntegration": {
+    "base": "d035d854aa86ca4ea223fa2be41b0b92b8cedcf2",
+    "merge": "a720c2a710a1c4ae688af68fe2c9035cd89ff040",
+    "at": "2026-12-02T21:59:40.734790+00:00",
+    "tests": {
+      "passed": 569,
+      "suites": 21
+    },
+    "configuredApplicationAndTestTypes": "PASS",
+    "scopedLint": "PASS",
+    "canonicalFourOutputs": "BYTE_EXACT",
+    "all2812IdsOrder": "EXACT",
+    "other2800FullObjects": "EXACT",
+    "twelveTargetObjectsEqualQa": "3d149a772cd4b4f3911394088e1ab9e7a25cf837"
+  },
+  "merge": false,
+  "live": false,
+  "excluded": [
+    "design PR432",
+    "allQAbranches",
+    "unrelated pending audit source changes"
+  ]
+}

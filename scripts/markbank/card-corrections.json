@@ -59600,5 +59600,781 @@
         }
       }
     }
+  },
+  "dcg": {
+    "dcg-2017-hl-c5a-7": {
+      "reason": "Original paper and scheme visually inspected. Replace the shared whole-question thumbnail with exact own-question regions, required drawing/context and an initially open readable transcript. Exclude neighbouring printed asks and marking rows. Original question/stem/identity/saved rows/tariff/total remain; own solution appears only after reveal. This card assesses the published LCD bracket component (1+2), not the whole42mark assembly.",
+      "set": {
+        "questionFigureKey": null,
+        "questionFigureIncludesPrompt": null,
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "ORIGINAL QUESTION",
+          "title": "LCD Mount Bracket · question and drawing",
+          "pages": [
+            9
+          ],
+          "regions": [
+            {
+              "p": 9,
+              "r": [
+                0.06720205,
+                0.08907363,
+                0.95426906,
+                0.29572447
+              ]
+            },
+            {
+              "p": 9,
+              "r": [
+                0.05040153,
+                0.36603325,
+                0.95426906,
+                0.78741093
+              ]
+            },
+            {
+              "p": 9,
+              "r": [
+                0.05040153,
+                0.78741093,
+                0.66866036,
+                0.94180523
+              ]
+            },
+            {
+              "p": 9,
+              "r": [
+                0.67034041,
+                0.78741093,
+                0.9458688,
+                0.94774347
+              ]
+            }
+          ],
+          "sourceFileid": "LC562ALP015EV",
+          "displayInline": true,
+          "transcripts": {
+            "9": "Details of a Desk Monitor Stand are shown in Fig. C-5. The parts list is given below together with a partially exploded 3D graphic of the stand and its constituent parts.\n\n(a) Draw a full-size sectional elevation on A-A, showing the parts fully assembled, with the Parallel Arms horizontal and the LCD Mount Bracket vertical. (Unless otherwise stated, fillets are 6mm and chamfers 1×1mm. Some dimensions have been removed for clarity and any omitted dimensions may be estimated.) Note: All assembly fits are loose, push or friction fit as required. Springs, which are required for the device to operate, have been omitted for clarity."
+          },
+          "transcriptInitiallyOpen": true,
+          "attribution": "SEC Design and Communication Graphics 2017 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The original question and the shared drawing needed for this task."
+        },
+        "additionalSourceMaterials": [
+          {
+            "kind": "marking-scheme",
+            "documentKind": "scheme",
+            "label": "ORIGINAL MARKING GUIDANCE",
+            "title": "LCD Mount Bracket · marking guidance",
+            "pages": [
+              13
+            ],
+            "regions": [
+              {
+                "p": 13,
+                "r": [
+                  0.17304527,
+                  0.65320665,
+                  0.92066803,
+                  0.72090261
+                ]
+              }
+            ],
+            "sourceFileid": "LC562ALP000EV",
+            "displayInline": false,
+            "attribution": "SEC Design and Communication Graphics 2017 Higher Level marking scheme — © State Examinations Commission.",
+            "presentationNote": "The original marking guidance for the assessed part."
+          },
+          {
+            "kind": "source-scheme",
+            "documentKind": "scheme",
+            "label": "OFFICIAL SOLUTION",
+            "title": "LCD Mount Bracket · official drawing",
+            "pages": [
+              22
+            ],
+            "regions": [
+              {
+                "p": 22,
+                "r": [
+                  0.09576292,
+                  0.06769596,
+                  0.62497903,
+                  0.22565321
+                ],
+                "rotate": 90
+              }
+            ],
+            "sourceFileid": "LC562ALP000EV",
+            "displayInline": true,
+            "attribution": "SEC Design and Communication Graphics 2017 Higher Level marking scheme — © State Examinations Commission.",
+            "presentationNote": "The LCD Mount Bracket in the original sectional elevation. Assess its hinged portion (1 mark) and vertical face plate (2 marks)."
+          }
+        ],
+        "practiceFocus": "LCD Mount Bracket only — 3 marks. Use the printed assembly and dimensions as context."
+      }
+    },
+    "dcg-2018-ol-a4a": {
+      "reason": "Original paper and scheme visually inspected. Replace the shared whole-question thumbnail with exact own-question regions, required drawing/context and an initially open readable transcript. Exclude neighbouring printed asks and marking rows. Original question/stem/identity/saved rows/tariff/total remain; own solution appears only after reveal. ",
+      "set": {
+        "questionFigureKey": null,
+        "questionFigureIncludesPrompt": null,
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "ORIGINAL QUESTION",
+          "title": "Part (a) · end view · question and drawing",
+          "pages": [
+            2
+          ],
+          "regions": [
+            {
+              "p": 2,
+              "r": [
+                0.51217464,
+                0.52019002,
+                0.9697733,
+                0.58907363
+              ]
+            },
+            {
+              "p": 2,
+              "r": [
+                0.5138539,
+                0.6175772,
+                0.97481108,
+                0.92755344
+              ]
+            }
+          ],
+          "sourceFileid": "LC562GLP014EV",
+          "displayInline": true,
+          "transcripts": {
+            "2": "The image below shows a concertina. The instrument is hexagonal in cross-section. The plan, elevation and the partially completed end view of the instrument are also shown.\n\n(a) Complete the end view."
+          },
+          "transcriptInitiallyOpen": true,
+          "attribution": "SEC Design and Communication Graphics 2018 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The original question and the shared drawing needed for this task."
+        },
+        "additionalSourceMaterials": [
+          {
+            "kind": "marking-scheme",
+            "documentKind": "scheme",
+            "label": "ORIGINAL MARKING GUIDANCE",
+            "title": "Part (a) · end view · marking guidance",
+            "pages": [
+              5
+            ],
+            "regions": [
+              {
+                "p": 5,
+                "r": [
+                  0.11760358,
+                  0.52019002,
+                  0.92066803,
+                  0.65320665
+                ]
+              }
+            ],
+            "sourceFileid": "LC562GLP000EV",
+            "displayInline": false,
+            "attribution": "SEC Design and Communication Graphics 2018 Ordinary Level marking scheme — © State Examinations Commission.",
+            "presentationNote": "The original marking guidance for the assessed part."
+          },
+          {
+            "kind": "source-scheme",
+            "documentKind": "scheme",
+            "label": "OFFICIAL SOLUTION",
+            "title": "Part (a) · end view · official drawing",
+            "pages": [
+              14
+            ],
+            "regions": [
+              {
+                "p": 14,
+                "r": [
+                  0.61321867,
+                  0.03325416,
+                  0.92066803,
+                  0.17220903
+                ],
+                "rotate": 90
+              }
+            ],
+            "sourceFileid": "LC562GLP000EV",
+            "displayInline": true,
+            "attribution": "SEC Design and Communication Graphics 2018 Ordinary Level marking scheme — © State Examinations Commission.",
+            "presentationNote": "The completed end view from the original solution; the given plan and elevation remain with the question."
+          }
+        ]
+      }
+    },
+    "dcg-2024-hl-c2d": {
+      "reason": "Original paper and scheme visually inspected. Replace the shared whole-question thumbnail with exact own-question regions, required drawing/context and an initially open readable transcript. Exclude neighbouring printed asks and marking rows. Original question/stem/identity/saved rows/tariff/total remain; own solution appears only after reveal. ",
+      "set": {
+        "questionFigureKey": null,
+        "questionFigureIncludesPrompt": null,
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "ORIGINAL QUESTION",
+          "title": "Part (d) · curvature through D and B · question and drawing",
+          "pages": [
+            6
+          ],
+          "regions": [
+            {
+              "p": 6,
+              "r": [
+                0.08064246,
+                0.08313539,
+                0.59473811,
+                0.21140143
+              ]
+            },
+            {
+              "p": 6,
+              "r": [
+                0.62161893,
+                0.08313539,
+                0.93746855,
+                0.30285036
+              ]
+            },
+            {
+              "p": 6,
+              "r": [
+                0.12768389,
+                0.35391924,
+                0.91562788,
+                0.39311164
+              ]
+            },
+            {
+              "p": 6,
+              "r": [
+                0.08232251,
+                0.39786223,
+                0.92570819,
+                0.82541568
+              ]
+            }
+          ],
+          "sourceFileid": "LC562ALP039EV",
+          "displayInline": true,
+          "transcripts": {
+            "6": "The image on the right shows a golf practice net. The shape of the net is based on a hyperbolic paraboloid. The projections of a similar practice net are shown in Fig. C-2 below. The surface of the net is formed by extending the hyperbolic paraboloid surface ABCD.\n\n(d) Show the curvature of the surface when intersected by a horizontal cutting plane passing through points D and B."
+          },
+          "transcriptInitiallyOpen": true,
+          "attribution": "SEC Design and Communication Graphics 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The original question and the shared drawing needed for this task."
+        },
+        "additionalSourceMaterials": [
+          {
+            "kind": "marking-scheme",
+            "documentKind": "scheme",
+            "label": "ORIGINAL MARKING GUIDANCE",
+            "title": "Part (d) · curvature through D and B · marking guidance",
+            "pages": [
+              10
+            ],
+            "regions": [
+              {
+                "p": 10,
+                "r": [
+                  0.11760358,
+                  0.53562945,
+                  0.91898798,
+                  0.66152019
+                ]
+              }
+            ],
+            "sourceFileid": "LC562ALP000EV",
+            "displayInline": false,
+            "attribution": "SEC Design and Communication Graphics 2024 Higher Level marking scheme — © State Examinations Commission.",
+            "presentationNote": "The original marking guidance for the assessed part."
+          },
+          {
+            "kind": "source-scheme",
+            "documentKind": "scheme",
+            "label": "OFFICIAL SOLUTION",
+            "title": "Part (d) · curvature through D and B · official drawing",
+            "pages": [
+              21
+            ],
+            "regions": [
+              {
+                "p": 21,
+                "r": [
+                  0.09263658,
+                  0.06720205,
+                  0.95961995,
+                  0.9492289
+                ]
+              }
+            ],
+            "sourceFileid": "LC562ALP000EV",
+            "displayInline": true,
+            "attribution": "SEC Design and Communication Graphics 2024 Higher Level marking scheme — © State Examinations Commission.",
+            "presentationNote": "The original curvature construction through D and B, with the shared projections needed to establish it. Assess part (d), worth 12 marks."
+          }
+        ]
+      }
+    }
+  },
+ "lcvp": {
+  "lcvp-2020-cl-b1": {
+   "reason": "Original paper and scheme visually inspected. Keep only the own task, required shared context and original guidance. Restore readable original paragraphs and remove authoring-only prose; preserve every published allocation and card identity.",
+   "set": {
+    "stem": null,
+    "sourceMaterial": {
+     "kind": "source-text",
+     "label": "CASE STUDY",
+     "title": "Climate Entrepreneur — complete case study",
+     "pages": [
+      9
+     ],
+     "regions": [
+      {
+       "p": 9,
+       "r": [
+        0.08400256,
+        0.11995249,
+        0.91562788,
+        0.89667458
+       ]
+      }
+     ],
+     "sourceFileid": "LC462CLP000EV",
+     "attribution": "SEC LCVP Link Modules 2020 Common Level — © State Examinations Commission.",
+     "presentationNote": "The original printed material required for this question.",
+     "transcripts": {
+      "9": "Climate Entrepreneur\n\nIn June 2019, the Government of Ireland launched the Climate Action Plan to address the impacts of the climate emergency on Ireland’s environment, society, economic and natural resources. Jim, a resident of Ballyglas, recently attended a meeting of his Local Community Group which has recently joined the Sustainable Energy Community Network and is working on an Energy Master Plan in partnership with Sustainable Energy Authority Ireland (SEAI).\n\nWhile sitting at this meeting, Jim realised that there were business opportunities involved in increasing the energy efficiency in homes. He learned that a key aim of the Climate Action Plan is to reduce Ireland’s dependency on fossil fuels. To achieve this, the installation of oil boilers will be banned by 2022 and gas boilers by 2025. In order to move from fossil fuels to renewable energy heating systems, 600,000 heat pumps will be installed by 2030, of which 400,000 will be retrofitted into existing buildings.\n\nJim has worked as a qualified plumber for the last ten years. He enjoyed the job security that came with being an employee but has always aspired to setting up his own business one day. He believes he has the necessary skills to become an entrepreneur. After the meeting, he researched the new air to water heat pumps. He researched their sources, costs and installation criteria. He discovered he would need to upskill himself in order to meet the SEAI criteria to register as someone who can install heat pumps. He visited a house that had recently installed an air to water heat pump and spoke with the owners regarding their experience of this heating system. He met with a Technical Advisor from SEAI who recommended that Jim would attend a SEAI workshop on renewable energy heating systems.\n\nJim made an appointment with the Local Enterprise Office to discuss the risks, challenges and benefits of setting up his own company. He was assigned a business mentor who discussed the different options for establishing himself as a sole-trader, a partnership or setting up a public limited company. He learned about professional indemnity; employers insurance; health and safety legislation. They discussed location, staff requirements and promoting his business.\n\nJim’s mentor made him realise that preparation is the single most important thing he could do to ensure his business gets off the ground. His mentor suggested that Jim should sign up to the Local Enterprise Office Start Your Own Business programme. This programme guides potential entrepreneurs through the various aspects of business planning. In particular, Jim should attend the module dealing with basic bookkeeping as this is something he is not familiar with.\n\nJim decided he was willing to take a risk and launched Jim’s Green Heating. He invested his personal savings in the business along with securing a small business loan from his local bank. Initially, he decided that he would set up as a sole-trader with a view to expansion if the business grows."
+     },
+     "transcriptInitiallyOpen": true,
+     "displayInline": true
+    },
+    "additionalSourceMaterials": [
+     {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question",
+      "pages": [
+       10
+      ],
+      "regions": [
+       {
+        "p": 10,
+        "r": [
+         0.08400256,
+         0.10213777,
+         0.91562788,
+         0.18171021
+        ]
+       }
+      ],
+      "sourceFileid": "LC462CLP000EV",
+      "attribution": "SEC LCVP Link Modules 2020 Common Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+     },
+     {
+      "kind": "marking-scheme",
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "The original marking guidance for this question",
+      "pages": [
+       7
+      ],
+      "regions": [
+       {
+        "p": 7,
+        "r": [
+         0.08400256,
+         0.11995249,
+         0.91562788,
+         0.84085511
+        ]
+       }
+      ],
+      "sourceFileid": "LC462CLP000EV",
+      "attribution": "SEC LCVP Link Modules 2020 Common Level marking scheme — © State Examinations Commission.",
+      "presentationNote": "The original marking guidance for this question.",
+      "documentKind": "scheme"
+     }
+    ],
+    "rows": [
+     {
+      "id": "definitions",
+      "kind": "criterion",
+      "verbatim": "Explain three of the following terms",
+      "marks": 6,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "contextNote": "Mentor: A mentor is a person who provides advice, guidance and support to a person while they are setting up and running their business. Where the knowledge, skills, insights and entrepreneurial capability of experienced business practitioners is matched with small business owner/managers who need practical and strategic one to one advice and guidance. The mentor contributes independent, informed observations and advice to aid decision making over a period of time. A free, trusted confidante. A mentor may be provided by the Local Enterprise Office.\n\nBookkeeping: It involves recording on a daily basis the financial transactions of the business. Transactions (debits and credits) include purchases, sales, receipts, and payments by an individual person or an organisation/corporation. Bookkeeping is the term used to refer to the preparation of accounts for a business. It is part of the accounting process.\n\nSole trader: A sole trader is a person who owns and runs their own business. Sole trader refers to the legal structure of the business, rather than the number of employees. As such, while a business registered as a sole trader might only consist of the owner, it might also consist of the owner and additional employees. They keep all the profits (if any). They make all the decisions but have unlimited liability, which means they could lose everything they have invested in the business, including personal assets if the business fails to succeed.\n\nUpskill: To learn new skills or to teach workers new skills. It focuses more on improving/updating worker’s skills so they can work within the same job. Upskilling requires an employee to enhance their value to his/her organisation by improving their current skill set.",
+      "parts": [
+       {
+        "id": "response-1",
+        "verbatim": "Response 1",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         1,
+         2
+        ]
+       },
+       {
+        "id": "response-2",
+        "verbatim": "Response 2",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         1,
+         2
+        ]
+       },
+       {
+        "id": "response-3",
+        "verbatim": "Response 3",
+        "marks": 2,
+        "permittedMarks": [
+         0,
+         1,
+         2
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "lcvp-2021-cl-c6d": {
+   "reason": "Original paper and scheme visually inspected. Keep only the own task, required shared context and original guidance. Restore readable original paragraphs and remove authoring-only prose; preserve every published allocation and card identity.",
+   "set": {
+    "sourceMaterial": {
+     "kind": "source-question",
+     "label": "PRINTED QUESTION",
+     "title": "The printed question and necessary context",
+     "pages": [
+      33,
+      35
+     ],
+     "regions": [
+      {
+       "p": 33,
+       "r": [
+        0.08400256,
+        0.09976247,
+        0.91562788,
+        0.12351544
+       ]
+      },
+      {
+       "p": 35,
+       "r": [
+        0.08400256,
+        0.06413302,
+        0.91562788,
+        0.10332542
+       ]
+      }
+     ],
+     "sourceFileid": "LC462CLP000EV",
+     "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
+     "presentationNote": "The original printed material required for this question."
+    },
+    "rows": [
+     {
+      "id": "responses",
+      "kind": "criterion",
+      "verbatim": "Describe three challenges facing an organisation as a result of poor leadership. Three valid challenges 3 x 3marks (1+1+1)",
+      "marks": 9,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ],
+      "contextNote": "1. Loss of profits/decline in turnover/less successful/unmet targets.\n\n2. Reputation is affected/loss of customers/bad experience/contact media/bad reviews online.\n\n3. Workers are not happy/poor morale/high staff turnover/poor industrial relations/absenteeism.\n\n4. Staff are demotivated/less productive/don’t know their roles.\n\n5. Lack of direction – employees are not aware of the goals of the company and the plans for the future.\n\n6. Lack of transparency and trust in the leadership leading to lack of respect.\n\n7. Lack of authority – inability to make decisions.\n\n8. Lack of communication within the workplace meaning jobs don’t get done.\n\n9. Lack of creativity/innovation.",
+      "parts": [
+       {
+        "id": "response-1",
+        "verbatim": "Response 1",
+        "marks": 3,
+        "permittedMarks": [
+         0,
+         1,
+         2,
+         3
+        ]
+       },
+       {
+        "id": "response-2",
+        "verbatim": "Response 2",
+        "marks": 3,
+        "permittedMarks": [
+         0,
+         1,
+         2,
+         3
+        ]
+       },
+       {
+        "id": "response-3",
+        "verbatim": "Response 3",
+        "marks": 3,
+        "permittedMarks": [
+         0,
+         1,
+         2,
+         3
+        ]
+       }
+      ]
+     }
+    ],
+    "additionalSourceMaterials": [
+     {
+      "kind": "marking-scheme",
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "The original marking guidance for this question",
+      "pages": [
+       21
+      ],
+      "regions": [
+       {
+        "p": 21,
+        "r": [
+         0.08400256,
+         0.04750594,
+         0.91562788,
+         0.33491686
+        ]
+       }
+      ],
+      "sourceFileid": "LC462CLP000EV",
+      "attribution": "SEC LCVP Link Modules 2021 Common Level marking scheme — © State Examinations Commission.",
+      "presentationNote": "The original marking guidance for this question.",
+      "documentKind": "scheme"
+     }
+    ]
+   }
+  },
+  "lcvp-2023-cl-a6": {
+   "reason": "Original paper and scheme visually inspected. Keep only the own task, required shared context and original guidance. Restore readable original paragraphs and remove authoring-only prose; preserve every published allocation and card identity.",
+   "set": {
+    "sourceMaterial": {
+     "kind": "source-question",
+     "label": "PRINTED QUESTION",
+     "title": "The printed question",
+     "pages": [
+      6
+     ],
+     "regions": [
+      {
+       "p": 6,
+       "r": [
+        0.08400256,
+        0.08194774,
+        0.91562788,
+        0.12470309
+       ]
+      }
+     ],
+     "sourceFileid": "LC462CLP000EV",
+     "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+     "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+     {
+      "kind": "source-question",
+      "label": "VIEWING INSTRUCTIONS",
+      "title": "The original audiovisual instructions",
+      "pages": [
+       3
+      ],
+      "regions": [
+       {
+        "p": 3,
+        "r": [
+         0.08400256,
+         0.13539192,
+         0.91562788,
+         0.26009501
+        ]
+       }
+      ],
+      "sourceFileid": "LC462CLP000EV",
+      "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+     },
+     {
+      "kind": "marking-scheme",
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "The original marking guidance for this question",
+      "pages": [
+       5
+      ],
+      "regions": [
+       {
+        "p": 5,
+        "r": [
+         0.08398844,
+         0.06532687,
+         0.91547402,
+         0.34563855
+        ]
+       }
+      ],
+      "sourceFileid": "LC462CLP000EV",
+      "attribution": "SEC LCVP Link Modules 2023 Common Level marking scheme — © State Examinations Commission.",
+      "presentationNote": "The original marking guidance for this question.",
+      "documentKind": "scheme"
+     }
+    ],
+    "rows": [
+     {
+      "id": "historical-award",
+      "kind": "point",
+      "verbatim": "Award 6 marks to all candidates due to the incorrect positioning of this question under the heading for Part 2 rather than for Part 3.\n\n6 marks\nThree valid reasons\n2 x 3 marks (0/3)",
+      "marks": null,
+      "contextNote": "Everyone received six marks in the original exam because this question was misplaced. Compare your answer with the original guidance. This practice question is unscored."
+     },
+     {
+      "id": "model-1",
+      "kind": "point",
+      "verbatim": "Sending on Job spec/ Job description/what the work involves",
+      "marks": null
+     },
+     {
+      "id": "model-2",
+      "kind": "point",
+      "verbatim": "Schedule for the week",
+      "marks": null
+     },
+     {
+      "id": "model-3",
+      "kind": "point",
+      "verbatim": "Training given in a variety of tasks",
+      "marks": null
+     },
+     {
+      "id": "model-4",
+      "kind": "point",
+      "verbatim": "Health and safety/PPE",
+      "marks": null
+     },
+     {
+      "id": "model-5",
+      "kind": "point",
+      "verbatim": "Respecting employment legislation/no discrimination/treat the student as a full-time employee",
+      "marks": null
+     },
+     {
+      "id": "model-6",
+      "kind": "point",
+      "verbatim": "Appoints a mentor to answer any questions she has/ provides feedback",
+      "marks": null
+     },
+     {
+      "id": "model-7",
+      "kind": "point",
+      "verbatim": "Time to interview people in the job/gather information on career path",
+      "marks": null
+     },
+     {
+      "id": "model-8",
+      "kind": "point",
+      "verbatim": "Provide a variety of tasks to broaden the experience",
+      "marks": null
+     }
+    ],
+    "answerPresentation": "reference"
+   }
+  },
+  "lcvp-2026-cl-a6": {
+   "reason": "Original paper and scheme visually inspected. Keep only the own task, required shared context and original guidance. Restore readable original paragraphs and remove authoring-only prose; preserve every published allocation and card identity.",
+   "set": {
+    "sourceMaterial": {
+     "kind": "source-question",
+     "label": "PRINTED QUESTION",
+     "title": "The printed question",
+     "pages": [
+      6
+     ],
+     "regions": [
+      {
+       "p": 6,
+       "r": [
+        0.08400256,
+        0.06413302,
+        0.91562788,
+        0.09026128
+       ]
+      }
+     ],
+     "sourceFileid": "LC462CLP000EV",
+     "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+     "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+     {
+      "kind": "source-question",
+      "label": "VIEWING INSTRUCTIONS",
+      "title": "The original audiovisual instructions",
+      "pages": [
+       3
+      ],
+      "regions": [
+       {
+        "p": 3,
+        "r": [
+         0.08400256,
+         0.11163895,
+         0.91562788,
+         0.25059382
+        ]
+       }
+      ],
+      "sourceFileid": "LC462CLP000EV",
+      "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+     },
+     {
+      "kind": "marking-scheme",
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "The original marking guidance for this question",
+      "pages": [
+       5
+      ],
+      "regions": [
+       {
+        "p": 5,
+        "r": [
+         0.12094336,
+         0.06057583,
+         0.91547402,
+         0.2826872
+        ]
+       }
+      ],
+      "sourceFileid": "LC462CLP000EV",
+      "attribution": "SEC LCVP Link Modules 2026 Common Level marking scheme — © State Examinations Commission.",
+      "presentationNote": "The original marking guidance for this question.",
+      "documentKind": "scheme"
+     }
+    ]
+   }
   }
+ }
 }

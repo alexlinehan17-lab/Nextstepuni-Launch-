@@ -29560,7 +29560,8 @@
     "marks": 2
    }
   ],
-  "notes": "The scheme heads this 'LCD Mount Bracket' and prices it at 3. Construction lines must be shown on all solutions, and the scheme notes that other valid solutions are acceptable and are marked accordingly."
+  "notes": "The scheme heads this 'LCD Mount Bracket' and prices it at 3. Construction lines must be shown on all solutions, and the scheme notes that other valid solutions are acceptable and are marked accordingly.",
+  "questionFigureIncludesPrompt": false
  },
  {
   "id": "dcg-2017-hl-c5a-8",
@@ -34029,15 +34030,16 @@
   "labelKey": [],
   "tariffModel": {
    "kind": "fixed",
-   "notation": "(17)"
+   "notation": "(15)"
   },
-  "totalMarks": 17,
+  "totalMarks": 15,
   "rows": [
    {
     "id": "dcg-2018-ol-a4a-r1",
     "kind": "point",
     "verbatim": "Projections from plan",
-    "marks": 8
+    "marks": 8,
+    "contextNote": "The 2 presentation marks belong to the complete Q4, not to this standalone 15-mark part (a)."
    },
    {
     "id": "dcg-2018-ol-a4a-r2",
@@ -34056,16 +34058,10 @@
     "kind": "point",
     "verbatim": "Complete end view….(incl. hidden detail)",
     "marks": 2
-   },
-   {
-    "id": "dcg-2018-ol-a4a-r5",
-    "kind": "point",
-    "verbatim": "Presentation",
-    "marks": 2,
-    "contextNote": "The scheme prices Presentation on the whole question, not on one part: claim it once, here, for the finished drawing."
    }
   ],
-  "notes": "The scheme heads this 'End View' and prices it at 15. Construction lines must be shown on all solutions, and the scheme notes that other valid solutions are acceptable and are marked accordingly."
+  "notes": "The scheme heads this 'End View' and prices it at 15. Construction lines must be shown on all solutions, and the scheme notes that other valid solutions are acceptable and are marked accordingly.",
+  "questionFigureIncludesPrompt": false
  },
  {
   "id": "dcg-2018-ol-a4b",
@@ -54485,7 +54481,8 @@
     ]
    }
   ],
-  "notes": "The scheme heads this 'Curvature of the surface through points D and B' and prices it at 12. Construction lines must be shown on all solutions, and the scheme notes that other valid solutions are acceptable and are marked accordingly."
+  "notes": "The scheme heads this 'Curvature of the surface through points D and B' and prices it at 12. Construction lines must be shown on all solutions, and the scheme notes that other valid solutions are acceptable and are marked accordingly.",
+  "questionFigureIncludesPrompt": false
  },
  {
   "id": "dcg-2024-hl-c3a",
