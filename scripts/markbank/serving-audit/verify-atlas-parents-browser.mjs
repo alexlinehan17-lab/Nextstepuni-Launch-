@@ -60,7 +60,9 @@ try {
       assert.equal(target.searchParams.get('mbsubject'), c.subjectId, name);
       assert.equal(target.searchParams.get('mblevel'), c.level, name);
       assert.deepEqual(target.searchParams.get('cards').split(',').sort(), c.selectedCards, name);
-      assert.ok(normal(await parts.innerText()).includes(`On this topic: ${c.selectedCards.length} of ${c.allCount} parts`), name);
+      // The visible eyebrow is styled uppercase; textContent retains its
+      // exact authored wording while the count and selected IDs stay strict.
+      assert.ok(normal(await parts.textContent() ?? '').includes(`On this topic: ${c.selectedCards.length} of ${c.allCount} parts`), name);
       await parts.getByText(c.firstQuestionText, { exact: true }).waitFor();
       assert.equal(await parts.locator('ol > li').count(), c.selectedCards.length, name);
       await parts.scrollIntoViewIfNeeded();
