@@ -3,8 +3,8 @@
   "designHead": "fc5a6d744093a2eaddd10c5c47b3928dd26d4592",
   "batches": {
     "construction": {
-      "head": "f629c8e4ea549cfa05e4d1a81714cdefd8da4782",
-      "ready": false,
+      "head": "143b67f6ca26ffd2e9106cb5335911604567f486",
+      "ready": true,
       "cases": [
         {
           "id": "cons-2012-hl-q5-c",
@@ -77,7 +77,12 @@
           }
         }
       ],
-      "targetedFollowup": false
+      "targetedFollowup": false,
+      "reviewSubset": [
+        "cons-2012-hl-q5-complete",
+        "cons-2013-hl-q4-complete",
+        "cons-2018-ol-q2-complete"
+      ]
     },
     "maths": {
       "head": "660b1608583f5d599012787d9b9d86b97a170a24",
@@ -127,7 +132,7 @@
     },
     "applied": {
       "head": "065777c085fa5631451d0186b8a58753b644b6e9",
-      "ready": true,
+      "ready": false,
       "cases": [
         {
           "id": "am-2011-ol-2-i",
