@@ -42,6 +42,7 @@ const joinLine = (spans: TextSpan[]): string => {
 export async function extractQuestionText(
   pdf: PDFDocumentProxy,
   region: PaperAnswerSeg[],
+  options: { fullyContained?: boolean } = {},
 ): Promise<ExtractedQuestionText> {
   const lines: string[] = [];
   for (const segment of region) {
@@ -62,6 +63,12 @@ export async function extractQuestionText(
         const centreX = (x + (item.width ?? 0) / 2) / width;
         const centreY = (top + glyphHeight / 2) / height;
         if (centreX < rect[0] || centreX > rect[2] || centreY < rect[1] || centreY > rect[3]) continue;
+        // A bounded source transcript must never admit a text run extending
+        // into the neighbouring task. Keep the original crop when a PDF run
+        // crosses its edge; guessing at individual glyph positions is unsafe.
+        if (options.fullyContained && (x / width < rect[0]
+          || (x + (item.width ?? 0)) / width > rect[2]
+          || top / height < rect[1] || baseline / height > rect[3])) continue;
         spans.push({ text: item.str, x, y: top, width: item.width ?? 0, height: glyphHeight });
       }
       spans.sort((a, b) => a.y - b.y || a.x - b.x);
