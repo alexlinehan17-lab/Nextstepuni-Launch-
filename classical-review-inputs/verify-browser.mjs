@@ -655,9 +655,9 @@ try {
       if (card.reviewAtlasOwnQuestion) {
         assert.equal(await parts.getByTestId('atlas-parts-on-topic').count(), 0, 'same-heading optional asks retain the printed question, without a summed parts replacement');
         assert.equal(await parts.getByRole('button', { name: 'Show the whole printed question', exact: true }).count(), 0);
-        assert.ok(normal(await parts.innerText()).includes(`Question ${card.reviewAtlasQuestion}`));
         await parts.locator('canvas').first().waitFor();
         await parts.getByRole('button', { name: 'Full paper', exact: true }).waitFor();
+        assert.ok(normal(await parts.locator('.ta-card-head').innerText()).includes(`${card.reviewAtlasPrintedLabel}, as printed`), `${name}: loaded original paper label`);
         await frame.waitForFunction(id => {
           const link = [...document.querySelectorAll('a.ta-parts-practise')].find(a => a.href.includes(id));
           const canvases = [...(link?.closest('.ta-card')?.querySelectorAll('canvas') ?? [])];

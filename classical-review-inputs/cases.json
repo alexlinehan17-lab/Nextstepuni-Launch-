@@ -18668,7 +18668,8 @@
       "reviewFullGuidance": true,
       "reviewAtlasHeading": "classical-studies-higher-power-and-identity",
       "reviewAtlasQuestion": "1",
-      "reviewAtlasOwnQuestion": true
+      "reviewAtlasOwnQuestion": true,
+      "reviewAtlasPrintedLabel": "Topic 1"
     },
     {
       "source": "sec",
@@ -18878,7 +18879,8 @@
       "reviewFullGuidance": true,
       "reviewAtlasHeading": "classical-studies-higher-power-and-identity",
       "reviewAtlasQuestion": "1",
-      "reviewAtlasOwnQuestion": true
+      "reviewAtlasOwnQuestion": true,
+      "reviewAtlasPrintedLabel": "Topic 1"
     },
     {
       "source": "sec",
@@ -19000,7 +19002,8 @@
       "reviewFullGuidance": true,
       "reviewAtlasHeading": "classical-studies-higher-power-and-identity",
       "reviewAtlasQuestion": "1",
-      "reviewAtlasOwnQuestion": true
+      "reviewAtlasOwnQuestion": true,
+      "reviewAtlasPrintedLabel": "Topic 1"
     },
     {
       "source": "sec",
@@ -19117,7 +19120,8 @@
       "reviewFullGuidance": true,
       "reviewAtlasHeading": "classical-studies-higher-power-and-identity",
       "reviewAtlasQuestion": "1",
-      "reviewAtlasOwnQuestion": true
+      "reviewAtlasOwnQuestion": true,
+      "reviewAtlasPrintedLabel": "Topic 1"
     },
     {
       "source": "sec",
@@ -19234,7 +19238,8 @@
       "reviewFullGuidance": true,
       "reviewAtlasHeading": "classical-studies-higher-power-and-identity",
       "reviewAtlasQuestion": "1",
-      "reviewAtlasOwnQuestion": true
+      "reviewAtlasOwnQuestion": true,
+      "reviewAtlasPrintedLabel": "Topic 1"
     },
     {
       "source": "sec",
@@ -19351,7 +19356,8 @@
       "reviewFullGuidance": true,
       "reviewAtlasHeading": "classical-studies-higher-power-and-identity",
       "reviewAtlasQuestion": "1",
-      "reviewAtlasOwnQuestion": true
+      "reviewAtlasOwnQuestion": true,
+      "reviewAtlasPrintedLabel": "Topic 1"
     }
   ]
 }
