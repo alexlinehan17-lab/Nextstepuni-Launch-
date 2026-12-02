@@ -105,6 +105,12 @@
 .gc8-list .ui-row-end .ui-icon-btn { margin-right: -10px; }
 .gc8-best { display: flex; flex-direction: column; gap: 6px; padding-top: var(--space-2); }
 
+/* A phone: the column is at least the screen's height and the page takes the room, so the tab bar sits at the foot of
+   the screen on a short page too (School access), not two thirds of the way down. */
+@media (max-width: 767px) {
+  .gc8-col { display: flex; flex-direction: column; min-height: 100dvh; }
+  .gc8-col > .gc8-main { flex: 1 0 auto; }
+}
 /* ── The laptop: the staff sidebar, the bar along the top, the body ─────── */
 .gc8-side { display: none; }
 .gc8-dbar { display: none; }
