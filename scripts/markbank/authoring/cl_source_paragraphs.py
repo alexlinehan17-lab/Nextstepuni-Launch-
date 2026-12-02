@@ -5,11 +5,17 @@ from pathlib import Path
 
 REVIEW = (Path(__file__).parent / 'reviews/classical-corrections-20261130'
           / 'paragraphs/source-paragraphs.json')
+FOLLOWUP_REVIEW = (Path(__file__).parent / 'reviews/classical-corrections-20261130'
+                   / 'paragraph-followup-20261202/source-paragraphs.json')
 
 
 def restore_source_paragraphs(cards):
     result = copy.deepcopy(cards)
-    for record in json.loads(REVIEW.read_text())['records']:
+    records = (json.loads(REVIEW.read_text())['records']
+               + json.loads(FOLLOWUP_REVIEW.read_text())['records'])
+    if len({record['id'] for record in records}) != len(records):
+        raise ValueError('Duplicate reviewed paragraph identity')
+    for record in records:
         if record['before'].split() != record['after'].split():
             raise ValueError(f"{record['id']}: paragraph proposal changes words")
         matches = [card for card in result if card['id'] == record['id']]

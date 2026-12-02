@@ -22,7 +22,9 @@ test('2025 Ordinary Q10(a) uses its own four-mark scheme line and both complete 
   const paper = readFileSync(reviewDir + 'paper-page.txt', 'utf8');
   const scheme = readFileSync(reviewDir + 'scheme-page.txt', 'utf8');
   expect(scheme).toContain('(a) 4 marks: Medea or Philoctetes.');
-  expect(card.stem).toBe(paper.slice(paper.indexOf('Extract A is'), paper.indexOf('(a)')).replace(/\s+/g, ' ').trim());
+  expect(card.stem!.replace(/\s+/g, ' ')).toBe(paper.slice(paper.indexOf('Extract A is'), paper.indexOf('(a)')).replace(/\s+/g, ' ').trim());
+  expect(card.stem).toContain('\n\nExtract A: Euripides’ Medea\n\nThis blow');
+  expect(card.stem).toContain('\n\nExtract B: Sophocles’ Philoctetes\n\nDo not be frightened and shrink\nAway');
   expect(card.stem).toContain('Say something to me.');
   expect(card.questionText).toBe(review.before.questionText);
   expect(card.conceptId).toBe(review.before.conceptId);
@@ -85,8 +87,8 @@ test('long passages retain the second source and its ending under the correct he
   for (const id of ['clas-2025-hl-q4a', 'clas-2025-hl-q4b']) {
     const stem = HIGHER_CARDS.find(candidate => candidate.id === id)!.stem!;
     // The PDF has two columns: each heading must precede its own passage.
-    expect(stem).toContain('Extract A: Euripides’ Medea Do you');
-    expect(stem).toContain('remain one day. Extract B: Sophocles’ Philoctetes “I know');
+    expect(stem).toContain('Extract A: Euripides’ Medea\n\nDo you');
+    expect(stem).toContain('remain one day.\n\nExtract B: Sophocles’ Philoctetes\n\n“I know');
     expect(stem).toMatch(/most god-fearing man in the world!”$/);
   }
   for (const id of ['clas-2025-ol-q10a', 'clas-2025-ol-q10c', 'clas-2025-ol-q10d']) {
