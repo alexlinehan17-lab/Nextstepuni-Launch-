@@ -1255,6 +1255,10 @@ export interface PoliticsRubric {
   /** Exact scheme pages remain available after reveal, including grade grids. */
   schemePages: number[];
   schemeFileid: string;
+  /** Reviewed regions for this task and its applicable shared marking rules. */
+  schemeSource?: CardSourceMaterial;
+  /** An answer read from the question's data, separately attributed from the scheme. */
+  answerFromPaper?: { text: string; source: CardSourceMaterial };
 }
 
 /** One band of a Religious Education grid, as the scheme prints it: "EXCELLENT"
