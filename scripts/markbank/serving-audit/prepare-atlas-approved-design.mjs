@@ -62,15 +62,28 @@ const css = beforeCss.replace(oldRow,
 `;
 await writeFile(resolve(approved, componentPath), component);
 await writeFile(resolve(approved, cssPath), css);
+// Preserve the actual linked year when React repeats effect setup. Carry
+// only the same bounded behavior repair through the unchanged design frame.
+const focusPath = 'components/PaperTrail/ReviseByTopic.tsx';
+const beforeFocus = await readFile(resolve(approved, focusPath), 'utf8');
+assert.equal(hash(beforeFocus), '0a106e5dfbb23e9f728a25f93615fb03c34ce107cbe115ce60de339a0183ad9c');
+const focusBlock = /  \/\/ A new topic starts with fresh level \+ year filters\.[\s\S]*?(?=  \/\/ Reset the topic search)/;
+const originalFocus = beforeFocus.match(focusBlock)?.[0];
+const repairedFocus = (await readFile(resolve(source, focusPath), 'utf8')).match(focusBlock)?.[0];
+assert.ok(originalFocus && repairedFocus && originalFocus !== repairedFocus);
+assert.ok(repairedFocus.includes('if (filterScope.current === scope) return;'));
+const focus = beforeFocus.replace(originalFocus, repairedFocus);
+await writeFile(resolve(approved, focusPath), focus);
+
 const changedTracked = git(approved, 'diff', '--name-only').split('\n').filter(Boolean).sort();
-const expectedTracked = [...subjects.map(subject => `data/atlasModel/${subject}.json`), componentPath, cssPath].sort();
-assert.deepEqual(changedTracked, expectedTracked, 'Only five exact models and the bounded row adaptation change tracked design files');
+const expectedTracked = [...subjects.map(subject => `data/atlasModel/${subject}.json`), componentPath, cssPath, focusPath].sort();
+assert.deepEqual(changedTracked, expectedTracked, 'Only five exact models, the bounded row adaptation and the identical focus repair change tracked design files');
 const report = {
   at: new Date().toISOString(), sourceHead: git(source, 'rev-parse', 'HEAD'), approvedDesign: designCommit,
   cardTrees, copied, unchangedModelResolver: hash(await readFile(resolve(approved, modelPath))),
   changedTracked, componentBefore: hash(beforeComponent), componentAfter: hash(component),
-  cssBefore: hash(beforeCss), cssAfter: hash(css),
-  adaptation: 'One test selector and equivalent responsive grid; all design typography, colors, spacing tokens, in-place links, artwork, shell and Mark Bank frame retained.',
+  cssBefore: hash(beforeCss), cssAfter: hash(css), focusBefore: hash(beforeFocus), focusAfter: hash(focus),
+  adaptation: 'One test selector, equivalent responsive grid and identical idempotent topic filter setup; all design typography, colors, spacing tokens, in-place links, artwork, shell and Mark Bank frame retained.',
   neverMergeDesign: true, visualAccepted: false,
 };
 await mkdir(dirname(resolve(outputPath)), { recursive: true });
