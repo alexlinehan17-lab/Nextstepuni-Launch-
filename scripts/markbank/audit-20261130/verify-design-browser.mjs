@@ -280,6 +280,14 @@ try {
       const geometry = await page.evaluate(() => ({ viewport: window.innerWidth, scroll: document.documentElement.scrollWidth }));
       assert.ok(geometry.scroll <= geometry.viewport + 1, `${name}: page overflow`);
       assert.equal(await page.getByText('ORIGINAL MARKING GUIDANCE', { exact: true }).count(), 0);
+      if (id === 'phys-2017-ol-q11-h') {
+        const rendered = await page.evaluate(() => {
+          const passage = [...document.querySelectorAll('p')].find(p => p.textContent.startsWith('The Electricity Connection to your Home'));
+          return { text: passage?.textContent, whiteSpace: passage && getComputedStyle(passage).whiteSpace };
+        });
+        assert.equal(rendered.text, item.correction.set.stem);
+        assert.equal(rendered.whiteSpace, 'pre-line');
+      }
       if (item.binding.displayInline) {
         await settledSources(item.binding.regions.length);
         const reading = page.locator('.mb-printed-source-transcript');
