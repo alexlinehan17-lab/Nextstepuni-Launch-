@@ -957,7 +957,7 @@ const MarkRowView: React.FC<{
     const others = otherAnswerSlots(row);
     const options = [
       ...g.options.map((text, optionIndex) => ({ text, optionIndex })),
-      ...Array.from({ length: others }, (_, index) => ({ text: `Other valid answer ${index + 1}`, optionIndex: -index - 1 })),
+      ...Array.from({ length: others }, (_, index) => ({ text: `${g.responseSlotsOnly ? 'Valid point' : 'Other valid answer'} ${index + 1}`, optionIndex: -index - 1 })),
     ];
     const chosen = selectedOptionIndices(g, picks, row).length;
     const atCap = chosen >= g.claimMax;
@@ -1023,7 +1023,9 @@ const MarkRowView: React.FC<{
             return (
               <React.Fragment key={oi}>
               {oi === -1 && <p style={{ margin: '8px 0 4px', color: MUTED, font: `400 12px/1.45 ${SANS}` }}>
-                The scheme also accepts other valid answers. Count each different answer once.
+                {g.responseSlotsOnly
+                  ? 'Compare each point in your answer with the guidance above. Count each different point once.'
+                  : 'The scheme also accepts other valid answers. Count each different answer once.'}
               </p>}
               <button
                 type="button"

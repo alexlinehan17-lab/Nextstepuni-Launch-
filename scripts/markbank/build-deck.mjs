@@ -42,7 +42,7 @@ import { videoMaterialFault } from './videoMaterial.mjs';
 import { withLiveConceptId } from './liveConceptIds.mjs';
 import { sourceBindingRegions } from './sourceBindingRegions.mjs';
 import { ancientGreekPhotoChoiceFault } from './ancientGreekPhotoChoice.mjs';
-import { isUnlistedOnlyGroup, groupSourceClaims } from './unlistedAnswerGroup.mjs';
+import { isUnlistedOnlyGroup, isResponseSlotsOnlyGroup, groupSourceClaims } from './unlistedAnswerGroup.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 
@@ -1656,7 +1656,10 @@ function groupFault(c) {
     if (g.unlistedAnswersOnly && !isUnlistedOnlyGroup(r)) {
       return `row "${r.id}" has an invalid unlisted-only response contract`;
     }
-    if (g.options.length < g.claimMax && !isUnlistedOnlyGroup(r)) {
+    if (g.responseSlotsOnly && !isResponseSlotsOnlyGroup(r)) {
+      return `row "${r.id}" has an invalid prose-guided response contract`;
+    }
+    if (g.options.length < g.claimMax && !isUnlistedOnlyGroup(r) && !isResponseSlotsOnlyGroup(r)) {
       return `row "${r.id}" lets a student claim ${g.claimMax} but lists ${g.options.length} option(s)`;
     }
     // The session prints "Any 2 of these — 7 marks each" from these two numbers,
