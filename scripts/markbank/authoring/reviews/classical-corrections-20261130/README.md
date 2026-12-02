@@ -148,3 +148,10 @@ only. The new source helper runs last in the legacy generator and guards exact
 before/after source strings. Its current proof supersedes the older boundary
 verifier for final-head acceptance, retaining that earlier evidence unchanged.
 The shared S5/S16 renderer remains audit-owned; no shared UI/style changed.
+
+##2December analytical-scoring follow-up
+
+`analytical-scoring/` records the original9+8+8painting,10+10sculpture and2+10Crito
+allocations. Complete guidance and source evidence are preserved; stable cards
+and totals remain. New score keys ignore old fragment ticks. Shared renderer
+acceptance remains with#461 and current approved-frame review.

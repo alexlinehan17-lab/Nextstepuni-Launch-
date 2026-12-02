@@ -10256,54 +10256,79 @@
   "questionRef": "2021 OL Topic 8(ii) Q(d)",
   "questionText": "In what ways is this sculpture typical of its period?",
   "tariffModel": {
-   "kind": "questionTotal"
+   "kind": "fixed"
   },
   "totalMarks": 20,
   "rows": [
    {
-    "id": "r-1",
-    "kind": "point",
-    "verbatim": "Indications of its period include the following: the figures in the sculpture are not to scale",
-    "marks": null
-   },
-   {
-    "id": "r-2",
-    "kind": "point",
-    "verbatim": "They get smaller as they move further from the centre",
-    "marks": null
-   },
-   {
-    "id": "r-3",
-    "kind": "point",
-    "verbatim": "The figure of Medusa is in a very archaic running pose which shows her with one knee on the ground and the other up in the air, her torso is in frontal view as is her head, but her legs are in profile",
-    "marks": null
-   },
-   {
-    "id": "r-4",
-    "kind": "point",
-    "verbatim": "It is not a realistic pose but a stylised depiction of running, as in a cartoon",
-    "marks": null
-   },
-   {
-    "id": "r-5",
-    "kind": "point",
-    "verbatim": "Her figure and hair are also archaic, simple but not totally natural",
-    "marks": null
-   },
-   {
-    "id": "r-6",
-    "kind": "point",
-    "verbatim": "The composition of the sculpture is disjointed, it shows three different, seemingly unrelated scenes whereas later relief sculpture shows the figures to scale and relating to each other",
-    "marks": null
-   },
-   {
-    "id": "r-7",
-    "kind": "point",
-    "verbatim": "The figures of the leopards/panthers are very stylised rather than naturalistic",
-    "marks": null
+    "id": "points",
+    "kind": "criterion",
+    "verbatim": "Two points.",
+    "marks": 20,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "parts": [
+     {
+      "id": "point-1",
+      "verbatim": "Point 1",
+      "marks": 10,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ]
+     },
+     {
+      "id": "point-2",
+      "verbatim": "Point 2",
+      "marks": 10,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ]
+     }
+    ],
+    "contextNote": "Two points. (10, 10.) (20 marks)\n\nIndications of its period include the following: the figures in the sculpture are not to scale. They get smaller as they move further from the centre. The figure of Medusa is in a very archaic running pose which shows her with one knee on the ground and the other up in the air, her torso is in frontal view as is her head, but her legs are in profile. It is not a realistic pose but a stylised depiction of running, as in a cartoon. Her figure and hair are also archaic, simple but not totally natural. The composition of the sculpture is disjointed, it shows three different, seemingly unrelated scenes whereas later relief sculpture shows the figures to scale and relating to each other. The figures of the leopards/panthers are very stylised rather than naturalistic.\n\nIn discursive questions examiners look for developed points in candidates’ answers and award marks to the degree in which these points are developed. These points must be individual and substantial.\n\nExaminers will approach the marking of a candidate’s work with an open mind in the understanding that a candidate may present material, argument or views which are not set out in the marking scheme but which are equally valid.\n\nExaminers will make use of the full range of marks available for each question or sub-question."
    }
   ],
-  "notes": "The scheme prints 'Two points. (10, 10.) (20 marks)' for this ask.",
   "stem": "Photograph B on Paper X shows a relief sculpture from the Temple of Artemis at Korkyra.",
   "sourceMaterial": {
    "kind": "source-illustration",
@@ -12317,66 +12342,97 @@
   "questionRef": "2022 HL Topic 10(iv) Q(c)",
   "questionText": "In your opinion, is Wheeler justified in calling this painting a masterpiece? Give reasons for your answer.",
   "tariffModel": {
-   "kind": "questionTotal"
+   "kind": "fixed"
   },
   "totalMarks": 25,
   "rows": [
    {
-    "id": "r-1",
-    "kind": "point",
-    "verbatim": "If candidates agree, they might mention the love of landscape, especially of a garden",
-    "marks": null
-   },
-   {
-    "id": "r-2",
-    "kind": "point",
-    "verbatim": "It shows great attention to the detail of the natural world in the freshness of the depiction of leaves, fruit birds and flowers",
-    "marks": null
-   },
-   {
-    "id": "r-3",
-    "kind": "point",
-    "verbatim": "There is a desire to bring the outside inside in a kind of optical illusion with a sense of depth",
-    "marks": null
-   },
-   {
-    "id": "r-4",
-    "kind": "point",
-    "verbatim": "The colours are subtle, there is elegance and grace",
-    "marks": null
-   },
-   {
-    "id": "r-5",
-    "kind": "point",
-    "verbatim": "We see a division of the plane of the painting into three distinct areas (garden fence, greenery, and sky)",
-    "marks": null
-   },
-   {
-    "id": "r-6",
-    "kind": "point",
-    "verbatim": "It transports us into a green, shady garden full of birdsong",
-    "marks": null
-   },
-   {
-    "id": "r-7",
-    "kind": "point",
-    "verbatim": "If candidates disagree, they might argue that it is a perfectly pleasant painting but not a masterpiece",
-    "marks": null
-   },
-   {
-    "id": "r-8",
-    "kind": "point",
-    "verbatim": "If they do argue this, they would need to give an example of what does constitute a masterpiece",
-    "marks": null
-   },
-   {
-    "id": "r-9",
-    "kind": "point",
-    "verbatim": "Either stance is fine if it is argued with evidence of observation of the painting",
-    "marks": null
+    "id": "reasons",
+    "kind": "criterion",
+    "verbatim": "Three reasons.",
+    "marks": 25,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "parts": [
+     {
+      "id": "reason-1",
+      "verbatim": "Reason 1",
+      "marks": 9,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     },
+     {
+      "id": "reason-2",
+      "verbatim": "Reason 2",
+      "marks": 8,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8
+      ]
+     },
+     {
+      "id": "reason-3",
+      "verbatim": "Reason 3",
+      "marks": 8,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8
+      ]
+     }
+    ],
+    "contextNote": "Three reasons. (9, 8, 8.) (25 marks)\n\nIf candidates agree, they might mention the love of landscape, especially of a garden. It shows great attention to the detail of the natural world in the freshness of the depiction of leaves, fruit birds and flowers. There is a desire to bring the outside inside in a kind of optical illusion with a sense of depth. The colours are subtle, there is elegance and grace. We see a division of the plane of the painting into three distinct areas (garden fence, greenery, and sky). It transports us into a green, shady garden full of birdsong. If candidates disagree, they might argue that it is a perfectly pleasant painting but not a masterpiece. If they do argue this, they would need to give an example of what does constitute a masterpiece. Either stance is fine if it is argued with evidence of observation of the painting.\n\nIn discursive questions examiners look for developed points in candidates’ answers and award marks to the degree in which these points are developed. These points must be individual and substantial.\n\nExaminers will approach the marking of a candidate’s work with an open mind in the understanding that a candidate may present material, argument or views which are not set out in the marking scheme but which are equally valid.\n\nExaminers will make use of the full range of marks available for each question or sub-question."
    }
   ],
-  "notes": "The scheme prints 'Three reasons. (9, 8, 8.) (25 marks)' for this ask.",
   "stem": "Photograph I on Paper X shows a wall painting from Prima Porta.",
   "sourceMaterial": {
    "kind": "source-illustration",
@@ -27047,13 +27103,37 @@
   "totalMarks": 12,
   "rows": [
    {
-    "id": "r-1",
-    "kind": "point",
-    "verbatim": "Key Message - duty to one’s-beliefs, duty of citizen to follow the law, good life means doing what is just",
-    "marks": 12
+    "id": "key-message",
+    "kind": "criterion",
+    "verbatim": "Key message",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     2
+    ],
+    "contextNote": "12 marks, 2 marks for key message + 10 marks banded for explanation:\n\nIndicative Material: Key Message - duty to one’s-beliefs, duty of citizen to follow the law, good life means doing what is just."
+   },
+   {
+    "id": "explanation",
+    "kind": "criterion",
+    "verbatim": "Explanation",
+    "marks": 10,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "contextNote": "1-5: very basic/basic (general); 6-10: partial/full (specific points, quality of analysis/ use of examples from text)"
    }
   ],
-  "notes": "The scheme prints '12 marks, 2 marks for key message + 10 marks banded for explanation:' for this ask. Partial credit: 1-5: very basic/basic (general); 6-10: partial/full (specific points, quality of analysis/ use of",
   "sourceMaterial": {
    "kind": "source-question",
    "label": "OFFICIAL QUESTION",

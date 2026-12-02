@@ -1,0 +1,107 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+... Skipped lines
+
+  [
+    'clas-2021-hl-t1ia',
+    'clas-2021-hl-t1ib',
+    'clas-2021-hl-t1iia',
+    'clas-2021-hl-t1iib',
+...
+    'clas-2022-hl-t10ivb',
+-   'clas-2022-hl-t10ivc',
+    'clas-2022-hl-t2ia',
+    'clas-2022-hl-t2ib',
+    'clas-2022-hl-t2iia',
+    'clas-2022-hl-t2iib',
+    'clas-2022-hl-t2iiia',
+
+    at file:///Users/alexlinehan/Documents/Nextstepuni-Classical-Ordinary-Grid-20261201/scripts/markbank/authoring/reviews/classical-corrections-20261130/analytical-scoring/verify.mjs:24:10
+    at ModuleJob.run (node:internal/modules/esm/module_job:439:25)
+    at async node:internal/modules/esm/loader:643:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [
+    'clas-2021-hl-t1ia',    'clas-2021-hl-t1ib',    'clas-2021-hl-t1iia',
+    'clas-2021-hl-t1iib',   'clas-2021-hl-t1iiia',  'clas-2021-hl-t1iiib',
+    'clas-2021-hl-t1iiic',  'clas-2021-hl-t1iva',   'clas-2021-hl-t1ivb',
+    'clas-2021-hl-t10ia',   'clas-2021-hl-t10ib',   'clas-2021-hl-t10ic',
+    'clas-2021-hl-t10iia',  'clas-2021-hl-t10iib',  'clas-2021-hl-t10iic',
+    'clas-2021-hl-t10iiia', 'clas-2021-hl-t10iiib', 'clas-2021-hl-t10iiic',
+    'clas-2021-hl-t10iva',  'clas-2021-hl-t10ivb',  'clas-2021-hl-t10ivc',
+    'clas-2021-hl-t2ia',    'clas-2021-hl-t2ib',    'clas-2021-hl-t2iia',
+    'clas-2021-hl-t2iib',   'clas-2021-hl-t2iiia',  'clas-2021-hl-t2iiib',
+    'clas-2021-hl-t2iiic',  'clas-2021-hl-t2iv',    'clas-2021-hl-t3ia',
+    'clas-2021-hl-t3ib',    'clas-2021-hl-t3iia',   'clas-2021-hl-t3iib',
+    'clas-2021-hl-t3iiia',  'clas-2021-hl-t3iiib',  'clas-2021-hl-t3iv',
+    'clas-2021-hl-t4ia',    'clas-2021-hl-t4ib',    'clas-2021-hl-t4iia',
+    'clas-2021-hl-t4iib',   'clas-2021-hl-t4iic',   'clas-2021-hl-t4iiia',
+    'clas-2021-hl-t4iiib',  'clas-2021-hl-t4iv',    'clas-2021-hl-t5ia',
+    'clas-2021-hl-t5ib',    'clas-2021-hl-t5ii',    'clas-2021-hl-t5iiia',
+    'clas-2021-hl-t5iiib',  'clas-2021-hl-t5iiic',  'clas-2021-hl-t5iv',
+    'clas-2021-hl-t6ia',    'clas-2021-hl-t6ib',    'clas-2021-hl-t6ii',
+    'clas-2021-hl-t6iii',   'clas-2021-hl-t6iv',    'clas-2021-hl-t7i',
+    'clas-2021-hl-t7ii',    'clas-2021-hl-t7iiia',  'clas-2021-hl-t7iiib',
+    'clas-2021-hl-t7iva',   'clas-2021-hl-t7ivb',   'clas-2021-hl-t8ia',
+    'clas-2021-hl-t8ib',    'clas-2021-hl-t8ic',    'clas-2021-hl-t8iia',
+    'clas-2021-hl-t8iib',   'clas-2021-hl-t8iic',   'clas-2021-hl-t8iid',
+    'clas-2021-hl-t8iiia',  'clas-2021-hl-t8iiib',  'clas-2021-hl-t8iiic',
+    'clas-2021-hl-t8iva',   'clas-2021-hl-t8ivb',   'clas-2021-hl-t8ivc',
+    'clas-2021-hl-t8ivd',   'clas-2021-hl-t8ive',   'clas-2021-hl-t9ia',
+    'clas-2021-hl-t9ib',    'clas-2021-hl-t9iia',   'clas-2021-hl-t9iib',
+    'clas-2021-hl-t9iic',   'clas-2021-hl-t9iiia',  'clas-2021-hl-t9iiib',
+    'clas-2021-hl-t9iiic',  'clas-2021-hl-t9iv',    'clas-2022-hl-t1ia',
+    'clas-2022-hl-t1ib',    'clas-2022-hl-t1iia',   'clas-2022-hl-t1iib',
+    'clas-2022-hl-t1iii',   'clas-2022-hl-t1iv',    'clas-2022-hl-t10ia',
+    'clas-2022-hl-t10ib',   'clas-2022-hl-t10ic',   'clas-2022-hl-t10id',
+    'clas-2022-hl-t10iia',  'clas-2022-hl-t10iib',  'clas-2022-hl-t10iic',
+    'clas-2022-hl-t10iid',
+    ... 139 more items
+  ],
+  expected: [
+    'clas-2021-hl-t1ia',    'clas-2021-hl-t1ib',    'clas-2021-hl-t1iia',
+    'clas-2021-hl-t1iib',   'clas-2021-hl-t1iiia',  'clas-2021-hl-t1iiib',
+    'clas-2021-hl-t1iiic',  'clas-2021-hl-t1iva',   'clas-2021-hl-t1ivb',
+    'clas-2021-hl-t10ia',   'clas-2021-hl-t10ib',   'clas-2021-hl-t10ic',
+    'clas-2021-hl-t10iia',  'clas-2021-hl-t10iib',  'clas-2021-hl-t10iic',
+    'clas-2021-hl-t10iiia', 'clas-2021-hl-t10iiib', 'clas-2021-hl-t10iiic',
+    'clas-2021-hl-t10iva',  'clas-2021-hl-t10ivb',  'clas-2021-hl-t10ivc',
+    'clas-2021-hl-t2ia',    'clas-2021-hl-t2ib',    'clas-2021-hl-t2iia',
+    'clas-2021-hl-t2iib',   'clas-2021-hl-t2iiia',  'clas-2021-hl-t2iiib',
+    'clas-2021-hl-t2iiic',  'clas-2021-hl-t2iv',    'clas-2021-hl-t3ia',
+    'clas-2021-hl-t3ib',    'clas-2021-hl-t3iia',   'clas-2021-hl-t3iib',
+    'clas-2021-hl-t3iiia',  'clas-2021-hl-t3iiib',  'clas-2021-hl-t3iv',
+    'clas-2021-hl-t4ia',    'clas-2021-hl-t4ib',    'clas-2021-hl-t4iia',
+    'clas-2021-hl-t4iib',   'clas-2021-hl-t4iic',   'clas-2021-hl-t4iiia',
+    'clas-2021-hl-t4iiib',  'clas-2021-hl-t4iv',    'clas-2021-hl-t5ia',
+    'clas-2021-hl-t5ib',    'clas-2021-hl-t5ii',    'clas-2021-hl-t5iiia',
+    'clas-2021-hl-t5iiib',  'clas-2021-hl-t5iiic',  'clas-2021-hl-t5iv',
+    'clas-2021-hl-t6ia',    'clas-2021-hl-t6ib',    'clas-2021-hl-t6ii',
+    'clas-2021-hl-t6iii',   'clas-2021-hl-t6iv',    'clas-2021-hl-t7i',
+    'clas-2021-hl-t7ii',    'clas-2021-hl-t7iiia',  'clas-2021-hl-t7iiib',
+    'clas-2021-hl-t7iva',   'clas-2021-hl-t7ivb',   'clas-2021-hl-t8ia',
+    'clas-2021-hl-t8ib',    'clas-2021-hl-t8ic',    'clas-2021-hl-t8iia',
+    'clas-2021-hl-t8iib',   'clas-2021-hl-t8iic',   'clas-2021-hl-t8iid',
+    'clas-2021-hl-t8iiia',  'clas-2021-hl-t8iiib',  'clas-2021-hl-t8iiic',
+    'clas-2021-hl-t8iva',   'clas-2021-hl-t8ivb',   'clas-2021-hl-t8ivc',
+    'clas-2021-hl-t8ivd',   'clas-2021-hl-t8ive',   'clas-2021-hl-t9ia',
+    'clas-2021-hl-t9ib',    'clas-2021-hl-t9iia',   'clas-2021-hl-t9iib',
+    'clas-2021-hl-t9iic',   'clas-2021-hl-t9iiia',  'clas-2021-hl-t9iiib',
+    'clas-2021-hl-t9iiic',  'clas-2021-hl-t9iv',    'clas-2022-hl-t1ia',
+    'clas-2022-hl-t1ib',    'clas-2022-hl-t1iia',   'clas-2022-hl-t1iib',
+    'clas-2022-hl-t1iii',   'clas-2022-hl-t1iv',    'clas-2022-hl-t10ia',
+    'clas-2022-hl-t10ib',   'clas-2022-hl-t10ic',   'clas-2022-hl-t10id',
+    'clas-2022-hl-t10iia',  'clas-2022-hl-t10iib',  'clas-2022-hl-t10iic',
+    'clas-2022-hl-t10iid',
+    ... 140 more items
+  ],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.19.0

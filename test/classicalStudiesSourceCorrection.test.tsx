@@ -1,3 +1,4 @@
+import analyticalReview from '../scripts/markbank/authoring/reviews/classical-corrections-20261130/analytical-scoring/corrections.json';
 import React from 'react';
 import { execFileSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
@@ -137,7 +138,7 @@ test('the Crito question no longer asks students to read the neighbouring Horace
   expect(crito.sourceMaterial?.pages).toEqual([12]);
   expect(crito.paperFileid).toBe('LC008GLP000EV');
   expect(crito.totalMarks).toBe(critoReview.before.totalMarks);
-  expect(crito.rows).toEqual(critoReview.before.rows);
+  expect(crito.rows).toEqual(analyticalReview.records.find(record => record.id === crito.id)!.after.rows);
   render(<SessionScreen cards={[crito]} subjectLabel="Classical Studies" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} />);
   expect(screen.getByText('In your opinion, what is Socrates’ key message in Plato’s Crito?')).toBeInTheDocument();
   expect(screen.getByText('Explain your answer.')).toBeInTheDocument();

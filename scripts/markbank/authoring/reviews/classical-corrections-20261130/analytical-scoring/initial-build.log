@@ -1,0 +1,6 @@
+Classical Studies: built 514 cards, dropped 2
+LEDGER classical-studies: 525/2599 paper asks covered (24.6%), 115 excluded, 1959 OPEN | 516 cards, 0 orphan(s), 0 unparsed, 1072 census flag(s)
+  DROPPED clas-2021-ol-t8iid: 1 marking point(s) not found in the 2021 ordinary scheme, e.g. "Point 2"
+  DROPPED clas-2022-hl-t10ivc: 3 marking point(s) not found in the 2022 higher scheme, e.g. "Reason 1"
+  higher: 239 cards -> components/MarkBank/cards/classical-studies/higher.ts
+  ordinary: 275 cards -> components/MarkBank/cards/classical-studies/ordinary.ts

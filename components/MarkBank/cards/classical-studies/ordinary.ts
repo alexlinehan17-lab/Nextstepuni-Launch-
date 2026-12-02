@@ -1819,15 +1819,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 8(ii)", questionRef: "2021 OL Topic 8(ii) Q(d)",
     stem: "Photograph B on Paper X shows a relief sculpture from the Temple of Artemis at Korkyra.",
     questionText: "In what ways is this sculpture typical of its period?",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Indications of its period include the following: the figures in the sculpture are not to scale", marks: null },
-    { id: "r-2", kind: "point", verbatim: "They get smaller as they move further from the centre", marks: null },
-    { id: "r-3", kind: "point", verbatim: "The figure of Medusa is in a very archaic running pose which shows her with one knee on the ground and the other up in the air, her torso is in frontal view as is her head, but her legs are in profile", marks: null },
-    { id: "r-4", kind: "point", verbatim: "It is not a realistic pose but a stylised depiction of running, as in a cartoon", marks: null },
-    { id: "r-5", kind: "point", verbatim: "Her figure and hair are also archaic, simple but not totally natural", marks: null },
-    { id: "r-6", kind: "point", verbatim: "The composition of the sculpture is disjointed, it shows three different, seemingly unrelated scenes whereas later relief sculpture shows the figures to scale and relating to each other", marks: null },
-    { id: "r-7", kind: "point", verbatim: "The figures of the leopards/panthers are very stylised rather than naturalistic", marks: null },
+    { id: "points", kind: "criterion", verbatim: "Two points.", marks: 20, contextNote: "Two points. (10, 10.) (20 marks)\n\nIndications of its period include the following: the figures in the sculpture are not to scale. They get smaller as they move further from the centre. The figure of Medusa is in a very archaic running pose which shows her with one knee on the ground and the other up in the air, her torso is in frontal view as is her head, but her legs are in profile. It is not a realistic pose but a stylised depiction of running, as in a cartoon. Her figure and hair are also archaic, simple but not totally natural. The composition of the sculpture is disjointed, it shows three different, seemingly unrelated scenes whereas later relief sculpture shows the figures to scale and relating to each other. The figures of the leopards/panthers are very stylised rather than naturalistic.\n\nIn discursive questions examiners look for developed points in candidates’ answers and award marks to the degree in which these points are developed. These points must be individual and substantial.\n\nExaminers will approach the marking of a candidate’s work with an open mind in the understanding that a candidate may present material, argument or views which are not set out in the marking scheme but which are equally valid.\n\nExaminers will make use of the full range of marks available for each question or sub-question.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20], parts: [{"id":"point-1","verbatim":"Point 1","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"point-2","verbatim":"Point 2","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -5526,7 +5520,8 @@ export const CARDS: SecCard[] = [
     questionText: "In your opinion, what is Socrates’ key message in Plato’s Crito? Explain your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Key Message - duty to one’s-beliefs, duty of citizen to follow the law, good life means doing what is just", marks: 12 },
+    { id: "key-message", kind: "criterion", verbatim: "Key message", marks: 2, contextNote: "12 marks, 2 marks for key message + 10 marks banded for explanation:\n\nIndicative Material: Key Message - duty to one’s-beliefs, duty of citizen to follow the law, good life means doing what is just.", permittedMarks: [0,2] },
+    { id: "explanation", kind: "criterion", verbatim: "Explanation", marks: 10, contextNote: "1-5: very basic/basic (general); 6-10: partial/full (specific points, quality of analysis/ use of examples from text)", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
     ],
     sourceMaterial: {
           "kind": "source-question",

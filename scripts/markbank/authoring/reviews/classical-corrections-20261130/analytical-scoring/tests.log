@@ -1,0 +1,69 @@
+
+ RUN  v4.1.11 /Users/alexlinehan/Documents/Nextstepuni-Classical-Ordinary-Grid-20261201
+
+ ❯ test/classicalStudiesSourceCorrection.test.tsx (8 tests | 1 failed) 367ms
+   × the Crito question no longer asks students to read the neighbouring Horace passage 3ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/classicalStudiesSourceCorrection.test.tsx > the Crito question no longer asks students to read the neighbouring Horace passage
+AssertionError: expected [ { id: 'key-message', …(5) }, …(1) ] to deeply equal [ { id: 'r-1', kind: 'point', …(2) } ]
+
+- Expected
++ Received
+
+  [
+    {
+-     "id": "r-1",
+-     "kind": "point",
+-     "marks": 12,
+-     "verbatim": "Key Message - duty to one’s-beliefs, duty of citizen to follow the law, good life means doing what is just",
++     "contextNote": "12 marks, 2 marks for key message + 10 marks banded for explanation:
++
++ Indicative Material: Key Message - duty to one’s-beliefs, duty of citizen to follow the law, good life means doing what is just.",
++     "id": "key-message",
++     "kind": "criterion",
++     "marks": 2,
++     "permittedMarks": [
++       0,
++       2,
++     ],
++     "verbatim": "Key message",
++   },
++   {
++     "contextNote": "1-5: very basic/basic (general); 6-10: partial/full (specific points, quality of analysis/ use of examples from text)",
++     "id": "explanation",
++     "kind": "criterion",
++     "marks": 10,
++     "permittedMarks": [
++       0,
++       1,
++       2,
++       3,
++       4,
++       5,
++       6,
++       7,
++       8,
++       9,
++       10,
++     ],
++     "verbatim": "Explanation",
+    },
+  ]
+
+ ❯ test/classicalStudiesSourceCorrection.test.tsx:140:22
+    138|   expect(crito.paperFileid).toBe('LC008GLP000EV');
+    139|   expect(crito.totalMarks).toBe(critoReview.before.totalMarks);
+    140|   expect(crito.rows).toEqual(critoReview.before.rows);
+       |                      ^
+    141|   render(<SessionScreen cards={[crito]} subjectLabel="Classical Studie…
+    142|   expect(screen.getByText('In your opinion, what is Socrates’ key mess…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 5 passed (6)
+      Tests  1 failed | 336 passed (337)
+   Start at  00:48:04
+   Duration  44.96s (transform 16.81s, setup 157ms, import 11.95s, tests 31.01s, environment 1.50s)
