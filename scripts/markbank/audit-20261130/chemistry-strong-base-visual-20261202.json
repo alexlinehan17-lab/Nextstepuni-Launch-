@@ -1,0 +1,321 @@
+{
+  "cardId": "chem-2024-ol-q9-a-i",
+  "sourceHead": "a08a20eff7ed1a9223c62092da9ea8c181998a86",
+  "qaHead": "5423d88866036acff7e387930bfff25ebc057c25",
+  "run": 46853447297,
+  "artifact": 15591041823,
+  "artifactSha256": "2f7bd6ff6e864205bf5b16abee414d74bbb8ac8a011b85ebf237722af8fa50c5",
+  "reviewedAt": "2026-12-02T10:14:06.132856+00:00",
+  "scope": "One strong-base card at390/1280px in light/dark, full question and answer scrolls, untouched,3/6partial,6/6RouteB and own question/scheme readers.",
+  "actualInspection": {
+    "contactSheetsOpened": 12,
+    "individualCapturesRepresented": 60,
+    "phoneScale": 1,
+    "laptopScale": 0.6,
+    "result": "PASS in scope: exact own question; original two three-mark lines per mutually exclusive definition; own scheme print only after reveal; readable route content, partial3/6 and complete6/6, competing route controls locked with text still readable; selected ink outline/tick and all footer controls reachable.",
+    "sourceReadability": "Original print is a thumbnail on phone; question and route text are readable. The original source reader exposes enlargement. No claim that small source print itself is legible without zoom."
+  },
+  "production": "pending",
+  "images": [
+    {
+      "sheet": "/tmp/markbank-chemistry-strong-base-visual/390-light-question-untouched.jpg",
+      "images": [
+        {
+          "file": "chem-2024-ol-q9-a-i-390-light-question-0.png",
+          "sha256": "80bb99a6a0adcbbe5d3989e7e5fced6d63f1744546bf35cf3fb7fb03947cdb04"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-390-light-question-1.png",
+          "sha256": "80bb99a6a0adcbbe5d3989e7e5fced6d63f1744546bf35cf3fb7fb03947cdb04"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-390-light-answer-untouched-0.png",
+          "sha256": "809ca8095472ad9409f232b0d0d23e8acd07795209af0f22c524936e6cbcd36e"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-390-light-answer-untouched-1.png",
+          "sha256": "bc90b86cdff785033a6641414be6bb21f3d7b3d57b43c40e3ca972bb23a7f6af"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-390-light-answer-untouched-2.png",
+          "sha256": "ea1054f1bb3b74b3aa97bb3c9d1f573f9e8844daec9d9df6c5f8327d7b17491c"
+        }
+      ]
+    },
+    {
+      "sheet": "/tmp/markbank-chemistry-strong-base-visual/390-light-selected.jpg",
+      "images": [
+        {
+          "file": "chem-2024-ol-q9-a-i-390-light-answer-partial-0.png",
+          "sha256": "eacfd67a3231c475406fc4745210fcbcf16c85b8845995405724a5359a3a383f"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-390-light-answer-partial-1.png",
+          "sha256": "e468628171fd25539e398f31aaf4fbd1336bee1ce3fcc76687a0cb99c521732b"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-390-light-answer-partial-2.png",
+          "sha256": "7c823143cb7d790f1a130849526c6a8048ba326e71453b0b142469571208cd5d"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-390-light-answer-0.png",
+          "sha256": "ec9a5dc377eafce9cc0ce1bdcb400caff3e2237255811eb0286477867d78530c"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-390-light-answer-1.png",
+          "sha256": "073f4309bda10e9deb246640fe1f16689306d7bce7c78bf9b17da2f520ffb661"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-390-light-answer-2.png",
+          "sha256": "593498dfb277e7265a62b61ecf0d6e6cf7c3ef82181cfe678d2f5d19df779c21"
+        }
+      ]
+    },
+    {
+      "sheet": "/tmp/markbank-chemistry-strong-base-visual/390-light-readers.jpg",
+      "images": [
+        {
+          "file": "chem-2024-ol-q9-a-i-390-light-question-reader-100-page1-0-left.png",
+          "sha256": "3e6a5ce21f386dbb1ffc25a8b927cccbbd6d18235d94df0a635fbbe6f17a0a81"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-390-light-question-reader-100-page1-1-left.png",
+          "sha256": "3e6a5ce21f386dbb1ffc25a8b927cccbbd6d18235d94df0a635fbbe6f17a0a81"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-390-light-answer-reader-100-page1-0-left.png",
+          "sha256": "0da956a23b00e2fb3147fe99af371a5e6acfdd4bc3f211af7701b28a909d887b"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-390-light-answer-reader-100-page1-1-left.png",
+          "sha256": "0da956a23b00e2fb3147fe99af371a5e6acfdd4bc3f211af7701b28a909d887b"
+        }
+      ]
+    },
+    {
+      "sheet": "/tmp/markbank-chemistry-strong-base-visual/390-dark-question-untouched.jpg",
+      "images": [
+        {
+          "file": "chem-2024-ol-q9-a-i-390-dark-question-0.png",
+          "sha256": "a771b873dc7f77cc5028dda84473bae72badc6bf2d5e4e9c1a98f92df9e24160"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-390-dark-question-1.png",
+          "sha256": "a771b873dc7f77cc5028dda84473bae72badc6bf2d5e4e9c1a98f92df9e24160"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-390-dark-answer-untouched-0.png",
+          "sha256": "2bc8b7c660b08fe60eaf1768fc892c39c5ba3653fe10865eeea20a45067d6679"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-390-dark-answer-untouched-1.png",
+          "sha256": "131c9b76b44f5e04e3ec1e48e640de7c8d5bb1ed17ea7af32b79dac6fcbedec5"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-390-dark-answer-untouched-2.png",
+          "sha256": "108ab0e5de47f838ff07575e39f9a3a76d64ae8210949b3bea50b8f5f7dec726"
+        }
+      ]
+    },
+    {
+      "sheet": "/tmp/markbank-chemistry-strong-base-visual/390-dark-selected.jpg",
+      "images": [
+        {
+          "file": "chem-2024-ol-q9-a-i-390-dark-answer-partial-0.png",
+          "sha256": "ef72f82cbc242d191c8fa09669a3158851930e25dcccc94db7cfb93c06a9eb9c"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-390-dark-answer-partial-1.png",
+          "sha256": "07f359296d735b9b41b49a62ae91a2bb6eaf5caf1f314067793ba19106415aed"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-390-dark-answer-partial-2.png",
+          "sha256": "a87c20257a50eb79f235ad89f4e5ae80f3ddf664f092018e31e26002954a4e45"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-390-dark-answer-0.png",
+          "sha256": "b9cffd1202490daf57763559dc703941c39018ec46161362c265b7a074173ae9"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-390-dark-answer-1.png",
+          "sha256": "e950846be2c5498616b104e0cf73f4ecb885af7217761038fb7fa01074b1c080"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-390-dark-answer-2.png",
+          "sha256": "c23324f0afb22ea504bc8fb48b83e9a353e2b3fb1b62d67bf793844382e6f10a"
+        }
+      ]
+    },
+    {
+      "sheet": "/tmp/markbank-chemistry-strong-base-visual/390-dark-readers.jpg",
+      "images": [
+        {
+          "file": "chem-2024-ol-q9-a-i-390-dark-question-reader-100-page1-0-left.png",
+          "sha256": "cb0d78f2f98ce66658fe7ec346d207217490e3f6efa53c1de4778c48760594b5"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-390-dark-question-reader-100-page1-1-left.png",
+          "sha256": "cb0d78f2f98ce66658fe7ec346d207217490e3f6efa53c1de4778c48760594b5"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-390-dark-answer-reader-100-page1-0-left.png",
+          "sha256": "04aea62eabb8138c9fafb2dfc070519c3fe4f3b872d7f0619ec1e317fe56bcc4"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-390-dark-answer-reader-100-page1-1-left.png",
+          "sha256": "04aea62eabb8138c9fafb2dfc070519c3fe4f3b872d7f0619ec1e317fe56bcc4"
+        }
+      ]
+    },
+    {
+      "sheet": "/tmp/markbank-chemistry-strong-base-visual/1280-light-question-untouched.jpg",
+      "images": [
+        {
+          "file": "chem-2024-ol-q9-a-i-1280-light-question-0.png",
+          "sha256": "6ae5bbee9dbaeff9ed07bb34e5fc8dfc6164e6d5281bfe9f2c4132f4261a9b37"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-1280-light-question-1.png",
+          "sha256": "6ae5bbee9dbaeff9ed07bb34e5fc8dfc6164e6d5281bfe9f2c4132f4261a9b37"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-1280-light-answer-untouched-0.png",
+          "sha256": "921a35bbfe45b86a5f55cc33ddf3444c3371299634bf4339ff9dcc8e49c17cb1"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-1280-light-answer-untouched-1.png",
+          "sha256": "f7bd3a8aff6f2c557a033ce09cd05de149be6fafbcf9d3404946c43718031d2c"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-1280-light-answer-untouched-2.png",
+          "sha256": "7df20d410ebd6388f7583b9696e90b5db88f1ece66b8cbdf7c28d56d68025684"
+        }
+      ]
+    },
+    {
+      "sheet": "/tmp/markbank-chemistry-strong-base-visual/1280-light-selected.jpg",
+      "images": [
+        {
+          "file": "chem-2024-ol-q9-a-i-1280-light-answer-partial-0.png",
+          "sha256": "f7bb35e95a2b5c13cc3d8d1c348441cbbbfe3eec2f6ba1e633cd942c8da023a0"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-1280-light-answer-partial-1.png",
+          "sha256": "621f844b5eff2330fd953b8d4b7974f9bf2d3801e7aaa4f202c21422b53ae870"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-1280-light-answer-partial-2.png",
+          "sha256": "7343c8c6577707e8d599de7585a64c3a43f229a6de622456855b90253bcf7572"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-1280-light-answer-0.png",
+          "sha256": "801a5703f38bc1da806e2eff9ef16fd5d0023e4906814b034001ef947ad2aeb0"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-1280-light-answer-1.png",
+          "sha256": "4c4c55da6b8e444a9d53a1915ec3a563de02e7d083e27bfacc1d5fe6cc72468b"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-1280-light-answer-2.png",
+          "sha256": "cd8b776154e85b7513384844ce053ce3cb78e65b74f31124d16309df7d48d4cb"
+        }
+      ]
+    },
+    {
+      "sheet": "/tmp/markbank-chemistry-strong-base-visual/1280-light-readers.jpg",
+      "images": [
+        {
+          "file": "chem-2024-ol-q9-a-i-1280-light-question-reader-100-page1-0-left.png",
+          "sha256": "ab2bd1f87efb1fee70269e6762cb4845fa683caea9778d9b4d0760f0acb98d69"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-1280-light-question-reader-100-page1-1-left.png",
+          "sha256": "ab2bd1f87efb1fee70269e6762cb4845fa683caea9778d9b4d0760f0acb98d69"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-1280-light-answer-reader-100-page1-0-left.png",
+          "sha256": "11d33fdd5947d32108607220e1390b23df21ad25a9d3bca84315d7a1cb46515a"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-1280-light-answer-reader-100-page1-1-left.png",
+          "sha256": "11d33fdd5947d32108607220e1390b23df21ad25a9d3bca84315d7a1cb46515a"
+        }
+      ]
+    },
+    {
+      "sheet": "/tmp/markbank-chemistry-strong-base-visual/1280-dark-question-untouched.jpg",
+      "images": [
+        {
+          "file": "chem-2024-ol-q9-a-i-1280-dark-question-0.png",
+          "sha256": "8383ff2128dabb9a775a663d25a2abb9a01eb62360f1d5d4e7f2fefb62b865d0"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-1280-dark-question-1.png",
+          "sha256": "8383ff2128dabb9a775a663d25a2abb9a01eb62360f1d5d4e7f2fefb62b865d0"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-1280-dark-answer-untouched-0.png",
+          "sha256": "dae0aa19c35fb701790d7be43b6ce37045d3f2853cf17f7394ad0dd025164219"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-1280-dark-answer-untouched-1.png",
+          "sha256": "ef56a3fe0143c48b005c8af57a5502fc4549e74c81cbcbf0f28476e08cc98374"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-1280-dark-answer-untouched-2.png",
+          "sha256": "3f55fad90a1c933a49bcc798ddf284f219794a4dfd12e524987bae273ad9a4f2"
+        }
+      ]
+    },
+    {
+      "sheet": "/tmp/markbank-chemistry-strong-base-visual/1280-dark-selected.jpg",
+      "images": [
+        {
+          "file": "chem-2024-ol-q9-a-i-1280-dark-answer-partial-0.png",
+          "sha256": "6245cfba2974f98c0c5e4e9ef174446788d5f86fdcac498b86ed23c26bb0f8ea"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-1280-dark-answer-partial-1.png",
+          "sha256": "5bfbe30246cc15db6a450803b747ebc0986e75d8fa53b177ef22c61a12e1cad2"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-1280-dark-answer-partial-2.png",
+          "sha256": "c3efb7fed4c0f191cdb700b0f4058e83aaa158c49ad0dcad7362f928660fc44f"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-1280-dark-answer-0.png",
+          "sha256": "f5a5a486b298620ffb784b39402c96cc1f0d59201b73f5a68a7578df4058362b"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-1280-dark-answer-1.png",
+          "sha256": "28c0cb771d3bad806f3ba83e45585af3ebbeb494064dd62c573d1c40aba342cc"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-1280-dark-answer-2.png",
+          "sha256": "b76fb6f30516605e52f0bab5ccedef034184de2abcf45e883634fc54885dc42d"
+        }
+      ]
+    },
+    {
+      "sheet": "/tmp/markbank-chemistry-strong-base-visual/1280-dark-readers.jpg",
+      "images": [
+        {
+          "file": "chem-2024-ol-q9-a-i-1280-dark-question-reader-100-page1-0-left.png",
+          "sha256": "49b24c54188b86c67d571c89095fda9851b7abbd203738c4093d3bd33adc7226"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-1280-dark-question-reader-100-page1-1-left.png",
+          "sha256": "49b24c54188b86c67d571c89095fda9851b7abbd203738c4093d3bd33adc7226"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-1280-dark-answer-reader-100-page1-0-left.png",
+          "sha256": "7bb1bcfcf447c6055dcee537bcf30649bb85b2980fa5c3f751ed474a18f93dcb"
+        },
+        {
+          "file": "chem-2024-ol-q9-a-i-1280-dark-answer-reader-100-page1-1-left.png",
+          "sha256": "7bb1bcfcf447c6055dcee537bcf30649bb85b2980fa5c3f751ed474a18f93dcb"
+        }
+      ]
+    }
+  ]
+}

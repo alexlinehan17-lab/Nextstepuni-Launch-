@@ -1,0 +1,22 @@
+{
+  "source": {
+    "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008GLP004EV.pdf",
+    "fileid": "LC008GLP004EV",
+    "role": "exampapers",
+    "sha256": "b8e7329f9826312fda9768c346b7bf00289816c122ac96cba12af4acac2a3a94",
+    "bytes": 15015554,
+    "text": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/exampapers-LC008GLP004EV.txt",
+    "pages": 8
+  },
+  "page": 5,
+  "region": [
+    0.106,
+    0.864,
+    0.899,
+    0.9
+  ],
+  "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/original-photograph-credits.png",
+  "imageSha256": "d7f8bbaa2e042b0709027ae45a03e611abde241d93cf05fd6807174eff6487c6",
+  "actuallyViewed": true,
+  "viewedAt": "2026-12-02T14:34:44.593237+00:00"
+}

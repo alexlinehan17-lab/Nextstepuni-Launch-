@@ -172,5 +172,35 @@
     "md5": "b4d690786233b79d13a3eebb4dce6aa0",
     "alt": "Photograph D. The complete temple plan and scale shown on Paper X.",
     "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level, Paper X — © State Examinations Commission."
+  },
+  "classical-studies-2010-ol-photograph-a": {
+    "src": "/exam-figures/classical-studies/classical-studies-2010-ol-photograph-a.png",
+    "md5": "76ceb8b80a10d449dbf32cdf5da3753f",
+    "alt": "Photograph A. The complete temple shown on Paper X.",
+    "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission. Photographs A, B, C and D are taken from A handbook of Greek Art, G. Richter, Phaidon Press."
+  },
+  "classical-studies-2010-ol-photograph-c": {
+    "src": "/exam-figures/classical-studies/classical-studies-2010-ol-photograph-c.png",
+    "md5": "97c89738ae118979e2d59a767f9e7eb6",
+    "alt": "Photograph C. The complete sculpture shown on Paper X.",
+    "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission. Photographs A, B, C and D are taken from A handbook of Greek Art, G. Richter, Phaidon Press."
+  },
+  "classical-studies-2010-ol-photograph-f": {
+    "src": "/exam-figures/classical-studies/classical-studies-2010-ol-photograph-f.png",
+    "md5": "168720409a5957c695abf6575fe58855",
+    "alt": "Photograph F. The complete frieze shown on Paper X.",
+    "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission. Photographs E, F, G and H are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson."
+  },
+  "classical-studies-2010-ol-photograph-g": {
+    "src": "/exam-figures/classical-studies/classical-studies-2010-ol-photograph-g.png",
+    "md5": "5e01bfdd249a69befb15e73b223a3bdb",
+    "alt": "Photograph G. The complete amphitheatre shown on Paper X.",
+    "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission. Photographs E, F, G and H are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson."
+  },
+  "classical-studies-2010-ol-photograph-h": {
+    "src": "/exam-figures/classical-studies/classical-studies-2010-ol-photograph-h.png",
+    "md5": "df2cfda02f527c1ea84f4ac1c891a7ee",
+    "alt": "Photograph H. The complete mosaic shown on Paper X.",
+    "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission. Photographs E, F, G and H are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson."
   }
 }

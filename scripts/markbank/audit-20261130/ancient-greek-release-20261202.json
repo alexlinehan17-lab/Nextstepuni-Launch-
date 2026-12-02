@@ -1,0 +1,202 @@
+{
+  "canonicalCoverage": {
+    "before": {
+      "cards": 404,
+      "contentHash": "20c4392f54a33e25",
+      "coveragePct": 100.0,
+      "covered": 408,
+      "excluded": 350,
+      "leaves": 758,
+      "open": 0,
+      "orphans": 0,
+      "papers": {
+        "count": 27,
+        "hash": "211caedff97f5a80"
+      },
+      "refsHash": "d07829765aae8bf1"
+    },
+    "after": {
+      "cards": 405,
+      "contentHash": "a1ab513b2cd874a1",
+      "coveragePct": 100.0,
+      "covered": 408,
+      "excluded": 350,
+      "leaves": 758,
+      "open": 0,
+      "orphans": 0,
+      "papers": {
+        "count": 27,
+        "hash": "211caedff97f5a80"
+      },
+      "refsHash": "209b4846abcd3a0f"
+    },
+    "otherSubjects": "exact main"
+  },
+  "showcase": {
+    "other103Subjects": "exact main",
+    "greekBefore": {
+      "id": "ancient-greek",
+      "name": "Ancient Greek",
+      "artworkSubject": "ancient-greek",
+      "cycle": "lc",
+      "markBankCards": 404,
+      "atlasQuestions": 77,
+      "atlasTopics": 48,
+      "paperCount": 90,
+      "firstYear": 2001,
+      "lastYear": 2024
+    },
+    "greekAfter": {
+      "id": "ancient-greek",
+      "name": "Ancient Greek",
+      "artworkSubject": "ancient-greek",
+      "cycle": "lc",
+      "markBankCards": 405,
+      "atlasQuestions": 79,
+      "atlasTopics": 48,
+      "paperCount": 90,
+      "firstYear": 2001,
+      "lastYear": 2024
+    }
+  },
+  "paperTags": {
+    "all3547OldFullRecords": "unchanged",
+    "additions": [
+      {
+        "subjectId": "ancient-greek",
+        "level": "higher",
+        "lang": "ev",
+        "year": 2023,
+        "fileid": "LC007ALP000EV.pdf",
+        "paperKey": "single",
+        "q": [
+          {
+            "n": "4",
+            "primary": "ancient-greek-4-5"
+          }
+        ]
+      },
+      {
+        "subjectId": "ancient-greek",
+        "level": "higher",
+        "lang": "ev",
+        "year": 2022,
+        "fileid": "LC007ALP000EV.pdf",
+        "paperKey": "single",
+        "q": [
+          {
+            "n": "3",
+            "primary": "ancient-greek-4-3"
+          }
+        ]
+      }
+    ]
+  },
+  "filings": {
+    "all404ExistingValues": "unchanged",
+    "newKeys": [
+      "agr-2022-hl-b-q3-ii-g-metre"
+    ]
+  },
+  "atlasMisses": {
+    "removed": [
+      "agr-2022-hl-a-q3-ii-a",
+      "agr-2022-hl-a-q3-ii-b",
+      "agr-2022-hl-a-q3-ii-c",
+      "agr-2022-hl-a-q3-ii-d",
+      "agr-2022-hl-a-q3-ii-e",
+      "agr-2022-hl-a-q3-ii-f",
+      "agr-2022-hl-a-q3-ii-g",
+      "agr-2022-hl-b-q3-ii-a",
+      "agr-2022-hl-b-q3-ii-b",
+      "agr-2022-hl-b-q3-ii-c",
+      "agr-2022-hl-b-q3-ii-d",
+      "agr-2022-hl-b-q3-ii-e",
+      "agr-2022-hl-b-q3-ii-f",
+      "agr-2022-hl-b-q3-ii-g",
+      "agr-2023-hl-q4-i",
+      "agr-2023-hl-q4-ii",
+      "agr-2023-hl-q4-iii",
+      "agr-2023-hl-q4-iv",
+      "agr-2023-hl-q4-v",
+      "agr-2023-hl-q4-vi",
+      "agr-2023-hl-q4-vii",
+      "agr-2023-hl-q4-viii"
+    ],
+    "remaining": 61,
+    "otherSubjectsAndAllQuestionMisses": "unchanged"
+  },
+  "runtimePreservation": {
+    "base": "1a91cba0c743cc22c38bbfaba1e614e944b6ccdc",
+    "originalCards": 404,
+    "cards": 405,
+    "allOriginalIdsAndOrder": "unchanged",
+    "addedCardId": "agr-2022-hl-b-q3-ii-g-metre",
+    "fullOriginalObjectsUnchanged": 402,
+    "otherTotalsTariffsAndQuestions": "unchanged",
+    "originalAuthoredRecords": "all unchanged, one separately priced addition",
+    "split": {
+      "originalId": "agr-2022-hl-b-q3-ii-g",
+      "addedId": "agr-2022-hl-b-q3-ii-g-metre",
+      "totalBefore": 10,
+      "totalsAfter": [
+        6,
+        4
+      ],
+      "wholeQuestionWordingReassemblesExactly": true,
+      "staleCombinedClaim": "r-1 is no longer a valid score key"
+    },
+    "changes": [
+      {
+        "cardId": "agr-2022-hl-b-q3-ii-g",
+        "fields": [
+          "stem",
+          "questionText",
+          "totalMarks",
+          "rows",
+          "sourceMaterial",
+          "additionalSourceMaterials",
+          "questionFigure"
+        ],
+        "beforeSha256": "dfe55dc388956e97a9238fc11d053d633992851f55bcff192093d23e81115f78",
+        "afterSha256": "1b94235182d90b800fd1d7f0bce3c9a87bda938b596e48939bb6173e41acaaa0"
+      },
+      {
+        "cardId": "agr-2023-hl-q4-viii",
+        "fields": [
+          "kind",
+          "schemeCitation",
+          "tariffModel",
+          "rows",
+          "sourceMaterial",
+          "rubric",
+          "additionalSourceMaterials"
+        ],
+        "beforeSha256": "9526653b5f4c99d748b7e7b1697021cb8a244b2248c9ba90ced9ef497b77ccbc",
+        "afterSha256": "84167771abe3819f9fa1c77b555a872dc50fa7dad00c87976c2328155df55e75"
+      }
+    ],
+    "visualAndRelease": "pending",
+    "photographScoring": "original any-two15-per-option allocation restored; existing unpriced example rows retired; component/visual checks recorded separately"
+  },
+  "splitAuthority": {
+    "rule": "CARD-STANDARD section5 explicitly splits separately priced independent asks and preserves the live ID on one part.",
+    "original10MarkTask": "Same complete wording and aggregate10 published marks, split as original6scansion+4metre. All404oldIDs retained; one additionalID. No live card removed or overall marks correction.",
+    "scope": "Final merge also requires final-head CI, approved four-mode review and production verification."
+  },
+  "tests": {
+    "count": 445,
+    "suites": 8,
+    "sourceReplay": "PASS",
+    "configuredTypes": "PASS after restoring7exactHEADfixtures omitted locally",
+    "lint": "test file PASS; helper follows existing ignored mjs pattern and is exercised by gate tests"
+  },
+  "visual": "PASS scoped three-card/four-mode review; see ancient-greek-visual-20261202.json",
+  "base": "1a91cba0c743cc22c38bbfaba1e614e944b6ccdc",
+  "files": {
+    "components/MarkBank/cards/ancient-greek/higher.ts": "4bb436db29161767146fff24a9543b0b9a7cb472fe3dd32849c72f42ee99efe0",
+    "components/MarkBank/cards/ancient-greek/ordinary.ts": "a1f8ff3f7afad23c6aee3e6c257aa3588caea688b957c152a5a904be2d4f11cb",
+    "data/atlasModel/ancient-greek.json": "f68631d407934c4e75212a4e76b8b030f05f89fae39cd9be8d4346b0f5d3d4eb",
+    "data/paperTrail/paperTopicTags-runtime.json": "fe31ce49e9d30c794a4f360492193f5e999150a1f8efe853126828e31ab5adc8"
+  }
+}

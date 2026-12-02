@@ -1,0 +1,13 @@
+{
+  "at": "2026-12-02T14:39:58.061192+00:00",
+  "status": "PASS_ATTRIBUTION_ONLY_SUCCESSOR",
+  "cards": 8,
+  "previousAcceptance": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2010-eight-ordinary-independent-20261202.json",
+  "previousDraftSha256": "7a36f8524e1d00368a5b78a5d0e25332695e65c4f758939ee5e61ecf3c268955",
+  "successorDraftSha256": "7ac8e149602c1ec50d1241bca5be1b58871797302c5a4247b702243701d803b4",
+  "actuallyInspectedCreditPage": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/exampapers-LC008GLP004EV-05.png",
+  "creditPageSha256": "b8fe2211772c8a1009f250ea424d46705f5af5d4c663b9e8ccd0680f446c069d",
+  "credit": "Photographs A, B, C and D are taken from A handbook of Greek Art, G. Richter, Phaidon Press.",
+  "everyOtherFullObjectFieldExact": true,
+  "scope": "Original book attribution visually verified on full Paper X page5. Source contract/filings retained; runtime/design/production remain pending."
+}

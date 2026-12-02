@@ -1,0 +1,53 @@
+{
+  "base": "1a91cba0c743cc22c38bbfaba1e614e944b6ccdc",
+  "originalCards": 404,
+  "cards": 405,
+  "allOriginalIdsAndOrder": "unchanged",
+  "addedCardId": "agr-2022-hl-b-q3-ii-g-metre",
+  "fullOriginalObjectsUnchanged": 402,
+  "otherTotalsTariffsAndQuestions": "unchanged",
+  "originalAuthoredRecords": "all unchanged, one separately priced addition",
+  "split": {
+    "originalId": "agr-2022-hl-b-q3-ii-g",
+    "addedId": "agr-2022-hl-b-q3-ii-g-metre",
+    "totalBefore": 10,
+    "totalsAfter": [
+      6,
+      4
+    ],
+    "wholeQuestionWordingReassemblesExactly": true,
+    "staleCombinedClaim": "r-1 is no longer a valid score key"
+  },
+  "changes": [
+    {
+      "cardId": "agr-2022-hl-b-q3-ii-g",
+      "fields": [
+        "stem",
+        "questionText",
+        "totalMarks",
+        "rows",
+        "sourceMaterial",
+        "additionalSourceMaterials",
+        "questionFigure"
+      ],
+      "beforeSha256": "dfe55dc388956e97a9238fc11d053d633992851f55bcff192093d23e81115f78",
+      "afterSha256": "1b94235182d90b800fd1d7f0bce3c9a87bda938b596e48939bb6173e41acaaa0"
+    },
+    {
+      "cardId": "agr-2023-hl-q4-viii",
+      "fields": [
+        "kind",
+        "schemeCitation",
+        "tariffModel",
+        "rows",
+        "sourceMaterial",
+        "rubric",
+        "additionalSourceMaterials"
+      ],
+      "beforeSha256": "9526653b5f4c99d748b7e7b1697021cb8a244b2248c9ba90ced9ef497b77ccbc",
+      "afterSha256": "84167771abe3819f9fa1c77b555a872dc50fa7dad00c87976c2328155df55e75"
+    }
+  ],
+  "visualAndRelease": "pending",
+  "photographScoring": "original any-two15-per-option allocation restored; existing unpriced example rows retired; component/visual checks recorded separately"
+}

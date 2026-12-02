@@ -1,0 +1,14 @@
+{"at": "2026-12-02T14:49:39.482859+00:00", "step": "canonical", "exitCode": 0}
+{"at": "2026-12-02T14:49:41.297910+00:00", "step": "atlas", "exitCode": 1}
+{"at": "2026-12-02T14:56:53.365657+00:00", "step": "canonical", "exitCode": 0, "scope": "Localruntimeonly; independentliteralreview remainsseparate"}
+{"at": "2026-12-02T14:56:55.169577+00:00", "step": "atlas", "exitCode": 0, "scope": "Localruntimeonly; independentliteralreview remainsseparate"}
+{"at": "2026-12-02T14:56:57.771249+00:00", "step": "focused-runtime", "exitCode": 0, "scope": "Localruntimeonly; independentliteralreview remainsseparate"}
+{"at": "2026-12-02T15:15:12.409782+00:00", "step": "verify", "exitCode": 0}
+{"at": "2026-12-02T15:15:13.280581+00:00", "step": "baseline", "exitCode": 120}
+{"at": "2026-12-02T15:15:13.507676+00:00", "step": "pins", "exitCode": 0}
+{"at": "2026-12-02T15:15:37.031302+00:00", "step": "atlas-presence", "exitCode": 0}
+{"at": "2026-12-02T15:15:38.141362+00:00", "step": "showcase", "exitCode": 0}
+{"at": "2026-12-02T15:16:44.338445+00:00", "step": "tests", "exitCode": 0}
+{"at": "2026-12-02T15:17:47.318472+00:00", "step": "types", "exitCode": 0}
+{"at": "2026-12-02T15:17:48.022891+00:00", "step": "lint", "exitCode": 0}
+{"at": "2026-12-02T15:17:48.283610+00:00", "step": "final-integrity", "exitCode": 0}

@@ -1,0 +1,27 @@
+{
+  "base": "37e5131da30cd4083e855de55f88d1d6fa1e07e7",
+  "cards": 639,
+  "previousFullObjectsExact": 631,
+  "additions": [
+    "clas-2010-ol-t8ia-identify",
+    "clas-2010-ol-t8ia-location",
+    "clas-2010-ol-t8ib",
+    "clas-2010-ol-t8ic",
+    "clas-2010-ol-t8id",
+    "clas-2010-ol-t8iiia",
+    "clas-2010-ol-t8iiic",
+    "clas-2010-ol-t8iiid"
+  ],
+  "acceptedSourceObjects": 8,
+  "ownSourceRegionsReplayed": 41,
+  "atlasJoins": 639,
+  "unplaced": 0,
+  "previousJoinsExact": 631,
+  "addedFigures": [
+    "classical-studies-2010-ol-photograph-a",
+    "classical-studies-2010-ol-photograph-c"
+  ],
+  "independentSourceAndFilingsAccepted": true,
+  "visualAcceptance": false,
+  "released": false
+}

@@ -1,0 +1,169 @@
+{
+  "base": "abe06059694393ae19964dbbf0252c6eb49e4782",
+  "sourceHeads": {
+    "physics": "04ea757e5abd9d5c678e4d96ada583e54f64b92d",
+    "ancient-greek": "1ab67c17d6c31b61c620aaf300c7fe279b29bbec",
+    "chemistry": "de756ca4f4f1e70ea6f4ea420777da504c96944b"
+  },
+  "qaHead": "d324ca2be6d2b5164b31d9ce3ddbac028550de0c",
+  "allEightTargetFullObjectsEqualQa": true,
+  "subjects": {
+    "physics": {
+      "cards": 4059,
+      "oldIdsAndOrder": "unchanged",
+      "otherFullObjectsUnchanged": 4058,
+      "changes": [
+        {
+          "cardId": "phys-2013-ol-q3-ii",
+          "fields": [
+            "rows",
+            "sourceMaterial",
+            "additionalSourceMaterials"
+          ],
+          "beforeSha256": "9346165b75db8dc68d3affdf3dd0a3c7130b32c8c239259614cc01f935425a1d",
+          "afterSha256": "04b7b844e102c37d92c78a01697377b8f03fd89f2ffd568e83ddfdcedb053698"
+        }
+      ],
+      "additions": [],
+      "contentHash": "c4d62e46be529c42"
+    },
+    "ancient-greek": {
+      "cards": 405,
+      "oldIdsAndOrder": "unchanged",
+      "otherFullObjectsUnchanged": 402,
+      "changes": [
+        {
+          "cardId": "agr-2022-hl-b-q3-ii-g",
+          "fields": [
+            "stem",
+            "questionText",
+            "totalMarks",
+            "rows",
+            "sourceMaterial",
+            "additionalSourceMaterials",
+            "questionFigure"
+          ],
+          "beforeSha256": "dfe55dc388956e97a9238fc11d053d633992851f55bcff192093d23e81115f78",
+          "afterSha256": "1b94235182d90b800fd1d7f0bce3c9a87bda938b596e48939bb6173e41acaaa0"
+        },
+        {
+          "cardId": "agr-2023-hl-q4-viii",
+          "fields": [
+            "kind",
+            "schemeCitation",
+            "tariffModel",
+            "rows",
+            "sourceMaterial",
+            "rubric",
+            "additionalSourceMaterials"
+          ],
+          "beforeSha256": "9526653b5f4c99d748b7e7b1697021cb8a244b2248c9ba90ced9ef497b77ccbc",
+          "afterSha256": "84167771abe3819f9fa1c77b555a872dc50fa7dad00c87976c2328155df55e75"
+        }
+      ],
+      "additions": [
+        "agr-2022-hl-b-q3-ii-g-metre"
+      ],
+      "contentHash": "a1ab513b2cd874a1"
+    },
+    "chemistry": {
+      "cards": 3655,
+      "oldIdsAndOrder": "unchanged",
+      "otherFullObjectsUnchanged": 3651,
+      "changes": [
+        {
+          "cardId": "chem-2026-hl-q2-b-i-iv",
+          "fields": [
+            "questionText",
+            "tariffModel",
+            "rows",
+            "answerPresentation",
+            "sourceMaterial",
+            "additionalSourceMaterials"
+          ],
+          "beforeSha256": "c22f1b785d335a511443f844dcd4bb0f9dafd595deb0868af13e4ceb08c525c9",
+          "afterSha256": "43a7b91ce3f6089cc110ed0da8787e82c092518098f6f23f4e9e3fa9b4278fa8"
+        },
+        {
+          "cardId": "chem-2012-hl-q1-a",
+          "fields": [
+            "tariffModel",
+            "rows",
+            "questionFigure",
+            "sourceMaterial",
+            "additionalSourceMaterials"
+          ],
+          "beforeSha256": "e8512e79af1b7c2839bfdc1740340e7b435b0236bcf4ba6007dc80f8adee8b01",
+          "afterSha256": "ddb9cbd8577bf949fca2802bf8f86a73c4eb0cfe4b1e0fbd5f3718083c687bd7"
+        },
+        {
+          "cardId": "chem-2024-ol-q9-a-i",
+          "fields": [
+            "rows",
+            "sourceMaterial",
+            "additionalSourceMaterials"
+          ],
+          "beforeSha256": "72ce0a9f3bdf38fd25ddbda7a2c0737d2c0a5678c7f925bd99ad46425ad9e7a4",
+          "afterSha256": "18c0b00abe3326989ee9bf3d0f19dc57c6de7cf292e416f1ff2fb9349aef422a"
+        },
+        {
+          "cardId": "chem-2015-ol-q11-b-kc",
+          "fields": [
+            "rows",
+            "questionFigure",
+            "figure",
+            "sourceMaterial",
+            "additionalSourceMaterials"
+          ],
+          "beforeSha256": "ac2ec99832b555534af96fb995f4a52840b02ffddaf62d6e46f75d717ba0db52",
+          "afterSha256": "ba9c16c025514813b0de401f23977f5368faeefd1e9ae4533e72feb8ac6483af"
+        }
+      ],
+      "additions": [],
+      "contentHash": "9b8825f3e296a233"
+    }
+  },
+  "chemistryFingerprintBefore": "9b8825f3e296a233",
+  "scope": "Seven repaired existing tasks and one additive metre task; no other existing full card object changed. The original Greek10mark task retains its exact wording and total as6+4.",
+  "checks": {
+    "tests": 633,
+    "suites": 12,
+    "configuredTypes": "PASS after restoring seven exact merged-index fixtures omitted by sparse merge; initial failure retained",
+    "scopedESLint": "PASS",
+    "originalSourceReplay": "Physics100cards/3invalidroutes/3owncrops; allGreekownregions; all4Chemistryoverlays/regions and original fraction reproduced",
+    "approvedDesign": "Physics/Greek prior accepted exact-source receipts retained; Chemistry three priced repairs prior accepted; reference guidance fresh8cases/all18sheets accepted",
+    "release": "Mainabe060 integrated;633tests/12suites/types/lint/source/canonical PASS; final-head CI/merge/live pending"
+  },
+  "mainIntegration": {
+    "at": "2026-12-02T16:51:58.340385+00:00",
+    "main": "abe06059694393ae19964dbbf0252c6eb49e4782",
+    "previousHead": "9fbd66037a5adda3e45e73024f07beb7d16c91a2",
+    "exactIncomingNonSharedFiles": 117,
+    "exactPreviousReleaseNonSharedFiles": 55,
+    "sharedFiles": 6,
+    "generatedSemanticUnion": [
+      "components/MarkBank/cards/sizes.json",
+      "components/landing/subjectShowcase.json",
+      "scripts/markbank/coverage-baseline.json",
+      "test/fixtures/atlasModelKnownMisses.json"
+    ],
+    "codeReview": "Builder adds only current-main Biology legacy counting to the existing release; preservation test adds only six current-main Classical cards. All eight target card objects remain exact approvedQA d324.",
+    "scopeExcluded": [
+      "DCG9985 source repairs",
+      "Unlisted-answer contract3091",
+      "Design432",
+      "allQAbranches"
+    ],
+    "initialPreparationFailures": [
+      "Two merge preparation attempts stopped on local symlinks before merge. Alias links were removed, targets retained, clean no-commit merge succeeded, aliases restored.",
+      "The8GiB free-space guard stopped before generation while available disk was temporarily5.1GiB; next inspection showed10.4GiB and guarded rerun passed. No files deleted.",
+      "Sparse merge omitted seven exact tracked fixtures; typecheck failed, exact merged-index fixtures restored and configured types/lint passed."
+    ],
+    "logHashes": {
+      "/tmp/markbank-combined-tests.log": "ba0cfcbb5fcfcef95edfc2914e059327e20a26f3789dec90a16dd8574c55c39d",
+      "/tmp/markbank-495-types2.log": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28",
+      "/tmp/markbank-495-lint2.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "/tmp/markbank-combined-preservation.log": "06915e2b95d9cc94491a5a3966c6fd8f002cc91dafb920b45c4e4781f8d8df63"
+    }
+  }
+}

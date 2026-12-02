@@ -1,0 +1,147 @@
+[
+  {
+    "id": "clas-2010-ol-t8ia-identify",
+    "printedPart": "Topic 8(i) Q(a) — identify",
+    "ownQuestionRegions": [
+      "t8ia-identify-question"
+    ],
+    "ownAnswerRegions": [
+      "t8ia-identify-answer",
+      "t8ia-shared-allocation"
+    ],
+    "requiredFigure": "photograph-a",
+    "generalInstruction": "general-valid-other-points",
+    "sourceOnly": true,
+    "independentSourceReview": "pending",
+    "blindCanonicalFiling": "pending",
+    "runtimeAcceptance": false,
+    "visualAcceptance": false
+  },
+  {
+    "id": "clas-2010-ol-t8ia-location",
+    "printedPart": "Topic 8(i) Q(a) — location",
+    "ownQuestionRegions": [
+      "t8i-reference-context",
+      "t8ia-location-question"
+    ],
+    "ownAnswerRegions": [
+      "t8ia-location-answer",
+      "t8ia-shared-allocation"
+    ],
+    "requiredFigure": "photograph-a",
+    "generalInstruction": "general-valid-other-points",
+    "sourceOnly": true,
+    "independentSourceReview": "pending",
+    "blindCanonicalFiling": "pending",
+    "runtimeAcceptance": false,
+    "visualAcceptance": false
+  },
+  {
+    "id": "clas-2010-ol-t8ib",
+    "printedPart": "Topic 8(i) Q(b)",
+    "ownQuestionRegions": [
+      "t8i-reference-context",
+      "t8ib-question"
+    ],
+    "ownAnswerRegions": [
+      "t8ib-answer"
+    ],
+    "requiredFigure": "photograph-a",
+    "generalInstruction": "general-valid-other-points",
+    "sourceOnly": true,
+    "independentSourceReview": "pending",
+    "blindCanonicalFiling": "pending",
+    "runtimeAcceptance": false,
+    "visualAcceptance": false
+  },
+  {
+    "id": "clas-2010-ol-t8ic",
+    "printedPart": "Topic 8(i) Q(c)",
+    "ownQuestionRegions": [
+      "t8i-reference-context",
+      "t8ic-question"
+    ],
+    "ownAnswerRegions": [
+      "t8ic-answer"
+    ],
+    "requiredFigure": "photograph-a",
+    "generalInstruction": "general-valid-other-points",
+    "sourceOnly": true,
+    "independentSourceReview": "pending",
+    "blindCanonicalFiling": "pending",
+    "runtimeAcceptance": false,
+    "visualAcceptance": false
+  },
+  {
+    "id": "clas-2010-ol-t8id",
+    "printedPart": "Topic 8(i) Q(d)",
+    "ownQuestionRegions": [
+      "t8i-reference-context",
+      "t8id-question"
+    ],
+    "ownAnswerRegions": [
+      "t8id-answer"
+    ],
+    "requiredFigure": "photograph-a",
+    "generalInstruction": "general-valid-other-points",
+    "sourceOnly": true,
+    "independentSourceReview": "pending",
+    "blindCanonicalFiling": "pending",
+    "runtimeAcceptance": false,
+    "visualAcceptance": false
+  },
+  {
+    "id": "clas-2010-ol-t8iiia",
+    "printedPart": "Topic 8(iii) Q(a)",
+    "ownQuestionRegions": [
+      "t8iii-reference-context",
+      "t8iiia-question"
+    ],
+    "ownAnswerRegions": [
+      "t8iiia-answer"
+    ],
+    "requiredFigure": "photograph-c",
+    "generalInstruction": "general-valid-other-points",
+    "sourceOnly": true,
+    "independentSourceReview": "pending",
+    "blindCanonicalFiling": "pending",
+    "runtimeAcceptance": false,
+    "visualAcceptance": false
+  },
+  {
+    "id": "clas-2010-ol-t8iiic",
+    "printedPart": "Topic 8(iii) Q(c)",
+    "ownQuestionRegions": [
+      "t8iii-reference-context",
+      "t8iiic-question"
+    ],
+    "ownAnswerRegions": [
+      "t8iiic-answer"
+    ],
+    "requiredFigure": "photograph-c",
+    "generalInstruction": "general-valid-other-points",
+    "sourceOnly": true,
+    "independentSourceReview": "pending",
+    "blindCanonicalFiling": "pending",
+    "runtimeAcceptance": false,
+    "visualAcceptance": false
+  },
+  {
+    "id": "clas-2010-ol-t8iiid",
+    "printedPart": "Topic 8(iii) Q(d)",
+    "ownQuestionRegions": [
+      "t8iii-reference-context",
+      "t8iiid-question"
+    ],
+    "ownAnswerRegions": [
+      "t8iiid-answer"
+    ],
+    "requiredFigure": "photograph-c",
+    "generalInstruction": "general-valid-other-points",
+    "sourceOnly": true,
+    "independentSourceReview": "pending",
+    "blindCanonicalFiling": "pending",
+    "runtimeAcceptance": false,
+    "visualAcceptance": false
+  }
+]
