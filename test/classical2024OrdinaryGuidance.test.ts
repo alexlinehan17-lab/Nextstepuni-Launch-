@@ -13,6 +13,16 @@ const find = (key: string) => {
 const range = (n: number) => Array.from({ length: n + 1 }, (_, i) => i);
 
 describe('Classical 2024 Ordinary published task boundaries and awards', () => {
+  it('does not present the examiner annotation legend as a current score or task guidance', () => {
+    const keys = ['q1a', 'q1b', 'q2a', 'q3a', 'q4a', 'q5a', 'q5b', 'q7c-i', 'q7c-ii', 'q7c-iii', 'q7c-iv', 'q7c-v', 'q8a', 'q9a', 'q9b', 'q9c', 'q9d', 'q11a', 'q11b', 'q12', 'q14', 'q15', 'q16'];
+    for (const key of keys) {
+      const card = find(key);
+      expect(JSON.stringify(card.rows)).not.toContain('Zero marks awarded.');
+      expect(marksClaimed(card, {})).toBe(0);
+      expect(marksClaimed(card, selectAllClaims(card).claims)).toBe(card.totalMarks);
+    }
+  });
+
   it('scores only the five blank cells, never the supplied Mercury answer', () => {
     const c = find('q1a'), parts = c.rows[0].parts!;
     expect(parts.map(p => p.id)).toEqual(['a-greek', 'a-symbol', 'b-greek', 'b-roman', 'b-symbol']);

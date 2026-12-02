@@ -1,0 +1,33 @@
+
+ RUN  v4.1.11 /Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130
+
+ ❯ test/classical2024OrdinaryGuidance.test.ts (20 tests | 1 failed) 23ms
+     × does not present the examiner annotation legend as a current score or task guidance 3ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/classical2024OrdinaryGuidance.test.ts > Classical 2024 Ordinary published task boundaries and awards > does not present the examiner annotation legend as a current score or task guidance
+AssertionError: expected +0 to be 10 // Object.is equality
+
+- Expected
++ Received
+
+- 10
++ 0
+
+ ❯ test/classical2024OrdinaryGuidance.test.ts:22:57
+     20|       expect(JSON.stringify(card.rows)).not.toContain('Zero marks awar…
+     21|       expect(marksClaimed(card, {})).toBe(0);
+     22|       expect(marksClaimed(card, selectAllClaims(card))).toBe(card.tota…
+       |                                                         ^
+     23|     }
+     24|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 9 passed (10)
+      Tests  1 failed | 370 passed (371)
+   Start at  08:20:29
+   Duration  40.04s (transform 20.68s, setup 202ms, import 14.64s, tests 22.44s, environment 2.23s)
+
