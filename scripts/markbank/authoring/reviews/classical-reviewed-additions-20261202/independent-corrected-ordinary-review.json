@@ -1,0 +1,75 @@
+{
+  "checkedAt": "2026-12-02T08:39:02.973Z",
+  "passed": true,
+  "base": "1e486821ddcea684d782305a8b19d3bdb8a6a753",
+  "head": "b0056e8ecf313f3999fdf01408d6f9a43fbe75e7",
+  "scope": "Independent successor source preservation review; approved-frame browser/CI/merge/live gates remain.",
+  "historicalSourceProof": "classical2024ordinary23-independent-20261202.json",
+  "correction": "Removed the examiner annotation legend Zero marks awarded. from row context notes on only the 23 new cards. This is a general marking symbol, not task guidance or an awarded score.",
+  "checks": [
+    {
+      "path": "scripts/markbank/authored/classical-studies.json",
+      "fullObjects": 625,
+      "changed": 23,
+      "rawSha256": "ad51e84ef50d8bef0a0ba0ac6004e1259318c3aaaed0b1f54a8dcfec48fc3764"
+    },
+    {
+      "path": "components/MarkBank/cards/classical-studies/higher.ts",
+      "fullObjects": 275,
+      "changed": 0,
+      "rawSha256": "c9592f552780bac3a7ab79be0a3fbdda6aac0dc6bfe4f1661761391aa74121d1"
+    },
+    {
+      "path": "components/MarkBank/cards/classical-studies/ordinary.ts",
+      "fullObjects": 350,
+      "changed": 23,
+      "rawSha256": "b98f111ab4695a7cdccd1f990540787597fe70fd541c55221a3b7a606d5e3d3f"
+    }
+  ],
+  "priorObjectsPreserved": 602,
+  "newTasks": 23,
+  "newMarks": 351,
+  "totalCards": 625,
+  "allAtlasJoinsAndFilingsByteExact": true,
+  "all27FiguresByteExact": true,
+  "unchangedPaths": [
+    "data/atlasModel/classical-studies.json",
+    "scripts/atlas-model/filings/classical-studies.json",
+    "components/MarkBank/figures-classical-studies.json",
+    "public/exam-figures/classical-studies/classical-studies-2026-ol-q4b-true-false.png",
+    "public/exam-figures/classical-studies/classical-studies-2026-ol-q3a-goddess-grid.png",
+    "public/exam-figures/classical-studies/2025/ordinary/guidance-image-a.png",
+    "public/exam-figures/classical-studies/2025/ordinary/guidance-images-b-c.png",
+    "public/exam-figures/classical-studies/classical-studies-2026-hl-paper-x-p03-image-c.png",
+    "public/exam-figures/classical-studies/classical-studies-2026-hl-q3b-matching-table.png",
+    "public/exam-figures/classical-studies/classical-studies-2026-hl-paper-x-p02-image-b.png",
+    "public/exam-figures/classical-studies/classical-studies-2026-hl-paper-x-p01-image-a.png",
+    "public/exam-figures/classical-studies/classical-studies-2026-hl-paper-x-p04-images-de.png",
+    "public/exam-figures/classical-studies/classical-studies-2026-hl-paper-x-p05-image-f.png",
+    "public/exam-figures/classical-studies/2025/higher/guidance-image-b.png",
+    "public/exam-figures/classical-studies/2025/higher/guidance-images-c-d.png",
+    "public/exam-figures/classical-studies/2025/higher/guidance-image-g.png",
+    "public/exam-figures/classical-studies/2024/higher/guidance-images-a-b.png",
+    "public/exam-figures/classical-studies/2024/higher/q7a-question-grid.png",
+    "public/exam-figures/classical-studies/2024/ordinary/guidance-images-a-b.png",
+    "public/exam-figures/classical-studies/2024/ordinary/guidance-image-c.png",
+    "public/exam-figures/classical-studies/2024/ordinary/guidance-image-d.png",
+    "public/exam-figures/classical-studies/2024/ordinary/guidance-images-e-f.png",
+    "public/exam-figures/classical-studies/2024/ordinary/guidance-image-g.png",
+    "public/exam-figures/classical-studies/2024/ordinary/guidance-q1a-question-grid.png",
+    "public/exam-figures/classical-studies/2024/ordinary/guidance-q9d-question-grid.png",
+    "public/exam-figures/classical-studies/2024/ordinary/guidance-q7c-i-question.png",
+    "public/exam-figures/classical-studies/2024/ordinary/guidance-q7c-ii-question.png",
+    "public/exam-figures/classical-studies/2024/ordinary/guidance-q7c-iii-question.png",
+    "public/exam-figures/classical-studies/2024/ordinary/guidance-q7c-iv-question.png",
+    "public/exam-figures/classical-studies/2024/ordinary/guidance-q7c-v-question.png"
+  ],
+  "visualSourceReviewInherited": "All 24 original pages and 64 own regions were actually viewed in the historical report. No original wording, source boundary, figure or scoring guidance changed in this successor.",
+  "releaseConditions": [
+    "Current approved-design browser acceptance",
+    "Shared numeric-only instructional copy",
+    "Current main integration and regenerated outputs",
+    "Latest-head required checks",
+    "Production deployment and fresh live verification"
+  ]
+}

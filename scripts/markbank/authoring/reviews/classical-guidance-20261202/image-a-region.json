@@ -1,0 +1,20 @@
+{
+  "key": "classical-studies-2026-hl-paper-x-p01-image-a",
+  "src": "/exam-figures/classical-studies/classical-studies-2026-hl-paper-x-p01-image-a.png",
+  "sourcePath": "paper-trail-corpus/exampapers/2026/LC008ALP004BV.pdf",
+  "sourceSha256": "bea6c17118f9026a036136a7e8132dc355038929bc223ec0f6e6ceb21707e2bb",
+  "pdfPage": 1,
+  "region": [
+    0.09,
+    0.425,
+    0.91,
+    0.885
+  ],
+  "cropText": " \n \n  A \n",
+  "imageSha256": "8f0707751d97da3b54aa2badc885b6a2bae578a0780ef3e234126b556c9cab37",
+  "visuallyChecked": true,
+  "alt": "Image A: the complete printed Temple of Vesta illustration.",
+  "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+  "visuallyCheckedAt": "2026-12-02T00:14:47.395322+00:00",
+  "finding": "Complete A label and entire Temple illustration including base/steps; no cover heading, footer, adjacent question or answer content. Compared with original full Paper X page1."
+}

@@ -1,0 +1,21 @@
+{
+  "sourceHead": "b0056e8ecf313f3999fdf01408d6f9a43fbe75e7",
+  "qaHead": "4f5885247f745272652690a787dfda82f3e121d7",
+  "numericDependencyHead": "635f874d3e62b66491f604b74f27eef7897cc72d",
+  "run": 46845045838,
+  "artifact": 15587117908,
+  "artifactSha256": "af352a51d13d49755ea948b4b8792827cffce7b0b0ba056be5455c7b83c6a590",
+  "sourceTests": 281,
+  "browserCases": 92,
+  "errors": 0,
+  "writes": 0,
+  "uniqueComparisonSheets": 172,
+  "inspectedOrExactCarried": 65,
+  "newActuallyInspected": 38,
+  "exactCarried": 27,
+  "scope": "All 23 question states reviewed in corrected run46841214703 across laptop/phone/light/dark. Numeric successor changes only shared instruction/selection text; source, question renderer, reader and CSS remain unchanged. Current pass covers all distinct numeric-answer layouts, complete Q11b/Q12 scrolled guidance, selected states and representative source-reader boundaries. Uninspected repetitive screenshots remain explicitly false. Every permitted mark and every source page/200% edge checked by 92-case automation; that automation is not represented as human image inspection.",
+  "questionAndReaderSourceReview": "Independent 24 original pages and 64 crop regions retained, with b005 successor exact-data acceptance. All 27 source assets are exact in union.",
+  "criticalVisualAcceptance": true,
+  "releaseAcceptance": false,
+  "liveVerified": false
+}

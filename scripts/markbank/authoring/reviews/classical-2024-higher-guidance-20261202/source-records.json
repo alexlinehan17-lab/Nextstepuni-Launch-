@@ -1,0 +1,99 @@
+{
+  "base": "6379618bbbbb8660db2d5fa808049b752242d125",
+  "sources": [
+    {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2024/LC008ALP000EV.pdf",
+      "sha256": "f12c286ded053913fb009e3abb5383e17a851f2116fc15a59e413dd4f53f7ea9",
+      "pdfPages": 28,
+      "officialFileid": "LC008ALP000EV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2024-hl"
+    },
+    {
+      "role": "illustrations",
+      "path": "paper-trail-corpus/exampapers/2024/LC008ALP004BV.pdf",
+      "sha256": "c3ba78617650a0c8d7ec4802d16c1f2c9ed8f77cc2a3238e837c6a95186274aa",
+      "pdfPages": 8,
+      "officialFileid": "LC008ALP004BV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2024-hl"
+    },
+    {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2024/LC008ALP000EV.pdf",
+      "sha256": "2fcf376f9e7d9ca72e55a207d492a245c865684e51a14dae23eec3d34fe096c8",
+      "pdfPages": 17,
+      "officialFileid": "LC008ALP000EV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2024-hl"
+    }
+  ],
+  "cards": [
+    {
+      "id": "clas-2024-hl-q1b",
+      "questionText": "Briefly explain how one term from part (a) contributed to the success of its army.",
+      "completeStem": "Image A shows the Macedonian Army and Image B shows the Roman Army.\n\nTerms from part (a):\nMacedonian Army: sarissa, phalanx, wedge, companion cavalry, skirmishers.\nRoman Army: legion, standard, gladius, palisade, auxiliary.",
+      "schemePdfPage": 6,
+      "completePublishedEntry": "A brief explanation of one term’s contribution.\n10 marks – full; clear explanation of contribution and fully accurate\n7 marks – partial; some explanation of contribution, mostly accurate\n4 marks – basic; only describes term, lacking engagement with contribution",
+      "questionRegionKeys": [
+        "q1b-question"
+      ],
+      "contextRegionKeys": [
+        "q1-intro",
+        "q1-macedonian-terms",
+        "q1-roman-terms",
+        "images-a-b"
+      ],
+      "readerRegionKeys": [
+        "images-a-b"
+      ],
+      "selectionAnalysis": "One open term choice from the full ten-term prior list, one whole ten-mark explanation; no combination fan-out.",
+      "boundary": "Own prompt only, complete required shared context; no preceding/following assessment instruction or scheme row.",
+      "zeroEvidence": "Scheme PDF3 explicitly defines Zero as Zero marks awarded. No general zero sentence is borrowed from another year.",
+      "sourceTerminology": "Original own wording retained."
+    },
+    {
+      "id": "clas-2024-hl-q7a",
+      "questionText": "Complete the table below with the ancient Greek names and identifying features of three deities shown in Image I.",
+      "completeStem": "Image I shows a mythological scene from a Roman fresco.",
+      "schemePdfPage": 9,
+      "completePublishedEntry": "6 marks, 1 mark for Greek name of each goddess, 1 mark for each valid detail",
+      "questionRegionKeys": [
+        "q7a-question-grid"
+      ],
+      "contextRegionKeys": [
+        "q7-intro",
+        "image-i"
+      ],
+      "readerRegionKeys": [
+        "image-i"
+      ],
+      "selectionAnalysis": "One three-row table; six independent one-mark cells explicitly supported by the scheme. No named model answer or inferred dependency between cells.",
+      "boundary": "Own prompt only, complete required shared context; no preceding/following assessment instruction or scheme row.",
+      "zeroEvidence": "Scheme PDF3 explicitly defines Zero as Zero marks awarded. No general zero sentence is borrowed from another year.",
+      "sourceTerminology": "Paper says deities / god or goddess; scheme says goddess. Both exact wordings are retained. The app supplies no additional accepted name and does not resolve or expand the published scheme."
+    },
+    {
+      "id": "clas-2024-hl-q9b",
+      "questionText": "Evaluate the effect of the language used in this extract, referring to two examples.",
+      "completeStem": "Read the extract below, which is taken from Book 6 of Virgil’s Aeneid.\n\nHere all the crowd streams, hurrying to the shores, women and men, the lifeless bodies of noble heroes, boys and unmarried girls, sons laid on the pyre in front of their father’s eyes: as many as the leaves that fall in the woods at the first frost of autumn, as many as the birds that flock to land from ocean deeps, when the cold of the year drives them abroad and despatches them to sunnier countries. They stood there, pleading to be first to make the crossing, stretching out their hands in longing for the far shore.",
+      "schemePdfPage": 10,
+      "completePublishedEntry": "12 marks, banded\nA clear evaluation, with analysis of two examples from extract\n11-12: full – very good evaluation, using analysis of two examples\n8-10: partial - good knowledge of text, using analysis of two examples.\n5-7: incomplete - good knowledge, refers to at least one example, lacking analysis\n1-4: basic - at least one accurate point",
+      "questionRegionKeys": [
+        "q9b-question"
+      ],
+      "contextRegionKeys": [
+        "q9-passage"
+      ],
+      "readerRegionKeys": [
+        "q9-passage",
+        "q9b-question"
+      ],
+      "selectionAnalysis": "One twelve-mark evaluation using two examples. The examples are requirements of one response, not separately priced six-mark slots.",
+      "boundary": "Own prompt only, complete required shared context; no preceding/following assessment instruction or scheme row.",
+      "zeroEvidence": "Scheme PDF3 explicitly defines Zero as Zero marks awarded. No general zero sentence is borrowed from another year.",
+      "sourceTerminology": "Original own wording retained."
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "checkedAt": "2026-12-02T04:23:31.780241+00:00",
+  "head": "de07fdca55e4e786d1fc5d5944f6d334e05fa9ec",
+  "base": "94ea53ef56cf249eb9820f37bcdd32599b030be6",
+  "status": "PASS independent source/content/boundaries/scoring review; UI and release checks separate",
+  "cards": [
+    "clas-2025-hl-q2c",
+    "clas-2025-hl-q3b",
+    "clas-2025-hl-q5a",
+    "clas-2025-hl-q5b",
+    "clas-2025-hl-q8b",
+    "clas-2025-hl-q9b"
+  ],
+  "marks": 60,
+  "originalPdfs": [
+    {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+      "sha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+      "pdfPages": 32,
+      "officialFileid": "LC008ALP000EV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2025-hl"
+    },
+    {
+      "role": "illustrations",
+      "path": "paper-trail-corpus/exampapers/2025/LC008ALP004BV.pdf",
+      "sha256": "aa65cbcd4f3d8d47b59c44e429012aa54921cdce3eea4dafa68ba41179ef3bfa",
+      "pdfPages": 8,
+      "officialFileid": "LC008ALP004BV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2025-hl"
+    },
+    {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2025/LC008ALP000EV.pdf",
+      "sha256": "2338e1ec70bdaf769914c5566d7a46ff95cf81693bbf15cc3f2893ca35fb9e47",
+      "pdfPages": 14,
+      "officialFileid": "LC008ALP000EV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2025-hl"
+    }
+  ],
+  "independentlyViewedOriginalPages": 12,
+  "independentlyViewedFinalRegions": 17,
+  "snapshotMatchesCommit": true,
+  "all542PriorAuthoredObjectsUnchanged": true,
+  "allSixFinalAuthoredObjectsExact": true,
+  "allThreeFigureFilesMatchReviewedPixels": true,
+  "scoringFindings": {
+    "q2c": "Whole14 with all four published bands and general zero; all0..14 values retained. Ring diagram plus four neutral technique names remain; earlier identification/matching asks excluded.",
+    "q3b": "Whole6 with exact0/2/4/6, complete Aeneid quote and own question; no fixed invented point shares.",
+    "q5a": "Whole10 with all1..10 published bands and zero; both original entertainment images and both-forms condition retained.",
+    "q5b": "Whole10 with0/4/8/10 and complete both-venue/not-necessarily-equal guidance; same complete C/D images.",
+    "q8b": "Whole10 with0/4/8/10, both full extracts and choice/blank boxes, own question on second page; complete extract/other-text reliability conditions.",
+    "q9b": "Whole10 with0/4/8/10, complete ImageG and two-developed-point guidance; unrelated next-part conditional cap excluded."
+  },
+  "auditScope": "All25 technical categories and section11 considered for these six records. No expanded re-certification of unchanged older scoring. Current-frame interactions, shared numeric-copy dependency, latest-main/regeneration/required-check and deployed acceptance remain owner gates.",
+  "evidenceDirectory": "/tmp/serving-classical2025six-independent-20261202",
+  "packetHashes": {
+    "source-records.json": "06037e52fb341ac24a1fbb83e0915aaf081138f1ef3bf47e9e130a272cf793aa",
+    "full-pages.json": "8214db5261127d89215b26a2dbf9a8f68e8a3fcb79baa614bde1fc5d0162e26d",
+    "regions.json": "27fffdabc219c01f6883a89c1b43439a2cc1267e8a3ed9e3250101b88dbc0d0c",
+    "cards.json": "47685aeabffe8cedf28d757f43b8096c0b16697c06bda2eae662d6ed7f896111"
+  }
+}

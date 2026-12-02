@@ -1,0 +1,47 @@
+{
+  "checkedAt": "2026-12-02T01:45:18.693288+00:00",
+  "sourceFilesAndRegions": [
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-section-a-20261202/classical-studies-2026-hl-q8-passages.png",
+      "sha256": "c1d7859f0ebe0b42b13ce34131c2928ddb850e0b5d2a944efab8af7291ebd3ec",
+      "visuallyChecked": true
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-section-a-20261202/classical-studies-2026-hl-q7-question.png",
+      "sha256": "375ba62176d109d22d5d73c72ca8d99e3ca25bebd26943a4340039cf966462b7",
+      "visuallyChecked": true
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-section-a-20261202/paper-09.png",
+      "sha256": "1a1b0015d09ac5706e267f2603754b33a3d7238fefac82c7e943c764ea43ef9b",
+      "visuallyChecked": true
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-section-a-20261202/illustrations-06.png",
+      "sha256": "8800c1a993e2a4655076242d0ce94cd6896a586f339fda131e6a95132f877606",
+      "visuallyChecked": true
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-section-a-20261202/paper-11.png",
+      "sha256": "9cc3c1aa163f46ffeac5684067740622d3ba3639f8de7efa699e715ed657add6",
+      "visuallyChecked": true
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-section-a-20261202/paper-10.png",
+      "sha256": "24d714d75db54f3725e6242cb2b921d4222beb32498d93238586e30685d9cc1d",
+      "visuallyChecked": true
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-section-a-20261202/classical-studies-2026-hl-q8b-question.png",
+      "sha256": "57574cc5516fef7f584f1291751b462065dc99fea9d293da41ce2b64993a2727",
+      "visuallyChecked": true
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-responses-20261202/scheme-09.png",
+      "sha256": "e372229d3fd2ac9dc2c39d48b38f98ae99f6e7a9fdf417f97968425882f65639",
+      "visuallyChecked": true,
+      "note": "Shared original scheme9 already inspected with the preceding eleven-card batch; exact Q7/Q8 entries read again."
+    }
+  ],
+  "independentReview": false
+}

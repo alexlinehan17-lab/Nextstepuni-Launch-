@@ -1,0 +1,137 @@
+[
+  {
+    "role": "paper",
+    "pdfPage": 3,
+    "sourcePath": "paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/paper-03.png",
+    "imageSha256": "d6babaaf97077361b488d4e44f25d39f68c6da749c036a8dc3ba0c17027c95e0",
+    "visuallyChecked": true
+  },
+  {
+    "role": "paper",
+    "pdfPage": 4,
+    "sourcePath": "paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/paper-04.png",
+    "imageSha256": "723312a064d4fb2d1e94a4b66eaef776d68b0bbb71fd1b29b98435d84d2d3ed0",
+    "visuallyChecked": true
+  },
+  {
+    "role": "paper",
+    "pdfPage": 9,
+    "sourcePath": "paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/paper-09.png",
+    "imageSha256": "9e179edd248d3df986fe09eb0627e8419f83a0358e41971bb39a6e67d5f7aa99",
+    "visuallyChecked": true
+  },
+  {
+    "role": "paper",
+    "pdfPage": 12,
+    "sourcePath": "paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/paper-12.png",
+    "imageSha256": "8d0057bf4aef16d9711c56e668feda66cf4e2b1296eca28b963139e2a6aa966c",
+    "visuallyChecked": true
+  },
+  {
+    "role": "paper",
+    "pdfPage": 14,
+    "sourcePath": "paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/paper-14.png",
+    "imageSha256": "5dcc12fac6f87710cf0eb1b76bed917f06ea3fdd928d51f4474868b1dcfbd3fb",
+    "visuallyChecked": true
+  },
+  {
+    "role": "paper",
+    "pdfPage": 15,
+    "sourcePath": "paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/paper-15.png",
+    "imageSha256": "e2ff58595cddfb66c6ec26baee303ff91fdca1efbd79d6d0e57392f10099cfab",
+    "visuallyChecked": true
+  },
+  {
+    "role": "paper",
+    "pdfPage": 17,
+    "sourcePath": "paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/paper-17.png",
+    "imageSha256": "5c64bcd77bc731406e27cfd432b9ad54be39f8fd6bcdf6e539116f3c87930230",
+    "visuallyChecked": true
+  },
+  {
+    "role": "illustrations",
+    "pdfPage": 1,
+    "sourcePath": "paper-trail-corpus/exampapers/2025/LC008GLP004BV.pdf",
+    "sourceSha256": "ae187a2ab46c9dc44364dca42f596e62699f60ce5fac3a2f8f2cb76e82ac2306",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/illustrations-01.png",
+    "imageSha256": "4a03ef021b08baf04bd103b154f4641d81cf3ccaa6b262b41ea28d1264bec7d2",
+    "visuallyChecked": true
+  },
+  {
+    "role": "illustrations",
+    "pdfPage": 2,
+    "sourcePath": "paper-trail-corpus/exampapers/2025/LC008GLP004BV.pdf",
+    "sourceSha256": "ae187a2ab46c9dc44364dca42f596e62699f60ce5fac3a2f8f2cb76e82ac2306",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/illustrations-02.png",
+    "imageSha256": "d36f4bfb672e7418e43538520c0796921463d32d7688c40e0c590d111d1bce28",
+    "visuallyChecked": true
+  },
+  {
+    "role": "scheme",
+    "pdfPage": 6,
+    "sourcePath": "paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/scheme-06.png",
+    "imageSha256": "a7a81f6744c010ec18e0607b6e9f07b28e415f363196d033068735ddf0498fc8",
+    "visuallyChecked": true
+  },
+  {
+    "role": "scheme",
+    "pdfPage": 9,
+    "sourcePath": "paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/scheme-09.png",
+    "imageSha256": "2087ec67865468e46a22a73a6633a909d017fed3dc324feb029124fa00975e3c",
+    "visuallyChecked": true
+  },
+  {
+    "role": "scheme",
+    "pdfPage": 11,
+    "sourcePath": "paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/scheme-11.png",
+    "imageSha256": "124226769039a6e84a049bb294c0e0076cd6501e4195270c6d240035599b5ea9",
+    "visuallyChecked": true
+  },
+  {
+    "role": "scheme",
+    "pdfPage": 12,
+    "sourcePath": "paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/scheme-12.png",
+    "imageSha256": "811e00047c667ea4b4baadcea1e49c58f2dc0577a2a8c9a314cc6aa2914a6573",
+    "visuallyChecked": true
+  },
+  {
+    "role": "scheme",
+    "pdfPage": 13,
+    "sourcePath": "paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/scheme-13.png",
+    "imageSha256": "179565308a1675145492ea7714ca3a3bbbb088ed5b4d7d53724d327ab97db39c",
+    "visuallyChecked": true
+  },
+  {
+    "role": "scheme",
+    "pdfPage": 14,
+    "sourcePath": "paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/scheme-14.png",
+    "imageSha256": "af51c3f1fe120d67153bee4d8e18d81e5ca16969a1faf6cb9a6bf33c53508029",
+    "visuallyChecked": true
+  }
+]

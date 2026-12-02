@@ -1,0 +1,4 @@
+classical-studies: 529/2599 paper asks covered (24.8%), 115 excluded, 1955 OPEN | 522 cards, 0 orphan(s), 0 unparsed, 1072 census flag(s)
+wrote scripts/markbank/authoring/reviews/classical-higher-points-20261201/measurement.json
+REFUSED: classical-studies: covered fell 532 -> 529 — a paper ask lost its card
+re-run with --accept-regression to record this anyway

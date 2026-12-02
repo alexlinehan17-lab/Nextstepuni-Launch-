@@ -1,0 +1,214 @@
+{
+  "checkedAt": "2026-12-02T02:34:35.180468+00:00",
+  "ref": "3e4adbed49e0531060eb19f06e2e1a7761d65111",
+  "scope": "Independent source/content/boundaries/scoring only; owner approved-frame/shared-copy/latest-main/live gates remain separate.",
+  "verdict": "PASS",
+  "cards": [
+    {
+      "id": "clas-2026-hl-q3c",
+      "fullAuthoredSha256": "ec7c8f3b1f399b68fbadc3d40d851c52ff3a6c473e48531c349506bf6c8fc27d",
+      "marks": 14,
+      "finding": "Complete own question; 14-mark 1–5/6–8/9–11/12–14 bands. No unrelated mosaic/matching grid."
+    },
+    {
+      "id": "clas-2026-hl-q4b",
+      "fullAuthoredSha256": "9da75641cf546de7cf9f2998f3ad4490f884fa57e1b9cd43c7418c5645a06a00",
+      "marks": 18,
+      "finding": "Full Odyssey passage; own theme task only; complete 18-mark four bands."
+    },
+    {
+      "id": "clas-2026-hl-q5a",
+      "fullAuthoredSha256": "04af43a1ae7daa7dc7fe08cda8400586b550a598fb97dfe081d0ad3b1924c165",
+      "marks": 12,
+      "finding": "Both complete D/E scenes and choice lead-in, one task and shared 12-mark band rubric."
+    },
+    {
+      "id": "clas-2026-hl-q5b",
+      "fullAuthoredSha256": "97203bb38b5d552211147dc69c3cf165019c17643f42e468c907fcbbd5dc822a",
+      "marks": 8,
+      "finding": "Own masks question only; 0/4/6/8 sparse awards."
+    },
+    {
+      "id": "clas-2026-hl-q6a",
+      "fullAuthoredSha256": "2a7413d4b72a530267e76b0e123d5c8a6d2fcc9b35344d270cb1f478d34ab70b",
+      "marks": 8,
+      "finding": "Full map F and label plus own lead-in; 0/4/6/8."
+    },
+    {
+      "id": "clas-2026-hl-q6b",
+      "fullAuthoredSha256": "f0703c7773056f3309ea0830cc0351c2c93146eff2062affa5659f141354d783",
+      "marks": 2,
+      "finding": "Any valid ancient Greek theatre, examples non-exhaustive; 0/2."
+    },
+    {
+      "id": "clas-2026-hl-q6c",
+      "fullAuthoredSha256": "2acf812661314543a2668529583c816feb1667680bb3d5eef8dbfe7719078e56",
+      "marks": 10,
+      "finding": "Full design/site requirement, 1–4/5–7/8–10; no irrelevant map."
+    },
+    {
+      "id": "clas-2026-hl-q9a",
+      "fullAuthoredSha256": "53390a6c2087e9e4ca2b3cc0e7e393ac5910c9245d18de1056dc333f310782d0",
+      "marks": 12,
+      "finding": "Full Diodorus epitaph; both funerary practice and commemoration; all 12-mark bands."
+    },
+    {
+      "id": "clas-2026-hl-q9b",
+      "fullAuthoredSha256": "c02cd3de7d2c233aa36253d51023cb9ce9eadf9832563bbc996d419d3e8471ba",
+      "marks": 8,
+      "finding": "Independent inscriptions question; one developed point and 0/4/6/8."
+    },
+    {
+      "id": "clas-2026-hl-q10a",
+      "fullAuthoredSha256": "e9400c052bd2a394df1ed2e901426e2c31bc90b12b957fe9f6f1b35c1c86ec22",
+      "marks": 12,
+      "finding": "Full Crito introduction/extract, exact quoted clause; all 12-mark bands."
+    },
+    {
+      "id": "clas-2026-hl-q10b",
+      "fullAuthoredSha256": "7ede2e0b1bba96730391c9276cb8ed43cd934154435fbe0fd8ccd52c76b30aab",
+      "marks": 8,
+      "finding": "Full Crito context required by counter-arguments, two separate 0/2/4 slots, cap8."
+    },
+    {
+      "id": "clas-2026-hl-q7",
+      "fullAuthoredSha256": "f78f554ea09ed11db05259b5f023f91f863164c8488ef4299e062d4ca68051ad",
+      "marks": 20,
+      "finding": "All six names and choose-two preserved, two 10-mark responses. Illustrative TV/film photos and their lead-ins omitted together; task needs no evidence from them."
+    },
+    {
+      "id": "clas-2026-hl-q8a",
+      "fullAuthoredSha256": "824d2101ed869bfc396c6f39a61846dc88ee02ddd40f8b5396f2beb8aa1211bc",
+      "marks": 7,
+      "finding": "Both full Plutarch passages and printed choice; 0/2/4/7 only."
+    },
+    {
+      "id": "clas-2026-hl-q8b",
+      "fullAuthoredSha256": "c2bf5868b60db969d991a69934697b7b019ed361a6acc9164a424d118c0eeaf2",
+      "marks": 1,
+      "finding": "Both headings make another unambiguous; own question, 0/1 any valid primary source."
+    },
+    {
+      "id": "clas-2026-hl-q8c",
+      "fullAuthoredSha256": "07904288e8c462b6c3927abadc067a58c24fecfaae31f592042b2a0732112849",
+      "marks": 12,
+      "finding": "Full Plutarch passages and neutral earlier-author context, comparison/exemplar requirements and all 12-mark bands."
+    }
+  ],
+  "count": 15,
+  "marks": 152,
+  "sources": [
+    {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2026/LC008ALP000EV.pdf",
+      "sha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+      "pdfPages": 32,
+      "officialFileid": "LC008ALP000EV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-hl"
+    },
+    {
+      "role": "illustrations",
+      "path": "paper-trail-corpus/exampapers/2026/LC008ALP004BV.pdf",
+      "sha256": "bea6c17118f9026a036136a7e8132dc355038929bc223ec0f6e6ceb21707e2bb",
+      "pdfPages": 8,
+      "officialFileid": "LC008ALP004BV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-hl"
+    },
+    {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2026/LC008ALP000EV.pdf",
+      "sha256": "10c44004ee415e7918ee760f5ab3d9032238ceef7b89aedc13232a25c9e2e9cc",
+      "pdfPages": 16,
+      "officialFileid": "LC008ALP000EV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-hl"
+    }
+  ],
+  "originalsIndependentlyRenderedAndViewed": {
+    "paper": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "illustrations": [
+      4,
+      5,
+      6
+    ],
+    "scheme": [
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  "cropReplay": "15 bindings rendered from final-card regions and original PDFs; 13 distinct crops viewed; q10a/b and q8a/c byte-identical reuse verified. Both actual inline figure files independently hash-verified and viewed.",
+  "figures": [
+    {
+      "key": "classical-studies-2026-hl-paper-x-p04-images-de",
+      "figure": {
+        "src": "/exam-figures/classical-studies/classical-studies-2026-hl-paper-x-p04-images-de.png",
+        "alt": "Images D and E: the complete printed scenes from modern performances of Greek Tragedy.",
+        "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+        "md5": "787fd63d4cbbf72021a5a102f32909a5"
+      },
+      "sha256": "cb8376f48d7bb68b2199dc706291297fc18ab45bc37c5967ba1155b2eee06d0e"
+    },
+    {
+      "key": "classical-studies-2026-hl-paper-x-p05-image-f",
+      "figure": {
+        "src": "/exam-figures/classical-studies/classical-studies-2026-hl-paper-x-p05-image-f.png",
+        "alt": "Image F: the complete printed map showing locations of ancient Greek theatres near the Aegean Sea.",
+        "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+        "md5": "a82d6138557e3768d3c99550dd7582c9"
+      },
+      "sha256": "4b7131131d81ceaccd1be338b7dbb4e3d1662d645794d8758958279b4e76e1bc"
+    }
+  ],
+  "all25AuditCategoriesAndSection11": "considered for all15; original wording/necessary context/full source guidance/own question boundaries/published tariffs pass",
+  "zero": "Explicit general rule, scheme PDF7; no unprinted interpolation",
+  "glyphs": "practices visually verified paper12; printed check mark/empty boxes represented in text and exact original reader",
+  "captures": {
+    "original-scheme-10.png": "7c9e36968153ac1fe6d515988e49c5f0239d8526f10e2c4d80ec98a26f6e34bd",
+    "classical-studies-2026-hl-paper-x-p05-image-f.png": "4b7131131d81ceaccd1be338b7dbb4e3d1662d645794d8758958279b4e76e1bc",
+    "crop-clas-2026-hl-q6c-0.png": "97b8c813aebb6b2a5d716f1f527930d2a6b3b70911bedd81b960f32983274d51",
+    "original-illustrations-06.png": "602e4a33b24f1388c8a07fe2cc99a3ba97c58bc2ddef3f4348a58aa916ad72b8",
+    "original-illustrations-04.png": "f17b97cc060780f44d5325d59bef68abe4c154be421b41465ca614c98fd02c18",
+    "original-scheme-07.png": "8fe6298c245a3a41d1283d5cfe9591c35da394d035443992f716809d68fc4a82",
+    "crop-clas-2026-hl-q6a-0.png": "4b7131131d81ceaccd1be338b7dbb4e3d1662d645794d8758958279b4e76e1bc",
+    "original-illustrations-05.png": "4c1398eea2314007ebf1a0fc96ed88e88f7eeb26b45890fb32186f75541d3ed6",
+    "original-paper-08.png": "c696b0f9037cd6df851d131c3b681b69a606c9cc129cdd3b003da2a07961f85b",
+    "original-paper-09.png": "2ca90d5dc49aa3c88ad4d45e434aed2549f14df2062abedb573ad1bc93dfaf93",
+    "crop-clas-2026-hl-q8a-0.png": "c1d7859f0ebe0b42b13ce34131c2928ddb850e0b5d2a944efab8af7291ebd3ec",
+    "crop-clas-2026-hl-q10a-0.png": "b170fb5b8276d0919f8706fb3a4985f5a5c9cbcba49d939920b8ef1a19dabce4",
+    "crop-clas-2026-hl-q8c-0.png": "c1d7859f0ebe0b42b13ce34131c2928ddb850e0b5d2a944efab8af7291ebd3ec",
+    "crop-clas-2026-hl-q6b-0.png": "979a80a29f52c10e13c12aa81b8afd6d2467597d21d23f600f7fba1b35ff82fb",
+    "crop-clas-2026-hl-q8b-0.png": "57574cc5516fef7f584f1291751b462065dc99fea9d293da41ce2b64993a2727",
+    "crop-clas-2026-hl-q10b-0.png": "b170fb5b8276d0919f8706fb3a4985f5a5c9cbcba49d939920b8ef1a19dabce4",
+    "crop-clas-2026-hl-q4b-0.png": "255316319a137256c4be3887581d0f4f256fb3ef481890ecbff2103ee556cb0c",
+    "crop-clas-2026-hl-q7-0.png": "375ba62176d109d22d5d73c72ca8d99e3ca25bebd26943a4340039cf966462b7",
+    "classical-studies-2026-hl-paper-x-p04-images-de.png": "cb8376f48d7bb68b2199dc706291297fc18ab45bc37c5967ba1155b2eee06d0e",
+    "crop-clas-2026-hl-q9a-0.png": "b0cd4e5def6af0d9dd15df2bb7a4b2b05721cb69cd2e314b87ec6abebda48f69",
+    "crop-clas-2026-hl-q5a-0.png": "cb8376f48d7bb68b2199dc706291297fc18ab45bc37c5967ba1155b2eee06d0e",
+    "original-paper-07.png": "cdc409a5073623e4b371e2b918f227bf847c4313e11b7e4cfcaefbc838567986",
+    "original-paper-13.png": "68db89ed128f763eaf28e11656ed133c6f18f83a5d6fe7fde5632d3cb7861fce",
+    "original-paper-12.png": "691fc86fb31f424829bda6111a4f9a17cf3c61dfc9de057a7a216e78d9df5b99",
+    "original-paper-06.png": "06e98c7ee6bd6d659ff5f0ef5f441251cd2cc661ccae72214bb70747ed88a12a",
+    "original-paper-10.png": "c18eca4d9fa7f4a133ae52be347c6cc7fbe353a51d1df4ee518e921f524409e1",
+    "original-paper-05.png": "66a80e25bcbe543c81aa9c63f5a35607668f1c40b8aadb2138d8092806e82af8",
+    "original-paper-11.png": "fce0379c0ec6275231d432a2842cd5dbd17cf811124599a807843ebad5f0d31e",
+    "crop-clas-2026-hl-q3c-0.png": "a4794ac96c06a42bfbebd3d1c1b5199b21502282646b72210ae42ffce971b353",
+    "original-scheme-08.png": "fe32c800049a635ae9f7ce3172e0efdc5ab33d27bd2dab43808827a961d18d76",
+    "original-scheme-09.png": "031427cddd27c8889a798854863c1ea00e9097c4d03462d64554643c481af357",
+    "crop-clas-2026-hl-q9b-0.png": "19b2439acc6ed06a9184728ff60265689b6d3919fd5265eec07d3873bfc9a736",
+    "crop-clas-2026-hl-q5b-0.png": "20d2103ba93034fc68c8221f5a9c7c96e7347bb86a41353baee45eb41930848c"
+  }
+}

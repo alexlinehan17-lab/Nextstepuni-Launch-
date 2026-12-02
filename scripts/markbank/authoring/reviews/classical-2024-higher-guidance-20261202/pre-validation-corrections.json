@@ -1,0 +1,5 @@
+{
+  "initialSourceParserGuard": "2024 Q9 printed total precedes (b); narrow asserted removal of that total only; failure preceded any source write.",
+  "sourceRegionContract": "Detected page/region keys instead of public CardSourceMaterial p/r keys during type-interface review. Changed only new Q9b binding serialization; identical pages, coordinates, source PDFs and inspected pixels. Regeneration follows.",
+  "releaseAcceptance": false
+}

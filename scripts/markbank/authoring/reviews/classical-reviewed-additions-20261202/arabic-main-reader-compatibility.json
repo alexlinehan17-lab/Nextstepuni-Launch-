@@ -1,0 +1,10 @@
+{
+  "at": "2026-12-02T12:32:55.836761+00:00",
+  "main": "6f71917154833a229d3119e27b0e4a9aa0149f14",
+  "cards": 625,
+  "sourceBindings": 361,
+  "schemeBindings": 0,
+  "result": "PASS_SCOPE",
+  "basis": "New reader filter retains every Classical question/illustration source in order and has no answer-source reader for this accepted batch. Existing actual source-reader visual scope remains valid; no new screenshot claim.",
+  "note": "The new API uses documentKind: scheme (not markingschemes), or kind: marking-scheme/source-scheme."
+}

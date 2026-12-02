@@ -1,0 +1,703 @@
+{
+  "reviewer": "Codex serving review, independent of authoring terminal",
+  "reviewedAt": "2026-12-02T03:35:16.804843+00:00",
+  "sourceCommit": "b8aa01179a7440b979a24aabbbc27999d7fb0b53",
+  "scope": "Independent source, content, question boundaries and published scoring only. Approved-frame interaction, latest-main CI and live confirmation remain separate authoring-owner gates.",
+  "result": "PASS all 22 source records / 225 marks",
+  "sourcePDFs": [
+    {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+      "sha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+      "pdfPages": 28,
+      "officialFileid": "LC008GLP000EV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-ol"
+    },
+    {
+      "role": "illustrations",
+      "path": "paper-trail-corpus/exampapers/2026/LC008GLP004BV.pdf",
+      "sha256": "fb9db94d528998b75b022dedb7e5dbe195940911c2625af7503932c39bb7b01e",
+      "pdfPages": 12,
+      "officialFileid": "LC008GLP004BV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-ol"
+    },
+    {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2026/LC008GLP000EV.pdf",
+      "sha256": "d69ab0fd3a3059e3874f72bf344cbd21cab9070789505f00546378cd3dfc8c8e",
+      "pdfPages": 13,
+      "officialFileid": "LC008GLP000EV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-ol"
+    }
+  ],
+  "independentlyRenderedAndViewed": {
+    "paper": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "scheme": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "illustrations": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  "finalSourceBindings": [
+    {
+      "id": "clas-2026-ol-q1c",
+      "page": 1,
+      "region": [
+        0.09,
+        0.4,
+        0.91,
+        0.82
+      ],
+      "sourceFileid": "LC008GLP004BV",
+      "image": "/tmp/serving-classical-ordinary22-independent-20261202/binding-clas-2026-ol-q1c-0.png",
+      "sha256": "d5c74d2f8b5b192f1f35611c9fd0320c4078008855b803f161577942a9d7575b",
+      "independentlyViewed": true
+    },
+    {
+      "id": "clas-2026-ol-q1d",
+      "page": 3,
+      "region": [
+        0.09,
+        0.4629688761296578,
+        0.93,
+        0.48434654833868396
+      ],
+      "sourceFileid": "LC008GLP000EV",
+      "image": "/tmp/serving-classical-ordinary22-independent-20261202/binding-clas-2026-ol-q1d-0.png",
+      "sha256": "5d007d236a035d4c21f80b879e88cb6d8967beb25fb907c10910674cabd30a4a",
+      "independentlyViewed": true
+    },
+    {
+      "id": "clas-2026-ol-q2a",
+      "page": 2,
+      "region": [
+        0.12,
+        0.105,
+        0.8,
+        0.505
+      ],
+      "sourceFileid": "LC008GLP004BV",
+      "image": "/tmp/serving-classical-ordinary22-independent-20261202/binding-clas-2026-ol-q2a-0.png",
+      "sha256": "7a088a8221dd95ebe3f47ce3ef1ca7e965c39dcc0beffb66818091eb09d15feb",
+      "independentlyViewed": true
+    },
+    {
+      "id": "clas-2026-ol-q2b",
+      "page": 4,
+      "region": [
+        0.09,
+        0.39099726371130866,
+        0.93,
+        0.41237493592033475
+      ],
+      "sourceFileid": "LC008GLP000EV",
+      "image": "/tmp/serving-classical-ordinary22-independent-20261202/binding-clas-2026-ol-q2b-0.png",
+      "sha256": "1e1be945caca4264441062ddcc4f6c45472ad47ddb989899f3dd46e57515e924",
+      "independentlyViewed": true
+    },
+    {
+      "id": "clas-2026-ol-q2c",
+      "page": 2,
+      "region": [
+        0.12,
+        0.105,
+        0.8,
+        0.905
+      ],
+      "sourceFileid": "LC008GLP004BV",
+      "image": "/tmp/serving-classical-ordinary22-independent-20261202/binding-clas-2026-ol-q2c-0.png",
+      "sha256": "9fbf473f30384552942c94a0dec84fba838fd26b35e652ee3937c6413d0f1dd0",
+      "independentlyViewed": true
+    },
+    {
+      "id": "clas-2026-ol-q3a",
+      "page": 3,
+      "region": [
+        0.12,
+        0.11,
+        0.71,
+        0.515
+      ],
+      "sourceFileid": "LC008GLP004BV",
+      "image": "/tmp/serving-classical-ordinary22-independent-20261202/binding-clas-2026-ol-q3a-0.png",
+      "sha256": "349f3a9456c81855b80cc194e7265d43db7e7688210f784d287bb6e9936097ac",
+      "independentlyViewed": true
+    },
+    {
+      "id": "clas-2026-ol-q3c",
+      "page": 3,
+      "region": [
+        0.09,
+        0.545,
+        0.915,
+        0.913
+      ],
+      "sourceFileid": "LC008GLP004BV",
+      "image": "/tmp/serving-classical-ordinary22-independent-20261202/binding-clas-2026-ol-q3c-0.png",
+      "sha256": "7cb5fd49ee3374b1ae25edfc40d3b6707d8b189170f8ceb61e9218177ff5de04",
+      "independentlyViewed": true
+    },
+    {
+      "id": "clas-2026-ol-q4a",
+      "page": 4,
+      "region": [
+        0.09,
+        0.12,
+        0.94,
+        0.885
+      ],
+      "sourceFileid": "LC008GLP004BV",
+      "image": "/tmp/serving-classical-ordinary22-independent-20261202/binding-clas-2026-ol-q4a-0.png",
+      "sha256": "2327ce232f8d80281db271a532387af585349894bf7f4c8f7f194c25eb5b546f",
+      "independentlyViewed": true
+    },
+    {
+      "id": "clas-2026-ol-q4c",
+      "page": 6,
+      "region": [
+        0.09,
+        0.5439901827633239,
+        0.93,
+        0.5827550457662188
+      ],
+      "sourceFileid": "LC008GLP000EV",
+      "image": "/tmp/serving-classical-ordinary22-independent-20261202/binding-clas-2026-ol-q4c-0.png",
+      "sha256": "4175b686464a86ce63b4b8af20d6b8d9febdf95e9fff8aa6d91426ed23a26505",
+      "independentlyViewed": true
+    },
+    {
+      "id": "clas-2026-ol-q5c",
+      "page": 7,
+      "region": [
+        0.09,
+        0.6337764495342191,
+        0.93,
+        0.6551541217432453
+      ],
+      "sourceFileid": "LC008GLP000EV",
+      "image": "/tmp/serving-classical-ordinary22-independent-20261202/binding-clas-2026-ol-q5c-0.png",
+      "sha256": "d41c3489931caeb5a9316b538dec9e962e4aa1219513780ab32826e609ba4c37",
+      "independentlyViewed": true
+    },
+    {
+      "id": "clas-2026-ol-q6b",
+      "page": 8,
+      "region": [
+        0.09,
+        0.2533964397222016,
+        0.93,
+        0.2921613027250965
+      ],
+      "sourceFileid": "LC008GLP000EV",
+      "image": "/tmp/serving-classical-ordinary22-independent-20261202/binding-clas-2026-ol-q6b-0.png",
+      "sha256": "ca74bf0b277bda2b3df01ca86e1321de2d205363b280edd55db683cd82bbfbdd",
+      "independentlyViewed": true
+    },
+    {
+      "id": "clas-2026-ol-q6c",
+      "page": 8,
+      "region": [
+        0.09,
+        0.6101897685941211,
+        0.93,
+        0.6315674408031473
+      ],
+      "sourceFileid": "LC008GLP000EV",
+      "image": "/tmp/serving-classical-ordinary22-independent-20261202/binding-clas-2026-ol-q6c-0.png",
+      "sha256": "69e35152c9c61df48d02afb1e2b0a26d53720f5e88c91b01d9a561d54888d857",
+      "independentlyViewed": true
+    },
+    {
+      "id": "clas-2026-ol-q7c",
+      "page": 6,
+      "region": [
+        0.115,
+        0.115,
+        0.87,
+        0.905
+      ],
+      "sourceFileid": "LC008GLP004BV",
+      "image": "/tmp/serving-classical-ordinary22-independent-20261202/binding-clas-2026-ol-q7c-0.png",
+      "sha256": "3c82743796a7bb51fe922ab9811197f0fb718873e15d149d5dd695a0b1cfbcfe",
+      "independentlyViewed": true
+    },
+    {
+      "id": "clas-2026-ol-q7d",
+      "page": 9,
+      "region": [
+        0.09,
+        0.6490972885892963,
+        0.93,
+        0.6878621515921912
+      ],
+      "sourceFileid": "LC008GLP000EV",
+      "image": "/tmp/serving-classical-ordinary22-independent-20261202/binding-clas-2026-ol-q7d-0.png",
+      "sha256": "31e0545a091179f45d3447a563512503988569099b8bd99c62f0274cff614854",
+      "independentlyViewed": true
+    },
+    {
+      "id": "clas-2026-ol-q8a",
+      "page": 7,
+      "region": [
+        0.11,
+        0.11,
+        0.85,
+        0.89
+      ],
+      "sourceFileid": "LC008GLP004BV",
+      "image": "/tmp/serving-classical-ordinary22-independent-20261202/binding-clas-2026-ol-q8a-0.png",
+      "sha256": "a14b27996f8aa370694d1d4abe49848396d761f85008948de83c7d6db1fa2e9d",
+      "independentlyViewed": true
+    },
+    {
+      "id": "clas-2026-ol-q8b",
+      "page": 10,
+      "region": [
+        0.09,
+        0.492683791208154,
+        0.93,
+        0.5314486542110488
+      ],
+      "sourceFileid": "LC008GLP000EV",
+      "image": "/tmp/serving-classical-ordinary22-independent-20261202/binding-clas-2026-ol-q8b-0.png",
+      "sha256": "80e00d1652b9156ee0351f5680063b0239e5054267ed74f8a9595ee66ae2f055",
+      "independentlyViewed": true
+    },
+    {
+      "id": "clas-2026-ol-q8c",
+      "page": 10,
+      "region": [
+        0.09,
+        0.6973394180986491,
+        0.93,
+        0.7187170903076752
+      ],
+      "sourceFileid": "LC008GLP000EV",
+      "image": "/tmp/serving-classical-ordinary22-independent-20261202/binding-clas-2026-ol-q8c-0.png",
+      "sha256": "ea0264b7235c767ed2166ed5dfd0e1e9c39afdfba390ee350f6cdeac36f43e2f",
+      "independentlyViewed": true
+    },
+    {
+      "id": "clas-2026-ol-q9a",
+      "page": 8,
+      "region": [
+        0.16,
+        0.13,
+        0.78,
+        0.7
+      ],
+      "sourceFileid": "LC008GLP004BV",
+      "image": "/tmp/serving-classical-ordinary22-independent-20261202/binding-clas-2026-ol-q9a-0.png",
+      "sha256": "0249a749ca7e63e685ceedb9d077ee970a8de0b76da8e184f194913ff6ad4734",
+      "independentlyViewed": true
+    },
+    {
+      "id": "clas-2026-ol-q9a",
+      "page": 9,
+      "region": [
+        0.09,
+        0.15,
+        0.89,
+        0.62
+      ],
+      "sourceFileid": "LC008GLP004BV",
+      "image": "/tmp/serving-classical-ordinary22-independent-20261202/binding-clas-2026-ol-q9a-1.png",
+      "sha256": "2ec6014b2ac6575ba3e9cffce2ee370697fc28a292ad63441a5c7599f4adf267",
+      "independentlyViewed": true
+    },
+    {
+      "id": "clas-2026-ol-q9b",
+      "page": 11,
+      "region": [
+        0.09,
+        0.49,
+        0.92,
+        0.58
+      ],
+      "sourceFileid": "LC008GLP000EV",
+      "image": "/tmp/serving-classical-ordinary22-independent-20261202/binding-clas-2026-ol-q9b-0.png",
+      "sha256": "8e5d6872c50d7865aff708f9726e61bf72fbcc875733113a3df8be81e87596a8",
+      "independentlyViewed": true
+    },
+    {
+      "id": "clas-2026-ol-q10a",
+      "page": 12,
+      "region": [
+        0.09,
+        0.09,
+        0.91,
+        0.35
+      ],
+      "sourceFileid": "LC008GLP000EV",
+      "image": "/tmp/serving-classical-ordinary22-independent-20261202/binding-clas-2026-ol-q10a-0.png",
+      "sha256": "fd3b3405c47f09e9c588953e47e47ef59b9304723a288ff540f37da6fe139c49",
+      "independentlyViewed": true
+    },
+    {
+      "id": "clas-2026-ol-q10b",
+      "page": 12,
+      "region": [
+        0.09,
+        0.6270780223565543,
+        0.93,
+        0.6659141413672803
+      ],
+      "sourceFileid": "LC008GLP000EV",
+      "image": "/tmp/serving-classical-ordinary22-independent-20261202/binding-clas-2026-ol-q10b-0.png",
+      "sha256": "39e546e97ec3495ae6bebb2f2bef8c9cc10851528350206d7d454a7a742cd6ff",
+      "independentlyViewed": true
+    },
+    {
+      "id": "clas-2026-ol-q10c",
+      "page": 13,
+      "region": [
+        0.09,
+        0.06662675943623812,
+        0.93,
+        0.10539162243913301
+      ],
+      "sourceFileid": "LC008GLP000EV",
+      "image": "/tmp/serving-classical-ordinary22-independent-20261202/binding-clas-2026-ol-q10c-0.png",
+      "sha256": "47a8971058031c5d13524d437b425dec3c0b0a4c0b143e48b5bb682760a9fcc9",
+      "independentlyViewed": true
+    }
+  ],
+  "blankGrid": {
+    "sha256": "0653440eb333dadba792ef315754976fd14db275ec7441a51f84669c22682bd0",
+    "manifestMD5": "7d826d3873361d8e6a401b1f584a6a45",
+    "blankCellsAndHeadersMatchOriginal": true
+  },
+  "cards": [
+    {
+      "id": "clas-2026-ol-q1c",
+      "marks": 4,
+      "cardHash": "8e299f9297d1bd4ae8d4a931a5f5075ce0019cf91e830d9cd74a8734820cbe55",
+      "permittedMarks": [
+        [
+          0,
+          4
+        ]
+      ],
+      "result": "Exact printed task and published awards; complete necessary source and guidance."
+    },
+    {
+      "id": "clas-2026-ol-q1d",
+      "marks": 14,
+      "cardHash": "70d153fe9583a0287cef895e7b0c355a881f04d1e542f2a987847dfc970b6ac3",
+      "permittedMarks": [
+        [
+          0,
+          6,
+          11,
+          14
+        ]
+      ],
+      "result": "Exact printed task and published awards; complete necessary source and guidance."
+    },
+    {
+      "id": "clas-2026-ol-q2a",
+      "marks": 10,
+      "cardHash": "3923e442b5023ff31afcc1d6a2f15d3fc1d9084121bd2ad63feee612e9ea3883",
+      "permittedMarks": [
+        [
+          0,
+          5,
+          10
+        ]
+      ],
+      "result": "Exact printed task and published awards; complete necessary source and guidance."
+    },
+    {
+      "id": "clas-2026-ol-q2b",
+      "marks": 12,
+      "cardHash": "706eff32ffed6cecad1c5504a28e291010df069c617ba6bd218fc3723507eebd",
+      "permittedMarks": [
+        [
+          0,
+          6,
+          10,
+          12
+        ]
+      ],
+      "result": "Exact printed task and published awards; complete necessary source and guidance."
+    },
+    {
+      "id": "clas-2026-ol-q2c",
+      "marks": 8,
+      "cardHash": "2cf8a1d8665fadb9dbfc7c4b103dc14a57614df2b3d4c237a67c2aa98aebb0ad",
+      "permittedMarks": [
+        [
+          0,
+          2,
+          4,
+          8
+        ]
+      ],
+      "result": "Exact printed task and published awards; complete necessary source and guidance."
+    },
+    {
+      "id": "clas-2026-ol-q3a",
+      "marks": 6,
+      "cardHash": "82715a992e7fbe5771b21b640475c72775973780d3df8640bab081b5bfa2eb69",
+      "permittedMarks": [
+        [
+          0,
+          2,
+          4,
+          6
+        ]
+      ],
+      "result": "Exact printed task and published awards; complete necessary source and guidance."
+    },
+    {
+      "id": "clas-2026-ol-q3c",
+      "marks": 15,
+      "cardHash": "09c8f26caeedf72bf0920700a376926e4fbb8986dcd90e47e7b1398f4b3d56a4",
+      "permittedMarks": [
+        [
+          0,
+          3,
+          7,
+          12,
+          15
+        ]
+      ],
+      "result": "Exact printed task and published awards; complete necessary source and guidance."
+    },
+    {
+      "id": "clas-2026-ol-q4a",
+      "marks": 10,
+      "cardHash": "bb600355b9a2d6f785cd5652831c42aed10592b8c536b9bee2df73bb68709e3e",
+      "permittedMarks": [
+        [
+          0,
+          5,
+          10
+        ]
+      ],
+      "result": "Exact printed task and published awards; complete necessary source and guidance."
+    },
+    {
+      "id": "clas-2026-ol-q4c",
+      "marks": 8,
+      "cardHash": "6930c4265801a4a48926f9cdb7b7b7c75f818fd0312a0c66df2bc2960771919f",
+      "permittedMarks": [
+        [
+          0,
+          4,
+          8
+        ]
+      ],
+      "result": "Exact printed task and published awards; complete necessary source and guidance."
+    },
+    {
+      "id": "clas-2026-ol-q5c",
+      "marks": 10,
+      "cardHash": "69b71f5b742d17735e8272a8cc5f41d3c754d9f97ee7259e140589f1fb730829",
+      "permittedMarks": [
+        [
+          0,
+          1,
+          5,
+          10
+        ]
+      ],
+      "result": "Exact printed task and published awards; complete necessary source and guidance."
+    },
+    {
+      "id": "clas-2026-ol-q6b",
+      "marks": 12,
+      "cardHash": "79bcb3c244812e4d03e827be1b8fbc9a1b649063c6624d39773c4b11d3f695a0",
+      "permittedMarks": [
+        [
+          0,
+          6,
+          10,
+          12
+        ]
+      ],
+      "result": "Exact printed task and published awards; complete necessary source and guidance."
+    },
+    {
+      "id": "clas-2026-ol-q6c",
+      "marks": 8,
+      "cardHash": "837d09626662ce6cf3a57d0408ea85dbc8f288a79acfe29a535b143da88d50e0",
+      "permittedMarks": [
+        [
+          0,
+          4,
+          8
+        ]
+      ],
+      "result": "Exact printed task and published awards; complete necessary source and guidance."
+    },
+    {
+      "id": "clas-2026-ol-q7c",
+      "marks": 10,
+      "cardHash": "9800d06421bd615659247dccc2321c4cd82d43a9b2c1b89f21959de80995996e",
+      "permittedMarks": [
+        [
+          0,
+          5,
+          10
+        ]
+      ],
+      "result": "Exact printed task and published awards; complete necessary source and guidance."
+    },
+    {
+      "id": "clas-2026-ol-q7d",
+      "marks": 8,
+      "cardHash": "920e808492a83f871f7f3f6dc894959ba8d2febfddb033faa00bd48ef86bbb87",
+      "permittedMarks": [
+        [
+          0,
+          1,
+          4,
+          8
+        ]
+      ],
+      "result": "Exact printed task and published awards; complete necessary source and guidance."
+    },
+    {
+      "id": "clas-2026-ol-q8a",
+      "marks": 10,
+      "cardHash": "7a67135b39874f7f772d590b49252507cc2c985a51a0d30d67e355332e87cca2",
+      "permittedMarks": [
+        [
+          0,
+          2,
+          5,
+          10
+        ]
+      ],
+      "result": "Exact printed task and published awards; complete necessary source and guidance."
+    },
+    {
+      "id": "clas-2026-ol-q8b",
+      "marks": 8,
+      "cardHash": "4a0aac599e7ac5b48e5324f929a4a1047adb83b6d68ab55708e8e078545bed55",
+      "permittedMarks": [
+        [
+          0,
+          4,
+          8
+        ]
+      ],
+      "result": "Exact printed task and published awards; complete necessary source and guidance."
+    },
+    {
+      "id": "clas-2026-ol-q8c",
+      "marks": 12,
+      "cardHash": "4a5d248038d32546f43a930208aecd0f6e3925e2b7ff0e5df31e6b5fc261d4b6",
+      "permittedMarks": [
+        [
+          0,
+          3,
+          6,
+          9,
+          12
+        ]
+      ],
+      "result": "Exact printed task and published awards; complete necessary source and guidance."
+    },
+    {
+      "id": "clas-2026-ol-q9a",
+      "marks": 16,
+      "cardHash": "5fb8bae22015205207a960b67dc75855c52fed4ca0292862da876dcb1ed84a82",
+      "permittedMarks": [
+        [
+          0,
+          2,
+          6,
+          10,
+          12,
+          16
+        ]
+      ],
+      "result": "Exact printed task and published awards; complete necessary source and guidance."
+    },
+    {
+      "id": "clas-2026-ol-q9b",
+      "marks": 14,
+      "cardHash": "6dfbae7ed2bae3953b200a8698110abfdaab5d22ac1f8f1b1af3171aa5795c13",
+      "permittedMarks": [
+        [
+          0,
+          6,
+          11,
+          14
+        ]
+      ],
+      "result": "Exact printed task and published awards; complete necessary source and guidance."
+    },
+    {
+      "id": "clas-2026-ol-q10a",
+      "marks": 10,
+      "cardHash": "103c189e2599d61a73bb6bc55e6be1672c827b8e9e89ad383d4d69c622fa33dc",
+      "permittedMarks": [
+        [
+          0,
+          5,
+          10
+        ]
+      ],
+      "result": "Exact printed task and published awards; complete necessary source and guidance."
+    },
+    {
+      "id": "clas-2026-ol-q10b",
+      "marks": 10,
+      "cardHash": "a57a85a87ae19dd7d61d9ee0997b07e35c9a98ab798031ac943aa357c3cae47f",
+      "permittedMarks": [
+        [
+          0,
+          1,
+          5,
+          10
+        ]
+      ],
+      "result": "Exact printed task and published awards; complete necessary source and guidance."
+    },
+    {
+      "id": "clas-2026-ol-q10c",
+      "marks": 10,
+      "cardHash": "bf3fbbcc30c3c0860653ddfec031c5ca4110545b47ad0fa60b561080d6ce401f",
+      "permittedMarks": [
+        [
+          0,
+          2,
+          5,
+          10
+        ]
+      ],
+      "result": "Exact printed task and published awards; complete necessary source and guidance."
+    }
+  ],
+  "audit": "All 25 categories and CARD-STANDARD section 11 considered. Whole-response bands retain every printed award plus source general zero; no invented intermediate awards. Q3a preserves the blank goddess grid and three independent 2-mark fields; Q8c four 3-mark facts. Q5c/Q6c retain neutral prior-part context without extra assessed asks. Q9b retains one printed OR task, not two expanded cards. Q9a has both N/O pages; Q10a has both full Plutarch passages and source-choice boxes. No sibling asks, footer or parent mark headings in final source bindings. Source/context/wording/scoring PASS; no UI or production acceptance inferred."
+}

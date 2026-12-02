@@ -1,0 +1,20 @@
+{
+  "at": "2026-12-02T12:08:45.124290+00:00",
+  "main": "7f74dd3c55442628c408e616e483d1bfb4e62b11",
+  "acceptedSource": "fa0dd52e7424d2f8f43c1730781604d86998bc64",
+  "cards": 625,
+  "allAcceptedObjectsOrderJoinsFiguresExact": true,
+  "incomingFilesExactMain": [
+    "components/MarkBank/cards/lithuanian/higher.ts",
+    "scripts/markbank/authored/lithuanian.json",
+    "scripts/markbank/coverage-baseline.json",
+    "scripts/markbank/lithuanian-context-20261202/README.md",
+    "scripts/markbank/lithuanian-context-20261202/before-card.json",
+    "scripts/markbank/lithuanian-context-20261202/integrity.json",
+    "scripts/markbank/lithuanian-context-20261202/source-review.json",
+    "scripts/markbank/lithuanian-context-20261202/verify.mjs",
+    "test/lithuanianSourceContext.test.ts"
+  ],
+  "checks": "lithuanian-main-check-exits.jsonl",
+  "liveVerified": false
+}

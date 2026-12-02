@@ -1,0 +1,283 @@
+[
+  {
+    "key": "image-b",
+    "role": "illustrations",
+    "pdfPage": 2,
+    "region": [
+      0.095,
+      0.115,
+      0.82,
+      0.455
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2025/LC008ALP004BV.pdf",
+    "sourceSha256": "aa65cbcd4f3d8d47b59c44e429012aa54921cdce3eea4dafa68ba41179ef3bfa",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-higher-guidance-20261202/image-b.png",
+    "imageSha256": "6a7d44753c4eb1e212a3f5b4f031d58d40b66e3fdd71c8a21d52940461b9df75",
+    "visuallyChecked": true,
+    "src": "/exam-figures/classical-studies/2025/higher/guidance-image-b.png",
+    "alt": "Image B: the printed structure of Books 10–12 of Homer’s Odyssey.",
+    "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level, Paper X — © State Examinations Commission."
+  },
+  {
+    "key": "images-c-d",
+    "role": "illustrations",
+    "pdfPage": 3,
+    "region": [
+      0.12,
+      0.103,
+      0.79,
+      0.898
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2025/LC008ALP004BV.pdf",
+    "sourceSha256": "aa65cbcd4f3d8d47b59c44e429012aa54921cdce3eea4dafa68ba41179ef3bfa",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-higher-guidance-20261202/images-c-d.png",
+    "imageSha256": "8d2e0afe5432ff577e86c6eebccea5cc9e461ada893f2071b0e805d8b7c58428",
+    "visuallyChecked": true,
+    "src": "/exam-figures/classical-studies/2025/higher/guidance-images-c-d.png",
+    "alt": "Images C and D: both original Roman entertainment images, with their printed labels.",
+    "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level, Paper X — © State Examinations Commission."
+  },
+  {
+    "key": "image-g",
+    "role": "illustrations",
+    "pdfPage": 5,
+    "region": [
+      0.12,
+      0.115,
+      0.81,
+      0.706
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2025/LC008ALP004BV.pdf",
+    "sourceSha256": "aa65cbcd4f3d8d47b59c44e429012aa54921cdce3eea4dafa68ba41179ef3bfa",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-higher-guidance-20261202/image-g.png",
+    "imageSha256": "22073eac5c95cdd73ae468e9acf3704c271681a922109f0f70ecc1112645a388",
+    "visuallyChecked": true,
+    "src": "/exam-figures/classical-studies/2025/higher/guidance-image-g.png",
+    "alt": "Image G: the original Greek vase painting of a young woman leaving gifts at a gravestone.",
+    "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level, Paper X — © State Examinations Commission."
+  },
+  {
+    "key": "q2c-question",
+    "role": "paper",
+    "pdfPage": 4,
+    "region": [
+      0.09,
+      0.403,
+      0.91,
+      0.442
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+    "sourceSha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-higher-guidance-20261202/q2c-question.png",
+    "imageSha256": "85c8d2b83b7d4a2b247a1679cb07b10e98f88a5054742f72da327d300d699359",
+    "visuallyChecked": true
+  },
+  {
+    "key": "q3b-question",
+    "role": "paper",
+    "pdfPage": 5,
+    "region": [
+      0.09,
+      0.326,
+      0.91,
+      0.345
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+    "sourceSha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-higher-guidance-20261202/q3b-question.png",
+    "imageSha256": "c18dd1e31f09951eac4a6172c74ea3740e6821ae2a4cb6a2d94581d5161cb2e3",
+    "visuallyChecked": true
+  },
+  {
+    "key": "q3-passage",
+    "role": "paper",
+    "pdfPage": 5,
+    "region": [
+      0.09,
+      0.091,
+      0.91,
+      0.254
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+    "sourceSha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-higher-guidance-20261202/q3-passage.png",
+    "imageSha256": "35b1e1feaddca12db378892f0244e2c02784e0930d5c01a5b305a91c7ded4296",
+    "visuallyChecked": true
+  },
+  {
+    "key": "q5a-question",
+    "role": "paper",
+    "pdfPage": 7,
+    "region": [
+      0.09,
+      0.123,
+      0.91,
+      0.141
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+    "sourceSha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-higher-guidance-20261202/q5a-question.png",
+    "imageSha256": "8ef6185ae81dae8c9205141d8644f453a1236c1cbed3549e4f6b47a9b4e992f8",
+    "visuallyChecked": true
+  },
+  {
+    "key": "q5b-question",
+    "role": "paper",
+    "pdfPage": 7,
+    "region": [
+      0.09,
+      0.469,
+      0.91,
+      0.488
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+    "sourceSha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-higher-guidance-20261202/q5b-question.png",
+    "imageSha256": "856409ebc4dbb7203d7224d931c233aa0ac0ab89285a5fcd889ba88a28829c00",
+    "visuallyChecked": true
+  },
+  {
+    "key": "q8-passages",
+    "role": "paper",
+    "pdfPage": 10,
+    "region": [
+      0.09,
+      0.091,
+      0.92,
+      0.629
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+    "sourceSha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-higher-guidance-20261202/q8-passages.png",
+    "imageSha256": "8718245e084f422446d6132b42879df28b75c18b49fc58f811018e8cb847fd8d",
+    "visuallyChecked": true
+  },
+  {
+    "key": "q8b-question",
+    "role": "paper",
+    "pdfPage": 11,
+    "region": [
+      0.09,
+      0.314,
+      0.92,
+      0.352
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+    "sourceSha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-higher-guidance-20261202/q8b-question.png",
+    "imageSha256": "d16b4842691558a6eeceed3d6ab3cdaaea33bd23a9d9fb869b595289f2787210",
+    "visuallyChecked": true
+  },
+  {
+    "key": "q9b-question",
+    "role": "paper",
+    "pdfPage": 12,
+    "region": [
+      0.09,
+      0.223,
+      0.91,
+      0.261
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+    "sourceSha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-higher-guidance-20261202/q9b-question.png",
+    "imageSha256": "468d8482ab61fc8ec78c17d3d97655c2ae3a36372bc834a6847083326e327c0a",
+    "visuallyChecked": true
+  },
+  {
+    "key": "q2c-scheme",
+    "role": "scheme",
+    "pdfPage": 6,
+    "region": [
+      0.145,
+      0.546,
+      0.9,
+      0.663
+    ],
+    "sourcePath": "paper-trail-corpus/markingschemes/2025/LC008ALP000EV.pdf",
+    "sourceSha256": "2338e1ec70bdaf769914c5566d7a46ff95cf81693bbf15cc3f2893ca35fb9e47",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-higher-guidance-20261202/q2c-scheme.png",
+    "imageSha256": "5dd8997952f6ef75449d21a697a01af604a145731ef5a2dc722937e83d5b4543",
+    "visuallyChecked": true
+  },
+  {
+    "key": "q3b-scheme",
+    "role": "scheme",
+    "pdfPage": 6,
+    "region": [
+      0.145,
+      0.719,
+      0.9,
+      0.804
+    ],
+    "sourcePath": "paper-trail-corpus/markingschemes/2025/LC008ALP000EV.pdf",
+    "sourceSha256": "2338e1ec70bdaf769914c5566d7a46ff95cf81693bbf15cc3f2893ca35fb9e47",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-higher-guidance-20261202/q3b-scheme.png",
+    "imageSha256": "2c0c5ce2b24fc7261079db0116c1f9eb23c1c8e748981c384d2fa002486cbe6c",
+    "visuallyChecked": true
+  },
+  {
+    "key": "q5a-scheme",
+    "role": "scheme",
+    "pdfPage": 7,
+    "region": [
+      0.14,
+      0.418,
+      0.88,
+      0.52
+    ],
+    "sourcePath": "paper-trail-corpus/markingschemes/2025/LC008ALP000EV.pdf",
+    "sourceSha256": "2338e1ec70bdaf769914c5566d7a46ff95cf81693bbf15cc3f2893ca35fb9e47",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-higher-guidance-20261202/q5a-scheme.png",
+    "imageSha256": "9a12b0aa3bb220bee4b55aed825646c641a2e841912fb9d7be21b087ad4a0422",
+    "visuallyChecked": true
+  },
+  {
+    "key": "q5b-scheme",
+    "role": "scheme",
+    "pdfPage": 7,
+    "region": [
+      0.14,
+      0.548,
+      0.91,
+      0.649
+    ],
+    "sourcePath": "paper-trail-corpus/markingschemes/2025/LC008ALP000EV.pdf",
+    "sourceSha256": "2338e1ec70bdaf769914c5566d7a46ff95cf81693bbf15cc3f2893ca35fb9e47",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-higher-guidance-20261202/q5b-scheme.png",
+    "imageSha256": "55ba17bcd6c611a67777cd8a4c4875aa372100faacd4988afd632941e2d5cc52",
+    "visuallyChecked": true
+  },
+  {
+    "key": "q8b-scheme",
+    "role": "scheme",
+    "pdfPage": 9,
+    "region": [
+      0.12,
+      0.242,
+      0.92,
+      0.414
+    ],
+    "sourcePath": "paper-trail-corpus/markingschemes/2025/LC008ALP000EV.pdf",
+    "sourceSha256": "2338e1ec70bdaf769914c5566d7a46ff95cf81693bbf15cc3f2893ca35fb9e47",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-higher-guidance-20261202/q8b-scheme.png",
+    "imageSha256": "6adb6c49b6a9ca023da4e92c802e04dc5673a6036c78938beeada40e1fa1018f",
+    "visuallyChecked": true
+  },
+  {
+    "key": "q9b-scheme",
+    "role": "scheme",
+    "pdfPage": 9,
+    "region": [
+      0.14,
+      0.53,
+      0.9,
+      0.662
+    ],
+    "sourcePath": "paper-trail-corpus/markingschemes/2025/LC008ALP000EV.pdf",
+    "sourceSha256": "2338e1ec70bdaf769914c5566d7a46ff95cf81693bbf15cc3f2893ca35fb9e47",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-higher-guidance-20261202/q9b-scheme.png",
+    "imageSha256": "373eb0bbde9ee816ef0e599b485f5dd9f3083f84a3355f14ee85e94d7cfc9059",
+    "visuallyChecked": true
+  }
+]
