@@ -46,5 +46,30 @@
       "finding": "First types exposed undeclared displayInline metadata and sparse checkout fixtures/dependencies. Added the exact optional type field, restored unchanged main fixtures and linked existing dependencies; configured types pass."
     }
   ],
-  "release": "Not merged; latest-main integration, required final-head CI and authenticated production verification remain."
+  "release": "Current-main checks passed. Required final-head CI, merge and authenticated production verification remain.",
+  "finalMainIntegration": {
+    "main": "7f74dd3c55442628c408e616e483d1bfb4e62b11",
+    "merge": "485fbb293ae67e6d566f15044fd8360a8efefcde",
+    "incomingFiles": [
+      "components/MarkBank/cards/lithuanian/higher.ts",
+      "scripts/markbank/authored/lithuanian.json",
+      "scripts/markbank/coverage-baseline.json",
+      "scripts/markbank/lithuanian-context-20261202/README.md",
+      "scripts/markbank/lithuanian-context-20261202/before-card.json",
+      "scripts/markbank/lithuanian-context-20261202/integrity.json",
+      "scripts/markbank/lithuanian-context-20261202/source-review.json",
+      "scripts/markbank/lithuanian-context-20261202/verify.mjs",
+      "test/lithuanianSourceContext.test.ts"
+    ],
+    "incomingContent": "exact; coverage keeps only the separately verified Arabic fingerprint",
+    "canonicalArabicBuild": {
+      "cards": 372,
+      "dropped": 0,
+      "generatedPatch": "empty"
+    },
+    "tests": 279,
+    "suites": 7,
+    "configuredTestTypes": "pass",
+    "runtimeCardObjects": "unchanged from accepted Arabic visual evidence"
+  }
 }
