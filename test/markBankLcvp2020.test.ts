@@ -51,7 +51,7 @@ describe('LCVP 2020: original task pools, explicit held allocations and restored
     ]);
     expect(get('a6ii').stem).toContain(get('a6i').questionText);
     expect(get('a8i').rows[0].contextNote).toContain('Makes decisions.');
-    expect(get('a8i').rows[0].contextNote).toContain('comparison requirement');
+    expect(get('a8i').rows[0].contextNote).toContain('compare with a badly-run meeting');
   });
 
   it('retains all four B1 choices, the complete case and the paired promotion models', () => {
@@ -100,7 +100,7 @@ describe('LCVP 2020: original task pools, explicit held allocations and restored
         expect(row.parts).toBeUndefined();
         expect(row.group).toBeUndefined();
       }
-      expect(card.rows[0].contextNote).toContain('confidence review only');
+      expect(card.rows[0].contextNote).toContain('Unscored practice');
     }
     expect(get('c3a').rows[0].contextNote).toContain('Four valid points; 2 x 2 mark (1+1)');
     expect(get('c5ai').rows[0].contextNote).toContain('Three points; 2 x 1 mark');

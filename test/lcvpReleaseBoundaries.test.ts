@@ -19,12 +19,15 @@ mutations=[]
 for index,field,value in [(changed,'questionText','Unreviewed wording'),(changed,'totalMarks',999),(changed,'sourceMaterial',{}),(unchanged,'stem','Lost original context')]:
     mutated=copy.deepcopy(cards);mutated[index][field]=value;mutations.append(mutated)
 mutations.append(cards[:-1])
+note_card=next(i for i,c in enumerate(cards) if c['id']=='lcvp-2016-cl-c4d')
+mutated=copy.deepcopy(cards);mutated[note_card]['rows'][0]['contextNote']='Award 999 marks';mutations.append(mutated)
+mutated=copy.deepcopy(cards);mutated[note_card]['rows'][0]['group']['options'][0]='Invented answer';mutations.append(mutated)
 for mutated in mutations:
     try:review(mutated,proof,apply=True)
     except ValueError:continue
     raise AssertionError('Unreviewed mutation was accepted')
-print('five unreviewed mutations rejected')
+print('seven unreviewed mutations rejected')
 `], { encoding: 'utf8' });
-    expect(result).toContain('five unreviewed mutations rejected');
+    expect(result).toContain('seven unreviewed mutations rejected');
   });
 });
