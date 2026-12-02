@@ -9570,7 +9570,7 @@ export const CARDS: SecCard[] = [
     },
   } as SecCard,
   {
-    ...base, kind: "diagram",
+    ...base, kind: "question",
     year: 2025, level: "higher",
     paperFileid: "LC024ALP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Agricultural Science 2025 Higher Level — © State Examinations Commission.",
@@ -9579,8 +9579,7 @@ export const CARDS: SecCard[] = [
     questionText: "Identify both cattle breeds in A and B.",
     tariffModel: {"kind":"fixed","notation":"5+1"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "A: Aberdeen Angus", marks: 5, contextNote: "Two bulls photographed side by side. A is solid black, deep-bodied and hornless, in a rope halter. B is dark red with a white face, white underline, white flank patches and white lower legs." },
-    { id: "r-2", kind: "point", verbatim: "B: Hereford", marks: 1 },
+    { id: "breeds-5-plus-1", kind: "anyN", verbatim: "A: Aberdeen Angus / B: Hereford", marks: 6, contextNote: "The first correct breed earns 5 marks; the second earns 1 more (6 in total). Either correctly labelled breed can earn the first 5 marks. The scheme’s general instructions apply this order to correct answers, not to named positions.", group: {"claimMax":2,"perOption":5,"perOptionSteps":[5,1],"options":["A: Aberdeen Angus","B: Hereford"]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -9589,21 +9588,29 @@ export const CARDS: SecCard[] = [
           "pages": [
                 3
           ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.08736266,
+                            0.1567696,
+                            0.92402814,
+                            0.44893112
+                      ]
+                }
+          ],
           "attribution": "SEC Agricultural Science 2025 Higher Level examination paper — © State Examinations Commission.",
           "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
     },
-    figure: {
-          "candId": "agricultural-science-2025-HL-paper-p03-art",
-          "src": "/exam-figures/agricultural-science/markbank/agricultural-science-2025-HL-paper-p03-art.png",
-          "srcHash": "d7f988c81dab0a42a66b517638761e02",
-          "alt": "The top of Section A with Question 1. Two colour photographs of bulls side by side. A: a solid black bull, deep-bodied and hornless, wearing a rope halter and two yellow ear tags, standing against dark hedging. B: a dark red bull with a white face, white underline, white flank patches and white lower legs, standing in a field with hills behind. Below them an empty two-cell answer box, then part (b) asking which breed carries the dominant polled trait and part (c) asking for that underlined term explained, each with ruled answer boxes.",
-          "attribution": "SEC Leaving Certificate Agricultural Science 2025 Higher Level — © State Examinations Commission",
-          "lettersVisible": [
-                "A",
-                "B"
-          ]
+    questionFigure: {
+          "candId": "agricultural-science-2025-HL-q1a-only-20261201",
+          "src": "/exam-figures/agricultural-science/markbank/agricultural-science-2025-HL-q1a-only-20261201.png",
+          "srcHash": "86cc90d86875f979f690074c41564dab",
+          "alt": "Original Question 1(a): Identify both cattle breeds in A and B. Photograph A shows a solid black, hornless bull in a rope halter. Photograph B shows a red-brown bull with a white face and white markings on its underside and lower legs. Both complete photographs and their printed A/B labels are present.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Agricultural Science 2025 Higher Level, PDF page 3 — © State Examinations Commission.",
+          "includesPrompt": true
     },
-    labelKey: [{"letter":"A","meaning":"Aberdeen Angus","askedInThisQuestion":true},{"letter":"B","meaning":"Hereford","askedInThisQuestion":true}],
   } as SecCard,
   {
     ...base, kind: "question",

@@ -55940,6 +55940,36 @@
    "set": {
     "stem": "The following is a Beef HealthCheck report. The report is to assist farmers and their veterinary practitioners to control losses due to liver fluke and pneumonia through capture, analysis and reporting of abattoir data from post mortem meat inspections. Analyse and interpret the report and answer the questions that follow. Beef HealthCheck Report — Liver results (Liver lesions result in reduced performance) — 1 Normal liver: No liver abnormalities detected. 2 Liver damage by fluke but no live fluke: Fluke may not be observed because the animal was (i) treated and cured, (ii) has undergone ‘self ‐ cure’ or (iii) live fluke may have been present but not observed. 3 Liver damage by fluke and live fluke: Fluke may be present because the animal was (i) not treated, (ii) re‐infected after a previous treatment, (iii) treated with a product that only kills adult fluke, leaving young fluke alive, (iv) given a product to which the fluke have become resistant. 4 Liver other: Liver damage due to other causes, e.g. tumours. 5 Liver abscess: may occur following gut damage from a high grain diet or as an infection from a ‘navel ill’ or other infection. Lung Results (Lung lesions result in reduced performance) — 1 Normal lung: No lung abnormalities detected. 2 Limited lung damage: This animal had limited lung damage as a result of pneumonia (viral / bacterial infection). 3 Extensive lung damage: This animal had extensive lung damage as a result of pneumonia (viral / bacterial infection). 4 Lung other: Lung damage due to other causes, e.g. abscess or tumour. Beef HealthCheck Report — Tag | Sex | Age (months) | Carcase (kg) | Liver Score | Lung Score: IE 1234567-8-0001 | E | 20 | 330 | 1 | 3 · IE 1234567-8-0002 | C | 22 | 360 | 3 / 5 | 1 · IE 1234567-8-0003 | D | 40 | 400 | 2 | 1 · IE 1234567-8-0004 | B | 44 | 500 | 1 | 2 · IE 1234567-8-0005 | E | 19 | 340 | 3 | 1 · IE 1234567-8-0006 | C | 20 | 350 | 2 | 4 · IE 1234567-8-0007 | D | 56 | 410 | 4 | 1. A = young bull | B = bull | C = steer | D = cow | E = heifer. (Adapted from Animal Health Ireland, 2019)"
    }
+  },
+  "agsci-2025-hl-q1a": {
+   "reason": "29 Nov 2026: the \"A: Aberdeen Angus\" row carried a description of both bull photographs written for the app (\"Two bulls photographed side by side. A is solid black ...\"), which the scheme does not print. The rows are now the scheme's own lines only, from the 2025 Higher Level marking scheme, page 12, Q1(a): \"A: Aberdeen Angus\", \"B: Hereford\", marked \"5+1\" (lift_card_faults_2_20261129.py). The photographs still ship as the card's figure with their own description; marks unchanged. Found by the audit decisions page; Alex approved 29 Nov 2026. 1 Dec source review: isolate the complete printed Q1(a), retain its two photographs, and apply the general first-correct 5+1 rule. The old static row keys retire; no existing saved claim changes meaning.",
+   "set": {
+    "rows": [
+     {
+      "id": "breeds-5-plus-1",
+      "kind": "anyN",
+      "verbatim": "A: Aberdeen Angus / B: Hereford",
+      "marks": 6,
+      "group": {
+       "claimMax": 2,
+       "perOption": 5,
+       "perOptionSteps": [
+        5,
+        1
+       ],
+       "options": [
+        "A: Aberdeen Angus",
+        "B: Hereford"
+       ]
+      },
+      "contextNote": "The first correct breed earns 5 marks; the second earns 1 more (6 in total). Either correctly labelled breed can earn the first 5 marks. The scheme’s general instructions apply this order to correct answers, not to named positions."
+     }
+    ],
+    "figureKey": null,
+    "labelKey": null,
+    "questionFigureKey": "agricultural-science-2025-HL-q1a-only-20261201",
+    "questionFigureIncludesPrompt": true
+   }
   }
  },
  "technology": {
