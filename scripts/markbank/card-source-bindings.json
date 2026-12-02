@@ -4065,6 +4065,103 @@
         12
       ],
       "stripStem": true
+    },
+    "chem-2026-hl-q2-b-i-iv": {
+      "kind": "text",
+      "pages": [
+        3
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.09072276,
+            0.29691211,
+            0.91562788,
+            0.46793349
+          ]
+        }
+      ]
+    },
+    "chem-2012-hl-q1-a": {
+      "kind": "question",
+      "displayInline": true,
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.10080307,
+            0.12589074,
+            0.88706701,
+            0.28503563
+          ]
+        }
+      ],
+      "transcripts": {
+        "2": "A student determined the concentration of a hydrochloric acid solution by titration with 25.0 cm³ portions of a 0.05 M primary standard solution of anhydrous sodium carbonate. The portions of sodium carbonate solution were measured into a conical flask using a 25 cm³ pipette. The hydrochloric acid solution was added from a burette. The mean titre was 20.8 cm³.\n\nThe balanced equation for the titration reaction was:\n2HCl + Na₂CO₃ → 2NaCl + H₂O + CO₂\n\n(a) Explain the underlined term. (5)"
+      },
+      "transcriptInitiallyOpen": true,
+      "transcriptUnderlines": {
+        "2": [
+          "primary standard"
+        ]
+      }
+    },
+    "chem-2024-ol-q9-a-i": {
+      "kind": "text",
+      "pages": [
+        10
+      ],
+      "regions": [
+        {
+          "p": 10,
+          "r": [
+            0.04032123,
+            0.06413302,
+            0.91562788,
+            0.08669834
+          ]
+        }
+      ]
+    },
+    "chem-2015-ol-q11-b-kc": {
+      "kind": "question",
+      "displayInline": true,
+      "pages": [
+        7
+      ],
+      "regions": [
+        {
+          "p": 7,
+          "r": [
+            0.11088338,
+            0.28503563,
+            0.92738824,
+            0.35154394
+          ]
+        },
+        {
+          "p": 7,
+          "r": [
+            0.16800512,
+            0.37410926,
+            0.88706701,
+            0.39548694
+          ]
+        }
+      ],
+      "transcripts": {
+        "7": "(b) A chemical equilibrium between nitrogen gas, hydrogen gas and ammonia gas is set up at a certain temperature and pressure according to the following balanced equation.\n\nN₂ + 3H₂ ⇌ 2NH₃\n\nWrite the equilibrium constant (Kc) expression for this reaction."
+      },
+      "transcriptInitiallyOpen": true,
+      "transcriptUnderlines": {
+        "7": [
+          "chemical equilibrium"
+        ]
+      }
     }
   },
   "construction-studies": {

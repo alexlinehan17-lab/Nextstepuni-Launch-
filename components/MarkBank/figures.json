@@ -151062,5 +151062,17 @@
   "year": 2022,
   "level": "higher",
   "attribution": "SEC Leaving Certificate Ancient Greek 2022 Higher Level examination paper — © State Examinations Commission."
+ },
+ "chemistry-2015-OL-scheme-q11b-kc-fraction": {
+  "src": "/exam-figures/chemistry/markbank/chemistry-2015-OL-scheme-q11b-kc-fraction.png",
+  "md5": "3ec3070b3afe2236f5c4d2e440f92bcb",
+  "alt": "The original marking-scheme fraction for 2015 Ordinary Q11(b): Kc = [NH₃]² / ([N₂][H₂]³), with the numerator above the fraction bar and both denominator factors below. Every concentration bracket, subscript and exponent is retained.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2015 OL Q11(b) — the Kc expression",
+  "year": 2015,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Chemistry 2015 Ordinary Level — © State Examinations Commission"
  }
 }
