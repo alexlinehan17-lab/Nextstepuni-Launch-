@@ -1,12 +1,12 @@
 {
   "baselineCommit": "8e21b0394936d935ff86388209725e7eb657892c",
   "cardCount": 905,
-  "changedCards": 378,
-  "changedNotes": 475,
-  "unchangedCards": 527,
+  "changedCards": 381,
+  "changedNotes": 480,
+  "unchangedCards": 524,
   "allowedChange": "rows[*].contextNote, exact edits.json only",
   "allOtherFields": "exact; questions, examples/options, marks, rubrics, IDs, sources and Atlas keys unchanged",
-  "protectedGuidanceTails": 153,
+  "protectedGuidanceTails": 158,
   "authoringSuffixEdits": [
     {
       "id": "lcvp-2019-cl-c5d",
@@ -19,6 +19,12 @@
       "row": 0,
       "authoringText": "the source prints no named career example and none is invented.",
       "studentText": "use your chosen career."
+    },
+    {
+      "id": "lcvp-2020-cl-c5d",
+      "row": 0,
+      "authoringText": "Preserve all seven complete method/reason pools, including the continuation page.",
+      "studentText": ""
     },
     {
       "id": "lcvp-2023-cl-b3i",
@@ -37,6 +43,30 @@
       "row": 0,
       "authoringText": "; no models are invented.",
       "studentText": "."
+    },
+    {
+      "id": "lcvp-2010-cl-c6b",
+      "row": 0,
+      "authoringText": "Preserve the numeric components without reversing or semantically labelling them.",
+      "studentText": ""
+    },
+    {
+      "id": "lcvp-2010-cl-c6b",
+      "row": 0,
+      "authoringText": "Preserve the numeric components without reversing or semantically labelling them.",
+      "studentText": ""
+    },
+    {
+      "id": "lcvp-2010-cl-c6b",
+      "row": 1,
+      "authoringText": "Preserve the numeric components without reversing or semantically labelling them.",
+      "studentText": ""
+    },
+    {
+      "id": "lcvp-2010-cl-c6b",
+      "row": 1,
+      "authoringText": "Preserve the numeric components without reversing or semantically labelling them.",
+      "studentText": ""
     },
     {
       "id": "lcvp-2019-cl-b3i-2",
@@ -584,7 +614,7 @@
     },
     "lcvp-2020-cl-c5d": {
       "before": "b92f546ca3ce664ccab901a539b1d6d6213ad98b8dc684f3b555c25ae04aa61a",
-      "after": "b92f546ca3ce664ccab901a539b1d6d6213ad98b8dc684f3b555c25ae04aa61a"
+      "after": "e0ae4628c4cbb9fea173588255b0ab419cc2db6339000ad2ba9b3e5a9bc47cdb"
     },
     "lcvp-2020-cl-c6a": {
       "before": "992a708addc55eb507b484821b3f38090f60d466c9091becaa85e804c0e6e0e9",
@@ -1584,7 +1614,7 @@
     },
     "lcvp-2026-cl-c2c": {
       "before": "388f775b52ce5d257fe41e7453916f45e7f51d9bf9747e10c54c4e69bf7d647d",
-      "after": "84cd725f95c0d1d4e5d4487425d60b1ad68962127e45eaaf07013b6183215528"
+      "after": "f50d56cf5992b34bc068a03656cb910e66a0810dab946b5cdca3ce2e97beabac"
     },
     "lcvp-2026-cl-c2d": {
       "before": "7be1117f8c79110f9e7ad58dd8cd06c6bb957075688ab3920e59beffb8ce2637",
@@ -2512,7 +2542,7 @@
     },
     "lcvp-2010-cl-c6b": {
       "before": "517414904536dc45f82b0f6dcc784bfd428e44f175a9e9630c1b971eccd2eb59",
-      "after": "7b409c0caf848bdbb28f0d0adf4d22481275e1b6cfbfaad0d6b59665b553b0e9"
+      "after": "5b8f382ffb3fc8537fbd12de2dd9ca42e387ddcf7f6de0412c283bf521636b52"
     },
     "lcvp-2010-cl-c6c": {
       "before": "230e4398c2fb50fddcb1cfce7ff63ffdfcef1923cb2a9dce5d4a298214635ce6",
@@ -2832,7 +2862,7 @@
     },
     "lcvp-2012-cl-c4b-2": {
       "before": "31f8303fe88da5aa025dce0b64c07c7270a2473d62eaffb59c1ec1579452f1f3",
-      "after": "bae995f4a93cd05b5352eb15cb8f28697b55526a5bfa656199046410525a305f"
+      "after": "9df068134afb54d2a1d33517226469082ebad49cfd9b8d0bb4bbf2e4a81f3ea8"
     },
     "lcvp-2012-cl-c4c": {
       "before": "b5c8a40f29b57f404e68023f6210415d51a25867a21331b9f4311b0901346599",
@@ -3292,11 +3322,11 @@
     },
     "lcvp-2023-cl-deferred-b2ii": {
       "before": "75ea53e9e3459322d01f88a53b6b2949a6e12730993867d6363d568f3c3b190a",
-      "after": "75ea53e9e3459322d01f88a53b6b2949a6e12730993867d6363d568f3c3b190a"
+      "after": "0ecbae774a4eb4e366754b4297431f882443bcbd41c438677089c8c348ff909a"
     },
     "lcvp-2023-cl-deferred-b2ii-2": {
       "before": "6513524837e6608b7160f986ce1bb199c49efd27a112c56e4185828c292a6207",
-      "after": "6513524837e6608b7160f986ce1bb199c49efd27a112c56e4185828c292a6207"
+      "after": "af2a0db247955d0aad69ecf471a92302ea75c247ec05bc2d759f665eeac5324d"
     },
     "lcvp-2023-cl-deferred-b3i": {
       "before": "d63dc5fd42c51f4739e154f63ad7e43875ab091a8877b14741964db0aa6d9e3e",
@@ -3304,7 +3334,7 @@
     },
     "lcvp-2023-cl-deferred-b3ii": {
       "before": "7282fea41b37268ee53df27c8dc1a778fa039207ab04d99c54825420a04d4da0",
-      "after": "36b1c7c1621f9eda49f042b84fcd19bd927220923d36aa3869d1caf816d9bb15"
+      "after": "a8e642f2f087ec75f0110f2e2e40fe6a2a5b19779093bc86f523c8b72b82f92b"
     },
     "lcvp-2023-cl-deferred-b3iii": {
       "before": "6f47b29c8f702d75d8adf50f41acc2076df37ddfaca9210e96537881bdfed74a",
@@ -3692,7 +3722,7 @@
     },
     "lcvp-2026-cl-c2c-2": {
       "before": "6f599300b55ef30dd6acaf15757ca7601d484ba5e73ecbf694249575aaba6198",
-      "after": "6b9dd2b3f79f9a80967a6c30b64f38d33590415bacd63a06a388fa70fe77176c"
+      "after": "39e6cd2b2fa1418d1dd46196955232afe2a442794fcdd426da722e64d8aae58e"
     },
     "lcvp-2026-cl-c5aii": {
       "before": "c8fe965d3f85986c2a03d1ddd672501300285520169774775c57a06a45fa98ff",

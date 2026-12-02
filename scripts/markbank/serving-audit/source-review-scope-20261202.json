@@ -51,7 +51,7 @@
     "Arabic72grid review46784627344 PASS, 288 cases",
     "Real LCVP unlisted-answer and required-media46788234487 PASS16cases; Arabic phone200percent PASS4cases",
     "Arabic desktop actual-layout replay46789822827 PASS4cases; no desktop zoom claim",
-    "Final LCVP student-note rendering pending"
+    "Final run46792123240 PASS32cases; Arabic settled-reader acceptance complete; 8-card note followup and numeric phone paint/selection inspection pending"
   ],
   "independentInspectedCaptures": [
     "390-dark/lcvp-2016-cl-c4d-question.png",
