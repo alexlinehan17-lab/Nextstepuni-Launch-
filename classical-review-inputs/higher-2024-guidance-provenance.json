@@ -1,11 +1,11 @@
 {
-  "sourceHead": "c6227eefc0a39655ea518777ce518b387b41fe76",
+  "sourceHead": "8aa7b2f8198a142f892bb98acb7ca3fc4d23e501",
   "cards": [
     "clas-2024-hl-q1b",
     "clas-2024-hl-q7a",
     "clas-2024-hl-q9b"
   ],
-  "runtimeSHA256": "b52ee16027125229e380e45dd04870ca5cb43cd3520ed834ec2df4c7d0c5e9ab",
+  "runtimeSHA256": "c9592f552780bac3a7ab79be0a3fbdda6aac0dc6bfe4f1661761391aa74121d1",
   "allThreeAuthoredObjectsExact": true,
   "designHead": "2cd32a9796411f6bd916c5405a190a27d0cb74ce",
   "frameEquivalenceProof": {
@@ -86,5 +86,19 @@
     "every permitted award and untouched versus zero",
     "phone200percent reader and figure pan"
   ],
-  "neverMergeThisBranch": true
+  "neverMergeThisBranch": true,
+  "printedContextCorrection": {
+    "checkedAt": "2026-12-02T06:31:31.436279+00:00",
+    "run": 46824307213,
+    "qaHead": "89cc07da0c2840107310077370bda0a62140769c",
+    "sourceHead": "c6227eefc0a39655ea518777ce518b387b41fe76",
+    "artifactId": 15576991998,
+    "artifactSha256": "6e6998a1e72bbb163cac3cb7864ad40995d49085387a491f36fc06eb5d7545bc",
+    "failure": "Q7a required stem absent: printedQuestionReplacesText hides typed stem and the original question crop began below it. Browser failed the stem-presence assertion; actual failure.png viewed and confirmed.",
+    "repair": "Expanded own Q7a printed crop from[.09,.122,.91,.299] to[.09,.091,.91,.299], retaining complete introductory sentence plus own question/grid and excluding(b). New crop actually viewed and hash-pinned. No question/scoring/authored object changed.",
+    "regression": "Source-bound test requires printed replacement crop to contain full intro. Browser will inspect pinned printed stem in enlarged figure; typed-stem chunk check only applies when typed stem is rendered.",
+    "acceptance": false,
+    "correctedCanonicalAndIntegrity": "PASS602/drop0; all599 prior full objects/order/joins/assets unchanged",
+    "targetedTests": "Five scoring/source-boundary tests PASS after crop correction"
+  }
 }

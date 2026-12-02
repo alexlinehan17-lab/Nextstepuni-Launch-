@@ -7141,7 +7141,7 @@ export const CARDS: SecCard[] = [
     questionFigure: {
           "candId": "classical-studies-2024-hl-q7a-question-grid",
           "src": "/exam-figures/classical-studies/2024/higher/q7a-question-grid.png",
-          "srcHash": "c931614042a7fe16cb206eddf36c3b02",
+          "srcHash": "43b4892125e3d80f3848fadc4cbf39fb",
           "alt": "The original Q7(a) instruction and blank three-row Greek-name and identifying-feature table.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level — © State Examinations Commission.",

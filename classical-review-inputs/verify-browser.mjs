@@ -1,5 +1,6 @@
 /* global document, window, location, localStorage, getComputedStyle, process, fetch, setTimeout, URL, URLSearchParams, console */
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 import { spawn } from 'node:child_process';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
@@ -65,12 +66,19 @@ try {
     }, { dark: theme === 'dark', phone: width === 390 });
     const tour = frame.getByRole('dialog', { name: 'Quick tour', exact: true });
     if (await tour.isVisible()) await tour.getByRole('button', { name: 'Skip', exact: true }).click();
+    let printedSourceSha256 = null;
     if (card.questionFigureIncludesPrompt === true) {
       const printed = pane.locator(`img[src*="${card.reviewPrintedSrc ?? card.questionFigureKey}"]`);
       await printed.waitFor();
       assert.ok(await printed.evaluate(img => img.complete && img.naturalWidth > 0), `${name}: exact printed grid loaded`);
       if (card.reviewPrintedAlt) assert.equal(await printed.getAttribute('alt'), card.reviewPrintedAlt);
       else assert.ok((await printed.getAttribute('alt')).includes('six blank answer boxes'));
+      if (card.reviewPrintedSha256) {
+        const response = await fetch(new URL(await printed.getAttribute('src'), origin));
+        assert.ok(response.ok, `${name}: exact inspected printed source is available`);
+        printedSourceSha256 = createHash('sha256').update(new Uint8Array(await response.arrayBuffer())).digest('hex');
+        assert.equal(printedSourceSha256, card.reviewPrintedSha256, `${name}: inspected print includes the full required stem`);
+      }
     } else assert.ok(normal(await pane.innerText()).includes(normal(card.questionText)), `${name}: exact question present`);
     if (card.stem?.includes('\n\n')) {
       const stemState = await pane.evaluate((el, stem) => {
@@ -374,7 +382,7 @@ try {
       }
       assert.equal(await scheme.locator('button[aria-pressed="true"]').count(), 0);
     }
-    results.push({ id: card.id, width, theme, exactQuestion: true, questionTail, geometry, renderedPages, source: card.sourceMaterial, figureEnlarged, panning, readerBottom, readerPages, revealed: true, claims, assessmentChecks });
+    results.push({ id: card.id, width, theme, exactQuestion: true, printedSourceSha256, questionTail, geometry, renderedPages, source: card.sourceMaterial, figureEnlarged, panning, readerBottom, readerPages, revealed: true, claims, assessmentChecks });
     console.log(`CLASSICAL ${name}: exact question, real source reader and marking scheme opened`);
   }
   assert.equal(results.length, cases.length * 4);
