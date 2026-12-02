@@ -638,6 +638,7 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
                 view.year,
                 view.item.doc.f,
                 paperUrl(paperAnswersPath(subj.cycle, subj.id, view.year, view.item.doc.f)),
+                view.focusQuestion ? 'topic' : 'paper',
               )
             : undefined
         }
