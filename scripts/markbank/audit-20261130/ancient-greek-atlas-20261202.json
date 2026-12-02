@@ -1,0 +1,324 @@
+{
+  "scope": "Scoped Atlas destinations for the two repaired original questions only; not a whole-paper tagging or card-coverage completion claim. Every existing tag, part filing and card remains preserved. The new metre card uses the same canonical topic crosswalk as the original scansion task.",
+  "sourceInspection": "All28 original pages actually inspected in14 full-page comparison sheets, 110dpi, on2December2026. Four original public-source PDF hashes were already verified in ancient-greek-original-issues.json.",
+  "sourcePages": [
+    {
+      "year": 2022,
+      "page": 1,
+      "source": "paper-trail-corpus/exampapers/2022/LC007ALP000EV.pdf",
+      "sourceSha256": "8afa57e807d514caa2fd028a0dd632aafaaaaa1789daee6e8e307b1c70e456d9",
+      "image": "/tmp/markbank-ancient-greek-atlas/2022-p01.png",
+      "imageSha256": "67a499d3a879693de8d1de5e49f65da08562e8ee1cddc46b446879ced57d6d3a",
+      "visuallyInspected": true
+    },
+    {
+      "year": 2022,
+      "page": 2,
+      "source": "paper-trail-corpus/exampapers/2022/LC007ALP000EV.pdf",
+      "sourceSha256": "8afa57e807d514caa2fd028a0dd632aafaaaaa1789daee6e8e307b1c70e456d9",
+      "image": "/tmp/markbank-ancient-greek-atlas/2022-p02.png",
+      "imageSha256": "7190d240f95db814f1f09183ac1860ae3361455a19fc9af145188a6ce2e2f159",
+      "visuallyInspected": true
+    },
+    {
+      "year": 2022,
+      "page": 3,
+      "source": "paper-trail-corpus/exampapers/2022/LC007ALP000EV.pdf",
+      "sourceSha256": "8afa57e807d514caa2fd028a0dd632aafaaaaa1789daee6e8e307b1c70e456d9",
+      "image": "/tmp/markbank-ancient-greek-atlas/2022-p03.png",
+      "imageSha256": "df9e4d973985b19067ad81fb7432aaaaedbec9b44aec643b101a0eb598f59200",
+      "visuallyInspected": true
+    },
+    {
+      "year": 2022,
+      "page": 4,
+      "source": "paper-trail-corpus/exampapers/2022/LC007ALP000EV.pdf",
+      "sourceSha256": "8afa57e807d514caa2fd028a0dd632aafaaaaa1789daee6e8e307b1c70e456d9",
+      "image": "/tmp/markbank-ancient-greek-atlas/2022-p04.png",
+      "imageSha256": "6676312ab5b3a5aaed0fd16bbfbc3386bd00b8221ac35c7ee4ff12bad9cdf772",
+      "visuallyInspected": true
+    },
+    {
+      "year": 2022,
+      "page": 5,
+      "source": "paper-trail-corpus/exampapers/2022/LC007ALP000EV.pdf",
+      "sourceSha256": "8afa57e807d514caa2fd028a0dd632aafaaaaa1789daee6e8e307b1c70e456d9",
+      "image": "/tmp/markbank-ancient-greek-atlas/2022-p05.png",
+      "imageSha256": "1705ad15e178f758c19d995ceb124fe70901c891e95e317a24922346ad57e23f",
+      "visuallyInspected": true
+    },
+    {
+      "year": 2022,
+      "page": 6,
+      "source": "paper-trail-corpus/exampapers/2022/LC007ALP000EV.pdf",
+      "sourceSha256": "8afa57e807d514caa2fd028a0dd632aafaaaaa1789daee6e8e307b1c70e456d9",
+      "image": "/tmp/markbank-ancient-greek-atlas/2022-p06.png",
+      "imageSha256": "20559c3040a91d8d5c2d9bd35f9ffa19ab024df6167f0fa531723febdb0379d9",
+      "visuallyInspected": true
+    },
+    {
+      "year": 2022,
+      "page": 7,
+      "source": "paper-trail-corpus/exampapers/2022/LC007ALP000EV.pdf",
+      "sourceSha256": "8afa57e807d514caa2fd028a0dd632aafaaaaa1789daee6e8e307b1c70e456d9",
+      "image": "/tmp/markbank-ancient-greek-atlas/2022-p07.png",
+      "imageSha256": "395c4d490c9b9caf17dacf51352a5f7c92d61564f79b2d731c568643d7f429cf",
+      "visuallyInspected": true
+    },
+    {
+      "year": 2022,
+      "page": 8,
+      "source": "paper-trail-corpus/exampapers/2022/LC007ALP000EV.pdf",
+      "sourceSha256": "8afa57e807d514caa2fd028a0dd632aafaaaaa1789daee6e8e307b1c70e456d9",
+      "image": "/tmp/markbank-ancient-greek-atlas/2022-p08.png",
+      "imageSha256": "c3006bb6f430976cc335f8300046689ea36d568eabbd4a305e3ff2bcc967e903",
+      "visuallyInspected": true
+    },
+    {
+      "year": 2022,
+      "page": 9,
+      "source": "paper-trail-corpus/exampapers/2022/LC007ALP000EV.pdf",
+      "sourceSha256": "8afa57e807d514caa2fd028a0dd632aafaaaaa1789daee6e8e307b1c70e456d9",
+      "image": "/tmp/markbank-ancient-greek-atlas/2022-p09.png",
+      "imageSha256": "eb2c4d4cac8c23dd2f86e28506c5af8abc3bc1c0578c4745daa1cdac887775b5",
+      "visuallyInspected": true
+    },
+    {
+      "year": 2022,
+      "page": 10,
+      "source": "paper-trail-corpus/exampapers/2022/LC007ALP000EV.pdf",
+      "sourceSha256": "8afa57e807d514caa2fd028a0dd632aafaaaaa1789daee6e8e307b1c70e456d9",
+      "image": "/tmp/markbank-ancient-greek-atlas/2022-p10.png",
+      "imageSha256": "7ecf23c08e271ce4887857bf42e7e5f99f1cd3c7549cbdbaeaeb88297435aa8b",
+      "visuallyInspected": true
+    },
+    {
+      "year": 2022,
+      "page": 11,
+      "source": "paper-trail-corpus/exampapers/2022/LC007ALP000EV.pdf",
+      "sourceSha256": "8afa57e807d514caa2fd028a0dd632aafaaaaa1789daee6e8e307b1c70e456d9",
+      "image": "/tmp/markbank-ancient-greek-atlas/2022-p11.png",
+      "imageSha256": "988a94926ddd550edaa1f2d924c9322869ff699d79b90e7c02535625cfff3564",
+      "visuallyInspected": true
+    },
+    {
+      "year": 2022,
+      "page": 12,
+      "source": "paper-trail-corpus/exampapers/2022/LC007ALP000EV.pdf",
+      "sourceSha256": "8afa57e807d514caa2fd028a0dd632aafaaaaa1789daee6e8e307b1c70e456d9",
+      "image": "/tmp/markbank-ancient-greek-atlas/2022-p12.png",
+      "imageSha256": "0f459baba825d83504b51d226745c5200ff453d22436cf0fcfd613cb5b2274bc",
+      "visuallyInspected": true
+    },
+    {
+      "year": 2022,
+      "page": 13,
+      "source": "paper-trail-corpus/exampapers/2022/LC007ALP000EV.pdf",
+      "sourceSha256": "8afa57e807d514caa2fd028a0dd632aafaaaaa1789daee6e8e307b1c70e456d9",
+      "image": "/tmp/markbank-ancient-greek-atlas/2022-p13.png",
+      "imageSha256": "782454183357eb123b85ddb60e5bde3ec70d9029b725211ffad78393e1fea851",
+      "visuallyInspected": true
+    },
+    {
+      "year": 2022,
+      "page": 14,
+      "source": "paper-trail-corpus/exampapers/2022/LC007ALP000EV.pdf",
+      "sourceSha256": "8afa57e807d514caa2fd028a0dd632aafaaaaa1789daee6e8e307b1c70e456d9",
+      "image": "/tmp/markbank-ancient-greek-atlas/2022-p14.png",
+      "imageSha256": "6361e69020b935d799f0b95e7322832b54ed76ed0107265bc468110124f67046",
+      "visuallyInspected": true
+    },
+    {
+      "year": 2022,
+      "page": 15,
+      "source": "paper-trail-corpus/exampapers/2022/LC007ALP000EV.pdf",
+      "sourceSha256": "8afa57e807d514caa2fd028a0dd632aafaaaaa1789daee6e8e307b1c70e456d9",
+      "image": "/tmp/markbank-ancient-greek-atlas/2022-p15.png",
+      "imageSha256": "19dab81b578173bca8779b99c3946ad755713a741016a3a4ddb37f3c018b576d",
+      "visuallyInspected": true
+    },
+    {
+      "year": 2022,
+      "page": 16,
+      "source": "paper-trail-corpus/exampapers/2022/LC007ALP000EV.pdf",
+      "sourceSha256": "8afa57e807d514caa2fd028a0dd632aafaaaaa1789daee6e8e307b1c70e456d9",
+      "image": "/tmp/markbank-ancient-greek-atlas/2022-p16.png",
+      "imageSha256": "51cf47dfbd7e3dbf6e9cce74ad3397396a610395c33fbb1d26f475357aa844bd",
+      "visuallyInspected": true
+    },
+    {
+      "year": 2023,
+      "page": 1,
+      "source": "paper-trail-corpus/exampapers/2023/LC007ALP000EV.pdf",
+      "sourceSha256": "3df937b1f0c79184b2e895cdb0e9b91f6fd297e5f81e3e6c937857bda4428b86",
+      "image": "/tmp/markbank-ancient-greek-atlas/2023-p01.png",
+      "imageSha256": "cd1a5a277490a1df44b47d83f4ad9c88e4f748d29d6f9c4268e492204f25aaa5",
+      "visuallyInspected": true
+    },
+    {
+      "year": 2023,
+      "page": 2,
+      "source": "paper-trail-corpus/exampapers/2023/LC007ALP000EV.pdf",
+      "sourceSha256": "3df937b1f0c79184b2e895cdb0e9b91f6fd297e5f81e3e6c937857bda4428b86",
+      "image": "/tmp/markbank-ancient-greek-atlas/2023-p02.png",
+      "imageSha256": "5d0dc39065cf97f82791617b9fe0b7b4f36f903bb218b77445e37dee4820e466",
+      "visuallyInspected": true
+    },
+    {
+      "year": 2023,
+      "page": 3,
+      "source": "paper-trail-corpus/exampapers/2023/LC007ALP000EV.pdf",
+      "sourceSha256": "3df937b1f0c79184b2e895cdb0e9b91f6fd297e5f81e3e6c937857bda4428b86",
+      "image": "/tmp/markbank-ancient-greek-atlas/2023-p03.png",
+      "imageSha256": "3b97af5194db034c0e24d8469f586afe16bd5025b03c389e0473485b51e86442",
+      "visuallyInspected": true
+    },
+    {
+      "year": 2023,
+      "page": 4,
+      "source": "paper-trail-corpus/exampapers/2023/LC007ALP000EV.pdf",
+      "sourceSha256": "3df937b1f0c79184b2e895cdb0e9b91f6fd297e5f81e3e6c937857bda4428b86",
+      "image": "/tmp/markbank-ancient-greek-atlas/2023-p04.png",
+      "imageSha256": "626db6b4f3258dff3cf519077d8a378d1d592e4edb38877556e0ee90dabdb58a",
+      "visuallyInspected": true
+    },
+    {
+      "year": 2023,
+      "page": 5,
+      "source": "paper-trail-corpus/exampapers/2023/LC007ALP000EV.pdf",
+      "sourceSha256": "3df937b1f0c79184b2e895cdb0e9b91f6fd297e5f81e3e6c937857bda4428b86",
+      "image": "/tmp/markbank-ancient-greek-atlas/2023-p05.png",
+      "imageSha256": "77640a6dbe4f43643ff4e7275fd7bbc5252acafc6f0b3589c5326bdfdcf6f0ae",
+      "visuallyInspected": true
+    },
+    {
+      "year": 2023,
+      "page": 6,
+      "source": "paper-trail-corpus/exampapers/2023/LC007ALP000EV.pdf",
+      "sourceSha256": "3df937b1f0c79184b2e895cdb0e9b91f6fd297e5f81e3e6c937857bda4428b86",
+      "image": "/tmp/markbank-ancient-greek-atlas/2023-p06.png",
+      "imageSha256": "7128c9ac13f4b7905afd67e9cbb3f5119d177a1438af5f1fe57ed9d882c8cf81",
+      "visuallyInspected": true
+    },
+    {
+      "year": 2023,
+      "page": 7,
+      "source": "paper-trail-corpus/exampapers/2023/LC007ALP000EV.pdf",
+      "sourceSha256": "3df937b1f0c79184b2e895cdb0e9b91f6fd297e5f81e3e6c937857bda4428b86",
+      "image": "/tmp/markbank-ancient-greek-atlas/2023-p07.png",
+      "imageSha256": "3b59fc31527ec87a071b17c182a5d4f894ecee8e478054d0bf1594c99f60d2f0",
+      "visuallyInspected": true
+    },
+    {
+      "year": 2023,
+      "page": 8,
+      "source": "paper-trail-corpus/exampapers/2023/LC007ALP000EV.pdf",
+      "sourceSha256": "3df937b1f0c79184b2e895cdb0e9b91f6fd297e5f81e3e6c937857bda4428b86",
+      "image": "/tmp/markbank-ancient-greek-atlas/2023-p08.png",
+      "imageSha256": "1c0e28e31bcdd7664c620da9a57c7e461fd8acfeaa0cba10aa05e16dd7644ed1",
+      "visuallyInspected": true
+    },
+    {
+      "year": 2023,
+      "page": 9,
+      "source": "paper-trail-corpus/exampapers/2023/LC007ALP000EV.pdf",
+      "sourceSha256": "3df937b1f0c79184b2e895cdb0e9b91f6fd297e5f81e3e6c937857bda4428b86",
+      "image": "/tmp/markbank-ancient-greek-atlas/2023-p09.png",
+      "imageSha256": "c8dfa9d2efba6a3d3fc761768eba3d3df32cfa80397e2f59c2ecbb19a3a54e4b",
+      "visuallyInspected": true
+    },
+    {
+      "year": 2023,
+      "page": 10,
+      "source": "paper-trail-corpus/exampapers/2023/LC007ALP000EV.pdf",
+      "sourceSha256": "3df937b1f0c79184b2e895cdb0e9b91f6fd297e5f81e3e6c937857bda4428b86",
+      "image": "/tmp/markbank-ancient-greek-atlas/2023-p10.png",
+      "imageSha256": "72e190ddcaceef75f85b5ffb3cf231aa1321ac79a603c174838804db82952acf",
+      "visuallyInspected": true
+    },
+    {
+      "year": 2023,
+      "page": 11,
+      "source": "paper-trail-corpus/exampapers/2023/LC007ALP000EV.pdf",
+      "sourceSha256": "3df937b1f0c79184b2e895cdb0e9b91f6fd297e5f81e3e6c937857bda4428b86",
+      "image": "/tmp/markbank-ancient-greek-atlas/2023-p11.png",
+      "imageSha256": "cb5d3bf2217c02343add6093109e1611b9a5d7740dbf6e0ed68b893d2f32c3e8",
+      "visuallyInspected": true
+    },
+    {
+      "year": 2023,
+      "page": 12,
+      "source": "paper-trail-corpus/exampapers/2023/LC007ALP000EV.pdf",
+      "sourceSha256": "3df937b1f0c79184b2e895cdb0e9b91f6fd297e5f81e3e6c937857bda4428b86",
+      "image": "/tmp/markbank-ancient-greek-atlas/2023-p12.png",
+      "imageSha256": "aea97f29f077567a483dd7e6d64bc8f08017c29d641357dd8b261503b172df1a",
+      "visuallyInspected": true
+    }
+  ],
+  "addedTags": [
+    {
+      "subjectId": "ancient-greek",
+      "level": "higher",
+      "lang": "ev",
+      "year": 2022,
+      "fileid": "LC007ALP000EV.pdf",
+      "paperKey": "single",
+      "q": [
+        {
+          "n": "3",
+          "primary": "ancient-greek-4-3"
+        }
+      ]
+    },
+    {
+      "subjectId": "ancient-greek",
+      "level": "higher",
+      "lang": "ev",
+      "year": 2023,
+      "fileid": "LC007ALP000EV.pdf",
+      "paperKey": "single",
+      "q": [
+        {
+          "n": "4",
+          "primary": "ancient-greek-4-5"
+        }
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "year": 2022,
+      "question": "3",
+      "pages": [
+        7,
+        8
+      ],
+      "finding": "Original Q3 offers prescribed Herodotus prose or Euripides Medea; the repaired first-line scansion/metre is B(ii)(g) on8. The whole-paper row is navigation only; the two card readers remain clipped to their own clause and first Greek line."
+    },
+    {
+      "year": 2023,
+      "question": "4",
+      "pages": [
+        9,
+        10,
+        11
+      ],
+      "finding": "Original Q4 is Greek history/civilisation, including art/architecture. The repaired(viii) asks anytwo photographs; its own card readers retain only(viii) and completeABC."
+    }
+  ],
+  "knownSeparateFilingIssue": "Some existing2022/2023Q3A cards are filed under the legacy Prescribed Homer heading although the actual passages are Herodotus/Thucydides. Existing part filings and topicIds are not changed by this navigation patch. The inherited prescribed-prose heading also lacks an explicit drama label; canonical heading treatment requires separate source-backed disposition.",
+  "checks": "Clean9-test Atlas/model link rerun PASS; configuredtesttypesPASS. Initial write run caught22fixed old misses and produced inspected shrink-only fixture; no new known miss added.",
+  "preservation": {
+    "existingPublishedPaperRecords": 3547,
+    "allExistingFullRecords": "unchanged",
+    "addedPaperRows": 2,
+    "newPrintedQuestionRows": 2,
+    "existingPartFilings": "all unchanged",
+    "newMetreFiling": "same single canonical crosswalk as original scansion",
+    "knownCardMissesBefore": 83,
+    "knownCardMissesAfter": 61,
+    "newCardMisses": 0,
+    "allOtherKnownMissLists": "unchanged",
+    "allThreeRepairedTasksReachAtlas": true
+  }
+}

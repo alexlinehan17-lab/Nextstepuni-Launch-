@@ -1,0 +1,136 @@
+{
+  "scope": [
+    "agr-2022-hl-b-q3-ii-g",
+    "agr-2022-hl-b-q3-ii-g-metre",
+    "agr-2023-hl-q4-viii"
+  ],
+  "all25Considered": [
+    {
+      "id": "S1",
+      "title": "Source links, recordings and video",
+      "disposition": "Four original/public PDF hashes verified; source readers use correct year, level and fileid. No recording needed."
+    },
+    {
+      "id": "S2",
+      "title": "Source pages open at the right question",
+      "disposition": "Exact own-clause and own-scheme regions; photo allocation top tightened to495 after actually seeing prior-row pixels."
+    },
+    {
+      "id": "S3",
+      "title": "Printed questions are readable",
+      "disposition": "Original Greek first-line print; readable photograph task transcript and source enlargement. Final2023 visual rerun pending."
+    },
+    {
+      "id": "S4",
+      "title": "Required context stays with the question",
+      "disposition": "Necessary first Greek line on both independent tasks; all3completephotographs on any-two task."
+    },
+    {
+      "id": "S5",
+      "title": "Parts, choices and instructions keep their shape",
+      "disposition": "Section5 split at original6+4 separate prices; preserve oldID on scansion. Any-two photographs stay one30mark choice."
+    },
+    {
+      "id": "S6",
+      "title": "Complete gap-fill questions",
+      "disposition": "No gap-fill in these3tasks."
+    },
+    {
+      "id": "S7",
+      "title": "Tables, grids and lists",
+      "disposition": "No question table/grid in these3tasks; scheme allocation kept as original rows."
+    },
+    {
+      "id": "S8",
+      "title": "Alternatives and independent marking points",
+      "disposition": "Photo alternatives have2selected groups,5+(5+5)each; zero/partial/full and forged-third-cap tested."
+    },
+    {
+      "id": "S9",
+      "title": "Repeated guidance and answer pools",
+      "disposition": "One copy of each original indicative guidance; remove duplicated extractedA label; examples not separately priced."
+    },
+    {
+      "id": "S10",
+      "title": "Useful instructions without authoring notes",
+      "disposition": "Product text excludes authoring notes and review findings."
+    },
+    {
+      "id": "S11",
+      "title": "Correct marks, scope and terminology",
+      "disposition": "Exact original clauses reassemble original question;6+4=old10. Photo original stem/question/30total unchanged."
+    },
+    {
+      "id": "S12",
+      "title": "Scheme drawings appear with the answer",
+      "disposition": "Scansion notation appears only after reveal and in own scheme reader. No separate scheme drawing required."
+    },
+    {
+      "id": "S13",
+      "title": "Published guidance and unscored practice",
+      "disposition": "Whole original indicative prose preserved; only original component prices selectable."
+    },
+    {
+      "id": "S14",
+      "title": "Samples and extended answers",
+      "disposition": "No fabricated samples or extended model answers."
+    },
+    {
+      "id": "S15",
+      "title": "Complete, correctly associated answer content",
+      "disposition": "Three photograph answer groups associated with correct image; original Greek line and scan notation retained."
+    },
+    {
+      "id": "S16",
+      "title": "Long sources and reading layout",
+      "disposition": "All3photo pages reachable inline and inreader. Source pagination waits for settled position in QA."
+    },
+    {
+      "id": "MATHS",
+      "title": "Maths uses original question print",
+      "disposition": "Not a Maths task; no Maths frame/output changed."
+    },
+    {
+      "id": "O1",
+      "title": "Vector and unsupported glyphs",
+      "disposition": "Greek retained as actual originalprint, avoidingSPIonic ASCII extraction. Symbols verified visually."
+    },
+    {
+      "id": "O2",
+      "title": "Accounting apostrophe copy",
+      "disposition": "No apostrophe conversion; original source bytes retained."
+    },
+    {
+      "id": "O3",
+      "title": "Readable revealed answers",
+      "disposition": "2022 revealed answers accepted in all4modes; final2023 browser review pending."
+    },
+    {
+      "id": "O4",
+      "title": "Remove app-added question underlining",
+      "disposition": "No app-added underlining."
+    },
+    {
+      "id": "T1",
+      "title": "Pooled and whole-question scoring scope",
+      "disposition": "Published6/4split and photo5+(5+5) allocations retained without pricing example lists."
+    },
+    {
+      "id": "T2",
+      "title": "Position plus matching reason",
+      "disposition": "No position/reason pairing; photo identification and development have independent published components."
+    },
+    {
+      "id": "T3",
+      "title": "Inferred or provisional allocations",
+      "disposition": "No inferred equal division or provisional marks; scheme allocations quoted directly."
+    },
+    {
+      "id": "T4",
+      "title": "Invalid numeric mark options",
+      "disposition": "Only0/5 and0/5/10 photo options; two selectedgroups cap30; stalecombinedscansion key cannot score."
+    }
+  ],
+  "section11": "Own question/clause, necessary shared context and own scheme; source evidence pins every region. Final2023photo review pending after visible crop sliver correction.",
+  "notWholeSubjectCertification": "Broader legacy course-label/filing gaps and historic exclusions remain explicit."
+}
