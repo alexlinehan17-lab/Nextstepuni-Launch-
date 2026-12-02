@@ -1,0 +1,116 @@
+[
+  {
+    "id": "clas-2010-ol-t10iia",
+    "ownQuestionRegions": [
+      "t10ii-context",
+      "t10iia-question"
+    ],
+    "ownSchemeRegions": [
+      "t10iia-answer",
+      "general-valid-other-points"
+    ],
+    "ownFigure": "photograph-f",
+    "originalBookCredit": "roman-photograph-credit",
+    "sourceOnly": true,
+    "independentSourceReview": "pending",
+    "blindCanonicalFiling": "pending",
+    "runtimeAcceptance": false,
+    "visualAcceptance": false,
+    "transcriptionNote": null
+  },
+  {
+    "id": "clas-2010-ol-t10iib",
+    "ownQuestionRegions": [
+      "t10ii-context",
+      "t10iib-question"
+    ],
+    "ownSchemeRegions": [
+      "t10iib-answer",
+      "general-valid-other-points"
+    ],
+    "ownFigure": "photograph-f",
+    "originalBookCredit": "roman-photograph-credit",
+    "sourceOnly": true,
+    "independentSourceReview": "pending",
+    "blindCanonicalFiling": "pending",
+    "runtimeAcceptance": false,
+    "visualAcceptance": false,
+    "transcriptionNote": null
+  },
+  {
+    "id": "clas-2010-ol-t10iiia",
+    "ownQuestionRegions": [
+      "t10iii-context",
+      "t10iiia-question"
+    ],
+    "ownSchemeRegions": [
+      "t10iiia-answer",
+      "general-valid-other-points"
+    ],
+    "ownFigure": "photograph-g",
+    "originalBookCredit": "roman-photograph-credit",
+    "sourceOnly": true,
+    "independentSourceReview": "pending",
+    "blindCanonicalFiling": "pending",
+    "runtimeAcceptance": false,
+    "visualAcceptance": false,
+    "transcriptionNote": null
+  },
+  {
+    "id": "clas-2010-ol-t10iiib",
+    "ownQuestionRegions": [
+      "t10iii-context",
+      "t10iiib-question"
+    ],
+    "ownSchemeRegions": [
+      "t10iiib-answer",
+      "general-valid-other-points"
+    ],
+    "ownFigure": "photograph-g",
+    "originalBookCredit": "roman-photograph-credit",
+    "sourceOnly": true,
+    "independentSourceReview": "pending",
+    "blindCanonicalFiling": "pending",
+    "runtimeAcceptance": false,
+    "visualAcceptance": false,
+    "transcriptionNote": null
+  },
+  {
+    "id": "clas-2010-ol-t10iiid",
+    "ownQuestionRegions": [
+      "t10iii-context",
+      "t10iiid-question"
+    ],
+    "ownSchemeRegions": [
+      "t10iiid-answer",
+      "general-valid-other-points"
+    ],
+    "ownFigure": "photograph-g",
+    "originalBookCredit": "roman-photograph-credit",
+    "sourceOnly": true,
+    "independentSourceReview": "pending",
+    "blindCanonicalFiling": "pending",
+    "runtimeAcceptance": false,
+    "visualAcceptance": false,
+    "transcriptionNote": "Shared noun fights expanded from original Gladiatorial and animal fights. into two complete option phrases; no new content or award."
+  },
+  {
+    "id": "clas-2010-ol-t10iva",
+    "ownQuestionRegions": [
+      "t10iv-context",
+      "t10iva-question"
+    ],
+    "ownSchemeRegions": [
+      "t10iva-answer",
+      "general-valid-other-points"
+    ],
+    "ownFigure": "photograph-h",
+    "originalBookCredit": "roman-photograph-credit",
+    "sourceOnly": true,
+    "independentSourceReview": "pending",
+    "blindCanonicalFiling": "pending",
+    "runtimeAcceptance": false,
+    "visualAcceptance": false,
+    "transcriptionNote": null
+  }
+]

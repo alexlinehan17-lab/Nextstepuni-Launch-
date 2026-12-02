@@ -203,7 +203,7 @@ const PartsOnThisTopic: React.FC<{ sibling: TopicSibling; topicId: string; onOpe
 
               <div className="ta-parts-row">
                 <span className="ui-readout ta-parts-ref">{card.questionRef.replace(/^\d{4} [A-Z]{2} /, '')}</span>
-                <span className="ta-parts-text">{card.questionText}</span>
+                <span data-testid="atlas-part-question" className="ta-parts-text">{card.questionText}</span>
                 <span className="ui-readout ta-parts-marks">{isUnpricedSectionCard(card) ? unpricedSectionChip(card.unpricedSection) : `${card.totalMarks}m`}</span>
               </div>
             </li>

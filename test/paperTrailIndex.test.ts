@@ -10,6 +10,7 @@
  */
 
 import { existsSync, readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { describe, it, expect } from 'vitest';
 import { CURRICULUM } from '../curriculum';
 import {
@@ -75,12 +76,42 @@ describe('Paper Trail index entries', () => {
       for(const paper of entry.papers) {
         expect(paper.doc.f).toMatch(/IV\.pdf$/);
         expect(paper.scheme).toEqual({f:file,b:bytes});
-        // Recovered whole schemes do not imply reviewed per-question crops.
-        expect(paper.answers).toBeUndefined();
+        // These recovered schemes now have individually reviewed hosted maps;
+        // the pinned source/identity check below guards their answer controls.
+        expect(paper.answers).toBe(1);
       }
     }
     // Every 2010-2026 component has its scheme; the 1995-2009 archive is outside the entitled corpus.
     expect(PAPER_TRAIL_INDEX.irish.filter(e=>e.year>=2010).flatMap(e=>e.papers).filter(p=>!p.scheme)).toEqual([]);
+  });
+
+  it('exposes only the exact reviewed answer maps, including distinct deferred Physics papers', () => {
+    const manifest = JSON.parse(readFileSync('scripts/paper-trail/reviewed-answer-flags-20261202.json', 'utf8')) as {
+      papers: Array<{ subjectId: string; year: number; level: string; lang: string; fileid: string;
+        schemeFileid: string; mapSha256: string; questionEntries: number }>;
+    };
+    expect(manifest.papers).toHaveLength(22);
+    const identities = new Set<string>();
+    for (const row of manifest.papers) {
+      const identity = `${row.subjectId}/${row.year}/${row.level}/${row.lang}/${row.fileid}`;
+      expect(identities.has(identity), identity).toBe(false);
+      identities.add(identity);
+      const matches = PAPER_TRAIL_INDEX[row.subjectId]
+        .filter(entry => entry.year === row.year && entry.level === row.level && entry.lang === row.lang)
+        .flatMap(entry => entry.papers).filter(paper => paper.doc.f === row.fileid);
+      expect(matches, identity).toHaveLength(1);
+      expect(matches[0].answers, identity).toBe(1);
+      expect(matches[0].scheme?.f, identity).toBe(row.schemeFileid);
+      const local = readFileSync(`scripts/paper-trail/answers/${row.year}/${row.fileid}.json`);
+      expect(createHash('sha256').update(local).digest('hex'), identity).toBe(row.mapSha256);
+      expect(readFileSync(`public/paper-answers/${row.year}/${row.fileid}.json`).equals(local), identity).toBe(true);
+      const map = JSON.parse(local.toString());
+      expect(map.paperFileid, identity).toBe(row.fileid);
+      expect(map.schemeFileid, identity).toBe(row.schemeFileid);
+      expect(map.q, identity).toHaveLength(row.questionEntries);
+      expect(map.fallback, identity).toBeFalsy();
+      expect(map.paperOnly, identity).toBeFalsy();
+    }
   });
 
   it('indexes the complete 2026 Geography paper and companion set', () => {

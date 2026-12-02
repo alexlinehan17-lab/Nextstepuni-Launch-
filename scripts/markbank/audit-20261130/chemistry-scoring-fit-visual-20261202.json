@@ -1,0 +1,353 @@
+{
+  "scope": "Primary-standard published3+2 award states and Kc initial fit only; combined with prior scoped original-source/reader acceptance. Not whole-run acceptance.",
+  "sourceHead": "41e229e1bdc94ae60d6e4b3f5421694c342dc1f3",
+  "qaHead": "8c8741479b422e1dda58d0714cbc219965a33abe",
+  "workflowRun": 46865500060,
+  "runOutcome": "Failed later on missing Arabic2023 asset in isolated QA. All twelve Chemistry cases completed successfully before that failure; chemistry source/runtime unchanged by the asset-only successor4a048ead.",
+  "artifact": {
+    "id": 15595652398,
+    "sha256": "248aab7930ec7e0345b573a48ed49aa44eb52bfc5801104cd6a278064f78b7e5",
+    "shaAndCrcVerified": true
+  },
+  "primaryStandard": {
+    "accepted": true,
+    "sheetsActuallyOpened": 16,
+    "capturesActuallyRead": 48,
+    "modes": [
+      "390light",
+      "390dark",
+      "1280light",
+      "1280dark"
+    ],
+    "states": [
+      "untouched, no selected answer and5marks available",
+      "second group alone3/5",
+      "first group alone3/5",
+      "both groups5/5"
+    ],
+    "findings": [
+      "Both complete original groups readable; slash alternatives remain in their group.",
+      "Published first3/second2 explained; either group is worth3 alone.",
+      "Selected ink/white outlines and checks distinct; every control and complete guidance reachable.",
+      "Question original underline/equation and readable transcript retained; own scheme reader is after reveal."
+    ],
+    "sheets": [
+      {
+        "sheet": "/tmp/markbank-primary-award-visual/chem-2012-hl-q1-a-390-light-answer-untouched.jpg",
+        "sha256": "4b983e39be59487c9eda8292af881a9b390190a1daf7b2d656aab16e9637980e",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-390-light-answer-untouched-0.png",
+            "sha256": "7d45c96ab734cc0aedb108fa654a33b3f62748e400ebd2b09fed253ad3eab36e"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-390-light-answer-untouched-1.png",
+            "sha256": "0557119ead278193752d5356f205c4ff330b09dfd95f859fa669a0cfe91b0385"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-390-light-answer-untouched-2.png",
+            "sha256": "f57a92e59d4c74280017afc07014a725070248edf7e4236f6989f68b5e45ef4b"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-390-light-answer-untouched-3.png",
+            "sha256": "f57a92e59d4c74280017afc07014a725070248edf7e4236f6989f68b5e45ef4b"
+          }
+        ]
+      },
+      {
+        "sheet": "/tmp/markbank-primary-award-visual/chem-2012-hl-q1-a-390-light-answer-property-three.jpg",
+        "sha256": "92f41060f55814f1021817c8901b3a5bfce44a2f908abca243020f8e62e1c00a",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-390-light-answer-property-three-0.png",
+            "sha256": "b6deafe4a568054b49cdab7fb62c14bc86ffb8e8cd52ec23e6ccd324721c2396"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-390-light-answer-property-three-1.png",
+            "sha256": "de804bc98e06a291074d6ea65cf56acfa36dd151f7dea6314feef8e786b20dc5"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-390-light-answer-property-three-2.png",
+            "sha256": "f478623ac853595d201248e22e9dc370f0eb106cb98345024aed8895fe879b8f"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-390-light-answer-property-three-3.png",
+            "sha256": "08c3e6a51b92f8000dc3b8b028c18e6e4d1782a31440883750877d53ca25b199"
+          }
+        ]
+      },
+      {
+        "sheet": "/tmp/markbank-primary-award-visual/chem-2012-hl-q1-a-390-light-answer-definition-three.jpg",
+        "sha256": "1aab7dc5de70b35782e316486c69d5aa5c9809686da4d33ebcc0f2cbc3442b68",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-390-light-answer-definition-three-0.png",
+            "sha256": "c9fe7c4afcc30e7fb0f34af95cd23f3c7b029f9a44fbcb5edb78e317b7c5f8e6"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-390-light-answer-definition-three-1.png",
+            "sha256": "55ca02d6997e277d7901b6d05a3269930383051f73121b2d98c93316f17b8c3e"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-390-light-answer-definition-three-2.png",
+            "sha256": "f539f3483a19dd93c3765e47c27507a43f7ba83c94b782e0e3920834773d2211"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-390-light-answer-definition-three-3.png",
+            "sha256": "f539f3483a19dd93c3765e47c27507a43f7ba83c94b782e0e3920834773d2211"
+          }
+        ]
+      },
+      {
+        "sheet": "/tmp/markbank-primary-award-visual/chem-2012-hl-q1-a-390-light-answer.jpg",
+        "sha256": "1fff0e3ca48607bee382492b50da09838d2b443b2775b2dbb7e5f46e9c27536c",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-390-light-answer-0.png",
+            "sha256": "81b5a0a9511bff426b873dbb3a511084a593efecf45a7a099459bfaa3134a06f"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-390-light-answer-1.png",
+            "sha256": "0b78257b10ecbe5ddea9477a98a1acd1c8315dff1046d7304728a99d1b042173"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-390-light-answer-2.png",
+            "sha256": "68f8692bb12efe427720b5d5470e2881d928d137413c9cb1119d049675a3c559"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-390-light-answer-3.png",
+            "sha256": "68f8692bb12efe427720b5d5470e2881d928d137413c9cb1119d049675a3c559"
+          }
+        ]
+      },
+      {
+        "sheet": "/tmp/markbank-primary-award-visual/chem-2012-hl-q1-a-390-dark-answer-untouched.jpg",
+        "sha256": "3c993c92bed3c598965ddb2a0154540fefe312c81ba1f01f455dae2b400e9633",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-390-dark-answer-untouched-0.png",
+            "sha256": "bfb59bbabc8577b8b2560be08494739ce8a361e9a42b4598eb0317ad95cc6fbe"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-390-dark-answer-untouched-1.png",
+            "sha256": "22443edd1ab265ccdf793cc60fc8ff0e8fbe3ad5a31c783c5973cf2e9d1441a1"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-390-dark-answer-untouched-2.png",
+            "sha256": "800f47f5e443031bf8932c472c5da45738a4c5e3b0791bc887895abb4e14f126"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-390-dark-answer-untouched-3.png",
+            "sha256": "800f47f5e443031bf8932c472c5da45738a4c5e3b0791bc887895abb4e14f126"
+          }
+        ]
+      },
+      {
+        "sheet": "/tmp/markbank-primary-award-visual/chem-2012-hl-q1-a-390-dark-answer-property-three.jpg",
+        "sha256": "0b1995a5026bcc947df746d86e3c203feb3e1b83d1840ac662db3a305041b92f",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-390-dark-answer-property-three-0.png",
+            "sha256": "60f43a2fead5e2778117c7fd10bc9ad97bfb3197ab47bbbdc154b26bbfe61211"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-390-dark-answer-property-three-1.png",
+            "sha256": "08b3c22a62f219da4270e21ac65f4277db632eed55d6480fd794bed99e13729a"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-390-dark-answer-property-three-2.png",
+            "sha256": "9a0e000ac33effe413040c1f471d5ae7b76af4d5b453c5da144f949fb85b351f"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-390-dark-answer-property-three-3.png",
+            "sha256": "af7b413a0001107b4eecb929f820a2da4d8f381b625c0522463caa54636cc554"
+          }
+        ]
+      },
+      {
+        "sheet": "/tmp/markbank-primary-award-visual/chem-2012-hl-q1-a-390-dark-answer-definition-three.jpg",
+        "sha256": "9e5a5fd1bbb5a467e81456828b0868e4f1c3af91a33dc5355e9f393d2cdef3f2",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-390-dark-answer-definition-three-0.png",
+            "sha256": "5168d79c6afac6a06c765da98a10b089d59dd19f8be93bb82f8007c229217fc7"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-390-dark-answer-definition-three-1.png",
+            "sha256": "b846c9f49e27570af8446ba999efef16f70667a19e664029515b04ea309fab13"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-390-dark-answer-definition-three-2.png",
+            "sha256": "0038d807f9747f6e530c1f4ca2032de094c0eacebbe427aa1e31d50574ad345c"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-390-dark-answer-definition-three-3.png",
+            "sha256": "0038d807f9747f6e530c1f4ca2032de094c0eacebbe427aa1e31d50574ad345c"
+          }
+        ]
+      },
+      {
+        "sheet": "/tmp/markbank-primary-award-visual/chem-2012-hl-q1-a-390-dark-answer.jpg",
+        "sha256": "de28e0b0c1b3c8a1b4d9b345068c656ab4620aaefee7085d854b6cf71c4912c9",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-390-dark-answer-0.png",
+            "sha256": "d29e452cd55faa054b631afd2ae4f93114ccde06957d1dcd8feb54538e51db0f"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-390-dark-answer-1.png",
+            "sha256": "cf7f401fac493f6848155f69770fdd0941eef29b9bcf67af00f0d2e307d95a39"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-390-dark-answer-2.png",
+            "sha256": "e29baea6aee25a4ccd8a82cd012404c4e13410e15f8a2eee7f81e0a57b747691"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-390-dark-answer-3.png",
+            "sha256": "e29baea6aee25a4ccd8a82cd012404c4e13410e15f8a2eee7f81e0a57b747691"
+          }
+        ]
+      },
+      {
+        "sheet": "/tmp/markbank-primary-award-visual/chem-2012-hl-q1-a-1280-light-answer-untouched.jpg",
+        "sha256": "08c67f1346584495bd63688995941e19780a6075105e43f7770d07a3dc21831a",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-1280-light-answer-untouched-0.png",
+            "sha256": "b50860960e9bc453156a6cf929cbb9d73f7beff41f4fac8b64041ff9d5db0e67"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-1280-light-answer-untouched-1.png",
+            "sha256": "472b1e9511c576f088cfba07a328dce42e15c45d5461ba4342a6181ba87d6efe"
+          }
+        ]
+      },
+      {
+        "sheet": "/tmp/markbank-primary-award-visual/chem-2012-hl-q1-a-1280-light-answer-property-three.jpg",
+        "sha256": "285365bf519ee88596a1c31259134e23c377f974c0d37569ac593928fa3f7065",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-1280-light-answer-property-three-0.png",
+            "sha256": "f1c55ac49400a2f1108167844c074bdceb3f43b6070f92125136d1425e9fc58e"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-1280-light-answer-property-three-1.png",
+            "sha256": "677a69643a5abcd32bf0adfe94bad9bb0e24a23d9dbf04659fddd9c0c075b382"
+          }
+        ]
+      },
+      {
+        "sheet": "/tmp/markbank-primary-award-visual/chem-2012-hl-q1-a-1280-light-answer-definition-three.jpg",
+        "sha256": "34ca5912ec682b25000f596da464b52357de4c2fd2da5195f2b758741403202c",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-1280-light-answer-definition-three-0.png",
+            "sha256": "5c27734370a220766223df38891eee2ddf1a0d6bf1638c49e28b0934de23c906"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-1280-light-answer-definition-three-1.png",
+            "sha256": "6d170efe03f6eeecd16a7936208151a2e5f152fd237684be2d63a766a83bd10c"
+          }
+        ]
+      },
+      {
+        "sheet": "/tmp/markbank-primary-award-visual/chem-2012-hl-q1-a-1280-light-answer.jpg",
+        "sha256": "a12acd53040b2f4553c4d35f75c490b62a7f789f9f7d15db8f90aa7965bfda8d",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-1280-light-answer-0.png",
+            "sha256": "2dfc823d8eca1c581052148eb995810313a4530a9d7c4e7c2a116eebc6a1a5e8"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-1280-light-answer-1.png",
+            "sha256": "f79535c6752717caa1be52d706901724d9243771124721967d0dd7b825840136"
+          }
+        ]
+      },
+      {
+        "sheet": "/tmp/markbank-primary-award-visual/chem-2012-hl-q1-a-1280-dark-answer-untouched.jpg",
+        "sha256": "8b18683dc3d2c291c6eb10ffc9229de4b7d3d911731703e02f5dca7fcdf46374",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-1280-dark-answer-untouched-0.png",
+            "sha256": "9da54c6357baf4cf40763356e45df816dfac2a9e461be1bae07e23c47d649211"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-1280-dark-answer-untouched-1.png",
+            "sha256": "9b435df16d964d7c0021c346818d00089e389079055bdf3bc27e86896f45c0f9"
+          }
+        ]
+      },
+      {
+        "sheet": "/tmp/markbank-primary-award-visual/chem-2012-hl-q1-a-1280-dark-answer-property-three.jpg",
+        "sha256": "f351a6dc26c6e6a8e72632b9ccda486ca8adc09b912bf8eb687fbb149cd5dc56",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-1280-dark-answer-property-three-0.png",
+            "sha256": "8b32176448d467fc1da373dc2724a8cea4fe77fadcba950a32923861231e36a1"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-1280-dark-answer-property-three-1.png",
+            "sha256": "a9551cade44b534a951de97aea96875915199feef720536b2132abc822eb19dc"
+          }
+        ]
+      },
+      {
+        "sheet": "/tmp/markbank-primary-award-visual/chem-2012-hl-q1-a-1280-dark-answer-definition-three.jpg",
+        "sha256": "0c45b48c58891d923c9b735197e30e3866ea6754b291c77f3489b34a6b4d5039",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-1280-dark-answer-definition-three-0.png",
+            "sha256": "6d6eeb764624b279ba9af5cdecb2bf9abc040e9da319e3905fc396655c3ef11e"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-1280-dark-answer-definition-three-1.png",
+            "sha256": "716c8922e2c05716b48f4dd0045ec703318aa535ea8ad4ee6197bf4a8f3d4c95"
+          }
+        ]
+      },
+      {
+        "sheet": "/tmp/markbank-primary-award-visual/chem-2012-hl-q1-a-1280-dark-answer.jpg",
+        "sha256": "f8a29a4a1363eb40aefd3533ac2d173541c0e5b1a6c6703cac0685577979ce96",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-1280-dark-answer-0.png",
+            "sha256": "0bf3332f3dbef518511ccab4e64941fdda563873b4c1a854202d71dcf3ba3665"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46865500060/chem-2012-hl-q1-a-1280-dark-answer-1.png",
+            "sha256": "7d5cae00e0dfd831557f8ecfb61a598b8d7d17f0becbca3516c9f057874ac796"
+          }
+        ]
+      }
+    ]
+  },
+  "kcInitialFit": {
+    "accepted": true,
+    "findings": "All four initial100%fit frames actually opened: complete fraction visible and readable. Prior blank frames were captured while img.style.visibility was hidden awaiting initial fit. No production code change; review waits for decoded visible fitted geometry.",
+    "captures": [
+      {
+        "path": "/tmp/markbank-audit-design-46865500060/chem-2015-ol-q11-b-kc-390-light-answer-figure-fit.png",
+        "sha256": "ff3889b2e271de5c946b0f461986555377208d6cb2121161eabe860ecedd27a6",
+        "visuallyInspected": true
+      },
+      {
+        "path": "/tmp/markbank-audit-design-46865500060/chem-2015-ol-q11-b-kc-390-dark-answer-figure-fit.png",
+        "sha256": "62f52b877f7588cf5aa6236d2c1523942ba509adad74cdc1e10dc1200ff57994",
+        "visuallyInspected": true
+      },
+      {
+        "path": "/tmp/markbank-audit-design-46865500060/chem-2015-ol-q11-b-kc-1280-light-answer-figure-fit.png",
+        "sha256": "9ea40fe725013b86b37330effad6692e3c8d823f8e8c2fcbeac892394adc4cf3",
+        "visuallyInspected": true
+      },
+      {
+        "path": "/tmp/markbank-audit-design-46865500060/chem-2015-ol-q11-b-kc-1280-dark-answer-figure-fit.png",
+        "sha256": "e0316cbca266d5cc26df7deaf49b18f34ea4a7a4b46915bb74a22b33b4bf74cd",
+        "visuallyInspected": true
+      }
+    ]
+  },
+  "unchangedEvidence": "chemistry-readable-visual-20261202.json covers prior128captures; primary scoring is superseded by this receipt, original-source readers carry unchanged.",
+  "remaining": "Full successor QA, final-main CI, source release and authenticated live verification."
+}

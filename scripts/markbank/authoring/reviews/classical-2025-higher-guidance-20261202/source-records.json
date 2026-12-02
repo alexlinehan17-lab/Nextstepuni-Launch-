@@ -1,0 +1,371 @@
+{
+  "base": "94ea53ef56cf249eb9820f37bcdd32599b030be6",
+  "sources": [
+    {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+      "sha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+      "pdfPages": 32,
+      "officialFileid": "LC008ALP000EV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2025-hl"
+    },
+    {
+      "role": "illustrations",
+      "path": "paper-trail-corpus/exampapers/2025/LC008ALP004BV.pdf",
+      "sha256": "aa65cbcd4f3d8d47b59c44e429012aa54921cdce3eea4dafa68ba41179ef3bfa",
+      "pdfPages": 8,
+      "officialFileid": "LC008ALP004BV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2025-hl"
+    },
+    {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2025/LC008ALP000EV.pdf",
+      "sha256": "2338e1ec70bdaf769914c5566d7a46ff95cf81693bbf15cc3f2893ca35fb9e47",
+      "pdfPages": 14,
+      "officialFileid": "LC008ALP000EV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2025-hl"
+    }
+  ],
+  "cards": [
+    {
+      "id": "clas-2025-hl-q2c",
+      "questionText": "Explain how one of the above techniques contributes to the storytelling in Homer’s Odyssey or Virgil’s Aeneid. Support your answer with at least one example from the text.",
+      "completeStem": "Image B shows a visual representation of the structure of Books 10-12 in Homer’s Odyssey.\n\nBelow are other storytelling techniques used in epic poetry.\n1. epithet 2. simile 3. ecphrasis 4. in medias res",
+      "paperPdfPage": 4,
+      "schemePdfPage": 6,
+      "completePublishedEntry": "Can choose any one device from part (a) or (b) and explain how it contributes to\n               Homer’s/Virgil’s storytelling. (14 marks)\n      12-14 marks – full; well-developed with evidence.\n       9-11 marks – partial; good development, some evidence\n       6-8 marks – incomplete; some development or evidence, mostly generic points\n       1-5 marks – basic; one valid point",
+      "generalZeroRule": "0 marks given if an answer is not attempted or not valid according to marking scheme.",
+      "permittedMarks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "questionRegion": {
+        "key": "q2c-question",
+        "role": "paper",
+        "pdfPage": 4,
+        "region": [
+          0.09,
+          0.403,
+          0.91,
+          0.442
+        ],
+        "sourcePath": "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+        "sourceSha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+        "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-higher-guidance-20261202/q2c-question.png",
+        "imageSha256": "85c8d2b83b7d4a2b247a1679cb07b10e98f88a5054742f72da327d300d699359",
+        "visuallyChecked": true
+      },
+      "schemeRegion": {
+        "key": "q2c-scheme",
+        "role": "scheme",
+        "pdfPage": 6,
+        "region": [
+          0.145,
+          0.546,
+          0.9,
+          0.663
+        ],
+        "sourcePath": "paper-trail-corpus/markingschemes/2025/LC008ALP000EV.pdf",
+        "sourceSha256": "2338e1ec70bdaf769914c5566d7a46ff95cf81693bbf15cc3f2893ca35fb9e47",
+        "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-higher-guidance-20261202/q2c-scheme.png",
+        "imageSha256": "5dd8997952f6ef75449d21a697a01af604a145731ef5a2dc722937e83d5b4543",
+        "visuallyChecked": true
+      },
+      "readerRegionKeys": [
+        "image-b"
+      ],
+      "selectionAnalysis": "One complete response at its own printed mark boundary; examples or alternative supporting works remain within it. No finite combination expansion.",
+      "boundary": "Only the own question in typed text/printed question region; necessary shared passages/images retained without adjacent asks. Q2c retains the neutral four-technique list and diagram, excluding the part(b) matching task.",
+      "guidance": "Complete source guidance once; whole-response marks, with no invented per-sentence or fixed per-point allocation."
+    },
+    {
+      "id": "clas-2025-hl-q3b",
+      "questionText": "Why is Augustan propaganda important for understanding Virgil’s Aeneid?",
+      "completeStem": "Read the passage below, which is taken from Book 1 of Virgil’s Aeneid.\n\nSince this trouble gnaws at my heart, I’ll speak and unroll the secret scroll of destiny – this son of yours will wage a mighty war in Italy, destroy proud peoples, and establish laws and city walls for his warriors…. But the boy Ascanius, surnamed Iulus – he was Ilus while the Ilian kingdom was a reality – will rule complete for thirty great circles of the turning months, and transfer his throne from its site at Lavinium, mighty in power, and will build the walls of Alba Longa… From this glorious source a Trojan Caesar will be born, who will bound the empire with Ocean…",
+      "paperPdfPage": 5,
+      "schemePdfPage": 6,
+      "completePublishedEntry": "One well-developed point or two developed points for full marks. (6 marks)\n      6 marks – full, very detailed answer.\n      4 marks – partial, detailed answer.\n      2 marks – basic, generic answer.",
+      "generalZeroRule": "0 marks given if an answer is not attempted or not valid according to marking scheme.",
+      "permittedMarks": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "questionRegion": {
+        "key": "q3b-question",
+        "role": "paper",
+        "pdfPage": 5,
+        "region": [
+          0.09,
+          0.326,
+          0.91,
+          0.345
+        ],
+        "sourcePath": "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+        "sourceSha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+        "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-higher-guidance-20261202/q3b-question.png",
+        "imageSha256": "c18dd1e31f09951eac4a6172c74ea3740e6821ae2a4cb6a2d94581d5161cb2e3",
+        "visuallyChecked": true
+      },
+      "schemeRegion": {
+        "key": "q3b-scheme",
+        "role": "scheme",
+        "pdfPage": 6,
+        "region": [
+          0.145,
+          0.719,
+          0.9,
+          0.804
+        ],
+        "sourcePath": "paper-trail-corpus/markingschemes/2025/LC008ALP000EV.pdf",
+        "sourceSha256": "2338e1ec70bdaf769914c5566d7a46ff95cf81693bbf15cc3f2893ca35fb9e47",
+        "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-higher-guidance-20261202/q3b-scheme.png",
+        "imageSha256": "2c0c5ce2b24fc7261079db0116c1f9eb23c1c8e748981c384d2fa002486cbe6c",
+        "visuallyChecked": true
+      },
+      "readerRegionKeys": [
+        "q3b-question"
+      ],
+      "selectionAnalysis": "One complete response at its own printed mark boundary; examples or alternative supporting works remain within it. No finite combination expansion.",
+      "boundary": "Only the own question in typed text/printed question region; necessary shared passages/images retained without adjacent asks. Q2c retains the neutral four-technique list and diagram, excluding the part(b) matching task.",
+      "guidance": "Complete source guidance once; whole-response marks, with no invented per-sentence or fixed per-point allocation."
+    },
+    {
+      "id": "clas-2025-hl-q5a",
+      "questionText": "In your opinion, why would a person participate in these dangerous forms of entertainment?",
+      "completeStem": "Image C and Image D show different types of Roman entertainment.",
+      "paperPdfPage": 7,
+      "schemePdfPage": 7,
+      "completePublishedEntry": "Two developed points or one well-developed point for full marks. (10 marks)\n      8-10 marks – full, very good analysis, supported by evidence, detailed answer,\n                  addresses both forms of entertainment.\n       5-7 marks – partial, good analysis, some evidence, generic details\n       1-4 marks – basic, at least one accurate point, attempt to express opinion.",
+      "generalZeroRule": "0 marks given if an answer is not attempted or not valid according to marking scheme.",
+      "permittedMarks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "questionRegion": {
+        "key": "q5a-question",
+        "role": "paper",
+        "pdfPage": 7,
+        "region": [
+          0.09,
+          0.123,
+          0.91,
+          0.141
+        ],
+        "sourcePath": "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+        "sourceSha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+        "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-higher-guidance-20261202/q5a-question.png",
+        "imageSha256": "8ef6185ae81dae8c9205141d8644f453a1236c1cbed3549e4f6b47a9b4e992f8",
+        "visuallyChecked": true
+      },
+      "schemeRegion": {
+        "key": "q5a-scheme",
+        "role": "scheme",
+        "pdfPage": 7,
+        "region": [
+          0.14,
+          0.418,
+          0.88,
+          0.52
+        ],
+        "sourcePath": "paper-trail-corpus/markingschemes/2025/LC008ALP000EV.pdf",
+        "sourceSha256": "2338e1ec70bdaf769914c5566d7a46ff95cf81693bbf15cc3f2893ca35fb9e47",
+        "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-higher-guidance-20261202/q5a-scheme.png",
+        "imageSha256": "9a12b0aa3bb220bee4b55aed825646c641a2e841912fb9d7be21b087ad4a0422",
+        "visuallyChecked": true
+      },
+      "readerRegionKeys": [
+        "images-c-d"
+      ],
+      "selectionAnalysis": "One complete response at its own printed mark boundary; examples or alternative supporting works remain within it. No finite combination expansion.",
+      "boundary": "Only the own question in typed text/printed question region; necessary shared passages/images retained without adjacent asks. Q2c retains the neutral four-technique list and diagram, excluding the part(b) matching task.",
+      "guidance": "Complete source guidance once; whole-response marks, with no invented per-sentence or fixed per-point allocation."
+    },
+    {
+      "id": "clas-2025-hl-q5b",
+      "questionText": "Describe the audience experience at the Colosseum and the Circus Maximus.",
+      "completeStem": "Image C and Image D show different types of Roman entertainment.",
+      "paperPdfPage": 7,
+      "schemePdfPage": 7,
+      "completePublishedEntry": "Experience of audiences at both venues should be described for full marks. (10 marks)\n\n      10 marks – full, very detailed description, reference to both (not nec. in equal amount).\n      8 marks – partial, detailed description, reference to both (not nec. in equal amount).\n      4 marks – basic answer, lacking detail/ specifics, reference to at least one",
+      "generalZeroRule": "0 marks given if an answer is not attempted or not valid according to marking scheme.",
+      "permittedMarks": [
+        0,
+        4,
+        8,
+        10
+      ],
+      "questionRegion": {
+        "key": "q5b-question",
+        "role": "paper",
+        "pdfPage": 7,
+        "region": [
+          0.09,
+          0.469,
+          0.91,
+          0.488
+        ],
+        "sourcePath": "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+        "sourceSha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+        "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-higher-guidance-20261202/q5b-question.png",
+        "imageSha256": "856409ebc4dbb7203d7224d931c233aa0ac0ab89285a5fcd889ba88a28829c00",
+        "visuallyChecked": true
+      },
+      "schemeRegion": {
+        "key": "q5b-scheme",
+        "role": "scheme",
+        "pdfPage": 7,
+        "region": [
+          0.14,
+          0.548,
+          0.91,
+          0.649
+        ],
+        "sourcePath": "paper-trail-corpus/markingschemes/2025/LC008ALP000EV.pdf",
+        "sourceSha256": "2338e1ec70bdaf769914c5566d7a46ff95cf81693bbf15cc3f2893ca35fb9e47",
+        "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-higher-guidance-20261202/q5b-scheme.png",
+        "imageSha256": "55ba17bcd6c611a67777cd8a4c4875aa372100faacd4988afd632941e2d5cc52",
+        "visuallyChecked": true
+      },
+      "readerRegionKeys": [
+        "images-c-d"
+      ],
+      "selectionAnalysis": "One complete response at its own printed mark boundary; examples or alternative supporting works remain within it. No finite combination expansion.",
+      "boundary": "Only the own question in typed text/printed question region; necessary shared passages/images retained without adjacent asks. Q2c retains the neutral four-technique list and diagram, excluding the part(b) matching task.",
+      "guidance": "Complete source guidance once; whole-response marks, with no invented per-sentence or fixed per-point allocation."
+    },
+    {
+      "id": "clas-2025-hl-q8b",
+      "questionText": "Explain whether you consider ancient authors to be reliable sources on Alexander or Caesar. Refer to the language of your chosen extract and your study of other texts.",
+      "completeStem": "Choose Extract A or Extract B and answer the questions that follow. Tick the box to indicate the extract you have chosen.\n\nExtract A: Arrian, Alexander the Great ☐\n\nOver and above this there was a legend about the wagon, that anyone who untied the knot of the yoke [the Gordian knot] would rule Asia. The knot was of cornel bark, and you could not see where it began or ended. Alexander was unable to find how to untie the knot but unwilling to leave it tied, in case this caused a disturbance among the masses; some say that he struck it with his sword, cut the knot, and said it was now untied—but Aristobulus says that he took out the pole-pin, a bolt driven right through the pole, holding the knot together, and so removed the yoke from the pole. I cannot say with confidence what Alexander actually did about this knot, but he and his companions certainly left the wagon with the impression that the oracle about the undoing of the knot had been fulfilled, and in fact that night there was thunder and lightning, a further sign from heaven; so Alexander in thanksgiving offered sacrifice next day to whatever gods had shown the signs and the way to undo the knot.\n\nExtract B: Plutarch, Julius Caesar ☐\n\nOn his voyage back, Caesar was captured by pirates. To begin with, then, when the pirates demanded twenty talents for his ransom, he laughed at them for not knowing who their captive was, and of his own accord agreed to give them fifty. After he had sent various followers to various cities to procure the money and was left with one friend and two attendants among the Cilicians, most murderous of men, he held them in such disdain that whenever he lay down to sleep he would order them to stop talking… He wrote poems and sundry speeches which he read aloud to them, and those who did not admire these he would call to their faces illiterate, and often laughingly threatened to hang them all. The pirates were delighted at this, and attributed his boldness of speech to a certain simplicity and boyish mirth. But after his ransom had come from Miletus and he had paid it and was set free, he immediately manned vessels and put to sea from the harbour of Miletus against the robbers. He caught them, too, still lying at anchor off the island, and got most of them into his power.",
+      "paperPdfPage": 11,
+      "schemePdfPage": 9,
+      "completePublishedEntry": "Two well-developed points or one very well-developed point for full marks. For full marks,\n       should show an understanding of bias in the texts, reliability of ancient sources, etc., and\n       give detailed examples.                                               (10 marks)\n      10 marks – full, very good explanation, supported by specific evidence in extract\n                and another text (not necessarily equal weighting)\n      8 marks – partial, good explanation, more generic evidence, reference to extract and another\n                  text/ author.\n      4 marks – basic, at least one accurate point, only one author/ text referenced (extract or\n               another text)",
+      "generalZeroRule": "0 marks given if an answer is not attempted or not valid according to marking scheme.",
+      "permittedMarks": [
+        0,
+        4,
+        8,
+        10
+      ],
+      "questionRegion": {
+        "key": "q8b-question",
+        "role": "paper",
+        "pdfPage": 11,
+        "region": [
+          0.09,
+          0.314,
+          0.92,
+          0.352
+        ],
+        "sourcePath": "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+        "sourceSha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+        "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-higher-guidance-20261202/q8b-question.png",
+        "imageSha256": "d16b4842691558a6eeceed3d6ab3cdaaea33bd23a9d9fb869b595289f2787210",
+        "visuallyChecked": true
+      },
+      "schemeRegion": {
+        "key": "q8b-scheme",
+        "role": "scheme",
+        "pdfPage": 9,
+        "region": [
+          0.12,
+          0.242,
+          0.92,
+          0.414
+        ],
+        "sourcePath": "paper-trail-corpus/markingschemes/2025/LC008ALP000EV.pdf",
+        "sourceSha256": "2338e1ec70bdaf769914c5566d7a46ff95cf81693bbf15cc3f2893ca35fb9e47",
+        "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-higher-guidance-20261202/q8b-scheme.png",
+        "imageSha256": "6adb6c49b6a9ca023da4e92c802e04dc5673a6036c78938beeada40e1fa1018f",
+        "visuallyChecked": true
+      },
+      "readerRegionKeys": [
+        "q8-passages",
+        "q8b-question"
+      ],
+      "selectionAnalysis": "One complete response at its own printed mark boundary; examples or alternative supporting works remain within it. No finite combination expansion.",
+      "boundary": "Only the own question in typed text/printed question region; necessary shared passages/images retained without adjacent asks. Q2c retains the neutral four-technique list and diagram, excluding the part(b) matching task.",
+      "guidance": "Complete source guidance once; whole-response marks, with no invented per-sentence or fixed per-point allocation."
+    },
+    {
+      "id": "clas-2025-hl-q9b",
+      "questionText": "Imagine that you are the young woman in Image G. Explain why you think that it is important to bring gifts to the ancient Greek person’s tomb.",
+      "completeStem": "Image G shows an ancient Greek vase painting of a young woman leaving gifts at a gravestone.",
+      "paperPdfPage": 12,
+      "schemePdfPage": 9,
+      "completePublishedEntry": "Two well-developed points for full marks. Role of women can be implicit. (10 marks)\n      10 marks – full, very good understanding of importance in context of ancient Greek\n                funerary practices, specific/ detailed evidence to support explanation\n      8 marks – partial, good understanding of importance in context of ancient Greek funerary\n                  practices, evidence more generic, attempt at development or several different\n                 points stated\n      4 marks – basic, at least one accurate point",
+      "generalZeroRule": "0 marks given if an answer is not attempted or not valid according to marking scheme.",
+      "permittedMarks": [
+        0,
+        4,
+        8,
+        10
+      ],
+      "questionRegion": {
+        "key": "q9b-question",
+        "role": "paper",
+        "pdfPage": 12,
+        "region": [
+          0.09,
+          0.223,
+          0.91,
+          0.261
+        ],
+        "sourcePath": "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+        "sourceSha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+        "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-higher-guidance-20261202/q9b-question.png",
+        "imageSha256": "468d8482ab61fc8ec78c17d3d97655c2ae3a36372bc834a6847083326e327c0a",
+        "visuallyChecked": true
+      },
+      "schemeRegion": {
+        "key": "q9b-scheme",
+        "role": "scheme",
+        "pdfPage": 9,
+        "region": [
+          0.14,
+          0.53,
+          0.9,
+          0.662
+        ],
+        "sourcePath": "paper-trail-corpus/markingschemes/2025/LC008ALP000EV.pdf",
+        "sourceSha256": "2338e1ec70bdaf769914c5566d7a46ff95cf81693bbf15cc3f2893ca35fb9e47",
+        "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-higher-guidance-20261202/q9b-scheme.png",
+        "imageSha256": "373eb0bbde9ee816ef0e599b485f5dd9f3083f84a3355f14ee85e94d7cfc9059",
+        "visuallyChecked": true
+      },
+      "readerRegionKeys": [
+        "image-g"
+      ],
+      "selectionAnalysis": "One complete response at its own printed mark boundary; examples or alternative supporting works remain within it. No finite combination expansion.",
+      "boundary": "Only the own question in typed text/printed question region; necessary shared passages/images retained without adjacent asks. Q2c retains the neutral four-technique list and diagram, excluding the part(b) matching task.",
+      "guidance": "Complete source guidance once; whole-response marks, with no invented per-sentence or fixed per-point allocation."
+    }
+  ]
+}

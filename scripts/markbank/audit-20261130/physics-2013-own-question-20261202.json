@@ -1,0 +1,163 @@
+{
+  "cardId": "phys-2013-ol-q3-ii",
+  "sourceHeadBeforeOwnReaders": "ce640a036e3182be75a613cb39b0bd7a8722719a",
+  "sourcePartialRouteEvidence": "source-followup.json",
+  "regions": [
+    {
+      "label": "stem",
+      "source": "paper-trail-corpus/exampapers/2013/LC021GLP000EV.pdf",
+      "sha256": "323bea11e3f2ea2598ecd62bde828d0d17215042f19f860ece9f3d8a08b1f6c0",
+      "page": 3,
+      "rect": [
+        54,
+        69,
+        545,
+        114
+      ],
+      "region": {
+        "p": 3,
+        "r": [
+          0.09072276,
+          0.08194774,
+          0.91562788,
+          0.13539192
+        ]
+      },
+      "text": "3. \nAn experiment to measure the refractive index of a substance was carried out by a \nstudent. When the apparatus had been set up the student made a series of measurements. \nThe student repeated the experiment a number of times. \n",
+      "image": "/tmp/markbank-physics-2013-own/stem.png",
+      "imageSha256": "a4163aa2d02c7b34e0a90d78159d977f340a29e4eb369fe15eb230a1baf3a252",
+      "dpi": 180,
+      "visuallyInspected": true
+    },
+    {
+      "label": "question",
+      "source": "paper-trail-corpus/exampapers/2013/LC021GLP000EV.pdf",
+      "sha256": "323bea11e3f2ea2598ecd62bde828d0d17215042f19f860ece9f3d8a08b1f6c0",
+      "page": 3,
+      "rect": [
+        83,
+        152,
+        545,
+        170
+      ],
+      "region": {
+        "p": 3,
+        "r": [
+          0.13944425,
+          0.18052257,
+          0.91562788,
+          0.20190024
+        ]
+      },
+      "text": "(ii) \nWhat measurements did the student take? \n(12) \n",
+      "image": "/tmp/markbank-physics-2013-own/question.png",
+      "imageSha256": "69bd13fc80c542befa7d8df9e401819422c2eee76f968aa3279aa4cf08f74129",
+      "dpi": 180,
+      "visuallyInspected": true
+    },
+    {
+      "label": "answer",
+      "source": "paper-trail-corpus/markingschemes/2013/LC021GLP000EV.pdf",
+      "sha256": "8b7d03ed3157d70986acf9946532b71b55453917fbbc0f0530271c6b18ed8eb8",
+      "page": 6,
+      "rect": [
+        62,
+        305,
+        487,
+        421
+      ],
+      "region": {
+        "p": 6,
+        "r": [
+          0.10415337,
+          0.3622801,
+          0.8181079,
+          0.50006532
+        ]
+      },
+      "text": "(ii) What measurements did the student take? \n6 + 6 \nangle of incidence / i \n// real depth \n6 \nangle of refraction / r \n// apparent depth \n6 \ncritical angle \n(2 × 6) \npartial answer e.g. angles / height \n(6) \nmeasurements may be inferred from the diagram \n",
+      "image": "/tmp/markbank-physics-2013-own/answer.png",
+      "imageSha256": "a8c6684f318d6f7c6cbaf2875a6f9649366e6a0d70ceed615258e0cdb950d4de",
+      "dpi": 180,
+      "visuallyInspected": true
+    }
+  ],
+  "publishedSources": [
+    {
+      "path": "papers/lc/physics/2013/paper/LC021GLP000EV.pdf",
+      "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fphysics%2F2013%2Fpaper%2FLC021GLP000EV.pdf?alt=media",
+      "sha256": "323bea11e3f2ea2598ecd62bde828d0d17215042f19f860ece9f3d8a08b1f6c0",
+      "bytes": 503458,
+      "matchesInspectedOriginal": true
+    },
+    {
+      "path": "papers/lc/physics/2013/scheme/LC021GLP000EV.pdf",
+      "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fphysics%2F2013%2Fscheme%2FLC021GLP000EV.pdf?alt=media",
+      "sha256": "8b7d03ed3157d70986acf9946532b71b55453917fbbc0f0530271c6b18ed8eb8",
+      "bytes": 947420,
+      "matchesInspectedOriginal": true
+    }
+  ],
+  "binding": {
+    "kind": "text",
+    "displayInline": false,
+    "pages": [
+      3
+    ],
+    "regions": [
+      {
+        "p": 3,
+        "r": [
+          0.09072276,
+          0.08194774,
+          0.91562788,
+          0.13539192
+        ]
+      },
+      {
+        "p": 3,
+        "r": [
+          0.13944425,
+          0.18052257,
+          0.91562788,
+          0.20190024
+        ]
+      }
+    ],
+    "sourceFileid": "LC021GLP000EV"
+  },
+  "correction": {
+    "reason": "Keep the shared experiment stem and only Q3(ii), with its own original marking guidance. The source-priced partial route remains independent of the full methods.",
+    "set": {
+      "additionalSourceMaterials": [
+        {
+          "kind": "marking-scheme",
+          "documentKind": "scheme",
+          "displayInline": false,
+          "label": "ORIGINAL MARKING GUIDANCE",
+          "title": "2013 OL Q3(ii)",
+          "pages": [
+            6
+          ],
+          "regions": [
+            {
+              "p": 6,
+              "r": [
+                0.10415337,
+                0.3622801,
+                0.8181079,
+                0.50006532
+              ]
+            }
+          ],
+          "sourceFileid": "LC021GLP000EV",
+          "attribution": "SEC Physics 2013 Ordinary Level marking scheme — © State Examinations Commission.",
+          "presentationNote": "The original marking guidance for this part only."
+        }
+      ]
+    }
+  },
+  "sourceReview": "Both complete original pages and these three exact180dpi crops actually inspected. Shared stem and(ii) only; adjacent(i),(iii),(iv),Q4 excluded. All four accepted alternatives and original6-mark partial retained; no diagram is supplied by the paper for this task.",
+  "visualReview": "pending",
+  "release": "pending"
+}

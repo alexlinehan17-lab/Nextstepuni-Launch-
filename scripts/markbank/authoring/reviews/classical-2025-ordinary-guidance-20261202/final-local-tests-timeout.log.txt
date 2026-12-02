@@ -1,0 +1,27 @@
+
+ RUN  v4.1.11 /Users/alexlinehan/Documents/Nextstepuni-Classical-Ordinary-Grid-20261201
+
+ ❯ test/curriculumRegistry.test.ts (17 tests | 1 failed) 180622ms
+     × resolves every Mark Bank card into the correct canonical specification 180566ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/curriculumRegistry.test.ts > versioned curriculum registry > resolves every Mark Bank card into the correct canonical specification
+Error: Test timed out in 180000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ ❯ test/curriculumRegistry.test.ts:264:3
+    262|    * ceiling for the two whole-bank tests keeps the global thirty in p…
+    263|    * everything else, where a test that runs long really is hung. */
+    264|   it('resolves every Mark Bank card into the correct canonical specifi…
+       |   ^
+    265|     const subjectForTopic = new Map<string, string>();
+    266|     for (const subject of MARK_BANK_SUBJECTS) {
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 3 passed (4)
+      Tests  1 failed | 167 passed (168)
+   Start at  04:58:41
+   Duration  253.68s (transform 118.51s, setup 779ms, import 59.71s, tests 183.38s, environment 7.23s)
+

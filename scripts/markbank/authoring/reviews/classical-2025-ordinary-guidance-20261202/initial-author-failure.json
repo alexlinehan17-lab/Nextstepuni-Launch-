@@ -1,0 +1,1 @@
+{"status":"REJECTED_BEFORE_WRITING_CARDS","reason":"Own-part extraction treated option(i) as a following lettered part and rejected incomplete Q11b choices.","fix":"Bound next lettered part to this paper’s actual(a)-(d) parts, keeping roman(i)-(iii) choices inside Q11b.","acceptance":"Replacement source/card and behavioral checks remain required."}

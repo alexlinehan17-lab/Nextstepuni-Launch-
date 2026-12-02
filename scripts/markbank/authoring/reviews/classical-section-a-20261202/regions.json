@@ -1,0 +1,53 @@
+[
+  {
+    "key": "classical-studies-2026-hl-q7-question",
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008ALP000EV.pdf",
+    "sourceSha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+    "pdfPage": 9,
+    "region": [
+      0.09,
+      0.14,
+      0.91,
+      0.2
+    ],
+    "cropText": " \nBriefly discuss the influence that any two of the following had on the life of Alexander or Caesar.   \n• Hephaestion;  Olympias;  Cleitus the Black.  \n• Mark Antony;  Brutus;  Cleopatra.  \n",
+    "imageSha256": "375ba62176d109d22d5d73c72ca8d99e3ca25bebd26943a4340039cf966462b7",
+    "visuallyChecked": true,
+    "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-section-a-20261202/classical-studies-2026-hl-q7-question.png"
+  },
+  {
+    "key": "classical-studies-2026-hl-q8-passages",
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008ALP000EV.pdf",
+    "sourceSha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+    "pdfPage": 10,
+    "region": [
+      0.09,
+      0.09,
+      0.91,
+      0.523
+    ],
+    "cropText": "Read Extract A or Extract B and answer the questions that follow.  \nTick () the box of your chosen extract.  \n \nExtract A: Alexander the Great by Plutarch \nFor when they brought him news that his father had taken some famous city, or had won \nsome great battle, he was not glad to hear it, but would say to his friends: ‘Sirs, my father \nwill have all, I shall have nothing left to conquer with you, of any worth.’ For he delighting \nneither in pleasure nor riches, but only in courage and honour, thought that the greater \nconquests and realms his father should leave him, the less he should have to do for himself. \nAnd therefore, seeing that his father’s dominions and empire increased daily more and \nmore, perceiving all occasion taken from him to do anything great, he desired no riches nor \npleasure, but wars and battles, and aspired to opportunities where he might win honour.  \n \nExtract B: Julius Caesar by Plutarch \nCaesar's friends advised him to return to Rome, but he went to Rhodes, and entered himself \nin the school of Apollonius, Molon's son, a famous rhetorician, one who had the reputation \nof a worthy man, and had Cicero for one of his scholars. Caesar is said to have been \nadmirably fitted by nature to make a great statesman and orator, and to have taken such \npains to improve his genius this way, that without dispute he might challenge the second \nplace. More he did not aim at, choosing to be first amongst men of arms and power, and, \ntherefore, never rose to that height of eloquence to which nature would have carried him, \nhis attention being diverted to those expeditions and designs, which at length gained him \nthe empire. \n",
+    "imageSha256": "c1d7859f0ebe0b42b13ce34131c2928ddb850e0b5d2a944efab8af7291ebd3ec",
+    "visuallyChecked": true,
+    "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-section-a-20261202/classical-studies-2026-hl-q8-passages.png"
+  },
+  {
+    "key": "classical-studies-2026-hl-q8b-question",
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008ALP000EV.pdf",
+    "sourceSha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+    "pdfPage": 11,
+    "region": [
+      0.09,
+      0.065,
+      0.91,
+      0.088
+    ],
+    "cropText": "(b) \nName another ancient author from your study of Alexander or Caesar.  \n",
+    "imageSha256": "57574cc5516fef7f584f1291751b462065dc99fea9d293da41ce2b64993a2727",
+    "visuallyChecked": true,
+    "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-section-a-20261202/classical-studies-2026-hl-q8b-question.png"
+  }
+]

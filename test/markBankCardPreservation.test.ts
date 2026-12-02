@@ -1232,8 +1232,8 @@ const decks = [
    * 2023-2025 the specification first examined in 2023 — and 271 of its cards
    * bind an official SEC source, most of them the accompanying Paper X of
    * photographs and images. */
-  ['classical-studies:higher', CLAS_HIGHER, 240, 'c7ef8e6be63fdd3108213d5f94333eff67b067893036821eb3164bbedffe0c66'],
-  ['classical-studies:ordinary', CLAS_ORDINARY, 276, '363ae6d0a26308e5c8b7459143bdbfa9c66c07f203c4125a03b67dc319ebd211'],
+  ['classical-studies:higher', CLAS_HIGHER, 281, '939dae0a50bf9850449f4b3a485136e55cd5f78500ab42c9dbfccd3e846d424e'],
+  ['classical-studies:ordinary', CLAS_ORDINARY, 363, 'ab5b7c964bc5a27a07922ce598aba2a00e2c3a837f53a3ebab3e20754c4f6204'],
   /* Latin, added 10 September 2026 — the twenty-second subject, and the
    * seventh language. Every card is new; none replaces anything. Its 227
    * cards cover 237 of the 328 asks its eight papers print, and the 91 that
@@ -2903,8 +2903,11 @@ const treatmentAdditionIds = new Set([...LATIN_HIGHER, ...AGREEK_ORDINARY]
   .filter(card => (card.kind === 'rubric' && card.rubric.system === 'translation')
     || ((card.kind === 'question' || card.kind === 'diagram') && card.noScheme === true))
   .map(card => card.id));
+// Original2022 scheme separately prices scansion6 and metre4; old IDs remain.
+const ancientGreekAuditAdditionIds = new Set(['agr-2022-hl-b-q3-ii-g-metre']);
 const frozenIds = (name: string, cards: readonly { id: string }[]) => {
   const ids = cards.map(card => card.id);
+  if (name === 'ancient-greek:higher') return ids.filter(id => !ancientGreekAuditAdditionIds.has(id));
   if (name === 'latin:higher' || name === 'ancient-greek:ordinary') return ids.filter(id => !treatmentAdditionIds.has(id));
   if (name.startsWith('history:')) return ids.filter(id => !historyEssayIds.has(id));
   if (name === 'lcvp:common') return ids.filter(id => !lcvpAdditionIds.has(id));
@@ -3830,6 +3833,7 @@ describe('Mark Bank card preservation', () => {
         : name.startsWith('technology:') ? cards.filter(card => isTechnologyAdded(card.id)).length
         : name.startsWith('engineering:') ? cards.filter(card => engineeringAdditionIds.has(card.id)).length
         : name.startsWith('dcg:') ? cards.filter(card => isDcgAdded(card.id)).length
+        : name === 'ancient-greek:higher' ? cards.filter(card => ancientGreekAuditAdditionIds.has(card.id)).length
         : name === 'latin:higher' || name === 'ancient-greek:ordinary' ? cards.filter(card => treatmentAdditionIds.has(card.id)).length
         : name.startsWith('italian:') ? cards.filter(card => isItalianAdded(card.id)).length
         : name.startsWith('arabic:') ? cards.filter(card => isArabicAdded(card.id)).length
@@ -3857,10 +3861,10 @@ describe('Mark Bank card preservation', () => {
     expect(decks.reduce((total, [name, cards]) => (
       total + cards.length - businessAdded(name, cards) + economicsFrozenDelta(name, cards)
     ), 0)).toBe(24_087 + frenchAdditionIds.size + artNet + russianAdditionIds.size + accountingDeferredTotal
-      + appliedMathsDeferredTotal + peDeferredTotal);
+      + appliedMathsDeferredTotal + peDeferredTotal + 128);
     expect(decks.reduce((total, [, cards]) => total + cards.length, 0))
       .toBe(24_087 + frenchAdditionIds.size + businessAdditionIds.size + technologyAddedCount + dcgAddedCount
-        + russianAdditionIds.size
+        + russianAdditionIds.size + 128
         + economicsAdditionIds.size - economicsAliasIds.length + artNet + agriNet
         + constructionAdditionIds.size - constructionAliasIds.length
         + geographyAdditionIds.size - geographyAliasedIds.length
@@ -3875,7 +3879,7 @@ describe('Mark Bank card preservation', () => {
         + physicsAdditionIds.size - physicsAliasIds.length + homeEconomicsAdditionIds.size - homeEconomicsAliasIds.length
         + japaneseAdditionIds.size - japaneseAliasIds.length + lcvpAdditionIds.size
         // Review pack 1 prototypes: Latin 4 + Ancient Greek 21.
-        + treatmentAdditionIds.size
+        + treatmentAdditionIds.size + ancientGreekAuditAdditionIds.size
         // Italian (classics-italian lane): every card on top of the frozen 350.
         + italianAddedCount
         // Arabic (Arabic lane): every card on top of the frozen 250.

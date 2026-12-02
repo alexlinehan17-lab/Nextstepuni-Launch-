@@ -320,6 +320,10 @@ def build_row_spans(lifter, spec, row_id, task_doc, sp, lo):
     # complete answer; claiming any of them commits the card to that side.
     if spec.get('route'):
         row['route'] = spec['route']
+    if spec.get('alone'):
+        if not spec.get('route'):
+            raise Refusal('A partial-credit alternative must have its own route')
+        row['alone'] = True
     # A row read from glyph positions lifts no line: its span is the scheme
     # lines printed inside its clip.
     for g in ([spec] if spec.get('type') == 'geo' else []) + [o for o in (spec.get('options') or [])
@@ -638,18 +642,23 @@ def build(ledger, year, level):
                 continue
             rows.append(row)
             routed.append((row.get('route'), units, w))
-        # Rows outside any route count once; each route (a side of a "//") must
-        # make the rest of the total on its own, and is counted once.
+        # Full routes reach the task total. An explicitly marked `alone` route
+        # is a published lower-credit alternative, never added to a full route.
         sides = sorted({r for r, _, _ in routed if r})
         common = [(u, w) for r, u, w in routed if not r]
         task_units = [x for u, _ in common for x in u]
         worth = sum(w for _, w in common)
         if sides:
             per_side = {sd: sum(w for r, _, w in routed if r == sd) for sd in sides}
-            if len(set(per_side.values())) != 1 or len(sides) < 2:
-                problems.append(f'{t["key"]}: each route must make the same total, got {per_side}')
-            worth += per_side[sides[0]]
-            task_units += [x for r, u, _ in routed if r == sides[0] for x in u]
+            partial_sides = {sd for sd in sides if all(row.get('alone') for row in rows if row.get('route') == sd)}
+            full_sides = [sd for sd in sides if sd not in partial_sides]
+            if (len(sides) < 2 or not full_sides
+                    or any(worth + per_side[sd] != t['total'] for sd in full_sides)
+                    or any(not 0 < per_side[sd] or worth + per_side[sd] >= t['total'] for sd in partial_sides)):
+                problems.append(f'{t["key"]}: full routes must reach the total and partial routes stay below it, got {per_side}')
+            counted_side = full_sides[0] if full_sides else sides[0]
+            worth += per_side[counted_side]
+            task_units += [x for r, u, _ in routed if r == counted_side for x in u]
         if whole:
             for i, r in enumerate(rows):
                 r['id'] = f'r{i + 1}'

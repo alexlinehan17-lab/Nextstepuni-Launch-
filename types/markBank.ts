@@ -322,6 +322,8 @@ export interface LinkedReading {
 }
 
 export interface CardSourceMaterial {
+  /** Source-reviewed content displayed on the card; scheme content waits for reveal. */
+  displayInline?: boolean;
   /** The SEC never published the recording this listening paper was set to (Irish 2010 Foundation aural, whose
    * ledger records the audio as 'unavailable'): the reader says so, in one plain line, above its trigger. */
   recordingUnpublished?: boolean;
@@ -341,6 +343,16 @@ export interface CardSourceMaterial {
   pageRotations?: Record<number, 90 | 180 | 270>;
   /** Optional inspected crops, one per page; coordinates are PDF fractions. */
   regions?: Array<[number, number, number, number] | { p: number; r: [number, number, number, number]; rotate?: 0 | 90 | 180 | 270 }>;
+  /** Source-reviewed text for these exact crops, keyed by PDF page. Use when
+   * column order or PDF glyphs corrupt extraction; never include neighbouring
+   * questions or replace the original printed figures. */
+  transcripts?: Record<number, string>;
+  /** Show a reviewed reading copy immediately when fitted print is too small.
+   * Requires transcripts and exact source regions; the original stays visible. */
+  transcriptInitiallyOpen?: boolean;
+  /** Exact, unique phrases underlined in the original print. Never inferred
+   * emphasis; these phrases must occur in the corresponding reviewed transcript. */
+  transcriptUnderlines?: Record<number, string[]>;
   /** Attributed reading editions for named studied works absent from the paper. */
   texts?: SupplementaryReading[];
   /** Published reading copies for named studied works absent from this paper. */
@@ -618,6 +630,9 @@ export interface MathematicsDeductionMethod {
 
 export interface SecPointCardBase extends SecCardBase {
   tariffModel: TariffModel;
+  /** Source-reviewed examples for a whole-response assessment. These rows are
+   * reading material, not required parts or individually claimable answers. */
+  answerPresentation?: 'reference';
   /** SEC credit scales, verified against the original scheme. Component scales
    * belong to one indivisible task; their awards sum to the question total. */
   mathematicsScale?: {

@@ -1,0 +1,1199 @@
+[
+  {
+    "id": "clas-2010-hl-t1i",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2010,
+    "section": "Topic 1(i)",
+    "topicId": "classical-studies-legacy-1",
+    "conceptId": "athens-democracy-where-all-important-matters",
+    "questionRef": "2010 HL Topic 1(i)",
+    "questionText": "Athens was a democracy where all important matters were decided by the citizens in the Assembly. In your opinion, did this form of government help or hinder the Athenians in their conduct of the war against Sparta and her allies? Support your answer with reference to the text.",
+    "tariffModel": {
+      "kind": "questionTotal"
+    },
+    "answerPresentation": "reference",
+    "totalMarks": 50,
+    "coversAsks": 1,
+    "rows": [
+      {
+        "id": "guidance-1",
+        "kind": "point",
+        "verbatim": "50 marks. Impression.",
+        "marks": null
+      },
+      {
+        "id": "guidance-2",
+        "kind": "point",
+        "verbatim": "While candidates may favour one option over the other, or give each equal weight, they must be able to support their views by reference to the events in Thucydides. Candidates do not have to show a detailed knowledge of the workings of the Athenian democracy.",
+        "marks": null
+      },
+      {
+        "id": "guidance-3",
+        "kind": "point",
+        "verbatim": "A number of general points can be made in favour of the democracy. It enabled the Assembly to elect year after year as general Pericles, the most able and the most selfless of Athenians. Thucydides describes Athens as a democracy led by its first citizen. It can also be said that the Athenian system was one of total democracy (apart from the exclusion of women). It gave every male citizen the right and the opportunity of participating in debate and of voting on every decision. This will have helped develop solidarity and cohesion.",
+        "marks": null
+      },
+      {
+        "id": "guidance-4",
+        "kind": "point",
+        "verbatim": "On the other hand, the Assembly at certain times could be badly led and act out of greed, ignorance and foolishness.",
+        "marks": null
+      },
+      {
+        "id": "guidance-5",
+        "kind": "point",
+        "verbatim": "The episodes which most clearly reflect the strengths and weaknesses of the democracy include:",
+        "marks": null
+      },
+      {
+        "id": "guidance-6",
+        "kind": "point",
+        "verbatim": "• The decision to accept the Corcyraeans into a defensive alliance\n• The Mytilene debate where the Assembly showed its good side and its dangerous side\n• The determination to keep going through some of the worst disasters\n• The prosecution of Pericles\n• The Pylos-Sphacteria affair shows the early signs of the Assembly dividing into factions (Cleon – Nicias; later it was Nicias – Alcibiades)\n• Sicilian Expedition – the Assembly foolishly forced Nicias to become joint leader against his wishes and then agreed to a dangerously inflated size of the forces. It also ignored his pleas to abort the expedition later on.",
+        "marks": null
+      },
+      {
+        "id": "guidance-7",
+        "kind": "point",
+        "verbatim": "Finally, the Assembly was torn apart and rendered useless by the events leading up to and during the Oligarchic Coup. It could be said that the democracy functioned well when it had good leaders who commanded the respect of the citizens.",
+        "marks": null
+      },
+      {
+        "id": "guidance-8",
+        "kind": "point",
+        "verbatim": "N.B. Answers may contain valid points other than those listed.",
+        "marks": null
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.13,
+            0.148,
+            0.97,
+            0.198
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "notes": "Whole-response guidance. No published partial scale or per-sentence award; reference-only confidence contract independently reviewed on 2 December 2026. Preserve the printed total as exam context.",
+    "additionalSourceMaterials": [
+      {
+        "kind": "marking-scheme",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The published marking guidance for this question",
+        "pages": [
+          3
+        ],
+        "regions": [
+          {
+            "p": 3,
+            "r": [
+              0.13,
+              0.176,
+              0.9,
+              0.785
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.13,
+              0.09,
+              0.9,
+              0.123
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance for this question, including its continuation and applicable general instruction.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2010-hl-t1iiia",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2010,
+    "section": "Topic 1(iii)",
+    "topicId": "classical-studies-legacy-1",
+    "conceptId": "account-battle",
+    "questionRef": "2010 HL Topic 1(iii) Q(a)",
+    "questionText": "Give an account of the battle.",
+    "tariffModel": {
+      "kind": "questionTotal"
+    },
+    "answerPresentation": "reference",
+    "totalMarks": 35,
+    "coversAsks": 1,
+    "rows": [
+      {
+        "id": "guidance-1",
+        "kind": "point",
+        "verbatim": "35 marks. Impression.",
+        "marks": null
+      },
+      {
+        "id": "guidance-2",
+        "kind": "point",
+        "verbatim": "A clear, connected account is needed for high marks.",
+        "marks": null
+      },
+      {
+        "id": "guidance-3",
+        "kind": "point",
+        "verbatim": "Candidates should show knowledge of the positions and movements of both Cleon’s and Brasidas’ forces prior to the actual engagement. The account should include the deaths of the two leaders.",
+        "marks": null
+      },
+      {
+        "id": "guidance-4",
+        "kind": "point",
+        "verbatim": "N.B. Answers may contain valid points other than those listed.",
+        "marks": null
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.13,
+            0.281,
+            0.97,
+            0.326
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "notes": "Whole-response guidance. No published partial scale or per-sentence award; reference-only confidence contract independently reviewed on 2 December 2026. Preserve the printed total as exam context.",
+    "stem": "The Battle of Amphipolis took place in 422 BC.",
+    "additionalSourceMaterials": [
+      {
+        "kind": "marking-scheme",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The published marking guidance for this question",
+        "pages": [
+          3,
+          4
+        ],
+        "regions": [
+          {
+            "p": 4,
+            "r": [
+              0.12,
+              0.436,
+              0.9,
+              0.56
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.13,
+              0.09,
+              0.9,
+              0.123
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance for this question, including its continuation and applicable general instruction.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2010-hl-t1iiib",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2010,
+    "section": "Topic 1(iii)",
+    "topicId": "classical-studies-legacy-1",
+    "conceptId": "did-outcome-battle-affect-course-war",
+    "questionRef": "2010 HL Topic 1(iii) Q(b)",
+    "questionText": "How did the outcome of the battle affect the course of the war?",
+    "tariffModel": {
+      "kind": "questionTotal"
+    },
+    "answerPresentation": "reference",
+    "totalMarks": 15,
+    "coversAsks": 1,
+    "rows": [
+      {
+        "id": "guidance-1",
+        "kind": "point",
+        "verbatim": "15 marks.",
+        "marks": null
+      },
+      {
+        "id": "guidance-2",
+        "kind": "point",
+        "verbatim": "Thucydides remarks that the Battle of Amphipolis removed the two leaders ‘the men on both sides most opposed to peace’. Their deaths made the Peace of Nicias much easier to achieve. The loss of Amphipolis made the Athenians more willing to do a deal with Sparta while the Spartans were still desperate to get back the men who had surrendered at Sphacteria.",
+        "marks": null
+      },
+      {
+        "id": "guidance-3",
+        "kind": "point",
+        "verbatim": "N.B. Answers may contain valid points other than those listed.",
+        "marks": null
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.13,
+            0.281,
+            0.97,
+            0.301
+          ]
+        },
+        {
+          "p": 2,
+          "r": [
+            0.16,
+            0.333,
+            0.97,
+            0.355
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "notes": "Whole-response guidance. No published partial scale or per-sentence award; reference-only confidence contract independently reviewed on 2 December 2026. Preserve the printed total as exam context.",
+    "stem": "The Battle of Amphipolis took place in 422 BC.",
+    "additionalSourceMaterials": [
+      {
+        "kind": "marking-scheme",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The published marking guidance for this question",
+        "pages": [
+          3,
+          4
+        ],
+        "regions": [
+          {
+            "p": 4,
+            "r": [
+              0.17,
+              0.57,
+              0.9,
+              0.69
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.13,
+              0.09,
+              0.9,
+              0.123
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance for this question, including its continuation and applicable general instruction.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2010-hl-t1iv",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2010,
+    "section": "Topic 1(iv)",
+    "topicId": "classical-studies-legacy-1",
+    "conceptId": "view-qualities-thucydides-great-historian-support",
+    "questionRef": "2010 HL Topic 1(iv)",
+    "questionText": "In your view, what are the qualities which make Thucydides a great historian? Support your answer by reference to the text.",
+    "tariffModel": {
+      "kind": "questionTotal"
+    },
+    "answerPresentation": "reference",
+    "totalMarks": 50,
+    "coversAsks": 1,
+    "rows": [
+      {
+        "id": "guidance-1",
+        "kind": "point",
+        "verbatim": "50 Marks. Impression.",
+        "marks": null
+      },
+      {
+        "id": "guidance-2",
+        "kind": "point",
+        "verbatim": "(The Introduction to the Penguin translation of Thucydides deals very well with his outstanding qualities as an historian.)",
+        "marks": null
+      },
+      {
+        "id": "guidance-3",
+        "kind": "point",
+        "verbatim": "Thucydides is the first historian who went to great lengths to find out the truth of the events which he is describing and he refuses to accept the first story that he hears. He is devoted to achieving accuracy. This means that he is not interested in myths and legends of gods and heroes but only in the facts that he can establish. A good example is in his account of the plague where he dismisses the popular trust in omens and oracles.",
+        "marks": null
+      },
+      {
+        "id": "guidance-4",
+        "kind": "point",
+        "verbatim": "His use of speeches lends great drama to the events and is his way of showing motives and personalities and issues behind the events.",
+        "marks": null
+      },
+      {
+        "id": "guidance-5",
+        "kind": "point",
+        "verbatim": "Thucydides is cold and clinical. He very seldom intrudes himself into his account which remains mostly impersonal and dispassionate.",
+        "marks": null
+      },
+      {
+        "id": "guidance-6",
+        "kind": "point",
+        "verbatim": "He is master in his treatment of the really dramatic episodes – the disaster in Sicily, the plague, Mytilene, Spacteria to name a few. He does this by piling detail on detail thus building up an irresistible and overwhelming picture.",
+        "marks": null
+      },
+      {
+        "id": "guidance-7",
+        "kind": "point",
+        "verbatim": "N.B. Answers may contain valid points other than those listed.",
+        "marks": null
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.13,
+            0.362,
+            0.97,
+            0.429
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "notes": "Whole-response guidance. No published partial scale or per-sentence award; reference-only confidence contract independently reviewed on 2 December 2026. Preserve the printed total as exam context.",
+    "stem": "“My work is not a piece of writing designed to meet the taste of the immediate public but was done to last forever.” (Thucydides, History of the Peloponnesian War)",
+    "additionalSourceMaterials": [
+      {
+        "kind": "marking-scheme",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The published marking guidance for this question",
+        "pages": [
+          3,
+          4,
+          5
+        ],
+        "regions": [
+          {
+            "p": 4,
+            "r": [
+              0.12,
+              0.715,
+              0.9,
+              0.905
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.17,
+              0.088,
+              0.9,
+              0.245
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.13,
+              0.09,
+              0.9,
+              0.123
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance for this question, including its continuation and applicable general instruction.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2010-hl-t8ia",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2010,
+    "section": "Topic 8(i)",
+    "topicId": "classical-studies-legacy-8",
+    "conceptId": "shape-vase",
+    "questionRef": "2010 HL Topic 8(i) Q(a)",
+    "questionText": "What is the name of this shape of vase?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 5,
+    "coversAsks": 1,
+    "rows": [
+      {
+        "id": "response",
+        "kind": "point",
+        "verbatim": "Amphora.",
+        "marks": 5
+      }
+    ],
+    "questionFigureKey": "classical-studies-2010-hl-photograph-a",
+    "questionFigureIncludesPrompt": false,
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.13,
+            0.436,
+            0.97,
+            0.455
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.17,
+            0.465,
+            0.97,
+            0.483
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "Photograph A",
+        "title": "Photograph A",
+        "pages": [
+          1
+        ],
+        "regions": [
+          {
+            "p": 1,
+            "r": [
+              0.1,
+              0.195,
+              0.74,
+              0.745
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level Paper X — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question."
+      },
+      {
+        "kind": "marking-scheme",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The published marking guidance for this question",
+        "pages": [
+          16
+        ],
+        "regions": [
+          {
+            "p": 16,
+            "r": [
+              0.13,
+              0.238,
+              0.9,
+              0.263
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance for this question, including its continuation and applicable general instruction.",
+        "documentKind": "scheme"
+      }
+    ],
+    "stem": "Photograph A on Paper X shows a vase from ancient Athens."
+  },
+  {
+    "id": "clas-2010-hl-t8ib",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2010,
+    "section": "Topic 8(i)",
+    "topicId": "classical-studies-legacy-8",
+    "conceptId": "purpose-such-vases",
+    "questionRef": "2010 HL Topic 8(i) Q(b)",
+    "questionText": "What was the purpose of such vases?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 10,
+    "coversAsks": 1,
+    "rows": [
+      {
+        "id": "response",
+        "kind": "point",
+        "verbatim": "Wine jars.",
+        "marks": 10,
+        "contextNote": "Candidates may also mention their use as prizes in the Panathenaic Festival."
+      }
+    ],
+    "questionFigureKey": "classical-studies-2010-hl-photograph-a",
+    "questionFigureIncludesPrompt": false,
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.13,
+            0.436,
+            0.97,
+            0.455
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.17,
+            0.493,
+            0.97,
+            0.511
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "Photograph A",
+        "title": "Photograph A",
+        "pages": [
+          1
+        ],
+        "regions": [
+          {
+            "p": 1,
+            "r": [
+              0.1,
+              0.195,
+              0.74,
+              0.745
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level Paper X — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question."
+      },
+      {
+        "kind": "marking-scheme",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The published marking guidance for this question",
+        "pages": [
+          16
+        ],
+        "regions": [
+          {
+            "p": 16,
+            "r": [
+              0.18,
+              0.272,
+              0.9,
+              0.307
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance for this question, including its continuation and applicable general instruction.",
+        "documentKind": "scheme"
+      }
+    ],
+    "stem": "Photograph A on Paper X shows a vase from ancient Athens."
+  },
+  {
+    "id": "clas-2010-hl-t8iib",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2010,
+    "section": "Topic 8(ii)",
+    "topicId": "classical-studies-legacy-8",
+    "conceptId": "period-greek-sculpture-does-statue-belong",
+    "questionRef": "2010 HL Topic 8(ii) Q(b)",
+    "questionText": "To which period of Greek sculpture does this statue belong?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 5,
+    "coversAsks": 1,
+    "rows": [
+      {
+        "id": "response",
+        "kind": "point",
+        "verbatim": "4th Century/Late Classical.",
+        "marks": 5
+      }
+    ],
+    "questionFigureKey": "classical-studies-2010-hl-photograph-b",
+    "questionFigureIncludesPrompt": false,
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.13,
+            0.579,
+            0.97,
+            0.597
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.17,
+            0.635,
+            0.97,
+            0.654
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "Photograph B",
+        "title": "Photograph B",
+        "pages": [
+          2
+        ],
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.105,
+              0.045,
+              0.565,
+              0.84
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level Paper X — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question."
+      },
+      {
+        "kind": "marking-scheme",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The published marking guidance for this question",
+        "pages": [
+          16
+        ],
+        "regions": [
+          {
+            "p": 16,
+            "r": [
+              0.19,
+              0.582,
+              0.9,
+              0.605
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance for this question, including its continuation and applicable general instruction.",
+        "documentKind": "scheme"
+      }
+    ],
+    "stem": "Study the sculpture shown in Photograph B on Paper X."
+  },
+  {
+    "id": "clas-2010-hl-t8iiia",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2010,
+    "section": "Topic 8(iii)",
+    "topicId": "classical-studies-legacy-8",
+    "conceptId": "sculpture-shown-photograph-paper",
+    "questionRef": "2010 HL Topic 8(iii) Q(a)",
+    "questionText": "Identify the sculpture shown in Photograph C on Paper X.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 5,
+    "coversAsks": 1,
+    "rows": [
+      {
+        "id": "response",
+        "kind": "point",
+        "verbatim": "Karyatid.",
+        "marks": 5
+      }
+    ],
+    "questionFigureKey": "classical-studies-2010-hl-photograph-c",
+    "questionFigureIncludesPrompt": false,
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.13,
+            0.693,
+            0.97,
+            0.711
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "Photograph C",
+        "title": "Photograph C",
+        "pages": [
+          2
+        ],
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.62,
+              0.045,
+              0.97,
+              0.787
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level Paper X — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question."
+      },
+      {
+        "kind": "marking-scheme",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The published marking guidance for this question",
+        "pages": [
+          16
+        ],
+        "regions": [
+          {
+            "p": 16,
+            "r": [
+              0.13,
+              0.729,
+              0.9,
+              0.754
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance for this question, including its continuation and applicable general instruction.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2010-hl-t8ivc",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2010,
+    "section": "Topic 8(iv)",
+    "topicId": "classical-studies-legacy-8",
+    "conceptId": "period-greek-architecture-does-belong",
+    "questionRef": "2010 HL Topic 8(iv) Q(c)",
+    "questionText": "To which period of Greek architecture does it belong?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 5,
+    "coversAsks": 1,
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "Early Classical.",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          3,
+          5
+        ],
+        "contextNote": "5 marks = Early Classical. (3 marks = Classical.)"
+      }
+    ],
+    "questionFigureKey": "classical-studies-2010-hl-photograph-d",
+    "questionFigureIncludesPrompt": false,
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.13,
+            0.806,
+            0.97,
+            0.825
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.17,
+            0.89,
+            0.97,
+            0.909
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "Photograph D",
+        "title": "Photograph D",
+        "pages": [
+          3
+        ],
+        "regions": [
+          {
+            "p": 3,
+            "r": [
+              0.06,
+              0.065,
+              0.5,
+              0.53
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level Paper X — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question."
+      },
+      {
+        "kind": "marking-scheme",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The published marking guidance for this question",
+        "pages": [
+          17
+        ],
+        "regions": [
+          {
+            "p": 17,
+            "r": [
+              0.18,
+              0.421,
+              0.9,
+              0.44
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance for this question, including its continuation and applicable general instruction.",
+        "documentKind": "scheme"
+      }
+    ],
+    "stem": "Photograph D on Paper X shows the plan of the Doric temple of Zeus at Akragas (Agrigentum)."
+  },
+  {
+    "id": "clas-2010-hl-t8iiib-purpose",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2010,
+    "section": "Topic 8(iii)",
+    "topicId": "classical-studies-legacy-8",
+    "conceptId": "photograph-paper-purpose-sculpture",
+    "questionRef": "2010 HL Topic 8(iii) Q(b) — purpose",
+    "questionText": "What was the purpose of this sculpture",
+    "stem": "Photograph C on Paper X.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 5,
+    "coversAsks": 1,
+    "rows": [
+      {
+        "id": "response",
+        "kind": "point",
+        "verbatim": "Acted as a pillar (column)",
+        "marks": 5,
+        "contextNote": "10 marks. (5,5)."
+      }
+    ],
+    "questionFigureKey": "classical-studies-2010-hl-photograph-c",
+    "questionFigureIncludesPrompt": false,
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.205,
+            0.716,
+            0.499,
+            0.74
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "Photograph C",
+        "title": "Photograph C",
+        "pages": [
+          2
+        ],
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.62,
+              0.045,
+              0.97,
+              0.787
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level Paper X — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question."
+      },
+      {
+        "kind": "marking-scheme",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The published allocation and this answer",
+        "pages": [
+          16
+        ],
+        "regions": [
+          {
+            "p": 16,
+            "r": [
+              0.198,
+              0.76,
+              0.39,
+              0.789
+            ]
+          },
+          {
+            "p": 16,
+            "r": [
+              0.392,
+              0.76,
+              0.609,
+              0.789
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original shared allocation and the answer for this card.",
+        "documentKind": "scheme"
+      }
+    ],
+    "notes": "The paper prints one ten-mark part with separately requested purpose and location. The scheme explicitly gives5+5, so this card retains only its own printed clause and five-mark answer. The other clause has its own card. The necessary Photograph C context is retained without the earlier identification prompt."
+  },
+  {
+    "id": "clas-2010-hl-t8iiib-location",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2010,
+    "section": "Topic 8(iii)",
+    "topicId": "classical-studies-legacy-8",
+    "conceptId": "photograph-paper-where-located",
+    "questionRef": "2010 HL Topic 8(iii) Q(b) — location",
+    "questionText": "and where was it located?",
+    "stem": "Photograph C on Paper X.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 5,
+    "coversAsks": 1,
+    "rows": [
+      {
+        "id": "response",
+        "kind": "point",
+        "verbatim": "in the Erectheion.",
+        "marks": 5,
+        "contextNote": "10 marks. (5,5)."
+      }
+    ],
+    "questionFigureKey": "classical-studies-2010-hl-photograph-c",
+    "questionFigureIncludesPrompt": false,
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.5,
+            0.716,
+            0.697,
+            0.74
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "Photograph C",
+        "title": "Photograph C",
+        "pages": [
+          2
+        ],
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.62,
+              0.045,
+              0.97,
+              0.787
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level Paper X — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question."
+      },
+      {
+        "kind": "marking-scheme",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The published allocation and this answer",
+        "pages": [
+          16
+        ],
+        "regions": [
+          {
+            "p": 16,
+            "r": [
+              0.198,
+              0.76,
+              0.39,
+              0.789
+            ]
+          },
+          {
+            "p": 16,
+            "r": [
+              0.61,
+              0.76,
+              0.759,
+              0.789
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original shared allocation and the answer for this card.",
+        "documentKind": "scheme"
+      }
+    ],
+    "notes": "The paper prints one ten-mark part with separately requested purpose and location. The scheme explicitly gives5+5, so this card retains only its own printed clause and five-mark answer. The other clause has its own card. The necessary Photograph C context is retained without the earlier identification prompt."
+  }
+]

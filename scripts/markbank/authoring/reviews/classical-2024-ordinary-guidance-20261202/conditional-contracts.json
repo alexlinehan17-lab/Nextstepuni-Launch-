@@ -1,0 +1,210 @@
+{
+  "status": "Source contract only; no cards authored, no completion or release acceptance",
+  "checkedAt": "2026-12-02T08:09:32.487812+00:00",
+  "sourcePins": [
+    {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2024/LC008GLP000EV.pdf",
+      "sha256": "2f107d01a679d65f490b3fccf5102b7a58c397e3d85b2109547eca758cb2ff5d",
+      "pdfPages": 28,
+      "officialFileid": "LC008GLP000EV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2024-ol"
+    },
+    {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2024/LC008GLP000EV.pdf",
+      "sha256": "a09c6e182edea60b747a21f496d54889bc221b15ef17052482e1b5bf236d8e7d",
+      "pdfPages": 14,
+      "officialFileid": "LC008GLP000EV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2024-ol"
+    }
+  ],
+  "inspectedImages": [
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2024-ol/boundary-pages/paper-14.png",
+      "sha256": "e28ef12d8d1b888b684430661ca6cb629a620ae387f6ad358ffb8b58ec2bcb17",
+      "visuallyChecked": true
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2024-ol/boundary-pages/paper-15.png",
+      "sha256": "9b3a2addd5fa04075cc6945d8a5f1e512ec462153ab0711e763f5e3838e42092",
+      "visuallyChecked": true
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2024-ordinary-guidance-20261202/paper-21.png",
+      "sha256": "23a713ed2715f8d53be856f89f91fe0854eb90daf2b392fd377e9656eb56b7dd",
+      "visuallyChecked": true
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2024-ordinary-guidance-20261202/scheme-09.png",
+      "sha256": "eb9564fce0971f2aaf94fe52b4fda9eedacebac6030e99f357afe1d04f5f0bb2",
+      "visuallyChecked": true
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2024-ordinary-guidance-20261202/scheme-11.png",
+      "sha256": "1e4958c993d80c76777051fd929ae5706936368c918d2f56066bdb0cccae0a1e",
+      "visuallyChecked": true
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2024-ordinary-guidance-20261202/scheme-12.png",
+      "sha256": "f2c0c817ccb5d7097173afcb9172f849208492873667cec463e9e0c5708062dd",
+      "visuallyChecked": true
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2024-ordinary-guidance-20261202/q13-question-contract-only.png",
+      "sha256": "a8be20fcaba666d6772cb5007ea52b6f44c8e7e5053ee6659cd7a4171433c9a2",
+      "visuallyChecked": true
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2024-ordinary-guidance-20261202/q13-condition-contract-only.png",
+      "sha256": "0b9ad0c393e58d6f7eb3a68645fcaf20e1efc68aa5d9e70f8c9cb76c1a4cc78c",
+      "visuallyChecked": true
+    }
+  ],
+  "q10b": {
+    "candidateId": "clas-2024-ol-q10b",
+    "questionText": "Give two examples of how Alexander the Great and Julius Caesar used their power over the people they conquered.",
+    "responseHeadings": [
+      "Alexander 1:",
+      "Alexander 2:",
+      "Caesar 1:",
+      "Caesar 2:"
+    ],
+    "paperPdfPages": [
+      14,
+      15
+    ],
+    "schemePdfPage": 9,
+    "totalMarks": 20,
+    "publishedGuidance": "20 marks, 1-6 marks and 1-4 marks for Alexander; 1-6 marks and 1-4 marks for Caesar; based on selection of relevant examples and level of detail given",
+    "sourceBoundary": "Only Q10(b), including both Alexander and Caesar answer layouts. Exclude Q10(a), its statement, its five-name list and Section B notice. No neighbouring question or extra task is needed.",
+    "representationPending": "One 20-mark task with two independent 10-mark leader groups. Each group has two examples and 6+4 capacities. The printed scheme does not explicitly assign the capacities to first versus second response, nor expressly say in any order. Do not silently fix 6 to the first field or claim an unprinted ordering rule. Shared scoring/source review must resolve the supported representation.",
+    "acceptanceCases": [
+      {
+        "alexander": [
+          6,
+          4
+        ],
+        "caesar": [
+          6,
+          4
+        ],
+        "total": 20
+      },
+      {
+        "alexander": [
+          6,
+          4
+        ],
+        "caesar": [
+          0,
+          0
+        ],
+        "total": 10
+      },
+      {
+        "alexander": [
+          0,
+          0
+        ],
+        "caesar": [
+          6,
+          4
+        ],
+        "total": 10
+      }
+    ],
+    "casesToConfirm": [
+      "A sole full example in either response position must be examined against the 6+4 source; no position-dependent award is assumed here.",
+      "Marks for Alexander cannot be transferred into Caesar or vice versa.",
+      "No invented accepted examples: the scheme supplies tariff/guidance only."
+    ]
+  },
+  "q13": {
+    "candidateId": "clas-2024-ol-q13",
+    "questionText": "Answer (a) and (b).\n(a) Describe two responsibilities that women had in ancient Greek or Roman funerary practices.\n(b) Explain the importance of funerary practices in ancient Greece or Rome.",
+    "paperPdfPage": 21,
+    "schemePdfPages": [
+      11,
+      12
+    ],
+    "totalMarks": 50,
+    "wholeTask": "One combined 50-mark response. There is no separate published total for (a) or (b).",
+    "development": {
+      "total": 30,
+      "flexibleUnitStructures": [
+        [
+          15,
+          15
+        ],
+        [
+          10,
+          10,
+          10
+        ],
+        [
+          8,
+          8,
+          7,
+          7
+        ]
+      ],
+      "requirement": "Full question (parts a and b) must be addressed for more than one development unit to count."
+    },
+    "quality": {
+      "total": 20,
+      "lowRange": [
+        1,
+        14
+      ],
+      "goodRange": [
+        15,
+        20
+      ],
+      "requirement": "Full question (parts a and b) must be addressed for quality above Low."
+    },
+    "crossPartCredit": "Material included in each part can be awarded to either part, where relevant, but never counted twice.",
+    "derivedIncompleteMaximum": {
+      "development": 15,
+      "quality": 14,
+      "total": 29,
+      "status": "Inference from largest published single unit and Low-quality ceiling; not a separately printed 29-mark tariff."
+    },
+    "representationPending": "Shared contract must support covered-parts checks, one-unit development cap and Low-quality cap when either required part is absent; the complete unit/features, component bands and overall 50-mark descriptors must remain visible. No fixed 25+25 parts, unconditional 30+20, or summed overall descriptor rows.",
+    "sourceBoundary": "Own Q13 heading, 50 marks, Answer (a) and (b), both complete asks only. Exclude Questions 12, 14, 15, 16 and their OR dividers. General essay guidance applies; retain Q13 condition but no unrelated question prompt.",
+    "acceptanceCases": [
+      {
+        "partsCovered": [
+          "a"
+        ],
+        "proposedDevelopment": 30,
+        "proposedQuality": 20,
+        "maximumTotal": 29
+      },
+      {
+        "partsCovered": [
+          "b"
+        ],
+        "proposedDevelopment": 30,
+        "proposedQuality": 20,
+        "maximumTotal": 29
+      },
+      {
+        "partsCovered": [
+          "a",
+          "b"
+        ],
+        "development": 30,
+        "quality": 20,
+        "total": 50
+      }
+    ],
+    "notYetAccepted": true
+  },
+  "auditCategories": "All 25 categories and section 11 remain required. This packet focuses on S2/S4/S5/S11/S13/S15 and T1/T3/T4; it does not waive other checks.",
+  "independentReview": false,
+  "browserReview": false,
+  "live": false
+}

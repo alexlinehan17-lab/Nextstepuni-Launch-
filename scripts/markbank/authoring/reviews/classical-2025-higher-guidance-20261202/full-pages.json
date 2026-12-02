@@ -1,0 +1,110 @@
+[
+  {
+    "role": "paper",
+    "pdfPage": 4,
+    "source": "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+    "sourceSha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+    "image": "paper-4.png",
+    "sha256": "4785f484ab39f2f0817b565c9a244de7edf91d7a34d80d77f1dab1fa5b4479bf",
+    "inspected": true
+  },
+  {
+    "role": "paper",
+    "pdfPage": 5,
+    "source": "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+    "sourceSha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+    "image": "paper-5.png",
+    "sha256": "ec98a10c157b8e59794688cfbb905927ccf0c5d1c12e5cccf20fdacac41a2af6",
+    "inspected": true
+  },
+  {
+    "role": "paper",
+    "pdfPage": 7,
+    "source": "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+    "sourceSha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+    "image": "paper-7.png",
+    "sha256": "1e26a9acc133f83768a12c9ac733f98dd5fa7aa2289f452e729bd3716faa2100",
+    "inspected": true
+  },
+  {
+    "role": "paper",
+    "pdfPage": 10,
+    "source": "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+    "sourceSha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+    "image": "paper-10.png",
+    "sha256": "c6e970637c1c6127a871d92140bb19d7b9e57895cac8676066b91e700bbdc5e3",
+    "inspected": true
+  },
+  {
+    "role": "paper",
+    "pdfPage": 11,
+    "source": "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+    "sourceSha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+    "image": "paper-11.png",
+    "sha256": "383132ce701242775986adc637e7d4c0416c4ded0a18ad4c188b85ba33b6052a",
+    "inspected": true
+  },
+  {
+    "role": "paper",
+    "pdfPage": 12,
+    "source": "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+    "sourceSha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+    "image": "paper-12.png",
+    "sha256": "2d20d4ebba3a661e1415616cf438a3f5b1b132b21fd4ab9ced940c8409b288ad",
+    "inspected": true
+  },
+  {
+    "role": "illustrations",
+    "pdfPage": 2,
+    "source": "paper-trail-corpus/exampapers/2025/LC008ALP004BV.pdf",
+    "sourceSha256": "aa65cbcd4f3d8d47b59c44e429012aa54921cdce3eea4dafa68ba41179ef3bfa",
+    "image": "illustrations-2.png",
+    "sha256": "2b2ef5b8578a2ec313247dd69731672a8fcc8783873983b05ae258b2f073f524",
+    "inspected": true
+  },
+  {
+    "role": "illustrations",
+    "pdfPage": 3,
+    "source": "paper-trail-corpus/exampapers/2025/LC008ALP004BV.pdf",
+    "sourceSha256": "aa65cbcd4f3d8d47b59c44e429012aa54921cdce3eea4dafa68ba41179ef3bfa",
+    "image": "illustrations-3.png",
+    "sha256": "0ef782f25ee17aeef84f71e98d9164a42b19121b5401ea2d49b7dcba3cc36367",
+    "inspected": true
+  },
+  {
+    "role": "illustrations",
+    "pdfPage": 5,
+    "source": "paper-trail-corpus/exampapers/2025/LC008ALP004BV.pdf",
+    "sourceSha256": "aa65cbcd4f3d8d47b59c44e429012aa54921cdce3eea4dafa68ba41179ef3bfa",
+    "image": "illustrations-5.png",
+    "sha256": "106143d24152c5d39f56d06728e93279700b4ecc28f02df5cfb19e44e2c89e5d",
+    "inspected": true
+  },
+  {
+    "role": "scheme",
+    "pdfPage": 6,
+    "source": "paper-trail-corpus/markingschemes/2025/LC008ALP000EV.pdf",
+    "sourceSha256": "2338e1ec70bdaf769914c5566d7a46ff95cf81693bbf15cc3f2893ca35fb9e47",
+    "image": "scheme-6.png",
+    "sha256": "f3936cf1a3f03f6b86de7c6ef3a98f8bb84f89da307bd14cd23baf30923f75ae",
+    "inspected": true
+  },
+  {
+    "role": "scheme",
+    "pdfPage": 7,
+    "source": "paper-trail-corpus/markingschemes/2025/LC008ALP000EV.pdf",
+    "sourceSha256": "2338e1ec70bdaf769914c5566d7a46ff95cf81693bbf15cc3f2893ca35fb9e47",
+    "image": "scheme-7.png",
+    "sha256": "5aae0f4e675ac6446eff9bb324bf3212b9e0b9fc28482ea073605d6e88c09793",
+    "inspected": true
+  },
+  {
+    "role": "scheme",
+    "pdfPage": 9,
+    "source": "paper-trail-corpus/markingschemes/2025/LC008ALP000EV.pdf",
+    "sourceSha256": "2338e1ec70bdaf769914c5566d7a46ff95cf81693bbf15cc3f2893ca35fb9e47",
+    "image": "scheme-9.png",
+    "sha256": "555b4676b063904965f6166d0d00af8d4effb383dad4ec485947c436e80f7aaa",
+    "inspected": true
+  }
+]

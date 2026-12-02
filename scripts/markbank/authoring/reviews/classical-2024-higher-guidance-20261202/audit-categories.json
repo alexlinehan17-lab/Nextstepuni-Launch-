@@ -1,0 +1,133 @@
+{
+  "checkedAt": "2026-12-02T06:12:02.252958+00:00",
+  "sourceAcceptance": "Nine originals/thirteen own regions inspected; independent review pending",
+  "categories": [
+    {
+      "id": "S1",
+      "title": "Source links, recordings and video",
+      "disposition": "Three original SEC PDFs verified by full SHA256. Two complete original image assets shipped. Reader/browser/live availability are separate checks."
+    },
+    {
+      "id": "S2",
+      "title": "Source pages open at the right question",
+      "disposition": "All nine original pages and thirteen final regions actually viewed. Q9 reader binds the complete passage and own (b) through two valid p/r regions on page11; excludes (a)/(c). Q1/Q7 readers bind only their required illustrations."
+    },
+    {
+      "id": "S3",
+      "title": "Printed questions are readable",
+      "disposition": "Three exact typed questions. Q7 also retains its original own prompt and complete blank three-row/two-column table. Current approved-frame browser review pending."
+    },
+    {
+      "id": "S4",
+      "title": "Required context stays with the question",
+      "disposition": "Q1 carries all ten referred army terms plus both complete armies. Q7 retains complete fresco. Q9 retains the entire Book6 introduction and Aeneid paragraph. Neutral term-list context excludes the prior matching ask."
+    },
+    {
+      "id": "S5",
+      "title": "Parts, choices and instructions keep their shape",
+      "disposition": "Q1 one open choice from ten listed terms; Q7 one three-row table; Q9 one response requiring two examples. No combination fan-out or arbitrary response subdivision."
+    },
+    {
+      "id": "S6",
+      "title": "Complete gap-fill questions",
+      "disposition": "No gap-fill task; the Q7 blank answer table is complete, including both column headings and all three rows."
+    },
+    {
+      "id": "S7",
+      "title": "Tables, grids and lists",
+      "disposition": "The original Q7 table is complete. Its six independent scoring cells match the printed one mark per name and one mark per valid detail. Full referred ten-term list retained on Q1."
+    },
+    {
+      "id": "S8",
+      "title": "Alternatives and independent marking points",
+      "disposition": "No invented deity names, identifying features or model explanations. All six Q7 cells remain independent; no inferred name-to-feature gate. Q1 open choice stays one card."
+    },
+    {
+      "id": "S9",
+      "title": "Repeated guidance and answer pools",
+      "disposition": "Each own guidance block appears once. No unrelated question guide, common whole-paper marks, or duplicate score rows."
+    },
+    {
+      "id": "S10",
+      "title": "Useful instructions without authoring notes",
+      "disposition": "Evidence and authoring notes remain in the review packet. Source discrepancy deities/goddess is recorded outside student data while retaining both exact published wordings."
+    },
+    {
+      "id": "S11",
+      "title": "Correct marks, scope and terminology",
+      "disposition": "Published own tariffs10/6/12, total28. Q1 sparse0/4/7/10; Q7 six0/1 cells; Q9 whole0..12. Zero control supported by schemePDF3 definition; no general zero sentence borrowed from2025. All599 previous objects/totals must remain unchanged."
+    },
+    {
+      "id": "S12",
+      "title": "Scheme drawings appear with the answer",
+      "disposition": "No answer drawing published for these tasks. Both armies/fresco are question context; no fabricated answer overlay."
+    },
+    {
+      "id": "S13",
+      "title": "Published guidance and unscored practice",
+      "disposition": "Published guidance exists even without model names or sentences. It is represented as exact criteria and full bands. No missing-answer claim or invented accepted name."
+    },
+    {
+      "id": "S14",
+      "title": "Samples and extended answers",
+      "disposition": "Q1 and Q9 preserve complete published evaluative guidance; no fabricated sample response or sentence checklist."
+    },
+    {
+      "id": "S15",
+      "title": "Complete, correctly associated answer content",
+      "disposition": "Every own prompt, necessary context and own scheme row compared to the full page and final crop. The Q7 paper says deities while the scheme says goddess; both are preserved, without resolving the discrepancy by inventing criteria."
+    },
+    {
+      "id": "S16",
+      "title": "Long sources and reading layout",
+      "disposition": "The complete Aeneid paragraph stays attached. Actual long-source viewport and cropped-reader acceptance remain pending browser review."
+    },
+    {
+      "id": "MATHS",
+      "title": "Maths uses original question print",
+      "disposition": "No Maths task or mathematical representation change."
+    },
+    {
+      "id": "O1",
+      "title": "Vector and unsupported glyphs",
+      "disposition": "Original Roman/Greek terminology and punctuation retained; no unsupported glyph replacement."
+    },
+    {
+      "id": "O2",
+      "title": "Accounting apostrophe copy",
+      "disposition": "No Accounting component change."
+    },
+    {
+      "id": "O3",
+      "title": "Readable revealed answers",
+      "disposition": "Approved shared renderer reused. Full actual guidance, numeric controls and selected-state readability require browser review; generic numeric-only copy remains an audit-owned release dependency."
+    },
+    {
+      "id": "O4",
+      "title": "Remove app-added question underlining",
+      "disposition": "No app-added command underlining introduced."
+    },
+    {
+      "id": "T1",
+      "title": "Pooled and whole-question scoring scope",
+      "disposition": "One whole10mark explanation; six independent1mark cells capped6; one whole12mark evaluation. Two examples do not create an invented6+6 split."
+    },
+    {
+      "id": "T2",
+      "title": "Position plus matching reason",
+      "disposition": "No position-plus-reason matched control; no new dependencies inferred between independently priced table cells."
+    },
+    {
+      "id": "T3",
+      "title": "Inferred or provisional allocations",
+      "disposition": "Only explicit1+1 per row forms component slots. Whole banded12mark guidance remains aggregate; no invented equal subdivision."
+    },
+    {
+      "id": "T4",
+      "title": "Invalid numeric mark options",
+      "disposition": "Exhaustive tests cover all64 binary table combinations, all permitted/sparse whole awards, fractional/out-of-range rejection and untouched/full-credit states. Test results recorded separately."
+    }
+  ],
+  "section11": "Own tasks only. Necessary prior term labels, complete illustrations, blank table and complete shared Aeneid passage retained. All adjacent assessment instructions and scheme rows excluded.",
+  "completion": false
+}

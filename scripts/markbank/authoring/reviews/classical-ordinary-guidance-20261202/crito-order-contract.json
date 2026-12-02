@@ -1,0 +1,101 @@
+{
+  "status": "source-only; shared contract review requested; not authored or counted complete",
+  "sourcePins": [
+    {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+      "sha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+      "pdfPages": 28,
+      "officialFileid": "LC008GLP000EV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-ol"
+    },
+    {
+      "role": "illustrations",
+      "path": "paper-trail-corpus/exampapers/2026/LC008GLP004BV.pdf",
+      "sha256": "fb9db94d528998b75b022dedb7e5dbe195940911c2625af7503932c39bb7b01e",
+      "pdfPages": 12,
+      "officialFileid": "LC008GLP004BV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-ol"
+    },
+    {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2026/LC008GLP000EV.pdf",
+      "sha256": "d69ab0fd3a3059e3874f72bf344cbd21cab9070789505f00546378cd3dfc8c8e",
+      "pdfPages": 13,
+      "officialFileid": "LC008GLP000EV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-ol"
+    }
+  ],
+  "questionPdfPage": 7,
+  "schemePdfPage": 8,
+  "records": [
+    {
+      "id": "clas-2026-ol-q5a",
+      "questionText": "Give two arguments that Crito makes when trying to convince Socrates to escape from prison.",
+      "publishedGuidance": "10 marks (6+4 marks in any order), based on level of understanding and accuracy 6/4 marks: partial/full (good information, mostly accurate) 2 marks: basic/very basic (some information, lacking accuracy)",
+      "totalMarks": 10,
+      "topicId": "classical-studies-3-3",
+      "heading": "classical-studies-ordinary-philosophy"
+    },
+    {
+      "id": "clas-2026-ol-q5b",
+      "questionText": "Give two reasons why Socrates will not let his friends take him out of prison.",
+      "publishedGuidance": "10 marks (6+4 marks in any order), based on level of understanding and accuracy 6/4 marks: partial/full (good information, mostly accurate) 2 marks: basic/very basic (some information, lacking accuracy)",
+      "totalMarks": 10,
+      "topicId": "classical-studies-3-3",
+      "heading": "classical-studies-ordinary-philosophy"
+    }
+  ],
+  "scope": "Each independently priced whole task requests two arguments/reasons. The Crito cartoon is not needed to answer either. The neighbouring question and (c) opinion task must not be attached.",
+  "contractQuestion": "Use an existing checked contract for two responses with 6+4 marks in any order and a 2-mark basic response. Fixed 6/4 positions underaward a sole full response entered second. Please confirm the supported representation or extend shared scoring; this lane will supply source data and tests.",
+  "sourceSupportedAcceptance": [
+    {
+      "responses": [
+        "basic",
+        "basic"
+      ],
+      "total": 4
+    },
+    {
+      "responses": [
+        "partial/full",
+        "basic"
+      ],
+      "total": 8
+    },
+    {
+      "responses": [
+        "basic",
+        "partial/full"
+      ],
+      "total": 8
+    },
+    {
+      "responses": [
+        "partial/full",
+        "partial/full"
+      ],
+      "total": 10
+    }
+  ],
+  "casesToConfirm": [
+    {
+      "responses": [
+        "unattempted",
+        "partial/full"
+      ],
+      "proposedTotal": 6
+    },
+    {
+      "responses": [
+        "partial/full",
+        "unattempted"
+      ],
+      "proposedTotal": 6
+    }
+  ],
+  "independentReview": false
+}

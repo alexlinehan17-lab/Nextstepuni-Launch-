@@ -1,0 +1,32 @@
+{
+  "base": "1a91cba0c743cc22c38bbfaba1e614e944b6ccdc",
+  "cards": 4059,
+  "cardIdsAndOrder": "unchanged",
+  "changed": [
+    {
+      "cardId": "phys-2013-ol-q3-ii",
+      "fields": [
+        "additionalSourceMaterials",
+        "rows",
+        "sourceMaterial"
+      ]
+    }
+  ],
+  "otherFullObjects": 4058,
+  "allQuestionWordingTotalsAndTariffs": "unchanged",
+  "existingFiveRows": "unchanged",
+  "newRow": "Original 6mark partial, independent of all full12mark methods",
+  "allFullObjectsExactSourceTestedAudit": true,
+  "fingerprint": {
+    "before": "8a53201af29ec65f",
+    "after": "c4d62e46be529c42"
+  },
+  "checks": {
+    "tests": 597,
+    "suites": 6,
+    "configuredTestTypes": "PASS after restoring one exact HEAD Lithuanian fixture omitted locally",
+    "lint": "PASS",
+    "originalSourceReplay": "PASS;100source-derivedcards;3invalidroutesrefused;3ownregions reproduced"
+  },
+  "visual": "physics-partial-visual-20261202.json"
+}

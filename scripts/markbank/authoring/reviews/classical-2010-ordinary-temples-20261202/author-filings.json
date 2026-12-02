@@ -1,0 +1,48 @@
+{
+  "at": "2026-12-02T14:46:30.798249+00:00",
+  "recordedAfterIndependentReview": true,
+  "sourceReadingPrecededIndependentReview": true,
+  "independentReviewerDidNotReadAuthorFilings": true,
+  "decisions": [
+    {
+      "id": "clas-2010-ol-t8ia-identify",
+      "heading": "classical-studies-ordinary-temples",
+      "reason": "Identify the depicted temple; its architectural identity is the assessed fact."
+    },
+    {
+      "id": "clas-2010-ol-t8ia-location",
+      "heading": "classical-studies-ordinary-temples",
+      "reason": "Locate that same temple; own location clause is separately assessed."
+    },
+    {
+      "id": "clas-2010-ol-t8ib",
+      "heading": "classical-studies-ordinary-temples",
+      "reason": "Construction material of the temple, not a generic geology ask."
+    },
+    {
+      "id": "clas-2010-ol-t8ic",
+      "heading": "classical-studies-ordinary-temples",
+      "reason": "Architectural description of the temple using its structural terms."
+    },
+    {
+      "id": "clas-2010-ol-t8id",
+      "heading": "classical-studies-ordinary-temples",
+      "reason": "An Ionic feature of this temple."
+    },
+    {
+      "id": "clas-2010-ol-t8iiia",
+      "heading": "classical-studies-ordinary-temples",
+      "reason": "Identify the event decorating the explicitly named Parthenon frieze, part of this temple study."
+    },
+    {
+      "id": "clas-2010-ol-t8iiic",
+      "heading": "classical-studies-ordinary-temples",
+      "reason": "Describe movement in the explicitly named Parthenon frieze, this temple’s sculptural decoration."
+    },
+    {
+      "id": "clas-2010-ol-t8iiid",
+      "heading": "classical-studies-ordinary-temples",
+      "reason": "Locate that frieze within the temple."
+    }
+  ]
+}

@@ -1,0 +1,425 @@
+{
+  "at": "2026-12-02T13:34:53.085964+00:00",
+  "acceptedPacketInputs": [
+    {
+      "file": "accepted-reader-successors.json",
+      "sha256": "ea74cff606153c7b081b3157f92b3bd5a2d3aa4e4ffb7530a4cc9c1d326b8896",
+      "independentReceipt": "classical-2010-eleven-reader-successor-independent-20261202.json",
+      "receiptKey": "draftsSha256"
+    },
+    {
+      "file": "accepted-priced-drafts.json",
+      "sha256": "5249a44b784f88767cc96e463728dfd0e470203a3a74ee37f4e3541caf9bbd27",
+      "independentReceipt": "classical-2010-three-priced-independent-20261202.json",
+      "receiptKey": "draftsSha256"
+    }
+  ],
+  "allSixDraftObjectsExactIndependentAcceptedSources": true,
+  "originalPdfsRehashed": {
+    "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008ALP000EV.pdf": "f738bcfa805e9936bdac88ddb227e69a5850370e179f41bcecc913386f485d26",
+    "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008ALP004EV.pdf": "c2c8456f819cff3b0d50cc1979d175bbf51c60f53e25f051ea2768310462749e",
+    "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/markingschemes/2010/LC008ALP000EV.pdf": "3cec7aac6123dc0fd43db03b5ce51bad4ef7d9034f37350db393db50200acead"
+  },
+  "ownSourceRegionBindings": [
+    {
+      "id": "clas-2010-hl-t8iiia",
+      "label": "PRINTED QUESTION",
+      "documentKind": "exampapers",
+      "sourceFileid": "LC008ALP000EV",
+      "page": 5,
+      "region": [
+        0.13,
+        0.693,
+        0.97,
+        0.711
+      ],
+      "file": "source-regions/t8iiia-question.png",
+      "sha256": "61850e6e996ae55ce11a6a363001236f1442c6b92a23222d57b593ab954d77d2",
+      "originalPdf": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008ALP000EV.pdf",
+      "originalPdfSha256": "f738bcfa805e9936bdac88ddb227e69a5850370e179f41bcecc913386f485d26",
+      "priorActuallyInspectedSource": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/t8iiia-question.png"
+    },
+    {
+      "id": "clas-2010-hl-t8iiia",
+      "label": "Photograph C",
+      "documentKind": "exampapers",
+      "sourceFileid": "LC008ALP004EV",
+      "page": 2,
+      "region": [
+        0.62,
+        0.045,
+        0.97,
+        0.787
+      ],
+      "file": "source-regions/photograph-c.png",
+      "sha256": "305436f169ae71a54817668621ce647cc935b0b19ae52f800902c64e643f74a1",
+      "originalPdf": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008ALP004EV.pdf",
+      "originalPdfSha256": "c2c8456f819cff3b0d50cc1979d175bbf51c60f53e25f051ea2768310462749e",
+      "priorActuallyInspectedSource": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/photograph-c.png"
+    },
+    {
+      "id": "clas-2010-hl-t8iiia",
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "documentKind": "markingschemes",
+      "sourceFileid": "LC008ALP000EV",
+      "page": 16,
+      "region": [
+        0.13,
+        0.729,
+        0.9,
+        0.754
+      ],
+      "file": "source-regions/t8iiia-scheme.png",
+      "sha256": "34599618ad1b1879a009170216db8ec390c7886711514604c3e9f3316b3a7a3c",
+      "originalPdf": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/markingschemes/2010/LC008ALP000EV.pdf",
+      "originalPdfSha256": "3cec7aac6123dc0fd43db03b5ce51bad4ef7d9034f37350db393db50200acead",
+      "priorActuallyInspectedSource": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/t8iiia-scheme.png"
+    },
+    {
+      "id": "clas-2010-hl-t8iiib-purpose",
+      "label": "PRINTED QUESTION",
+      "documentKind": "exampapers",
+      "sourceFileid": "LC008ALP000EV",
+      "page": 5,
+      "region": [
+        0.205,
+        0.716,
+        0.499,
+        0.74
+      ],
+      "file": "source-regions/t8iiib-purpose-question.png",
+      "sha256": "f9c254eb87aadc03f025742d14b5a0f3c222ca4f435b3f5dd4e4ae9404c76b3b",
+      "originalPdf": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008ALP000EV.pdf",
+      "originalPdfSha256": "f738bcfa805e9936bdac88ddb227e69a5850370e179f41bcecc913386f485d26",
+      "priorActuallyInspectedSource": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/t8iiib-purpose-question.png"
+    },
+    {
+      "id": "clas-2010-hl-t8iiib-purpose",
+      "label": "Photograph C",
+      "documentKind": "exampapers",
+      "sourceFileid": "LC008ALP004EV",
+      "page": 2,
+      "region": [
+        0.62,
+        0.045,
+        0.97,
+        0.787
+      ],
+      "file": "source-regions/photograph-c.png",
+      "sha256": "305436f169ae71a54817668621ce647cc935b0b19ae52f800902c64e643f74a1",
+      "originalPdf": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008ALP004EV.pdf",
+      "originalPdfSha256": "c2c8456f819cff3b0d50cc1979d175bbf51c60f53e25f051ea2768310462749e",
+      "priorActuallyInspectedSource": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/photograph-c.png"
+    },
+    {
+      "id": "clas-2010-hl-t8iiib-purpose",
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "documentKind": "markingschemes",
+      "sourceFileid": "LC008ALP000EV",
+      "page": 16,
+      "region": [
+        0.198,
+        0.76,
+        0.39,
+        0.789
+      ],
+      "file": "source-regions/t8iiib-shared-tariff.png",
+      "sha256": "cacbcc2703882498a72023b1d431a7ad35bd6bb7e4b21d658d6ff8bb678a518b",
+      "originalPdf": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/markingschemes/2010/LC008ALP000EV.pdf",
+      "originalPdfSha256": "3cec7aac6123dc0fd43db03b5ce51bad4ef7d9034f37350db393db50200acead",
+      "priorActuallyInspectedSource": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/t8iiib-shared-tariff.png"
+    },
+    {
+      "id": "clas-2010-hl-t8iiib-purpose",
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "documentKind": "markingschemes",
+      "sourceFileid": "LC008ALP000EV",
+      "page": 16,
+      "region": [
+        0.392,
+        0.76,
+        0.609,
+        0.789
+      ],
+      "file": "source-regions/t8iiib-purpose-scheme.png",
+      "sha256": "e29d342e379cb5f9b09316c232f3295912506274baa4a2074eac0baeec37d439",
+      "originalPdf": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/markingschemes/2010/LC008ALP000EV.pdf",
+      "originalPdfSha256": "3cec7aac6123dc0fd43db03b5ce51bad4ef7d9034f37350db393db50200acead",
+      "priorActuallyInspectedSource": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/t8iiib-purpose-scheme.png"
+    },
+    {
+      "id": "clas-2010-hl-t8iiib-location",
+      "label": "PRINTED QUESTION",
+      "documentKind": "exampapers",
+      "sourceFileid": "LC008ALP000EV",
+      "page": 5,
+      "region": [
+        0.5,
+        0.716,
+        0.697,
+        0.74
+      ],
+      "file": "source-regions/t8iiib-location-question.png",
+      "sha256": "5a16b292a3e79aa26f9cf5601012814f2691a70e02658abf3bf21b618996cced",
+      "originalPdf": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008ALP000EV.pdf",
+      "originalPdfSha256": "f738bcfa805e9936bdac88ddb227e69a5850370e179f41bcecc913386f485d26",
+      "priorActuallyInspectedSource": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/t8iiib-location-question.png"
+    },
+    {
+      "id": "clas-2010-hl-t8iiib-location",
+      "label": "Photograph C",
+      "documentKind": "exampapers",
+      "sourceFileid": "LC008ALP004EV",
+      "page": 2,
+      "region": [
+        0.62,
+        0.045,
+        0.97,
+        0.787
+      ],
+      "file": "source-regions/photograph-c.png",
+      "sha256": "305436f169ae71a54817668621ce647cc935b0b19ae52f800902c64e643f74a1",
+      "originalPdf": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008ALP004EV.pdf",
+      "originalPdfSha256": "c2c8456f819cff3b0d50cc1979d175bbf51c60f53e25f051ea2768310462749e",
+      "priorActuallyInspectedSource": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/photograph-c.png"
+    },
+    {
+      "id": "clas-2010-hl-t8iiib-location",
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "documentKind": "markingschemes",
+      "sourceFileid": "LC008ALP000EV",
+      "page": 16,
+      "region": [
+        0.198,
+        0.76,
+        0.39,
+        0.789
+      ],
+      "file": "source-regions/t8iiib-shared-tariff.png",
+      "sha256": "cacbcc2703882498a72023b1d431a7ad35bd6bb7e4b21d658d6ff8bb678a518b",
+      "originalPdf": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/markingschemes/2010/LC008ALP000EV.pdf",
+      "originalPdfSha256": "3cec7aac6123dc0fd43db03b5ce51bad4ef7d9034f37350db393db50200acead",
+      "priorActuallyInspectedSource": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/t8iiib-shared-tariff.png"
+    },
+    {
+      "id": "clas-2010-hl-t8iiib-location",
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "documentKind": "markingschemes",
+      "sourceFileid": "LC008ALP000EV",
+      "page": 16,
+      "region": [
+        0.61,
+        0.76,
+        0.759,
+        0.789
+      ],
+      "file": "source-regions/t8iiib-location-scheme.png",
+      "sha256": "bdcacd5e5bbc12d439165d74d73c0e2ff048ec03a6eb27495d018c68ee525ba9",
+      "originalPdf": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/markingschemes/2010/LC008ALP000EV.pdf",
+      "originalPdfSha256": "3cec7aac6123dc0fd43db03b5ce51bad4ef7d9034f37350db393db50200acead",
+      "priorActuallyInspectedSource": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/t8iiib-location-scheme.png"
+    },
+    {
+      "id": "clas-2010-hl-t8iiic",
+      "label": "PRINTED QUESTION",
+      "documentKind": "exampapers",
+      "sourceFileid": "LC008ALP000EV",
+      "page": 5,
+      "region": [
+        0.17,
+        0.749,
+        0.97,
+        0.769
+      ],
+      "file": "source-regions/t8iiic-question.png",
+      "sha256": "65157ee4e4ea50dc50b2a89970ef2e06a7e5d81217c17ddd221902788677841e",
+      "originalPdf": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008ALP000EV.pdf",
+      "originalPdfSha256": "f738bcfa805e9936bdac88ddb227e69a5850370e179f41bcecc913386f485d26",
+      "priorActuallyInspectedSource": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/extended/t8iiic-question.png"
+    },
+    {
+      "id": "clas-2010-hl-t8iiic",
+      "label": "Photograph C",
+      "documentKind": "exampapers",
+      "sourceFileid": "LC008ALP004EV",
+      "page": 2,
+      "region": [
+        0.62,
+        0.045,
+        0.97,
+        0.787
+      ],
+      "file": "source-regions/photograph-c.png",
+      "sha256": "305436f169ae71a54817668621ce647cc935b0b19ae52f800902c64e643f74a1",
+      "originalPdf": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008ALP004EV.pdf",
+      "originalPdfSha256": "c2c8456f819cff3b0d50cc1979d175bbf51c60f53e25f051ea2768310462749e",
+      "priorActuallyInspectedSource": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/photograph-c.png"
+    },
+    {
+      "id": "clas-2010-hl-t8iiic",
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "documentKind": "markingschemes",
+      "sourceFileid": "LC008ALP000EV",
+      "page": 16,
+      "region": [
+        0.18,
+        0.797,
+        0.9,
+        0.898
+      ],
+      "file": "source-regions/t8iiic-scheme.png",
+      "sha256": "a306db8e0896afe8a939a9dc3b8ee41025950401bbf9d9dc0cf3f3c449ed7729",
+      "originalPdf": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/markingschemes/2010/LC008ALP000EV.pdf",
+      "originalPdfSha256": "3cec7aac6123dc0fd43db03b5ce51bad4ef7d9034f37350db393db50200acead",
+      "priorActuallyInspectedSource": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/extended/t8iiic-scheme.png"
+    },
+    {
+      "id": "clas-2010-hl-t8iva",
+      "label": "PRINTED QUESTION",
+      "documentKind": "exampapers",
+      "sourceFileid": "LC008ALP000EV",
+      "page": 5,
+      "region": [
+        0.13,
+        0.806,
+        0.97,
+        0.825
+      ],
+      "file": "source-regions/t8iv-stem.png",
+      "sha256": "65a64cef44f263d5ac843e48a8910430f53878123eeea7505c7e9552bd1d54a8",
+      "originalPdf": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008ALP000EV.pdf",
+      "originalPdfSha256": "f738bcfa805e9936bdac88ddb227e69a5850370e179f41bcecc913386f485d26",
+      "priorActuallyInspectedSource": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/t8iv-stem.png"
+    },
+    {
+      "id": "clas-2010-hl-t8iva",
+      "label": "PRINTED QUESTION",
+      "documentKind": "exampapers",
+      "sourceFileid": "LC008ALP000EV",
+      "page": 5,
+      "region": [
+        0.17,
+        0.833,
+        0.97,
+        0.854
+      ],
+      "file": "source-regions/t8iva-question.png",
+      "sha256": "efa688c0077d871a18079ee28749fea158cfd14f5d1a040139407be773dc8124",
+      "originalPdf": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008ALP000EV.pdf",
+      "originalPdfSha256": "f738bcfa805e9936bdac88ddb227e69a5850370e179f41bcecc913386f485d26",
+      "priorActuallyInspectedSource": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/extended/t8iva-question.png"
+    },
+    {
+      "id": "clas-2010-hl-t8iva",
+      "label": "Photograph D",
+      "documentKind": "exampapers",
+      "sourceFileid": "LC008ALP004EV",
+      "page": 3,
+      "region": [
+        0.06,
+        0.065,
+        0.5,
+        0.53
+      ],
+      "file": "source-regions/photograph-d.png",
+      "sha256": "ccfcda87a37bca1a45e1e272a0a16e7ec17337adf66b3127dc149014bba81355",
+      "originalPdf": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008ALP004EV.pdf",
+      "originalPdfSha256": "c2c8456f819cff3b0d50cc1979d175bbf51c60f53e25f051ea2768310462749e",
+      "priorActuallyInspectedSource": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/photograph-d.png"
+    },
+    {
+      "id": "clas-2010-hl-t8iva",
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "documentKind": "markingschemes",
+      "sourceFileid": "LC008ALP000EV",
+      "page": 17,
+      "region": [
+        0.13,
+        0.238,
+        0.9,
+        0.31
+      ],
+      "file": "source-regions/t8iva-scheme.png",
+      "sha256": "be7adae277387320eafa44ddd366c98897273ecdf75e416dc1ac345f766fbc43",
+      "originalPdf": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/markingschemes/2010/LC008ALP000EV.pdf",
+      "originalPdfSha256": "3cec7aac6123dc0fd43db03b5ce51bad4ef7d9034f37350db393db50200acead",
+      "priorActuallyInspectedSource": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/extended/t8iva-scheme.png"
+    },
+    {
+      "id": "clas-2010-hl-t8ivc",
+      "label": "PRINTED QUESTION",
+      "documentKind": "exampapers",
+      "sourceFileid": "LC008ALP000EV",
+      "page": 5,
+      "region": [
+        0.13,
+        0.806,
+        0.97,
+        0.825
+      ],
+      "file": "source-regions/t8iv-stem.png",
+      "sha256": "65a64cef44f263d5ac843e48a8910430f53878123eeea7505c7e9552bd1d54a8",
+      "originalPdf": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008ALP000EV.pdf",
+      "originalPdfSha256": "f738bcfa805e9936bdac88ddb227e69a5850370e179f41bcecc913386f485d26",
+      "priorActuallyInspectedSource": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/t8iv-stem.png"
+    },
+    {
+      "id": "clas-2010-hl-t8ivc",
+      "label": "PRINTED QUESTION",
+      "documentKind": "exampapers",
+      "sourceFileid": "LC008ALP000EV",
+      "page": 5,
+      "region": [
+        0.17,
+        0.89,
+        0.97,
+        0.909
+      ],
+      "file": "source-regions/t8ivc-question.png",
+      "sha256": "5a5c33910b5e5566837c6b11ebcf813d0a958a1a59e21599920b212a90b99800",
+      "originalPdf": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008ALP000EV.pdf",
+      "originalPdfSha256": "f738bcfa805e9936bdac88ddb227e69a5850370e179f41bcecc913386f485d26",
+      "priorActuallyInspectedSource": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/t8ivc-question.png"
+    },
+    {
+      "id": "clas-2010-hl-t8ivc",
+      "label": "Photograph D",
+      "documentKind": "exampapers",
+      "sourceFileid": "LC008ALP004EV",
+      "page": 3,
+      "region": [
+        0.06,
+        0.065,
+        0.5,
+        0.53
+      ],
+      "file": "source-regions/photograph-d.png",
+      "sha256": "ccfcda87a37bca1a45e1e272a0a16e7ec17337adf66b3127dc149014bba81355",
+      "originalPdf": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008ALP004EV.pdf",
+      "originalPdfSha256": "c2c8456f819cff3b0d50cc1979d175bbf51c60f53e25f051ea2768310462749e",
+      "priorActuallyInspectedSource": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/photograph-d.png"
+    },
+    {
+      "id": "clas-2010-hl-t8ivc",
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "documentKind": "markingschemes",
+      "sourceFileid": "LC008ALP000EV",
+      "page": 17,
+      "region": [
+        0.18,
+        0.421,
+        0.9,
+        0.44
+      ],
+      "file": "source-regions/t8ivc-scheme.png",
+      "sha256": "001130991bec65cbce1a578e509abd5ae6843cb2f8aa91981916254e66b3164d",
+      "originalPdf": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/markingschemes/2010/LC008ALP000EV.pdf",
+      "originalPdfSha256": "3cec7aac6123dc0fd43db03b5ce51bad4ef7d9034f37350db393db50200acead",
+      "priorActuallyInspectedSource": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/t8ivc-scheme.png"
+    }
+  ],
+  "uniqueRetainedImages": 16,
+  "inspectionScope": "Exact copies of previously actually inspected and independently accepted source images; no new inspection claimed by copying.",
+  "publicOriginalReceipt": "public-originals.json",
+  "initialPackagingAttempt": "Stopped on eager default lookup of absent draft paperFileid; sourceFileid is explicit on each reader. Corrected lookup; no draft/crop modification."
+}

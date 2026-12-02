@@ -1,0 +1,21 @@
+{
+  "sourceMain": "eb96c1971bf16efe5b6e7ea3334e6c432519dc35",
+  "paperFileid": "LC098GLP000EV.pdf",
+  "legacySha256": "a385ae2621d49e1ceb4cb350455065dab666394f8bd9c169690758c0a8501674",
+  "reviewedMapSha256": "3a399b9e1911b0635a758d1300c2aec4b221d00163b4ce47c9686abbe56e185d",
+  "legacyIdentities": {
+    "16": "Section C · Q1",
+    "17": "Section C · Q2",
+    "18": "Section C · Q3"
+  },
+  "addedIdentities": {
+    "19": "Section B · Q4",
+    "20": "Section B · Q5"
+  },
+  "sourceReview": "scripts/markbank/authoring/home-economics/2012-ol-main-review.json",
+  "independentReview": "12originalPDFpages inspected2December2026; paper8B4/B5,9–11C1–C3,scheme11–18. Full-paper and Atlas numbering remain separate.",
+  "sourcePdfs": {
+    "paper": "c92998f0e2ff944108a0615022a899b910776248b2fe219317c6d08dadb5c4b1",
+    "scheme": "3f3fbde5c556d4d9d94935ffc2965da75ec01e1e59f59446dea64d5343529b50"
+  }
+}

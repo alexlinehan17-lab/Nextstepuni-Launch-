@@ -1,0 +1,25 @@
+{
+  "run": 46787148866,
+  "qaHead": "31fcdbb8a90b7c8a64c53d578c6bf9c24075749a",
+  "sourceHead": "b74642364d87d06cc7142f246db00670fc2babcf",
+  "checkedAt": "2026-12-02T01:47:42.961438+00:00",
+  "browserCases": 44,
+  "exactSourceDeckProvenance": "PASS",
+  "errors": 0,
+  "writes": 0,
+  "comparisonSheetsInspected": 27,
+  "acceptedScope": [
+    "Every eleven-card question is readable and reachable in phone/laptop light/dark; complete own prompt, no sibling ask.",
+    "Every published score including sparse 0/2/4 and 0/4/6/8 is exercised; full selected states and numeric totals independently inspected in all four modes.",
+    "Both D/E scenes and complete F map are visible inline; both scenes remain one choice.",
+    "Complete Odyssey, epitaph and Crito readers inspected with required introductions and no sibling ask; typed passages remain full.",
+    "All published guidance is readable, with source bands, valid open naming examples and explicit zero retained."
+  ],
+  "remaining": [
+    "Shared numeric assessment still instructs students to select/tap points; audit owns correction.",
+    "Untouched part aggregate display requires shared correction, including Q10(b).",
+    "Final current-design replay after shared fixes, independent source review, main integration/required checks and live verification remain."
+  ],
+  "fullVisualAcceptance": false,
+  "liveVerified": false
+}
