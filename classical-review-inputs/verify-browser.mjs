@@ -252,6 +252,7 @@ try {
     await frame.getByRole('button', { name: 'Reveal the marking scheme', exact: true }).click();
     const scheme = frame.locator('.mb-scheme-reveal');
     await scheme.waitFor();
+    if (batch === 'ordinary2024Guidance') assert.ok(!(await scheme.innerText()).includes('Zero marks awarded.'), `${name}: no examiner legend presented as a current score`);
     if (card.rows.some(row => row.parts)) {
       assert.equal(await scheme.getByText(/^0m of \d+m$/).count(), 0, `${name}: grouped header is untouched`);
       for (const row of card.rows.filter(row => row.parts)) assert.ok(await scheme.getByText(`${row.marks}m available`, { exact: true }).count(), `${name}: part marks are available until assessed`);
@@ -325,6 +326,7 @@ try {
         assessmentChecks.push({ label: criterion.groupLabel, allowedAndSelected: selected });
       }
       assert.equal(total, card.totalMarks);
+      if (batch === 'ordinary2024Guidance') assert.ok(!(await scheme.innerText()).includes('Zero marks awarded.'), `${name}: full credit has no static zero annotation`);
       // Capture the real viewport before a tall element screenshot can scroll its iframe.
       await numericGroups.last().scrollIntoViewIfNeeded();
       await page.screenshot({ path: resolve(output, `${name}-selected-answer-viewport.png`), animations: 'disabled' });

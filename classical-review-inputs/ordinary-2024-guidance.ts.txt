@@ -7816,7 +7816,7 @@ export const CARDS: SecCard[] = [
     questionText: "Complete the table below based on Image A and Image B.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "response", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 10, contextNote: "The scheme reads: “10 marks, 2 marks each”\n\nZero marks awarded.", permittedMarks: [0,2,4,6,8,10], parts: [{"id":"a-greek","verbatim":"Image A — Greek Name","marks":2,"permittedMarks":[0,2]},{"id":"a-symbol","verbatim":"Image A — Symbol","marks":2,"permittedMarks":[0,2]},{"id":"b-greek","verbatim":"Image B — Greek Name","marks":2,"permittedMarks":[0,2]},{"id":"b-roman","verbatim":"Image B — Roman Name","marks":2,"permittedMarks":[0,2]},{"id":"b-symbol","verbatim":"Image B — Symbol","marks":2,"permittedMarks":[0,2]}], unprinted: true },
+    { id: "response", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 10, contextNote: "The scheme reads: “10 marks, 2 marks each”", permittedMarks: [0,2,4,6,8,10], parts: [{"id":"a-greek","verbatim":"Image A — Greek Name","marks":2,"permittedMarks":[0,2]},{"id":"a-symbol","verbatim":"Image A — Symbol","marks":2,"permittedMarks":[0,2]},{"id":"b-greek","verbatim":"Image B — Greek Name","marks":2,"permittedMarks":[0,2]},{"id":"b-roman","verbatim":"Image B — Roman Name","marks":2,"permittedMarks":[0,2]},{"id":"b-symbol","verbatim":"Image B — Symbol","marks":2,"permittedMarks":[0,2]}], unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7861,7 +7861,7 @@ export const CARDS: SecCard[] = [
     questionText: "Which image do you like more? Give reasons for your answer based on details from Image A or Image B.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "response", kind: "criterion", verbatim: "10 marks, banded: 1-5: very basic/basic (general); 6-10: partial/full (specific details).", marks: 10, contextNote: "Zero marks awarded.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
+    { id: "response", kind: "criterion", verbatim: "10 marks, banded: 1-5: very basic/basic (general); 6-10: partial/full (specific details).", marks: 10, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7906,7 +7906,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe any two architectural features of the temple in Image C. You may support your answer with a diagram.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "response", kind: "criterion", verbatim: "10 marks, 1 mark for each feature, 1-4 marks for each description (based on level of detail)", marks: 10, contextNote: "Zero marks awarded.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10], parts: [{"id":"feature-1","verbatim":"Name of Feature 1","marks":1,"permittedMarks":[0,1]},{"id":"description-1","verbatim":"Description 1","marks":4,"permittedMarks":[0,1,2,3,4]},{"id":"feature-2","verbatim":"Name of Feature 2","marks":1,"permittedMarks":[0,1]},{"id":"description-2","verbatim":"Description 2","marks":4,"permittedMarks":[0,1,2,3,4]}] },
+    { id: "response", kind: "criterion", verbatim: "10 marks, 1 mark for each feature, 1-4 marks for each description (based on level of detail)", marks: 10, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10], parts: [{"id":"feature-1","verbatim":"Name of Feature 1","marks":1,"permittedMarks":[0,1]},{"id":"description-1","verbatim":"Description 1","marks":4,"permittedMarks":[0,1,2,3,4]},{"id":"feature-2","verbatim":"Name of Feature 2","marks":1,"permittedMarks":[0,1]},{"id":"description-2","verbatim":"Description 2","marks":4,"permittedMarks":[0,1,2,3,4]}] },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -7951,7 +7951,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the Chorus doing in Image D?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "response", kind: "criterion", verbatim: "1-4 marks (based on level of detail): any one valid point", marks: 4, contextNote: "Zero marks awarded.", permittedMarks: [0,1,2,3,4] },
+    { id: "response", kind: "criterion", verbatim: "1-4 marks (based on level of detail): any one valid point", marks: 4, permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7996,7 +7996,7 @@ export const CARDS: SecCard[] = [
     questionText: "List three similarities in the design of the theatres in Image E and Image F.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "response", kind: "criterion", verbatim: "6 marks, 2 marks each valid point.", marks: 6, contextNote: "Zero marks awarded.", permittedMarks: [0,2,4,6], parts: [{"id":"point-1","verbatim":"Similarity 1","marks":2,"permittedMarks":[0,2]},{"id":"point-2","verbatim":"Similarity 2","marks":2,"permittedMarks":[0,2]},{"id":"point-3","verbatim":"Similarity 3","marks":2,"permittedMarks":[0,2]}] },
+    { id: "response", kind: "criterion", verbatim: "6 marks, 2 marks each valid point.", marks: 6, permittedMarks: [0,2,4,6], parts: [{"id":"point-1","verbatim":"Similarity 1","marks":2,"permittedMarks":[0,2]},{"id":"point-2","verbatim":"Similarity 2","marks":2,"permittedMarks":[0,2]},{"id":"point-3","verbatim":"Similarity 3","marks":2,"permittedMarks":[0,2]}] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8041,7 +8041,7 @@ export const CARDS: SecCard[] = [
     questionText: "Do you agree with how the artist has portrayed Odysseus in Image G? Give reasons for your answer based on Image G and your study of the Odyssey.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "response", kind: "criterion", verbatim: "10 marks, banded: 1-5: very basic/basic (general); 6-10: partial/full (specific details).", marks: 10, contextNote: "Zero marks awarded.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
+    { id: "response", kind: "criterion", verbatim: "10 marks, banded: 1-5: very basic/basic (general); 6-10: partial/full (specific details).", marks: 10, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8085,7 +8085,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain how Calypso helps Odysseus in the Odyssey.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "response", kind: "criterion", verbatim: "5 marks, any valid point, fully correct, or 2 marks for an inaccurate or partially valid.", marks: 5, contextNote: "Zero marks awarded.", permittedMarks: [0,2,5] },
+    { id: "response", kind: "criterion", verbatim: "5 marks, any valid point, fully correct, or 2 marks for an inaccurate or partially valid.", marks: 5, permittedMarks: [0,2,5] },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -8120,7 +8120,7 @@ export const CARDS: SecCard[] = [
     questionText: "Where does Dido live? ☐ Carthage ☐ Rome ☐ Troy",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "response", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 2, contextNote: "The scheme reads: “10 marks, 2 marks each.”\n\nZero marks awarded.", permittedMarks: [0,2], unprinted: true },
+    { id: "response", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 2, contextNote: "The scheme reads: “10 marks, 2 marks each.”", permittedMarks: [0,2], unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -8164,7 +8164,7 @@ export const CARDS: SecCard[] = [
     questionText: "Who is Dido? ☐ the queen’s maid ☐ mother of the queen ☐ the queen",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "response", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 2, contextNote: "The scheme reads: “10 marks, 2 marks each.”\n\nZero marks awarded.", permittedMarks: [0,2], unprinted: true },
+    { id: "response", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 2, contextNote: "The scheme reads: “10 marks, 2 marks each.”", permittedMarks: [0,2], unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -8208,7 +8208,7 @@ export const CARDS: SecCard[] = [
     questionText: "Which goddess supports Dido? ☐ Diana ☐ Juno ☐ Venus",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "response", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 2, contextNote: "The scheme reads: “10 marks, 2 marks each.”\n\nZero marks awarded.", permittedMarks: [0,2], unprinted: true },
+    { id: "response", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 2, contextNote: "The scheme reads: “10 marks, 2 marks each.”", permittedMarks: [0,2], unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -8252,7 +8252,7 @@ export const CARDS: SecCard[] = [
     questionText: "Who is Dido’s sister? ☐ Lavinia ☐ Anna ☐ Creusa",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "response", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 2, contextNote: "The scheme reads: “10 marks, 2 marks each.”\n\nZero marks awarded.", permittedMarks: [0,2], unprinted: true },
+    { id: "response", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 2, contextNote: "The scheme reads: “10 marks, 2 marks each.”", permittedMarks: [0,2], unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -8296,7 +8296,7 @@ export const CARDS: SecCard[] = [
     questionText: "How does Dido die? ☐ childbirth ☐ drowning ☐ suicide",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "response", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 2, contextNote: "The scheme reads: “10 marks, 2 marks each.”\n\nZero marks awarded.", permittedMarks: [0,2], unprinted: true },
+    { id: "response", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 2, contextNote: "The scheme reads: “10 marks, 2 marks each.”", permittedMarks: [0,2], unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -8341,7 +8341,7 @@ export const CARDS: SecCard[] = [
     questionText: "List three pieces of advice that Horace gives in this extract.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "response", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 6, contextNote: "The scheme reads: “6 marks, 2 marks each”\n\nZero marks awarded.", permittedMarks: [0,2,4,6], parts: [{"id":"advice-1","verbatim":"Piece of advice 1","marks":2,"permittedMarks":[0,2]},{"id":"advice-2","verbatim":"Piece of advice 2","marks":2,"permittedMarks":[0,2]},{"id":"advice-3","verbatim":"Piece of advice 3","marks":2,"permittedMarks":[0,2]}], unprinted: true },
+    { id: "response", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 6, contextNote: "The scheme reads: “6 marks, 2 marks each”", permittedMarks: [0,2,4,6], parts: [{"id":"advice-1","verbatim":"Piece of advice 1","marks":2,"permittedMarks":[0,2]},{"id":"advice-2","verbatim":"Piece of advice 2","marks":2,"permittedMarks":[0,2]},{"id":"advice-3","verbatim":"Piece of advice 3","marks":2,"permittedMarks":[0,2]}], unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -8386,7 +8386,7 @@ export const CARDS: SecCard[] = [
     questionText: "In your own words, explain what these opening lines mean.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "response", kind: "criterion", verbatim: "8 marks, banded: 1-4: very basic/basic (general); 5-8: partial/full (specific details, link to wider context of biography vs history).", marks: 8, contextNote: "Zero marks awarded.", permittedMarks: [0,1,2,3,4,5,6,7,8] },
+    { id: "response", kind: "criterion", verbatim: "8 marks, banded: 1-4: very basic/basic (general); 5-8: partial/full (specific details, link to wider context of biography vs history).", marks: 8, permittedMarks: [0,1,2,3,4,5,6,7,8] },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -8430,7 +8430,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give a brief account of a non-military event in the life of Julius Caesar or Alexander the Great.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "response", kind: "criterion", verbatim: "15 marks, banded: 1-6: very basic; 7-11: basic/incomplete; 12-15: partial/full (based on level of detail, amount of knowledge/ quality of understanding)", marks: 15, contextNote: "Zero marks awarded.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "response", kind: "criterion", verbatim: "15 marks, banded: 1-6: very basic; 7-11: basic/incomplete; 12-15: partial/full (based on level of detail, amount of knowledge/ quality of understanding)", marks: 15, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15] },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -8466,7 +8466,7 @@ export const CARDS: SecCard[] = [
     questionText: "What did you learn about Caesar or Alexander from the event you answered for part (b)?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "response", kind: "criterion", verbatim: "4 marks: any one valid point", marks: 4, contextNote: "Zero marks awarded.", permittedMarks: [0,4] },
+    { id: "response", kind: "criterion", verbatim: "4 marks: any one valid point", marks: 4, permittedMarks: [0,4] },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -8501,7 +8501,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write the name of each type of text next to its definition below: Biography, Epic, History. A narrative of past events about a particular region, period, person, etc. A long poem, usually centred upon a hero, narrated in an elevated style. A detailed account of a person’s life.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "response", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 3, contextNote: "The scheme reads: “3 marks, 1 mark each”\n\nZero marks awarded.", permittedMarks: [0,1,2,3], parts: [{"id":"definition-1","verbatim":"Definition 1","marks":1,"permittedMarks":[0,1]},{"id":"definition-2","verbatim":"Definition 2","marks":1,"permittedMarks":[0,1]},{"id":"definition-3","verbatim":"Definition 3","marks":1,"permittedMarks":[0,1]}], unprinted: true },
+    { id: "response", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 3, contextNote: "The scheme reads: “3 marks, 1 mark each”", permittedMarks: [0,1,2,3], parts: [{"id":"definition-1","verbatim":"Definition 1","marks":1,"permittedMarks":[0,1]},{"id":"definition-2","verbatim":"Definition 2","marks":1,"permittedMarks":[0,1]},{"id":"definition-3","verbatim":"Definition 3","marks":1,"permittedMarks":[0,1]}], unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -8545,7 +8545,7 @@ export const CARDS: SecCard[] = [
     questionText: "Choose Image Y or Image Z.\n\n(i) Name any four architectural elements in Image Y.\n\nOR\n\n(ii) Name any four architectural elements in Image Z.",
     tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
-    { id: "response", kind: "criterion", verbatim: "20 marks, 5 marks each term in (i) or (ii) - any valid term or accurate description of architectural element, e.g. (i) arch, arcade, velarium, arena, emperor’s box, etc. (ii) spina, obelisk, carceres, turning post, etc.", marks: 20, contextNote: "Zero marks awarded.", permittedMarks: [0,5,10,15,20], parts: [{"id":"element-1","verbatim":"Architectural element 1","marks":5,"permittedMarks":[0,5]},{"id":"element-2","verbatim":"Architectural element 2","marks":5,"permittedMarks":[0,5]},{"id":"element-3","verbatim":"Architectural element 3","marks":5,"permittedMarks":[0,5]},{"id":"element-4","verbatim":"Architectural element 4","marks":5,"permittedMarks":[0,5]}] },
+    { id: "response", kind: "criterion", verbatim: "20 marks, 5 marks each term in (i) or (ii) - any valid term or accurate description of architectural element, e.g. (i) arch, arcade, velarium, arena, emperor’s box, etc. (ii) spina, obelisk, carceres, turning post, etc.", marks: 20, permittedMarks: [0,5,10,15,20], parts: [{"id":"element-1","verbatim":"Architectural element 1","marks":5,"permittedMarks":[0,5]},{"id":"element-2","verbatim":"Architectural element 2","marks":5,"permittedMarks":[0,5]},{"id":"element-3","verbatim":"Architectural element 3","marks":5,"permittedMarks":[0,5]},{"id":"element-4","verbatim":"Architectural element 4","marks":5,"permittedMarks":[0,5]}] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8590,8 +8590,8 @@ export const CARDS: SecCard[] = [
     questionText: "Answer one of these questions.\n\n(i) Discuss the audience experience in the Colosseum or the Circus Maximus. You may use headings, such as the ones below. • design of the building; seating arrangements; types of entertainment.\n\nOR\n\n(ii) Discuss how written sources shed light on the audience experience in the Colosseum or the Circus Maximus. In your answer refer to at least one text which you studied.\n\nOR\n\n(iii) How do modern forms of entertainment compare to spectacle in ancient Rome? You may discuss examples of events, where they are held, their significance, etc.",
     tariffModel: {"kind":"fixed"}, totalMarks: 30,
     rows: [
-    { id: "development", kind: "criterion", verbatim: "Development of material required to fully answer the question", marks: 20, contextNote: "• 10 marks for each unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes some development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on the level of development:\n\n• 8-10 marks for a developed point\n\n• 5-7 marks for a basic point\n\n• 1-4 marks for a very basic point\n\nZero marks awarded.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20], parts: [{"id":"unit-1","verbatim":"Unit of development 1","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"unit-2","verbatim":"Unit of development 2","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}] },
-    { id: "quality", kind: "criterion", verbatim: "Overall quality of the answer", marks: 10, contextNote: "• Overall engagement with question and overall understanding of associated material\n\n8-10 marks: Good Quality Focuses on the question; points are structured and supported by relevant and accurate evidence.\n\n1-7 marks: Low Quality Limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\nZero marks awarded.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
+    { id: "development", kind: "criterion", verbatim: "Development of material required to fully answer the question", marks: 20, contextNote: "• 10 marks for each unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes some development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on the level of development:\n\n• 8-10 marks for a developed point\n\n• 5-7 marks for a basic point\n\n• 1-4 marks for a very basic point", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20], parts: [{"id":"unit-1","verbatim":"Unit of development 1","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"unit-2","verbatim":"Unit of development 2","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}] },
+    { id: "quality", kind: "criterion", verbatim: "Overall quality of the answer", marks: 10, contextNote: "• Overall engagement with question and overall understanding of associated material\n\n8-10 marks: Good Quality Focuses on the question; points are structured and supported by relevant and accurate evidence.\n\n1-7 marks: Low Quality Limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -8626,8 +8626,8 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss the military operation of Alexander the Great or Julius Caesar during one major military event. Include a description of the military tactics in your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "development", kind: "criterion", verbatim: "Development of material required to fully answer the question", marks: 30, contextNote: "• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes some development of the point (analysis/elaboration/discussion).\n\n• Indicative structure of units: (15 + 15), (10+10+10), (8+8+7+7)\n\n• Each unit of development is marked based on the level of development:\n\n11-15 marks for a well-developed point\n\n8-10 marks for a developed point\n\n1-7 marks for a basic point\n\nZero marks awarded.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30] },
-    { id: "quality", kind: "criterion", verbatim: "Overall quality of the answer", marks: 20, contextNote: "• Overall engagement with question and overall understanding of associated material\n\n15-20 marks: Good Quality Focuses on the question; points are structured and supported by relevant and accurate evidence.\n\n1-14 marks: Low Quality Limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\nZero marks awarded.\n\nGuidance for the combined total: 50 marks across development and quality.\n\nDescriptors for overall marks awarded to Questions 12-16\n\n41-50 marks: Very Good/Full\nDemonstrates a good knowledge of the material, but not all is relevant. Selects very good evidence to support their points. Addresses the question asked, but not always in a sustained and coherent manner. Most ideas and/or points are purposeful and relevant.\n\n31-40 marks: Good/Partial\nDemonstrates a good knowledge of the material, but some is not relevant. Selects good evidence, but not all is supportive of their points. Some aspects of the question are not addressed. Some ideas and/or points are purposeful and relevant.\n\n21-30 marks: Basic\nDemonstrates some knowledge of the material, but many details are irrelevant. Selects evidence, though does not adequately support points or opinions. Many aspects of the question are not addressed. Few ideas and/or points are purposeful and relevant.\n\n1-20 marks: Very Basic\nDemonstrates limited knowledge or understanding of the material. Selects few/no evidence to support points. Most or all aspects of the question are not addressed. Most or all ideas and/or points lack purpose and relevance.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
+    { id: "development", kind: "criterion", verbatim: "Development of material required to fully answer the question", marks: 30, contextNote: "• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes some development of the point (analysis/elaboration/discussion).\n\n• Indicative structure of units: (15 + 15), (10+10+10), (8+8+7+7)\n\n• Each unit of development is marked based on the level of development:\n\n11-15 marks for a well-developed point\n\n8-10 marks for a developed point\n\n1-7 marks for a basic point", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30] },
+    { id: "quality", kind: "criterion", verbatim: "Overall quality of the answer", marks: 20, contextNote: "• Overall engagement with question and overall understanding of associated material\n\n15-20 marks: Good Quality Focuses on the question; points are structured and supported by relevant and accurate evidence.\n\n1-14 marks: Low Quality Limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\nGuidance for the combined total: 50 marks across development and quality.\n\nDescriptors for overall marks awarded to Questions 12-16\n\n41-50 marks: Very Good/Full\nDemonstrates a good knowledge of the material, but not all is relevant. Selects very good evidence to support their points. Addresses the question asked, but not always in a sustained and coherent manner. Most ideas and/or points are purposeful and relevant.\n\n31-40 marks: Good/Partial\nDemonstrates a good knowledge of the material, but some is not relevant. Selects good evidence, but not all is supportive of their points. Some aspects of the question are not addressed. Some ideas and/or points are purposeful and relevant.\n\n21-30 marks: Basic\nDemonstrates some knowledge of the material, but many details are irrelevant. Selects evidence, though does not adequately support points or opinions. Many aspects of the question are not addressed. Few ideas and/or points are purposeful and relevant.\n\n1-20 marks: Very Basic\nDemonstrates limited knowledge or understanding of the material. Selects few/no evidence to support points. Most or all aspects of the question are not addressed. Most or all ideas and/or points lack purpose and relevance.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -8662,8 +8662,8 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss at least one theme in Euripides’ Medea or Sophocles’ Philoctetes. Support your answer with examples from the text.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "development", kind: "criterion", verbatim: "Development of material required to fully answer the question", marks: 30, contextNote: "• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes some development of the point (analysis/elaboration/discussion).\n\n• Indicative structure of units: (15 + 15), (10+10+10), (8+8+7+7)\n\n• Each unit of development is marked based on the level of development:\n\n11-15 marks for a well-developed point\n\n8-10 marks for a developed point\n\n1-7 marks for a basic point\n\nZero marks awarded.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30] },
-    { id: "quality", kind: "criterion", verbatim: "Overall quality of the answer", marks: 20, contextNote: "• Overall engagement with question and overall understanding of associated material\n\n15-20 marks: Good Quality Focuses on the question; points are structured and supported by relevant and accurate evidence.\n\n1-14 marks: Low Quality Limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\nZero marks awarded.\n\nGuidance for the combined total: 50 marks across development and quality.\n\nDescriptors for overall marks awarded to Questions 12-16\n\n41-50 marks: Very Good/Full\nDemonstrates a good knowledge of the material, but not all is relevant. Selects very good evidence to support their points. Addresses the question asked, but not always in a sustained and coherent manner. Most ideas and/or points are purposeful and relevant.\n\n31-40 marks: Good/Partial\nDemonstrates a good knowledge of the material, but some is not relevant. Selects good evidence, but not all is supportive of their points. Some aspects of the question are not addressed. Some ideas and/or points are purposeful and relevant.\n\n21-30 marks: Basic\nDemonstrates some knowledge of the material, but many details are irrelevant. Selects evidence, though does not adequately support points or opinions. Many aspects of the question are not addressed. Few ideas and/or points are purposeful and relevant.\n\n1-20 marks: Very Basic\nDemonstrates limited knowledge or understanding of the material. Selects few/no evidence to support points. Most or all aspects of the question are not addressed. Most or all ideas and/or points lack purpose and relevance.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
+    { id: "development", kind: "criterion", verbatim: "Development of material required to fully answer the question", marks: 30, contextNote: "• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes some development of the point (analysis/elaboration/discussion).\n\n• Indicative structure of units: (15 + 15), (10+10+10), (8+8+7+7)\n\n• Each unit of development is marked based on the level of development:\n\n11-15 marks for a well-developed point\n\n8-10 marks for a developed point\n\n1-7 marks for a basic point", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30] },
+    { id: "quality", kind: "criterion", verbatim: "Overall quality of the answer", marks: 20, contextNote: "• Overall engagement with question and overall understanding of associated material\n\n15-20 marks: Good Quality Focuses on the question; points are structured and supported by relevant and accurate evidence.\n\n1-14 marks: Low Quality Limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\nGuidance for the combined total: 50 marks across development and quality.\n\nDescriptors for overall marks awarded to Questions 12-16\n\n41-50 marks: Very Good/Full\nDemonstrates a good knowledge of the material, but not all is relevant. Selects very good evidence to support their points. Addresses the question asked, but not always in a sustained and coherent manner. Most ideas and/or points are purposeful and relevant.\n\n31-40 marks: Good/Partial\nDemonstrates a good knowledge of the material, but some is not relevant. Selects good evidence, but not all is supportive of their points. Some aspects of the question are not addressed. Some ideas and/or points are purposeful and relevant.\n\n21-30 marks: Basic\nDemonstrates some knowledge of the material, but many details are irrelevant. Selects evidence, though does not adequately support points or opinions. Many aspects of the question are not addressed. Few ideas and/or points are purposeful and relevant.\n\n1-20 marks: Very Basic\nDemonstrates limited knowledge or understanding of the material. Selects few/no evidence to support points. Most or all aspects of the question are not addressed. Most or all ideas and/or points lack purpose and relevance.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -8698,8 +8698,8 @@ export const CARDS: SecCard[] = [
     questionText: "How does Crito show his care for his friend Socrates in Plato’s Crito? Discuss at least two examples from the text.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "development", kind: "criterion", verbatim: "Development of material required to fully answer the question", marks: 30, contextNote: "• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes some development of the point (analysis/elaboration/discussion).\n\n• Indicative structure of units: (15 + 15), (10+10+10), (8+8+7+7)\n\n• Each unit of development is marked based on the level of development:\n\n11-15 marks for a well-developed point\n\n8-10 marks for a developed point\n\n1-7 marks for a basic point\n\nZero marks awarded.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30] },
-    { id: "quality", kind: "criterion", verbatim: "Overall quality of the answer", marks: 20, contextNote: "• Overall engagement with question and overall understanding of associated material\n\n15-20 marks: Good Quality Focuses on the question; points are structured and supported by relevant and accurate evidence.\n\n1-14 marks: Low Quality Limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\nZero marks awarded.\n\nGuidance for the combined total: 50 marks across development and quality.\n\nDescriptors for overall marks awarded to Questions 12-16\n\n41-50 marks: Very Good/Full\nDemonstrates a good knowledge of the material, but not all is relevant. Selects very good evidence to support their points. Addresses the question asked, but not always in a sustained and coherent manner. Most ideas and/or points are purposeful and relevant.\n\n31-40 marks: Good/Partial\nDemonstrates a good knowledge of the material, but some is not relevant. Selects good evidence, but not all is supportive of their points. Some aspects of the question are not addressed. Some ideas and/or points are purposeful and relevant.\n\n21-30 marks: Basic\nDemonstrates some knowledge of the material, but many details are irrelevant. Selects evidence, though does not adequately support points or opinions. Many aspects of the question are not addressed. Few ideas and/or points are purposeful and relevant.\n\n1-20 marks: Very Basic\nDemonstrates limited knowledge or understanding of the material. Selects few/no evidence to support points. Most or all aspects of the question are not addressed. Most or all ideas and/or points lack purpose and relevance.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
+    { id: "development", kind: "criterion", verbatim: "Development of material required to fully answer the question", marks: 30, contextNote: "• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes some development of the point (analysis/elaboration/discussion).\n\n• Indicative structure of units: (15 + 15), (10+10+10), (8+8+7+7)\n\n• Each unit of development is marked based on the level of development:\n\n11-15 marks for a well-developed point\n\n8-10 marks for a developed point\n\n1-7 marks for a basic point", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30] },
+    { id: "quality", kind: "criterion", verbatim: "Overall quality of the answer", marks: 20, contextNote: "• Overall engagement with question and overall understanding of associated material\n\n15-20 marks: Good Quality Focuses on the question; points are structured and supported by relevant and accurate evidence.\n\n1-14 marks: Low Quality Limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\nGuidance for the combined total: 50 marks across development and quality.\n\nDescriptors for overall marks awarded to Questions 12-16\n\n41-50 marks: Very Good/Full\nDemonstrates a good knowledge of the material, but not all is relevant. Selects very good evidence to support their points. Addresses the question asked, but not always in a sustained and coherent manner. Most ideas and/or points are purposeful and relevant.\n\n31-40 marks: Good/Partial\nDemonstrates a good knowledge of the material, but some is not relevant. Selects good evidence, but not all is supportive of their points. Some aspects of the question are not addressed. Some ideas and/or points are purposeful and relevant.\n\n21-30 marks: Basic\nDemonstrates some knowledge of the material, but many details are irrelevant. Selects evidence, though does not adequately support points or opinions. Many aspects of the question are not addressed. Few ideas and/or points are purposeful and relevant.\n\n1-20 marks: Very Basic\nDemonstrates limited knowledge or understanding of the material. Selects few/no evidence to support points. Most or all aspects of the question are not addressed. Most or all ideas and/or points lack purpose and relevance.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -8734,8 +8734,8 @@ export const CARDS: SecCard[] = [
     questionText: "What do myths teach us about the values of the ancient Greeks and/ or Romans? In your answer discuss two myths from any Strand(s) on your course.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "development", kind: "criterion", verbatim: "Development of material required to fully answer the question", marks: 30, contextNote: "• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes some development of the point (analysis/elaboration/discussion).\n\n• Indicative structure of units: (15 + 15), (10+10+10), (8+8+7+7)\n\n• Each unit of development is marked based on the level of development:\n\n11-15 marks for a well-developed point\n\n8-10 marks for a developed point\n\n1-7 marks for a basic point\n\nZero marks awarded.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30] },
-    { id: "quality", kind: "criterion", verbatim: "Overall quality of the answer", marks: 20, contextNote: "• Overall engagement with question and overall understanding of associated material\n\n15-20 marks: Good Quality Focuses on the question; points are structured and supported by relevant and accurate evidence.\n\n1-14 marks: Low Quality Limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\nZero marks awarded.\n\nGuidance for the combined total: 50 marks across development and quality.\n\nDescriptors for overall marks awarded to Questions 12-16\n\n41-50 marks: Very Good/Full\nDemonstrates a good knowledge of the material, but not all is relevant. Selects very good evidence to support their points. Addresses the question asked, but not always in a sustained and coherent manner. Most ideas and/or points are purposeful and relevant.\n\n31-40 marks: Good/Partial\nDemonstrates a good knowledge of the material, but some is not relevant. Selects good evidence, but not all is supportive of their points. Some aspects of the question are not addressed. Some ideas and/or points are purposeful and relevant.\n\n21-30 marks: Basic\nDemonstrates some knowledge of the material, but many details are irrelevant. Selects evidence, though does not adequately support points or opinions. Many aspects of the question are not addressed. Few ideas and/or points are purposeful and relevant.\n\n1-20 marks: Very Basic\nDemonstrates limited knowledge or understanding of the material. Selects few/no evidence to support points. Most or all aspects of the question are not addressed. Most or all ideas and/or points lack purpose and relevance.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
+    { id: "development", kind: "criterion", verbatim: "Development of material required to fully answer the question", marks: 30, contextNote: "• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes some development of the point (analysis/elaboration/discussion).\n\n• Indicative structure of units: (15 + 15), (10+10+10), (8+8+7+7)\n\n• Each unit of development is marked based on the level of development:\n\n11-15 marks for a well-developed point\n\n8-10 marks for a developed point\n\n1-7 marks for a basic point", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30] },
+    { id: "quality", kind: "criterion", verbatim: "Overall quality of the answer", marks: 20, contextNote: "• Overall engagement with question and overall understanding of associated material\n\n15-20 marks: Good Quality Focuses on the question; points are structured and supported by relevant and accurate evidence.\n\n1-14 marks: Low Quality Limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\nGuidance for the combined total: 50 marks across development and quality.\n\nDescriptors for overall marks awarded to Questions 12-16\n\n41-50 marks: Very Good/Full\nDemonstrates a good knowledge of the material, but not all is relevant. Selects very good evidence to support their points. Addresses the question asked, but not always in a sustained and coherent manner. Most ideas and/or points are purposeful and relevant.\n\n31-40 marks: Good/Partial\nDemonstrates a good knowledge of the material, but some is not relevant. Selects good evidence, but not all is supportive of their points. Some aspects of the question are not addressed. Some ideas and/or points are purposeful and relevant.\n\n21-30 marks: Basic\nDemonstrates some knowledge of the material, but many details are irrelevant. Selects evidence, though does not adequately support points or opinions. Many aspects of the question are not addressed. Few ideas and/or points are purposeful and relevant.\n\n1-20 marks: Very Basic\nDemonstrates limited knowledge or understanding of the material. Selects few/no evidence to support points. Most or all aspects of the question are not addressed. Most or all ideas and/or points lack purpose and relevance.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
     ],
     sourceMaterial: {
           "kind": "source-question",
