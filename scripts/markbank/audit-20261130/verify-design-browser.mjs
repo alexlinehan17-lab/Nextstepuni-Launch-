@@ -46,12 +46,34 @@ try {
     const failed = await page.getByText(/could not load|could not be rendered|did not load/i).count();
     assert.equal(failed, 0, 'Every required source must actually render');
   }
-  async function captureReader(button, name) {
+  const sourcePanels = source => source.regions?.length || source.pages.length;
+  async function captureReader(button, name, source, zoom = 100) {
     await button.click();
     const dialog = page.locator('.mb-source-reader-dialog');
     await dialog.waitFor({ state: 'visible' });
-    await page.waitForFunction(() => [...document.querySelectorAll('.mb-source-reader-dialog canvas')].some(canvas => canvas.width > 0 && canvas.height > 0));
-    await page.screenshot({ path: resolve(output, `${name}-reader.png`), animations: 'disabled' });
+    for (let current = 100; current < zoom; current += 25) {
+      await dialog.getByRole('button', { name: 'Zoom in', exact: true }).click();
+    }
+    // A same-page source can contain several separated regions. The first
+    // canvas does not prove that the shared context and own task both rendered.
+    await page.waitForFunction(count => {
+      const reader = document.querySelector('.mb-source-reader-dialog');
+      const canvases = [...reader.querySelectorAll('canvas')];
+      return !reader.querySelector('.mb-source-reader-loading, .mb-source-reader-failed')
+        && canvases.length === count && canvases.every(canvas => canvas.width > 0 && canvas.height > 0);
+    }, sourcePanels(source));
+    for (let index = 0; index < source.pages.length; index++) {
+      if (index) await dialog.getByRole('button', { name: `Go to source page ${index + 1}`, exact: true }).click();
+      const pan = dialog.locator('.mb-source-reader-page-pan').nth(index);
+      const bounds = await pan.evaluate(el => ({ height: el.clientHeight, total: el.scrollHeight, width: el.scrollWidth - el.clientWidth }));
+      const steps = Math.max(1, Math.ceil(bounds.total / Math.max(1, bounds.height * 0.8)));
+      assert.ok(steps < 35, `${name}: unexpectedly unbounded reader`);
+      for (let step = 0; step < steps; step++) for (const edge of bounds.width > 1 ? ['left', 'right'] : ['left']) {
+        await pan.evaluate((el, pos) => { el.scrollTop = pos.y; el.scrollLeft = pos.x; },
+          { y: step * bounds.height * 0.8, x: edge === 'right' ? bounds.width : 0 });
+        await page.screenshot({ path: resolve(output, `${name}-reader-${zoom}-page${index + 1}-${step}-${edge}.png`), animations: 'disabled' });
+      }
+    }
     await page.locator('.mb-source-reader-close').click();
   }
   async function captureScrolls(name, phase) {
@@ -73,13 +95,13 @@ try {
       await page.locator('.mb-paper-session').waitFor({ state: 'visible' });
       await page.getByTestId('mark-bank-question-pane').waitFor({ state: 'visible' });
       await page.evaluate(() => document.fonts.ready);
-      const questionImages = item.bindingAfter.displayInline ? item.bindingAfter.pages.length : 0;
+      const questionImages = item.bindingAfter.displayInline ? sourcePanels(item.bindingAfter) : 0;
       await settledSources(questionImages);
       const geometry = await page.evaluate(() => ({ viewport: window.innerWidth, scroll: document.documentElement.scrollWidth }));
       assert.ok(geometry.scroll <= geometry.viewport + 1, `${name}: page overflow`);
       assert.equal(await page.getByRole('region', { name: 'Health-plan recommendations and conditions — original print' }).count(), 0, 'Answer hidden before reveal');
       await captureScrolls(name, 'question');
-      await captureReader(page.getByRole('button', { name: questionImages ? 'Enlarge printed pages' : /Read OFFICIAL SOURCE/i }), `${name}-question`);
+      await captureReader(page.getByRole('button', { name: questionImages ? 'Enlarge printed pages' : /Read OFFICIAL SOURCE/i }), `${name}-question`, item.bindingAfter);
       await page.getByRole('button', { name: 'Reveal the marking scheme', exact: true }).click();
       await settledSources(questionImages + (item.cardId === 'agsci-2021-hl-q14civ' ? 1 : 0));
       if (item.cardId === 'agsci-2021-hl-q14civ') {
@@ -96,7 +118,7 @@ try {
         await page.getByText(/You claimed 5 of 6 marks/).waitFor();
         await page.getByRole('button', { name: 'A: Aberdeen Angus', exact: true }).click();
         await page.getByText(/You claimed 6 of 6 marks/).waitFor();
-        await captureReader(page.getByRole('button', { name: /Open ORIGINAL MARKING GUIDANCE/i }), `${name}-answer`);
+        await captureReader(page.getByRole('button', { name: /Open ORIGINAL MARKING GUIDANCE/i }), `${name}-answer`, item.correctionAfter.set.additionalSourceMaterials[0]);
       }
       if (/agsci-2021-hl-q14c(?:i|ii)$/.test(item.cardId)) assert.equal(await page.getByText(/The examiner marks the first correct answers higher/).count(), 0);
       await captureScrolls(name, 'answer');
@@ -112,32 +134,26 @@ try {
       await page.goto(`http://127.0.0.1:8327/.audit-markbank.html?card=${item.cardId}${theme === 'dark' ? '&dark=1' : ''}`);
       await page.locator('.mb-paper-session').waitFor({ state: 'visible' });
       await page.evaluate(() => document.fonts.ready);
-      const questionImages = item.bindingAfter.displayInline ? item.bindingAfter.pages.length : 0;
+      const questionImages = item.bindingAfter.displayInline ? sourcePanels(item.bindingAfter) : 0;
       await settledSources(questionImages);
       assert.equal(await page.getByText('ORIGINAL MARKING GUIDANCE', { exact: true }).count(), 0, 'Own scheme hidden before reveal');
       const geometry = await page.evaluate(() => ({ viewport: window.innerWidth, scroll: document.documentElement.scrollWidth }));
       assert.ok(geometry.scroll <= geometry.viewport + 1, `${name}: page overflow`);
       if (questionImages) assert.equal(await page.getByTestId('mark-bank-question-text').count(), 0, 'Complete printed ask replaces duplicate text');
       await captureScrolls(name, 'question');
-      await captureReader(page.getByRole('button', { name: questionImages ? 'Enlarge printed pages' : /Read OFFICIAL QUESTION PAGE/i }), `${name}-question`);
+      await captureReader(page.getByRole('button', { name: questionImages ? 'Enlarge printed pages' : /Read OFFICIAL QUESTION PAGE/i }), `${name}-question`, item.bindingAfter);
       if (viewport.width === 390 && item.cardId === 'bio-2020-ol-q5-d') {
-        await page.getByRole('button', { name: 'Enlarge printed pages' }).click();
-        for (let step=0; step<5; step++) await page.getByRole('button', { name: 'Zoom in', exact: true }).click();
-        await page.waitForFunction(()=>![...document.querySelectorAll('.mb-source-reader-dialog')].some(el=>/Loading source page/.test(el.textContent)) && [...document.querySelectorAll('.mb-source-reader-dialog canvas')].some(el=>el.width>0));
-        const pan=page.locator('.mb-source-reader-page-pan').first();
-        await pan.evaluate(el=>{el.scrollTop=el.scrollHeight;el.scrollLeft=el.scrollWidth;});
-        await page.screenshot({path:resolve(output,`${name}-reader-225-bottom.png`),animations:'disabled'});
-        await page.locator('.mb-source-reader-close').click();
+        await captureReader(page.getByRole('button', { name: 'Enlarge printed pages' }), `${name}-question`, item.bindingAfter, 200);
       }
       await page.getByRole('button', { name: 'Reveal the marking scheme', exact: true }).click();
       const answerSources = item.correctionAfter.set.additionalSourceMaterials ?? [];
-      await settledSources(questionImages + answerSources.reduce((n,source)=>n+source.pages.length,0));
+      await settledSources(questionImages + answerSources.reduce((n,source)=>n+sourcePanels(source),0));
       if (item.cardId === 'bio-2012-ol-q1') {
         const guide=page.getByRole('region',{name:'Published answer guidance'});
         assert.equal(await guide.getByRole('button').count(),0,'Alternatives are not separate claimable points');
         await guide.getByText(/surplus wrong answer cancels/).waitFor();
       } else await page.getByText(/This question cannot be scored here/).waitFor();
-      if(answerSources.length) await captureReader(page.getByRole('button',{name:'Enlarge printed pages'}).last(),`${name}-answer`);
+      if(answerSources.length) await captureReader(page.getByRole('button',{name:'Enlarge printed pages'}).last(),`${name}-answer`,answerSources[0]);
       await captureScrolls(name,'answer');
       await page.getByRole('button',{name:'Shaky',exact:true}).click();
       assert.deepEqual(await page.evaluate(()=>window.auditGrades),[{cardId:item.cardId,grade:'shaky',marksClaimed:0,marksAvailable:0}]);
