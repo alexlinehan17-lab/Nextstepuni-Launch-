@@ -22,6 +22,8 @@ describe('Construction 2013 Q4 sketch and annotation credit', () => {
     if (card.kind !== 'question') throw new Error('Expected source-reviewed Construction question');
     const original = JSON.parse(readFileSync('scripts/markbank/authored/construction-studies.json', 'utf8'))
       .find((item: { id: string }) => item.id === card.id) as typeof card;
+    expect(card.stem).toBe(original.stem);
+    expect(card.questionText).toBe(original.questionText);
     const expectedRows = structuredClone(original.rows);
     const expectedRow = expectedRows.find(row => row.id === record.rowId)!;
     expect(expectedRow.permittedMarks).toEqual([0, 4, 8, 12, 16, 20, 24, 28, 32, 36]);
