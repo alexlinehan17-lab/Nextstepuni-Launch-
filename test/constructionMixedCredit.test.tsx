@@ -23,7 +23,9 @@ describe('Construction 2013 Q4 sketch and annotation credit', () => {
     const original = JSON.parse(readFileSync('scripts/markbank/authored/construction-studies.json', 'utf8'))
       .find((item: { id: string }) => item.id === card.id) as typeof card;
     expect(card.stem).toBe(original.stem);
-    expect(card.questionText).toBe(original.questionText);
+    // The existing compiler collapses authored paragraph whitespace. Keep an
+    // exact runtime string comparison after that documented serialization.
+    expect(card.questionText).toBe(original.questionText.replace(/\s+/g, ' ').trim());
     const expectedRows = structuredClone(original.rows);
     const expectedRow = expectedRows.find(row => row.id === record.rowId)!;
     expect(expectedRow.permittedMarks).toEqual([0, 4, 8, 12, 16, 20, 24, 28, 32, 36]);

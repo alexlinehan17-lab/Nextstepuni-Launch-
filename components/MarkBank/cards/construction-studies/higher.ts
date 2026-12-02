@@ -25863,25 +25863,53 @@ export const CARDS: SecCard[] = [
     questionText: "Using notes and a single-line diagram, show a typical design layout for the heating system and the domestic hot water system. Show two independently controlled heating zones, one on each floor, and include three radiators on each floor. Indicate the location of the control valves and give the typical sizes of the pipework.",
     tariffModel: {"kind":"fixed"}, totalMarks: 40,
     rows: [
-    { id: "items", kind: "criterion", verbatim: "9 × 4 marks (Sketch 3 Annotation 1)", marks: 36, contextNote: "Best nine items, 4 each (sketch 3, annotation 1). Menu: wood burning stove; radiators; zone control mechanism; zone thermostats; header or expansion tank; feed to the expansion tank; cold feed from it; expansion pipe or vessel; flow and return pipes to the radiators; radiator valves; pump and valves; solar panel with its flow and return and solar pump; twin-coil cylinder; control panel; expansion vessel; thermal reducing vessel.", permittedMarks: [0,4,8,12,16,20,24,28,32,36] },
+    { id: "items", kind: "criterion", verbatim: "9 × 4 marks (Sketch 3 Annotation 1)", marks: 36, contextNote: "Best nine items, 4 each (sketch 3, annotation 1). Menu: wood burning stove; radiators; zone control mechanism; zone thermostats; header or expansion tank; feed to the expansion tank; cold feed from it; expansion pipe or vessel; flow and return pipes to the radiators; radiator valves; pump and valves; solar panel with its flow and return and solar pump; twin-coil cylinder; control panel; expansion vessel; thermal reducing vessel.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36] },
     { id: "sizes", kind: "criterion", verbatim: "Sizes of pipework (any 2)", marks: 4, contextNote: "Any two typical pipe sizes, 2 each, such as 22 mm flow and return, 28 mm expansion and 15 mm upstands to the radiators.", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
-          "label": "ORIGINAL QUESTION 4",
-          "title": "Wood-burning stove and solar collector heating",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
           "pages": [
-                1,
                 3
           ],
-          "attribution": "SEC Leaving Certificate Construction Studies 2013 Higher Level — © State Examinations Commission.",
-          "presentationNote": "Original sketch retained. The listed components are a marking menu, not a printed choice."
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.08736266,
+                            0.06413302,
+                            0.93074834,
+                            0.12114014
+                      ]
+                },
+                {
+                      "p": 3,
+                      "r": [
+                            0.08736266,
+                            0.12114014,
+                            0.71402174,
+                            0.18408551
+                      ]
+                },
+                {
+                      "p": 3,
+                      "r": [
+                            0.71402174,
+                            0.12351544,
+                            0.92738824,
+                            0.23396675
+                      ]
+                }
+          ],
+          "attribution": "SEC Construction Studies 2013 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
     },
     questionFigure: {
-          "candId": "construction-studies-2013-HL-q4-original",
-          "src": "/exam-figures/construction-studies/markbank/construction-studies-2013-HL-q4-original.png",
-          "srcHash": "40cfb42f1fe8ecde37178d29644dff23",
-          "alt": "Original SEC 2013 Higher Construction Studies Question 4: the printed question with a sketch of a solar collector on a pitched roof.",
+          "candId": "construction-studies-2013-HL-q4-a-only-20261202",
+          "src": "/exam-figures/construction-studies/markbank/construction-studies-2013-HL-q4-a-only-20261202.png",
+          "srcHash": "89a22135088ed0f5e3d6db4a45a61e67",
+          "alt": "Complete printed Q4(a): a wood-burning stove and solar collector heating system for a two-storey house, with the original solar-collector photograph.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Construction Studies 2013 Higher Level — © State Examinations Commission.",
           "includesPrompt": true
@@ -26025,7 +26053,7 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Using notes and a single-line diagram, show a typical design layout for the heating system and the domestic hot water system. Show two independently controlled heating zones, one on each floor, and include three radiators on each floor. Indicate the location of the control valves and give the typical sizes of the pipework. (b) Using notes and freehand sketches, discuss two design considerations that should be taken into account when siting a solar collector, as shown, to ensure maximum efficiency. (c) Discuss in detail two advantages and two disadvantages of the heating system outlined at 4 above.",
     tariffModel: {"kind":"fixed"}, totalMarks: 60,
     rows: [
-    { id: "a-items", kind: "criterion", verbatim: "9 × 4 marks (Sketch 3 Annotation 1)", marks: 36, contextNote: "Best nine items, 4 each (sketch 3, annotation 1). Menu: wood burning stove; radiators; zone control mechanism; zone thermostats; header or expansion tank; feed to the expansion tank; cold feed from it; expansion pipe or vessel; flow and return pipes to the radiators; radiator valves; pump and valves; solar panel with its flow and return and solar pump; twin-coil cylinder; control panel; expansion vessel; thermal reducing vessel.", permittedMarks: [0,4,8,12,16,20,24,28,32,36] },
+    { id: "a-items", kind: "criterion", verbatim: "9 × 4 marks (Sketch 3 Annotation 1)", marks: 36, contextNote: "Best nine items, 4 each (sketch 3, annotation 1). Menu: wood burning stove; radiators; zone control mechanism; zone thermostats; header or expansion tank; feed to the expansion tank; cold feed from it; expansion pipe or vessel; flow and return pipes to the radiators; radiator valves; pump and valves; solar panel with its flow and return and solar pump; twin-coil cylinder; control panel; expansion vessel; thermal reducing vessel.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36] },
     { id: "a-sizes", kind: "criterion", verbatim: "Sizes of pipework (any 2)", marks: 4, contextNote: "Any two typical pipe sizes, 2 each, such as 22 mm flow and return, 28 mm expansion and 15 mm upstands to the radiators.", permittedMarks: [0,1,2,3,4] },
     { id: "b-consideration-1", kind: "criterion", verbatim: "Design consideration 1 Note 3 marks & sketch 3 marks", marks: 6, contextNote: "Note 3 and sketch 3. Such as: orientation facing south, within 15° east or west of south; the angle of inclination, about 45° in Ireland.", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"note","verbatim":"Note","marks":3,"permittedMarks":[0,1,2,3]},{"id":"sketch","verbatim":"sketch","marks":3,"permittedMarks":[0,1,2,3]}] },
     { id: "b-consideration-2", kind: "criterion", verbatim: "Design consideration 2 Note 3 marks & sketch 3 marks", marks: 6, contextNote: "A second, different consideration: note 3 and sketch 3. Such as: a location free of shading and close to the cylinder; sizing of about 1.0–1.5 m² of panel per person, avoiding oversizing.", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"note","verbatim":"Note","marks":3,"permittedMarks":[0,1,2,3]},{"id":"sketch","verbatim":"sketch","marks":3,"permittedMarks":[0,1,2,3]}] },
