@@ -1708,8 +1708,8 @@ function groupFault(c) {
 
 function sourceMaterialFault(source, field = 'sourceMaterial') {
   if (!source || typeof source !== 'object') return `${field} is not an object`;
-  if (!['source-text', 'source-illustration', 'source-question'].includes(source.kind)) {
-    return `${field}.kind must be source-text, source-illustration or source-question`;
+  if (!['source-text', 'source-illustration', 'source-question', 'marking-scheme', 'source-scheme'].includes(source.kind)) {
+    return `${field}.kind must be source-text, source-illustration, source-question, marking-scheme or source-scheme`;
   }
   for (const key of ['label', 'title', 'attribution', 'presentationNote']) {
     if (!String(source[key] ?? '').trim()) return `${field}.${key} is empty`;

@@ -322,6 +322,8 @@ export interface LinkedReading {
 }
 
 export interface CardSourceMaterial {
+  /** Source-reviewed content displayed on the card; scheme content waits for reveal. */
+  displayInline?: boolean;
   /** The SEC never published the recording this listening paper was set to (Irish 2010 Foundation aural, whose
    * ledger records the audio as 'unavailable'): the reader says so, in one plain line, above its trigger. */
   recordingUnpublished?: boolean;
