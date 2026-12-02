@@ -448,7 +448,7 @@
         {
           "cardId": "dcg-2017-hl-c5a-7",
           "snapshotFingerprint": "9b3cb677788ba02808b1f088a1f3ec447f03becd81e85a99807a2362b100f79f",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": [
             {
               "status": "proposal_regression",
@@ -473,8 +473,13 @@
           ]
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "dcg-own-questions-20261202.json",
+        "dcg-own-preservation-20261202.json",
+        "scripts/markbank/authoring/dcg_own_questions_20261202.py",
+        "test/dcgOwnQuestions.test.tsx"
+      ],
+      "remaining": "Original and published source hashes match. Own paper/art/table and bracket-only scheme/solution retain complete task/context and original3marks, with an explicit practice scope.453tests/types/source/lint pass. Approved-design readability and live acceptance remain pending."
     },
     {
       "id": "design-and-communication-graphics-issue-3",
@@ -552,12 +557,17 @@
         {
           "cardId": "dcg-2024-hl-c2d",
           "snapshotFingerprint": "0265eb23d7b23a625705444f8e3de687d6c9084c2bfc36aa7f827e3f427412bf",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": []
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "dcg-own-questions-20261202.json",
+        "dcg-own-preservation-20261202.json",
+        "scripts/markbank/authoring/dcg_own_questions_20261202.py",
+        "test/dcgOwnQuestions.test.tsx"
+      ],
+      "remaining": "The two original examples now exclude neighbouring asks while keeping all necessary drawing context; exact own scheme rows and solutions bound.453tests/types/source/lint pass. The wider shared-image inventory, approved-design and live acceptance remain pending; three repaired examples do not certify every DCG card."
     },
     {
       "id": "chemistry-issue-1",

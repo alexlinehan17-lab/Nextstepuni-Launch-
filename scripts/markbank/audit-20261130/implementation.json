@@ -911,7 +911,7 @@
     ],
     "sourceAndComponent": "verified: own first Greek line; original6+4split; completeABC and printed any-two5+(5+5)assessment.405cards/drop0,404oldIDs/order preserved,402otherfullobjects exact.",
     "checks": "277unique required/focused/Atlas checks pass after9-test Atlas rerun,167coverage checks, configuredtypes, TS test lint and source replay pass. Source gate syntax checked; ESLint excludes the .mjs file by repo config. Canonical27paper remeasurement zeroopen/zeroorphans retains350historicexclusions.",
-    "browserAndRelease": "Approved four-mode review PASS, finalQA a9fbd6b6/run46904906068:12cases/zeroerrors/zero studentwrites;26fresh sheets/75distinctcaptures actually inspected plus39prior sheets scoped in receipt. All3target objects exact release. Narrow #4931ab67c17 onmain1a91 passes445checks/types/source replay. Final-head CI/merge/live pending; broader Greek filing gaps remain explicit."
+    "browserAndRelease": "Accepted original four-mode proof retained. Checked #493 is an immutable input to combined #4959fbd6603, whose eight targets exactly match QA d324. Combined633tests/types/lint/source pass; current-main integration/finalCI/merge/live remain. Broader Greek filing gaps remain explicit."
   },
   "physics2013OwnQuestion": {
     "cardId": "phys-2013-ol-q3-ii",
@@ -921,6 +921,19 @@
       "physics-partial-visual-20261202.json"
     ],
     "checks": "597tests/6suites, configuredtypes, scopedlint and source replay pass.4059IDs/order/totals/tariffs/rows retained;4058otherobjects exact. Bothoriginal/publicPDFhashes and3owncrops verified.",
-    "remaining": "Approved four-mode review PASS: all22sheets/72distinctcaptures actually inspected. Narrow release #49204ea757e onmain1a91,597checks/types/source/lintPASS; final-head CI, merge and live verification pending."
+    "remaining": "Checked #492 is an immutable input to combined #4959fbd6603. Source/four-mode evidence retained; combined633tests/types/lint pass. Waiting Serving490, then current-main integration/final-headCI/merge/live."
+  },
+  "dcgOwnQuestions": {
+    "cards": [
+      "dcg-2017-hl-c5a-7",
+      "dcg-2018-ol-a4a",
+      "dcg-2024-hl-c2d"
+    ],
+    "sourceEvidence": [
+      "dcg-own-questions-20261202.json",
+      "dcg-own-preservation-20261202.json"
+    ],
+    "checks": "453unique tests/8suites, configuredtypes, scopedlint and original-source replay pass.1284IDs/order/authoredinputs and1281otherfullobjects unchanged. All originalquestion/stem/rows/tariffs/totals exact. SixpublishedPDFhashes match, nineoriginalpages and16owncrops actuallyinspected.",
+    "remaining": "Approved-frame12case review, wider shared-image inventory and final current-main release/live verification. No wholeDCG completion."
   }
 }

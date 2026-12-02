@@ -26,7 +26,12 @@ describe('DCG official completed drawings', () => {
     expect(cards).toHaveLength(1284);
     for (const c of cards) {
       if (c.kind !== 'question') throw new Error(`Unexpected DCG kind: ${c.id}`);
-      expect(c.questionFigure?.includesPrompt, c.id).toBe(false);
+      if (c.questionFigure) expect(c.questionFigure.includesPrompt, c.id).toBe(false);
+      else {
+        expect(c.sourceMaterial?.kind, c.id).toBe('source-question');
+        expect(c.sourceMaterial?.displayInline, c.id).toBe(true);
+        expect(c.sourceMaterial?.regions?.length, c.id).toBeGreaterThan(0);
+      }
       expect(c.questionText.trim(), c.id).not.toBe('');
     }
   });
