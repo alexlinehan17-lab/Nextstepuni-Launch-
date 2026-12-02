@@ -1,0 +1,154 @@
+{
+  "main": "f630af38a755a29c86c704c49aeaa0da55ae450a",
+  "priorCheckedHead": "f444fcf0d0c686f21c3022a9c2cc0f280f761d15",
+  "mergeHead": "e9a8ba1548c5df24adfdd9041569b0a60f320da9",
+  "incomingFilesExactMain": 765,
+  "ownFilesExactChecked": 21,
+  "coverageBaseline": "Physics exact checked head; all other subjects exact current main",
+  "newMainAssets": 27,
+  "missingLocalAssets": [],
+  "checks": {
+    "canonicalPhysics": "4059cards/drop0; generated files byte-identical to checked f444",
+    "currentMainTests": "436 passed across5suites",
+    "configuredTestTypes": "PASS /tmp/markbank-physics-f630-types2.log",
+    "initialTypeFailure": "Seven locally absent committed fixtures restored byte-for-byte from HEAD; first failure retained in types.log",
+    "priorRemoteChecks": "f444 full46883167327/browser46883167279/CodeQL46883167134 all PASS; successor checks still required"
+  },
+  "localExactMainAssetsRestored": [
+    {
+      "path": "public/exam-figures/classical-studies/2024/higher/guidance-images-a-b.png",
+      "resolved": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/classical-studies/2024/higher/guidance-images-a-b.png",
+      "sha256": "80c4dff948beb0c7bae18eeb7ce4cd925cd526e6268cfce6269b233c3b3ed05a"
+    },
+    {
+      "path": "public/exam-figures/classical-studies/2024/higher/q7a-question-grid.png",
+      "resolved": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/classical-studies/2024/higher/q7a-question-grid.png",
+      "sha256": "cd03d7becff9f24d26dfc817c8afef42b1c997c4a07ad47ddcadf74e6e8f1f19"
+    },
+    {
+      "path": "public/exam-figures/classical-studies/2024/ordinary/guidance-image-c.png",
+      "resolved": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/classical-studies/2024/ordinary/guidance-image-c.png",
+      "sha256": "eece4c7b74b6467a67cefc783d9a2df53cfa1442e5c11071769ad51ea647dc27"
+    },
+    {
+      "path": "public/exam-figures/classical-studies/2024/ordinary/guidance-image-d.png",
+      "resolved": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/classical-studies/2024/ordinary/guidance-image-d.png",
+      "sha256": "dcb1999490d7bf5fea1c66d6e9a0cc7306c96ad3ecfb43d1796d59aee673f408"
+    },
+    {
+      "path": "public/exam-figures/classical-studies/2024/ordinary/guidance-image-g.png",
+      "resolved": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/classical-studies/2024/ordinary/guidance-image-g.png",
+      "sha256": "8775689894c80bec8a5643ec03367d10efd67239b00e529e3144b96eaa1253f0"
+    },
+    {
+      "path": "public/exam-figures/classical-studies/2024/ordinary/guidance-images-a-b.png",
+      "resolved": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/classical-studies/2024/ordinary/guidance-images-a-b.png",
+      "sha256": "2c03f245cab20cbffbf4698b29d6a33441f1147c2d91554ccb210da4b2787f97"
+    },
+    {
+      "path": "public/exam-figures/classical-studies/2024/ordinary/guidance-images-e-f.png",
+      "resolved": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/classical-studies/2024/ordinary/guidance-images-e-f.png",
+      "sha256": "d8da38f624dcccb07d52677cd4dce408d256fcb4fab6d3661adf2cd854c2b5eb"
+    },
+    {
+      "path": "public/exam-figures/classical-studies/2024/ordinary/guidance-q1a-question-grid.png",
+      "resolved": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/classical-studies/2024/ordinary/guidance-q1a-question-grid.png",
+      "sha256": "09b62d217c78f051ed0240631abef1b5c2c9e828a94020e29d10bf594caa8609"
+    },
+    {
+      "path": "public/exam-figures/classical-studies/2024/ordinary/guidance-q7c-i-question.png",
+      "resolved": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/classical-studies/2024/ordinary/guidance-q7c-i-question.png",
+      "sha256": "5713d2fa57061f7670cea9c7b864c05f01afa4a4b57c4557a9ce1c394d815279"
+    },
+    {
+      "path": "public/exam-figures/classical-studies/2024/ordinary/guidance-q7c-ii-question.png",
+      "resolved": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/classical-studies/2024/ordinary/guidance-q7c-ii-question.png",
+      "sha256": "00451b96ab927a2aa4e7ec274d6d0275a5225c4bf4bcf2ee63a94f151a09fafa"
+    },
+    {
+      "path": "public/exam-figures/classical-studies/2024/ordinary/guidance-q7c-iii-question.png",
+      "resolved": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/classical-studies/2024/ordinary/guidance-q7c-iii-question.png",
+      "sha256": "3d4aee3b5918044076888161395583b34bab134fc79a19557321bd2e9e8b0aea"
+    },
+    {
+      "path": "public/exam-figures/classical-studies/2024/ordinary/guidance-q7c-iv-question.png",
+      "resolved": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/classical-studies/2024/ordinary/guidance-q7c-iv-question.png",
+      "sha256": "c553cacb1b37c37ae959836e2206525945f66a6f71eb567f4939689b1aa1e4a2"
+    },
+    {
+      "path": "public/exam-figures/classical-studies/2024/ordinary/guidance-q7c-v-question.png",
+      "resolved": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/classical-studies/2024/ordinary/guidance-q7c-v-question.png",
+      "sha256": "c57ea85c308f4297a079f814f911d739645bc7837891b3a7715db8ab15dd049d"
+    },
+    {
+      "path": "public/exam-figures/classical-studies/2024/ordinary/guidance-q9d-question-grid.png",
+      "resolved": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/classical-studies/2024/ordinary/guidance-q9d-question-grid.png",
+      "sha256": "8440e148db85b8bb452304b96ea4fac526dc20a2bb558d56592984c07ddee394"
+    },
+    {
+      "path": "public/exam-figures/classical-studies/2025/higher/guidance-image-b.png",
+      "resolved": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/classical-studies/2025/higher/guidance-image-b.png",
+      "sha256": "6a7d44753c4eb1e212a3f5b4f031d58d40b66e3fdd71c8a21d52940461b9df75"
+    },
+    {
+      "path": "public/exam-figures/classical-studies/2025/higher/guidance-image-g.png",
+      "resolved": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/classical-studies/2025/higher/guidance-image-g.png",
+      "sha256": "22073eac5c95cdd73ae468e9acf3704c271681a922109f0f70ecc1112645a388"
+    },
+    {
+      "path": "public/exam-figures/classical-studies/2025/higher/guidance-images-c-d.png",
+      "resolved": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/classical-studies/2025/higher/guidance-images-c-d.png",
+      "sha256": "8d2e0afe5432ff577e86c6eebccea5cc9e461ada893f2071b0e805d8b7c58428"
+    },
+    {
+      "path": "public/exam-figures/classical-studies/2025/ordinary/guidance-image-a.png",
+      "resolved": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/classical-studies/2025/ordinary/guidance-image-a.png",
+      "sha256": "a2d1628701db7b85ad514449f61a339e93f0f87f6d4104fc656acf62dbaa19d9"
+    },
+    {
+      "path": "public/exam-figures/classical-studies/2025/ordinary/guidance-images-b-c.png",
+      "resolved": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/classical-studies/2025/ordinary/guidance-images-b-c.png",
+      "sha256": "b006254c19e1901fe1abf2654521ef3d521f4a6341e8c9bdd8b5b2b48b1ae17d"
+    },
+    {
+      "path": "public/exam-figures/classical-studies/classical-studies-2026-hl-paper-x-p01-image-a.png",
+      "resolved": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/classical-studies/classical-studies-2026-hl-paper-x-p01-image-a.png",
+      "sha256": "8f0707751d97da3b54aa2badc885b6a2bae578a0780ef3e234126b556c9cab37"
+    },
+    {
+      "path": "public/exam-figures/classical-studies/classical-studies-2026-hl-paper-x-p02-image-b.png",
+      "resolved": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/classical-studies/classical-studies-2026-hl-paper-x-p02-image-b.png",
+      "sha256": "9741e1a41b17f63aeed8d9cf45ddcc46b7fce7c20ebc7e83a8f4b91bc8d58da6"
+    },
+    {
+      "path": "public/exam-figures/classical-studies/classical-studies-2026-hl-paper-x-p03-image-c.png",
+      "resolved": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/classical-studies/classical-studies-2026-hl-paper-x-p03-image-c.png",
+      "sha256": "888eee1d7db305b5d510416fbf5afa02ff145f8256034c3d3a6811cb514130e9"
+    },
+    {
+      "path": "public/exam-figures/classical-studies/classical-studies-2026-hl-paper-x-p04-images-de.png",
+      "resolved": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/classical-studies/classical-studies-2026-hl-paper-x-p04-images-de.png",
+      "sha256": "cb8376f48d7bb68b2199dc706291297fc18ab45bc37c5967ba1155b2eee06d0e"
+    },
+    {
+      "path": "public/exam-figures/classical-studies/classical-studies-2026-hl-paper-x-p05-image-f.png",
+      "resolved": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/classical-studies/classical-studies-2026-hl-paper-x-p05-image-f.png",
+      "sha256": "4b7131131d81ceaccd1be338b7dbb4e3d1662d645794d8758958279b4e76e1bc"
+    },
+    {
+      "path": "public/exam-figures/classical-studies/classical-studies-2026-hl-q3b-matching-table.png",
+      "resolved": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/classical-studies/classical-studies-2026-hl-q3b-matching-table.png",
+      "sha256": "2d48eff6d8b7395477db53b8dc372615c0b8a7ae4829216ff21d68e3453e714b"
+    },
+    {
+      "path": "public/exam-figures/classical-studies/classical-studies-2026-ol-q3a-goddess-grid.png",
+      "resolved": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/classical-studies/classical-studies-2026-ol-q3a-goddess-grid.png",
+      "sha256": "0653440eb333dadba792ef315754976fd14db275ec7441a51f84669c22682bd0"
+    },
+    {
+      "path": "public/exam-figures/classical-studies/classical-studies-2026-ol-q4b-true-false.png",
+      "resolved": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/classical-studies/classical-studies-2026-ol-q4b-true-false.png",
+      "sha256": "c2de34ed23b399b0fec518399dfcbee3d369683130282194bdfc178851f56b51"
+    }
+  ]
+}
