@@ -29,6 +29,9 @@ vi.mock('../components/PaperTrail/Viewer', () => ({ default: (props: ReaderProps
   </div>;
 } }));
 vi.mock('../components/PaperTrail/PaperCover', () => ({ default: () => <span>Cover</span> }));
+vi.mock('../components/PaperTrail/ReviseByTopic', () => ({
+  default: ({ initialSubjectId }: { initialSubjectId?: string }) => <div aria-label="Topic Atlas subject">{initialSubjectId ?? 'none'}</div>,
+}));
 // The archive-outage probe would otherwise make a real network request (and a
 // live outage would add a second status region); it has its own tests.
 vi.mock('../components/PaperTrail/archiveHealth', () => ({ archiveHealth: () => Promise.resolve('ok') }));
@@ -84,6 +87,12 @@ describe('Paper Trail archive → existing reader', () => {
     click('Close reader');
     expect(screen.getByRole('button', { name: 'Ordinary level' })).toHaveAttribute('aria-pressed', 'true');
     expect(screen.getByRole('combobox', { name: 'Paper language' })).toHaveTextContent('Gaeilge');
+  });
+
+  it.each(['Prefer to practise by topic?', 'Topic Atlas'])('passes the selected archive subject through %s', button => {
+    start(); click('Mathematics Higher level');
+    fireEvent.click(screen.getByRole('button', { name: button }));
+    expect(screen.getByLabelText('Topic Atlas subject')).toHaveTextContent('mathematics');
   });
 
   it('opens the real-cover preview in the paired reader with Answers and Topics', async () => {
