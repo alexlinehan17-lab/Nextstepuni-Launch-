@@ -1,6 +1,6 @@
 # All-subject serving ledger — 1 December 2026
 
-Baseline main/production: 80,983 exact cards in 55 subjects / 95 decks. Prepared release: 81,445 (+462). The approved-design test opened and started all95 decks (run46752254036); this is pre-release evidence, not a production deployment claim.
+Baseline main/production: 80,983 exact cards in 55 subjects / 95 decks. Production #463 was rechecked on 2 December: every full-card hash retained, every public loader and topic route present; see japanese-production-proof-20261202.json. Authenticated production UI confirmation remains separate. Prepared release: 81,445 (+462). The approved-design test opened and started all95 decks (run46752254036); this is pre-release evidence, not a production deployment claim.
 
 Discovery compared1,013 refs,701 unique tips and all55 current subject trees, plus37 worktrees. Historical candidates include superseded drafts, consolidated aliases and split/replaced representations; they are not automatically additional completed work. Exact source/main/runtime IDs and full-object hashes were compared before identifying the current disjoint Russian/LCVP/Arabic release.
 
@@ -37,7 +37,7 @@ Discovery compared1,013 refs,701 unique tips and all55 current subject trees, pl
 | Hungarian | 219 | 219 | All levels open and start; no missing menu/studio data routes |
 | Irish | 4,237 | 4,237 | All levels open and start; no missing menu/studio data routes |
 | Italian | 2,181 | 2,181 | All levels open and start; no missing menu/studio data routes |
-| Japanese | 1,941 | 1,941 | Higher/Ordinary heading filter and initial selection repaired; production verification pending |
+| Japanese | 1,941 | 1,941 | Higher/Ordinary topic availability deployed and verified from production loaders; authenticated UI check pending |
 | Latin | 231 | 231 | All levels open and start; no missing menu/studio data routes |
 | Latvian | 167 | 167 | All levels open and start; no missing menu/studio data routes |
 | Link Modules | 563 | 905 | +342 completed cards in release union; production verification pending |
@@ -64,6 +64,6 @@ Discovery compared1,013 refs,701 unique tips and all55 current subject trees, pl
 
 Physics and Chemistry, Hebrew Studies and the Climate Action/Drama2027 samples have no completed authored deck in the reviewed refs. They remain source-authoring work, not completed content dropped by deployment. Agricultural Economics was intentionally removed by Alex.
 
-Release follow-ups owned by the other active terminals (#442/#443/#445/#453 with#465/#466; #461; #460/#462/#467) are tracked separately and will be checked against production when their owners merge. Arabic2024 Ordinary has12 additional local, uncommitted draft cards outside the certified110-card snapshot; their source crops and published grids have been inspected; canonical372-card generation preserves all360 existing full objects. They remain outside this462-card release pending separate final checks.
+Release follow-ups owned by the other active terminals (#442/#443/#445/#453 with#465/#466; #461; #460/#462/#467) are tracked separately and will be checked against production when their owners merge. Separate draft PR#471 recovers12 additional completed Arabic2024 Ordinary cards outside the certified110-card snapshot; their source crops and published grids have been inspected; canonical372-card generation preserves all360 existing full objects. They remain outside this462-card release pending separate final checks.
 
 Recorded-media verification is separate from route reachability. The 2026 LCVP original is now verified in hosted storage; its eight cards use that copy after this release. Public range retrieval and actual browser play/seek pass (run46763177511:281.28s,1920×1080; independent seek verification in46757058708). The other seventeen known recordings and the 2022 deferred identity remain under review. An HTTP403 is not evidence that a recording was never published.

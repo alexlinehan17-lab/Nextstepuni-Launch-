@@ -113,7 +113,7 @@ export const ClaimPart: React.FC<{ label?: string; prompt?: string }> = ({ label
 export const MarkStrip: React.FC<{
   label: string;
   marks: readonly number[];
-  selected: number;
+  selected: number | undefined;
   disabled?: boolean;
   onSelect: (mark: number) => void;
 }> = ({ label, marks, selected, disabled, onSelect }) => (

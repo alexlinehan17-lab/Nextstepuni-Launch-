@@ -80,7 +80,8 @@ describe('source-bound LCVP video', () => {
     expect(video).toHaveAttribute('controls');
     expect(video).toHaveAttribute('playsinline');
     expect(video).toHaveAttribute('preload', 'metadata');
-    expect(video).toHaveAttribute('src', official.playbackUrl);
+    expect(video).toHaveAttribute('src', 'https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/video%2F2026%2FLC462CLP031EV.mov?alt=media');
+    expect(screen.getByRole('link', { name: 'Open the official SEC video' })).toHaveAttribute('href', official.canonicalUrl);
     expect(video).not.toHaveAttribute('autoplay');
     expect(video.muted).toBe(false);
     expect(baseElement.querySelector('audio')).toBeNull();

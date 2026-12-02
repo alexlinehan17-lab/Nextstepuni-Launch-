@@ -16,6 +16,10 @@ const allAuthored=[...JSON.parse(await readFile('scripts/markbank/authored/lcvp.
 let cases=allAuthored.filter(c=>lcvp[c.id]||russian[c.id]||arabic.includes(c.id));
 assert.equal(cases.length,Object.keys(lcvp).length+Object.keys(russian).length+arabic.length);
 assert.equal(cases.length,555);
+// The failed full run completed all 438 unchanged LCVP cases in each mode.
+// Replay every Russian/Arabic case affected by the remaining reader/grid review.
+cases=cases.filter(card=>card.subjectId!=='lcvp');
+assert.equal(cases.length,117);
 let activeCard=null;
 
 const server=spawn(process.execPath,['node_modules/vite/bin/vite.js','--host','127.0.0.1','--port','5271','--strictPort'],{stdio:['ignore','pipe','pipe']});
@@ -59,6 +63,11 @@ try {
     const expected=binding.regions?.filter(r=>r.p===binding.pages[index]).length||1;
     await slide.evaluate(async(el,count)=>{for(let n=0;n<150;n++){const canvases=[...el.querySelectorAll('canvas')];if(canvases.length===count&&canvases.every(c=>c.width>0&&c.height>0))return;await new Promise(r=>setTimeout(r,50));}throw new Error('Not every original PDF region rendered');},expected);
     assert.equal(await dialog.locator('.mb-source-reader-failed').count(),0,`${card.id}/${n}: source load`);
+    await page.screenshot({path:resolve(destination,`${card.id}-source-${n}-page-${index}.png`),animations:'disabled'});
+    const pan=slide.locator('.mb-source-reader-page-pan');
+    const scroll=await pan.evaluate(el=>{el.scrollTop=el.scrollHeight;return{top:el.scrollTop,height:el.clientHeight,total:el.scrollHeight};});
+    assert.ok(scroll.top+scroll.height>=scroll.total-2,`${card.id}/${n}/${index}: source bottom reachable`);
+    await page.screenshot({path:resolve(destination,`${card.id}-source-${n}-page-${index}-bottom.png`),animations:'disabled'});
    }
    await page.screenshot({path:resolve(destination,`${card.id}-source-${n}.png`),animations:'disabled'});
    checked.push({pages:binding.pages,regions:binding.regions?.length??0});await dialog.locator('button.mb-source-reader-close').click();await dialog.waitFor({state:'hidden'});

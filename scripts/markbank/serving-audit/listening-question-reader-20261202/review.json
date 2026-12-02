@@ -1,0 +1,24 @@
+{
+  "cause": "The independently scored non-French language listening branch mounted the audio and question, but skipped all source readers, including the safe source-question kind.",
+  "example": "ru-2010-hl-l1-1-i",
+  "baselineRun": 46780091578,
+  "phoneDarkArtifact": {
+    "id": 15559330298,
+    "sha256": "f36115fcda73b6109d68a5eb2560b078854110469119c3a91660144bc4b60613",
+    "successfulCasesBeforeFailure": 472
+  },
+  "fix": "Render source-question readers beside the player for independently scored language tasks; keep transcript/scheme types hidden and existing Music/French placement intact.",
+  "validation": {
+    "tests": 38,
+    "files": 6,
+    "configuredTestTypes": "PASS",
+    "changedFileLint": "PASS",
+    "log": "/tmp/serving-listening-question-checks.log"
+  },
+  "sourceData": "No authored/generated card fields change.",
+  "pending": [
+    "Current approved-frame replay of Russian/Arabic following the failed full555 baseline",
+    "Latest-head required CI",
+    "Production verification"
+  ]
+}
