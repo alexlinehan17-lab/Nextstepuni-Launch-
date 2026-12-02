@@ -956,7 +956,7 @@ def content_hash(subject):
             names += ['answers.ts']
         if subject == 'politics-and-society':
             # Scheme lines the lifted block lost are restored from the PDF at load.
-            names += ['corrections.ts', 'corrections.json']
+            names += ['corrections.ts', 'corrections.json', 'ownQuestions.ts', 'ownQuestions.json']
         if subject == 'irish':
             # Every manifest factory.ts imports, so a card gutted inside a
             # reviewed component file trips the pin too; listening/reading

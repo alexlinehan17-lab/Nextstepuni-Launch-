@@ -1,0 +1,112 @@
+{
+  "base": "87f2b6cfa0bf826ab27531689c31ca1a848ee56b",
+  "source": "9985d7c5516d2faa63866ec30c251a94d7f1d094",
+  "qa": "628cd15e8ecb87b3af315025874cefffa2171587",
+  "cards": 1284,
+  "allIdsAndOrderExact": true,
+  "otherFullObjectsUnchanged": 1281,
+  "allThreeFullObjectsEqualReviewedSourceAndQa": true,
+  "allOtherAuthoredObjectsAndCorrectionEntriesExact": true,
+  "changes": [
+    {
+      "cardId": "dcg-2017-hl-c5a-7",
+      "fields": [
+        "questionFigure",
+        "practiceFocus",
+        "sourceMaterial",
+        "additionalSourceMaterials"
+      ],
+      "beforeSha256": "92cddf438d56d6dc685854181b7b6045dc643c7736821a17f5e672c28f44a835",
+      "afterSha256": "9e3f0e953b7c41c587a3275116954256b3095503567d1af640aec39dfc7230ab"
+    },
+    {
+      "cardId": "dcg-2024-hl-c2d",
+      "fields": [
+        "questionFigure",
+        "sourceMaterial",
+        "additionalSourceMaterials"
+      ],
+      "beforeSha256": "c67c7f60e3c48f61ffff69747ac68e39baa79ecfa4507787cc4fdc52f655589f",
+      "afterSha256": "df809a214e1334d44167d0dd63990ee97e423c1aa80362dc216a0c93d99f2b39"
+    },
+    {
+      "cardId": "dcg-2018-ol-a4a",
+      "fields": [
+        "tariffModel",
+        "totalMarks",
+        "rows",
+        "questionFigure",
+        "sourceMaterial",
+        "additionalSourceMaterials"
+      ],
+      "beforeSha256": "a283891a2d01cd385d649c807fe0dfa5c177ad6c5e5a548b95f17a50bfe2b1a6",
+      "afterSha256": "7ef940100ddc7ef21f29fe51f9dbbc95d1514cfe84ad1757a1c4ee4f5067e062"
+    }
+  ],
+  "previousContentHash": "5c9495ca47f289d4",
+  "contentHash": "5ffc5613cac34da1",
+  "scoringCorrection": "2018 Ordinary A4(a) is 15 = 8+3+2+2; the former extra 2 presentation marks belong to the whole question. All original component rows and published wording retained.",
+  "visualReceipt": "dcg-own-visual-review-20261202.json",
+  "checks": {
+    "tests": 448,
+    "suites": 7,
+    "configuredTestTypes": true,
+    "scopedLint": true,
+    "javascriptSyntax": true,
+    "sourceReplay": true,
+    "logs": {
+      "tests": {
+        "path": "/tmp/markbank-dcg-release-tests.log",
+        "sha256": "1bf5b53e9bd4e33bde7093edeaa6885f8ff55275a30d0ed75e41fd41865b8ba6"
+      },
+      "configuredTypes": {
+        "path": "/tmp/markbank-dcg-release-types.log",
+        "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+      },
+      "lint": {
+        "path": "/tmp/markbank-dcg-release-lint.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "originalSources": {
+        "path": "/tmp/markbank-dcg-release-source.log",
+        "sha256": "24ff28dfe2be22112ff670421b07e1b9224586b1a76152c476710fa266af2b6d"
+      },
+      "canonicalBuild": {
+        "path": "/tmp/markbank-dcg-release-build2.log",
+        "sha256": "efb32c33e19fe2c86b82d83c735b900fde0385096209a91e1938b2cc973dd664"
+      },
+      "preservation": {
+        "path": "/tmp/markbank-dcg-release-preservation2.log",
+        "sha256": "5308b8269d4dad7e4b295b4a6a6a34b60e0b2135c883950de223ffd0326891a4"
+      },
+      "firstTestFailure": {
+        "path": "/tmp/markbank-dcg-release-tests-first.log",
+        "sha256": "4fda4e0770ee5f0f677f1f0718abac7c37393cfb5e0648b53520262c9abd6b4b"
+      },
+      "diskGuard": {
+        "path": "/tmp/markbank-dcg-release-checks2.log",
+        "sha256": "9f477d396457f308999d22ef10fbc15a2f9331a314916d4716003b83b72bc246"
+      },
+      "firstProofFailure": {
+        "path": "/tmp/markbank-dcg-release-preservation.log",
+        "sha256": "0db610db00367e42ff61b0567baa76ccc8890430c2b42950dec0c0ac1f01b0cd"
+      },
+      "rebuild": {
+        "path": "/tmp/markbank-dcg-release-rebuild.log",
+        "sha256": "efb32c33e19fe2c86b82d83c735b900fde0385096209a91e1938b2cc973dd664"
+      }
+    },
+    "initialFailures": "The generator omitted existing practiceFocus metadata; preserved that optional field without runtime changes. The historical whole-question guard wrongly assigned Presentation2 to the independently priced2018(a)task; the narrow assertion now accounts for it only at whole-question level and rejects stale task claims.8GiBguard stopped the first rerun;1.16GBof byte-exact Git-restorable completed own checkouts was reclaimed; no changed/untracked/source evidence removed.",
+    "canonicalRebuildByteExact": true
+  },
+  "live": false,
+  "checkedAt": "2026-12-02T17:13:33.354115+00:00",
+  "builderImpact": {
+    "authoredObjectsScanned": 69846,
+    "existingAuthoredPracticeFocus": 0,
+    "explicitCorrectionPracticeFocus": [
+      "dcg-2017-hl-c5a-7"
+    ],
+    "runtimeAndTypeSupportAlreadyOnMain": true
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "at": "2026-12-02T21:58:45.818Z",
+  "base": "d035d854aa86ca4ea223fa2be41b0b92b8cedcf2",
+  "qaHead": "3d149a772cd4b4f3911394088e1ab9e7a25cf837",
+  "method": "Execute actual bundled generated modules from exact historical Git inputs, release working tree and unchanged approved-QA application. No source mutation.",
+  "cards": 2812,
+  "unchangedFullObjects": 2800,
+  "changes": [
+    {
+      "id": "dcg-2017-hl-c5a-7",
+      "beforeSha256": "92cddf438d56d6dc685854181b7b6045dc643c7736821a17f5e672c28f44a835",
+      "afterSha256": "9e3f0e953b7c41c587a3275116954256b3095503567d1af640aec39dfc7230ab",
+      "fields": [
+        "questionFigure",
+        "practiceFocus",
+        "sourceMaterial",
+        "additionalSourceMaterials"
+      ]
+    },
+    {
+      "id": "dcg-2024-hl-c2d",
+      "beforeSha256": "c67c7f60e3c48f61ffff69747ac68e39baa79ecfa4507787cc4fdc52f655589f",
+      "afterSha256": "df809a214e1334d44167d0dd63990ee97e423c1aa80362dc216a0c93d99f2b39",
+      "fields": [
+        "questionFigure",
+        "sourceMaterial",
+        "additionalSourceMaterials"
+      ]
+    },
+    {
+      "id": "dcg-2018-ol-a4a",
+      "beforeSha256": "a283891a2d01cd385d649c807fe0dfa5c177ad6c5e5a548b95f17a50bfe2b1a6",
+      "afterSha256": "7ef940100ddc7ef21f29fe51f9dbbc95d1514cfe84ad1757a1c4ee4f5067e062",
+      "fields": [
+        "tariffModel",
+        "totalMarks",
+        "rows",
+        "questionFigure",
+        "sourceMaterial",
+        "additionalSourceMaterials"
+      ]
+    },
+    {
+      "id": "lcvp-2020-cl-b1",
+      "beforeSha256": "553962c42439ff0ef4937ed990f0f439c67c0bffc4650799d410986d33407d8f",
+      "afterSha256": "6659746c433b720dff0108310605d8a4e809e93559833cd25ae72eb75307507e",
+      "fields": [
+        "stem",
+        "rows",
+        "sourceMaterial",
+        "additionalSourceMaterials"
+      ]
+    },
+    {
+      "id": "lcvp-2021-cl-c6d",
+      "beforeSha256": "47315e589624cbfe3497b0614c9bffc25c5cfacbe394722e9198dd4fb461ad58",
+      "afterSha256": "a3763194cd1787a8d463838de0e12fccdac9fbe657dcbbc51eb37e5dc17a59bb",
+      "fields": [
+        "rows",
+        "sourceMaterial",
+        "additionalSourceMaterials"
+      ]
+    },
+    {
+      "id": "lcvp-2023-cl-a6",
+      "beforeSha256": "0fa13a8d1f780c7ddffe8a42f6ee52c8bfe3c270eff8cdc65c20973d3f4fddf9",
+      "afterSha256": "698802f671e58ee46674455cb1a72320eec8745d99e0a368d5f85ad108be17de",
+      "fields": [
+        "rows",
+        "sourceMaterial",
+        "additionalSourceMaterials",
+        "answerPresentation"
+      ]
+    },
+    {
+      "id": "lcvp-2026-cl-a6",
+      "beforeSha256": "d3c2b60fc45ccfb6f312460ee563bacd5c7bfdbe309543ea9223e968b588d7e9",
+      "afterSha256": "566ed164c3cb3afea312e41c33f4cbe889f71412df75bcf9e49cf5e3db0a4499",
+      "fields": [
+        "sourceMaterial",
+        "additionalSourceMaterials"
+      ]
+    },
+    {
+      "id": "politics-2020-hl-q4",
+      "beforeSha256": "e1265c32879ad7f73f1101e6df2bf51481f35df12496b906be26459670189079",
+      "afterSha256": "d07724c33290b24e4973f46d5c8f81cfb742410eab895967fabf000f2f3889ae",
+      "fields": [
+        "questionText",
+        "sourceMaterial",
+        "rubric",
+        "additionalSourceMaterials"
+      ]
+    },
+    {
+      "id": "politics-2021-hl-q2-e",
+      "beforeSha256": "557c8198982c39da3be0fb9a9ee5530c55bdd1d5b1dc060d2f4e3d5da85efba9",
+      "afterSha256": "e6e3cbeb4a53c9a1646355808953eff40f89ad72c77301fe258f277d9f4ff5ea",
+      "fields": [
+        "questionText",
+        "sourceMaterial",
+        "rubric",
+        "additionalSourceMaterials"
+      ]
+    },
+    {
+      "id": "politics-2026-hl-q3-a",
+      "beforeSha256": "1b60d5031fda15a45439b970c9468f1e6726fe0b672bbb6062f3d3b47ec59939",
+      "afterSha256": "b049713fdbbe32996a11d726af89a7f708ff565edcf2e64946bc07289178d654",
+      "fields": [
+        "questionText",
+        "sourceMaterial",
+        "rubric",
+        "additionalSourceMaterials"
+      ]
+    },
+    {
+      "id": "politics-2018-ol-q1-e-i",
+      "beforeSha256": "11232864cbae84144ed8bfd35475546bcabe426f09d046a99eccd0d48b90d735",
+      "afterSha256": "0fa468b3a670e96599fb060a7d3f04502cbc6ed6e909e5dc1bbf59fbab51d395",
+      "fields": [
+        "stem",
+        "sourceMaterial",
+        "rubric",
+        "additionalSourceMaterials"
+      ]
+    },
+    {
+      "id": "politics-2024-ol-q3-e",
+      "beforeSha256": "2ebbd536b60f0e2ba16844b72ae85bfb2fa8e58f6713496f5833acc2996d2b0f",
+      "afterSha256": "de135383ca4e604765b38d4929d38eaed5da657095ba9b90fabefc597191f391",
+      "fields": [
+        "questionText",
+        "sourceMaterial",
+        "rubric",
+        "additionalSourceMaterials"
+      ]
+    }
+  ],
+  "decks": [
+    {
+      "name": "dcgHigher",
+      "cards": 767,
+      "unchangedFullObjects": 765,
+      "allIdsOrderExact": true,
+      "sha256": "4f2203d27c6f7fa62fb82181eb53722d9c872354f4a1aa66b91da8f36ac5da57"
+    },
+    {
+      "name": "dcgOrdinary",
+      "cards": 517,
+      "unchangedFullObjects": 516,
+      "allIdsOrderExact": true,
+      "sha256": "eca76ecb19ad74357c518837296d56b5e85b610ef3556f51663d72078c8f1c55"
+    },
+    {
+      "name": "lcvp",
+      "cards": 905,
+      "unchangedFullObjects": 901,
+      "allIdsOrderExact": true,
+      "sha256": "c1330cd56de99e8e5d3fff0b099408663ef07e0b74e6182081325120a7030cbc"
+    },
+    {
+      "name": "politicsHigher",
+      "cards": 263,
+      "unchangedFullObjects": 260,
+      "allIdsOrderExact": true,
+      "sha256": "0a0ba453db2669815e89d8ff59d3fad2353a2c7eef9292a2d70ba27ffe45e21a"
+    },
+    {
+      "name": "politicsOrdinary",
+      "cards": 360,
+      "unchangedFullObjects": 358,
+      "allIdsOrderExact": true,
+      "sha256": "d52d2ecb9b8a11f2d4f454cc8c626d2a1e75fba82af70c0296181906e0bc9855"
+    }
+  ],
+  "allTwelveObjectsEqualActualQa": true,
+  "visualAcceptance": "Separate actual screenshot review remains required.",
+  "live": false
+}

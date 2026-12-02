@@ -1,0 +1,3502 @@
+{
+  "at": "2026-12-02T18:30:57.197632+00:00",
+  "sourceBase": "f3526dc3db913719568dcdb0fabdbbb8b5e11cf4",
+  "scope": [
+    "politics-2018-ol-q1-e-i",
+    "politics-2020-hl-q4",
+    "politics-2021-hl-q2-e",
+    "politics-2024-ol-q3-e",
+    "politics-2026-hl-q3-a"
+  ],
+  "authoredInputSha256": "259d6f10a159ef7bd4ba61a1f43770a725af5d4d7df45993e005251dd88bf461",
+  "publishedOriginals": {
+    "at": "2026-12-02T18:26:39.120928+00:00",
+    "records": [
+      {
+        "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fpolitics-and-society%2F2018%2Fpaper%2FLC568GLP000EV.pdf?alt=media",
+        "status": 200,
+        "bytes": 2559559,
+        "sha256": "23deffa1bcea9a4a4468d8bfa79a35ae8d795bea660f2902d846176182dccd09",
+        "matchesOriginal": true
+      },
+      {
+        "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fpolitics-and-society%2F2018%2Fscheme%2FLC568GLP000EV.pdf?alt=media",
+        "status": 200,
+        "bytes": 754516,
+        "sha256": "90f365e40e8c5bd51d6f3aa56f2c3453e60098ce30eac734fe57260756fd16b0",
+        "matchesOriginal": true
+      },
+      {
+        "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fpolitics-and-society%2F2020%2Fpaper%2FLC568ALP000EV.pdf?alt=media",
+        "status": 200,
+        "bytes": 1215495,
+        "sha256": "a0a57bbd25c0cbd670c746adae24649937b55cb25e2f9237234cf9617a7acd01",
+        "matchesOriginal": true
+      },
+      {
+        "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fpolitics-and-society%2F2020%2Fscheme%2FLC568ALP000EV.pdf?alt=media",
+        "status": 200,
+        "bytes": 341691,
+        "sha256": "e809a9218f94e79ec6fefd6d4269e96e230788304c6be087c86b21de44e4ced6",
+        "matchesOriginal": true
+      },
+      {
+        "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fpolitics-and-society%2F2021%2Fpaper%2FLC568ALP000EV.pdf?alt=media",
+        "status": 200,
+        "bytes": 1894347,
+        "sha256": "6dc0db7ea810596789db7647082f0265b7b4c4d76976e2970de68a8c473890c9",
+        "matchesOriginal": true
+      },
+      {
+        "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fpolitics-and-society%2F2021%2Fscheme%2FLC568ALP000EV.pdf?alt=media",
+        "status": 200,
+        "bytes": 395619,
+        "sha256": "fc1fc5b74249fd09aa20aca5790b49acb1dd922f660c6cb53e5fc5d2c5a0b9d9",
+        "matchesOriginal": true
+      },
+      {
+        "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fpolitics-and-society%2F2024%2Fpaper%2FLC568GLP000EV.pdf?alt=media",
+        "status": 200,
+        "bytes": 1808345,
+        "sha256": "58a780c6c5f5cdea30e940cb604011422708c18a1067fc7896e2f3394624e6a6",
+        "matchesOriginal": true
+      },
+      {
+        "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fpolitics-and-society%2F2024%2Fscheme%2FLC568GLP000EV.pdf?alt=media",
+        "status": 200,
+        "bytes": 436431,
+        "sha256": "b9ca7e7a25b97e9c1cb3d8093650700e28a04a1190c3802410363a65b9dc1058",
+        "matchesOriginal": true
+      },
+      {
+        "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fpolitics-and-society%2F2026%2Fpaper%2FLC568ALP000EV.pdf?alt=media",
+        "status": 200,
+        "bytes": 1476681,
+        "sha256": "7f82c291093ea553fd63845bbfaafc14c0ad64da6595d34e2dedf935827689a2",
+        "matchesOriginal": true
+      },
+      {
+        "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fpolitics-and-society%2F2026%2Fscheme%2FLC568ALP000EV.pdf?alt=media",
+        "status": 200,
+        "bytes": 625170,
+        "sha256": "c0146a99996fbe14a811209ef54c85990ea0744307f2f3a9655bdca2a2fce02e",
+        "matchesOriginal": true
+      }
+    ]
+  },
+  "originalPages": {
+    "at": "2026-12-02T18:15:35.818337+00:00",
+    "records": [
+      {
+        "path": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/exampapers/2018/LC568GLP000EV.pdf",
+        "sha256": "23deffa1bcea9a4a4468d8bfa79a35ae8d795bea660f2902d846176182dccd09",
+        "pages": 28,
+        "rendered": [
+          {
+            "page": 3,
+            "path": "/tmp/markbank-politics-source-20261202/2018-GL-exampapers-03.png",
+            "sha256": "5cb85069471f9624c6885c2e5a0465518c43fc6268ee982ef4630f96bade1478",
+            "actuallyViewed": true
+          },
+          {
+            "page": 4,
+            "path": "/tmp/markbank-politics-source-20261202/2018-GL-exampapers-04.png",
+            "sha256": "653d86954701f054079a058e13b43bfd2dc98b2cee9d608f692ab593ca5763d9",
+            "actuallyViewed": true
+          }
+        ]
+      },
+      {
+        "path": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/markingschemes/2018/LC568GLP000EV.pdf",
+        "sha256": "90f365e40e8c5bd51d6f3aa56f2c3453e60098ce30eac734fe57260756fd16b0",
+        "pages": 20,
+        "rendered": [
+          {
+            "page": 3,
+            "path": "/tmp/markbank-politics-source-20261202/2018-GL-markingschemes-03.png",
+            "sha256": "0cd6487c5bb0deb6c60657b707facd97fb1de2bdda5aee4c8046050bc55fe97f",
+            "actuallyViewed": true
+          },
+          {
+            "page": 5,
+            "path": "/tmp/markbank-politics-source-20261202/2018-GL-markingschemes-05.png",
+            "sha256": "ba27535053de096e5ca68f37ec43d5dc57712dbc79e604a11e8012fa2afb5f4f",
+            "actuallyViewed": true
+          },
+          {
+            "page": 4,
+            "path": "/tmp/markbank-politics-source-20261202/2018-GL-markingschemes-04.png",
+            "sha256": "deab25975819300b8f9040fec5e9341bb91c59dd3365ee6b1302ec0df0bfd16b",
+            "actuallyViewed": true
+          }
+        ]
+      },
+      {
+        "path": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/exampapers/2020/LC568ALP000EV.pdf",
+        "sha256": "a0a57bbd25c0cbd670c746adae24649937b55cb25e2f9237234cf9617a7acd01",
+        "pages": 24,
+        "rendered": [
+          {
+            "page": 12,
+            "path": "/tmp/markbank-politics-source-20261202/2020-AL-exampapers-12.png",
+            "sha256": "2593fde4f0cb81b968109b0ff59d22fa7705e3751f965f1c81e7c811246ce67a",
+            "actuallyViewed": true
+          }
+        ]
+      },
+      {
+        "path": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/markingschemes/2020/LC568ALP000EV.pdf",
+        "sha256": "e809a9218f94e79ec6fefd6d4269e96e230788304c6be087c86b21de44e4ced6",
+        "pages": 13,
+        "rendered": [
+          {
+            "page": 3,
+            "path": "/tmp/markbank-politics-source-20261202/2020-AL-markingschemes-03.png",
+            "sha256": "b4f5a99ab0996c73fc1d4427206e3f2277ac06aa77084b237ac14650283dacd4",
+            "actuallyViewed": true
+          },
+          {
+            "page": 9,
+            "path": "/tmp/markbank-politics-source-20261202/2020-AL-markingschemes-09.png",
+            "sha256": "19f5db33cf528b55d1e17c72363edd96a7d28ca49905ed034ea7f786b9df8ed8",
+            "actuallyViewed": true
+          },
+          {
+            "page": 10,
+            "path": "/tmp/markbank-politics-source-20261202/2020-AL-markingschemes-10.png",
+            "sha256": "41086fbb4b30a5fe7f82e61b1569261384c7994f6c2b9d03f14ae04488804d5a",
+            "actuallyViewed": true
+          },
+          {
+            "page": 11,
+            "path": "/tmp/markbank-politics-source-20261202/2020-AL-markingschemes-11.png",
+            "sha256": "5df3f1cb207ade772e94218252e27817860aa939fb0a3ca6eb51c634e0df83a2",
+            "actuallyViewed": true
+          }
+        ]
+      },
+      {
+        "path": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/exampapers/2021/LC568ALP000EV.pdf",
+        "sha256": "6dc0db7ea810596789db7647082f0265b7b4c4d76976e2970de68a8c473890c9",
+        "pages": 28,
+        "rendered": [
+          {
+            "page": 8,
+            "path": "/tmp/markbank-politics-source-20261202/2021-AL-exampapers-08.png",
+            "sha256": "4f7539fdb82ea58c269542cc6359b701cd3cceac153920f635184952d6f1b3e1",
+            "actuallyViewed": true
+          },
+          {
+            "page": 9,
+            "path": "/tmp/markbank-politics-source-20261202/2021-AL-exampapers-09.png",
+            "sha256": "c281ea9341dfe77a6e660822abd099715a01f469049e0f2a969e8075d4c9c8ae",
+            "actuallyViewed": true
+          },
+          {
+            "page": 11,
+            "path": "/tmp/markbank-politics-source-20261202/2021-AL-exampapers-11.png",
+            "sha256": "25ae59adb8c345f5c0eade71a2c46530407614fe1ca07b8d164354c00bebb8cc",
+            "actuallyViewed": true
+          }
+        ]
+      },
+      {
+        "path": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/markingschemes/2021/LC568ALP000EV.pdf",
+        "sha256": "fc1fc5b74249fd09aa20aca5790b49acb1dd922f660c6cb53e5fc5d2c5a0b9d9",
+        "pages": 16,
+        "rendered": [
+          {
+            "page": 3,
+            "path": "/tmp/markbank-politics-source-20261202/2021-AL-markingschemes-03.png",
+            "sha256": "a6a62b0e76a543ed5001164abc66804d4c3683ec61255ba2ab909c28759baf83",
+            "actuallyViewed": true
+          },
+          {
+            "page": 8,
+            "path": "/tmp/markbank-politics-source-20261202/2021-AL-markingschemes-08.png",
+            "sha256": "bd74b833aebb395baed0f3b4b8dbb3c62958e543d79592cc5f389c54296d90d9",
+            "actuallyViewed": false
+          },
+          {
+            "page": 9,
+            "path": "/tmp/markbank-politics-source-20261202/2021-AL-markingschemes-09.png",
+            "sha256": "bc8f2f39493e2ed583ec8cd0425c102a069bf35f2b453e9248cf940a0771b8d0",
+            "actuallyViewed": true
+          },
+          {
+            "page": 10,
+            "path": "/tmp/markbank-politics-source-20261202/2021-AL-markingschemes-10.png",
+            "sha256": "4b5cbefd79dccdfaefb738a05048895f1b36462a1bc72b4da8774a7ec8324a5a",
+            "actuallyViewed": false
+          }
+        ]
+      },
+      {
+        "path": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/exampapers/2024/LC568GLP000EV.pdf",
+        "sha256": "58a780c6c5f5cdea30e940cb604011422708c18a1067fc7896e2f3394624e6a6",
+        "pages": 28,
+        "rendered": [
+          {
+            "page": 10,
+            "path": "/tmp/markbank-politics-source-20261202/2024-GL-exampapers-10.png",
+            "sha256": "126bd07c8e5c2936033711e7ef6311a017ea04d4ef6199150d5d34f5b257badd",
+            "actuallyViewed": true
+          },
+          {
+            "page": 11,
+            "path": "/tmp/markbank-politics-source-20261202/2024-GL-exampapers-11.png",
+            "sha256": "476477f3f55c67a6a7c414321422d93a169b466cb0221f97dec4506c1f34b05a",
+            "actuallyViewed": false
+          },
+          {
+            "page": 13,
+            "path": "/tmp/markbank-politics-source-20261202/2024-GL-exampapers-13.png",
+            "sha256": "9dced55a4354cb1c46f30cc059ec752793a971f4d1a42066ebd17476e55eee4e",
+            "actuallyViewed": true
+          }
+        ]
+      },
+      {
+        "path": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/markingschemes/2024/LC568GLP000EV.pdf",
+        "sha256": "b9ca7e7a25b97e9c1cb3d8093650700e28a04a1190c3802410363a65b9dc1058",
+        "pages": 21,
+        "rendered": [
+          {
+            "page": 3,
+            "path": "/tmp/markbank-politics-source-20261202/2024-GL-markingschemes-03.png",
+            "sha256": "57bd88ee3526d601cc2a80aae72c4d0b3c9928a79c382e45641eac4e10e25ff4",
+            "actuallyViewed": true
+          },
+          {
+            "page": 10,
+            "path": "/tmp/markbank-politics-source-20261202/2024-GL-markingschemes-10.png",
+            "sha256": "ccbea60614ad0e5d60c74e7dd6a1c6d5843f97202e928a2cf1be5b86ee9e9262",
+            "actuallyViewed": false
+          },
+          {
+            "page": 11,
+            "path": "/tmp/markbank-politics-source-20261202/2024-GL-markingschemes-11.png",
+            "sha256": "7f7dd1d066419d42f7623cc069c0e2854ada18c3e6468884db0e28fff9aa13de",
+            "actuallyViewed": true
+          },
+          {
+            "page": 12,
+            "path": "/tmp/markbank-politics-source-20261202/2024-GL-markingschemes-12.png",
+            "sha256": "fcce3fd3955f909238aa09b14f4bab367792bac15135f5f04a8c431eb156f99c",
+            "actuallyViewed": false
+          }
+        ]
+      },
+      {
+        "path": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/exampapers/2026/LC568ALP000EV.pdf",
+        "sha256": "7f82c291093ea553fd63845bbfaafc14c0ad64da6595d34e2dedf935827689a2",
+        "pages": 28,
+        "rendered": [
+          {
+            "page": 14,
+            "path": "/tmp/markbank-politics-source-20261202/2026-AL-exampapers-14.png",
+            "sha256": "8b44875b65a8ad042c37d8bd7b6952dd82901e19d2084c88504c9205f885dbc6",
+            "actuallyViewed": true
+          }
+        ]
+      },
+      {
+        "path": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/markingschemes/2026/LC568ALP000EV.pdf",
+        "sha256": "c0146a99996fbe14a811209ef54c85990ea0744307f2f3a9655bdca2a2fce02e",
+        "pages": 20,
+        "rendered": [
+          {
+            "page": 3,
+            "path": "/tmp/markbank-politics-source-20261202/2026-AL-markingschemes-03.png",
+            "sha256": "8257bc159fa24ccc07cbf26b0307a72bad033094502e9a8d9e31e0d793728b22",
+            "actuallyViewed": true
+          },
+          {
+            "page": 13,
+            "path": "/tmp/markbank-politics-source-20261202/2026-AL-markingschemes-13.png",
+            "sha256": "f206b95946a20a7132f32d51d23d6597f4578e88b14fec94c1ab88f2f1db641a",
+            "actuallyViewed": true
+          },
+          {
+            "page": 14,
+            "path": "/tmp/markbank-politics-source-20261202/2026-AL-markingschemes-14.png",
+            "sha256": "18b3fff3b75acda3840d78437cfd21604c5d785f06654bd99cc38dc2c8043045",
+            "actuallyViewed": true
+          },
+          {
+            "page": 15,
+            "path": "/tmp/markbank-politics-source-20261202/2026-AL-markingschemes-15.png",
+            "sha256": "ac62a5288d86b1376202b747ba4af0757996d129890e9e622cc08c1cfa8f4c39",
+            "actuallyViewed": true
+          }
+        ]
+      }
+    ]
+  },
+  "ownCrops": {
+    "at": "2026-12-02T18:27:53.520016+00:00",
+    "records": [
+      {
+        "name": "2018-question",
+        "year": 2018,
+        "level": "GL",
+        "kind": "exampapers",
+        "source": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/exampapers/2018/LC568GLP000EV.pdf",
+        "sourceSha256": "23deffa1bcea9a4a4468d8bfa79a35ae8d795bea660f2902d846176182dccd09",
+        "page": 4,
+        "points": [
+          80,
+          561,
+          545,
+          585
+        ],
+        "region": [
+          0.1344040924996134,
+          0.666270783847981,
+          0.9156278801536164,
+          0.6947743467933492
+        ],
+        "text": " \n(i) \nWhat were the top two non‐Irish nationalities recorded in the 2016 census?  \n",
+        "image": "/tmp/markbank-politics-source-20261202/own-crops/2018-question.png",
+        "imageSha256": "6777bc408adeccc4b9df26e835930259ac8e57ce1d152beda8ae01db63eb3be0",
+        "actuallyViewed": true
+      },
+      {
+        "name": "2018-census",
+        "year": 2018,
+        "level": "GL",
+        "kind": "exampapers",
+        "source": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/exampapers/2018/LC568GLP000EV.pdf",
+        "sourceSha256": "23deffa1bcea9a4a4468d8bfa79a35ae8d795bea660f2902d846176182dccd09",
+        "page": 4,
+        "points": [
+          50,
+          245,
+          545,
+          542
+        ],
+        "region": [
+          0.08400255781225839,
+          0.29097387173396677,
+          0.9156278801536164,
+          0.6437054631828979
+        ],
+        "text": "(e) \nExamine the 2016 Census data on migration and diversity in Ireland, and answer the \nquestions that follow.  \n \n  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nPersons arrived to live \nin Ireland in the year \nprior to April 2016 \nMigration and \nDiversity \n53,708 Non Irish \n28,143 Irish \nUp 14.7% since April 2011 \nUp 87.4%   \nsince April 2011 \nup by  \n2.2 years \nup by \n1 year \nup by 3.1 years \nup by 4.1 years \nup by 3.6 years \nDown 1.6%       \nsince April 2011 \n82,346 \n134,838 \n104,784 \n535,475 \n36,552 \n103,113 \n122,515 \n29,186 \n19,933 \n13,640 \n",
+        "image": "/tmp/markbank-politics-source-20261202/own-crops/2018-census.png",
+        "imageSha256": "ce1b6ee31c67274a85b3f9e6fe2d5055a7507ceba6737579be0ee4f8d6ba1cc3",
+        "actuallyViewed": true
+      },
+      {
+        "name": "2018-scheme",
+        "year": 2018,
+        "level": "GL",
+        "kind": "markingschemes",
+        "source": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/markingschemes/2018/LC568GLP000EV.pdf",
+        "sourceSha256": "90f365e40e8c5bd51d6f3aa56f2c3453e60098ce30eac734fe57260756fd16b0",
+        "page": 5,
+        "points": [
+          50,
+          268,
+          545,
+          320
+        ],
+        "region": [
+          0.08398844215690768,
+          0.31832003686815813,
+          0.9154740195102936,
+          0.3800836261112336
+        ],
+        "text": "(e) (i) Top two non-Irish nationalities \n \n \n \n \n \n \n     1 mark\n \n \n \n \n \nBoth non-Irish nationalities must be named  1M \n",
+        "image": "/tmp/markbank-politics-source-20261202/own-crops/2018-scheme.png",
+        "imageSha256": "e964a0864332c8087dcee18e9ff2bf0d4f556cb744958cda863ad426c4fde206",
+        "actuallyViewed": true
+      },
+      {
+        "name": "2018-general",
+        "year": 2018,
+        "level": "GL",
+        "kind": "markingschemes",
+        "source": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/markingschemes/2018/LC568GLP000EV.pdf",
+        "sourceSha256": "90f365e40e8c5bd51d6f3aa56f2c3453e60098ce30eac734fe57260756fd16b0",
+        "page": 3,
+        "points": [
+          50,
+          52,
+          545,
+          372
+        ],
+        "region": [
+          0.08398844215690768,
+          0.061763589243075456,
+          0.9154740195102936,
+          0.44184721535430904
+        ],
+        "text": "In considering this marking scheme, the following should be noted:  \n \n• The detail required in any answer is determined by the context and the manner in which the \nquestion is asked and by the number of marks assigned to the answer in the examination \npaper.  \n \n• Words, expressions or phrases must be correctly used in context and not contradicted, and \nwhere there is evidence of incorrect use or contradiction, the marks may not be awarded.  \n \n• As a general rule, if in doubt about the validity of any answer, examiners must consult their \nadvising examiner before awarding marks.  \n \n• The suggestions, examples etc. in the scheme are not exhaustive and alternative valid answers \netc. are acceptable.  \n \n \nThe procedure for marking consists of:  \n \n \n Careful reading and analysis of all the responses \n \n Allocation of marks to the components according to the agreed scheme.  \n",
+        "image": "/tmp/markbank-politics-source-20261202/own-crops/2018-general.png",
+        "imageSha256": "ca6c4f1ba35e17411b55007e644468f5ee2cb84d1df3a95db696e97299dcd3d6",
+        "actuallyViewed": true
+      },
+      {
+        "name": "2018-section-bonus",
+        "year": 2018,
+        "level": "GL",
+        "kind": "markingschemes",
+        "source": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/markingschemes/2018/LC568GLP000EV.pdf",
+        "sourceSha256": "90f365e40e8c5bd51d6f3aa56f2c3453e60098ce30eac734fe57260756fd16b0",
+        "page": 4,
+        "points": [
+          50,
+          52,
+          545,
+          198
+        ],
+        "region": [
+          0.08398844215690768,
+          0.061763589243075456,
+          0.9154740195102936,
+          0.2351767436563258
+        ],
+        "text": "SECTION A \n \nQuestion 1 \n \n100 marks \n \n15 x 5 marks, with 3 additional marks awarded to each of the first 5 items to which the highest \nmark was awarded, and 2 marks will be awarded to each of the second 5 items to which the \nhighest mark was awarded, equating to [(5 x 8) + (5 x 7) + (5 x 5)].  \n",
+        "image": "/tmp/markbank-politics-source-20261202/own-crops/2018-section-bonus.png",
+        "imageSha256": "1d8622545c8d1d9ff86d652c9a2b57d4c82e1503513b7ff3a50792294ed0da95",
+        "actuallyViewed": true
+      },
+      {
+        "name": "2020-question",
+        "year": 2020,
+        "level": "AL",
+        "kind": "exampapers",
+        "source": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/exampapers/2020/LC568ALP000EV.pdf",
+        "sourceSha256": "a0a57bbd25c0cbd670c746adae24649937b55cb25e2f9237234cf9617a7acd01",
+        "page": 12,
+        "points": [
+          50,
+          650,
+          545,
+          759
+        ],
+        "region": [
+          0.08400255781225839,
+          0.7719714964370546,
+          0.9156278801536164,
+          0.9014251781472684
+        ],
+        "text": "QuesƟon 4                                                                                                                                       (100 marks) \n \nIs the role of TDs elected to the Dáil conﬂicted between legislaƟng on naƟonal issues for the \ncommon good or delivering a personal service to the consƟtuents who have voted for them?  \n \n[Your answer should include contemporary evidence from a national context to support your \nargument.] \n",
+        "image": "/tmp/markbank-politics-source-20261202/own-crops/2020-question.png",
+        "imageSha256": "67f0c0f55445bc05f54844451c1a045c0651edfac57001a32ccbe65dcfe6a709",
+        "actuallyViewed": true
+      },
+      {
+        "name": "2020-process",
+        "year": 2020,
+        "level": "AL",
+        "kind": "markingschemes",
+        "source": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/markingschemes/2020/LC568ALP000EV.pdf",
+        "sourceSha256": "e809a9218f94e79ec6fefd6d4269e96e230788304c6be087c86b21de44e4ced6",
+        "page": 9,
+        "points": [
+          50,
+          49,
+          545,
+          249
+        ],
+        "region": [
+          0.08400255781225839,
+          0.05819477434679335,
+          0.9156278801536164,
+          0.29572446555819476
+        ],
+        "text": "SECTION C \n \n \nMarking the discursive essay: \n \n1. Read the entire essay without allocating any marks. \n \n2. Mark the essay using the marking criteria and total the marks. \n \n3. Review total mark awarded using the grade band descriptors. \n \n4. To finalise the total mark review again using the criteria. \n",
+        "image": "/tmp/markbank-politics-source-20261202/own-crops/2020-process.png",
+        "imageSha256": "f7268d54286cbb2f20dfee6647b8f922fe40095ea671b55d1bf9595d1019006d",
+        "actuallyViewed": true
+      },
+      {
+        "name": "2020-criteria",
+        "year": 2020,
+        "level": "AL",
+        "kind": "markingschemes",
+        "source": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/markingschemes/2020/LC568ALP000EV.pdf",
+        "sourceSha256": "e809a9218f94e79ec6fefd6d4269e96e230788304c6be087c86b21de44e4ced6",
+        "page": 10,
+        "points": [
+          25,
+          29,
+          797,
+          562
+        ],
+        "region": [
+          0.029691211401425176,
+          0.04872148353110986,
+          0.9465558194774347,
+          0.9441887498097843
+        ],
+        "text": "MARKING CRITERIA \n \n \nExcellent \nVery good \nGood \nFair \nWeak \nIntroduction \n(I) \nDirectly addresses, clarifies \nand contextualises the \nissue. \nDirectly addresses and \ncontextualises the issue. \nIssue is reasonably \naddressed with limited \ncontextualisation. \nIssue is vaguely addressed \nwith no contextualisation. \nIssue is vaguely or \ncompletely misunderstood. \n10 marks \n9 - 10 \n7 - 8 \n5 - 6 \n3 - 4 \n0 - 2 \nKnowledge \n(K) \nClear and critical \nunderstanding. \n \nExtensive knowledge of the \nissue. \nA very good logical essay \nbased on a comprehensive \nknowledge and \nunderstanding of the issue. \n \nNo significant omissions or \nerrors. \nA reasonable essay based \non a basic knowledge but \nlimited understanding of \nthe issue. \n \nContains minor omissions \nand errors. \nA confused essay based on \na vague understanding of \nthe issue. \n \nContains major omissions \nand errors. \nA weak essay showing little \nor no knowledge of the \nissue. \n \nInformation may be \nincorrect or contradictory. \n20 marks \n18 - 20 \n14 - 17 \n10 - 13 \n5 - 9 \n0 - 4 \nEvidence \n(E) \nIdentifies and interrogates \nconvincingly a broad range \nof relevant, authoritative \nand credible sources of \nevidence. \nIdentifies and interrogates \na sufficient range of \nrelevant, authoritative and \ncredible evidence. \nIdentifies and interrogates \na limited range of evidence \nwith an over reliance on \nunsubstantiated data. \nEvidence presented is \nsimplistic or confused.  \nEvidence is only vaguely \nrelevant to the topic. \nLittle or no evidence \npresented / evidence is not \nrelevant to the issue. \n20 marks \n18 - 20 \n14 - 17 \n10 - 13 \n5 - 9 \n0 - 4 \nAnalysis & \nSynthesis (A) \nAn excellent argument \nbased on a critical and \nperceptive analysis of the \nevidence. \nA very good argument \nbased on a critical and \nperceptive analysis of the \nevidence. \nA good argument based on \na basic analysis of the \nevidence. \nArgument is flawed with \nlimited evidence of analysis \n/ superficial analysis with \nsignificant inaccuracies. \nArgument is poorly \nconstructed, confused or \nillogical. \n \nAnalysis is poor. \n15 marks \n13 - 15 \n10 - 12 \n7 - 9 \n4 - 6 \n0 - 3 \nEvaluation \n(V) \nComprehensively integrates \ncomparative / alternative \nperspectives. \n \nDraws insightful, \nindependent conclusions & \nconfidently justifies own \nposition. \nVery good integration of \ncomparative /alternative \nperspectives into the \nargument. \n \nDraws very good \nindependent conclusions & \nclearly justifies own position. \nGood integration of \ncomparative / alternate \nviewpoints in to the \nargument. \n \nDraws independent \nconclusions & justifies own \nposition \nLimited comparative / \nalternative perspectives \nand viewpoints. \n \nLimited independent \nconclusions & justification \nof own position \nNo comparative \nperspectives or viewpoints. \n \nNo independent \nconclusions or justification \nof own position \n15 marks \n13 - 15 \n10 - 12 \n7 - 9 \n4 - 6 \n0 - 3 \nCohesion \n(C) \nOrganisation and \nmanagement of views and \nopinions is excellent. \n \nExcellent focus and clarity \nthroughout. \n \nExcellent construction. \nOrganisation and \nmanagement of views and \nopinion is very good. \n \nVery good focus and clarity \nthroughout. \n \nVery good construction. \nOrganisation and \nmanagement of ideas is \nbasic. \n \nReasonable construction \nOrganisation and \nmanagement of ideas is \nlimited and confused \n \nPoor construction. \nEssay lacks structure, \norganisation, coherence, \nfocus, context and clarity. \n20 marks \n18 - 20 \n14 - 17 \n10 - 13 \n5 - 9 \n0 - 4 \n",
+        "image": "/tmp/markbank-politics-source-20261202/own-crops/2020-criteria.png",
+        "imageSha256": "95ac8dee7cf691d50245d98c3225cabd534af42f300ebad1d54dcce1f761ceee",
+        "actuallyViewed": true
+      },
+      {
+        "name": "2020-grades",
+        "year": 2020,
+        "level": "AL",
+        "kind": "markingschemes",
+        "source": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/markingschemes/2020/LC568ALP000EV.pdf",
+        "sourceSha256": "e809a9218f94e79ec6fefd6d4269e96e230788304c6be087c86b21de44e4ced6",
+        "page": 11,
+        "points": [
+          22,
+          29,
+          800,
+          555
+        ],
+        "region": [
+          0.026128266033254157,
+          0.04872148353110986,
+          0.9501187648456056,
+          0.9324283917160681
+        ],
+        "text": "ESSAY GRADE BANDS \n \n \nH1 \n90 - 100 Marks \n \n \nH2 \n80 - 89 Marks \n \nH3 \n70 - 79 Marks \n \nH4 \n60 - 69 Marks \n \nH5 \n50 - 59 Marks \n \nH6 \n40 - 49 Marks \n \nH7 \n30 - 39 Marks \n \nH8 \n0 - 29 Marks \n \nResponse is \ncoherent; well-\nstructured and \nsupported by \nrelevant, accurate \nand varied evidence \nusing comparative \nevidence. \n \nA thorough grasp of \nthe requirements of \nthe task is obvious \nas is understanding \nand independent \nthinking. \n \nEngagement with \nthe topic is in-depth \nand judgements   \nand conclusions    \noffered are \ncomprehensively \njustified. \n \nThis answer exhibits \ndetailed knowledge \nbased on critical \nthinking, deep \ninsight, sharp focus, \naccomplished \nargument and is \nsupported by a \nrange of evidence \nand sources. \n \n \nResponse focuses \nclearly and \ncoherently on the \nquestion posed. \n \nArguments are very \nwell structured and \nunified supported \nby relevant, \naccurate and varied \nevidence. \n \nPoints are very well \norganised and there \nis a very good \ncoherent argument \npresent using \ncomparative \nviewpoints. \n \nThere is very good \ncritical engagement \nwith the topic. \n \nIndependent \njudgements and \nconclusions offered \nhave very \nreasonable \njustification. \n \n \nResponse focuses \nclearly on the \nquestion set. \n \nThe demands of the \nquestion are well \nunderstood. \n \nPoints tend to be \nwell supported by \naccurate and \nrelevant evidence. \n \nPoints are well \norganised and there \nis a coherent \nargument present. \n \nThere is evidence of \ncritical engagement \nwith the topic and \njudgements and \nconclusions offered \nhave reasonable \njustification. \n \n \nResponse shows a \nbasic understanding \nof the question. \n \nResponse \nreasonably \naddresses the \nquestion set. \n \nKnowledge of the \nissue is basic.  \n \nPoints made will be \nrelevant and will be \nsupported by some \nvalid references and \nillustration. \n \nThere may be a \nsense however, that \nsome points are left \nto stand alone and \nare not fully \nintegrated into a \nunified argument. \n \nThere will be some \njudgements and \nindependent \nconclusions offered \nwith limited \njustification. \n \n \nResponse shows \nthat the question is \nreasonably well \nunderstood. \n \nKnowledge of the \nissue is limited and \nanswers make \ntentative points and \nuse limited \nevidence that is \nvalid and \nappropriate. \n \nPoints made are \nlimited and \nevidence is not \ndeveloped into a \nforceful, unified \nargument. \n \nThere is limited \ncritical engagement \nwith the topic \nresulting in answers \nwhich lack an \nintegrated \nindependent \nconclusion. \n \n \nResponse shows \nthat the question is \nonly partially \nunderstood. \n  \nResponse lacks clear \nfocus and will tend \nto wander from the \npoint or from point \nto point. \n \nSummary and \nrepetition often \ntake the place of \ndiscussion. \n \nKnowledge of the \nissue is very limited \nwith very little \nevidence to support \nthe points being \nmade. \n \nThere is very limited \nor no critical \nengagement with \nthe topic. \n \nJudgements and \nconclusions offered \nare vague or \npersonal with very \nlimited justification. \n \nRe-reading may be \nnecessary to \ndiscover meaning. \n \n \nResponse shows \nthat the question \nhas been partially \nunderstood and the \nresponse is poorly \nfocused. \n \nA few valid points \nmay be stated but \nnot purposely linked \nto make an \nargument and there \nis no evidence to \nsupport any of the \npoints made. \n \nThere is no \nevidence of critical \nengagement with \nthe topic. \n \nThe candidate has \nnot formed a \njudgement, drawn \nindependent \nconclusions or \noffered justification \nfor their own \nopinion or position. \n \n \nResponse shows \nthat the question \nwill be very poorly \nunderstood or \ncompletely \nmisunderstood. \n \nA very poor answer \nwhich, at best, \noffers only \nfragmented pieces \nof information with \nlittle or no relevant \npoints. \n \nNo relevant \narguments offered \nor evidence to \nsupport any claims \nmade. \n \nResponse is very \npoor and lacks focus \nand the reader is \nconfused. \n \nSome points might \nbe totally inaccurate \nor irrelevant to the \nquestion. \n \n \nNote: Be careful not to penalise skilful brevity, nor to reward unwarranted length. \n",
+        "image": "/tmp/markbank-politics-source-20261202/own-crops/2020-grades.png",
+        "imageSha256": "7b50907d0e7f26cf8cf51df50cbfd3f567ba0aa74b8ffa6ede02f0123c41f3e0",
+        "actuallyViewed": true
+      },
+      {
+        "name": "2020-general",
+        "year": 2020,
+        "level": "AL",
+        "kind": "markingschemes",
+        "source": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/markingschemes/2020/LC568ALP000EV.pdf",
+        "sourceSha256": "e809a9218f94e79ec6fefd6d4269e96e230788304c6be087c86b21de44e4ced6",
+        "page": 3,
+        "points": [
+          50,
+          53,
+          545,
+          367
+        ],
+        "region": [
+          0.08400255781225839,
+          0.06294536817102138,
+          0.9156278801536164,
+          0.4358669833729216
+        ],
+        "text": "In considering this marking scheme, the following should be noted:  \n•\nThe detail required in any answer is determined by the context and the manner in which the\nquestion is asked and by the number of marks assigned to the response in the examination\npaper.\n•\nWords, expressions or phrases must be correctly used in context and not contradicted, and\nwhere there is evidence of incorrect use or contradiction, the marks may not be awarded.\n•\nAs a general rule, if in doubt about the validity of any response, examiners must consult their\nadvising examiner before awarding marks.\n•\nThe suggestions, examples etc. in the scheme are not exhaustive and alternative valid\nresponses etc. are acceptable.\nThe procedure for marking consists of:  \n•\nCareful reading and analysis of all the responses\n•\nAllocation of marks to the components according to the agreed scheme.\n",
+        "image": "/tmp/markbank-politics-source-20261202/own-crops/2020-general.png",
+        "imageSha256": "20ec19a5f108043ed2bd9e154bbf75242d5b9591d4574ccca527e33fa4cccd1b",
+        "actuallyViewed": true
+      },
+      {
+        "name": "2021-question",
+        "year": 2021,
+        "level": "AL",
+        "kind": "exampapers",
+        "source": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/exampapers/2021/LC568ALP000EV.pdf",
+        "sourceSha256": "6dc0db7ea810596789db7647082f0265b7b4c4d76976e2970de68a8c473890c9",
+        "page": 11,
+        "points": [
+          50,
+          293,
+          545,
+          326
+        ],
+        "region": [
+          0.08400255781225839,
+          0.3479809976247031,
+          0.9156278801536164,
+          0.38717339667458434
+        ],
+        "text": "(e) \nWhat conclusion can be drawn from the fact that ‘news organisaƟons’ and the ‘naƟonal \ngovernment’ have the same levels of trust (59%) from those surveyed?   \n",
+        "image": "/tmp/markbank-politics-source-20261202/own-crops/2021-question.png",
+        "imageSha256": "2bb9464e1466560359566b00f925ca772d6d0699af39a9fae87d2506c15feaff",
+        "actuallyViewed": true
+      },
+      {
+        "name": "2021-document-a",
+        "year": 2021,
+        "level": "AL",
+        "kind": "exampapers",
+        "source": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/exampapers/2021/LC568ALP000EV.pdf",
+        "sourceSha256": "6dc0db7ea810596789db7647082f0265b7b4c4d76976e2970de68a8c473890c9",
+        "page": 8,
+        "points": [
+          50,
+          115,
+          545,
+          758
+        ],
+        "region": [
+          0.08400255781225839,
+          0.13657957244655583,
+          0.9156278801536164,
+          0.9002375296912114
+        ],
+        "text": "Document A: Reuters Institute Digital News Report 2020.   \n \nMuch of the data in this annual publication was collected before the coronavirus hit many \nof the countries featured in the survey.  However, Reuters repeated key parts of the \nsurvey in six countries (UK, USA, Germany, Spain, South Korea, and Argentina) in early \nApril 2020. These responses show increased consumption of traditional sources of news, \nespecially television, but also some online news sources.  \n  \nYouGov (commissioned by Reuters Institute for the Study of Journalism) conducted an online survey \nusing something called Active Sampling to understand the impact of the novel coronavirus on the use \nof media in six countries.  Sample sizes were approximately 2,000 in the UK and Germany, and 1,000 \nelsewhere.  Samples in each country were assembled using nationally representative quotas for age, \ngender, region, and education.  Anyone who said that they had not consumed any news in the past \nmonth, were filtered out in order to ensure that irrelevant responses didn’t adversely affect data \nquality.  This category averaged around 3%.  \n \nYouGov conducts its public opinion surveys online using Active Sampling and over the last fifteen \nyears, have carefully recruited a panel of over one million British adults and over 6 million people \nworldwide to take part in their surveys.  These panels are large enough to enable YouGov to select \nnationally representative samples that reflect the actual breakdown of the population on the key \ndemographics. With Active Sampling only the relevant sample selected has access to the questionnaire \nvia their username and password, and respondents can only ever answer each survey once. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nScienƟsts, doctors\nNaƟonal health organisaƟons\nGlobal health organisaƟons\nNews organisaƟons\nThe naƟonal government\n Ordinary people I know personally\n Individual poliƟcians\nOrdinary people that I do not know personally\nSearch engines (e.g. Google, Bing)\nVideo sites (e.g. YouTube, Vimeo)\nSocial media (e.g. Facebook, TwiƩer)\nMessaging apps (e.g. WhatsApp, Facebook Messenger)\nQ. How trustworthy would you say news and information about corona virus COVID-19 from the following is?  \n             83%        5% \n \n        76%             9% \n \n                                         73%             12% \n \n              59%                      18% \n \n              59%                      23% \n \n                    43%                                  21% \n \n               35%                                       35% \n \n  17%                                                    45% \n \n \n                      45%                                18% \n \n           29%                                           34% \n \n         26%                                             40% \n \n24%\n40%\n      Trust        Neither/don’t know          Don’t  trust \nTRUST IN DIFFERENT SOURCES OF \nNEWS AND INFORMATION ABOUT \nCORONAVIRUS (APRIL 2020) – \nAVERAGE OF SIX COUNTRIES \n",
+        "image": "/tmp/markbank-politics-source-20261202/own-crops/2021-document-a.png",
+        "imageSha256": "8b20876b667c1137856e6a795d63fb80bdc68dd033581ed5dd2e87a8b12394c4",
+        "actuallyViewed": true
+      },
+      {
+        "name": "2021-scheme",
+        "year": 2021,
+        "level": "AL",
+        "kind": "markingschemes",
+        "source": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/markingschemes/2021/LC568ALP000EV.pdf",
+        "sourceSha256": "fc1fc5b74249fd09aa20aca5790b49acb1dd922f660c6cb53e5fc5d2c5a0b9d9",
+        "page": 9,
+        "points": [
+          50,
+          59,
+          545,
+          186
+        ],
+        "region": [
+          0.08400255781225839,
+          0.07007125890736342,
+          0.9156278801536164,
+          0.2209026128266033
+        ],
+        "text": "(e)\nWhat conclusion can be drawn from the fact that ‘news organisations’ and the ‘national\ngovernment’ have the same levels of trust (59%) from those surveyed?\n20 marks \nVery good \n16 - 20M \nindependent, insightful conclusion \nGood \n11 - 15M \nrelevant conclusion lacking insight \nFair \n  6 - 10M \nlimited conclusion, lacking clarity \nWeak \n  0 - 5M \ncontradictory or confused. \n",
+        "image": "/tmp/markbank-politics-source-20261202/own-crops/2021-scheme.png",
+        "imageSha256": "504a7996e69edca5cadbf70378f53d1074d9522c6b89feff8e90db41cc5bcf8a",
+        "actuallyViewed": true
+      },
+      {
+        "name": "2021-general",
+        "year": 2021,
+        "level": "AL",
+        "kind": "markingschemes",
+        "source": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/markingschemes/2021/LC568ALP000EV.pdf",
+        "sourceSha256": "fc1fc5b74249fd09aa20aca5790b49acb1dd922f660c6cb53e5fc5d2c5a0b9d9",
+        "page": 3,
+        "points": [
+          50,
+          60,
+          545,
+          365
+        ],
+        "region": [
+          0.08400255781225839,
+          0.07125890736342043,
+          0.9156278801536164,
+          0.4334916864608076
+        ],
+        "text": "•\nThe detail required in any answer is determined by the context and the manner in which the\nquestion is asked and by the number of marks assigned to the response in the examination\npaper.\n•\nWords, expressions or phrases must be correctly used in context and not contradicted, and\nwhere there is evidence of incorrect use or contradiction, the marks may not be awarded.\n•\nAs a general rule, if in doubt about the validity of any response, examiners must consult their\nadvising examiner before awarding marks.\n•\nThe suggestions, examples etc. in the scheme are not exhaustive and alternative valid\nresponses etc. are acceptable.\nThe procedure for marking consists of:  \n•\nCareful reading and analysis of all the responses\n•\nAllocation of marks to the components according to the agreed scheme.\n",
+        "image": "/tmp/markbank-politics-source-20261202/own-crops/2021-general.png",
+        "imageSha256": "022c663f343c2114abeb1539fbbd8ba790b5de8b9e76b7f3b07fac1fa9dc75bd",
+        "actuallyViewed": true
+      },
+      {
+        "name": "2024-question",
+        "year": 2024,
+        "level": "GL",
+        "kind": "exampapers",
+        "source": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/exampapers/2024/LC568GLP000EV.pdf",
+        "sourceSha256": "58a780c6c5f5cdea30e940cb604011422708c18a1067fc7896e2f3394624e6a6",
+        "page": 13,
+        "points": [
+          50,
+          595,
+          545,
+          628
+        ],
+        "region": [
+          0.08400255781225839,
+          0.7066508313539193,
+          0.9156278801536164,
+          0.7458432304038005
+        ],
+        "text": "(e)     What can you learn from the evidence in Document A about the real‐life experiences of   \npeople living in poverty? \n",
+        "image": "/tmp/markbank-politics-source-20261202/own-crops/2024-question.png",
+        "imageSha256": "9d670739d145a74764141aefb0711e0076f206ca3d934abae475435b9c72308c",
+        "actuallyViewed": true
+      },
+      {
+        "name": "2024-document-a",
+        "year": 2024,
+        "level": "GL",
+        "kind": "exampapers",
+        "source": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/exampapers/2024/LC568GLP000EV.pdf",
+        "sourceSha256": "58a780c6c5f5cdea30e940cb604011422708c18a1067fc7896e2f3394624e6a6",
+        "page": 10,
+        "points": [
+          50,
+          122,
+          551,
+          747
+        ],
+        "region": [
+          0.08400255781225839,
+          0.14489311163895488,
+          0.9257081870910874,
+          0.8871733966745843
+        ],
+        "text": " \nDocument A: The Cost of Surviving 2022: Proposals for an Equal Ireland, Society of Saint Vincent de Paul \n \n \n \n \nThe Society of St Vincent de Paul (SVP) is the largest voluntary \ncharitable organisation in Ireland. Our focus is on a practical \napproach  to  dealing  with  poverty,  easing  its  effects  on \nindividuals and families by working mainly in person‐to‐person \ncontact.  \n \nIn  addition  to  providing  direct  assistance  to  those  in  need, \ncaring  for  the  homeless,  providing  social  housing,  operating \nholiday homes and other social support activities, the Society \npromotes community self‐sufficiency, helping people to help \nthemselves.  \n \nThe  Society  respects  the  dignity  of  those  who  contact  us, \noffering  help  and  advice  when  sought  while  assisting  them \ntowards  long‐term  self‐sufficiency  in  a  relationship  of \nfriendship, trust and confidentiality. \n \nWhat is the real-life experience of living in poverty? \n \n I'm worried the car might break down or the children will become ill. I'm praying the \nfridge won't break. I don't have enough money to plan for these uncertainties. What will \nI do? I don't like borrowing. \n \n I do as much planning and budgeting as I can. I'm happy if the rent, ESB and food bills are \npaid. I wish I could plan for months ahead…but it's difficult to plan when you're unsure \nabout the basics. \n \n I can't get control, we can't make plans, it's like being in a deep hole, no matter what we \ndo we can’t get out of it. We climb up and fall back in. \n \n The children look for money for school trips. We often have to say no to even five euro, \nwe just don't have it, even though we budget carefully. We have to say, “Sorry we \ncan't”…they are very good kids and we hate that they feel different. \n \n I find life very hard, not being able to pay all my bills and always putting some on the \nlong finger. The stress makes me sick. I’m always worrying knowing that my kids have to \ngo without. \n \nwww.svp.ie/wp‐content/uploads/2023/12/AR‐2022‐Official.pdf  and  www.svp.ie/end‐poverty/key‐facts‐and‐figures/ ‐ Adapted \nOUR RESPONSE IN 2022 \ncalls per day in                 \nthe first three months \nfood vouchers \nrequests for assistance       \nduring winter months \n (November & December) \nrequests for assistance         \nwith education costs \n",
+        "image": "/tmp/markbank-politics-source-20261202/own-crops/2024-document-a.png",
+        "imageSha256": "9ca5363c23232c4d98600365c78f35d18ef916e5645279f2d15ef7692de1bceb",
+        "actuallyViewed": true
+      },
+      {
+        "name": "2024-scheme",
+        "year": 2024,
+        "level": "GL",
+        "kind": "markingschemes",
+        "source": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/markingschemes/2024/LC568GLP000EV.pdf",
+        "sourceSha256": "b9ca7e7a25b97e9c1cb3d8093650700e28a04a1190c3802410363a65b9dc1058",
+        "page": 11,
+        "points": [
+          50,
+          661,
+          545,
+          758
+        ],
+        "region": [
+          0.0839771547695272,
+          0.7852221544134371,
+          0.9153509869878464,
+          0.9004514266949853
+        ],
+        "text": " \n(e) \nWhat can you learn from the evidence in Document A about the real-life experiences of   \npeople living in poverty? \n \n \n \n \n \n \n              15 marks\n \n \n     \n \n \n \n            \n \n  \nVery good explanation \n11 - 15M  \n \n  \nGood explanation \n \n6- 10M  \n \n \n  \n \n \nFair explanation \n \n0 - 5M   \n",
+        "image": "/tmp/markbank-politics-source-20261202/own-crops/2024-scheme.png",
+        "imageSha256": "b35e713b0cf550e511d279be0144496a33a8ef10c0f5b3a9c4a4c0be47e6136d",
+        "actuallyViewed": true
+      },
+      {
+        "name": "2024-general",
+        "year": 2024,
+        "level": "GL",
+        "kind": "markingschemes",
+        "source": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/markingschemes/2024/LC568GLP000EV.pdf",
+        "sourceSha256": "b9ca7e7a25b97e9c1cb3d8093650700e28a04a1190c3802410363a65b9dc1058",
+        "page": 3,
+        "points": [
+          50,
+          54,
+          545,
+          376
+        ],
+        "region": [
+          0.0839771547695272,
+          0.06414825467220213,
+          0.9153509869878464,
+          0.44666192142125927
+        ],
+        "text": " \nIn considering this marking scheme, the following should be noted:  \n \n \n• The detail required in any answer is determined by the context and the manner in which the \nquestion is asked and by the number of marks assigned to the response in the examination \npaper.  \n \n• Words, expressions or phrases must be correctly used in context and not contradicted, and \nwhere there is evidence of incorrect use or contradiction, the marks may not be awarded.  \n \n• As a general rule, if in doubt about the validity of any response, examiners must consult their \nadvising examiner before awarding marks.  \n \n• The suggestions, examples etc. in the scheme are not exhaustive and alternative valid \nresponses etc. are acceptable.  \n \n \nThe procedure for marking consists of:  \n \n \n• Careful reading and analysis of all the responses \n \n• Allocation of marks to the components according to the agreed scheme.  \n",
+        "image": "/tmp/markbank-politics-source-20261202/own-crops/2024-general.png",
+        "imageSha256": "fe71046c665ab05ab84ffa010e7fb5031132cd0bcdc09f6594f715de077748bd",
+        "actuallyViewed": true
+      },
+      {
+        "name": "2026-question",
+        "year": 2026,
+        "level": "AL",
+        "kind": "exampapers",
+        "source": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/exampapers/2026/LC568ALP000EV.pdf",
+        "sourceSha256": "7f82c291093ea553fd63845bbfaafc14c0ad64da6595d34e2dedf935827689a2",
+        "page": 14,
+        "points": [
+          50,
+          122,
+          545,
+          370
+        ],
+        "region": [
+          0.08400255781225839,
+          0.14489311163895488,
+          0.9156278801536164,
+          0.43942992874109266
+        ],
+        "text": " \nQuestion 3(a)                                                                                                                                  (100 marks) \n   \n \n \n \n \n \n \n \n \n \n \n \n         \n       Irish Examiner, 13 March 2025 \n \nDiscuss whether the state is failing in its responsibiliƟes as part of the Social Contract, for \nexample in protecƟng ciƟzens’ fundamental rights, providing essenƟal public services and \ninfrastructure, and ensuring a minimum standard of living. \n \n[Your answer should include contemporary examples and evidence from a national context to \nsupport your argument. You should also refer to the ideas of at least two theorists, one of whom \nmust be named on your course.] \n \n \n \n“Child poverty and housing shortage are destroying the Social Contract.”  \n",
+        "image": "/tmp/markbank-politics-source-20261202/own-crops/2026-question.png",
+        "imageSha256": "86cd95f0c8a04176d983e3599723ab9f603a1fdd95ed2ddd5facc8531f266ca4",
+        "actuallyViewed": true
+      },
+      {
+        "name": "2026-process",
+        "year": 2026,
+        "level": "AL",
+        "kind": "markingschemes",
+        "source": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/markingschemes/2026/LC568ALP000EV.pdf",
+        "sourceSha256": "c0146a99996fbe14a811209ef54c85990ea0744307f2f3a9655bdca2a2fce02e",
+        "page": 13,
+        "points": [
+          50,
+          49,
+          545,
+          265
+        ],
+        "region": [
+          0.08398844215690768,
+          0.058200305248282645,
+          0.9154740195102936,
+          0.3147567528733653
+        ],
+        "text": "Section C \nMarking the discursive essay: \n1. Read the entire essay without allocating any marks.\n2. Mark the essay using the marking criteria and total the marks.\n3. Review total mark awarded using the grade band descriptors.\n4. To finalise the total mark review again using the criteria.\n",
+        "image": "/tmp/markbank-politics-source-20261202/own-crops/2026-process.png",
+        "imageSha256": "987f6f84bc18914d379a18aa433d476ae61c4b679193a17b7b2cae45d0494a05",
+        "actuallyViewed": true
+      },
+      {
+        "name": "2026-criteria",
+        "year": 2026,
+        "level": "AL",
+        "kind": "markingschemes",
+        "source": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/markingschemes/2026/LC568ALP000EV.pdf",
+        "sourceSha256": "c0146a99996fbe14a811209ef54c85990ea0744307f2f3a9655bdca2a2fce02e",
+        "page": 14,
+        "points": [
+          25,
+          18,
+          817,
+          565
+        ],
+        "region": [
+          0.029694033289940126,
+          0.030235839176486763,
+          0.9704010079152433,
+          0.9490693963730568
+        ],
+        "text": "Excellent \nVery good \nGood \nFair \nWeak \nIntroduction \n(I)\nDirectly addresses, clarifies \nand contextualises the \nissue. \nDirectly addresses and \ncontextualises the issue. \nIssue is reasonably \naddressed with limited \ncontextualisation. \nIssue is vaguely addressed \nwith no contextualisation. \nIssue is vaguely or \ncompletely misunderstood. \n10 marks \n9 - 10 \n7 - 8 \n5 - 6 \n3 - 4 \n0 - 2 \nKnowledge \n(K)\nClear and critical \nunderstanding. \nExtensive knowledge of the \nissue. \nA very good logical essay \nbased on a comprehensive \nknowledge and \nunderstanding of the issue. \nNo significant omissions or \nerrors. \nA reasonable essay based \non a basic knowledge but \nlimited understanding of \nthe issue. \nContains minor omissions \nand errors. \nA confused essay based on \na vague understanding of \nthe issue. \nContains major omissions \nand errors. \nA weak essay showing little \nor no knowledge of the \nissue. \nInformation may be \nincorrect or contradictory. \n20 marks \n18 - 20 \n14 - 17 \n10 - 13 \n5 - 9 \n0 - 4 \nEvidence \n(E)\nIdentifies and interrogates \nconvincingly a broad range \nof relevant, authoritative \nand credible sources of \nevidence. \nIdentifies and interrogates \na sufficient range of \nrelevant, authoritative and \ncredible evidence. \nIdentifies and interrogates \na limited range of evidence \nwith an over reliance on \nunsubstantiated data. \nEvidence presented is \nsimplistic or confused.  \nEvidence is only vaguely \nrelevant to the topic. \nLittle or no evidence \npresented / evidence is not \nrelevant to the issue. \n20 marks \n18 - 20 \n14 - 17 \n10 - 13 \n5 - 9 \n0 - 4 \nAnalysis & \nSynthesis (A)\nAn excellent argument \nbased on a critical and \nperceptive analysis of the \nevidence. \nA very good argument \nbased on a critical and \nperceptive analysis of the \nevidence. \nA good argument based on \na basic analysis of the \nevidence. \nArgument is flawed with \nlimited evidence of analysis \n/ superficial analysis with \nsignificant inaccuracies. \nArgument is poorly \nconstructed, confused or \nillogical. \nAnalysis is poor. \n15 marks \n13 - 15 \n10 - 12 \n7 - 9 \n4 - 6 \n0 - 3 \nEvaluation \n(V)\nComprehensively integrates \ncomparative / alternative \nperspectives. \nDraws insightful, \nindependent conclusions & \nconfidently justifies own \nposition. \nVery good integration of \ncomparative /alternative \nperspectives into the \nargument. \nDraws very good \nindependent conclusions & \nclearly justifies own position. \nGood integration of \ncomparative / alternate \nviewpoints in to the \nargument. \nDraws independent \nconclusions & justifies own \nposition \nLimited comparative / \nalternative perspectives \nand viewpoints. \nLimited independent \nconclusions & justification \nof own position \nNo comparative \nperspectives or viewpoints. \nNo independent \nconclusions or justification \nof own position \n15 marks \n13 - 15 \n10 - 12 \n7 - 9 \n4 - 6 \n0 - 3 \nCohesion \n(C)\nOrganisation and \nmanagement of views and \nopinions is excellent. \nExcellent focus and clarity \nthroughout. \nExcellent construction. \nOrganisation and \nmanagement of views and \nopinion is very good. \nVery good focus and clarity \nthroughout. \nVery good construction. \nOrganisation and \nmanagement of ideas is \nbasic. \nReasonable construction \nOrganisation and \nmanagement of ideas is \nlimited and confused \nPoor construction. \nEssay lacks structure, \norganisation, coherence, \nfocus, context and clarity. \n20 marks \n18 - 20 \n14 - 17 \n10 - 13 \n5 - 9 \n0 - 4 \nMarking Criteria \n",
+        "image": "/tmp/markbank-politics-source-20261202/own-crops/2026-criteria.png",
+        "imageSha256": "9b485dad7adebbec3cf479a83a9d94d59475b6aee4042da8140128677e06d80c",
+        "actuallyViewed": true
+      },
+      {
+        "name": "2026-grades",
+        "year": 2026,
+        "level": "AL",
+        "kind": "markingschemes",
+        "source": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/markingschemes/2026/LC568ALP000EV.pdf",
+        "sourceSha256": "c0146a99996fbe14a811209ef54c85990ea0744307f2f3a9655bdca2a2fce02e",
+        "page": 15,
+        "points": [
+          22,
+          20,
+          817,
+          555
+        ],
+        "region": [
+          0.026130749295147308,
+          0.03359537686276307,
+          0.9704010079152433,
+          0.9322717079416752
+        ],
+        "text": "H1 \n90 - 100 Marks \nH2 \n80 - 89 Marks \nH3 \n70 - 79 Marks \nH4 \n60 - 69 Marks \nH5 \n50 - 59 Marks \nH6 \n40 - 49 Marks \nH7 \n30 - 39 Marks \nH8 \n0 - 29 Marks \nResponse is \ncoherent; well-\nstructured and \nsupported by \nrelevant, accurate \nand varied evidence \nusing comparative \nevidence. \nA thorough grasp of \nthe requirements of \nthe task is obvious \nas is understanding \nand independent \nthinking. \nEngagement with \nthe topic is in-depth \nand judgements   \nand conclusions    \noffered are \ncomprehensively \njustified. \nThis answer exhibits \ndetailed knowledge \nbased on critical \nthinking, deep \ninsight, sharp focus, \naccomplished \nargument and is \nsupported by a \nrange of evidence \nand sources. \nResponse focuses \nclearly and \ncoherently on the \nquestion posed. \nArguments are very \nwell structured and \nunified supported \nby relevant, \naccurate and varied \nevidence. \nPoints are very well \norganised and there \nis a very good \ncoherent argument \npresent using \ncomparative \nviewpoints. \nThere is very good \ncritical engagement \nwith the topic. \nIndependent \njudgements and \nconclusions offered \nhave very \nreasonable \njustification. \nResponse focuses \nclearly on the \nquestion set. \nThe demands of the \nquestion are well \nunderstood. \nPoints tend to be \nwell supported by \naccurate and \nrelevant evidence. \nPoints are well \norganised and there \nis a coherent \nargument present. \nThere is evidence of \ncritical engagement \nwith the topic and \njudgements and \nconclusions offered \nhave reasonable \njustification. \nResponse shows a \nbasic understanding \nof the question. \nResponse \nreasonably \naddresses the \nquestion set. \nKnowledge of the \nissue is basic.  \nPoints made will be \nrelevant and will be \nsupported by some \nvalid references and \nillustration. \nThere may be a \nsense however, that \nsome points are left \nto stand alone and \nare not fully \nintegrated into a \nunified argument. \nThere will be some \njudgements and \nindependent \nconclusions offered \nwith limited \njustification. \nResponse shows \nthat the question is \nreasonably well \nunderstood. \nKnowledge of the \nissue is limited and \nanswers make \ntentative points and \nuse limited \nevidence that is \nvalid and \nappropriate. \nPoints made are \nlimited and \nevidence is not \ndeveloped into a \nforceful, unified \nargument. \nThere is limited \ncritical engagement \nwith the topic \nresulting in answers \nwhich lack an \nintegrated \nindependent \nconclusion. \nResponse shows \nthat the question is \nonly partially \nunderstood. \nResponse lacks clear \nfocus and will tend \nto wander from the \npoint or from point \nto point. \nSummary and \nrepetition often \ntake the place of \ndiscussion. \nKnowledge of the \nissue is very limited \nwith very little \nevidence to support \nthe points being \nmade. \nThere is very limited \nor no critical \nengagement with \nthe topic. \nJudgements and \nconclusions offered \nare vague or \npersonal with very \nlimited justification. \nRe-reading may be \nnecessary to \ndiscover meaning. \nResponse shows \nthat the question \nhas been partially \nunderstood and the \nresponse is poorly \nfocused. \nA few valid points \nmay be stated but \nnot purposely linked \nto make an \nargument and there \nis no evidence to \nsupport any of the \npoints made. \nThere is no \nevidence of critical \nengagement with \nthe topic. \nThe candidate has \nnot formed a \njudgement, drawn \nindependent \nconclusions or \noffered justification \nfor their own \nopinion or position. \nResponse shows \nthat the question \nwill be very poorly \nunderstood or \ncompletely \nmisunderstood. \nA very poor answer \nwhich, at best, \noffers only \nfragmented pieces \nof information with \nlittle or no relevant \npoints. \nNo relevant \narguments offered \nor evidence to \nsupport any claims \nmade. \nResponse is very \npoor and lacks focus \nand the reader is \nconfused. \nSome points might \nbe totally inaccurate \nor irrelevant to the \nquestion. \nNote: Be careful not to penalise skilful brevity, nor to reward unwarranted length. \nESSAY GRADE BANDS \n",
+        "image": "/tmp/markbank-politics-source-20261202/own-crops/2026-grades.png",
+        "imageSha256": "d5b7bbf10ed3ca8c38f25f49b12de44da767f03a7e4e9f8e6f719c3c9c9ccdaa",
+        "actuallyViewed": true
+      },
+      {
+        "name": "2026-general",
+        "year": 2026,
+        "level": "AL",
+        "kind": "markingschemes",
+        "source": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/markingschemes/2026/LC568ALP000EV.pdf",
+        "sourceSha256": "c0146a99996fbe14a811209ef54c85990ea0744307f2f3a9655bdca2a2fce02e",
+        "page": 3,
+        "points": [
+          50,
+          60,
+          545,
+          384
+        ],
+        "region": [
+          0.08398844215690768,
+          0.0712656798958563,
+          0.9154740195102936,
+          0.4561003513334803
+        ],
+        "text": "In considering this marking scheme, the following should be noted:  \n \n \n• The detail required in any answer is determined by the context and the manner in which the \nquestion is asked and by the number of marks assigned to the response in the examination \npaper.  \n \n• Words, expressions or phrases must be correctly used in context and not contradicted, and \nwhere there is evidence of incorrect use or contradiction, the marks may not be awarded.  \n \n• As a general rule, if in doubt about the validity of any response, examiners must consult their \nadvising examiner before awarding marks.  \n \n• The suggestions, examples etc. in the scheme are not exhaustive and alternative valid responses \netc. are acceptable.  \n \n \nThe procedure for marking consists of:  \n \n \n• Careful reading and analysis of all the responses \n \n• Allocation of marks to the components according to the agreed scheme. \n",
+        "image": "/tmp/markbank-politics-source-20261202/own-crops/2026-general.png",
+        "imageSha256": "86a25153df0cfa36fea37fc7f71523a94f9106f6810b0e17d482eb50c4f069c7",
+        "actuallyViewed": true
+      }
+    ],
+    "sourceReview": "All23finalcrops actually viewed; initial6variants retained separately. PDF90degree page text is extracted through derotation_matrix; displayed region fractions remain rotated viewport coordinates."
+  },
+  "initialCropsSha256": "65940eee3bbe1b37246dac99dfc6b2c0efd370e3fb8a73f068eb2f449f88fe23",
+  "initialCropCorrections": [
+    "2018sectionbonus stopped before allocation; extendedto198",
+    "2020criteria footer fragment removedat562",
+    "2020grades note descender preservedto555",
+    "2024generalrule bottom margin expandedto376",
+    "2026criteria heading retainedfrom18",
+    "2026grade heading margin retainedfrom20"
+  ],
+  "originalAuditFindings": {
+    "bandsOnly": "2021Q2e and2024Q3e publish complete bands only. Whole applicable section/generalrules/continuations reviewed. Do not invent modelanswers; repair requiredDocumentA context and exactownreaders.",
+    "census": "Original question graphic names Polish122515/UK103113. Scheme requires both for1mark, supplies no names. Separately labelled paper-derived answer, not scheme example. Neighbour e(ii)directions removed only from this card.",
+    "essay": "Whitespace-only verified reflow with meaningfulparagraphs; exact ownquestion and completecriteria/gradegrids/process/generalrules."
+  },
+  "runtimeAccepted": true,
+  "visualAccepted": false,
+  "live": false,
+  "liveBefore": {
+    "capturedAt": "2026-12-02T18:15:04.177Z",
+    "main": "/assets/main-DNSnUARf.js",
+    "captureSha256": "9df0afd8b8fad3c29e52d6732227d9990c470556b8baaa25b442385f6a35535e",
+    "cards": [
+      {
+        "id": "politics-2018-hl-q1-a-thinker",
+        "sha256": "79df071780bbdb49aaf6df83d18d23b1d6edb7d6593ca6c44a63bb420c930f03"
+      },
+      {
+        "id": "politics-2018-hl-q1-a-philosophy",
+        "sha256": "3097b395da1bd2cee10f7c5211d38beae76ae04c5bbc86fa8a57a5f5ecf0d6a3"
+      },
+      {
+        "id": "politics-2018-hl-q1-b-i",
+        "sha256": "b0ed89677d37d823af79b6eddf5f5b8fc647854619eba34e067ffad4410eb387"
+      },
+      {
+        "id": "politics-2018-hl-q1-b-ii",
+        "sha256": "20f2baacb1ac559c01d18dec8900e3e8b0695f6ea4fcee603d1c1b4666c2efe7"
+      },
+      {
+        "id": "politics-2018-hl-q1-c",
+        "sha256": "806ecff23df3c9c4ae5793bb4f32b44461037b1f4bf1afa6a842862c8e8d400c"
+      },
+      {
+        "id": "politics-2018-hl-q1-d",
+        "sha256": "7e47bdb3e35d4bbae53ed04d6b75a8c547712f61e92ef8ab475a93dae8ce698d"
+      },
+      {
+        "id": "politics-2018-hl-q1-e",
+        "sha256": "36c19d865984db2f7a58bebb6ebbd17cb224c09aead2ceda7c209f2507b62785"
+      },
+      {
+        "id": "politics-2018-hl-q1-f",
+        "sha256": "0a137661179388b7e8c882e79ac00c0f80a7535bfafd4add1d9ccb83995eda05"
+      },
+      {
+        "id": "politics-2018-hl-q1-g-advantage",
+        "sha256": "3cde7fc1ac2f9bcbb4a5e576789dfe7b1c64b644746026c0bbcf6bbeee1c4af8"
+      },
+      {
+        "id": "politics-2018-hl-q1-g-disadvantage",
+        "sha256": "5108f9b1b2f94b238b14fbb9130150785850ea78c061b30ff0c87779d1556f5d"
+      },
+      {
+        "id": "politics-2018-hl-q1-h",
+        "sha256": "a0607e61167a47a79332587d6dbbf4a70957dfa731c24c0538c3d7903cb450b7"
+      },
+      {
+        "id": "politics-2018-hl-q1-i-i",
+        "sha256": "31d24ffdc529abfe7c8669112704043fd719aae886835555f76796eaa596e8d8"
+      },
+      {
+        "id": "politics-2018-hl-q1-i-ii",
+        "sha256": "006c4224f3d6120454a41b950abce3f64914532aa0aef3a7f8e5da89395a3415"
+      },
+      {
+        "id": "politics-2018-hl-q1-j",
+        "sha256": "498db3121728ca82b3ae500b02471baa2f85908a07ae6d7be616a8308c3be77d"
+      },
+      {
+        "id": "politics-2018-hl-q1-k",
+        "sha256": "6a43bbbfa15877ee9e5d32583d18aa4a9b997e2b82654eee29c0785d94f9389a"
+      },
+      {
+        "id": "politics-2018-hl-q1-l",
+        "sha256": "a8c7d5fc32c1d8380a1709ebb6845724aee3ac346c47c7378b577b13d00e7f1c"
+      },
+      {
+        "id": "politics-2018-hl-q2-a",
+        "sha256": "78216aeef39185025cb5e8aaeb19b500becf6e4206094f4325f8c1a86225e0e4"
+      },
+      {
+        "id": "politics-2018-hl-q2-b",
+        "sha256": "0bfcc7662a159f46c01b41537e6b7cb67fb0fb5a909f5e2057b0fb6abba4c082"
+      },
+      {
+        "id": "politics-2018-hl-q2-c-developed-country",
+        "sha256": "58a1df2ae1d136f32dd4a90e61cee3b2677bfd29ac78da48099374e0cbfa0110"
+      },
+      {
+        "id": "politics-2018-hl-q2-c-developing-country",
+        "sha256": "13e6e4071678a107bc93c1d73e3064420dca0e3b5530e22544213ad2c16bc3f9"
+      },
+      {
+        "id": "politics-2018-hl-q2-d-authorship",
+        "sha256": "b640cd1f2118d0074d53453a477b7828050c48ab7b299f88130eef0f0bac52cf"
+      },
+      {
+        "id": "politics-2018-hl-q2-d-bias",
+        "sha256": "2ac773958adf486bc8504bebf76c823e15de77a81431d3d5bd32679e96a5dbaa"
+      },
+      {
+        "id": "politics-2018-hl-q2-d-policy-relevance",
+        "sha256": "55d6ff9e63c9b573bbfde5a80d759873041a8aa5e1b487f12594434b6fd1b17a"
+      },
+      {
+        "id": "politics-2018-hl-q2-e",
+        "sha256": "d8a9639b05c6acbf1da823ccfd4280cc50a381e2973e32d2c852787729d48bee"
+      },
+      {
+        "id": "politics-2018-hl-q2-f",
+        "sha256": "27cff607871e69bb51628b9eeb5d8bf16c07de9ac1459f1ce384a3c3bf5623ea"
+      },
+      {
+        "id": "politics-2018-hl-q3",
+        "sha256": "eb22064b3ddae243944efa1a37346d05854e3fcfa3e05244d182984fd3031305"
+      },
+      {
+        "id": "politics-2018-hl-q4-a",
+        "sha256": "217303861d99e658fde41e0c77f324a3089b57d2681f81c0776c28dd8ffcef58"
+      },
+      {
+        "id": "politics-2018-hl-q4-b",
+        "sha256": "c5bf572bee63e61b76d5a4a81d33e6a9c59f8e1f99909774115fadc70ac074e5"
+      },
+      {
+        "id": "politics-2018-hl-q5-a",
+        "sha256": "626f17bf67e3ef2f1e31b8ead709092ee22cfa6ea97923379d8c5e14d475beb5"
+      },
+      {
+        "id": "politics-2018-hl-q5-b",
+        "sha256": "8e43398ce4ce69cba85977fba01a8bf770496832336d21c038c14f254c73f4ef"
+      },
+      {
+        "id": "politics-2018-hl-q6",
+        "sha256": "328ca49b12fa4f0efe009b1e520b1e93344bcec5c5b01e6c31bb34342e2d3fe4"
+      },
+      {
+        "id": "politics-2019-hl-q1-a-definitions",
+        "sha256": "bf56bdb0345ea2a22f5b177c2d35613f85c74fe59aa3a448798ba857fd22ecaa"
+      },
+      {
+        "id": "politics-2019-hl-q1-a-absolute-example",
+        "sha256": "a5d1c4ef83ae532eddee03313cc73ed46f605a5f1443c1af99ccf5b47b8d2034"
+      },
+      {
+        "id": "politics-2019-hl-q1-a-qualified-example",
+        "sha256": "187ba8c05b58a5db53a8bd84be7c8ba4154109928aa83c7d6965ecbcf9aa9ce3"
+      },
+      {
+        "id": "politics-2019-hl-q1-b",
+        "sha256": "0f1793e2f30f407992857a28ab7998b08e9dd6b6232e659d0aa9301ba184f20f"
+      },
+      {
+        "id": "politics-2019-hl-q1-c",
+        "sha256": "981cd197bb194c3745579971fb8a28d3e49478355dd2dde942c57f6bf43dffc9"
+      },
+      {
+        "id": "politics-2019-hl-q1-d",
+        "sha256": "8afa330ea77300301944d1dcd21fde4099a03420a141ed38ffdbdbf229aa3b9d"
+      },
+      {
+        "id": "politics-2019-hl-q1-e",
+        "sha256": "3d23e656985ed95f83c18b11ad06f41da9bc4aaa5d0879817b509f9531c1e717"
+      },
+      {
+        "id": "politics-2019-hl-q1-f",
+        "sha256": "246a0adb4649b0dbcd8469a685620cea8d62c12db79bc01242e7f7f03bfcf34b"
+      },
+      {
+        "id": "politics-2019-hl-q1-g",
+        "sha256": "15e35e14c2b0efdfa8e8ba719c9e693a9f58ff8a892806abe8cfadedbf07df99"
+      },
+      {
+        "id": "politics-2019-hl-q1-h-role",
+        "sha256": "86cea041fe125323b26d9c9c2e49e7b31c1728493525274b8ac0abcb4bdb9fe2"
+      },
+      {
+        "id": "politics-2019-hl-q1-h-aspect",
+        "sha256": "33a7946611425968d226b4c955bb168d4aa7286876b71c3b342d1e0164a3480c"
+      },
+      {
+        "id": "politics-2019-hl-q1-i",
+        "sha256": "e1ee91927357a6697346ec8dc557759990606da1daeb430244397211c728814a"
+      },
+      {
+        "id": "politics-2019-hl-q1-j",
+        "sha256": "4d8696310587e33db8c82742e36398ab107f60231c7773f418d30a66411133e0"
+      },
+      {
+        "id": "politics-2019-hl-q1-k",
+        "sha256": "bd28917ee4cae79b1e9e72ab9bad4efe39c5972568c1bccf27a854674eac4dbd"
+      },
+      {
+        "id": "politics-2019-hl-q1-l",
+        "sha256": "76a662615d6f9dcfadafebe65e34f7cdeaaf5f3cbd7471303946ab6d3e9d570f"
+      },
+      {
+        "id": "politics-2019-hl-q2-a",
+        "sha256": "3e77a8239e6dca105a1a3a8a365f05cddd4d9772a48b554d79fa08b8adb5f8f9"
+      },
+      {
+        "id": "politics-2019-hl-q2-b",
+        "sha256": "0c36cd19131ae154934b055ef52e29bf6073e05559f9634c3cb623f103f79ef9"
+      },
+      {
+        "id": "politics-2019-hl-q2-c-positive",
+        "sha256": "17311696029995bee20ea39978624245a4675674599b286c087b8cabeee2e656"
+      },
+      {
+        "id": "politics-2019-hl-q2-c-negative",
+        "sha256": "19cbd0c05f1f04b5375d5bca5d96d15f7e32a4e1f746430ca055e881ab16563f"
+      },
+      {
+        "id": "politics-2019-hl-q2-d",
+        "sha256": "6f29f7b0eb737ae57f6699c4766abfe530dcc6fad0d40482b24b95bbeba36dd9"
+      },
+      {
+        "id": "politics-2019-hl-q2-e",
+        "sha256": "59024c386b7bb8209b1d7b767d1d648d66cf5fa18d4796f47d3c21b73cb82d2e"
+      },
+      {
+        "id": "politics-2019-hl-q2-f",
+        "sha256": "8dc2b55f5234c3ef199b9d621a3eee36558853e89fc54b320ff0790772fd8cbd"
+      },
+      {
+        "id": "politics-2019-hl-q2-g",
+        "sha256": "c2dc9c596f04fd041d62adcf1769e10242e2477dda9d4b3a642c37d34ca858e0"
+      },
+      {
+        "id": "politics-2019-hl-q3-a",
+        "sha256": "09772fcd71a2d9b714fb77b715697f5184c8a5775dad55c0297c7d68a4a93cfd"
+      },
+      {
+        "id": "politics-2019-hl-q3-b",
+        "sha256": "ec98287d7b728d6017c1f1d9b3cd23f498eb182373c385e4917945af51616e59"
+      },
+      {
+        "id": "politics-2019-hl-q4",
+        "sha256": "61d6f1e4b6f6e68cdeecc90c98e0180c8cc7a257ac5f760ed31cd1a550faac5c"
+      },
+      {
+        "id": "politics-2019-hl-q5",
+        "sha256": "36960769797f7549bcb358c7950805df7c2b9013883e48801c7ca401de8f9bfb"
+      },
+      {
+        "id": "politics-2019-hl-q6-a",
+        "sha256": "e708115f42d113638561789c587523126555ab41eeaf857c72374f590942a761"
+      },
+      {
+        "id": "politics-2019-hl-q6-b",
+        "sha256": "c33a59b3da27e6839bea6b5752cc392bd950c3cf800b073009527b4d56f6512e"
+      },
+      {
+        "id": "politics-2020-hl-q1-a-role",
+        "sha256": "36b1256fa96ea7701d935849f6466b0bbf0c636874a9245a09d96d14ebc97364"
+      },
+      {
+        "id": "politics-2020-hl-q1-a-argument",
+        "sha256": "412ea381f32da320da8c2e19429b2ce00ff045ebf9b69e9b314c485dafe93eea"
+      },
+      {
+        "id": "politics-2020-hl-q1-b",
+        "sha256": "870eed053dfc2b6f430e35597550f4cba17e8af1e281c0edd396c0f5636da1f7"
+      },
+      {
+        "id": "politics-2020-hl-q1-c",
+        "sha256": "be1eaaccf012b8ff0ce39b4c8bcc6574c135221219358a4ebefbdb86220a6b43"
+      },
+      {
+        "id": "politics-2020-hl-q1-d",
+        "sha256": "05442cae86754d548cd8b780f0f10817bf1a5864ed45bcdb71e90d62ecb2e741"
+      },
+      {
+        "id": "politics-2020-hl-q1-e",
+        "sha256": "1cddf80277f796778d0df9bb1bb88562998a392a022f2bb48e0b433d2ea26f83"
+      },
+      {
+        "id": "politics-2020-hl-q1-f",
+        "sha256": "0e6f6339d1a2a88e56acb1b0961ae860e57bdb29b4a657c49d51fcc74d4b7610"
+      },
+      {
+        "id": "politics-2020-hl-q1-g",
+        "sha256": "b9d368827f8d165aa3e9732c88156273edbe2a44709511086dd910e3d8a7dddf"
+      },
+      {
+        "id": "politics-2020-hl-q1-h-explanation",
+        "sha256": "69af8e31d1e7f764b85700da13c925a4f54d417838329512e101adfbbd68e776"
+      },
+      {
+        "id": "politics-2020-hl-q1-h-example",
+        "sha256": "5d12fade6820b6205f0f5dcc9f5061de44c894a227ed6211816c25e87bdf50e6"
+      },
+      {
+        "id": "politics-2020-hl-q1-i",
+        "sha256": "45ba72c4cdaa74be4f392241978a17069f7cbe05f53226e6f5e805dba736646c"
+      },
+      {
+        "id": "politics-2020-hl-q1-j",
+        "sha256": "b9293c3d1e37a5199662b0653b015b7ae0f62f73aa65dace96cb2e6359525796"
+      },
+      {
+        "id": "politics-2020-hl-q1-k",
+        "sha256": "448d99f928462954a8aea5bf9da15d06e07b64662f02edd7d6638aec8e80c930"
+      },
+      {
+        "id": "politics-2020-hl-q1-l",
+        "sha256": "10e25ef043c67b20384053a5825ebd333e1d5918b32ddd90702f306aa8d6ad04"
+      },
+      {
+        "id": "politics-2020-hl-q2-a-positive",
+        "sha256": "2a3e13671ef253b7f300b8344bf58c16976ad074242d13135a8f792a0c7d4fe5"
+      },
+      {
+        "id": "politics-2020-hl-q2-a-negative",
+        "sha256": "ab634789051d33759ea9612d0f7b95140a6eb189fdce2811c9413bd3ae1b3c63"
+      },
+      {
+        "id": "politics-2020-hl-q2-b",
+        "sha256": "d7c5a04c75f4e34fbb61ef9dd41fddb99e511125b8a7faabb57e75543f13b691"
+      },
+      {
+        "id": "politics-2020-hl-q2-c-positive",
+        "sha256": "b23998c6e6200b73d4286d5d4494db93c6fdc6e8fb7567c006b3d6b53021f871"
+      },
+      {
+        "id": "politics-2020-hl-q2-c-negative",
+        "sha256": "cab1b3380d765999d3b201f7cecfd3fa7bff35349f21b95aa80fc71a38dfd8f8"
+      },
+      {
+        "id": "politics-2020-hl-q2-d",
+        "sha256": "455e27bc4da4c01e639011df5cefe127279c1a81e0288caf60eba5033445a30a"
+      },
+      {
+        "id": "politics-2020-hl-q2-e",
+        "sha256": "65f15938e64929463aaeff7ec594c19ebdfcb3d3451d286ad35754dabb08d967"
+      },
+      {
+        "id": "politics-2020-hl-q2-f-circumstances",
+        "sha256": "45be6b65fb6ab777f116a9c56c33f9d9d8dee5dd3d78b6ea7b1fbbc2a0ec3246"
+      },
+      {
+        "id": "politics-2020-hl-q2-f-challenges",
+        "sha256": "27cba0c9238c653ad0298ca7f3dca1a9332fc74b288cbf54d3c104dbbd80cf59"
+      },
+      {
+        "id": "politics-2020-hl-q2-g",
+        "sha256": "6dc7c08e0d58718d0a40c7eb77080cf956bcd059a41531a1b6855e3fa44bc9e1"
+      },
+      {
+        "id": "politics-2020-hl-q3-a",
+        "sha256": "e8cf580abccf63cd0889212ad8c239696e1e3b64a566d090cdfd2c63a64c1294"
+      },
+      {
+        "id": "politics-2020-hl-q3-b",
+        "sha256": "709625b3df6ff678ab4cd34886840a335af0654fbc632908e88bb028d7c97890"
+      },
+      {
+        "id": "politics-2020-hl-q4",
+        "sha256": "e1265c32879ad7f73f1101e6df2bf51481f35df12496b906be26459670189079"
+      },
+      {
+        "id": "politics-2020-hl-q5",
+        "sha256": "7ca3e0061b6585c49183ac0ff972bc54bb47cefe2af6610a959917b7cd7ac8ad"
+      },
+      {
+        "id": "politics-2020-hl-q6-a",
+        "sha256": "39ab3347ebe920b80d5fc662ffbbbfba957a6db3854c23dca0824c5cf38bd406"
+      },
+      {
+        "id": "politics-2020-hl-q6-b",
+        "sha256": "7988bc203d9686acf82c02d8d81caae717c98327ca7bcb28e464800236b40f29"
+      },
+      {
+        "id": "politics-2021-hl-q1-a",
+        "sha256": "8af3981d0bf21bc6d3980bd2a55e0e4b48cdcc135a653ce8d083ea054e78132e"
+      },
+      {
+        "id": "politics-2021-hl-q1-b",
+        "sha256": "4b31a52aa52eebcd58cacf9bcf3af081eb264bd5dcf5013fc7642e2f024b138a"
+      },
+      {
+        "id": "politics-2021-hl-q1-c",
+        "sha256": "7a2b0d03bc29e62a5297dfc92d14f2db32d1ce800449a62e96cef7fd28b25f44"
+      },
+      {
+        "id": "politics-2021-hl-q1-d",
+        "sha256": "1e6b927803e6e6c466af9709d4d91c8672ae14940436ad188df08a8228671f0d"
+      },
+      {
+        "id": "politics-2021-hl-q1-e",
+        "sha256": "8126be856597c143664bb7fe8a24455f5d7a8552a9145f5d7cbd775ba63b2c9b"
+      },
+      {
+        "id": "politics-2021-hl-q1-f",
+        "sha256": "972c98f91ad8b7424f223b44d84cae62bff75c28216a004e8394a630fe984321"
+      },
+      {
+        "id": "politics-2021-hl-q1-g",
+        "sha256": "97acf6e61fcab3ab241a38377818ccdf196849bd8f2bfbead1904f67a5d3b337"
+      },
+      {
+        "id": "politics-2021-hl-q1-h",
+        "sha256": "ca75c1e8484bccbceb1220c622fe7cec75b4f108225ed52c6a5016e279596a1f"
+      },
+      {
+        "id": "politics-2021-hl-q1-i",
+        "sha256": "bcd73b46f421c7e9e48b325838a4a7a02436ea45ca6a4b6acf89707552402c39"
+      },
+      {
+        "id": "politics-2021-hl-q1-j",
+        "sha256": "14d88965818afa3c4ace17451985e6efcf8d4517b547f231bbb9d04308156534"
+      },
+      {
+        "id": "politics-2021-hl-q1-k",
+        "sha256": "2ec2a5866bb6ebb1e405d1633553bf7616ac35affaf0a5a2cc24f8b386b924ac"
+      },
+      {
+        "id": "politics-2021-hl-q1-l",
+        "sha256": "cda0ccc7e94c52c897f97cfdb7586b0c8f38f7134efa67b79dc49bf5a9b14f65"
+      },
+      {
+        "id": "politics-2021-hl-q1-m",
+        "sha256": "ca82c2a0a59f724fd93072027ba2b0bbc288dea408adfaab35e1c7337330c879"
+      },
+      {
+        "id": "politics-2021-hl-q1-n",
+        "sha256": "e935572c743aac9fb81bb17022e4cc5c887cb7ac290d3695714b32ccc1acdb1d"
+      },
+      {
+        "id": "politics-2021-hl-q1-o",
+        "sha256": "a4f0cc1adabfe968303356bc6ae3b805b3ff03c4ffb7da5593b3eff7b4192625"
+      },
+      {
+        "id": "politics-2021-hl-q2-a",
+        "sha256": "505aa628615a1cd0a2f061ca045544bb76073d23b5b3cb33959bdeaef91817d4"
+      },
+      {
+        "id": "politics-2021-hl-q2-b",
+        "sha256": "be17fe8be002c7e3cfdab96442d3635d91dfb967bbae0609ee545a93591c15b5"
+      },
+      {
+        "id": "politics-2021-hl-q2-c-positive",
+        "sha256": "3fe775da4f0dcdb50039b9316f3c74a40999da5c2f450205f02431259aa9b189"
+      },
+      {
+        "id": "politics-2021-hl-q2-c-negative",
+        "sha256": "f5469b2dd33e0d1cedaca8b7a764d8bfaaf7b3ec32f8e4b02af596918abd36c2"
+      },
+      {
+        "id": "politics-2021-hl-q2-d",
+        "sha256": "121cadac93d2d3a869f5ae28810bc62497a1954ccda09dddd557076f43fec7d2"
+      },
+      {
+        "id": "politics-2021-hl-q2-e",
+        "sha256": "557c8198982c39da3be0fb9a9ee5530c55bdd1d5b1dc060d2f4e3d5da85efba9"
+      },
+      {
+        "id": "politics-2021-hl-q2-f",
+        "sha256": "11a81375d0aaf49e369df237349ff08a64ea9d5e1934a2b486ee58c6434b73c0"
+      },
+      {
+        "id": "politics-2021-hl-q2-g",
+        "sha256": "8f23c342114a75137342916e96dbd6cc9f0b38dd5b52bb763ba0662eefc501ed"
+      },
+      {
+        "id": "politics-2021-hl-q3",
+        "sha256": "fd64a377d0fa23bf993cfe06259ecf86d776a39889e52a3855e0b880e8bb4b4c"
+      },
+      {
+        "id": "politics-2021-hl-q4-a",
+        "sha256": "0a59affa1bb22f5d80f33bfb1f3f2dec5f6d6bc52d40dc62f6c532c48f623186"
+      },
+      {
+        "id": "politics-2021-hl-q4-b",
+        "sha256": "481291792258c5f9c70c5249d08c282167faad4a7b31ef81dce28c36db0f848c"
+      },
+      {
+        "id": "politics-2021-hl-q5",
+        "sha256": "4d4d5011fd58588947bf4d98f1bc0b54db315722bafd706221830b05758e238c"
+      },
+      {
+        "id": "politics-2021-hl-q6",
+        "sha256": "ac8c9f12a7592b00ec79077a7f2a65008f0301460f0d4b037c1bc13124c2f605"
+      },
+      {
+        "id": "politics-2021-hl-q7",
+        "sha256": "8a78399c6ed563189a569ab66f5abe14fa5c7894e36943fc0fb878c1b0248b6d"
+      },
+      {
+        "id": "politics-2022-hl-q1-a",
+        "sha256": "661a7369d7c1eb9f6c2d58808357762b511273278fe41d7a3f1ff8fe808da3c4"
+      },
+      {
+        "id": "politics-2022-hl-q1-b",
+        "sha256": "c5098e0c304e336c850523f1db04c8432f0d533468c16377254bdab470610dfb"
+      },
+      {
+        "id": "politics-2022-hl-q1-c-explanation",
+        "sha256": "93299f5570d570512ef6c18405d5695ac2484c6c2d5bcfd49876061623f8c2ba"
+      },
+      {
+        "id": "politics-2022-hl-q1-c-thinker",
+        "sha256": "8c527da7f69e1858d1f41f37a37c07849efb4a2fcabad159c2c76726c9ece6c6"
+      },
+      {
+        "id": "politics-2022-hl-q1-d",
+        "sha256": "3d746486a7b02541c8f798212d44e0aec3fdb33033f7c15641391c47bd1ba7f2"
+      },
+      {
+        "id": "politics-2022-hl-q1-e",
+        "sha256": "3ab3e5dfd8ac6cddb8706e1771d9449fac22dcacecbac3b6a0a76b0f3b2c58b7"
+      },
+      {
+        "id": "politics-2022-hl-q1-f",
+        "sha256": "6639a2de35e4be16cd0280f9346ab86a6d1657ab12916b333cbe803e3a986fc6"
+      },
+      {
+        "id": "politics-2022-hl-q1-g",
+        "sha256": "a3981b734262015a2bc8839184522504ddbdc68ff0ac07e73ca998ee0767d005"
+      },
+      {
+        "id": "politics-2022-hl-q1-h",
+        "sha256": "1d1b6ae1c1dae878624fa757cf7181529b0d88ed053a5308a441bcc86bab8a8a"
+      },
+      {
+        "id": "politics-2022-hl-q1-i",
+        "sha256": "aafc180ef5f25e3e53c99eeeeba6b9590af433192d3fbe98547f8208aa492e59"
+      },
+      {
+        "id": "politics-2022-hl-q1-j",
+        "sha256": "eba6f6499ac0d1d99b7395c2fd22d02d0a7f7785e47d28820f23c9cadd89ee8e"
+      },
+      {
+        "id": "politics-2022-hl-q1-k",
+        "sha256": "248ffa4cc07a106c4a2f08e59242a9aa88777cbb24451b57de9e0b681b6251f9"
+      },
+      {
+        "id": "politics-2022-hl-q1-l",
+        "sha256": "4c2e5bcf12db0c1549f9dc501eb4bbebcd85e1e7a4323a2fbc9a60dfa61def66"
+      },
+      {
+        "id": "politics-2022-hl-q1-m",
+        "sha256": "e0fcbae522b4840627ea3cb80a089615b6aad2d5ac847d5d34166c1614849a42"
+      },
+      {
+        "id": "politics-2022-hl-q1-n",
+        "sha256": "f35462a5ce44e6b5ddaf3e6654c63dcb44d54e04fef8eb3e91b2e4dd9d8678ec"
+      },
+      {
+        "id": "politics-2022-hl-q1-o",
+        "sha256": "4df0b5e40437f340dbb1a680171daaa3d172524c58fd491977fe0ee5865e37db"
+      },
+      {
+        "id": "politics-2022-hl-q2-a",
+        "sha256": "a6f0028e66c98d6ecad42dd2a34dc7aac1138303e4041a61faf573f90013e51e"
+      },
+      {
+        "id": "politics-2022-hl-q2-b",
+        "sha256": "3094a6ea1f536acb45db4a74b9d237311be5426ae62c92b91d0ff23d31be7749"
+      },
+      {
+        "id": "politics-2022-hl-q2-c-positive",
+        "sha256": "cbf00867ab9ca517f0af5978a0e79f5c56648d34bc4f3ffad1e17e21fd275a04"
+      },
+      {
+        "id": "politics-2022-hl-q2-c-negative",
+        "sha256": "9cb691b1f342d9670c7a802dcde3222abfd9ebd0b3ec349e065fa243bda71c98"
+      },
+      {
+        "id": "politics-2022-hl-q2-d",
+        "sha256": "5a590266aca14b7b14837b06ad2f9d23e7e37324703f5f36b4a0a6db687e6381"
+      },
+      {
+        "id": "politics-2022-hl-q2-e",
+        "sha256": "fe75d607fb1ff7451fbb4fd37df86902e34fb3f6d0f1bb89f6ce2801249928b8"
+      },
+      {
+        "id": "politics-2022-hl-q2-f",
+        "sha256": "cd54c618297da79a0dbb57691321f627871b1566a496ff7d59128be735470816"
+      },
+      {
+        "id": "politics-2022-hl-q2-g",
+        "sha256": "8cdae62002cbd0e9c6e1a5196e8d11e3d2dc8878f1970454834161e7c2cadf33"
+      },
+      {
+        "id": "politics-2022-hl-q3-a",
+        "sha256": "401f57efd324c6afbf1678baebb711b36e94bdb78647bf19cefeffc0745d1f99"
+      },
+      {
+        "id": "politics-2022-hl-q3-b",
+        "sha256": "9d0bfbf2815fa256a84a79c3edb89c96ba70c9b1ee347be00c7d3361381f3349"
+      },
+      {
+        "id": "politics-2022-hl-q4",
+        "sha256": "a1419bce419393ab08571be75334a2ca6de30b37beab59f9f429e04f51fd8b25"
+      },
+      {
+        "id": "politics-2022-hl-q5",
+        "sha256": "45351a855f55345a1099aa4521ef8b7e772d12a0d6888fc7927b2f133206ab52"
+      },
+      {
+        "id": "politics-2022-hl-q6",
+        "sha256": "257445aa3a8546122c249f314b751ec68f0941875ff5418f509410d46b22fa89"
+      },
+      {
+        "id": "politics-2022-hl-q7",
+        "sha256": "f81391b3c96892e75a83a4929c81429435fbabe6c47ccfe639d747ceff1b89e1"
+      },
+      {
+        "id": "politics-2023-hl-q1-a",
+        "sha256": "d11f4648bb0eee06c47ada0d63b325988f6b2d1406dd1041bdcb05bde65c7949"
+      },
+      {
+        "id": "politics-2023-hl-q1-b",
+        "sha256": "4f05eafbb0e6f1a6dab6ea90ebfdfa9cf0d9d16c1cdfe9592fccbd00d7e121dd"
+      },
+      {
+        "id": "politics-2023-hl-q1-c",
+        "sha256": "12c3c2137297b682ee3a5c60a5a7b0b0d52db63eb63b3c9a73c8597739707537"
+      },
+      {
+        "id": "politics-2023-hl-q1-d",
+        "sha256": "2f8bf0dc4ab816cb7f6b0db3eb57b1bfbd49bd5a45497d9d4e49b92b2a52c48f"
+      },
+      {
+        "id": "politics-2023-hl-q1-e",
+        "sha256": "261e1bddc1469d40f2c73a556b1f6d3edc49ce43a504835ef3aa8e17dc223da1"
+      },
+      {
+        "id": "politics-2023-hl-q1-f",
+        "sha256": "84557a4adaa0854f1686be8a8313fc2461f04b49247f7823672cf7cc878eedf7"
+      },
+      {
+        "id": "politics-2023-hl-q1-g",
+        "sha256": "283fad60374b92cf79ea395b41dcb741364342dc5b72c0cdbc666a1704b21926"
+      },
+      {
+        "id": "politics-2023-hl-q1-h",
+        "sha256": "9a9047cab9098fa0b292f7a0fa2d031006c99081a05ad0e3628f272eb4f57ac5"
+      },
+      {
+        "id": "politics-2023-hl-q1-i",
+        "sha256": "716ce1eca4b3b401f19514b2b89fa4556bc5fae4fa77ede404a464f94095145d"
+      },
+      {
+        "id": "politics-2023-hl-q1-j",
+        "sha256": "ac1ac733c6731dde351413e9229f399fac71cd17ed35a854bad92b72d3a78ad8"
+      },
+      {
+        "id": "politics-2023-hl-q1-k",
+        "sha256": "1ccc9f29cf43391393845e33785261f47423e38942148a866f1143ba5605337b"
+      },
+      {
+        "id": "politics-2023-hl-q1-l",
+        "sha256": "22ebfb8f471e3c944bef8b3b5972d5e823acc0fab21f5c8d41b23e9cf00ec0e6"
+      },
+      {
+        "id": "politics-2023-hl-q1-m",
+        "sha256": "c6e6d1936b010e570de6b25094317108ddc320d732e14face3ecf5a562fd1d30"
+      },
+      {
+        "id": "politics-2023-hl-q1-n",
+        "sha256": "e65ab00787307b5ef5e215013fd06dfb72b67a024cfe0b8caf4b75c1e20e989c"
+      },
+      {
+        "id": "politics-2023-hl-q1-o",
+        "sha256": "296871d7ae35798ef4a5569f7b602ae9d370b3f99bcefe8cc7868e34edd41b9d"
+      },
+      {
+        "id": "politics-2023-hl-q2-a",
+        "sha256": "7ddad23220b05672a3a9664d8ffc046c1544a26969bdcee130a5d1b8f114ad42"
+      },
+      {
+        "id": "politics-2023-hl-q2-b",
+        "sha256": "f94db9706ff6f4b2a0f29645e3f237d1ce792f927581907116c2f58db4703c12"
+      },
+      {
+        "id": "politics-2023-hl-q2-c",
+        "sha256": "e9f922170c0fa4b55608ec2a3d7abfd8daa0194c71780102a6f52ffe3d4ab9b7"
+      },
+      {
+        "id": "politics-2023-hl-q2-d",
+        "sha256": "f417bee778be613f73b235b0fff661f88815f03dab92444e9c3f92b97391bdaa"
+      },
+      {
+        "id": "politics-2023-hl-q2-e",
+        "sha256": "242f8f6003103d597323c821b6a720ecfc9e26fa0c1d233f7ead76b5dd724d5d"
+      },
+      {
+        "id": "politics-2023-hl-q2-f",
+        "sha256": "ef7b517a56f8e3ab8c634ac22bf97c3ff32af312f61355543e4b6b693a84f496"
+      },
+      {
+        "id": "politics-2023-hl-q2-g",
+        "sha256": "09f869de0a1e9cb0d0aad2279aa8a1107c01206eae7293d415026fd5820bd57a"
+      },
+      {
+        "id": "politics-2023-hl-q3",
+        "sha256": "630d67aa174894238c783ecdbe672e3ba34923e56d73fe92c3201246832cc8ab"
+      },
+      {
+        "id": "politics-2023-hl-q4-a",
+        "sha256": "95a21c65f0b2113852b55504f211f62cfb40678fe9afcc629197791dd70fbd1a"
+      },
+      {
+        "id": "politics-2023-hl-q4-b",
+        "sha256": "5fbd7775858083c0d490e14bdd3da81813e3254049e0ae205143197f5a4e60f0"
+      },
+      {
+        "id": "politics-2023-hl-q5",
+        "sha256": "c6b837648cda59dee703c9aecae465e322a45cd7bd620ef51213273de5e79d85"
+      },
+      {
+        "id": "politics-2023-hl-q6",
+        "sha256": "09506037da4e2c9c7a1a2545911341463f9d02c2f3c613b1a3583cd9a94e8822"
+      },
+      {
+        "id": "politics-2023-hl-q7",
+        "sha256": "1f0cd484a0ee4d6aa3774570238085bbe050c1fd7e76a6d114cf67dfe75e7120"
+      },
+      {
+        "id": "politics-2024-hl-q1-a",
+        "sha256": "1822747b3bd8f619b42f7a587676fbcf0e9353d6fd83a7ec0de9d515f7fb8037"
+      },
+      {
+        "id": "politics-2024-hl-q1-b",
+        "sha256": "c6392735dd46f590c9ede34929c2e3291c4eb3f330bbc55e0b8f72633cbaeb61"
+      },
+      {
+        "id": "politics-2024-hl-q1-c",
+        "sha256": "30578516045cb5c7eaaf3599576575f1e2398f6fdb1be736b0c5a95a799f2489"
+      },
+      {
+        "id": "politics-2024-hl-q1-d",
+        "sha256": "e0f14cce9045dd90144d33544dc0491af34ede1db0698425592a94eb459e2567"
+      },
+      {
+        "id": "politics-2024-hl-q1-e",
+        "sha256": "35e10943dea599bb8cb4a4d540572d8a6559c4557aa24833c5b1d3d47efc8bfc"
+      },
+      {
+        "id": "politics-2024-hl-q1-f",
+        "sha256": "829bb37c4996bfcb862d5461f5ad8d5c7931dfc609fb9af955c045f8e1611358"
+      },
+      {
+        "id": "politics-2024-hl-q1-g",
+        "sha256": "7d30d6cd82e9dc1436b03280470d6d3adc826be5a9d3b975277fc4e2c5661c31"
+      },
+      {
+        "id": "politics-2024-hl-q1-h",
+        "sha256": "4b43bf79be008b2491b1fd8e33da3a60b7e17673776cc72b29ceb73e1e62a47d"
+      },
+      {
+        "id": "politics-2024-hl-q1-i",
+        "sha256": "df0ea49a36ad36fae099f95eb850d71a42df12b5d5b39e6a750f705893b87d90"
+      },
+      {
+        "id": "politics-2024-hl-q1-j",
+        "sha256": "26833b39f5350bac1b53159737848174684e6957a5d6ffea3b830540f8ee2f76"
+      },
+      {
+        "id": "politics-2024-hl-q1-k",
+        "sha256": "3271c4b5aafd7bb2efe107ed8bdc707fa2a6b2a74dfe359caa345da0725a4435"
+      },
+      {
+        "id": "politics-2024-hl-q1-l",
+        "sha256": "ca29191cadb2f4ed03916553b72f4f313fb5009f6da4d289c550e913401e124a"
+      },
+      {
+        "id": "politics-2024-hl-q1-m",
+        "sha256": "ffb824881a98d606bb85b0d1d3df81c20f982995573d51215de62c6d351bfe5b"
+      },
+      {
+        "id": "politics-2024-hl-q1-n",
+        "sha256": "d18c3e4398b3d0abd9673fd9ed3037591314b6596ba821e6278e00a67892f342"
+      },
+      {
+        "id": "politics-2024-hl-q1-o",
+        "sha256": "4eff419a4b70833b261d332e4557dab05324482e5d5b789974785458f3f74611"
+      },
+      {
+        "id": "politics-2024-hl-q2-a",
+        "sha256": "510f095d17b51fa544ab9ffcb6ff6f00477dbc30d86a1b39657ffcf0062eb703"
+      },
+      {
+        "id": "politics-2024-hl-q2-b",
+        "sha256": "0c5a8e72a4e1824aa9c13d639dcdc20fe7c1774cebecc7cb6da213d85ebb7932"
+      },
+      {
+        "id": "politics-2024-hl-q2-c",
+        "sha256": "b818ccb27d7ffbee4a11bcfb48e3d4be91736d88b225f4a993f2dad06c60af00"
+      },
+      {
+        "id": "politics-2024-hl-q2-d",
+        "sha256": "201f646c8e63f710a7935d136df7e94a92aa3320e6d417353eeb57429ade333a"
+      },
+      {
+        "id": "politics-2024-hl-q2-e",
+        "sha256": "896ca8ad85e7d62e1e04c61aafb3eac415756faf95f0640a5db935fa42af41ce"
+      },
+      {
+        "id": "politics-2024-hl-q2-f",
+        "sha256": "b4dd9597b2b740302971b203e1eec1c3a9acdc1a2b8cb7de554899c12e98862a"
+      },
+      {
+        "id": "politics-2024-hl-q2-g",
+        "sha256": "ac36b5f54e18701c727decafb3f8358184cd827a8ce7c54e6f14013c8ff4156b"
+      },
+      {
+        "id": "politics-2024-hl-q3-a",
+        "sha256": "79cb3d5ce9713274529de61f69cf008076602df9a8e571f08e48d2f01815e04a"
+      },
+      {
+        "id": "politics-2024-hl-q3-b",
+        "sha256": "bd6b2479d7a22c4704f429b8c7323ab7dca118d3d1494c89dcf00dc6b5d96408"
+      },
+      {
+        "id": "politics-2024-hl-q4",
+        "sha256": "7122160a3b6e56462d75adc7044bde9b8eaf8344e136dc6fba882b5cd9671f88"
+      },
+      {
+        "id": "politics-2024-hl-q5",
+        "sha256": "6f89c0671e6d2a337efef721d655c3e8fe365054f2461a8f2dbe9b245169285f"
+      },
+      {
+        "id": "politics-2024-hl-q6",
+        "sha256": "cac3f736da239194d5769ca6e0d18d989078cd0a105b18cefff7230a0feb7151"
+      },
+      {
+        "id": "politics-2024-hl-q7",
+        "sha256": "d216313aa2a6587fe576d30428bd608b1930c87293912d44f457bffa7e166c1d"
+      },
+      {
+        "id": "politics-2025-hl-q1-a",
+        "sha256": "3342f80e1cc186a82fa120574614e233472bac05467ac96af7dcefbb570c6e9a"
+      },
+      {
+        "id": "politics-2025-hl-q1-b",
+        "sha256": "10ed1bb4ae5318997073d2e2f19602ad0e8e455fad8c346721d6a58b6c860fc7"
+      },
+      {
+        "id": "politics-2025-hl-q1-c",
+        "sha256": "0e0b84ea09da9a718f257c08e64f042207c431299fa6b396319c2f80232213da"
+      },
+      {
+        "id": "politics-2025-hl-q1-d",
+        "sha256": "5b0d370ec55c8b90c66561012e728d0a45cd7fc104cb35981de040b60fac25f0"
+      },
+      {
+        "id": "politics-2025-hl-q1-e",
+        "sha256": "594d335d7df3825174b97d034572d199ffc00d9bfcbe28b105ad834ddea21c6e"
+      },
+      {
+        "id": "politics-2025-hl-q1-f",
+        "sha256": "78b6703286e795bfcf3e3d0ad079722a7027f72aff5f10d18be6ef9a6229462a"
+      },
+      {
+        "id": "politics-2025-hl-q1-g",
+        "sha256": "87d95af2c536b6d9535a3e55d09b1ea9bbf4013f89ccdd1c8795f96cd63b7f41"
+      },
+      {
+        "id": "politics-2025-hl-q1-h",
+        "sha256": "63f5235bab13f7a8291586091bf70263bd65b88381b832652094cac62ee8b992"
+      },
+      {
+        "id": "politics-2025-hl-q1-i",
+        "sha256": "75647d27eab038b575a901e0c805f972be761b7fd6c87e66c713ec7c106a5be1"
+      },
+      {
+        "id": "politics-2025-hl-q1-j",
+        "sha256": "5ff2ca9de3dddd7a6cea62ca55f99f0d8f367e0e221f0c085557e05f4ce95c78"
+      },
+      {
+        "id": "politics-2025-hl-q1-k",
+        "sha256": "1639d3d0594227d2c2569e5ab09e6c630dbb75636307d92b4d3afe808ba9c1bb"
+      },
+      {
+        "id": "politics-2025-hl-q1-l",
+        "sha256": "423e5b19a0fdb79dc123cfdd00b338180e6273beb49d2a6dda9ce29cc584a689"
+      },
+      {
+        "id": "politics-2025-hl-q1-m",
+        "sha256": "6283f67e03a89775fed011ee7f91dbc6841a9116247cff306ac6502e81391f89"
+      },
+      {
+        "id": "politics-2025-hl-q1-n",
+        "sha256": "c529d2467b822d21379aa6e978b52b0915f484c1b216ad4598c38f03df9218ea"
+      },
+      {
+        "id": "politics-2025-hl-q1-o-thinker",
+        "sha256": "4dea0c6a3587adef761baa92a8bfb0568094028fce17e1d091f0638cc2e32c25"
+      },
+      {
+        "id": "politics-2025-hl-q1-o-theory",
+        "sha256": "9bdfb97844af9888886fa9c6a87f3cabf348e99ed8786f1d93bb2b33237018a5"
+      },
+      {
+        "id": "politics-2025-hl-q2-a",
+        "sha256": "1c4813d55ca0f4bfb4b98b4096d01de6d21e5a8eb3cb7bb7b3f4aed5ff1cda08"
+      },
+      {
+        "id": "politics-2025-hl-q2-b",
+        "sha256": "a3a91802c94d8e4ed5e0acc42dfb0c0111869243c1c769e0d3ca180e75b81829"
+      },
+      {
+        "id": "politics-2025-hl-q2-c",
+        "sha256": "e59b08e687cc96e2b787fa4e827b713e3271a6da0835dc2c4dc6d6a2735ba1cc"
+      },
+      {
+        "id": "politics-2025-hl-q2-d",
+        "sha256": "9557e40406bd0f0f9fd821f87c49a8eba02201f63f66133f8d13eb59bda8d7a7"
+      },
+      {
+        "id": "politics-2025-hl-q2-e",
+        "sha256": "f8b4eaafc6492846df0299af79f3b75250b96a7cc9b62023b44c50787c039557"
+      },
+      {
+        "id": "politics-2025-hl-q2-f",
+        "sha256": "acbcde0fb1c110ae1670a8e884dd3a14182e9683e77f180c15781eceaece53a8"
+      },
+      {
+        "id": "politics-2025-hl-q2-g",
+        "sha256": "a23c9d57ef4a9f369fceca3f8765613d42eae8ac7e0a5c10ca2805a5a7d9422c"
+      },
+      {
+        "id": "politics-2025-hl-q3-a",
+        "sha256": "1f170d9fa927131af15cc5181be62437e1969c7e65f834f5c7c2b96d2b055e50"
+      },
+      {
+        "id": "politics-2025-hl-q3-b",
+        "sha256": "01ab233143a0ff51626b28ce9f779648104da7aca4cf6da573ef6db8a52a2ac6"
+      },
+      {
+        "id": "politics-2025-hl-q4",
+        "sha256": "6ae0dc43b00dfbea877f01b00b41758a6f96f3d1dd59dc6fa76853e9a1809b68"
+      },
+      {
+        "id": "politics-2025-hl-q5",
+        "sha256": "59b7cc0ce7efc7107e99d73cbb3e0a2ed4ab4eea9ed041da23c509624ec6baf7"
+      },
+      {
+        "id": "politics-2025-hl-q6",
+        "sha256": "705d8f8c9c4eb24de0aa0f480641090ae42e55264d2de622579747405feb181e"
+      },
+      {
+        "id": "politics-2025-hl-q7",
+        "sha256": "262dbf48fed0d02390e58c8c94bafb68b360efe2cee49d5a7fc19b8863531870"
+      },
+      {
+        "id": "politics-2026-hl-q1-a",
+        "sha256": "627dce64b666a7ee10e41ea59a096702ddf5cfd648976ce6943575f18579eada"
+      },
+      {
+        "id": "politics-2026-hl-q1-b",
+        "sha256": "55394a8994aacfd9efb6db4da6640e300aad2c3ccbd38dc69ac8ff7bafc8175f"
+      },
+      {
+        "id": "politics-2026-hl-q1-c",
+        "sha256": "bd582fc42429ae078b5c58147ab78e5388697fbed33e5ecb5eb0a5364ce2afd4"
+      },
+      {
+        "id": "politics-2026-hl-q1-d",
+        "sha256": "b86538831244690199d36eceb9dc98b1f709df60a0751506f8e89366b811bc1b"
+      },
+      {
+        "id": "politics-2026-hl-q1-e",
+        "sha256": "19c8fc123c4604dc83973388ce9a195d16b0d4fef017733aa5fa1cd8c72e9190"
+      },
+      {
+        "id": "politics-2026-hl-q1-f",
+        "sha256": "113cc39381e59db956eaa80d2444cd706c31c7b798c7f299d14dc186cd06b9dd"
+      },
+      {
+        "id": "politics-2026-hl-q1-g",
+        "sha256": "e74ed12fd9f5d3a257c240614045e4e9af6c468eb54aea8c5f3ba1f55baac870"
+      },
+      {
+        "id": "politics-2026-hl-q1-h",
+        "sha256": "19e00d53b1244cd388e07e1dc89f05ea118059dfbc89b938bb24e40d16f0a1bc"
+      },
+      {
+        "id": "politics-2026-hl-q1-i",
+        "sha256": "b4407eeb97610baab737a6fa85db6c170cb9372192aaf96d54c8b17ba6de081e"
+      },
+      {
+        "id": "politics-2026-hl-q1-j",
+        "sha256": "6d41cc842caf66651943bf761c9c9434ffba1d725d710373e175983d8d437c94"
+      },
+      {
+        "id": "politics-2026-hl-q1-k-definition",
+        "sha256": "201cbc096f2206c35f55e1bfa52a7ce19b345432bdbfa0f2271cb7a0d190da7a"
+      },
+      {
+        "id": "politics-2026-hl-q1-k-example",
+        "sha256": "e518ac66a8d50fccda9efad1272fda5e2c673aaa800eac771077b2a120d3c118"
+      },
+      {
+        "id": "politics-2026-hl-q1-l",
+        "sha256": "bdfe51e87727a65a9b6b61ffc25c52239d4af80f065838eebd67ccb1547ede89"
+      },
+      {
+        "id": "politics-2026-hl-q1-m",
+        "sha256": "10a889597d00721a451ab684beb19f39314f94b8dc0ba5f09806c496278aa42d"
+      },
+      {
+        "id": "politics-2026-hl-q1-n",
+        "sha256": "d6e9cd29e1593e744d9e283c56d019acabfca6dc8cbbba9c8f8552415f7c72eb"
+      },
+      {
+        "id": "politics-2026-hl-q1-o",
+        "sha256": "548960f111cd551e1814b0a15b836c56767a51f31f9dcea98c8a25e8a574b8c0"
+      },
+      {
+        "id": "politics-2026-hl-q2-a",
+        "sha256": "5de25de57b38c248863e0ca7bb5c664aa8628e5055357292ef014dbdccfb02bf"
+      },
+      {
+        "id": "politics-2026-hl-q2-b",
+        "sha256": "489e760e46dc9a620bece78a449a3a1e5aac114addd5f47fdf86191a5e6da7e7"
+      },
+      {
+        "id": "politics-2026-hl-q2-c",
+        "sha256": "378f3e3c33fbab89f280093141c5c23bfda2acd00dacfeb0b75b4c19c795eb44"
+      },
+      {
+        "id": "politics-2026-hl-q2-d",
+        "sha256": "60018b89a8c3ee6b752663c472b9d7137a062b701dd95d4ab5d6532cfd90270d"
+      },
+      {
+        "id": "politics-2026-hl-q2-e",
+        "sha256": "3a345aec5834359e462ea6bda423a5f0cb2678fe9ef26b1ba5929b05ed1d430a"
+      },
+      {
+        "id": "politics-2026-hl-q2-f",
+        "sha256": "de6156f0db04aae867d9eab865cc04081676a01403e37fd8db145252e5446eba"
+      },
+      {
+        "id": "politics-2026-hl-q2-g",
+        "sha256": "924e5996efb4a0576b42b2216835d45a541b095cc859a05c49ffb8ec79d572ec"
+      },
+      {
+        "id": "politics-2026-hl-q3-a",
+        "sha256": "1b60d5031fda15a45439b970c9468f1e6726fe0b672bbb6062f3d3b47ec59939"
+      },
+      {
+        "id": "politics-2026-hl-q3-b",
+        "sha256": "339d37bbc90e0aa390adb6241a04c6b15961c74e73fab9094be63b4a41675522"
+      },
+      {
+        "id": "politics-2026-hl-q4",
+        "sha256": "eb840e6939a12acae1584110b8c3b391d7f98f47444bc21ab487d4fef2eb9456"
+      },
+      {
+        "id": "politics-2026-hl-q5",
+        "sha256": "d82e1ea5bf80ee7358e63bad74e091f1c595de0161667b3209e0248470c8c955"
+      },
+      {
+        "id": "politics-2026-hl-q6",
+        "sha256": "45131f1921d0ba20b485a754658c5ff69550719ef8203fd48b150b0db531304a"
+      },
+      {
+        "id": "politics-2026-hl-q7",
+        "sha256": "a8b0c0256490b66a399c666f62f0b4323a4dc6947222bbf712eab3a43ab70423"
+      },
+      {
+        "id": "politics-2018-ol-q1-a",
+        "sha256": "598c65cdbf1e7c2bcee99f2bf44a08611694e84f3ca63d5a89029655a13ab270"
+      },
+      {
+        "id": "politics-2018-ol-q1-b-i",
+        "sha256": "17eb710acfb12e26e5a841c17918a88521409148cea5b1a6bcc9c2b64221514a"
+      },
+      {
+        "id": "politics-2018-ol-q1-b-ii",
+        "sha256": "322064047a4e253cd19978d9a6d20163f338303a503c6466ee826333246b71fd"
+      },
+      {
+        "id": "politics-2018-ol-q1-c",
+        "sha256": "1c559e8f493ef7a15e2d2971dd4009e98683de05ee592724a5df93c9e3654bcb"
+      },
+      {
+        "id": "politics-2018-ol-q1-d",
+        "sha256": "6db2adcda18f282ecf66addf31b9276a379d9cfd5a3114a12e0d3baf061c1f85"
+      },
+      {
+        "id": "politics-2018-ol-q1-e-i",
+        "sha256": "11232864cbae84144ed8bfd35475546bcabe426f09d046a99eccd0d48b90d735"
+      },
+      {
+        "id": "politics-2018-ol-q1-e-ii-strength",
+        "sha256": "debaf25c0e0b578fc1bac7ccd2f9fe3d481793e85cf01fed5a655af37bfc98de"
+      },
+      {
+        "id": "politics-2018-ol-q1-e-ii-limitation",
+        "sha256": "8d1c0c051a59adedf656d5c2079a94dd7518c3897ffc48d792d63f50d2bcfe26"
+      },
+      {
+        "id": "politics-2018-ol-q1-f",
+        "sha256": "60b4b2160267b09de71a891d41ed0ce9e835fe61af8fb0c44bf66c969c14a6f8"
+      },
+      {
+        "id": "politics-2018-ol-q1-g-definition",
+        "sha256": "078075696a2999ce8a1830592b83733fd2cac53743d6f123a56beda26e1f8fe7"
+      },
+      {
+        "id": "politics-2018-ol-q1-g-example",
+        "sha256": "f39864755c1aafdf97f90ac0557c685743d3abf9a2e3674caebfb56837d2af71"
+      },
+      {
+        "id": "politics-2018-ol-q1-h",
+        "sha256": "9cfb20ff2bd1680024130f5c9166ff7ad0ae63e0b0d5ce0a82aa84a176bacb57"
+      },
+      {
+        "id": "politics-2018-ol-q1-i-definition",
+        "sha256": "4d5a1ec5c3c9271bea65ab95b893a244625cac09a34759d3553401b959167e3d"
+      },
+      {
+        "id": "politics-2018-ol-q1-i-example",
+        "sha256": "8deb7a65af66a21254d006c9269c4aab8cc8dd1c5ba3851d57ddf47cbb39314f"
+      },
+      {
+        "id": "politics-2018-ol-q1-j-definition",
+        "sha256": "21015d76da233d4a9e1180e7ae1533c5993dddf50c2f6d0a9855563e035f2848"
+      },
+      {
+        "id": "politics-2018-ol-q1-j-example",
+        "sha256": "0d50fc795e0f83d3e648cb929371afc22b625d7dbdf5a0b209cb848337bfb476"
+      },
+      {
+        "id": "politics-2018-ol-q1-k-role",
+        "sha256": "b1879a0f8ae9dd648418f21f39cdf22e555a07e21321493c86cfd8d058e24ed7"
+      },
+      {
+        "id": "politics-2018-ol-q1-k-example",
+        "sha256": "48d8daaa81f3495146ddf0d1f510d92f17552a373fc5e61b0e29df76e26e36ec"
+      },
+      {
+        "id": "politics-2018-ol-q1-l",
+        "sha256": "8c326d4ca7638fa967d2173dfcc9b5afc2670bc5b8458a55a504b6738e84e386"
+      },
+      {
+        "id": "politics-2018-ol-q1-m",
+        "sha256": "3f351f72aaa754598b20fb9980502a8a0c8d46de1b54984664ddf938a8d97de4"
+      },
+      {
+        "id": "politics-2018-ol-q1-n-definition",
+        "sha256": "d9abfc8923f4718cd021052d9aca0e1d70a2653a8cf88325ce99a8e060a29f75"
+      },
+      {
+        "id": "politics-2018-ol-q1-n-example",
+        "sha256": "c390146f22c06132325ee21a7f8338476fe98a45884601d0e5ee3b4a3fc2c346"
+      },
+      {
+        "id": "politics-2018-ol-q1-o-i",
+        "sha256": "5e6eedb07173578d182b42d542d1b47132ac21be135061c3c812ed34af7743d5"
+      },
+      {
+        "id": "politics-2018-ol-q1-o-ii",
+        "sha256": "88970910212a36c203b3c8c8530a6b7224ce0934e0b26656d856c72690ade996"
+      },
+      {
+        "id": "politics-2018-ol-q1-p",
+        "sha256": "efe9ab8cbfc71fa5e9faa6f2f99d016291a878604605b5b8999a5ba6fef93ce2"
+      },
+      {
+        "id": "politics-2018-ol-q1-q",
+        "sha256": "90669bf7076f7fbfe23fb0a84060f50c47c1272a439bc70636169ba81582e14d"
+      },
+      {
+        "id": "politics-2018-ol-q1-r",
+        "sha256": "c20cf9cc665d7e0e5e3085942ec3a5e37887d60537e9290c59a2cf8c050c7299"
+      },
+      {
+        "id": "politics-2018-ol-q1-s",
+        "sha256": "d2f8a22fc80535a584951f37ad08e6b0953b0d578f0d2bbf475ff1b5ab59da02"
+      },
+      {
+        "id": "politics-2018-ol-q1-t-statement-1",
+        "sha256": "82c681f3bdda047b482b5b33e4a01c27b06aca70c88a12fa1c983b23f1173f99"
+      },
+      {
+        "id": "politics-2018-ol-q1-t-statement-2",
+        "sha256": "8358b5191d0574546e48f69e9b5d0dd99f4645b7d500af2d70c0a207bfd92608"
+      },
+      {
+        "id": "politics-2018-ol-q1-t-statement-3",
+        "sha256": "53d035e18ec1af590a09356ae33069e794565dc9056567dddd55ebd195304940"
+      },
+      {
+        "id": "politics-2018-ol-q2-a",
+        "sha256": "d188b5828a553419031ae9b5abdc88cfebf17a43d8c5db572edd0a4374088914"
+      },
+      {
+        "id": "politics-2018-ol-q2-b",
+        "sha256": "0caab90f53bcca711757c145a3944585a0fe34a73bc5054e92521b1d70073de4"
+      },
+      {
+        "id": "politics-2018-ol-q2-c",
+        "sha256": "549d17afb3b2ee566e1101d16eac70fdedfa1dee29e07378e28fd4cba91b6948"
+      },
+      {
+        "id": "politics-2018-ol-q2-d",
+        "sha256": "4d01364e65283d04662a75a0481e34d843c3b109e32e3587603500aeb627e13e"
+      },
+      {
+        "id": "politics-2018-ol-q2-e",
+        "sha256": "0a62c165677ccdffacb842b36c5fc16c9e5b4258e2f4d04581f8411565a5509c"
+      },
+      {
+        "id": "politics-2018-ol-q2-f",
+        "sha256": "148b2150ca1b61cb19d72f4691b5dfc24fecf5ebee601601bd76821fad94af66"
+      },
+      {
+        "id": "politics-2018-ol-q3-a",
+        "sha256": "c7f2c7b875dcf2228e76a636ecc5f65846f08070171b74c447cabf8962a42459"
+      },
+      {
+        "id": "politics-2018-ol-q3-b-strengths",
+        "sha256": "d54ea8447347f74d393c11f18c83370896d7e0fa10aaed47aba747ff9f5c0e4c"
+      },
+      {
+        "id": "politics-2018-ol-q3-b-limitations",
+        "sha256": "7dccfe50ef7315d187ae5ecc9ea047f196a33e333d4258a1eb53f65a38a2ce9e"
+      },
+      {
+        "id": "politics-2018-ol-q3-c",
+        "sha256": "b69ed9f8adf51c005cf2cb4152fe97c663825500fc233ad982ffc1ea032466bd"
+      },
+      {
+        "id": "politics-2018-ol-q3-d",
+        "sha256": "6dfd633009b6773605870d28b8242970e09fb08f122e36f06e64fe0e23618a8c"
+      },
+      {
+        "id": "politics-2018-ol-q3-e",
+        "sha256": "4abb63d5d403be72d4e6059f7c7918edd007d5969e8a4c2f629b70bb6e679ba8"
+      },
+      {
+        "id": "politics-2018-ol-q4-a",
+        "sha256": "0615e096b5874f4529b9e9fdba80d9c1f821e5d3803d2bdbecf190e390655494"
+      },
+      {
+        "id": "politics-2018-ol-q4-b",
+        "sha256": "bfdb247ee6b2f087e8ce1837f2ebfc28e0156b70797d38eb3867359bbbd3c1b9"
+      },
+      {
+        "id": "politics-2018-ol-q5",
+        "sha256": "3c5f9c434755a34cba34559f4e0494597f11042a39a54002958c4852c7083c3f"
+      },
+      {
+        "id": "politics-2018-ol-q6",
+        "sha256": "daaeec689c5e3ab6479c0ff337b828b021450dcdde8b426346065744aada92c5"
+      },
+      {
+        "id": "politics-2018-ol-q7",
+        "sha256": "cd4e97a9b8fb2be721d16aac864c7a10f46631eb76e7f837073cf8de3a6ff48b"
+      },
+      {
+        "id": "politics-2018-ol-q8",
+        "sha256": "1291ae3490a81d5587c135bd74e71361b86eae9439bbf3eb97933b2962a01475"
+      },
+      {
+        "id": "politics-2018-ol-q9",
+        "sha256": "1e9652109bad46b295c1ca2a8e0e2ca258527ffb4ebfd2f5b252044c451dbffd"
+      },
+      {
+        "id": "politics-2018-ol-q10",
+        "sha256": "a44e21e61962651620b7d3b3c9c9f2dd81ed951dda49981316ef2bdc3a4f3f3c"
+      },
+      {
+        "id": "politics-2019-ol-q1-a",
+        "sha256": "be967d3c376daca2598c2a8054d786c2ae32504855b213c8eb6e49942195334e"
+      },
+      {
+        "id": "politics-2019-ol-q1-b",
+        "sha256": "b3887c1eef67414f79d7b207a5cd754d83bc6078dfe78f95db560c616cf7c7ff"
+      },
+      {
+        "id": "politics-2019-ol-q1-c",
+        "sha256": "9c402b4f9fbb6e8b521d9e45f5defdb6598cc220e52f5b490d3d6b570741f259"
+      },
+      {
+        "id": "politics-2019-ol-q1-d",
+        "sha256": "a398d3072f57181c5db72ce9760de2f0a5584ce23e44315cb2aac078b8a5d8d1"
+      },
+      {
+        "id": "politics-2019-ol-q1-e",
+        "sha256": "a254129f383c53b2d0d38698c0f0cb56bed27dd351eb574ee6336c1a06d96fe2"
+      },
+      {
+        "id": "politics-2019-ol-q1-f",
+        "sha256": "590de3f36f3d0f2a64432c51a7ec79d0e122ee97ab5ea4ddcfb8ccc64afe01da"
+      },
+      {
+        "id": "politics-2019-ol-q1-g",
+        "sha256": "8d16bfb77805c04d725b37eddc0ea5893332dbc662f56a535613315b5f39e154"
+      },
+      {
+        "id": "politics-2019-ol-q1-h",
+        "sha256": "7cd219c327217e61c0668ffa8a642501cc13883fc9f4d83789eec8d0dd19a4b6"
+      },
+      {
+        "id": "politics-2019-ol-q1-i",
+        "sha256": "2d882b60205b0f6b535fcf03575619bbbd3372681fd7c108c3607bd71a631d8e"
+      },
+      {
+        "id": "politics-2019-ol-q1-j-definition",
+        "sha256": "576c543ab4aabb73877ea7136b06832c33ffbf63d0f0608b2d3e55cc4aef7ca0"
+      },
+      {
+        "id": "politics-2019-ol-q1-j-example",
+        "sha256": "10ad5f8ddde41f03cba5c656fd761992a1177b0ef9db45d8e4144b6733906b2d"
+      },
+      {
+        "id": "politics-2019-ol-q1-k",
+        "sha256": "bf4d72ff9414294072d1e1f11682f29a544cd06d7b6ef74766f7c028ae4b2a15"
+      },
+      {
+        "id": "politics-2019-ol-q1-l",
+        "sha256": "f1366585c0cc6db629d8879c78ca806917cfc77ca1ef2ee5353d4a1439eab657"
+      },
+      {
+        "id": "politics-2019-ol-q1-m",
+        "sha256": "3697a2a3535b3814f9b8e9a179615e502683879882b12f628bf455b22393d374"
+      },
+      {
+        "id": "politics-2019-ol-q1-n",
+        "sha256": "45aca75ac1e6150e280b92fbf37e9fd1a7060d3d7963ad649c164572be9b1b41"
+      },
+      {
+        "id": "politics-2019-ol-q1-o",
+        "sha256": "d98958fd773e794e574ca8e737be93e5b416885b0d87cfc114af609639169cd7"
+      },
+      {
+        "id": "politics-2019-ol-q1-p",
+        "sha256": "6d32e22a8bf4dc775839a7c2c2f7c214472cc8a7d0d56a9243ce440a4fb3a9b8"
+      },
+      {
+        "id": "politics-2019-ol-q1-q",
+        "sha256": "44c69b52320d1aec500381ae4658c2c59398f58485a519ffc2d90f64038a0834"
+      },
+      {
+        "id": "politics-2019-ol-q1-r-conclusion",
+        "sha256": "ad12d7bd30f5fa8cd57d3b2dc0e11f50a73694e94e798897040ced47f0e04e10"
+      },
+      {
+        "id": "politics-2019-ol-q1-r-advantage",
+        "sha256": "8cd938e324bbac2f14d4851eecc604a6594fbea0ec0149deb4e5f1b8f886747a"
+      },
+      {
+        "id": "politics-2019-ol-q1-r-disadvantage",
+        "sha256": "edd83e72bb5b4603ecd57dc25789eae54f354eecfd2c0815ec594374bb919d0e"
+      },
+      {
+        "id": "politics-2019-ol-q1-s",
+        "sha256": "baf1e18e3d803eb0cc26990569989f9449573c60e230130317819b6da255485f"
+      },
+      {
+        "id": "politics-2019-ol-q1-t",
+        "sha256": "84ebe2e24d72ca103cb6a0bb361b2b439f6ee6524ec9ff8b14ceaa062f8f2735"
+      },
+      {
+        "id": "politics-2019-ol-q1-u-i",
+        "sha256": "4900dbf47b3c4b75a8bf64b1825d465a0f45164b49aaf8b9fecd5884fbf32406"
+      },
+      {
+        "id": "politics-2019-ol-q1-u-ii",
+        "sha256": "77301d449e32b98d93e6fd42ca65af5dad5bca96856d4361dd7d825d928416d0"
+      },
+      {
+        "id": "politics-2019-ol-q1-u-iii-advantage",
+        "sha256": "54706cc012988e1461f83b12ce5e2b8259d391a58539f7bddf8b3d447d9a6a1f"
+      },
+      {
+        "id": "politics-2019-ol-q1-u-iii-disadvantage",
+        "sha256": "f006c6f32e8df64819c3c06a6e5f066482057606eaea65d40c854b5c521365d0"
+      },
+      {
+        "id": "politics-2019-ol-q2-a",
+        "sha256": "e63bd73b44dd18c036f39d357129923d992b1bb0c8a853ee12748bc6a9687373"
+      },
+      {
+        "id": "politics-2019-ol-q2-b",
+        "sha256": "e375fe76c08fdb220200019d33b656311b9453d76d1aa82ca969afb00826e679"
+      },
+      {
+        "id": "politics-2019-ol-q2-c",
+        "sha256": "392e0beb3cf6b59b65db983627500d2982a89f0fda48b4b9adcb6a8ad01fdb9b"
+      },
+      {
+        "id": "politics-2019-ol-q2-d",
+        "sha256": "a1d4bc1a79a285eecf17338b685284cdee1ef6f1d1df35ad7893060807c112ec"
+      },
+      {
+        "id": "politics-2019-ol-q2-e",
+        "sha256": "5e119ee18772d81b133951e6f1d9145eaeabd400c4e827060082a096e8a056a2"
+      },
+      {
+        "id": "politics-2019-ol-q3-a",
+        "sha256": "def6fa5a6272acfb83b511835cf6973c64d4b494e9862d0263c9649022f35ce0"
+      },
+      {
+        "id": "politics-2019-ol-q3-b",
+        "sha256": "3a1f8543a7970af9fcae3ec03d56dc895230007c8fda7178b400fbb2513a75d9"
+      },
+      {
+        "id": "politics-2019-ol-q3-c",
+        "sha256": "387aed5d26dde49c4d3a79c2c8040f01c6084d10c76c374f0c40d9e225a98485"
+      },
+      {
+        "id": "politics-2019-ol-q3-d",
+        "sha256": "9238d72113c7e0c5102040bb2cacdea2319bf0f7e58737e61effe8d9b3a7c695"
+      },
+      {
+        "id": "politics-2019-ol-q3-e-advantages",
+        "sha256": "2c54545217dd00a5f15305357626f98148b79ca79a0bb9fb9ee331e158b25c6b"
+      },
+      {
+        "id": "politics-2019-ol-q3-e-disadvantage",
+        "sha256": "43bf6c9947d99134d7516bc57fb9c897f6db365a5be6cf9e14800c3bca4856c6"
+      },
+      {
+        "id": "politics-2019-ol-q4-a",
+        "sha256": "118b32b457928d331f4991d70b70b1a894c5b8a0c08d0ddbc2edd8ee26abf461"
+      },
+      {
+        "id": "politics-2019-ol-q4-b",
+        "sha256": "2bbc6d8b33098f23027b92bdca4d2b73e3fee03e5654c060a355e03fcb229eb8"
+      },
+      {
+        "id": "politics-2019-ol-q4-c",
+        "sha256": "cd04be530094d4747893c3eef3f365ef6cbe8d597d57131c4e3c7d8b2910c073"
+      },
+      {
+        "id": "politics-2019-ol-q5",
+        "sha256": "227523b446ff4c46f10195878803de6682c3c3e5e776aa0ff7aa4af4a1909a9e"
+      },
+      {
+        "id": "politics-2019-ol-q6",
+        "sha256": "c68e82ffb539ce91ad7fd62e420ebcf9729f06cc7d155375b1d26eb2ae0def69"
+      },
+      {
+        "id": "politics-2019-ol-q7",
+        "sha256": "4602bdd98ed46c8617810f31a37c881cf6e162848dfde227bdd8adae06b44e58"
+      },
+      {
+        "id": "politics-2019-ol-q8",
+        "sha256": "8f9e631ada093d0d9fc47d94a27912c072216eeab8715d651567e5a6299903cf"
+      },
+      {
+        "id": "politics-2019-ol-q9",
+        "sha256": "e7b0609252d1c9020cf3ecced8a31be760531258c579879785b01eda44e0d302"
+      },
+      {
+        "id": "politics-2019-ol-q10",
+        "sha256": "c9ad8013aaff7f8aa1942f587ec3fa5f157e77e46b96fd1f679f842f6a9fd503"
+      },
+      {
+        "id": "politics-2021-ol-q1-a",
+        "sha256": "44a5adda220f1c2663230c563b2aa06372b1f0c0ba0e725e1e731cf5e5ee29b1"
+      },
+      {
+        "id": "politics-2021-ol-q1-b",
+        "sha256": "7431ae9a845b3a6ad4b870012a6c4fba7b892d93738e8985ee2816a346a3fc49"
+      },
+      {
+        "id": "politics-2021-ol-q1-c",
+        "sha256": "128f4db348f989ddba0d78388cd4338c5251132372823aaea46cb1a5269c9819"
+      },
+      {
+        "id": "politics-2021-ol-q1-d-theory",
+        "sha256": "458ffd100af3900c2de4eb5b2e75791a2af025248a7d5107a046442d4a867df1"
+      },
+      {
+        "id": "politics-2021-ol-q1-d-thinker",
+        "sha256": "27c8f8cef833db023f26ca8602391e7777a65cac05b4bc46ce2a1badf434ba00"
+      },
+      {
+        "id": "politics-2021-ol-q1-e",
+        "sha256": "3c068dc6efe226476dd22721ea2756b58d5ade5bda45bd9c6162f03033393f8b"
+      },
+      {
+        "id": "politics-2021-ol-q1-f-civil-service",
+        "sha256": "ee0bb520a9f434e347913bbd9f7749dd66e07b63450586e21dd4c408766f1863"
+      },
+      {
+        "id": "politics-2021-ol-q1-f-ngo-statutory",
+        "sha256": "6dde4ec5da3006bc0858d8235a784e0c46fd9168bdcf649a49f0873803c59349"
+      },
+      {
+        "id": "politics-2021-ol-q1-g",
+        "sha256": "3d5777365e529ff78a35bdfef284927b8a378df37f10704fa11c7c3f7ddf1519"
+      },
+      {
+        "id": "politics-2021-ol-q1-h",
+        "sha256": "c0f3b7fbaa010562386a5d3ed78648b9c6a5a1c752a47b45cab67820987b7cf8"
+      },
+      {
+        "id": "politics-2021-ol-q1-i",
+        "sha256": "98d11ffb653431781658d5537ea2646ba14c86d3911f4d25a9eb70af4e51f1e4"
+      },
+      {
+        "id": "politics-2021-ol-q1-j",
+        "sha256": "134aecf6785e8f2880d38c8fcb2fc913d3476c363de44d9dcd3bc68712f7058e"
+      },
+      {
+        "id": "politics-2021-ol-q1-k",
+        "sha256": "e06668f297f590849fe54f0dfeec3a4c7996d6bb98663c3e4ab0b98cfe0deadd"
+      },
+      {
+        "id": "politics-2021-ol-q1-l",
+        "sha256": "3485b34e25a1ace13a7bfd722bc1d954152653cab9fc0116bc7d9d5b6d898deb"
+      },
+      {
+        "id": "politics-2021-ol-q1-m",
+        "sha256": "b1dbbc69be51a989378101600e192388e6cc3a538172aacf24f8d13c20829686"
+      },
+      {
+        "id": "politics-2021-ol-q1-n",
+        "sha256": "3e47f7373f77d27493368e338585e556894d19cabda175dc027fe55cc5f21c39"
+      },
+      {
+        "id": "politics-2021-ol-q1-o",
+        "sha256": "37f2b2498fc7b26c3c4609ff54320adfec1c532d4546a9bcc0ef59786df5dc91"
+      },
+      {
+        "id": "politics-2021-ol-q1-p",
+        "sha256": "1a89d6220587fcbc5c57f4b7b0b7f9ec746b87f436de01c080a732851ebe80a1"
+      },
+      {
+        "id": "politics-2021-ol-q1-q-i",
+        "sha256": "2610e65c30f9a947da93323f7537b4307907f9e54d0492cc6343e3386b1883a8"
+      },
+      {
+        "id": "politics-2021-ol-q1-q-ii-advantage",
+        "sha256": "e94ccbd59a9d5c738157f17446ee9e3ed834353e9319858a9c68892bb1c4b537"
+      },
+      {
+        "id": "politics-2021-ol-q1-q-ii-disadvantage",
+        "sha256": "f80c5aeba85c091b1913b1b7b668b54e6d0b54f40ab6ddb5aeec76bc465f5c59"
+      },
+      {
+        "id": "politics-2021-ol-q1-q-iii",
+        "sha256": "ea7950e0bccd618f71d665b228951eb2342af67d4005fb5c4fb90b271fa4ac1e"
+      },
+      {
+        "id": "politics-2021-ol-q1-r",
+        "sha256": "3681839f4fac36d139b65aa4f247d8d27c808f6afc5c2383ebd387ef5400d817"
+      },
+      {
+        "id": "politics-2021-ol-q1-s",
+        "sha256": "aac0103ce620fc631a61008a388c207fa8f06c479255a289e66af8c27bffc5ba"
+      },
+      {
+        "id": "politics-2021-ol-q1-t",
+        "sha256": "86ba7b495d93f7523450d7c205415efc6b4eec817296066b2470432793ee1628"
+      },
+      {
+        "id": "politics-2021-ol-q2-a",
+        "sha256": "34d3b448f08b7f17abcb62554be48fc5f17cffaa45663e574a7322765d8e27f6"
+      },
+      {
+        "id": "politics-2021-ol-q2-b",
+        "sha256": "55ad0191ca4ce850bff58d9e1047450555421b0f6477358b97cfcd6ca0d5253b"
+      },
+      {
+        "id": "politics-2021-ol-q2-c",
+        "sha256": "d6b9ba24d0ac2d633def9274f06ba40dd18cb121d9321231308e6ebd891bff43"
+      },
+      {
+        "id": "politics-2021-ol-q2-d",
+        "sha256": "d0bfe3e03a6dcb49c8c7a72e3119ae6c032a52c4b7b5d2337fe08b9f82f4d1fe"
+      },
+      {
+        "id": "politics-2021-ol-q2-e",
+        "sha256": "8fb92c6c6a87abac066a606d76b7f5c68d5673df2211e0c5e7fc2518e500c53f"
+      },
+      {
+        "id": "politics-2021-ol-q3-a",
+        "sha256": "c7a6325ed46cd113b3066874aedbee2fa9fff6cd2eff986938b90a33d871a890"
+      },
+      {
+        "id": "politics-2021-ol-q3-b",
+        "sha256": "30137ac658cae42aefb53f1801133a3399f0431a13b55ca72d955a0e1a862c53"
+      },
+      {
+        "id": "politics-2021-ol-q3-c",
+        "sha256": "1f7ce4511b3bd5bd5cc7be2e538953d574094a9609aacc9415f4f6ed8d6e8619"
+      },
+      {
+        "id": "politics-2021-ol-q3-d",
+        "sha256": "4a9a6e560ac23e96614996fbb5cc0643ad628dfc8d9cac6457ad70ed0ee99fc9"
+      },
+      {
+        "id": "politics-2021-ol-q3-e-advantage",
+        "sha256": "bc77b4d329141faa19058f3551c72b771e8d3407c2e4c8e220ac5f3d49393367"
+      },
+      {
+        "id": "politics-2021-ol-q3-e-disadvantage",
+        "sha256": "cca70f9b0ee3b15ba9c503f09c3ff7cfd5705eccabeeeab462aa8f7da450ca43"
+      },
+      {
+        "id": "politics-2021-ol-q4-a",
+        "sha256": "73f71a2a7ffe21b9435b4b1b3621da8b1ee25ba5daf675a78d7aae9ca27ea8d9"
+      },
+      {
+        "id": "politics-2021-ol-q4-b",
+        "sha256": "3643963607a59933fbebdf2891008d9691a84e7cc0af025f377497d446bb2890"
+      },
+      {
+        "id": "politics-2021-ol-q4-c",
+        "sha256": "89391b9b19b361485702e6044e69555c0113dcd3ff5f0f3d0825825c4f7893b8"
+      },
+      {
+        "id": "politics-2021-ol-q4-d",
+        "sha256": "05a454554f7410c49c1feb57d6c3400b8dd8e2a7cff21261173b0c558295d124"
+      },
+      {
+        "id": "politics-2021-ol-q5",
+        "sha256": "7f97fb6656aaf0b76174d67005b7a91ae1be84c0780b13885a3594f2629c902a"
+      },
+      {
+        "id": "politics-2021-ol-q6",
+        "sha256": "07578b4d0b532b3effcca28d1c73a0678ebce65df5ee70dbb6a6fa2cbb428ee9"
+      },
+      {
+        "id": "politics-2021-ol-q7",
+        "sha256": "983ae1fbc475df48b84774c4fbb24d36b38bd9c00397d9f0773f7ef6fb408e9a"
+      },
+      {
+        "id": "politics-2021-ol-q8",
+        "sha256": "d71d4fc0e7a9f33928c4a9a15fbcade7d702de0e330083357642a5b0f1248a96"
+      },
+      {
+        "id": "politics-2021-ol-q9",
+        "sha256": "3c3351096eb0e5c451fd63f3acde883371c17c5ca36e9f2a02655cae719fa86b"
+      },
+      {
+        "id": "politics-2021-ol-q10",
+        "sha256": "01c76f0e1c791b2ddaa5312563314503663356708967260394ede4461b47e7b0"
+      },
+      {
+        "id": "politics-2022-ol-q1-a",
+        "sha256": "dffe693a6cc3a63e190b763264d232337d8d12e6f0334b2c9618f36b464b8a82"
+      },
+      {
+        "id": "politics-2022-ol-q1-b",
+        "sha256": "62ac0b6356ddb985a9f3d396c3f092e60b8dc2db543e82712be3e15927fa4c8f"
+      },
+      {
+        "id": "politics-2022-ol-q1-c",
+        "sha256": "cf368e6059b5cc8e482035e9ececa2f55c2204353fa57e7fb63445d63e239048"
+      },
+      {
+        "id": "politics-2022-ol-q1-d-i",
+        "sha256": "ef4eee5637a74b45609eabbdfb6de05328e7083bb01ec28c1119a723be962744"
+      },
+      {
+        "id": "politics-2022-ol-q1-d-ii",
+        "sha256": "9ffdcc9e9eb36d2bc1f21ca073af833d6f5a9c80efd454d54bf1676582ea2c8b"
+      },
+      {
+        "id": "politics-2022-ol-q1-d-iii",
+        "sha256": "3a561e119725641ed1bca28dee91317f6b84e28e936fb02386d1c920febb92ce"
+      },
+      {
+        "id": "politics-2022-ol-q1-e",
+        "sha256": "9b99ee1493d8147bcfdbc385774ca9736063985f448309bdb5e2df65f6e1df16"
+      },
+      {
+        "id": "politics-2022-ol-q1-f",
+        "sha256": "b75929c155e307c249b8fd8f664d3527200a292cf01c7f6b0ed51a0023b9c25b"
+      },
+      {
+        "id": "politics-2022-ol-q1-g",
+        "sha256": "11eb1defa16f76728cc50a02ca6ed651c7af3c0e1355b3ab1a330d92cbc24628"
+      },
+      {
+        "id": "politics-2022-ol-q1-h",
+        "sha256": "6687ab5dfaa03fd27bd9931460d72f033b7292190bfd902c056e816ab7fe02a1"
+      },
+      {
+        "id": "politics-2022-ol-q1-i",
+        "sha256": "d630b01e3edeef76393df16eda97859dec4354e9175d652d06e9f04ec565b4b6"
+      },
+      {
+        "id": "politics-2022-ol-q1-j",
+        "sha256": "40989244d6247b1957d0744e5902df23c4178e38e2ada7bf0d679c9127e4267f"
+      },
+      {
+        "id": "politics-2022-ol-q1-k",
+        "sha256": "675b3991cdd6e72db4303741e3591ede4bd3fb8c425eeca53323610d28dbb8ac"
+      },
+      {
+        "id": "politics-2022-ol-q1-l",
+        "sha256": "14d60e428ff2c74d511482aa23fa9e643a194d997b0a4b8f0c15f921876d70cd"
+      },
+      {
+        "id": "politics-2022-ol-q1-m",
+        "sha256": "bc2166983d16bc50731fc9e86c1618452f3d8d924ac77017a04f2586f4c98c02"
+      },
+      {
+        "id": "politics-2022-ol-q1-n",
+        "sha256": "15ffe6d84c4fb0bf31be78dca76684e651ae9dc1e5494f62e0f0f4af8ac2248b"
+      },
+      {
+        "id": "politics-2022-ol-q1-o",
+        "sha256": "02b21c1f9668e000dca472bafb832cc3790774c4774b3ad86f277e3ebefd3e8a"
+      },
+      {
+        "id": "politics-2022-ol-q1-p",
+        "sha256": "8311eeb3ef159479c29e6ad292a60666c2d5f695670c6f42b3d7ccd14031a317"
+      },
+      {
+        "id": "politics-2022-ol-q1-q",
+        "sha256": "7ae5f6f1194b2e578037676ac0fd3ad46c1417b33f3809c5b6b109fee665bef5"
+      },
+      {
+        "id": "politics-2022-ol-q1-r",
+        "sha256": "4c6b643508b2d38094c507b4df961d93ed8372e639bc6f947b491e4c7a8968af"
+      },
+      {
+        "id": "politics-2022-ol-q1-s",
+        "sha256": "6fa51a095746a8ba7327c578c526a83452389e0e48d6de63a222d0d25d6c27ec"
+      },
+      {
+        "id": "politics-2022-ol-q1-t",
+        "sha256": "54210052e0f8449617e0efb2959fd1efcf628fabb57779bb515d39739d825e9a"
+      },
+      {
+        "id": "politics-2022-ol-q2-a",
+        "sha256": "dcc998c38d0fe85e4d698901bfbf6dd171346a6cf93dbc9bbf7c96871b572fbd"
+      },
+      {
+        "id": "politics-2022-ol-q2-b",
+        "sha256": "9e6027269a52ea853c3f0a3258bfe23566008826cb9d82e0512bfac287cee7f5"
+      },
+      {
+        "id": "politics-2022-ol-q2-c",
+        "sha256": "2699fb2e3f106ddbf7b5577387fdb93e514373e7a01f211b21b426652e63e444"
+      },
+      {
+        "id": "politics-2022-ol-q2-d",
+        "sha256": "f05bab8773a4eaae52eb24bc7e79bdc36fdcbfe4ef679210e0de1ba331fd69b5"
+      },
+      {
+        "id": "politics-2022-ol-q2-e",
+        "sha256": "4921029d85ba238d9cba049d8e1497b4c10344a28e7ac492bbd40507f2191186"
+      },
+      {
+        "id": "politics-2022-ol-q3-a",
+        "sha256": "f48ac198cd5e3831c4c268085f89f160a4d0919fd8506ff52ee52b0630e8906c"
+      },
+      {
+        "id": "politics-2022-ol-q3-b",
+        "sha256": "958dc11a21e53300315523bf7802100405de7e18d57fa9655fc20b600c10e450"
+      },
+      {
+        "id": "politics-2022-ol-q3-c",
+        "sha256": "15e1763b6ba54010b1366fadbb843a6fbbeee5fe2fa5f9f45da2cfd431c5c8ef"
+      },
+      {
+        "id": "politics-2022-ol-q3-d",
+        "sha256": "8b7e6b70af82d9a87a6b2e32c9a2188fa6eadeb97d451efbdb92571fd4d5cd99"
+      },
+      {
+        "id": "politics-2022-ol-q3-e",
+        "sha256": "fb4764a558a5dcae7de642cfe6602c80d4e43aada5a7bc833023215ba3a5fd4d"
+      },
+      {
+        "id": "politics-2022-ol-q4-a",
+        "sha256": "33a65d408384376d16b720f18362c1534bbbdf8338a288932d413b1476fb0a96"
+      },
+      {
+        "id": "politics-2022-ol-q4-b",
+        "sha256": "fe8a75636199c33201325e2da4b438b2329bc86ae5597c37415bb3a001c009b2"
+      },
+      {
+        "id": "politics-2022-ol-q4-c",
+        "sha256": "744675694ccbff8473a91f062b006547bd7d901129736af62fe9c4461814e4ab"
+      },
+      {
+        "id": "politics-2022-ol-q4-d",
+        "sha256": "f997b3f76b0d3b13d21c500a3b7b1f215c587eaba9996588b8b48863c593dc4e"
+      },
+      {
+        "id": "politics-2022-ol-q5",
+        "sha256": "8a244d15ac39c6ba46e493123d204d70f194a50f08ec4081cab5965771a4ecfd"
+      },
+      {
+        "id": "politics-2022-ol-q6",
+        "sha256": "63ad99590d5be90d9a24b2c7fd13330ebacf58cf3822a2e55bf3296317c632ff"
+      },
+      {
+        "id": "politics-2022-ol-q7",
+        "sha256": "50bae7e2d795f5786ae90dd82ef9bfbf883bd1626042621ec25c0da474948d2f"
+      },
+      {
+        "id": "politics-2022-ol-q8",
+        "sha256": "b488e47142925e604ce87f5719cb2a9fe9f6c0fe27563b42de9243b7415c9263"
+      },
+      {
+        "id": "politics-2022-ol-q9",
+        "sha256": "7378a9f6337c2c07e239ebdf12e255b0a0c5683b0572661b519a5878753b92dd"
+      },
+      {
+        "id": "politics-2022-ol-q10",
+        "sha256": "e81ceed2afa3461c15f9ea82c1f895060820cb1c07ae39490c9d56e83716b4b4"
+      },
+      {
+        "id": "politics-2023-ol-q1-a",
+        "sha256": "a4ce5daa5dc731b40772a2bf236894f6fc0da039d280206442dd6c48fa49e804"
+      },
+      {
+        "id": "politics-2023-ol-q1-b-left-wing",
+        "sha256": "7cd71a11c576ddc3e45d856b17f687096c03fa48ab86f63849dca115792711b0"
+      },
+      {
+        "id": "politics-2023-ol-q1-b-right-wing",
+        "sha256": "1ea4cf8319c751567bc7b18eb565fc6a1e7e0862f720880969dd769493d00d39"
+      },
+      {
+        "id": "politics-2023-ol-q1-c",
+        "sha256": "c340fdc80d33d069bdc9852fabff3b05d0c215ee1d7a81c4121a106963156924"
+      },
+      {
+        "id": "politics-2023-ol-q1-d",
+        "sha256": "b0c06e060bf894dedd464d90b6f5d4f0c6d79878c12fd0e0764c70d25c36f382"
+      },
+      {
+        "id": "politics-2023-ol-q1-e",
+        "sha256": "4332a03ce4d37c4a083102846c978a06e5ff59fdb808787b204ec5425cdcd8af"
+      },
+      {
+        "id": "politics-2023-ol-q1-f",
+        "sha256": "2cf5ed08d213cb68e2e04fb4b71785cb9b028037996361b01068ca0096d32e2c"
+      },
+      {
+        "id": "politics-2023-ol-q1-g",
+        "sha256": "54caf82d844eb03a7ba3f21e6e6fa3bce302bdf1a837523cda26a3f1b8350fb9"
+      },
+      {
+        "id": "politics-2023-ol-q1-h-i",
+        "sha256": "5a5809b749a06cc4f1b7f447ac79fa8cdefa97f6ee8cee7df1c7bc28466fba82"
+      },
+      {
+        "id": "politics-2023-ol-q1-h-ii",
+        "sha256": "12f6b1d8deadd1450646078549a6c7a99e01d9099db7799e6a04f738d398d6be"
+      },
+      {
+        "id": "politics-2023-ol-q1-h-iii",
+        "sha256": "d05914ea438e00fea4f177edc09e98bba3a4cab029f1b366706886469cf96965"
+      },
+      {
+        "id": "politics-2023-ol-q1-i",
+        "sha256": "aa5b159adc560bbd7bd2c609c4aabe7fef11182dece455303cdd084c2a0fedad"
+      },
+      {
+        "id": "politics-2023-ol-q1-j",
+        "sha256": "fc27b47f2092e7e40d94943aecad344f1d8b1100cdf68c8f6215cd8eb0d99452"
+      },
+      {
+        "id": "politics-2023-ol-q1-k",
+        "sha256": "a83c4d59e7462282e7c2f960f77bcf553010ccdd4036f7b58637c6cbdd39381f"
+      },
+      {
+        "id": "politics-2023-ol-q1-l",
+        "sha256": "decb40543d4a626746678b2643cee96a89b54e65beaf446f161d35126bb48668"
+      },
+      {
+        "id": "politics-2023-ol-q1-m",
+        "sha256": "9be169a140f4172cbb8b58058adc6ea7af640643d861a5fcc34957b05e6a5dcc"
+      },
+      {
+        "id": "politics-2023-ol-q1-n",
+        "sha256": "e8a8cc9d1c365b90030a139d643031948d1efe66516b142ab5c59fbc65718cdc"
+      },
+      {
+        "id": "politics-2023-ol-q1-o",
+        "sha256": "7680f61a62ffd0719365fe1e3068db39282af0d15afb87945fb5542a290397d3"
+      },
+      {
+        "id": "politics-2023-ol-q1-p",
+        "sha256": "a77696435776e090007e90be5db895a5912c7eb121d59264e2136a50d723c3bb"
+      },
+      {
+        "id": "politics-2023-ol-q1-q",
+        "sha256": "17d068a08c429f14e03534af833fcc3439708db75090bbe9b214e1eb401ba4cf"
+      },
+      {
+        "id": "politics-2023-ol-q1-r",
+        "sha256": "83c9d6994b1bbdde67d357c6265b5a3fc4507b695e001357816f1ece8af237f2"
+      },
+      {
+        "id": "politics-2023-ol-q1-s",
+        "sha256": "c82f640dc818ae4b692c02c02f2aae87f139a1a250a967469573d2cdb1c0ce6c"
+      },
+      {
+        "id": "politics-2023-ol-q1-t",
+        "sha256": "090f0ea9c737e8814bddc4b4fdca654546533c42fbdc9de2e4e69ada3e4f6ff3"
+      },
+      {
+        "id": "politics-2023-ol-q2-a",
+        "sha256": "e45c8453a4756165204d6a981d91d4e598e0549b70edaf047e7238b4a1da2f07"
+      },
+      {
+        "id": "politics-2023-ol-q2-b",
+        "sha256": "25205b40f26eb6a0e2569e199e83fc579591c8ca0cbf729d9c0672be30419851"
+      },
+      {
+        "id": "politics-2023-ol-q2-c",
+        "sha256": "d55ef9943f1ee1c9f7ac438712771c653355a8a2145a0961fb461bb9eb1d35db"
+      },
+      {
+        "id": "politics-2023-ol-q2-d",
+        "sha256": "d5d7bca422db1f0b5ae198c4a73409b7d3379dca8d69cfa2e85b6dbf1bc345dc"
+      },
+      {
+        "id": "politics-2023-ol-q2-e",
+        "sha256": "6181525738f362f2e73b249c3815708e2dddce870794ba20f6309719df46bf57"
+      },
+      {
+        "id": "politics-2023-ol-q3-a",
+        "sha256": "f146c2cf74c097719631cc8dada1a50acc11b25bb035343dab5078ca12b7a949"
+      },
+      {
+        "id": "politics-2023-ol-q3-b-strength",
+        "sha256": "ab38a3aac08f269591f27c14975d7bb36cf06b8ba2c8eed981d00c7995e9e474"
+      },
+      {
+        "id": "politics-2023-ol-q3-b-limitation",
+        "sha256": "3abc0ebf452ff2edf0bb7475e75e2e1d5b9cec645f469d9382b556eb357b8849"
+      },
+      {
+        "id": "politics-2023-ol-q3-c",
+        "sha256": "eb480fdd8d7058a69180d38f77df3237304b37985e14f9d67a8c8e4952be8597"
+      },
+      {
+        "id": "politics-2023-ol-q3-d",
+        "sha256": "02e873862af128b698e08dd1ecbf218c36a61fbf1999fd1f24f77c5aeba43c33"
+      },
+      {
+        "id": "politics-2023-ol-q3-e",
+        "sha256": "a40c6f83e6e38df5c7c0d1b04977807529a32bb935be1a2579cd07730eedccbc"
+      },
+      {
+        "id": "politics-2023-ol-q4-a",
+        "sha256": "f7f84396a59a775b9bbbce28b4e4d75daa8ccba2fa980cd3669e7b73046c725d"
+      },
+      {
+        "id": "politics-2023-ol-q4-b",
+        "sha256": "95ed3285542a50c2c7574191faddbfd6376aee6fdfdf50ee4e1ae680fab2d86a"
+      },
+      {
+        "id": "politics-2023-ol-q4-c",
+        "sha256": "20e70ca38299474d1ccddf7208f9582abc2031bdebc66742a8b0fc4cdfffacc0"
+      },
+      {
+        "id": "politics-2023-ol-q4-d",
+        "sha256": "fc10b064050d3f1845e967f5060abffbd85128f5b7e4fc045e749e9cd7998744"
+      },
+      {
+        "id": "politics-2023-ol-q5",
+        "sha256": "caaad99ce93a80eede5744cddbb9bfcdfad4e6008bf58a2a60263625f96e36d0"
+      },
+      {
+        "id": "politics-2023-ol-q6",
+        "sha256": "981065e9567ca01a828dd20d8c2e5d0a4a0f92e3ab83f188447de7044d6de1d7"
+      },
+      {
+        "id": "politics-2023-ol-q7",
+        "sha256": "320e7931752a3779615baf53c99db3c96f5b24183cfb28b66895322c29402e32"
+      },
+      {
+        "id": "politics-2023-ol-q8",
+        "sha256": "5a41e1a4ae138343620eaeba5371ba023009771f0302d68e13384b11e36625e0"
+      },
+      {
+        "id": "politics-2023-ol-q9",
+        "sha256": "9c0a250718ac3a75ec02987605c40b64305b2d7b06adce84a7507099398f8363"
+      },
+      {
+        "id": "politics-2023-ol-q10",
+        "sha256": "4edd7411068db55a50649fe78e9cf0a3f11a9810d7c814cf6719f7dd11e7d4af"
+      },
+      {
+        "id": "politics-2024-ol-q1-a",
+        "sha256": "3bff10b1315d42959242b7b184708cdd118664afaf195a0b2f2002f8ed6bb0c3"
+      },
+      {
+        "id": "politics-2024-ol-q1-b",
+        "sha256": "3dcdf6a03cfabafe3cf4c31d214c0b04a23ecea952b9c2443a1ed924137b35df"
+      },
+      {
+        "id": "politics-2024-ol-q1-c",
+        "sha256": "4390889f5227f6ed9c6ce3659ef5ebd7d956c8f5185aa4312ae59417f4271396"
+      },
+      {
+        "id": "politics-2024-ol-q1-d-i",
+        "sha256": "31035ee638f9710ab6eacd4ada51d446f8bc80ac555c1c6f9b89b73f07361b20"
+      },
+      {
+        "id": "politics-2024-ol-q1-d-ii",
+        "sha256": "b84fd8c8280ca5fbe83726fd3d1e48c4085d0c2967f73b2e2616b66c6a63c5e5"
+      },
+      {
+        "id": "politics-2024-ol-q1-d-iii",
+        "sha256": "688b71f441c9bfcbc73d68e714bd5c247294f3f99075740e94656615b099f7d1"
+      },
+      {
+        "id": "politics-2024-ol-q1-e",
+        "sha256": "200599bb9444f0c7c2282ca2f6da40c390b10b3f964618117d3ff64c39d68a58"
+      },
+      {
+        "id": "politics-2024-ol-q1-f",
+        "sha256": "0baa74c73ba2340dc38899c4ced5e7f49ef8a81ee7ebff5828d015764a156be3"
+      },
+      {
+        "id": "politics-2024-ol-q1-g",
+        "sha256": "81b9b66a1b186766f5d2a350098b95166e6a862c04895911dc643f48163c36e5"
+      },
+      {
+        "id": "politics-2024-ol-q1-h",
+        "sha256": "ef473299bd43b6c80936c66b126c7d3b9aa3b29a4cc47be9b821259a748eaff1"
+      },
+      {
+        "id": "politics-2024-ol-q1-i",
+        "sha256": "e8a93af04fd72550f5d23d202287b88ea81ddccd56764bf77c0c5e881845d939"
+      },
+      {
+        "id": "politics-2024-ol-q1-j",
+        "sha256": "43ee681debf0bdcb7507f2dbfe3b02b80de9183267f11348dbcfb998f87029d6"
+      },
+      {
+        "id": "politics-2024-ol-q1-k",
+        "sha256": "de954055f49eeb533a8af84661ccf454f012d948fa7f507e50b0ab1fdb68b456"
+      },
+      {
+        "id": "politics-2024-ol-q1-l",
+        "sha256": "7286f7e653c7f1da60fe2e07391df8a6c7e2f60e981bae2acde8c05d71e77339"
+      },
+      {
+        "id": "politics-2024-ol-q1-m",
+        "sha256": "3e6c4adaded5a9ec43f2672f9e6cae9c32e277f29821e51389adbd9f2d6f8903"
+      },
+      {
+        "id": "politics-2024-ol-q1-n",
+        "sha256": "e439b4b1fe9b758f5ab3adff9eb76a60192e8293d9018c5617b17a8ad44467f9"
+      },
+      {
+        "id": "politics-2024-ol-q1-o",
+        "sha256": "174c33bd409556ce86f3186fb8c2d2a9f0b04a0257fad41069d34051fbeb73dd"
+      },
+      {
+        "id": "politics-2024-ol-q1-p",
+        "sha256": "ad71a25520ae2796013522ba6f0f1f8ec82eb245f01a0c256a303e3393fd33e5"
+      },
+      {
+        "id": "politics-2024-ol-q1-q",
+        "sha256": "e5471930eb537de2188327ee96de54893982b53f920eb23b1767e7a63a7ecc57"
+      },
+      {
+        "id": "politics-2024-ol-q1-r",
+        "sha256": "ee90852a56a6eceda75f78405af56d49e472af9218544e254e93599e0b9866b8"
+      },
+      {
+        "id": "politics-2024-ol-q1-s",
+        "sha256": "993a6cf0d1f77b59a9f7bd29581d31573319dcbe962c073aa8910b1998d66970"
+      },
+      {
+        "id": "politics-2024-ol-q1-t",
+        "sha256": "c490e8a75189c569ce8bb04fabadc7e421316f7e8cb2ce17c2551d8af6c8ef8e"
+      },
+      {
+        "id": "politics-2024-ol-q2-a",
+        "sha256": "bb0ebea9ca3f528cdbb5a7d6db1832f257e7de3ae55ee6ec56b14021cf5c52a2"
+      },
+      {
+        "id": "politics-2024-ol-q2-b",
+        "sha256": "188b84637892ebfc74966ac4733f72c30dd9708cfe5cad123b16645272a75f43"
+      },
+      {
+        "id": "politics-2024-ol-q2-c",
+        "sha256": "2a463034a2a25e7c49578156d0d6a098fb77478d5accd0ce7d3ddb29b30d64a1"
+      },
+      {
+        "id": "politics-2024-ol-q2-d",
+        "sha256": "869ea72160768e19a47d5f49a0bb988b89cedcfa8a9fa1ac601109925ad45ac1"
+      },
+      {
+        "id": "politics-2024-ol-q2-e",
+        "sha256": "4caf6d5dd6c5542c9258c31b4364dced72aff88a3d26dc12df1bde2a3e383cd9"
+      },
+      {
+        "id": "politics-2024-ol-q3-a",
+        "sha256": "12e702cdbc7f96db2dd6570e2997468613fff80b1eb416a1f0b2b6f80df78c65"
+      },
+      {
+        "id": "politics-2024-ol-q3-b",
+        "sha256": "e93f15f9f421bdbd48d1a274839fa2f7a405d5ea4f488e63a33dffceda1b5ba8"
+      },
+      {
+        "id": "politics-2024-ol-q3-c",
+        "sha256": "623344e5e5a27d2d51f26fc8f5095c0da8e247a9b62be38d428d1c00d8e28f1a"
+      },
+      {
+        "id": "politics-2024-ol-q3-d",
+        "sha256": "53470ecb559d6ce870873cf92174c810ad06edd6fdf212a52bf15eb6ff5cfc53"
+      },
+      {
+        "id": "politics-2024-ol-q3-e",
+        "sha256": "2ebbd536b60f0e2ba16844b72ae85bfb2fa8e58f6713496f5833acc2996d2b0f"
+      },
+      {
+        "id": "politics-2024-ol-q4-a",
+        "sha256": "68330a36466bd5b716a5b7cdf314a96a002e76c9d881b23ddd26eccab6e934e8"
+      },
+      {
+        "id": "politics-2024-ol-q4-b",
+        "sha256": "8f7dfc655a09a5b81393224579a357fde0f96974e4828cdb147a5bbee5dd149e"
+      },
+      {
+        "id": "politics-2024-ol-q4-c",
+        "sha256": "30da2f5819d402ba59b07502a194db94112c4088429f20d1bfcc6db3ba2a2c1b"
+      },
+      {
+        "id": "politics-2024-ol-q4-d",
+        "sha256": "6ab5a5ebd8668568e2adf15f3b7ece56f187e3f224a65905933f3f09517c39c9"
+      },
+      {
+        "id": "politics-2024-ol-q5",
+        "sha256": "1a224e23b464655be1a3f0edde1b72f02cc048fe8521052a7ac7e71dbe90cb50"
+      },
+      {
+        "id": "politics-2024-ol-q6",
+        "sha256": "becb1099374aca71fc94f6a58e9de7353d7f3dba964538ff17e662ce833b6262"
+      },
+      {
+        "id": "politics-2024-ol-q7",
+        "sha256": "5c9ac919075849aef757004ecb6670999b9008a49c0f0d5fb0a7df67d873b2c2"
+      },
+      {
+        "id": "politics-2024-ol-q8",
+        "sha256": "21c445c91cd648a25d406ef0cdbc3acb813c18a74dd5cf0652dbc7b284b20eaa"
+      },
+      {
+        "id": "politics-2024-ol-q9",
+        "sha256": "00cd34cf61c0b60b99696591b3fcaa0a21d15eac5459a4b4e879db752e3008ab"
+      },
+      {
+        "id": "politics-2024-ol-q10",
+        "sha256": "a1b682089dfa248cd5acdcaa988779b4c4307cf8d3b18d52b109399db0b2e2df"
+      },
+      {
+        "id": "politics-2025-ol-q1-a",
+        "sha256": "3b9ac9b58c4b953af227f3db5af5ad6f76826f39fa9e3b880d8e8e53dc7a1c43"
+      },
+      {
+        "id": "politics-2025-ol-q1-b",
+        "sha256": "aa8fcd0cfb865bce448ac91a877828433973eb7bd25beb1d71b9f42b57c45cd3"
+      },
+      {
+        "id": "politics-2025-ol-q1-c",
+        "sha256": "f2ccf2b29a0bc719ce9a42493520c63a06529d0ceee456a52018b84d526cd4e9"
+      },
+      {
+        "id": "politics-2025-ol-q1-d-i",
+        "sha256": "76137f06d5cfcf5f62f18f819e7bffd8ae0774f50b2e914666bca51b2fe68962"
+      },
+      {
+        "id": "politics-2025-ol-q1-d-ii",
+        "sha256": "7b472cc922e73a5ff2e76b14d1fa2d83495a0c93f4d579189d56ec970d195db0"
+      },
+      {
+        "id": "politics-2025-ol-q1-d-iii",
+        "sha256": "640abc836ae2574d1286980c289a02e20fd251226ae914e6821c2c1c60dd9760"
+      },
+      {
+        "id": "politics-2025-ol-q1-e",
+        "sha256": "1951614d8be75763bf8d1a3810ba363e480ceadc0c8ec7b5cef67d0d24c6ef5a"
+      },
+      {
+        "id": "politics-2025-ol-q1-f",
+        "sha256": "7e867411327b3d80a95814e5b402da658546d761d406a438d00001c1bc1a0a10"
+      },
+      {
+        "id": "politics-2025-ol-q1-g",
+        "sha256": "4f59822765b22eaa4a08acb6a0f0907741c98f4d784d32a9780f2f43f02aa2df"
+      },
+      {
+        "id": "politics-2025-ol-q1-h",
+        "sha256": "8e1d3f10f126d2b997e4fe6705f3245fccbc94ca82c7e30c98e0b49596db7ff0"
+      },
+      {
+        "id": "politics-2025-ol-q1-i",
+        "sha256": "5c5207bb7c79ec5b5d2e2818dbede65e6e5b6522bc34a0d578110333e4978500"
+      },
+      {
+        "id": "politics-2025-ol-q1-j",
+        "sha256": "e719782df6d52f0a94ee92eef0e578f43f09bed08b8df43409a4a86b8dbc4279"
+      },
+      {
+        "id": "politics-2025-ol-q1-k",
+        "sha256": "5b4086c6dcac6b04bba14c59180c51a4cfea715c57ae6e16f662e99611e19fc1"
+      },
+      {
+        "id": "politics-2025-ol-q1-l",
+        "sha256": "7a83b2d93746037ee925987aeed7e2e1df71c42b21b501d9a66f3bd1dcf096c5"
+      },
+      {
+        "id": "politics-2025-ol-q1-m",
+        "sha256": "6d991aea4e4640d359d498ad632dac2afda955fb961d3bab24a06f1cbb94d6aa"
+      },
+      {
+        "id": "politics-2025-ol-q1-n",
+        "sha256": "18e7969b0e1d521110db51168a973a0365bea69c28ab3fea3b58566774092ca3"
+      },
+      {
+        "id": "politics-2025-ol-q1-o",
+        "sha256": "e375736a7fb6eeb8f57bfc7e5e9edc63b60b29cae1e6e41ccee061a1565b5c03"
+      },
+      {
+        "id": "politics-2025-ol-q1-p",
+        "sha256": "ac3a60dd690e09ddef7233f72703294bf4006eb77f96eda6b34c7fc7369bca9d"
+      },
+      {
+        "id": "politics-2025-ol-q1-q",
+        "sha256": "b415b0228ef47784d22bd066fa8b75d5089148490fbe58d17f304cf91ec96e53"
+      },
+      {
+        "id": "politics-2025-ol-q1-r-description",
+        "sha256": "8e11b40bdd99af3457bb59506fb7c6fa9677143f1854bf9c6b99d4ee062c9b6e"
+      },
+      {
+        "id": "politics-2025-ol-q1-r-example",
+        "sha256": "efacbe281ec0e6b0035363de6d3cee8fcb7228fbf259c86f361a492d9a93b61a"
+      },
+      {
+        "id": "politics-2025-ol-q1-s",
+        "sha256": "3c3c7cbf57e7012d8fff02b9933e44f0579b1b942282e4653a535c58cf3c90da"
+      },
+      {
+        "id": "politics-2025-ol-q1-t",
+        "sha256": "7a3d1d0b59e587d23698ae7f78bd9f24461616f3ece4eed371a6a18328970c76"
+      },
+      {
+        "id": "politics-2025-ol-q2-a",
+        "sha256": "5a03f622e4bc6410db40a959ee05d5ff0ffaf1a77fa765bff71bcd9be974b87d"
+      },
+      {
+        "id": "politics-2025-ol-q2-b",
+        "sha256": "3c42c8e2823c65b0c91a720b28363384944af2536e5a47e64e9940b9dc6614b4"
+      },
+      {
+        "id": "politics-2025-ol-q2-c",
+        "sha256": "44a2c8b6cf5dc108145a46841bfa72f7d98edbb68a55cbeca17ec5d10ed2aee6"
+      },
+      {
+        "id": "politics-2025-ol-q2-d",
+        "sha256": "9d174cacac3dd1182460a04eb7ac0406be7bf0377895f0786f781d9a8b842410"
+      },
+      {
+        "id": "politics-2025-ol-q2-e",
+        "sha256": "1124c3031d3cdf3e5e3240698d31294096b0cab5a5915c0ff166b8d9316ca993"
+      },
+      {
+        "id": "politics-2025-ol-q3-a",
+        "sha256": "ddb73c3bb43477657d9667ee6e6bc40428011336165d35518401c50d1aab6207"
+      },
+      {
+        "id": "politics-2025-ol-q3-b",
+        "sha256": "ff8b04a41dc03e87541d46478023c9ff730cf9567d232881a455f9b1d9fe25fb"
+      },
+      {
+        "id": "politics-2025-ol-q3-c",
+        "sha256": "42f8f327bc206fef36fa6667d62a4614ed8547abe02131e4886e4637d4029943"
+      },
+      {
+        "id": "politics-2025-ol-q3-d",
+        "sha256": "397bffb06b630256a03f6697e322e123d14c746fc18aa126bb922d66bd4319de"
+      },
+      {
+        "id": "politics-2025-ol-q3-e",
+        "sha256": "748bd2d6306ffe863f3ae2608cf3894679a59fe45605c76045f57249f469d390"
+      },
+      {
+        "id": "politics-2025-ol-q4-a-similarity",
+        "sha256": "f1f5804ec613e2a585da59838d4495107ec86abb1180942f35de1500335027ee"
+      },
+      {
+        "id": "politics-2025-ol-q4-a-difference",
+        "sha256": "d261c854d0a289d5cb554ba263efc795b5229b1411176f6e945eea8ca20acf43"
+      },
+      {
+        "id": "politics-2025-ol-q4-b",
+        "sha256": "b95ea232018ea9b56875dba1d32d78a4d02b9c0dd660fb9c9983e16e14d826ea"
+      },
+      {
+        "id": "politics-2025-ol-q4-c",
+        "sha256": "7dce65843ff1b721e8633f9e1447679f358bb9652492435e431a10fcf9cf56ae"
+      },
+      {
+        "id": "politics-2025-ol-q4-d",
+        "sha256": "78bebf75cb67b73546e444ff45d158cc28ad868f9f949403b438dd34f66e3875"
+      },
+      {
+        "id": "politics-2025-ol-q5",
+        "sha256": "f04e970229b2b0665f9ac37df93a8e82198a14fe258274fd615c19d9b6f32bab"
+      },
+      {
+        "id": "politics-2025-ol-q6",
+        "sha256": "bd2f413c5b57ec59008ffe5938b1b8cf78dd263f0ae101aeff35cef975387581"
+      },
+      {
+        "id": "politics-2025-ol-q7",
+        "sha256": "5d7d7dd8537165d0699b6057ea9c0566708559f2afb056c8acbd4662f19210d5"
+      },
+      {
+        "id": "politics-2025-ol-q8",
+        "sha256": "79092afb79ddcd6609a7e0188fa972b96e38d20ef87a982c7d8042e57f27503a"
+      },
+      {
+        "id": "politics-2025-ol-q9",
+        "sha256": "de04d8e6069beecc63793eac0f7862541d019e87e7410173df4dabfeb98e5b74"
+      },
+      {
+        "id": "politics-2025-ol-q10",
+        "sha256": "ef3f18e264cfe639e54b21e021d8e570a4d0c54283106a67c8a0e86ae6b715e9"
+      },
+      {
+        "id": "politics-2026-ol-q1-a",
+        "sha256": "0432818e301ac03a1002e321f0bab531f02b242f4f5bfac3282b1f0a1d8c570e"
+      },
+      {
+        "id": "politics-2026-ol-q1-b",
+        "sha256": "ec2a8236615076dc2dae6fc26aedd0807bee0cb9cc201e52816e88b6e0f5c3a2"
+      },
+      {
+        "id": "politics-2026-ol-q1-c",
+        "sha256": "4466d79b3b750bf83f8d0983434cdcdad54a8f77d8cba1517d6d11504b2b00ce"
+      },
+      {
+        "id": "politics-2026-ol-q1-d-i",
+        "sha256": "a2ce3a484ec900d36a3eecc8acce7b16f6e383a4924b04b2f61610aac75b6cad"
+      },
+      {
+        "id": "politics-2026-ol-q1-d-ii",
+        "sha256": "f91d19b136644f62cda33afd66fed9442347ef1be9f49a37da393de0d6be7670"
+      },
+      {
+        "id": "politics-2026-ol-q1-d-iii",
+        "sha256": "fd9f9d779c9e600e117d8403538e4b860090bf7038a03adc9be67372dabefd6a"
+      },
+      {
+        "id": "politics-2026-ol-q1-e",
+        "sha256": "8ccfbcfee0846abf03710317c6baf6dedf25c9439a474dc5fec12a1701f44a26"
+      },
+      {
+        "id": "politics-2026-ol-q1-f",
+        "sha256": "aa1372f09c67d38593c41e6eca0d8d20729c9696743b470b5b3163dbf43feb8d"
+      },
+      {
+        "id": "politics-2026-ol-q1-g",
+        "sha256": "6a5df1221261c37f2c26bdf6ddb3f12014e19c7ee2b2d69b99f6f01b95f07f78"
+      },
+      {
+        "id": "politics-2026-ol-q1-h",
+        "sha256": "d1f0eb41596d0b67f33fc55a0e9dcc74ae1471568ced4082f6124ac85b52eb68"
+      },
+      {
+        "id": "politics-2026-ol-q1-i",
+        "sha256": "17fdb2a633d67e6859b79ebe322b832539cdbbed2a67ea013606f7ac7f170085"
+      },
+      {
+        "id": "politics-2026-ol-q1-j",
+        "sha256": "f8057db2c4043f6d94bfb8213d2663ecfe7b956000289c45b8b1fa2755e1b6d1"
+      },
+      {
+        "id": "politics-2026-ol-q1-k",
+        "sha256": "256f088968cfd3a57d157b8604ce88f5f3b5a2df781f232125d1ae80b2be33c3"
+      },
+      {
+        "id": "politics-2026-ol-q1-l",
+        "sha256": "67ee55cb1f20abf41e192e31d5b6f4f3bdcb78bea6b5ca1ac1446e2177582170"
+      },
+      {
+        "id": "politics-2026-ol-q1-m",
+        "sha256": "ae9c5ecff27c273f6765e6e4a4584fd9e2d43366ab90e1ffa9348d54e73daecc"
+      },
+      {
+        "id": "politics-2026-ol-q1-n",
+        "sha256": "64f0f051036c798618b385931d0e2ee8972b4af29339461c25041c9297353b3d"
+      },
+      {
+        "id": "politics-2026-ol-q1-o",
+        "sha256": "3926f2e8c19697f3facab0b35879ae50059b8651fb9be6945be8c3b3858ea2ca"
+      },
+      {
+        "id": "politics-2026-ol-q1-p",
+        "sha256": "e97372e32798b89653b8a9bcf75d882cdfc6c7f9d5d3749c2ba60a8e23b360cb"
+      },
+      {
+        "id": "politics-2026-ol-q1-q-definition",
+        "sha256": "aa4f5dfd5aa7e5dc63abf53133907bd21ee71618059aa95efc2c0b7e45bd5cf6"
+      },
+      {
+        "id": "politics-2026-ol-q1-q-example",
+        "sha256": "84936a418b695224bdd2a97c4e14485a13a00e25b8f9f20c1da3c96daaec8c75"
+      },
+      {
+        "id": "politics-2026-ol-q1-r",
+        "sha256": "1771ecd23bdbae0942c6fd4555ff2e6cdc9e4b96c70d8174454c018da9c13cb7"
+      },
+      {
+        "id": "politics-2026-ol-q1-s",
+        "sha256": "83619ff6c30fa10a5d7656cf003905e295e26e52c62e10cf1dc63a9d2ac66f79"
+      },
+      {
+        "id": "politics-2026-ol-q1-t",
+        "sha256": "fcc6d675446bfeca6ab5db1cbe8573707e8cb986b309b4717b83a1f57e86051c"
+      },
+      {
+        "id": "politics-2026-ol-q2-a",
+        "sha256": "0805af5255a4bdfec567ea15a6769d39315225b398914380577b1cabb4f17c2a"
+      },
+      {
+        "id": "politics-2026-ol-q2-b",
+        "sha256": "5c95c4cb5e22cbf8aa065e6975e95651875457be6553e460b6a58a567c100a21"
+      },
+      {
+        "id": "politics-2026-ol-q2-c-2024",
+        "sha256": "7d37de89df11fb83e2931604305e469739d689db891e9c8a6ce6a60ac7c8f07e"
+      },
+      {
+        "id": "politics-2026-ol-q2-c-2025",
+        "sha256": "a538265b28f87ceef6a823707d080d4f5151a6adf23be8492ef157700214746a"
+      },
+      {
+        "id": "politics-2026-ol-q2-d",
+        "sha256": "fc7ca6c9aed449d7b8994c82b0252afb2f137abe7a1a2fda3179f2738927a733"
+      },
+      {
+        "id": "politics-2026-ol-q2-e",
+        "sha256": "e765ccd555db19b0633fbbb53635ab99f6e3204230c63d5d9f5e6e0d372894a8"
+      },
+      {
+        "id": "politics-2026-ol-q3-a",
+        "sha256": "4e978886c087d864cfaea246e78fcaf346da2bdb7a688e1f37767f4daec2c082"
+      },
+      {
+        "id": "politics-2026-ol-q3-b",
+        "sha256": "c9fc465c9f82b4066b688575f66b9717cad8f0bb59b36af79fa3019ba7ef0a24"
+      },
+      {
+        "id": "politics-2026-ol-q3-c",
+        "sha256": "35d2db614406a132106d3ba6db6b279717bfb91463122934f1deda4e61c4c377"
+      },
+      {
+        "id": "politics-2026-ol-q3-d",
+        "sha256": "d61ede8fe3e883d8ea5eb67985a78c33b897b9097e8c11069eb333850ca7d925"
+      },
+      {
+        "id": "politics-2026-ol-q3-e",
+        "sha256": "ce7c198c4cc512ac54bc591f0c5240860f1c53ed6b27ef11089abfbb65a05a26"
+      },
+      {
+        "id": "politics-2026-ol-q4-a",
+        "sha256": "98f1e9d26c91ae2c0887c192d7bb0f07a530f09c81061696b5e9bbda4bbaafbf"
+      },
+      {
+        "id": "politics-2026-ol-q4-b",
+        "sha256": "a8b89a2fd7420a2e34a5e21db56f0cb468f96661438516df161b73be20f6c1e8"
+      },
+      {
+        "id": "politics-2026-ol-q4-c",
+        "sha256": "6a8dcc2a07fb253ca40f9e8ff3cb922d607d4518a9116a1c4d4d602513444917"
+      },
+      {
+        "id": "politics-2026-ol-q4-d",
+        "sha256": "9a728a4563bd00b32b7da78ec98ef9af6c03e0862673a094de3815245ada6555"
+      },
+      {
+        "id": "politics-2026-ol-q5",
+        "sha256": "4ac90b181239bf1807ba0d8bee35de0496de041ac78efe0dc0836a430e3abae0"
+      },
+      {
+        "id": "politics-2026-ol-q6",
+        "sha256": "78c5986771aa41627c54349a53a5a08688b50b41cd1f077876beae7c24e243a7"
+      },
+      {
+        "id": "politics-2026-ol-q7",
+        "sha256": "ba9ceb0403a1ed1ab782b7afe3a36b3320f39d880087662f919bf8cbe026930b"
+      },
+      {
+        "id": "politics-2026-ol-q8",
+        "sha256": "8358544bfffe4fc26258fba7df3561903531126f7aedc1083171356d0e0ff2d6"
+      },
+      {
+        "id": "politics-2026-ol-q9",
+        "sha256": "1d13d8030ec1f1617695a38a61ce99e2bb711e5ad282cd878b2075bf1b3e5ca9"
+      },
+      {
+        "id": "politics-2026-ol-q10",
+        "sha256": "b844484eb50cd05ad2bbe6158db9a6b349c45b55dd78bb43618d3ebccf0b4299"
+      }
+    ]
+  },
+  "checks": {
+    "at": "2026-12-02T18:48:45.091083+00:00",
+    "finalTests": {
+      "passed": 313,
+      "suites": 8
+    },
+    "configuredApplicationAndTestTypes": "PASS",
+    "scopedLint": "PASS",
+    "originalSourceReplay": "PASS",
+    "all623LivePreimagesExact": true,
+    "all618OtherFullObjectsExact": true,
+    "all5OriginalScoringPartsExact": true,
+    "allAuthored623CardsByteExact": true,
+    "runtimeSourceAccepted": true,
+    "visualAccepted": false,
+    "live": false,
+    "initialFailuresRetained": [
+      "First301/302: asynchronous reading-copy test queried before source promise settled; corrected toawait actualtext.",
+      "JSON import widened four-coordinate tuple; exact23boundary regression confirmsvalues; explicitunknown cast fixes typeboundary.",
+      "Source replay initially compared literalbrokenPDFti/fl glyphs and drawingorder; visuallyverified glyphmaps and 2026quote-by-paragraph matching restore exactprintedwording."
+    ],
+    "sharedAssessmentFix": "Politics bands now distinguish unplaced from deliberatezero; pendingessaybands cannot quietly produce completedplacement suggestion. No sourcecriteria/ranges changed. ClaimRow optionalunplaced flag defaultsfalse for everyothercaller.",
+    "logs": {
+      "tests": {
+        "path": "/tmp/markbank-politics-tests.log",
+        "sha256": "b730f8416b49035c851a8af5bfd74943e4c12751af562370f64b742916c98102"
+      },
+      "tests2": {
+        "path": "/tmp/markbank-politics-tests2.log",
+        "sha256": "ae2850b13d19e03c9f51c83af047a02dc319056d92c24eb9300c87b74aaabd14"
+      },
+      "types2": {
+        "path": "/tmp/markbank-politics-types2.log",
+        "sha256": "56c2cfa92b12cefddbcc57fbbe2295e0283035cf36c519a48bc984b3b99633e1"
+      },
+      "types3": {
+        "path": "/tmp/markbank-politics-types3.log",
+        "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+      },
+      "lint3": {
+        "path": "/tmp/markbank-politics-lint3.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "tests4": {
+        "path": "/tmp/markbank-politics-tests4.log",
+        "sha256": "da40a4a4748d241fca68f0d6f3722320f360bef1b069823f83868aefda958729"
+      },
+      "types4": {
+        "path": "/tmp/markbank-politics-types4.log",
+        "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+      },
+      "lint4": {
+        "path": "/tmp/markbank-politics-lint4.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "source-replay": {
+        "path": "/tmp/markbank-politics-source-replay.log",
+        "sha256": "553cdca45bc3287e8d9ea7011f4c424f9aeaa7a49c62a4c070adfc9d038d0846"
+      },
+      "source-replay2": {
+        "path": "/tmp/markbank-politics-source-replay2.log",
+        "sha256": "d39384bc4dd1230f483daf2e9589e843df18217c22a9c4535a02b14d6515ff48"
+      },
+      "source-replay3": {
+        "path": "/tmp/markbank-politics-source-replay3.log",
+        "sha256": "64d701b46a69cddbb689cef797dbf22386f81220433ffc83c7277fd9aef30b59"
+      }
+    }
+  }
+}
