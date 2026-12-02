@@ -17,7 +17,7 @@ jobs:
       - run: npm ci
       - run: npm ci --prefix functions
       - name: Verify source-reader and scoring interactions in the approved frame
-        run: npx --no-install vitest run test/agriculturalScienceAuditSources.test.tsx test/markBankMediaAvailability.test.tsx test/markBankAssessmentStates.test.tsx test/markBankOpenAnswers.test.tsx test/biologyAuditSources.test.tsx test/arabicAuditSources.test.tsx test/physicsAuditSources.test.tsx test/ancientGreekAuditSources.test.tsx test/chemistryAuditSources.test.tsx test/frenchRubricAssessmentStates.test.tsx test/markBankSourceMaterialReader.test.tsx test/waysIn.test.tsx --maxWorkers=1
+        run: npx --no-install vitest run test/agriculturalScienceAuditSources.test.tsx test/markBankMediaAvailability.test.tsx test/markBankAssessmentStates.test.tsx test/markBankOpenAnswers.test.tsx test/biologyAuditSources.test.tsx test/arabicAuditSources.test.tsx test/physicsAuditSources.test.tsx test/physicsPartialSource.test.tsx test/ancientGreekAuditSources.test.tsx test/chemistryAuditSources.test.tsx test/frenchRubricAssessmentStates.test.tsx test/markBankSourceMaterialReader.test.tsx test/waysIn.test.tsx --maxWorkers=1
       - name: Check review fixture types
         run: npm run typecheck:test
       - name: Install isolated browser tools
@@ -25,7 +25,7 @@ jobs:
           npm install --prefix "$RUNNER_TEMP/audit-browser" --no-package-lock --ignore-scripts playwright@1.63.0
           node "$RUNNER_TEMP/audit-browser/node_modules/playwright/cli.js" install --with-deps chromium
       - name: Inspect repaired cards at phone and laptop sizes in both themes
-        run: node scripts/markbank/audit-20261130/verify-ancient-greek-design.mjs
+        run: node scripts/markbank/audit-20261130/verify-physics-partial-design.mjs
         env:
           PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/audit-browser/node_modules/playwright/index.mjs
           AUDIT_BROWSER_OUTPUT: ${{ runner.temp }}/audit-review

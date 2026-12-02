@@ -26630,6 +26630,64 @@ export const CARDS: SecCard[] = [
     { id: "r5", kind: "point", verbatim: "critical angle", marks: 12, contextNote: "Critical angle alone is a complete accepted 12-mark method. General reference to angles or height earns 6. Measurements may be inferred from the diagram.", route: "critical-angle" },
     { id: "r6", kind: "point", verbatim: "partial answer e.g. angles / height", marks: 6, contextNote: "The scheme awards 6 marks for this partial answer instead of the full method. Measurements may be inferred from the diagram.", route: "partial", alone: true },
     ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "OFFICIAL SOURCE",
+          "title": "Source and question",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.09072276,
+                            0.08194774,
+                            0.91562788,
+                            0.13539192
+                      ]
+                },
+                {
+                      "p": 3,
+                      "r": [
+                            0.13944425,
+                            0.18052257,
+                            0.91562788,
+                            0.20190024
+                      ]
+                }
+          ],
+          "displayInline": false,
+          "sourceFileid": "LC021GLP000EV",
+          "attribution": "SEC Physics 2013 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the concise prompt above."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": false,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "2013 OL Q3(ii)",
+                "pages": [
+                      6
+                ],
+                "regions": [
+                      {
+                            "p": 6,
+                            "r": [
+                                  0.10415337,
+                                  0.3622801,
+                                  0.8181079,
+                                  0.50006532
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC021GLP000EV",
+                "attribution": "SEC Physics 2013 Ordinary Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance for this part only."
+          }
+    ],
   } as SecCard,
   {
     ...base, kind: "question",
