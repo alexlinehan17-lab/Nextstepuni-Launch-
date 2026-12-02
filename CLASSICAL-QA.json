@@ -1,7 +1,7 @@
 {
   "purpose": "Isolated current approved-design QA of Classical scoring, source paragraphs and open answers; never merge.",
   "designHead": "9097d5783f84601b3412289b178b20eb5e1eadb6",
-  "correctionHead": "f3b611736033370e83c821ccdca096ad18a221ae",
+  "correctionHead": "b919f1320a284e85ce2cae826854cedae5973fe3",
   "newCardsHead": "6149b6d26ac1bcab1dfaf865ae365da53d96e6e5",
   "unchangedProductionReaderAndSourceURLs": true,
   "overlaidFiles": {
@@ -22,12 +22,13 @@
   "currentDesignCheckedThrough": "f4b78e9c97aa65422bcac959a1e6b4997b1d5430",
   "currentDesignNote": "Only other-subject card/figure data changed after edcab801f in the inspected MarkBank/App/global-style/model paths; approved frame source is unchanged.",
   "currentRunBatches": [
-    "responses"
+    "headings",
+    "sectionA"
   ],
-  "currentRunLayoutCases": 44,
+  "currentRunLayoutCases": 24,
   "priorCompletedRun": 46766945787,
-  "releaseDeckProvenanceHead": "b74642364d87d06cc7142f246db00670fc2babcf",
-  "releaseDeckProvenanceReason": "Run required markBankDeck.test.ts against the exact release head with all asset files; local sparse checkout deliberately omits other subjects’ figures.",
+  "releaseDeckProvenanceHead": "29fb8ed7db794575f24238b7e0d29a8d084c863d",
+  "releaseDeckProvenanceReason": "Run required markBankDeck.test.ts against the exact release head with all asset files; local sparse checkout deliberately omits other subjects\u2019 figures.",
   "priorCompletedBrowserRun": 46773935085,
   "priorCompletedHigherBrowserRun": 46776450868,
   "selectorRepair": "The actual printed-question Enlarge button is labelled Enlarge: Printed question; previous selector incorrectly requested Figure. No app behavior changed.",
@@ -39,8 +40,8 @@
   ],
   "sharedIntegrationScope": "MarkBank source files only, applied with three-way reconciliation preserving existing approved design classes/buttons. No production release of these QA integrations. A structural answerPresentation check preserves the audit reference guard without importing its unrelated earlier model/feature; this matrix certifies Classical paths only.",
   "correctionGeneratedInputs": {
-    "higher": "55b5184e9f6accad7d8413c67bcab3f7defa7335e37f2aa3e41695e116f10c1d",
-    "ordinary": "1417873fdc1e277c3bb886cf2538f546cb16a072e526bf2f01810a6c6d28560f"
+    "higher": "460b5e590d7fb18b3d137b33c677ba93278572991cd233376633ef100e368e66",
+    "ordinary": "43886369982be676761d83804e4d56a125cedc33ed59cbbd890c72f887debb77"
   },
   "priorCompletedGridBrowserRun": 46779607358,
   "guidanceFullDeckProvenanceRun": 46779607358,
@@ -56,5 +57,9 @@
   "knownPendingSharedFindings": [
     "Criterion-parts untouched header displays 0m of total before any selection.",
     "Criterion-only numeric assessment retains point-checkbox instruction copy."
-  ]
+  ],
+  "sectionAHead": "29fb8ed7db794575f24238b7e0d29a8d084c863d",
+  "priorCompletedResponsesRun": 46787148866,
+  "captureRepair": "Actual selected viewport and each numeric group captured before tall element screenshot; no app style or behavior change.",
+  "sectionAGeneratedInputSha256": "ca9083a76abbe9a8005458a3e0de61e56a12e05cfc328f1b2e7375a643948d49"
 }

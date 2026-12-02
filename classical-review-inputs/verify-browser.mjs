@@ -181,8 +181,14 @@ try {
         assessmentChecks.push({ label: criterion.groupLabel, allowedAndSelected: selected });
       }
       assert.equal(total, card.totalMarks);
-      await scheme.screenshot({ path: resolve(output, `${name}-selected-answer.png`), animations: 'disabled' });
+      // Capture the real viewport before a tall element screenshot can scroll its iframe.
+      await numericGroups.last().scrollIntoViewIfNeeded();
       await page.screenshot({ path: resolve(output, `${name}-selected-answer-viewport.png`), animations: 'disabled' });
+      for (let i = 0; i < await numericGroups.count(); i++) {
+        await numericGroups.nth(i).scrollIntoViewIfNeeded();
+        await page.screenshot({ path: resolve(output, `${name}-selected-group-${i + 1}.png`), animations: 'disabled' });
+      }
+      await scheme.screenshot({ path: resolve(output, `${name}-selected-answer.png`), animations: 'disabled' });
     }
     const openRows = card.rows.filter(row => row.kind === 'anyN' && row.openList && row.group);
     for (const [index, row] of openRows.entries()) {

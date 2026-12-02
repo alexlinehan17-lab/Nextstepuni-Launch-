@@ -26,3 +26,11 @@ explicit zero, bounded unlisted answers mixed with examples, exact source
 paragraphs and complete source scrolling. Each batch copies its exact pinned
 generated module; it never creates a merged release deck. Full-deck provenance
 for#470passed separately in46779607358; the new release-deck step checks#462.
+
+Current replay pins 29fb8ed7d for the remaining four 2026 Higher Section A
+tasks, and b919f1320 for two analytical heading corrections. It captures
+the actual selected viewport and each numeric group before a tall element
+screenshot can move its iframe. The original 44-response run 46787148866
+passed and all 27 comparison sheets were inspected; shared copy/untouched
+aggregate findings remain open. No app styling changed. Never merge this
+branch, which includes the separately gated design branch.
