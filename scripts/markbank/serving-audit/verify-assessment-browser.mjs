@@ -10,7 +10,8 @@ assert.ok([390,1440].includes(width));assert.ok(['light','dark'].includes(theme)
 const dest=resolve(process.env.SERVING_BROWSER_OUTPUT);await mkdir(dest,{recursive:true});
 const all=[...JSON.parse(await readFile('scripts/markbank/authored/lcvp.json','utf8')),...JSON.parse(await readFile('scripts/markbank/authored/russian-reviewed.json','utf8')),...JSON.parse(await readFile('scripts/markbank/authored/arabic.json','utf8'))];
 const requested=['lcvp-2010-cl-b2ii','lcvp-2016-cl-c4d','lcvp-2026-cl-a1','ru-2010-hl-l1-1-i','ara-2024-ol-q9-a','ara-2024-ol-q15'];
-const cards=requested.map(id=>{const c=all.find(c=>c.id===id);assert.ok(c,id);return c;});
+const reviewIds=process.env.SOURCE_ONLY==='true'?requested.filter(id=>id.startsWith('ara-')):requested;
+const cards=reviewIds.map(id=>{const c=all.find(c=>c.id===id);assert.ok(c,id);return c;});
 const server=spawn(process.execPath,['node_modules/vite/bin/vite.js','--host','127.0.0.1','--port','5271','--strictPort'],{stdio:['ignore','pipe','pipe']});
 let serverOutput='';for(const s of [server.stdout,server.stderr])s.on('data',d=>serverOutput=(serverOutput+d).slice(-6000));
 const browser=await chromium.launch({headless:true}),results=[],errors=[],writes=[];let page,activeCard;
@@ -32,10 +33,16 @@ try{
   const result={id:c.id,width,theme};
   if(c.subjectId==='arabic'){
    await frame.locator('button.mb-source-material-trigger').first().click();const dialog=frame.locator('.mb-source-reader-dialog');await dialog.waitFor();
-   // 200% gives the original Arabic print a readable phone scale. Inspect both
-   // horizontal edges and the bottom without dropping any attached region.
-   for(let n=0;n<4;n++)await dialog.getByRole('button',{name:'Zoom in',exact:true}).click();
-   await dialog.getByText('200%',{exact:true}).waitFor();
+   // The existing reader exposes zoom below 860px; desktop uses the full-width
+   // original. Check actual controls without injecting CSS or state.
+   const sourceScale=width<860?'200':'100';
+   if(width<860){
+    for(let n=0;n<4;n++)await dialog.getByRole('button',{name:'Zoom in',exact:true}).click();
+    await dialog.getByText('200%',{exact:true}).waitFor();
+   }else{
+    assert.equal(await dialog.getByRole('button',{name:'Zoom in',exact:true}).count(),0);
+    assert.equal(await dialog.locator('.mb-source-reader-paper').first().evaluate(el=>el.style.width),'100%');
+   }
    for(let index=0;index<c.sourceMaterial.pages.length;index++){
     if(c.sourceMaterial.pages.length>1)await dialog.getByRole('button',{name:`Go to source page ${index+1}`,exact:true}).click();
     const slide=dialog.locator('.mb-source-reader-slide').nth(index),expected=c.sourceMaterial.regions?.filter(r=>r.p===c.sourceMaterial.pages[index]).length||1;
@@ -43,11 +50,11 @@ try{
     const pan=slide.locator('.mb-source-reader-page-pan');
     for(const edge of ['left','right']){
      const geo=await pan.evaluate((el,edge)=>{el.scrollLeft=edge==='left'?0:el.scrollWidth;el.scrollTop=0;return{x:el.scrollLeft,w:el.clientWidth,total:el.scrollWidth};},edge);
-     assert.ok(edge==='left'?geo.x<=1:geo.x+geo.w>=geo.total-2);await page.screenshot({path:resolve(dest,`${c.id}-page-${index}-200-${edge}.png`),animations:'disabled'});
+     assert.ok(edge==='left'?geo.x<=1:geo.x+geo.w>=geo.total-2);await page.screenshot({path:resolve(dest,`${c.id}-page-${index}-${sourceScale}-${edge}.png`),animations:'disabled'});
     }
-    await pan.evaluate(el=>{el.scrollTop=el.scrollHeight;});await page.screenshot({path:resolve(dest,`${c.id}-page-${index}-200-bottom.png`),animations:'disabled'});
+    await pan.evaluate(el=>{el.scrollTop=el.scrollHeight;});await page.screenshot({path:resolve(dest,`${c.id}-page-${index}-${sourceScale}-bottom.png`),animations:'disabled'});
    }
-   result.sourceZoom='200%, every page/region, left/right/bottom';await dialog.locator('button.mb-source-reader-close').click();
+   result.sourceZoom=`${sourceScale}%, every page/region, left/right/bottom`;await dialog.locator('button.mb-source-reader-close').click();
   }else if(c.id==='ru-2010-hl-l1-1-i'){
    await frame.getByText('The required recording is unavailable.',{exact:false}).waitFor();
    assert.equal(await frame.locator('button.mb-source-material-trigger').count(),1);
