@@ -474,7 +474,7 @@
             "kind": "criterion",
             "verbatim": "Preferred insulation type for cavity wall",
             "marks": 5,
-            "contextNote": "Such as: expanded polystyrene (EPS) boards; polyurethane boards; polyisocyanurate foam panels.",
+            "contextNote": "• Expanded Polystyrene foam boards (EPS)\n• Polyurethane insulation boards\n• Polyisocyanurate foam panels.",
             "permittedMarks": [
               0,
               1,
@@ -489,7 +489,7 @@
             "kind": "criterion",
             "verbatim": "Thickness of insulation",
             "marks": 5,
-            "contextNote": "Such as: 200 mm for a full-filled cavity; 150 mm boards for a partial fill.",
+            "contextNote": "• Full-filled cavity insulation - 200 mm insulation\n• Partial filled cavity - 150 mm insulation boards.\nAny other suitable method will be accepted",
             "permittedMarks": [
               0,
               1,
@@ -581,7 +581,7 @@
             "kind": "criterion",
             "verbatim": "Advantage 1",
             "marks": 4,
-            "contextNote": "Such as: less heat lost from the building; more thermal comfort for the occupants.",
+            "contextNote": "• Insulation reduces the heat loss in the building\n• Increased thermal comfort for occupants\nAny other suitable reason will be accepted",
             "permittedMarks": [
               0,
               1,
@@ -883,7 +883,7 @@
             "kind": "criterion",
             "verbatim": "Preferred insulation type for cavity wall",
             "marks": 5,
-            "contextNote": "Such as: expanded polystyrene (EPS) boards; polyurethane boards; polyisocyanurate foam panels.",
+            "contextNote": "• Expanded Polystyrene foam boards (EPS)\n• Polyurethane insulation boards\n• Polyisocyanurate foam panels.",
             "permittedMarks": [
               0,
               1,
@@ -898,7 +898,7 @@
             "kind": "criterion",
             "verbatim": "Thickness of insulation",
             "marks": 5,
-            "contextNote": "Such as: 200 mm for a full-filled cavity; 150 mm boards for a partial fill.",
+            "contextNote": "• Full-filled cavity insulation - 200 mm insulation\n• Partial filled cavity - 150 mm insulation boards.\nAny other suitable method will be accepted",
             "permittedMarks": [
               0,
               1,
@@ -913,7 +913,7 @@
             "kind": "criterion",
             "verbatim": "Advantage 1",
             "marks": 4,
-            "contextNote": "Such as: less heat lost from the building; more thermal comfort for the occupants.",
+            "contextNote": "• Insulation reduces the heat loss in the building\n• Increased thermal comfort for occupants\nAny other suitable reason will be accepted",
             "permittedMarks": [
               0,
               1,
@@ -1219,7 +1219,7 @@
             "kind": "criterion",
             "verbatim": "Advantage",
             "marks": 4,
-            "contextNote": "Such as: heat spread evenly and consistently around each room; a suitably sized system heats a larger room than one radiator; a lower working temperature that can reduce heating bills; more wall space for furniture and decoration.",
+            "contextNote": "• It distributes heat evenly and consistently around each room\n• A suitably sized system can heat a larger room than an individual radiator\n• It works at a lower temperature, so it can reduce your heating bills\n• It is under the floor so more space in rooms and allows for easier decoration and painting of walls.\nAny other suitable reason will be accepted",
             "permittedMarks": [
               0,
               1,
@@ -1345,7 +1345,7 @@
             "kind": "criterion",
             "verbatim": "Advantage",
             "marks": 4,
-            "contextNote": "Such as: heat spread evenly and consistently around each room; a suitably sized system heats a larger room than one radiator; a lower working temperature that can reduce heating bills; more wall space for furniture and decoration.",
+            "contextNote": "• It distributes heat evenly and consistently around each room\n• A suitably sized system can heat a larger room than an individual radiator\n• It works at a lower temperature, so it can reduce your heating bills\n• It is under the floor so more space in rooms and allows for easier decoration and painting of walls.\nAny other suitable reason will be accepted",
             "permittedMarks": [
               0,
               1,
@@ -1455,7 +1455,7 @@
             "kind": "criterion",
             "verbatim": "Reason 1",
             "marks": 8,
-            "contextNote": "Such as: to prevent and minimise waste on building sites; to build a culture of re-using and recycling rather than dumping.",
+            "contextNote": "• To prevent and minimise the quantity of waste of building sites\n• To develop a culture of reusing and recycling material instead of dumping it\nAny other suitable reason will be accepted.",
             "permittedMarks": [
               0,
               1,
@@ -1840,7 +1840,7 @@
             "kind": "criterion",
             "verbatim": "Reason 1",
             "marks": 8,
-            "contextNote": "Such as: to prevent and minimise waste on building sites; to build a culture of re-using and recycling rather than dumping.",
+            "contextNote": "• To prevent and minimise the quantity of waste of building sites\n• To develop a culture of reusing and recycling material instead of dumping it\nAny other suitable reason will be accepted.",
             "permittedMarks": [
               0,
               1,
@@ -2786,7 +2786,7 @@
             "kind": "criterion",
             "verbatim": "Reason 1",
             "marks": 4,
-            "contextNote": "Such as: a legal requirement under Health and Safety regulations; raises the standard of safety awareness on site.",
+            "contextNote": "• Legal requirement to comply with Health and Safety regulations for all construction workers\n• Raise the standard of safety awareness on site\nAny other suitable reasons will be accepted",
             "permittedMarks": [
               0,
               1,
@@ -3042,7 +3042,7 @@
             "kind": "criterion",
             "verbatim": "Reason 1",
             "marks": 4,
-            "contextNote": "Such as: a legal requirement under Health and Safety regulations; raises the standard of safety awareness on site.",
+            "contextNote": "• Legal requirement to comply with Health and Safety regulations for all construction workers\n• Raise the standard of safety awareness on site\nAny other suitable reasons will be accepted",
             "permittedMarks": [
               0,
               1,
@@ -3590,7 +3590,7 @@
             "kind": "criterion",
             "verbatim": "Advantage of designing bathroom suitable for people with reduced mobility",
             "marks": 6,
-            "contextNote": "Such as: future-proofing the home so fewer costly, intrusive modifications are needed later; the family can live in the home for life; less mobile members use it independently; safe access for all.",
+            "contextNote": "• Future proofing the home so less modifications need to be made later\n• Allow the homeowner and family to live in their home for their entire life\n• It allows the house to be used by the less mobile members of the family independently\n• Allows safe access to the bathroom by all.\nAny other valid reason",
             "permittedMarks": [
               0,
               1,
@@ -3932,7 +3932,7 @@
             "kind": "criterion",
             "verbatim": "Advantage of designing bathroom suitable for people with reduced mobility",
             "marks": 6,
-            "contextNote": "Such as: future-proofing the home so fewer costly, intrusive modifications are needed later; the family can live in the home for life; less mobile members use it independently; safe access for all.",
+            "contextNote": "• Future proofing the home so less modifications need to be made later\n• Allow the homeowner and family to live in their home for their entire life\n• It allows the house to be used by the less mobile members of the family independently\n• Allows safe access to the bathroom by all.\nAny other valid reason",
             "permittedMarks": [
               0,
               1,
@@ -4171,7 +4171,7 @@
             "kind": "criterion",
             "verbatim": "Valid reason one",
             "marks": 6,
-            "contextNote": "Such as: more floor area for a growing household; more natural light into the existing building.",
+            "contextNote": "• Increase the indoor floor area to accommodate the needs of a growing household\n• To improve the level of natural lighting entering the existing building\nAny other valid reason",
             "permittedMarks": [
               0,
               1,
@@ -4465,7 +4465,7 @@
             "kind": "criterion",
             "verbatim": "Advantage 1",
             "marks": 6,
-            "contextNote": "Such as: lower energy costs for lighting and heating; less reliance on fossil fuels for lighting.",
+            "contextNote": "• Reduced energy costs for lighting and heating\n• Less reliance on fossil fuels for lighting\nAny other valid reason",
             "permittedMarks": [
               0,
               1,
@@ -4574,7 +4574,7 @@
             "kind": "criterion",
             "verbatim": "Valid reason one",
             "marks": 6,
-            "contextNote": "Such as: more floor area for a growing household; more natural light into the existing building.",
+            "contextNote": "• Increase the indoor floor area to accommodate the needs of a growing household\n• To improve the level of natural lighting entering the existing building\nAny other valid reason",
             "permittedMarks": [
               0,
               1,
@@ -4714,7 +4714,7 @@
             "kind": "criterion",
             "verbatim": "Advantage 1",
             "marks": 6,
-            "contextNote": "Such as: lower energy costs for lighting and heating; less reliance on fossil fuels for lighting.",
+            "contextNote": "• Reduced energy costs for lighting and heating\n• Less reliance on fossil fuels for lighting\nAny other valid reason",
             "permittedMarks": [
               0,
               1,
@@ -5753,25 +5753,29 @@
     {
       "cardId": "cons-2020-ol-q2-a",
       "priorSha256": "1411bfdc2092602917ca61d3e340d8e3bf7976a9346abd832c68499a5368e537",
-      "correctedSha256": "cf3a6c39dbe902b85072ee9bbf9646f7a1a828d6b521f86ccd9ac89f021939a3",
+      "correctedSha256": "c3559a56bb75ea07cba6168901423f15cac6b35777d35a4e42e8e06c9039b263",
       "priorTotalMarks": 5,
       "correctedTotalMarks": 26,
       "priorTopicId": "cons-1-1",
       "correctedTopicId": "cons-3-3",
-      "reason": "Question wording lifted from the paper. Adds the printed insulation type (5) and thickness (5) to the method note and sketch (8 + 8): 5 → 26.",
+      "reason": "Question wording lifted from the paper. Adds the printed insulation type (5) and thickness (5) to the method note and sketch (8 + 8): 5 → 26. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
       "supersededSha256": [
-        "76163ef32b2563418b4b33da761d2c269f0a04f5ae6fb7f6668b567273581e57"
+        "76163ef32b2563418b4b33da761d2c269f0a04f5ae6fb7f6668b567273581e57",
+        "cf3a6c39dbe902b85072ee9bbf9646f7a1a828d6b521f86ccd9ac89f021939a3"
       ]
     },
     {
       "cardId": "cons-2020-ol-q2-b",
       "priorSha256": "cbc3c8a27f6a2c268e2b8bfb89b1711e667696861f9677297ac16e9ff94671d2",
-      "correctedSha256": "b88e6c079a63dd4b3f2befba409776d8aa689b298c153d889535d6ad079eda71",
+      "correctedSha256": "8b31f027c69c38f13dfc928b388843325ea44460d244438cd903772918d67a5d",
       "priorTotalMarks": 8,
       "correctedTotalMarks": 8,
       "priorTopicId": "cons-1-1",
       "correctedTopicId": "cons-6-2",
-      "reason": "Question wording lifted from the paper. Split into the two printed advantages (4 each); tariff unchanged (8)."
+      "reason": "Question wording lifted from the paper. Split into the two printed advantages (4 each); tariff unchanged (8). 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "b88e6c079a63dd4b3f2befba409776d8aa689b298c153d889535d6ad079eda71"
+      ]
     },
     {
       "cardId": "cons-2020-ol-q2-c",
@@ -5802,22 +5806,28 @@
     {
       "cardId": "cons-2020-ol-q3-b",
       "priorSha256": "6fbf99b6b9a139450d7f61f6105f3b253455b0d6709c03174a3381e47481ced6",
-      "correctedSha256": "34ccb243428cbc404e431424feec6fcdcc730b57e62c0e7a5c0b08deed488e7f",
+      "correctedSha256": "21570b14629aa477957ec5ceee407a15bdcc1d67c0a5b9aacb9eb4df5b8c35e9",
       "priorTotalMarks": 4,
       "correctedTotalMarks": 4,
       "priorTopicId": "cons-5-3",
       "correctedTopicId": "cons-5-3",
-      "reason": "Question wording lifted from the paper. Reshaped to the printed advantage row; tariff unchanged (4)."
+      "reason": "Question wording lifted from the paper. Reshaped to the printed advantage row; tariff unchanged (4). 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "34ccb243428cbc404e431424feec6fcdcc730b57e62c0e7a5c0b08deed488e7f"
+      ]
     },
     {
       "cardId": "cons-2020-ol-q4-a",
       "priorSha256": "b69c44115061db7f37a86c1c9d701f85e637cadbcfe46b2eee5b09f40453085e",
-      "correctedSha256": "eff38dfc44627fb5b12a52e935c94fc7967e1c75bc4bf850a6af6a7cb4a062ed",
+      "correctedSha256": "d8671614efb5b7a5127e2de77f118e7fda3904ed45c796537efffefa6bdb6151",
       "priorTotalMarks": 16,
       "correctedTotalMarks": 16,
       "priorTopicId": "cons-1-1",
       "correctedTopicId": "cons-1-2",
-      "reason": "Question wording lifted from the paper. Split into the two printed reasons (8 each); tariff unchanged (16)."
+      "reason": "Question wording lifted from the paper. Split into the two printed reasons (8 each); tariff unchanged (16). 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "eff38dfc44627fb5b12a52e935c94fc7967e1c75bc4bf850a6af6a7cb4a062ed"
+      ]
     },
     {
       "cardId": "cons-2020-ol-q4-c",
@@ -5881,12 +5891,15 @@
     {
       "cardId": "cons-2020-ol-q6-c",
       "priorSha256": "07933e2244b19c97ae67b83ba66e92c3d95f6bc795ea5f553db8f7f3a2f55476",
-      "correctedSha256": "35d9b982b50b0fc0f06902433a20257059992efefa8f7d41d4e919b308785fac",
+      "correctedSha256": "b1f19fca84f53c07424258c76ec33296d7c9bd1724d5258003104018af1fddaa",
       "priorTotalMarks": 8,
       "correctedTotalMarks": 8,
       "priorTopicId": "cons-1-8",
       "correctedTopicId": "cons-1-8",
-      "reason": "Question wording lifted from the paper. Split into the two printed reasons (4 each); tariff unchanged (8)."
+      "reason": "Question wording lifted from the paper. Split into the two printed reasons (4 each); tariff unchanged (8). 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "35d9b982b50b0fc0f06902433a20257059992efefa8f7d41d4e919b308785fac"
+      ]
     },
     {
       "cardId": "cons-2020-ol-q7-a",
@@ -5917,12 +5930,15 @@
     {
       "cardId": "cons-2020-ol-q7-c",
       "priorSha256": "21eb4b0d15ebd34a9c5d538f0b38423041d5f4eb40a1210a7e60e94a954aabaa",
-      "correctedSha256": "b1bf8027d54de948371559438cd95db4d651a40c142148309a7f73dcfb24d3ee",
+      "correctedSha256": "b94f8fbb8e889201082af42ae7e967c825eb9170918128d259a7b96b1735e1b5",
       "priorTotalMarks": 6,
       "correctedTotalMarks": 6,
       "priorTopicId": "cons-5-6",
       "correctedTopicId": "cons-1-2",
-      "reason": "Question wording lifted from the paper. Reshaped to the printed advantage row; tariff unchanged (6)."
+      "reason": "Question wording lifted from the paper. Reshaped to the printed advantage row; tariff unchanged (6). 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "b1bf8027d54de948371559438cd95db4d651a40c142148309a7f73dcfb24d3ee"
+      ]
     },
     {
       "cardId": "cons-2020-ol-q8-None-stud-partition",
@@ -5937,12 +5953,15 @@
     {
       "cardId": "cons-2020-ol-q9-a",
       "priorSha256": "29d28a29e654dafa27d808f5fb1691cb51b74bd29c1b76e40da01ae74a85a9cd",
-      "correctedSha256": "6c34ac06a44b55a676e256dba33d92bf34f54dd541c8afd0785feb9101e6eedf",
+      "correctedSha256": "70c9afa186f1a56ff145a7c1cda85795ba3e840413cc29d01f958c23aa97ef7b",
       "priorTotalMarks": 12,
       "correctedTotalMarks": 12,
       "priorTopicId": "cons-1-1",
       "correctedTopicId": "cons-1-2",
-      "reason": "Question wording lifted from the paper. Split into the two printed reasons (6 each); tariff unchanged (12)."
+      "reason": "Question wording lifted from the paper. Split into the two printed reasons (6 each); tariff unchanged (12). 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "6c34ac06a44b55a676e256dba33d92bf34f54dd541c8afd0785feb9101e6eedf"
+      ]
     },
     {
       "cardId": "cons-2020-ol-q9-b",
@@ -5960,12 +5979,15 @@
     {
       "cardId": "cons-2020-ol-q9-c",
       "priorSha256": "e72ebf41cdd2f047322e6cd71b0deea7cdcb531d010baae92a7f929ca1f700ab",
-      "correctedSha256": "07821c701359942eee668100e8d997d3c6ff584796f9ccb8074d4d9a2c9062a3",
+      "correctedSha256": "0e9471e8f2a15034e7c2e1382eb4d497f5794b87241de929f2199a4d39075e2d",
       "priorTotalMarks": 12,
       "correctedTotalMarks": 12,
       "priorTopicId": "cons-7-4",
       "correctedTopicId": "cons-7-4",
-      "reason": "Question wording lifted from the paper. Split into the two printed advantages (6 each); tariff unchanged (12)."
+      "reason": "Question wording lifted from the paper. Split into the two printed advantages (6 each); tariff unchanged (12). 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "07821c701359942eee668100e8d997d3c6ff584796f9ccb8074d4d9a2c9062a3"
+      ]
     }
   ],
   "selectionLedger": {
@@ -6287,35 +6309,48 @@
     {
       "cardId": "cons-2020-ol-q2-complete",
       "priorSha256": "a2aa5abbb5e61c614f67ba43eb1b5b63c1600fc733c0569d57e2ea2177c0e1e5",
-      "correctedSha256": "36fc563be5fe92b9e9320aac451c8522d51fa16d6b698e80aa4860a012598ea7",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+      "correctedSha256": "ed720662bbc2ec8ec7dea1d9da41a4b88c7072e9bc7f8fc1b0071ff683bb1c57",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "36fc563be5fe92b9e9320aac451c8522d51fa16d6b698e80aa4860a012598ea7"
+      ]
     },
     {
       "cardId": "cons-2020-ol-q4-complete",
       "priorSha256": "dcbf47d5091c700b139d8c6621e48e2590750cf38a2950b04a3efa56a35a4a80",
-      "correctedSha256": "a3f2ce96a15d7db12c35eac2f0a18db75a2ba787d3ba125b5df6be3ac1e826a2",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+      "correctedSha256": "9a3a2c15dda8390027c11f5275013e696fcdd560cb3023ca96add092ebdaa202",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "a3f2ce96a15d7db12c35eac2f0a18db75a2ba787d3ba125b5df6be3ac1e826a2"
+      ]
     },
     {
       "cardId": "cons-2020-ol-q6-complete",
       "priorSha256": "9ac1916849c8a4d0fab363cb88d070730badc9108a1280fed231737ab04b472f",
-      "correctedSha256": "a35acdde5fa5780591ac5c85a299898602d998469d9363da72393900d90dac40",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+      "correctedSha256": "3c687edee4220a3ecb4250e2dc029f25c56b93c4dc3769052cba0372a838508a",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "a35acdde5fa5780591ac5c85a299898602d998469d9363da72393900d90dac40"
+      ]
     },
     {
       "cardId": "cons-2020-ol-q7-complete",
       "priorSha256": "86c83de5b2c319c450bb767beb1b055d0b0317ae9eb48e055bc4aebc16e06bed",
-      "correctedSha256": "e7e06b5d67cfdf10477d6539d266f285e504eac76889785faaab09637eefd4e1",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged.",
+      "correctedSha256": "733bc2ad5c9c7e7bb1f25ae7eb7bc4e8d8f28f527e3abd8ca7cc85499d9174ab",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
       "supersededSha256": [
-        "ee38d55d7eed31eeb459e300772d8cc38c74b81972311110f76d4fa627127e2c"
+        "ee38d55d7eed31eeb459e300772d8cc38c74b81972311110f76d4fa627127e2c",
+        "e7e06b5d67cfdf10477d6539d266f285e504eac76889785faaab09637eefd4e1"
       ]
     },
     {
       "cardId": "cons-2020-ol-q9-complete",
       "priorSha256": "01c6e4b14bcdeb50ddc30d6320177442cd01f7d70dffaa3acbbc6f30d236c7dc",
-      "correctedSha256": "11bb3c8b37c000d823cd0a9bf086bd27d46729081cc32255ca3355cecd9b8602",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+      "correctedSha256": "27a44b6ecc7d9ca25ac72849a88c086749bc48ad540f5a72481e2ed86ea678cb",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "11bb3c8b37c000d823cd0a9bf086bd27d46729081cc32255ca3355cecd9b8602"
+      ]
     },
     {
       "cardId": "cons-2020-ol-q1-complete",
@@ -6326,8 +6361,11 @@
     {
       "cardId": "cons-2020-ol-q3-complete",
       "priorSha256": "14dc67f5207377b372edb0548f50c4cb437977fe5731344eddd41fc7f3814ea4",
-      "correctedSha256": "21ab3418d01b2496033958b25e6ef69b8d381f371f836bb706f7976207d9f42d",
-      "reason": "The details the scheme lists for the drawing, each at its printed price, are the options of the row's group; the row itself, its text and its marks are unchanged."
+      "correctedSha256": "c579d8f478f4b6b96debe14897352ec3c4669f834806f25cd7a32db84cc04c81",
+      "reason": "The details the scheme lists for the drawing, each at its printed price, are the options of the row's group; the row itself, its text and its marks are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "21ab3418d01b2496033958b25e6ef69b8d381f371f836bb706f7976207d9f42d"
+      ]
     },
     {
       "cardId": "cons-2020-ol-q5-complete",

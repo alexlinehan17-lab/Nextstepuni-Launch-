@@ -1,0 +1,69 @@
+
+ RUN  v4.1.11 /Users/alexlinehan/Documents/Nextstepuni-Russian-Release-20261119
+
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+ ❯ test/russian2013ConfidenceReview.test.tsx (3 tests | 2 failed) 573ms
+     × retains the complete original choice and both published allocations without priced rows 3ms
+     × shows the conflict and Irish allowance beside the literal guidance without a numeric claim control 567ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/russian2013ConfidenceReview.test.tsx > Russian 2013 cultural source conflict > retains the complete original choice and both published allocations without priced rows
+AssertionError: expected { kind: 'fixed' } to deeply equal { kind: 'questionTotal' }
+
+- Expected
++ Received
+
+  {
+-   "kind": "questionTotal",
++   "kind": "fixed",
+  }
+
+ ❯ test/russian2013ConfidenceReview.test.tsx:23:30
+     21|     expect(card.questionText).toContain('give two details');
+     22|     for (const option of ['церковь', 'Третьяковская галерея', 'Санкт-П…
+     23|     expect(card.tariffModel).toEqual({ kind: 'questionTotal' });
+       |                              ^
+     24|     expect(card.totalMarks).toBe(8);
+     25|     expect(card.rows).toHaveLength(1);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  test/russian2013ConfidenceReview.test.tsx > Russian 2013 cultural source conflict > shows the conflict and Irish allowance beside the literal guidance without a numeric claim control
+AssertionError: expected "vi.fn()" to be called with arguments: [ ObjectContaining{…} ]
+
+Received:
+
+  1st vi.fn() call:
+
+  [
+-   ObjectContaining {
++   {
+      "cardId": "ru-2013-hl-ca1",
+      "grade": "got",
+-     "marksAvailable": 0,
++     "marksAvailable": 8,
+      "marksClaimed": 0,
+    },
+  ]
+
+
+Number of calls: 1
+
+ ❯ test/russian2013ConfidenceReview.test.tsx:55:21
+     53|     expect(screen.queryByRole('checkbox', { name: /another language/ }…
+     54|     fireEvent.click(screen.getByRole('button', { name: 'Got it' }));
+     55|     expect(onGrade).toHaveBeenCalledWith(expect.objectContaining({ car…
+       |                     ^
+     56|   });
+     57| });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  1 failed | 53 passed (54)
+      Tests  2 failed | 4851 passed (4853)
+   Start at  22:12:40
+   Duration  128.52s (transform 19.91s, setup 1.02s, import 29.26s, tests 84.81s, environment 11.12s)
+

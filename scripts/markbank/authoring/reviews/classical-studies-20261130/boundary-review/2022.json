@@ -1,0 +1,2238 @@
+{
+  "sourceReviewBase": "9bce54988ac4e396644b5b659fc1141dfa63d030",
+  "applicationBase": "cd09d2ef4d7e42557aaf396ae381ad9d1b4c7c7d",
+  "reviewedAt": "2026-11-30T23:01:34.634565+00:00",
+  "method": "Same-reader manual recheck of all 23 full source pages. First-reading ledgers remain frozen. No independent review claimed.",
+  "scope": "All thirteen multi-task references from 2022. Fifteen 2021 references remain for the focused source recheck.",
+  "records": [
+    {
+      "id": "clas-2022-hl-t10ia",
+      "sitting": "2022-hl",
+      "before": {
+        "id": "clas-2022-hl-t10ia",
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2022,
+        "section": "Topic 10(i)",
+        "topicId": "classical-studies-legacy-10",
+        "conceptId": "features-shown",
+        "questionRef": "2022 HL Topic 10(i) Q(a)",
+        "questionText": "Identify the features shown at aa, d, e, f and g.",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 15,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "(aa) – Decumanus maximus",
+            "marks": null
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "– Baths",
+            "marks": null
+          },
+          {
+            "id": "r-3",
+            "kind": "point",
+            "verbatim": "– theatre",
+            "marks": null
+          },
+          {
+            "id": "r-4",
+            "kind": "point",
+            "verbatim": "– the forum",
+            "marks": null
+          },
+          {
+            "id": "r-5",
+            "kind": "point",
+            "verbatim": "(g) –the present course of the Tiber",
+            "marks": null
+          }
+        ],
+        "notes": "The scheme prints '(3, 3, 3, 3, 3.) (15 marks)' for this ask.",
+        "stem": "Photograph F on Paper X shows the plan of the town of Ostia.",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph F",
+          "title": "Paper X — the printed images",
+          "pages": [
+            4
+          ],
+          "sourceLabel": "Picture/Illustration",
+          "attribution": "SEC Classical Studies 2022 Higher Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+        }
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2022-hl:T10 Q(i)(a-aa)",
+          "sitting": "2022-hl",
+          "address": "T10 Q(i)(a-aa)",
+          "key": [
+            "2022-hl",
+            "T10(i)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 8,
+          "schemePage": 32,
+          "marks": 3,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2022-hl-t10ia"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2022-hl:T10 Q(i)(a-d)",
+          "sitting": "2022-hl",
+          "address": "T10 Q(i)(a-d)",
+          "key": [
+            "2022-hl",
+            "T10(i)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 8,
+          "schemePage": 32,
+          "marks": 3,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2022-hl-t10ia"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2022-hl:T10 Q(i)(a-e)",
+          "sitting": "2022-hl",
+          "address": "T10 Q(i)(a-e)",
+          "key": [
+            "2022-hl",
+            "T10(i)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 8,
+          "schemePage": 32,
+          "marks": 3,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2022-hl-t10ia"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2022-hl:T10 Q(i)(a-f)",
+          "sitting": "2022-hl",
+          "address": "T10 Q(i)(a-f)",
+          "key": [
+            "2022-hl",
+            "T10(i)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 8,
+          "schemePage": 32,
+          "marks": 3,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2022-hl-t10ia"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2022-hl:T10 Q(i)(a-g)",
+          "sitting": "2022-hl",
+          "address": "T10 Q(i)(a-g)",
+          "key": [
+            "2022-hl",
+            "T10(i)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 8,
+          "schemePage": 32,
+          "marks": 3,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2022-hl-t10ia"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "retain-diagram",
+        "unitCount": 1,
+        "parts": [
+          {
+            "focus": "aa",
+            "marks": 3
+          },
+          {
+            "focus": "d",
+            "marks": 3
+          },
+          {
+            "focus": "e",
+            "marks": 3
+          },
+          {
+            "focus": "f",
+            "marks": 3
+          },
+          {
+            "focus": "g",
+            "marks": 3
+          }
+        ],
+        "reason": "One plan-identification task with five asked label keys. Apply the diagram rule and retain the whole Ostia plan, rather than five isolated cards.",
+        "printedAllocation": "(3, 3, 3, 3, 3.) (15 marks)",
+        "aggregateMarks": 15,
+        "retainExistingIdFor": "whole diagram",
+        "preserveConceptId": "features-shown",
+        "notes": [
+          "The scheme answers are aa: Decumanus maximus; d: Baths; e: theatre; f: the forum; g: the present course of the Tiber.",
+          "The two red a endpoints jointly form aa and the repeated red d callouts identify one category. Do not count individual occurrences as extra answers or marks.",
+          "The image also retains underlying black reference letters, including b, c, f, h and j. In particular a background black f is not the red forum f. Preserve the original source and distinguish these bindings explicitly; colour alone is insufficient for an accessible label key.",
+          "CARD-STANDARD requires every figure label in labelKey, including unasked ones. The saved scheme only answers the asked red callouts. Do not invent answers or marks for background letters; current official R4 evidence and a reviewed unasked-label treatment remain needed.",
+          "The existing fifteen-mark total is correct, but questionTotal with unpriced rows is not a complete diagram treatment."
+        ],
+        "scoreImplementationStatus": "Source allocation and complete model guidance retained; no per-sentence answer marks or unprinted partial-credit ladder inferred. Independent score-shape review remains."
+      },
+      "paperPages": [
+        8
+      ],
+      "schemePages": [
+        32
+      ],
+      "illustrationPages": [
+        4
+      ],
+      "status": "same-reader source recheck; independent boundary, allocation and scoring review required; no card changes applied",
+      "paperText": [
+        {
+          "pdfPage": 8,
+          "text": " Topic 10. Roman Art and Architecture.\n\n  (i)   Photograph F on Paper X shows the plan of the town of Ostia.\n\n        (a)   Identify the features shown at aa, d, e, f and g.                                    (15)\n\n        (b)   According to Wheeler, what evidence is there to show that Ostia was the port of\n         Rome?                                                                            (10)\n\n        (c)   Describe the types of housing found at Ostia.                                      (15)\n\n        (d)   In your opinion, what is typically Roman about the town plan of Ostia?             (10)\n\n  (ii)   Look at Photograph G on Paper X.\n\n        (a)   Identify the monument shown in Photograph G.                                        (5)\n\n        (b)  What does the monument commemorate?                                        (10)\n\n        (c)   Explain why this monument is so valuable to historians.                            (20)\n\n        (d)   “All perspectives are at sixes and sevens.” (Wheeler) Comment on the sculptor’s\n           treatment of perspective in the carving of this monument.                         (15)\n\n  (iii)  Photograph H on Paper X shows the interior of the Pantheon in Rome.\n\n        (a)  Name the emperor who commissioned the building of this temple.                   (5)\n\n        (b)   “As an interior the Pantheon is unsurpassed.”\n         Do you agree with Wheeler’s assessment? Explain your answer.                   (30)\n\n        (c)   Describe the exterior of the Pantheon.                                             (15)\n\n\n  (iv)  Photograph I on Paper X shows a wall painting from Prima Porta.\n\n        (a)  What is this fresco called?                                                         (10)\n\n        (b)   Explain the basic process of painting a fresco.                                      (15)\n\n        (c)   In your opinion, is Wheeler justified in calling this painting a masterpiece? Give\n            reasons for your answer.                                                          (25)\n _____________________________________________________\n\n                  Do not hand this up.\n             This document will not be returned to the\n                   State Examinations Commission.\n\n\nLeaving Certificate Examination 2022                8\nClassical Studies – Higher Level"
+        }
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 32,
+          "text": "ambitions of the ideal state which Plato had hoped to bring to fruition in Syracuse when he\nfirst visited there.\n\nThree points. (7, 7, 6.)                                                      (20 marks)\n\n\nTopic 10: Roman Art and Architecture.\n\n\n\n(i)\n\n(a)\n\n(aa) – Decumanus maximus; (d) – Baths; (e ) – theatre; (f) – the forum; (g) –the present\ncourse of the Tiber.\n\n(3, 3, 3, 3, 3.)                                                               (15 marks)\n\n(b)\n\nIn the town are the remains of horrea or warehouses which were obviously used for storage\nof large quantities of goods and two miles north of central Ostia lie the remains of its\nharbours with a canal link to the Tiber built by Claudius. There is also the remains of\nTrajan’s hexagonal harbour surrounded by storage barns and perhaps an imperial palace.\nThere are moorings for ships and offices of shipping agents identifiable by maritime and\ntrading mosaics and sculptures.\n\nTwo points. (5, 5.)                                                          (10 marks)\n\n(c)\n\nThe types of housing in Ostia include the traditional domus, but notably also fine examples\nof cenacula or insulae – blocks of apartments. Interestingly some of these, especially the\nHouse of Diana seem to have been beautifully appointed and finely decorated which does\nnot fit the conventional view of cenacula as being only for the poor. Unlike Rome itself,\nthere is no evidence of slum-dwellings in Ostia.\n\nTwo types of housing briefly described. (8, 7.)                                (15 marks)\n\n(d)\n\nThere are several features of the layout of Ostia typical of the Roman type.  It is not a neat\nrectangle like the colonia, but this is easily explained by the fact that it was a major port and\nfollowed the line of the river. But the Romans’ devotion to the grid planning system is still\nclear. The dominant cardo and decumanus maximus with the square insulae or blocks of\nbuildings are obviously Roman in style. The rectangular forum lined with colonnades is\nquintessentially Roman. A single imposing temple from Hadrian’s time of brick and marble\nat one end was set up on a high podium, a feature of almost every Roman town. The\nexistence of a theatre and several bath buildings confirm it as a very typical Roman town.\n\n\n                                       30"
+        }
+      ],
+      "illustrationText": [
+        {
+          "pdfPage": 4,
+          "text": "F.\n\n\n\n\n\n                                                           a                       g\n\n                              e\n                                      d\n\n\n                      d\n\n          d\n                          d                                      f\n\n\n\n\n\n           a\n\n\n\n\n\nLeaving Certificate 2022                       4\nClassical Studies – Paper X – Higher Level"
+        }
+      ],
+      "sourceImages": [
+        "pages/2022-hl-paper-08.png",
+        "pages/2022-hl-scheme-32.png",
+        "pages/2022-hl-illustrations-04.png"
+      ],
+      "paperAndSchemeAggregateMarks": 15
+    },
+    {
+      "id": "clas-2022-hl-t5iiia",
+      "sitting": "2022-hl",
+      "before": {
+        "id": "clas-2022-hl-t5iiia",
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2022,
+        "section": "Topic 5(iii)",
+        "topicId": "classical-studies-legacy-5",
+        "conceptId": "opening-scene-aeschylus-prometheus-bound-shows",
+        "questionRef": "2022 HL Topic 5(iii) Q(a)",
+        "questionText": "The opening scene of Aeschylus’s Prometheus Bound shows Prometheus being dragged to a, “desolate peak… a bitter bleak ravine”. Where is this place and what is the attitude of his jailors to their task? Support your answer with reference to the play.",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 25,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "Prometheus is being punished by his imprisonment on the peak of the Caucasus Mountains, the haunt of Scythians",
+            "marks": null
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "A wild place of very extreme temperatures and no human inhabitants",
+            "marks": null
+          },
+          {
+            "id": "r-3",
+            "kind": "point",
+            "verbatim": "His jailers are Strength and Violence (two henchmen of Zeus) and Hephaestus, the god of fire and metalwork whose skill is needed to make the fetters to fasten Prometheus to the rock",
+            "marks": null
+          },
+          {
+            "id": "r-4",
+            "kind": "point",
+            "verbatim": "Hephaestus is ambivalent about his task",
+            "marks": null
+          },
+          {
+            "id": "r-5",
+            "kind": "point",
+            "verbatim": "On the one hand, he feels that Prometheus was wrong to give fire to man “whose life is but a day”",
+            "marks": null
+          },
+          {
+            "id": "r-6",
+            "kind": "point",
+            "verbatim": "But it pains him to treat a fellow immortal so harshly and he says that he hates his skill and wishes he did not have to do this",
+            "marks": null
+          },
+          {
+            "id": "r-7",
+            "kind": "point",
+            "verbatim": "Strength sneers at Hephaestus for expressing his sympathies with the prisoner",
+            "marks": null
+          },
+          {
+            "id": "r-8",
+            "kind": "point",
+            "verbatim": "He points out to Hephaestus that only Zeus is free",
+            "marks": null
+          },
+          {
+            "id": "r-9",
+            "kind": "point",
+            "verbatim": "He also warns him that he had better watch what he says, sympathy for a rebel might cost him dearly",
+            "marks": null
+          },
+          {
+            "id": "r-10",
+            "kind": "point",
+            "verbatim": "As far as Strength is concerned, Prometheus richly deserves whatever he gets",
+            "marks": null
+          },
+          {
+            "id": "r-11",
+            "kind": "point",
+            "verbatim": "He urges Hephaestus on to his job",
+            "marks": null
+          },
+          {
+            "id": "r-12",
+            "kind": "point",
+            "verbatim": "As Violence does not speak, we assume that he is satisfied with his job",
+            "marks": null
+          }
+        ],
+        "notes": "The scheme prints 'Three points. (5, 10, 10.) (25 marks)' for this ask."
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2022-hl:T5 Q(iii)(a-place)",
+          "sitting": "2022-hl",
+          "address": "T5 Q(iii)(a-place)",
+          "key": [
+            "2022-hl",
+            "T5(iii)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 4,
+          "schemePage": 16,
+          "marks": 5,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2022-hl-t5iiia"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2022-hl:T5 Q(iii)(a-jailors-attitudes)",
+          "sitting": "2022-hl",
+          "address": "T5 Q(iii)(a-jailors-attitudes)",
+          "key": [
+            "2022-hl",
+            "T5(iii)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 4,
+          "schemePage": 16,
+          "marks": 20,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2022-hl-t5iiia"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "propose-split-fixed-demands",
+        "unitCount": 2,
+        "parts": [
+          {
+            "focus": "Where is this place?",
+            "marks": 5
+          },
+          {
+            "focus": "Attitude of the jailors",
+            "marks": 20
+          }
+        ],
+        "reason": "The paper separately asks for the place and the jailors’ attitude. Proposed mapping: the five-mark identification and the two ten-mark discussion points. This mapping must be checked independently because the allocation line does not label the three points.",
+        "printedAllocation": "Three points. (5, 10, 10.) (25 marks)",
+        "aggregateMarks": 25,
+        "retainExistingIdFor": "Where is this place?",
+        "preserveConceptId": "opening-scene-aeschylus-prometheus-bound-shows",
+        "notes": [
+          "The answer begins on scheme PDF page 16 but both its conclusion and tariff are on page 17. Keep both pages.",
+          "The place is the peak of the Caucasus Mountains, the haunt of Scythians. Preserve the actual scheme context.",
+          "Keep the jailors’ discussion together: Hephaestus is ambivalent, Strength approves and sneers, and the scheme notes that Violence does not speak. Do not make three equally priced jailor cards from two ten-mark points.",
+          "The question’s play citation, opening scene and quoted setting must remain on both proposed tasks."
+        ],
+        "scoreImplementationStatus": "Source allocation and complete model guidance retained; no per-sentence answer marks or unprinted partial-credit ladder inferred. Independent score-shape review remains."
+      },
+      "paperPages": [
+        4
+      ],
+      "schemePages": [
+        16,
+        17
+      ],
+      "illustrationPages": [],
+      "status": "same-reader source recheck; independent boundary, allocation and scoring review required; no card changes applied",
+      "paperText": [
+        {
+          "pdfPage": 4,
+          "text": "                  GROUP II: Topics 5 to 7\n\nTopic 5.   Greek Drama.\n\n(i)    (a)   Outline Medea’s grievances against Jason in their first encounter, in Euripides’ play\n         Medea.                                                                            (30)\n\n      (b)   In your opinion, is Jason’s defence of his actions fair and reasonable? Give reasons\n            for your answer.                                                                   (20)\n\n(ii)  Do you agree with the view that, even though he has committed, “crimes too huge for\n     hanging”, Oedipus is still a heroic character? Support your answer with reference to\n     Oedipus the King by Sophocles.                                                          (50)\n\n(iii)   (a)   The opening scene of Aeschylus’s Prometheus Bound shows Prometheus\n           being dragged to a, “desolate peak… a bitter bleak ravine”. Where is this place and\n         what is the attitude of his jailors to their task? Support your answer with reference\n           to the play.                                                                        (25)\n\n      (b)   Explain how Aeschylus succeeds in making his play intensely dramatic despite its\n             static setting.                                                                      (25)\n\n(iv)  From your reading of Aristophanes’ Frogs, what did you learn about life and politics\n      in Athens at that time?                                                                  (50)\n_____________________________________________________\nTopic 6.   Ancient Epic.\n\n(i)    (a)   Both Odysseus in The Odyssey and Aeneas in The Aeneid visit the Underworld.\n           For what reasons do Odysseus and Aeneas each visit the Underworld?             (10)\n\n      (b)  From your reading of both accounts, which one do you prefer? Support your answer\n          with reference to the texts.                                                        (40)\n\n(ii)    (a)   In Homer’s Odyssey, Odysseus inspires hatred from Poseidon and admiration from\n          Athena. Explain why this is the case.                                               (20)\n\n      (b)   In what ways does Athena contribute to Odysseus’s success?                      (30)\n\n(iii)   (a)  What was the role of the gods in the doomed love affair of Dido and Aeneas?      (25)\n\n      (b)   In your opinion, was Dido in any way responsible for her own downfall?\n           Explain your answer with reference to the text.                                    (25)\n\n(iv)  Compare the world shown in the Táin with the world depicted by Homer in the Odyssey.\n     Support your answer by reference to both texts.                                         (50)\n_____________________________________________________\n\n\n\n\nLeaving Certificate Examination 2022              4\nClassical Studies – Higher Level"
+        }
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 16,
+          "text": "ensure her future and to give their sons brothers of royal blood “and build security for us\nall”. He dismisses women and their feelings with some insulting comments, e.g. “If only\nchildren could be got some other way, without the female sex!  If women didn’t exist,\nhuman life would be rid of all its misery.”  It is fine to be persuaded by these arguments or\nnot, if the candidate refers to the text in explaining why.\n\nThree reasons. (7, 7, 6.)                                                     (20 marks)\n\n\n\n(ii)\n\nCandidates should deal with two issues here, firstly that Oedipus has indeed committed\ncrimes too huge for hanging and secondly, the heroic qualities of his character both before\nhe knows the truth and afterwards. The first issue can be dealt with quickly and lengthy\nplot summaries are not required here but candidates do need to make clear what he has\ndone and why it is so terrible. Elements that may be included in a discussion of his\ncharacter are: his courage and intelligence in solving the riddle of the Sphinx, his devotion to\nhis people and his willingness to go to any length to rid the city of Thebes of the plague; the\nspeed, intelligence and determination with which he works on behalf of his people and their\nallegiance to him; the single-mindedness with which he focuses on his task, always focusing\non the public good, refusing even his wife when she tried to persuade him not to go further\nin the investigation; his complete acceptance of his own guilt with no excuses; the horrific\nnature of his self-punishment showing much physical courage – much worse than anyone\nwould have done to him; his continuing love for his children and his lament for them; his\nnobility even though he is completely crushed.  If a candidate wished to argue against the\nheroic quality of his character, they could use the argument that he disregarded the words\nof the Oracle of Apollo; he is very arrogant in his treatment of both Tiresias and Creon; he is\noverly confident in his own judgement and not open to taking advice, even from Jocasta; he\nhas a very hot temper and is quick to resort to violence.\n\nEngagement, 20; Development, 20; Overall Evaluation, 10.                           (50 marks)\n\n\n\n(iii)\n\n(a)\n\nPrometheus is being punished by his imprisonment on the peak of the Caucasus Mountains,\nthe haunt of Scythians. A wild place of very extreme temperatures and no human\ninhabitants. His jailers are Strength and Violence (two henchmen of Zeus) and Hephaestus,\nthe god of fire and metalwork whose skill is needed to make the fetters to fasten\nPrometheus to the rock. Hephaestus is ambivalent about his task. On the one hand, he\nfeels that Prometheus was wrong to give fire to man “whose life is but a day”. But it pains\nhim to treat a fellow immortal so harshly and he says that he hates his skill and wishes he\ndid not have to do this. Strength sneers at Hephaestus for expressing his sympathies with\nthe prisoner. He points out to Hephaestus that only Zeus is free. He also warns him that he\n\n\n                                       14"
+        },
+        {
+          "pdfPage": 17,
+          "text": "had better watch what he says, sympathy for a rebel might cost him dearly. As far as\nStrength is concerned, Prometheus richly deserves whatever he gets. He urges Hephaestus\non to his job. As Violence does not speak, we assume that he is satisfied with his job.\n\nThree points. (5, 10, 10.)                                                    (25 marks)\n\n(b)\n\nAlthough the setting of this play is static, the events are violent and full of dramatic\nconfrontations. The opening scene of the play is very physical and violent. Prometheus is\ndragged on to the mountain peak and tortured. The main character remains static, but the\nconstant arrivals and departures of other characters liven up the action of the play. The\nmain drama is derived from the interaction of the characters which varies widely including:\nkindness (Prometheus and Io), criticism (Prometheus and Oceanus) and downright\nantagonism (Prometheus and Hermes). Another valid point is that, although the play is\nphysically static, the text includes a wide-ranging account of travels and exotic places\n(Prometheus describing Io’s travels). Aeschylus makes the central struggle between\nPrometheus and Zeus compelling enough, through the unfolding of the story and the\ngradual revelation of Prometheus’s character for the static setting to be irrelevant. The\ndramatic and violent ending must have had a major effect on the audience too.\n\nThree dramatic elements of the play explained. (9, 8, 8.)                      (25 marks)\n\n\n\n(iv)\n\nCandidates should cover both politics and life, though not necessarily at equal length. There\nis more to say about politics. Aristophanes wrote Frogs as the Peloponnesian War was\nreaching a crucial stage and a short time after the failed Oligarchic Coup. Both of these\nevents feature regularly throughout the play. In the case of the former, the major debate\nwas on the desirability of making peace and in the the case of the Coup, it was the question\nof restoring to those involved their rights as citizens. The contribution of the chorus at the\nend of Act 1 makes a very strong plea for a full restoration, pointing out that even the slaves\nwho helped the Athenians at the Battle of Arginusae have more rights now than these men\nwho did so much for Athens in the past. Another topical political issue was the return of the\nexiled Alcibiades. One of the two questions put to Euripides and Aeschylus at the end of the\nplay asked the poets what they thought should be done about him. These are the major\npolitical issues that arise in the play. As regards life in Athens at that time, there is mention\nof the hard times brought on by the war. The currency of the city had been devalued so\nthat Charon’s fare across the Styx has doubled in cost. We also get insights into the\npersonal lives of prominent citizens, and we hear of evidence of corruption among officials.\nCandidates may also point out the central role of drama in the life of the city and its close\ninvolvement in the key issues of the day.\n\nEngagement, 20; Development, 20; Overall Evaluation, 10.                    (50 marks)\n\n\n\n\n                                       15"
+        }
+      ],
+      "illustrationText": [],
+      "sourceImages": [
+        "pages/2022-hl-paper-04.png",
+        "pages/2022-hl-scheme-16.png",
+        "pages/2022-hl-scheme-17.png"
+      ],
+      "paperAndSchemeAggregateMarks": 25
+    },
+    {
+      "id": "clas-2022-hl-t6ia",
+      "sitting": "2022-hl",
+      "before": {
+        "id": "clas-2022-hl-t6ia",
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2022,
+        "section": "Topic 6(i)",
+        "topicId": "classical-studies-legacy-6",
+        "conceptId": "odysseus-odyssey-aeneas-aeneid-visit-underworld",
+        "questionRef": "2022 HL Topic 6(i) Q(a)",
+        "questionText": "Both Odysseus in The Odyssey and Aeneas in The Aeneid visit the Underworld. For what reasons do Odysseus and Aeneas each visit the Underworld?",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 10,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "Odysseus visits the Underworld on the instructions of Circe, the witch-goddess",
+            "marks": null
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "As he is leaving her, she tells him that he will get home to Ithaca and Penelope, but that first he must visit the Underworld to consult the blind prophet Tiresias",
+            "marks": null
+          },
+          {
+            "id": "r-3",
+            "kind": "point",
+            "verbatim": "Tiresias will tell him how he has to proceed on his journey from there",
+            "marks": null
+          },
+          {
+            "id": "r-4",
+            "kind": "point",
+            "verbatim": "Aeneas goes to the Underworld as the ghost of his father, Anchises had appeared to him in a vision telling him to visit him there",
+            "marks": null
+          },
+          {
+            "id": "r-5",
+            "kind": "point",
+            "verbatim": "In the Underworld, Anchises will tell him about the rest of his journey and about his descendants",
+            "marks": null
+          }
+        ],
+        "notes": "The scheme prints 'Two points. (5, 5.) (10 marks)' for this ask."
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2022-hl:T6 Q(i)(a-odysseus)",
+          "sitting": "2022-hl",
+          "address": "T6 Q(i)(a-odysseus)",
+          "key": [
+            "2022-hl",
+            "T6(i)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 4,
+          "schemePage": 18,
+          "marks": 5,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2022-hl-t6ia"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2022-hl:T6 Q(i)(a-aeneas)",
+          "sitting": "2022-hl",
+          "address": "T6 Q(i)(a-aeneas)",
+          "key": [
+            "2022-hl",
+            "T6(i)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 4,
+          "schemePage": 18,
+          "marks": 5,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2022-hl-t6ia"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "propose-split-fixed-demands",
+        "unitCount": 2,
+        "parts": [
+          {
+            "focus": "Odysseus",
+            "marks": 5
+          },
+          {
+            "focus": "Aeneas",
+            "marks": 5
+          }
+        ],
+        "reason": "Two fixed heroes each require a reason for visiting the Underworld, supported by two equal source allocations. This is not a choose-one comparison.",
+        "printedAllocation": "Two points. (5, 5.) (10 marks)",
+        "aggregateMarks": 10,
+        "retainExistingIdFor": "Odysseus",
+        "preserveConceptId": "odysseus-odyssey-aeneas-aeneid-visit-underworld",
+        "notes": [
+          "Keep the Circe/Tiresias explanation for Odysseus and the Anchises vision/instruction for Aeneas in their correct tasks.",
+          "The model’s several sentences explain the two answers; they do not carry five marks each."
+        ],
+        "scoreImplementationStatus": "Source allocation and complete model guidance retained; no per-sentence answer marks or unprinted partial-credit ladder inferred. Independent score-shape review remains."
+      },
+      "paperPages": [
+        4
+      ],
+      "schemePages": [
+        18
+      ],
+      "illustrationPages": [],
+      "status": "same-reader source recheck; independent boundary, allocation and scoring review required; no card changes applied",
+      "paperText": [
+        {
+          "pdfPage": 4,
+          "text": "                  GROUP II: Topics 5 to 7\n\nTopic 5.   Greek Drama.\n\n(i)    (a)   Outline Medea’s grievances against Jason in their first encounter, in Euripides’ play\n         Medea.                                                                            (30)\n\n      (b)   In your opinion, is Jason’s defence of his actions fair and reasonable? Give reasons\n            for your answer.                                                                   (20)\n\n(ii)  Do you agree with the view that, even though he has committed, “crimes too huge for\n     hanging”, Oedipus is still a heroic character? Support your answer with reference to\n     Oedipus the King by Sophocles.                                                          (50)\n\n(iii)   (a)   The opening scene of Aeschylus’s Prometheus Bound shows Prometheus\n           being dragged to a, “desolate peak… a bitter bleak ravine”. Where is this place and\n         what is the attitude of his jailors to their task? Support your answer with reference\n           to the play.                                                                        (25)\n\n      (b)   Explain how Aeschylus succeeds in making his play intensely dramatic despite its\n             static setting.                                                                      (25)\n\n(iv)  From your reading of Aristophanes’ Frogs, what did you learn about life and politics\n      in Athens at that time?                                                                  (50)\n_____________________________________________________\nTopic 6.   Ancient Epic.\n\n(i)    (a)   Both Odysseus in The Odyssey and Aeneas in The Aeneid visit the Underworld.\n           For what reasons do Odysseus and Aeneas each visit the Underworld?             (10)\n\n      (b)  From your reading of both accounts, which one do you prefer? Support your answer\n          with reference to the texts.                                                        (40)\n\n(ii)    (a)   In Homer’s Odyssey, Odysseus inspires hatred from Poseidon and admiration from\n          Athena. Explain why this is the case.                                               (20)\n\n      (b)   In what ways does Athena contribute to Odysseus’s success?                      (30)\n\n(iii)   (a)  What was the role of the gods in the doomed love affair of Dido and Aeneas?      (25)\n\n      (b)   In your opinion, was Dido in any way responsible for her own downfall?\n           Explain your answer with reference to the text.                                    (25)\n\n(iv)  Compare the world shown in the Táin with the world depicted by Homer in the Odyssey.\n     Support your answer by reference to both texts.                                         (50)\n_____________________________________________________\n\n\n\n\nLeaving Certificate Examination 2022              4\nClassical Studies – Higher Level"
+        }
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 18,
+          "text": "Topic 6: Ancient Epic.\n\n\n\n(i)\n\n(a)\n\nOdysseus visits the Underworld on the instructions of Circe, the witch-goddess. As he is\nleaving her, she tells him that he will get home to Ithaca and Penelope, but that first he\nmust visit the Underworld to consult the blind prophet Tiresias. Tiresias will tell him how he\nhas to proceed on his journey from there. Aeneas goes to the Underworld as the ghost of\nhis father, Anchises had appeared to him in a vision telling him to visit him there. In the\nUnderworld, Anchises will tell him about the rest of his journey and about his descendants.\n\nTwo points. (5, 5.)                                                          (10 marks)\n\n(b)\n\nCandidates may choose either text as their preference if they back up their answer with\nclear knowledge of the text, but knowledge of both visits must be demonstrated. Both\njourneys to the Underworld are moving and dramatic and both begin with descriptions of\nbloody animal sacrifice. In the Odyssey, the Underworld is accessed by the river Oceanus\nand is described as being a mass of confused souls.  It is a simple journey for Odysseus, in\nfact it is more the case that the spirits come out to him. There is not much of a sense of\nplace, the focus is more on the characters whom he meets. There are emotional encounters\nwith the forlorn spirit of Odysseus’s fallen comrade Elpenor. Tiresias then gives Odysseus a\ndetailed account of what lies in the future for him. There is another emotional encounter\nwith the ghost of his mother, whom he did not know to be dead. She reassures him that\nPenelope and Telemachus are still alive in Ithaca. Three times, Odysseus tries to embrace\nher, but her insubstantial spirit slips away. There is a catalogue of heroic women whom he\nsees next. He then describes his meeting with Agamemnon. This is a powerful episode, full\nof fury and bitterness, including the description of the horror of Clytemnestra murdering\nAgamemnon and Cassandra. This includes the detail of how she does not even close his\neyes when he is dead. Agamemnon urges Odysseus never to trust a woman. Odysseus’s final\nmeeting is with Achilles, again a moving and tragic encounter where Achilles says that he\nwould rather be a nobody but alive than down in Hades. However, he is at least cheered by\ngood news of his living son. Before he leaves, Odysseus tries to speak to the great hero,\nAjax. But, still bitter, Ajax refuses to speak to him. He sees Tantalus, Minos, Tityos and\nHeracles who speaks to him briefly. Homer’s Underworld is essentially a series of\nencounters, some of which are full of emotion and pathos. Candidates could also argue that\nthere are many elements of Virgil’s description which borrow from Homer’s.\n\nAeneas gains access to the Underworld accompanied by the Sibyl of Cumae and he must\nfirst acquire the golden bough to enter. The trek takes them from Lake Avernus down the\ndark paths of decay to the meadow of Asphodel. Virgil builds up a very strong sense of\nplace in his description. The stink, the sounds and the grim sights are described in detail,\n\n\n                                       16"
+        }
+      ],
+      "illustrationText": [],
+      "sourceImages": [
+        "pages/2022-hl-paper-04.png",
+        "pages/2022-hl-scheme-18.png"
+      ],
+      "paperAndSchemeAggregateMarks": 10
+    },
+    {
+      "id": "clas-2022-hl-t6iia",
+      "sitting": "2022-hl",
+      "before": {
+        "id": "clas-2022-hl-t6iia",
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2022,
+        "section": "Topic 6(ii)",
+        "topicId": "classical-studies-legacy-6",
+        "conceptId": "homer-odyssey-odysseus-inspires-hatred-poseidon",
+        "questionRef": "2022 HL Topic 6(ii) Q(a)",
+        "questionText": "In Homer’s Odyssey, Odysseus inspires hatred from Poseidon and admiration from Athena. Explain why this is the case.",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 20,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "Odysseus earns the hatred of the sea god Poseidon because of his encounter with Poseidon’s son, Polyphemus, the Cyclops",
+            "marks": null
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "In escaping from the one-eyed giant, Odysseus blinds him",
+            "marks": null
+          },
+          {
+            "id": "r-3",
+            "kind": "point",
+            "verbatim": "This causes the Cyclops to call out to his father to punish Odysseus, either to stop him reaching home or to make sure that when he does, he will have lost his men and his ship and arrive home to trouble",
+            "marks": null
+          },
+          {
+            "id": "r-4",
+            "kind": "point",
+            "verbatim": "Athene seems to be the champion of Odysseus because of his personality",
+            "marks": null
+          },
+          {
+            "id": "r-5",
+            "kind": "point",
+            "verbatim": "She admires his shrewdness and resourcefulness and likes him as a person",
+            "marks": null
+          },
+          {
+            "id": "r-6",
+            "kind": "point",
+            "verbatim": "She admits to him that she always wishes to help him because she loves his self-possession, his quick wittedness",
+            "marks": null
+          },
+          {
+            "id": "r-7",
+            "kind": "point",
+            "verbatim": "She says that it would be difficult even for a god to outwit him",
+            "marks": null
+          }
+        ],
+        "notes": "The scheme prints 'Two points of explanation. (10, 10.) (20 marks)' for this ask."
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2022-hl:T6 Q(ii)(a-poseidon)",
+          "sitting": "2022-hl",
+          "address": "T6 Q(ii)(a-poseidon)",
+          "key": [
+            "2022-hl",
+            "T6(ii)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 4,
+          "schemePage": 19,
+          "marks": 10,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2022-hl-t6iia"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2022-hl:T6 Q(ii)(a-athena)",
+          "sitting": "2022-hl",
+          "address": "T6 Q(ii)(a-athena)",
+          "key": [
+            "2022-hl",
+            "T6(ii)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 4,
+          "schemePage": 19,
+          "marks": 10,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2022-hl-t6iia"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "propose-split-fixed-demands",
+        "unitCount": 2,
+        "parts": [
+          {
+            "focus": "Poseidon’s hatred",
+            "marks": 10
+          },
+          {
+            "focus": "Athena’s admiration",
+            "marks": 10
+          }
+        ],
+        "reason": "The task requires two fixed explanations about different gods and gives two equal explanatory allocations. Keep each explanation whole.",
+        "printedAllocation": "Two points of explanation. (10, 10.) (20 marks)",
+        "aggregateMarks": 20,
+        "retainExistingIdFor": "Poseidon’s hatred",
+        "preserveConceptId": "homer-odyssey-odysseus-inspires-hatred-poseidon",
+        "notes": [
+          "Preserve Poseidon/Polyphemus and Athena’s admiration for Odysseus’s resourcefulness as distinct explanations.",
+          "The paper uses Athena and the scheme uses Athene. Preserve their respective source wording."
+        ],
+        "scoreImplementationStatus": "Source allocation and complete model guidance retained; no per-sentence answer marks or unprinted partial-credit ladder inferred. Independent score-shape review remains."
+      },
+      "paperPages": [
+        4
+      ],
+      "schemePages": [
+        19
+      ],
+      "illustrationPages": [],
+      "status": "same-reader source recheck; independent boundary, allocation and scoring review required; no card changes applied",
+      "paperText": [
+        {
+          "pdfPage": 4,
+          "text": "                  GROUP II: Topics 5 to 7\n\nTopic 5.   Greek Drama.\n\n(i)    (a)   Outline Medea’s grievances against Jason in their first encounter, in Euripides’ play\n         Medea.                                                                            (30)\n\n      (b)   In your opinion, is Jason’s defence of his actions fair and reasonable? Give reasons\n            for your answer.                                                                   (20)\n\n(ii)  Do you agree with the view that, even though he has committed, “crimes too huge for\n     hanging”, Oedipus is still a heroic character? Support your answer with reference to\n     Oedipus the King by Sophocles.                                                          (50)\n\n(iii)   (a)   The opening scene of Aeschylus’s Prometheus Bound shows Prometheus\n           being dragged to a, “desolate peak… a bitter bleak ravine”. Where is this place and\n         what is the attitude of his jailors to their task? Support your answer with reference\n           to the play.                                                                        (25)\n\n      (b)   Explain how Aeschylus succeeds in making his play intensely dramatic despite its\n             static setting.                                                                      (25)\n\n(iv)  From your reading of Aristophanes’ Frogs, what did you learn about life and politics\n      in Athens at that time?                                                                  (50)\n_____________________________________________________\nTopic 6.   Ancient Epic.\n\n(i)    (a)   Both Odysseus in The Odyssey and Aeneas in The Aeneid visit the Underworld.\n           For what reasons do Odysseus and Aeneas each visit the Underworld?             (10)\n\n      (b)  From your reading of both accounts, which one do you prefer? Support your answer\n          with reference to the texts.                                                        (40)\n\n(ii)    (a)   In Homer’s Odyssey, Odysseus inspires hatred from Poseidon and admiration from\n          Athena. Explain why this is the case.                                               (20)\n\n      (b)   In what ways does Athena contribute to Odysseus’s success?                      (30)\n\n(iii)   (a)  What was the role of the gods in the doomed love affair of Dido and Aeneas?      (25)\n\n      (b)   In your opinion, was Dido in any way responsible for her own downfall?\n           Explain your answer with reference to the text.                                    (25)\n\n(iv)  Compare the world shown in the Táin with the world depicted by Homer in the Odyssey.\n     Support your answer by reference to both texts.                                         (50)\n_____________________________________________________\n\n\n\n\nLeaving Certificate Examination 2022              4\nClassical Studies – Higher Level"
+        }
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 19,
+          "text": "including the horrible Charon, the ferryman on the Styx. Virgil gives a most poignant\ndescription of the unburied souls longing to cross the river. His imagery here of autumn\nleaves and birds migrating is very moving. On the way he sees dreadful mythical creatures\nand many of the ills of human nature and eventually he encounters the dramatic sight of the\ndog Cerberus with his mane bristling with snakes. Virgil describes a kingdom very different\nto that experienced by Odysseus. The Underworld is an organised realm. There are\ndifferent areas for those who lived different kinds of lives and those who died different\nkinds of death. The Fields of Mourning are the secluded fields thronged by those glorious in\nwar, Tartarus and Elysium. While both heroes meet people from their past, Aeneas’\nmeeting with Dido is, perhaps, more moving and dramatic than any encounter experienced\nby Odysseus. The detailed account in Virgil of Anchises’ explanation of death and\nreincarnation is unique to The Aeneid as is the parade of his descendants shown to Aeneas.\nVirgil’s account of the reasons for characters being punished in Tartarus gives us an insight\ninto the moral values of his time. This has often been seen as almost a prototype Christian\nhell. There are dramatic references to victims of eternal punishments for those who led evil\nlives.\n\nIn the end, the personal response of the candidate is key here and if they back up their\nanswer with good references to the texts either choice is fine.\n\nEngagement, 16; Development, 16; Overall Evaluation, 8.                     (40 marks)\n\n\n\n(ii)\n\n(a)\n\nOdysseus earns the hatred of the sea god Poseidon because of his encounter with\nPoseidon’s son, Polyphemus, the Cyclops. In escaping from the one-eyed giant, Odysseus\nblinds him. This causes the Cyclops to call out to his father to punish Odysseus, either to\nstop him reaching home or to make sure that when he does, he will have lost his men and\nhis ship and arrive home to trouble. Athene seems to be the champion of Odysseus because\nof his personality. She admires his shrewdness and resourcefulness and likes him as a\nperson. She admits to him that she always wishes to help him because she loves his self-\npossession, his quick wittedness. She says that it would be difficult even for a god to outwit\nhim.\n\nTwo points of explanation. (10, 10.)                                         (20 marks)\n\n\n\n(b)\n\nAthene, throughout Homer’s Odyssey, provides support and help to the hero Odysseus and\nto his family. Candidates may include the guidance given to Telemachus and Penelope here,\nbut most of the answer should focus on the help Athene gives to Odysseus himself. The first\nfive books of the Odyssey feature Athene’s very significant prompting, guidance and\n\n\n\n                                       17"
+        }
+      ],
+      "illustrationText": [],
+      "sourceImages": [
+        "pages/2022-hl-paper-04.png",
+        "pages/2022-hl-scheme-19.png"
+      ],
+      "paperAndSchemeAggregateMarks": 20
+    },
+    {
+      "id": "clas-2022-hl-t8iva",
+      "sitting": "2022-hl",
+      "before": {
+        "id": "clas-2022-hl-t8iva",
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2022,
+        "section": "Topic 8(iv)",
+        "topicId": "classical-studies-legacy-8",
+        "conceptId": "statue-say-where-sculpted",
+        "questionRef": "2022 HL Topic 8(iv) Q(a)",
+        "questionText": "Identify the statue and say where it was sculpted.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 10,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "The Dying Gaul sculpted at Pergamon",
+            "marks": 10
+          }
+        ],
+        "notes": "The scheme prints 'Two points. (5, 5.) (10 marks)' for this ask.",
+        "stem": "Photograph E on Paper X shows a famous statue from ancient Greece.",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph E",
+          "title": "Paper X — the printed images",
+          "pages": [
+            3
+          ],
+          "sourceLabel": "Picture/Illustration",
+          "attribution": "SEC Classical Studies 2022 Higher Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+        }
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2022-hl:T8 Q(iv)(a-statue)",
+          "sitting": "2022-hl",
+          "address": "T8 Q(iv)(a-statue)",
+          "key": [
+            "2022-hl",
+            "T8(iv)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 6,
+          "schemePage": 27,
+          "marks": 5,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2022-hl-t8iva"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2022-hl:T8 Q(iv)(a-place)",
+          "sitting": "2022-hl",
+          "address": "T8 Q(iv)(a-place)",
+          "key": [
+            "2022-hl",
+            "T8(iv)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 6,
+          "schemePage": 27,
+          "marks": 5,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2022-hl-t8iva"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "propose-split-fixed-demands",
+        "unitCount": 2,
+        "parts": [
+          {
+            "focus": "Identify the statue",
+            "marks": 5
+          },
+          {
+            "focus": "Where it was sculpted",
+            "marks": 5
+          }
+        ],
+        "reason": "The identity and place are separately recalled facts supported by the two five-mark points.",
+        "printedAllocation": "Two points. (5, 5.) (10 marks)",
+        "aggregateMarks": 10,
+        "retainExistingIdFor": "Identify the statue",
+        "preserveConceptId": "statue-say-where-sculpted",
+        "notes": [
+          "Scheme answer: The Dying Gaul sculpted at Pergamon. Preserve both facts; the current single ten-mark row obscures their separate credit.",
+          "Use Photograph E, not Photograph D on the same Paper X page."
+        ],
+        "scoreImplementationStatus": "Source allocation and complete model guidance retained; no per-sentence answer marks or unprinted partial-credit ladder inferred. Independent score-shape review remains."
+      },
+      "paperPages": [
+        6
+      ],
+      "schemePages": [
+        27
+      ],
+      "illustrationPages": [
+        3
+      ],
+      "status": "same-reader source recheck; independent boundary, allocation and scoring review required; no card changes applied",
+      "paperText": [
+        {
+          "pdfPage": 6,
+          "text": "                   GROUP III: Topics 8 to 10\n\n\nTopic 8.   Art and Architecture in Greek Society.\n\n(i)   Photograph A on Paper X shows a vase from ancient Athens.\n\n       (a)  What type of vase is this?                                                                (5)\n\n      (b)  What was the purpose of such vases?                                              (10)\n\n       (c)   Describe the scene shown and the decoration on this vase.                        (15)\n\n      (d)   Explain how the decoration was applied to black figure vases.                      (20)\n\n\n(ii)   Photographs B and C on Paper X show the Temple of Hera at Paestum.\n\n       (a)  Name the order of Greek architecture in which the temple is built.                    (5)\n\n      (b)   Using the correct architectural terms give a full description of the temple.          (25)\n\n       (c)  Name one other temple at the site in Paestum.                                         (5)\n\n      (d)  What evidence is there that this temple is earlier in style than the Parthenon\n             in Athens?                                                                         (15)\n\n\n(iii)  Photograph D on Paper X shows a section of the frieze from the Parthenon in Athens.\n\n       (a)  Where was the frieze located on the Parthenon? You may use a sketch as your\n          answer.                                                                                    (5)\n\n      (b)   Give a description of the Parthenon frieze.                                         (25)\n\n       (c)  What important event is thought to be commemorated by the Parthenon frieze?    (5)\n\n      (d)  Do you agree with the general view that the frieze represents the high point of\n             Classical Greek art? Give reasons for your answer.                                 (15)\n\n\n(iv)  Photograph E on Paper X shows a famous statue from ancient Greece.\n\n       (a)   Identify the statue and say where it was sculpted.                                  (10)\n\n      (b)  Name the period of Greek sculpture to which the statue belongs.                     (5)\n\n       (c)   Which features of this sculpture are typical of the period?                          (35)\n\n_____________________________________________________\n\n\n\n\n\nLeaving Certificate Examination 2022              6\nClassical Studies – Higher Level"
+        }
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 27,
+          "text": "although it is carved in bas (or shallow relief) at its deepest 6cm. A man, wearing a helmet\nand carrying a shield, leaps onto and off one chariot as it races along. There is a more\ndignified, slower feel to the procession as it nears its end. Sacrificial victims are led at a\nstately pace. One heifer raises its head in protest. Women, girls and gods are depicted on\nthe east frieze.\n\nThree aspects fully described. (9, 8, 8.)                                       (25 marks)\n\n(c)\n\nThe frieze is thought to depict the procession of the Great Panathenaic Procession where\nthe folded peplos is being presented to Athene.  It is possibly the Panathenaic Procession\ncelebrating the Athenian dead at Marathon.\n\nOne point. (5.)                                                                  (5 marks)\n\n(d)\n\nCandidates may agree or disagree with this idea. They must answer with direct reference to\nthe Parthenon frieze. Candidates may also make reference to other pieces of art to support\ntheir argument. It is certainly open to candidates to argue with this, but on the assumption\nthat they will agree, the following points could be made: the varied and natural poses of the\nfigures, not all facing the same direction, some moving quickly, others slowly, some static;\nthe sense of perspective or 3D where, even though the relief is so shallow, there is a great\nsense of depth (at its most obvious in the lines of horses); the drapery is beautifully depicted\nin flowing folds of great elegance, very full, but also revealing the bodies underneath. The\nremarkable variety contained in what was a very restricted scene carved on such a narrow\nband in such shallow relief.\n\nTwo fully developed points as to why they agree or disagree with direct reference to the\nParthenon frieze. Candidates may also refer to other pieces of art to support their argument.\n\n(8, 7.)                                                                            (20 marks)\n\n\n\n(iv)\n\n(a)\n\nThe Dying Gaul sculpted at Pergamon.\n\nTwo points. (5, 5.)                                                          (10 marks)\n\n(b)\n\nIt dates from the Hellenistic Period (330 – 100 BC).\n\nOne point. (5.)                                                                  (5 marks)\n\n\n\n\n\n                                       25"
+        }
+      ],
+      "illustrationText": [
+        {
+          "pdfPage": 3,
+          "text": "D.\n\n\n\n\n\nE.\n\n\n\n\n\nLeaving Certificate 2022                       3\nClassical Studies – Paper X – Higher Level"
+        }
+      ],
+      "sourceImages": [
+        "pages/2022-hl-paper-06.png",
+        "pages/2022-hl-scheme-27.png",
+        "pages/2022-hl-illustrations-03.png"
+      ],
+      "paperAndSchemeAggregateMarks": 10
+    },
+    {
+      "id": "clas-2022-hl-t9ia",
+      "sitting": "2022-hl",
+      "before": {
+        "id": "clas-2022-hl-t9ia",
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2022,
+        "section": "Topic 9(i)",
+        "topicId": "classical-studies-legacy-9",
+        "conceptId": "brief-account-similes-sea-captain-large",
+        "questionRef": "2022 HL Topic 9(i) Q(a)",
+        "questionText": "Give a brief account of the similes of the Sea Captain and the Large and Powerful Animal.",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 30,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "The captain of a ship is larger and stronger than any of the crew However, he is a bit deaf, short-sighted and also a limited in seamanship",
+            "marks": null
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "The members of the crew are all fighting between themselves about how to navigate the ship Each one thinks he ought to be at the helm, but none of them has ever learned the art of navigation",
+            "marks": null
+          },
+          {
+            "id": "r-3",
+            "kind": "point",
+            "verbatim": "In fact, they claim it cannot be taught and are prepared to murder anyone who says it can They spend all their time crowding around the captain, trying to get him to give them control of the ship",
+            "marks": null
+          },
+          {
+            "id": "r-4",
+            "kind": "point",
+            "verbatim": "If one faction is more successful than another, their rivals may kill them and throw their bodies overboard After immobilising the honest captain with drinks and drugs, or in some other way, they then take control of the ship, then they help themselves to whatever is on board and turn the voyage into a pleasure cruise",
+            "marks": null
+          },
+          {
+            "id": "r-5",
+            "kind": "point",
+            "verbatim": "They reserve their admiration for the man who knows how to lend a hand in controlling the captain by force or fraud They regard the captain a word spinner, a stargazer and to be completely useless",
+            "marks": null
+          },
+          {
+            "id": "r-6",
+            "kind": "point",
+            "verbatim": "Socrates illustrates his criticism of the sophists with a simile of a man in charge of a large and powerful animal By making a study of its moods and needs, he learns when to approach and handle it",
+            "marks": null
+          },
+          {
+            "id": "r-7",
+            "kind": "point",
+            "verbatim": "He gets to know when and why it is particularly savage or gentle, what the different noises it makes mean, and what tone of voice to use to soothe it or annoy it All this he learns by long experience and familiarity",
+            "marks": null
+          },
+          {
+            "id": "r-8",
+            "kind": "point",
+            "verbatim": "He could then call it a science, reduce it to a system and set up to teach it However, he would not really know or question which of the creature’s tastes and desires were admirable or shameful, good or bad, right or wrong",
+            "marks": null
+          },
+          {
+            "id": "r-9",
+            "kind": "point",
+            "verbatim": "He would simply use what pleased as ‘good’ and what annoyed it ‘bad’ His sense of right and wrong would be dictated by the reaction of the animal and he would remain totally blind to the real of and difference between the two",
+            "marks": null
+          },
+          {
+            "id": "r-10",
+            "kind": "point",
+            "verbatim": "Socrates suggests that he would make a queer sort of teacher",
+            "marks": null
+          }
+        ],
+        "notes": "The scheme prints 'A coherent account of both similes. (15, 15.) (30 marks)' for this ask."
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2022-hl:T9 Q(i)(a-sea-captain)",
+          "sitting": "2022-hl",
+          "address": "T9 Q(i)(a-sea-captain)",
+          "key": [
+            "2022-hl",
+            "T9(i)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 7,
+          "schemePage": 28,
+          "marks": 15,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2022-hl-t9ia"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2022-hl:T9 Q(i)(a-large-animal)",
+          "sitting": "2022-hl",
+          "address": "T9 Q(i)(a-large-animal)",
+          "key": [
+            "2022-hl",
+            "T9(i)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 7,
+          "schemePage": 28,
+          "marks": 15,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2022-hl-t9ia"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "propose-split-fixed-demands",
+        "unitCount": 2,
+        "parts": [
+          {
+            "focus": "Sea Captain simile",
+            "marks": 15
+          },
+          {
+            "focus": "Large and Powerful Animal simile",
+            "marks": 15
+          }
+        ],
+        "reason": "Both fixed similes must be accounted for and the scheme allocates fifteen to each. Neither is an optional route.",
+        "printedAllocation": "A coherent account of both similes. (15, 15.) (30 marks)",
+        "aggregateMarks": 30,
+        "retainExistingIdFor": "Sea Captain simile",
+        "preserveConceptId": "brief-account-similes-sea-captain-large",
+        "notes": [
+          "The second model account continues at the top of scheme page 29, followed by the marking line. Preserve the continuation.",
+          "Keep each whole model account as guidance, not a series of independently priced sentences.",
+          "The source’s wording about the captain and navigator is retained in full; this boundary review does not certify every historical/textual statement in the scheme."
+        ],
+        "scoreImplementationStatus": "Source allocation and complete model guidance retained; no per-sentence answer marks or unprinted partial-credit ladder inferred. Independent score-shape review remains."
+      },
+      "paperPages": [
+        7
+      ],
+      "schemePages": [
+        28,
+        29
+      ],
+      "illustrationPages": [],
+      "status": "same-reader source recheck; independent boundary, allocation and scoring review required; no card changes applied",
+      "paperText": [
+        {
+          "pdfPage": 7,
+          "text": "Topic 9.  The Philosopher in Society: A Study of Socrates and Plato.\n\n\n\n(i)    (a)   Give a brief account of the similes of the Sea Captain and the Large and Powerful\n           Animal.                                                                            (30)\n\n      (b)  How does Plato use these similes to express his views on democracy?              (20)\n\n\n\n(ii)   In Plato’s Republic, Socrates asks Cephalus whether or not old age is difficult.\n\n       (a)  What reply does Cephalus give to Socrates?                                        (20)\n\n\n      (b)   According to Cephalus, what is the advantage of being rich as death approaches?  (15)\n\n\n       (c)  Do you agree with Cephalus’s views on the advantage of wealth as one nears the\n         end of life? Give reasons for your answer.                                         (15)\n\n\n(iii)   (a)  How does Socrates justify his view that wealth and poverty corrupt workers?      (25)\n\n      (b)   According to Socrates, how might his ideal state defend itself or fight a war\n          without wealth?                                                                   (25)\n\n\n(iv)   (a)  Why did Plato go to Syracuse for the first time? Support your answer with\n           reference to Plato’s Seventh Letter.                                                (30)\n\n      (b)  Do you agree that Plato never achieved his goals in Syracuse? Give reasons for\n          your answer.                                                                      (20)\n\n_____________________________________________________\n\n\n\n\n\nLeaving Certificate Examination 2022              7           Topic 10                     Turn Over\nClassical Studies – Higher Level"
+        }
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 28,
+          "text": "(c)\n\nThis is a typical Hellenistic sculpture in every way. Firstly, its subject matter is different to\ntypical sculpture of previous eras. Its subject is a non-Greek. He is definitely Gallic, tall,\nwearing a torc and with typical Celtic moustache and gelled-back hair. He is also dying,\nwhich is evidence of the Hellenistic fashion for the revelation of emotion and the emphasis\non high drama. The body, just at the point of collapse, barely held up on one hand is in\nextremis. The exhausted limbs carved in very realistic detail, even veins show up, are\nexhausted and the drooping, but noble head shows the end is near. His face is full of strain\nand tiredness, but he is heroic in defeat. His abandoned horn shows his role in the battle.\nThe contortion and pain in the body and face, the drama and theatricality of the moment\nand the choice of a different physical type, (ie. non-Greek), are all typical of the period.\n\nThree features identified and explained. (12, 12, 11.)                         (35 marks)\n\n\n\nTopic 9: The Philosopher in Society: A Study of Socrates and\nPlato.\n\n\n\n(i)\n\n(a)\n\nThe captain of a ship is larger and stronger than any of the crew. However, he is a bit deaf,\nshort-sighted and also a limited in seamanship. The members of the crew are all fighting\nbetween themselves about how to navigate the ship. Each one thinks he ought to be at the\nhelm, but none of them has ever learned the art of navigation. In fact, they claim it cannot\nbe taught and are prepared to murder anyone who says it can. They spend all their time\ncrowding around the captain, trying to get him to give them control of the ship.  If one\nfaction is more successful than another, their rivals may kill them and throw their bodies\noverboard. After immobilising the honest captain with drinks and drugs, or in some other\nway, they then take control of the ship, then they help themselves to whatever is on board\nand turn the voyage into a pleasure cruise. They reserve their admiration for the man who\nknows how to lend a hand in controlling the captain by force or fraud. They regard the\ncaptain a word spinner, a stargazer and to be completely useless. Socrates illustrates his\ncriticism of the sophists with a simile of a man in charge of a large and powerful animal. By\nmaking a study of its moods and needs, he learns when to approach and handle it. He gets\nto know when and why it is particularly savage or gentle, what the different noises it makes\nmean, and what tone of voice to use to soothe it or annoy it. All this he learns by long\nexperience and familiarity. He could then call it a science, reduce it to a system and set up\nto teach it. However, he would not really know or question which of the creature’s tastes\nand desires were admirable or shameful, good or bad, right or wrong. He would simply use\nwhat pleased as ‘good’ and what annoyed it ‘bad’. His sense of right and wrong would be\n\n                                       26"
+        },
+        {
+          "pdfPage": 29,
+          "text": "dictated by the reaction of the animal and he would remain totally blind to the real of and\ndifference between the two. Socrates suggests that he would make a queer sort of teacher.\n\nA coherent account of both similes. (15, 15.)                                 (30 marks)\n\n\n (b)\n\nThe first simile is a condemnation of democracy on the grounds that the mass of people is\nnot to be trusted. Plato means us to learn from the first simile that the ship of state is\nsomething precious which should not be entrusted to just anyone. The mob is clueless\nabout what it takes to run the ship and their judgement of who should do so is flawed. In\nother words they fail to see the value of philosophers. Ordinary people do not know\nenough about the affairs of state to see what needs to be done. In the second simile, the\nmessage is that the mass of people do not necessarily know what is good for them and so\nneed to be led by people who are wise. The large and powerful animal must be kept under\ncontrol because of the damage it can do.  It represents Socrates’ dislike of the sophists who\ninstigated a general education based on rhetoric and self-expression. This is a warning\nabout how, when democracy gets out of hand, it can lead to measures which are popular\nbut not necessarily for the common good. Both similes attempt to show up the weaknesses\nof democracy.\n\nA brief explanation of how each simile reflects Plato’s views. (10, 10.)          (20 marks)\n\n\n\n(ii)\n\n(a)\n\nCephalus says that people are wrong when they say that old age is a time of regrets and loss\nof pleasure and powers. He says that it is good to be free of “feelings of this sort” when\nyour emotions are less intense, and you are no longer enslaved by them. He says that old\nage is easy to bear if you are sensible about it. Cephalus says that most of the old men he\nassociates with are unhappy because they long for the lost pleasures of youth – making\nlove, drinking, parties. They feel deprived and believe they are no longer living. They also\ncomplain that their families show no respect, and they harp on the miseries of old age.\nHowever, the father of Polemarchus claims that the fault lies not with old age, but in their\ncharacters which would also find youth a burden. By contrast, old age is peaceful for\ngoodtempered, sensible old men such as Cephalus himself as they are glad to have left\nbehind the tyranny of intense sexual desire, what the dramatist Sophocles describes as “so\nfierce and frenzied a master”.\n\nA coherent summary of Cephalus’ answer. (7, 7, 6.)                           (20 marks)\n\n(b)\n\nCephalus asserts that when a man is confronted with a prospect of death, anxieties come to\nhis mind that did not trouble him previously. Stories of punishment in the world after death\n\n\n                                       27"
+        }
+      ],
+      "illustrationText": [],
+      "sourceImages": [
+        "pages/2022-hl-paper-07.png",
+        "pages/2022-hl-scheme-28.png",
+        "pages/2022-hl-scheme-29.png"
+      ],
+      "paperAndSchemeAggregateMarks": 30
+    },
+    {
+      "id": "clas-2022-hl-t9ib",
+      "sitting": "2022-hl",
+      "before": {
+        "id": "clas-2022-hl-t9ib",
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2022,
+        "section": "Topic 9(i)",
+        "topicId": "classical-studies-legacy-9",
+        "conceptId": "does-plato-use-these-similes-express",
+        "questionRef": "2022 HL Topic 9(i) Q(b)",
+        "questionText": "How does Plato use these similes to express his views on democracy?",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 20,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "The first simile is a condemnation of democracy on the grounds that the mass of people is not to be trusted",
+            "marks": null
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "Plato means us to learn from the first simile that the ship of state is something precious which should not be entrusted to just anyone",
+            "marks": null
+          },
+          {
+            "id": "r-3",
+            "kind": "point",
+            "verbatim": "The mob is clueless about what it takes to run the ship and their judgement of who should do so is flawed",
+            "marks": null
+          },
+          {
+            "id": "r-4",
+            "kind": "point",
+            "verbatim": "In other words they fail to see the value of philosophers",
+            "marks": null
+          },
+          {
+            "id": "r-5",
+            "kind": "point",
+            "verbatim": "Ordinary people do not know enough about the affairs of state to see what needs to be done",
+            "marks": null
+          },
+          {
+            "id": "r-6",
+            "kind": "point",
+            "verbatim": "In the second simile, the message is that the mass of people do not necessarily know what is good for them and so need to be led by people who are wise",
+            "marks": null
+          },
+          {
+            "id": "r-7",
+            "kind": "point",
+            "verbatim": "The large and powerful animal must be kept under control because of the damage it can do",
+            "marks": null
+          },
+          {
+            "id": "r-8",
+            "kind": "point",
+            "verbatim": "It represents Socrates’ dislike of the sophists who instigated a general education based on rhetoric and self-expression",
+            "marks": null
+          },
+          {
+            "id": "r-9",
+            "kind": "point",
+            "verbatim": "This is a warning about how, when democracy gets out of hand, it can lead to measures which are popular but not necessarily for the common good",
+            "marks": null
+          },
+          {
+            "id": "r-10",
+            "kind": "point",
+            "verbatim": "Both similes attempt to show up the weaknesses of democracy",
+            "marks": null
+          }
+        ],
+        "notes": "The scheme prints 'A brief explanation of how each simile reflects Plato’s views. (10, 10.) (20 marks)' for this ask."
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2022-hl:T9 Q(i)(b-sea-captain)",
+          "sitting": "2022-hl",
+          "address": "T9 Q(i)(b-sea-captain)",
+          "key": [
+            "2022-hl",
+            "T9(i)",
+            [
+              "b"
+            ]
+          ],
+          "paperPage": 7,
+          "schemePage": 29,
+          "marks": 10,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2022-hl-t9ib"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2022-hl:T9 Q(i)(b-large-animal)",
+          "sitting": "2022-hl",
+          "address": "T9 Q(i)(b-large-animal)",
+          "key": [
+            "2022-hl",
+            "T9(i)",
+            [
+              "b"
+            ]
+          ],
+          "paperPage": 7,
+          "schemePage": 29,
+          "marks": 10,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2022-hl-t9ib"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "propose-split-fixed-demands",
+        "unitCount": 2,
+        "parts": [
+          {
+            "focus": "Sea Captain and democracy",
+            "marks": 10
+          },
+          {
+            "focus": "Large and Powerful Animal and democracy",
+            "marks": 10
+          }
+        ],
+        "reason": "The scheme explicitly assesses how each of the two fixed similes reflects Plato’s views, at ten each.",
+        "printedAllocation": "A brief explanation of how each simile reflects Plato’s views. (10, 10.) (20 marks)",
+        "aggregateMarks": 20,
+        "retainExistingIdFor": "Sea Captain and democracy",
+        "preserveConceptId": "does-plato-use-these-similes-express",
+        "notes": [
+          "Carry the simile names and part (a) context into both tasks: “these similes” is otherwise incomplete.",
+          "Retain the complete explanation for each simile and the shared concluding context. Do not treat every model sentence as a priced point."
+        ],
+        "scoreImplementationStatus": "Source allocation and complete model guidance retained; no per-sentence answer marks or unprinted partial-credit ladder inferred. Independent score-shape review remains."
+      },
+      "paperPages": [
+        7
+      ],
+      "schemePages": [
+        29
+      ],
+      "illustrationPages": [],
+      "status": "same-reader source recheck; independent boundary, allocation and scoring review required; no card changes applied",
+      "paperText": [
+        {
+          "pdfPage": 7,
+          "text": "Topic 9.  The Philosopher in Society: A Study of Socrates and Plato.\n\n\n\n(i)    (a)   Give a brief account of the similes of the Sea Captain and the Large and Powerful\n           Animal.                                                                            (30)\n\n      (b)  How does Plato use these similes to express his views on democracy?              (20)\n\n\n\n(ii)   In Plato’s Republic, Socrates asks Cephalus whether or not old age is difficult.\n\n       (a)  What reply does Cephalus give to Socrates?                                        (20)\n\n\n      (b)   According to Cephalus, what is the advantage of being rich as death approaches?  (15)\n\n\n       (c)  Do you agree with Cephalus’s views on the advantage of wealth as one nears the\n         end of life? Give reasons for your answer.                                         (15)\n\n\n(iii)   (a)  How does Socrates justify his view that wealth and poverty corrupt workers?      (25)\n\n      (b)   According to Socrates, how might his ideal state defend itself or fight a war\n          without wealth?                                                                   (25)\n\n\n(iv)   (a)  Why did Plato go to Syracuse for the first time? Support your answer with\n           reference to Plato’s Seventh Letter.                                                (30)\n\n      (b)  Do you agree that Plato never achieved his goals in Syracuse? Give reasons for\n          your answer.                                                                      (20)\n\n_____________________________________________________\n\n\n\n\n\nLeaving Certificate Examination 2022              7           Topic 10                     Turn Over\nClassical Studies – Higher Level"
+        }
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 29,
+          "text": "dictated by the reaction of the animal and he would remain totally blind to the real of and\ndifference between the two. Socrates suggests that he would make a queer sort of teacher.\n\nA coherent account of both similes. (15, 15.)                                 (30 marks)\n\n\n (b)\n\nThe first simile is a condemnation of democracy on the grounds that the mass of people is\nnot to be trusted. Plato means us to learn from the first simile that the ship of state is\nsomething precious which should not be entrusted to just anyone. The mob is clueless\nabout what it takes to run the ship and their judgement of who should do so is flawed. In\nother words they fail to see the value of philosophers. Ordinary people do not know\nenough about the affairs of state to see what needs to be done. In the second simile, the\nmessage is that the mass of people do not necessarily know what is good for them and so\nneed to be led by people who are wise. The large and powerful animal must be kept under\ncontrol because of the damage it can do.  It represents Socrates’ dislike of the sophists who\ninstigated a general education based on rhetoric and self-expression. This is a warning\nabout how, when democracy gets out of hand, it can lead to measures which are popular\nbut not necessarily for the common good. Both similes attempt to show up the weaknesses\nof democracy.\n\nA brief explanation of how each simile reflects Plato’s views. (10, 10.)          (20 marks)\n\n\n\n(ii)\n\n(a)\n\nCephalus says that people are wrong when they say that old age is a time of regrets and loss\nof pleasure and powers. He says that it is good to be free of “feelings of this sort” when\nyour emotions are less intense, and you are no longer enslaved by them. He says that old\nage is easy to bear if you are sensible about it. Cephalus says that most of the old men he\nassociates with are unhappy because they long for the lost pleasures of youth – making\nlove, drinking, parties. They feel deprived and believe they are no longer living. They also\ncomplain that their families show no respect, and they harp on the miseries of old age.\nHowever, the father of Polemarchus claims that the fault lies not with old age, but in their\ncharacters which would also find youth a burden. By contrast, old age is peaceful for\ngoodtempered, sensible old men such as Cephalus himself as they are glad to have left\nbehind the tyranny of intense sexual desire, what the dramatist Sophocles describes as “so\nfierce and frenzied a master”.\n\nA coherent summary of Cephalus’ answer. (7, 7, 6.)                           (20 marks)\n\n(b)\n\nCephalus asserts that when a man is confronted with a prospect of death, anxieties come to\nhis mind that did not trouble him previously. Stories of punishment in the world after death\n\n\n                                       27"
+        }
+      ],
+      "illustrationText": [],
+      "sourceImages": [
+        "pages/2022-hl-paper-07.png",
+        "pages/2022-hl-scheme-29.png"
+      ],
+      "paperAndSchemeAggregateMarks": 20
+    },
+    {
+      "id": "clas-2022-hl-t9iiia",
+      "sitting": "2022-hl",
+      "before": {
+        "id": "clas-2022-hl-t9iiia",
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2022,
+        "section": "Topic 9(iii)",
+        "topicId": "classical-studies-legacy-9",
+        "conceptId": "does-socrates-justify-his-view-wealth",
+        "questionRef": "2022 HL Topic 9(iii) Q(a)",
+        "questionText": "How does Socrates justify his view that wealth and poverty corrupt workers?",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 25,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "Socrates justifies this statement by saying that wealth makes workers uninterested and lazy",
+            "marks": null
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "He says that the acquisition of wealth turns people from the ideal of service to the state and towards private enrichment",
+            "marks": null
+          },
+          {
+            "id": "r-3",
+            "kind": "point",
+            "verbatim": "He states that poverty makes workers unable to do their work and could lead to revolution",
+            "marks": null
+          },
+          {
+            "id": "r-4",
+            "kind": "point",
+            "verbatim": "Socrates believes that it is the duty of the Guardians to prevent wealth and poverty from slipping unobserved into the state and corrupting his Third Class",
+            "marks": null
+          },
+          {
+            "id": "r-5",
+            "kind": "point",
+            "verbatim": "A potter who becomes rich will also become careless and idle, and so a bad potter",
+            "marks": null
+          },
+          {
+            "id": "r-6",
+            "kind": "point",
+            "verbatim": "At the other extreme, a potter who is too poor to provide himself with tools and the other necessities of his trade will produce inferior pots and his apprentices will be badly trained",
+            "marks": null
+          },
+          {
+            "id": "r-7",
+            "kind": "point",
+            "verbatim": "Poverty may also breed the desire for revolution",
+            "marks": null
+          },
+          {
+            "id": "r-8",
+            "kind": "point",
+            "verbatim": "Maximum of 20 marks for answer which fails to mention the potter",
+            "marks": null
+          },
+          {
+            "id": "r-9",
+            "kind": "point",
+            "verbatim": "Wealth and poverty to be treated",
+            "marks": null
+          }
+        ],
+        "notes": "The scheme prints 'Wealth and poverty to be treated. (13, 12.) (25 marks)' for this ask."
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2022-hl:T9 Q(iii)(a-wealth)",
+          "sitting": "2022-hl",
+          "address": "T9 Q(iii)(a-wealth)",
+          "key": [
+            "2022-hl",
+            "T9(iii)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 7,
+          "schemePage": 30,
+          "marks": 13,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2022-hl-t9iiia"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2022-hl:T9 Q(iii)(a-poverty)",
+          "sitting": "2022-hl",
+          "address": "T9 Q(iii)(a-poverty)",
+          "key": [
+            "2022-hl",
+            "T9(iii)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 7,
+          "schemePage": 30,
+          "marks": 12,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2022-hl-t9iiia"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "allocation-unresolved",
+        "unitCount": null,
+        "parts": [
+          {
+            "focus": "Wealth",
+            "marks": null
+          },
+          {
+            "focus": "Poverty",
+            "marks": null
+          }
+        ],
+        "reason": "Both named effects are required, but the unequal allocation line does not explicitly bind thirteen to wealth and twelve to poverty. A shared whole-answer cap also applies. Do not implement the first reader’s per-subject assignment without independent confirmation.",
+        "printedAllocation": "Wealth and poverty to be treated. (13, 12.) (25 marks)",
+        "aggregateMarks": 25,
+        "retainExistingIdFor": "unassigned pending allocation review",
+        "preserveConceptId": "does-socrates-justify-his-view-wealth",
+        "notes": [
+          "The frozen first reading assigns 13/12 in printed order. Preserve that historical record, but flag that it is not an explicit labelled allocation.",
+          "The scheme caps an answer that fails to mention the potter at twenty marks. Never apply that as an invented ten-per-task cap or subtract five from each task.",
+          "Do not assume the higher allocation belongs to the better, first, wealth or poverty answer; the source passage quoted here does not settle that.",
+          "The aggregate remains twenty-five. Both required aspects stay in the review and neither is excluded or counted as zero."
+        ],
+        "scoreImplementationStatus": "Source allocation and complete model guidance retained; no per-sentence answer marks or unprinted partial-credit ladder inferred. Independent score-shape review remains.",
+        "sharedAllocation": {
+          "totalMarks": 25,
+          "allocations": [
+            13,
+            12
+          ],
+          "assignmentToNamedAspects": null,
+          "capWithoutPotter": 20,
+          "boundaryDecision": null
+        }
+      },
+      "paperPages": [
+        7
+      ],
+      "schemePages": [
+        30
+      ],
+      "illustrationPages": [],
+      "status": "same-reader source recheck; independent boundary, allocation and scoring review required; no card changes applied",
+      "paperText": [
+        {
+          "pdfPage": 7,
+          "text": "Topic 9.  The Philosopher in Society: A Study of Socrates and Plato.\n\n\n\n(i)    (a)   Give a brief account of the similes of the Sea Captain and the Large and Powerful\n           Animal.                                                                            (30)\n\n      (b)  How does Plato use these similes to express his views on democracy?              (20)\n\n\n\n(ii)   In Plato’s Republic, Socrates asks Cephalus whether or not old age is difficult.\n\n       (a)  What reply does Cephalus give to Socrates?                                        (20)\n\n\n      (b)   According to Cephalus, what is the advantage of being rich as death approaches?  (15)\n\n\n       (c)  Do you agree with Cephalus’s views on the advantage of wealth as one nears the\n         end of life? Give reasons for your answer.                                         (15)\n\n\n(iii)   (a)  How does Socrates justify his view that wealth and poverty corrupt workers?      (25)\n\n      (b)   According to Socrates, how might his ideal state defend itself or fight a war\n          without wealth?                                                                   (25)\n\n\n(iv)   (a)  Why did Plato go to Syracuse for the first time? Support your answer with\n           reference to Plato’s Seventh Letter.                                                (30)\n\n      (b)  Do you agree that Plato never achieved his goals in Syracuse? Give reasons for\n          your answer.                                                                      (20)\n\n_____________________________________________________\n\n\n\n\n\nLeaving Certificate Examination 2022              7           Topic 10                     Turn Over\nClassical Studies – Higher Level"
+        }
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 30,
+          "text": "for crimes done in this world begin to make him fear that these stories may be true. And so,\nplagued with doubts and fears, he begins to consider if there is anyone he has wronged.\nThe man who finds he has done a lot of wrong often wakes up in the night in terror and his\nlife is filled with foreboding. But a man who is aware of no wrongdoing is cheerful and\nhopeful, the comfort of old age, according to the poet Pindar. Cephalus declares that\nwealth is particularly valuable to good and sensible men as it helps them to avoid\nunintentional cheating or lying, anxiety over unpaid debts and fear of some sacrifice not\noffered to a god. He does acknowledge that wealth in old age will not afford bad men\npeace.\n\nA coherent account of Cephalus’ views. (8, 7.)                                (15 marks)\n\n(c)\n\nThe candidate’s opinion must be substantiated by reference to the text. One opinion is that\nCephalus’ views on the advantage of wealth as one approaches death are self-serving and\nopportunistic rather than unselfish and altruistic. Although he earlier acknowledged that he\nwould like to leave a legacy to his children, his arguments appear to be very superficial. He\nwould use his wealth mostly to avoid pain and suffering by ensuring that no debts remain\nunpaid, that he avoids unintentional cheating and lying and that he appeases or placates the\ngods by leaving no sacrifice to them unmade. On the other hand, however, candidates may\ntake the view that this is quite acceptable.\n\nTwo points. (8, 7.)                                                          (15 marks)\n\n\n\n(iii)\n\n(a)\n\nSocrates justifies this statement by saying that wealth makes workers uninterested and lazy.\nHe says that the acquisition of wealth turns people from the ideal of service to the state and\ntowards private enrichment. He states that poverty makes workers unable to do their work\nand could lead to revolution. Socrates believes that it is the duty of the Guardians to\nprevent wealth and poverty from slipping unobserved into the state and corrupting his Third\nClass. A potter who becomes rich will also become careless and idle, and so a bad potter.\nAt the other extreme, a potter who is too poor to provide himself with tools and the other\nnecessities of his trade will produce inferior pots and his apprentices will be badly trained.\nPoverty may also breed the desire for revolution. Maximum of 20 marks for answer which\nfails to mention the potter.\n\nWealth and poverty to be treated. (13, 12.)                                  (25 marks)\n\n(b)\n\nSocrates’ confident response is that his well-trained Auxiliaries (i.e. soldiers) will be able to\ndefeat their wealthy antagonists. The philosopher uses the analogy of the perfectly trained\nboxer who is easily able to defeat two opponents who are not boxers, but rich and fat.\n\n\n                                       28"
+        }
+      ],
+      "illustrationText": [],
+      "sourceImages": [
+        "pages/2022-hl-paper-07.png",
+        "pages/2022-hl-scheme-30.png"
+      ],
+      "paperAndSchemeAggregateMarks": 25
+    },
+    {
+      "id": "clas-2022-ol-t2ivb",
+      "sitting": "2022-ol",
+      "before": {
+        "id": "clas-2022-ol-t2ivb",
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2022,
+        "section": "Topic 2(iv)",
+        "topicId": "classical-studies-legacy-2",
+        "conceptId": "his-speech-his-troops-did-alexander",
+        "questionRef": "2022 OL Topic 2(iv) Q(b)",
+        "questionText": "In his speech to his troops, why did Alexander say the Macedonian army should be grateful to both his father Philip and himself?",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 20,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "Alexander first tells his men that they can go where they like, but first he lists the reasons why they should be grateful to Philip first and even more, to him",
+            "marks": null
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "He states how his father brought them from poverty to glory and prosperity and turned them into great warriors",
+            "marks": null
+          },
+          {
+            "id": "r-3",
+            "kind": "point",
+            "verbatim": "He lists Philip’s military achievements and gain of control of Greece",
+            "marks": null
+          },
+          {
+            "id": "r-4",
+            "kind": "point",
+            "verbatim": "He says this honour fell to the Macedonians as a whole",
+            "marks": null
+          },
+          {
+            "id": "r-5",
+            "kind": "point",
+            "verbatim": "He says that Philip’s achievements are trivial compared to his own and lists all the peoples his army has conquered",
+            "marks": null
+          },
+          {
+            "id": "r-6",
+            "kind": "point",
+            "verbatim": "He points out that he took little from this in terms of personal gain and always rewarded them generously",
+            "marks": null
+          },
+          {
+            "id": "r-7",
+            "kind": "point",
+            "verbatim": "He points out that he has as many wounds as any of them and leads the same kind of life as they do",
+            "marks": null
+          },
+          {
+            "id": "r-8",
+            "kind": "point",
+            "verbatim": "He points out how he paid their debts and gave the dead splendid funerals",
+            "marks": null
+          },
+          {
+            "id": "r-9",
+            "kind": "point",
+            "verbatim": "He tells them they can all go and explain how they left their king",
+            "marks": null
+          }
+        ],
+        "notes": "The scheme prints 'Two reasons. (10, 10.) (20 marks)' for this ask.",
+        "stem": "At Opis in 324 BC Alexander’s Macedonian troops mutinied against him."
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2022-ol:T2 Q(iv)(b-philip)",
+          "sitting": "2022-ol",
+          "address": "T2 Q(iv)(b-philip)",
+          "key": [
+            "2022-ol",
+            "T2(iv)",
+            [
+              "b"
+            ]
+          ],
+          "paperPage": 2,
+          "schemePage": 10,
+          "marks": 10,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2022-ol-t2ivb"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2022-ol:T2 Q(iv)(b-alexander)",
+          "sitting": "2022-ol",
+          "address": "T2 Q(iv)(b-alexander)",
+          "key": [
+            "2022-ol",
+            "T2(iv)",
+            [
+              "b"
+            ]
+          ],
+          "paperPage": 2,
+          "schemePage": 10,
+          "marks": 10,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2022-ol-t2ivb"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "propose-split-fixed-demands",
+        "unitCount": 2,
+        "parts": [
+          {
+            "focus": "Philip",
+            "marks": 10
+          },
+          {
+            "focus": "Alexander himself",
+            "marks": 10
+          }
+        ],
+        "reason": "The printed question requires gratitude to both named leaders; the proposal maps the two equal reasons to those two compulsory targets.",
+        "printedAllocation": "Two reasons. (10, 10.) (20 marks)",
+        "aggregateMarks": 20,
+        "retainExistingIdFor": "Philip",
+        "preserveConceptId": "his-speech-his-troops-did-alexander",
+        "notes": [
+          "Carry the Opis setting and Alexander’s speech context into both tasks.",
+          "Preserve the complete Philip and Alexander model material with no per-sentence pricing. Independent review must confirm the two-reason mapping."
+        ],
+        "scoreImplementationStatus": "Source allocation and complete model guidance retained; no per-sentence answer marks or unprinted partial-credit ladder inferred. Independent score-shape review remains."
+      },
+      "paperPages": [
+        2
+      ],
+      "schemePages": [
+        10
+      ],
+      "illustrationPages": [],
+      "status": "same-reader source recheck; independent boundary, allocation and scoring review required; no card changes applied",
+      "paperText": [
+        {
+          "pdfPage": 2,
+          "text": "                   GROUP I: Topics 1 to 4\n\nTopic 1.   Athens at War.\n\n(i)    “In the same winter the Athenians, following their annual custom, gave a public funeral for\n     those who were the first to die in the war.” (Thucydides, History of the Peloponnesian War)\n       (a)   Describe how the Athenians honoured their war dead on this occasion.            (15)\n      (b)  What did Pericles say in his famous funeral speech to console the parents of\n          the dead?                                                                         (15)\n       (c)   In your opinion, was Pericles a good leader of Athens?\n          Give reasons for your answer.                                                     (20)\n\n(ii)    (a)   Describe the sufferings of the Athenians who were struck down by the Plague\n             in 430 BC.                                                                         (30)\n      (b)  What similarities and differences do you find between the Plague in Athens and\n          the COVID pandemic of the last two years?                                        (20)\n\n(iii)  The Peace of Nicias was agreed between Athens and Sparta in 421 BC.\n       (a)  Why were the Spartans and the Athenians willing to make peace at this time?      (30)\n      (b)   Briefly outline the main terms of the Peace of Nicias.                               (20)\n\n(iv)  Write notes on any two of the following:\n     Cleon (the Athenian general); Agis (the Spartan king); Alcibiades (the Athenian general\n     and politician).                                                                      (25,25)\n_____________________________________________________\nTopic 2.   Alexander the Great.\n\n(i)    (a)   Describe how Alexander succeeded in capturing the city of Thebes in 335 BC.      (20)\n      (b)  How did Alexander treat the city and its inhabitants after its capture?              (20)\n       (c)  What does his treatment of Thebes tell us about his character?                    (10)\n\n(ii)   In 331 BC Alexander defeated Darius at the Battle of Gaugamela.\n       (a)  Why did Alexander refuse to fight on the night before the battle?                  (10)\n      (b)   Give a brief account of the battle. (You may use a sketch as part of your answer.)  (30)\n       (c)  What happened to Darius after the Battle of Gaugamela?                          (10)\n\n(iii)  Write notes on any two of the following: Philip (father of Alexander); Cleitus (general\n      in Alexander’s army); Parmenio (general in Alexander’s army).                         (25, 25)\n\n(iv)  At Opis in 324 BC Alexander’s Macedonian troops mutinied against him.\n       (a)  Why did the Macedonians mutiny at Opis?                                         (20)\n      (b)   In his speech to his troops, why did Alexander say the Macedonian army should be\n            grateful to both his father Philip and himself?                                      (20)\n       (c)  How was the mutiny brought to an end?                                           (10)\n_____________________________________________________\n\n\n\n\nLeaving Certificate Examination 2022              2\nClassical Studies – Ordinary Level"
+        }
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 10,
+          "text": "(iv)\n\n(a)\n\nThe reasons for the Opis mutiny were, that the Macedonians were angry because Alexander\nhad announced that the older and more unfit among them were to journey home without\nhim. Effectively they were being dismissed and were being replaced by Persian courtiers\nand 30,000 successors/epigonoi. This was the last straw in the build-up of Macedonian\nresentment against the favour being shown to the Persians and their own sense of being\npushed away by Alexander and considered useless.  It is clear in their rushing to his tent in\ntears that they had felt rejected by him in favour of the Persians.\n\nTwo reasons. (10, 10.)                                                      (20 marks)\n\n(b)\n\nAlexander first tells his men that they can go where they like, but first he lists the reasons\nwhy they should be grateful to Philip first and even more, to him. He states how his father\nbrought them from poverty to glory and prosperity and turned them into great warriors. He\nlists Philip’s military achievements and gain of control of Greece. He says this honour fell to\nthe Macedonians as a whole. He says that Philip’s achievements are trivial compared to his\nown and lists all the peoples his army has conquered. He points out that he took little from\nthis in terms of personal gain and always rewarded them generously. He points out that he\nhas as many wounds as any of them and leads the same kind of life as they do. He points\nout how he paid their debts and gave the dead splendid funerals. He tells them they can all\ngo and explain how they left their king.\n\nTwo reasons. (10, 10.)                                                      (20 marks)\n\n(c)\n\nThe mutiny is resolved when Alexander, rather than giving in to the Macedonians, replaced\ntheir elite army units with Persians. The Macedonians were stunned and rushed to his door,\nthrowing down their weapons. They wept and begged him to have pity on them. He came\nout and wept with them. Callines explained that it was his favourable treatment of the\nPersians, calling them his brothers, which upset them. There was an emotional\nreconciliation which was followed by a sacrifice and a huge feast where the Macedonians all\nsat next to him. Then they volunteered to go home.\n\nOne point. (10.)                                                            (10 marks)\n\n\n\n\n\n                                        8"
+        }
+      ],
+      "illustrationText": [],
+      "sourceImages": [
+        "pages/2022-ol-paper-02.png",
+        "pages/2022-ol-scheme-10.png"
+      ],
+      "paperAndSchemeAggregateMarks": 20
+    },
+    {
+      "id": "clas-2022-ol-t5iiic",
+      "sitting": "2022-ol",
+      "before": {
+        "id": "clas-2022-ol-t5iiic",
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2022,
+        "section": "Topic 5(iii)",
+        "topicId": "classical-studies-legacy-5",
+        "conceptId": "did-identifying-laius-killer-affect-oedipus",
+        "questionRef": "2022 OL Topic 5(iii) Q(c)",
+        "questionText": "How did identifying Laius’s killer affect Oedipus and his wife Jocasta?",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 15,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "Jocasta is first to realise the truth and she begs Oedipus not to pursue it but to leave it alone",
+            "marks": null
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "He refuses and she rushes into the palace",
+            "marks": null
+          },
+          {
+            "id": "r-3",
+            "kind": "point",
+            "verbatim": "There she hangs herself over their bed",
+            "marks": null
+          },
+          {
+            "id": "r-4",
+            "kind": "point",
+            "verbatim": "When he realises the truth, he runs in with his sword as if to kill her",
+            "marks": null
+          },
+          {
+            "id": "r-5",
+            "kind": "point",
+            "verbatim": "But when he finds her hanging, he lets her down gently and takes her two brooches, using them to gouge out his eyes",
+            "marks": null
+          }
+        ],
+        "notes": "The scheme prints 'Two points. (8, 7.) (15 marks)' for this ask."
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2022-ol:T5 Q(iii)(c-oedipus)",
+          "sitting": "2022-ol",
+          "address": "T5 Q(iii)(c-oedipus)",
+          "key": [
+            "2022-ol",
+            "T5(iii)",
+            [
+              "c"
+            ]
+          ],
+          "paperPage": 4,
+          "schemePage": 19,
+          "marks": null,
+          "sharedMarkingGroup": "T5 Q(iii)(c)",
+          "candidateCardIds": [
+            "clas-2022-ol-t5iiic"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2022-ol:T5 Q(iii)(c-jocasta)",
+          "sitting": "2022-ol",
+          "address": "T5 Q(iii)(c-jocasta)",
+          "key": [
+            "2022-ol",
+            "T5(iii)",
+            [
+              "c"
+            ]
+          ],
+          "paperPage": 4,
+          "schemePage": 19,
+          "marks": null,
+          "sharedMarkingGroup": "T5 Q(iii)(c)",
+          "candidateCardIds": [
+            "clas-2022-ol-t5iiic"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "allocation-unresolved",
+        "unitCount": null,
+        "parts": [
+          {
+            "focus": "Oedipus",
+            "marks": null
+          },
+          {
+            "focus": "Jocasta",
+            "marks": null
+          }
+        ],
+        "reason": "The paper asks about both characters, but the two unequal values are not labelled by character. The model describes Jocasta first although the paper names Oedipus first, so textual order cannot safely assign the eight and seven.",
+        "printedAllocation": "Two points. (8, 7.) (15 marks)",
+        "aggregateMarks": 15,
+        "retainExistingIdFor": "unassigned pending allocation review",
+        "preserveConceptId": "did-identifying-laius-killer-affect-oedipus",
+        "notes": [
+          "Keep the complete linked account and its fifteen-mark total. Do not give each character 7.5, assign by order, or turn the unknown component into zero.",
+          "The first-reading ledger already retains a shared marking group with unassigned marks; keep it unchanged.",
+          "Independent review must resolve the allocation and whether the two effects are practised together or through a shared scoring group."
+        ],
+        "scoreImplementationStatus": "Source allocation and complete model guidance retained; no per-sentence answer marks or unprinted partial-credit ladder inferred. Independent score-shape review remains.",
+        "sharedAllocation": {
+          "totalMarks": 15,
+          "allocations": [
+            8,
+            7
+          ],
+          "assignmentToNamedAspects": null,
+          "boundaryDecision": null
+        }
+      },
+      "paperPages": [
+        4
+      ],
+      "schemePages": [
+        19
+      ],
+      "illustrationPages": [],
+      "status": "same-reader source recheck; independent boundary, allocation and scoring review required; no card changes applied",
+      "paperText": [
+        {
+          "pdfPage": 4,
+          "text": "                  GROUP II: Topics 5 to 7\n\nTopic 5.   Greek Drama.\n\n(i)    (a)   In Euripides’ play Medea, how does Medea persuade the Chorus to take her side\n           against Jason?                                                                     (35)\n      (b)   Explain how the attitude of the Chorus towards Medea changes later in the play.   (15)\n\n(ii)   In Medea by Euripides, Medea kills her two sons.\n       (a)  What reasons does Medea give for killing her own children?                       (25)\n      (b)   In your opinion, does she have any justification for killing the children?             (15)\n       (c)  How does Medea escape punishment for her crimes?                              (10)\n\n(iii)   (a)   Explain why Oedipus and the people of Thebes were so anxious to find out who\n         had killed Laius, in Sophocles’ tragedy, Oedipus the King.                           (15)\n      (b)   Describe how Laius met his death.                                                 (20)\n       (c)  How did identifying Laius’s killer affect Oedipus and his wife Jocasta?              (15)\n\n(iv)   (a)   In Oedipus the King by Sophocles, what news does Creon bring back to Thebes\n          from the Oracle at Delphi?                                                         (15)\n      (b)  What had the Oracle at Delphi told Laius and Jocasta many years before this?      (15)\n       (c)  What had Oedipus himself learned when he visited the Oracle?                    (10)\n      (d)  What had Oedipus done as a result of the Oracle’s message?                       (10)\n_____________________________________________________\nTopic 6.   Ancient Epic.\n\n(i)    In Homer’s Odyssey, Odysseus spent seven years on Calypso’s island.\n       (a)   Describe the relationship between Calypso and Odysseus.                          (20)\n      (b)  Why did Calypso let Odysseus go?                                                 (15)\n       (c)  What help did Calypso give him when he was leaving?                             (15)\n\n(ii)    (a)   In Homer’s Odyssey, Scylla and Charybdis are terrible dangers to sailors. Describe\n            Scylla and Charybdis.                                                              (20)\n      (b)   Give an account of what happened when Odysseus and his men encountered\n            Scylla and Charybdis.                                                              (20)\n       (c)  What does this episode reveal about Odysseus’s character?                        (10)\n\n (iii)  (a)   In Book 2 of Virgil’s Aeneid, how is Anchises, the father of Aeneas, persuaded to\n           leave Troy?                                                                        (15)\n      (b)  What evidence of a close relationship between Anchises and Aeneas did you find in\n              Virgil’s Aeneid?                                                                    (25)\n       (c)   In your opinion is Aeneas a good father to his son, Ascanius? Give a reason for\n          your answer.                                                                      (10)\n\n(iv)   (a)   In Book 4 of Virgil’s Aeneid, Dido, Queen of Carthage takes her own life. For what\n          reasons does she do this?                                                         (20)\n      (b)   Describe Dido’s last moments of life.                                               (15)\n       (c)   In your opinion, had Aeneas treated Dido fairly?                                   (15)\n_____________________________________________________\n\n\n\nLeaving Certificate Examination 2022              4\nClassical Studies – Ordinary Level"
+        }
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 19,
+          "text": "(c)\n\nJocasta is first to realise the truth and she begs Oedipus not to pursue it but to leave it\nalone. He refuses and she rushes into the palace. There she hangs herself over their bed.\nWhen he realises the truth, he runs in with his sword as if to kill her. But when he finds her\nhanging, he lets her down gently and takes her two brooches, using them to gouge out his\neyes.\n\nTwo points. (8, 7.)                                                          (15 marks)\n\n\n\n(iv)\n\n(a)\n\nCreon brings news which seems good. Apollo has told him that Thebes must rid itself of the\npollution of the murderer of Laius in their midst if the plague is to be lifted. Once this is\ndone, the people of Thebes will be saved.\n\nOne point. (15.)                                                            (15 marks)\n\n(b)\n\nYears earlier, Laius and Jocasta had been told that their baby boy would cause the death of\nLaius and that he should be destroyed. So, they did as they were advised and gave the baby\nto a shepherd to leave out on Mount Cithaeron to die. But he gave the baby to another\nshepherd, a servant of Laius.\n\nOne point. (15.)                                                            (15 marks)\n\n(c)\n\nOedipus had heard at a feast that Polybus and Merope of Corinth were not really his\nparents. When he asked them, they denied this, but he was not convinced. He went to the\nOracle of Apollo at Delphi. Here he was told that he would sleep with his mother and kill his\nfather.\n\nOne point. (10.)                                                            (10 marks)\n\n(d)\n\nAs a result of what he had heard from the Oracle at Delphi, Oedipus fled as far as he could\nfrom Corinth. On the way he killed a man at a place where three roads meet. He arrived at\nthe city of Thebes where he solved the riddle of the Sphinx, married Jocasta and became\nking.\n\nOne point. (10.)                                                            (10 marks)\n\n\n\n\n\n                                       17"
+        }
+      ],
+      "illustrationText": [],
+      "sourceImages": [
+        "pages/2022-ol-paper-04.png",
+        "pages/2022-ol-scheme-19.png"
+      ],
+      "paperAndSchemeAggregateMarks": 15
+    },
+    {
+      "id": "clas-2022-ol-t6iia",
+      "sitting": "2022-ol",
+      "before": {
+        "id": "clas-2022-ol-t6iia",
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2022,
+        "section": "Topic 6(ii)",
+        "topicId": "classical-studies-legacy-6",
+        "conceptId": "homer-odyssey-scylla-charybdis-terrible-dangers",
+        "questionRef": "2022 OL Topic 6(ii) Q(a)",
+        "questionText": "In Homer’s Odyssey, Scylla and Charybdis are terrible dangers to sailors. Describe Scylla and Charybdis.",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 20,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "Scylla was a terrible monster, part woman, part dog, with six heads who rose up from the sea to capture sailors and eat them",
+            "marks": null
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "Right beside her was Charybdis who was a whirlpool monster who tried to suck ships down to the bottom of the ocean",
+            "marks": null
+          }
+        ],
+        "notes": "The scheme prints 'Two points. (10, 10.) (20 marks)' for this ask."
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2022-ol:T6 Q(ii)(a-scylla)",
+          "sitting": "2022-ol",
+          "address": "T6 Q(ii)(a-scylla)",
+          "key": [
+            "2022-ol",
+            "T6(ii)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 4,
+          "schemePage": 20,
+          "marks": 10,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2022-ol-t6iia"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2022-ol:T6 Q(ii)(a-charybdis)",
+          "sitting": "2022-ol",
+          "address": "T6 Q(ii)(a-charybdis)",
+          "key": [
+            "2022-ol",
+            "T6(ii)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 4,
+          "schemePage": 20,
+          "marks": 10,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2022-ol-t6iia"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "propose-split-fixed-demands",
+        "unitCount": 2,
+        "parts": [
+          {
+            "focus": "Scylla",
+            "marks": 10
+          },
+          {
+            "focus": "Charybdis",
+            "marks": 10
+          }
+        ],
+        "reason": "Two fixed monsters each require a description, supported by two equal allocations.",
+        "printedAllocation": "Two points. (10, 10.) (20 marks)",
+        "aggregateMarks": 20,
+        "retainExistingIdFor": "Scylla",
+        "preserveConceptId": "homer-odyssey-scylla-charybdis-terrible-dangers",
+        "notes": [
+          "Keep the complete description of each monster, the Odyssey attribution and the danger-to-sailors context.",
+          "The several features of Scylla belong to one description; do not make six head-count cards or price each feature separately."
+        ],
+        "scoreImplementationStatus": "Source allocation and complete model guidance retained; no per-sentence answer marks or unprinted partial-credit ladder inferred. Independent score-shape review remains."
+      },
+      "paperPages": [
+        4
+      ],
+      "schemePages": [
+        20
+      ],
+      "illustrationPages": [],
+      "status": "same-reader source recheck; independent boundary, allocation and scoring review required; no card changes applied",
+      "paperText": [
+        {
+          "pdfPage": 4,
+          "text": "                  GROUP II: Topics 5 to 7\n\nTopic 5.   Greek Drama.\n\n(i)    (a)   In Euripides’ play Medea, how does Medea persuade the Chorus to take her side\n           against Jason?                                                                     (35)\n      (b)   Explain how the attitude of the Chorus towards Medea changes later in the play.   (15)\n\n(ii)   In Medea by Euripides, Medea kills her two sons.\n       (a)  What reasons does Medea give for killing her own children?                       (25)\n      (b)   In your opinion, does she have any justification for killing the children?             (15)\n       (c)  How does Medea escape punishment for her crimes?                              (10)\n\n(iii)   (a)   Explain why Oedipus and the people of Thebes were so anxious to find out who\n         had killed Laius, in Sophocles’ tragedy, Oedipus the King.                           (15)\n      (b)   Describe how Laius met his death.                                                 (20)\n       (c)  How did identifying Laius’s killer affect Oedipus and his wife Jocasta?              (15)\n\n(iv)   (a)   In Oedipus the King by Sophocles, what news does Creon bring back to Thebes\n          from the Oracle at Delphi?                                                         (15)\n      (b)  What had the Oracle at Delphi told Laius and Jocasta many years before this?      (15)\n       (c)  What had Oedipus himself learned when he visited the Oracle?                    (10)\n      (d)  What had Oedipus done as a result of the Oracle’s message?                       (10)\n_____________________________________________________\nTopic 6.   Ancient Epic.\n\n(i)    In Homer’s Odyssey, Odysseus spent seven years on Calypso’s island.\n       (a)   Describe the relationship between Calypso and Odysseus.                          (20)\n      (b)  Why did Calypso let Odysseus go?                                                 (15)\n       (c)  What help did Calypso give him when he was leaving?                             (15)\n\n(ii)    (a)   In Homer’s Odyssey, Scylla and Charybdis are terrible dangers to sailors. Describe\n            Scylla and Charybdis.                                                              (20)\n      (b)   Give an account of what happened when Odysseus and his men encountered\n            Scylla and Charybdis.                                                              (20)\n       (c)  What does this episode reveal about Odysseus’s character?                        (10)\n\n (iii)  (a)   In Book 2 of Virgil’s Aeneid, how is Anchises, the father of Aeneas, persuaded to\n           leave Troy?                                                                        (15)\n      (b)  What evidence of a close relationship between Anchises and Aeneas did you find in\n              Virgil’s Aeneid?                                                                    (25)\n       (c)   In your opinion is Aeneas a good father to his son, Ascanius? Give a reason for\n          your answer.                                                                      (10)\n\n(iv)   (a)   In Book 4 of Virgil’s Aeneid, Dido, Queen of Carthage takes her own life. For what\n          reasons does she do this?                                                         (20)\n      (b)   Describe Dido’s last moments of life.                                               (15)\n       (c)   In your opinion, had Aeneas treated Dido fairly?                                   (15)\n_____________________________________________________\n\n\n\nLeaving Certificate Examination 2022              4\nClassical Studies – Ordinary Level"
+        }
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 20,
+          "text": "Topic 6: Ancient Epic.\n\n(i)\n\n(a)\n\nThe relationship between Calypso and Odysseus is an uneven one. She is an immortal, and\nhe is mortal. He has lived on her island as her prisoner for seven years, and she adores him.\nAlthough he sleeps with her, he does not love her and longs to return to his home and his\nwife Penelope. Even though Calypso has offered him immortality, he still longs for Ithaca\nand weeps every day for his homeland on the shore. When she realizes he must leave, she\nstill tries to entice him to stay but eventually helps him on his way and wishes him\nhappiness.\n\nA brief description. (7, 7, 6.)                                                 (20 marks)\n\n(b)\n\nCalypso is visited by Hermes, messenger of the gods. Hermes is sent by Zeus, with\ninstructions to Calypso to let Odysseus go. She is bitter about this, but she knows that she\nmust do as she is commanded by the king of the gods.\n\nOne point. (15.)                                                            (15 marks)\n\n(c)\n\nCalypso gave Odysseus a bronze axe and an adze along with good wood for his boat\nbuilding. She gave him other tools and fabric for the sail. She gave him lovely clothes and\nsupplies of wine, water, grain and other good foods. She called up a perfect breeze to send\nhim on his way and advised him on his directions.\n\nOne point. (15.)                                                            (15 marks)\n\n\n\n(ii)\n\n(a)\n\nScylla was a terrible monster, part woman, part dog, with six heads who rose up from the\nsea to capture sailors and eat them. Right beside her was Charybdis who was a whirlpool\nmonster who tried to suck ships down to the bottom of the ocean.\n\nTwo points. (10, 10.)                                                       (20 marks)\n\n(b)\n\nOdysseus had been warned by Circe about Scylla and Charybdis. Circe had told him to go\ncloser to Scylla, as losing a few men was better than the entire ship going down. Despite\nCirce’s advice, Odysseus draws his sword and has a go at Scylla, but he still loses six men to\nher.\n\n\n                                       18"
+        }
+      ],
+      "illustrationText": [],
+      "sourceImages": [
+        "pages/2022-ol-paper-04.png",
+        "pages/2022-ol-scheme-20.png"
+      ],
+      "paperAndSchemeAggregateMarks": 20
+    },
+    {
+      "id": "clas-2022-ol-t8iiid",
+      "sitting": "2022-ol",
+      "before": {
+        "id": "clas-2022-ol-t8iiid",
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2022,
+        "section": "Topic 8(iii)",
+        "topicId": "classical-studies-legacy-8",
+        "conceptId": "opinion-carving-poses-drapery-sculpture",
+        "questionRef": "2022 OL Topic 8(iii) Q(d)",
+        "questionText": "What is your opinion of the carving of the poses and the drapery in the sculpture? Explain your answer.",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 20,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "There is a lovely symmetry to the poses of the figures in this sculpture",
+            "marks": null
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "Aphrodite rises out of the water with her hands raised and she is flanked by two maidens, who lean down to shield her with a piece of material",
+            "marks": null
+          },
+          {
+            "id": "r-3",
+            "kind": "point",
+            "verbatim": "Their crouching figures frame her perfectly and their arms, one behind the other make for a lovely sense of depth",
+            "marks": null
+          },
+          {
+            "id": "r-4",
+            "kind": "point",
+            "verbatim": "The figures of the women are clothed, but almost completely clear under their filmy drapery",
+            "marks": null
+          },
+          {
+            "id": "r-5",
+            "kind": "point",
+            "verbatim": "The drapery ranges from almost invisible (on Aphrodite) to slightly heavier (on the girl on the left) to quite heavy and dense (the material being lifted in the centre)",
+            "marks": null
+          },
+          {
+            "id": "r-6",
+            "kind": "point",
+            "verbatim": "This makes for lovely variation in crinkles and folds as well as being revealing of the bodies underneath the clothing",
+            "marks": null
+          }
+        ],
+        "notes": "The scheme prints 'Two features. (10, 10.) (20 marks)' for this ask.",
+        "stem": "Photograph D on Paper X shows a relief sculpture.",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph D",
+          "title": "Paper X — the printed images",
+          "pages": [
+            3
+          ],
+          "sourceLabel": "Picture/Illustration",
+          "attribution": "SEC Classical Studies 2022 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+        }
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2022-ol:T8 Q(iii)(d-poses)",
+          "sitting": "2022-ol",
+          "address": "T8 Q(iii)(d-poses)",
+          "key": [
+            "2022-ol",
+            "T8(iii)",
+            [
+              "d"
+            ]
+          ],
+          "paperPage": 6,
+          "schemePage": 27,
+          "marks": 10,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2022-ol-t8iiid"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2022-ol:T8 Q(iii)(d-drapery)",
+          "sitting": "2022-ol",
+          "address": "T8 Q(iii)(d-drapery)",
+          "key": [
+            "2022-ol",
+            "T8(iii)",
+            [
+              "d"
+            ]
+          ],
+          "paperPage": 6,
+          "schemePage": 27,
+          "marks": 10,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2022-ol-t8iiid"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "propose-split-fixed-demands",
+        "unitCount": 2,
+        "parts": [
+          {
+            "focus": "Poses",
+            "marks": 10
+          },
+          {
+            "focus": "Drapery",
+            "marks": 10
+          }
+        ],
+        "reason": "The paper fixes two features to evaluate, poses and drapery, and the scheme prices two features equally. Keep each opinion with its explanation; do not split opinion from evidence or expand the illustrative details.",
+        "printedAllocation": "Two features. (10, 10.) (20 marks)",
+        "aggregateMarks": 20,
+        "retainExistingIdFor": "Poses",
+        "preserveConceptId": "opinion-carving-poses-drapery-sculpture",
+        "notes": [
+          "Use Photograph D. Preserve the pose discussion and the drapery discussion as full scheme guidance.",
+          "Independent review must confirm that these two compulsory feature responses, rather than one combined visual appraisal, are the appropriate practice units."
+        ],
+        "scoreImplementationStatus": "Source allocation and complete model guidance retained; no per-sentence answer marks or unprinted partial-credit ladder inferred. Independent score-shape review remains."
+      },
+      "paperPages": [
+        6
+      ],
+      "schemePages": [
+        27
+      ],
+      "illustrationPages": [
+        3
+      ],
+      "status": "same-reader source recheck; independent boundary, allocation and scoring review required; no card changes applied",
+      "paperText": [
+        {
+          "pdfPage": 6,
+          "text": "                 GROUP III: Topics 8 to 10\n\n\nTopic 8.   Art and Architecture in Greek Society.\n\n(i)   Photograph A and Photograph B on Paper X show the Temple of Hera at Paestum.\n\n       (a)  Name the order of architecture of this temple.                                     (10)\n\n      (b)  Who was Hera?                                                                    (10)\n\n       (c)   Using the correct architectural terms, give a full description of the temple.         (20)\n\n      (d)  From Photograph A, give one reason why you can tell that this temple is archaic\n           rather than classical.                                                               (10)\n\n(ii)   Photograph C on Paper X shows the bronze statue of the Charioteer of Delphi.\n\n       (a)  What was the purpose of this statue?                                              (10)\n\n      (b)   Describe how it was made.                                                        (15)\n\n\n       (c)  Name the period of Greek sculpture to which it belongs.                           (10)\n\n\n      (d)   In what ways is this statue typical of its period?                                    (15)\n\n\n(iii)  Photograph D on Paper X shows a relief sculpture.\n\n      (a)   Explain what is meant by ‘relief sculpture’.                                         (10)\n\n      (b)   Identify the figure in the centre of the sculpture.                                   (10)\n\n\n       (c)   Describe what is happening in the sculpture.                                       (10)\n\n      (d)  What is your opinion of the carving of the poses and the drapery in the\n           sculpture? Explain your answer.                                                   (20)\n\n(iv)  Look at Photograph E on Paper X.\n\n       (a)   Explain what is happening in this sculpture and name the central figure.            (20)\n\n      (b)  To which period of Greek sculpture does this piece belong?                        (10)\n\n\n       (c)  How is this sculpture typical of that period?                                        (20)\n_____________________________________________________\n\n\n\n\nLeaving Certificate Examination 2022              6\nClassical Studies – Ordinary Level"
+        }
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 27,
+          "text": "(c)\n\nThis shows the birth of Aphrodite. She rose out of the ocean, and she is being helped onto\nshore by two handmaidens.\n\nA brief description. (5, 5.)                                                   (10 marks)\n\n(d)\n\nThere is a lovely symmetry to the poses of the figures in this sculpture. Aphrodite rises out\nof the water with her hands raised and she is flanked by two maidens, who lean down to\nshield her with a piece of material. Their crouching figures frame her perfectly and their\narms, one behind the other make for a lovely sense of depth. The figures of the women are\nclothed, but almost completely clear under their filmy drapery. The drapery ranges from\nalmost invisible (on Aphrodite) to slightly heavier (on the girl on the left) to quite heavy and\ndense (the material being lifted in the centre). This makes for lovely variation in crinkles and\nfolds as well as being revealing of the bodies underneath the clothing.\n\nTwo features. (10, 10.)                                                     (20 marks)\n\n\n\n(iv)\n\n(a)\n\nThe central figure is Laocoon. He was a Trojan priest who doubted the horse left as a gift by\nthe Greeks. He had thrown his spear at it. Later, Athene sent two serpents up from the sea\nto kill Laocoon and his two sons. This is the scene depicted in the sculpture.\n\nA brief explanation. (10, 10.)                                                (20 marks)\n\n(b)\n\nThis belongs to the Hellenistic period of sculpture (300-150 BC).\n\nOne point. (10.)                                                            (10 marks)\n\n(c)\n\nThis is very typical of the Pergamene School of Hellenistic sculpture. The choice of subject is\nfull of high excitement and violence.  It shows perfect sculpting of human anatomy along\nwith a great deal of drama, restlessness and high tension. All of the limbs are writhing and\ntortured, Laocoon’s head is thrown back in despair. The scene is full of violent action and\nemotion, even the veins stand out and the muscles look as if they are really stretched.\nLaocoon’s beard and hair are deeply drilled and look dramatic. All of this is highly typical of\nHellenistic sculpture.\n\nThree typical features. (7, 7, 6.)                                             (20 marks)\n\n\n\n\n\n                                       25"
+        }
+      ],
+      "illustrationText": [
+        {
+          "pdfPage": 3,
+          "text": "D.\n\n\n\n\n\nE.\n\n\n\n\n\nLeaving Certificate 2022                       3\nClassical Studies – Paper X – Ordinary Level"
+        }
+      ],
+      "sourceImages": [
+        "pages/2022-ol-paper-06.png",
+        "pages/2022-ol-scheme-27.png",
+        "pages/2022-ol-illustrations-03.png"
+      ],
+      "paperAndSchemeAggregateMarks": 20
+    },
+    {
+      "id": "clas-2022-ol-t8iva",
+      "sitting": "2022-ol",
+      "before": {
+        "id": "clas-2022-ol-t8iva",
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2022,
+        "section": "Topic 8(iv)",
+        "topicId": "classical-studies-legacy-8",
+        "conceptId": "happening-sculpture-central-figure",
+        "questionRef": "2022 OL Topic 8(iv) Q(a)",
+        "questionText": "Explain what is happening in this sculpture and name the central figure.",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 20,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "The central figure is Laocoon",
+            "marks": null
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "He was a Trojan priest who doubted the horse left as a gift by the Greeks",
+            "marks": null
+          },
+          {
+            "id": "r-3",
+            "kind": "point",
+            "verbatim": "He had thrown his spear at it",
+            "marks": null
+          },
+          {
+            "id": "r-4",
+            "kind": "point",
+            "verbatim": "Later, Athene sent two serpents up from the sea to kill Laocoon and his two sons",
+            "marks": null
+          },
+          {
+            "id": "r-5",
+            "kind": "point",
+            "verbatim": "This is the scene depicted in the sculpture",
+            "marks": null
+          }
+        ],
+        "notes": "The scheme prints 'A brief explanation. (10, 10.) (20 marks)' for this ask.",
+        "stem": "Look at Photograph E on Paper X.",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph E",
+          "title": "Paper X — the printed images",
+          "pages": [
+            3
+          ],
+          "sourceLabel": "Picture/Illustration",
+          "attribution": "SEC Classical Studies 2022 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+        }
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2022-ol:T8 Q(iv)(a-scene)",
+          "sitting": "2022-ol",
+          "address": "T8 Q(iv)(a-scene)",
+          "key": [
+            "2022-ol",
+            "T8(iv)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 6,
+          "schemePage": 27,
+          "marks": 10,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2022-ol-t8iva"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2022-ol:T8 Q(iv)(a-identity)",
+          "sitting": "2022-ol",
+          "address": "T8 Q(iv)(a-identity)",
+          "key": [
+            "2022-ol",
+            "T8(iv)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 6,
+          "schemePage": 27,
+          "marks": 10,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2022-ol-t8iva"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "propose-split-fixed-demands",
+        "unitCount": 2,
+        "parts": [
+          {
+            "focus": "What is happening",
+            "marks": 10
+          },
+          {
+            "focus": "Name the central figure",
+            "marks": 10
+          }
+        ],
+        "reason": "The paper makes two distinct demands, scene and central figure, and the source provides two equal allocations. Proposed binding is ten for each, requiring independent confirmation because the scheme calls the whole answer a brief explanation rather than labelling the components.",
+        "printedAllocation": "A brief explanation. (10, 10.) (20 marks)",
+        "aggregateMarks": 20,
+        "retainExistingIdFor": "What is happening",
+        "preserveConceptId": "happening-sculpture-central-figure",
+        "notes": [
+          "Use Photograph E. The scheme identifies Laocoon and describes the serpents killing him and his sons; preserve its wording.",
+          "Retain the old ID and concept on the scene task in printed order if approved; the identification receives a new ID and its own filing.",
+          "Do not declare a name alone definitively worth ten until the allocation review confirms this proposal."
+        ],
+        "scoreImplementationStatus": "Source allocation and complete model guidance retained; no per-sentence answer marks or unprinted partial-credit ladder inferred. Independent score-shape review remains."
+      },
+      "paperPages": [
+        6
+      ],
+      "schemePages": [
+        27
+      ],
+      "illustrationPages": [
+        3
+      ],
+      "status": "same-reader source recheck; independent boundary, allocation and scoring review required; no card changes applied",
+      "paperText": [
+        {
+          "pdfPage": 6,
+          "text": "                 GROUP III: Topics 8 to 10\n\n\nTopic 8.   Art and Architecture in Greek Society.\n\n(i)   Photograph A and Photograph B on Paper X show the Temple of Hera at Paestum.\n\n       (a)  Name the order of architecture of this temple.                                     (10)\n\n      (b)  Who was Hera?                                                                    (10)\n\n       (c)   Using the correct architectural terms, give a full description of the temple.         (20)\n\n      (d)  From Photograph A, give one reason why you can tell that this temple is archaic\n           rather than classical.                                                               (10)\n\n(ii)   Photograph C on Paper X shows the bronze statue of the Charioteer of Delphi.\n\n       (a)  What was the purpose of this statue?                                              (10)\n\n      (b)   Describe how it was made.                                                        (15)\n\n\n       (c)  Name the period of Greek sculpture to which it belongs.                           (10)\n\n\n      (d)   In what ways is this statue typical of its period?                                    (15)\n\n\n(iii)  Photograph D on Paper X shows a relief sculpture.\n\n      (a)   Explain what is meant by ‘relief sculpture’.                                         (10)\n\n      (b)   Identify the figure in the centre of the sculpture.                                   (10)\n\n\n       (c)   Describe what is happening in the sculpture.                                       (10)\n\n      (d)  What is your opinion of the carving of the poses and the drapery in the\n           sculpture? Explain your answer.                                                   (20)\n\n(iv)  Look at Photograph E on Paper X.\n\n       (a)   Explain what is happening in this sculpture and name the central figure.            (20)\n\n      (b)  To which period of Greek sculpture does this piece belong?                        (10)\n\n\n       (c)  How is this sculpture typical of that period?                                        (20)\n_____________________________________________________\n\n\n\n\nLeaving Certificate Examination 2022              6\nClassical Studies – Ordinary Level"
+        }
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 27,
+          "text": "(c)\n\nThis shows the birth of Aphrodite. She rose out of the ocean, and she is being helped onto\nshore by two handmaidens.\n\nA brief description. (5, 5.)                                                   (10 marks)\n\n(d)\n\nThere is a lovely symmetry to the poses of the figures in this sculpture. Aphrodite rises out\nof the water with her hands raised and she is flanked by two maidens, who lean down to\nshield her with a piece of material. Their crouching figures frame her perfectly and their\narms, one behind the other make for a lovely sense of depth. The figures of the women are\nclothed, but almost completely clear under their filmy drapery. The drapery ranges from\nalmost invisible (on Aphrodite) to slightly heavier (on the girl on the left) to quite heavy and\ndense (the material being lifted in the centre). This makes for lovely variation in crinkles and\nfolds as well as being revealing of the bodies underneath the clothing.\n\nTwo features. (10, 10.)                                                     (20 marks)\n\n\n\n(iv)\n\n(a)\n\nThe central figure is Laocoon. He was a Trojan priest who doubted the horse left as a gift by\nthe Greeks. He had thrown his spear at it. Later, Athene sent two serpents up from the sea\nto kill Laocoon and his two sons. This is the scene depicted in the sculpture.\n\nA brief explanation. (10, 10.)                                                (20 marks)\n\n(b)\n\nThis belongs to the Hellenistic period of sculpture (300-150 BC).\n\nOne point. (10.)                                                            (10 marks)\n\n(c)\n\nThis is very typical of the Pergamene School of Hellenistic sculpture. The choice of subject is\nfull of high excitement and violence.  It shows perfect sculpting of human anatomy along\nwith a great deal of drama, restlessness and high tension. All of the limbs are writhing and\ntortured, Laocoon’s head is thrown back in despair. The scene is full of violent action and\nemotion, even the veins stand out and the muscles look as if they are really stretched.\nLaocoon’s beard and hair are deeply drilled and look dramatic. All of this is highly typical of\nHellenistic sculpture.\n\nThree typical features. (7, 7, 6.)                                             (20 marks)\n\n\n\n\n\n                                       25"
+        }
+      ],
+      "illustrationText": [
+        {
+          "pdfPage": 3,
+          "text": "D.\n\n\n\n\n\nE.\n\n\n\n\n\nLeaving Certificate 2022                       3\nClassical Studies – Paper X – Ordinary Level"
+        }
+      ],
+      "sourceImages": [
+        "pages/2022-ol-paper-06.png",
+        "pages/2022-ol-scheme-27.png",
+        "pages/2022-ol-illustrations-03.png"
+      ],
+      "paperAndSchemeAggregateMarks": 20
+    }
+  ],
+  "remainingCardIds": [
+    "clas-2021-hl-t10ia",
+    "clas-2021-hl-t10ib",
+    "clas-2021-hl-t10iia",
+    "clas-2021-hl-t10iiia",
+    "clas-2021-hl-t10ivc",
+    "clas-2021-hl-t5iiic",
+    "clas-2021-hl-t8iia",
+    "clas-2021-hl-t8iib",
+    "clas-2021-hl-t8iiia",
+    "clas-2021-ol-t10ic",
+    "clas-2021-ol-t4iib",
+    "clas-2021-ol-t5ia",
+    "clas-2021-ol-t5iib",
+    "clas-2021-ol-t9iia",
+    "clas-2021-ol-t9iiia"
+  ],
+  "summary": {
+    "reviewedReferencesInBatch": 13,
+    "proposedSplitReferences": 10,
+    "proposedRetainedDiagrams": 1,
+    "referencesWithAllocationUnresolved": 2,
+    "firstReaderCandidateTasksAtReviewedReferences": 29,
+    "proposedPracticeUnitsAtResolvedReferences": 21,
+    "proposedPracticeUnitsAtAllReviewedReferences": null,
+    "aggregateSourceMarks": 250,
+    "appliedCardChanges": 0,
+    "independentReviewComplete": false,
+    "completionClaim": false
+  },
+  "sourcePageManifest": "2022-source-pages.json",
+  "releaseConstraints": [
+    "No source reading count, application card or coverage baseline is changed.",
+    "Original IDs and concepts must survive implementation; scheme-only changes to a live tariff require the existing CARD-STANDARD release treatment.",
+    "Two unequal allocations are explicitly unresolved; every other proposal still requires independent boundary, topic and scoring review.",
+    "No missing source answer or unasked diagram label is invented; current official R4 verification remains open."
+  ]
+}

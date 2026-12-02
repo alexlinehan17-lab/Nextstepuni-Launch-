@@ -881,11 +881,15 @@ const MarkRowView: React.FC<{
     // "Design feature 1 (2 for point, 4 for discussion)": each named component
     // is placed on its own marks and the row scores their sum.
     const placed = row.parts.reduce((sum, part) => sum + partMarksClaimed(part, partClaims?.[part.id] ?? 'no'), 0);
+    const hasPlacement = row.parts.some(part => {
+      const raw = partClaims?.[part.id];
+      return raw === 'yes' || (typeof raw === 'number' && part.permittedMarks.includes(raw));
+    });
     return (
       <section aria-label={`Marking criterion ${index + 1}`} style={{ padding: '16px 0', borderBottom: `1px solid ${HAIRLINE_2}` }}>
         <div style={{ display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', gap: 10 }}>
           <strong style={{ color: INK, font: `600 14px/1.5 ${SANS}`, whiteSpace: keepLines ? 'pre-line' : printedLines(row.verbatim) }}>{row.verbatim}</strong>
-          <span style={{ font: `700 10.5px/1.7 ${MONO}`, color: placed > 0 ? SUCCESS_TEXT : MUTED, whiteSpace: 'nowrap' }}>{placed}m of {row.marks}m</span>
+          <span style={{ font: `700 10.5px/1.7 ${MONO}`, color: placed > 0 ? SUCCESS_TEXT : MUTED, whiteSpace: 'nowrap' }}>{hasPlacement ? `${placed}m of ${row.marks}m` : `${row.marks}m available`}</span>
         </div>
         {row.contextNote ? <p style={{ color: MUTED, font: `400 12px/1.5 ${SANS}`, whiteSpace: printedLines(row.contextNote) }}>{row.contextNote}</p> : null}
         <div style={{ display: 'grid', gap: 8, marginTop: 8 }}>
@@ -2673,11 +2677,15 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
     || [audioUrl, videoUrl].some(url => url && mediaAvailability[url] !== 'ready'));
   const mediaFailed = recordingUnpublished
     || [audioUrl, videoUrl].some(url => url && mediaAvailability[url] === 'unavailable');
-  const atlasLink = useMemo(() => (assessmentCard ? atlasLinkForCard(assessmentCard.id) : null), [assessmentCard]);
+  const atlasLink = useMemo(() => (assessmentCard ? atlasLinkForCard(assessmentCard.id, assessmentCard.questionRef) : null), [assessmentCard]);
   const wholeResponseAssessment = Boolean(assessmentCard && isPointCard(assessmentCard)
     && assessmentCard.tariffModel.kind === 'questionTotal');
   const referenceAnswer = wholeResponseAssessment && isPointCard(assessmentCard)
     && assessmentCard.answerPresentation === 'reference';
+  const assessmentRows = assessmentCard && isPointCard(assessmentCard)
+    ? assessmentCard.rows.filter(row => !isNoticeRow(row, assessmentCard.rows)) : [];
+  const hasMarkChoices = assessmentRows.some(row => Boolean(row.permittedMarks));
+  const marksOnly = hasMarkChoices && assessmentRows.every(row => Boolean(row.permittedMarks));
   // A held task (isConfidenceReviewCard) is reviewed against its guidance with
   // no mark total: the reviewed sources do not settle one.
   const confidenceReview = Boolean(assessmentCard && isConfidenceReviewCard(assessmentCard));
@@ -3043,6 +3051,8 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
   };
   const sourceReaders = sourceMaterials.filter(source => source !== printedSource && !isSchemeSource(source)).map(renderSourceReader);
   const answerSourceReaders = sourceMaterials.filter(isSchemeSource).map(renderSourceReader);
+  // Open the card's original listening question, never a pre-answer transcript.
+  const listeningQuestionReaders = sourceMaterials.filter(source => source !== printedSource && !isSchemeSource(source) && source.kind === 'source-question').map(renderSourceReader);
   const audioMaterial = assessmentCard.audioMaterial;
   const labelKey = assessmentCard.kind === 'diagram' ? assessmentCard.labelKey : undefined;
 
@@ -3350,11 +3360,11 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
             {!printedQuestionReplacesText && (audioMaterial && listeningScoredAlone(assessmentCard) ? (
               <>
                 <AudioSourcePlayer source={audioMaterial} onAvailabilityChange={updateAudio} />
-                {/* A Music listening question is answered against the listening booklet's
-                    own page (staves, lyric sheets, grids), so its reader stays beside the
-                    recording, where Music showed it before each card became its own
-                    exercise. The language subjects have never shown a reader here. */}
-                {assessmentCard.subjectId === 'music' && sourceReaders}
+                {/* Music keeps its listening booklet. Language cards may open their
+                    original question, while transcripts remain hidden. French's
+                    existing reader placement follows the question below. */}
+                {assessmentCard.subjectId === 'music' ? sourceReaders
+                  : assessmentCard.subjectId !== 'french' && listeningQuestionReaders}
                 <QuestionText text={assessmentCard.questionChoices ? assessmentCard.questionText.split('\n')[0] : assessmentCard.questionText} />
                 {assessmentCard.questionChoices && <FrenchQuestionChoices key={assessmentCard.id} options={assessmentCard.questionChoices} />}
               </>
@@ -3532,7 +3542,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                           borderBottom: `1px solid ${MUTED_BORDER}`,
                         }}
                       >
-                        Select all — I had them all
+                        {marksOnly ? 'Select full marks' : 'Select all — I had them all'}
                       </button>
                     )}
                   </div>
@@ -3580,15 +3590,23 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                       <div hidden={Boolean(embedded) && !wholeResponseAssessment} style={{ margin: '0 0 14px', padding: '0 0 13px', borderBottom: `1px solid ${HAIRLINE_2}` }}>
                         <p style={{ margin: 0, font: `600 18px/1.3 ${SERIF}`, color: INK }}>
                           {wholeResponseAssessment
-                            ? 'Check your complete response.' : 'Select the points you actually got.'}
+                            ? 'Check your complete response.'
+                            : marksOnly ? 'Choose your marks.'
+                            : hasMarkChoices ? 'Mark your answer.' : 'Select the points you actually got.'}
                         </p>
                         <p style={{ margin: '5px 0 0', font: `400 12px/1.5 ${SANS}`, color: MUTED }}>
                           {wholeResponseAssessment
                             ? referenceAnswer
                               ? 'Use the examples and the published scale to assess your complete response.'
                               : 'Compare your answer with the guidance and examples below. Tick each part you completed, then choose your grade for the full response.'
-                            : studyReview ? 'Tap every point that appeared in your answer, then continue to the next question.'
-                            : 'Tap every point that appeared in your answer. This gives you a mark-based suggestion; you can still choose your own grade below.'}
+                            : hasMarkChoices
+                              ? `${marksOnly
+                                ? 'Compare your answer with the published guidance, then choose the marks for each part.'
+                                : 'Select the points that appeared in your answer and use the published guidance to choose marks for the remaining parts.'} ${studyReview
+                                ? 'Then continue to the next question.'
+                                : 'This gives you a mark-based suggestion; you can still choose your own grade below.'}`
+                              : studyReview ? 'Tap every point that appeared in your answer, then continue to the next question.'
+                              : 'Tap every point that appeared in your answer. This gives you a mark-based suggestion; you can still choose your own grade below.'}
                         </p>
                       </div>
 
@@ -3910,7 +3928,9 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                         ? <>No {rubricLabel} placement selected yet. Use the SEC grid above for a mark-based suggestion, or choose your own grade now.</>
                         : confidenceReview
                           ? <>Compare your response with the scheme, then choose how securely you answered. Marks are not calculated for this task.</>
-                          : <>No points selected yet. Select them above for a mark-based suggestion, or choose your own grade now.</>
+                          : hasMarkChoices
+                            ? <>{marksOnly ? 'No marks selected yet.' : 'Nothing selected yet.'} Use the guidance above for a mark-based suggestion, or choose your own grade now.</>
+                            : <>No points selected yet. Select them above for a mark-based suggestion, or choose your own grade now.</>
                       : isRubricCard(assessmentCard)
                         ? placementPending
                           ? assessmentCard.rubric.system === 'translation'

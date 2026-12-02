@@ -406,7 +406,6 @@
         "mathematics-foundation-geometry"
       ],
       "questionText": "Find the value of x and the value of y.",
-      "stem": "The original triangle shows interior angles 46°, 80° and x°, with exterior angle y°.",
       "markingNote": "Both angles are required in this single printed task. Mark x and y independently, five marks each with an attempt floor of two."
     },
     {
@@ -440,7 +439,7 @@
         "mathematics-foundation-geometry"
       ],
       "questionText": "Find the value of p.",
-      "stem": "The diagram shows a parallelogram with an exterior angle of 70° and a 38° angle at the diagonal."
+      "stem": "The diagram shows a parallelogram."
     },
     {
       "id": "maths-2010-fl-p2-q3-b-ii",
@@ -473,7 +472,7 @@
         "mathematics-foundation-geometry"
       ],
       "questionText": "Find the value of q.",
-      "stem": "The diagram shows a parallelogram with an exterior angle of 70° and a 38° angle at the diagonal."
+      "stem": "The diagram shows a parallelogram."
     },
     {
       "id": "maths-2010-fl-p2-q3-b-iii",
@@ -506,7 +505,7 @@
         "mathematics-foundation-geometry"
       ],
       "questionText": "Find the value of r.",
-      "stem": "The diagram shows a parallelogram with an exterior angle of 70° and a 38° angle at the diagonal."
+      "stem": "The diagram shows a parallelogram."
     },
     {
       "id": "maths-2010-fl-p2-q3-b-iv",
@@ -539,7 +538,7 @@
         "mathematics-foundation-geometry"
       ],
       "questionText": "Find the value of s.",
-      "stem": "The diagram shows a parallelogram with an exterior angle of 70° and a 38° angle at the diagonal."
+      "stem": "The diagram shows a parallelogram."
     },
     {
       "id": "maths-2010-fl-p2-q3-c-i",
@@ -572,7 +571,7 @@
         "mathematics-foundation-geometry"
       ],
       "questionText": "Find |∠OBC|.",
-      "stem": "The circle has centre O and diameter [AB]. |∠AOC| = 104° and |OC| = 6 cm."
+      "stem": "The diagram shows a circle with centre at O. [AB] is a diameter of the circle. |∠AOC| = 104° and |OC| = 6 cm."
     },
     {
       "id": "maths-2010-fl-p2-q3-c-ii",
@@ -605,7 +604,7 @@
         "mathematics-foundation-geometry"
       ],
       "questionText": "Find |∠CAO|.",
-      "stem": "The circle has centre O and diameter [AB]. |∠AOC| = 104° and |OC| = 6 cm."
+      "stem": "The diagram shows a circle with centre at O. [AB] is a diameter of the circle. |∠AOC| = 104° and |OC| = 6 cm."
     },
     {
       "id": "maths-2010-fl-p2-q3-c-iii",
@@ -638,7 +637,7 @@
         "mathematics-foundation-geometry"
       ],
       "questionText": "Find |AB|.",
-      "stem": "The circle has centre O and diameter [AB]. |∠AOC| = 104° and |OC| = 6 cm."
+      "stem": "The diagram shows a circle with centre at O. [AB] is a diameter of the circle. |∠AOC| = 104° and |OC| = 6 cm."
     },
     {
       "id": "maths-2010-fl-p2-q4-a",

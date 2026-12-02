@@ -1,0 +1,155 @@
+{
+  "readerPath": "scripts/markbank/authoring/cl_paper.py",
+  "readerSha256": "728548820a996266f2002037ff3aa00e315556c1d8b1e1ffa9e6e853c2cc87f1",
+  "readerRows": 86,
+  "readerUniqueKeys": 86,
+  "independentAsks": 100,
+  "difference": 14,
+  "changes": [
+    {
+      "address": "T5 Q(iii)(c)",
+      "delta": 1,
+      "paperPage": 4,
+      "schemePage": 19,
+      "reason": "Two named opinions; shared fifteen, 8+7 not assigned to a named person."
+    },
+    {
+      "address": "T8 Q(ii)(a)",
+      "delta": 1,
+      "paperPage": 6,
+      "schemePage": 27,
+      "reason": "Vase type and use, five each."
+    },
+    {
+      "address": "T8 Q(ii)(b)",
+      "delta": 2,
+      "paperPage": 6,
+      "schemePage": 27,
+      "reason": "Two identities, five each, plus a separately requested activity answered but without allocated marks."
+    },
+    {
+      "address": "T8 Q(iii)(a)",
+      "delta": 1,
+      "paperPage": 6,
+      "schemePage": 28,
+      "reason": "Statue type and period, five each."
+    },
+    {
+      "address": "T10 Q(i)(a)",
+      "delta": 4,
+      "paperPage": 8,
+      "schemePage": 32,
+      "reason": "Five printed feature labels, two each; repeated letters do not add asks."
+    },
+    {
+      "address": "T10 Q(i)(b)",
+      "delta": 1,
+      "paperPage": 8,
+      "schemePage": 32,
+      "reason": "Place and reason; first-reader interpretation of 5+10 from three five-mark points."
+    },
+    {
+      "address": "T10 Q(ii)(a)",
+      "delta": 1,
+      "paperPage": 8,
+      "schemePage": 32,
+      "reason": "Two labelled photographs, five per identity."
+    },
+    {
+      "address": "T10 Q(iii)(a)",
+      "delta": 1,
+      "paperPage": 8,
+      "schemePage": 33,
+      "reason": "Two specified works and two developed points; boundary for independent review, 13+12 remain unassigned to named images."
+    },
+    {
+      "address": "T10 Q(iv)(c)",
+      "delta": 2,
+      "paperPage": 8,
+      "schemePage": 34,
+      "reason": "Three printed comparison headings, ten each, with both panels retained for each."
+    }
+  ],
+  "pageFaults": [],
+  "printedPartMarksAndPagesMatched": 86,
+  "textFaults": [
+    {
+      "key": [
+        "Topic 4(iv)",
+        null,
+        null,
+        null
+      ],
+      "text": "In his introduction to the Annals of Imperial Rome, Tacitus wrote: “I shall write without indignation or partisanship.” Based on your reading of the Annals, in your opinion, did Tacitus live up to his promise? Give reasons for your answer. ________________________________________ Turn Over GROUP II: Topics 5 to 7"
+    },
+    {
+      "key": [
+        "Topic 9(iv)",
+        null,
+        null,
+        null
+      ],
+      "text": "Despite his devotion to Plato, Dion’s behaviour failed to live up to Plato’s ideals. Discuss this view with reference to Plutarch’s Life of Dion. ________________________________________ Topic 10 Turn Over"
+    }
+  ],
+  "printedDiscrepancies": [
+    {
+      "address": "T1 Q(i)(a)",
+      "paperPage": 2,
+      "schemePage": 4,
+      "paperMarks": 40,
+      "schemeMarks": 35,
+      "schemePointMarks": [
+        12,
+        12,
+        11
+      ]
+    },
+    {
+      "address": "T1 Q(i)(b)",
+      "paperPage": 2,
+      "schemePage": 4,
+      "paperMarks": 10,
+      "schemeMarks": 15,
+      "schemePointMarks": [
+        8,
+        7
+      ]
+    },
+    {
+      "address": "T4 Q(ii)(b)",
+      "paperPage": 3,
+      "schemePage": 15,
+      "paperMarks": 10,
+      "schemeMarks": 15,
+      "schemePointMarks": [
+        8,
+        7
+      ]
+    },
+    {
+      "address": "T4 Q(ii)(c)",
+      "paperPage": 3,
+      "schemePage": 16,
+      "paperMarks": 20,
+      "schemeMarks": 15,
+      "schemePointMarks": [
+        8,
+        7
+      ]
+    },
+    {
+      "address": "T4 Q(iii)(b)",
+      "paperPage": 3,
+      "schemePage": 16,
+      "paperMarks": 30,
+      "schemeMarks": 35,
+      "schemePointMarks": [
+        12,
+        12,
+        11
+      ]
+    }
+  ],
+  "sharedReaderChanged": false
+}

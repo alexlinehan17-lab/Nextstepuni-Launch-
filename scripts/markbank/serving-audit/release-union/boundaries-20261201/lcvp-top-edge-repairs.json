@@ -1,0 +1,65 @@
+[
+  {
+    "pdf": "paper-trail-corpus/exampapers/2011/LC462CLP000EV.pdf",
+    "page": 11,
+    "top": 0.116365,
+    "shiftPoints": 3,
+    "reason": "Visually confirmed previous-line descender fragments above the own-part text; preserve own complete glyphs."
+  },
+  {
+    "pdf": "paper-trail-corpus/exampapers/2011/LC462CLP000EV.pdf",
+    "page": 11,
+    "top": 0.165534,
+    "shiftPoints": 3,
+    "reason": "Visually confirmed previous-line descender fragments above the own-part text; preserve own complete glyphs."
+  },
+  {
+    "pdf": "paper-trail-corpus/exampapers/2011/LC462CLP000EV.pdf",
+    "page": 19,
+    "top": 0.091211,
+    "shiftPoints": 3,
+    "reason": "Visually confirmed previous-line descender fragments above the own-part text; preserve own complete glyphs."
+  },
+  {
+    "pdf": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+    "page": 10,
+    "top": 0.184418,
+    "shiftPoints": 3,
+    "reason": "Visually confirmed previous-line descender fragments above the own-part text; preserve own complete glyphs."
+  },
+  {
+    "pdf": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+    "page": 24,
+    "top": 0.716636,
+    "shiftPoints": 3,
+    "reason": "Visually confirmed previous-line descender fragments above the own-part text; preserve own complete glyphs."
+  },
+  {
+    "pdf": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+    "page": 28,
+    "top": 0.104665,
+    "shiftPoints": 3,
+    "reason": "Visually confirmed previous-line descender fragments above the own-part text; preserve own complete glyphs."
+  },
+  {
+    "pdf": "paper-trail-corpus/exampapers/2013/LC462CLP000EV.pdf",
+    "page": 11,
+    "top": 0.584536,
+    "shiftPoints": 3,
+    "reason": "Visually confirmed previous-line descender fragments above the own-part text; preserve own complete glyphs."
+  },
+  {
+    "pdf": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+    "page": 10,
+    "top": 0.135448,
+    "shiftPoints": 3,
+    "reason": "Visually confirmed previous-line descender fragments above the own-part text; preserve own complete glyphs."
+  },
+  {
+    "pdf": "paper-trail-corpus/exampapers/2021/LC462CLP000EV.pdf",
+    "page": 21,
+    "top": 0.13215,
+    "shiftPoints": 5,
+    "reason": "Visually confirmed previous-line descender fragments above the own-part text; preserve own complete glyphs."
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "failureRun": 46770077235,
+  "failureArtifact": 15554601039,
+  "sourceQA": "26554fb77549ed678491ce94044f307610234260",
+  "failureCard": "lcvp-2010-cl-b2ii",
+  "completedCasesBeforeFailure": 108,
+  "failureScreenshotSha256": "633392cea8b97f84c96bd071beee121c1365bf6f1e37ca404b26ec4926b8728b",
+  "reproduction": "MarkBank is rendered within Suspense; its first library render suspends, then resumes. Before the repair, the boot link is globally consumed by the abandoned state initializer and the committed render opens Politics. New regression fails before and passes after.",
+  "fix": "Read link without mutation during render. Consume only when the requested loaded cards can open; failed downloads retain the request for retry. A later mount after successful session opening does not replay the boot link.",
+  "citation": "Use the card’s existing source questionRef in the Atlas link caption. Preserve the actual q/fileid navigation identity; Arabic Q11(e) stays key17 but is no longer labelled Question17.",
+  "verification": {
+    "focusedCases": 17,
+    "testTypecheck": "pass with repository12GiB configuration",
+    "lint": "pass",
+    "cardsOrDesignChanged": false
+  },
+  "remaining": "Full555-card/four-mode source-reader browser replay, current-main regeneration/latest checks and deployment confirmation."
+}

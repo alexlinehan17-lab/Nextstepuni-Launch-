@@ -1245,7 +1245,7 @@
         "mathematics-higher-probability"
       ],
       "questionText": "How many different selections are possible?",
-      "stem": "A team of four is selected from seven girls and five boys."
+      "stem": "A team of four is selected from a group of seven girls and five boys."
     },
     {
       "id": "maths-2011-hl-p2-q7-a-ii",
@@ -1278,7 +1278,7 @@
         "mathematics-higher-probability"
       ],
       "questionText": "How many selections include at least one girl?",
-      "stem": "A team of four is selected from seven girls and five boys."
+      "stem": "A team of four is selected from a group of seven girls and five boys."
     },
     {
       "id": "maths-2011-hl-p2-q7-b-i",
@@ -1311,7 +1311,7 @@
         "mathematics-higher-probability"
       ],
       "questionText": "One path from A to H is A–B–D–H. List the other two.",
-      "stem": "A marble falls from A along the original triangular network. Every path to the bottom row is equally likely. The rows are A; B,C; D,E,F; G,H,J,K; L,M,N,P,Q."
+      "stem": "A marble falls down from A and must follow one of the paths indicated on the diagram. All paths from A to the bottom row are equally likely to be followed. One of the paths from A to H is A-B-D-H."
     },
     {
       "id": "maths-2011-hl-p2-q7-b-ii",
@@ -1344,7 +1344,7 @@
         "mathematics-higher-probability"
       ],
       "questionText": "Find the probability that the marble passes through H or J.",
-      "stem": "A marble falls from A along the original triangular network. Every path to the bottom row is equally likely. The rows are A; B,C; D,E,F; G,H,J,K; L,M,N,P,Q."
+      "stem": "A marble falls down from A and must follow one of the paths indicated on the diagram. All paths from A to the bottom row are equally likely to be followed."
     },
     {
       "id": "maths-2011-hl-p2-q7-b-iii",
@@ -1377,7 +1377,7 @@
         "mathematics-higher-probability"
       ],
       "questionText": "Find the probability that the marble lands at N.",
-      "stem": "A marble falls from A along the original triangular network. Every path to the bottom row is equally likely. The rows are A; B,C; D,E,F; G,H,J,K; L,M,N,P,Q.",
+      "stem": "A marble falls down from A and must follow one of the paths indicated on the diagram. All paths from A to the bottom row are equally likely to be followed.",
       "markingNote": "An incomplete outcome list with no further work, or an answer of 1/5, is classed as worthless work (0 marks)."
     },
     {
@@ -1411,7 +1411,7 @@
         "mathematics-higher-probability"
       ],
       "questionText": "Two marbles fall independently from A. Find the probability that both land at P.",
-      "stem": "A marble falls from A along the original triangular network. Every path to the bottom row is equally likely. The rows are A; B,C; D,E,F; G,H,J,K; L,M,N,P,Q.",
+      "stem": "A marble falls down from A and must follow one of the paths indicated on the diagram. All paths from A to the bottom row are equally likely to be followed. Two marbles fall from A, one after the other, without affecting each other.",
       "markingNote": "An answer of 1/25 is classed as worthless work (0 marks)."
     },
     {
@@ -1894,7 +1894,7 @@
         "mathematics-higher-algebra-expressions-factorising"
       ],
       "questionText": "Write down the identity element.",
-      "stem": "Use the original Cayley table for the group ({a, b, c}, *): row a is c,a,b; row b is a,b,c; row c is b,c,a, in column order a,b,c."
+      "stem": "A Cayley table for the group ({a,b,c},∗) is shown."
     },
     {
       "id": "maths-2011-hl-p2-q10-a-ii",
@@ -1927,7 +1927,7 @@
         "mathematics-higher-algebra-expressions-factorising"
       ],
       "questionText": "Write down the inverse of each element.",
-      "stem": "Use the original Cayley table for the group ({a, b, c}, *): row a is c,a,b; row b is a,b,c; row c is b,c,a, in column order a,b,c."
+      "stem": "A Cayley table for the group ({a,b,c},∗) is shown."
     },
     {
       "id": "maths-2011-hl-p2-q10-b-i",
@@ -1966,7 +1966,7 @@
         "mathematics-higher-algebra-expressions-factorising"
       ],
       "questionText": "Write one element x of order 3 in permutation form, and describe the symmetry geometrically.",
-      "stem": "The twelve rotational symmetries of a regular tetrahedron form a group G under composition. Represent symmetries as permutations of the vertices A, B, C and D."
+      "stem": "A regular tetrahedron has twelve rotational symmetries. These form a group G under composition, ∘. The symmetries can be represented as permutations of the vertices A, B, C and D."
     },
     {
       "id": "maths-2011-hl-p2-q10-b-ii",
@@ -2005,7 +2005,7 @@
         "mathematics-higher-algebra-expressions-factorising"
       ],
       "questionText": "Write one element y of order 2 in permutation form, and describe the symmetry geometrically.",
-      "stem": "The twelve rotational symmetries of a regular tetrahedron form a group G under composition. Represent symmetries as permutations of the vertices A, B, C and D."
+      "stem": "A regular tetrahedron has twelve rotational symmetries. These form a group G under composition, ∘. The symmetries can be represented as permutations of the vertices A, B, C and D."
     },
     {
       "id": "maths-2011-hl-p2-q10-b-iii",
@@ -2039,7 +2039,7 @@
         "mathematics-higher-algebra-expressions-factorising"
       ],
       "questionText": "Show that x ∘ y ≠ y ∘ x.",
-      "stem": "The twelve rotational symmetries of a regular tetrahedron form a group G under composition. Represent symmetries as permutations of the vertices A, B, C and D. Choose x of order 3 and y of order 2, giving each permutation and its geometrical description.",
+      "stem": "A regular tetrahedron has twelve rotational symmetries. These form a group G under composition, ∘. The symmetries can be represented as permutations of the vertices A, B, C and D.",
       "markingNote": "The compositions depend on the chosen x and y; all correct choices give unequal compositions."
     },
     {
@@ -2073,7 +2073,7 @@
         "mathematics-higher-algebra-expressions-factorising"
       ],
       "questionText": "Let S = {e, x, y, x ∘ y, y ∘ x, x ∘ x}, where e is the identity. Show that S is not closed under composition.",
-      "stem": "The twelve rotational symmetries of a regular tetrahedron form a group G under composition. Represent symmetries as permutations of the vertices A, B, C and D. Choose x of order 3 and y of order 2, giving each permutation and its geometrical description.",
+      "stem": "A regular tetrahedron has twelve rotational symmetries. These form a group G under composition, ∘. The symmetries can be represented as permutations of the vertices A, B, C and D. Let S be the set {e, x, y, x ∘ y, y ∘ x, x ∘ x}, where e is the identity transformation.",
       "markingNote": "Other correct examples of non-closure are accepted; the example depends on the chosen x and y."
     },
     {
@@ -2107,7 +2107,7 @@
         "mathematics-higher-algebra-expressions-factorising"
       ],
       "questionText": "Let H be a subgroup of G with x and y in H. Show that H = G.",
-      "stem": "The twelve rotational symmetries of a regular tetrahedron form a group G under composition. Represent symmetries as permutations of the vertices A, B, C and D. Choose x of order 3 and y of order 2, giving each permutation and its geometrical description. The preceding tasks show x ∘ y ≠ y ∘ x and that S = {e, x, y, x ∘ y, y ∘ x, x ∘ x} is not closed."
+      "stem": "A regular tetrahedron has twelve rotational symmetries. These form a group G under composition, ∘. The symmetries can be represented as permutations of the vertices A, B, C and D. Let H be a subgroup of G. Let x ∈ H and y ∈ H."
     },
     {
       "id": "maths-2011-hl-p2-q11-a",

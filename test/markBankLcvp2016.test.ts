@@ -19,14 +19,14 @@ const get = (suffix: string) => {
 };
 
 describe('LCVP 2016: complete source tasks and original Atlas identities', () => {
-  it('reconciles 40 leaves into 39 whole tasks and emits every authored field unchanged', () => {
+  it('retains the original review and emits all 44 source-counted asks after the approved splits', () => {
     expect(review.manualOriginalLeaves).toBe(40);
     expect(review.manualPricedTasks).toBe(39);
     expect(review.manualSectionTasks).toEqual({ A: 8, B: 5, C: 26 });
     expect(review.rawReaderAudit.capturedTariffSum).toBe(44);
     expect(review.candidateWrittenMarks).toBe(160);
     expect(review.originalMarkBankCards).toBe(0);
-    expect(all).toHaveLength(39);
+    expect(all).toHaveLength(44);
     expect(all.reduce((sum, c) => sum + c.totalMarks, 0)).toBe(210);
     const expected = authored.filter(c => c.year === 2016);
     expect(all.map(c => c.id).sort()).toEqual(expected.map(c => c.id).sort());
@@ -36,7 +36,9 @@ describe('LCVP 2016: complete source tasks and original Atlas identities', () =>
       expect(emitted.questionText, source.id).toBe(source.questionText);
       expect(emitted.stem ?? '', source.id).toBe(source.stem ?? '');
       expect(`${emitted.questionText} ${emitted.stem ?? ''}`, source.id).not.toMatch(/Office|Only|Page \d+ of 32|\b1 2\b/);
-      expect(emitted.rows, source.id).toEqual(source.rows);
+      expect(emitted.rows, source.id).toEqual(source.rows.map(row => Object.fromEntries(
+        Object.entries(row).filter(([key, value]) => key !== 'contextNote' || value !== ''),
+      )));
       expect(emitted.tariffModel, source.id).toEqual(source.tariffModel);
       expect(emitted.totalMarks, source.id).toBe(source.totalMarks);
       expect(emitted.conceptId, source.id).toBe(source.conceptId);
@@ -71,7 +73,7 @@ describe('LCVP 2016: complete source tasks and original Atlas identities', () =>
     expect(get('a8').rows[0].contextNote).toContain('both positive and negative');
   });
 
-  it('keeps the whole case, all stakeholder models and both unresolved whole tasks', () => {
+  it('keeps the whole case, the approved stakeholder split and the whole evaluation guidance', () => {
     for (const suffix of ['b1', 'b2a', 'b2b', 'b3a', 'b3b']) {
       const card = get(suffix);
       expect(card.stem).toContain(get('b1').stem);
@@ -81,17 +83,20 @@ describe('LCVP 2016: complete source tasks and original Atlas identities', () =>
     }
     expect(get('b1').rows[0].group?.options).toHaveLength(12);
     expect(get('b2a').questionText).toContain('(i) Outline what benefits');
-    expect(get('b2a').questionText).toContain('(ii) Give two benefits');
+    expect(get('b2aii').questionText).toContain('(ii) Give two benefits');
     expect(get('b2a').stem).toContain(get('b1').questionText);
-    expect(get('b2a').rows.filter(r => r.id.startsWith('contribution-'))).toHaveLength(8);
-    expect(get('b2a').rows.filter(r => r.id.startsWith('benefit-'))).toHaveLength(9);
+    expect(get('b2a').rows[0].group?.options).toHaveLength(8);
+    expect(get('b2a').rows[0].group).toMatchObject({ claimMax: 2, perOption: 1 });
+    expect([get('b2a').totalMarks, get('b2aii').totalMarks]).toEqual([2, 4]);
+    expect(get('b2aii').rows[0].parts?.map(p => p.permittedMarks)).toEqual([[0, 1, 2], [0, 1, 2]]);
     expect(get('b2a').rows[0].contextNote).toContain('(If not linked; mark both and disallow the lower mark)');
     expect(get('c3d').rows.map(r => r.verbatim)).toEqual([
       'Career Aspirations', 'Future Studies', 'What has been learned can be applied to work in the: Home', 'School', 'Community',
+      'The scheme prints no answer for this part.',
     ]);
     expect(get('c3d').rows[0].contextNote).toContain('4 @ 2m (0/2)');
     expect(get('c3d').rows[0].contextNote).toContain('1 @ 1m');
-    for (const suffix of ['b2a', 'c3d']) {
+    for (const suffix of ['c3d']) {
       const card = get(suffix);
       expect(card.tariffModel.kind).toBe('questionTotal');
       for (const row of card.rows) {
@@ -101,11 +106,12 @@ describe('LCVP 2016: complete source tasks and original Atlas identities', () =>
         expect(row.permittedMarks).toBeUndefined();
       }
     }
-    expect(get('b3b').rows.map(r => r.marks)).toEqual([1, 5]);
-    expect(get('b3b').rows[1].group?.options).toHaveLength(11);
-    expect(get('b3b').questionText).toContain('short and long term success');
+    expect([get('b3b').totalMarks, get('b3b-2').totalMarks]).toEqual([1, 5]);
+    expect(get('b3b').rows[0].verbatim).toBe('The scheme prints no answer for this part.');
+    expect(get('b3b-2').rows[0].group?.options).toHaveLength(11);
+    expect(get('b3b-2').questionText).toContain('short and long term success');
     const priced = all.filter(c => c.kind === 'question' && c.tariffModel.kind === 'fixed');
-    expect(priced.reduce((sum, c) => sum + c.totalMarks, 0)).toBe(195);
+    expect(priced.reduce((sum, c) => sum + c.totalMarks, 0)).toBe(201);
   });
 
   it('keeps the complete advertisement, exactly four underlined choices and all three interview periods', () => {
@@ -122,9 +128,10 @@ describe('LCVP 2016: complete source tasks and original Atlas identities', () =>
       for (const term of ['Interpersonal skills', 'Covering letter', 'References', 'Personnel Manager']) expect(row.contextNote).toContain(`${term}:`);
       expect(row.contextNote).toContain('CV and equal opportunities employer are bold, not underlined');
     }
-    expect(get('c4d').rows.map(r => r.verbatim)).toEqual(['Before', 'On the day', 'During the interview']);
-    expect(get('c4d').rows.map(r => r.group?.options.length)).toEqual([6, 4, 6]);
-    for (const row of get('c4d').rows) expect(row.group).toMatchObject({ claimMax: 2, perOptionSteps: [2, 1] });
+    const interviewRows = ['c4d', 'c4d-2', 'c4d-3'].map(suffix => get(suffix).rows[0]);
+    expect(interviewRows.map(r => r.verbatim)).toEqual(['Before', 'On the day', 'During the interview']);
+    expect(interviewRows.map(r => r.group?.options.length)).toEqual([6, 4, 6]);
+    for (const row of interviewRows) expect(row.group).toMatchObject({ claimMax: 2, perOptionSteps: [2, 1] });
   });
 
   it('retains full optional pools and exact definition, agenda, presentation and business allocations', () => {
@@ -136,8 +143,8 @@ describe('LCVP 2016: complete source tasks and original Atlas identities', () =>
     expect(get('c5b').rows.map(r => r.marks)).toEqual([1, 6, 1]);
     expect(get('c5b').rows[1].group?.options).toHaveLength(7);
     expect([get('c5di').totalMarks, get('c5dii').totalMarks]).toEqual([2, 6]);
-    expect(get('c6a').rows.map(r => r.marks)).toEqual([1, 3]);
-    expect(get('c6a').rows[1].parts?.map(p => p.permittedMarks)).toEqual([[0, 2], [0, 1]]);
+    expect([get('c6a').totalMarks, get('c6a-2').totalMarks]).toEqual([1, 3]);
+    expect(get('c6a-2').rows[0].parts?.map(p => p.permittedMarks)).toEqual([[0, 2], [0, 1]]);
     expect(get('c6b').rows[0].contextNote).toContain('Business owner has links');
     expect(get('c6d').rows[0].contextNote).toContain('Safe Pass');
     for (const row of get('c6d').rows) expect(row.parts?.map(p => p.permittedMarks)).toEqual([[0, 2], [0, 1]]);

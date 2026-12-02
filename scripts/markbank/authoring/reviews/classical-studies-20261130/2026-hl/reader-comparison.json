@@ -1,0 +1,46 @@
+{
+  "readerPath": "scripts/markbank/authoring/cl_paper.py",
+  "readerSha256": "728548820a996266f2002037ff3aa00e315556c1d8b1e1ffa9e6e853c2cc87f1",
+  "readerRows": 34,
+  "independentAsks": 33,
+  "difference": -1,
+  "changes": [
+    {
+      "type": "split-labelled-responses",
+      "address": "Q2(a)",
+      "delta": 1,
+      "paperPage": 4,
+      "schemePage": 7,
+      "reason": "Feature and Temple are separate printed labels; scheme gives 2 marks each."
+    },
+    {
+      "type": "split-labelled-responses",
+      "address": "Q4(a)",
+      "delta": 1,
+      "paperPage": 6,
+      "schemePage": 8,
+      "reason": "Speaker and Addressee are separate printed labels; scheme gives 1 mark each."
+    },
+    {
+      "type": "retain-one-printed-choice",
+      "address": "Q11(b)",
+      "delta": -2,
+      "paperPage": 18,
+      "schemePage": 12,
+      "reason": "One 80-mark choice retaining all three epic prompts under R7."
+    },
+    {
+      "type": "remove-false-question",
+      "address": "Q11 duplicate",
+      "delta": -1,
+      "paperPage": 22,
+      "reason": "Additional Answer Space for Question 11 is answer furniture, not an ask."
+    }
+  ],
+  "textFaults": [
+    "Invisible Wikipedia URLs retained in Q2(a) and Q3(a).",
+    "Answer-space text appended to Q10(b), Q11(b)(iii) and later content.",
+    "Q8(b)/(c) tagged page 10 but printed on page 11; Q11(b) options tagged page 17 but printed on page 18."
+  ],
+  "sharedReaderChanged": false
+}

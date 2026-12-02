@@ -1,0 +1,873 @@
+{
+  "at": "2026-11-19T23:11:31.461055+00:00",
+  "reader": "root",
+  "secondCensusSeen": false,
+  "earlierExposure": "Root previously authored selected candidate reviews and saw baseline cards there. Full census independently derived from all source pages before seeing the second-reader full census. Independent-input cards not opened for this recount.",
+  "sources": [
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2015/LC462CLP000EV.pdf",
+      "sha256": "535d587fe354959c1a99a6155032a2931f6307095c09ed9701df0cff3d2f26e6"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2015/LC462CLP000EV.pdf",
+      "sha256": "6905321d42cfa0d8da3e9b167a1441fb5bb328eb033a169addcb5cdbbe3288a1"
+    }
+  ],
+  "imagesViewed": [
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2015-2016/original-2015-contacts/paper-01.png",
+      "sha256": "bdd5b4c1e90899a54755640357e39ff7386d3366f57fa9f1f9cb805dc19315e2"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2015-2016/original-2015-contacts/paper-02.png",
+      "sha256": "b2c38a31899930265d22a761782c9efe96203480bfa5985c2f42192d965e95f3"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2015-2016/original-2015-contacts/paper-03.png",
+      "sha256": "78e31b674bcc8ffa40f088258aea1f846a96544f09f06fc5138c74b038d728ef"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2015-2016/original-2015-contacts/paper-04.png",
+      "sha256": "09c1ebb25131c8f5062c28e198d614007d7e1afa961e94a1ee01e20e1307ef41"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2015-2016/original-2015-contacts/paper-05.png",
+      "sha256": "15eee1a8689a145a3b71052a5150e96c30ad581b064c2d5d5a19e7d4f65636e0"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2015-2016/original-2015-contacts/paper-06.png",
+      "sha256": "92cc9273b06525ce996924e9364c92cd209e09b5a9ff0d5c0446b5f21e1dff85"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2015-2016/original-2015-contacts/paper-07.png",
+      "sha256": "94cd9fe97b0de5aa0dad26489febc7aa7a1d879cf49a3feecdfcea493466b85f"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2015-2016/original-2015-contacts/paper-08.png",
+      "sha256": "060276637e90bc569888685c1564256278a99cd9bf2f47797f1de31738c9e2de"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2015-2016/original-2015-contacts/scheme-01.png",
+      "sha256": "b58f55256d597981f38e55e0fd3dcc24717d82931ff9889c09de36b7c5594a74"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2015-2016/original-2015-contacts/scheme-02.png",
+      "sha256": "ba0dc6d493cc08bdf440fe56d20a8882e19f8e3bb8c04b537bfdac72563a5aef"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2015-2016/original-2015-contacts/scheme-03.png",
+      "sha256": "a75b1d193f24bd1fc2e6755bbf3bd057f64fcfbf7b2ebc7fae0b55d91a2f2b39"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2015-2016/original-2015-contacts/scheme-04.png",
+      "sha256": "8f324a883dbff87790fd6100558ef7f129308574dd6000229f16a4651a18693a"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2015-2016/original-2015-contacts/scheme-05.png",
+      "sha256": "1c1f40542a0041c5ea55d842067b77b48a002e53603e52129e095c795991e2d8"
+    }
+  ],
+  "paperPagesRead": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "schemePagesRead": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "count": 47,
+  "marksOffered": 210,
+  "examMarks": 160,
+  "sectionCounts": {
+    "A": 10,
+    "B": 6,
+    "C": 31
+  },
+  "rows": [
+    {
+      "ref": "A1",
+      "marks": 1,
+      "paperPhysicalPages": [
+        3
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "scope": "Sylvia initial business",
+      "r4": "none"
+    },
+    {
+      "ref": "A2",
+      "marks": 2,
+      "paperPhysicalPages": [
+        3
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "scope": "Why business suited Sylvia",
+      "r4": "none"
+    },
+    {
+      "ref": "A3.1",
+      "marks": 1,
+      "paperPhysicalPages": [
+        3
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "scope": "State niche market",
+      "r4": "none"
+    },
+    {
+      "ref": "A3.2",
+      "marks": 2,
+      "paperPhysicalPages": [
+        3
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "scope": "Why that niche might succeed",
+      "r4": "none"
+    },
+    {
+      "ref": "A4",
+      "marks": 4,
+      "paperPhysicalPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "scope": "Learning from Sylvia previous business",
+      "r4": "none"
+    },
+    {
+      "ref": "A5",
+      "marks": 4,
+      "paperPhysicalPages": [
+        4,
+        5
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "scope": "Local Enterprise Office supports",
+      "r4": "none"
+    },
+    {
+      "ref": "A6",
+      "marks": 4,
+      "paperPhysicalPages": [
+        5
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "headingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "scope": "Problems Sylvia must resolve",
+      "r4": "none"
+    },
+    {
+      "ref": "A7.1",
+      "marks": 2,
+      "paperPhysicalPages": [
+        6
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "scope": "Importance of business plan",
+      "r4": "none"
+    },
+    {
+      "ref": "A7.2",
+      "marks": 4,
+      "paperPhysicalPages": [
+        6
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "headingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "scope": "How Sylvia should improve plan",
+      "r4": "none"
+    },
+    {
+      "ref": "A8",
+      "marks": 6,
+      "paperPhysicalPages": [
+        7
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "scope": "Mentoring Programme benefits",
+      "r4": "none"
+    },
+    {
+      "ref": "B1",
+      "marks": 6,
+      "paperPhysicalPages": [
+        8,
+        9
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises",
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "scope": "Explain any three of five terms",
+      "r4": "none"
+    },
+    {
+      "ref": "B2i",
+      "marks": 4,
+      "paperPhysicalPages": [
+        8,
+        10,
+        11
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "scope": "Corporate social responsibility definition",
+      "r4": "none"
+    },
+    {
+      "ref": "B2ii",
+      "marks": 4,
+      "paperPhysicalPages": [
+        8,
+        10,
+        11
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "headingIds": [
+        "link-modules-common-case-study"
+      ],
+      "scope": "Recruit Me CSR policy",
+      "r4": "none"
+    },
+    {
+      "ref": "B2iii",
+      "marks": 4,
+      "paperPhysicalPages": [
+        8,
+        10,
+        11
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "scope": "CSR strategy areas",
+      "r4": "none"
+    },
+    {
+      "ref": "B3i",
+      "marks": 4,
+      "paperPhysicalPages": [
+        8,
+        11,
+        12
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "scope": "Diversification in case study",
+      "r4": "none"
+    },
+    {
+      "ref": "B3ii",
+      "marks": 8,
+      "paperPhysicalPages": [
+        8,
+        11,
+        12
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "scope": "Reasons to diversify",
+      "r4": "partial: valid expansion of economic downturn answer absent"
+    },
+    {
+      "ref": "C1a.1",
+      "marks": 2,
+      "paperPhysicalPages": [
+        14
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Name planned LCVP activity",
+      "r4": "whole"
+    },
+    {
+      "ref": "C1a.2",
+      "marks": 2,
+      "paperPhysicalPages": [
+        14
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Outline same activity",
+      "r4": "whole"
+    },
+    {
+      "ref": "C1b",
+      "marks": 6,
+      "paperPhysicalPages": [
+        14
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Three planning benefits",
+      "r4": "none"
+    },
+    {
+      "ref": "C1c",
+      "marks": 6,
+      "paperPhysicalPages": [
+        15
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Three activity-specific research methods",
+      "r4": "partial: six method names but no activity-specific outlines"
+    },
+    {
+      "ref": "C1d",
+      "marks": 9,
+      "paperPhysicalPages": [
+        15,
+        16
+      ],
+      "schemePhysicalPages": [
+        8,
+        9
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Three evaluation methods discussed",
+      "r4": "none"
+    },
+    {
+      "ref": "C2ai",
+      "marks": 1,
+      "paperPhysicalPages": [
+        17
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "scope": "Name local voluntary body",
+      "r4": "whole"
+    },
+    {
+      "ref": "C2aii",
+      "marks": 2,
+      "paperPhysicalPages": [
+        17
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "scope": "Define volunteer",
+      "r4": "none"
+    },
+    {
+      "ref": "C2b",
+      "marks": 6,
+      "paperPhysicalPages": [
+        17
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "scope": "Voluntary versus commercial business",
+      "r4": "none"
+    },
+    {
+      "ref": "C2c",
+      "marks": 8,
+      "paperPhysicalPages": [
+        18
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "scope": "Four community benefits",
+      "r4": "none"
+    },
+    {
+      "ref": "C2d",
+      "marks": 8,
+      "paperPhysicalPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "scope": "Volunteer ethical obligations",
+      "r4": "none"
+    },
+    {
+      "ref": "C3a",
+      "marks": 3,
+      "paperPhysicalPages": [
+        20
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "headingIds": [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "scope": "Three work placement search methods",
+      "r4": "none"
+    },
+    {
+      "ref": "C3b",
+      "marks": 10,
+      "paperPhysicalPages": [
+        20,
+        21
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "headingIds": [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "scope": "Write placement request letter",
+      "r4": "whole"
+    },
+    {
+      "ref": "C3c",
+      "marks": 6,
+      "paperPhysicalPages": [
+        21,
+        22
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "headingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "scope": "Three employability characteristics",
+      "r4": "none"
+    },
+    {
+      "ref": "C3d",
+      "marks": 6,
+      "paperPhysicalPages": [
+        22
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "headingIds": [
+        "link-modules-common-1-work-placement"
+      ],
+      "scope": "Preparation for work from placement",
+      "r4": "none"
+    },
+    {
+      "ref": "C4ai",
+      "marks": 3,
+      "paperPhysicalPages": [
+        23
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "headingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "scope": "Define trade union",
+      "r4": "none"
+    },
+    {
+      "ref": "C4aii",
+      "marks": 2,
+      "paperPhysicalPages": [
+        23
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "headingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "scope": "Name two unions",
+      "r4": "none"
+    },
+    {
+      "ref": "C4b",
+      "marks": 8,
+      "paperPhysicalPages": [
+        23,
+        24
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "headingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "scope": "Four union membership benefits",
+      "r4": "none"
+    },
+    {
+      "ref": "C4ci",
+      "marks": 2,
+      "paperPhysicalPages": [
+        24,
+        25
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "headingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "scope": "Explain employment contract",
+      "r4": "none"
+    },
+    {
+      "ref": "C4cii",
+      "marks": 4,
+      "paperPhysicalPages": [
+        24,
+        25
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "headingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "scope": "Four contract items",
+      "r4": "none"
+    },
+    {
+      "ref": "C4d",
+      "marks": 6,
+      "paperPhysicalPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "headingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "scope": "Three employer safety responsibilities",
+      "r4": "none"
+    },
+    {
+      "ref": "C5a",
+      "marks": 2,
+      "paperPhysicalPages": [
+        26
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "headingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "scope": "Define career investigation",
+      "r4": "none"
+    },
+    {
+      "ref": "C5bi",
+      "marks": 1,
+      "paperPhysicalPages": [
+        26
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "headingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "scope": "Name investigated career",
+      "r4": "whole"
+    },
+    {
+      "ref": "C5bii",
+      "marks": 4,
+      "paperPhysicalPages": [
+        26
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "headingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "scope": "Career investigation steps",
+      "r4": "none"
+    },
+    {
+      "ref": "C5c.1",
+      "marks": 2,
+      "paperPhysicalPages": [
+        27
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "headingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "scope": "Two subjects required for same career",
+      "r4": "whole"
+    },
+    {
+      "ref": "C5c.2",
+      "marks": 4,
+      "paperPhysicalPages": [
+        27
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "headingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "scope": "Relevance of those subjects",
+      "r4": "whole"
+    },
+    {
+      "ref": "C5d",
+      "marks": 12,
+      "paperPhysicalPages": [
+        27,
+        28
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "headingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "scope": "Two pathways into chosen career",
+      "r4": "whole"
+    },
+    {
+      "ref": "C6a",
+      "marks": 4,
+      "paperPhysicalPages": [
+        29
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Four idea generation methods",
+      "r4": "none"
+    },
+    {
+      "ref": "C6bi",
+      "marks": 2,
+      "paperPhysicalPages": [
+        29
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Define market research",
+      "r4": "none"
+    },
+    {
+      "ref": "C6bii",
+      "marks": 3,
+      "paperPhysicalPages": [
+        29
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Three research methods other than questionnaire",
+      "r4": "none"
+    },
+    {
+      "ref": "C6c",
+      "marks": 8,
+      "paperPhysicalPages": [
+        30
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Four questionnaire disadvantages",
+      "r4": "none"
+    },
+    {
+      "ref": "C6d",
+      "marks": 8,
+      "paperPhysicalPages": [
+        31
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "ICT uses for loom-band enterprise",
+      "r4": "none"
+    }
+  ],
+  "rules": [
+    "A3,A7,C1a,C5c split because separately answered tasks have distinct scheme allocations.",
+    "B1 is one choice:three of five; CHOICE SPANS:LB,IW,ES,JS; LB covers mission and stakeholders, IW equality, ES entrepreneur, JS CV.",
+    "SectionC any four of six whole questions; card all six without multiplying repeated index text.",
+    "C1d method/explanation/why and C6c statement/disadvantage remain constituent marking steps of one printed ask.",
+    "C5d asks two pathways from one shared criteria grid:one card,not two.",
+    "Do not count paper cover,instructions,case passage,index repeat,page32examiner grid or scheme blank/end pages as asks.",
+    "B2ii printed award4 consists2+1+1; preserve existing coordinator treatment issue separately.",
+    "A3 second ask and A7 asks preserve0/2 response steps.",
+    "Earlier frozen reviews remain immutable; category differences go to third reader."
+  ]
+}

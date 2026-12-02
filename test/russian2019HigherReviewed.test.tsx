@@ -1,3 +1,4 @@
+import { signalRenderedMediaReady } from './fixtures/mediaReady';
 import { cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import SessionScreen from '../components/MarkBank/SessionScreen';
@@ -117,6 +118,7 @@ describe('Russian 2019 Higher approved individual questions and source marks',()
   });
   it.each([false,true])('saves an assessed listening answer with its two available marks, paper layout=%s',async paperLayout=>{
     const card=points('l1-5-i'),onGrade=vi.fn();render(<SessionScreen paperLayout={paperLayout} cards={[card]} subjectLabel="Russian" onGrade={onGrade} onFinish={vi.fn()} onExit={vi.fn()}/>);
+    signalRenderedMediaReady();
     fireEvent.click(screen.getByRole('button',{name:'Reveal the marking scheme'}));
     await waitFor(()=>expect(screen.getByText(/Two marks per complete requested detail are inferred/)).toBeVisible());
     expect(screen.queryByRole('button', { name: 'Answer 1' })).toBeNull();

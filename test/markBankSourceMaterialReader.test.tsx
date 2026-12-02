@@ -4,6 +4,7 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 import SourceMaterialReader from '../components/MarkBank/SourceMaterialReader';
 import sourceReview from '../scripts/markbank/authored/english-source-review.json';
 import type { CardSourceMaterial } from '../types/markBank';
+import type { PDFDocumentProxy } from 'pdfjs-dist';
 import { vaultPdf } from '../components/PaperTrail/vaultDocs';
 import { paperStoragePath, paperUrl } from '../components/PaperTrail/storage';
 
@@ -13,6 +14,30 @@ vi.mock('../components/PaperTrail/CropView', () => ({ default: () => <div>Offici
 afterEach(() => { cleanup(); vi.clearAllMocks(); });
 
 describe('Mark Bank source reader provenance', () => {
+  it('keeps the text view inside every own-task crop, including separated context', async () => {
+    const text = (str: string, x: number, top: number, width = 100) => ({
+      str, width, height: 10, transform: [10, 0, 0, 10, x, 1000 - top - 10], hasEOL: true,
+    });
+    const pdf = { getPage: vi.fn().mockResolvedValue({
+      getViewport: () => ({ width: 1000, height: 1000, transform: [1, 0, 0, -1, 0, 1000] }),
+      getTextContent: async () => ({ items: [
+        text('Required shared stem.', 100, 90),
+        text('Unrelated question between the two crops.', 100, 190),
+        text('Own question.', 100, 290),
+        text('Question printed beside it.', 700, 290),
+        text('Text run crossing into the neighbouring task.', 550, 290),
+      ] }), cleanup: vi.fn(),
+    }) } as unknown as PDFDocumentProxy;
+    vi.mocked(vaultPdf).mockResolvedValueOnce(pdf);
+    const source: CardSourceMaterial = { kind: 'source-question', label: 'Q1', title: 'Original question', pages: [1],
+      regions: [{ p: 1, r: [0.05, 0.05, 0.6, 0.15] }, { p: 1, r: [0.05, 0.25, 0.6, 0.35] }],
+      attribution: 'SEC', presentationNote: 'Own task and required context.' };
+    render(<SourceMaterialReader embedded source={source} subjectId="biology" year={2026} paperFileid="LC025ALP000EV" />);
+    fireEvent.click(await screen.findByText('Read this printed content as text'));
+    expect(screen.getByText('Required shared stem. Own question.')).toBeInTheDocument();
+    expect(screen.queryByText(/Unrelated question|Question printed beside|Text run crossing/)).not.toBeInTheDocument();
+  });
+
   it('retries a failed embedded page and keeps it visible when enlargement closes', async () => {
     vi.mocked(vaultPdf).mockRejectedValueOnce(new Error('Temporary network failure'));
     const source: CardSourceMaterial = { kind: 'source-question', label: 'Q1', title: 'Original question', pages: [1],

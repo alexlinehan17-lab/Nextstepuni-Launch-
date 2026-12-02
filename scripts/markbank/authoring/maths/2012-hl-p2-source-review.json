@@ -338,7 +338,7 @@
       "questionText": "A machine produces normally distributed battery diameters with mean 20 mm and standard deviation 0·1 mm. Out of every 10 000 batteries, how many on average are rejected?",
       "scale": "20D",
       "totalMarks": 20,
-      "stem": "A company produces calculator batteries. The diameter is supposed to be 20 mm with tolerance 0·25 mm; batteries outside this tolerance are rejected, and this is the only reason for rejection."
+      "stem": "A company produces calculator batteries. The diameter of the batteries is supposed to be 20 mm. The tolerance is 0·25 mm. Any batteries outside this tolerance are rejected. You may assume that this is the only reason for rejecting the batteries. The company has a machine that produces batteries with diameters that are normally distributed with mean 20 mm and standard deviation 0·1 mm."
     },
     {
       "suffix": "5-b",
@@ -355,7 +355,7 @@
       "questionText": "A machine setting slips and the mean diameter increases to 20·05 mm, with standard deviation unchanged. Find the percentage increase in the rejection rate.",
       "scale": "5C",
       "totalMarks": 5,
-      "stem": "A company produces calculator batteries. The diameter is supposed to be 20 mm with tolerance 0·25 mm; batteries outside this tolerance are rejected, and this is the only reason for rejection. The original diameters were normally distributed with mean 20 mm and standard deviation 0·1 mm."
+      "stem": "A company produces calculator batteries. The diameter of the batteries is supposed to be 20 mm. The tolerance is 0·25 mm. Any batteries outside this tolerance are rejected. You may assume that this is the only reason for rejecting the batteries. A setting on the machine slips, so that the mean diameter of the batteries increases to 20·05 mm, while the standard deviation remains unchanged."
     },
     {
       "suffix": "6a-a-i",
@@ -389,8 +389,7 @@
       "questionText": "Hence construct, on the same diagram, and using a compass and straight edge only, an angle of 15°.",
       "scale": "5C",
       "totalMarks": 5,
-      "measurementRequired": true,
-      "stem": "Part (a)(i): construct A from the supplied B and C so that |∠ABC| = 60°, without a protractor or setsquare."
+      "measurementRequired": true
     },
     {
       "suffix": "6a-b",
@@ -409,7 +408,7 @@
       "questionText": "Prove that triangles CDE and FGH are congruent.",
       "scale": "10C",
       "totalMarks": 10,
-      "stem": "The parallel lines l₁, l₂, l₃ and l₄ make equal intercepts on transversal k. FG is parallel to k, and HG is parallel to ED. Use the original diagram."
+      "stem": "In the diagram, l₁, l₂, l₃, and l₄ are parallel lines that make intercepts of equal length on the transversal k. FG is parallel to k, and HG is parallel to ED."
     },
     {
       "suffix": "6b",
@@ -445,7 +444,7 @@
       "questionText": "What can you say about the change from September 2009 to September 2011 with regard to the arrears rates?",
       "scale": "5B",
       "totalMarks": 5,
-      "stem": "In arrears means a mortgage repayment is overdue by 90 days or more. The two original charts compare September 2009 and September 2011. Each dot represents a group paying a particular interest rate to a lender; the arrears rate is the percentage in arrears. Pay attention to the different axis scales."
+      "stem": "To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. Paying close attention to the scales on the charts, what can you say about the change from September 2009 to September 2011 with regard to:"
     },
     {
       "suffix": "7-a-ii",
@@ -462,7 +461,7 @@
       "questionText": "What can you say about the change from September 2009 to September 2011 with regard to the rates of interest being paid?",
       "scale": "5B",
       "totalMarks": 5,
-      "stem": "In arrears means a mortgage repayment is overdue by 90 days or more. The two original charts compare September 2009 and September 2011. Each dot represents a group paying a particular interest rate to a lender; the arrears rate is the percentage in arrears. Pay attention to the different axis scales."
+      "stem": "To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. Paying close attention to the scales on the charts, what can you say about the change from September 2009 to September 2011 with regard to:"
     },
     {
       "suffix": "7-a-iii",
@@ -480,7 +479,7 @@
       "questionText": "What can you say about the change from September 2009 to September 2011 with regard to the relationship between the arrears rate and the interest rate?",
       "scale": "10B",
       "totalMarks": 10,
-      "stem": "In arrears means a mortgage repayment is overdue by 90 days or more. The two original charts compare September 2009 and September 2011. Each dot represents a group paying a particular interest rate to a lender; the arrears rate is the percentage in arrears. Pay attention to the different axis scales."
+      "stem": "To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. Paying close attention to the scales on the charts, what can you say about the change from September 2009 to September 2011 with regard to:"
     },
     {
       "suffix": "7-b",
@@ -498,7 +497,7 @@
       "questionText": "What additional information would you need before you could estimate the median interest rate being paid by mortgage holders in September 2011?",
       "scale": "5B",
       "totalMarks": 5,
-      "stem": "In arrears means a mortgage repayment is overdue by 90 days or more. The two original charts compare September 2009 and September 2011. Each dot represents a group paying a particular interest rate to a lender; the arrears rate is the percentage in arrears. Pay attention to the different axis scales."
+      "stem": "To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears."
     },
     {
       "suffix": "7-c",
@@ -516,7 +515,7 @@
       "questionText": "The report says “The direction of causality … is important” regarding the September 2011 relationship. Explain what “direction of causality” means in this context.",
       "scale": "5C",
       "totalMarks": 5,
-      "stem": "In arrears means a mortgage repayment is overdue by 90 days or more. The two original charts compare September 2009 and September 2011. Each dot represents a group paying a particular interest rate to a lender; the arrears rate is the percentage in arrears. Pay attention to the different axis scales."
+      "stem": "To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. Regarding the relationship between the arrears rate and the interest rate for September 2011, the authors of the report state: “The direction of causality … is important” and they go on to discuss this."
     },
     {
       "suffix": "7-d-i",
@@ -535,7 +534,7 @@
       "scale": "10C",
       "totalMarks": 10,
       "fullCreditMinusOne": true,
-      "stem": "A property is in negative equity when its mortgage debt exceeds its value. In December 2010, 475 136 mortgaged properties were examined: 145 414 were in negative equity; 11 644 of those were also in arrears; 317 355 were in neither arrears nor negative equity. In arrears means 90 days or more."
+      "stem": "To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. A property is said to be in “negative equity” if the person owes more on the mortgage than the property is worth. A report about mortgaged properties in Ireland in December 2010 has the following information: ▪ Of the 475 136 properties examined, 145 414 of them were in negative equity. ▪ Of the ones in negative equity, 11644 were in arrears. ▪ There were 317 355 properties that were neither in arrears nor in negative equity."
     },
     {
       "suffix": "7-d-ii",
@@ -554,7 +553,7 @@
       "scale": "5B",
       "totalMarks": 5,
       "fullCreditMinusOne": true,
-      "stem": "A property is in negative equity when its mortgage debt exceeds its value. In December 2010, 475 136 mortgaged properties were examined: 145 414 were in negative equity; 11 644 of those were also in arrears; 317 355 were in neither arrears nor negative equity. In arrears means 90 days or more."
+      "stem": "To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. A property is said to be in “negative equity” if the person owes more on the mortgage than the property is worth. A report about mortgaged properties in Ireland in December 2010 has the following information: ▪ Of the 475 136 properties examined, 145 414 of them were in negative equity. ▪ Of the ones in negative equity, 11644 were in arrears. ▪ There were 317 355 properties that were neither in arrears nor in negative equity."
     },
     {
       "suffix": "7-d-iii",
@@ -574,7 +573,7 @@
       "scale": "10C",
       "totalMarks": 10,
       "fullCreditMinusOne": true,
-      "stem": "A property is in negative equity when its mortgage debt exceeds its value. In December 2010, 475 136 mortgaged properties were examined: 145 414 were in negative equity; 11 644 of those were also in arrears; 317 355 were in neither arrears nor negative equity. In arrears means 90 days or more."
+      "stem": "To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. A property is said to be in “negative equity” if the person owes more on the mortgage than the property is worth. A report about mortgaged properties in Ireland in December 2010 has the following information: ▪ Of the 475 136 properties examined, 145 414 of them were in negative equity. ▪ Of the ones in negative equity, 11644 were in arrears. ▪ There were 317 355 properties that were neither in arrears nor in negative equity."
     },
     {
       "suffix": "7-e",
@@ -593,7 +592,7 @@
       "questionText": "Treat the December 2010 study as the population. In early 2012, 552 of 2000 randomly selected mortgaged properties are in negative equity. Use a hypothesis test at the 5% significance level to decide whether there is sufficient evidence that the proportion has changed. State the null hypothesis and conclusion clearly.",
       "scale": "20D",
       "totalMarks": 20,
-      "stem": "A property is in negative equity when its mortgage debt exceeds its value. In December 2010, 475 136 mortgaged properties were examined: 145 414 were in negative equity; 11 644 of those were also in arrears; 317 355 were in neither arrears nor negative equity. In arrears means 90 days or more."
+      "stem": "To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. The study described in part (d) was so large that it can be assumed to represent the population. Suppose that, in early 2012, researchers want to know whether the proportion of properties in negative equity has changed. They analyse 2000 randomly selected properties with mortgages. They discover that 552 of them are in negative equity."
     },
     {
       "suffix": "8-a",
@@ -628,7 +627,7 @@
         }
       ],
       "totalMarks": 55,
-      "stem": "The robotic arm moves in a vertical plane. P and the segment lengths are fixed; α and β each vary from 0° to 180°. |PQ| = 20 cm and |QR| = 12 cm. Use the original labelled diagram."
+      "stem": "The diagram is a representation of a robotic arm that can move in a vertical plane. The point P is fixed, and so are the lengths of the two segments of the arm. The controller can vary the angles α and β from 0° to 180°."
     },
     {
       "suffix": "8-b",
@@ -646,7 +645,7 @@
       "questionText": "In the position from part (a), which causes the greater error in R’s location: a 1° error in α or in β? Justify your answer. For motion through a small angle, assume distance from the starting point equals the arc length travelled.",
       "scale": "5C",
       "totalMarks": 5,
-      "stem": "The robotic arm moves in a vertical plane. P and the segment lengths are fixed; α and β each vary from 0° to 180°. |PQ| = 20 cm and |QR| = 12 cm. Use the original labelled diagram. Part (a) puts R 24 cm right and 7 cm above P."
+      "stem": "The diagram is a representation of a robotic arm that can move in a vertical plane. The point P is fixed, and so are the lengths of the two segments of the arm. The controller can vary the angles α and β from 0° to 180°."
     },
     {
       "suffix": "8-c",
@@ -664,7 +663,7 @@
       "questionText": "The answer to part (b) depends on the position of the arm. Describe, with justification, when R’s location is more sensitive to small errors in α than in β, and when the reverse is true.",
       "scale": "5C",
       "totalMarks": 5,
-      "stem": "The robotic arm moves in a vertical plane. P and the segment lengths are fixed; α and β each vary from 0° to 180°. |PQ| = 20 cm and |QR| = 12 cm. Use the original labelled diagram. Part (b) compares the location errors caused by a 1° error in each angle; for a small angle, the movement is approximately the arc length."
+      "stem": "The diagram is a representation of a robotic arm that can move in a vertical plane. The point P is fixed, and so are the lengths of the two segments of the arm. The controller can vary the angles α and β from 0° to 180°. The answer to part (b) above depends on the particular position of the arm. That is, in certain positions, the location of R is more sensitive to small errors in α than to small errors in β, while in other positions, the reverse is true."
     },
     {
       "suffix": "8-d",
@@ -682,7 +681,7 @@
       "questionText": "Illustrate all possible locations of R on the coordinate diagram. Take P as the origin and each unit as one centimetre in reality. Both α and β can vary only from 0° to 180°.",
       "scale": "10C",
       "totalMarks": 10,
-      "stem": "The robotic arm moves in a vertical plane. P and the segment lengths are fixed; α and β each vary from 0° to 180°. |PQ| = 20 cm and |QR| = 12 cm. Use the original labelled diagram."
+      "stem": "The diagram is a representation of a robotic arm that can move in a vertical plane. The point P is fixed, and so are the lengths of the two segments of the arm. The controller can vary the angles α and β from 0° to 180°."
     }
   ],
   "paperSha256": "472f497e414a29cec4c855bed37d840e89ab417466a50958c93516508775a066",

@@ -64,9 +64,11 @@ describe('a row priced in named components', () => {
     render(<SessionScreen cards={[card as SecCard]} subjectLabel="Construction Studies" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} />);
     fireEvent.click(screen.getByRole('button', { name: /Reveal the marking scheme/i }));
     const criterion = screen.getByRole('region', { name: 'Marking criterion 1' });
-    expect(within(criterion).getByText('0m of 6m')).toBeInTheDocument();
+    expect(within(criterion).getByText('6m available')).toBeInTheDocument();
+    expect(within(criterion).queryByText('0m of 6m')).not.toBeInTheDocument();
     expect(within(criterion).getAllByRole('button').every(button => button.getAttribute('aria-pressed') === 'false')).toBe(true);
     fireEvent.click(within(criterion).getByRole('button', { name: 'Award 0 marks for point · Advantage 1 (3 for point, 3 for discussion)' }));
+    expect(within(criterion).getByText('0m of 6m')).toBeInTheDocument();
     expect(within(criterion).getByRole('button', { name: 'Award 0 marks for point · Advantage 1 (3 for point, 3 for discussion)' })).toHaveAttribute('aria-pressed', 'true');
     expect(within(criterion).getByRole('button', { name: 'Award 0 marks for discussion · Advantage 1 (3 for point, 3 for discussion)' })).toHaveAttribute('aria-pressed', 'false');
     fireEvent.click(within(criterion).getByRole('button', { name: 'Award 3 marks for point · Advantage 1 (3 for point, 3 for discussion)' }));

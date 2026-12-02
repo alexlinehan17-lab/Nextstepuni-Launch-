@@ -1,0 +1,44 @@
+{
+  "baselineCapturedAt": "2026-12-02T02:43:10.324Z",
+  "total": 2163,
+  "changed": [
+    {
+      "id": "bus-2011-hl-s3-q7c-i",
+      "before": "535262ef89c77e177a09fbbe543c136740dcb74eeb3974ed89004b7233390b97",
+      "after": "4c3d5f0660db63e675f838dcb10068afcf121b1d0e70712026a3e2319a7a8442",
+      "restoredBefore": "535262ef89c77e177a09fbbe543c136740dcb74eeb3974ed89004b7233390b97"
+    },
+    {
+      "id": "bus-2015-hl-s3-q4a-i",
+      "before": "b1740c704bc071320a5b587d79ada08327f7ed355847a9f45611b5252b4cbe0f",
+      "after": "0b14ea901281e393a7c848f33ddf7f4e7f5b9ac68603d372212b9cf42655a41c",
+      "restoredBefore": "b1740c704bc071320a5b587d79ada08327f7ed355847a9f45611b5252b4cbe0f"
+    },
+    {
+      "id": "bus-2020-hl-s3-q4b-i",
+      "before": "df30456b0100ca25d611e53d962ab1b9f7f00f47b28348874d140e5748d50782",
+      "after": "2b2ac70a21dbe7eb64a9d55b269b41c35f7833a817b7c66e0bbd90e3595ff9ba",
+      "restoredBefore": "df30456b0100ca25d611e53d962ab1b9f7f00f47b28348874d140e5748d50782"
+    },
+    {
+      "id": "bus-2025-hl-s1-q1",
+      "before": "fed603d53e644dceb87ff12164e1c915a992aaa4bf7076ebd28c220d4df39f90",
+      "after": "0f9d0abb8f5af05b27eb36d3d3a5ffb437c9e619aeb4043af67a1bc1ddaddb0d",
+      "restoredBefore": "fed603d53e644dceb87ff12164e1c915a992aaa4bf7076ebd28c220d4df39f90"
+    },
+    {
+      "id": "bus-2010-ol-s2-q3ai",
+      "before": "8881d32a612f6bb2a63040f2341eb535d7a9f70d2f0e0286939efcbce71b9fd9",
+      "after": "61c1cd077e7a31fadb5bbacc281cf4a7795a6027582165c3fc2c6ea45f8395eb",
+      "restoredBefore": "8881d32a612f6bb2a63040f2341eb535d7a9f70d2f0e0286939efcbce71b9fd9"
+    },
+    {
+      "id": "bus-2025-ol-s1-q9",
+      "before": "89615db42a9120c4c6bed83145451f6d887b1287e0f7bd62fa9a9749e2ee6189",
+      "after": "48d3dc24bb060dc0328da7305ca07f275018760bbe19d6c4ee2ea81027d59401",
+      "restoredBefore": "89615db42a9120c4c6bed83145451f6d887b1287e0f7bd62fa9a9749e2ee6189"
+    }
+  ],
+  "unchanged": 2157,
+  "scope": "Only six question source regions, answer-first scheme page order and own scheme regions. All other complete card fields exactly preserved."
+}

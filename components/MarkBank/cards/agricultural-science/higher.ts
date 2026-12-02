@@ -9668,31 +9668,15 @@ export const CARDS: SecCard[] = [
           "attribution": "SEC Agricultural Science 2025 Higher Level examination paper — © State Examinations Commission.",
           "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
     },
-    additionalSourceMaterials: [
-          {
-                "kind": "marking-scheme",
-                "documentKind": "scheme",
-                "label": "ORIGINAL MARKING GUIDANCE",
-                "title": "Cattle breeds — published 5+1 award",
-                "pages": [
-                      12
-                ],
-                "regions": [
-                      {
-                            "p": 12,
-                            "r": [
-                                  0.11760358,
-                                  0.13776722,
-                                  0.89882737,
-                                  0.21377672
-                            ]
-                      }
-                ],
-                "sourceFileid": "LC024ALP000EV",
-                "attribution": "SEC Agricultural Science 2025 Higher Level marking scheme — © State Examinations Commission.",
-                "presentationNote": "Original answers and shared tariff; the general first-correct-answer direction is on scheme pages 3–4."
-          }
-    ],
+    questionFigure: {
+          "candId": "agricultural-science-2025-HL-q1a-only-20261201",
+          "src": "/exam-figures/agricultural-science/markbank/agricultural-science-2025-HL-q1a-only-20261201.png",
+          "srcHash": "86cc90d86875f979f690074c41564dab",
+          "alt": "Original Question 1(a): Identify both cattle breeds in A and B. Photograph A shows a solid black, hornless bull in a rope halter. Photograph B shows a red-brown bull with a white face and white markings on its underside and lower legs. Both complete photographs and their printed A/B labels are present.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Agricultural Science 2025 Higher Level, PDF page 3 — © State Examinations Commission.",
+          "includesPrompt": true
+    },
   } as SecCard,
   {
     ...base, kind: "question",

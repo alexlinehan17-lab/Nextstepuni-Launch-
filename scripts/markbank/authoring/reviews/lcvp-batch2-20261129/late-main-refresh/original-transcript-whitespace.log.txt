@@ -1,0 +1,4 @@
+examiner-reports/lcvp/schemes/2010-cl.md:730: new blank line at EOF.
+examiner-reports/lcvp/schemes/2011-cl.md:934: new blank line at EOF.
+examiner-reports/lcvp/schemes/2012-cl.md:749: new blank line at EOF.
+examiner-reports/lcvp/schemes/2013-cl.md:786: new blank line at EOF.

@@ -14,6 +14,7 @@ from pathlib import Path
 import fitz
 from ja_text import page_rows
 from ja_topics import FURIGANA_NOTE, concept_for
+from reader_source_boundaries_20261201 import apply_to_card
 
 ROOT = Path(__file__).resolve().parents[3]
 PATHS = {
@@ -291,9 +292,13 @@ def reading_q3():
         answer=s(10,sr,0 if sr==6 else 1)
         answer=re.sub(r'^\([ivx]+\)\s*','',answer)
         note=p(10,4+i)
-        if i==4:note+=' — Source discrepancy: scheme labels で as d, but the paper labels it b and has no d option. Preserve the answer text で and both literal labels.'
+        # The scheme prints (v) as "d. で"; the paper prints で as option b and has no option d. The row keeps
+        # the scheme's answer; the note after the reveal says so in one plain line (CARD-STANDARD 10f; wording
+        # approved by Alex, 29 Nov 2026), quoting the scheme's answer from its own selector.
+        if i==4:note+=' — The scheme prints this answer as '+answer+'; on the paper で is option b, and there is no option d.'
         rows.append(point(answer,2,contextNote=note))
     c=add('3B',1,instruction+'\n'+'\n'.join(p(10,r) for r in range(3,9)),rows,'japanese-5-5',[10],[10],reading=[8],figure=crop('ja-2011-ol-3b-1',10,[.065,.025,.97,.325],instruction))
+    apply_to_card(c)
     group_rows(c,[(str(i+1),p(10,4+i),i,i+1) for i in range(5)])
     instruction=p(10,10)
     rows=[point(re.sub(r'^\([ivx]+\)\.?\s*','',s(10,9+i)),m,contextNote=p(10,12+i,0)) for i,m in enumerate([2,2,2,2,1])]

@@ -78,9 +78,11 @@
     },
     "dompurify": "3.4.17",
     "protobufjs": "7.6.5",
-    "websocket-driver": "0.7.5",
+    "websocket-driver": "0.8.3",
+    "tar": "8.0.5",
     "@grpc/grpc-js": "1.14.5",
-    "braces": "$braces"
+    "braces": "$braces",
+    "node-gyp": "$node-gyp"
   },
   "devDependencies": {
     "@capacitor/cli": "8.4.2",
@@ -106,6 +108,7 @@
     "vite": "^6.4.4",
     "vite-plugin-pwa": "^1.2.0",
     "vitest": "^4.1.8",
-    "braces": "file:vendor/braces-3.0.4-nextstepuni.1.tgz"
+    "braces": "file:vendor/braces-3.0.4-nextstepuni.1.tgz",
+    "node-gyp": "file:vendor/node-gyp-13.0.1-nextstepuni.1.tgz"
   }
 }

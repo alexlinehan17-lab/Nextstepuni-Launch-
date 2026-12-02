@@ -1,0 +1,81 @@
+{
+  "readerPath": "scripts/markbank/authoring/cl_paper.py",
+  "readerSha256": "728548820a996266f2002037ff3aa00e315556c1d8b1e1ffa9e6e853c2cc87f1",
+  "readerRows": 46,
+  "readerUniqueKeys": 46,
+  "independentAsks": 52,
+  "difference": 6,
+  "changes": [
+    {
+      "address": "Q1(a)",
+      "delta": 4,
+      "paperPage": 3,
+      "schemePage": 6,
+      "reason": "Five fixed unanswered cells, two marks each. Printed Mercury is not an ask."
+    },
+    {
+      "address": "Q1(c)",
+      "delta": 2,
+      "paperPage": 3,
+      "schemePage": 6,
+      "reason": "Three labelled fields: god name 2, text name 2, role 6."
+    },
+    {
+      "address": "Q8(b)",
+      "delta": 1,
+      "paperPage": 12,
+      "schemePage": 8,
+      "reason": "Separate title 2 and discussion 10."
+    },
+    {
+      "address": "Q8(c)",
+      "delta": 1,
+      "paperPage": 12,
+      "schemePage": 8,
+      "reason": "Separate key message 2 and explanation 10."
+    },
+    {
+      "address": "Q10(b)",
+      "delta": 1,
+      "paperPage": 14,
+      "schemePage": 9,
+      "reason": "Separate fixed Alexander/Caesar tasks, ten marks each; retain two selected examples per leader and Caesar continuation p15."
+    },
+    {
+      "address": "Q11(a)",
+      "delta": -1,
+      "paperPage": 16,
+      "schemePage": 10,
+      "reason": "One printed choice between Y and Z; both figures and four-element routes retained."
+    },
+    {
+      "address": "Q11(b)",
+      "delta": -2,
+      "paperPage": 18,
+      "schemePage": 10,
+      "reason": "One printed choice between three prompts with same marking structure."
+    }
+  ],
+  "pageFaults": [
+    "Q2(b)/(c) are tagged 4 but printed on 5.",
+    "Q7(b)/(c) are tagged 10 but printed on 11.",
+    "Q11(a)(ii) is tagged 16 but printed on 17.",
+    "Q11(b) is tagged 16 but printed on 18."
+  ],
+  "textFaults": [
+    "Answer-space instructions are appended to Q11(b)(iii).",
+    "Q16 includes answer-space furniture, acknowledgements, source URLs, copyright notice and back-cover material."
+  ],
+  "unchangedBoundaries": [
+    "Q7(c) correctly has five independent questions; retain each stem/options.",
+    "Q9(d) correctly remains one matching task."
+  ],
+  "printedDiscrepancies": [
+    {
+      "address": "Q4(b)",
+      "schemePage": 7,
+      "reason": "Total 9 but upper band 6-10; retain both printed lines."
+    }
+  ],
+  "sharedReaderChanged": false
+}

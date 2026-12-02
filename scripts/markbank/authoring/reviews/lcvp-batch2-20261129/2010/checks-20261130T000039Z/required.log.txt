@@ -1,0 +1,68 @@
+
+ RUN  v4.1.11 /Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119
+
+ ❯ test/markBankCardPreservation.test.ts (135 tests | 3 failed) 369ms
+     × retains all 249 reviewed LCVP additions beside the unchanged original 314 identities 11ms
+     × lcvp:common retains its complete stable card set 1ms
+     × protects the complete current bank 5ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 3 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/markBankCardPreservation.test.ts > Mark Bank card preservation > retains all 249 reviewed LCVP additions beside the unchanged original 314 identities
+AssertionError: expected [ { source: 'sec', …(20) }, …(610) ] to have a length of 563 but got 611
+
+- Expected
++ Received
+
+- 563
++ 611
+
+ ❯ test/markBankCardPreservation.test.ts:3005:25
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/3]⎯
+
+ FAIL  test/markBankCardPreservation.test.ts > Mark Bank card preservation > lcvp:common retains its complete stable card set
+AssertionError: lcvp:common: card count changed: expected 362 to be 314 // Object.is equality
+
+- Expected
++ Received
+
+- 314
++ 362
+
+ ❯ test/markBankCardPreservation.test.ts:3019:58
+    3017|   it.each(decks)('%s retains its complete stable card set', (name, car…
+    3018|     const frozen = frozenIds(name, cards);
+    3019|     expect(frozen.length, `${name}: card count changed`).toBe(count);
+       |                                                          ^
+    3020|     expect(new Set(frozen).size, `${name}: duplicate frozen card IDs`)…
+    3021|     expect(new Set(cards.map((card) => card.id)).size, `${name}: dupli…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/3]⎯
+
+ FAIL  test/markBankCardPreservation.test.ts > Mark Bank card preservation > protects the complete current bank
+AssertionError: expected 29141 to be 29093 // Object.is equality
+
+- Expected
++ Received
+
+- 29093
++ 29141
+
+ ❯ test/markBankCardPreservation.test.ts:3810:12
+    3808|     expect(decks.reduce((total, [name, cards]) => (
+    3809|       total + cards.length - businessAdded(name, cards) + economicsFro…
+    3810|     ), 0)).toBe(24_087 + frenchAdditionIds.size + artNet + russianAddi…
+       |            ^
+    3811|       + appliedMathsDeferredTotal + peDeferredTotal);
+    3812|     expect(decks.reduce((total, [, cards]) => total + cards.length, 0))
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/3]⎯
+
+
+ Test Files  1 failed | 6 passed (7)
+      Tests  3 failed | 4332 passed (4335)
+   Start at  00:01:17
+   Duration  83.38s (transform 25.67s, setup 234ms, import 17.37s, tests 63.06s, environment 2.26s)
+

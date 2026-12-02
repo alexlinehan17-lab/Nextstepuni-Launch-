@@ -14,9 +14,9 @@ let consumed = false;
 /** A Topic Atlas question's practice link: the deck to open and the ids of the parts to practise. */
 export interface PracticeLink { subjectId: string; level: string; ids: string[] }
 
-export function consumeInitialPracticeLink(): PracticeLink | null {
+/** Pure during render: React may abandon that render and try again. */
+export function readInitialPracticeLink(): PracticeLink | null {
   if (consumed) return null;
-  consumed = true;
   if (getBootParam('tool') !== 'mark-bank') return null;
   const subjectId = getBootParam('mbsubject') ?? '';
   const level = getBootParam('mblevel') ?? '';
@@ -24,6 +24,13 @@ export function consumeInitialPracticeLink(): PracticeLink | null {
   // Only a subject in the single model, at a real level; MarkBank.tsx then keeps only cards its deck holds.
   if (!isModelSubject(subjectId) || !['higher', 'ordinary', 'foundation', 'common'].includes(level) || !ids.length) return null;
   return { subjectId, level, ids };
+}
+
+/** Consume only after the requested session can actually open. */
+export function consumeInitialPracticeLink(): PracticeLink | null {
+  const link = readInitialPracticeLink();
+  consumed = true;
+  return link;
 }
 
 /** Reset the once-guard: test-only. */

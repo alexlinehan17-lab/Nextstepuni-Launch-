@@ -1,0 +1,212 @@
+{
+  "readerPath": "scripts/markbank/authoring/cl_paper.py",
+  "readerSha256": "728548820a996266f2002037ff3aa00e315556c1d8b1e1ffa9e6e853c2cc87f1",
+  "readerRows": 89,
+  "readerUniqueKeys": 89,
+  "independentAsks": 105,
+  "difference": 16,
+  "changes": [
+    {
+      "address": "T2 Q(ii)(b)",
+      "delta": 1,
+      "paperPage": 2,
+      "schemePage": 9,
+      "reason": "Explicit account fifteen (5,5,5) and explanation five. Internal scene/detail points do not create extra asks."
+    },
+    {
+      "address": "T5 Q(iv)(b)",
+      "delta": 1,
+      "paperPage": 4,
+      "schemePage": 19,
+      "reason": "Both named men must be treated, at least one point each. Two responses share twenty-five; the four point awards are not assigned to a man or expanded to four asks."
+    },
+    {
+      "address": "T6 Q(iii)(b)",
+      "delta": 1,
+      "paperPage": 4,
+      "schemePage": 21,
+      "reason": "Scheme requires both practices with two five-mark points. First-reader mapping requires independent review; part a remains holistic."
+    },
+    {
+      "address": "T7 Q(i)(b)",
+      "delta": 1,
+      "paperPage": 5,
+      "schemePage": 22,
+      "reason": "Attitudes to both named commanders, with two ten-mark point awards. First-reader mapping requires independent review."
+    },
+    {
+      "address": "T8 Q(i)(a)",
+      "delta": 1,
+      "paperPage": 6,
+      "schemePage": 25,
+      "reason": "Two requested facts answered with 5+5. Source identity issue remains unresolved."
+    },
+    {
+      "address": "T8 Q(i)(c)",
+      "delta": 1,
+      "paperPage": 6,
+      "schemePage": 25,
+      "reason": "Scheme explicitly labels three scene elements at five each and decoration at five; the three scene elements form one response."
+    },
+    {
+      "address": "T8 Q(iii)(c)",
+      "delta": 2,
+      "paperPage": 6,
+      "schemePage": 26,
+      "reason": "Scheme explicitly requires roles of all three characters. Preserve whole event context and shared ten; no character assigned four. Boundary review required."
+    },
+    {
+      "address": "T8 Q(iii)(d)",
+      "delta": 1,
+      "paperPage": 6,
+      "schemePage": 26,
+      "reason": "Scheme explicitly separates artistic style (8,7) from artistic quality (8,7)."
+    },
+    {
+      "address": "T10 Q(i)(a)",
+      "delta": 4,
+      "paperPage": 8,
+      "schemePage": 30,
+      "reason": "Five fixed labels with five three-mark awards. aa is one feature; g figure/scheme mismatch remains unresolved."
+    },
+    {
+      "address": "T10 Q(i)(b)",
+      "delta": 1,
+      "paperPage": 8,
+      "schemePage": 30,
+      "reason": "Explicit description (6,6,6) and difference seven."
+    },
+    {
+      "address": "T10 Q(iii)(a)",
+      "delta": 1,
+      "paperPage": 8,
+      "schemePage": 32,
+      "reason": "Two points on the character of each man. Two responses share twenty-five; point values unassigned between men, not four asks."
+    },
+    {
+      "address": "T10 Q(iv)(c)",
+      "delta": 1,
+      "paperPage": 8,
+      "schemePage": 32,
+      "reason": "Explicit description (7,7,6) and artistic quality ten."
+    }
+  ],
+  "printedPartMarksAndPagesMatched": 89,
+  "pageFaults": [],
+  "textFaults": [
+    {
+      "key": [
+        "Topic 2(iv)",
+        null,
+        null,
+        null
+      ],
+      "text": "“...in drink, too, he now tended to barbaric excess”. (Arrian, The Campaigns of Alexander) From your reading of Arrian and Plutarch, how big a part did Alexander’s drinking play in his life? Support your answer with reference to the texts. Page 2 of 8"
+    },
+    {
+      "key": [
+        "Topic 4(iv)",
+        null,
+        "b",
+        null
+      ],
+      "text": "Comment on the behaviour of Nero during and after the Great Fire. Page 3 of 8"
+    },
+    {
+      "key": [
+        "Topic 6(iv)",
+        null,
+        null,
+        null
+      ],
+      "text": "Compare the status and role of women in the Táin with the status and role of women in either Homer’s Odyssey or Virgil’s Aeneid. Page 4 of 8"
+    },
+    {
+      "key": [
+        "Topic 7(iv)",
+        null,
+        null,
+        null
+      ],
+      "text": "Ovid’s Baucis and Philemon is both an emotional love story and a deeply moral tale. Discuss this statement with reference to the poem. Page 5 of 8"
+    },
+    {
+      "key": [
+        "Topic 8(iv)",
+        null,
+        "d",
+        null
+      ],
+      "text": "Comment on the artistic achievement of the sculptor of this statue. Page 6 of 8"
+    },
+    {
+      "key": [
+        "Topic 9(iv)",
+        null,
+        null,
+        null
+      ],
+      "text": "From your reading of Letter VII and Letter VIII, what is your opinion of Plato’s character and philosophy? Turn over Topic 10 Page 7 of 8"
+    },
+    {
+      "key": [
+        "Topic 10(iv)",
+        null,
+        "d",
+        null
+      ],
+      "text": "What other subject matter was commonly found in Roman painting? Page 8 of 8"
+    }
+  ],
+  "contextFaults": [
+    {
+      "address": "T10 Q(iv)(b)/(c)",
+      "note": "These refer to the painting identified in part a, Photograph K, but have empty reader stems. Keep the full printed question context and figure when authoring."
+    }
+  ],
+  "printedDiscrepancies": [],
+  "sourceConflicts": [
+    {
+      "address": "T8 Q(i)(a)",
+      "paperPage": 6,
+      "schemePage": 25,
+      "paperXPage": 1,
+      "note": "Scheme calls A an amphora used for carrying wine and later names the François Vase. Photo shows wide flaring mouth and curled upright handles. Preserve source answer pending independent identity/use review."
+    },
+    {
+      "address": "T8 Q(i)(b)",
+      "schemePage": 25,
+      "note": "Ergotimos and Keitias printed; either name accepted. Retain exact wording."
+    },
+    {
+      "address": "T10 Q(i)(a)",
+      "schemePage": 30,
+      "paperXPage": 5,
+      "note": "Scheme identifies g as surrounding ditch; figure g appears directed at wall and h at outer ditch. Possible g/h mismatch; preserve both, no substitute answer."
+    },
+    {
+      "address": "T7 Q(ii)(a)",
+      "paperPage": 5,
+      "schemePage": 23,
+      "note": "Thirty-five-mark rubric mislabelled (b), before actual fifteen-mark (b). Preserve paper a=35 and b=15."
+    },
+    {
+      "address": "T5 Q(ii)(a)",
+      "schemePage": 17,
+      "note": "Three developed points printed in order (8,4,8), sum twenty; preserve order."
+    }
+  ],
+  "sharedReaderChanged": false,
+  "beforeReaderLedgerHashStillMatches": true,
+  "beforeReaderNoteArchive": "READING-before-reader.md",
+  "independentBoundaryReviewRequired": [
+    "All twelve split boundaries and award mappings; three unallocated shared groups",
+    "T2 Q(iii)(a) two accounts retained as one explanation",
+    "T6 Q(i)/(iii)(a)/(iv) holistic comparisons/descriptions and retained either-work choice",
+    "T7 Q(iii)/(iv) two extracts and love/morality discussions retained under whole rubrics",
+    "T8 Q(i)(d) technique comparison and T8 Q(ii)(c) open materials slots",
+    "T10 Q(ii)(a) baths comparison without separately labelled subtotals",
+    "T10 Q(iii)(b) general portrait features kept together",
+    "All source wording/identity issues, possible g/h mismatch and figure mappings"
+  ]
+}

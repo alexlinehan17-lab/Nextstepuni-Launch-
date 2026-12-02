@@ -8,7 +8,7 @@
 
 import { describe, expect, test } from 'vitest';
 import { QUIZ_SIZE, isQuizCard, planQuiz, quizPool, quizTopicLabel, resolveQuizDeck, loadQuiz, preferShortQuestions } from '@/components/study/quiz/studyQuizPlan';
-import { loadCards } from '@/components/MarkBank/deck';
+import { SUBJECTS, builtDecks, loadCards } from '@/components/MarkBank/deck';
 import { cardsForCurriculumNode } from '@/components/MarkBank/curriculumMenu';
 import { CURRICULUM_SPECIFICATIONS, type CanonicalCurriculumSpecification } from '@/curriculumRegistry';
 import type { SecCard, SecQuestionCard } from '@/types/markBank';
@@ -109,10 +109,18 @@ describe('which questions qualify', () => {
 describe('which deck', () => {
   test('maps the session subject to Mark Bank’s deck at the student’s level', () => {
     expect(resolveQuizDeck('Mathematics', undefined, [{ subjectName: 'Mathematics', level: 'ordinary' }])).toMatchObject({ subjectId: 'maths', level: 'ordinary', deckId: 'maths-ordinary' });
-    expect(resolveQuizDeck('Mathematics', 'mathematics', [{ subjectName: 'Mathematics', level: 'foundation' }])?.level).toBe('ordinary');
+    expect(resolveQuizDeck('Mathematics', 'mathematics', [{ subjectName: 'Mathematics', level: 'foundation' }])?.level).toBe('foundation');
     expect(resolveQuizDeck('Chemistry', undefined, [])?.level).toBe('higher');
     expect(resolveQuizDeck('LCVP Link Modules', undefined, [{ subjectName: 'LCVP Link Modules', level: 'common' }])).toMatchObject({ subjectId: 'lcvp', level: 'common' });
     expect(resolveQuizDeck('Ag Science', undefined, [])?.subjectId).toBe('agricultural-science');
+  });
+
+  test('every built level remains available to a student studying that level', () => {
+    for (const { subjectId, level } of builtDecks()) {
+      const subjectName = SUBJECTS.find(subject => subject.id === subjectId)!.title;
+      expect(resolveQuizDeck(subjectName, undefined, [{ subjectName, level }]), `${subjectName}/${level}`)
+        .toMatchObject({ subjectId, level, deckId: `${subjectId}-${level}` });
+    }
   });
 
   test('a subject with no deck gets no quiz', () => {

@@ -24,6 +24,7 @@ import { createPortal } from 'react-dom';
 import type { PDFDocumentProxy } from 'pdfjs-dist';
 import type { CardSourceMaterial } from '../../types/markBank';
 import CropView from '../PaperTrail/CropView';
+import { extractQuestionText } from '../PaperTrail/questionText';
 import PdfRuler from './PdfRuler';
 import { paperStoragePath, paperUrl } from '../PaperTrail/storage';
 import { vaultPdf } from '../PaperTrail/vaultDocs';
@@ -201,12 +202,11 @@ const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
     setPageTexts([]);
     if (!pdf || !embedded) return;
     let cancelled = false;
-    Promise.all(source.pages.map(async page => {
-      const content = await (await pdf.getPage(page)).getTextContent();
-      return content.items.map(item => 'str' in item ? item.str + (item.hasEOL ? '\n' : ' ') : '').join('');
-    })).then(texts => { if (!cancelled) setPageTexts(texts); }).catch(() => {});
+    Promise.all(regions.map(async region =>
+      (await extractQuestionText(pdf, region, { fullyContained: true })).text,
+    )).then(texts => { if (!cancelled) setPageTexts(texts); }).catch(() => {});
     return () => { cancelled = true; };
-  }, [pdf, embedded, source.pages]);
+  }, [pdf, embedded, regions]);
 
   useEffect(() => {
     if (!open) return;
@@ -565,7 +565,7 @@ const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
                     failText="This page could not be rendered. Use Enlarge printed pages to retry." />
                 : <p role="status">Loading printed page…</p>}
               {pageTexts[index] && <details className="mb-printed-source-transcript">
-                <summary>Read page {page} as text</summary>
+                <summary>Read this printed content as text</summary>
                 <p style={{ whiteSpace: 'pre-wrap' }}>{pageTexts[index]}</p>
               </details>}
             </div>

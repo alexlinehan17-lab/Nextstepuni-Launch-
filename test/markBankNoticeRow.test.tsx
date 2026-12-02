@@ -1,3 +1,4 @@
+import { signalRenderedMediaReady } from './fixtures/mediaReady';
 /**
  * @license
  * SPDX-License-Identifier: Apache-2.0
@@ -81,6 +82,7 @@ const wholeResponse = card({
 const reveal = (c: SecQuestionCard) => {
   const onGrade = vi.fn<(result: SessionCardResult) => void>();
   render(<SessionScreen cards={[c]} subjectLabel="Mark Bank" onGrade={onGrade} onFinish={vi.fn()} onExit={vi.fn()} />);
+    signalRenderedMediaReady();
   fireEvent.click(screen.getByRole('button', { name: /Reveal the marking scheme/i }));
   const grade = () => {
     fireEvent.click(screen.getByRole('button', { name: 'Got it' }));
@@ -117,7 +119,7 @@ describe('a notice row with no marks is a notice', () => {
 
   test('2016 Q1(b) shape: Select all claims the printed marks and the card completes without the notice', () => {
     const { grade } = reveal(zeroMark);
-    fireEvent.click(screen.getByRole('button', { name: 'Select all — I had them all' }));
+    fireEvent.click(screen.getByRole('button', { name: /^Select (?:full marks|all — I had them all)$/ }));
     expect(screen.getByText(/You claimed 6 of 6 marks — that looks like Got it/)).toBeInTheDocument();
     expect(grade()).toEqual({ cardId: zeroMark.id, grade: 'got', marksClaimed: 6, marksAvailable: 6 });
   });
@@ -148,8 +150,8 @@ describe('a notice row with no marks is a notice', () => {
     expect(c.rows.at(-1)).toMatchObject({ unprinted: true, marks: 0 });
     const { grade } = reveal(c);
     expect(noticeButtons()).toEqual([]);
-    expect(screen.getByRole('region', { name: 'Scheme notice' })).toHaveTextContent(c.rows.at(-1)!.contextNote!);
-    fireEvent.click(screen.getByRole('button', { name: 'Select all — I had them all' }));
+    expect(screen.getByRole('region', { name: 'Scheme notice' })).toHaveTextContent(c.rows.at(-1)!.contextNote!.replace(/\s+/g, ' '));
+    fireEvent.click(screen.getByRole('button', { name: /^Select (?:full marks|all — I had them all)$/ }));
     expect(grade()).toMatchObject({ grade: 'got', marksClaimed: c.totalMarks, marksAvailable: c.totalMarks });
   });
 

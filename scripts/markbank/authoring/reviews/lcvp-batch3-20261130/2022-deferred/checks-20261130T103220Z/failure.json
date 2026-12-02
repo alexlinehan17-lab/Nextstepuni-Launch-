@@ -1,0 +1,6 @@
+{
+  "exitCode": 1,
+  "failedAt": "printed-part ledger row selection",
+  "reason": "Wrapper used nonexistent sitting field. Authoritative ledger identifies the sitting as paper: Deferred. The deferred row covers all 47 printed leaves; the independent source count covers all 48 asks.",
+  "cardsChangedForRepair": false
+}

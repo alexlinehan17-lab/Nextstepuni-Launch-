@@ -1,0 +1,5 @@
+{
+  "exception": "KeyError: sources",
+  "phase": "Existing reading-record source metadata",
+  "applicationChanged": false
+}

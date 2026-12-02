@@ -1,0 +1,83 @@
+{
+  "readerPath": "scripts/markbank/authoring/cl_paper.py",
+  "readerSha256": "728548820a996266f2002037ff3aa00e315556c1d8b1e1ffa9e6e853c2cc87f1",
+  "readerRows": 37,
+  "readerUniqueKeys": 37,
+  "independentAsks": 53,
+  "difference": 16,
+  "changes": [
+    {
+      "address": "Q1(a)",
+      "delta": 1,
+      "paperPage": 3,
+      "schemePage": 6,
+      "reason": "Temple and location, separately labelled and two marks each."
+    },
+    {
+      "address": "Q2(a)",
+      "delta": 5,
+      "paperPage": 4,
+      "schemePage": 6,
+      "reason": "Six fixed god/name cells, one mark each."
+    },
+    {
+      "address": "Q2(c)",
+      "delta": 5,
+      "paperPage": 4,
+      "schemePage": 6,
+      "reason": "Six fixed god/symbol-domain cells, one mark each."
+    },
+    {
+      "address": "Q5(a)",
+      "delta": 4,
+      "paperPage": 7,
+      "schemePage": 8,
+      "reason": "Five fixed labelled seating areas, one mark each; full diagram/key retained."
+    },
+    {
+      "address": "Q6(a)",
+      "delta": 1,
+      "paperPage": 8,
+      "schemePage": 8,
+      "reason": "Fixed Image G and H duties, one mark each."
+    },
+    {
+      "address": "Q9(a)",
+      "delta": 1,
+      "paperPage": 11,
+      "schemePage": 10,
+      "reason": "Speaker and Addressee, two marks each."
+    },
+    {
+      "address": "Q10(b)",
+      "delta": 1,
+      "paperPage": 12,
+      "schemePage": 10,
+      "reason": "Fixed Text A and Text B techniques, up to three marks each."
+    },
+    {
+      "address": "Q11(b)",
+      "delta": -2,
+      "paperPage": 15,
+      "schemePage": 13,
+      "reason": "One tragedy choice retaining three prompts and the shared marking structure."
+    }
+  ],
+  "pageFaults": [
+    "Q10(c) is tagged 12 but printed on 13.",
+    "Q11(b) is tagged 14 but printed on 15."
+  ],
+  "textFaults": [
+    "Optional answer-space wording is appended to Q11(b)(iii).",
+    "Q16(b) absorbs answer-space furniture, acknowledgements, copyright and back-cover material."
+  ],
+  "printedDiscrepancies": [
+    {
+      "address": "Q13/Q14/Q16 essay guidance",
+      "paperPage": 20,
+      "schemePage": 13,
+      "reason": "Scheme calls Questions 13 and 16 subdivided; printed a/b questions are 14 and 16. Preserve both sources."
+    }
+  ],
+  "sharedReaderChanged": false
+}

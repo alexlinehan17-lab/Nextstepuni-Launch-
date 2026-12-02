@@ -7,6 +7,7 @@ import { execFileSync } from 'node:child_process';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { paperIndex, paperEntry, deferredPaperEntry, resolvePaperFileid } from './paperIndex.mjs';
+import { appliedPaperSources } from './appliedPaperRegions.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 const reviewDir = resolve(root, 'scripts/markbank/authoring/reviewed/applied-maths');
@@ -26,7 +27,11 @@ const schemeSources = task => task.schemePages
 // Atlas rows and answer maps onto the committed June output, which it leaves exactly as it is (the June ledgers'
 // card-correction guard reads hashes of deck blocks that later deck builds have since re-emitted).
 const DEFERRED_ONLY = process.argv.includes('--deferred');
-for (const filename of readdirSync(reviewDir).filter(name => name.endsWith('.json')).sort()) {
+// Match the existing June build followed by --deferred: a full regeneration
+// keeps that published order as well as each sitting's independent identities.
+const reviewFiles = readdirSync(reviewDir).filter(name => name.endsWith('.json')).sort((a, b) =>
+  Number(a.includes('-deferred')) - Number(b.includes('-deferred')) || a.localeCompare(b));
+for (const filename of reviewFiles) {
   const review = JSON.parse(readFileSync(resolve(reviewDir, filename)));
   if (DEFERRED_ONLY && review.sitting !== 'deferred') continue;
   // A deferred sitting's ledger ("sitting": "deferred") is its own edition: ids am-<year>-<lvl>-deferred-…, its paper
@@ -97,6 +102,7 @@ print(json.dumps(sorted(set(clipped))))
     const questions = new Map();
     for (const task of paper.tasks) {
       const id = `am-${prefix}-${task.idSuffix}`;
+      appliedPaperSources(task, id); // Validate any inspected multi-panel route before emitting the card.
       if (reservedAliasIds.has(id)) throw new Error(`${prefix}: task revives a redirected progress ID ${id}`);
       if (originalBlocks.has(id) && !correctionIds.has(id))
         throw new Error(`${prefix}: unaudited correction of shipped card ${id}`);
@@ -153,13 +159,12 @@ print(json.dumps(sorted(set(clipped))))
       const pages = [...new Set(tasks.flatMap(task => task.paperPages))].sort((a, b) => a - b);
       const paperRegions = new Map();
       for (const task of tasks) {
-        task.paperPages.forEach((page, index) => {
-          const rect = task.paperRegions?.[index] ?? [0.05, 0.065, 0.96, 0.92];
+        for (const { page, region: rect } of appliedPaperSources(task, `am-${prefix}-${task.idSuffix}`)) {
           const previous = paperRegions.get(page);
           paperRegions.set(page, previous
             ? [Math.min(previous[0], rect[0]), Math.min(previous[1], rect[1]), Math.max(previous[2], rect[2]), Math.max(previous[3], rect[3])]
             : rect);
-        });
+        }
       }
       const schemeRegions = new Map();
       for (const task of tasks) {
@@ -232,7 +237,8 @@ for (const filename of !DEFERRED_ONLY && existsSync(translatedDir) ? readdirSync
     if (JSON.stringify(validation.selections) !== JSON.stringify(paper.selectionDirectives.map(({ page, text }) => ({ page, text })))
       || paper.selectionDirectives.some(item => !item.classification || !item.reason))
       throw new Error(`${prefix}: unclassified or stale Irish selection directive`);
-    const canonicalCards = cards.filter(card => card.year === review.year && card.level === paper.level);
+    const canonicalCards = cards.filter(card => card.year === review.year && card.level === paper.level
+      && !card.id.startsWith(`am-${review.year}-${short}-deferred-`));
     const mappedIds = paper.questions.flatMap(question => question.canonicalTaskIds);
     if (canonicalCards.length !== paper.practiceTaskCount || new Set(mappedIds).size !== mappedIds.length
       || JSON.stringify([...mappedIds].sort()) !== JSON.stringify(canonicalCards.map(card => card.id).sort()))
@@ -279,6 +285,9 @@ if (DEFERRED_ONLY) {
   cards.unshift(...june);
   questionMappings.unshift(...juneRows);
 }
+// Keep the published June English/Irish rows followed by the deferred rows,
+// matching the existing June build then --deferred sequence.
+questionMappings.sort((a, b) => Number(a.fileid.endsWith('-deferred.pdf')) - Number(b.fileid.endsWith('-deferred.pdf')));
 if (new Set(cards.map(card => card.id)).size !== cards.length) throw new Error('Duplicate task ID');
 writeFileSync(REVIEWED_PATH, JSON.stringify(cards, null, 2) + '\n');
 writeFileSync(QUESTIONS_PATH, JSON.stringify(questionMappings, null, 2) + '\n');

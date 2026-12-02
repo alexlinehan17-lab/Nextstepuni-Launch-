@@ -1,3 +1,9 @@
+import { LCVP_OLDER_ADDED_IDS } from './fixtures/lcvpOlderReviewed';
+import { LCVP_APPROVED_ADDED_IDS } from './fixtures/lcvpApprovedAdded';
+import { LCVP_DEFERRED_ADDED_IDS } from './fixtures/lcvpDeferredReviewed';
+import { LCVP_BATCH4_ADDED_IDS } from './fixtures/lcvpBatch4Added';
+import { LCVP_BATCH5_ADDED_IDS } from './fixtures/lcvpBatch5Added';
+import { LCVP_BATCH6_ADDED_IDS } from './fixtures/lcvpBatch6Added';
 import mathsLaunchBaseline from '../scripts/markbank/mathematics/launch-baseline.json';
 import mathsLaunchReview from '../scripts/markbank/mathematics/launch-reconciliation.json';
 import mathsChoicePolicy from '../scripts/markbank/mathematics/choice-policy.json';
@@ -1659,6 +1665,14 @@ const ITALIAN_ADDED_READING = new Set(['it-2025-hl-a-3-b', 'it-2024-hl-b2b-1-a',
 const isItalianAdded = (id: string) => /^it-(?:201\d|2020|2026)-/.test(id)
   || /^it-202[1-5]-(?:hl|ol)-(?:la|lb\d|c|b3[ab])-/.test(id)
   || ITALIAN_ADDED_READING.has(id);
+/* Arabic (Arabic lane, from 2026-11-29): every new card is an addition on top of
+ * the 250 frozen 2021-2025 cards (Q1-4 and the grammar Q10-14), never a
+ * replacement. New sittings (2010-2020, 2026) are added whole; in 2021-2025 the
+ * additions are the grid asks those cards left out: Q5, Q6, the literature
+ * alternatives Q7-9 (a)-(c) and the composition Q15. Pinned per level, count and
+ * id hash, beside the frozen set (arabicAdditions below). */
+const isArabicAdded = (id: string) => /^ara-(?:201\d|2020|2026)-/.test(id)
+  || /^ara-202[1-5]-(?:hl|ol)-q(?:5|6|[789]-[a-c]|15)$/.test(id);
 /* Design & Communication Graphics (the 2010-2018 lane, from 2026-11-05):
  * every 2010-2018 card is an addition on top of the frozen 2019-2026 set,
  * never a replacement -- those sittings had no card at all before. So is
@@ -2879,7 +2893,7 @@ const japaneseAliasIds = Object.keys(japaneseAliases);
 // 2010 Ordinary adds61 independently censused whole tasks; original600 identities/hashes and391 aliases stay frozen.
 const japaneseAdditionIds = new Set([japanese2010OrdinaryCensus, japanese2010HigherCensus, japanese2011OrdinaryCensus, japanese2011HigherCensus, japanese2012OrdinaryCensus, japanese2012HigherCensus, japanese2013OrdinaryCensus, japanese2013HigherCensus, japanese2014OrdinaryCensus, japanese2014HigherCensus, japanese2015OrdinaryCensus, japanese2015HigherCensus, japanese2016OrdinaryCensus, japanese2016HigherCensus, japanese2017OrdinaryCensus, japanese2017HigherCensus, japanese2018OrdinaryCensus, japanese2018HigherCensus, japanese2019OrdinaryCensus, japanese2019HigherCensus, japanese2020HigherCensus, japanese2021OrdinaryCensus, japanese2021HigherCensus, japanese2022OrdinaryCensus, japanese2022HigherCensus, japanese2026HigherCensus, japanese2026OrdinaryCensus, japanese2025HigherCensus, japanese2025OrdinaryCensus, japanese2024HigherCensus, japanese2024OrdinaryCensus, japanese2023HigherCensus, japanese2023OrdinaryCensus].flatMap(census => census.tasks.map(task =>
   `ja-${census.year}-${census.level}-${task.key.filter(part => part !== null).join('-').toLowerCase()}`)).filter(id => !japaneseLiteralIds.has(id)));
-const lcvpAdditionIds = new Set<string>([...LCVP_2014_ADDED_IDS, ...LCVP_2015_ADDED_IDS, ...LCVP_2016_ADDED_IDS, ...LCVP_2017_ADDED_IDS, ...LCVP_2018_ADDED_IDS, ...LCVP_2019_ADDED_IDS, ...LCVP_2020_ADDED_IDS, ...LCVP_2021_ADDED_IDS, ...LCVP_2022_ADDED_IDS, ...LCVP_2023_ADDED_IDS, ...LCVP_2024_ADDED_IDS, ...LCVP_2025_ADDED_IDS, ...LCVP_2026_ADDED_IDS]);
+const lcvpAdditionIds = new Set<string>([...LCVP_OLDER_ADDED_IDS, ...LCVP_2014_ADDED_IDS, ...LCVP_2015_ADDED_IDS, ...LCVP_2016_ADDED_IDS, ...LCVP_2017_ADDED_IDS, ...LCVP_2018_ADDED_IDS, ...LCVP_2019_ADDED_IDS, ...LCVP_2020_ADDED_IDS, ...LCVP_2021_ADDED_IDS, ...LCVP_2022_ADDED_IDS, ...LCVP_2023_ADDED_IDS, ...LCVP_2024_ADDED_IDS, ...LCVP_2025_ADDED_IDS, ...LCVP_2026_ADDED_IDS, ...LCVP_APPROVED_ADDED_IDS, ...LCVP_DEFERRED_ADDED_IDS, ...LCVP_BATCH4_ADDED_IDS, ...LCVP_BATCH5_ADDED_IDS, ...LCVP_BATCH6_ADDED_IDS]);
 /* Review pack 1 prototypes (treatments lane, 18 Nov 2026), counted on top of
  * the frozen bank as the History essays are: Latin 2023 Higher Q2's four
  * unseen passages, carded with the translation panel, and the 21 asks of
@@ -2917,6 +2931,7 @@ const frozenIds = (name: string, cards: readonly { id: string }[]) => {
   if (name.startsWith('applied-maths:')) return ids.filter(id => !isAppliedMathsDeferred(id));
   if (name.startsWith('dcg:')) return ids.filter(id => !isDcgAdded(id));
   if (name.startsWith('italian:')) return ids.filter(id => !isItalianAdded(id));
+  if (name.startsWith('arabic:')) return ids.filter(id => !isArabicAdded(id));
   if (name.startsWith('home-economics:')) return [...ids.filter(id => !homeEconomicsAdditionIds.has(id)), ...homeEconomicsAliasIds.filter(id => id.includes(name.endsWith(':higher') ? '-hl-' : '-ol-'))];
   if (name.startsWith('economics:')) {
     const level = name.endsWith(':higher') ? '-hl-' : '-ol-';
@@ -3002,6 +3017,10 @@ const italianAdditions = {
   higher: [ITALIAN_HIGHER, 973, 'f120fad8b5c9e3f0aa1b0c5ecad3628a93b8b4f54be3e90ed8accf4f6fb07452'],
   ordinary: [ITALIAN_ORDINARY, 858, '4a2020f09110a27759f86c3ed29234e369a879fb0411a57ff67bd7f98dfd46ea'],
 } as const;
+const arabicAdditions = {
+  higher: [ARABIC_HIGHER, 61, '98e64c3729ff5e689dabaf810890ff28bfd3f9afcaf060f3bee5fd14b5a6763b'],
+  ordinary: [ARABIC_ORDINARY, 61, '148e2aa5795b487bc01876e9202abc34e2241c92a495ba426a6e9160f189f5cf'],
+} as const;
 const dcgAdditions = {
   higher: [DCG_HIGHER, 460, 'f3f80dccc2dbf842c64db715d43b83169290d4cb7315d9eb2087ad8b29c0a4c1'],
   ordinary: [DCG_ORDINARY, 279, '3c74ae028f53f1678bd4ba6792c99a55c47f0e34116f4e99401a73d377d1a18a'],
@@ -3012,11 +3031,11 @@ const peAdditions = {
 } as const;
 
 describe('Mark Bank card preservation', () => {
-  it('retains all 249 reviewed LCVP additions beside the unchanged original 314 identities', () => {
+  it('retains the exact reviewed LCVP union beside the original 314 identities', () => {
     const added = LCVP_COMMON.filter(card => lcvpAdditionIds.has(card.id));
-    expect(added.map(card => card.id).sort()).toEqual([...LCVP_2014_ADDED_IDS, ...LCVP_2015_ADDED_IDS, ...LCVP_2016_ADDED_IDS, ...LCVP_2017_ADDED_IDS, ...LCVP_2018_ADDED_IDS, ...LCVP_2019_ADDED_IDS, ...LCVP_2020_ADDED_IDS, ...LCVP_2021_ADDED_IDS, ...LCVP_2022_ADDED_IDS, ...LCVP_2023_ADDED_IDS, ...LCVP_2024_ADDED_IDS, ...LCVP_2025_ADDED_IDS, ...LCVP_2026_ADDED_IDS].sort());
-    expect(lcvpAdditionIds.size).toBe(249);
-    expect(LCVP_COMMON).toHaveLength(563);
+    expect(added.map(card => card.id).sort()).toEqual([...lcvpAdditionIds].sort());
+    expect(lcvpAdditionIds.size).toBe(591);
+    expect(LCVP_COMMON).toHaveLength(905);
   });
   it('retains reviewed Russian additions beside the original frozen identities', () => {
     const additions = [...RUSSIAN_HIGHER, ...RUSSIAN_ORDINARY].filter(card => !russianFrozen.has(card.id));
@@ -3142,6 +3161,20 @@ describe('Mark Bank card preservation', () => {
     // asks; 2015 Ordinary added whole, 62 cards for its 62 asks; 2014 Higher
     // added whole, 68 cards for its 68 asks.
     const additions = cards.map(card => card.id).filter(isItalianAdded);
+    expect(additions).toHaveLength(count);
+    expect(additions.filter(id => id in CARD_ID_ALIASES)).toEqual([]);
+    expect(idHash(additions)).toBe(hash);
+  });
+
+  it.each(Object.entries(arabicAdditions))('pins the Arabic %s additions beside the frozen set', (_, [cards, count, hash]) => {
+    // Added sitting by sitting, newest first, one card per printed ask the census
+    // reads (reconcile.py arabic), a printed choice one card: 2026 Higher added
+    // whole, 37 cards for its 37 asks (the composition's six titles are one card);
+    // 2026 Ordinary added whole, 37 cards for its 37 asks; 2025 Higher 12 cards for
+    // the 12 grid asks its 25 live cards left out (Q5, Q6, Q7-9's nine alternatives, Q15);
+    // 2025 Ordinary 12 cards for the 12 its 25 live cards left out; 2024 Higher 12 for
+    // the 12 its 25 live cards left out; 2024 Ordinary adds its twelve recovered grid drafts.
+    const additions = cards.map(card => card.id).filter(isArabicAdded);
     expect(additions).toHaveLength(count);
     expect(additions.filter(id => id in CARD_ID_ALIASES)).toEqual([]);
     expect(idHash(additions)).toBe(hash);
@@ -3799,9 +3832,11 @@ describe('Mark Bank card preservation', () => {
         : name.startsWith('dcg:') ? cards.filter(card => isDcgAdded(card.id)).length
         : name === 'latin:higher' || name === 'ancient-greek:ordinary' ? cards.filter(card => treatmentAdditionIds.has(card.id)).length
         : name.startsWith('italian:') ? cards.filter(card => isItalianAdded(card.id)).length
+        : name.startsWith('arabic:') ? cards.filter(card => isArabicAdded(card.id)).length
         // The small languages (Claude queue 5): sl_additions.json, on top of each frozen deck.
         : name.split(':')[0] in smallLanguageAdditions ? cards.filter(card => smallLanguageAddedIds.has(card.id)).length : 0;
     const italianAddedCount = [...ITALIAN_HIGHER, ...ITALIAN_ORDINARY].filter(card => isItalianAdded(card.id)).length;
+    const arabicAddedCount = [...ARABIC_HIGHER, ...ARABIC_ORDINARY].filter(card => isArabicAdded(card.id)).length;
     const technologyAddedCount = [...TECHNOLOGY_HIGHER, ...TECHNOLOGY_ORDINARY]
       .filter(card => isTechnologyAdded(card.id)).length;
     const dcgAddedCount = [...DCG_HIGHER, ...DCG_ORDINARY].filter(card => isDcgAdded(card.id)).length;
@@ -3843,6 +3878,8 @@ describe('Mark Bank card preservation', () => {
         + treatmentAdditionIds.size
         // Italian (classics-italian lane): every card on top of the frozen 350.
         + italianAddedCount
+        // Arabic (Arabic lane): every card on top of the frozen 250.
+        + arabicAddedCount
         // Polish, Portuguese and Lithuanian additions (languages-q3 lane).
         + polishAddedTotal + portugueseAddedTotal + lithuanianAddedTotal
         // Accounting's and Applied Mathematics' carded deferred sittings (deferred lane), on top of their frozen decks.

@@ -982,6 +982,8 @@ def content_hash(subject):
             h.update(open(os.path.join(DECKS, subject, name), 'rb').read())
         if os.path.exists(os.path.join(DECKS, subject, 'deferred-authored.json')):
             h.update(open(os.path.join(DECKS, subject, 'deferred-authored.json'), 'rb').read())
+        if os.path.exists(os.path.join(DECKS, subject, 'image-answers.json')):
+            h.update(open(os.path.join(DECKS, subject, 'image-answers.json'), 'rb').read())
     if subject == 'french':
         # answers.ts cuts the lifted answer lines into rows at load.
         for name in ('writing.ts', 'writing.json', 'reading.ts', 'reading.json', 'cloze.ts', 'cloze.json', 'listening.ts', 'listening.json', 'answers.ts'):

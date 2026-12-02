@@ -6,7 +6,6 @@ import { isQuizCard, quizPool } from '../components/study/quiz/studyQuizPlan';
 import { isRubricCard } from '../types/markBank';
 
 const sources = [
-  { suffix: 'b2a', marks: 6, knownGuidance: /If not linked; mark both and disallow the lower mark/ },
   { suffix: 'c3d', marks: 9, knownGuidance: /4 @ 2m \(0\/2\)/ },
 ] as const;
 
@@ -20,10 +19,11 @@ function sourceCard(suffix: string) {
 
 afterEach(cleanup);
 
-describe('LCVP 2016 unresolved whole tasks in actual Session and quiz flows', () => {
-  it('retains both printed totals while excluding the tasks from numeric quizzes', () => {
+// This reproduces the remaining shared R3 fault; passing does not mean it is repaired.
+describe('LCVP 2016 remaining shared confidence-only fault', () => {
+  it('retains the printed evaluation total but still excludes it from numeric quizzes', () => {
     const cards = sources.map(({ suffix }) => sourceCard(suffix));
-    expect(cards.map(card => card.totalMarks)).toEqual([6, 9]);
+    expect(cards.map(card => card.totalMarks)).toEqual([9]);
     expect(cards.every(card => !isQuizCard(card))).toBe(true);
     expect(quizPool(cards, cards.flatMap(card => [card.topicId, ...(card.additionalTopicIds ?? [])]))).toEqual([]);
   });
@@ -48,4 +48,28 @@ describe('LCVP 2016 unresolved whole tasks in actual Session and quiz flows', ()
       }));
     },
   );
+});
+
+describe('LCVP 2016 approved stakeholder split', () => {
+  it.each([
+    { suffix: 'b2a', marks: 2, paperLayout: false },
+    { suffix: 'b2a', marks: 2, paperLayout: true },
+    { suffix: 'b2aii', marks: 4, paperLayout: false },
+    { suffix: 'b2aii', marks: 4, paperLayout: true },
+  ])('records the printed $marks marks for $suffix in paper layout=$paperLayout', async ({ suffix, marks, paperLayout }) => {
+    const card = CARDS.find(c => c.id === `lcvp-2016-cl-${suffix}`)!;
+    expect(card.totalMarks).toBe(marks);
+    expect(isQuizCard(card)).toBe(true);
+    const onGrade = vi.fn();
+    render(<SessionScreen paperLayout={paperLayout} cards={[card]} subjectLabel="LCVP Link Modules"
+      onGrade={onGrade} onFinish={vi.fn()} onExit={vi.fn()} />);
+    expect(screen.queryByText(/^Confidence review/)).not.toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Reveal the marking scheme' }));
+    await waitFor(() => expect(screen.getAllByText(/If not linked; mark both and disallow the lower mark/)[0]).toBeVisible());
+    fireEvent.click(screen.getByRole('button', { name: 'Select all — I had them all' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Got it' }));
+    expect(onGrade).toHaveBeenCalledWith(expect.objectContaining({
+      cardId: card.id, grade: 'got', marksClaimed: marks, marksAvailable: marks,
+    }));
+  });
 });

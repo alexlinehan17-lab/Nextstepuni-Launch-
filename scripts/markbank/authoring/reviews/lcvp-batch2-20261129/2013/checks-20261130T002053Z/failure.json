@@ -1,0 +1,12 @@
+{
+  "recoveredAt": "2026-11-30 09:42 UTC",
+  "session": 56048,
+  "sessionAvailable": false,
+  "result": "4341 passed, 3 timed out during the overnight sleep; no assertion mismatch reported",
+  "tests": [
+    "every marking point appears in its own scheme",
+    "marks reconcile against the printed tariff",
+    "hosted/2024/LC098GLP014EV.pdf.json conforms to PaperAnswerMap and stays in-band"
+  ],
+  "next": "Repeat unchanged checks on AC via heavy.sh; preserve original failure log."
+}

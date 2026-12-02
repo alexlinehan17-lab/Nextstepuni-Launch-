@@ -1,0 +1,5 @@
+Link Modules 2022 deferred: 48/48 independently counted asks have source-bound cards and settled filings. All 563 earlier runtime cards are byte-identical. Original paper/scheme hashes and complete recorded readings were rechecked. All 18 deferred Atlas questions have exactly their source asks, under the filed headings; the June booklet is separate. Source, generation, preservation, card lint, reconciliation and required application checks pass. Every other subject is preserved.
+
+This branch covers 553/905 source asks, with 352 open. It starts from main independently of #455; these figures must not be added to that PR's overlapping coverage. This is not merged or live coverage. Shared scoring and visible navigation still require their separate repairs/verification.
+
+Media: 2022 deferred recording identity remains unverified with the audio owner. No recording was downloaded, no playback success claimed, and no unpublished-recording claim made. This sitting is not media-complete. Original wrapper failures, if any, remain beside the final checks.

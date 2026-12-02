@@ -9,12 +9,13 @@ const sources = JSON.parse(readFileSync(`${__dirname}/../scripts/markbank/author
 const sourceCard=()=>{const c=REVIEWED_CARDS.find(c=>c.id==='ru-2012-hl-c1-2-ii');if(!c||isRubricCard(c))throw new Error('Missing complete confidence task');return c;};
 afterEach(cleanup);
 describe('Russian 2012 compulsory-feeling allocation conflict',()=>{
-  it('preserves the complete two-detail task and all published guidance without numeric allocation',()=>{
+  it('preserves the complete two-detail task, printed whole-response total and source conflict without inventing per-detail marks',()=>{
     const c=sourceCard();expect(c.questionText).toContain('Give two details. (Section 2)');
     expect(c.totalMarks).toBe(6);expect(c.tariffModel).toEqual({kind:'questionTotal'});expect(c.rows).toHaveLength(1);
     expect(c.rows[0].marks).toBeNull();
     for(const text of ['COMPULSORY:','she is sad / unhappy / not happy','2 x 2 = 6','assign two marks:','assign one mark:','no marks: bitter'])expect(c.rows[0].verbatim).toContain(text);
-    expect(c.rows[0].contextNote).toContain('not an agreed scoring maximum');expect(c.rows[0].contextNote).toContain('Do not infer a third requested detail');
+    expect(c.rows[0].contextNote).toMatch(/Assess the complete response out of the scheme’s printed\s*6 marks/);
+    expect(c.rows[0].contextNote).toContain('Do not infer a third requested detail or separate marks for the compulsory response');
     expect(c.answerLanguageRule).toBeUndefined();expect(showsRowMarks(c)).toBe(false);
     expect(marksClaimed(c,{},{})).toBe(0);
     expect(marksClaimed(c,{'published-guidance':'yes'},{})).toBe(0);

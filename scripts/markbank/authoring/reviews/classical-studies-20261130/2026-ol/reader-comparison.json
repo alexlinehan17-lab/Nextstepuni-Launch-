@@ -1,0 +1,111 @@
+{
+  "readerPath": "scripts/markbank/authoring/cl_paper.py",
+  "readerSha256": "728548820a996266f2002037ff3aa00e315556c1d8b1e1ffa9e6e853c2cc87f1",
+  "readerRows": 45,
+  "readerUniqueKeys": 44,
+  "coordinatorCensusLeaves": 44,
+  "independentAsks": 41,
+  "differenceFromRawReader": -4,
+  "differenceFromCoordinatorCensus": -3,
+  "changes": [
+    {
+      "address": "Q3(a)",
+      "delta": 2,
+      "reason": "Three different labelled fact requests with two marks each: name, domain, symbol.",
+      "paperPage": 5,
+      "schemePage": 8
+    },
+    {
+      "address": "Q4(b)",
+      "delta": -2,
+      "reason": "One true/false grid under CARD-STANDARD 10c; three rows retained.",
+      "paperPage": 6,
+      "schemePage": 8
+    },
+    {
+      "address": "Q9(b)",
+      "delta": -1,
+      "reason": "One printed choice; both alternatives about treatment of conquered peoples retained.",
+      "paperPage": 11,
+      "schemePage": 10
+    },
+    {
+      "address": "Q11(b)",
+      "delta": -2,
+      "reason": "One printed choice retaining all three epic character questions.",
+      "paperPage": 16,
+      "schemePage": 11
+    },
+    {
+      "address": "Q9(b)(i) duplicate",
+      "delta": -1,
+      "reason": "The direction Answer (i) or (ii) creates a spurious extra row whose text is only or (ii).",
+      "paperPage": 11
+    }
+  ],
+  "readerFigurePages": {
+    "1": [
+      1
+    ],
+    "2": [
+      2
+    ],
+    "3": [
+      3
+    ],
+    "4": [
+      4
+    ],
+    "5": [
+      5
+    ],
+    "6": [
+      5
+    ],
+    "7": [
+      6
+    ],
+    "8": [
+      7
+    ],
+    "9": [
+      8
+    ]
+  },
+  "independentFigurePages": {
+    "1": [
+      1
+    ],
+    "2": [
+      2
+    ],
+    "3": [
+      3
+    ],
+    "4": [
+      4
+    ],
+    "5": [
+      5
+    ],
+    "6": [
+      5
+    ],
+    "7": [
+      6
+    ],
+    "8": [
+      7
+    ],
+    "9": [
+      8,
+      9
+    ]
+  },
+  "missingFigurePages": {
+    "9": [
+      9
+    ]
+  },
+  "sharedReaderChanged": false
+}

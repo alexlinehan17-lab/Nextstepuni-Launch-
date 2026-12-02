@@ -1454,7 +1454,7 @@
             "kind": "criterion",
             "verbatim": "How proposed space is to link with rear garden",
             "marks": 6,
-            "contextNote": "Such as: double, folding or sliding doors for easy access outside; floor-to-ceiling windows to capture views of the garden; a paved patio with wide-opening doors for seating and access, extending the space into the garden.",
+            "contextNote": "• double doors to outside\n• folding doors for ease of access to outside\n• sliding doors for ease of access to outside\n• floor to ceiling windows to capture views of outside\n• patio to allow for seating and access to outside.",
             "permittedMarks": [
               0,
               1,
@@ -1815,7 +1815,7 @@
             "kind": "criterion",
             "verbatim": "How proposed space is to link with rear garden",
             "marks": 6,
-            "contextNote": "Such as: double, folding or sliding doors for easy access outside; floor-to-ceiling windows to capture views of the garden; a paved patio with wide-opening doors for seating and access, extending the space into the garden.",
+            "contextNote": "• double doors to outside\n• folding doors for ease of access to outside\n• sliding doors for ease of access to outside\n• floor to ceiling windows to capture views of outside\n• patio to allow for seating and access to outside.",
             "permittedMarks": [
               0,
               1,
@@ -9715,6 +9715,18 @@
       "supersededSha256": [
         "e1698ed41a9603397e9981f3a1004d42aebc188446af48d4f81d489dcf88770c"
       ]
+    },
+    {
+      "cardId": "cons-2015-hl-q3-b",
+      "priorSha256": "c97a61534ded640053320b2c485b412c8786cd8e6efb15084bd4b1c13f620f22",
+      "correctedSha256": "72aadbd267b8370369ed00b8728b15a30c682a1c9370006c8fb665daf4b88521",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2015-hl-q3-complete",
+      "priorSha256": "19fb70676253e183e7048ca6ef07bdf4975bcb03b9e10de897dcd05e3ad04bf1",
+      "correctedSha256": "647724400404cde91dde05a8413deb7306dc9eb42704d90ca6e1d6230dabd3cd",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
     }
   ]
 }

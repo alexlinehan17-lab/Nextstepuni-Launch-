@@ -51,10 +51,15 @@ const MathematicsScalePanel: React.FC<{
   onComponentSelect?: (id: string, marks: number) => void;
 }> = ({ card, selected, onSelect, componentScores = {}, onComponentSelect }) => {
   const scale = card.mathematicsScale;
+  const schemeRegions = scale.schemeRegions && [
+    ...scale.schemeRegions,
+    ...scale.generalNotesPages.filter(page => !scale.schemePages.includes(page))
+      .map(page => ({ p: page, r: [0, 0, 1, 1] as [number, number, number, number] })),
+  ];
   const printedSolution = !card.figure?.solution && <SourceMaterialReader embedded
     subjectId={card.subjectId} year={card.year} paperFileid={scale.schemeFileid}
     source={{ kind: 'source-scheme', documentKind: 'scheme', label: 'SEC WORKED SOLUTION',
-      title: 'Worked solution and task marking notes', pages: scale.schemePages,
+      title: 'Worked solution and task marking notes', pages: scale.schemePages, regions: scale.schemeRegions,
       sourceFileid: scale.schemeFileid, attribution: card.schemeCitation,
       presentationNote: 'The original task solution and credit notes. General marking rules remain in the reader below.' }} />;
   if (scale.methods) return <section className="mb-maths-scale" aria-label="SEC step marks and deductions">
@@ -62,7 +67,7 @@ const MathematicsScalePanel: React.FC<{
     {printedSolution}
     <SourceMaterialReader subjectId={card.subjectId} year={card.year} paperFileid={card.paperFileid ?? scale.schemeFileid}
       source={{kind: 'source-scheme', documentKind: 'scheme', label: 'SEC STEP MARKS', title: 'Worked solution and marking notes',
-        pages: [...new Set([...scale.schemePages, ...scale.generalNotesPages])], sourceFileid: scale.schemeFileid,
+        pages: [...new Set([...scale.schemePages, ...scale.generalNotesPages])], regions: schemeRegions, sourceFileid: scale.schemeFileid,
         attribution: card.schemeCitation, presentationNote: 'The complete official methods, step allocations and deductions, followed by the general marking rules.'}} />
     <MathematicsDeductionsPanel cardId={card.id} methods={scale.methods} totalMarks={card.totalMarks}
       markingNote={scale.markingNote} scores={componentScores} onSelect={onComponentSelect} />
@@ -83,6 +88,7 @@ const MathematicsScalePanel: React.FC<{
           kind: 'source-scheme', documentKind: 'scheme',
           label: componentMode ? 'SEC COMPONENT SCALES' : `SEC SCALE ${scale.code}`, title: 'Worked solution and marking notes',
           pages: [...new Set([...scale.schemePages, ...scale.generalNotesPages])],
+          regions: schemeRegions,
           sourceFileid: scale.schemeFileid, attribution: card.schemeCitation,
           presentationNote: 'The task-specific solution and credit notes come first, followed by the general marking rules.',
         }}

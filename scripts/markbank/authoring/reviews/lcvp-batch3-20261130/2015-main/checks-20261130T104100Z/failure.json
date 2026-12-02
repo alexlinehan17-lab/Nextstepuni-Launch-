@@ -1,0 +1,5 @@
+{
+  "exitCode": 1,
+  "failedAt": "source ask sitting comparison",
+  "reason": "Wrapper compared all 47 source asks against the four new cards, rather than the full sourceAsks field. All 47 are covered; no card changed."
+}
