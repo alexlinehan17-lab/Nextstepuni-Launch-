@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-02T13:47:42.878698+00:00",
+  "failedRun": 46893915246,
+  "failedHead": "75f79bde4267591be345be67aee06d06bc3eb52e",
+  "actualImagesInspected": [
+    "failure.png",
+    "clas-2010-hl-t8iiic-1280-light-other-answers-selected.png",
+    "clas-2010-hl-t8iiic-1280-light-answer.png"
+  ],
+  "finding": "First3cases/all readers pass; fourth source readers/5,10,15other-answer scoring/cap assertions pass, then tall selected-element screenshot shows library and following locator times out. No browser errors or production writes.",
+  "hypothesis": "Temporary tall iframe capture viewport resize may remount responsive route; not established as application cause.",
+  "retry": "Capture actual selected/mixed viewports and assert practice remains mounted, retaining every scoring/cap assertion. Add readonly click trace on failure.",
+  "sourceAndAppFilesChanged": false,
+  "visualAcceptance": false
+}

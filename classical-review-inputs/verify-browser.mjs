@@ -43,6 +43,11 @@ try {
   });
   await page.addInitScript(() => {
     if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) return;
+    window.__classicalClicks = [];
+    document.addEventListener('click', event => {
+      const button = event.target?.closest?.('button');
+      if (button) window.__classicalClicks.push({ label: button.getAttribute('aria-label') || button.textContent, x: event.clientX, y: event.clientY });
+    }, true);
     localStorage.setItem('nextstepuni:demo-progress:v1', JSON.stringify({ subjectProfile: {
       yearGroup: '6th', curriculumLevel: 'senior', examStartDate: '2027-06-09', restDays: ['Sunday'], defaultBlockDuration: 45,
       createdAt: '2026-01-01T00:00:00Z', updatedAt: '2026-12-01T00:00:00Z',
@@ -413,12 +418,18 @@ try {
       }
       assert.equal(score, card.totalMarks);
       assert.ok(await all.first().isDisabled(), `${name}: examples share the same cap`);
-      await scheme.screenshot({ path: resolve(output, `${name}-other-answers-selected.png`), animations: 'disabled' });
+      // Capture the real viewport: a tall iframe-element screenshot temporarily
+      // resizes the page and can remount its responsive route during capture.
+      await all.last().scrollIntoViewIfNeeded();
+      await page.screenshot({ path: resolve(output, `${name}-other-answers-selected.png`), animations: 'disabled' });
+      assert.ok(await pane.isVisible(), `${name}: practice remains mounted after selected viewport capture`);
       await other(1).click();
       assert.ok(await all.first().isEnabled());
       await all.first().click();
       assert.ok((await frame.locator('#mark-bank-grade-guidance').innerText()).includes(`You claimed ${card.totalMarks} of ${card.totalMarks} marks`));
-      await scheme.screenshot({ path: resolve(output, `${name}-mixed-answers-selected.png`), animations: 'disabled' });
+      await all.first().scrollIntoViewIfNeeded();
+      await page.screenshot({ path: resolve(output, `${name}-mixed-answers-selected.png`), animations: 'disabled' });
+      assert.ok(await pane.isVisible(), `${name}: practice remains mounted after mixed viewport capture`);
       assessmentChecks.push({ openAnswers: row.id, otherAnswerScores: stages, sharedCapAndReplacement: true });
     }
 
@@ -451,7 +462,10 @@ try {
   assert.deepEqual(errors, [], 'No uncaught browser errors');
 } catch (error) {
   errors.push(error.stack);
-  if (page) await page.screenshot({ path: resolve(output, 'failure.png'), animations: 'disabled' });
+  if (page) {
+    await writeFile(resolve(output, 'failure-clicks.json'), JSON.stringify(await Promise.all(page.frames().map(async frame => ({ url: frame.url(), clicks: await frame.evaluate(() => window.__classicalClicks ?? []).catch(() => []) }))), null, 2));
+    await page.screenshot({ path: resolve(output, 'failure.png'), animations: 'disabled' });
+  }
   throw error;
 } finally {
   await writeFile(resolve(output, 'results.json'), JSON.stringify({ batch, expected: cases.length * 4, results, errors, writes }, null, 2));
