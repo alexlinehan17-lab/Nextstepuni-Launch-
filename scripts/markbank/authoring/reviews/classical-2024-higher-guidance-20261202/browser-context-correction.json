@@ -10,5 +10,5 @@
   "regression": "Source-bound test requires printed replacement crop to contain full intro. Browser will inspect pinned printed stem in enlarged figure; typed-stem chunk check only applies when typed stem is rendered.",
   "acceptance": false,
   "correctedCanonicalAndIntegrity": "PASS602/drop0; all599 prior full objects/order/joins/assets unchanged",
-  "targetedTests": "Six scoring/source-boundary tests PASS after crop correction"
+  "targetedTests": "Five scoring/source-boundary tests PASS after crop correction"
 }
