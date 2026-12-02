@@ -12,6 +12,7 @@ import { useSettingsContext } from '../contexts/SettingsContext';
 import { type Reference } from '../data/references/types';
 import { COLORS } from '../design/tokens';
 import { useEssentialsMode } from '../hooks/useEssentialsMode';
+import { thingsToTryLabel } from './learning/moduleExercises';
 import { useModuleResponses } from '../hooks/useModuleResponses';
 import { type ModuleProgress,type ModuleTheme,type SectionDefinition } from '../types';
 import { readSectionIds,readingCheckpoint,resumeSection } from '../utils/moduleReadingProgress';
@@ -294,6 +295,8 @@ function ReaderView(props: ReaderViewProps) {
     referencesOpen, setReferencesOpen, comfort, content, saveStatus, commandMenu, complete } = props;
   const settings = useSettingsContext();
   const dark = settings?.settings.darkMode ?? false;
+  // "3 things to try" (the agreed title page): the module's exercises in this reader's mode, counted by name.
+  const tries = thingsToTryLabel(moduleId, useEssentialsMode());
   // The title page is the phone's: a laptop opens on the step, as today.
   const onCover = coverState && !desk;
   const course = ALL_COURSES.find(item => item.id === moduleId);
@@ -344,7 +347,7 @@ function ReaderView(props: ReaderViewProps) {
               <hr className="mw-rule rd-cover-rule" />
               <p className="t-label rd-cover-label">What you’ll get</p>
               <p className="t-body">{moduleOutcome(course)}</p>
-              <p className="t-meta rd-facts"><span><Clock className="ui-icon" width={15} height={15} strokeWidth={2} aria-hidden="true" />{moduleReadingTime(course, settings?.settings.essentialsMode).replace(/ reading$/, '')}</span><span>{total} steps</span></p>
+              <p className="t-meta rd-facts"><span><Clock className="ui-icon" width={15} height={15} strokeWidth={2} aria-hidden="true" />{moduleReadingTime(course, settings?.settings.essentialsMode).replace(/ reading$/, '')}</span><span>{total} steps</span>{tries ? <span>{tries}</span> : null}</p>
             </> : null}
           </div>
         </PaperSheet>

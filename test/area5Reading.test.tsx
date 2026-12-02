@@ -50,6 +50,9 @@ describe('reading a module on a phone', () => {
     render(<Reader start={partway} />);
     expect(screen.getByRole('heading', { name: 'Controlling the Controllables', level: 1 })).toBeInTheDocument();
     expect(screen.getByText('You stopped at step 4, Part 4.')).toBeInTheDocument();
+    // The facts under "What you'll get", as the agreed board: the time, the steps and the things to try.
+    expect(screen.getByText('5 steps')).toBeInTheDocument();
+    expect(screen.getByText('3 things to try')).toBeInTheDocument();
     expect(screen.queryByRole('heading', { name: 'Reading part 4' })).not.toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: 'Continue reading' }));
     expect(await screen.findByRole('heading', { name: 'Reading part 4' })).toBeInTheDocument();
