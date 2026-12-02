@@ -935,5 +935,19 @@
     ],
     "checks": "453unique tests/8suites, configuredtypes, scopedlint and original-source replay pass.1284IDs/order/authoredinputs and1281otherfullobjects unchanged. All originalquestion/stem/rows/tariffs/totals exact. SixpublishedPDFhashes match, nineoriginalpages and16owncrops actuallyinspected.",
     "remaining": "Approved-frame12case review, wider shared-image inventory and final current-main release/live verification. No wholeDCG completion."
+  },
+  "lcvpOwnQuestions": {
+    "cards": [
+      "lcvp-2020-cl-b1",
+      "lcvp-2021-cl-c6d",
+      "lcvp-2023-cl-a6",
+      "lcvp-2026-cl-a6"
+    ],
+    "sourceEvidence": [
+      "lcvp-own-questions-20261202.json",
+      "lcvp-own-preservation-20261202.json"
+    ],
+    "checks": "14originalPDFpages/12owncrops actually inspected; all8publishedPDF hashes exact.499 unique tests/15suites with final inline successor279/5, types/lint/source replay pass.905IDs/order/all901otherobjects and alloriginalquestion/marks/scoring/media unchanged.",
+    "remaining": "Approved phone/laptop light/dark review; actual hosted2026 video playback; current-main release/live verification.2023 officialvideo403 remains open; no simulated-event playback claim."
   }
 }

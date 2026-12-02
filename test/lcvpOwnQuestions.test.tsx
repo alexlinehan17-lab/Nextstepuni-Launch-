@@ -32,7 +32,7 @@ describe('LCVP own-source readers and published response allocations', () => {
       .toEqual(old.rows.map(row => [row.id, row.marks, 'group' in row ? row.group : undefined, 'parts' in row ? row.parts : undefined, 'permittedMarks' in row ? row.permittedMarks : undefined]));
   });
 
-  it('keeps the complete six-paragraph case available without burying the question under it', async () => {
+  it('keeps the complete six-paragraph case inline after the question without opening the paper', async () => {
     const card = getCard('lcvp-2020-cl-b1');
     const original = evidence.cards.find(item => item.cardId === card.id)!.authoredBefore;
     expect(card.stem).toBeUndefined();
@@ -41,9 +41,12 @@ describe('LCVP own-source readers and published response allocations', () => {
     expect(caseText.replace(/\s+/g, ' ')).toBe(original.stem);
     show(card);
     expect(screen.getByText(/Explain three of the following terms/)).toBeInTheDocument();
-    expect(screen.queryByText(/In June 2019, the Government/)).not.toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: /Climate Entrepreneur — complete case study/ }));
-    await waitFor(() => expect(screen.getByTestId('own-source-region').textContent).toBe(JSON.stringify(card.sourceMaterial!.regions)));
+    const reading = await screen.findByText(/In June 2019, the Government/);
+    expect(reading.closest('details')).toHaveAttribute('open');
+    expect(reading).toHaveTextContent('Initially, he decided that he would set up as a sole-trader');
+    expect(screen.getByText(/Explain three of the following terms/).compareDocumentPosition(reading) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    fireEvent.click(screen.getByRole('button', { name: 'Enlarge printed pages' }));
+    await waitFor(() => expect(screen.getAllByTestId('own-source-region').map(el => el.textContent)).toEqual([JSON.stringify(card.sourceMaterial!.regions), JSON.stringify(card.sourceMaterial!.regions)]));
     expect(screen.getByText('PDF page 9')).toBeInTheDocument();
   });
 

@@ -195,7 +195,9 @@
   "cs-2020-hl-q16-b-ii",
   "cs-2023-ol-q16-a-ii",
   "dcg-2010-ol-c1c",
+  "dcg-2017-hl-c5a-7",
   "dcg-2018-ol-a4a",
+  "dcg-2024-hl-c2d",
   "dcg-2025-hl-b2d",
   "econ-2011-ol-sb-q2-b",
   "econ-2018-ol-sa-q9",
@@ -226,13 +228,15 @@
   "hist-2013-ol-lm-s3t6a-q4",
   "hist-2016-hl-em-s1-q3a",
   "hist-2022-hl-deferred-lm-s1-q3b",
+  "lcvp-2020-cl-b1",
+  "lcvp-2021-cl-c6d",
+  "lcvp-2023-cl-a6",
+  "lcvp-2026-cl-a6",
   "lt-2024-hl-a-1-c",
   "phys-2013-ol-q3-ii",
   "phys-2017-ol-q11-h",
   "phys-2023-ol-q2-i",
   "phys-2026-hl-q1-iv",
   "phys-2026-hl-q4-vi-b",
-  "phys-2026-ol-q1-vi",
-  "dcg-2017-hl-c5a-7",
-  "dcg-2024-hl-c2d"
+  "phys-2026-ol-q1-vi"
 ]
