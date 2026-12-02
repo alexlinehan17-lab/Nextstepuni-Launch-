@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-02T18:39:33.104462+00:00",
+  "failedRun": 46935632200,
+  "head": "69341bf93fe30d599762950923366665fd7761db",
+  "discovery": "Branch/run-list and actions/runs head filters omitted this completedrun; directcheck-suite126930423131 exposedactual run. It failed18:10:24, not stillwaiting.",
+  "remoteChecks": {
+    "passed": 431,
+    "failed": 1,
+    "failure": "Missing tracked Arabic2026OL scheme fixture. Browser and type steps skipped; no actual visual run/artifact."
+  },
+  "fix": {
+    "path": "examiner-reports/arabic/schemes/2026-ol.md",
+    "sourceMain": "abe06059694393ae19964dbbf0252c6eb49e4782",
+    "gitBlob": "b247880f43f5f6009db04619064a8c5e633f9308",
+    "sha256": "4570c572270134fe0ac53f5a2da671026593e40fd3cafd98a14391880a3d01f5",
+    "bytes": 8609,
+    "sourceExactlyCurrentMain": true
+  },
+  "localWhyMissed": "Read-only examiner-reports alias already supplied the exactfixture to the successful300test localrun, while the QA Git tree lacked it. Added exactGitblob toindex; alias/target untouched.",
+  "sourceObjectsAndApprovedFrameUnchanged": true,
+  "previousLocalChecks": "300tests/8suites, configuredtypes/scopedlint PASS at693. Samefixturebytes already used locally; only committed fixture availability changes.",
+  "browserAccepted": false
+}
