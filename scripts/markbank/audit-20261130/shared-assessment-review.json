@@ -1,0 +1,43 @@
+{
+  "scope": [
+    "S1 required audio/video availability",
+    "S13/T4 untouched criterion state",
+    "Agricultural Science ordered-price guidance"
+  ],
+  "behavior": [
+    "Pending, failed or unpublished required media allows guidance and skip without saving an attempt or requeueing as a failure.",
+    "Media readiness belongs to its playback URL; retry and real canplay/playing restore grading. Listening Studio saves only ready recording parts.",
+    "Fixed numeric criteria and named parts begin unselected. Explicit zero and other permitted marks remain available; scoring is unchanged.",
+    "First-correct answers receive higher marks copy appears only for genuine positive descending splits, never unscored/reference guidance."
+  ],
+  "validation": {
+    "assessmentAndRequired": {
+      "files": 7,
+      "tests": 298,
+      "result": "pass",
+      "log": "/tmp/markbank-assessment-states-tests.log"
+    },
+    "mediaFinal": {
+      "tests": 8,
+      "result": "pass",
+      "log": "/tmp/markbank-media-guard-final2.log"
+    },
+    "mediaSurrounding": {
+      "tests": 323,
+      "firstRunPassed": 322,
+      "firstRunFailure": "Existing Irish Studio smoke assumed an unavailable SEC recording could save; corrected for new no-attempt rule. Media + Studio smoke rerun passed all 13 before the additional unpublished-source case was added.",
+      "log": "/tmp/markbank-media-guard-tests.log"
+    },
+    "configuredTestTypes": "pass",
+    "changedFileLint": "pass"
+  },
+  "pending": [
+    "Current approved-frame phone/laptop/light/dark review",
+    "Final-main required checks after Construction release",
+    "Merge and production verification"
+  ],
+  "limits": [
+    "No new recording is hosted by this patch; hosting remains with the serving lane.",
+    "Component checks do not certify every listening source or all audit issues."
+  ]
+}

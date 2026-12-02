@@ -6,7 +6,15 @@
  */
 
 import { describe, expect, test } from 'vitest';
-import { anyNHeading, marksWord, unclaimedName, UNCLAIMED_NAME_MAX } from '@/components/MarkBank/sessionText';
+import { anyNHeading, marksWord, unclaimedName, UNCLAIMED_NAME_MAX, descendingSplit } from '@/components/MarkBank/sessionText';
+
+test('only a decreasing multi-answer allocation says the first correct answers earn more', () => {
+  expect(descendingSplit('5 + 1')).toBe(true);
+  expect(descendingSplit('4 + 3 + 3')).toBe(true);
+  for (const notation of ['3', '3 + 3', '1 + 5', '4 + 2 + 3', 'unpriced', '3 + 0']) {
+    expect(descendingSplit(notation)).toBe(false);
+  }
+});
 
 describe('an any-N menu states its price in good English', () => {
   test('one mark each is singular', () => {

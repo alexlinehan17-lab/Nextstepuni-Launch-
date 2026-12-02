@@ -65,6 +65,7 @@ describe('Music listening cards stand alone', () => {
 
     fireEvent.click(screen.getByRole('button', { name: /Reveal the marking scheme/i }));
     expect(screen.getByText('Sean-nós')).toBeInTheDocument();
+    fireEvent.canPlay(document.querySelector('audio')!);
     fireEvent.click(screen.getByRole('button', { name: 'Got it' }));
     expect(onGrade).toHaveBeenCalledTimes(1);
     expect(onGrade).toHaveBeenLastCalledWith(expect.objectContaining({ cardId: first.id }));
@@ -77,6 +78,7 @@ describe('Music listening cards stand alone', () => {
 
     fireEvent.click(screen.getByRole('button', { name: /Reveal the marking scheme/i }));
     expect(screen.getByText(/Features of sean-nós singing/)).toBeInTheDocument();
+    fireEvent.canPlay(document.querySelector('audio')!);
     fireEvent.click(screen.getByRole('button', { name: 'Got it' }));
     expect(onGrade).toHaveBeenCalledTimes(2);
     expect(onGrade).toHaveBeenLastCalledWith(expect.objectContaining({ cardId: second.id }));

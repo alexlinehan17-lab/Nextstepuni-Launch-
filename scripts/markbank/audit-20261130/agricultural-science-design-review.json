@@ -1,0 +1,958 @@
+{
+  "auditCommit": "8a565ce4ccb0997c262b8a81ee81312bebe13557",
+  "qaCommit": "e1170cc212c4708388c49576eb427820fb786ec4",
+  "qaBranchNeverMerge": true,
+  "workflowRun": 46758692268,
+  "workflowConclusion": "success",
+  "artifactId": 15545519650,
+  "artifactSha256": "e9f315319d77198db05f4979e33dc39b8f2a018745b6c51bc27ec74116de936e",
+  "automatedResults": [
+    {
+      "cardId": "agsci-2020-hl-q5ai",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "geometry": {
+        "viewport": 390,
+        "scroll": 390
+      },
+      "sourceRegions": [
+        {
+          "p": 5,
+          "r": [
+            0.08736266,
+            0.32304038,
+            0.92402814,
+            0.38004751
+          ]
+        }
+      ],
+      "revealed": true
+    },
+    {
+      "cardId": "agsci-2021-hl-q14ci",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "geometry": {
+        "viewport": 390,
+        "scroll": 390
+      },
+      "sourceRegions": [
+        {
+          "p": 28,
+          "r": [
+            0.08400256,
+            0.06175772,
+            0.92066803,
+            0.77434679
+          ]
+        },
+        {
+          "p": 29,
+          "r": [
+            0.13440409,
+            0.06175772,
+            0.92066803,
+            0.10095012
+          ]
+        }
+      ],
+      "revealed": true
+    },
+    {
+      "cardId": "agsci-2021-hl-q14cii",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "geometry": {
+        "viewport": 390,
+        "scroll": 390
+      },
+      "sourceRegions": [
+        {
+          "p": 28,
+          "r": [
+            0.08400256,
+            0.06175772,
+            0.92066803,
+            0.77434679
+          ]
+        },
+        {
+          "p": 29,
+          "r": [
+            0.13440409,
+            0.20665083,
+            0.92066803,
+            0.24584323
+          ]
+        }
+      ],
+      "revealed": true
+    },
+    {
+      "cardId": "agsci-2021-hl-q14ciii",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "geometry": {
+        "viewport": 390,
+        "scroll": 390
+      },
+      "sourceRegions": [
+        {
+          "p": 28,
+          "r": [
+            0.08400256,
+            0.06175772,
+            0.92066803,
+            0.77434679
+          ]
+        },
+        {
+          "p": 29,
+          "r": [
+            0.13440409,
+            0.34679335,
+            0.92066803,
+            0.36579572
+          ]
+        }
+      ],
+      "revealed": true
+    },
+    {
+      "cardId": "agsci-2021-hl-q14civ",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "geometry": {
+        "viewport": 390,
+        "scroll": 390
+      },
+      "sourceRegions": [
+        {
+          "p": 28,
+          "r": [
+            0.08400256,
+            0.06175772,
+            0.92066803,
+            0.77434679
+          ]
+        },
+        {
+          "p": 30,
+          "r": [
+            0.13440409,
+            0.06175772,
+            0.91562788,
+            0.12232779
+          ]
+        }
+      ],
+      "revealed": true
+    },
+    {
+      "cardId": "agsci-2025-hl-q1a",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "geometry": {
+        "viewport": 390,
+        "scroll": 390
+      },
+      "sourceRegions": [
+        {
+          "p": 3,
+          "r": [
+            0.08736266,
+            0.1567696,
+            0.92402814,
+            0.44893112
+          ]
+        }
+      ],
+      "revealed": true
+    },
+    {
+      "cardId": "agsci-2020-hl-q5ai",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "geometry": {
+        "viewport": 390,
+        "scroll": 390
+      },
+      "sourceRegions": [
+        {
+          "p": 5,
+          "r": [
+            0.08736266,
+            0.32304038,
+            0.92402814,
+            0.38004751
+          ]
+        }
+      ],
+      "revealed": true
+    },
+    {
+      "cardId": "agsci-2021-hl-q14ci",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "geometry": {
+        "viewport": 390,
+        "scroll": 390
+      },
+      "sourceRegions": [
+        {
+          "p": 28,
+          "r": [
+            0.08400256,
+            0.06175772,
+            0.92066803,
+            0.77434679
+          ]
+        },
+        {
+          "p": 29,
+          "r": [
+            0.13440409,
+            0.06175772,
+            0.92066803,
+            0.10095012
+          ]
+        }
+      ],
+      "revealed": true
+    },
+    {
+      "cardId": "agsci-2021-hl-q14cii",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "geometry": {
+        "viewport": 390,
+        "scroll": 390
+      },
+      "sourceRegions": [
+        {
+          "p": 28,
+          "r": [
+            0.08400256,
+            0.06175772,
+            0.92066803,
+            0.77434679
+          ]
+        },
+        {
+          "p": 29,
+          "r": [
+            0.13440409,
+            0.20665083,
+            0.92066803,
+            0.24584323
+          ]
+        }
+      ],
+      "revealed": true
+    },
+    {
+      "cardId": "agsci-2021-hl-q14ciii",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "geometry": {
+        "viewport": 390,
+        "scroll": 390
+      },
+      "sourceRegions": [
+        {
+          "p": 28,
+          "r": [
+            0.08400256,
+            0.06175772,
+            0.92066803,
+            0.77434679
+          ]
+        },
+        {
+          "p": 29,
+          "r": [
+            0.13440409,
+            0.34679335,
+            0.92066803,
+            0.36579572
+          ]
+        }
+      ],
+      "revealed": true
+    },
+    {
+      "cardId": "agsci-2021-hl-q14civ",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "geometry": {
+        "viewport": 390,
+        "scroll": 390
+      },
+      "sourceRegions": [
+        {
+          "p": 28,
+          "r": [
+            0.08400256,
+            0.06175772,
+            0.92066803,
+            0.77434679
+          ]
+        },
+        {
+          "p": 30,
+          "r": [
+            0.13440409,
+            0.06175772,
+            0.91562788,
+            0.12232779
+          ]
+        }
+      ],
+      "revealed": true
+    },
+    {
+      "cardId": "agsci-2025-hl-q1a",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "geometry": {
+        "viewport": 390,
+        "scroll": 390
+      },
+      "sourceRegions": [
+        {
+          "p": 3,
+          "r": [
+            0.08736266,
+            0.1567696,
+            0.92402814,
+            0.44893112
+          ]
+        }
+      ],
+      "revealed": true
+    },
+    {
+      "cardId": "agsci-2020-hl-q5ai",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "theme": "light",
+      "geometry": {
+        "viewport": 1280,
+        "scroll": 1280
+      },
+      "sourceRegions": [
+        {
+          "p": 5,
+          "r": [
+            0.08736266,
+            0.32304038,
+            0.92402814,
+            0.38004751
+          ]
+        }
+      ],
+      "revealed": true
+    },
+    {
+      "cardId": "agsci-2021-hl-q14ci",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "theme": "light",
+      "geometry": {
+        "viewport": 1280,
+        "scroll": 1280
+      },
+      "sourceRegions": [
+        {
+          "p": 28,
+          "r": [
+            0.08400256,
+            0.06175772,
+            0.92066803,
+            0.77434679
+          ]
+        },
+        {
+          "p": 29,
+          "r": [
+            0.13440409,
+            0.06175772,
+            0.92066803,
+            0.10095012
+          ]
+        }
+      ],
+      "revealed": true
+    },
+    {
+      "cardId": "agsci-2021-hl-q14cii",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "theme": "light",
+      "geometry": {
+        "viewport": 1280,
+        "scroll": 1280
+      },
+      "sourceRegions": [
+        {
+          "p": 28,
+          "r": [
+            0.08400256,
+            0.06175772,
+            0.92066803,
+            0.77434679
+          ]
+        },
+        {
+          "p": 29,
+          "r": [
+            0.13440409,
+            0.20665083,
+            0.92066803,
+            0.24584323
+          ]
+        }
+      ],
+      "revealed": true
+    },
+    {
+      "cardId": "agsci-2021-hl-q14ciii",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "theme": "light",
+      "geometry": {
+        "viewport": 1280,
+        "scroll": 1280
+      },
+      "sourceRegions": [
+        {
+          "p": 28,
+          "r": [
+            0.08400256,
+            0.06175772,
+            0.92066803,
+            0.77434679
+          ]
+        },
+        {
+          "p": 29,
+          "r": [
+            0.13440409,
+            0.34679335,
+            0.92066803,
+            0.36579572
+          ]
+        }
+      ],
+      "revealed": true
+    },
+    {
+      "cardId": "agsci-2021-hl-q14civ",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "theme": "light",
+      "geometry": {
+        "viewport": 1280,
+        "scroll": 1280
+      },
+      "sourceRegions": [
+        {
+          "p": 28,
+          "r": [
+            0.08400256,
+            0.06175772,
+            0.92066803,
+            0.77434679
+          ]
+        },
+        {
+          "p": 30,
+          "r": [
+            0.13440409,
+            0.06175772,
+            0.91562788,
+            0.12232779
+          ]
+        }
+      ],
+      "revealed": true
+    },
+    {
+      "cardId": "agsci-2025-hl-q1a",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "theme": "light",
+      "geometry": {
+        "viewport": 1280,
+        "scroll": 1280
+      },
+      "sourceRegions": [
+        {
+          "p": 3,
+          "r": [
+            0.08736266,
+            0.1567696,
+            0.92402814,
+            0.44893112
+          ]
+        }
+      ],
+      "revealed": true
+    },
+    {
+      "cardId": "agsci-2020-hl-q5ai",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "theme": "dark",
+      "geometry": {
+        "viewport": 1280,
+        "scroll": 1280
+      },
+      "sourceRegions": [
+        {
+          "p": 5,
+          "r": [
+            0.08736266,
+            0.32304038,
+            0.92402814,
+            0.38004751
+          ]
+        }
+      ],
+      "revealed": true
+    },
+    {
+      "cardId": "agsci-2021-hl-q14ci",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "theme": "dark",
+      "geometry": {
+        "viewport": 1280,
+        "scroll": 1280
+      },
+      "sourceRegions": [
+        {
+          "p": 28,
+          "r": [
+            0.08400256,
+            0.06175772,
+            0.92066803,
+            0.77434679
+          ]
+        },
+        {
+          "p": 29,
+          "r": [
+            0.13440409,
+            0.06175772,
+            0.92066803,
+            0.10095012
+          ]
+        }
+      ],
+      "revealed": true
+    },
+    {
+      "cardId": "agsci-2021-hl-q14cii",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "theme": "dark",
+      "geometry": {
+        "viewport": 1280,
+        "scroll": 1280
+      },
+      "sourceRegions": [
+        {
+          "p": 28,
+          "r": [
+            0.08400256,
+            0.06175772,
+            0.92066803,
+            0.77434679
+          ]
+        },
+        {
+          "p": 29,
+          "r": [
+            0.13440409,
+            0.20665083,
+            0.92066803,
+            0.24584323
+          ]
+        }
+      ],
+      "revealed": true
+    },
+    {
+      "cardId": "agsci-2021-hl-q14ciii",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "theme": "dark",
+      "geometry": {
+        "viewport": 1280,
+        "scroll": 1280
+      },
+      "sourceRegions": [
+        {
+          "p": 28,
+          "r": [
+            0.08400256,
+            0.06175772,
+            0.92066803,
+            0.77434679
+          ]
+        },
+        {
+          "p": 29,
+          "r": [
+            0.13440409,
+            0.34679335,
+            0.92066803,
+            0.36579572
+          ]
+        }
+      ],
+      "revealed": true
+    },
+    {
+      "cardId": "agsci-2021-hl-q14civ",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "theme": "dark",
+      "geometry": {
+        "viewport": 1280,
+        "scroll": 1280
+      },
+      "sourceRegions": [
+        {
+          "p": 28,
+          "r": [
+            0.08400256,
+            0.06175772,
+            0.92066803,
+            0.77434679
+          ]
+        },
+        {
+          "p": 30,
+          "r": [
+            0.13440409,
+            0.06175772,
+            0.91562788,
+            0.12232779
+          ]
+        }
+      ],
+      "revealed": true
+    },
+    {
+      "cardId": "agsci-2025-hl-q1a",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "theme": "dark",
+      "geometry": {
+        "viewport": 1280,
+        "scroll": 1280
+      },
+      "sourceRegions": [
+        {
+          "p": 3,
+          "r": [
+            0.08736266,
+            0.1567696,
+            0.92402814,
+            0.44893112
+          ]
+        }
+      ],
+      "revealed": true
+    }
+  ],
+  "errors": [],
+  "productionWrites": [],
+  "visualReview": {
+    "reviewedAt": "2026-12-01T22:55:00Z",
+    "method": "48 before-reveal/final-answer screenshots inspected in 12 labelled contact sheets, covering all six cards at390x844 and1280x800 in light/dark. Additional original-size question/answer and source-reader images inspected. All original screenshots retained unchanged in the verified artifact.",
+    "files": [
+      {
+        "file": "agsci-2020-hl-q5ai-390-light-question-0.png",
+        "sha256": "141e3dccb05dee51388381d5d8513ae433123138e7659edcd2f21156a95f6a62"
+      },
+      {
+        "file": "agsci-2020-hl-q5ai-390-light-answer-2.png",
+        "sha256": "5788b07ac4030b56792e78c30863e7eef21d941f8990f7febbf642ec213799d0"
+      },
+      {
+        "file": "agsci-2020-hl-q5ai-390-dark-question-0.png",
+        "sha256": "80fef8a89aaa631605cb6253f001e2104e8f1b1f8d70a24e2b93c705f89cdca0"
+      },
+      {
+        "file": "agsci-2020-hl-q5ai-390-dark-answer-2.png",
+        "sha256": "da311267d98965a0ae20f3cc80f6cd9ba33efba835a137187fb70cb5bd715d7d"
+      },
+      {
+        "file": "agsci-2020-hl-q5ai-1280-light-question-0.png",
+        "sha256": "85581d344f82bb0a15b6449eff2b7833712bd7e55c60ba6e15eb5fc4fe4eda8d"
+      },
+      {
+        "file": "agsci-2020-hl-q5ai-1280-light-answer-2.png",
+        "sha256": "bcac58821b46cfa24a3b5ea636bedc7c3997c4a8fe1f3a78cd2971d0bf0fd1ad"
+      },
+      {
+        "file": "agsci-2020-hl-q5ai-1280-dark-question-0.png",
+        "sha256": "29cb8ec185ed1629aa94d2ac079e40c53218e6014d6b4b03ab60f6b455d586ad"
+      },
+      {
+        "file": "agsci-2020-hl-q5ai-1280-dark-answer-2.png",
+        "sha256": "2d25cbbb041c20ebcf277271f37b73aff169fce19e3b2661d8ec19351f315b76"
+      },
+      {
+        "file": "agsci-2021-hl-q14ci-390-light-question-0.png",
+        "sha256": "9219105375d370ffde70a6bfb9d52761434f41ce4c9114d108f6dcd5b1eee755"
+      },
+      {
+        "file": "agsci-2021-hl-q14ci-390-light-answer-4.png",
+        "sha256": "685b12da69b93023bbc62168612437b84ee26eef59b127f75c58da009f307461"
+      },
+      {
+        "file": "agsci-2021-hl-q14ci-390-dark-question-0.png",
+        "sha256": "3b1410c649cdd02471ec69d42752ba01507149edc8491d877db514436063b554"
+      },
+      {
+        "file": "agsci-2021-hl-q14ci-390-dark-answer-4.png",
+        "sha256": "b3e1ec9b36c0d8238a002523e92d08cf282a5b3eb5e47ddcc86ee368f3d19c26"
+      },
+      {
+        "file": "agsci-2021-hl-q14ci-1280-light-question-0.png",
+        "sha256": "67ae5522b3f077af6010ac1fbbac2d6b6b32f3fc169511b7539c6a824ffc62f9"
+      },
+      {
+        "file": "agsci-2021-hl-q14ci-1280-light-answer-2.png",
+        "sha256": "a0798871a4480d90812f90f9d80dcb958daedc5a79a0a1c50f456069515b31b3"
+      },
+      {
+        "file": "agsci-2021-hl-q14ci-1280-dark-question-0.png",
+        "sha256": "8bdbf6e8b6e5351b48404d2ec8c2763f19a2bbb7a6eb5a6f8b6a982cd6976481"
+      },
+      {
+        "file": "agsci-2021-hl-q14ci-1280-dark-answer-2.png",
+        "sha256": "3fb0819d6b0cd665e3ebc751374228a6160fbbf73ac2a940f5bb8e62e4d66764"
+      },
+      {
+        "file": "agsci-2021-hl-q14cii-390-light-question-0.png",
+        "sha256": "052e4094478fa5a74d802032951adc7000dec49872932b3ae1a21baeea903fc9"
+      },
+      {
+        "file": "agsci-2021-hl-q14cii-390-light-answer-3.png",
+        "sha256": "a1436054b8e1ce66ab9d7b44b63fb732d1c8fb9da4e4057e641708bf5c104300"
+      },
+      {
+        "file": "agsci-2021-hl-q14cii-390-dark-question-0.png",
+        "sha256": "ee101d497ef3c32c8ecb4cb5b1f20d2f75812be3872e7a906992521edca9a0ed"
+      },
+      {
+        "file": "agsci-2021-hl-q14cii-390-dark-answer-3.png",
+        "sha256": "9639821b03ace9b2a66111ddf0e4b661d7918682e4ff8dbe35404c38c25ea87f"
+      },
+      {
+        "file": "agsci-2021-hl-q14cii-1280-light-question-0.png",
+        "sha256": "4701af6916c797546259b95a88daeffa3f7936842722b04b08ef144c76171c6e"
+      },
+      {
+        "file": "agsci-2021-hl-q14cii-1280-light-answer-2.png",
+        "sha256": "a8350d26f4bae1c53274e36c09484ea67ab3fa404a86e44e6f1ac8090c6f0940"
+      },
+      {
+        "file": "agsci-2021-hl-q14cii-1280-dark-question-0.png",
+        "sha256": "ad88bef2a56b91a6138411e8e3471b07662463e1b37cd0676cb4ec7f61d65d92"
+      },
+      {
+        "file": "agsci-2021-hl-q14cii-1280-dark-answer-2.png",
+        "sha256": "c6ecbfff95008e97f0d20add64fd0f697447d106535643038cd15a9adb55e210"
+      },
+      {
+        "file": "agsci-2021-hl-q14ciii-390-light-question-0.png",
+        "sha256": "af1c5a683db60fda88e6b3c4e3088fb4e999dd12826dba5dd528d9c73a028877"
+      },
+      {
+        "file": "agsci-2021-hl-q14ciii-390-light-answer-3.png",
+        "sha256": "9e0d8f99771293f6d1fa394b22c3a02324be6bc91f1bbbab15ec0e397826a405"
+      },
+      {
+        "file": "agsci-2021-hl-q14ciii-390-dark-question-0.png",
+        "sha256": "dfa13a49813979202d46a77d76dfab0bf78e060b0797d8731abd90ae191ea7ad"
+      },
+      {
+        "file": "agsci-2021-hl-q14ciii-390-dark-answer-3.png",
+        "sha256": "a3a485ff3feef514c798250e754097a9dcee25f0291d6ef4772f372dc6e5555e"
+      },
+      {
+        "file": "agsci-2021-hl-q14ciii-1280-light-question-0.png",
+        "sha256": "87a1a750ce2f7ac8ccbe8ef3716f6eba07d29b7d944a04251253fbea784cd611"
+      },
+      {
+        "file": "agsci-2021-hl-q14ciii-1280-light-answer-2.png",
+        "sha256": "22eaeb6fef1f59b7ca308a6be5956babfbf40162d1c12d7a3129454f47470b5f"
+      },
+      {
+        "file": "agsci-2021-hl-q14ciii-1280-dark-question-0.png",
+        "sha256": "cac61d70330b253b61ac95253f5606b561e1d5af5dc3b9a0d543d9c058143fb1"
+      },
+      {
+        "file": "agsci-2021-hl-q14ciii-1280-dark-answer-2.png",
+        "sha256": "8a016fa68afad6e6904cabacc33867fbfb722647d4a78120dc8b600c722614c2"
+      },
+      {
+        "file": "agsci-2021-hl-q14civ-390-light-question-0.png",
+        "sha256": "b8f835a963521f7da3bce57637c035489d28e690e0972e1b2a2d6eba01389c85"
+      },
+      {
+        "file": "agsci-2021-hl-q14civ-390-light-answer-3.png",
+        "sha256": "375817b66e1f9c12b3c5a136933f50c2f12dc3abda8298742e78a925536e9dd7"
+      },
+      {
+        "file": "agsci-2021-hl-q14civ-390-dark-question-0.png",
+        "sha256": "c78a0fc11a622c8f79cebfc55902ed657d61a817c626778a64ca5d45ebde071d"
+      },
+      {
+        "file": "agsci-2021-hl-q14civ-390-dark-answer-3.png",
+        "sha256": "0ac1925ac8f3a26900ca08a3e0227c58c5f03649fe5be4e944523ff24adb9512"
+      },
+      {
+        "file": "agsci-2021-hl-q14civ-1280-light-question-0.png",
+        "sha256": "ca36b2f3ea8cbf021c8e0dd2396d8213f2a3667e73ab36cfd83ae6d07c5a9566"
+      },
+      {
+        "file": "agsci-2021-hl-q14civ-1280-light-answer-2.png",
+        "sha256": "9523a5e76f57f63c7e6de5f7503feb7d894e6fb65c40dab87f24719a89316428"
+      },
+      {
+        "file": "agsci-2021-hl-q14civ-1280-dark-question-0.png",
+        "sha256": "7e6386c9137c219e897e4a3969473b6a1fce7f1e3745f6f3690fab8463d9d451"
+      },
+      {
+        "file": "agsci-2021-hl-q14civ-1280-dark-answer-2.png",
+        "sha256": "f7482469a9d543e137b29352c7c0f42d67978114d279787ace04b9bb81201281"
+      },
+      {
+        "file": "agsci-2025-hl-q1a-390-light-question-0.png",
+        "sha256": "6667a0f34eee238c5497ed8db536688090496a70df655799c93fbe16c3fbcce8"
+      },
+      {
+        "file": "agsci-2025-hl-q1a-390-light-answer-2.png",
+        "sha256": "3adc11189aefd1e427920e99ad5e4fd3fbdfaa4fbf689457c72bae1b6fa2d3e0"
+      },
+      {
+        "file": "agsci-2025-hl-q1a-390-dark-question-0.png",
+        "sha256": "8ebe6859c02f52093aec3b7875beacd55493a308e1aa5aeae5b64ecc5578816a"
+      },
+      {
+        "file": "agsci-2025-hl-q1a-390-dark-answer-2.png",
+        "sha256": "2c41b4084ebf389fb83541ad2639ea100b304e7b99c4083b30c7f5bb758037f8"
+      },
+      {
+        "file": "agsci-2025-hl-q1a-1280-light-question-0.png",
+        "sha256": "5bc5cf19b9cbae3a5894a7f82710f4f48b857d4795947535be7f71430e3665d6"
+      },
+      {
+        "file": "agsci-2025-hl-q1a-1280-light-answer-1.png",
+        "sha256": "c009b934f383aa8ae8b39e5d3a18714cd180ad08bbacd2fc56009013c17bef65"
+      },
+      {
+        "file": "agsci-2025-hl-q1a-1280-dark-question-0.png",
+        "sha256": "98f3e3d446f8dec6608d44efaf0f153d6af6509f9449f810f924ab9ffb968ab1"
+      },
+      {
+        "file": "agsci-2025-hl-q1a-1280-dark-answer-1.png",
+        "sha256": "d4d3f3b0ebe13d07dff0ae0ab33a623781305f356d19ad4d69327646bd4d4c7f"
+      }
+    ],
+    "layoutFinding": "Approved frame retained, visible controls/contrast/selected states, no decorative rails or horizontal overflow. Complete source crops and multi-page report can be reached through the reader. Fixed footer leaves scrollable content reachable.",
+    "acceptanceLimit": "This is source-presentation/layout evidence, not full card or live acceptance. The existing report(i)/(ii) unscored grading copy and technical answer annotations still need repair. No production merge/deployment."
+  },
+  "newOpenFindings": [
+    {
+      "cardIds": [
+        "agsci-2021-hl-q14ci",
+        "agsci-2021-hl-q14cii"
+      ],
+      "categories": [
+        "S10",
+        "T1",
+        "S5"
+      ],
+      "finding": "Unscored rows still show the generic orderedSplit explanation that first answers are worth more, despite no published per-answer allocation. Remove the misleading explanatory treatment without inventing allocation."
+    },
+    {
+      "cardIds": [
+        "agsci-2021-hl-q14ci",
+        "agsci-2021-hl-q14cii",
+        "agsci-2021-hl-q14ciii"
+      ],
+      "categories": [
+        "S5"
+      ],
+      "finding": "Pre-existing context notes expose extraction/typesetting implementation commentary in student guidance. Replace with exact published source guidance and only necessary student instructions after source review."
+    }
+  ]
+}

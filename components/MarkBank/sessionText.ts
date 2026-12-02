@@ -106,6 +106,13 @@ export const uniformSplit = (notation: string): boolean => {
   return !!steps && steps.length > 1 && steps.every(step => step === steps[0]);
 };
 
+/** Only a genuine descending allocation supports the first-correct copy. */
+export const descendingSplit = (notation: string): boolean => {
+  const steps = splitSteps(notation);
+  return !!steps && steps.length > 1 && steps[0] > steps[steps.length - 1]
+    && steps.every((step, index) => step > 0 && (index === 0 || step <= steps[index - 1]));
+};
+
 /** The most a "Not claimed yet" name runs to before it is cut at a word. */
 export const UNCLAIMED_NAME_MAX = 64;
 

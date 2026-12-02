@@ -48,6 +48,7 @@ describe('Japanese listening cards stand alone, as German listening cards do', (
     fireEvent.click(screen.getByRole('button', { name: /Reveal the marking scheme/i }));
     // This card's own answers, and the sitting's printed wrong-language rule under them.
     expect(screen.getByText(first.answerLanguageRule!.sourceText)).toBeInTheDocument();
+    fireEvent.canPlay(document.querySelector('audio')!);
     fireEvent.click(screen.getByRole('button', { name: 'Got it' }));
     expect(onGrade).toHaveBeenCalledTimes(1);
     expect(onGrade).toHaveBeenCalledWith(expect.objectContaining({ cardId: first.id }));

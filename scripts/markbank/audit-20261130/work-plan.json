@@ -70,7 +70,7 @@
         "O3",
         "O4"
       ],
-      "next": "Business reference answers and five rebuilt Accounting answers have representative phone light/dark checks; continue the remaining repaired cases, laptop themes and signed-in navigation in the agreed frame. Review Classical #467 anyN/openList bounded other-answer claims. Serving released questionTotal ownership; preserve unresolved allocations as unscored practice. Also prevent failed/unavailable media from recording a wrong attempt (serving 22:05).."
+      "next": "Required-media save guard and untouched-versus-zero controls pass focused tests/types/lint; approved-frame visual review pending. Continue Classical anyN/openList bounded other-answer claims and published analytical criteria; retain held allocations as unscored practice."
     },
     {
       "id": "final-verification",
@@ -78,7 +78,7 @@
       "next": "After #464 and #453/#466, take main in once, regenerate outputs, pass final-head required checks, finish approved-design acceptance, merge checked batches under the STATUS queue and confirm live."
     }
   ],
-  "visualBlocker": "1 Dec: Geography passes 13 agreed-frame source/scoring checks. Focused native Safari harness confirms exact page-3 enlargement but screenshots omit the content; isolated Chrome window remains blank. Full device/theme visual acceptance stays open. Owned preview stopped and heavy queue released.",
+  "visualBlocker": "Agricultural Science 24 approved-frame cases pass technically; 48 question/answer captures inspected. Two shared findings addressed locally (untouched zero and false descending-price copy), retest in the approved frame pending. No full audit/live acceptance.",
   "issueLedger": "issue-resolution-ledger.json",
   "releaseAuthority": "Alex 1 Dec 21:32: publish each finished checked batch under R10 after #464 and Construction #453/#466 land. Before merging, post MERGING #n at the top of STATUS.md; wait if another merge is active, take main in and regenerate, pass latest-head required checks, merge and verify live, then post MERGED #n, main is <commit>. #432 still requires separate permission from Alex.",
   "coordination": {
@@ -89,5 +89,13 @@
     "appliesTo": "Every existing repair and every newly discovered fault across all subjects, beyond the 203 original examples.",
     "check": "Question text, printed crop, figure, marking rows and attached source reader contain only the filed question. Retain the shared stem/passage/table/diagram needed to answer it; exclude neighbouring questions and unrelated subparts.",
     "currentBatch": "All six Agricultural Science repairs visually checked against original pages and final crops; report context retained for each dependent part. Earlier repairs and wider source bindings remain to recheck."
-  }
+  },
+  "releaseBoundaryHandoffs": {
+    "agriculturalScience": "174ac409 pushed, portable Q1(a) dependency for#442;512checks/types/lint/source replay pass.",
+    "construction": "0d819c96 four-card source handoff delivered; follow-up dfca60d7 fixes complete-Q3 mirror with full original guide/60marks. Initial377tests and follow-up369tests/types/lint/replay pass. Reader regenerates on restored final source; design/live pending.",
+    "maths": "e1a55b68 source handoff delivered: two question/four scheme-reader boundaries, required graph/values/units rules, whole FoundationQ6 retained.5188IDs/5184unchanged,294tests/types/lint/replay pass. Final reader/design/live pending.",
+    "appliedMaths": "16 question boundaries and five solution boundaries independently source-reviewed; 1581 IDs/order preserved, 1565 full objects unchanged, native Irish fields/Atlas rows unchanged. 367/368 first checks passed; existing historical-hash test updated to reader dual-hash proof, final rerun queued. Wider release is not accepted; 2015 Q2(ii/iii/iv) broad readers need follow-up."
+  },
+  "approvedFrameRunnerEvidence": "agricultural-science-design-review.json",
+  "sharedAssessmentEvidence": "shared-assessment-review.json"
 }
