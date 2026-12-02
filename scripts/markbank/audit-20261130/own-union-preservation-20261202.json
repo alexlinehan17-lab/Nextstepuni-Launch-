@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-02T19:59:40.195Z",
-  "base": "3239605362342327df026204d2abb7a2f20f3e8f",
-  "qaHead": "1628a1f849eb4c41e9a4e5e08db84f87212fd677",
+  "at": "2026-12-02T21:58:45.818Z",
+  "base": "d035d854aa86ca4ea223fa2be41b0b92b8cedcf2",
+  "qaHead": "3d149a772cd4b4f3911394088e1ab9e7a25cf837",
   "method": "Execute actual bundled generated modules from exact historical Git inputs, release working tree and unchanged approved-QA application. No source mutation.",
   "cards": 2812,
   "unchangedFullObjects": 2800,

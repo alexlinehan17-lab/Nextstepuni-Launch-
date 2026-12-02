@@ -36,7 +36,9 @@
     "Canonical snapshot first assumed per-subject index/sizes files; corrected to actual global sizes.json and three generated card modules. No source changes resulted.",
     "Politics question test initially queried only a direct text node, but current main splits emphasis into spans. Use the actual question container and assert its complete textContent exactly before testing document order. No runtime change or relaxed text assertion.",
     "The requested broad DCG audit-solutions test is absent from this narrow source release. Actual DCG own-question/Atlas suites passed; existing dcgStepScoring was additionally run with the focused Politics successor. Missing requested suite paths now fail before invocation.",
-    "An initial serialization reformatted unrelated correction text. Replaced with a byte-preserving append of the LCVP block; parsed object remained identical throughout."
+    "An initial serialization reformatted unrelated correction text. Replaced with a byte-preserving append of the LCVP block; parsed object remained identical throughout.",
+    "Predecessor full CI46958657683 passed12824appchecks and failed one stale Politics content fingerprint. Added ownQuestions.ts/json to both canonical reconciler and coverage test fingerprint, then rebuilt the baseline from the original17PDFinventory hash6c53167dc5584a52:623/623,zeroopen/orphan/unparsed. Only Politics contentHash changes. No thresholds or assertions weakened.",
+    "Current-main test types first reported eight missing-module diagnostics for seven tracked source-review fixtures omitted by this sparse checkout. Restored exact committed HEAD bytes; identical configured typecheck then passes. No test/app source changed to hide the failure."
   ],
   "logs": [
     {
@@ -82,15 +84,45 @@
     {
       "path": "/tmp/markbank-499-union-fullobjects.log",
       "sha256": "061c198aab8a579a19cbcd621c9a643592706d4fa5706f8ff89d4eb849ae5b41"
+    },
+    {
+      "path": "/tmp/markbank-499-union-main-tests.log",
+      "sha256": "33e2bd4874d5dd06cd8dc040a49b0d8e82ece7a57d740b2d589e6f2c0ea2a298"
+    },
+    {
+      "path": "/tmp/markbank-499-union-main-types.log",
+      "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+    },
+    {
+      "path": "/tmp/markbank-499-union-main-lint.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/tmp/markbank-499-union-main-fullobjects.log",
+      "sha256": "37d7e313df7d4768790d1fe10bf4d7a8275c6acf689b493f9faadc0571ecca9f"
     }
   ],
   "visual": {
     "fresh56CaseRun": 46954981353,
     "earlier116CaseRun": 46957333628,
-    "status": "PENDING_ACTUAL_CAPTURE_INSPECTION",
+    "status": "LCVP_AND_CHEMISTRY_SCOPED_PASS_DCG_READER_AND_POLITICS_ACTUAL_REVIEW_PENDING",
     "priorAffectedReaderAcceptance": "QUALIFIED_NOT_ACCEPTED"
   },
-  "currentMainIntegration": "WAIT_FOR_COMBINED496_AND_REFRESH",
+  "currentMainIntegration": {
+    "base": "d035d854aa86ca4ea223fa2be41b0b92b8cedcf2",
+    "merge": "a720c2a710a1c4ae688af68fe2c9035cd89ff040",
+    "at": "2026-12-02T21:59:40.734790+00:00",
+    "tests": {
+      "passed": 569,
+      "suites": 21
+    },
+    "configuredApplicationAndTestTypes": "PASS",
+    "scopedLint": "PASS",
+    "canonicalFourOutputs": "BYTE_EXACT",
+    "all2812IdsOrder": "EXACT",
+    "other2800FullObjects": "EXACT",
+    "twelveTargetObjectsEqualQa": "3d149a772cd4b4f3911394088e1ab9e7a25cf837"
+  },
   "merge": false,
   "live": false,
   "excluded": [
