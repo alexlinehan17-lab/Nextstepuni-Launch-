@@ -333,7 +333,15 @@ try {
         total += criterion.marks;
         assessmentChecks.push({ label: criterion.groupLabel, allowedAndSelected: selected });
       }
-      assert.equal(total, card.totalMarks);
+      const pointRows = card.rows.filter(row => row.kind === 'point' && !row.permittedMarks && !row.parts);
+      const pointCapacity = pointRows.reduce((sum, row) => sum + row.marks, 0);
+      assert.equal(total + pointCapacity, card.totalMarks, `${name}: all independently priced components retain total`);
+      if (pointCapacity) {
+        assert.equal(card.tariffModel.kind, 'fixed');
+        await frame.getByRole('button', { name: 'Select all — I had them all', exact: true }).click();
+        assert.ok((await frame.locator('#mark-bank-grade-guidance').innerText()).includes(`You claimed ${card.totalMarks} of ${card.totalMarks} marks`), `${name}: numeric and point full credit combined`);
+      }
+
       if (batch === 'ordinary2024Guidance') assert.ok(!(await scheme.innerText()).includes('Zero marks awarded.'), `${name}: full credit has no static zero annotation`);
       // Capture the real viewport before a tall element screenshot can scroll its iframe.
       await numericGroups.last().scrollIntoViewIfNeeded();
@@ -343,6 +351,17 @@ try {
         await page.screenshot({ path: resolve(output, `${name}-selected-group-${i + 1}.png`), animations: 'disabled' });
       }
       await scheme.screenshot({ path: resolve(output, `${name}-selected-answer.png`), animations: 'disabled' });
+    }
+    if (!criteria.length && card.tariffModel.kind === 'fixed' && card.rows.every(row => row.kind === 'point')) {
+      await frame.getByRole('button', { name: 'Select all — I had them all', exact: true }).click();
+      assert.ok((await frame.locator('#mark-bank-grade-guidance').innerText()).includes(`You claimed ${card.totalMarks} of ${card.totalMarks} marks`), `${name}: point full credit`);
+      await scheme.scrollIntoViewIfNeeded();
+      await page.screenshot({ path: resolve(output, `${name}-selected-answer-viewport.png`), animations: 'disabled' });
+    }
+    if (card.tariffModel.kind === 'questionTotal') {
+      assert.ok((await scheme.innerText()).includes(`Assess your complete answer against the ${card.totalMarks}-mark total.`));
+      await scheme.getByText(`Assess your complete answer against the ${card.totalMarks}-mark total.`, { exact: false }).scrollIntoViewIfNeeded();
+      await page.screenshot({ path: resolve(output, `${name}-whole-response-bottom.png`), animations: 'disabled' });
     }
     const openRows = card.rows.filter(row => row.kind === 'anyN' && row.openList && row.group);
     for (const [index, row] of openRows.entries()) {

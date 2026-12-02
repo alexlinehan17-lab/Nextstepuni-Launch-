@@ -1,0 +1,50 @@
+{
+  "source": "cf46ce987a3c644e5fc70a911dcc5cfadea85128",
+  "reviewedSource": "c3e0fc3fc7388e3f2dc68ebc4b83bd1fe7ec2bda",
+  "count": 28,
+  "total516Preserved": true,
+  "hashes": {
+    "higher": "460b5e590d7fb18b3d137b33c677ba93278572991cd233376633ef100e368e66",
+    "ordinary": "43886369982be676761d83804e4d56a125cedc33ed59cbbd890c72f887debb77"
+  },
+  "paragraphSupport": "Already released in main via#475/0e4728d5a; stemText matches approved frame and retains Classical breaks. Earlier pending paragraph gate was stale.",
+  "numericDirections": "Exact #482/635f874d changes applied in QA4f588; dependency still needs its own release.",
+  "currentDesign": "2ae182592",
+  "cards": [
+    "clas-2021-ol-t8iia",
+    "clas-2021-ol-t8iib",
+    "clas-2021-ol-t8iic",
+    "clas-2021-ol-t8iid",
+    "clas-2022-hl-t10ivc",
+    "clas-2022-ol-t3ivb",
+    "clas-2023-hl-q10a",
+    "clas-2023-hl-q10b",
+    "clas-2023-hl-q10c",
+    "clas-2023-hl-q9a",
+    "clas-2023-hl-q9b",
+    "clas-2023-ol-q9a",
+    "clas-2023-ol-q9c",
+    "clas-2024-ol-q7a",
+    "clas-2024-ol-q7b",
+    "clas-2024-ol-q8c",
+    "clas-2025-hl-q11ai",
+    "clas-2025-hl-q11aii",
+    "clas-2025-hl-q3a",
+    "clas-2025-hl-q3c",
+    "clas-2025-hl-q4a",
+    "clas-2025-hl-q4b",
+    "clas-2025-hl-q6a",
+    "clas-2025-hl-q6b",
+    "clas-2025-hl-q8a",
+    "clas-2025-ol-q10a",
+    "clas-2025-ol-q10c",
+    "clas-2025-ol-q10d"
+  ],
+  "neverMergeQA": true,
+  "currentDesignScope": {
+    "same26FilesAs": "current-design-2ae182592.json",
+    "cardRoutes": "28fixed/questionTotal cards; no anyN/open-list/audio/video/rubric route.",
+    "sessionDifferences": "Open-list hint class change inactive. Redundant referenceAnswer guard only concerned orderedSplit, absent here. Listening/media changes inactive; Atlas citation now includes questionRef, not task content.",
+    "fullText": "Original21 complete source passages and paragraph breaks asserted; source reader checks every own crop and phone200% edges."
+  }
+}

@@ -63,5 +63,14 @@
   "sectionAGeneratedInputSha256": "ca9083a76abbe9a8005458a3e0de61e56a12e05cfc328f1b2e7375a643948d49",
   "extendedHead": "85e602f4e32bc1f20a32f286d5e541c7e1a88da7",
   "extendedGeneratedInputSha256": "f1972eb80eb8e67bfb3b2186ea63338fbeea310d28e35387f29c7b51ce3583d0",
-  "priorCompletedFinalSectionARun": 46790502506
+  "priorCompletedFinalSectionARun": 46790502506,
+  "activeReplay20261202": {
+    "source": "cf46ce987a3c644e5fc70a911dcc5cfadea85128",
+    "batch": "corrections",
+    "cards": 28,
+    "modes": 112,
+    "authoritativeProvenance": "classical-review-inputs/corrections-20261202-provenance.json",
+    "numericDependency": "#482/635f874d",
+    "noLiveOrFinalVisualAcceptance": true
+  }
 }
