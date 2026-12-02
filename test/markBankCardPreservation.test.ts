@@ -1226,8 +1226,8 @@ const decks = [
    * 2023-2025 the specification first examined in 2023 — and 271 of its cards
    * bind an official SEC source, most of them the accompanying Paper X of
    * photographs and images. */
-  // 1 Dec 2026: add six Q2/Q3/Q4 responses; all 240 prior Higher IDs retained.
-  ['classical-studies:higher', CLAS_HIGHER, 265, 'edee98c8ea5da2154c7a09ffdb9ca4dcd4422ccdef638fe2c5606f1a101f6d97'],
+  // 2 Dec 2026: add 25 Section A tasks and Q11(a); all 240 prior Higher IDs retained.
+  ['classical-studies:higher', CLAS_HIGHER, 266, '2034f20325ff882ee1ff145986aa02c8a407e8922a6c1bee7b5ad44d3972c25c'],
   ['classical-studies:ordinary', CLAS_ORDINARY, 276, '363ae6d0a26308e5c8b7459143bdbfa9c66c07f203c4125a03b67dc319ebd211'],
   /* Latin, added 10 September 2026 — the twenty-second subject, and the
    * seventh language. Every card is new; none replaces anything. Its 227
@@ -3823,10 +3823,10 @@ describe('Mark Bank card preservation', () => {
     expect(decks.reduce((total, [name, cards]) => (
       total + cards.length - businessAdded(name, cards) + economicsFrozenDelta(name, cards)
     ), 0)).toBe(24_087 + frenchAdditionIds.size + artNet + russianAdditionIds.size + accountingDeferredTotal
-      + appliedMathsDeferredTotal + peDeferredTotal + 25); // Twenty-five source-priced Classical 2026 Higher Section A additions, 2 Dec 2026.
+      + appliedMathsDeferredTotal + peDeferredTotal + 26); // Twenty-five Section A tasks and one complete Q11(a) response, Classical 2026 Higher, 2 Dec 2026.
     expect(decks.reduce((total, [, cards]) => total + cards.length, 0))
       .toBe(24_087 + frenchAdditionIds.size + businessAdditionIds.size + technologyAddedCount + dcgAddedCount
-        + russianAdditionIds.size + 25 // Twenty-five source-priced Classical 2026 Higher Section A additions, 2 Dec 2026.
+        + russianAdditionIds.size + 26 // Twenty-five Section A tasks and one complete Q11(a) response, Classical 2026 Higher, 2 Dec 2026.
         + economicsAdditionIds.size - economicsAliasIds.length + artNet + agriNet
         + constructionAdditionIds.size - constructionAliasIds.length
         + geographyAdditionIds.size - geographyAliasedIds.length
