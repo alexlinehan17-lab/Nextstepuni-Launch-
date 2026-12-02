@@ -1,0 +1,4524 @@
+[
+  {
+    "file": "q1a-full-question.png",
+    "card": "clas-2024-ol-q1a",
+    "stage": "full-question",
+    "sha256": "070d745348753a17764e3d251643f7fd44e8a3e46689adcac40eac17b76d5f20",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q1a-1280-light-full-question.png",
+        "sha256": "70359323e27413a23bc28e7105f6815abcf84604d4b23ccbb916841fe41bc91d"
+      },
+      {
+        "file": "clas-2024-ol-q1a-390-light-full-question.png",
+        "sha256": "ca68d33dd4ea1b5cbe94c795dd8cc46bc71cc37c8f21b66762f0a245dc89e278"
+      },
+      {
+        "file": "clas-2024-ol-q1a-1280-dark-full-question.png",
+        "sha256": "8f67e001ab1457d97f5b59403ca0c423dbcb9e50ee83162d68019e5f3d903e52"
+      },
+      {
+        "file": "clas-2024-ol-q1a-390-dark-full-question.png",
+        "sha256": "d396ed4fe8179f59596104396b57577cff75c64f8f7e40f5df2f60f0e7c50ff7"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "carriedFrom": "run-46841214703/comparison/q1a-full-question.png",
+      "basis": "Every source screenshot SHA256 is identical to actually inspected prior comparison."
+    }
+  },
+  {
+    "file": "q1a-full-answer.png",
+    "card": "clas-2024-ol-q1a",
+    "stage": "full-answer",
+    "sha256": "636e9461d2e2af100b4e0dcaab24d0b6a2946fae9d4abc0133e62ade1187c84b",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q1a-1280-light-full-answer.png",
+        "sha256": "d3c2dee40d57af1d2625a905ee1d402fc30978f46cbf4f11451b693ef1cf2143"
+      },
+      {
+        "file": "clas-2024-ol-q1a-390-light-full-answer.png",
+        "sha256": "2eabc489acd1c53624f4f5d9877cc3d9ce924a2c0f8f6e52ac21b9fb907abb0b"
+      },
+      {
+        "file": "clas-2024-ol-q1a-1280-dark-full-answer.png",
+        "sha256": "828b5f5ad464cd5ca670a788e66284e332d4516a336a12c195bfd8d8cf664656"
+      },
+      {
+        "file": "clas-2024-ol-q1a-390-dark-full-answer.png",
+        "sha256": "545d4f6d38c272b422c7ec4cbb80a5cbe9eb8ce75c4bcedee66de7f05a3d0635"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "basis": "Actually viewed all four modes 2 December. Numeric instruction/full-credit labels, source guidance and available controls checked. Tall Q11/Q12 content continues in separately inspected scrolled captures; full-answer screenshot alone is not whole-guidance acceptance."
+    }
+  },
+  {
+    "file": "q1a-selected-answer-viewport.png",
+    "card": "clas-2024-ol-q1a",
+    "stage": "selected-answer-viewport",
+    "sha256": "8d172726ef00fb6b2853d96ff602c8268142ca721b57e029be2524da43d0469c",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q1a-1280-light-selected-answer-viewport.png",
+        "sha256": "0410e39daa4588decf704301b7abb24f7cc41b36dad00fc67919e4fcd20d9697"
+      },
+      {
+        "file": "clas-2024-ol-q1a-390-light-selected-answer-viewport.png",
+        "sha256": "4b94f49d4e767fc84ca19d407afc0943c8307b2f8832b561c2876444e3b4684f"
+      },
+      {
+        "file": "clas-2024-ol-q1a-1280-dark-selected-answer-viewport.png",
+        "sha256": "07c2818fd9659306a0e7fc00946ba5588cd9ad12b7d941d77c744a809281ca4c"
+      },
+      {
+        "file": "clas-2024-ol-q1a-390-dark-selected-answer-viewport.png",
+        "sha256": "f07b23f32296f46f82a1131f6be1b86ade9f9ff72dcf673b46a97214cdb33501"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "basis": "Actually viewed all four modes 2 December. Scrolled full guidance, every overall-band sentence, 20/30/50 mark structures, selected-outline contrast and exact full-credit footer checked. No static zero-symbol legend or neighboring task."
+    }
+  },
+  {
+    "file": "q1a-reader.png",
+    "card": "clas-2024-ol-q1a",
+    "stage": "reader",
+    "sha256": "779d57fc0c6349c6c57784ee3db3087fe0f82980eebc666390dedfcda4c741fa",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q1a-1280-light-reader.png",
+        "sha256": "1fddfc16772bc621409dbb1393f61952b73a3648c7bc259b56af3461b90a77f0"
+      },
+      {
+        "file": "clas-2024-ol-q1a-390-light-reader.png",
+        "sha256": "4638220e689cd2f2538b7fc4ce91fc3e4d83bb79a4f60348091409674add2432"
+      },
+      {
+        "file": "clas-2024-ol-q1a-1280-dark-reader.png",
+        "sha256": "294ade5ed5c195839568bbe947158e41e24c312ecea58dc108815e02af359547"
+      },
+      {
+        "file": "clas-2024-ol-q1a-390-dark-reader.png",
+        "sha256": "b900c1c5b9c7db8377642779a802c1589482e4842569e97368e9aa379e7cac21"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "carriedFrom": "run-46841214703/comparison/q1a-reader.png",
+      "basis": "Every source screenshot SHA256 is identical to actually inspected prior comparison."
+    }
+  },
+  {
+    "file": "q1a-reader-bottom.png",
+    "card": "clas-2024-ol-q1a",
+    "stage": "reader-bottom",
+    "sha256": "b1a55b6006c825df57ebf4d3f2943d6d8f075476315a1b54f9faf232f2f3a654",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q1a-1280-light-reader-bottom.png",
+        "sha256": "2b77d4d7b793080fa4c8b7c1ce355aa4adc8c4eeaf12a742c7a1d3537d2d6186"
+      },
+      {
+        "file": "clas-2024-ol-q1a-390-light-reader-bottom.png",
+        "sha256": "4638220e689cd2f2538b7fc4ce91fc3e4d83bb79a4f60348091409674add2432"
+      },
+      {
+        "file": "clas-2024-ol-q1a-1280-dark-reader-bottom.png",
+        "sha256": "f1e7d3c87b6e5621debb0a0ea94d4647485532d4f485dcdf82f31cdbc92c581d"
+      },
+      {
+        "file": "clas-2024-ol-q1a-390-dark-reader-bottom.png",
+        "sha256": "b900c1c5b9c7db8377642779a802c1589482e4842569e97368e9aa379e7cac21"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q1a-reader-1-phone-edges.png",
+    "card": "clas-2024-ol-q1a",
+    "stage": "reader-1-phone-edges",
+    "sha256": "a371665308f10d287ac4595cfaf5afa676408c12588e9c4f67edc564839c1c86",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q1a-390-light-reader-page-1-200-left-top.png",
+        "sha256": "e44db914201252b5c68f1fd7b2dee12039b079a4246e856a9507290067583812"
+      },
+      {
+        "file": "clas-2024-ol-q1a-390-dark-reader-page-1-200-left-top.png",
+        "sha256": "c883bd5e1df2fa0cbf0d4159c6ff63ef0d8d4048f3ca854993dc876bb1289423"
+      },
+      {
+        "file": "clas-2024-ol-q1a-390-light-reader-page-1-200-right-bottom.png",
+        "sha256": "5bacbbda96b421e2395d272cfce94da2a6c7c69e9f7d63005836a053a1ba61cd"
+      },
+      {
+        "file": "clas-2024-ol-q1a-390-dark-reader-page-1-200-right-bottom.png",
+        "sha256": "55b5a19e91bf8e784b1fb755b027c42e2c16d0596e9ca48b36f75c4b72c11e0d"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "carriedFrom": "run-46841214703/comparison/q1a-reader-1-phone-edges.png",
+      "basis": "Every source screenshot SHA256 is identical to actually inspected prior comparison."
+    }
+  },
+  {
+    "file": "q1a-figure-enlarged.png",
+    "card": "clas-2024-ol-q1a",
+    "stage": "figure-enlarged",
+    "sha256": "45de91b16e95eb47a8a1e24d73378db1ab0ee0715e5d833cc88bc5b050b7d5fa",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q1a-1280-light-figure-1-enlarged.png",
+        "sha256": "438b95c2d5bb7b4037fdce4b89edd08450ed6ca6835f6d25147d09570f52d826"
+      },
+      {
+        "file": "clas-2024-ol-q1a-390-light-figure-1-enlarged.png",
+        "sha256": "523bcf4c88f857c12d91f12139d6ecfbb751c46f0b5d69fc04e92d5fbc9cc147"
+      },
+      {
+        "file": "clas-2024-ol-q1a-1280-dark-figure-1-enlarged.png",
+        "sha256": "2a380710b5c194bd7e2af0ebdd332d2fd629aa7dc904056e00408c5017d0b343"
+      },
+      {
+        "file": "clas-2024-ol-q1a-390-dark-figure-1-enlarged.png",
+        "sha256": "775cd7341d706993530e21d74598338ca5373ae58bf92ac9c33d598df8c4ed44"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q1a-figure-phone-edges.png",
+    "card": "clas-2024-ol-q1a",
+    "stage": "figure-phone-edges",
+    "sha256": "0ff95e57e0155e034c0e8d1f3c6fff36d8c021387a0df6c69a5158cdcbdf4689",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q1a-390-light-figure-1-zoomed-left.png",
+        "sha256": "f9ecc6fefa796e54d2551bd0eaa7ce44df5f2d91bd7e114040cc89192142d7dc"
+      },
+      {
+        "file": "clas-2024-ol-q1a-390-dark-figure-1-zoomed-left.png",
+        "sha256": "1287a1e7365a5b8b9a9f2e40c8c703c7503369157f352d328e55956038edb73c"
+      },
+      {
+        "file": "clas-2024-ol-q1a-390-light-figure-1-zoomed-right.png",
+        "sha256": "db2b40f9c2c0d669610e835e40a6cd7d057b0d699f4235eaafb326e49cd1583c"
+      },
+      {
+        "file": "clas-2024-ol-q1a-390-dark-figure-1-zoomed-right.png",
+        "sha256": "3971ed4f526a5ae83fd2b4fb71ec673256998a7abdea5709f36d31c27bc14041"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "carriedFrom": "run-46841214703/comparison/q1a-figure-phone-edges.png",
+      "basis": "Every source screenshot SHA256 is identical to actually inspected prior comparison."
+    }
+  },
+  {
+    "file": "q1b-full-question.png",
+    "card": "clas-2024-ol-q1b",
+    "stage": "full-question",
+    "sha256": "079a2b9cf38c1c579487ab623761edd5b4ea092afb87dfcf336002d65ebcf27a",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q1b-1280-light-full-question.png",
+        "sha256": "bd80aaacbf1abc9c49c6f70757715ac4baab9b40c7d64a77627e84591e09a2cb"
+      },
+      {
+        "file": "clas-2024-ol-q1b-390-light-full-question.png",
+        "sha256": "37c67455b5190a132e746f3398a9e2ce38e645ff1ff45feab29eeb001e57f92a"
+      },
+      {
+        "file": "clas-2024-ol-q1b-1280-dark-full-question.png",
+        "sha256": "ab3bb2daeb7e4764d7949fc0dfe3be8f658cbbd92e7053e8ed1bd1b05fa8485c"
+      },
+      {
+        "file": "clas-2024-ol-q1b-390-dark-full-question.png",
+        "sha256": "eae4403bccf94b15222abc984b2cfaf0409e68fa86eed6fc7bfd3cab77f1bc7b"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "carriedFrom": "run-46841214703/comparison/q1b-full-question.png",
+      "basis": "Every source screenshot SHA256 is identical to actually inspected prior comparison."
+    }
+  },
+  {
+    "file": "q1b-full-answer.png",
+    "card": "clas-2024-ol-q1b",
+    "stage": "full-answer",
+    "sha256": "10bf0c465918a569f22556cedb6e60811cb416d39fffe35ec263d30471b4b14e",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q1b-1280-light-full-answer.png",
+        "sha256": "20457f5997bbf46811b6c336a6d0e2541dfab994d2fef703c2470920b44283ae"
+      },
+      {
+        "file": "clas-2024-ol-q1b-390-light-full-answer.png",
+        "sha256": "c6e9079f7969d37b16a4bc241415008e40d7cd7b76e79b1402cba88856522688"
+      },
+      {
+        "file": "clas-2024-ol-q1b-1280-dark-full-answer.png",
+        "sha256": "5c0cf1c458773ae71ff3ea585ad0eed42799bd55dbde67576317e6963cc157d4"
+      },
+      {
+        "file": "clas-2024-ol-q1b-390-dark-full-answer.png",
+        "sha256": "03e3dbebb5ad450ccd1c737e8b2a611bb8a1a12de1a68a7c1ace5d4b2152d8a8"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "basis": "Actually viewed all four modes 2 December. Numeric instruction/full-credit labels, source guidance and available controls checked. Tall Q11/Q12 content continues in separately inspected scrolled captures; full-answer screenshot alone is not whole-guidance acceptance."
+    }
+  },
+  {
+    "file": "q1b-selected-answer-viewport.png",
+    "card": "clas-2024-ol-q1b",
+    "stage": "selected-answer-viewport",
+    "sha256": "b39be07745793d9012e565734892d8f2992ed21181baaf601726da7546bf8dcb",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q1b-1280-light-selected-answer-viewport.png",
+        "sha256": "77dec86bd10a1775af5947d2e7e7dee910807deac5357ff39e1319f5af6ca6c6"
+      },
+      {
+        "file": "clas-2024-ol-q1b-390-light-selected-answer-viewport.png",
+        "sha256": "25464bedf51c89b5573f352f8ca1b00a040951993f57f75d7c16f07012cac55c"
+      },
+      {
+        "file": "clas-2024-ol-q1b-1280-dark-selected-answer-viewport.png",
+        "sha256": "cce26ba26087b7c920f8a27678a3cea4cd1a727b7e6c9d53147d93ce09b55e06"
+      },
+      {
+        "file": "clas-2024-ol-q1b-390-dark-selected-answer-viewport.png",
+        "sha256": "e282bb65f7924ef779178189f684eb03e1f120927fc9daf7489ad37ade2ca281"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q1b-reader.png",
+    "card": "clas-2024-ol-q1b",
+    "stage": "reader",
+    "sha256": "c3c7559058c4a72f096052aca4de48a103013f775af93bab3285a77ecb355f53",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q1b-1280-light-reader.png",
+        "sha256": "9210046374c19606c7fdb85bc25e3dda9ae123af63795fc4d877fcf4a342f783"
+      },
+      {
+        "file": "clas-2024-ol-q1b-390-light-reader.png",
+        "sha256": "4638220e689cd2f2538b7fc4ce91fc3e4d83bb79a4f60348091409674add2432"
+      },
+      {
+        "file": "clas-2024-ol-q1b-1280-dark-reader.png",
+        "sha256": "7406115c5bc22560462e6767e984044a289bf8ce436e28af433588ee9384ebb6"
+      },
+      {
+        "file": "clas-2024-ol-q1b-390-dark-reader.png",
+        "sha256": "b900c1c5b9c7db8377642779a802c1589482e4842569e97368e9aa379e7cac21"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q1b-question-tail-visible.png",
+    "card": "clas-2024-ol-q1b",
+    "stage": "question-tail-visible",
+    "sha256": "8aba2f289d1728d8073e7a64fb1e3fa269aa440b340cceac888e69095c9126b5",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q1b-1280-light-question-tail-visible.png",
+        "sha256": "52839730a035ead9227a6a03e19989f61ce903086f1eb9e41a4505ddb5731c06"
+      },
+      {
+        "file": "clas-2024-ol-q1b-390-light-question-tail-visible.png",
+        "sha256": "e1d6dffd2eed3cbabfc6d44010e3fcd82b3a84028d0b80794d71464ca664d5a6"
+      },
+      {
+        "file": "clas-2024-ol-q1b-1280-dark-question-tail-visible.png",
+        "sha256": "389cd2a93dda984465ed3db7ce071d70aa92f3eb71a2db9bbc1fa335fb99cc68"
+      },
+      {
+        "file": "clas-2024-ol-q1b-390-dark-question-tail-visible.png",
+        "sha256": "1001c0e1a70ce4246edc0746e45a3b08f98711bc4817b77d4882bbd4c75afbba"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "carriedFrom": "run-46841214703/comparison/q1b-question-tail-visible.png",
+      "basis": "Every source screenshot SHA256 is identical to actually inspected prior comparison."
+    }
+  },
+  {
+    "file": "q1b-reader-bottom.png",
+    "card": "clas-2024-ol-q1b",
+    "stage": "reader-bottom",
+    "sha256": "eda7ffb48cfc567f01126c0cd1e04d07dd09ca8a044a5830afe88bdc70063c67",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q1b-1280-light-reader-bottom.png",
+        "sha256": "a3db3dc2b0334244bc0a6088f9259b5a2c4c28d4d90d3e4660bd3628f19f04bc"
+      },
+      {
+        "file": "clas-2024-ol-q1b-390-light-reader-bottom.png",
+        "sha256": "4638220e689cd2f2538b7fc4ce91fc3e4d83bb79a4f60348091409674add2432"
+      },
+      {
+        "file": "clas-2024-ol-q1b-1280-dark-reader-bottom.png",
+        "sha256": "b66421db88d0b6cd43c4ad644621cbb59190fd6c9b4c70c6a76c5dd61b536151"
+      },
+      {
+        "file": "clas-2024-ol-q1b-390-dark-reader-bottom.png",
+        "sha256": "b900c1c5b9c7db8377642779a802c1589482e4842569e97368e9aa379e7cac21"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q1b-figure-enlarged.png",
+    "card": "clas-2024-ol-q1b",
+    "stage": "figure-enlarged",
+    "sha256": "d5589e3fa6f0e6c9b2128aa0ba7a3d64e152170d88749c9b8cd449bcd1fc0a23",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q1b-1280-light-figure-1-enlarged.png",
+        "sha256": "90eb1c311437b7f17e99b714c22666aaa61f3acf72060389da91e423bdaaa098"
+      },
+      {
+        "file": "clas-2024-ol-q1b-390-light-figure-1-enlarged.png",
+        "sha256": "54514c2e0e1a42a15c6a5f1c90aa8a67610d1b0c32493a3cfe0004bbf5ab3ccb"
+      },
+      {
+        "file": "clas-2024-ol-q1b-1280-dark-figure-1-enlarged.png",
+        "sha256": "54e2a562980c552ca523baeee76293ab37a6a26d7c7762a3db5344aab970c50f"
+      },
+      {
+        "file": "clas-2024-ol-q1b-390-dark-figure-1-enlarged.png",
+        "sha256": "14066ab8c7d07853a95727f5da73afb7211a4a3ccf1724d685a1997b124a0628"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q1b-figure-phone-edges.png",
+    "card": "clas-2024-ol-q1b",
+    "stage": "figure-phone-edges",
+    "sha256": "975021f210fcfd8a89c7f61d04be32832610d53a852e4468e3a5a2a44ab131b0",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q1b-390-light-figure-1-zoomed-left.png",
+        "sha256": "cd299f1fbb078f608674cbdc872761d2fb05cfe3e8a4efe6ff6d3fa037a0986c"
+      },
+      {
+        "file": "clas-2024-ol-q1b-390-dark-figure-1-zoomed-left.png",
+        "sha256": "73e1367fa3e796f52c262e704c65c244201ebef45ba2792435bf165afe924da5"
+      },
+      {
+        "file": "clas-2024-ol-q1b-390-light-figure-1-zoomed-right.png",
+        "sha256": "b0c4daece01a908b1f6aae039a875efe19d9aadaedb2e8fcf9020bf1519dee78"
+      },
+      {
+        "file": "clas-2024-ol-q1b-390-dark-figure-1-zoomed-right.png",
+        "sha256": "bc1c4bfe42b8ffc7752b916e5711deda3be8ace7505de62679d5f68b0181e365"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q2a-full-question.png",
+    "card": "clas-2024-ol-q2a",
+    "stage": "full-question",
+    "sha256": "961f9fb6733c5c6486b6b07cfca36bdca60b5234f303ca137df7204ef1c67551",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q2a-1280-light-full-question.png",
+        "sha256": "b1044e2c73b81ecc0f7f5c8352385455e3d5463ac243a2dd8aba4d519b34adfb"
+      },
+      {
+        "file": "clas-2024-ol-q2a-390-light-full-question.png",
+        "sha256": "14c04a21ce1b3decded4d492506c61140c98152ea38bed5b3293e88c45e961d1"
+      },
+      {
+        "file": "clas-2024-ol-q2a-1280-dark-full-question.png",
+        "sha256": "148939d624fa3992d1e31250fcb53023a94a35e4ccdd9b0ef70ff5c1a50a9212"
+      },
+      {
+        "file": "clas-2024-ol-q2a-390-dark-full-question.png",
+        "sha256": "35217c74129836ed9c43b8c941e72f2bee6397ac489f666f8ad4c760e18477e6"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "carriedFrom": "run-46841214703/comparison/q2a-full-question.png",
+      "basis": "Every source screenshot SHA256 is identical to actually inspected prior comparison."
+    }
+  },
+  {
+    "file": "q2a-full-answer.png",
+    "card": "clas-2024-ol-q2a",
+    "stage": "full-answer",
+    "sha256": "287cbe284bd62358156c8a2d7e7390cac113240ff0bdafc752d26aa7e558f569",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q2a-1280-light-full-answer.png",
+        "sha256": "e7bf574779c24b3b5f44c78d65ec819f6351b812f135f2871c22aa7212eb1814"
+      },
+      {
+        "file": "clas-2024-ol-q2a-390-light-full-answer.png",
+        "sha256": "e6736f7b45c1aa11b4d2dcc3df765b391fe457c5d7f102b5c909cb82510db2f7"
+      },
+      {
+        "file": "clas-2024-ol-q2a-1280-dark-full-answer.png",
+        "sha256": "3c06f0ad699cc92e32e52fe176b255f353ad08e0d07f97c1d067c9b12bb495bd"
+      },
+      {
+        "file": "clas-2024-ol-q2a-390-dark-full-answer.png",
+        "sha256": "1185e4dcda0967e936e5c73e8aef93bcbfccc218375008e1b85cb830dfaa7d9a"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "basis": "Actually viewed all four modes 2 December. Numeric instruction/full-credit labels, source guidance and available controls checked. Tall Q11/Q12 content continues in separately inspected scrolled captures; full-answer screenshot alone is not whole-guidance acceptance."
+    }
+  },
+  {
+    "file": "q2a-selected-answer-viewport.png",
+    "card": "clas-2024-ol-q2a",
+    "stage": "selected-answer-viewport",
+    "sha256": "c8dcbd3189ea9571cff2888826d5378ed1072a406e3dd0cefecf7695ad2cc89e",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q2a-1280-light-selected-answer-viewport.png",
+        "sha256": "9e088828ab71856ca77b878397eeb5f7ac619c73ee0d0ca63c2ed76ded67c290"
+      },
+      {
+        "file": "clas-2024-ol-q2a-390-light-selected-answer-viewport.png",
+        "sha256": "5d2eae59e48b010d4e80198da7821ca9592287c3c31fb5641bb7dbc6bc87082b"
+      },
+      {
+        "file": "clas-2024-ol-q2a-1280-dark-selected-answer-viewport.png",
+        "sha256": "5afbea29ab897a84cc8b85364f01a393ab2941b58700d9f73cb4a297d0a0111c"
+      },
+      {
+        "file": "clas-2024-ol-q2a-390-dark-selected-answer-viewport.png",
+        "sha256": "58f41800ad907251012effff2a2d49e040d9b716d191b029059d6854db26b015"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q2a-reader.png",
+    "card": "clas-2024-ol-q2a",
+    "stage": "reader",
+    "sha256": "e3c7deaae5d38c3de53e0597998e3f92dfca8f6af5af7165442cec4ebafa9266",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q2a-1280-light-reader.png",
+        "sha256": "8dcc98d8ff989a0f715f8055cfc7687837af40a672d49e2b3e88242981cefb1b"
+      },
+      {
+        "file": "clas-2024-ol-q2a-390-light-reader.png",
+        "sha256": "287a6d557b920873e74b3396fadb2806a24eb3cfba50d6d3cceb4a7d8903bf28"
+      },
+      {
+        "file": "clas-2024-ol-q2a-1280-dark-reader.png",
+        "sha256": "27e06c51237b9226e7bd4923f0b93494eb87e5c23885c9a3f27f095adade4e9a"
+      },
+      {
+        "file": "clas-2024-ol-q2a-390-dark-reader.png",
+        "sha256": "a1f7e9062777882d67887666892cec567b4ff4089069797e93069efdc084720d"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q2a-question-tail-visible.png",
+    "card": "clas-2024-ol-q2a",
+    "stage": "question-tail-visible",
+    "sha256": "ddfee3d8b16ddef71fc9d8ff3d62d138dfa78cad8aaf9514dcdf36f60654aec3",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q2a-1280-light-question-tail-visible.png",
+        "sha256": "cc93b2f82bca5c2c84bddc083115a25be21e15bb6129c1bc2222be412f04d401"
+      },
+      {
+        "file": "clas-2024-ol-q2a-390-light-question-tail-visible.png",
+        "sha256": "e1b0c5b3ac16d5f8fac3c08ff57fc9afab6457e0336e18c7aec6292c2965564b"
+      },
+      {
+        "file": "clas-2024-ol-q2a-1280-dark-question-tail-visible.png",
+        "sha256": "42965bd46a98cd7b636ace2e3c49c61e5085f59ae9b25d7360ef8b731e2b823b"
+      },
+      {
+        "file": "clas-2024-ol-q2a-390-dark-question-tail-visible.png",
+        "sha256": "48a8696db899e24056b5b353387ff5b426af9538a96f12e5e612b0887897efa2"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q2a-reader-bottom.png",
+    "card": "clas-2024-ol-q2a",
+    "stage": "reader-bottom",
+    "sha256": "63c97e3d7327534c2c41bb70c88c56d5b19c2b179da1ea380460f6baae5eaf16",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q2a-1280-light-reader-bottom.png",
+        "sha256": "613e38739737ce23d14faff21d9f518835727c891235ae20a1dfd400ba2f5148"
+      },
+      {
+        "file": "clas-2024-ol-q2a-390-light-reader-bottom.png",
+        "sha256": "287a6d557b920873e74b3396fadb2806a24eb3cfba50d6d3cceb4a7d8903bf28"
+      },
+      {
+        "file": "clas-2024-ol-q2a-1280-dark-reader-bottom.png",
+        "sha256": "f183dd4281e23809d95764f586f42414a1e7eadc44fee1c8078561f23fb6f56e"
+      },
+      {
+        "file": "clas-2024-ol-q2a-390-dark-reader-bottom.png",
+        "sha256": "a1f7e9062777882d67887666892cec567b4ff4089069797e93069efdc084720d"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q2a-reader-1-phone-edges.png",
+    "card": "clas-2024-ol-q2a",
+    "stage": "reader-1-phone-edges",
+    "sha256": "4fda8935790f194036bd3821f2879f8b99111f13707a50a09d037fc9e39a655a",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q2a-390-light-reader-page-1-200-left-top.png",
+        "sha256": "07a49cb1ccb9aff72cac72a02367e6129149310186e739fbd7b3e65e15661e80"
+      },
+      {
+        "file": "clas-2024-ol-q2a-390-dark-reader-page-1-200-left-top.png",
+        "sha256": "82f573f43f5997413bed06aee993754ea4b81ecb376c3305f1e2a12d5248fa40"
+      },
+      {
+        "file": "clas-2024-ol-q2a-390-light-reader-page-1-200-right-bottom.png",
+        "sha256": "07a4cddbebbb3b113686142a8654905bb819edfb73a3e15a95bfbad6aef9f8cf"
+      },
+      {
+        "file": "clas-2024-ol-q2a-390-dark-reader-page-1-200-right-bottom.png",
+        "sha256": "b7164796606b8a2587f5e782ba802f615828ae8f278d609d94ecc05f6bbf472e"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "carriedFrom": "run-46841214703/comparison/q2a-reader-1-phone-edges.png",
+      "basis": "Every source screenshot SHA256 is identical to actually inspected prior comparison."
+    }
+  },
+  {
+    "file": "q2a-figure-enlarged.png",
+    "card": "clas-2024-ol-q2a",
+    "stage": "figure-enlarged",
+    "sha256": "bb71d46071ea1197aaf6eb65825ae917b61b711253867b3c10624ad4d9384d86",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q2a-1280-light-figure-1-enlarged.png",
+        "sha256": "fd202e8d0aa5ca28e5e3f27406be698c5687562564165d51aa955f545013df60"
+      },
+      {
+        "file": "clas-2024-ol-q2a-390-light-figure-1-enlarged.png",
+        "sha256": "54514c2e0e1a42a15c6a5f1c90aa8a67610d1b0c32493a3cfe0004bbf5ab3ccb"
+      },
+      {
+        "file": "clas-2024-ol-q2a-1280-dark-figure-1-enlarged.png",
+        "sha256": "1bd2e892412a965dd704dba4c67f96eb1ee944397cb476ecdb1cf2c714e0aedb"
+      },
+      {
+        "file": "clas-2024-ol-q2a-390-dark-figure-1-enlarged.png",
+        "sha256": "14066ab8c7d07853a95727f5da73afb7211a4a3ccf1724d685a1997b124a0628"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q2a-figure-phone-edges.png",
+    "card": "clas-2024-ol-q2a",
+    "stage": "figure-phone-edges",
+    "sha256": "516e5b61ccb6596a1f3bcd5bc9fa18dbcaf9ab6833c79e8b9a7e10b2e8d53277",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q2a-390-light-figure-1-zoomed-left.png",
+        "sha256": "fb342fd3234cd454ffcadcd83c352132bba29316d4eec112c8f34a37a4eac418"
+      },
+      {
+        "file": "clas-2024-ol-q2a-390-dark-figure-1-zoomed-left.png",
+        "sha256": "fc513fd0876a9ff057d604d9f733a919f9f6d845ccb54756e29005f22c092f9b"
+      },
+      {
+        "file": "clas-2024-ol-q2a-390-light-figure-1-zoomed-right.png",
+        "sha256": "0f45907563d19de88226e7a38ed12c1f788ef457b6235d85db987c9dbd8aeb74"
+      },
+      {
+        "file": "clas-2024-ol-q2a-390-dark-figure-1-zoomed-right.png",
+        "sha256": "7d6ced938c74380de805832edaad94f24afc9e55812fc180da4c7e382400b9e7"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q3a-full-question.png",
+    "card": "clas-2024-ol-q3a",
+    "stage": "full-question",
+    "sha256": "39a262d6ce3835123ce9cc83550fb628a1a6dbdaef8f1cd3d3b75595e251b3df",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q3a-1280-light-full-question.png",
+        "sha256": "45707f302d79647a63565e8313b921a28b0210bf9a39483e4bb76d9c51b03d38"
+      },
+      {
+        "file": "clas-2024-ol-q3a-390-light-full-question.png",
+        "sha256": "a5d3bac255785e5d776cffdb89d301ed4908bda7b6c8634c37d5b4d8d1e25d19"
+      },
+      {
+        "file": "clas-2024-ol-q3a-1280-dark-full-question.png",
+        "sha256": "6184341c1dd1c4d011156ac3b365f014a8d24db080cd4b702085f7ebfc0fcfd5"
+      },
+      {
+        "file": "clas-2024-ol-q3a-390-dark-full-question.png",
+        "sha256": "489fdf7845f109032cba1ae94eb17620855cb4bb7fb8d133fd6304f3bba824f6"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q3a-full-answer.png",
+    "card": "clas-2024-ol-q3a",
+    "stage": "full-answer",
+    "sha256": "193748207d02f5eb5d17d23a894f5d359de8c4b069276ac234f2066b94016897",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q3a-1280-light-full-answer.png",
+        "sha256": "4ddea57fb0b381810dd4a4de60a7f2b2f0159e6d7be49c5767d117585c307cc6"
+      },
+      {
+        "file": "clas-2024-ol-q3a-390-light-full-answer.png",
+        "sha256": "a6d5cc0002d54e1a67dc55400e08b228a341166e75fc0cce3e20adc455da56f9"
+      },
+      {
+        "file": "clas-2024-ol-q3a-1280-dark-full-answer.png",
+        "sha256": "fdf06e7f657cb772b3ed69e799b4cf8300917d837eb31147aad58514d7080077"
+      },
+      {
+        "file": "clas-2024-ol-q3a-390-dark-full-answer.png",
+        "sha256": "d59535bb7c3228920a222e06cef7e30b93eb75ebcad714ad8cd1e6de426c3ab0"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "basis": "Actually viewed all four modes 2 December. Numeric instruction/full-credit labels, source guidance and available controls checked. Tall Q11/Q12 content continues in separately inspected scrolled captures; full-answer screenshot alone is not whole-guidance acceptance."
+    }
+  },
+  {
+    "file": "q3a-selected-answer-viewport.png",
+    "card": "clas-2024-ol-q3a",
+    "stage": "selected-answer-viewport",
+    "sha256": "9f52dd58f238609690012e924e2f193db328b7b617f181c3876157a0ba940e20",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q3a-1280-light-selected-answer-viewport.png",
+        "sha256": "7494e6a9325222c3b1bb7cc45fb040e1ff87ef1c0e6708c129cd6c569161fbd1"
+      },
+      {
+        "file": "clas-2024-ol-q3a-390-light-selected-answer-viewport.png",
+        "sha256": "e9a7620b2ad6cc174d91c400cc160d0342c3ca099f7ce1cb80ec50e90dfb35ff"
+      },
+      {
+        "file": "clas-2024-ol-q3a-1280-dark-selected-answer-viewport.png",
+        "sha256": "9052a5bc538d82682a1413289b285b7b3ec15fd8e4ddbbc3626174fe64714df3"
+      },
+      {
+        "file": "clas-2024-ol-q3a-390-dark-selected-answer-viewport.png",
+        "sha256": "6002fd72d21ffd4b5789f783d0df69228ec5fe16c59b1fd3c626c0edc3d0250f"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q3a-reader.png",
+    "card": "clas-2024-ol-q3a",
+    "stage": "reader",
+    "sha256": "14e6f94b2704edb384d821c02ec8d92b93bf3ead930c9d320fa569c5c3fa1312",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q3a-1280-light-reader.png",
+        "sha256": "e30f755c0de10b9e62c8395bbe27984db68b1f28ac1cf3066203199a70eb3ccf"
+      },
+      {
+        "file": "clas-2024-ol-q3a-390-light-reader.png",
+        "sha256": "9d8335c50c9fbf946ff705b964c7070ba3f672263b3409c81327c3b4a2828b1c"
+      },
+      {
+        "file": "clas-2024-ol-q3a-1280-dark-reader.png",
+        "sha256": "719e6cb0a43cc34006047d90ac6f11ad07dae21e5d8cacc762fa6ad493bed2aa"
+      },
+      {
+        "file": "clas-2024-ol-q3a-390-dark-reader.png",
+        "sha256": "ddc804870a7ef4b176b9702b153de57655bd60b5436c0dd46098558f644ef7b3"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q3a-question-tail-visible.png",
+    "card": "clas-2024-ol-q3a",
+    "stage": "question-tail-visible",
+    "sha256": "9b44e1697f4234203ccca074911cfdbf357f0277be199f1a7278400ff3acbb9d",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q3a-1280-light-question-tail-visible.png",
+        "sha256": "727fbcc5d324ba00c4876270af779f54c8c9c6d4d380c19916ee749d5560cc55"
+      },
+      {
+        "file": "clas-2024-ol-q3a-390-light-question-tail-visible.png",
+        "sha256": "c4a85f44cb519fdb24ff34f8e55f74560e091b86f3a3df85e6cbad0a32c5bbbb"
+      },
+      {
+        "file": "clas-2024-ol-q3a-1280-dark-question-tail-visible.png",
+        "sha256": "b6b2e6e1540c22d8494248ec3472762864ef2a3cf74dedaa1d8006e811174c46"
+      },
+      {
+        "file": "clas-2024-ol-q3a-390-dark-question-tail-visible.png",
+        "sha256": "3ced545c48a8612df26ac4ef342b929ad1fbb2380fb8ed87ef418bb50b85d158"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q3a-reader-bottom.png",
+    "card": "clas-2024-ol-q3a",
+    "stage": "reader-bottom",
+    "sha256": "7129ada3c87a044ea6e736610a55e2df39d510459ea2aa6874e2dc469c938602",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q3a-1280-light-reader-bottom.png",
+        "sha256": "0d120169b8a6f016e4e0f4b773815746105b6656e08168a2ac59262e0ef6cea8"
+      },
+      {
+        "file": "clas-2024-ol-q3a-390-light-reader-bottom.png",
+        "sha256": "9d8335c50c9fbf946ff705b964c7070ba3f672263b3409c81327c3b4a2828b1c"
+      },
+      {
+        "file": "clas-2024-ol-q3a-1280-dark-reader-bottom.png",
+        "sha256": "dbc6156968822275b985930edae20901d90058fdef9c47ab25820b7186d93450"
+      },
+      {
+        "file": "clas-2024-ol-q3a-390-dark-reader-bottom.png",
+        "sha256": "ddc804870a7ef4b176b9702b153de57655bd60b5436c0dd46098558f644ef7b3"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q3a-reader-1-phone-edges.png",
+    "card": "clas-2024-ol-q3a",
+    "stage": "reader-1-phone-edges",
+    "sha256": "c582452c7b46bf2130e011c1208dba722c35fe312d544de62397778b67931bcd",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q3a-390-light-reader-page-1-200-left-top.png",
+        "sha256": "4f8b1306375b1cabaf7e6b893deee6ad8e187027b674ca1a8f1b7709958d4834"
+      },
+      {
+        "file": "clas-2024-ol-q3a-390-dark-reader-page-1-200-left-top.png",
+        "sha256": "0edce5c000953f10a6067d4843c69b9738b84c6ae24d4978a6a6980a7bfdd879"
+      },
+      {
+        "file": "clas-2024-ol-q3a-390-light-reader-page-1-200-right-bottom.png",
+        "sha256": "2b025c3f533fa3819c0a0801e580e896a85a4247bf8d15aec11bd2701167f05c"
+      },
+      {
+        "file": "clas-2024-ol-q3a-390-dark-reader-page-1-200-right-bottom.png",
+        "sha256": "8da3b8c5891376694a8200e0a8757bccf86b42a1ea89cdd179233cbf036a7fa0"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q3a-figure-enlarged.png",
+    "card": "clas-2024-ol-q3a",
+    "stage": "figure-enlarged",
+    "sha256": "003666890f419a42d500e9f7745c20d27c10545a6e881135e2de8fb164f02208",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q3a-1280-light-figure-1-enlarged.png",
+        "sha256": "fd202e8d0aa5ca28e5e3f27406be698c5687562564165d51aa955f545013df60"
+      },
+      {
+        "file": "clas-2024-ol-q3a-390-light-figure-1-enlarged.png",
+        "sha256": "54514c2e0e1a42a15c6a5f1c90aa8a67610d1b0c32493a3cfe0004bbf5ab3ccb"
+      },
+      {
+        "file": "clas-2024-ol-q3a-1280-dark-figure-1-enlarged.png",
+        "sha256": "b025df38129f5d3d62d5b3b293d0207b644153191740f09ca3672c9578f935b5"
+      },
+      {
+        "file": "clas-2024-ol-q3a-390-dark-figure-1-enlarged.png",
+        "sha256": "14066ab8c7d07853a95727f5da73afb7211a4a3ccf1724d685a1997b124a0628"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q3a-figure-phone-edges.png",
+    "card": "clas-2024-ol-q3a",
+    "stage": "figure-phone-edges",
+    "sha256": "95233ee2dfc00343dda007ff62ef5a6b0ec30cb9844ed3de77e212317c0d3a29",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q3a-390-light-figure-1-zoomed-left.png",
+        "sha256": "aecd04bdaf67d58f84f3caf299a072c70f0139a5d16439930420f3c15425f99b"
+      },
+      {
+        "file": "clas-2024-ol-q3a-390-dark-figure-1-zoomed-left.png",
+        "sha256": "8ed13e979c0f41ecc97fdb2ed9fec6eb45977f199a37ff0abc75b4170643ef1d"
+      },
+      {
+        "file": "clas-2024-ol-q3a-390-light-figure-1-zoomed-right.png",
+        "sha256": "e9280e757f5005821a2be7a6a90fd298be1a3f6e555fdd4e7d61e6dea187e903"
+      },
+      {
+        "file": "clas-2024-ol-q3a-390-dark-figure-1-zoomed-right.png",
+        "sha256": "4e167cc50d4f6dd9af7c18a79c992acba2565525fe83b610e688e8312c3bfd0d"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q4a-full-question.png",
+    "card": "clas-2024-ol-q4a",
+    "stage": "full-question",
+    "sha256": "72cea17c99857704e9b377f09946e446f226238228c026e5ce41039bb0fecc66",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q4a-1280-light-full-question.png",
+        "sha256": "474044df6177544426103ac94ab429687c6a28b5edf5141fc6382446d6cd2dd1"
+      },
+      {
+        "file": "clas-2024-ol-q4a-390-light-full-question.png",
+        "sha256": "8b460d4289f5a1a1af8da533f82143fbee946b7eee2a743eb096cd2b50cdd3a6"
+      },
+      {
+        "file": "clas-2024-ol-q4a-1280-dark-full-question.png",
+        "sha256": "68dff7e40f288a3616a89fba903e7f9e62374554839ed098da1ce2f99536904c"
+      },
+      {
+        "file": "clas-2024-ol-q4a-390-dark-full-question.png",
+        "sha256": "e1c0660199591d7677987e404e13c016730954610e60560eae3d429e24f3832c"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q4a-full-answer.png",
+    "card": "clas-2024-ol-q4a",
+    "stage": "full-answer",
+    "sha256": "474c17e7d13a62a57e8adce3163db5e5e92f1be474b6e1b57c4996465517e935",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q4a-1280-light-full-answer.png",
+        "sha256": "f66936592e8c0a779ace61d33f1ba739ddc9d3f900a08dcc76515ec86fab132c"
+      },
+      {
+        "file": "clas-2024-ol-q4a-390-light-full-answer.png",
+        "sha256": "25b641801b7b1b871c960540068988245d15396b5b1625f134bfd1aaf0243e14"
+      },
+      {
+        "file": "clas-2024-ol-q4a-1280-dark-full-answer.png",
+        "sha256": "ef077214714ffa9ff9d474fe8383e0adc53bb6cb3773237e7b50c30fc4fc30a3"
+      },
+      {
+        "file": "clas-2024-ol-q4a-390-dark-full-answer.png",
+        "sha256": "da21500ea6a394a566c0e424756b0ccea9433746043f6f1b319c4b64218ac379"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "basis": "Actually viewed all four modes 2 December. Numeric instruction/full-credit labels, source guidance and available controls checked. Tall Q11/Q12 content continues in separately inspected scrolled captures; full-answer screenshot alone is not whole-guidance acceptance."
+    }
+  },
+  {
+    "file": "q4a-selected-answer-viewport.png",
+    "card": "clas-2024-ol-q4a",
+    "stage": "selected-answer-viewport",
+    "sha256": "50cea5985fabcee81490588cc793f9c04d5374cf1aa0bf79ecce0b0670b4a64b",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q4a-1280-light-selected-answer-viewport.png",
+        "sha256": "249586524c4871f3a7de216eb4c9e4f10a14808689ae90cc93cd6addeea96b0f"
+      },
+      {
+        "file": "clas-2024-ol-q4a-390-light-selected-answer-viewport.png",
+        "sha256": "e40c61fded240a2c48ad40099e92f1b77e2de072e5407096c5587f7a4fffa4c7"
+      },
+      {
+        "file": "clas-2024-ol-q4a-1280-dark-selected-answer-viewport.png",
+        "sha256": "be3fe8c0a0ff72cb69526288988b3cc776a3ccd1d6042e93db152fa4e23b66f5"
+      },
+      {
+        "file": "clas-2024-ol-q4a-390-dark-selected-answer-viewport.png",
+        "sha256": "0345c5fb05017209dd463110c4e4262dd457b9070c2e806a20ccfa0e1521673e"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q4a-reader.png",
+    "card": "clas-2024-ol-q4a",
+    "stage": "reader",
+    "sha256": "c230569bc9c7410fa5987d35730084cc98f80cd20d41b03f1152e25f579b4606",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q4a-1280-light-reader.png",
+        "sha256": "56282e06245baa4e6be8335a8fd2821ed7d3e97383ec4d8612b573226c45264e"
+      },
+      {
+        "file": "clas-2024-ol-q4a-390-light-reader.png",
+        "sha256": "91f7b8c2d94ad845406408aa9b1e6949fc6f363cdb6a13c632f4df16174d1681"
+      },
+      {
+        "file": "clas-2024-ol-q4a-1280-dark-reader.png",
+        "sha256": "f24ea55dbae2ffe2e51d3cf786886c4cc85c26bd2342052b8c509af69bc9bd18"
+      },
+      {
+        "file": "clas-2024-ol-q4a-390-dark-reader.png",
+        "sha256": "1cea7d223f1165d8bbc2ad15c671b4fecbca76684297f49d6b9a93ec4f79fade"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q4a-question-tail-visible.png",
+    "card": "clas-2024-ol-q4a",
+    "stage": "question-tail-visible",
+    "sha256": "bb4cece9b0698729c59304367422c1d0b4982852fbb5b8f49da8b4874936568a",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q4a-1280-light-question-tail-visible.png",
+        "sha256": "7b3f1943fd9e90031dd173551104585f9e0770f6008880f5c4e721275ebfd27a"
+      },
+      {
+        "file": "clas-2024-ol-q4a-390-light-question-tail-visible.png",
+        "sha256": "a999fea78c32d863c622e8600f600478941e26855b50ec6dae7f77d99b7a75b9"
+      },
+      {
+        "file": "clas-2024-ol-q4a-1280-dark-question-tail-visible.png",
+        "sha256": "10a324d5bb8947368869c92e1b410a3979ed3db90845ba3e1fe8457ac1acf03a"
+      },
+      {
+        "file": "clas-2024-ol-q4a-390-dark-question-tail-visible.png",
+        "sha256": "9a5c5cc59ccb869b1f9e272ae8623367aca1363a4641cd8b573a4aa3c23eccab"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "carriedFrom": "run-46841214703/comparison/q4a-question-tail-visible.png",
+      "basis": "Every source screenshot SHA256 is identical to actually inspected prior comparison."
+    }
+  },
+  {
+    "file": "q4a-reader-bottom.png",
+    "card": "clas-2024-ol-q4a",
+    "stage": "reader-bottom",
+    "sha256": "e1c11d6aa6f3e9726c01f42ea34636e2db53e2d6884ffd921ef87ec3fcb682e6",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q4a-1280-light-reader-bottom.png",
+        "sha256": "a5987ac17af87edd9e5a66b3a7a52b81ee3a00a6467f900d76dc842cd1142549"
+      },
+      {
+        "file": "clas-2024-ol-q4a-390-light-reader-bottom.png",
+        "sha256": "91f7b8c2d94ad845406408aa9b1e6949fc6f363cdb6a13c632f4df16174d1681"
+      },
+      {
+        "file": "clas-2024-ol-q4a-1280-dark-reader-bottom.png",
+        "sha256": "fdcedc08016cb8e4d010c6d3748fecf6019e87a9b7f0314d2a2cdac4f649dedf"
+      },
+      {
+        "file": "clas-2024-ol-q4a-390-dark-reader-bottom.png",
+        "sha256": "1cea7d223f1165d8bbc2ad15c671b4fecbca76684297f49d6b9a93ec4f79fade"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q4a-reader-1-phone-edges.png",
+    "card": "clas-2024-ol-q4a",
+    "stage": "reader-1-phone-edges",
+    "sha256": "843c24eb99c383924bbeeb851506074b9a4b0bcbdc18626e13108ccd11ee934c",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q4a-390-light-reader-page-1-200-left-top.png",
+        "sha256": "632fcf906a71a3765c845abcccabfef4a23907017859ba087f6afa207e9fb3c5"
+      },
+      {
+        "file": "clas-2024-ol-q4a-390-dark-reader-page-1-200-left-top.png",
+        "sha256": "d074c7aa511f0d2c06892fc8182e504d813d2e159bbba973775c974fee665201"
+      },
+      {
+        "file": "clas-2024-ol-q4a-390-light-reader-page-1-200-right-bottom.png",
+        "sha256": "792abe0d6e4f1c949006ae47a12b20224e87f10566b6e3b6a6a9c293bc91ab31"
+      },
+      {
+        "file": "clas-2024-ol-q4a-390-dark-reader-page-1-200-right-bottom.png",
+        "sha256": "88613f20a7ed66d786d475605bdff265e0170964eae4b4d74155fa0fe173fd50"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q4a-figure-enlarged.png",
+    "card": "clas-2024-ol-q4a",
+    "stage": "figure-enlarged",
+    "sha256": "46e99a2f7667025ceca629f3ee1c3e57c20308f9ba63cb5045fe2e7304e5caa3",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q4a-1280-light-figure-1-enlarged.png",
+        "sha256": "a223c7baac48cd8cc18a8dedcd0b750a6e83a65811f78d4f2aab131e28d97ba9"
+      },
+      {
+        "file": "clas-2024-ol-q4a-390-light-figure-1-enlarged.png",
+        "sha256": "54514c2e0e1a42a15c6a5f1c90aa8a67610d1b0c32493a3cfe0004bbf5ab3ccb"
+      },
+      {
+        "file": "clas-2024-ol-q4a-1280-dark-figure-1-enlarged.png",
+        "sha256": "1dcc17ac6265bf2a390352d6a104fdf4a2db64ebcf4cd6b2c320729a78ac2bee"
+      },
+      {
+        "file": "clas-2024-ol-q4a-390-dark-figure-1-enlarged.png",
+        "sha256": "14066ab8c7d07853a95727f5da73afb7211a4a3ccf1724d685a1997b124a0628"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q4a-figure-phone-edges.png",
+    "card": "clas-2024-ol-q4a",
+    "stage": "figure-phone-edges",
+    "sha256": "6c37081dbfbbf70f51488ba520e1493820439dd5a1995c22d8b46a041eb9472e",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q4a-390-light-figure-1-zoomed-left.png",
+        "sha256": "cb552ebcbef1c78f114fc69c85ff5512015f09c8181bf32b5da0ab7601f6900f"
+      },
+      {
+        "file": "clas-2024-ol-q4a-390-dark-figure-1-zoomed-left.png",
+        "sha256": "efb157fce02ba17d89ce94565bfd85c049a8be14fcd095175aff40cb4c8404ed"
+      },
+      {
+        "file": "clas-2024-ol-q4a-390-light-figure-1-zoomed-right.png",
+        "sha256": "db1745e82824b21a9a5eb7fa26359def7510c7bd2f664f789816680fcf6ac4d1"
+      },
+      {
+        "file": "clas-2024-ol-q4a-390-dark-figure-1-zoomed-right.png",
+        "sha256": "18d059103b79a744c158ba86c8d6ab7a63d5cb167518cc84b66e8412f67830b9"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q5a-full-question.png",
+    "card": "clas-2024-ol-q5a",
+    "stage": "full-question",
+    "sha256": "6e71e73f2620641e734df8b2eee2109bcb833a3916a7b592546e67b7b1e93a1c",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q5a-1280-light-full-question.png",
+        "sha256": "296285a0b748399c5854c297fa3f0ceafd0cae414529707e6c6c2c9ce4469501"
+      },
+      {
+        "file": "clas-2024-ol-q5a-390-light-full-question.png",
+        "sha256": "d784f87435757e1d1912b31936734b5364311120570bba0afb163cbb5a1fdeba"
+      },
+      {
+        "file": "clas-2024-ol-q5a-1280-dark-full-question.png",
+        "sha256": "d9bb5fa8e9d90a66b7084b6676749c0da806a728ae613e7980c11371a5cbf5d5"
+      },
+      {
+        "file": "clas-2024-ol-q5a-390-dark-full-question.png",
+        "sha256": "a43eafe2120d58b4343936afe9d57c2172d77deba7f11e69457ad07d24c7def7"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q5a-selected-answer-viewport.png",
+    "card": "clas-2024-ol-q5a",
+    "stage": "selected-answer-viewport",
+    "sha256": "7d77cbf2e8587b98660e9693a4f9fcaf4860fad8708ad47097921031f27f7229",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q5a-1280-light-selected-answer-viewport.png",
+        "sha256": "56408ac9f03df872d1facbc13ba7172230065989ccf50f3cafa98053290f013a"
+      },
+      {
+        "file": "clas-2024-ol-q5a-390-light-selected-answer-viewport.png",
+        "sha256": "9a558fe9c5e33c317ab33a0b078b26d2aca08af3216b6b1aceb7643e88fc551f"
+      },
+      {
+        "file": "clas-2024-ol-q5a-1280-dark-selected-answer-viewport.png",
+        "sha256": "15200d7084deb42ef5d95f1ab799838b975e4e1bc285d6aefd14b732c849d03c"
+      },
+      {
+        "file": "clas-2024-ol-q5a-390-dark-selected-answer-viewport.png",
+        "sha256": "0a2299592159b383d6ea3b8735a7ee0dba0a298c1ce5f0116d216b32d907f871"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q5a-reader.png",
+    "card": "clas-2024-ol-q5a",
+    "stage": "reader",
+    "sha256": "82b4a89c6fd55648cdbb72e44bf4d6e7e9a7d40b462f7ad7ac1c871ec8a7bff7",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q5a-1280-light-reader.png",
+        "sha256": "97d79786b4cbcfeacae85346c65516a64231361b492ea84cb1151d5e47174395"
+      },
+      {
+        "file": "clas-2024-ol-q5a-390-light-reader.png",
+        "sha256": "6a6f358526f3d9984e8581e3650bfdaca44c5fe91b0676352e2d96ea3dfe5166"
+      },
+      {
+        "file": "clas-2024-ol-q5a-1280-dark-reader.png",
+        "sha256": "199cb0bfc3e6c7f6361d451db7108e7ae4e0baffb447ecd716a2db8afc274cd5"
+      },
+      {
+        "file": "clas-2024-ol-q5a-390-dark-reader.png",
+        "sha256": "55c0685bce98f7caed258da649b4dea2f8ef48f8c5149acd84a0c597636b571e"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q5a-question-tail-visible.png",
+    "card": "clas-2024-ol-q5a",
+    "stage": "question-tail-visible",
+    "sha256": "2b1248712224481cc6d7ac7a09e6308b817fd38fca4435db4d2bd5c2092cd5b6",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q5a-1280-light-question-tail-visible.png",
+        "sha256": "5495dac36f7431eb00a350725f80e76d6e62eec67915a956770417e7d34fdc2e"
+      },
+      {
+        "file": "clas-2024-ol-q5a-390-light-question-tail-visible.png",
+        "sha256": "9da7b76f9d21c00647b19d02f2e0c1534c66ba019a4bd9e12535d264df0051bb"
+      },
+      {
+        "file": "clas-2024-ol-q5a-1280-dark-question-tail-visible.png",
+        "sha256": "94fde175f73158e086e8d8ff841dff088efe3354d3dd1bda3804b341f47564e9"
+      },
+      {
+        "file": "clas-2024-ol-q5a-390-dark-question-tail-visible.png",
+        "sha256": "67df9840d2d79fde229f2fc16b73d512aaddfd02d53614ff68f20b94007e0e02"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q5a-reader-bottom.png",
+    "card": "clas-2024-ol-q5a",
+    "stage": "reader-bottom",
+    "sha256": "62fc038e74337ea7eb5845f2293902437f9eff2c0fcc7e1c040d271eaca88212",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q5a-1280-light-reader-bottom.png",
+        "sha256": "222601cb7776f7873d35041ebce5de0bfe19b3f0d13c93406ed6892009a4b11e"
+      },
+      {
+        "file": "clas-2024-ol-q5a-390-light-reader-bottom.png",
+        "sha256": "6eb0f95dba024eb16bd4e5a27f61f2c4f45261fcfcc96332ff20f64c917a2474"
+      },
+      {
+        "file": "clas-2024-ol-q5a-1280-dark-reader-bottom.png",
+        "sha256": "0962456f8bfc99da217ad610c6a2a6b21ebea1956aa4a964fb7fd32c175607b9"
+      },
+      {
+        "file": "clas-2024-ol-q5a-390-dark-reader-bottom.png",
+        "sha256": "ce72d144c4a350b3928ac9823897086b6a935603fa975084cb5061d72ad02672"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q5a-reader-1-phone-edges.png",
+    "card": "clas-2024-ol-q5a",
+    "stage": "reader-1-phone-edges",
+    "sha256": "9da7210dbfab5bc56b278ae6558144d6c120e60d095e971c8c2146a28c8c2fe1",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q5a-390-light-reader-page-1-200-left-top.png",
+        "sha256": "29f45063eea5aeec9c3335e379c2871d158473635ae45471a72c983b8abf716d"
+      },
+      {
+        "file": "clas-2024-ol-q5a-390-dark-reader-page-1-200-left-top.png",
+        "sha256": "25afb362a7f46f28874d9034c84a50e8b3ee4d8c18858aaadb146b58aef6ba63"
+      },
+      {
+        "file": "clas-2024-ol-q5a-390-light-reader-page-1-200-right-bottom.png",
+        "sha256": "46c86c835b9a9db87ee2bd93ac4f80aadba9cda0036672d5e43bb0248946b6cd"
+      },
+      {
+        "file": "clas-2024-ol-q5a-390-dark-reader-page-1-200-right-bottom.png",
+        "sha256": "3924b4b5b59d3b6e602ecd6db420f95b36eba633a52cff6491a9784c79055e77"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q5a-figure-enlarged.png",
+    "card": "clas-2024-ol-q5a",
+    "stage": "figure-enlarged",
+    "sha256": "c28e6e32badab806ac92e6309f9acf7c8f2bda4fe6d9f932aa6d235a8485fc06",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q5a-1280-light-figure-1-enlarged.png",
+        "sha256": "fd202e8d0aa5ca28e5e3f27406be698c5687562564165d51aa955f545013df60"
+      },
+      {
+        "file": "clas-2024-ol-q5a-390-light-figure-1-enlarged.png",
+        "sha256": "54514c2e0e1a42a15c6a5f1c90aa8a67610d1b0c32493a3cfe0004bbf5ab3ccb"
+      },
+      {
+        "file": "clas-2024-ol-q5a-1280-dark-figure-1-enlarged.png",
+        "sha256": "86c52a74f3b73b88a9c230af1a29e3bc67a75652065549b4d93f39fb6dbb5f9b"
+      },
+      {
+        "file": "clas-2024-ol-q5a-390-dark-figure-1-enlarged.png",
+        "sha256": "14066ab8c7d07853a95727f5da73afb7211a4a3ccf1724d685a1997b124a0628"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q5a-figure-phone-edges.png",
+    "card": "clas-2024-ol-q5a",
+    "stage": "figure-phone-edges",
+    "sha256": "7adcd7d1d641985433e4bffa0f2b63e4863572fa7c9dbeee9d91a6e71ec5cd66",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q5a-390-light-figure-1-zoomed-left.png",
+        "sha256": "75c1cf978c2e694ae2a56ed84d3d811354465b4a382cacd95a65e9a43a243489"
+      },
+      {
+        "file": "clas-2024-ol-q5a-390-dark-figure-1-zoomed-left.png",
+        "sha256": "d478c44826024c7aa4891927f31274ac2d42b8b069ba5f951178c78786635f5a"
+      },
+      {
+        "file": "clas-2024-ol-q5a-390-light-figure-1-zoomed-right.png",
+        "sha256": "7cc94a6f859330550cfc2341874e5d98fd1c958403047bf1ad7b2b1669850368"
+      },
+      {
+        "file": "clas-2024-ol-q5a-390-dark-figure-1-zoomed-right.png",
+        "sha256": "67d13ee5c0b0d8cfa19ec6677fee14bf760068ad9ab563c8e0e435c9f9c0e94f"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q5b-full-question.png",
+    "card": "clas-2024-ol-q5b",
+    "stage": "full-question",
+    "sha256": "3ea32d44e96faf22356bb57f802e246bc7c52d3299aed6d0b00b0ab156f39a16",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q5b-1280-light-full-question.png",
+        "sha256": "c4a397d84b01133145d13969e08ee91a18196d39bb8781e100d89e356a294c2c"
+      },
+      {
+        "file": "clas-2024-ol-q5b-390-light-full-question.png",
+        "sha256": "8f4e102197e2c8aed5f09734ce5900deb3484646582dd08d069787d791978955"
+      },
+      {
+        "file": "clas-2024-ol-q5b-1280-dark-full-question.png",
+        "sha256": "6a29597d10fac680e1001debf288a7c367acbb2848ae4018ec71d3d682f997d7"
+      },
+      {
+        "file": "clas-2024-ol-q5b-390-dark-full-question.png",
+        "sha256": "2b9c298037b343691eb8a3c5f4bebd1218bc923fefad185a76fd0e3df4edac44"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "carriedFrom": "run-46841214703/comparison/q5b-full-question.png",
+      "basis": "Every source screenshot SHA256 is identical to actually inspected prior comparison."
+    }
+  },
+  {
+    "file": "q5b-full-answer.png",
+    "card": "clas-2024-ol-q5b",
+    "stage": "full-answer",
+    "sha256": "11d6b1e37737f7fcbb2fafffaf729257aa5af4fe8da6c7b6bfd8c1d43ddada45",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q5b-1280-light-full-answer.png",
+        "sha256": "e6361092bb724dcb192bbed2c92d681fe18771889eaabfb36ebb47ea66fde13a"
+      },
+      {
+        "file": "clas-2024-ol-q5b-390-light-full-answer.png",
+        "sha256": "711706808f494e7e29fd1f05a120ed51942276a76518b8326ae97da190c536e6"
+      },
+      {
+        "file": "clas-2024-ol-q5b-1280-dark-full-answer.png",
+        "sha256": "4bd542f52d7ae053bc0e4c8b8b9a9b2404e50beaf405f0040b47096f32fb8988"
+      },
+      {
+        "file": "clas-2024-ol-q5b-390-dark-full-answer.png",
+        "sha256": "6c11b191b6cdc38481a455a33d16fd5fbea7361914d69b43b7e68adac3d91bf5"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "basis": "Actually viewed all four modes 2 December. Numeric instruction/full-credit labels, source guidance and available controls checked. Tall Q11/Q12 content continues in separately inspected scrolled captures; full-answer screenshot alone is not whole-guidance acceptance."
+    }
+  },
+  {
+    "file": "q5b-selected-answer-viewport.png",
+    "card": "clas-2024-ol-q5b",
+    "stage": "selected-answer-viewport",
+    "sha256": "10cdf505f8b96ffc1cedbf19d45521a6c69993a2847bc5ed7ae3696671ccd55c",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q5b-1280-light-selected-answer-viewport.png",
+        "sha256": "774bdc756bc2592c3cb43991bf1456a00d77d698e1035bc2babf3faef3fa59a2"
+      },
+      {
+        "file": "clas-2024-ol-q5b-390-light-selected-answer-viewport.png",
+        "sha256": "d13df35a5f96dabf76e2ff90aad49ac37d7f91ee71f44ce3aec8720b08b55cf4"
+      },
+      {
+        "file": "clas-2024-ol-q5b-1280-dark-selected-answer-viewport.png",
+        "sha256": "c3c382f524021f3c706a66a2da8483a782d736d816f64958b0b3e0cd86b4be95"
+      },
+      {
+        "file": "clas-2024-ol-q5b-390-dark-selected-answer-viewport.png",
+        "sha256": "cf1e4553fd75c2531132c51335eb88fe41ca3fd23285a9b2ae3479345361e7c3"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q5b-reader.png",
+    "card": "clas-2024-ol-q5b",
+    "stage": "reader",
+    "sha256": "5cb8bd1e4cfa4a900de18e433d9ea4dc0a8a7d4219049a85e922530b901057a1",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q5b-1280-light-reader.png",
+        "sha256": "5e1c9c1695a79ede5edfadb9298fb60ee49cb1eca6c7e9532800abbdf0f3b683"
+      },
+      {
+        "file": "clas-2024-ol-q5b-390-light-reader.png",
+        "sha256": "542770094b78c35194d85b4f1a7c3ef9eaa572f9fef5684927a80518be72787f"
+      },
+      {
+        "file": "clas-2024-ol-q5b-1280-dark-reader.png",
+        "sha256": "24f98d6911d928960bf86f7948b143315cb82c978b907b79d54e3889e1cadf1b"
+      },
+      {
+        "file": "clas-2024-ol-q5b-390-dark-reader.png",
+        "sha256": "bbd010ccd1b37854d1cbe534f6bae0838f21f8afb14b6ae8fa4d2e532286b0b2"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q5b-question-tail-visible.png",
+    "card": "clas-2024-ol-q5b",
+    "stage": "question-tail-visible",
+    "sha256": "ce9e9e15326363ed84afbdf018a029b3117add0cde55a94965226bdca5746528",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q5b-1280-light-question-tail-visible.png",
+        "sha256": "301f165438fb676db1571e7febbabcec6a2b435908e16bca1d3abc954ae4a22a"
+      },
+      {
+        "file": "clas-2024-ol-q5b-390-light-question-tail-visible.png",
+        "sha256": "f7665b65fc056995a8045a8e68a7197eff0dad35c0df62c1f6f1434b0e1917a7"
+      },
+      {
+        "file": "clas-2024-ol-q5b-1280-dark-question-tail-visible.png",
+        "sha256": "2d84e4730b1a0f563ed88f2f90f6ef7b596b6ce2bfc51a88179068e3df701d7e"
+      },
+      {
+        "file": "clas-2024-ol-q5b-390-dark-question-tail-visible.png",
+        "sha256": "0999079697b78e5e2a246912d735cca26bb6308fbe53925c3bc6c2a45e6c6211"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q5b-reader-1-phone-edges.png",
+    "card": "clas-2024-ol-q5b",
+    "stage": "reader-1-phone-edges",
+    "sha256": "87076022e6096916d96303555cc358cf7ca2ce1845aca9990fe0bc97ce02db2a",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q5b-390-light-reader-page-1-200-left-top.png",
+        "sha256": "0579aa972b8ab339d6fda4fb610a75f00220b821acd06cb3c74e53a38be51c32"
+      },
+      {
+        "file": "clas-2024-ol-q5b-390-dark-reader-page-1-200-left-top.png",
+        "sha256": "b7caef8d3f718fa079d8201dc710dbcb437dcf4443eaa35472c5231553b27efc"
+      },
+      {
+        "file": "clas-2024-ol-q5b-390-light-reader-page-1-200-right-bottom.png",
+        "sha256": "25200d727b4cb089b9cc6fd4d39c656663ccc23dc6e7b70f9cd234c8354112a6"
+      },
+      {
+        "file": "clas-2024-ol-q5b-390-dark-reader-page-1-200-right-bottom.png",
+        "sha256": "f0218fc791200297f415fdadedd4220a64399e1f0669e15f61d5e5aec5436ff1"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q7c-i-full-question.png",
+    "card": "clas-2024-ol-q7c-i",
+    "stage": "full-question",
+    "sha256": "b11bb82e6b47bb2aee6ab71d266b1a403b308a735c849710b863040de77b16ba",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q7c-i-1280-light-full-question.png",
+        "sha256": "135d589e701ff9dd393a49b432ef31307473e90751e0f1a912ae776c80cd79b9"
+      },
+      {
+        "file": "clas-2024-ol-q7c-i-390-light-full-question.png",
+        "sha256": "160824a9bc48edd76a0c156c07c0ef817aa76bc904678348a1c9ca9a94cd175b"
+      },
+      {
+        "file": "clas-2024-ol-q7c-i-1280-dark-full-question.png",
+        "sha256": "a275ea6f8f2292056855c56e3a67fab69aef7c10233c4dce1105ae789ccf4391"
+      },
+      {
+        "file": "clas-2024-ol-q7c-i-390-dark-full-question.png",
+        "sha256": "c3bf60cef848283c2790b8512466cbddf0de7f28553afae2bd7945e0d487e820"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "carriedFrom": "run-46841214703/comparison/q7c-i-full-question.png",
+      "basis": "Every source screenshot SHA256 is identical to actually inspected prior comparison."
+    }
+  },
+  {
+    "file": "q7c-i-full-answer.png",
+    "card": "clas-2024-ol-q7c-i",
+    "stage": "full-answer",
+    "sha256": "05cbe6ad56ecc2d7fafc850a2212076b45faae1d2ef5da71ea22a149aefc822d",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q7c-i-1280-light-full-answer.png",
+        "sha256": "72ae3a574859fed08b9aad8e0bce34262184e59d0caafd6c741d89d5f8957420"
+      },
+      {
+        "file": "clas-2024-ol-q7c-i-390-light-full-answer.png",
+        "sha256": "f8b68b1141f502c493d087b22e54cd150f4903537da77977764a83006a04e6ed"
+      },
+      {
+        "file": "clas-2024-ol-q7c-i-1280-dark-full-answer.png",
+        "sha256": "3ccbb9382c69351d668a7819356193a1d4edf8338ea0597ad937be2dd9aac9e0"
+      },
+      {
+        "file": "clas-2024-ol-q7c-i-390-dark-full-answer.png",
+        "sha256": "d8c2e434c04f6afcdc423570bb637fa0866f915641d9eb0a9f3dd29189eb4e99"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "basis": "Actually viewed all four modes 2 December. Numeric instruction/full-credit labels, source guidance and available controls checked. Tall Q11/Q12 content continues in separately inspected scrolled captures; full-answer screenshot alone is not whole-guidance acceptance."
+    }
+  },
+  {
+    "file": "q7c-i-selected-answer-viewport.png",
+    "card": "clas-2024-ol-q7c-i",
+    "stage": "selected-answer-viewport",
+    "sha256": "d453337798bc884604c74c44284b27f08fc8d4a78a19c2ed95d70a80dc3a2fda",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q7c-i-1280-light-selected-answer-viewport.png",
+        "sha256": "9725da2d0c003a2d0218dde2d1ce04721046ed7327db7066118a7c3509e677eb"
+      },
+      {
+        "file": "clas-2024-ol-q7c-i-390-light-selected-answer-viewport.png",
+        "sha256": "16ec3cc62bd0b55cec7877b319029b87177a72316b4365fb5dc37fca808fd6c6"
+      },
+      {
+        "file": "clas-2024-ol-q7c-i-1280-dark-selected-answer-viewport.png",
+        "sha256": "e959a9271e867f2d06b0a67839d65cd488791a930a3d62c3122169948b32bb18"
+      },
+      {
+        "file": "clas-2024-ol-q7c-i-390-dark-selected-answer-viewport.png",
+        "sha256": "fb8836588529b8e13986cb4b8ca5d58abbeaedafc99209e8696dd5307e85236c"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q7c-i-reader.png",
+    "card": "clas-2024-ol-q7c-i",
+    "stage": "reader",
+    "sha256": "e68e1a1867f1ad505a8a288aa850c74aa36b1ebdb80c2f1fd52234ea763f2130",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q7c-i-1280-light-reader.png",
+        "sha256": "a6358285cb6e5f04634e67f40e1dc8c219eedad7cb61bbd83c33259305aa17be"
+      },
+      {
+        "file": "clas-2024-ol-q7c-i-390-light-reader.png",
+        "sha256": "98153ba76af4bfba39a4c8d10132cb0089c3788eb62f0c910490f8709f02ace3"
+      },
+      {
+        "file": "clas-2024-ol-q7c-i-1280-dark-reader.png",
+        "sha256": "2f80e6efd41955cc74450b5b41d0652b5b092b7b8bff126e17da21131b57d1cc"
+      },
+      {
+        "file": "clas-2024-ol-q7c-i-390-dark-reader.png",
+        "sha256": "cd36e0d69ca649eb22aef2e4a68cd2d8a68d7d05665d62eef97b83853f2e5dfe"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q7c-i-reader-1-phone-edges.png",
+    "card": "clas-2024-ol-q7c-i",
+    "stage": "reader-1-phone-edges",
+    "sha256": "14b7976b25a2d2863585373d6bdbbe523f6ea762bf1ab4ba5bee57ae699844a8",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q7c-i-390-light-reader-page-1-200-left-top.png",
+        "sha256": "0198aad62e241a295780aa0342072a7eb03abfedbc6de036bd97e444f428afe3"
+      },
+      {
+        "file": "clas-2024-ol-q7c-i-390-dark-reader-page-1-200-left-top.png",
+        "sha256": "197c545d812d57de24cc5574940730906a050b8a355ab347f682a030789db5b9"
+      },
+      {
+        "file": "clas-2024-ol-q7c-i-390-light-reader-page-1-200-right-bottom.png",
+        "sha256": "8891772446e1c022beaca467375dd284ab4ee607dc4d21d236f682ad689bb4c8"
+      },
+      {
+        "file": "clas-2024-ol-q7c-i-390-dark-reader-page-1-200-right-bottom.png",
+        "sha256": "02ef3d3030423a1f5ef27c060681668ed73e386967c861cd311cdc5220fba91d"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q7c-i-figure-enlarged.png",
+    "card": "clas-2024-ol-q7c-i",
+    "stage": "figure-enlarged",
+    "sha256": "1fe4b2a9382bcd4566d033951b9e01ed797832659e987ab4716233c87ecd52c9",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q7c-i-1280-light-figure-1-enlarged.png",
+        "sha256": "e550cafff4ab4656866ea26a74fe04f87b5858bb12b0731885012b08bc9012b8"
+      },
+      {
+        "file": "clas-2024-ol-q7c-i-390-light-figure-1-enlarged.png",
+        "sha256": "523bcf4c88f857c12d91f12139d6ecfbb751c46f0b5d69fc04e92d5fbc9cc147"
+      },
+      {
+        "file": "clas-2024-ol-q7c-i-1280-dark-figure-1-enlarged.png",
+        "sha256": "2a380710b5c194bd7e2af0ebdd332d2fd629aa7dc904056e00408c5017d0b343"
+      },
+      {
+        "file": "clas-2024-ol-q7c-i-390-dark-figure-1-enlarged.png",
+        "sha256": "775cd7341d706993530e21d74598338ca5373ae58bf92ac9c33d598df8c4ed44"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q7c-i-figure-phone-edges.png",
+    "card": "clas-2024-ol-q7c-i",
+    "stage": "figure-phone-edges",
+    "sha256": "f6889e23c283b31e6886573b90034bde7cfa6734f13027b8ec71497c8caf3999",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q7c-i-390-light-figure-1-zoomed-left.png",
+        "sha256": "560b87afb2bf8c25a88cdaa3cba05e8e91211d564ecfd1d8fc583219b1fc9a62"
+      },
+      {
+        "file": "clas-2024-ol-q7c-i-390-dark-figure-1-zoomed-left.png",
+        "sha256": "2c7ff543819ee72ae670e6482fd081f6a704d40c899e47e8f175c1787d69fc1c"
+      },
+      {
+        "file": "clas-2024-ol-q7c-i-390-light-figure-1-zoomed-right.png",
+        "sha256": "d29910133dfa0633e1c27a8a881592714988f8e38df75a734f82defbe85ea702"
+      },
+      {
+        "file": "clas-2024-ol-q7c-i-390-dark-figure-1-zoomed-right.png",
+        "sha256": "bd3ad3e8613a970f8cc95ec6866a78d007b81262bf9458e2cd881a1c715dbdcb"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q7c-ii-full-question.png",
+    "card": "clas-2024-ol-q7c-ii",
+    "stage": "full-question",
+    "sha256": "2025b4f195d5f359f5892ab24bfa454f0d48a464a1d3d6d121d7f5b0788774c4",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q7c-ii-1280-light-full-question.png",
+        "sha256": "6fb887b43db933cd02c0e397a8a004dde0fe7f942aaf159d84b73a4cf8f1f200"
+      },
+      {
+        "file": "clas-2024-ol-q7c-ii-390-light-full-question.png",
+        "sha256": "328d53decafe81139f0f79c064bea6136fdf369d677cc8f6711198d89bd0c566"
+      },
+      {
+        "file": "clas-2024-ol-q7c-ii-1280-dark-full-question.png",
+        "sha256": "834884c47cc1e3e43a219f9f720f7eafead8c45bce1dde19ae2800f91dbca771"
+      },
+      {
+        "file": "clas-2024-ol-q7c-ii-390-dark-full-question.png",
+        "sha256": "faaec1b4f2eabd29e299ae24a9b1fc342a1df16bd605e65cd58d152ec1c0b647"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "carriedFrom": "run-46841214703/comparison/q7c-ii-full-question.png",
+      "basis": "Every source screenshot SHA256 is identical to actually inspected prior comparison."
+    }
+  },
+  {
+    "file": "q7c-ii-selected-answer-viewport.png",
+    "card": "clas-2024-ol-q7c-ii",
+    "stage": "selected-answer-viewport",
+    "sha256": "04606c80d193fdd3ef756b2ac62c45e7933fdd27dff44dcd8be53b61c203b49d",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q7c-ii-1280-light-selected-answer-viewport.png",
+        "sha256": "ea44bcc1da4f7c30e3b9fa5edd3c7c1c5bb67846e037331f3666c55a9345b8ab"
+      },
+      {
+        "file": "clas-2024-ol-q7c-ii-390-light-selected-answer-viewport.png",
+        "sha256": "16ec3cc62bd0b55cec7877b319029b87177a72316b4365fb5dc37fca808fd6c6"
+      },
+      {
+        "file": "clas-2024-ol-q7c-ii-1280-dark-selected-answer-viewport.png",
+        "sha256": "1e8bbf5bc8b1af47e06669a2f55843e8e5bc604499cddae87d19463e5189df2c"
+      },
+      {
+        "file": "clas-2024-ol-q7c-ii-390-dark-selected-answer-viewport.png",
+        "sha256": "fb8836588529b8e13986cb4b8ca5d58abbeaedafc99209e8696dd5307e85236c"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q7c-ii-reader.png",
+    "card": "clas-2024-ol-q7c-ii",
+    "stage": "reader",
+    "sha256": "dc85f98807294235587d615af367a9c79401c2671380278ef5a79f6ed13a6907",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q7c-ii-1280-light-reader.png",
+        "sha256": "49ec1d5c56335a96248cb4baeac196e59f1859b91853e4635c505c0ecbee3fae"
+      },
+      {
+        "file": "clas-2024-ol-q7c-ii-390-light-reader.png",
+        "sha256": "f10017d43001277c05d4bae40cf2afe2c362e9e6ae2db6307638e23dbae7fd47"
+      },
+      {
+        "file": "clas-2024-ol-q7c-ii-1280-dark-reader.png",
+        "sha256": "4037a862a3138fd4447775f786191854697ac068ba850bf62409b4d0c546b2be"
+      },
+      {
+        "file": "clas-2024-ol-q7c-ii-390-dark-reader.png",
+        "sha256": "39d1c0f46c5aa26f50451f35c2d7c7ad24221541101ddda1361c03907547e51f"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q7c-ii-reader-1-phone-edges.png",
+    "card": "clas-2024-ol-q7c-ii",
+    "stage": "reader-1-phone-edges",
+    "sha256": "0fb3eeba3d279a727f87379de0a0d8792c4359e577d010cc23037da87043d843",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q7c-ii-390-light-reader-page-1-200-left-top.png",
+        "sha256": "ec4e6266648b86213423b16485349ea44e64c5d39cdeeabd09ade0a7c1aad64c"
+      },
+      {
+        "file": "clas-2024-ol-q7c-ii-390-dark-reader-page-1-200-left-top.png",
+        "sha256": "0bba4fa51ab037d984b881ab4223d8729e8bdb8d729848773c7ea095bbf6d472"
+      },
+      {
+        "file": "clas-2024-ol-q7c-ii-390-light-reader-page-1-200-right-bottom.png",
+        "sha256": "b6c104ae56e9848c1fed206354ae962154fbf4136ffb7f0d35fe3a8d0eb3eb45"
+      },
+      {
+        "file": "clas-2024-ol-q7c-ii-390-dark-reader-page-1-200-right-bottom.png",
+        "sha256": "a27bb46b3ae1003a57ef4403fa431bb4331a17fc9ff0d542ff7d27fd9d2fb915"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q7c-ii-figure-enlarged.png",
+    "card": "clas-2024-ol-q7c-ii",
+    "stage": "figure-enlarged",
+    "sha256": "098101ad39c8eb671dfc125e20e04de03a338ef728c6da5d3d26190fe44016b7",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q7c-ii-1280-light-figure-1-enlarged.png",
+        "sha256": "9ce9fc3200bcf9bd4d41a307569be6fab6194e626f5f95f3162470e63a7af05f"
+      },
+      {
+        "file": "clas-2024-ol-q7c-ii-390-light-figure-1-enlarged.png",
+        "sha256": "523bcf4c88f857c12d91f12139d6ecfbb751c46f0b5d69fc04e92d5fbc9cc147"
+      },
+      {
+        "file": "clas-2024-ol-q7c-ii-1280-dark-figure-1-enlarged.png",
+        "sha256": "260f06fc7a3959d00e0cbe51e827a601a549af44a837d606a2f1f5dbd4363653"
+      },
+      {
+        "file": "clas-2024-ol-q7c-ii-390-dark-figure-1-enlarged.png",
+        "sha256": "775cd7341d706993530e21d74598338ca5373ae58bf92ac9c33d598df8c4ed44"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q7c-ii-figure-phone-edges.png",
+    "card": "clas-2024-ol-q7c-ii",
+    "stage": "figure-phone-edges",
+    "sha256": "9e0494437b52f199c224fab6d616ec9b51d1788a41fe4b347e589d6d588b5ab2",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q7c-ii-390-light-figure-1-zoomed-left.png",
+        "sha256": "11a205637b48ba5367e52904e8f983c68d773350944d1e8f77f2f12d30b93d2f"
+      },
+      {
+        "file": "clas-2024-ol-q7c-ii-390-dark-figure-1-zoomed-left.png",
+        "sha256": "2d42018c0bff5225a0c3d9a5b5c490e3c4ccbd8b13a3543ba84f55abe74fda2a"
+      },
+      {
+        "file": "clas-2024-ol-q7c-ii-390-light-figure-1-zoomed-right.png",
+        "sha256": "af37833de1916020b79b6c7ae13f8e9350f7b929bcc863e590a7305fd73eab99"
+      },
+      {
+        "file": "clas-2024-ol-q7c-ii-390-dark-figure-1-zoomed-right.png",
+        "sha256": "70c9aa71c578568913049916218f64797666f2293d7e91203333374617d8776b"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q7c-iii-full-question.png",
+    "card": "clas-2024-ol-q7c-iii",
+    "stage": "full-question",
+    "sha256": "d3414e5ae65e700dec0ac1e3ce0172b7e21c44476f4b9b2de24a37947e5cdb3b",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q7c-iii-1280-light-full-question.png",
+        "sha256": "614853df2e5688707c0b3f4320e62489889f0e8bbd85c4e8cc0bff4ebc993579"
+      },
+      {
+        "file": "clas-2024-ol-q7c-iii-390-light-full-question.png",
+        "sha256": "228d168dc42f33b1b78c7db9d8ae50333954b545cf778a84be94da36190b5378"
+      },
+      {
+        "file": "clas-2024-ol-q7c-iii-1280-dark-full-question.png",
+        "sha256": "37196725d1e43c27d2c338d077d99f467f0b3710de7c9f708c18d59b9fe87391"
+      },
+      {
+        "file": "clas-2024-ol-q7c-iii-390-dark-full-question.png",
+        "sha256": "c6bab3513e779d99fab47f4c801629fb875402b2e865fea3fecd9cab2d18b60e"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "carriedFrom": "run-46841214703/comparison/q7c-iii-full-question.png",
+      "basis": "Every source screenshot SHA256 is identical to actually inspected prior comparison."
+    }
+  },
+  {
+    "file": "q7c-iii-full-answer.png",
+    "card": "clas-2024-ol-q7c-iii",
+    "stage": "full-answer",
+    "sha256": "c96c3d8ec83e1bff61e9340be897d65f58e32812a67f6fad2d4fca780c97d3af",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q7c-iii-1280-light-full-answer.png",
+        "sha256": "72ae3a574859fed08b9aad8e0bce34262184e59d0caafd6c741d89d5f8957420"
+      },
+      {
+        "file": "clas-2024-ol-q7c-iii-390-light-full-answer.png",
+        "sha256": "2e8bc8e754284de6d80ec9e120c5b6fe059d45a9475387605639f604b5a17a9d"
+      },
+      {
+        "file": "clas-2024-ol-q7c-iii-1280-dark-full-answer.png",
+        "sha256": "3ccbb9382c69351d668a7819356193a1d4edf8338ea0597ad937be2dd9aac9e0"
+      },
+      {
+        "file": "clas-2024-ol-q7c-iii-390-dark-full-answer.png",
+        "sha256": "e50e7cf9d8703ffeb427eaf1e7d86d9b10093005db2d80ff873d2d50c186da94"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "basis": "Actually viewed all four modes 2 December. Numeric instruction/full-credit labels, source guidance and available controls checked. Tall Q11/Q12 content continues in separately inspected scrolled captures; full-answer screenshot alone is not whole-guidance acceptance."
+    }
+  },
+  {
+    "file": "q7c-iii-selected-answer-viewport.png",
+    "card": "clas-2024-ol-q7c-iii",
+    "stage": "selected-answer-viewport",
+    "sha256": "e3dd65ff01cc13b2b633626a5eb44dd6d5f80a7230135be1eaa1bfed424207c5",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q7c-iii-1280-light-selected-answer-viewport.png",
+        "sha256": "3d7306769fa78c5537ae9eb7e4feb9af9ea97b2862feecac871bcc54bd7952f1"
+      },
+      {
+        "file": "clas-2024-ol-q7c-iii-390-light-selected-answer-viewport.png",
+        "sha256": "e38a99bedded9417bfffa3fe19f8d46d0e72a81d5ac06ba696ca7973c586dc00"
+      },
+      {
+        "file": "clas-2024-ol-q7c-iii-1280-dark-selected-answer-viewport.png",
+        "sha256": "8dab3c7d08e30d09cf92941ec74f65e4036310cf200700e078cb7b7527f4fca2"
+      },
+      {
+        "file": "clas-2024-ol-q7c-iii-390-dark-selected-answer-viewport.png",
+        "sha256": "15ee67056b1508231d1e41f9f679e0699bae3325ddea3e150fffc182a1b5c00d"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q7c-iii-reader.png",
+    "card": "clas-2024-ol-q7c-iii",
+    "stage": "reader",
+    "sha256": "07b35dc221c898fd0e42fb929384b984e283482730f675c686287a1ea897dbcb",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q7c-iii-1280-light-reader.png",
+        "sha256": "08f44aaca7232c27c79c77f670d5ded62099b40f651553700e95d295a33d7857"
+      },
+      {
+        "file": "clas-2024-ol-q7c-iii-390-light-reader.png",
+        "sha256": "fbee2d6ed226a721206a340e0596f39cdc1481cec9eea1043cfe17acb650cd5c"
+      },
+      {
+        "file": "clas-2024-ol-q7c-iii-1280-dark-reader.png",
+        "sha256": "9da7d44715f3015352a1c0b7447fc06b982144a91258a09f70627c169f8e3572"
+      },
+      {
+        "file": "clas-2024-ol-q7c-iii-390-dark-reader.png",
+        "sha256": "2bf2d030a87a1e8477337ce91c618c4a222576e7f326dd60973b49b167f844cf"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "basis": "Actually viewed all four modes. Own printed ask and boundaries, complete choices/wording, second source-page bottom and reachable source controls verified."
+    }
+  },
+  {
+    "file": "q7c-iii-reader-1-phone-edges.png",
+    "card": "clas-2024-ol-q7c-iii",
+    "stage": "reader-1-phone-edges",
+    "sha256": "65f28ef38a92f07f251656fa5ec3f8a2db0f7d6b00cd523ceafa40517cda4353",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q7c-iii-390-light-reader-page-1-200-left-top.png",
+        "sha256": "baf3de92e326cbf0e3380160efa1b2348dc0fbb33118f34ea91b0c7fcb18e35c"
+      },
+      {
+        "file": "clas-2024-ol-q7c-iii-390-dark-reader-page-1-200-left-top.png",
+        "sha256": "f6965ae0d1f128df941ced140395549a485a0560373b207c9a90c83617b1522e"
+      },
+      {
+        "file": "clas-2024-ol-q7c-iii-390-light-reader-page-1-200-right-bottom.png",
+        "sha256": "8e045dce96718ca01959dda18d12b9cc699b19488f3388d73123307b7387671d"
+      },
+      {
+        "file": "clas-2024-ol-q7c-iii-390-dark-reader-page-1-200-right-bottom.png",
+        "sha256": "c5cda4e85af14a3028e10ef50e318cdaa916dd5517d47fa3e5cc9446a2941333"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q7c-iii-figure-phone-edges.png",
+    "card": "clas-2024-ol-q7c-iii",
+    "stage": "figure-phone-edges",
+    "sha256": "6eedbd81a8b46a1f385960f2b2b706ccba6165cfeacea53da504daaecc0c2350",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q7c-iii-390-light-figure-1-zoomed-left.png",
+        "sha256": "42bd8ff1c94ddeeabcf448b65227e50ed8f5ee39898fca1cbc2288e1291dd3e3"
+      },
+      {
+        "file": "clas-2024-ol-q7c-iii-390-dark-figure-1-zoomed-left.png",
+        "sha256": "7254ed78282080446b6f54ed51d7f46daa5de197f154512e21c8480af3a5e18d"
+      },
+      {
+        "file": "clas-2024-ol-q7c-iii-390-light-figure-1-zoomed-right.png",
+        "sha256": "85143fce1658b1433d66fd4ae37c81584674ca349d9a4eb85af173e4e6691dd7"
+      },
+      {
+        "file": "clas-2024-ol-q7c-iii-390-dark-figure-1-zoomed-right.png",
+        "sha256": "a09bfe372d5ae0d3317dd2a9c44b408b63b6dfc23c6e772e9ef7938676cf7dca"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q7c-iv-full-question.png",
+    "card": "clas-2024-ol-q7c-iv",
+    "stage": "full-question",
+    "sha256": "41e08c1fb81ab9d4f09cec81953665c00f31c78ecff30392f7296cf3b32d2bcb",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q7c-iv-1280-light-full-question.png",
+        "sha256": "81e4a82b0dc8ab82fae5801b7c2d17a22da6fccd7e721d1f7c54e9c4b3be5509"
+      },
+      {
+        "file": "clas-2024-ol-q7c-iv-390-light-full-question.png",
+        "sha256": "82849bf2151e7b9afbe15dfe9cd2a123bfa79b095fb13c4daa4ed67aa95ee279"
+      },
+      {
+        "file": "clas-2024-ol-q7c-iv-1280-dark-full-question.png",
+        "sha256": "47068ee7282ee080796094f6b0e1e6931f6cb15be97a5ab8c6af67227c8951d5"
+      },
+      {
+        "file": "clas-2024-ol-q7c-iv-390-dark-full-question.png",
+        "sha256": "72fb8a313dca6b4483305ac252d1a2fe3982adc2e2bfa92a76d2ce4d73823951"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "carriedFrom": "run-46841214703/comparison/q7c-iv-full-question.png",
+      "basis": "Every source screenshot SHA256 is identical to actually inspected prior comparison."
+    }
+  },
+  {
+    "file": "q7c-iv-full-answer.png",
+    "card": "clas-2024-ol-q7c-iv",
+    "stage": "full-answer",
+    "sha256": "4698984fb6c68bf63efa6d55f9abf588438c87a9a93d18ea6a0ba17f292213f1",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q7c-iv-1280-light-full-answer.png",
+        "sha256": "72ae3a574859fed08b9aad8e0bce34262184e59d0caafd6c741d89d5f8957420"
+      },
+      {
+        "file": "clas-2024-ol-q7c-iv-390-light-full-answer.png",
+        "sha256": "a2c1ca40d94f6a636b4ad3b8cd0d32a116e9bc1146e5df8066576fe44c3acdfd"
+      },
+      {
+        "file": "clas-2024-ol-q7c-iv-1280-dark-full-answer.png",
+        "sha256": "3ccbb9382c69351d668a7819356193a1d4edf8338ea0597ad937be2dd9aac9e0"
+      },
+      {
+        "file": "clas-2024-ol-q7c-iv-390-dark-full-answer.png",
+        "sha256": "1cac65a978c615410ec487e1c8c29f33f72f0ddfaf609b0b3290709595c4b756"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "basis": "Actually viewed all four modes 2 December. Numeric instruction/full-credit labels, source guidance and available controls checked. Tall Q11/Q12 content continues in separately inspected scrolled captures; full-answer screenshot alone is not whole-guidance acceptance."
+    }
+  },
+  {
+    "file": "q7c-iv-selected-answer-viewport.png",
+    "card": "clas-2024-ol-q7c-iv",
+    "stage": "selected-answer-viewport",
+    "sha256": "c8c3619f22a71f10621e7775ef71d459fa2e2056bae11758db7d0f58d87d6e94",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q7c-iv-1280-light-selected-answer-viewport.png",
+        "sha256": "9fdab58ff20997baa60461b74f2992e87bc46e0f06ca91af7b3b91b67c92c2e8"
+      },
+      {
+        "file": "clas-2024-ol-q7c-iv-390-light-selected-answer-viewport.png",
+        "sha256": "f9b9f2f61ec193b3540a8b2ae72eca74b499a0ee0070f42ce20100f7de4b0470"
+      },
+      {
+        "file": "clas-2024-ol-q7c-iv-1280-dark-selected-answer-viewport.png",
+        "sha256": "349fbf7d2f4d31ba33f1a1f611c141b29fd9d91715e31827d6393280fc23d2a6"
+      },
+      {
+        "file": "clas-2024-ol-q7c-iv-390-dark-selected-answer-viewport.png",
+        "sha256": "016227f2a0e4b5a95436ee2951b410bb3ec6c80986c22d0620ec0ec749158460"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q7c-iv-reader.png",
+    "card": "clas-2024-ol-q7c-iv",
+    "stage": "reader",
+    "sha256": "bb911fc7dd74bb5db607562b292435dc51803b7e36359d1ba65b63bda14c480b",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q7c-iv-1280-light-reader.png",
+        "sha256": "6311e3b1b57335f938f444cb32a74a001673274713d11d422910d67f344dd332"
+      },
+      {
+        "file": "clas-2024-ol-q7c-iv-390-light-reader.png",
+        "sha256": "308983aa2e96ec1f330733b7943995b005ec9941065fd39e3f61484b4743ef77"
+      },
+      {
+        "file": "clas-2024-ol-q7c-iv-1280-dark-reader.png",
+        "sha256": "63d1ef1730ca670bff5f7af0146b2a5efa04b7a40a32ed6947face918d688367"
+      },
+      {
+        "file": "clas-2024-ol-q7c-iv-390-dark-reader.png",
+        "sha256": "7f82c9eb353efd24303fa9a1a72e43916d8559525429a22d06a60f4db8949962"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q7c-iv-reader-1-phone-edges.png",
+    "card": "clas-2024-ol-q7c-iv",
+    "stage": "reader-1-phone-edges",
+    "sha256": "9cf05a6eb4afca4fd0b2c53c5cfa080b30977b68058c8ca52dca45a4bf491263",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q7c-iv-390-light-reader-page-1-200-left-top.png",
+        "sha256": "ca63ca4d121b2ee61ca7a86b07d7895e29725d5d09b19fad35e507fc7e477d40"
+      },
+      {
+        "file": "clas-2024-ol-q7c-iv-390-dark-reader-page-1-200-left-top.png",
+        "sha256": "523c885279d535c92c5e92b6b64b38c96776c40beef57aa1730a59dbf533d44d"
+      },
+      {
+        "file": "clas-2024-ol-q7c-iv-390-light-reader-page-1-200-right-bottom.png",
+        "sha256": "6d6f37b0f82f20c2feca136a2a4b24c6f5e622e4f5f62d0f27441578fbc902c2"
+      },
+      {
+        "file": "clas-2024-ol-q7c-iv-390-dark-reader-page-1-200-right-bottom.png",
+        "sha256": "be7c6da9d0bc7e07d2acfe66a2d30af52873d52a981b0c0f3d19ab81d8a66eab"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q7c-iv-figure-phone-edges.png",
+    "card": "clas-2024-ol-q7c-iv",
+    "stage": "figure-phone-edges",
+    "sha256": "23950387dc5fd7a138d0d2398e00479a5633746bb63b40a8c8b3852e5e682a55",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q7c-iv-390-light-figure-1-zoomed-left.png",
+        "sha256": "b0611f133e6aafab3da6b9e9e389ebd9c1f75bb3f82bcc3f2b9f9601ad5044a4"
+      },
+      {
+        "file": "clas-2024-ol-q7c-iv-390-dark-figure-1-zoomed-left.png",
+        "sha256": "919095afaf7c8130fa24a732d75f598e7611271b869a258c3c95f87871b6fede"
+      },
+      {
+        "file": "clas-2024-ol-q7c-iv-390-light-figure-1-zoomed-right.png",
+        "sha256": "1037e3cbcba95d3041c4ef74f3bcc38d76b0e96b8bfd63d1dd5ae6a9507949a0"
+      },
+      {
+        "file": "clas-2024-ol-q7c-iv-390-dark-figure-1-zoomed-right.png",
+        "sha256": "fd1c2c394556e19daa8263aac1c6efc6b44920e4231991850d52fe768fd249ed"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q7c-v-full-question.png",
+    "card": "clas-2024-ol-q7c-v",
+    "stage": "full-question",
+    "sha256": "5ae42d4a2ffeddafe3f35ec79742c1f8c92ef8f4f701bed7c5cb62b1d2792fbb",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q7c-v-1280-light-full-question.png",
+        "sha256": "f1d485d595dac7385c5a5781e341d72e387577a7edb7c26dec1ce497e89beded"
+      },
+      {
+        "file": "clas-2024-ol-q7c-v-390-light-full-question.png",
+        "sha256": "6b7bcb9f29fa13b15e0750ef1a8b7baa33409c085802edde9221257225e94db3"
+      },
+      {
+        "file": "clas-2024-ol-q7c-v-1280-dark-full-question.png",
+        "sha256": "1baa81930564bfabc65f28599c3398a9f719ac04192b108837238ec385837551"
+      },
+      {
+        "file": "clas-2024-ol-q7c-v-390-dark-full-question.png",
+        "sha256": "2656eda6d0d01254a018f851d2c166a6e351b4829f61c83f1d88014af9a8284e"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "carriedFrom": "run-46841214703/comparison/q7c-v-full-question.png",
+      "basis": "Every source screenshot SHA256 is identical to actually inspected prior comparison."
+    }
+  },
+  {
+    "file": "q7c-v-selected-answer-viewport.png",
+    "card": "clas-2024-ol-q7c-v",
+    "stage": "selected-answer-viewport",
+    "sha256": "3f6169fb113952f7e0edb68d568781007e041c0534123da774c68c5c3ce87122",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q7c-v-1280-light-selected-answer-viewport.png",
+        "sha256": "43327f6f0e6e08d81e286ba34f621427492815ac4301e562d42a3a0806ce39e3"
+      },
+      {
+        "file": "clas-2024-ol-q7c-v-390-light-selected-answer-viewport.png",
+        "sha256": "f9b9f2f61ec193b3540a8b2ae72eca74b499a0ee0070f42ce20100f7de4b0470"
+      },
+      {
+        "file": "clas-2024-ol-q7c-v-1280-dark-selected-answer-viewport.png",
+        "sha256": "698f14ac2f763423b9e47140509e505a63d6b504ce0f0d13fff911ff298045f8"
+      },
+      {
+        "file": "clas-2024-ol-q7c-v-390-dark-selected-answer-viewport.png",
+        "sha256": "016227f2a0e4b5a95436ee2951b410bb3ec6c80986c22d0620ec0ec749158460"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q7c-v-reader.png",
+    "card": "clas-2024-ol-q7c-v",
+    "stage": "reader",
+    "sha256": "c15bf4ecad512c6505fdbd03c8b51d371431c87a04f22af3d0763e3d5d47b27e",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q7c-v-1280-light-reader.png",
+        "sha256": "77cd03be7b57089e48d320ebc55f927efc68368045162072b3716f03447c841c"
+      },
+      {
+        "file": "clas-2024-ol-q7c-v-390-light-reader.png",
+        "sha256": "f4abc002abfd67cbb635b4f89c7ca325d251080e50dc9845673cb6479f428315"
+      },
+      {
+        "file": "clas-2024-ol-q7c-v-1280-dark-reader.png",
+        "sha256": "62b6fe8d439532c095cf0b41a205ebf75248f92baafd28dfa8295ac870491a5b"
+      },
+      {
+        "file": "clas-2024-ol-q7c-v-390-dark-reader.png",
+        "sha256": "8ff1ec39fe29c76e8da8de24a4207652e220731bfb0fa2eeef3f2f117448a52e"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q7c-v-reader-1-phone-edges.png",
+    "card": "clas-2024-ol-q7c-v",
+    "stage": "reader-1-phone-edges",
+    "sha256": "0f142fda1cc6e57a3aeab3d33b92a1469ffe9827eacb9f1e547864c66c414604",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q7c-v-390-light-reader-page-1-200-left-top.png",
+        "sha256": "47fae0837bf8e1b6e0586a1a27a9149e007f0d964d638f4b288f6fafdf8e6b2d"
+      },
+      {
+        "file": "clas-2024-ol-q7c-v-390-dark-reader-page-1-200-left-top.png",
+        "sha256": "212d378f702ec518090107a6b003854c365c6534948e51c1b484e52259d09607"
+      },
+      {
+        "file": "clas-2024-ol-q7c-v-390-light-reader-page-1-200-right-bottom.png",
+        "sha256": "085f5f8f08659bab7e8c71b71da1b83b4369e72bbc9e225d19f6acb222f9bac1"
+      },
+      {
+        "file": "clas-2024-ol-q7c-v-390-dark-reader-page-1-200-right-bottom.png",
+        "sha256": "cddfe5503f80286a8a03499ee38e8d7a1f205a13b911de6bf5a11fb656e905c9"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q7c-v-figure-enlarged.png",
+    "card": "clas-2024-ol-q7c-v",
+    "stage": "figure-enlarged",
+    "sha256": "99f9a4fb6957a91d703534d3e600c886e73d822d6ed1d8c520bed84a23727524",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q7c-v-1280-light-figure-1-enlarged.png",
+        "sha256": "e550cafff4ab4656866ea26a74fe04f87b5858bb12b0731885012b08bc9012b8"
+      },
+      {
+        "file": "clas-2024-ol-q7c-v-390-light-figure-1-enlarged.png",
+        "sha256": "523bcf4c88f857c12d91f12139d6ecfbb751c46f0b5d69fc04e92d5fbc9cc147"
+      },
+      {
+        "file": "clas-2024-ol-q7c-v-1280-dark-figure-1-enlarged.png",
+        "sha256": "36a600b8f56a3bdc36d0e2595d1fa6e47984aae5d83e761b35231fc7abd3a57e"
+      },
+      {
+        "file": "clas-2024-ol-q7c-v-390-dark-figure-1-enlarged.png",
+        "sha256": "775cd7341d706993530e21d74598338ca5373ae58bf92ac9c33d598df8c4ed44"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q7c-v-figure-phone-edges.png",
+    "card": "clas-2024-ol-q7c-v",
+    "stage": "figure-phone-edges",
+    "sha256": "e6001ca8bc14964e74e6cf584fac0288a68b1f0a251effd4b48009f026a1ec99",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q7c-v-390-light-figure-1-zoomed-left.png",
+        "sha256": "57246ca438c79cc769888700075d6fe5450919c88eb678f03b61a89d6cafe2e9"
+      },
+      {
+        "file": "clas-2024-ol-q7c-v-390-dark-figure-1-zoomed-left.png",
+        "sha256": "3b1dc45eed86b6f4c3ecc190f4f6078ae6bb8d19eb06cf3b09c2f7040a66305d"
+      },
+      {
+        "file": "clas-2024-ol-q7c-v-390-light-figure-1-zoomed-right.png",
+        "sha256": "72165a038e06b80d94826451d532f76b6520dacdcc3b7666a9220cabca0a772f"
+      },
+      {
+        "file": "clas-2024-ol-q7c-v-390-dark-figure-1-zoomed-right.png",
+        "sha256": "55d882158dc295f763c1a23d64dd3231e728952051aec919e231433f4c4880b3"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q8a-full-question.png",
+    "card": "clas-2024-ol-q8a",
+    "stage": "full-question",
+    "sha256": "d7c6cfa9bf0d871518ec728c70608121327f650219f512ffce32b9386944ae4c",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q8a-1280-light-full-question.png",
+        "sha256": "92fa02ef952c2ca0a4ea5532789d3d055d8b622416153250bff0b9d8ae6e4300"
+      },
+      {
+        "file": "clas-2024-ol-q8a-390-light-full-question.png",
+        "sha256": "7bcede01055598aaf2e2abc2c554f1a099e5b448958ab26cb0888f0e55aaa9e8"
+      },
+      {
+        "file": "clas-2024-ol-q8a-1280-dark-full-question.png",
+        "sha256": "b954e5b57e290ddba27e165ddb957adc7f6a155ac8234c66f1138dae6235bebe"
+      },
+      {
+        "file": "clas-2024-ol-q8a-390-dark-full-question.png",
+        "sha256": "a8eea888325c27a3da3adcc9dcb216a41859be790566147b1a8d4b02715d8cbe"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q8a-full-answer.png",
+    "card": "clas-2024-ol-q8a",
+    "stage": "full-answer",
+    "sha256": "015395b1595d7a868d8af4452e7fef0b7724a1669aa7119d85324fc1e4897764",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q8a-1280-light-full-answer.png",
+        "sha256": "b580db88fce73b4df876a8ae6aa60420f481f32f09ac207f252487d466db7b96"
+      },
+      {
+        "file": "clas-2024-ol-q8a-390-light-full-answer.png",
+        "sha256": "3bdc6987358a701350b0b83f859acb024361747c9f16585c38f0835d0d7bcb11"
+      },
+      {
+        "file": "clas-2024-ol-q8a-1280-dark-full-answer.png",
+        "sha256": "41798b2268a7f4de6bfeba0d7e2f8618e406a1a27e19677594b5f075ef7ee3c8"
+      },
+      {
+        "file": "clas-2024-ol-q8a-390-dark-full-answer.png",
+        "sha256": "c79e4515375a9a5d0285720623d188e5bb19d1588b175b4de4e9e14b5aaa54a4"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "basis": "Actually viewed all four modes 2 December. Numeric instruction/full-credit labels, source guidance and available controls checked. Tall Q11/Q12 content continues in separately inspected scrolled captures; full-answer screenshot alone is not whole-guidance acceptance."
+    }
+  },
+  {
+    "file": "q8a-selected-answer-viewport.png",
+    "card": "clas-2024-ol-q8a",
+    "stage": "selected-answer-viewport",
+    "sha256": "b012ffa68d17635c281956cbd7e0a4d8d0180484c3915bfda8e44e4b1a765596",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q8a-1280-light-selected-answer-viewport.png",
+        "sha256": "a350d274e3057543dd9d2639a81ad6b24d19ac421f94596a9b75439a7bd0e0ab"
+      },
+      {
+        "file": "clas-2024-ol-q8a-390-light-selected-answer-viewport.png",
+        "sha256": "99ff20d4ad4bd3f74ca62a84b59d4671d26ae2b01e289d857043e513c392bf6c"
+      },
+      {
+        "file": "clas-2024-ol-q8a-1280-dark-selected-answer-viewport.png",
+        "sha256": "6c621c8813b6907209459ca226a27dc4b99ee9660bb97ca673b1714dde85a7ba"
+      },
+      {
+        "file": "clas-2024-ol-q8a-390-dark-selected-answer-viewport.png",
+        "sha256": "4e2d94ffdba3be799c6ad186f4c88c3569837b44f328e25c85ef789ea442bfde"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q8a-reader.png",
+    "card": "clas-2024-ol-q8a",
+    "stage": "reader",
+    "sha256": "97d20fd2c9d1c34b76111a9baab3c81e2d7425d39b6b2794ddf126a5f0eaeee6",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q8a-1280-light-reader.png",
+        "sha256": "950f0c4e9ae26dcf823db7a74955cfe0dda0943b6339671d544d7fa3f849faef"
+      },
+      {
+        "file": "clas-2024-ol-q8a-390-light-reader.png",
+        "sha256": "28570836535133fce214e18b892b90df385910706e4367a332ebb74cf189b48c"
+      },
+      {
+        "file": "clas-2024-ol-q8a-1280-dark-reader.png",
+        "sha256": "b3488cb2ef6d67ed521c33a86468d6c61a5dd4d243c2fb13a443ef5f94495f57"
+      },
+      {
+        "file": "clas-2024-ol-q8a-390-dark-reader.png",
+        "sha256": "e9644f9c7c12e525d25a0bd060cccbab981149dc7251e28c34af28689a8b587d"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q8a-question-tail-visible.png",
+    "card": "clas-2024-ol-q8a",
+    "stage": "question-tail-visible",
+    "sha256": "9f3c757bda2c58609e2dcf6e5e25cb9bc1ab2819b80421e7ed7f3cfc1f2720c0",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q8a-1280-light-question-tail-visible.png",
+        "sha256": "fde9066489b6733ae6902fae590464d83b1d4e304b2687ad0b63cb3c1b4532f0"
+      },
+      {
+        "file": "clas-2024-ol-q8a-390-light-question-tail-visible.png",
+        "sha256": "662d6ff62f6d82286f5c7db0410187fbbc16a4338f4802151efbb6e41ef103bf"
+      },
+      {
+        "file": "clas-2024-ol-q8a-1280-dark-question-tail-visible.png",
+        "sha256": "fde280bd7cfee95d23955456f91b34da416f608b7a05c253c18686ad1946b21b"
+      },
+      {
+        "file": "clas-2024-ol-q8a-390-dark-question-tail-visible.png",
+        "sha256": "e1e6df2fd19b1ce03e929a73334ed410ba00e264d2fcace8ff9be9eb4265c229"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q8a-reader-1-phone-edges.png",
+    "card": "clas-2024-ol-q8a",
+    "stage": "reader-1-phone-edges",
+    "sha256": "1cbe998294a5e3e7531c6dac1cff494b5238e6369a4704541f35d0c00d5c8a1d",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q8a-390-light-reader-page-1-200-left-top.png",
+        "sha256": "2956ac9cce8a0ffe08a6f4a3498840b3ffbe12a69911dc347b9e7ed0d8a977ec"
+      },
+      {
+        "file": "clas-2024-ol-q8a-390-dark-reader-page-1-200-left-top.png",
+        "sha256": "9d9cd150b9406162625ef3ef79a273905a2b7d832f63bb09a8cbd94b16fdb975"
+      },
+      {
+        "file": "clas-2024-ol-q8a-390-light-reader-page-1-200-right-bottom.png",
+        "sha256": "4c15ebff9cf51b7b0c5b497025b5d8ae96b5659947a28fc619970410fdfec6d4"
+      },
+      {
+        "file": "clas-2024-ol-q8a-390-dark-reader-page-1-200-right-bottom.png",
+        "sha256": "c656b42c07a7c05cc97784489e3764bf333639fd640a420de55c6e82fabc59c5"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q9a-full-question.png",
+    "card": "clas-2024-ol-q9a",
+    "stage": "full-question",
+    "sha256": "d17e0565241fa48836b4c66e2123b585583d4511b9d278be7dd55ee07655fe28",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q9a-1280-light-full-question.png",
+        "sha256": "9cd7d6e0109e8cdf5ac1d9fbef9e7bc7cdeadaa2521d4a921741f2bc8bef3d4c"
+      },
+      {
+        "file": "clas-2024-ol-q9a-390-light-full-question.png",
+        "sha256": "427936298bc50143b914860fa5a4f939b07118265de9711cdabcfa281a15d20f"
+      },
+      {
+        "file": "clas-2024-ol-q9a-1280-dark-full-question.png",
+        "sha256": "1508671a8c35044e6348e8e8758f56383f20da519acb8f45e06c12b5f4882e75"
+      },
+      {
+        "file": "clas-2024-ol-q9a-390-dark-full-question.png",
+        "sha256": "9bcc79b006bec037da0b13a3359f24a963bcb5a5bfb8767f21c35f6a125bc703"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "carriedFrom": "run-46841214703/comparison/q9a-full-question.png",
+      "basis": "Every source screenshot SHA256 is identical to actually inspected prior comparison."
+    }
+  },
+  {
+    "file": "q9a-full-answer.png",
+    "card": "clas-2024-ol-q9a",
+    "stage": "full-answer",
+    "sha256": "d58a930ab7c68589971a8b8d615468f02cea69ea62db7072e24f8297e0a41c81",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q9a-1280-light-full-answer.png",
+        "sha256": "cef61c3d1766c343dd992e0c5eebf54a39b65fc908581d396710f3e62fa9be42"
+      },
+      {
+        "file": "clas-2024-ol-q9a-390-light-full-answer.png",
+        "sha256": "dcd4db68524fbad8e0184954ee838f6cbb7745f2b20c566004911c9a3213d652"
+      },
+      {
+        "file": "clas-2024-ol-q9a-1280-dark-full-answer.png",
+        "sha256": "30ba9e99610d9ac90ee021dad529c5fd078eea4fecbc108785d15b91e0e7efb5"
+      },
+      {
+        "file": "clas-2024-ol-q9a-390-dark-full-answer.png",
+        "sha256": "88f2a33e88665ed3401f24ab8e29f369b98536501aa38a3251a0bea7ad7931e2"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "basis": "Actually viewed all four modes 2 December. Numeric instruction/full-credit labels, source guidance and available controls checked. Tall Q11/Q12 content continues in separately inspected scrolled captures; full-answer screenshot alone is not whole-guidance acceptance."
+    }
+  },
+  {
+    "file": "q9a-selected-answer-viewport.png",
+    "card": "clas-2024-ol-q9a",
+    "stage": "selected-answer-viewport",
+    "sha256": "de71312a2e858836b4e7b71a818793d959b0e3bfb62bc0dc87c20427317f57d9",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q9a-1280-light-selected-answer-viewport.png",
+        "sha256": "faa8cdc020b7764bd4d22e88219e3a7b387828fd03d8951e073c133b89c6be8e"
+      },
+      {
+        "file": "clas-2024-ol-q9a-390-light-selected-answer-viewport.png",
+        "sha256": "e36a1278ddd0477596fbc7de68b7cddd71bf5db4b6075b4616f2f4886f0b4662"
+      },
+      {
+        "file": "clas-2024-ol-q9a-1280-dark-selected-answer-viewport.png",
+        "sha256": "d2602a0e6b38927ce43f264f34ffda1b763e8b056830e2f4161ad76c5f4735ce"
+      },
+      {
+        "file": "clas-2024-ol-q9a-390-dark-selected-answer-viewport.png",
+        "sha256": "408afdad7e828e4c4fe1183947e2b8b4a8932436fe86a881dc247114310e8758"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q9a-reader.png",
+    "card": "clas-2024-ol-q9a",
+    "stage": "reader",
+    "sha256": "9d68af759206cf83b1b870b5710cade14ef74a6a32f9fda4d431fc302a19857c",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q9a-1280-light-reader.png",
+        "sha256": "40210ce53170026c9015f58ccaaf31c6f728593d6c3fa5a7641d2c22b555c254"
+      },
+      {
+        "file": "clas-2024-ol-q9a-390-light-reader.png",
+        "sha256": "47a493fa9ccc3ea13f61872424e283dc4cc9d4e94c9234221627221647f244d8"
+      },
+      {
+        "file": "clas-2024-ol-q9a-1280-dark-reader.png",
+        "sha256": "8114a0e99f11bfc4910745e54770686119dced47deb873faf5c19ac3e6c479e1"
+      },
+      {
+        "file": "clas-2024-ol-q9a-390-dark-reader.png",
+        "sha256": "41a856e8bda45970d5f4e748d84d2a29832730b480a4a5c107a59049760c5d63"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q9a-question-tail-visible.png",
+    "card": "clas-2024-ol-q9a",
+    "stage": "question-tail-visible",
+    "sha256": "eed08bdde4c8f0682f58c669b3da98f8e008508ab0f40140051a27dd4a503092",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q9a-1280-light-question-tail-visible.png",
+        "sha256": "5499aa0a3a6dcd9ece031a2f57302979dcf89a61b0208349a626cfbbaf6e9bbf"
+      },
+      {
+        "file": "clas-2024-ol-q9a-390-light-question-tail-visible.png",
+        "sha256": "10595d7d46d3ee3223fb74a2717e9680f8b15841da207b1debccc1ce07504618"
+      },
+      {
+        "file": "clas-2024-ol-q9a-1280-dark-question-tail-visible.png",
+        "sha256": "8ca63647bf78b43bc093ee1ff21f888f1b74f5d981bb2d2700801fa8a28abea3"
+      },
+      {
+        "file": "clas-2024-ol-q9a-390-dark-question-tail-visible.png",
+        "sha256": "8770796327a4441fe840342038ed8eb585f3f261205cc30baaa57f35befdbf46"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q9a-reader-1-phone-edges.png",
+    "card": "clas-2024-ol-q9a",
+    "stage": "reader-1-phone-edges",
+    "sha256": "d704c4f4e4b61376e94aee4b208d1344979344cfa6707c6af8a309a5a7f169ff",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q9a-390-light-reader-page-1-200-left-top.png",
+        "sha256": "9439065e23d78a5455483f137b3888aecc16c5389a686e25ab6c154cf1d58b85"
+      },
+      {
+        "file": "clas-2024-ol-q9a-390-dark-reader-page-1-200-left-top.png",
+        "sha256": "700dd49440267bd91c10d0411d69dc4b390851bcbb51e97b7de6ce1245d8413b"
+      },
+      {
+        "file": "clas-2024-ol-q9a-390-light-reader-page-1-200-right-bottom.png",
+        "sha256": "c0ac72d5b91d4b13de62d3c55f5c21d4ff7ed2c9f0d305b1bca731815626fab7"
+      },
+      {
+        "file": "clas-2024-ol-q9a-390-dark-reader-page-1-200-right-bottom.png",
+        "sha256": "b6a36eaa23adce103a30aba8c4ae0ade8e62f21bb71f35a617f716f4561c0d3a"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q9b-full-question.png",
+    "card": "clas-2024-ol-q9b",
+    "stage": "full-question",
+    "sha256": "529bfd01dfa90d63c657bd404b6f5d8f9717eb0f334d7a4186ca5c6c445195ea",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q9b-1280-light-full-question.png",
+        "sha256": "37286b36a4e320a09fa3ebafaecb74984dc40b15e0bf165deaf89806f9aecadd"
+      },
+      {
+        "file": "clas-2024-ol-q9b-390-light-full-question.png",
+        "sha256": "544cbc787cd86ce05d57a00abb2261ad09ab84b549cb1d8501d04b08eb295cb1"
+      },
+      {
+        "file": "clas-2024-ol-q9b-1280-dark-full-question.png",
+        "sha256": "63c421e21ccc273a7baf8c26fe439f476e408ded84db0428008f5ee89cabc7a7"
+      },
+      {
+        "file": "clas-2024-ol-q9b-390-dark-full-question.png",
+        "sha256": "0de1169d370bace208de9728553f2139f8fa7e0ae32ee07cd7e730693da1b59c"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "carriedFrom": "run-46841214703/comparison/q9b-full-question.png",
+      "basis": "Every source screenshot SHA256 is identical to actually inspected prior comparison."
+    }
+  },
+  {
+    "file": "q9b-full-answer.png",
+    "card": "clas-2024-ol-q9b",
+    "stage": "full-answer",
+    "sha256": "85219ccf702c25ba58773bd2f3b5477d01b2235d9ed93ff81eef1983c3870db7",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q9b-1280-light-full-answer.png",
+        "sha256": "448b7bc6262a76391755ab757d1f7d2026f33806eee870e74d6b573fc62d9fb3"
+      },
+      {
+        "file": "clas-2024-ol-q9b-390-light-full-answer.png",
+        "sha256": "e086e6ae9716e0575992cc98b6c3858cc71b04266727fbd6a1475d8836c684da"
+      },
+      {
+        "file": "clas-2024-ol-q9b-1280-dark-full-answer.png",
+        "sha256": "9f3fff39da148296ee62bb6417f0e32fe04ac3a108dbf21dc215ec51ba7d8510"
+      },
+      {
+        "file": "clas-2024-ol-q9b-390-dark-full-answer.png",
+        "sha256": "038f603892e61c4f7913e316aa333e31a0befc530c9a693ffa956527820cf3a5"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "basis": "Actually viewed all four modes 2 December. Numeric instruction/full-credit labels, source guidance and available controls checked. Tall Q11/Q12 content continues in separately inspected scrolled captures; full-answer screenshot alone is not whole-guidance acceptance."
+    }
+  },
+  {
+    "file": "q9b-selected-answer-viewport.png",
+    "card": "clas-2024-ol-q9b",
+    "stage": "selected-answer-viewport",
+    "sha256": "b374f46381da2c8e6a47fee73ec70066bba83dfbe070d330e6bcb38fdb18217e",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q9b-1280-light-selected-answer-viewport.png",
+        "sha256": "fd0fc23da0c9e7c9ab69d0efee7e9b15b3f5cbe3799044c789fcf1c08e2dcfea"
+      },
+      {
+        "file": "clas-2024-ol-q9b-390-light-selected-answer-viewport.png",
+        "sha256": "a62f239a1b3ecafc6b7e41c965287d330fbc18586895b4935d756eab119f4f64"
+      },
+      {
+        "file": "clas-2024-ol-q9b-1280-dark-selected-answer-viewport.png",
+        "sha256": "b08e98dd60eb74a5b2f0faa806642f0212a48313d3d72d321d7a0ddda1d91377"
+      },
+      {
+        "file": "clas-2024-ol-q9b-390-dark-selected-answer-viewport.png",
+        "sha256": "b5684909846f5933c13d0115ce9ff8c84ccea5e1485f78db5be5b9f185231887"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q9b-reader.png",
+    "card": "clas-2024-ol-q9b",
+    "stage": "reader",
+    "sha256": "c390520ae23d849a344558b704ad37bfdc894f743bbb4691cb3423e4b7777708",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q9b-1280-light-reader.png",
+        "sha256": "be0415304c180a3ce8f8e3bdbe6471d7a76242aa4c44ed59e353a50e7325e627"
+      },
+      {
+        "file": "clas-2024-ol-q9b-390-light-reader.png",
+        "sha256": "4c63a921adac7c9eca269c23bcbf2b6f04764648729f191e5b24c7e3149b0f19"
+      },
+      {
+        "file": "clas-2024-ol-q9b-1280-dark-reader.png",
+        "sha256": "d40a9ece94e64d82eb36173100835f9a5777830b9483dfc9844454bf3860a7d4"
+      },
+      {
+        "file": "clas-2024-ol-q9b-390-dark-reader.png",
+        "sha256": "db59b02ed74eb6618b15a10e40e8c3d0b18a9bae61c08da11ffe86827bda4dac"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q9b-question-tail-visible.png",
+    "card": "clas-2024-ol-q9b",
+    "stage": "question-tail-visible",
+    "sha256": "6de792c3f93c38b42fdaed8185a55ff17ca21ccbbf7d35a3df370768ec6a9a91",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q9b-1280-light-question-tail-visible.png",
+        "sha256": "d2057ff40da736afd9254cd504e0f0467bb741ccf7f801592ecc14bef18ff8b0"
+      },
+      {
+        "file": "clas-2024-ol-q9b-390-light-question-tail-visible.png",
+        "sha256": "3ceea46d5166b8c719cdba501053183e39240251de279ca655c13d5368dd15a3"
+      },
+      {
+        "file": "clas-2024-ol-q9b-1280-dark-question-tail-visible.png",
+        "sha256": "06d15c1d270d0188ce23bcfd66a76393dbf63e8580537e5b61af1855533afd0e"
+      },
+      {
+        "file": "clas-2024-ol-q9b-390-dark-question-tail-visible.png",
+        "sha256": "74a1462e08990b832614fff0bbfab0e5fc381d6a4e5a15edca9de375be1b0059"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q9b-reader-1-phone-edges.png",
+    "card": "clas-2024-ol-q9b",
+    "stage": "reader-1-phone-edges",
+    "sha256": "d9bc6d3a56c10e504bb302e348acda1349234066af985439d95541239230de82",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q9b-390-light-reader-page-1-200-left-top.png",
+        "sha256": "e7a7cec0060f02191813eeadc9fb4f2c98f7b32be5fbf4af0a8def854104841f"
+      },
+      {
+        "file": "clas-2024-ol-q9b-390-dark-reader-page-1-200-left-top.png",
+        "sha256": "922e5f1cb484bdd45a82a27be8319cb0bd9dd46b2a21839c5607fd8ffd0ab7df"
+      },
+      {
+        "file": "clas-2024-ol-q9b-390-light-reader-page-1-200-right-bottom.png",
+        "sha256": "610aaf16481a7d6392d6d82ee69ee0a41e3a33c8d490db6296e31278665342d6"
+      },
+      {
+        "file": "clas-2024-ol-q9b-390-dark-reader-page-1-200-right-bottom.png",
+        "sha256": "5bd91f8d24f293e784a3652495b57775d88d4dc92375e867cdd80a82b0a14459"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q9c-full-question.png",
+    "card": "clas-2024-ol-q9c",
+    "stage": "full-question",
+    "sha256": "b183c1eb316c45dd469eac6186fb66977043a0fb19cf34a624c0f72a8279ae66",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q9c-1280-light-full-question.png",
+        "sha256": "8549112f88f23ac7394496478d490f830f959d5cd0e36a6cba9b3dcee0294698"
+      },
+      {
+        "file": "clas-2024-ol-q9c-390-light-full-question.png",
+        "sha256": "c5fc49edbde8b92b3189ec89fb431ab21d1c1b7779a7a1e6662b7310fe42e57e"
+      },
+      {
+        "file": "clas-2024-ol-q9c-1280-dark-full-question.png",
+        "sha256": "4e8149254378889d69311962ec003afe77fbea24cb5218caaf596340ad453708"
+      },
+      {
+        "file": "clas-2024-ol-q9c-390-dark-full-question.png",
+        "sha256": "2f6a1d46e0bcb7ee9e2c7ec8d2e82abbda559c74b3afe29a98b7a5c9a43fb48b"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q9c-full-answer.png",
+    "card": "clas-2024-ol-q9c",
+    "stage": "full-answer",
+    "sha256": "262ffcbe428a5a27c59980d2c1d26ce95f6749ab3eec88eea593869347740298",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q9c-1280-light-full-answer.png",
+        "sha256": "4e68fee1bd8da8cdb22fa307b285c69958a2501474463a15a37636eb04b3d2ec"
+      },
+      {
+        "file": "clas-2024-ol-q9c-390-light-full-answer.png",
+        "sha256": "1273ae23c2a8536b9a69b11dcee123339fbdaa16cf18930b3d07075eea206f06"
+      },
+      {
+        "file": "clas-2024-ol-q9c-1280-dark-full-answer.png",
+        "sha256": "7cea529a62fae1026ad9fcf18add770de5317179306167334f56a44aa14d62e9"
+      },
+      {
+        "file": "clas-2024-ol-q9c-390-dark-full-answer.png",
+        "sha256": "ed5f1cf44a82e8635fe1989bb44b245281b1b60c7c15396234efd2061bc2b1bc"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "basis": "Actually viewed all four modes 2 December. Numeric instruction/full-credit labels, source guidance and available controls checked. Tall Q11/Q12 content continues in separately inspected scrolled captures; full-answer screenshot alone is not whole-guidance acceptance."
+    }
+  },
+  {
+    "file": "q9c-selected-answer-viewport.png",
+    "card": "clas-2024-ol-q9c",
+    "stage": "selected-answer-viewport",
+    "sha256": "71d7dc44a4b1c549c3569fe53c1dd7dc7c5ff19ad43477a2563a0cf994da7161",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q9c-1280-light-selected-answer-viewport.png",
+        "sha256": "35b719618c6ccee83f1df45c7da61d1b666d23cf6d7ec24ee22c305b4c96fcb9"
+      },
+      {
+        "file": "clas-2024-ol-q9c-390-light-selected-answer-viewport.png",
+        "sha256": "51709b0b04ec348a7d43c391b4b5ecf52995c9aed55a20352115a00f4438d11d"
+      },
+      {
+        "file": "clas-2024-ol-q9c-1280-dark-selected-answer-viewport.png",
+        "sha256": "650747eb25ee1f267ae7d0926411c51ec7d86ad61bb5ec30314efb790251c4a1"
+      },
+      {
+        "file": "clas-2024-ol-q9c-390-dark-selected-answer-viewport.png",
+        "sha256": "e831b4d2f51f695626364799be2fdf352ce2813e165f50d4b9db50116d57cf4c"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q9c-reader.png",
+    "card": "clas-2024-ol-q9c",
+    "stage": "reader",
+    "sha256": "2dff2871a7864f1d64e4ee1e56864b39147c793930b9d2c091249b4056f1a593",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q9c-1280-light-reader.png",
+        "sha256": "198bf4a49703072927e8d26fb65be98f022786bc3ecd293176b50a680558e971"
+      },
+      {
+        "file": "clas-2024-ol-q9c-390-light-reader.png",
+        "sha256": "3d96cdcca2410754b83110f9ef79e9ef38cc49cbf99910bf926ec3d2999ecbec"
+      },
+      {
+        "file": "clas-2024-ol-q9c-1280-dark-reader.png",
+        "sha256": "13a7affbec4da98ee0d373fc648d1ebed7cb22e8a37b538966b13f48a6fc9a95"
+      },
+      {
+        "file": "clas-2024-ol-q9c-390-dark-reader.png",
+        "sha256": "e01feaf494a45793b2362f26be77f596e03614d50367a16d2f1853093f83f30a"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "basis": "Actually viewed all four modes. Own printed ask and boundaries, complete choices/wording, second source-page bottom and reachable source controls verified."
+    }
+  },
+  {
+    "file": "q9c-question-tail-visible.png",
+    "card": "clas-2024-ol-q9c",
+    "stage": "question-tail-visible",
+    "sha256": "248f0399c26274d7f42cacd5dfeab551c7c80e7e02896a9fa13225facfcd5f28",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q9c-1280-light-question-tail-visible.png",
+        "sha256": "b9dd9420ca467f9b2f345d8caad3e8717255569b62331d403526f546e5be7fd0"
+      },
+      {
+        "file": "clas-2024-ol-q9c-390-light-question-tail-visible.png",
+        "sha256": "62b4940edc7d72c198cbe22a3d4ff5f223b4cf823f4243c12198fa29389143a5"
+      },
+      {
+        "file": "clas-2024-ol-q9c-1280-dark-question-tail-visible.png",
+        "sha256": "5c45a975603c7dcec80f0ae07207a346880fb3d16524f1a6e9ed2ee63705b751"
+      },
+      {
+        "file": "clas-2024-ol-q9c-390-dark-question-tail-visible.png",
+        "sha256": "a6a5f3177112585fceaa9ce3b1d9798a6ecd8e93ce2a8743fb4f6216b8afe846"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q9c-reader-1-phone-edges.png",
+    "card": "clas-2024-ol-q9c",
+    "stage": "reader-1-phone-edges",
+    "sha256": "52ba58504ab2798d22d6a11deb76f897bd0eeebfa1c1f77af59471fff169a953",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q9c-390-light-reader-page-1-200-left-top.png",
+        "sha256": "a665e6945cb1579fe2f9eee2176319de14696d6938c915519575a32f3c77d021"
+      },
+      {
+        "file": "clas-2024-ol-q9c-390-dark-reader-page-1-200-left-top.png",
+        "sha256": "ac9426da91bc544d6a1800ead31c72747f09ba74c5dea1c6b63ef8cafb0ed90b"
+      },
+      {
+        "file": "clas-2024-ol-q9c-390-light-reader-page-1-200-right-bottom.png",
+        "sha256": "ca8f648c3bdce63d1fec9091bd79dfd47433eb9967ef4bbdb42089895db63b7a"
+      },
+      {
+        "file": "clas-2024-ol-q9c-390-dark-reader-page-1-200-right-bottom.png",
+        "sha256": "fe7ec9ef8e069c4bb3187a4d6a8f644ddec6e9a5e1df55f61b6db79ae0553451"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q9d-full-question.png",
+    "card": "clas-2024-ol-q9d",
+    "stage": "full-question",
+    "sha256": "8ad2bab840ca2079a467b725f2a758f5306d46c885c5e0914b62b509ae12de75",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q9d-1280-light-full-question.png",
+        "sha256": "3bc0960ce71355dd3616917b59902d9a75f46d4adf9f3844666a9c5f1e03071e"
+      },
+      {
+        "file": "clas-2024-ol-q9d-390-light-full-question.png",
+        "sha256": "bb0ffe326434fcacbbcfd79c05f8ee29a3358f9eff200c415827ba9647ab36eb"
+      },
+      {
+        "file": "clas-2024-ol-q9d-1280-dark-full-question.png",
+        "sha256": "5689ca34d161434eaf449b65d0534e1750a99b1d96c827ee2596ef8debfb6f6d"
+      },
+      {
+        "file": "clas-2024-ol-q9d-390-dark-full-question.png",
+        "sha256": "a1da6696a80cadc19937176d0fc55f0ba4f3cf3c5f77d30a84a6fbcf686cde82"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "carriedFrom": "run-46841214703/comparison/q9d-full-question.png",
+      "basis": "Every source screenshot SHA256 is identical to actually inspected prior comparison."
+    }
+  },
+  {
+    "file": "q9d-full-answer.png",
+    "card": "clas-2024-ol-q9d",
+    "stage": "full-answer",
+    "sha256": "993e1259d5c7bd112668067c88108c1b8e7459dbb765592ec1e5b171b11fccc3",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q9d-1280-light-full-answer.png",
+        "sha256": "378f021313a6e28f992edb941801fce04636d363bd43819dee18d55c22bd2977"
+      },
+      {
+        "file": "clas-2024-ol-q9d-390-light-full-answer.png",
+        "sha256": "639fa8a3314d7d56d974568d1cd2696d1362e10596c5dffe58414ab10bec6514"
+      },
+      {
+        "file": "clas-2024-ol-q9d-1280-dark-full-answer.png",
+        "sha256": "4954ce3da8ff96628e43632c8ab547c332dbef8bec357cbe2d540f744ee133fd"
+      },
+      {
+        "file": "clas-2024-ol-q9d-390-dark-full-answer.png",
+        "sha256": "be0460489adfd6de1386e3c129af03ef2c9f0a0910dc985b8d2c93655c175d50"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "basis": "Actually viewed all four modes 2 December. Numeric instruction/full-credit labels, source guidance and available controls checked. Tall Q11/Q12 content continues in separately inspected scrolled captures; full-answer screenshot alone is not whole-guidance acceptance."
+    }
+  },
+  {
+    "file": "q9d-selected-answer-viewport.png",
+    "card": "clas-2024-ol-q9d",
+    "stage": "selected-answer-viewport",
+    "sha256": "8f4bfdbf99440ef99ce6a04473ab90ce68fe7b1a0cee1f63564465f322356a92",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q9d-1280-light-selected-answer-viewport.png",
+        "sha256": "60c4cb3458e9a33bcfbc56946d98698de6f186f8b609126a6fb370903524bd30"
+      },
+      {
+        "file": "clas-2024-ol-q9d-390-light-selected-answer-viewport.png",
+        "sha256": "d9a8244ae72d399d6694a20224f7dcf4664b3287747dcc3424d76cc45d1159e6"
+      },
+      {
+        "file": "clas-2024-ol-q9d-1280-dark-selected-answer-viewport.png",
+        "sha256": "c10a1360fa46364b4f75886ff25d0938917069c9f05c010854ef16c0208634b6"
+      },
+      {
+        "file": "clas-2024-ol-q9d-390-dark-selected-answer-viewport.png",
+        "sha256": "49c2fcd83ecd9733c2640ee103a950ffb9a98067019088d190036f28e728748b"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q9d-reader.png",
+    "card": "clas-2024-ol-q9d",
+    "stage": "reader",
+    "sha256": "18feb46b9a5f3be23de9d1d3efe59624af8225296a35a4e6755903d282f2b4eb",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q9d-1280-light-reader.png",
+        "sha256": "fff508e38d81c5fd97e83f69bf5792b9a118100eefacdd4bc91910e6a420a4d5"
+      },
+      {
+        "file": "clas-2024-ol-q9d-390-light-reader.png",
+        "sha256": "7fe8ad0c74b3ea4e768be43f1a81c5fcbab786103c3e45e233ac814ebbf31d14"
+      },
+      {
+        "file": "clas-2024-ol-q9d-1280-dark-reader.png",
+        "sha256": "dcc7863e3f2cc2cb7af887dfbb25b5658fe83d3bac107c76de118c05891ef576"
+      },
+      {
+        "file": "clas-2024-ol-q9d-390-dark-reader.png",
+        "sha256": "cf2af354082ef527702408c57c7be10e69b688b80bbdfd8286343b7765c1d2e5"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q9d-reader-1-phone-edges.png",
+    "card": "clas-2024-ol-q9d",
+    "stage": "reader-1-phone-edges",
+    "sha256": "d90728bf5ff42e285088a2fcad0894ca7499f55eed576044ee623ed05b5010e8",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q9d-390-light-reader-page-1-200-left-top.png",
+        "sha256": "17678b39ab98d5f6d75d903b7a396a6b509e5238ec6153ee7526686fd3f316a5"
+      },
+      {
+        "file": "clas-2024-ol-q9d-390-dark-reader-page-1-200-left-top.png",
+        "sha256": "c94b0fb958b944af8efe412cd63449bf3338fb3b18c59294ef0b00b217b0a89a"
+      },
+      {
+        "file": "clas-2024-ol-q9d-390-light-reader-page-1-200-right-bottom.png",
+        "sha256": "c14a7e17258f35ac162672316114082aa5ba9fd57d92f24c03a774cb6a620e54"
+      },
+      {
+        "file": "clas-2024-ol-q9d-390-dark-reader-page-1-200-right-bottom.png",
+        "sha256": "6a91234fb1cb7e7f4ff11d8ff1b5e8d55a55da76535f0c23eae492a0affb2aac"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q9d-figure-enlarged.png",
+    "card": "clas-2024-ol-q9d",
+    "stage": "figure-enlarged",
+    "sha256": "b4342545a3ec75e67a72ebdbe9191aad4b0727723ee339e3a2f5bfd558ec79b2",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q9d-1280-light-figure-1-enlarged.png",
+        "sha256": "e550cafff4ab4656866ea26a74fe04f87b5858bb12b0731885012b08bc9012b8"
+      },
+      {
+        "file": "clas-2024-ol-q9d-390-light-figure-1-enlarged.png",
+        "sha256": "7ff04a3555967b6616ea23f1de3b651b679d1922253465c281a2c05f5b10f20e"
+      },
+      {
+        "file": "clas-2024-ol-q9d-1280-dark-figure-1-enlarged.png",
+        "sha256": "2a380710b5c194bd7e2af0ebdd332d2fd629aa7dc904056e00408c5017d0b343"
+      },
+      {
+        "file": "clas-2024-ol-q9d-390-dark-figure-1-enlarged.png",
+        "sha256": "16928023ecb25fafc9862cf75b4fa4f7f8b176e47dc6d6e3e61d389eb8dd4e77"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q9d-figure-phone-edges.png",
+    "card": "clas-2024-ol-q9d",
+    "stage": "figure-phone-edges",
+    "sha256": "a9e2f42ad346cf12df7ebf5c0137c1451712a55c02868ab9e511f4b189e11702",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q9d-390-light-figure-1-zoomed-left.png",
+        "sha256": "8293ec3f2d39f83d97c44360c7c5215000542ff5796dfe3ec7f3648f54397c5e"
+      },
+      {
+        "file": "clas-2024-ol-q9d-390-dark-figure-1-zoomed-left.png",
+        "sha256": "e5af855fc580a8723b68eb35eac015dc15765cf90e9b11d74436c6fc53f468a3"
+      },
+      {
+        "file": "clas-2024-ol-q9d-390-light-figure-1-zoomed-right.png",
+        "sha256": "7fe4215d6af678cf98d300d04603325fd3639a0208424c542bcb506e9b2cf905"
+      },
+      {
+        "file": "clas-2024-ol-q9d-390-dark-figure-1-zoomed-right.png",
+        "sha256": "364d2d488a03063b9b8b5ef4326c9581777febc72e02c26abad3eba5ab658900"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q11a-full-question.png",
+    "card": "clas-2024-ol-q11a",
+    "stage": "full-question",
+    "sha256": "48582ccf6e7ecd9a2a1bdec65bd2821e8e179fad410f69952fe4697109ddb5c6",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q11a-1280-light-full-question.png",
+        "sha256": "030a8ffc92c433a29d55b31d0d3f686d38bc582d90131939ae52926078e94d92"
+      },
+      {
+        "file": "clas-2024-ol-q11a-390-light-full-question.png",
+        "sha256": "ff82d041e03004ed6072d86ef73963eae9ac9c193c774ff8381d743a8359da64"
+      },
+      {
+        "file": "clas-2024-ol-q11a-1280-dark-full-question.png",
+        "sha256": "51cacf91704facaf4389a5665aa2b0ac30f9809e889d1038d941fb326d2a452d"
+      },
+      {
+        "file": "clas-2024-ol-q11a-390-dark-full-question.png",
+        "sha256": "0fa90c18b660a2313605df50f653865eec891700384ecbd6657d2ef1d809fc0c"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "carriedFrom": "run-46841214703/comparison/q11a-full-question.png",
+      "basis": "Every source screenshot SHA256 is identical to actually inspected prior comparison."
+    }
+  },
+  {
+    "file": "q11a-full-answer.png",
+    "card": "clas-2024-ol-q11a",
+    "stage": "full-answer",
+    "sha256": "c266e4e8d66e82d3a1681b48b118249defdcdd64cc2ab0cfd5c7c4adcecc4af1",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q11a-1280-light-full-answer.png",
+        "sha256": "c5048cbff8468dbb63ce5d27a22a567b5401c24c538fbce7118cda2999537c2f"
+      },
+      {
+        "file": "clas-2024-ol-q11a-390-light-full-answer.png",
+        "sha256": "4a1e02429419905f9a1e07a41d2a8ad93e36d264abf09f3946701b4f28fdcf1c"
+      },
+      {
+        "file": "clas-2024-ol-q11a-1280-dark-full-answer.png",
+        "sha256": "f47670f9de17fba6b6fa5f104b8cc6382003faa9f30ed051fe4b3a63b10119f4"
+      },
+      {
+        "file": "clas-2024-ol-q11a-390-dark-full-answer.png",
+        "sha256": "b7728ed77bacd2e00bdb2d0fe8bd45a8b33548a2a4d2e7734fd40d18c8579bda"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "basis": "Actually viewed all four modes 2 December. Numeric instruction/full-credit labels, source guidance and available controls checked. Tall Q11/Q12 content continues in separately inspected scrolled captures; full-answer screenshot alone is not whole-guidance acceptance."
+    }
+  },
+  {
+    "file": "q11a-selected-answer-viewport.png",
+    "card": "clas-2024-ol-q11a",
+    "stage": "selected-answer-viewport",
+    "sha256": "edd1f802e809aa0ae213a89c9e7841e9736e49ca01bc52575522ee56f78ee31b",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q11a-1280-light-selected-answer-viewport.png",
+        "sha256": "ed15e09b833c91034ac835691ee0299fa12b068d374e1b2feb76e314bfc09117"
+      },
+      {
+        "file": "clas-2024-ol-q11a-390-light-selected-answer-viewport.png",
+        "sha256": "c231bdb0956fb0412746c3713051836357e52d0654348ca990457a27faa7cf53"
+      },
+      {
+        "file": "clas-2024-ol-q11a-1280-dark-selected-answer-viewport.png",
+        "sha256": "357303396d3baaa4b29fca1f3ad1a4b4399423e47956ccc5d45455787033b1ff"
+      },
+      {
+        "file": "clas-2024-ol-q11a-390-dark-selected-answer-viewport.png",
+        "sha256": "6f642802162021c3e17bb48a81b1b5e1f4ba1341f56ee2c36f4633150243b1c1"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "basis": "Actually viewed all four modes 2 December. Scrolled full guidance, every overall-band sentence, 20/30/50 mark structures, selected-outline contrast and exact full-credit footer checked. No static zero-symbol legend or neighboring task."
+    }
+  },
+  {
+    "file": "q11a-reader.png",
+    "card": "clas-2024-ol-q11a",
+    "stage": "reader",
+    "sha256": "98a28094eaf7733341ad247c18b06802ba81c99b9439d7676a620dcbe51c34d6",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q11a-1280-light-reader.png",
+        "sha256": "4e936ddaf82ff7138b934bb268b4e16aa46cbd669c8bf1df12c740bdfb4a7452"
+      },
+      {
+        "file": "clas-2024-ol-q11a-390-light-reader.png",
+        "sha256": "11379542b72c1e6f3608900a471a8675a0639c0054a384065e401b127fbc3ae4"
+      },
+      {
+        "file": "clas-2024-ol-q11a-1280-dark-reader.png",
+        "sha256": "a1f01f787f6f0b42f8929a60661d7d728b998da3913b7cda921c252913fc0734"
+      },
+      {
+        "file": "clas-2024-ol-q11a-390-dark-reader.png",
+        "sha256": "bb9ea0fd82df8c125957d87745ef8bfd9ff261432cebc613a3bfb78f4bd49123"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q11a-question-tail-visible.png",
+    "card": "clas-2024-ol-q11a",
+    "stage": "question-tail-visible",
+    "sha256": "aae941673d5048a449fdc8c2809d8dc372d55f21349c7358af1238a277203e13",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q11a-1280-light-question-tail-visible.png",
+        "sha256": "718f0489c3939f77910dfdc4a068e70426344bc9de19107a2c8c422dea7b6d43"
+      },
+      {
+        "file": "clas-2024-ol-q11a-390-light-question-tail-visible.png",
+        "sha256": "6b3c6bfaac0b7f23fabe37bd4dc160e85403a4499334742044c201bef9d34367"
+      },
+      {
+        "file": "clas-2024-ol-q11a-1280-dark-question-tail-visible.png",
+        "sha256": "9d4670e80169f85128da8ac32dcf77efe4a1d85bd5adc0183f5ef6d8607f2de7"
+      },
+      {
+        "file": "clas-2024-ol-q11a-390-dark-question-tail-visible.png",
+        "sha256": "a5d3bac48a89e7b979d415fe0fe7c0013d17b244bd821f31dd807195337afe1b"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q11a-reader-bottom.png",
+    "card": "clas-2024-ol-q11a",
+    "stage": "reader-bottom",
+    "sha256": "7454dc7af02141867e4d9b2c1f60ec13c3664c3f958bcd7b38527345dc6a678a",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q11a-1280-light-reader-bottom.png",
+        "sha256": "0013c25a3869f15f3e629dd56a00eba6257a2dc97a6bd7eded71bae6284fe4f9"
+      },
+      {
+        "file": "clas-2024-ol-q11a-390-light-reader-bottom.png",
+        "sha256": "11379542b72c1e6f3608900a471a8675a0639c0054a384065e401b127fbc3ae4"
+      },
+      {
+        "file": "clas-2024-ol-q11a-1280-dark-reader-bottom.png",
+        "sha256": "b0e538146c6322743c9c651994f372f56b6f3e1293b06a93c09577142deb7014"
+      },
+      {
+        "file": "clas-2024-ol-q11a-390-dark-reader-bottom.png",
+        "sha256": "bb9ea0fd82df8c125957d87745ef8bfd9ff261432cebc613a3bfb78f4bd49123"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q11a-reader-1-phone-edges.png",
+    "card": "clas-2024-ol-q11a",
+    "stage": "reader-1-phone-edges",
+    "sha256": "13d0e9903c8fcb87c4433d6ebd60493d767e147042fbd41336bfc45f271d6630",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q11a-390-light-reader-page-1-200-left-top.png",
+        "sha256": "c7b2e11cf4670973ecfd9af56922bed739a65fb223d2074f1405fa93af91d918"
+      },
+      {
+        "file": "clas-2024-ol-q11a-390-dark-reader-page-1-200-left-top.png",
+        "sha256": "7b92847ec3bb861f82af8d6e085515eda0f50ebd98f3b1ee2ac12c8141d04052"
+      },
+      {
+        "file": "clas-2024-ol-q11a-390-light-reader-page-1-200-right-bottom.png",
+        "sha256": "ff922ec03269a2fbf07eb2a84de80cf53e10273aeecae3b88bafe25b7ca5b904"
+      },
+      {
+        "file": "clas-2024-ol-q11a-390-dark-reader-page-1-200-right-bottom.png",
+        "sha256": "b474dfc40eeecb42f14216e07f8f2453582c19d192bde88f2da9f946611c8d3e"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "carriedFrom": "run-46841214703/comparison/q11a-reader-1-phone-edges.png",
+      "basis": "Every source screenshot SHA256 is identical to actually inspected prior comparison."
+    }
+  },
+  {
+    "file": "q11a-reader-2-phone-edges.png",
+    "card": "clas-2024-ol-q11a",
+    "stage": "reader-2-phone-edges",
+    "sha256": "c09b299209e2b250cc587944408b227d2b18609beddbfb9646dcca924f6ff902",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q11a-390-light-reader-page-2-200-left-top.png",
+        "sha256": "0e74fe626c4ddb38d58c0a6668c76db6befeca55e8dbeb06e4f09ba7e38202a4"
+      },
+      {
+        "file": "clas-2024-ol-q11a-390-dark-reader-page-2-200-left-top.png",
+        "sha256": "379bd8923c9d227cbfcfeba5c45bd2c4c6f12b0d7ad4f2369c49a7da838965eb"
+      },
+      {
+        "file": "clas-2024-ol-q11a-390-light-reader-page-2-200-right-bottom.png",
+        "sha256": "5110a37e63d8f8fbae57e7888e436b557022acceae68bb89915a0b3464390926"
+      },
+      {
+        "file": "clas-2024-ol-q11a-390-dark-reader-page-2-200-right-bottom.png",
+        "sha256": "cc54ba04a47fed04ae1237eab63aa687b7dce711322968ddebf5359c0c11f2c2"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "carriedFrom": "run-46841214703/comparison/q11a-reader-2-phone-edges.png",
+      "basis": "Every source screenshot SHA256 is identical to actually inspected prior comparison."
+    }
+  },
+  {
+    "file": "q11a-reader-page-2.png",
+    "card": "clas-2024-ol-q11a",
+    "stage": "reader-page-2",
+    "sha256": "23e25e21f4757796fc373f0a6b6fbf97255bc70ff31deadb4b68114324f55145",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q11a-1280-light-reader-page-2.png",
+        "sha256": "fa59e6e7d6d151002bb2ca58d83532385db2721bcae11c4b514af825f0c00cb0"
+      },
+      {
+        "file": "clas-2024-ol-q11a-390-light-reader-page-2.png",
+        "sha256": "f01dbeb52b8da9c304f5910ef5a6f7987c3c0ec3d213acd96f0a56cdef027219"
+      },
+      {
+        "file": "clas-2024-ol-q11a-1280-dark-reader-page-2.png",
+        "sha256": "553d5b98de4eb1d0fd83b4ff2cc41e2bf76a0c20f83c08810a4a41a4d2e49358"
+      },
+      {
+        "file": "clas-2024-ol-q11a-390-dark-reader-page-2.png",
+        "sha256": "cec6bf38b7187e8d643e2bef0b3c339e5a03314fe58a38bef3317a1eb90b22ef"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q11a-reader-page-2-bottom.png",
+    "card": "clas-2024-ol-q11a",
+    "stage": "reader-page-2-bottom",
+    "sha256": "11a38f6b1e3b61b71e097a0186dade46120753ef59dd0fe7ead5ef4dbc4f21f2",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q11a-1280-light-reader-page-2-bottom.png",
+        "sha256": "ee42887a563e40147e35dec47ff88cb55e96e87803c531e9246736a362719870"
+      },
+      {
+        "file": "clas-2024-ol-q11a-390-light-reader-page-2-bottom.png",
+        "sha256": "f01dbeb52b8da9c304f5910ef5a6f7987c3c0ec3d213acd96f0a56cdef027219"
+      },
+      {
+        "file": "clas-2024-ol-q11a-1280-dark-reader-page-2-bottom.png",
+        "sha256": "76a4851ad365c43b86a7636562d6de2a8a57a013137dc941924db5ce3afeb9ea"
+      },
+      {
+        "file": "clas-2024-ol-q11a-390-dark-reader-page-2-bottom.png",
+        "sha256": "cec6bf38b7187e8d643e2bef0b3c339e5a03314fe58a38bef3317a1eb90b22ef"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "basis": "Actually viewed all four modes. Own printed ask and boundaries, complete choices/wording, second source-page bottom and reachable source controls verified."
+    }
+  },
+  {
+    "file": "q11b-full-question.png",
+    "card": "clas-2024-ol-q11b",
+    "stage": "full-question",
+    "sha256": "5983c70786fa4e0e45ad17489d9b843146fe4cf5723a031ea8429682e5109db6",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q11b-1280-light-full-question.png",
+        "sha256": "83fc4c669bc2264a5e823ddcadf272107d4fb7ecb3bb103990d0c067bfb635f6"
+      },
+      {
+        "file": "clas-2024-ol-q11b-390-light-full-question.png",
+        "sha256": "9a1de161e6b24812452d0c2c9d67314da68121b195e1c511733d5e0338a35a60"
+      },
+      {
+        "file": "clas-2024-ol-q11b-1280-dark-full-question.png",
+        "sha256": "b88434f4f6ac52ea40c12e9a33dc28adbab07aa0738afb85d8c113199c461f49"
+      },
+      {
+        "file": "clas-2024-ol-q11b-390-dark-full-question.png",
+        "sha256": "78edc01efb4b9c06819d84db03c980ffb34fde82dd4d1dfad9bbe3045b5dc766"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "carriedFrom": "run-46841214703/comparison/q11b-full-question.png",
+      "basis": "Every source screenshot SHA256 is identical to actually inspected prior comparison."
+    }
+  },
+  {
+    "file": "q11b-full-answer.png",
+    "card": "clas-2024-ol-q11b",
+    "stage": "full-answer",
+    "sha256": "8eab074dd3fbaa826f017be2d4a8d95c4741c355570a2c4a8080307bb707e490",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q11b-1280-light-full-answer.png",
+        "sha256": "6346489edfbcd5d28d82eb7fdc89edcc2d963f604bdfe09d2e7ead69d3f8e573"
+      },
+      {
+        "file": "clas-2024-ol-q11b-390-light-full-answer.png",
+        "sha256": "1cf38c7cacf71ba0cee1d8021e50b9c582af3a978d71077ddc37ed7e0d5885cb"
+      },
+      {
+        "file": "clas-2024-ol-q11b-1280-dark-full-answer.png",
+        "sha256": "fd237770752d66227638a8fe23b1dd6146314e357b924f91ebe7946e1f19a91c"
+      },
+      {
+        "file": "clas-2024-ol-q11b-390-dark-full-answer.png",
+        "sha256": "0816d91aed885cb3338814faaf71ca719351b803ca00232d0742a3fc1c751b5c"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "basis": "Actually viewed all four modes 2 December. Numeric instruction/full-credit labels, source guidance and available controls checked. Tall Q11/Q12 content continues in separately inspected scrolled captures; full-answer screenshot alone is not whole-guidance acceptance."
+    }
+  },
+  {
+    "file": "q11b-selected-answer-viewport.png",
+    "card": "clas-2024-ol-q11b",
+    "stage": "selected-answer-viewport",
+    "sha256": "09289bf1d7f3a9bfb05eaa9337f115fdfdd7922b9193998ce93bca7a66ac0d71",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q11b-1280-light-selected-answer-viewport.png",
+        "sha256": "390bb14683a338ab416644bfb9803df2531ff9fb4a999923372d20b152690e86"
+      },
+      {
+        "file": "clas-2024-ol-q11b-390-light-selected-answer-viewport.png",
+        "sha256": "fb7c015dbcebbbce40c2cea484e502caaee41bdc98b7700774b9b62f55df3691"
+      },
+      {
+        "file": "clas-2024-ol-q11b-1280-dark-selected-answer-viewport.png",
+        "sha256": "e91e56149be04b172c3cec6f76cc5551856e86aca721bb51bd192f6d22949634"
+      },
+      {
+        "file": "clas-2024-ol-q11b-390-dark-selected-answer-viewport.png",
+        "sha256": "c7a6bfab50ef17acafce84a361cccd5afc7b49054a3879cb8eda193f5d3a49ec"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "basis": "Actually viewed all four modes 2 December. Scrolled full guidance, every overall-band sentence, 20/30/50 mark structures, selected-outline contrast and exact full-credit footer checked. No static zero-symbol legend or neighboring task."
+    }
+  },
+  {
+    "file": "q11b-reader.png",
+    "card": "clas-2024-ol-q11b",
+    "stage": "reader",
+    "sha256": "3af8e18b9cf1835a7d78786a952e03f5a409ccd85b2e7a7b65400a1e331dd36d",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q11b-1280-light-reader.png",
+        "sha256": "7ec699ef836da3c5f49647dbc112297ec867571abaabf7778d4bc6fd7e91784f"
+      },
+      {
+        "file": "clas-2024-ol-q11b-390-light-reader.png",
+        "sha256": "4c2b8ad65357c8d14d59ef55612cd7f915852d54f6518f37d06eee7672a54c3f"
+      },
+      {
+        "file": "clas-2024-ol-q11b-1280-dark-reader.png",
+        "sha256": "7d119afc189c693c3ff9043c4f8c59d78cf1f8ed7ec07f3c371d154536fec9e7"
+      },
+      {
+        "file": "clas-2024-ol-q11b-390-dark-reader.png",
+        "sha256": "5fc33734019126554d5103c987156cfecd6c8f7c51203fd1a40226933f4196a3"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q11b-question-tail-visible.png",
+    "card": "clas-2024-ol-q11b",
+    "stage": "question-tail-visible",
+    "sha256": "4da59be4e151a53e93b27b128ccda1187539d022a8b57ab7e71fe05fb6693110",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q11b-1280-light-question-tail-visible.png",
+        "sha256": "ad3d90c92cdacacafdb339f0675a95e8bc9f4cbf4b0627a4dbc79325082b5fe7"
+      },
+      {
+        "file": "clas-2024-ol-q11b-390-light-question-tail-visible.png",
+        "sha256": "492eb1a564af0bf93a4bac11eaed4410b50918fcb23d3cf1eb86e226598948d3"
+      },
+      {
+        "file": "clas-2024-ol-q11b-1280-dark-question-tail-visible.png",
+        "sha256": "44cb2842ce3d2d542ae1b25feb83586178c4a122889cc7a766e2a655ec846bcb"
+      },
+      {
+        "file": "clas-2024-ol-q11b-390-dark-question-tail-visible.png",
+        "sha256": "b8db2111e032b8919d62b09bc9464da6dac6d5190be32077c649b5ba54a00707"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "carriedFrom": "run-46841214703/comparison/q11b-question-tail-visible.png",
+      "basis": "Every source screenshot SHA256 is identical to actually inspected prior comparison."
+    }
+  },
+  {
+    "file": "q11b-reader-1-phone-edges.png",
+    "card": "clas-2024-ol-q11b",
+    "stage": "reader-1-phone-edges",
+    "sha256": "95c1b9f1c5cd1f68b591ce7b2acf13eb748155efdf839f0e93079484100b48a2",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q11b-390-light-reader-page-1-200-left-top.png",
+        "sha256": "e01463a4632e5618b23f350bf7c8005915bec7b8c1b281ee29137b06cb1307ec"
+      },
+      {
+        "file": "clas-2024-ol-q11b-390-dark-reader-page-1-200-left-top.png",
+        "sha256": "5efa2622a04cf166c363c005da03580c3c50f741bb3b9c397a1b025a8f0dfed0"
+      },
+      {
+        "file": "clas-2024-ol-q11b-390-light-reader-page-1-200-right-bottom.png",
+        "sha256": "2760d278950bbed4dfc3838a90a7a76774fd4c5efa12da8faae97954f120ff9b"
+      },
+      {
+        "file": "clas-2024-ol-q11b-390-dark-reader-page-1-200-right-bottom.png",
+        "sha256": "35a999f9a7aed01af1189753ec6fe047bbe7eafe7cfb3c7d4fbd77f61325d9dd"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q11b-development-quality-band-1.png",
+    "card": "clas-2024-ol-q11b",
+    "stage": "development-quality-band-1",
+    "sha256": "e8b2ab737c1688ff7896fdd47507730e4b2cf56603b4b375da1ee2862318406a",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q11b-1280-light-development-quality-band-1.png",
+        "sha256": "e0c18990daf7a760353be265d6d2b15d4b74bd7e8eb0681a2453f10d9b3a39a2"
+      },
+      {
+        "file": "clas-2024-ol-q11b-390-light-development-quality-band-1.png",
+        "sha256": "52ef03eacb362a6a60e7feb4e5da8323cf083b7f55f597ca616997eba1f4ab32"
+      },
+      {
+        "file": "clas-2024-ol-q11b-1280-dark-development-quality-band-1.png",
+        "sha256": "1933eef33353a68855300df64e30e3d127cacc528858809662e0e2c5ec76a136"
+      },
+      {
+        "file": "clas-2024-ol-q11b-390-dark-development-quality-band-1.png",
+        "sha256": "be88476a5690ae4640e5e3ab5393ca7efede51b5c36157382199cc78890c9835"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "basis": "Actually viewed all four modes 2 December. Scrolled full guidance, every overall-band sentence, 20/30/50 mark structures, selected-outline contrast and exact full-credit footer checked. No static zero-symbol legend or neighboring task."
+    }
+  },
+  {
+    "file": "q11b-development-quality-band-2.png",
+    "card": "clas-2024-ol-q11b",
+    "stage": "development-quality-band-2",
+    "sha256": "494566723b3b09c72010e67c2f33b8586dd79f5c1b18ec0035992f0847156369",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q11b-1280-light-development-quality-band-2.png",
+        "sha256": "04954d993c3bbcc6fc6adc92ffab18b45cd16b5cb6a68d300c42f89cf93597c6"
+      },
+      {
+        "file": "clas-2024-ol-q11b-390-light-development-quality-band-2.png",
+        "sha256": "f6800af2ce5b3e35c37831a1a0038db33013afe4d58807316e69b0a7c21542c4"
+      },
+      {
+        "file": "clas-2024-ol-q11b-1280-dark-development-quality-band-2.png",
+        "sha256": "4c4b3f98f05e64bc441b6141ad8113ba34f8203388c72c6d6080bfeb7f7b525f"
+      },
+      {
+        "file": "clas-2024-ol-q11b-390-dark-development-quality-band-2.png",
+        "sha256": "5b02cf8eaad17a1c35efe897c6baad9e862d11dba7626b48fc3bbf4e29eb1ca9"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "basis": "Actually viewed all four modes 2 December. Scrolled full guidance, every overall-band sentence, 20/30/50 mark structures, selected-outline contrast and exact full-credit footer checked. No static zero-symbol legend or neighboring task."
+    }
+  },
+  {
+    "file": "q11b-development-quality-band-3.png",
+    "card": "clas-2024-ol-q11b",
+    "stage": "development-quality-band-3",
+    "sha256": "6178458c81d259a7b92673a255ac15262a48fd911eb09b76344d00d346d5bb54",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q11b-1280-light-development-quality-band-3.png",
+        "sha256": "0ad0bce72430a93ae6c4ca894ef21fcce72a08259314d88cc2c773b04a06c5a9"
+      },
+      {
+        "file": "clas-2024-ol-q11b-390-light-development-quality-band-3.png",
+        "sha256": "68ad897f72fc5798ef38f29ecc7db37759690a3f90dfacf3883258c97601ff52"
+      },
+      {
+        "file": "clas-2024-ol-q11b-1280-dark-development-quality-band-3.png",
+        "sha256": "28b5098db1514311d3aa90306fbb89dd62f41a70e86085ca8bdf02e2f357b0f5"
+      },
+      {
+        "file": "clas-2024-ol-q11b-390-dark-development-quality-band-3.png",
+        "sha256": "354818e876dad3a4ca5fe480b504ccea5c3d110f254285060089178392819086"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "basis": "Actually viewed all four modes 2 December. Scrolled full guidance, every overall-band sentence, 20/30/50 mark structures, selected-outline contrast and exact full-credit footer checked. No static zero-symbol legend or neighboring task."
+    }
+  },
+  {
+    "file": "q11b-development-quality-band-4.png",
+    "card": "clas-2024-ol-q11b",
+    "stage": "development-quality-band-4",
+    "sha256": "f8e9568453b80cdf773fc805566d3303237ff31de88a9540e05c8846e006ff49",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q11b-1280-light-development-quality-band-4.png",
+        "sha256": "08b0d51a9d0700baba587f7a10c8d996a2b1c4f3f5ea138f8818f10e7be26e13"
+      },
+      {
+        "file": "clas-2024-ol-q11b-390-light-development-quality-band-4.png",
+        "sha256": "a8f0f5136140aca0badbb7145808f391fff7a60c83b39f80a6157a524030e0fe"
+      },
+      {
+        "file": "clas-2024-ol-q11b-1280-dark-development-quality-band-4.png",
+        "sha256": "ca3c2ecfeabf0c63637d3c7bca6743ed18ab6d3eafe6090ad908fe6d9c1d2bc0"
+      },
+      {
+        "file": "clas-2024-ol-q11b-390-dark-development-quality-band-4.png",
+        "sha256": "97c9c0327690f1d6a6f708c997509c9136a4c7f907c787595710ddc19160b74b"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "basis": "Actually viewed all four modes 2 December. Scrolled full guidance, every overall-band sentence, 20/30/50 mark structures, selected-outline contrast and exact full-credit footer checked. No static zero-symbol legend or neighboring task."
+    }
+  },
+  {
+    "file": "q11b-quality-quality-band-1.png",
+    "card": "clas-2024-ol-q11b",
+    "stage": "quality-quality-band-1",
+    "sha256": "4885572a86e9554e8714b74c60440152e2be29856729a0e64eac5e8593582cde",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q11b-1280-light-quality-quality-band-1.png",
+        "sha256": "250879190c3bc12689ad5e9afd645f838174c2aaef275c9b5cbf69fea015dc62"
+      },
+      {
+        "file": "clas-2024-ol-q11b-390-light-quality-quality-band-1.png",
+        "sha256": "964c0e5082915bdc639f066f5718d488962aa0a117e0dd2d930176388c5a7d84"
+      },
+      {
+        "file": "clas-2024-ol-q11b-1280-dark-quality-quality-band-1.png",
+        "sha256": "e699c969ca2bb79f82ea9813849d03d5a286b2216ae2931ad482a6096d0dc7d1"
+      },
+      {
+        "file": "clas-2024-ol-q11b-390-dark-quality-quality-band-1.png",
+        "sha256": "5eaa2c67409a105b7d437495b6afe5addba61df52f786576b766a5241d45295f"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "basis": "Actually viewed all four modes 2 December. Scrolled full guidance, every overall-band sentence, 20/30/50 mark structures, selected-outline contrast and exact full-credit footer checked. No static zero-symbol legend or neighboring task."
+    }
+  },
+  {
+    "file": "q12-full-question.png",
+    "card": "clas-2024-ol-q12",
+    "stage": "full-question",
+    "sha256": "195fdfd53ad92f987c36bb456856fa6d0b71f750b6d491a0b10f0a83c214ff74",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q12-1280-light-full-question.png",
+        "sha256": "ac9c26677e3d58f323ee89a908f79aa8db5aaab6c7d599777bd3c727dd1b80c1"
+      },
+      {
+        "file": "clas-2024-ol-q12-390-light-full-question.png",
+        "sha256": "8bda145bc929c5a9406e3ad7952ede9c434f81f629b3d7fa9d670a0806b1f805"
+      },
+      {
+        "file": "clas-2024-ol-q12-1280-dark-full-question.png",
+        "sha256": "0ad71cd8fe9fe5043a587b2057f97f50bd023331cad24fbd8a2bbcbbe57aa575"
+      },
+      {
+        "file": "clas-2024-ol-q12-390-dark-full-question.png",
+        "sha256": "b2bc4622451c8da46035bb4d23a299ab15f858af7bb07908c4823de813344d46"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "carriedFrom": "run-46841214703/comparison/q12-full-question.png",
+      "basis": "Every source screenshot SHA256 is identical to actually inspected prior comparison."
+    }
+  },
+  {
+    "file": "q12-full-answer.png",
+    "card": "clas-2024-ol-q12",
+    "stage": "full-answer",
+    "sha256": "d4de9bb780753c63e51d6e74881781c140318c7915bc96c97823b0e45945338f",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q12-1280-light-full-answer.png",
+        "sha256": "bfc9ffac9065645d5efa5cd41e365f3a26c274c116668dc351584c4e3c5622e5"
+      },
+      {
+        "file": "clas-2024-ol-q12-390-light-full-answer.png",
+        "sha256": "b8d040d8b6f365a5e0d993372fa199eb52db500487fbc838815658b9d3557962"
+      },
+      {
+        "file": "clas-2024-ol-q12-1280-dark-full-answer.png",
+        "sha256": "3a545e945bf606caab891347626fc59fb8e8a922521c3d90c5f0020082779cf8"
+      },
+      {
+        "file": "clas-2024-ol-q12-390-dark-full-answer.png",
+        "sha256": "ba63610b0cd1fbac5a5526285ca453e2b73d0aada12fc5ad6b5fed7b1e8f1aa3"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "basis": "Actually viewed all four modes 2 December. Numeric instruction/full-credit labels, source guidance and available controls checked. Tall Q11/Q12 content continues in separately inspected scrolled captures; full-answer screenshot alone is not whole-guidance acceptance."
+    }
+  },
+  {
+    "file": "q12-selected-answer-viewport.png",
+    "card": "clas-2024-ol-q12",
+    "stage": "selected-answer-viewport",
+    "sha256": "8cc6752aa93d6557ebdc3a46269ad9f85fd037a28df935347e83c7c90e872c3a",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q12-1280-light-selected-answer-viewport.png",
+        "sha256": "03b2380e9a3b058e6ac6257f6c8a5fe9ca77ac7c11eb4930e1fca9a302ed86ce"
+      },
+      {
+        "file": "clas-2024-ol-q12-390-light-selected-answer-viewport.png",
+        "sha256": "76e74694e71c50cf6f08b2dbb656a10af8700926b13b390098389f38c33ece93"
+      },
+      {
+        "file": "clas-2024-ol-q12-1280-dark-selected-answer-viewport.png",
+        "sha256": "7be4466f14b260b007318bbfcf67b28eb0e1fd4c8b549b40976fca38d4f6419a"
+      },
+      {
+        "file": "clas-2024-ol-q12-390-dark-selected-answer-viewport.png",
+        "sha256": "2bf2c1d4c9adefa7159062ec4074e24ee44ef22a646297911255cf8e6753a0b8"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "basis": "Actually viewed all four modes 2 December. Scrolled full guidance, every overall-band sentence, 20/30/50 mark structures, selected-outline contrast and exact full-credit footer checked. No static zero-symbol legend or neighboring task."
+    }
+  },
+  {
+    "file": "q12-reader.png",
+    "card": "clas-2024-ol-q12",
+    "stage": "reader",
+    "sha256": "f7687daa8dde2aabb527220e40c3102e2285d2f369ce9d0a6ceaf44af800c3e9",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q12-1280-light-reader.png",
+        "sha256": "8119e21314196b5d1300471723cb0d87f281ca942d85d29322081c5c52900399"
+      },
+      {
+        "file": "clas-2024-ol-q12-390-light-reader.png",
+        "sha256": "446e679f65a9ab25a51f25d6999befedfaa6bc67c0388edfae02c4de220bcf99"
+      },
+      {
+        "file": "clas-2024-ol-q12-1280-dark-reader.png",
+        "sha256": "5064bbced8dbc12c17c337f4490d6397d97b9d570deda9ecedc46e92d11df9c0"
+      },
+      {
+        "file": "clas-2024-ol-q12-390-dark-reader.png",
+        "sha256": "73a60283cad429515ea937e5582670a56d21cd3981a6f1289a1e78b4571e86ed"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q12-question-tail-visible.png",
+    "card": "clas-2024-ol-q12",
+    "stage": "question-tail-visible",
+    "sha256": "062366b9e92257feb139dd55a85209cdd7f2ba8933c30405351157738227b99b",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q12-1280-light-question-tail-visible.png",
+        "sha256": "bcfcf1e22b7de03af01fa717cdedbb543621cb64ae2900598061597fac6c66c9"
+      },
+      {
+        "file": "clas-2024-ol-q12-390-light-question-tail-visible.png",
+        "sha256": "efd0cd3b0811223cf8f195ae065acf375d51d0f78d1f89ddddf77e7838ce3457"
+      },
+      {
+        "file": "clas-2024-ol-q12-1280-dark-question-tail-visible.png",
+        "sha256": "919d122de04d0fb07e0ca4205266f3f1138e0ad4e397c36f0b34ae9ac68bf655"
+      },
+      {
+        "file": "clas-2024-ol-q12-390-dark-question-tail-visible.png",
+        "sha256": "b131514543accaee0b384e50598029d7efe2bb75474ec55e4b6a07805f520484"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q12-reader-1-phone-edges.png",
+    "card": "clas-2024-ol-q12",
+    "stage": "reader-1-phone-edges",
+    "sha256": "400343c962217a12f4fd336f4f169c95ae321e5028e4486e954e6434a18240af",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q12-390-light-reader-page-1-200-left-top.png",
+        "sha256": "b7af5d28eb70cf60e7bde5b812dbb45e259867b06103299e16bcef96a01813fd"
+      },
+      {
+        "file": "clas-2024-ol-q12-390-dark-reader-page-1-200-left-top.png",
+        "sha256": "6a94bb011bd20c301f4adeb6117edac4287a1e25c4fbc1da0f96040e7654c641"
+      },
+      {
+        "file": "clas-2024-ol-q12-390-light-reader-page-1-200-right-bottom.png",
+        "sha256": "54bea6797481eebbad5ed7581f2ab6d9b8b5722ecb756dec3f5e3e40bf6077dd"
+      },
+      {
+        "file": "clas-2024-ol-q12-390-dark-reader-page-1-200-right-bottom.png",
+        "sha256": "43f4370da22f6416d508b1529749fe403814affca62af943a682c596411e12b4"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q12-development-quality-band-1.png",
+    "card": "clas-2024-ol-q12",
+    "stage": "development-quality-band-1",
+    "sha256": "7f66bc14e2287024fa5dad83f6d5a9a0d83dc25b34c6358f4324b073b6588362",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q12-1280-light-development-quality-band-1.png",
+        "sha256": "b71b3f8c408002453556180cc0da28fd8ddf8bb0d7ed9367be3e21496dcd7dc7"
+      },
+      {
+        "file": "clas-2024-ol-q12-390-light-development-quality-band-1.png",
+        "sha256": "c1915172aa98404e724bbbb7688e9f3adf2ae56d2726056015d159b66ea402e6"
+      },
+      {
+        "file": "clas-2024-ol-q12-1280-dark-development-quality-band-1.png",
+        "sha256": "f50b92bf43043b863badca4b3b80cffe7c51a2c6baa4964a418ef799d2b35880"
+      },
+      {
+        "file": "clas-2024-ol-q12-390-dark-development-quality-band-1.png",
+        "sha256": "fa383122d0147baafa33a85877875edb4818d816475776f1f5e587be6f05b58a"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "basis": "Actually viewed all four modes 2 December. Scrolled full guidance, every overall-band sentence, 20/30/50 mark structures, selected-outline contrast and exact full-credit footer checked. No static zero-symbol legend or neighboring task."
+    }
+  },
+  {
+    "file": "q12-development-quality-band-2.png",
+    "card": "clas-2024-ol-q12",
+    "stage": "development-quality-band-2",
+    "sha256": "6004303bbda7d83ede509a661f78a331ba681af07309ce2ea507ef11b0e9a018",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q12-1280-light-development-quality-band-2.png",
+        "sha256": "4600112038d8a043f438488b46a3ac34f65935d9e9964988c4486b5f2eed0859"
+      },
+      {
+        "file": "clas-2024-ol-q12-390-light-development-quality-band-2.png",
+        "sha256": "23bf8f5eeef2c3f79919ea053acad88168c67b0f90c4bf1f7ff5daaaf7bc3f14"
+      },
+      {
+        "file": "clas-2024-ol-q12-1280-dark-development-quality-band-2.png",
+        "sha256": "181a0a900c31acc700a7951deb5b1cff3fcc1db466f3be629bf5c472f622473c"
+      },
+      {
+        "file": "clas-2024-ol-q12-390-dark-development-quality-band-2.png",
+        "sha256": "0c199d1728092041ff77938ce5159c2e4db2efe783518872112eb7fab33319c9"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q12-development-quality-band-3.png",
+    "card": "clas-2024-ol-q12",
+    "stage": "development-quality-band-3",
+    "sha256": "37f4fa510b39e2125c5fe7b0c6d2fb983645897441485c3366d98f4b17a47eb9",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q12-1280-light-development-quality-band-3.png",
+        "sha256": "4f8384b43ab4742ea664e7982a44226e6269b0dca7300b133042c28d6c1c1a5c"
+      },
+      {
+        "file": "clas-2024-ol-q12-390-light-development-quality-band-3.png",
+        "sha256": "418e8c68498d71820abcfce7a29c90567d466eb64e52629ae730258ea0367d26"
+      },
+      {
+        "file": "clas-2024-ol-q12-1280-dark-development-quality-band-3.png",
+        "sha256": "d4f6d61db3edcca79489153548b899516aa52a736225479a283ae93f5dcc88e2"
+      },
+      {
+        "file": "clas-2024-ol-q12-390-dark-development-quality-band-3.png",
+        "sha256": "744c3366bcfbd96e167fd75efaa60c69ea619766927cbc6dab422a57b350fae1"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q12-development-quality-band-4.png",
+    "card": "clas-2024-ol-q12",
+    "stage": "development-quality-band-4",
+    "sha256": "ad42efe69084bf098b29622d2a37842c6f77817aead8aba5e2579a58f5ee6b9c",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q12-1280-light-development-quality-band-4.png",
+        "sha256": "5f34bc3faade34b559a3b5d117ffa6c307a1365bde9f38761ee6b492e84bfcf7"
+      },
+      {
+        "file": "clas-2024-ol-q12-390-light-development-quality-band-4.png",
+        "sha256": "51a149f45aecc3d2836ac19e6a1340516f05c8bb7b36c46a7f39765a4c29bf30"
+      },
+      {
+        "file": "clas-2024-ol-q12-1280-dark-development-quality-band-4.png",
+        "sha256": "3f47093aea107a3c8ba873cfc501d0b985b44e4bb23c69e3360cb353ee9b0c21"
+      },
+      {
+        "file": "clas-2024-ol-q12-390-dark-development-quality-band-4.png",
+        "sha256": "54f273fb1ffcca51438f9ec039a6db2dec25980e7ca0e132599ac483a08a1bd0"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q12-development-quality-band-5.png",
+    "card": "clas-2024-ol-q12",
+    "stage": "development-quality-band-5",
+    "sha256": "70be526726d415438cd52da7a274c8cd8071c57944aee8ce8a2c4da7452974ba",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q12-1280-light-development-quality-band-5.png",
+        "sha256": "d0f153af1698e5b659f5fee415662b074fbd2ba0f304b7da332fc56bdf969421"
+      },
+      {
+        "file": "clas-2024-ol-q12-390-light-development-quality-band-5.png",
+        "sha256": "259eef82fa846156bc2e27751aea55bc94b94f3934335daa4f22ef7774f41684"
+      },
+      {
+        "file": "clas-2024-ol-q12-1280-dark-development-quality-band-5.png",
+        "sha256": "2ee6c3c62cfe5cb2e352c89e9cb22058dfad1a6e22b2af6ec72c885d48d87744"
+      },
+      {
+        "file": "clas-2024-ol-q12-390-dark-development-quality-band-5.png",
+        "sha256": "fc92e2d0bf3be3cceb714bb74dfaf2049826c64d257c607ef75b36c23100b51e"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "basis": "Actually viewed all four modes 2 December. Scrolled full guidance, every overall-band sentence, 20/30/50 mark structures, selected-outline contrast and exact full-credit footer checked. No static zero-symbol legend or neighboring task."
+    }
+  },
+  {
+    "file": "q12-quality-quality-band-1.png",
+    "card": "clas-2024-ol-q12",
+    "stage": "quality-quality-band-1",
+    "sha256": "71c0a4992fb7b8fcec264e15935f4b6ce2233c0ce6e79020bd648c6ef917ae7a",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q12-1280-light-quality-quality-band-1.png",
+        "sha256": "fbb6ce3671fc744f199b5629a62c57b01291718f33b1f85aa541f941640021c5"
+      },
+      {
+        "file": "clas-2024-ol-q12-390-light-quality-quality-band-1.png",
+        "sha256": "53208a3657bc7f15bfe03acc2cad28919750aea3f7f93333033d96d68e6159bd"
+      },
+      {
+        "file": "clas-2024-ol-q12-1280-dark-quality-quality-band-1.png",
+        "sha256": "c9710c220d973f222db020524f06b333131d934fc82ec34280087287f936f5f9"
+      },
+      {
+        "file": "clas-2024-ol-q12-390-dark-quality-quality-band-1.png",
+        "sha256": "417c44c63b4b3dafbe8771d762ce85cc54819248d0f692a388d77fa1fba3da54"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "basis": "Actually viewed all four modes 2 December. Scrolled full guidance, every overall-band sentence, 20/30/50 mark structures, selected-outline contrast and exact full-credit footer checked. No static zero-symbol legend or neighboring task."
+    }
+  },
+  {
+    "file": "q12-quality-quality-band-2.png",
+    "card": "clas-2024-ol-q12",
+    "stage": "quality-quality-band-2",
+    "sha256": "ffda20e7215a327870d5d481dba1116197d1f5209aac5d564cfb81527aa35337",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q12-1280-light-quality-quality-band-2.png",
+        "sha256": "b779fe553d5b97a65346343d585de2372bf28e5241af27153cc8656af4f8aa1a"
+      },
+      {
+        "file": "clas-2024-ol-q12-390-light-quality-quality-band-2.png",
+        "sha256": "712b23110ebcd0b1c3e76652debbeb1a17ae84f806bb76a0937d212341530c72"
+      },
+      {
+        "file": "clas-2024-ol-q12-1280-dark-quality-quality-band-2.png",
+        "sha256": "412342be6aa3b05d1cdf97bf98fd9e90819f9da322a1f420a55894b15c65bc6c"
+      },
+      {
+        "file": "clas-2024-ol-q12-390-dark-quality-quality-band-2.png",
+        "sha256": "f87effff23a6e3127a8d6f492510231ebb43d56806e45592d785c4af6b584935"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "basis": "Actually viewed all four modes 2 December. Scrolled full guidance, every overall-band sentence, 20/30/50 mark structures, selected-outline contrast and exact full-credit footer checked. No static zero-symbol legend or neighboring task."
+    }
+  },
+  {
+    "file": "q12-quality-quality-band-3.png",
+    "card": "clas-2024-ol-q12",
+    "stage": "quality-quality-band-3",
+    "sha256": "4824f2ba86c6ce20a0fa261303252e6cfd8db668b9a8f220e0663f87933274bb",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q12-1280-light-quality-quality-band-3.png",
+        "sha256": "18c9deeb701ed5e11b9142ba7bfbc022dec2b2d59abcade730555796609b5840"
+      },
+      {
+        "file": "clas-2024-ol-q12-390-light-quality-quality-band-3.png",
+        "sha256": "84e88ca037c54d7d79e9c36915bcad9b805319f748a86084beb0cc210325999c"
+      },
+      {
+        "file": "clas-2024-ol-q12-1280-dark-quality-quality-band-3.png",
+        "sha256": "dc72ee537eaf365694aad17bdd9868294874bb5b81ed9d1edaa9ef4124d94bdf"
+      },
+      {
+        "file": "clas-2024-ol-q12-390-dark-quality-quality-band-3.png",
+        "sha256": "d827d8e4ec4162c291a13b5f5923e28909041bdf3a34e1212633698a4c06a356"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "basis": "Actually viewed all four modes 2 December. Scrolled full guidance, every overall-band sentence, 20/30/50 mark structures, selected-outline contrast and exact full-credit footer checked. No static zero-symbol legend or neighboring task."
+    }
+  },
+  {
+    "file": "q12-quality-quality-band-4.png",
+    "card": "clas-2024-ol-q12",
+    "stage": "quality-quality-band-4",
+    "sha256": "83a8e0ab6a7b4783a255c036f5566b76212250625eceaf68506cb1f8bffab6af",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q12-1280-light-quality-quality-band-4.png",
+        "sha256": "bf065e53252737517e37de102e2bd560fd009a93a7fad9b247d0953f7fc17ad6"
+      },
+      {
+        "file": "clas-2024-ol-q12-390-light-quality-quality-band-4.png",
+        "sha256": "cfc0c90a4ca9027673fe431516ab9b83320fce39e85f0eccddba6d8e3c3aee3e"
+      },
+      {
+        "file": "clas-2024-ol-q12-1280-dark-quality-quality-band-4.png",
+        "sha256": "7b4f8a84cebdab9a5de03e9d25848e37147c213f5648b8702d500068599ec404"
+      },
+      {
+        "file": "clas-2024-ol-q12-390-dark-quality-quality-band-4.png",
+        "sha256": "78f3d58038649772541b8e73a3a0f90b2f5d30648e28a2be5e737916c51d8397"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "basis": "Actually viewed all four modes 2 December. Scrolled full guidance, every overall-band sentence, 20/30/50 mark structures, selected-outline contrast and exact full-credit footer checked. No static zero-symbol legend or neighboring task."
+    }
+  },
+  {
+    "file": "q12-quality-quality-band-5.png",
+    "card": "clas-2024-ol-q12",
+    "stage": "quality-quality-band-5",
+    "sha256": "ec35697ca55056684499745fb114a48d19c5e827dbb0ea7b58abfc2df046a324",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q12-1280-light-quality-quality-band-5.png",
+        "sha256": "f7b686e6bef6ab5bf028169f287bdd277d80c9c8c3d1a2631895d1e77e7321ed"
+      },
+      {
+        "file": "clas-2024-ol-q12-390-light-quality-quality-band-5.png",
+        "sha256": "da2507bb949b12b3efbb87a28f2517c426b69eca38ace4f64df7b4fded624c34"
+      },
+      {
+        "file": "clas-2024-ol-q12-1280-dark-quality-quality-band-5.png",
+        "sha256": "1875539dd0a3e862b700c4c04b2229c62093d0a31d436f614959825f0de1a5e8"
+      },
+      {
+        "file": "clas-2024-ol-q12-390-dark-quality-quality-band-5.png",
+        "sha256": "628b1943531034af04ad4ece3b990b50e4eeadc356c6e1c75572d3c9aa429ca3"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "basis": "Actually viewed all four modes 2 December. Scrolled full guidance, every overall-band sentence, 20/30/50 mark structures, selected-outline contrast and exact full-credit footer checked. No static zero-symbol legend or neighboring task."
+    }
+  },
+  {
+    "file": "q12-quality-quality-band-6.png",
+    "card": "clas-2024-ol-q12",
+    "stage": "quality-quality-band-6",
+    "sha256": "c879e7016f52db001b3be19943e2974378582c52bd2fd8f5e9eb897dbf250f93",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q12-1280-light-quality-quality-band-6.png",
+        "sha256": "f7b686e6bef6ab5bf028169f287bdd277d80c9c8c3d1a2631895d1e77e7321ed"
+      },
+      {
+        "file": "clas-2024-ol-q12-390-light-quality-quality-band-6.png",
+        "sha256": "09e2bb21d81dfd83764b6e1db55443a142f1247aaec0790bbabb94c9581320f9"
+      },
+      {
+        "file": "clas-2024-ol-q12-1280-dark-quality-quality-band-6.png",
+        "sha256": "1875539dd0a3e862b700c4c04b2229c62093d0a31d436f614959825f0de1a5e8"
+      },
+      {
+        "file": "clas-2024-ol-q12-390-dark-quality-quality-band-6.png",
+        "sha256": "de46d9e3dae5c3d29ebb6d9ee28bfd4406f7014ce18d3530f9a1f7d39e2064fb"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "basis": "Actually viewed all four modes 2 December. Scrolled full guidance, every overall-band sentence, 20/30/50 mark structures, selected-outline contrast and exact full-credit footer checked. No static zero-symbol legend or neighboring task."
+    }
+  },
+  {
+    "file": "q14-full-question.png",
+    "card": "clas-2024-ol-q14",
+    "stage": "full-question",
+    "sha256": "87794f620f0e74144c79fa266a49a2eb917b4691295c15c1a33cf04fe3053da3",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q14-1280-light-full-question.png",
+        "sha256": "fe2e16c4ad2cb725d4a45ed3663ff53e1ceb862ed990315d50961b50de05c71c"
+      },
+      {
+        "file": "clas-2024-ol-q14-390-light-full-question.png",
+        "sha256": "98e7fa91f5c43f53e723a4f1afddb79741285eafc1afbf6c1749945bf88e8b35"
+      },
+      {
+        "file": "clas-2024-ol-q14-1280-dark-full-question.png",
+        "sha256": "a02b9922c70b201aacc659b2afacb17e2fa8db862cfe03dc5f67a4cd1f6baafb"
+      },
+      {
+        "file": "clas-2024-ol-q14-390-dark-full-question.png",
+        "sha256": "5a2476999b74321ecce95dc5cd4cb852b8b961c60b068918a4dba4242b904a19"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "carriedFrom": "run-46841214703/comparison/q14-full-question.png",
+      "basis": "Every source screenshot SHA256 is identical to actually inspected prior comparison."
+    }
+  },
+  {
+    "file": "q14-selected-answer-viewport.png",
+    "card": "clas-2024-ol-q14",
+    "stage": "selected-answer-viewport",
+    "sha256": "0895b92d1b8350414f665b260c37ad31cd523e3e6f7b71e88415e1eaeefc96cc",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q14-1280-light-selected-answer-viewport.png",
+        "sha256": "226c6d846267156e5795ad0f5a1072b1e2fa9889d4916b9c09eba9e1b898bb9a"
+      },
+      {
+        "file": "clas-2024-ol-q14-390-light-selected-answer-viewport.png",
+        "sha256": "76e74694e71c50cf6f08b2dbb656a10af8700926b13b390098389f38c33ece93"
+      },
+      {
+        "file": "clas-2024-ol-q14-1280-dark-selected-answer-viewport.png",
+        "sha256": "80a12145f28ffa07539feaa157ef1279ef4149ea9e76a13e0cd882f004b774af"
+      },
+      {
+        "file": "clas-2024-ol-q14-390-dark-selected-answer-viewport.png",
+        "sha256": "2bf2c1d4c9adefa7159062ec4074e24ee44ef22a646297911255cf8e6753a0b8"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q14-reader.png",
+    "card": "clas-2024-ol-q14",
+    "stage": "reader",
+    "sha256": "865b250d99f77db0d366e88dab47da99700964d32af7251214e6ac1cd0910218",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q14-1280-light-reader.png",
+        "sha256": "fa1e4e459f55ee8775d10d7f69feb75c0b0f755978b231b35b2b3550563fc217"
+      },
+      {
+        "file": "clas-2024-ol-q14-390-light-reader.png",
+        "sha256": "03e4d43cdfd177b71a896a71aff0bdfde27577a8c3409dd220940cf463013413"
+      },
+      {
+        "file": "clas-2024-ol-q14-1280-dark-reader.png",
+        "sha256": "d689f4d2c1334167f4e1ec03741c8bdb9b877fcc7ee977e14759b0cb376222a2"
+      },
+      {
+        "file": "clas-2024-ol-q14-390-dark-reader.png",
+        "sha256": "d2b022b332bbebb9b27924daa0e2f1854fcdfe750f13f571b50fa7bb433204e0"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q14-question-tail-visible.png",
+    "card": "clas-2024-ol-q14",
+    "stage": "question-tail-visible",
+    "sha256": "5c2f0ba3540736ab0dcb1c05f652f094e06f596704a3f0496a2cd0abac5b73f8",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q14-1280-light-question-tail-visible.png",
+        "sha256": "ce4d959e291d667b5839b2f9e2b79f8eb4482f5521895640992f4e380ee2adb7"
+      },
+      {
+        "file": "clas-2024-ol-q14-390-light-question-tail-visible.png",
+        "sha256": "ddbd2e78b2e7f8093071f3b6a6334a6c8bbb9b94c11b542d71f3b59990880da2"
+      },
+      {
+        "file": "clas-2024-ol-q14-1280-dark-question-tail-visible.png",
+        "sha256": "09bf372cc7efddc73924338adae0c46efbafe12eb9f877295ec15899377d0c38"
+      },
+      {
+        "file": "clas-2024-ol-q14-390-dark-question-tail-visible.png",
+        "sha256": "f2f2a5ca30a6c3eb5b1c87f0f6e9301e7396299bc58bb57958ece72a69a3ddbb"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q14-reader-1-phone-edges.png",
+    "card": "clas-2024-ol-q14",
+    "stage": "reader-1-phone-edges",
+    "sha256": "3e535f141b30ee6a949a329948c422711353ceefd5786d70ff343836af3d4e28",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q14-390-light-reader-page-1-200-left-top.png",
+        "sha256": "bc844828bf13cdb4f0e41268e1ceda66bddfed839e266233337d5407c88f7f93"
+      },
+      {
+        "file": "clas-2024-ol-q14-390-dark-reader-page-1-200-left-top.png",
+        "sha256": "f82daa21c283cbb17297f05a232b6572351f568a41684794a49cbee6fa0fb99f"
+      },
+      {
+        "file": "clas-2024-ol-q14-390-light-reader-page-1-200-right-bottom.png",
+        "sha256": "7459f3861e3a398f49847af79c82b550b94c25f13424c360628ab9a4636e3950"
+      },
+      {
+        "file": "clas-2024-ol-q14-390-dark-reader-page-1-200-right-bottom.png",
+        "sha256": "2fb339f84e558b30f77f0182a8dab2664b727737c95b44a346ed444bf4c82f67"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q15-full-question.png",
+    "card": "clas-2024-ol-q15",
+    "stage": "full-question",
+    "sha256": "f6c4061a75119426329e740c886921f829cd4f1fb5ed5fd21aba745e03731c94",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q15-1280-light-full-question.png",
+        "sha256": "faa670007f84dce6635123df2ebbf474e310e0c060bd9902efba34a19ab3666c"
+      },
+      {
+        "file": "clas-2024-ol-q15-390-light-full-question.png",
+        "sha256": "c683c97a897bdfdfc447b7e518e37bdbd6da388b3ebf47c60d92dd1f7b227975"
+      },
+      {
+        "file": "clas-2024-ol-q15-1280-dark-full-question.png",
+        "sha256": "091db6d9210d3cdf9fea1c83f1047e02247ee38077db0e55ca7344a3d7e2c2c5"
+      },
+      {
+        "file": "clas-2024-ol-q15-390-dark-full-question.png",
+        "sha256": "62bfe32e82265ce67b7206ffae1be685f35cb074f5d61397a9e1154f24b13c9a"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "carriedFrom": "run-46841214703/comparison/q15-full-question.png",
+      "basis": "Every source screenshot SHA256 is identical to actually inspected prior comparison."
+    }
+  },
+  {
+    "file": "q15-selected-answer-viewport.png",
+    "card": "clas-2024-ol-q15",
+    "stage": "selected-answer-viewport",
+    "sha256": "0f87a89abdcf14a2b0c0cd226eebd5965a5c43ee4c389c938a4ddfdc6cffc966",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q15-1280-light-selected-answer-viewport.png",
+        "sha256": "c8a14c7991c4cee537a419b59929ce6cbe5c9a7ff8ec93fba6f89ae9f4ca9e1b"
+      },
+      {
+        "file": "clas-2024-ol-q15-390-light-selected-answer-viewport.png",
+        "sha256": "76e74694e71c50cf6f08b2dbb656a10af8700926b13b390098389f38c33ece93"
+      },
+      {
+        "file": "clas-2024-ol-q15-1280-dark-selected-answer-viewport.png",
+        "sha256": "1cf1fcc10215ce3c4ec2447aa3568685a47be606dc6c4967c87dfb7a7e37eff5"
+      },
+      {
+        "file": "clas-2024-ol-q15-390-dark-selected-answer-viewport.png",
+        "sha256": "2bf2c1d4c9adefa7159062ec4074e24ee44ef22a646297911255cf8e6753a0b8"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q15-reader.png",
+    "card": "clas-2024-ol-q15",
+    "stage": "reader",
+    "sha256": "49d5a6ebc060ca661b8f211cb2e14fd69d4b70158ebbde1b1fb15bd4a372b358",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q15-1280-light-reader.png",
+        "sha256": "566fdff4da706f441379588276147095ca915c44c1318a4edc2695bd015167bd"
+      },
+      {
+        "file": "clas-2024-ol-q15-390-light-reader.png",
+        "sha256": "f7fc71363818dd9664e401f60b3f8ef1c2f00ebdd792b0b5426904f25607b7a2"
+      },
+      {
+        "file": "clas-2024-ol-q15-1280-dark-reader.png",
+        "sha256": "3bc3f7a43697949c555211ad4d7095f88430dd9111683f10a1823f02124d62ca"
+      },
+      {
+        "file": "clas-2024-ol-q15-390-dark-reader.png",
+        "sha256": "8be6386329a1446e93557429b3521dcdc06e0840e5f289239a6351dd409a3ca2"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q15-question-tail-visible.png",
+    "card": "clas-2024-ol-q15",
+    "stage": "question-tail-visible",
+    "sha256": "b91df28b7aa8acf4bbc9a2cee136e07f459f8192c59950d4988afd4a246a5456",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q15-1280-light-question-tail-visible.png",
+        "sha256": "496e42da012b2201c458212ab93522cc254c2506b491569656441da912e66b53"
+      },
+      {
+        "file": "clas-2024-ol-q15-390-light-question-tail-visible.png",
+        "sha256": "9532a785006d22a6713079a864d39749869a9cc32ccc35c85408422e2bca7109"
+      },
+      {
+        "file": "clas-2024-ol-q15-1280-dark-question-tail-visible.png",
+        "sha256": "c5d38e33b218b444b0e9b02aa460437e2b32f2f36c0acff14cf1ee925ce1f2e6"
+      },
+      {
+        "file": "clas-2024-ol-q15-390-dark-question-tail-visible.png",
+        "sha256": "f86e76f59074c71dc7b3d6133ca7257c6cf6d347833315ae8fb52908ee084985"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q15-reader-1-phone-edges.png",
+    "card": "clas-2024-ol-q15",
+    "stage": "reader-1-phone-edges",
+    "sha256": "8ca6ce03cebd18ee2d03b91813bb33198f8474f964aabbb8fb93544241ee7c06",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q15-390-light-reader-page-1-200-left-top.png",
+        "sha256": "b2267c703f9d3f92081767d0597a053b48fd382cef241dd9fe51f81d7b2db439"
+      },
+      {
+        "file": "clas-2024-ol-q15-390-dark-reader-page-1-200-left-top.png",
+        "sha256": "9ced3d5122c98430ef00ef04280988eeb647832a9cf8d2c0054f95337485c1a1"
+      },
+      {
+        "file": "clas-2024-ol-q15-390-light-reader-page-1-200-right-bottom.png",
+        "sha256": "d2bd0db63a19ad60c8a5f19bf764107d6db50e3e2412faa859fb81e38ffe670a"
+      },
+      {
+        "file": "clas-2024-ol-q15-390-dark-reader-page-1-200-right-bottom.png",
+        "sha256": "ab10f028459b8c7644fbdabfb073ac7115480c641c65044bed17114a27dbc426"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q16-full-question.png",
+    "card": "clas-2024-ol-q16",
+    "stage": "full-question",
+    "sha256": "0d4bd43d456edb39312d2d52af6ab1d62e3a1bea35dfc269178238cc4d0759cb",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q16-1280-light-full-question.png",
+        "sha256": "9f2b3ef793fbc75b73e0c724bc2daad045015bcebcd63f9deff38a9cfc9baae4"
+      },
+      {
+        "file": "clas-2024-ol-q16-390-light-full-question.png",
+        "sha256": "ce8b96ded1893b7de640199d09f2721ac6b7e40834baffeeac9ade4cba9c52cd"
+      },
+      {
+        "file": "clas-2024-ol-q16-1280-dark-full-question.png",
+        "sha256": "86ffd702cbebb7d5107d070c4b9d674031b15f83e7f26016f3e85e07c3780ec2"
+      },
+      {
+        "file": "clas-2024-ol-q16-390-dark-full-question.png",
+        "sha256": "8c259d49415bab7f9a3a8227cf571b16372e25de144c22a7adcc7b103304ce82"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "carriedFrom": "run-46841214703/comparison/q16-full-question.png",
+      "basis": "Every source screenshot SHA256 is identical to actually inspected prior comparison."
+    }
+  },
+  {
+    "file": "q16-selected-answer-viewport.png",
+    "card": "clas-2024-ol-q16",
+    "stage": "selected-answer-viewport",
+    "sha256": "ed4839cbebe0f241bc7ce0491d3d8b7ac3e43eeac91c6fb8943607f50505ca0b",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q16-1280-light-selected-answer-viewport.png",
+        "sha256": "e66e3a32eacdfa4a00fb9e76bb0cf02429823bb2d7ece62b5b4cb1f2b9dca33d"
+      },
+      {
+        "file": "clas-2024-ol-q16-390-light-selected-answer-viewport.png",
+        "sha256": "76e74694e71c50cf6f08b2dbb656a10af8700926b13b390098389f38c33ece93"
+      },
+      {
+        "file": "clas-2024-ol-q16-1280-dark-selected-answer-viewport.png",
+        "sha256": "d5a736263bde0d14ab62dc047016c344ecb15fa3bf9792324453f5dcb295c1de"
+      },
+      {
+        "file": "clas-2024-ol-q16-390-dark-selected-answer-viewport.png",
+        "sha256": "2bf2c1d4c9adefa7159062ec4074e24ee44ef22a646297911255cf8e6753a0b8"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q16-reader.png",
+    "card": "clas-2024-ol-q16",
+    "stage": "reader",
+    "sha256": "f9316de1c7c4383f72712d31d9c8c5c4a779d55b798e91b1a7e02984b9438a08",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q16-1280-light-reader.png",
+        "sha256": "524fe7cb862361fe3225d68606026810249ee661fdc352ca26c8dd7a6dde68db"
+      },
+      {
+        "file": "clas-2024-ol-q16-390-light-reader.png",
+        "sha256": "37989a028301def5a7427ffa475942039a35841dc7d6b0a807d327655eb47a6d"
+      },
+      {
+        "file": "clas-2024-ol-q16-1280-dark-reader.png",
+        "sha256": "3871954a86f45c6f10f651645d0ddb7fdc43260c3e36e6095c5308c90e144571"
+      },
+      {
+        "file": "clas-2024-ol-q16-390-dark-reader.png",
+        "sha256": "171aa6468ec206323b8668ead8baa26592ae2e7eff5292f5397dbf1694a74dde"
+      }
+    ],
+    "inspected": true,
+    "inspectionEvidence": {
+      "basis": "Actually viewed all four modes. Own printed ask and boundaries, complete choices/wording, second source-page bottom and reachable source controls verified."
+    }
+  },
+  {
+    "file": "q16-question-tail-visible.png",
+    "card": "clas-2024-ol-q16",
+    "stage": "question-tail-visible",
+    "sha256": "6712dafaa1e721f80388a4dc2366ce40fa5dd756f537c0c5c24ab4ce74d3306d",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q16-1280-light-question-tail-visible.png",
+        "sha256": "7b9ed1cf57de10c16c54aad0cfad222cd9ef8262d422efeea9566278df4d434b"
+      },
+      {
+        "file": "clas-2024-ol-q16-390-light-question-tail-visible.png",
+        "sha256": "0f2847d341082d8d92830acfc737b0b2da826fc6ca3ccd18978ab13d52fc7b94"
+      },
+      {
+        "file": "clas-2024-ol-q16-1280-dark-question-tail-visible.png",
+        "sha256": "e61e000bc91de974ad907bbc58524169e79945f66ec533ea6601767832817218"
+      },
+      {
+        "file": "clas-2024-ol-q16-390-dark-question-tail-visible.png",
+        "sha256": "33923260b6c6196d98c9c1154fcba4f0408da0b9f5225a91d9631b199c8eb926"
+      }
+    ],
+    "inspected": false
+  },
+  {
+    "file": "q16-reader-1-phone-edges.png",
+    "card": "clas-2024-ol-q16",
+    "stage": "reader-1-phone-edges",
+    "sha256": "e37bf72c5b29703a826b73759e03bc165f2a555932d6c7b71a9e007adca97134",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q16-390-light-reader-page-1-200-left-top.png",
+        "sha256": "d3ae8fcf7249fc46ae4ce893ec2ee2cb6582c9d61bb75ed5b9cb2235223d3794"
+      },
+      {
+        "file": "clas-2024-ol-q16-390-dark-reader-page-1-200-left-top.png",
+        "sha256": "4ac462656d47ec624b27c468e18be4aafb0da778972980298cec953adc48d4f1"
+      },
+      {
+        "file": "clas-2024-ol-q16-390-light-reader-page-1-200-right-bottom.png",
+        "sha256": "4a485013df1f2ebba9c6c1f980ca854bc6135df006979424063f3708f72072cb"
+      },
+      {
+        "file": "clas-2024-ol-q16-390-dark-reader-page-1-200-right-bottom.png",
+        "sha256": "80f458e06ef07acfcb27190c5316fe7ce52ca7b5d4fa07ce3f51211615aa9b3c"
+      }
+    ],
+    "inspected": false
+  }
+]

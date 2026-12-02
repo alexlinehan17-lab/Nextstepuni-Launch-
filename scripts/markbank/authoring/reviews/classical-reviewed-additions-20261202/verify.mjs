@@ -99,7 +99,7 @@ if (process.argv.includes('--refresh-preservation-pin')) {
 }
 const report = {
   checkedAt: new Date().toISOString(), inputs, baselineRef,
-  authored: 625, unchangedOriginalFullObjects: 516, sourceAdditions: 109, independentlyReviewedAdditions: 86, independentReviewPending: 23, visualReviewPending: 23,
+  authored: 625, unchangedOriginalFullObjects: 516, sourceAdditions: 109, independentlyReviewedAdditions: inputs.independentlyReviewedAdditions, independentReviewPending: inputs.independentReviewPending, visualReviewPending: 23,
   higherAdditions: 35, ordinaryAdditions: 74, counts, contentHash,
   exactRuntimeObjects: 625, exactAtlasJoins: 625, unplaced: 0, assets,
   authoredHashes: Object.fromEntries(authored.map(c => [c.id, hash(canonical(c))])),

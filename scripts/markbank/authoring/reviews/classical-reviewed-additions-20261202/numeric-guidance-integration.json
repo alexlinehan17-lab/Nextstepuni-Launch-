@@ -1,0 +1,37 @@
+{
+  "sourcePR": 482,
+  "sourceHead": "635f874d3e62b66491f604b74f27eef7897cc72d",
+  "base": "723187026853809ae985a90e939676ff634baa01",
+  "files": [
+    "components/MarkBank/SessionScreen.tsx"
+  ],
+  "initialPatch": "Direct patch context differed from approved frame; check failed without changes. Exact changed text blocks applied with unique anchors. French panel is inactive for these criterion cards and untouched.",
+  "changes": [
+    {
+      "kind": "insert",
+      "old": "  const wholeResponseAssessment = Boolean(assessmentCard && isPointCard(assessmentCard)\n    && assessmentCard.tariffModel.kind === 'questionTotal');\n",
+      "new": "  const wholeResponseAssessment = Boolean(assessmentCard && isPointCard(assessmentCard)\n    && assessmentCard.tariffModel.kind === 'questionTotal');\n  const assessmentRows = assessmentCard && isPointCard(assessmentCard)\n    ? assessmentCard.rows.filter(row => !isNoticeRow(row, assessmentCard.rows)) : [];\n  const hasMarkChoices = assessmentRows.some(row => Boolean(row.permittedMarks));\n  const marksOnly = hasMarkChoices && assessmentRows.every(row => Boolean(row.permittedMarks));\n"
+    },
+    {
+      "kind": "replace",
+      "old": "                        Select all \u2014 I had them all\n",
+      "new": "                        {marksOnly ? 'Select full marks' : 'Select all \u2014 I had them all'}\n"
+    },
+    {
+      "kind": "replace",
+      "old": "                            ? 'Check your complete response.' : 'Select the points you actually got.'}\n",
+      "new": "                            ? 'Check your complete response.'\n                            : marksOnly ? 'Choose your marks.'\n                            : hasMarkChoices ? 'Mark your answer.' : 'Select the points you actually got.'}\n"
+    },
+    {
+      "kind": "replace",
+      "old": "                            : studyReview ? 'Tap every point that appeared in your answer, then continue to the next question.'\n                            : 'Tap every point that appeared in your answer. This gives you a mark-based suggestion; you can still choose your own grade below.'}\n",
+      "new": "                            : hasMarkChoices\n                              ? `${marksOnly\n                                ? 'Compare your answer with the published guidance, then choose the marks for each part.'\n                                : 'Select the points that appeared in your answer and use the published guidance to choose marks for the remaining parts.'} ${studyReview\n                                ? 'Then continue to the next question.'\n                                : 'This gives you a mark-based suggestion; you can still choose your own grade below.'}`\n                              : studyReview ? 'Tap every point that appeared in your answer, then continue to the next question.'\n                              : 'Tap every point that appeared in your answer. This gives you a mark-based suggestion; you can still choose your own grade below.'}\n"
+    },
+    {
+      "kind": "replace",
+      "old": "                          : <>No points selected yet. Select them above for a mark-based suggestion, or choose your own grade now.</>\n",
+      "new": "                          : hasMarkChoices\n                            ? <>{marksOnly ? 'No marks selected yet.' : 'Nothing selected yet.'} Use the guidance above for a mark-based suggestion, or choose your own grade now.</>\n                            : <>No points selected yet. Select them above for a mark-based suggestion, or choose your own grade now.</>\n"
+    }
+  ],
+  "scope": "Numeric directions only replayed on approved QA frame; no source/card/scoring/CSS modification; never merge this QA branch."
+}
