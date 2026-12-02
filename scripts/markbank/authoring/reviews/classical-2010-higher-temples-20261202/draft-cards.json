@@ -1,0 +1,651 @@
+[
+  {
+    "id": "clas-2010-hl-t8iiia",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2010,
+    "section": "Topic 8(iii)",
+    "topicId": "classical-studies-legacy-8",
+    "conceptId": "sculpture-shown-photograph-paper",
+    "questionRef": "2010 HL Topic 8(iii) Q(a)",
+    "questionText": "Identify the sculpture shown in Photograph C on Paper X.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 5,
+    "coversAsks": 1,
+    "rows": [
+      {
+        "id": "response",
+        "kind": "point",
+        "verbatim": "Karyatid.",
+        "marks": 5
+      }
+    ],
+    "questionFigureKey": "classical-studies-2010-hl-photograph-c",
+    "questionFigureIncludesPrompt": false,
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.13,
+            0.693,
+            0.97,
+            0.711
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "Photograph C",
+        "title": "Photograph C",
+        "pages": [
+          2
+        ],
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.62,
+              0.045,
+              0.97,
+              0.787
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level Paper X — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question."
+      },
+      {
+        "kind": "marking-scheme",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The published marking guidance for this question",
+        "pages": [
+          16
+        ],
+        "regions": [
+          {
+            "p": 16,
+            "r": [
+              0.13,
+              0.729,
+              0.9,
+              0.754
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance for this question, including its continuation and applicable general instruction.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2010-hl-t8iiib-purpose",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2010,
+    "section": "Topic 8(iii)",
+    "topicId": "classical-studies-legacy-8",
+    "conceptId": "photograph-paper-purpose-sculpture",
+    "questionRef": "2010 HL Topic 8(iii) Q(b) — purpose",
+    "questionText": "What was the purpose of this sculpture",
+    "stem": "Photograph C on Paper X.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 5,
+    "coversAsks": 1,
+    "rows": [
+      {
+        "id": "response",
+        "kind": "point",
+        "verbatim": "Acted as a pillar (column)",
+        "marks": 5,
+        "contextNote": "10 marks. (5,5)."
+      }
+    ],
+    "questionFigureKey": "classical-studies-2010-hl-photograph-c",
+    "questionFigureIncludesPrompt": false,
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.205,
+            0.716,
+            0.499,
+            0.74
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "Photograph C",
+        "title": "Photograph C",
+        "pages": [
+          2
+        ],
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.62,
+              0.045,
+              0.97,
+              0.787
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level Paper X — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question."
+      },
+      {
+        "kind": "marking-scheme",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The published allocation and this answer",
+        "pages": [
+          16
+        ],
+        "regions": [
+          {
+            "p": 16,
+            "r": [
+              0.198,
+              0.76,
+              0.39,
+              0.789
+            ]
+          },
+          {
+            "p": 16,
+            "r": [
+              0.392,
+              0.76,
+              0.609,
+              0.789
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original shared allocation and the answer for this card.",
+        "documentKind": "scheme"
+      }
+    ],
+    "notes": "The paper prints one ten-mark part with separately requested purpose and location. The scheme explicitly gives5+5, so this card retains only its own printed clause and five-mark answer. The other clause has its own card. The necessary Photograph C context is retained without the earlier identification prompt."
+  },
+  {
+    "id": "clas-2010-hl-t8iiib-location",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2010,
+    "section": "Topic 8(iii)",
+    "topicId": "classical-studies-legacy-8",
+    "conceptId": "photograph-paper-where-located",
+    "questionRef": "2010 HL Topic 8(iii) Q(b) — location",
+    "questionText": "and where was it located?",
+    "stem": "Photograph C on Paper X.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 5,
+    "coversAsks": 1,
+    "rows": [
+      {
+        "id": "response",
+        "kind": "point",
+        "verbatim": "in the Erectheion.",
+        "marks": 5,
+        "contextNote": "10 marks. (5,5)."
+      }
+    ],
+    "questionFigureKey": "classical-studies-2010-hl-photograph-c",
+    "questionFigureIncludesPrompt": false,
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.5,
+            0.716,
+            0.697,
+            0.74
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "Photograph C",
+        "title": "Photograph C",
+        "pages": [
+          2
+        ],
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.62,
+              0.045,
+              0.97,
+              0.787
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level Paper X — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question."
+      },
+      {
+        "kind": "marking-scheme",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The published allocation and this answer",
+        "pages": [
+          16
+        ],
+        "regions": [
+          {
+            "p": 16,
+            "r": [
+              0.198,
+              0.76,
+              0.39,
+              0.789
+            ]
+          },
+          {
+            "p": 16,
+            "r": [
+              0.61,
+              0.76,
+              0.759,
+              0.789
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original shared allocation and the answer for this card.",
+        "documentKind": "scheme"
+      }
+    ],
+    "notes": "The paper prints one ten-mark part with separately requested purpose and location. The scheme explicitly gives5+5, so this card retains only its own printed clause and five-mark answer. The other clause has its own card. The necessary Photograph C context is retained without the earlier identification prompt."
+  },
+  {
+    "id": "clas-2010-hl-t8iiic",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2010,
+    "section": "Topic 8(iii)",
+    "topicId": "classical-studies-legacy-8",
+    "conceptId": "brief-description-temple-where-sculpture-located",
+    "questionRef": "2010 HL Topic 8(iii) Q(c)",
+    "questionText": "Give a brief description of the temple where this sculpture was located.",
+    "stem": "Photograph C on Paper X.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 15,
+    "coversAsks": 1,
+    "rows": [
+      {
+        "id": "features",
+        "kind": "anyN",
+        "verbatim": "Examiners will look for a description containing at least three features:",
+        "marks": null,
+        "openList": true,
+        "group": {
+          "claimMax": 3,
+          "perOption": 5,
+          "options": [
+            "the irregular plan of the three rooms on different levels",
+            "the Karyatid porch",
+            "the Ionic columns",
+            "the partly engaged columns on the western façade",
+            "the sculptured frieze along the outside with the marble figures attached to black limestone",
+            "the beautiful architectural decorations."
+          ]
+        },
+        "contextNote": "15 marks. (5,5,5)"
+      }
+    ],
+    "questionFigureKey": "classical-studies-2010-hl-photograph-c",
+    "questionFigureIncludesPrompt": false,
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.17,
+            0.749,
+            0.97,
+            0.769
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "Photograph C",
+        "title": "Photograph C",
+        "pages": [
+          2
+        ],
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.62,
+              0.045,
+              0.97,
+              0.787
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level Paper X — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question."
+      },
+      {
+        "kind": "marking-scheme",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The published marking guidance for this question",
+        "pages": [
+          16
+        ],
+        "regions": [
+          {
+            "p": 16,
+            "r": [
+              0.18,
+              0.797,
+              0.9,
+              0.898
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2010-hl-t8iva",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2010,
+    "section": "Topic 8(iv)",
+    "topicId": "classical-studies-legacy-8",
+    "conceptId": "typical-features-doric-order",
+    "questionRef": "2010 HL Topic 8(iv) Q(a)",
+    "questionText": "Describe the typical features of the Doric order.",
+    "stem": "Photograph D on Paper X shows the plan of the Doric temple of Zeus at Akragas (Agrigentum).",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 20,
+    "coversAsks": 1,
+    "rows": [
+      {
+        "id": "features",
+        "kind": "anyN",
+        "verbatim": "The usual features of a Doric temple are:",
+        "marks": null,
+        "openList": true,
+        "group": {
+          "claimMax": 4,
+          "perOption": 5,
+          "options": [
+            "a peristyle of Doric columns",
+            "a cella (naos)",
+            "pronaos",
+            "opisthodomos",
+            "two rows of columns inside the cella",
+            "pediments at either end."
+          ]
+        },
+        "contextNote": "20 marks. (4X5)"
+      }
+    ],
+    "questionFigureKey": "classical-studies-2010-hl-photograph-d",
+    "questionFigureIncludesPrompt": false,
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.13,
+            0.806,
+            0.97,
+            0.825
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.17,
+            0.833,
+            0.97,
+            0.854
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "Photograph D",
+        "title": "Photograph D",
+        "pages": [
+          3
+        ],
+        "regions": [
+          {
+            "p": 3,
+            "r": [
+              0.06,
+              0.065,
+              0.5,
+              0.53
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level Paper X — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question."
+      },
+      {
+        "kind": "marking-scheme",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The published marking guidance for this question",
+        "pages": [
+          17
+        ],
+        "regions": [
+          {
+            "p": 17,
+            "r": [
+              0.13,
+              0.238,
+              0.9,
+              0.31
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2010-hl-t8ivc",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2010,
+    "section": "Topic 8(iv)",
+    "topicId": "classical-studies-legacy-8",
+    "conceptId": "period-greek-architecture-does-belong",
+    "questionRef": "2010 HL Topic 8(iv) Q(c)",
+    "questionText": "To which period of Greek architecture does it belong?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 5,
+    "coversAsks": 1,
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "Early Classical.",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          3,
+          5
+        ],
+        "contextNote": "5 marks = Early Classical. (3 marks = Classical.)"
+      }
+    ],
+    "questionFigureKey": "classical-studies-2010-hl-photograph-d",
+    "questionFigureIncludesPrompt": false,
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.13,
+            0.806,
+            0.97,
+            0.825
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.17,
+            0.89,
+            0.97,
+            0.909
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "Photograph D",
+        "title": "Photograph D",
+        "pages": [
+          3
+        ],
+        "regions": [
+          {
+            "p": 3,
+            "r": [
+              0.06,
+              0.065,
+              0.5,
+              0.53
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level Paper X — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question."
+      },
+      {
+        "kind": "marking-scheme",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The published marking guidance for this question",
+        "pages": [
+          17
+        ],
+        "regions": [
+          {
+            "p": 17,
+            "r": [
+              0.18,
+              0.421,
+              0.9,
+              0.44
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance for this question, including its continuation and applicable general instruction.",
+        "documentKind": "scheme"
+      }
+    ],
+    "stem": "Photograph D on Paper X shows the plan of the Doric temple of Zeus at Akragas (Agrigentum)."
+  }
+]

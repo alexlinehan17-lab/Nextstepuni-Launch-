@@ -1,0 +1,51 @@
+{
+  "at": "2026-12-02T12:57:13.028399+00:00",
+  "status": "PASS_SOURCE_SCOPE_FILING_GAP_EXPLICIT",
+  "cards": 3,
+  "sourceMarks": 50,
+  "draftsSha256": "5249a44b784f88767cc96e463728dfd0e470203a3a74ee37f4e3541caf9bbd27",
+  "recordsSha256": "c98648666318c1e9da27dc40f2d066404a219fc1959f76668d016546b4b47594",
+  "readerAFilingsRead": false,
+  "actuallyInspectedImages": {
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/t8iia-question.png": "b8f16602616db5967f7fb4452841f0a3f1b62680270e076a8108d6dcd6d3bf03",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/t8iia-scheme.png": "e9cb3b3657a75d41167805ecae1771cf6587fe7e24e7445e455343ecaa0f7d0d",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/t8ii-stem.png": "5ee692c91df1623881c3ee6e6905ef4a68bd864eabfe027fef70b2aa0d3ac195",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/t8iv-stem.png": "65a64cef44f263d5ac843e48a8910430f53878123eeea7505c7e9552bd1d54a8",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/photograph-b.png": "4a6192efdf7ac2d155a420cfa6a6e82d3cfce5fd52811c8e6d5662a178d76bb8",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/photograph-c.png": "305436f169ae71a54817668621ce647cc935b0b19ae52f800902c64e643f74a1",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/photograph-d.png": "ccfcda87a37bca1a45e1e272a0a16e7ec17337adf66b3127dc149014bba81355",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/extended/t8iiic-question.png": "65157ee4e4ea50dc50b2a89970ef2e06a7e5d81217c17ddd221902788677841e",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/extended/t8iiic-scheme.png": "a306db8e0896afe8a939a9dc3b8ee41025950401bbf9d9dc0cf3f3c449ed7729",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/extended/t8iva-question.png": "efa688c0077d871a18079ee28749fea158cfd14f5d1a040139407be773dc8124",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/extended/t8iva-scheme.png": "be7adae277387320eafa44ddd366c98897273ecdf75e416dc1ac345f766fbc43"
+  },
+  "sourcePDFs": {
+    "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008ALP000EV.pdf": "f738bcfa805e9936bdac88ddb227e69a5850370e179f41bcecc913386f485d26",
+    "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/markingschemes/2010/LC008ALP000EV.pdf": "3cec7aac6123dc0fd43db03b5ce51bad4ef7d9034f37350db393db50200acead",
+    "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008ALP004EV.pdf": "c2c8456f819cff3b0d50cc1979d175bbf51c60f53e25f051ea2768310462749e"
+  },
+  "findings": [
+    "All three complete questions, required photographs/plan/scale and exact own guidance match their original source regions. Eleven images actually inspected; truncated prior nine-image tool output was not counted.",
+    "Identity allocation is pooled15(8,7): either identity8, both15; synonyms are one option. Feature tasks are explicitly three/four distinct features at5 each; complete six-item open guidance retained.",
+    "Both architectural feature asks file to Temples. Statue/sculptor identification belongs to legacy Greek sculpture/art; no faithful supplied current heading, and depicted Aphrodite does not make the sculptor-identification task a Deities task."
+  ],
+  "blindFilings": [
+    {
+      "id": "clas-2010-hl-t8iia",
+      "heading": null,
+      "legacyTopicId": "classical-studies-legacy-8",
+      "status": "canonical legacy art/sculpture heading required"
+    },
+    {
+      "id": "clas-2010-hl-t8iiic",
+      "heading": "classical-studies-higher-temples",
+      "legacyTopicId": "classical-studies-legacy-8"
+    },
+    {
+      "id": "clas-2010-hl-t8iva",
+      "heading": "classical-studies-higher-temples",
+      "legacyTopicId": "classical-studies-legacy-8"
+    }
+  ],
+  "limits": "Source-only. Runtime, scoring execution, canonical filing, approved four-mode design and production are separate pending checks. No owner edits."
+}

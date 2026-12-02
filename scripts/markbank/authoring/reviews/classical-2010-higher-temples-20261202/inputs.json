@@ -1,0 +1,28 @@
+{
+  "at": "2026-12-02T12:55:20.209314+00:00",
+  "base": "d6e1da917b1a266de0d5f65906660e67620ad6a2",
+  "priorCards": 625,
+  "draftAdditions": 6,
+  "draftTotal": 631,
+  "newPrintedPracticeMarks": 55,
+  "ids": [
+    "clas-2010-hl-t8iiia",
+    "clas-2010-hl-t8iiib-purpose",
+    "clas-2010-hl-t8iiib-location",
+    "clas-2010-hl-t8iiic",
+    "clas-2010-hl-t8iva",
+    "clas-2010-hl-t8ivc"
+  ],
+  "sourceScope": "All six drafts, their own appended scheme readers and the existing shared Temples filing are independently accepted in source scope. Runtime/scoring/visual release checks remain.",
+  "filing": "All six have two-reader agreement on existing canonical Temples; legacy specification/topic retained.",
+  "allOtherFullObjectsPreserved": true,
+  "newFigures": [
+    "classical-studies-2010-hl-photograph-c",
+    "classical-studies-2010-hl-photograph-d"
+  ],
+  "pending": [
+    "Canonical preservation/scoring checks",
+    "Current approved four-mode visual review",
+    "Latest-main CI and live release"
+  ]
+}
