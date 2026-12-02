@@ -72,32 +72,63 @@ if (subject === 'maths') {
 }
 if (subject === 'construction-studies') {
   const boundaries = JSON.parse(readFileSync('scripts/markbank/authoring/reviews/construction-boundaries-20261201/review.json', 'utf8'));
-  for (const record of boundaries.records) {
+  for (const record of [...boundaries.records, ...(boundaries.readerOnlyRecords ?? [])]) {
     const raw = authoredAfter.find(card => card.id === record.cardId);
     assert(record.rawAccepted.some(accepted => hash(accepted) === hash(raw)), `${record.cardId}: unreviewed authored input`);
     const card = expectedRuntime.find(item => item.id === record.cardId);
     assert.equal(card.kind, 'question');
     assert.deepEqual(card.sourceMaterial, raw.sourceMaterial, `${card.id}: original reader`);
     assert.equal(card.questionFigure.candId, raw.questionFigureKey);
-    assert.equal(card.figure.candId, record.retainedSolution.key);
-    if (record.correctionAfter.set.rows) {
+    if (record.retainedSolution) assert.equal(card.figure.candId, (record.previousSolution ?? record.retainedSolution).key);
+    if (record.correctionAfter?.set.rows) {
       // These rows keep their identities/tariffs. Only the incorrectly divided
       // illustrative excerpts disappear; the complete original guide remains.
-      assert.deepEqual(card.rows.map(({ contextNote, ...row }) => row), record.correctionAfter.set.rows);
+      assert.deepEqual(card.rows.map((row, index) => {
+        if (record.correctionAfter.set.rows[index].contextNote !== undefined) return row;
+        const { contextNote, ...retained } = row;
+        return retained;
+      }), record.correctionAfter.set.rows);
       card.rows = record.correctionAfter.set.rows;
     }
-    if (record.correctionAfter.set.stem === null) delete card.stem;
+    if (record.correctionAfter?.set.stem === null) delete card.stem;
+    if (record.correctionAfter?.set.additionalSourceMaterials) {
+      assert.equal(card.additionalSourceMaterials, undefined, `${card.id}: existing supplementary source`);
+      card.additionalSourceMaterials = record.correctionAfter.set.additionalSourceMaterials;
+    }
     card.sourceMaterial = {
       kind: 'source-illustration', label: 'OFFICIAL QUESTION PAGE', title: 'Official question page',
       pages: record.bindingAfter.pages, regions: record.bindingAfter.regions,
+      ...(record.bindingAfter.sourceFileid ? { sourceFileid: record.bindingAfter.sourceFileid } : {}),
       attribution: `SEC Construction Studies ${card.year} ${card.level === 'higher' ? 'Higher' : 'Ordinary'} Level examination paper — © State Examinations Commission.`,
       presentationNote: 'Open the exact examination page to use its published chart, table, photograph or diagram.',
     };
-    card.questionFigure = {
+    if (record.figureAfter) card.questionFigure = {
       candId: record.figureKey, src: record.figureAfter.src, srcHash: record.figureAfter.md5,
       alt: record.figureAfter.alt, lettersVisible: [], attribution: record.figureAfter.attribution, includesPrompt: true,
     };
+    if (record.previousSolution) {
+      const solution = record.retainedSolution;
+      card.figure = {
+        candId: solution.key, src: solution.figure.src, srcHash: solution.figure.md5,
+        alt: solution.figure.alt, attribution: solution.figure.attribution,
+        solution: true, lettersVisible: [],
+      };
+    }
     boundaryIds.push(card.id);
+  }
+  const mixedCredit = JSON.parse(readFileSync('scripts/markbank/authoring/reviews/construction-mixed-credit-20261202.json', 'utf8'));
+  assert.equal(mixedCredit.publishedItems, 9);
+  assert.deepEqual(mixedCredit.perItemAwards, [0, 1, 3, 4]);
+  let sums = [0];
+  for (let i = 0; i < 9; i++) sums = [...new Set(sums.flatMap(sum => mixedCredit.perItemAwards.map(award => sum + award)))].sort((a, b) => a - b);
+  assert.deepEqual(sums, Array.from({ length: 37 }, (_, i) => i));
+  for (const record of mixedCredit.records) {
+    const card = expectedRuntime.find(item => item.id === record.cardId);
+    const row = card.rows.find(item => item.id === record.rowId);
+    assert.equal(row.marks, 36);
+    assert.deepEqual(row.permittedMarks, record.beforePermittedMarks);
+    assert.deepEqual(record.afterPermittedMarks, sums);
+    row.permittedMarks = sums;
   }
 }
 assert.deepEqual(after, expectedRuntime, 'Served cards differ outside approved corrections and inspected question boundaries');

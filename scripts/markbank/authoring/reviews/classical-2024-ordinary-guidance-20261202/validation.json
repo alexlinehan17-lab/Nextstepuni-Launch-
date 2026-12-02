@@ -48,7 +48,20 @@
   "canonicalCards": 625,
   "dropped": 0,
   "unplaced": 0,
-  "fullDeckAndCurriculum": "Exact-source CI pending. No local sparse-checkout full asset claim.",
+  "fullDeckAndCurriculum": {
+    "status": "PASS",
+    "sourceHead": "1e486821ddcea684d782305a8b19d3bdb8a6a753",
+    "run": 46837212051,
+    "job": 143308529613,
+    "passed": 280,
+    "suites": 4,
+    "suiteNames": [
+      "markBankDeck",
+      "curriculumRegistry",
+      "markBankCardPreservation",
+      "classical2024OrdinaryGuidance"
+    ]
+  },
   "independentReview": "Pending",
   "approvedFrameReview": "Pending",
   "live": false

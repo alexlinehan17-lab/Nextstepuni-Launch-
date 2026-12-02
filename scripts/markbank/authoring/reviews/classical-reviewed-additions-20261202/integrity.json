@@ -1,36 +1,44 @@
 {
-  "checkedAt": "2026-12-02T05:53:20.978Z",
+  "checkedAt": "2026-12-02T08:09:06.223Z",
   "inputs": {
-    "higherHead": "04ea8db26ae04ba5445d38ec8f3ffe5674519fef",
-    "ordinaryHead": "525fc3cae75b93449df32ae7b3ed0c616413ab0d",
-    "mainHead": "4204d81d5a690233138fccacf404fec7e4535ebf",
-    "authoredUnion": 599,
+    "higherHead": "d3bdad73e478bec04ae31186af928b165a3ff66b",
+    "ordinaryHead": "1e486821ddcea684d782305a8b19d3bdb8a6a753",
+    "mainHead": "316f27b4494450eff91061dd5670eaa7091fcecb",
+    "authoredUnion": 625,
     "originalCards": 516,
-    "higherAdditions": 32,
-    "ordinaryAdditions": 51,
-    "notes": "Only matching full source objects/joins are unified. Generated outputs are rebuilt. No QA or design branch is included."
+    "higherAdditions": 35,
+    "ordinaryAdditions": 74,
+    "notes": "Full source objects, order, joins and assets are preserved. The 23 newest Ordinary tasks still require independent source and visual acceptance; generic numeric instructions remain a shared-code release dependency. Generated outputs are rebuilt. No QA or design branch is included.",
+    "higherTotal": 275,
+    "ordinaryTotal": 350,
+    "independentlyReviewedAdditions": 86,
+    "independentReviewPending": 23,
+    "visualReviewPending": 23
   },
-  "baselineRef": "4204d81d5a690233138fccacf404fec7e4535ebf",
-  "authored": 599,
+  "baselineRef": "316f27b4494450eff91061dd5670eaa7091fcecb",
+  "authored": 625,
   "unchangedOriginalFullObjects": 516,
-  "reviewedAdditions": 83,
-  "higherAdditions": 32,
-  "ordinaryAdditions": 51,
+  "sourceAdditions": 109,
+  "independentlyReviewedAdditions": 86,
+  "independentReviewPending": 23,
+  "visualReviewPending": 23,
+  "higherAdditions": 35,
+  "ordinaryAdditions": 74,
   "counts": {
     "higher": {
-      "total": 272,
-      "idHash": "66b24d9533bb428e901df25bcd20945f3e623e5632cf98ea6b047d48e79b6596",
-      "runtimeSha256": "d243d806b72fd6fccd089b65ee683dab13f6b8abff1840f7e9ee97773994e4b5"
+      "total": 275,
+      "idHash": "7e7bc7c07a925379f8953eeccbc9557fe4173af1d5b3d2201668c91ba44059ca",
+      "runtimeSha256": "c9592f552780bac3a7ab79be0a3fbdda6aac0dc6bfe4f1661761391aa74121d1"
     },
     "ordinary": {
-      "total": 327,
-      "idHash": "83073417c697b374a0e0ea2b2019b1b8420bdfe0abc7cdf5ef9b87b25bad3ed6",
-      "runtimeSha256": "ba57f45f1a0046122a44e92def83293cdd6c4ebcdedfa11ab526fc4debd5120e"
+      "total": 350,
+      "idHash": "9e71c951a42006ca84603ae3c42b6893379ebc73637513c5763f36b8b46d7963",
+      "runtimeSha256": "687419c6be1e817d8a84bc6e3d77718c821c69b1a8635c795f9b44faa6de1687"
     }
   },
-  "contentHash": "1abce14fa620593d",
-  "exactRuntimeObjects": 599,
-  "exactAtlasJoins": 599,
+  "contentHash": "fc355f57fc37e0ff",
+  "exactRuntimeObjects": 625,
+  "exactAtlasJoins": 625,
   "unplaced": 0,
   "assets": [
     {
@@ -97,6 +105,76 @@
       "key": "classical-studies-2025-hl-guidance-image-g",
       "path": "public/exam-figures/classical-studies/2025/higher/guidance-image-g.png",
       "sha256": "22073eac5c95cdd73ae468e9acf3704c271681a922109f0f70ecc1112645a388"
+    },
+    {
+      "key": "classical-studies-2024-hl-images-a-b",
+      "path": "public/exam-figures/classical-studies/2024/higher/guidance-images-a-b.png",
+      "sha256": "80c4dff948beb0c7bae18eeb7ce4cd925cd526e6268cfce6269b233c3b3ed05a"
+    },
+    {
+      "key": "classical-studies-2024-hl-q7a-question-grid",
+      "path": "public/exam-figures/classical-studies/2024/higher/q7a-question-grid.png",
+      "sha256": "cd03d7becff9f24d26dfc817c8afef42b1c997c4a07ad47ddcadf74e6e8f1f19"
+    },
+    {
+      "key": "classical-studies-2024-ol-images-a-b",
+      "path": "public/exam-figures/classical-studies/2024/ordinary/guidance-images-a-b.png",
+      "sha256": "2c03f245cab20cbffbf4698b29d6a33441f1147c2d91554ccb210da4b2787f97"
+    },
+    {
+      "key": "classical-studies-2024-ol-image-c",
+      "path": "public/exam-figures/classical-studies/2024/ordinary/guidance-image-c.png",
+      "sha256": "eece4c7b74b6467a67cefc783d9a2df53cfa1442e5c11071769ad51ea647dc27"
+    },
+    {
+      "key": "classical-studies-2024-ol-image-d",
+      "path": "public/exam-figures/classical-studies/2024/ordinary/guidance-image-d.png",
+      "sha256": "dcb1999490d7bf5fea1c66d6e9a0cc7306c96ad3ecfb43d1796d59aee673f408"
+    },
+    {
+      "key": "classical-studies-2024-ol-images-e-f",
+      "path": "public/exam-figures/classical-studies/2024/ordinary/guidance-images-e-f.png",
+      "sha256": "d8da38f624dcccb07d52677cd4dce408d256fcb4fab6d3661adf2cd854c2b5eb"
+    },
+    {
+      "key": "classical-studies-2024-ol-image-g",
+      "path": "public/exam-figures/classical-studies/2024/ordinary/guidance-image-g.png",
+      "sha256": "8775689894c80bec8a5643ec03367d10efd67239b00e529e3144b96eaa1253f0"
+    },
+    {
+      "key": "classical-studies-2024-ol-q1a-question-grid",
+      "path": "public/exam-figures/classical-studies/2024/ordinary/guidance-q1a-question-grid.png",
+      "sha256": "09b62d217c78f051ed0240631abef1b5c2c9e828a94020e29d10bf594caa8609"
+    },
+    {
+      "key": "classical-studies-2024-ol-q9d-question-grid",
+      "path": "public/exam-figures/classical-studies/2024/ordinary/guidance-q9d-question-grid.png",
+      "sha256": "8440e148db85b8bb452304b96ea4fac526dc20a2bb558d56592984c07ddee394"
+    },
+    {
+      "key": "classical-studies-2024-ol-q7c-i-question",
+      "path": "public/exam-figures/classical-studies/2024/ordinary/guidance-q7c-i-question.png",
+      "sha256": "5713d2fa57061f7670cea9c7b864c05f01afa4a4b57c4557a9ce1c394d815279"
+    },
+    {
+      "key": "classical-studies-2024-ol-q7c-ii-question",
+      "path": "public/exam-figures/classical-studies/2024/ordinary/guidance-q7c-ii-question.png",
+      "sha256": "00451b96ab927a2aa4e7ec274d6d0275a5225c4bf4bcf2ee63a94f151a09fafa"
+    },
+    {
+      "key": "classical-studies-2024-ol-q7c-iii-question",
+      "path": "public/exam-figures/classical-studies/2024/ordinary/guidance-q7c-iii-question.png",
+      "sha256": "3d4aee3b5918044076888161395583b34bab134fc79a19557321bd2e9e8b0aea"
+    },
+    {
+      "key": "classical-studies-2024-ol-q7c-iv-question",
+      "path": "public/exam-figures/classical-studies/2024/ordinary/guidance-q7c-iv-question.png",
+      "sha256": "c553cacb1b37c37ae959836e2206525945f66a6f71eb567f4939689b1aa1e4a2"
+    },
+    {
+      "key": "classical-studies-2024-ol-q7c-v-question",
+      "path": "public/exam-figures/classical-studies/2024/ordinary/guidance-q7c-v-question.png",
+      "sha256": "c57ea85c308f4297a079f814f911d739645bc7837891b3a7715db8ab15dd049d"
     }
   ],
   "authoredHashes": {
@@ -698,7 +776,33 @@
     "clas-2025-hl-q5a": "634af6b22b7e19cd9e9db9899025f92d0f6960225c84f181f29d0caf07d15464",
     "clas-2025-hl-q5b": "b1c715b3d4178a008d2b85f30aec6c0cd5eb02e400a422d39b61001a3d50a57e",
     "clas-2025-hl-q8b": "b95df5791520a9efb181c041ed29b1fa92e7ddfc2753e789bd69a47def34bba3",
-    "clas-2025-hl-q9b": "f68359beb82962a98e93f13cb00c1d509a3e3e4bac2895693552908f150d2782"
+    "clas-2025-hl-q9b": "f68359beb82962a98e93f13cb00c1d509a3e3e4bac2895693552908f150d2782",
+    "clas-2024-hl-q1b": "bea64c61c929d3760d9f4487e59dba531545691f371fa0a7ddca0d437e4b88af",
+    "clas-2024-hl-q7a": "fcc4e004ebf384c8c3c25745475bd209df7e3080370c3a13d07f53ca12061c6c",
+    "clas-2024-hl-q9b": "f6c9a13ab1734680c6dbdc82d65dc6616bbe260ed36b0c95c61269e7efed2ba4",
+    "clas-2024-ol-q1a": "1233bb4dc83c915a4e8741cd31e0b4b0ad9d6bdf49aca380261e0ff776c74c69",
+    "clas-2024-ol-q1b": "6a410c7bb480eebf246cb773269e63785064c3d0c1b28cc72e4155f739053089",
+    "clas-2024-ol-q2a": "b5ae751073aef1d36768f930523bdbbfd9452882f619be3ef013032810b652b0",
+    "clas-2024-ol-q3a": "674e7a4140974ddc6ab53ded1199b7a636db48738fb2a8cdf1991d9ce98bea57",
+    "clas-2024-ol-q4a": "a74fb82f3431054eb19706fc98ff5ec7543698292aceba9325c7d4038014b132",
+    "clas-2024-ol-q5a": "8e364205d643c0d89ac1812b5df74629633d6c2c7309bdc112b1102ad6fe5bb9",
+    "clas-2024-ol-q5b": "eb258dcfae6ddf2fe6a9ca4fb8ad8334e70871161a41de55a09dbc8232b8e676",
+    "clas-2024-ol-q7c-i": "194a2c53c63f15e667c3e9ea6056c1b10299ccf70d452fafd1ec3ca787c35bed",
+    "clas-2024-ol-q7c-ii": "892561d44f12e3b18f0ba1f4daea16ee720bcf2f267ec54788f323c9983a664a",
+    "clas-2024-ol-q7c-iii": "cc23c2f55795ad8886155f42b0899debeb5547fca0d84dfa37ab06b91630cea6",
+    "clas-2024-ol-q7c-iv": "41fe22d08913aa2b4ddd4d31411d48638a038628f96db44c68ca284d059945ba",
+    "clas-2024-ol-q7c-v": "03131acf0fe8f77fe3cf8179d2608cd8755177e19caa2167bcdbe676b142f46a",
+    "clas-2024-ol-q8a": "5d01f2e588a2c17e07bb653f9d2ed095c49461e3858cbd3481f2280130afdc15",
+    "clas-2024-ol-q9a": "e4f435d3be0d200ec99926fa4bd95405655d3f02538c33e745b1072dc1e12623",
+    "clas-2024-ol-q9b": "2e3478421c25d17255bc61a364999e9aa1056304d1f34d16a57ec9e5e6fdebca",
+    "clas-2024-ol-q9c": "07cdf2b8f617151368745a53915b4c30970aa8d0023a94b428273a0cc9d5e86b",
+    "clas-2024-ol-q9d": "8acc807c3119c5d5d1a7f5fe251f3a845ccc33b862691fbd9b2a1ced4f4e7a28",
+    "clas-2024-ol-q11a": "ff363d632d1a3d634e8900271854a7eecc8d7b75753fcce9a25ce7fa7616f413",
+    "clas-2024-ol-q11b": "42b0b24651c78da3d633dee9944ee601ce591b1a239aaa86a7d55faff20b2936",
+    "clas-2024-ol-q12": "62666ef437f2dfc2adcb9afc233bb146b79f88c1f864dcbf2745888963bcb57f",
+    "clas-2024-ol-q14": "464e4e11ca8c236f10d8c8ebf92a27d73b6f21c25385f31206f54227f3bf5316",
+    "clas-2024-ol-q15": "3fa50bb899a4ca0822ff6be26e79c50d697e33b645f86895f2b3849f1b53455b",
+    "clas-2024-ol-q16": "4ed166a786b2f66282bbfef9d95a8b71f6c910aefbcc985648b0a6aad62747cb"
   },
   "releaseAcceptance": false,
   "liveVerified": false

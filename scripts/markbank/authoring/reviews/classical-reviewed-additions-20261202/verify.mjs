@@ -23,8 +23,8 @@ const runtime = text => {
 };
 const sourcePath = 'scripts/markbank/authored/classical-studies.json';
 const authored = json(sourcePath), byId = new Map(authored.map(c => [c.id, c]));
-assert.equal(authored.length, 599);
-assert.equal(byId.size, 599);
+assert.equal(authored.length, 625);
+assert.equal(byId.size, 625);
 const expected = new Map();
 for (const ref of [inputs.ordinaryHead, inputs.higherHead]) {
   for (const card of JSON.parse(old(ref, sourcePath))) {
@@ -32,17 +32,17 @@ for (const ref of [inputs.ordinaryHead, inputs.higherHead]) {
     expected.set(card.id, card);
   }
 }
-assert.equal(expected.size, 599);
+assert.equal(expected.size, 625);
 for (const [id, card] of expected) exact(byId.get(id), card, id);
 const original = JSON.parse(old(inputs.mainHead, sourcePath));
 assert.equal(original.length, 516);
 for (const card of original) exact(byId.get(card.id), card, `Original ${card.id}`);
 
 const all = [], counts = {};
-for (const [level, ref, expectedCount] of [['higher', inputs.higherHead, 272], ['ordinary', inputs.ordinaryHead, 327]]) {
+for (const [level, ref, expectedCount] of [['higher', inputs.higherHead, 275], ['ordinary', inputs.ordinaryHead, 350]]) {
   const p = `components/MarkBank/cards/classical-studies/${level}.ts`;
   const before = runtime(old(ref, p)), after = runtime(read(p));
-  exact(after, before, `${level}: every reviewed full runtime object and order`);
+  exact(after, before, `${level}: every source full runtime object and order`);
   assert.equal(after.length, expectedCount);
   counts[level] = { total: after.length, idHash: hash(after.map(c => c.id).sort().join('\n')), runtimeSha256: hash(read(p)) };
   all.push(...after);
@@ -51,7 +51,7 @@ for (const [level, ref, expectedCount] of [['higher', inputs.higherHead, 272], [
 const joins = atlas => Object.fromEntries(atlas.questions.flatMap(q => q[5].map(a => [a[0], [q.slice(0, 5), a[1]]])));
 const atlasPath = 'data/atlasModel/classical-studies.json';
 const atlas = json(atlasPath), allJoins = joins(atlas);
-assert.equal(Object.keys(allJoins).length, 599);
+assert.equal(Object.keys(allJoins).length, 625);
 assert.equal(atlas.unplaced.length, 0);
 for (const ref of [inputs.ordinaryHead, inputs.higherHead]) {
   for (const [id, join] of Object.entries(joins(JSON.parse(old(ref, atlasPath))))) exact(allJoins[id], join, `Atlas ${id}`);
@@ -74,11 +74,11 @@ for (const [key, figure] of Object.entries(figures)) assets.push({ key, path: `p
 const coverage = json('scripts/markbank/coverage-baseline.json');
 const priorCoverage = JSON.parse(old(baselineRef, 'scripts/markbank/coverage-baseline.json'));
 for (const [subject, value] of Object.entries(priorCoverage)) if (subject !== 'classical-studies') exact(coverage[subject], value, subject);
-assert.equal(coverage['classical-studies'].cards, 599);
+assert.equal(coverage['classical-studies'].cards, 625);
 const contentHash = hash(Buffer.concat(['higher', 'ordinary'].map(level => readFileSync(`components/MarkBank/cards/classical-studies/${level}.ts`)))).slice(0, 16);
 assert.equal(coverage['classical-studies'].contentHash, contentHash);
 
-// Only after proving every accepted full card, source asset and join unchanged.
+// Only after proving every source full card, source asset and join unchanged.
 if (process.argv.includes('--refresh-preservation-pin')) {
   const p = 'test/markBankCardPreservation.test.ts';
   let text = read(p);
@@ -88,22 +88,22 @@ if (process.argv.includes('--refresh-preservation-pin')) {
     text = text.replace(pattern, `['classical-studies:${level}', ${variable}, ${counts[level].total}, '${counts[level].idHash}']`);
   }
   for (const [pattern, replacement] of [
-    [/\+ peDeferredTotal(?: \+ \d+)?\);/g, '+ peDeferredTotal + 83);'],
-    [/\+ russianAdditionIds\.size(?: \+ \d+)?(?=\s*(?:\/\/[^\n]*)?\n)/g, '+ russianAdditionIds.size + 83'],
+    [/\+ peDeferredTotal(?: \+ \d+)?\);/g, '+ peDeferredTotal + 109);'],
+    [/\+ russianAdditionIds\.size(?: \+ \d+)?(?=\s*(?:\/\/[^\n]*)?\n)/g, '+ russianAdditionIds.size + 109'],
   ]) {
     assert.equal([...text.matchAll(pattern)].length, 1);
     text = text.replace(pattern, replacement);
   }
-  text = text.replaceAll('Thirty-seven 2026 and fourteen 2025 source-checked Classical Ordinary tasks, 2 Dec 2026.', 'Eighty-three independently source-checked Classical Higher and Ordinary additions, 2 Dec 2026.');
+  text = text.replace(/(?:Eighty-three independently source-checked Classical Higher and Ordinary additions|One hundred and nine source-checked Classical Higher and Ordinary additions), 2 Dec 2026\./g, 'One hundred and nine source-checked Classical Higher and Ordinary additions, 2 Dec 2026.');
   writeFileSync(p, text);
 }
 const report = {
   checkedAt: new Date().toISOString(), inputs, baselineRef,
-  authored: 599, unchangedOriginalFullObjects: 516, reviewedAdditions: 83,
-  higherAdditions: 32, ordinaryAdditions: 51, counts, contentHash,
-  exactRuntimeObjects: 599, exactAtlasJoins: 599, unplaced: 0, assets,
+  authored: 625, unchangedOriginalFullObjects: 516, sourceAdditions: 109, independentlyReviewedAdditions: 86, independentReviewPending: 23, visualReviewPending: 23,
+  higherAdditions: 35, ordinaryAdditions: 74, counts, contentHash,
+  exactRuntimeObjects: 625, exactAtlasJoins: 625, unplaced: 0, assets,
   authoredHashes: Object.fromEntries(authored.map(c => [c.id, hash(canonical(c))])),
   releaseAcceptance: false, liveVerified: false,
 };
 writeFileSync(dir + 'integrity.json', JSON.stringify(report, null, 2) + '\n');
-console.log(JSON.stringify({ authored: 599, unchangedOriginal: 516, additions: 83, counts, exactRuntimeAndJoins: true, exactAssets: assets.length }));
+console.log(JSON.stringify({ authored: 625, unchangedOriginal: 516, additions: 109, counts, exactRuntimeAndJoins: true, exactAssets: assets.length }));

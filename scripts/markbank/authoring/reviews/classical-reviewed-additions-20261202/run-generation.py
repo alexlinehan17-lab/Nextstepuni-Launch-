@@ -7,6 +7,6 @@ for name,cmd,allowed in steps:
  with (r/(label+'-'+name+'.log')).open('w') as f: out=subprocess.run(cmd,stdout=f,stderr=subprocess.STDOUT)
  with (r/(label+'-exits.jsonl')).open('a') as f:f.write(json.dumps({'step':name,'exitCode':out.returncode})+'\n')
  print(label,name,out.returncode,flush=True)
- if name=='build':assert 'built 599 cards, dropped 0' in (r/(label+'-'+name+'.log')).read_text()
+ if name=='build':assert 'built 625 cards, dropped 0' in (r/(label+'-'+name+'.log')).read_text()
  if out.returncode not in allowed:
   print((r/(label+'-'+name+'.log')).read_text()[-5000:]);raise SystemExit(1)

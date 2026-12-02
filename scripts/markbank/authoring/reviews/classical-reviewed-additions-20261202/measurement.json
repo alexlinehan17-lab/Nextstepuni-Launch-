@@ -1,10 +1,10 @@
 {
  "subject": "classical-studies",
  "mode": "sections",
- "cards": 599,
+ "cards": 625,
  "leaves": 2599,
- "covered": 613,
- "excluded": 94,
+ "covered": 642,
+ "excluded": 65,
  "open": 1892,
  "coveragePct": 27.2,
  "orphans": [],
@@ -2267,8 +2267,8 @@
    "level": "hl",
    "paper": "Sections A and B",
    "leaves": 37,
-   "covered": 24,
-   "excluded": 13,
+   "covered": 27,
+   "excluded": 10,
    "open": []
   },
   {
@@ -2276,8 +2276,8 @@
    "level": "ol",
    "paper": "Sections A and B",
    "leaves": 46,
-   "covered": 17,
-   "excluded": 29,
+   "covered": 43,
+   "excluded": 3,
    "open": []
   },
   {

@@ -6799,7 +6799,7 @@
             "kind": "criterion",
             "verbatim": "Justification",
             "marks": 4,
-            "contextNote": "Such as, a concrete block cavity wall: robust, long-lasting materials, a durable weatherproof outer leaf, airtight with sand-cement plaster or a service cavity membrane, and familiar to builders. Timber frame: low embodied energy, built in a factory or on site, a carbon store. Blocks with external insulation: high thermal mass. ICF: quick to build, a low U-value, very airtight, acoustic comfort.",
+            "contextNote": "Concrete block cavity construction\n• The materials are robust and have a long‐life span\n• The external leaf is durable, weatherproof and needs little maintenance\n• It can be made airtight with sand cement plaster on the internal leaf or by using a service cavity with an airtightness membrane\n• It is a common approach so builders will be very familiar with this wall construction.",
             "permittedMarks": [
               0,
               1,
@@ -7101,7 +7101,7 @@
             "kind": "criterion",
             "verbatim": "Justification",
             "marks": 4,
-            "contextNote": "Such as, a concrete block cavity wall: robust, long-lasting materials, a durable weatherproof outer leaf, airtight with sand-cement plaster or a service cavity membrane, and familiar to builders. Timber frame: low embodied energy, built in a factory or on site, a carbon store. Blocks with external insulation: high thermal mass. ICF: quick to build, a low U-value, very airtight, acoustic comfort.",
+            "contextNote": "Concrete block cavity construction\n• The materials are robust and have a long‐life span\n• The external leaf is durable, weatherproof and needs little maintenance\n• It can be made airtight with sand cement plaster on the internal leaf or by using a service cavity with an airtightness membrane\n• It is a common approach so builders will be very familiar with this wall construction.",
             "permittedMarks": [
               0,
               1,
@@ -8141,7 +8141,7 @@
             "kind": "criterion",
             "verbatim": "Justification",
             "marks": 5,
-            "contextNote": "Such as: maximum solar gain through the south glazing improves the thermal performance of the house and lowers its thermal energy demand.",
+            "contextNote": "• Maximum solar gain will improve the thermal performance of the house – it may also be achieved where the East – West axis is not greater than 30⁰ West or East of South\nAny other relevant points",
             "permittedMarks": [
               0,
               1,
@@ -8248,7 +8248,7 @@
             "kind": "criterion",
             "verbatim": "Reason 1",
             "marks": 5,
-            "contextNote": "Such as: large areas of high-performance glazing on the south elevation trapping too much solar gain in long summer sunshine; the summer sun shining from a higher angle than in winter.",
+            "contextNote": "• Large areas of high‐performance glazing on the South elevation traps too much solar gain and can lead to spaces in the building overheating during prolonged periods of sunshine in the summer months\n• The sun during summer months shines down from a higher angle than in winter months.\nAny other relevant points",
             "permittedMarks": [
               0,
               1,
@@ -8497,7 +8497,7 @@
             "kind": "criterion",
             "verbatim": "Justification",
             "marks": 5,
-            "contextNote": "Such as: maximum solar gain through the south glazing improves the thermal performance of the house and lowers its thermal energy demand.",
+            "contextNote": "• Maximum solar gain will improve the thermal performance of the house – it may also be achieved where the East – West axis is not greater than 30⁰ West or East of South\nAny other relevant points",
             "permittedMarks": [
               0,
               1,
@@ -8512,7 +8512,7 @@
             "kind": "criterion",
             "verbatim": "Reason 1",
             "marks": 5,
-            "contextNote": "Such as: large areas of high-performance glazing on the south elevation trapping too much solar gain in long summer sunshine; the summer sun shining from a higher angle than in winter.",
+            "contextNote": "• Large areas of high‐performance glazing on the South elevation traps too much solar gain and can lead to spaces in the building overheating during prolonged periods of sunshine in the summer months\n• The sun during summer months shines down from a higher angle than in winter months.\nAny other relevant points",
             "permittedMarks": [
               0,
               1,
@@ -11269,8 +11269,11 @@
     {
       "cardId": "cons-2022-hl-deferred-q8-complete",
       "priorSha256": "f3fadaff814959f935b78bfbb734db168945a75af3ce5208bb9b7225990f2f85",
-      "correctedSha256": "05cf7b55399e930519ba5d6f597789134c0e3aa17d3c4270fadc6a4d5cdac908",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+      "correctedSha256": "4380e1a796918eaad3fc883c46007ad28cdfeecb1df5cf39c5e33998ad3597a6",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "05cf7b55399e930519ba5d6f597789134c0e3aa17d3c4270fadc6a4d5cdac908"
+      ]
     },
     {
       "cardId": "cons-2022-hl-deferred-q9-a",
@@ -11293,20 +11296,29 @@
     {
       "cardId": "cons-2022-hl-deferred-q10-b",
       "priorSha256": "13b362a75a869e4cffcb9ab13ef181aa97ed4b3e86130bb7f0f8b77e4a0febc4",
-      "correctedSha256": "e758015fcc54b327c16ca1ca2f14757e93bea99f8894d94d69daa73399ef2aac",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+      "correctedSha256": "f9908973ec4bf30d9c80716326c3a48270d5d166b436223136ef335e187ce9da",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "e758015fcc54b327c16ca1ca2f14757e93bea99f8894d94d69daa73399ef2aac"
+      ]
     },
     {
       "cardId": "cons-2022-hl-deferred-q10-c",
       "priorSha256": "b1a7487f5e3b077325c5f2eb77747a7f348ce4c434faa8e3d75b8d4e443a7ace",
-      "correctedSha256": "c0a84fdfc02cc043f693c9d5c23f4f82c9a603c1fcf13f871dcabceb28abe97f",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+      "correctedSha256": "f04da1f295e674057cc9e2c8419c2ff2da65d16a8a99254e6f9970d2da705e68",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "c0a84fdfc02cc043f693c9d5c23f4f82c9a603c1fcf13f871dcabceb28abe97f"
+      ]
     },
     {
       "cardId": "cons-2022-hl-deferred-q10-complete",
       "priorSha256": "fd2e36e1e89d8847a5d0f7a6b963c5ac98d31a82b1e00b6534ebb29e9df53ce1",
-      "correctedSha256": "e0e357f3b96bf5a833cb36bc1aca936b43a7f7a9120b534e742da99af33adc79",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+      "correctedSha256": "5176d30d6ca99fc9a3a2e1cb7e548efdb4955baf146fc2a6622a7437306e4ddb",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "e0e357f3b96bf5a833cb36bc1aca936b43a7f7a9120b534e742da99af33adc79"
+      ]
     },
     {
       "cardId": "cons-2022-hl-deferred-q10-alt-a",
@@ -11325,6 +11337,12 @@
       "priorSha256": "295c74068893148144a092d70f7592a095f3ce2dd2dfc512d1db03b53e8618c4",
       "correctedSha256": "ae6d31d2dd63514ce5259417ecf88ff747046dc6f2586b85f0cfa057a0b06cdf",
       "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+    },
+    {
+      "cardId": "cons-2022-hl-deferred-q8-c",
+      "priorSha256": "665fb80502715732151af94ce8cb4f27a84c8c5a95ba5becc323a9a1f6669467",
+      "correctedSha256": "66c1d1e712deafc0bdf80e7c2e9bef7cd93b77d10d2a6c71c959308b6864859d",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
     }
   ]
 }
