@@ -32,7 +32,8 @@
       "path": "paper-trail-corpus/markingschemes/2013/LC029ALP000EV.pdf",
       "sha256": "1c269d4c127339d06f4efe11b0d4cfcd0126230fde3aab345f89839aaf1abba3",
       "reviewedPages": [
-        9
+        9,
+        29
       ]
     },
     {
@@ -1841,6 +1842,179 @@
         }
       },
       "reviewNote": "Five final panels inspected separately at full size. The complete task retains both parts, unlike standalone Q3(b). Part(b) is fully present exactly once in the complete guide. No marks/criteria/taskGroups change; part(a) authored rows preserved. Page8 crop widened to25pt to retain the complete left-hand roof sketch."
+    },
+    {
+      "cardId": "cons-2013-hl-q4-a",
+      "rawAccepted": [
+        {
+          "id": "cons-2013-hl-q4-a",
+          "subjectId": "construction-studies",
+          "year": 2013,
+          "level": "higher",
+          "section": "B",
+          "topicId": "cons-5-3",
+          "conceptId": "stove-solar-heating-a",
+          "questionRef": "2013 HL Q4(a)",
+          "stem": "It is proposed to use a wood-burning stove combined with a solar collector to provide central heating and hot water for a two-storey house.",
+          "questionText": "Using notes and a single-line diagram, show a typical design layout for the heating system and the domestic hot water system. Show two independently controlled heating zones, one on each floor, and include three radiators on each floor. Indicate the location of the control valves and give the typical sizes of the pipework.",
+          "tariffModel": {
+            "kind": "fixed"
+          },
+          "totalMarks": 40,
+          "rows": [
+            {
+              "id": "items",
+              "kind": "criterion",
+              "verbatim": "9 × 4 marks (Sketch 3 Annotation 1)",
+              "marks": 36,
+              "contextNote": "Best nine items, 4 each (sketch 3, annotation 1). Menu: wood burning stove; radiators; zone control mechanism; zone thermostats; header or expansion tank; feed to the expansion tank; cold feed from it; expansion pipe or vessel; flow and return pipes to the radiators; radiator valves; pump and valves; solar panel with its flow and return and solar pump; twin-coil cylinder; control panel; expansion vessel; thermal reducing vessel.",
+              "permittedMarks": [
+                0,
+                4,
+                8,
+                12,
+                16,
+                20,
+                24,
+                28,
+                32,
+                36
+              ]
+            },
+            {
+              "id": "sizes",
+              "kind": "criterion",
+              "verbatim": "Sizes of pipework (any 2)",
+              "marks": 4,
+              "contextNote": "Any two typical pipe sizes, 2 each, such as 22 mm flow and return, 28 mm expansion and 15 mm upstands to the radiators.",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            }
+          ],
+          "questionFigureKey": "construction-studies-2013-HL-q4-original",
+          "questionFigureIncludesPrompt": true,
+          "figureKey": "construction-studies-2013-HL-q4-system",
+          "sourceMaterial": {
+            "kind": "source-illustration",
+            "label": "ORIGINAL QUESTION 4",
+            "title": "Wood-burning stove and solar collector heating",
+            "pages": [
+              1,
+              3
+            ],
+            "attribution": "SEC Leaving Certificate Construction Studies 2013 Higher Level — © State Examinations Commission.",
+            "presentationNote": "Original sketch retained. The listed components are a marking menu, not a printed choice."
+          }
+        }
+      ],
+      "rawAcceptedSha256": [
+        "c1f9c1f2b22f6781d6ef96b81c639e6459d5136665ae91640e389da953d811a0"
+      ],
+      "sourceVerdict": "2 Dec 2026 source review; CARD-STANDARD section 11. Q4(a) retains the complete shared heating-system stem, its own design task and the complete solar-collector photograph; sibling (b)/(c) tasks are excluded.",
+      "panels": [
+        {
+          "source": "paper-trail-corpus/exampapers/2013/LC029ALP000EV.pdf",
+          "page": 3,
+          "rect": [
+            52,
+            54,
+            554,
+            102
+          ]
+        },
+        {
+          "source": "paper-trail-corpus/exampapers/2013/LC029ALP000EV.pdf",
+          "page": 3,
+          "rect": [
+            52,
+            102,
+            425,
+            155
+          ]
+        },
+        {
+          "source": "paper-trail-corpus/exampapers/2013/LC029ALP000EV.pdf",
+          "page": 3,
+          "rect": [
+            425,
+            104,
+            552,
+            197
+          ]
+        }
+      ],
+      "imageSha256": "48030196548b82253c2d617e718a47ec0f1a711773a13bdd35289051d676206b",
+      "figureKey": "construction-studies-2013-HL-q4-a-only-20261202",
+      "figureBefore": null,
+      "figureAfter": {
+        "src": "/exam-figures/construction-studies/markbank/construction-studies-2013-HL-q4-a-only-20261202.png",
+        "md5": "89a22135088ed0f5e3d6db4a45a61e67",
+        "alt": "Complete printed Q4(a): a wood-burning stove and solar collector heating system for a two-storey house, with the original solar-collector photograph.",
+        "attribution": "SEC Leaving Certificate Construction Studies 2013 Higher Level — © State Examinations Commission.",
+        "solution": false
+      },
+      "bindingBefore": null,
+      "bindingAfter": {
+        "pages": [
+          3
+        ],
+        "regions": [
+          {
+            "p": 3,
+            "r": [
+              0.08736266,
+              0.06413302,
+              0.93074834,
+              0.12114014
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.08736266,
+              0.12114014,
+              0.71402174,
+              0.18408551
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.71402174,
+              0.12351544,
+              0.92738824,
+              0.23396675
+            ]
+          }
+        ],
+        "stripStem": true
+      },
+      "correctionBefore": null,
+      "correctionAfter": {
+        "reason": "2 Dec 2026 source review; CARD-STANDARD section 11. Q4(a) retains the complete shared heating-system stem, its own design task and the complete solar-collector photograph; sibling (b)/(c) tasks are excluded.",
+        "set": {
+          "questionFigureKey": "construction-studies-2013-HL-q4-a-only-20261202",
+          "questionFigureIncludesPrompt": true
+        }
+      },
+      "visuallyInspected": true,
+      "retainedSolution": {
+        "key": "construction-studies-2013-HL-q4-system",
+        "figure": {
+          "src": "/exam-figures/construction-studies/markbank/construction-studies-2013-HL-q4-system.png",
+          "md5": "3d956b874982a3dc8ba3fc7505d102c4",
+          "alt": "SEC single-line diagram of the stove and solar heating system with two zones, with notes on the control valves, the solar system and typical sizes.",
+          "attribution": "SEC Leaving Certificate Construction Studies 2013 Higher Level — © State Examinations Commission.",
+          "solution": true
+        },
+        "sha256": "a9c3538fc15d64ae4fe0af3167b484efa61da5645408ea0a3ac5a148df2403bc"
+      },
+      "inspection": "2 Dec 2026: original full paper page3, retained own solution and final three-panel composite independently viewed. Shared stem and all five part(a) lines complete; photo complete; no sibling asks. Split at y102 falls on a blank pixel row, preserving first-line descenders and all second-line glyphs. First y101.4 draft rejected for a duplicated descender fragment."
     }
   ],
   "preservation": {

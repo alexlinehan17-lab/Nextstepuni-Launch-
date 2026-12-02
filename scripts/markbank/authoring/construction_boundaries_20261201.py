@@ -8,6 +8,7 @@ import fitz
 from PIL import Image
 
 from construction_figures import render
+from construction_partial_credit_20261202 import reviewed_corrections
 
 ROOT = Path(__file__).resolve().parents[3]
 REVIEW = ROOT / 'scripts/markbank/authoring/reviews/construction-boundaries-20261201/review.json'
@@ -35,12 +36,15 @@ def assert_reviewed_overrides(overrides, prefix, filename):
     review = json.loads(REVIEW.read_text())
     expected = {r['cardId']: r[field] for r in review['records'] if r['cardId'].startswith(prefix)}
     expected.update({r['cardId']: r[field] for r in review.get('readerOnlyRecords', []) if r['cardId'].startswith(prefix)})
+    if filename == 'card-corrections.json':
+        expected.update({cid: r['correctionAfter'] for cid, r in reviewed_corrections().items() if cid.startswith(prefix)})
     actual = {cid: value for cid, value in overrides.items() if cid.startswith(prefix)}
     assert actual == expected, f'Unreviewed or missing Construction override: {filename} {prefix}'
 
 
 def apply(write=False):
     review = json.loads(REVIEW.read_text())
+    partial_credit = reviewed_corrections()
     authored = {c['id']: c for c in json.loads((ROOT / 'scripts/markbank/authored/construction-studies.json').read_text())}
     files = [
         ('binding', 'scripts/markbank/card-source-bindings.json', 'construction-studies', 2),
@@ -81,8 +85,12 @@ def apply(write=False):
         for name, _, subject, _ in files:
             records = loaded[name].setdefault(subject, {}) if subject else loaded[name]
             key = cid if subject else record['figureKey']
-            assert records.get(key) in [record[name + 'Before'], record[name + 'After']], f'Later {name} needs reconciliation: {cid}'
-            records[key] = record[name + 'After']
+            after = record[name + 'After']
+            if name == 'correction' and cid in partial_credit:
+                assert partial_credit[cid]['correctionBefore'] == after
+                after = partial_credit[cid]['correctionAfter']
+            assert records.get(key) in [record[name + 'Before'], record[name + 'After'], after], f'Later {name} needs reconciliation: {cid}'
+            records[key] = after
     for record in review.get('readerOnlyRecords', []):
         cid = record['cardId']
         assert record['visuallyInspected'] and authored[cid] in record['rawAccepted'], cid
@@ -116,8 +124,14 @@ def apply(write=False):
         assert bindings.get(cid) in [record['bindingBefore'], record['bindingAfter']], cid
         bindings[cid] = record['bindingAfter']
         corrections = loaded['correction']['construction-studies']
-        assert corrections.get(cid) in [record['correctionBefore'], record['correctionAfter']], cid
-        corrections[cid] = record['correctionAfter']
+        after = record['correctionAfter']
+        if cid in partial_credit:
+            assert partial_credit[cid]['correctionBefore'] == after
+            after = partial_credit[cid]['correctionAfter']
+        assert corrections.get(cid) in [record['correctionBefore'], record['correctionAfter'], after], cid
+        corrections[cid] = after
+    for cid, record in partial_credit.items():
+        assert loaded['correction']['construction-studies'].get(cid) == record['correctionAfter'], cid
     for name, file, _, indent in files:
         path = ROOT / file
         expected = json.dumps(loaded[name], indent=indent, ensure_ascii=False) + '\n'

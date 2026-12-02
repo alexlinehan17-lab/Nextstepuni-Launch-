@@ -1,3 +1,4 @@
+import partialCreditReview from '../scripts/markbank/authoring/reviews/construction-mixed-credit-20261202.json';
 /**
  * @license
  * SPDX-License-Identifier: Apache-2.0
@@ -87,7 +88,14 @@ for (const paper of CONSTRUCTION_REVIEWED_PAPERS) {
         const readerBoundary = ownQuestionBoundaries.readerOnlyRecords.find(record => record.cardId === card.id);
         const sourceBoundary = boundary ?? readerBoundary;
         expect(card.totalMarks).toBe(source.totalMarks);
-        expect(card.rows).toEqual(boundary?.correctionAfter.set.rows ?? source.rows);
+        const expectedRows = structuredClone(boundary?.correctionAfter.set.rows ?? source.rows);
+        const partialCredit = partialCreditReview.records.find(record => record.cardId === card.id);
+        if (partialCredit) {
+          const row = expectedRows.find(row => row.id === partialCredit.rowId)!;
+          expect(row.permittedMarks).toEqual(partialCredit.beforePermittedMarks);
+          row.permittedMarks = partialCredit.afterPermittedMarks;
+        }
+        expect(card.rows).toEqual(expectedRows);
         expect(card.questionBonus).toEqual(source.questionBonus);
         expect(card.stem).toBe(boundary?.correctionAfter.set.stem === null ? undefined : source.stem || undefined);
         expect(card.sourceMaterial?.label).toBe(sourceBoundary ? 'OFFICIAL QUESTION PAGE' : source.sourceMaterial?.label);

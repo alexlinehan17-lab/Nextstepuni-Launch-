@@ -1,3 +1,4 @@
+import partialCreditReview from '../scripts/markbank/authoring/reviews/construction-mixed-credit-20261202.json';
 import React from 'react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { cleanup, fireEvent, render, screen, within } from '@testing-library/react';
@@ -24,7 +25,14 @@ describe('Construction own-question release boundaries', () => {
   it.each(review.readerOnlyRecords)('$cardId opens on its whole question and retains only relevant general instructions', async record => {
     const card = byId(record.cardId);
     const raw = record.rawAccepted[0];
-    expect(card.rows).toEqual(raw.rows);
+    const expectedRows = structuredClone(raw.rows);
+    const partialCredit = partialCreditReview.records.find(item => item.cardId === card.id);
+    if (partialCredit) {
+      const row = expectedRows.find(row => row.id === partialCredit.rowId)!;
+      expect(row.permittedMarks).toEqual(partialCredit.beforePermittedMarks);
+      row.permittedMarks = partialCredit.afterPermittedMarks;
+    }
+    expect(card.rows).toEqual(expectedRows);
     expect(card.taskGroups).toEqual(raw.taskGroups);
     expect(card.totalMarks).toBe(raw.totalMarks);
     expect(card.questionFigure?.candId).toBe(record.figureKey);

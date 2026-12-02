@@ -116,6 +116,20 @@ if (subject === 'construction-studies') {
     }
     boundaryIds.push(card.id);
   }
+  const mixedCredit = JSON.parse(readFileSync('scripts/markbank/authoring/reviews/construction-mixed-credit-20261202.json', 'utf8'));
+  assert.equal(mixedCredit.publishedItems, 9);
+  assert.deepEqual(mixedCredit.perItemAwards, [0, 1, 3, 4]);
+  let sums = [0];
+  for (let i = 0; i < 9; i++) sums = [...new Set(sums.flatMap(sum => mixedCredit.perItemAwards.map(award => sum + award)))].sort((a, b) => a - b);
+  assert.deepEqual(sums, Array.from({ length: 37 }, (_, i) => i));
+  for (const record of mixedCredit.records) {
+    const card = expectedRuntime.find(item => item.id === record.cardId);
+    const row = card.rows.find(item => item.id === record.rowId);
+    assert.equal(row.marks, 36);
+    assert.deepEqual(row.permittedMarks, record.beforePermittedMarks);
+    assert.deepEqual(record.afterPermittedMarks, sums);
+    row.permittedMarks = sums;
+  }
 }
 assert.deepEqual(after, expectedRuntime, 'Served cards differ outside approved corrections and inspected question boundaries');
 assert.deepEqual(JSON.parse(readFileSync('components/MarkBank/cards/sizes.json', 'utf8'))[subject], JSON.parse(fromBase('components/MarkBank/cards/sizes.json'))[subject], 'Reviewed subject deck counts changed');
