@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 import { taskGroupsFault } from './taskGroups.mjs';
+import { sourceBindingRegions } from './sourceBindingRegions.mjs';
 /**
  * @license
  * SPDX-License-Identifier: Apache-2.0
@@ -1429,6 +1430,7 @@ for (const raw of rawCards) {
       label: sourceKind === 'source-text' ? 'OFFICIAL SOURCE' : 'OFFICIAL QUESTION PAGE',
       title: sourceTitle,
       pages,
+      ...sourceBindingRegions(binding, raw.id),
       ...(!Array.isArray(binding) && binding.sourceFileid
         ? { sourceFileid: binding.sourceFileid }
         : {}),

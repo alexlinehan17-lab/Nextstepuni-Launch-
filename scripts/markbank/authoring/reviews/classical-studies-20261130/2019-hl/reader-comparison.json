@@ -1,0 +1,98 @@
+{
+  "readerPath": "scripts/markbank/authoring/cl_paper.py",
+  "readerSha256": "728548820a996266f2002037ff3aa00e315556c1d8b1e1ffa9e6e853c2cc87f1",
+  "readerRows": 85,
+  "readerUniqueKeys": 85,
+  "independentAsks": 93,
+  "difference": 8,
+  "changes": [
+    {
+      "address": "T3 Q(i)(b)",
+      "delta": 1,
+      "paperPage": 3,
+      "schemePage": 10,
+      "reason": "Two specified examples, with a reason for agreement/disagreement for both and 10+10 in the scheme."
+    },
+    {
+      "address": "T8 Q(iv)(a)",
+      "delta": 1,
+      "paperPage": 6,
+      "schemePage": 23,
+      "reason": "Two separately identified figures on Paper X, with 5+5 in the scheme."
+    },
+    {
+      "address": "T10 Q(i)(a)",
+      "delta": 4,
+      "paperPage": 8,
+      "schemePage": 27,
+      "reason": "Five fixed plan labels; the scheme explicitly gives three marks to each named label."
+    },
+    {
+      "address": "T10 Q(ii)(c)",
+      "delta": 2,
+      "paperPage": 8,
+      "schemePage": 27,
+      "reason": "Paper requests both descriptions and their differences; scheme separates 5+5+4, 5+5+4 and 4+3. First-reader three-response interpretation requires independent review. Shared thirty-five retained without assigning groups to responses."
+    }
+  ],
+  "printedPartMarksAndPagesMatched": 85,
+  "pageFaults": [],
+  "textFaults": [
+    {
+      "key": [
+        "Topic 4(iv)",
+        null,
+        null,
+        null
+      ],
+      "text": "Of the prescribed texts by Tacitus and Suetonius which do you prefer? Support your answer with reference to the texts. ________________________________________ Turn Over GROUP II: Topics 5 to 7"
+    },
+    {
+      "key": [
+        "Topic 9(iv)",
+        null,
+        "b",
+        null
+      ],
+      "text": "What does Plato’s return to Syracuse tell you about his character? ________________________________________ Topic 10 Turn Over"
+    }
+  ],
+  "printedDiscrepancies": [
+    {
+      "address": "T9 Q(ii)(b)",
+      "paperPage": 7,
+      "schemePage": 25,
+      "paperMarks": 25,
+      "schemeMarks": 25,
+      "schemePointMarks": [
+        9,
+        9,
+        8
+      ],
+      "schemePointMarksSum": 26,
+      "note": "Paper and scheme total print twenty-five; scheme components add to twenty-six. Preserve both."
+    },
+    {
+      "address": "T9 Q(iii)(a)",
+      "paperPage": 7,
+      "schemePage": 26,
+      "paperMarks": 25,
+      "schemeMarks": 25,
+      "schemePointMarks": [
+        9,
+        9,
+        8
+      ],
+      "schemePointMarksSum": 26,
+      "note": "Paper and scheme total print twenty-five; scheme components add to twenty-six. Preserve both."
+    }
+  ],
+  "sharedReaderChanged": false,
+  "beforeReaderLedgerHashStillMatches": true,
+  "beforeReaderNoteArchive": "READING-before-reader.md",
+  "independentBoundaryReviewRequired": [
+    "T10 Q(ii)(c) three-response boundary and group mapping",
+    "T9 Q(i)(a) kept as one account: two point marks do not assign one to each story category",
+    "All recorded split/choice judgments under the normal independent review"
+  ]
+}

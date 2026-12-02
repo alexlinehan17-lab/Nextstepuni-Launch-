@@ -1,0 +1,306 @@
+{
+  "applicationBase": "cd09d2ef4d7e42557aaf396ae381ad9d1b4c7c7d",
+  "status": "Evidence and proposed treatment only. No card mutation; preserve every existing id/conceptId. Coordinator review and complete implementation checks precede release.",
+  "method": "Manually compared all three current card objects with the correct paper and scheme page images, plus the adjacent Q11(a) extracted scheme text for contamination attribution. Not an independent second reading by another reviewer.",
+  "auditCheckoutObservation": {
+    "head": "cc546e34cebdf1a3cdac23a259b10211554ffe60",
+    "scope": "Read-only inspection of these same three authored card records on 30 November; they still had the same values. No audit checkout modified."
+  },
+  "cards": [
+    {
+      "id": "clas-2023-hl-q4b",
+      "sitting": "2023-hl",
+      "before": {
+        "id": "clas-2023-hl-q4b",
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2023,
+        "section": "A",
+        "topicId": "classical-studies-1-3",
+        "conceptId": "four-features-circus-maximus-use-events",
+        "questionRef": "2023 HL Q4(b)",
+        "questionText": "Name four features of the Circus Maximus and describe their use in the events held there. Architectural Feature 1: Description: Architectural Feature 2: Description: Architectural Feature 3: Description: Architectural Feature 4: Description:",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 4,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "Name of feature in English or Latin, e.g. tiered seating, spina, obelisks, metae, pulvinar, carceres, dolphin/egg, euripus, cavea, arches etc",
+            "marks": null,
+            "openList": true
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "Descriptions: 4+4+3+",
+            "marks": null,
+            "openList": true
+          }
+        ],
+        "notes": "",
+        "stem": "Image E shows the Circus Maximus.",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "PAPER X — Question 4",
+          "title": "Paper X — the printed images",
+          "pages": [
+            4
+          ],
+          "sourceLabel": "Picture/Illustration",
+          "attribution": "SEC Classical Studies 2023 Higher Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+        }
+      },
+      "paperPage": 6,
+      "schemePage": 7,
+      "sourceSupportedTaskMarks": 18,
+      "sourceExcerpt": "        (b)  Name of feature in English or Latin, e.g. tiered seating, spina, obelisks, metae,\n             pulvinar, carceres, dolphin/egg, euripus, cavea, arches etc.                      4\n          4 x 1 mark.\n\n             Descriptions: 4+4+3+3 marks.\n          Award partial marks if description is especially lacking or very basic.               14",
+      "foreignGuidanceSource": null,
+      "requiredTreatment": "The retained first-reader task needs all four chosen feature names and their descriptions. The existing card carries only the four naming marks; its second row is a truncated allocation line. Scheme gives 4 for names and 14 for descriptions (4+4+3+3). Keep the open choice whole; do not make a card per chosen combination or assign a particular chosen feature the first unequal value. Independent boundary/score-shape review remains required.",
+      "paperAndCorrectSchemeImageChecks": [
+        {
+          "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2023-hl/boundary-pages/paper-06.png",
+          "sha256": "9b717a0ce93f5ed5d7578d46d0a58c57d31a7e4cc8f99ac0bcc7ffea51473e8a"
+        },
+        {
+          "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2023-hl/boundary-pages/scheme-07.png",
+          "sha256": "f4ad6afad9510fde06ca68e7ee7d8ec164599ac7b1f39e851a8f7c5e625f843e"
+        }
+      ],
+      "sourceFiles": [
+        {
+          "role": "paper",
+          "path": "paper-trail-corpus/exampapers/2023/LC008ALP000EV.pdf",
+          "sha256": "36d2812bc3fa71a24beda55a30dfa526be147dd189eb086fdac6b4b3998c4410",
+          "pdfPages": 28,
+          "officialFileid": "LC008ALP000EV.pdf",
+          "renderDpi": 108,
+          "renders": "tmp/pdfs/classical-2023-hl"
+        },
+        {
+          "role": "illustrations",
+          "path": "paper-trail-corpus/exampapers/2023/LC008ALP004BV.pdf",
+          "sha256": "07a8205d589b082191f76cb34e2a50a16b9ad5f8d3f6509044fc503c43a88ab6",
+          "pdfPages": 8,
+          "officialFileid": "LC008ALP004BV.pdf",
+          "renderDpi": 108,
+          "renders": "tmp/pdfs/classical-2023-hl"
+        },
+        {
+          "role": "scheme",
+          "path": "paper-trail-corpus/markingschemes/2023/LC008ALP000EV.pdf",
+          "sha256": "1125300b2b01fab336afc02c14b819ba9b8498f2a855646ce669f146b365043b",
+          "pdfPages": 17,
+          "officialFileid": "LC008ALP000EV.pdf",
+          "renderDpi": 108,
+          "renders": "tmp/pdfs/classical-2023-hl"
+        }
+      ]
+    },
+    {
+      "id": "clas-2024-ol-q10a",
+      "sitting": "2024-ol",
+      "before": {
+        "id": "clas-2024-ol-q10a",
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2024,
+        "section": "A",
+        "topicId": "classical-studies-0-3",
+        "conceptId": "statement-these-men-course-aeneas-odysseus",
+        "questionRef": "2024 OL Q10(a)",
+        "questionText": "Discuss this statement with reference to one of these men on your course. Aeneas; Odysseus; Neoptolemus; Jason; Creon.",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 20,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "Discussion of how man’s character or candidate’s opinion of character relates to what they do as a leader/ person with power",
+            "marks": null,
+            "openList": true
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "term in (i) or (ii) - any valid term or accurate description of architectural element, e.g",
+            "marks": null,
+            "openList": true
+          },
+          {
+            "id": "r-3",
+            "kind": "point",
+            "verbatim": "arch, arcade, velarium, arena, emperor’s box, etc",
+            "marks": null,
+            "openList": true
+          },
+          {
+            "id": "r-4",
+            "kind": "point",
+            "verbatim": "spina, obelisk, carceres, turning post, etc",
+            "marks": null,
+            "openList": true
+          }
+        ],
+        "notes": "The scheme prints '20 marks, 5 marks each term in (i) or (ii)' for this ask. Partial credit: 1-5: very basic/basic (general); 6-10: partial/full (specific points, level of detail, quality of",
+        "stem": "Read the statement below: The measure of a man is what he does with power.",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The printed passage",
+          "pages": [
+            14
+          ],
+          "attribution": "SEC Classical Studies 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+        }
+      },
+      "paperPage": 14,
+      "schemePage": 9,
+      "sourceSupportedTaskMarks": 10,
+      "sourceExcerpt": "(a) 10 marks, banded:\n    1-5: very basic/basic (general); 6-10: partial/full (specific points, level of detail, quality of\n   explanation/ link to statement)\n\n     •   Indicative Material: Discussion of how man’s character or candidate’s opinion of\n         character relates to what they do as a leader/ person with power.",
+      "foreignGuidanceSource": {
+        "question": "Q11(a)",
+        "schemePage": 10
+      },
+      "requiredTreatment": "The scheme gives this statement discussion 10 marks, banded, with indicative material. Existing rows 2–4 and the twenty-mark note belong to Q11(a), not Q10(a). Retain the five printed character options, the statement and the correct indicative material. Render the printed band as scoring guidance; the indicative prose is not a checklist.",
+      "paperAndCorrectSchemeImageChecks": [
+        {
+          "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2024-ol/boundary-pages/paper-14.png",
+          "sha256": "e28ef12d8d1b888b684430661ca6cb629a620ae387f6ad358ffb8b58ec2bcb17"
+        },
+        {
+          "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2024-ol/boundary-pages/scheme-09.png",
+          "sha256": "58c7bd1f0b8f07637648acf69065d14220c7cb1a886451097769a2bffd224307"
+        }
+      ],
+      "sourceFiles": [
+        {
+          "role": "illustrations",
+          "path": "paper-trail-corpus/exampapers/2024/LC008GLP0004BV.pdf",
+          "sha256": "4e637e588acf4e45f7a6116722492b5dc09265fedd76f59104bba37b2c8622ab",
+          "pdfPages": 8,
+          "officialFileid": "LC008GLP0004BV.pdf",
+          "renderDpi": 108,
+          "renders": "tmp/pdfs/classical-2024-ol"
+        },
+        {
+          "role": "paper",
+          "path": "paper-trail-corpus/exampapers/2024/LC008GLP000EV.pdf",
+          "sha256": "2f107d01a679d65f490b3fccf5102b7a58c397e3d85b2109547eca758cb2ff5d",
+          "pdfPages": 28,
+          "officialFileid": "LC008GLP000EV.pdf",
+          "renderDpi": 108,
+          "renders": "tmp/pdfs/classical-2024-ol"
+        },
+        {
+          "role": "scheme",
+          "path": "paper-trail-corpus/markingschemes/2024/LC008GLP000EV.pdf",
+          "sha256": "a09c6e182edea60b747a21f496d54889bc221b15ef17052482e1b5bf236d8e7d",
+          "pdfPages": 14,
+          "officialFileid": "LC008GLP000EV.pdf",
+          "renderDpi": 108,
+          "renders": "tmp/pdfs/classical-2024-ol"
+        }
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q10a",
+      "sitting": "2025-ol",
+      "before": {
+        "id": "clas-2025-ol-q10a",
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2025,
+        "section": "A",
+        "topicId": "classical-studies-1-2",
+        "conceptId": "character-who-speaking-chosen",
+        "questionRef": "2025 OL Q10(a)",
+        "questionText": "Give the name of the character who is speaking in your chosen extract.",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 20,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "Medea or Philoctetes",
+            "marks": null
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "for any valid lines",
+            "marks": null
+          }
+        ],
+        "notes": "The scheme prints '20 marks: 5 marks for any valid lines' for this ask. Partial credit: + 15 marks for explanation, banded • based on level of understanding 15: partial/full 10: basic/incomplete 5: very basic.",
+        "stem": "Extract A is from Euripides’ Medea. Extract B is from Sophocles’ Philoctetes. Answer the questions about either Extract A or Extract B. Tick the box to indicate which extract you have chosen. Extract A: Euripides’ Medea This blow that has fallen on me was not to be expected. It has crushed my heart. Life has no pleasure left, dear friends. I want to die. Jason was my whole life; he knows that well. Now he has proved himself the most contemptible of men. Extract B: Sophocles’ Philoctetes Do not be frightened and shrink Away because of my wild appearance. No, Pity a miserable wretch – alone, aba",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The printed passage",
+          "pages": [
+            12
+          ],
+          "attribution": "SEC Classical Studies 2025 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+        }
+      },
+      "paperPage": 12,
+      "schemePage": 11,
+      "sourceSupportedTaskMarks": 4,
+      "sourceExcerpt": "(a) 4 marks: Medea or Philoctetes.",
+      "foreignGuidanceSource": {
+        "question": "Q11(a)",
+        "schemePage": 12
+      },
+      "requiredTreatment": "The scheme gives the character identification four marks with Medea or Philoctetes as alternatives. Existing row 2 and its twenty-mark note belong to Q11(a). Retain both complete extracts and the printed choose-one direction. The two alternative identities cannot be added together.",
+      "paperAndCorrectSchemeImageChecks": [
+        {
+          "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2025-ol/boundary-pages/paper-12.png",
+          "sha256": "a5254971bb0bf333611a059a0a77e9fdfaa7fd56be85401801bd13b6e8ebe7da"
+        },
+        {
+          "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2025-ol/boundary-pages/scheme-11.png",
+          "sha256": "80721d47e25819c9b6426ab41506d7d62f9dd6ffd2b10393fade854321ee1e01"
+        }
+      ],
+      "sourceFiles": [
+        {
+          "role": "paper",
+          "path": "paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+          "sha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+          "pdfPages": 28,
+          "officialFileid": "LC008GLP000EV.pdf",
+          "renderDpi": 108,
+          "renders": "tmp/pdfs/classical-2025-ol"
+        },
+        {
+          "role": "illustrations",
+          "path": "paper-trail-corpus/exampapers/2025/LC008GLP004BV.pdf",
+          "sha256": "ae187a2ab46c9dc44364dca42f596e62699f60ce5fac3a2f8f2cb76e82ac2306",
+          "pdfPages": 8,
+          "officialFileid": "LC008GLP004BV.pdf",
+          "renderDpi": 108,
+          "renders": "tmp/pdfs/classical-2025-ol"
+        },
+        {
+          "role": "scheme",
+          "path": "paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf",
+          "sha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+          "pdfPages": 16,
+          "officialFileid": "LC008GLP000EV.pdf",
+          "renderDpi": 108,
+          "renders": "tmp/pdfs/classical-2025-ol"
+        }
+      ]
+    }
+  ]
+}

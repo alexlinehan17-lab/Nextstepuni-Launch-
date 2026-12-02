@@ -1,0 +1,2807 @@
+{
+  "sourceReviewBase": "f763c7dc5282d400086516ef0827f991c1e171c8",
+  "applicationBase": "cd09d2ef4d7e42557aaf396ae381ad9d1b4c7c7d",
+  "reviewedAt": "2026-11-30T23:20:03.834368+00:00",
+  "method": "Manual inspection of 26 complete retained/rendered source pages by the resumed authoring lane. This review had access to previous ledgers, so it is not a blind independent review.",
+  "scope": "All fifteen remaining 2021 multi-task references. This completes the focused source recheck, not independent review or card creation.",
+  "records": [
+    {
+      "id": "clas-2021-hl-t10ia",
+      "sitting": "2021-hl",
+      "before": {
+        "id": "clas-2021-hl-t10ia",
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2021,
+        "section": "Topic 10(i)",
+        "topicId": "classical-studies-legacy-10",
+        "conceptId": "features-shown",
+        "questionRef": "2021 HL Topic 10(i) Q(a)",
+        "questionText": "Identify the features shown at aa, d, e, j and k.",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 10,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "aa, decumanus or main gates",
+            "marks": null
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "d, forum",
+            "marks": null
+          },
+          {
+            "id": "r-3",
+            "kind": "point",
+            "verbatim": "e, town hall/basilica",
+            "marks": null
+          },
+          {
+            "id": "r-4",
+            "kind": "point",
+            "verbatim": "j, theatre",
+            "marks": null
+          },
+          {
+            "id": "r-5",
+            "kind": "point",
+            "verbatim": "k, baths",
+            "marks": null
+          }
+        ],
+        "notes": "The scheme prints '(5 x 2 marks.) (10 marks)' for this ask.",
+        "stem": "Photograph E on Paper X shows the plan of Roman Timgad.",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph E",
+          "title": "Paper X — the printed images",
+          "pages": [
+            5
+          ],
+          "sourceLabel": "Picture/Illustration",
+          "attribution": "SEC Classical Studies 2021 Higher Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+        }
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2021-hl:T10 Q(i)(a-aa)",
+          "sitting": "2021-hl",
+          "address": "T10 Q(i)(a-aa)",
+          "key": [
+            "2021-hl",
+            "T10(i)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 8,
+          "schemePage": 32,
+          "marks": 2,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2021-hl-t10ia"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2021-hl:T10 Q(i)(a-d)",
+          "sitting": "2021-hl",
+          "address": "T10 Q(i)(a-d)",
+          "key": [
+            "2021-hl",
+            "T10(i)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 8,
+          "schemePage": 32,
+          "marks": 2,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2021-hl-t10ia"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2021-hl:T10 Q(i)(a-e)",
+          "sitting": "2021-hl",
+          "address": "T10 Q(i)(a-e)",
+          "key": [
+            "2021-hl",
+            "T10(i)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 8,
+          "schemePage": 32,
+          "marks": 2,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2021-hl-t10ia"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2021-hl:T10 Q(i)(a-j)",
+          "sitting": "2021-hl",
+          "address": "T10 Q(i)(a-j)",
+          "key": [
+            "2021-hl",
+            "T10(i)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 8,
+          "schemePage": 32,
+          "marks": 2,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2021-hl-t10ia"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2021-hl:T10 Q(i)(a-k)",
+          "sitting": "2021-hl",
+          "address": "T10 Q(i)(a-k)",
+          "key": [
+            "2021-hl",
+            "T10(i)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 8,
+          "schemePage": 32,
+          "marks": 2,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2021-hl-t10ia"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "retain-diagram",
+        "unitCount": 1,
+        "parts": [
+          {
+            "focus": "aa",
+            "marks": 2
+          },
+          {
+            "focus": "d",
+            "marks": 2
+          },
+          {
+            "focus": "e",
+            "marks": 2
+          },
+          {
+            "focus": "j",
+            "marks": 2
+          },
+          {
+            "focus": "k",
+            "marks": 2
+          }
+        ],
+        "aggregateMarks": 10,
+        "printedAllocation": "(5 x 2 marks.) (10 marks)",
+        "reason": "One plan-identification task with five asked label keys; keep a single diagram and the complete original Timgad plan.",
+        "retainExistingIdFor": "whole existing response pending reviewed implementation",
+        "preserveConceptId": "features-shown",
+        "notes": [
+          "The scheme gives aa: decumanus or main gates; d: forum; e: town hall/basilica; j: theatre; k: baths. Preserve the alternatives exactly.",
+          "The two a endpoints form one aa answer. Repeated k callouts mark baths but do not earn repeated two-mark credit.",
+          "Other visible labels include b, c, f, h, i, l, m, n and o. A complete label key must distinguish asked and unasked labels without inventing their answers or adding marks. Official R4 verification and the shared unasked-label treatment remain open.",
+          "Do not replace the source figure with five isolated cropped details or count its scale and north arrow as additional questions."
+        ],
+        "scoreImplementationStatus": "Source review only. Complete model guidance and printed scoring survive; no unprinted partial-credit ladder, named allocation or point-ranking rule is inferred."
+      },
+      "paperPages": [
+        8
+      ],
+      "schemePages": [
+        32
+      ],
+      "illustrationPages": [
+        5
+      ],
+      "paperAndSchemeAggregateMarks": 10,
+      "status": "Source recheck in the resumed authoring lane; not a blind independent review. No card changes applied.",
+      "paperText": [
+        {
+          "pdfPage": 8,
+          "text": " Topic 10.  Roman Art and Architecture.\n\n\n  (i)   Photograph E on Paper X shows the plan of Roman Timgad.\n        (a)   Identify the features shown at aa, d, e, j and k.                                       (10)\n\n\n       (b)  Where is Timgad located and why did the Emperor Trajan locate it there?             (15)\n\n\n        (c)  What does the plan tell us about the lifestyle of the inhabitants of Timgad?           (25)\n\n\n\n (ii)   Photograph F and Photograph G on Paper X show two Roman amphitheatres.\n        (a)   Identify the two amphitheatres shown.                                               (10)\n\n\n       (b)  Compare the architecture of the two amphitheatres. In your answer, refer to the\n             exterior and interior of both amphitheatres.                                          (25)\n\n\n        (c)  What do these structures tell us about Roman life?                                   (15)\n\n\n\n\n(iii)   Photograph H on Paper X shows a mosaic from Rome and Photograph I on Paper X shows\n      a painting from Pompeii.\n        (a)   Discuss the view that these two works of art show how the Romans found beauty in\n           everyday things.                                                                      (25)\n\n       (b)  What other types of scene did the Romans like to show in their houses?\n             In your answer, refer to the prescribed works on the course.                          (15)\n\n\n        (c)   Of the Roman mosaics and paintings on your course, which is your favourite piece?\n           Give reasons for your answer.                                                        (10)\n\n\n\n(iv)   Photograph J and Photograph K on Paper X show panels from the Arch of Titus in Rome.\n        (a)  What event is being commemorated in these relief sculptures?                       (10)\n\n       (b)   Explain the term “relief sculpture”.                                                   (10)\n\n\n        (c)  Compare these two relief sculptures under the following headings: composition;\n            perspective; subject matter.                                                          (30)\n________________________________________\n\n\n\n\n\nLeaving Certificate Examination 2021                    8\nClassical Studies – Higher Level"
+        }
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 32,
+          "text": "unbending superiority. He lived a sober life but was a bit of a prig and made no secret of his\ndisapproval of the less strict behaviour of others which alienated people easily. He believed\nthat he was superior to most other people and was extremely critical. He was not capable of\ncompromise.\n\nEngagement, 20; Development, 20; Overall evaluation, 10.                    (50 marks)\n\n\n\nTopic 10. Roman Art and Architecture.\n\n(i)\n\n(a)   aa, decumanus or main gates; d, forum; e, town hall/basilica; j, theatre; k, baths.\n\n(5 x 2 marks.)                                                              (10 marks)\n\n(b)   Trajan founded Timgad in North Africa (modern day Algeria) as a colonia for retired\nsoldiers of the third Augustan legion. This was a very useful way to occupy retired soldiers, to\nreward them with a settlement and to help to protect the frontiers of the empire with the\npresence of experienced legionaries.\n\nThree points. (5, 5, 5.)                                                      (15 marks)\n\n(c)    Firstly, the structured nature of the plan shows that this was a very well organised and\nordered place to live.  It clearly shows the influence of the Roman castrum or military camp\nwhich is not surprising. The citizens certainly had defence in mind, but the presence of the\ntriumphal arch shows a love of show. Also, the existence of so many buildings outside the walls\nindicate that life here must have been largely peaceful. The usual civic buildings show a\ntypically Roman town administration, the forum, basilica and civic offices are all here. Graffiti\nshows that the citizens of Timgad liked to play games, hunt and enjoy life. The existence of so\nmany bath buildings is testament to how seriously they took their leisure time. Public toilets\nwere, again, a typical feature of Roman town life. A theatre seating up to 4,000 shows us that\nthey loved their drama. A very elaborate and expensive library building is evidence of an\neducated and sophisticated approach to life in the town. Several large churches outside the\nwalls shows that Christianity was well established here during the later empire.\n\nThree points. (9, 8, 8.)                                                      (25 marks)\n\n(ii)\n\n(a)   The amphitheatre in Photograph F is the one at Pompeii, the amphitheatre in Photograph\nG is the Colosseum in Rome.\n\nTwo correct identifications. (5, 5.)                                           (10 marks)\n\n\n\n                                         30"
+        }
+      ],
+      "illustrationText": [
+        {
+          "pdfPage": 5,
+          "text": "E.\n\n\n\n\n\n                          d\n\n\n\n\n\nLeaving Certificate Examination, 2021              5\nClassical Studies – Higher level"
+        }
+      ],
+      "sourceImages": [
+        "pages/2021-hl-paper-08.png",
+        "pages/2021-hl-scheme-32.png",
+        "pages/2021-hl-illustrations-05.png"
+      ]
+    },
+    {
+      "id": "clas-2021-hl-t10ib",
+      "sitting": "2021-hl",
+      "before": {
+        "id": "clas-2021-hl-t10ib",
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2021,
+        "section": "Topic 10(i)",
+        "topicId": "classical-studies-legacy-10",
+        "conceptId": "where-timgad-located-did-emperor-trajan",
+        "questionRef": "2021 HL Topic 10(i) Q(b)",
+        "questionText": "Where is Timgad located and why did the Emperor Trajan locate it there?",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 15,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "Trajan founded Timgad in North Africa (modern day Algeria) as a colonia for retired soldiers of the third Augustan legion",
+            "marks": null
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "This was a very useful way to occupy retired soldiers, to reward them with a settlement and to help to protect the frontiers of the empire with the presence of experienced legionaries",
+            "marks": null
+          }
+        ],
+        "notes": "The scheme prints 'Three points. (5, 5, 5.) (15 marks)' for this ask.",
+        "stem": "Photograph E on Paper X shows the plan of Roman Timgad.",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph E",
+          "title": "Paper X — the printed images",
+          "pages": [
+            5
+          ],
+          "sourceLabel": "Picture/Illustration",
+          "attribution": "SEC Classical Studies 2021 Higher Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+        }
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2021-hl:T10 Q(i)(b-place)",
+          "sitting": "2021-hl",
+          "address": "T10 Q(i)(b-place)",
+          "key": [
+            "2021-hl",
+            "T10(i)",
+            [
+              "b"
+            ]
+          ],
+          "paperPage": 8,
+          "schemePage": 32,
+          "marks": 5,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2021-hl-t10ib"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2021-hl:T10 Q(i)(b-reason)",
+          "sitting": "2021-hl",
+          "address": "T10 Q(i)(b-reason)",
+          "key": [
+            "2021-hl",
+            "T10(i)",
+            [
+              "b"
+            ]
+          ],
+          "paperPage": 8,
+          "schemePage": 32,
+          "marks": 10,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2021-hl-t10ib"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "allocation-unresolved",
+        "unitCount": null,
+        "parts": [
+          {
+            "focus": "Location",
+            "marks": null
+          },
+          {
+            "focus": "Reasons for the location",
+            "marks": null
+          }
+        ],
+        "aggregateMarks": 15,
+        "printedAllocation": "Three points. (5, 5, 5.) (15 marks)",
+        "reason": "The paper makes two demands, but the scheme prices three points without labelling which points belong to location or reasons. The earlier 5+10 task binding is plausible, not explicitly printed.",
+        "retainExistingIdFor": "whole existing response pending reviewed implementation",
+        "preserveConceptId": "where-timgad-located-did-emperor-trajan",
+        "notes": [
+          "Keep North Africa/modern-day Algeria and all retirement, settlement, reward and frontier-protection guidance.",
+          "Independent review must confirm the proposed location-five/reasons-ten mapping before it becomes a per-card tariff. Do not divide fifteen equally between the two demands.",
+          "The first-reading 5+10 assignment stays frozen as evidence of that reading; it is not silently rewritten or certified by this review."
+        ],
+        "scoreImplementationStatus": "Source review only. Complete model guidance and printed scoring survive; no unprinted partial-credit ladder, named allocation or point-ranking rule is inferred.",
+        "sharedAllocation": {
+          "totalMarks": 15,
+          "allocations": [
+            5,
+            5,
+            5
+          ],
+          "assignmentToNamedAspects": null,
+          "boundaryDecision": null
+        }
+      },
+      "paperPages": [
+        8
+      ],
+      "schemePages": [
+        32
+      ],
+      "illustrationPages": [
+        5
+      ],
+      "paperAndSchemeAggregateMarks": 15,
+      "status": "Source recheck in the resumed authoring lane; not a blind independent review. No card changes applied.",
+      "paperText": [
+        {
+          "pdfPage": 8,
+          "text": " Topic 10.  Roman Art and Architecture.\n\n\n  (i)   Photograph E on Paper X shows the plan of Roman Timgad.\n        (a)   Identify the features shown at aa, d, e, j and k.                                       (10)\n\n\n       (b)  Where is Timgad located and why did the Emperor Trajan locate it there?             (15)\n\n\n        (c)  What does the plan tell us about the lifestyle of the inhabitants of Timgad?           (25)\n\n\n\n (ii)   Photograph F and Photograph G on Paper X show two Roman amphitheatres.\n        (a)   Identify the two amphitheatres shown.                                               (10)\n\n\n       (b)  Compare the architecture of the two amphitheatres. In your answer, refer to the\n             exterior and interior of both amphitheatres.                                          (25)\n\n\n        (c)  What do these structures tell us about Roman life?                                   (15)\n\n\n\n\n(iii)   Photograph H on Paper X shows a mosaic from Rome and Photograph I on Paper X shows\n      a painting from Pompeii.\n        (a)   Discuss the view that these two works of art show how the Romans found beauty in\n           everyday things.                                                                      (25)\n\n       (b)  What other types of scene did the Romans like to show in their houses?\n             In your answer, refer to the prescribed works on the course.                          (15)\n\n\n        (c)   Of the Roman mosaics and paintings on your course, which is your favourite piece?\n           Give reasons for your answer.                                                        (10)\n\n\n\n(iv)   Photograph J and Photograph K on Paper X show panels from the Arch of Titus in Rome.\n        (a)  What event is being commemorated in these relief sculptures?                       (10)\n\n       (b)   Explain the term “relief sculpture”.                                                   (10)\n\n\n        (c)  Compare these two relief sculptures under the following headings: composition;\n            perspective; subject matter.                                                          (30)\n________________________________________\n\n\n\n\n\nLeaving Certificate Examination 2021                    8\nClassical Studies – Higher Level"
+        }
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 32,
+          "text": "unbending superiority. He lived a sober life but was a bit of a prig and made no secret of his\ndisapproval of the less strict behaviour of others which alienated people easily. He believed\nthat he was superior to most other people and was extremely critical. He was not capable of\ncompromise.\n\nEngagement, 20; Development, 20; Overall evaluation, 10.                    (50 marks)\n\n\n\nTopic 10. Roman Art and Architecture.\n\n(i)\n\n(a)   aa, decumanus or main gates; d, forum; e, town hall/basilica; j, theatre; k, baths.\n\n(5 x 2 marks.)                                                              (10 marks)\n\n(b)   Trajan founded Timgad in North Africa (modern day Algeria) as a colonia for retired\nsoldiers of the third Augustan legion. This was a very useful way to occupy retired soldiers, to\nreward them with a settlement and to help to protect the frontiers of the empire with the\npresence of experienced legionaries.\n\nThree points. (5, 5, 5.)                                                      (15 marks)\n\n(c)    Firstly, the structured nature of the plan shows that this was a very well organised and\nordered place to live.  It clearly shows the influence of the Roman castrum or military camp\nwhich is not surprising. The citizens certainly had defence in mind, but the presence of the\ntriumphal arch shows a love of show. Also, the existence of so many buildings outside the walls\nindicate that life here must have been largely peaceful. The usual civic buildings show a\ntypically Roman town administration, the forum, basilica and civic offices are all here. Graffiti\nshows that the citizens of Timgad liked to play games, hunt and enjoy life. The existence of so\nmany bath buildings is testament to how seriously they took their leisure time. Public toilets\nwere, again, a typical feature of Roman town life. A theatre seating up to 4,000 shows us that\nthey loved their drama. A very elaborate and expensive library building is evidence of an\neducated and sophisticated approach to life in the town. Several large churches outside the\nwalls shows that Christianity was well established here during the later empire.\n\nThree points. (9, 8, 8.)                                                      (25 marks)\n\n(ii)\n\n(a)   The amphitheatre in Photograph F is the one at Pompeii, the amphitheatre in Photograph\nG is the Colosseum in Rome.\n\nTwo correct identifications. (5, 5.)                                           (10 marks)\n\n\n\n                                         30"
+        }
+      ],
+      "illustrationText": [
+        {
+          "pdfPage": 5,
+          "text": "E.\n\n\n\n\n\n                          d\n\n\n\n\n\nLeaving Certificate Examination, 2021              5\nClassical Studies – Higher level"
+        }
+      ],
+      "sourceImages": [
+        "pages/2021-hl-paper-08.png",
+        "pages/2021-hl-scheme-32.png",
+        "pages/2021-hl-illustrations-05.png"
+      ]
+    },
+    {
+      "id": "clas-2021-hl-t10iia",
+      "sitting": "2021-hl",
+      "before": {
+        "id": "clas-2021-hl-t10iia",
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2021,
+        "section": "Topic 10(ii)",
+        "topicId": "classical-studies-legacy-10",
+        "conceptId": "amphitheatres-shown",
+        "questionRef": "2021 HL Topic 10(ii) Q(a)",
+        "questionText": "Identify the two amphitheatres shown.",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 10,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "The amphitheatre in Photograph F is the one at Pompeii, the amphitheatre in Photograph G is the Colosseum in Rome",
+            "marks": null
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "Two correct identifications",
+            "marks": null
+          }
+        ],
+        "notes": "The scheme prints 'Two correct identifications. (5, 5.) (10 marks)' for this ask.",
+        "stem": "Photograph F and Photograph G on Paper X show two Roman amphitheatres.",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph F, Photograph G",
+          "title": "Paper X — the printed images",
+          "pages": [
+            6
+          ],
+          "sourceLabel": "Picture/Illustration",
+          "attribution": "SEC Classical Studies 2021 Higher Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+        }
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2021-hl:T10 Q(ii)(a-photograph-f)",
+          "sitting": "2021-hl",
+          "address": "T10 Q(ii)(a-photograph-f)",
+          "key": [
+            "2021-hl",
+            "T10(ii)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 8,
+          "schemePage": 32,
+          "marks": 5,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2021-hl-t10iia"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2021-hl:T10 Q(ii)(a-photograph-g)",
+          "sitting": "2021-hl",
+          "address": "T10 Q(ii)(a-photograph-g)",
+          "key": [
+            "2021-hl",
+            "T10(ii)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 8,
+          "schemePage": 32,
+          "marks": 5,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2021-hl-t10iia"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "propose-split-fixed-demands",
+        "unitCount": 2,
+        "parts": [
+          {
+            "focus": "Photograph F",
+            "marks": 5
+          },
+          {
+            "focus": "Photograph G",
+            "marks": 5
+          }
+        ],
+        "aggregateMarks": 10,
+        "printedAllocation": "Two correct identifications. (5, 5.) (10 marks)",
+        "reason": "Two separately labelled photographs have distinct factual identifications and an equal published allocation for each.",
+        "retainExistingIdFor": "Photograph F",
+        "preserveConceptId": "amphitheatres-shown",
+        "notes": [
+          "Photograph F is the amphitheatre at Pompeii; Photograph G is the Colosseum in Rome. Preserve the image letters and the exact source answer.",
+          "Both required images must remain accessible. The new tasks must not accidentally use the adjacent comparison tariff of twenty-five."
+        ],
+        "scoreImplementationStatus": "Source review only. Complete model guidance and printed scoring survive; no unprinted partial-credit ladder, named allocation or point-ranking rule is inferred."
+      },
+      "paperPages": [
+        8
+      ],
+      "schemePages": [
+        32
+      ],
+      "illustrationPages": [
+        6
+      ],
+      "paperAndSchemeAggregateMarks": 10,
+      "status": "Source recheck in the resumed authoring lane; not a blind independent review. No card changes applied.",
+      "paperText": [
+        {
+          "pdfPage": 8,
+          "text": " Topic 10.  Roman Art and Architecture.\n\n\n  (i)   Photograph E on Paper X shows the plan of Roman Timgad.\n        (a)   Identify the features shown at aa, d, e, j and k.                                       (10)\n\n\n       (b)  Where is Timgad located and why did the Emperor Trajan locate it there?             (15)\n\n\n        (c)  What does the plan tell us about the lifestyle of the inhabitants of Timgad?           (25)\n\n\n\n (ii)   Photograph F and Photograph G on Paper X show two Roman amphitheatres.\n        (a)   Identify the two amphitheatres shown.                                               (10)\n\n\n       (b)  Compare the architecture of the two amphitheatres. In your answer, refer to the\n             exterior and interior of both amphitheatres.                                          (25)\n\n\n        (c)  What do these structures tell us about Roman life?                                   (15)\n\n\n\n\n(iii)   Photograph H on Paper X shows a mosaic from Rome and Photograph I on Paper X shows\n      a painting from Pompeii.\n        (a)   Discuss the view that these two works of art show how the Romans found beauty in\n           everyday things.                                                                      (25)\n\n       (b)  What other types of scene did the Romans like to show in their houses?\n             In your answer, refer to the prescribed works on the course.                          (15)\n\n\n        (c)   Of the Roman mosaics and paintings on your course, which is your favourite piece?\n           Give reasons for your answer.                                                        (10)\n\n\n\n(iv)   Photograph J and Photograph K on Paper X show panels from the Arch of Titus in Rome.\n        (a)  What event is being commemorated in these relief sculptures?                       (10)\n\n       (b)   Explain the term “relief sculpture”.                                                   (10)\n\n\n        (c)  Compare these two relief sculptures under the following headings: composition;\n            perspective; subject matter.                                                          (30)\n________________________________________\n\n\n\n\n\nLeaving Certificate Examination 2021                    8\nClassical Studies – Higher Level"
+        }
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 32,
+          "text": "unbending superiority. He lived a sober life but was a bit of a prig and made no secret of his\ndisapproval of the less strict behaviour of others which alienated people easily. He believed\nthat he was superior to most other people and was extremely critical. He was not capable of\ncompromise.\n\nEngagement, 20; Development, 20; Overall evaluation, 10.                    (50 marks)\n\n\n\nTopic 10. Roman Art and Architecture.\n\n(i)\n\n(a)   aa, decumanus or main gates; d, forum; e, town hall/basilica; j, theatre; k, baths.\n\n(5 x 2 marks.)                                                              (10 marks)\n\n(b)   Trajan founded Timgad in North Africa (modern day Algeria) as a colonia for retired\nsoldiers of the third Augustan legion. This was a very useful way to occupy retired soldiers, to\nreward them with a settlement and to help to protect the frontiers of the empire with the\npresence of experienced legionaries.\n\nThree points. (5, 5, 5.)                                                      (15 marks)\n\n(c)    Firstly, the structured nature of the plan shows that this was a very well organised and\nordered place to live.  It clearly shows the influence of the Roman castrum or military camp\nwhich is not surprising. The citizens certainly had defence in mind, but the presence of the\ntriumphal arch shows a love of show. Also, the existence of so many buildings outside the walls\nindicate that life here must have been largely peaceful. The usual civic buildings show a\ntypically Roman town administration, the forum, basilica and civic offices are all here. Graffiti\nshows that the citizens of Timgad liked to play games, hunt and enjoy life. The existence of so\nmany bath buildings is testament to how seriously they took their leisure time. Public toilets\nwere, again, a typical feature of Roman town life. A theatre seating up to 4,000 shows us that\nthey loved their drama. A very elaborate and expensive library building is evidence of an\neducated and sophisticated approach to life in the town. Several large churches outside the\nwalls shows that Christianity was well established here during the later empire.\n\nThree points. (9, 8, 8.)                                                      (25 marks)\n\n(ii)\n\n(a)   The amphitheatre in Photograph F is the one at Pompeii, the amphitheatre in Photograph\nG is the Colosseum in Rome.\n\nTwo correct identifications. (5, 5.)                                           (10 marks)\n\n\n\n                                         30"
+        }
+      ],
+      "illustrationText": [
+        {
+          "pdfPage": 6,
+          "text": "F.\n\n\n\n\n\nG.\n\n\n\n\n\nLeaving Certificate Examination, 2021              6\nClassical Studies – Higher level"
+        }
+      ],
+      "sourceImages": [
+        "pages/2021-hl-paper-08.png",
+        "pages/2021-hl-scheme-32.png",
+        "pages/2021-hl-illustrations-06.png"
+      ]
+    },
+    {
+      "id": "clas-2021-hl-t10iiia",
+      "sitting": "2021-hl",
+      "before": {
+        "id": "clas-2021-hl-t10iiia",
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2021,
+        "section": "Topic 10(iii)",
+        "topicId": "classical-studies-legacy-10",
+        "conceptId": "view-these-works-art-show-romans",
+        "questionRef": "2021 HL Topic 10(iii) Q(a)",
+        "questionText": "Discuss the view that these two works of art show how the Romans found beauty in everyday things.",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 25,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "The first photograph shows a floor mosaic from a triclinium on the Aventine hill, known as “The Unswept Room”",
+            "marks": null
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "It is possibly by the mosaicist Sosus",
+            "marks": null
+          },
+          {
+            "id": "r-3",
+            "kind": "point",
+            "verbatim": "The other photograph shows a still life painting from the House of Julia Felix in Pompeii",
+            "marks": null
+          },
+          {
+            "id": "r-4",
+            "kind": "point",
+            "verbatim": "The mosaic is so mundane that it is almost ridiculous",
+            "marks": null
+          },
+          {
+            "id": "r-5",
+            "kind": "point",
+            "verbatim": "It shows an unswept floor after a big dinner",
+            "marks": null
+          },
+          {
+            "id": "r-6",
+            "kind": "point",
+            "verbatim": "It is extraordinary to see the skilled artistry which has been used to show such everyday items as a nutshell, a chicken claw and cherry stones",
+            "marks": null
+          },
+          {
+            "id": "r-7",
+            "kind": "point",
+            "verbatim": "It tells us that even debris could be lovingly shown as art in the Roman world",
+            "marks": null
+          },
+          {
+            "id": "r-8",
+            "kind": "point",
+            "verbatim": "Even the shadows of the rubbish are beautifully rendered, as well as a little mouse feasting on the waste",
+            "marks": null
+          },
+          {
+            "id": "r-9",
+            "kind": "point",
+            "verbatim": "The subject matter could not be further from the heroic",
+            "marks": null
+          },
+          {
+            "id": "r-10",
+            "kind": "point",
+            "verbatim": "The other photograph shows a painting of a glass fruit bowl, an amphora and a pot",
+            "marks": null
+          },
+          {
+            "id": "r-11",
+            "kind": "point",
+            "verbatim": "Again, these are not majestic items, or in any way grand",
+            "marks": null
+          },
+          {
+            "id": "r-12",
+            "kind": "point",
+            "verbatim": "They are ordinary, everyday household things, a glass bowl full of fruit spilling out over the top and an amphora leaning against another pot",
+            "marks": null
+          },
+          {
+            "id": "r-13",
+            "kind": "point",
+            "verbatim": "Even the casual strewn fruit shows that it is a simple, spontaneous scene, not a formal painting",
+            "marks": null
+          },
+          {
+            "id": "r-14",
+            "kind": "point",
+            "verbatim": "The beautiful colours of the apples and grapes and the delicate effect of the glass raise this routine image to one of great beauty",
+            "marks": null
+          }
+        ],
+        "notes": "The scheme prints 'Two developed points. (13, 12.) (25 marks)' for this ask.",
+        "stem": "Photograph H on Paper X shows a mosaic from Rome and Photograph I on Paper X shows a painting from Pompeii.",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph H, Photograph I",
+          "title": "Paper X — the printed images",
+          "pages": [
+            7
+          ],
+          "sourceLabel": "Picture/Illustration",
+          "attribution": "SEC Classical Studies 2021 Higher Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+        }
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2021-hl:T10 Q(iii)(a-photograph-h)",
+          "sitting": "2021-hl",
+          "address": "T10 Q(iii)(a-photograph-h)",
+          "key": [
+            "2021-hl",
+            "T10(iii)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 8,
+          "schemePage": 33,
+          "marks": null,
+          "sharedMarkingGroup": "T10 Q(iii)(a)",
+          "candidateCardIds": [
+            "clas-2021-hl-t10iiia"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2021-hl:T10 Q(iii)(a-photograph-i)",
+          "sitting": "2021-hl",
+          "address": "T10 Q(iii)(a-photograph-i)",
+          "key": [
+            "2021-hl",
+            "T10(iii)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 8,
+          "schemePage": 33,
+          "marks": null,
+          "sharedMarkingGroup": "T10 Q(iii)(a)",
+          "candidateCardIds": [
+            "clas-2021-hl-t10iiia"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "retain-open-response",
+        "unitCount": 1,
+        "parts": [
+          {
+            "focus": "Discussion of both works",
+            "marks": 25
+          }
+        ],
+        "aggregateMarks": 25,
+        "printedAllocation": "Two developed points. (13, 12.) (25 marks)",
+        "reason": "This is one discussion of a proposition about two works, not two separately labelled factual questions. Retain the whole discussion and both images.",
+        "retainExistingIdFor": "whole existing response pending reviewed implementation",
+        "preserveConceptId": "view-these-works-art-show-romans",
+        "notes": [
+          "Both the Unswept Room mosaic and Pompeii still life are required. The source does not label thirteen for one work and twelve for the other.",
+          "Keep the two developed-point components visible in the scoring requirements, without assigning the larger value by image, answer order or answer quality.",
+          "The model examples illustrate the discussion; individual nuts, fruit or household objects are not separately priced answers."
+        ],
+        "scoreImplementationStatus": "Source review only. Complete model guidance and printed scoring survive; no unprinted partial-credit ladder, named allocation or point-ranking rule is inferred.",
+        "sharedAllocation": {
+          "totalMarks": 25,
+          "allocations": [
+            13,
+            12
+          ],
+          "assignmentToNamedAspects": null,
+          "boundaryDecision": "propose one complete discussion; scoring assignment still needs independent review"
+        },
+        "requiredAspects": [
+          "Photograph H",
+          "Photograph I"
+        ]
+      },
+      "paperPages": [
+        8
+      ],
+      "schemePages": [
+        33
+      ],
+      "illustrationPages": [
+        7
+      ],
+      "paperAndSchemeAggregateMarks": 25,
+      "status": "Source recheck in the resumed authoring lane; not a blind independent review. No card changes applied.",
+      "paperText": [
+        {
+          "pdfPage": 8,
+          "text": " Topic 10.  Roman Art and Architecture.\n\n\n  (i)   Photograph E on Paper X shows the plan of Roman Timgad.\n        (a)   Identify the features shown at aa, d, e, j and k.                                       (10)\n\n\n       (b)  Where is Timgad located and why did the Emperor Trajan locate it there?             (15)\n\n\n        (c)  What does the plan tell us about the lifestyle of the inhabitants of Timgad?           (25)\n\n\n\n (ii)   Photograph F and Photograph G on Paper X show two Roman amphitheatres.\n        (a)   Identify the two amphitheatres shown.                                               (10)\n\n\n       (b)  Compare the architecture of the two amphitheatres. In your answer, refer to the\n             exterior and interior of both amphitheatres.                                          (25)\n\n\n        (c)  What do these structures tell us about Roman life?                                   (15)\n\n\n\n\n(iii)   Photograph H on Paper X shows a mosaic from Rome and Photograph I on Paper X shows\n      a painting from Pompeii.\n        (a)   Discuss the view that these two works of art show how the Romans found beauty in\n           everyday things.                                                                      (25)\n\n       (b)  What other types of scene did the Romans like to show in their houses?\n             In your answer, refer to the prescribed works on the course.                          (15)\n\n\n        (c)   Of the Roman mosaics and paintings on your course, which is your favourite piece?\n           Give reasons for your answer.                                                        (10)\n\n\n\n(iv)   Photograph J and Photograph K on Paper X show panels from the Arch of Titus in Rome.\n        (a)  What event is being commemorated in these relief sculptures?                       (10)\n\n       (b)   Explain the term “relief sculpture”.                                                   (10)\n\n\n        (c)  Compare these two relief sculptures under the following headings: composition;\n            perspective; subject matter.                                                          (30)\n________________________________________\n\n\n\n\n\nLeaving Certificate Examination 2021                    8\nClassical Studies – Higher Level"
+        }
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 33,
+          "text": "(b)  The Pompeiian amphitheatre is the earliest example of a stone amphitheatre, and it is\nvery simple.  It is open and flat compared to the Colosseum. The sloping of the cavea or seating\narea is very gradual and shallow.  It had a peculiar entranceway which meant that all spectators\nessentially entered up a double set of steps, through a bottleneck at the top and then walked\ndown to their seats.  It had a capacity of about 14,000 and is very plain in style. The colosseum\nor Flavian Amphitheatre held 45-50,000 spectators and was a very elaborate structure built on\na series of ascending vaults. Its exterior had three tiers of arches and columns (Doric on the\nground floor, Ionic on the first floor and Corinthian on the third floor), on top of this was a level\nwith pilasters topped with poles for the huge awning.  It had entrances through most of the\narches on the ground floor for ease of movement of large numbers of people and it had an\nelaborate system of underground tunnels and cages for the animals below the arena. It was a\nmuch grander structure in terms of scale, complexity and decoration than the one at Pompeii.\n\nThree points of comparison. (9, 8, 8.)                                        (25 marks)\n\n(c)   The information about the function of these buildings is among the most fascinating in\ntelling us about Roman life. The events which took place here included animal shows; beast\nhunts; gladiatorial combats; trials and punishments of criminals and very occasionally naval\nbattles. The fact that such a sophisticated and educated society regarded the slaughter of\nbeasts and of humans as entertainment is an endless source of interest and astonishment to\nmodern students. As well as this, the evidence of such an impressive scale of engineering and\nconstruction tells us a great deal about the Romans. Even the degree of organisation required\nto administer the events in these arenas is amazing. The segregated seating in the cavea is\nevidence of the class structure in ancient Roman society.\n\nTwo points. (8, 7.)                                                          (15 marks)\n\n(iii)\n\n(a)   The first photograph shows a floor mosaic from a triclinium on the Aventine hill, known as\n“The Unswept Room”.  It is possibly by the mosaicist Sosus. The other photograph shows a still\nlife painting from the House of Julia Felix in Pompeii. The mosaic is so mundane that it is almost\nridiculous.  It shows an unswept floor after a big dinner.  It is extraordinary to see the skilled\nartistry which has been used to show such everyday items as a nutshell, a chicken claw and\ncherry stones.  It tells us that even debris could be lovingly shown as art in the Roman world.\nEven the shadows of the rubbish are beautifully rendered, as well as a little mouse feasting on\nthe waste. The subject matter could not be further from the heroic. The other photograph\nshows a painting of a glass fruit bowl, an amphora and a pot. Again, these are not majestic\nitems, or in any way grand. They are ordinary, everyday household things, a glass bowl full of\nfruit spilling out over the top and an amphora leaning against another pot. Even the casual\nstrewn fruit shows that it is a simple, spontaneous scene, not a formal painting. The beautiful\ncolours of the apples and grapes and the delicate effect of the glass raise this routine image to\none of great beauty.\n\nTwo developed points. (13, 12.)                                             (25 marks)\n\n\n                                         31"
+        }
+      ],
+      "illustrationText": [
+        {
+          "pdfPage": 7,
+          "text": "H.\n\n\n\n\n\nI.\n\n\n\n\n\nLeaving Certificate Examination, 2021              7\nClassical Studies – Higher level"
+        }
+      ],
+      "sourceImages": [
+        "pages/2021-hl-paper-08.png",
+        "pages/2021-hl-scheme-33.png",
+        "pages/2021-hl-illustrations-07.png"
+      ]
+    },
+    {
+      "id": "clas-2021-hl-t10ivc",
+      "sitting": "2021-hl",
+      "before": {
+        "id": "clas-2021-hl-t10ivc",
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2021,
+        "section": "Topic 10(iv)",
+        "topicId": "classical-studies-legacy-10",
+        "conceptId": "these-relief-sculptures-under-headings-composition",
+        "questionRef": "2021 HL Topic 10(iv) Q(c)",
+        "questionText": "Compare these two relief sculptures under the following headings: composition; perspective; subject matter.",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 30,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "In terms of composition, the panel in Photograph J is a more interesting and varied composition The figures are in a wide variety of poses and facing in different directions",
+            "marks": null
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "There is a sense of movement and the drapery swirls There are several strong angles above the figures leading the eye around the composition",
+            "marks": null
+          },
+          {
+            "id": "r-3",
+            "kind": "point",
+            "verbatim": "The triumphal processions is shown in a slight curve, swinging around through the arch The composition in the other panel is, in contrast, very static and domination by vertical and horizontal lines",
+            "marks": null
+          },
+          {
+            "id": "r-4",
+            "kind": "point",
+            "verbatim": "The horses are in a rather monotonous row and the figures are all frontal, along the same line, dominated by the figure of the emperor It is a repetitive composition",
+            "marks": null
+          },
+          {
+            "id": "r-5",
+            "kind": "point",
+            "verbatim": "Again, in terms of perspective, the first panel is superior in rendering a sense of 3D or depth Because of the variety of both high and shallow relief, there is a sense of figures receding into the background, while others with their drapery deeply carved are out in the front",
+            "marks": null
+          },
+          {
+            "id": "r-6",
+            "kind": "point",
+            "verbatim": "The 3D effect is emphasised by the standards and the angle of the triumphal arch The perspective of the other panel is very flat indeed",
+            "marks": null
+          },
+          {
+            "id": "r-7",
+            "kind": "point",
+            "verbatim": "There is an attempt to show depth with the horses receding at an angle, but the figures are in a neat row and way below the dominant figure of the emperor The horses are not at the right angle to the chariot in order to draw it",
+            "marks": null
+          },
+          {
+            "id": "r-8",
+            "kind": "point",
+            "verbatim": "It seems that the sculptor is showing the scene from the front and the side simultaneously which does not fully work In terms of subject matter, the first panel is dominated by the menorah, or Jewish candlestick, which immediately sets the time and place of the moving procession underneath",
+            "marks": null
+          },
+          {
+            "id": "r-9",
+            "kind": "point",
+            "verbatim": "The fact that it is heading through a triumphal arch completes the story The subject matter of the second panel is all about the greatness of the emperor, here his dominant figure is crowned by a, (not quite as tall), figure of Victory",
+            "marks": null
+          },
+          {
+            "id": "r-10",
+            "kind": "point",
+            "verbatim": "The greatness of the Emperor Titus is the story here",
+            "marks": null
+          }
+        ],
+        "notes": "The scheme prints 'Three points of comparison. (10, 10, 10.) (30 marks)' for this ask.",
+        "stem": "Photograph J and Photograph K on Paper X show panels from the Arch of Titus in Rome.",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph J, Photograph K",
+          "title": "Paper X — the printed images",
+          "pages": [
+            8
+          ],
+          "sourceLabel": "Picture/Illustration",
+          "attribution": "SEC Classical Studies 2021 Higher Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+        }
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2021-hl:T10 Q(iv)(c-composition)",
+          "sitting": "2021-hl",
+          "address": "T10 Q(iv)(c-composition)",
+          "key": [
+            "2021-hl",
+            "T10(iv)",
+            [
+              "c"
+            ]
+          ],
+          "paperPage": 8,
+          "schemePage": 34,
+          "marks": 10,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2021-hl-t10ivc"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2021-hl:T10 Q(iv)(c-perspective)",
+          "sitting": "2021-hl",
+          "address": "T10 Q(iv)(c-perspective)",
+          "key": [
+            "2021-hl",
+            "T10(iv)",
+            [
+              "c"
+            ]
+          ],
+          "paperPage": 8,
+          "schemePage": 34,
+          "marks": 10,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2021-hl-t10ivc"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2021-hl:T10 Q(iv)(c-subject-matter)",
+          "sitting": "2021-hl",
+          "address": "T10 Q(iv)(c-subject-matter)",
+          "key": [
+            "2021-hl",
+            "T10(iv)",
+            [
+              "c"
+            ]
+          ],
+          "paperPage": 8,
+          "schemePage": 34,
+          "marks": 10,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2021-hl-t10ivc"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "retain-open-response",
+        "unitCount": 1,
+        "parts": [
+          {
+            "focus": "Comparison under all three headings",
+            "marks": 30
+          }
+        ],
+        "aggregateMarks": 30,
+        "printedAllocation": "Three points of comparison. (10, 10, 10.) (30 marks)",
+        "reason": "The task is a comparison under required headings. Apply the repository rule against fanning required headings into separate cards; retain the complete comparison with three scoring components.",
+        "retainExistingIdFor": "whole existing response pending reviewed implementation",
+        "preserveConceptId": "these-relief-sculptures-under-headings-composition",
+        "notes": [
+          "Keep composition, perspective and subject matter compulsory, with both panels J and K available for each comparison.",
+          "The model and the marking line continue onto PDF page 35. A page-34-only extraction loses the ending and the tariff.",
+          "The first reading counted three candidate heading tasks. It stays frozen; this proposed grouping needs independent review, including consistency with earlier proposed visual-feature splits.",
+          "The equal ten-mark components do not give ten marks to each model sentence or thirty per panel."
+        ],
+        "scoreImplementationStatus": "Source review only. Complete model guidance and printed scoring survive; no unprinted partial-credit ladder, named allocation or point-ranking rule is inferred.",
+        "requiredAspects": [
+          "composition",
+          "perspective",
+          "subject matter"
+        ]
+      },
+      "paperPages": [
+        8
+      ],
+      "schemePages": [
+        34,
+        35
+      ],
+      "illustrationPages": [
+        8
+      ],
+      "paperAndSchemeAggregateMarks": 30,
+      "status": "Source recheck in the resumed authoring lane; not a blind independent review. No card changes applied.",
+      "paperText": [
+        {
+          "pdfPage": 8,
+          "text": " Topic 10.  Roman Art and Architecture.\n\n\n  (i)   Photograph E on Paper X shows the plan of Roman Timgad.\n        (a)   Identify the features shown at aa, d, e, j and k.                                       (10)\n\n\n       (b)  Where is Timgad located and why did the Emperor Trajan locate it there?             (15)\n\n\n        (c)  What does the plan tell us about the lifestyle of the inhabitants of Timgad?           (25)\n\n\n\n (ii)   Photograph F and Photograph G on Paper X show two Roman amphitheatres.\n        (a)   Identify the two amphitheatres shown.                                               (10)\n\n\n       (b)  Compare the architecture of the two amphitheatres. In your answer, refer to the\n             exterior and interior of both amphitheatres.                                          (25)\n\n\n        (c)  What do these structures tell us about Roman life?                                   (15)\n\n\n\n\n(iii)   Photograph H on Paper X shows a mosaic from Rome and Photograph I on Paper X shows\n      a painting from Pompeii.\n        (a)   Discuss the view that these two works of art show how the Romans found beauty in\n           everyday things.                                                                      (25)\n\n       (b)  What other types of scene did the Romans like to show in their houses?\n             In your answer, refer to the prescribed works on the course.                          (15)\n\n\n        (c)   Of the Roman mosaics and paintings on your course, which is your favourite piece?\n           Give reasons for your answer.                                                        (10)\n\n\n\n(iv)   Photograph J and Photograph K on Paper X show panels from the Arch of Titus in Rome.\n        (a)  What event is being commemorated in these relief sculptures?                       (10)\n\n       (b)   Explain the term “relief sculpture”.                                                   (10)\n\n\n        (c)  Compare these two relief sculptures under the following headings: composition;\n            perspective; subject matter.                                                          (30)\n________________________________________\n\n\n\n\n\nLeaving Certificate Examination 2021                    8\nClassical Studies – Higher Level"
+        }
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 34,
+          "text": "(b)   Candidates might choose the first style - painting walls to look like marble blocks, second\nstyle – illusions of fanciful architecture and landscapes, third style – very sophisticated, dainty\npatterns with small landscaped panels or fourth style - theatrical scenes and elaborate\ndecoration. Also acceptable would be the choice of a particular theme depicted in Roman\npainting (gardens, mythological scenes, scenes from the amphitheatre or landscape vistas).\nCandidates should be able to describe at least one example of the type they choose.\n\nThree points. (5, 5, 5.)                                                      (15 marks)\n\n(c)   Obviously, this is a very subjective question. Candidates should show a personal\nengagement and familiarity with their chosen piece.\n\nTwo reasons. (5, 5.)                                                         (10 marks)\n\n(iv)\n\n(a)   The event commemorated here is the triumph of the emperor Titus after his conquest of\nJudaea in 71 AD.\n\nOne point. (10.)                                                            (10 marks)\n\n(b)   Relief sculpture is sculpture which is raised from its background, but still attached to it. In\nother words, it is not free-standing.\n\nOne point of explanation. (10.)                                              (10 marks)\n\n(c)   In terms of composition, the panel in Photograph J is a more interesting and varied\ncomposition. The figures are in a wide variety of poses and facing in different directions. There\nis a sense of movement and the drapery swirls. There are several strong angles above the\nfigures leading the eye around the composition. The triumphal processions is shown in a slight\ncurve, swinging around through the arch. The composition in the other panel is, in contrast,\nvery static and domination by vertical and horizontal lines. The horses are in a rather\nmonotonous row and the figures are all frontal, along the same line, dominated by the figure of\nthe emperor.  It is a repetitive composition. Again, in terms of perspective, the first panel is\nsuperior in rendering a sense of 3D or depth. Because of the variety of both high and shallow\nrelief, there is a sense of figures receding into the background, while others with their drapery\ndeeply carved are out in the front. The 3D effect is emphasised by the standards and the angle\nof the triumphal arch. The perspective of the other panel is very flat indeed. There is an\nattempt to show depth with the horses receding at an angle, but the figures are in a neat row\nand way below the dominant figure of the emperor. The horses are not at the right angle to\nthe chariot in order to draw it.  It seems that the sculptor is showing the scene from the front\nand the side simultaneously which does not fully work. In terms of subject matter, the first\npanel is dominated by the menorah, or Jewish candlestick, which immediately sets the time and\nplace of the moving procession underneath. The fact that it is heading through a triumphal\narch completes the story. The subject matter of the second panel is all about the greatness of\n\n\n\n                                         32"
+        },
+        {
+          "pdfPage": 35,
+          "text": "the emperor, here his dominant figure is crowned by a, (not quite as tall), figure of Victory. The\ngreatness of the Emperor Titus is the story here.\n\nThree points of comparison. (10, 10, 10.)                                     (30 marks)\n\n\n\n\n\n                                         33"
+        }
+      ],
+      "illustrationText": [
+        {
+          "pdfPage": 8,
+          "text": "J.\n\n\n\n\n\nK.\n\n\n\n\n\nPhotographs A, B, C and D are taken from, A Handbook of Greek Art, G. Richter, Phaidon Press. Photographs E, F, G, H,\nI, J and K are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson.\n\n\n\n\nLeaving Certificate Examination, 2021              8\nClassical Studies – Higher level"
+        }
+      ],
+      "sourceImages": [
+        "pages/2021-hl-paper-08.png",
+        "pages/2021-hl-scheme-34.png",
+        "pages/2021-hl-scheme-35.png",
+        "pages/2021-hl-illustrations-08.png"
+      ]
+    },
+    {
+      "id": "clas-2021-hl-t5iiic",
+      "sitting": "2021-hl",
+      "before": {
+        "id": "clas-2021-hl-t5iiic",
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2021,
+        "section": "Topic 5(iii)",
+        "topicId": "classical-studies-legacy-5",
+        "conceptId": "opinion-behaviour-oedipus-tiresias-meeting",
+        "questionRef": "2021 HL Topic 5(iii) Q(c)",
+        "questionText": "What is your opinion of the behaviour of both Oedipus and Tiresias at this meeting?",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 15,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "It is a subjective question, but responses could include Tiresias’s lack of co-operation and his failure to explain this, so he comes across as just obstructive; his speaking in riddles which enrages Oedipus; perhaps also the idea that he is trying to protect Oedipus by his silence",
+            "marks": null,
+            "openList": true
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "For Oedipus, mention would need to be made of his impatience, his violent temper which erupts very quickly when Tiresias doesn’t speak out and his propensity for using violence to get his way",
+            "marks": null,
+            "openList": true
+          },
+          {
+            "id": "r-3",
+            "kind": "point",
+            "verbatim": "Also, candidates may mention the speed with which he jumps to conclusions and latches onto a mistaken belief that Creon and Tiresias have plotted against him",
+            "marks": null,
+            "openList": true
+          }
+        ],
+        "notes": "The scheme prints 'Two developed points. (8, 7.) (15 marks)' for this ask.",
+        "stem": "In Sophocles’ play Oedipus The King, Oedipus summons the prophet Tiresias to his palace."
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2021-hl:T5 Q(iii)(c-oedipus)",
+          "sitting": "2021-hl",
+          "address": "T5 Q(iii)(c-oedipus)",
+          "key": [
+            "2021-hl",
+            "T5(iii)",
+            [
+              "c"
+            ]
+          ],
+          "paperPage": 4,
+          "schemePage": 19,
+          "marks": null,
+          "sharedMarkingGroup": "T5 Q(iii)(c)",
+          "candidateCardIds": [
+            "clas-2021-hl-t5iiic"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2021-hl:T5 Q(iii)(c-tiresias)",
+          "sitting": "2021-hl",
+          "address": "T5 Q(iii)(c-tiresias)",
+          "key": [
+            "2021-hl",
+            "T5(iii)",
+            [
+              "c"
+            ]
+          ],
+          "paperPage": 4,
+          "schemePage": 19,
+          "marks": null,
+          "sharedMarkingGroup": "T5 Q(iii)(c)",
+          "candidateCardIds": [
+            "clas-2021-hl-t5iiic"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "retain-open-response",
+        "unitCount": 1,
+        "parts": [
+          {
+            "focus": "Opinion on both men at the meeting",
+            "marks": 15
+          }
+        ],
+        "aggregateMarks": 15,
+        "printedAllocation": "Two developed points. (8, 7.) (15 marks)",
+        "reason": "One subjective opinion about the interaction requires both men; keep it together with its two developed points rather than assigning fixed character tariffs.",
+        "retainExistingIdFor": "whole existing response pending reviewed implementation",
+        "preserveConceptId": "opinion-behaviour-oedipus-tiresias-meeting",
+        "notes": [
+          "Retain the Oedipus The King, summons and meeting context from the parent question.",
+          "The scheme describes Tiresias before Oedipus although the paper names Oedipus first. Neither order establishes which character receives eight marks.",
+          "Both men remain mandatory. Keeping one card must not remove the two-point allocation or turn indicative observations into a binary fifteen-mark row."
+        ],
+        "scoreImplementationStatus": "Source review only. Complete model guidance and printed scoring survive; no unprinted partial-credit ladder, named allocation or point-ranking rule is inferred.",
+        "sharedAllocation": {
+          "totalMarks": 15,
+          "allocations": [
+            8,
+            7
+          ],
+          "assignmentToNamedAspects": null,
+          "boundaryDecision": "propose one supported opinion; scoring assignment still needs independent review"
+        },
+        "requiredAspects": [
+          "Oedipus",
+          "Tiresias"
+        ]
+      },
+      "paperPages": [
+        4
+      ],
+      "schemePages": [
+        19
+      ],
+      "illustrationPages": [],
+      "paperAndSchemeAggregateMarks": 15,
+      "status": "Source recheck in the resumed authoring lane; not a blind independent review. No card changes applied.",
+      "paperText": [
+        {
+          "pdfPage": 4,
+          "text": "                  GROUP II: Topics 5 to 7\n\nTopic 5.   Greek Drama.\n\n(i)    (a)   In Prometheus Bound by Aeschylus, Prometheus steals fire from heaven and gives\n                it to mankind. How does Prometheus justify his theft in the play?                  (25)\n\n      (b)  What do the other immortals think of Prometheus’ gift of fire to humans?         (25)\n\n\n(ii)   “The seriousness that underlies this funny play is a factor in its greatness.”\n      Discuss this statement with reference to Frogs by Aristophanes.                         (50)\n\n\n\n(iii)   In Sophocles’ play Oedipus The King, Oedipus summons the prophet Tiresias to his palace.\n\n       (a)  Describe the meeting between Oedipus and Tiresias.                               (25)\n      (b)  Why does Oedipus assume that Creon is plotting against him?                      (10)\n       (c)  What is your opinion of the behaviour of both Oedipus and Tiresias at this\n         meeting?                                                                          (15)\n\n(iv)   Discuss the view that parenthood is a central theme in Euripides’ play, Medea.\n     Support your answer with reference to the play.                                         (50)\n________________________________________\n\nTopic 6.   Ancient Epic.\n\n(i)    In the first four books of Homer’s Odyssey, Athena helps Odysseus’s son Telemachus to\n      assert himself.\n       (a)   Describe how Telemachus shows his new‐found confidence.                       (35)\n      (b)  How does the attitude of the Suitors towards Telemachus change as a result of his\n          new‐found confidence?                                                            (15)\n\n(ii)    Virgil’s mastery of suspense, drama and tragedy is at its best in his account of the fall of\n     Troy in Book 2 of the Aeneid.\n    Do you agree with this statement? Give reasons for your answer.                       (50)\n\n(iii)   In Homer’s Odyssey, Odysseus has all the qualities of a great action hero but he also has\n      flaws.\n      Discuss this view supporting your answer with reference to the text.                     (50)\n\n(iv)  Compare the character of Medb in the Táin with the character of Penelope in the\n     Odyssey.                                                                                (50)\n________________________________________\n\n\n\n\n\nLeaving Certificate Examination 2021              4\nClassical Studies – Higher Level"
+        }
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 19,
+          "text": "and gives some information to Oedipus, but not all. He says that he is not who he thinks he is,\nthat he should find out who his parents really are, and he tells him “You are the murderer you\nhunt”. He says that he lives steeped in guilt with his family, mired in corruption and does not\nknow the truth of his marriage. He says that one who today is rich will end up a blind beggar\nand that today will bring about Oedipus’s “birth and destruction”. Oedipus jumps to the\nconclusion that Tiresias and Creon are plotting to frame him for the murder of Laius and he\naccuses him of being a false prophet. He threatens him with physical violence again and calls\nhim a fraud, he points out that Tiresias failed to solve the riddle of the Sphinx, but he solved it\nhimself. Tiresias finally leaves with a dire warning to Oedipus about his identity.\n\nA coherent account of the meeting. (9, 8, 8.)                                 (25 marks)\n\n(b)   Oedipus, with all the confidence of an intelligent man who has solved difficult problems\nbefore, jumps to the obvious conclusion. He works out that the person who would gain from\nhis fall would be Creon, who would become king. He also works out that it was Creon who\narrived with the news from Delphi about the solving of the murder and that Creon had\nsuggested calling for Tiresias to interpret the message. Another thing that makes him\nsuspicious is that both Creon and Tiresias were around at the time of Laius’s death, but did not\nfollow up the murder investigation.\n\nOne explained point. (10.)                                                  (10 marks)\n\n(c)   Candidates should deal with the behaviour of both men in this episode.  It is a subjective\nquestion, but responses could include Tiresias’s lack of co-operation and his failure to explain\nthis, so he comes across as just obstructive; his speaking in riddles which enrages Oedipus;\nperhaps also the idea that he is trying to protect Oedipus by his silence. For Oedipus, mention\nwould need to be made of his impatience, his violent temper which erupts very quickly when\nTiresias doesn’t speak out and his propensity for using violence to get his way. Also, candidates\nmay mention the speed with which he jumps to conclusions and latches onto a mistaken belief\nthat Creon and Tiresias have plotted against him.\n\nTwo developed points. (8, 7.)                                               (15 marks)\n\n\n(iv)\n\nParenthood is a central theme of Euripides’ Medea. Candidates will agree with the statement\nand should offer some of the following evidence: Everyone in the play comments on\nparenthood in one way or another. The central event of the play is infanticide. Points might\ninclude: the only person who seems really devoted to the boys is the Nurse, who is not their\nmother; Jason is a careless parent who thinks he cares for his boys, but it is clear that he has\nnot even bothered to try to keep them in Corinth. But he is genuinely devastated at the end\nwhen he cannot even touch them. Creon is a completely devoted father who loves his\ndaughter dearly and tries to protect her but fails. Essentially, he dies because he embraces her\nin her poisoned state.  It is an appeal to his parenthood that persuades him to relent and allow\n\n\n                                         17"
+        }
+      ],
+      "illustrationText": [],
+      "sourceImages": [
+        "pages/2021-hl-paper-04.png",
+        "pages/2021-hl-scheme-19.png"
+      ]
+    },
+    {
+      "id": "clas-2021-hl-t8iia",
+      "sitting": "2021-hl",
+      "before": {
+        "id": "clas-2021-hl-t8iia",
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2021,
+        "section": "Topic 8(ii)",
+        "topicId": "classical-studies-legacy-8",
+        "conceptId": "type-vase-shown-say-used",
+        "questionRef": "2021 HL Topic 8(ii) Q(a)",
+        "questionText": "Identify the type of vase shown and say what it was used for.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 10,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "The vase is an amphora, (two handled vessel), which was used as a container for wine and other liquids",
+            "marks": 10
+          }
+        ],
+        "notes": "The scheme prints 'Two points. (5, 5.) (10 marks)' for this ask.",
+        "stem": "Study Photograph B on Paper X.",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph B",
+          "title": "Paper X — the printed images",
+          "pages": [
+            2
+          ],
+          "sourceLabel": "Picture/Illustration",
+          "attribution": "SEC Classical Studies 2021 Higher Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+        }
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2021-hl:T8 Q(ii)(a-type)",
+          "sitting": "2021-hl",
+          "address": "T8 Q(ii)(a-type)",
+          "key": [
+            "2021-hl",
+            "T8(ii)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 6,
+          "schemePage": 27,
+          "marks": 5,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2021-hl-t8iia"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2021-hl:T8 Q(ii)(a-use)",
+          "sitting": "2021-hl",
+          "address": "T8 Q(ii)(a-use)",
+          "key": [
+            "2021-hl",
+            "T8(ii)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 6,
+          "schemePage": 27,
+          "marks": 5,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2021-hl-t8iia"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "propose-split-fixed-demands",
+        "unitCount": 2,
+        "parts": [
+          {
+            "focus": "Type of vase",
+            "marks": 5
+          },
+          {
+            "focus": "Use of vase",
+            "marks": 5
+          }
+        ],
+        "aggregateMarks": 10,
+        "printedAllocation": "Two points. (5, 5.) (10 marks)",
+        "reason": "The paper asks two distinct factual questions, type and use, and the scheme gives two equal points for those facts.",
+        "retainExistingIdFor": "Type of vase",
+        "preserveConceptId": "type-vase-shown-say-used",
+        "notes": [
+          "Keep Photograph B. The source says amphora (two handled vessel), used as a container for wine and other liquids.",
+          "Retain the whole source image and exact paper wording; do not reveal the answer in a rewritten question heading."
+        ],
+        "scoreImplementationStatus": "Source review only. Complete model guidance and printed scoring survive; no unprinted partial-credit ladder, named allocation or point-ranking rule is inferred."
+      },
+      "paperPages": [
+        6
+      ],
+      "schemePages": [
+        27
+      ],
+      "illustrationPages": [
+        2
+      ],
+      "paperAndSchemeAggregateMarks": 10,
+      "status": "Source recheck in the resumed authoring lane; not a blind independent review. No card changes applied.",
+      "paperText": [
+        {
+          "pdfPage": 6,
+          "text": "                   GROUP III: Topics 8 to 10\n\nTopic 8.   Art and Architecture in Greek Society.\n\n(i)   Photograph A on Paper X shows the plan of the Temple of Zeus at Olympia.\n       (a)   To which period of architecture does this temple belong?                          (10)\n      (b)   Give a full description of the temple, using the correct architectural terms.\n             (In your answer refer to the plan and the temple.)                                 (20)\n       (c)   Describe the sculptural decoration of this temple.                                  (20)\n\n\n\n\n(ii)   Study Photograph B on Paper X.\n       (a)   Identify the type of vase shown and say what it was used for.                      (10)\n      (b)   Identify the two figures on the vase and say what they are doing.                  (10)\n       (c)  Name the artist who painted this vase.                                                  (5)\n      (d)  Comment on the quality and style of the decoration of the vase.                   (25)\n\n\n\n\n(iii)  Photograph C on Paper X shows a sculpture from Anavysos.\n       (a)  What is this kind of statue called and to which period of Greek sculpture does\n                 it belong?                                                                         (10)\n      (b)  What was the purpose of such statues?                                            (10)\n       (c)   Explain the ways in which this sculpture is typical of its period.                     (30)\n\n\n\n\n(iv)   (a)   Identify the statue shown in Photograph D on Paper X.                                (5)\n      (b)  What was its purpose?                                                                   (5)\n       (c)   To which period of Greek sculpture does it belong?                                    (5)\n      (d)   Explain why the statue is typical of its period.                                      (20)\n      (e)   Describe the method of hollow casting used in making bronze statues.             (15)\n\n________________________________________\n\n\n\n\n\nLeaving Certificate Examination 2021              6\nClassical Studies – Higher Level"
+        }
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 27,
+          "text": "Topic 8.  Art and Architecture in Greek Society.\n\n\n(i)\n\n(a)   The temple was built in the early classical period – about 470-460 BC.\n\nEarly Classical (10.)                                           (10 marks)\n\n(b)  The temple was built of local stone (conglomerate) covered in stucco, but its tiles and\ndecorative features were made of marble. The temple is a peripteral temple in the Doric order.\nIt has 6 columns along the front and back and 13 along each side, the standard proportions for\na Doric temple of the era.  It has a ramp, a pronaos, and an opisthodomos.  It has two rows of\ncolumns in the naos and a stairs leading to a gallery for viewing the colossal statue of Zeus\nmade by Phidias.  It has a stylobate on which the column shafts are placed directly. The column\ncapitals are made up of abacus and echinus. The columns are fluted in the Doric style and\ntopped by the entablature. This consists of architrave, frieze of metopes and trigylyphs above\nthe taenia and regula with guttae below. Above the frieze there are more guttae below the\nmutule above which there is the cornice and the slanting cornice.\n\nFour points of description with correct architectural terms. (5, 5, 5, 5.)         (20 marks)\n\n(c)   The main decorative features are the two pediments and the twelve sculpted metopes\nover the entrance, (all made of marble). On the east pediment there are figures representing\nthe start of the chariot race of Pelops. The more famous west pediment shows Apollo calming\nthe riot of Centaurs at the Lapith wedding. He dominates the scene which includes the women\nbeing manhandled by Centaurs, writhing figures and, in the corners, reclining women.  It is a\nvery successful composition where all the figures inter-relate. The twelve metopes show each\nof the tasks of Heracles, again, a mix of quiet and action-packed scenes. The one shown is the\nGolden Apples of the Hesperides being handed over by Atlas to Herakles, with a stately Athena\nlooking on.\n\nThree aspects of the sculptures fully described – east and west pediments and metopes: (7, 7,\n6.) Reference could also be made to the later statue of Zeus.                  (20 marks)\n\n(ii)\n\n(a)   The vase is an amphora, (two handled vessel), which was used as a container for wine and\nother liquids.\n\nTwo points. (5, 5.)                                                          (10 marks)\n\n(b)  The two figures are Achilles and Ajax, Greek warriors during the Trojan War. They are\nplaying a game such as chess or draughts.\n\nTwo correct names. (5, 5.)                                                  (10 marks)\n\n\n\n\n                                         25"
+        }
+      ],
+      "illustrationText": [
+        {
+          "pdfPage": 2,
+          "text": "B.\n\n\n\n\n\nLeaving Certificate Examination, 2021              2\nClassical Studies – Higher level"
+        }
+      ],
+      "sourceImages": [
+        "pages/2021-hl-paper-06.png",
+        "pages/2021-hl-scheme-27.png",
+        "pages/2021-hl-illustrations-02.png"
+      ]
+    },
+    {
+      "id": "clas-2021-hl-t8iib",
+      "sitting": "2021-hl",
+      "before": {
+        "id": "clas-2021-hl-t8iib",
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2021,
+        "section": "Topic 8(ii)",
+        "topicId": "classical-studies-legacy-8",
+        "conceptId": "figures-vase-say-doing",
+        "questionRef": "2021 HL Topic 8(ii) Q(b)",
+        "questionText": "Identify the two figures on the vase and say what they are doing.",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 10,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "The two figures are Achilles and Ajax, Greek warriors during the Trojan War",
+            "marks": null,
+            "openList": true
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "They are playing a game such as chess or draughts",
+            "marks": null,
+            "openList": true
+          }
+        ],
+        "notes": "The scheme prints 'Two correct names. (5, 5.) (10 marks)' for this ask.",
+        "stem": "Study Photograph B on Paper X.",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph B",
+          "title": "Paper X — the printed images",
+          "pages": [
+            2
+          ],
+          "sourceLabel": "Picture/Illustration",
+          "attribution": "SEC Classical Studies 2021 Higher Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+        }
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2021-hl:T8 Q(ii)(b-figure-1)",
+          "sitting": "2021-hl",
+          "address": "T8 Q(ii)(b-figure-1)",
+          "key": [
+            "2021-hl",
+            "T8(ii)",
+            [
+              "b"
+            ]
+          ],
+          "paperPage": 6,
+          "schemePage": 27,
+          "marks": 5,
+          "sharedMarkingGroup": "T8 Q(ii)(b)",
+          "candidateCardIds": [
+            "clas-2021-hl-t8iib"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2021-hl:T8 Q(ii)(b-figure-2)",
+          "sitting": "2021-hl",
+          "address": "T8 Q(ii)(b-figure-2)",
+          "key": [
+            "2021-hl",
+            "T8(ii)",
+            [
+              "b"
+            ]
+          ],
+          "paperPage": 6,
+          "schemePage": 27,
+          "marks": 5,
+          "sharedMarkingGroup": "T8 Q(ii)(b)",
+          "candidateCardIds": [
+            "clas-2021-hl-t8iib"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2021-hl:T8 Q(ii)(b-activity)",
+          "sitting": "2021-hl",
+          "address": "T8 Q(ii)(b-activity)",
+          "key": [
+            "2021-hl",
+            "T8(ii)",
+            [
+              "b"
+            ]
+          ],
+          "paperPage": 6,
+          "schemePage": 27,
+          "marks": null,
+          "sharedMarkingGroup": "T8 Q(ii)(b)",
+          "candidateCardIds": [
+            "clas-2021-hl-t8iib"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "boundary-unresolved-unpriced-demand",
+        "unitCount": null,
+        "parts": [
+          {
+            "focus": "Two correct names",
+            "marks": 10
+          },
+          {
+            "focus": "What the figures are doing",
+            "marks": null
+          }
+        ],
+        "aggregateMarks": 10,
+        "printedAllocation": "Two correct names. (5, 5.) (10 marks)",
+        "reason": "The scheme allocates all ten marks to the two names but also describes the activity requested by the paper. Keep that demand and answer with an explicitly unassigned tariff; the practice boundary needs review.",
+        "retainExistingIdFor": "whole existing response pending reviewed implementation",
+        "preserveConceptId": "figures-vase-say-doing",
+        "notes": [
+          "The source names Achilles and Ajax and says they are playing a game such as chess or draughts. Preserve this wording as the scheme, without treating it as independently verified historical fact.",
+          "No separate mark is printed for the activity. Do not take five marks away from a name, invent a third five-mark answer or label the activity as a zero-mark answer.",
+          "The image has no separate left/right labels and the scheme does not explicitly bind a name to a side. Do not manufacture a positional identification or a rewritten named-character question.",
+          "Possible treatments are one identification response with the unpriced activity retained, or a separately practicable unpriced activity. Independent boundary/scoring review must choose. No model answer is missing, so the no-answer line would be false.",
+          "The first-reading three-task count is retained but not approved as a new denominator."
+        ],
+        "scoreImplementationStatus": "Source review only. Complete model guidance and printed scoring survive; no unprinted partial-credit ladder, named allocation or point-ranking rule is inferred.",
+        "sharedAllocation": {
+          "totalMarks": 10,
+          "allocations": [
+            5,
+            5
+          ],
+          "assignmentToNamedAspects": "Five for each of the two correct names; no separate activity allocation.",
+          "boundaryDecision": null
+        },
+        "requiredAspects": [
+          "Both names",
+          "Activity"
+        ]
+      },
+      "paperPages": [
+        6
+      ],
+      "schemePages": [
+        27
+      ],
+      "illustrationPages": [
+        2
+      ],
+      "paperAndSchemeAggregateMarks": 10,
+      "status": "Source recheck in the resumed authoring lane; not a blind independent review. No card changes applied.",
+      "paperText": [
+        {
+          "pdfPage": 6,
+          "text": "                   GROUP III: Topics 8 to 10\n\nTopic 8.   Art and Architecture in Greek Society.\n\n(i)   Photograph A on Paper X shows the plan of the Temple of Zeus at Olympia.\n       (a)   To which period of architecture does this temple belong?                          (10)\n      (b)   Give a full description of the temple, using the correct architectural terms.\n             (In your answer refer to the plan and the temple.)                                 (20)\n       (c)   Describe the sculptural decoration of this temple.                                  (20)\n\n\n\n\n(ii)   Study Photograph B on Paper X.\n       (a)   Identify the type of vase shown and say what it was used for.                      (10)\n      (b)   Identify the two figures on the vase and say what they are doing.                  (10)\n       (c)  Name the artist who painted this vase.                                                  (5)\n      (d)  Comment on the quality and style of the decoration of the vase.                   (25)\n\n\n\n\n(iii)  Photograph C on Paper X shows a sculpture from Anavysos.\n       (a)  What is this kind of statue called and to which period of Greek sculpture does\n                 it belong?                                                                         (10)\n      (b)  What was the purpose of such statues?                                            (10)\n       (c)   Explain the ways in which this sculpture is typical of its period.                     (30)\n\n\n\n\n(iv)   (a)   Identify the statue shown in Photograph D on Paper X.                                (5)\n      (b)  What was its purpose?                                                                   (5)\n       (c)   To which period of Greek sculpture does it belong?                                    (5)\n      (d)   Explain why the statue is typical of its period.                                      (20)\n      (e)   Describe the method of hollow casting used in making bronze statues.             (15)\n\n________________________________________\n\n\n\n\n\nLeaving Certificate Examination 2021              6\nClassical Studies – Higher Level"
+        }
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 27,
+          "text": "Topic 8.  Art and Architecture in Greek Society.\n\n\n(i)\n\n(a)   The temple was built in the early classical period – about 470-460 BC.\n\nEarly Classical (10.)                                           (10 marks)\n\n(b)  The temple was built of local stone (conglomerate) covered in stucco, but its tiles and\ndecorative features were made of marble. The temple is a peripteral temple in the Doric order.\nIt has 6 columns along the front and back and 13 along each side, the standard proportions for\na Doric temple of the era.  It has a ramp, a pronaos, and an opisthodomos.  It has two rows of\ncolumns in the naos and a stairs leading to a gallery for viewing the colossal statue of Zeus\nmade by Phidias.  It has a stylobate on which the column shafts are placed directly. The column\ncapitals are made up of abacus and echinus. The columns are fluted in the Doric style and\ntopped by the entablature. This consists of architrave, frieze of metopes and trigylyphs above\nthe taenia and regula with guttae below. Above the frieze there are more guttae below the\nmutule above which there is the cornice and the slanting cornice.\n\nFour points of description with correct architectural terms. (5, 5, 5, 5.)         (20 marks)\n\n(c)   The main decorative features are the two pediments and the twelve sculpted metopes\nover the entrance, (all made of marble). On the east pediment there are figures representing\nthe start of the chariot race of Pelops. The more famous west pediment shows Apollo calming\nthe riot of Centaurs at the Lapith wedding. He dominates the scene which includes the women\nbeing manhandled by Centaurs, writhing figures and, in the corners, reclining women.  It is a\nvery successful composition where all the figures inter-relate. The twelve metopes show each\nof the tasks of Heracles, again, a mix of quiet and action-packed scenes. The one shown is the\nGolden Apples of the Hesperides being handed over by Atlas to Herakles, with a stately Athena\nlooking on.\n\nThree aspects of the sculptures fully described – east and west pediments and metopes: (7, 7,\n6.) Reference could also be made to the later statue of Zeus.                  (20 marks)\n\n(ii)\n\n(a)   The vase is an amphora, (two handled vessel), which was used as a container for wine and\nother liquids.\n\nTwo points. (5, 5.)                                                          (10 marks)\n\n(b)  The two figures are Achilles and Ajax, Greek warriors during the Trojan War. They are\nplaying a game such as chess or draughts.\n\nTwo correct names. (5, 5.)                                                  (10 marks)\n\n\n\n\n                                         25"
+        }
+      ],
+      "illustrationText": [
+        {
+          "pdfPage": 2,
+          "text": "B.\n\n\n\n\n\nLeaving Certificate Examination, 2021              2\nClassical Studies – Higher level"
+        }
+      ],
+      "sourceImages": [
+        "pages/2021-hl-paper-06.png",
+        "pages/2021-hl-scheme-27.png",
+        "pages/2021-hl-illustrations-02.png"
+      ]
+    },
+    {
+      "id": "clas-2021-hl-t8iiia",
+      "sitting": "2021-hl",
+      "before": {
+        "id": "clas-2021-hl-t8iiia",
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2021,
+        "section": "Topic 8(iii)",
+        "topicId": "classical-studies-legacy-8",
+        "conceptId": "kind-statue-called-period-greek-sculpture",
+        "questionRef": "2021 HL Topic 8(iii) Q(a)",
+        "questionText": "What is this kind of statue called and to which period of Greek sculpture does it belong?",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 10,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "`This is a kouros or young male figure",
+            "marks": null
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "It belongs to the Late Archaic period which is approximately 540-480 BC",
+            "marks": null
+          }
+        ],
+        "notes": "The scheme prints 'Two points. (5, 5.) (10 marks)' for this ask.",
+        "stem": "Photograph C on Paper X shows a sculpture from Anavysos.",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph C",
+          "title": "Paper X — the printed images",
+          "pages": [
+            3
+          ],
+          "sourceLabel": "Picture/Illustration",
+          "attribution": "SEC Classical Studies 2021 Higher Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+        }
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2021-hl:T8 Q(iii)(a-type)",
+          "sitting": "2021-hl",
+          "address": "T8 Q(iii)(a-type)",
+          "key": [
+            "2021-hl",
+            "T8(iii)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 6,
+          "schemePage": 28,
+          "marks": 5,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2021-hl-t8iiia"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2021-hl:T8 Q(iii)(a-period)",
+          "sitting": "2021-hl",
+          "address": "T8 Q(iii)(a-period)",
+          "key": [
+            "2021-hl",
+            "T8(iii)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 6,
+          "schemePage": 28,
+          "marks": 5,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2021-hl-t8iiia"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "propose-split-fixed-demands",
+        "unitCount": 2,
+        "parts": [
+          {
+            "focus": "Kind of statue",
+            "marks": 5
+          },
+          {
+            "focus": "Period of sculpture",
+            "marks": 5
+          }
+        ],
+        "aggregateMarks": 10,
+        "printedAllocation": "Two points. (5, 5.) (10 marks)",
+        "reason": "Two distinct facts, statue type and period, have two equal printed allocations.",
+        "retainExistingIdFor": "Kind of statue",
+        "preserveConceptId": "kind-statue-called-period-greek-sculpture",
+        "notes": [
+          "Use Photograph C and keep the Anavysos context. Source answers are kouros or young male figure, and Late Archaic, approximately 540–480 BC.",
+          "Purpose and typical features belong to parts (b) and (c), not this ten-mark answer."
+        ],
+        "scoreImplementationStatus": "Source review only. Complete model guidance and printed scoring survive; no unprinted partial-credit ladder, named allocation or point-ranking rule is inferred."
+      },
+      "paperPages": [
+        6
+      ],
+      "schemePages": [
+        28
+      ],
+      "illustrationPages": [
+        3
+      ],
+      "paperAndSchemeAggregateMarks": 10,
+      "status": "Source recheck in the resumed authoring lane; not a blind independent review. No card changes applied.",
+      "paperText": [
+        {
+          "pdfPage": 6,
+          "text": "                   GROUP III: Topics 8 to 10\n\nTopic 8.   Art and Architecture in Greek Society.\n\n(i)   Photograph A on Paper X shows the plan of the Temple of Zeus at Olympia.\n       (a)   To which period of architecture does this temple belong?                          (10)\n      (b)   Give a full description of the temple, using the correct architectural terms.\n             (In your answer refer to the plan and the temple.)                                 (20)\n       (c)   Describe the sculptural decoration of this temple.                                  (20)\n\n\n\n\n(ii)   Study Photograph B on Paper X.\n       (a)   Identify the type of vase shown and say what it was used for.                      (10)\n      (b)   Identify the two figures on the vase and say what they are doing.                  (10)\n       (c)  Name the artist who painted this vase.                                                  (5)\n      (d)  Comment on the quality and style of the decoration of the vase.                   (25)\n\n\n\n\n(iii)  Photograph C on Paper X shows a sculpture from Anavysos.\n       (a)  What is this kind of statue called and to which period of Greek sculpture does\n                 it belong?                                                                         (10)\n      (b)  What was the purpose of such statues?                                            (10)\n       (c)   Explain the ways in which this sculpture is typical of its period.                     (30)\n\n\n\n\n(iv)   (a)   Identify the statue shown in Photograph D on Paper X.                                (5)\n      (b)  What was its purpose?                                                                   (5)\n       (c)   To which period of Greek sculpture does it belong?                                    (5)\n      (d)   Explain why the statue is typical of its period.                                      (20)\n      (e)   Describe the method of hollow casting used in making bronze statues.             (15)\n\n________________________________________\n\n\n\n\n\nLeaving Certificate Examination 2021              6\nClassical Studies – Higher Level"
+        }
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 28,
+          "text": "(c)   The painter was Exekias.\n\nOne correct name. (5.)                                                          (5 marks)\n\n(d)   This vase is beautifully decorated in the Attic/Athenian Black Figure style. Exekias made\nthe pot and painted it (according to the inscription on the vase). The painting is wonderfully\ndetailed and is done in an “elegant yet forceful style” (Richter). The two figures stand out in the\nintensity of their poses, creating a lovely symmetry, with only slight variations between them,\nnotably the helmet of Achilles. This symmetry is enforced by the two shields, their curves\nbeautifully suited to the curve of the amphora and the four spears at contrasting diagonal\nangles. The delicacy of the detail on the faces, hair and beards is remarkable as is the fineness\nof the patterns on the warriors’ cloaks. The clarity and elegance of the scene is outstanding and\nthe palmette pattern on the necking of the pot as well as the little heart shaped leaves on the\nhandles are very finely done. Richter uses the term “quiet distinction” for the style of Exekias.\n\nThree points relating to the quality and style. (9, 8, 8.)                        (25 marks)\n\n(iii)\n\n(a)   `This is a kouros or young male figure.  It belongs to the Late Archaic period which is\napproximately 540-480 BC.\n\nTwo points. (5, 5.)                                                          (10 marks)\n\n(b)   This statue would have been used as a grave marker, but candidates could also mention a\nvotive offering to a god.\n\nOne point. (10.)                                                            (10 marks)\n\n(c)   This sculpture, known as the Anavysos Kouros is typical of its period in several ways.  It is\na young, male figure standing in a very rigid pose with hands clenched by his sides and his left\nfoot stepped forward, so it is a typical archaic kouros. Also, it has very stylised hair carved in\ndetailed patterns and not very naturalistic. His face is also very symmetrical with the archaic\nsmile. The elements that show that he is late archaic include: the fact that his muscles are\ncontoured rather than shown by lines and grooves, especially around his chest and shoulders:\nhis appearance of weight bearing is more realistic than earlier kouroi; his arms and legs are\nmore realistic looking than earlier kouroi and his face is less flat than earlier examples. He is\ndefinitely archaic but sculpted at the point where artists were moving towards a more realistic\nstyle, using the observation of reality.\n\nThree developed points. (10, 10, 10.)                                        (30 marks)\n\n(iv)\n\n(a)   The statue is the bronze Delphi Charioteer.\n\nOne point. (5.)                                                                  (5 marks)\n\n\n                                         26"
+        }
+      ],
+      "illustrationText": [
+        {
+          "pdfPage": 3,
+          "text": "C.\n\n\n\n\n\nLeaving Certificate Examination, 2021              3\nClassical Studies – Higher level"
+        }
+      ],
+      "sourceImages": [
+        "pages/2021-hl-paper-06.png",
+        "pages/2021-hl-scheme-28.png",
+        "pages/2021-hl-illustrations-03.png"
+      ]
+    },
+    {
+      "id": "clas-2021-ol-t10ic",
+      "sitting": "2021-ol",
+      "before": {
+        "id": "clas-2021-ol-t10ic",
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2021,
+        "section": "Topic 10(i)",
+        "topicId": "classical-studies-legacy-10",
+        "conceptId": "woman-portrayed-photograph-sculpture-typical-roman",
+        "questionRef": "2021 OL Topic 10(i) Q(c)",
+        "questionText": "Describe the woman portrayed in Photograph F. How is this sculpture typical of Roman portraits?",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 15,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "This is a bust of a Roman woman",
+            "marks": null
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "She has a sharp nose, thin lips and very high cheekbones",
+            "marks": null
+          },
+          {
+            "id": "r-3",
+            "kind": "point",
+            "verbatim": "Her face is very stern and almost cross",
+            "marks": null
+          },
+          {
+            "id": "r-4",
+            "kind": "point",
+            "verbatim": "The lines around her nose and mouth would suggest that she is middle-aged, certainly older",
+            "marks": null
+          },
+          {
+            "id": "r-5",
+            "kind": "point",
+            "verbatim": "Her hair is pulled back severely with a quiff in front",
+            "marks": null
+          },
+          {
+            "id": "r-6",
+            "kind": "point",
+            "verbatim": "It is a typically Roman portrait in that it certainly looks like a real person",
+            "marks": null
+          },
+          {
+            "id": "r-7",
+            "kind": "point",
+            "verbatim": "There is no attempt to “air-brush” her to make her look young or beautiful",
+            "marks": null
+          },
+          {
+            "id": "r-8",
+            "kind": "point",
+            "verbatim": "As you look at it, you feel that this is how that person really looked which is a mark of Roman portrait sculpture",
+            "marks": null
+          }
+        ],
+        "notes": "The scheme prints 'Two points. (8, 7.) (15 marks)' for this ask.",
+        "stem": "Photograph E on Paper X shows a portrait bust of the Emperor Commodus and Photograph F on Paper X shows a portrait bust of an old woman.",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph E, Photograph F",
+          "title": "Paper X — the printed images",
+          "pages": [
+            4
+          ],
+          "sourceLabel": "Picture/Illustration",
+          "attribution": "SEC Classical Studies 2021 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+        }
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2021-ol:T10 Q(i)(c-woman-description)",
+          "sitting": "2021-ol",
+          "address": "T10 Q(i)(c-woman-description)",
+          "key": [
+            "2021-ol",
+            "T10(i)",
+            [
+              "c"
+            ]
+          ],
+          "paperPage": 8,
+          "schemePage": 27,
+          "marks": null,
+          "sharedMarkingGroup": "T10 Q(i)(c)",
+          "candidateCardIds": [
+            "clas-2021-ol-t10ic"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2021-ol:T10 Q(i)(c-roman-portrait)",
+          "sitting": "2021-ol",
+          "address": "T10 Q(i)(c-roman-portrait)",
+          "key": [
+            "2021-ol",
+            "T10(i)",
+            [
+              "c"
+            ]
+          ],
+          "paperPage": 8,
+          "schemePage": 27,
+          "marks": null,
+          "sharedMarkingGroup": "T10 Q(i)(c)",
+          "candidateCardIds": [
+            "clas-2021-ol-t10ic"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "allocation-unresolved",
+        "unitCount": null,
+        "parts": [
+          {
+            "focus": "Description of the woman",
+            "marks": null
+          },
+          {
+            "focus": "Typical Roman portrait features",
+            "marks": null
+          }
+        ],
+        "aggregateMarks": 15,
+        "printedAllocation": "Two points. (8, 7.) (15 marks)",
+        "reason": "The paper asks for a description and an explanation of typicality, but the unequal points are not bound to either demand. Do not assign eight/seven from order.",
+        "retainExistingIdFor": "whole existing response pending reviewed implementation",
+        "preserveConceptId": "woman-portrayed-photograph-sculpture-typical-roman",
+        "notes": [
+          "Use Photograph F, the woman, rather than the adjacent Commodus bust E. Keep both sentences of the question.",
+          "The source model links observed features to realistic portraiture. Independent review must decide whether to retain one description/explanation or use a shared scoring group.",
+          "The facial and hair observations are model guidance, not independently priced rows."
+        ],
+        "scoreImplementationStatus": "Source review only. Complete model guidance and printed scoring survive; no unprinted partial-credit ladder, named allocation or point-ranking rule is inferred.",
+        "sharedAllocation": {
+          "totalMarks": 15,
+          "allocations": [
+            8,
+            7
+          ],
+          "assignmentToNamedAspects": null,
+          "boundaryDecision": null
+        }
+      },
+      "paperPages": [
+        8
+      ],
+      "schemePages": [
+        27
+      ],
+      "illustrationPages": [
+        4
+      ],
+      "paperAndSchemeAggregateMarks": 15,
+      "status": "Source recheck in the resumed authoring lane; not a blind independent review. No card changes applied.",
+      "paperText": [
+        {
+          "pdfPage": 8,
+          "text": "  Topic 10.   Roman Art and Architecture.\n\n    (i)   Photograph E on Paper X shows a portrait bust of the Emperor Commodus and Photograph\n       F on Paper X shows a portrait bust of an old woman.\n\n         (a)  How does the sculptor show that he is portraying the Emperor Commodus as the\n           famous hero Hercules?                                                            (10)\n\n         (b)  What does this sculpture tell us about the character of the Emperor?              (15)\n\n          (c)   Describe the woman portrayed in Photograph F. How is this sculpture typical of\n          Roman portraits?                                                                  (15)\n\n\n         (d)  Which of these sculptures do you prefer? Give a reason for your answer.          (10)\n\n\n\n    (ii)   Photograph G on Paper X shows the Roman theatre at Orange in the south of France.\n\n         (a)   Describe the overall design of the interior and exterior of the theatre.              (20)\n\n         (b)   In what ways would this theatre have been very well suited to its purpose?        (10)\n\n          (c)  How were the spectators in this theatre protected from the sun and the rain?      (10)\n\n\n         (d)   In what ways were Roman theatres different from theatres today?                 (10)\n\n\n    (iii)  Photograph H on Paper X shows a wall painting from Pompeii.\n\n         (a)   Describe what is happening in this painting.                                        (25)\n\n         (b)  How did the artist achieve a sense of high drama in this painting?                  (10)\n\n\n          (c)  Name one other painting on your course which appealed to you and explain\n          why you liked it.                                                                   (15)\n\n\n\n   (iv)  Photograph I on Paper X shows the Roman aqueduct at Segovia in Spain. Photograph J on\n       Paper X shows the Roman aqueduct known as the Pont du Gard.\n\n         (a)   Explain how aqueducts brought water to Roman towns.                            (10)\n\n         (b)  Why is the arch so important in these structures?                                  (15)\n\n          (c)   Compare the two aqueducts shown in the photographs.                           (25)\n _____________________________________________________\n\n\n\nLeaving Certificate Examination 2021                8\nClassical Studies – Ordinary Level"
+        }
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 27,
+          "text": "(iv)\n\n(a)   Cephalus says that contrary to what a lot of people think, old age is not about regrets and\na loss of pleasure and powers. He argues that it is good to be free of “feelings of that sort”\nwhen your emotions are less intense, and you are no longer enslaved by them. He says that old\nage is easy to bear if you are sensible about it.\n\nThree points. (7, 7, 6.)                                                      (20 marks)\n\n(b)   Cephalus says it is character, not wealth, that helps a person cope with old age. A man of\npoor character will never be at peace with himself, even if he is rich. However, he does\nacknowledge that being poor does not help in bearing old age even if one is a good man.\n\nTwo points. (8, 7.)                                                          (15 marks)\n\n(c)   Candidates should show that they have engaged personally with the arguments and have\nformed their own opinion on the issue.\n\nOne reason. (15.)                                                          (15 marks)\n\n\nTopic 10. Roman Art and Architecture.\n\n(i)\n\n(a)  Commodus wishes to be seen as Hercules because he is shown with lion skin on his head\nand shoulders and because he is carrying a club and golden apples. All of these were the\nhallmarks of Hercules.\n\nOne point. (10.)                                                            (10 marks)\n\n(b)  Commodus looks smooth and fit. His hair and beard are fussy and his hand manicured.\nCombined with the trappings of the great hero Hercules, the effect is to show his vanity and\nself-importance. He looks very narcissistic and vain.\n\nTwo points. (8, 7.)                                                          (15 marks)\n\n(c)   This is a bust of a Roman woman. She has a sharp nose, thin lips and very high\ncheekbones. Her face is very stern and almost cross. The lines around her nose and mouth\nwould suggest that she is middle-aged, certainly older. Her hair is pulled back severely with a\nquiff in front.  It is a typically Roman portrait in that it certainly looks like a real person. There is\nno attempt to “air-brush” her to make her look young or beautiful. As you look at it, you feel\nthat this is how that person really looked which is a mark of Roman portrait sculpture.\n\nTwo points. (8, 7.)                                                          (15 marks)\n\n(d)   Either one is valid. Candidates should give a good reason for their choice.\n\nOne reason. (10.)                                                          (10 marks)\n\n                                         25"
+        }
+      ],
+      "illustrationText": [
+        {
+          "pdfPage": 4,
+          "text": "E.\n\n\n\n\n\nF.\n\n\n\n\n\nLeaving Certificate 2021                       4\nClassical Studies – Ordinary Level"
+        }
+      ],
+      "sourceImages": [
+        "pages/2021-ol-paper-08.png",
+        "pages/2021-ol-scheme-27.png",
+        "pages/2021-ol-illustrations-04.png"
+      ]
+    },
+    {
+      "id": "clas-2021-ol-t4iib",
+      "sitting": "2021-ol",
+      "before": {
+        "id": "clas-2021-ol-t4iib",
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2021,
+        "section": "Topic 4(ii)",
+        "topicId": "classical-studies-legacy-4",
+        "conceptId": "did-drusus-germanicus-put-end-mutinies",
+        "questionRef": "2021 OL Topic 4(ii) Q(b)",
+        "questionText": "How did Drusus and Germanicus put an end to the mutinies?",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 25,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "In Pannonia, Tiberius’ son Drusus first read out a letter from his father granting some concessions but postponing others",
+            "marks": null
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "This did not satisfy the mutineers",
+            "marks": null
+          },
+          {
+            "id": "r-3",
+            "kind": "point",
+            "verbatim": "However, the strange appearance of the moon that night caused the men to think that “heaven was sickened by their crimes”",
+            "marks": null
+          },
+          {
+            "id": "r-4",
+            "kind": "point",
+            "verbatim": "Drusus took advantage of this lucky event to undermine the unity of the soldiers and to persuade many of them to bow to authority",
+            "marks": null
+          },
+          {
+            "id": "r-5",
+            "kind": "point",
+            "verbatim": "He promised to send a delegation to Rome and to recommend a favourable hearing from the emperor",
+            "marks": null
+          },
+          {
+            "id": "r-6",
+            "kind": "point",
+            "verbatim": "He followed up with the execution of the ring leaders",
+            "marks": null
+          },
+          {
+            "id": "r-7",
+            "kind": "point",
+            "verbatim": "In Germania, Germanicus urged the men to return to proper discipline",
+            "marks": null
+          },
+          {
+            "id": "r-8",
+            "kind": "point",
+            "verbatim": "He did have quite a lot of support among them, but when this failed, he went as if to kill himself with his sword, he was taken back to his tent by his friends",
+            "marks": null
+          },
+          {
+            "id": "r-9",
+            "kind": "point",
+            "verbatim": "He promised discharge after twenty years with the last four years on defence duties only and double bonuses",
+            "marks": null
+          },
+          {
+            "id": "r-10",
+            "kind": "point",
+            "verbatim": "Germanicus had to pay out of his own money",
+            "marks": null
+          },
+          {
+            "id": "r-11",
+            "kind": "point",
+            "verbatim": "In the end, Germanicus made an eloquent appeal to the men there and they rounded on the ringleaders of the mutiny and killed them",
+            "marks": null
+          }
+        ],
+        "notes": "The scheme prints 'Two points on each man’s efforts. (7, 6, 6, 6.) (25 marks)' for this ask.",
+        "stem": "At the beginning of the reign of Tiberius as Emperor, mutinies broke out in Germany and Pannonia."
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2021-ol:T4 Q(ii)(b-drusus)",
+          "sitting": "2021-ol",
+          "address": "T4 Q(ii)(b-drusus)",
+          "key": [
+            "2021-ol",
+            "T4(ii)",
+            [
+              "b"
+            ]
+          ],
+          "paperPage": 3,
+          "schemePage": 14,
+          "marks": null,
+          "sharedMarkingGroup": "T4 Q(ii)(b)",
+          "candidateCardIds": [
+            "clas-2021-ol-t4iib"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2021-ol:T4 Q(ii)(b-germanicus)",
+          "sitting": "2021-ol",
+          "address": "T4 Q(ii)(b-germanicus)",
+          "key": [
+            "2021-ol",
+            "T4(ii)",
+            [
+              "b"
+            ]
+          ],
+          "paperPage": 3,
+          "schemePage": 14,
+          "marks": null,
+          "sharedMarkingGroup": "T4 Q(ii)(b)",
+          "candidateCardIds": [
+            "clas-2021-ol-t4iib"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "allocation-unresolved",
+        "unitCount": null,
+        "parts": [
+          {
+            "focus": "Drusus’s efforts",
+            "marks": null
+          },
+          {
+            "focus": "Germanicus’s efforts",
+            "marks": null
+          }
+        ],
+        "aggregateMarks": 25,
+        "printedAllocation": "Two points on each man’s efforts. (7, 6, 6, 6.) (25 marks)",
+        "reason": "The paper fixes two men and the scheme requires two points about each, but it does not bind the seven-mark point to either man. A 13+12 split is not established by order.",
+        "retainExistingIdFor": "whole existing response pending reviewed implementation",
+        "preserveConceptId": "did-drusus-germanicus-put-end-mutinies",
+        "notes": [
+          "Carry the start of Tiberius’s reign and the mutinies in Germany and Pannonia into the review and eventual tasks.",
+          "Two points per man is mandatory; an unconstrained best-four pool would permit four points about only one man.",
+          "Keep the complete explanations, including the moon event for Drusus and the promises/payment/appeal for Germanicus. Do not infer named point prices."
+        ],
+        "scoreImplementationStatus": "Source review only. Complete model guidance and printed scoring survive; no unprinted partial-credit ladder, named allocation or point-ranking rule is inferred.",
+        "sharedAllocation": {
+          "totalMarks": 25,
+          "allocations": [
+            7,
+            6,
+            6,
+            6
+          ],
+          "assignmentToNamedAspects": null,
+          "boundaryDecision": null,
+          "requiredPointsPerNamedMan": 2
+        }
+      },
+      "paperPages": [
+        3
+      ],
+      "schemePages": [
+        14
+      ],
+      "illustrationPages": [],
+      "paperAndSchemeAggregateMarks": 25,
+      "status": "Source recheck in the resumed authoring lane; not a blind independent review. No card changes applied.",
+      "paperText": [
+        {
+          "pdfPage": 3,
+          "text": "Topic 3.    Life and Thought in the Late Roman Republic.\n\n(i)   “Romulus understood that cities founded for long life and greatness ought not to be on the\n      sea.” (Rome’s Natural Advantages, Cicero)\n       (a)  Who was Romulus?                                                                (10)\n      (b)  What reasons does Cicero give to justify this statement?                           (20)\n       (c)   In Cicero’s opinion, what other natural advantages does Rome have?              (20)\n\n(ii)    (a)   In the extract, Cato and Caesar, what comparisons does Sallust make between the\n           characters of Cato and Caesar?                                                    (35)\n      (b)   Describe how Cato met his death.                                                  (15)\n\n(iii)   Julius Caesar was assassinated on the Ides of March, 44 BC.\n       (a)   Describe what happened on Caesar’s last day alive.                                (35)\n      (b)   Explain why he was assassinated.                                                  (15)\n\n(iv)  Did you enjoy reading the poems of Catullus on your course? Explain your answer with\n     reference to the poems.                                                                 (50)\n\n_____________________________________________________\n\nTopic 4.  Roman Historians.\n\n(i)    (a)   In his Life of Augustus, Suetonius suggests that Augustus was a “womaniser”.\n        What evidence does Suetonius provide to support this view?                       (35)\n      (b)  What is your opinion of Augustus’s treatment of his daughter, Julia?               (15)\n\n(ii)   At the beginning of the reign of Tiberius as Emperor, mutinies broke out in Germany and\n     Pannonia.\n       (a)  What were the conditions endured by the soldiers that led them to mutiny?       (25)\n      (b)  How did Drusus and Germanicus put an end to the mutinies?                      (25)\n\n(iii)  Write notes on any two of the following:\n     Cleopatra (Queen of Egypt); Livia (wife of Augustus); Mark Antony (politician and\n      general).                                                                            (25,25)\n\n(iv)   (a)  How did Tiberius bring about the downfall and death of Sejanus?                  (25)\n      (b)   According to Suetonius, when Tiberius died, the Romans rejoiced, shouting,\n          “To the Tiber with Tiberius!”. Why did the Romans rejoice when he died?          (25)\n_____________________________________________________\n\n\n\n\n\nLeaving Certificate Examination 2021              3     GROUP II: Topics 5 to 7               Turn Over\nClassical Studies – Ordinary Level"
+        }
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 14,
+          "text": "of four sesterces per day and no call-back to service after discharge. Punishments were to be\neased and work was to be easier.\n\nThree conditions described. (9, 8, 8.)                                         (25 marks)\n\n\n(b)   In Pannonia, Tiberius’ son Drusus first read out a letter from his father granting some\nconcessions but postponing others. This did not satisfy the mutineers. However, the strange\nappearance of the moon that night caused the men to think that “heaven was sickened by their\ncrimes”. Drusus took advantage of this lucky event to undermine the unity of the soldiers and\nto persuade many of them to bow to authority. He promised to send a delegation to Rome and\nto recommend a favourable hearing from the emperor. He followed up with the execution of\nthe ring leaders.\n\nIn Germania, Germanicus urged the men to return to proper discipline. He did have quite a lot\nof support among them, but when this failed, he went as if to kill himself with his sword, he was\ntaken back to his tent by his friends. He promised discharge after twenty years with the last\nfour years on defence duties only and double bonuses. Germanicus had to pay out of his own\nmoney. In the end, Germanicus made an eloquent appeal to the men there and they rounded\non the ringleaders of the mutiny and killed them.\n\nTwo points on each man’s efforts. (7, 6, 6, 6.)                                (25 marks)\n\n\n(iii)\n\nCleopatra was queen of Egypt and had already had an affair with Julius Caesar. When Marc\nAntony travelled to Egypt after he and Augustus had split control of the Empire, he and\nCleopatra allied and became lovers in the winter of 41-40 BC. But now, back in Rome, Antony\nwas married to Augustus’s sister, Octavia, to cement the alliance between the two men. But\nthere was tension now and leaving Octavia pregnant, Antony rejoined Cleopatra in Alexandria.\nMeanwhile back in Rome, Octavian ran a very successful propaganda campaign against Antony,\nhighlighting the immorality and treachery of his liaison with Cleopatra. After a new, more\nsuccessful campaign against the Parthians, Antony announced the end of the alliance with\nOctavian in Alexandria. Civil war was now inevitable. This culminated in the Battle of Actium.\nIt was a disaster for Antony and Cleopatra, who escaped to Egypt, but were pursued by\nOctavian. Eventually Antony committed suicide in the mistaken belief that Cleopatra had\nalready done so. She then killed herself in captivity when she heard of the death of her lover.\n\nThree points. (9, 8, 8.)                                                      (25 marks)\n\n\nLivia was the second wife of Augustus. Augustus divorced his first wife and married the\npregnant and recently divorced Livia. She had two sons, Drusus and Tiberius. Augustus made\nmuch out of the very traditional domestic life she and Augustus created, including the fact that\nshe hand-wove his clothing. When he died, she inherited one-third of his estate and the title\n‘Augusta’.  It was said that she had Augustus “firmly under control” Tacitus even implies she\n\n\n                                         12"
+        }
+      ],
+      "illustrationText": [],
+      "sourceImages": [
+        "pages/2021-ol-paper-03.png",
+        "pages/2021-ol-scheme-14.png"
+      ]
+    },
+    {
+      "id": "clas-2021-ol-t5ia",
+      "sitting": "2021-ol",
+      "before": {
+        "id": "clas-2021-ol-t5ia",
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2021,
+        "section": "Topic 5(i)",
+        "topicId": "classical-studies-legacy-5",
+        "conceptId": "medea-succeeds-manipulating-jason-creon-aegeus",
+        "questionRef": "2021 OL Topic 5(i) Q(a)",
+        "questionText": "Explain how Medea succeeds in manipulating Jason, Creon and Aegeus in her pursuit of vengeance.",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 35,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "Medea is approached by Creon, King of Corinth, who orders her to leave the city immediately with her children",
+            "marks": null
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "Medea, appealing to his kind nature plays on her own helplessness as a woman and his soft spot as a parent",
+            "marks": null
+          },
+          {
+            "id": "r-3",
+            "kind": "point",
+            "verbatim": "She persuades Creon to grant her just one day in Corinth to get the boys organised",
+            "marks": null
+          },
+          {
+            "id": "r-4",
+            "kind": "point",
+            "verbatim": "Against his better judgement, he gives in",
+            "marks": null
+          },
+          {
+            "id": "r-5",
+            "kind": "point",
+            "verbatim": "Medea meets Aegeus, King of Athens, on his way from Delphi",
+            "marks": null
+          },
+          {
+            "id": "r-6",
+            "kind": "point",
+            "verbatim": "He longs to have children and asks for her advice",
+            "marks": null
+          },
+          {
+            "id": "r-7",
+            "kind": "point",
+            "verbatim": "She says that she can help him and asks him for shelter in his city",
+            "marks": null
+          },
+          {
+            "id": "r-8",
+            "kind": "point",
+            "verbatim": "She cleverly persuades him to make a vow to give her sanctuary when she leaves Corinth",
+            "marks": null
+          },
+          {
+            "id": "r-9",
+            "kind": "point",
+            "verbatim": "In their second meeting, Medea convinces Jason that she is sorry for her reactions and emphasises that, as a woman, she let her emotions get the better of her",
+            "marks": null
+          },
+          {
+            "id": "r-10",
+            "kind": "point",
+            "verbatim": "She persuades him to let the boys bring a gift to Glauce to help make the case for them to stay in the city, saying that even the gods like to receive gifts",
+            "marks": null
+          },
+          {
+            "id": "r-11",
+            "kind": "point",
+            "verbatim": "They are, of course, a poisoned dress and coronet",
+            "marks": null
+          }
+        ],
+        "notes": "The scheme prints 'One example of manipulation of each man. (12, 12, 11.) (35 marks)' for this ask.",
+        "stem": "In Euripides’ play Medea, Medea shows great skill in getting people to do what she wants."
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2021-ol:T5 Q(i)(a-jason)",
+          "sitting": "2021-ol",
+          "address": "T5 Q(i)(a-jason)",
+          "key": [
+            "2021-ol",
+            "T5(i)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 4,
+          "schemePage": 16,
+          "marks": null,
+          "sharedMarkingGroup": "T5 Q(i)(a)",
+          "candidateCardIds": [
+            "clas-2021-ol-t5ia"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2021-ol:T5 Q(i)(a-creon)",
+          "sitting": "2021-ol",
+          "address": "T5 Q(i)(a-creon)",
+          "key": [
+            "2021-ol",
+            "T5(i)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 4,
+          "schemePage": 16,
+          "marks": null,
+          "sharedMarkingGroup": "T5 Q(i)(a)",
+          "candidateCardIds": [
+            "clas-2021-ol-t5ia"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2021-ol:T5 Q(i)(a-aegeus)",
+          "sitting": "2021-ol",
+          "address": "T5 Q(i)(a-aegeus)",
+          "key": [
+            "2021-ol",
+            "T5(i)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 4,
+          "schemePage": 16,
+          "marks": null,
+          "sharedMarkingGroup": "T5 Q(i)(a)",
+          "candidateCardIds": [
+            "clas-2021-ol-t5ia"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "allocation-unresolved",
+        "unitCount": null,
+        "parts": [
+          {
+            "focus": "Jason",
+            "marks": null
+          },
+          {
+            "focus": "Creon",
+            "marks": null
+          },
+          {
+            "focus": "Aegeus",
+            "marks": null
+          }
+        ],
+        "aggregateMarks": 35,
+        "printedAllocation": "One example of manipulation of each man. (12, 12, 11.) (35 marks)",
+        "reason": "Three compulsory examples are distinct demands, but the eleven-mark component is not assigned to a named man. The model and paper use different orders.",
+        "retainExistingIdFor": "whole existing response pending reviewed implementation",
+        "preserveConceptId": "medea-succeeds-manipulating-jason-creon-aegeus",
+        "notes": [
+          "The paper lists Jason, Creon, Aegeus; the scheme explains Creon, Aegeus, Jason. Neither sequence establishes the allocation.",
+          "Keep all three men compulsory and all three complete examples. Do not convert this to any three examples or three equal shares.",
+          "The play, Medea’s skill and pursuit-of-vengeance context remain attached."
+        ],
+        "scoreImplementationStatus": "Source review only. Complete model guidance and printed scoring survive; no unprinted partial-credit ladder, named allocation or point-ranking rule is inferred.",
+        "sharedAllocation": {
+          "totalMarks": 35,
+          "allocations": [
+            12,
+            12,
+            11
+          ],
+          "assignmentToNamedAspects": null,
+          "boundaryDecision": null,
+          "requiredExamplesPerNamedMan": 1
+        }
+      },
+      "paperPages": [
+        4
+      ],
+      "schemePages": [
+        16
+      ],
+      "illustrationPages": [],
+      "paperAndSchemeAggregateMarks": 35,
+      "status": "Source recheck in the resumed authoring lane; not a blind independent review. No card changes applied.",
+      "paperText": [
+        {
+          "pdfPage": 4,
+          "text": "                  GROUP II: Topics 5 to 7\n\n\nTopic 5.   Greek Drama.\n\n(i)    In Euripides’ play Medea, Medea shows great skill in getting people to do what she wants.\n       (a)   Explain how Medea succeeds in manipulating Jason, Creon and Aegeus in her\n           pursuit of vengeance.                                                              (35)\n      (b)   Did you find Medea an interesting character? Give reasons for your answer.       (15)\n\n(ii)    (a)   In Sophocles’ play Oedipus the King, why does Jocasta distrust oracles and\n          prophecies?                                                                       (25)\n      (b)   Describe the death of Jocasta and Oedipus’s reaction to it.                         (25)\n\n(iii)   (a)   In your opinion, what role did Jason’s character play in his own downfall?          (35)\n      (b)   At the end of the play did you feel any sympathy for Jason? Give reasons for your\n          answer.                                                                           (15)\n\n(iv)   (a)   Describe how Oedipus became King of Thebes.                                     (25)\n      (b)   In your opinion, was Oedipus a good King of Thebes? Explain your answer by\n           reference to Sophocles’ play Oedipus the King.                                     (25)\n_____________________________________________________\n\nTopic 6.   Ancient Epic.\n\n(i)    (a)   In Homer’s Odyssey, describe what happened after Odysseus and his men were\n           given the bag of winds by Aeolus.                                                  (30)\n      (b)   In your opinion, who was at fault in this episode? Give reasons for your answer.   (20)\n\n(ii)    (a)   In Virgil’s Aeneid explain how Venus made Dido fall in love with Aeneas.           (20)\n      (b)  Why did Venus make this happen?                                                 (15)\n       (c)  Why did Aeneas leave Dido and sail to Italy?                                       (15)\n\n(iii)   (a)   Describe what happened in the Battle in the Hall where Odysseus overcame the\n            Suitors.                                                                            (35)\n      (b)  Do you think the Suitors deserved their fate? Explain your answer.                (15)\n\n(iv)   In Book 1 of Virgil’s Aeneid, in the midst of the storm, Aeneas says, “You were the lucky ones\n    who died beneath the Walls of Troy!”\n       (a)  Where was Aeneas when he called out these words?                              (10)\n      (b)  Why did he wish he had died in the fall of Troy?                                    (10)\n       (c)   Which goddess was his enemy and why?                                           (15)\n      (d)  How does Aeneas show his qualities of leadership after the storm?                 (15)\n_____________________________________________________\n\n\n\n\n\nLeaving Certificate Examination 2021              4\nClassical Studies – Ordinary Level"
+        }
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 16,
+          "text": "Topic 5.  Greek Drama.\n\n(i)\n\n(a)  Medea is approached by Creon, King of Corinth, who orders her to leave the city\nimmediately with her children. Medea, appealing to his kind nature plays on her own\nhelplessness as a woman and his soft spot as a parent. She persuades Creon to grant her just\none day in Corinth to get the boys organised. Against his better judgement, he gives in.\n\nMedea meets Aegeus, King of Athens, on his way from Delphi. He longs to have children and\nasks for her advice. She says that she can help him and asks him for shelter in his city. She\ncleverly persuades him to make a vow to give her sanctuary when she leaves Corinth.\n\nIn their second meeting, Medea convinces Jason that she is sorry for her reactions and\nemphasises that, as a woman, she let her emotions get the better of her. She persuades him to\nlet the boys bring a gift to Glauce to help make the case for them to stay in the city, saying that\neven the gods like to receive gifts. They are, of course, a poisoned dress and coronet.\n\nOne example of manipulation of each man. (12, 12, 11.)                      (35 marks)\n\n(b)   Reasons why Medea is interesting might include her intelligence; her dramatic emotions;\nher mood-swings; her magical powers; her powers of deception and persuasion; her capacity\nfor evil; the strength of her desire for revenge; her ruthlessness. Candidates would need to give\nexamples of at least two of these.\n\nTwo reasons. (8, 7.)                                                        (15 marks)\n\n(ii)\n\n(a)   The main reason why Jocasta distrusts oracles and prophecies is on account of her own\nexperience. Jocasta believes that she has proof that prophecies were not valid. When she had\na son, it was foretold that that child would kill Laius, his father. As a result, the baby had been\nhanded over to die. But as Jocasta explains, Laius had been killed by a gang of thieves at a\ncrossroads. Therefore, the prophecy had not come true, as she believed. So, she says that life\nis ruled by chance and that oracles and prophecies are neither here nor there.\n\nTwo explained reasons. (13, 12.)                                            (25 marks)\n\n(b)   Before Oedipus grasps the awful truth of the situation, Jocasta rushes into the palace.\nShe is unable to face the truth which is about to be told. When Oedipus realises who he is, he\nchases after her, drawing his sword and banging down the door.  It seems as if he wants to kill\nher. But when he enters the room, he finds that she has hanged herself over their bed. He\ngently pulls her down and lays her on the bed. Removing her brooches, he gouges out his own\neyes.\n\nA brief description of her death and his injuries. (13, 12.)                      (25 marks)\n\n\n\n\n                                         14"
+        }
+      ],
+      "illustrationText": [],
+      "sourceImages": [
+        "pages/2021-ol-paper-04.png",
+        "pages/2021-ol-scheme-16.png"
+      ]
+    },
+    {
+      "id": "clas-2021-ol-t5iib",
+      "sitting": "2021-ol",
+      "before": {
+        "id": "clas-2021-ol-t5iib",
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2021,
+        "section": "Topic 5(ii)",
+        "topicId": "classical-studies-legacy-5",
+        "conceptId": "death-jocasta-oedipus-reaction",
+        "questionRef": "2021 OL Topic 5(ii) Q(b)",
+        "questionText": "Describe the death of Jocasta and Oedipus’s reaction to it.",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 25,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "Before Oedipus grasps the awful truth of the situation, Jocasta rushes into the palace",
+            "marks": null
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "She is unable to face the truth which is about to be told",
+            "marks": null
+          },
+          {
+            "id": "r-3",
+            "kind": "point",
+            "verbatim": "When Oedipus realises who he is, he chases after her, drawing his sword and banging down the door",
+            "marks": null
+          },
+          {
+            "id": "r-4",
+            "kind": "point",
+            "verbatim": "It seems as if he wants to kill her",
+            "marks": null
+          },
+          {
+            "id": "r-5",
+            "kind": "point",
+            "verbatim": "But when he enters the room, he finds that she has hanged herself over their bed",
+            "marks": null
+          },
+          {
+            "id": "r-6",
+            "kind": "point",
+            "verbatim": "He gently pulls her down and lays her on the bed",
+            "marks": null
+          },
+          {
+            "id": "r-7",
+            "kind": "point",
+            "verbatim": "Removing her brooches, he gouges out his own eyes",
+            "marks": null
+          }
+        ],
+        "notes": "The scheme prints 'A brief description of her death and his injuries. (13, 12.) (25 marks)' for this ask."
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2021-ol:T5 Q(ii)(b-jocasta-death)",
+          "sitting": "2021-ol",
+          "address": "T5 Q(ii)(b-jocasta-death)",
+          "key": [
+            "2021-ol",
+            "T5(ii)",
+            [
+              "b"
+            ]
+          ],
+          "paperPage": 4,
+          "schemePage": 16,
+          "marks": null,
+          "sharedMarkingGroup": "T5 Q(ii)(b)",
+          "candidateCardIds": [
+            "clas-2021-ol-t5iib"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2021-ol:T5 Q(ii)(b-oedipus-reaction)",
+          "sitting": "2021-ol",
+          "address": "T5 Q(ii)(b-oedipus-reaction)",
+          "key": [
+            "2021-ol",
+            "T5(ii)",
+            [
+              "b"
+            ]
+          ],
+          "paperPage": 4,
+          "schemePage": 16,
+          "marks": null,
+          "sharedMarkingGroup": "T5 Q(ii)(b)",
+          "candidateCardIds": [
+            "clas-2021-ol-t5iib"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "retain-open-response",
+        "unitCount": 1,
+        "parts": [
+          {
+            "focus": "Death and reaction in one account",
+            "marks": 25
+          }
+        ],
+        "aggregateMarks": 25,
+        "printedAllocation": "A brief description of her death and his injuries. (13, 12.) (25 marks)",
+        "reason": "One linked narrative describes a death and the immediate reaction; retain the complete account and its published components, without creating character tariffs from an unlabeled allocation.",
+        "retainExistingIdFor": "whole existing response pending reviewed implementation",
+        "preserveConceptId": "death-jocasta-oedipus-reaction",
+        "notes": [
+          "Keep Sophocles’ Oedipus the King context and both the death and Oedipus’s reaction. The source marks a description of her death and his injuries.",
+          "The scheme’s model interleaves his pursuit, discovery, handling of the body and injuries. Do not split out the narrative at an arbitrary sentence.",
+          "The thirteen/twelve values remain recorded and unassigned by named aspect. Independent review must confirm the retained boundary and scoring."
+        ],
+        "scoreImplementationStatus": "Source review only. Complete model guidance and printed scoring survive; no unprinted partial-credit ladder, named allocation or point-ranking rule is inferred.",
+        "sharedAllocation": {
+          "totalMarks": 25,
+          "allocations": [
+            13,
+            12
+          ],
+          "assignmentToNamedAspects": null,
+          "boundaryDecision": "propose one linked narrative; scoring assignment still needs independent review"
+        },
+        "requiredAspects": [
+          "Jocasta’s death",
+          "Oedipus’s reaction"
+        ]
+      },
+      "paperPages": [
+        4
+      ],
+      "schemePages": [
+        16
+      ],
+      "illustrationPages": [],
+      "paperAndSchemeAggregateMarks": 25,
+      "status": "Source recheck in the resumed authoring lane; not a blind independent review. No card changes applied.",
+      "paperText": [
+        {
+          "pdfPage": 4,
+          "text": "                  GROUP II: Topics 5 to 7\n\n\nTopic 5.   Greek Drama.\n\n(i)    In Euripides’ play Medea, Medea shows great skill in getting people to do what she wants.\n       (a)   Explain how Medea succeeds in manipulating Jason, Creon and Aegeus in her\n           pursuit of vengeance.                                                              (35)\n      (b)   Did you find Medea an interesting character? Give reasons for your answer.       (15)\n\n(ii)    (a)   In Sophocles’ play Oedipus the King, why does Jocasta distrust oracles and\n          prophecies?                                                                       (25)\n      (b)   Describe the death of Jocasta and Oedipus’s reaction to it.                         (25)\n\n(iii)   (a)   In your opinion, what role did Jason’s character play in his own downfall?          (35)\n      (b)   At the end of the play did you feel any sympathy for Jason? Give reasons for your\n          answer.                                                                           (15)\n\n(iv)   (a)   Describe how Oedipus became King of Thebes.                                     (25)\n      (b)   In your opinion, was Oedipus a good King of Thebes? Explain your answer by\n           reference to Sophocles’ play Oedipus the King.                                     (25)\n_____________________________________________________\n\nTopic 6.   Ancient Epic.\n\n(i)    (a)   In Homer’s Odyssey, describe what happened after Odysseus and his men were\n           given the bag of winds by Aeolus.                                                  (30)\n      (b)   In your opinion, who was at fault in this episode? Give reasons for your answer.   (20)\n\n(ii)    (a)   In Virgil’s Aeneid explain how Venus made Dido fall in love with Aeneas.           (20)\n      (b)  Why did Venus make this happen?                                                 (15)\n       (c)  Why did Aeneas leave Dido and sail to Italy?                                       (15)\n\n(iii)   (a)   Describe what happened in the Battle in the Hall where Odysseus overcame the\n            Suitors.                                                                            (35)\n      (b)  Do you think the Suitors deserved their fate? Explain your answer.                (15)\n\n(iv)   In Book 1 of Virgil’s Aeneid, in the midst of the storm, Aeneas says, “You were the lucky ones\n    who died beneath the Walls of Troy!”\n       (a)  Where was Aeneas when he called out these words?                              (10)\n      (b)  Why did he wish he had died in the fall of Troy?                                    (10)\n       (c)   Which goddess was his enemy and why?                                           (15)\n      (d)  How does Aeneas show his qualities of leadership after the storm?                 (15)\n_____________________________________________________\n\n\n\n\n\nLeaving Certificate Examination 2021              4\nClassical Studies – Ordinary Level"
+        }
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 16,
+          "text": "Topic 5.  Greek Drama.\n\n(i)\n\n(a)  Medea is approached by Creon, King of Corinth, who orders her to leave the city\nimmediately with her children. Medea, appealing to his kind nature plays on her own\nhelplessness as a woman and his soft spot as a parent. She persuades Creon to grant her just\none day in Corinth to get the boys organised. Against his better judgement, he gives in.\n\nMedea meets Aegeus, King of Athens, on his way from Delphi. He longs to have children and\nasks for her advice. She says that she can help him and asks him for shelter in his city. She\ncleverly persuades him to make a vow to give her sanctuary when she leaves Corinth.\n\nIn their second meeting, Medea convinces Jason that she is sorry for her reactions and\nemphasises that, as a woman, she let her emotions get the better of her. She persuades him to\nlet the boys bring a gift to Glauce to help make the case for them to stay in the city, saying that\neven the gods like to receive gifts. They are, of course, a poisoned dress and coronet.\n\nOne example of manipulation of each man. (12, 12, 11.)                      (35 marks)\n\n(b)   Reasons why Medea is interesting might include her intelligence; her dramatic emotions;\nher mood-swings; her magical powers; her powers of deception and persuasion; her capacity\nfor evil; the strength of her desire for revenge; her ruthlessness. Candidates would need to give\nexamples of at least two of these.\n\nTwo reasons. (8, 7.)                                                        (15 marks)\n\n(ii)\n\n(a)   The main reason why Jocasta distrusts oracles and prophecies is on account of her own\nexperience. Jocasta believes that she has proof that prophecies were not valid. When she had\na son, it was foretold that that child would kill Laius, his father. As a result, the baby had been\nhanded over to die. But as Jocasta explains, Laius had been killed by a gang of thieves at a\ncrossroads. Therefore, the prophecy had not come true, as she believed. So, she says that life\nis ruled by chance and that oracles and prophecies are neither here nor there.\n\nTwo explained reasons. (13, 12.)                                            (25 marks)\n\n(b)   Before Oedipus grasps the awful truth of the situation, Jocasta rushes into the palace.\nShe is unable to face the truth which is about to be told. When Oedipus realises who he is, he\nchases after her, drawing his sword and banging down the door.  It seems as if he wants to kill\nher. But when he enters the room, he finds that she has hanged herself over their bed. He\ngently pulls her down and lays her on the bed. Removing her brooches, he gouges out his own\neyes.\n\nA brief description of her death and his injuries. (13, 12.)                      (25 marks)\n\n\n\n\n                                         14"
+        }
+      ],
+      "illustrationText": [],
+      "sourceImages": [
+        "pages/2021-ol-paper-04.png",
+        "pages/2021-ol-scheme-16.png"
+      ]
+    },
+    {
+      "id": "clas-2021-ol-t9iia",
+      "sitting": "2021-ol",
+      "before": {
+        "id": "clas-2021-ol-t9iia",
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2021,
+        "section": "Topic 9(ii)",
+        "topicId": "classical-studies-legacy-9",
+        "conceptId": "rules-does-socrates-lay-down-his",
+        "questionRef": "2021 OL Topic 9(ii) Q(a)",
+        "questionText": "What rules does Socrates lay down for his Rulers about food, housing and private property?",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 30,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "The Rulers are to live a life of austere simplicity",
+            "marks": null
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "They should live in shared accommodation like soldiers in a barracks",
+            "marks": null
+          },
+          {
+            "id": "r-3",
+            "kind": "point",
+            "verbatim": "The other citizens will supply food to them, and they will be paid by the citizens, but only enough to get by",
+            "marks": null
+          },
+          {
+            "id": "r-4",
+            "kind": "point",
+            "verbatim": "They should not come into any contact with gold or silver",
+            "marks": null
+          },
+          {
+            "id": "r-5",
+            "kind": "point",
+            "verbatim": "The real gold should be in their hearts",
+            "marks": null
+          },
+          {
+            "id": "r-6",
+            "kind": "point",
+            "verbatim": "The Rulers may not own their own homes which must be shared among them",
+            "marks": null
+          },
+          {
+            "id": "r-7",
+            "kind": "point",
+            "verbatim": "They should live in shared accommodation",
+            "marks": null
+          },
+          {
+            "id": "r-8",
+            "kind": "point",
+            "verbatim": "To the objection that this might not make the Rulers happy, Socrates replies that their happiness is not the point",
+            "marks": null
+          },
+          {
+            "id": "r-9",
+            "kind": "point",
+            "verbatim": "Three rules explained",
+            "marks": null
+          }
+        ],
+        "notes": "The scheme prints 'Three rules explained. (10, 10, 10.) (30 marks)' for this ask."
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2021-ol:T9 Q(ii)(a-food)",
+          "sitting": "2021-ol",
+          "address": "T9 Q(ii)(a-food)",
+          "key": [
+            "2021-ol",
+            "T9(ii)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 7,
+          "schemePage": 25,
+          "marks": 10,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2021-ol-t9iia"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2021-ol:T9 Q(ii)(a-housing)",
+          "sitting": "2021-ol",
+          "address": "T9 Q(ii)(a-housing)",
+          "key": [
+            "2021-ol",
+            "T9(ii)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 7,
+          "schemePage": 25,
+          "marks": 10,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2021-ol-t9iia"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2021-ol:T9 Q(ii)(a-private-property)",
+          "sitting": "2021-ol",
+          "address": "T9 Q(ii)(a-private-property)",
+          "key": [
+            "2021-ol",
+            "T9(ii)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 7,
+          "schemePage": 25,
+          "marks": 10,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2021-ol-t9iia"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "propose-split-fixed-demands",
+        "unitCount": 3,
+        "parts": [
+          {
+            "focus": "Food",
+            "marks": 10
+          },
+          {
+            "focus": "Housing",
+            "marks": 10
+          },
+          {
+            "focus": "Private property",
+            "marks": 10
+          }
+        ],
+        "aggregateMarks": 30,
+        "printedAllocation": "Three rules explained. (10, 10, 10.) (30 marks)",
+        "reason": "Three fixed domains each require their own rule and the scheme gives three equal rule allocations. Each rule is separately answerable, unlike headings within one comparison.",
+        "retainExistingIdFor": "Food",
+        "preserveConceptId": "rules-does-socrates-lay-down-his",
+        "notes": [
+          "The answer begins on PDF page 25 and its conclusion and tariff are on page 26. Keep both pages.",
+          "Food is supplied by other citizens; housing is shared; private property/gold and silver are restricted. Preserve the complete scheme wording and shared austere-lifestyle context.",
+          "Housing and private property overlap in the model. The exact guidance-to-task mapping needs independent review and must not award the same point twice."
+        ],
+        "scoreImplementationStatus": "Source review only. Complete model guidance and printed scoring survive; no unprinted partial-credit ladder, named allocation or point-ranking rule is inferred."
+      },
+      "paperPages": [
+        7
+      ],
+      "schemePages": [
+        25,
+        26
+      ],
+      "illustrationPages": [],
+      "paperAndSchemeAggregateMarks": 30,
+      "status": "Source recheck in the resumed authoring lane; not a blind independent review. No card changes applied.",
+      "paperText": [
+        {
+          "pdfPage": 7,
+          "text": "Topic 9.   The Philosopher in Society: A Study of Socrates and Plato.\n\n(i)    (a)   Give an account of Socrates’ simile of the Large and Powerful Animal.              (35)\n\n      (b)  What does the simile tell us about Socrates’ view of democracy?                   (15)\n\n\n\n(ii)    (a)  What rules does Socrates lay down for his Rulers about food, housing and private\n           property?                                                                         (30)\n      (b)  Why does Socrates insist on these rules?                                           (10)\n       (c)  Do you think that these rules are practical? Give a reason for your answer.        (10)\n\n\n\n(iii)   (a)   According to Socrates, his perfect state will obviously have the qualities of wisdom,\n          courage and self‐discipline. Where are these qualities to be found in the\n           perfect state?                                                                     (35)\n      (b)  How does Socrates define “justice”?                                               (15)\n\n\n\n(iv)   (a)   Describe the views of Cephalus on old age in the introduction to Plato’s Republic.  (20)\n      (b)   According to Cephalus, what difference does wealth make to old age?             (15)\n       (c)  Do you agree with the opinions of Cephalus on old age? Give a reason for your\n           opinion.                                                                           (15)\n\n_____________________________________________________\n\n\n\n\n\nLeaving Certificate Examination 2021              7           Topic 10                   Turn Over\nClassical Studies – Ordinary Level"
+        }
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 25,
+          "text": "School of Hellenistic sculpture. The massive outspread wings add drama, and the vigorously\nswirling drapery is also typical of the era.\n\nTwo reasons. (10, 10.)                                                      (20 marks)\n\n(d)   This is one of the most famous statues from the ancient world.  It is a really exciting\nfigure, alive with energy and motion. The Nike has just landed, and the wind is blowing her\ngarments back, revealing her curvy figure underneath.  It swirls about her in wild folds giving a\ngreat sense of life and vigour. The detail of the garment folds and the wing feathers is\nbeautifully observed. She is the embodiment of triumph. Any one of these observations would\nbe fine.\n\nOne reason. (10.)                                                          (10 marks)\n\n\n\nTopic 9. The Philosopher in Society: A Study of Socrates and\nPlato.\n\n(i)\n\n(a)   Socrates’ Simile of the Large and Powerful Animal compares politicians to the keepers of\na large and powerful animal (the people). The keeper knows the moods of the animal and\nlearns how to please it and to keep it happy, but he does not really understand these moods or\nwhat they mean. What pleases the animal is good and what annoys the animal is bad, but the\nkeeper has no idea of the reasons behind what he is doing, he just does what placates the\nanimal to keep it happy. The animal is dangerous and needs to be led rather than just kept\nhappy.\n\nA coherent account: (12, 12, 11.)                                            (35 marks)\n\n(b)   Socrates seems to be saying that democracy or “the people” is like a wild and powerful\ncreature. The mass of people do not know what is good for them so they need to be ruled by\nthose who are wise. Politicians, instead of controlling the animal, just try to keep it happy,\nalways reacting to its demands but they don’t exercise leadership. Socrates is saying that when\ndemocracy gets out of control it can do a lot of harm.\n\nOne developed point. (15.)                                                 (15 marks)\n\n(ii)\n\n(a)   The Rulers are to live a life of austere simplicity. They should live in shared\naccommodation like soldiers in a barracks. The other citizens will supply food to them, and\nthey will be paid by the citizens, but only enough to get by. They should not come into any\ncontact with gold or silver. The real gold should be in their hearts. The Rulers may not own\ntheir own homes which must be shared among them. They should live in shared\n\n                                         23"
+        },
+        {
+          "pdfPage": 26,
+          "text": "accommodation. To the objection that this might not make the Rulers happy, Socrates replies\nthat their happiness is not the point.\n\nThree rules explained. (10, 10, 10.)                                          (30 marks)\n\n(b)   Socrates insists on these rules in the interest of the common good. Ownership of private\nproperty would destroy the loyalty of the Rulers to the state.  It would mean that the Rulers\nwould not put the state first, but become involved in internal disputes, thus endangering the\nstate. Private gain would take over from public interest.\n\nOne point. (10.)                                                            (10 marks)\n\n(c)   As for whether this could work out in real life, students may argue either way, as long as\nthey back up their ideas.\n\nObvious points for the argument could include: states have been run on this basis before, most\nnotably Sparta in the ancient world where the men lived in barracks and there was no ordinary\nfamily life; another example might be the communist ideal abolishing all private property for\nthe good of the state.\n\nAgainst: it could be argued that it is a basic human desire to live in a family setting with a\npartner and to rear one’s own children. Also, most societies favour the ownership of private\nproperty and the habitation of one’s own home. The lifestyle suggested here is very draconian\nand regimented and does not allow for any individuality or choice, a revolution might ensue.\n\nOne reason. (10.)                                                          (10 marks)\n\n(iii)\n\n(a)   These qualities are to be found as follows: wisdom is to be found in good judgement\nwhich is a form of knowledge. The best knowledge is that which is exercised on behalf of the\ncity as a whole. This wisdom will be found in those called the Guardians. Courage belongs to\nthe soldiers or the auxiliaries who fight for the interests and defence of the state. Self-\ndiscipline is a kind of order, a control of desires and appetites.  It involves control of our worse\nnature by our better nature. In the state it involves the Guardians controlling the mass of the\npeople. Self-discipline is not found in any one class but in the way the classes relate to one\nanother so that the wiser section rules and the others agree to being ruled.\n\nAn explanation of each of the three qualities. (12, 12, 11.)                     (35 marks)\n\n(b)   Justice is defined by a state that has its three classes who each do their own jobs in their\ndefined areas. Each group should stick to the job that they have a natural talent for. The rulers\nshould rule, and the others should agree to being ruled.  If everyone minds their own business,\nnot interfering in each other’s roles, justice will follow and the common good will be served.\n\nOne point. (15.)                                                            (15 marks)\n\n\n\n                                         24"
+        }
+      ],
+      "illustrationText": [],
+      "sourceImages": [
+        "pages/2021-ol-paper-07.png",
+        "pages/2021-ol-scheme-25.png",
+        "pages/2021-ol-scheme-26.png"
+      ]
+    },
+    {
+      "id": "clas-2021-ol-t9iiia",
+      "sitting": "2021-ol",
+      "before": {
+        "id": "clas-2021-ol-t9iiia",
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2021,
+        "section": "Topic 9(iii)",
+        "topicId": "classical-studies-legacy-9",
+        "conceptId": "socrates-his-perfect-will-obviously-qualities",
+        "questionRef": "2021 OL Topic 9(iii) Q(a)",
+        "questionText": "According to Socrates, his perfect state will obviously have the qualities of wisdom, courage and self‐discipline. Where are these qualities to be found in the perfect state?",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 35,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "These qualities are to be found as follows: wisdom is to be found in good judgement which is a form of knowledge",
+            "marks": null
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "The best knowledge is that which is exercised on behalf of the city as a whole",
+            "marks": null
+          },
+          {
+            "id": "r-3",
+            "kind": "point",
+            "verbatim": "This wisdom will be found in those called the Guardians",
+            "marks": null
+          },
+          {
+            "id": "r-4",
+            "kind": "point",
+            "verbatim": "Courage belongs to the soldiers or the auxiliaries who fight for the interests and defence of the state",
+            "marks": null
+          },
+          {
+            "id": "r-5",
+            "kind": "point",
+            "verbatim": "Self-discipline is a kind of order, a control of desires and appetites",
+            "marks": null
+          },
+          {
+            "id": "r-6",
+            "kind": "point",
+            "verbatim": "It involves control of our worse nature by our better nature",
+            "marks": null
+          },
+          {
+            "id": "r-7",
+            "kind": "point",
+            "verbatim": "In the state it involves the Guardians controlling the mass of the people",
+            "marks": null
+          },
+          {
+            "id": "r-8",
+            "kind": "point",
+            "verbatim": "Self-discipline is not found in any one class but in the way the classes relate to one another so that the wiser section rules and the others agree to being ruled",
+            "marks": null
+          }
+        ],
+        "notes": "The scheme prints 'An explanation of each of the three qualities. (12, 12, 11.) (35 marks)' for this ask."
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2021-ol:T9 Q(iii)(a-wisdom)",
+          "sitting": "2021-ol",
+          "address": "T9 Q(iii)(a-wisdom)",
+          "key": [
+            "2021-ol",
+            "T9(iii)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 7,
+          "schemePage": 26,
+          "marks": null,
+          "sharedMarkingGroup": "T9 Q(iii)(a)",
+          "candidateCardIds": [
+            "clas-2021-ol-t9iiia"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2021-ol:T9 Q(iii)(a-courage)",
+          "sitting": "2021-ol",
+          "address": "T9 Q(iii)(a-courage)",
+          "key": [
+            "2021-ol",
+            "T9(iii)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 7,
+          "schemePage": 26,
+          "marks": null,
+          "sharedMarkingGroup": "T9 Q(iii)(a)",
+          "candidateCardIds": [
+            "clas-2021-ol-t9iiia"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2021-ol:T9 Q(iii)(a-self-discipline)",
+          "sitting": "2021-ol",
+          "address": "T9 Q(iii)(a-self-discipline)",
+          "key": [
+            "2021-ol",
+            "T9(iii)",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 7,
+          "schemePage": 26,
+          "marks": null,
+          "sharedMarkingGroup": "T9 Q(iii)(a)",
+          "candidateCardIds": [
+            "clas-2021-ol-t9iiia"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "allocation-unresolved",
+        "unitCount": null,
+        "parts": [
+          {
+            "focus": "Wisdom",
+            "marks": null
+          },
+          {
+            "focus": "Courage",
+            "marks": null
+          },
+          {
+            "focus": "Self-discipline",
+            "marks": null
+          }
+        ],
+        "aggregateMarks": 35,
+        "printedAllocation": "An explanation of each of the three qualities. (12, 12, 11.) (35 marks)",
+        "reason": "The three qualities are all required, but the eleven-mark component is not explicitly bound to one quality. Preserve the common thirty-five without inventing named totals.",
+        "retainExistingIdFor": "whole existing response pending reviewed implementation",
+        "preserveConceptId": "socrates-his-perfect-will-obviously-qualities",
+        "notes": [
+          "The scheme places wisdom in the Guardians, courage in the soldiers/auxiliaries and self-discipline in the relationship among classes, not simply in one class.",
+          "Do not turn this into a matching grid with one class per quality or assign eleven to self-discipline merely because it appears last.",
+          "Justice belongs to part (b), so do not import it as a fourth requirement into this card."
+        ],
+        "scoreImplementationStatus": "Source review only. Complete model guidance and printed scoring survive; no unprinted partial-credit ladder, named allocation or point-ranking rule is inferred.",
+        "sharedAllocation": {
+          "totalMarks": 35,
+          "allocations": [
+            12,
+            12,
+            11
+          ],
+          "assignmentToNamedAspects": null,
+          "boundaryDecision": null
+        }
+      },
+      "paperPages": [
+        7
+      ],
+      "schemePages": [
+        26
+      ],
+      "illustrationPages": [],
+      "paperAndSchemeAggregateMarks": 35,
+      "status": "Source recheck in the resumed authoring lane; not a blind independent review. No card changes applied.",
+      "paperText": [
+        {
+          "pdfPage": 7,
+          "text": "Topic 9.   The Philosopher in Society: A Study of Socrates and Plato.\n\n(i)    (a)   Give an account of Socrates’ simile of the Large and Powerful Animal.              (35)\n\n      (b)  What does the simile tell us about Socrates’ view of democracy?                   (15)\n\n\n\n(ii)    (a)  What rules does Socrates lay down for his Rulers about food, housing and private\n           property?                                                                         (30)\n      (b)  Why does Socrates insist on these rules?                                           (10)\n       (c)  Do you think that these rules are practical? Give a reason for your answer.        (10)\n\n\n\n(iii)   (a)   According to Socrates, his perfect state will obviously have the qualities of wisdom,\n          courage and self‐discipline. Where are these qualities to be found in the\n           perfect state?                                                                     (35)\n      (b)  How does Socrates define “justice”?                                               (15)\n\n\n\n(iv)   (a)   Describe the views of Cephalus on old age in the introduction to Plato’s Republic.  (20)\n      (b)   According to Cephalus, what difference does wealth make to old age?             (15)\n       (c)  Do you agree with the opinions of Cephalus on old age? Give a reason for your\n           opinion.                                                                           (15)\n\n_____________________________________________________\n\n\n\n\n\nLeaving Certificate Examination 2021              7           Topic 10                   Turn Over\nClassical Studies – Ordinary Level"
+        }
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 26,
+          "text": "accommodation. To the objection that this might not make the Rulers happy, Socrates replies\nthat their happiness is not the point.\n\nThree rules explained. (10, 10, 10.)                                          (30 marks)\n\n(b)   Socrates insists on these rules in the interest of the common good. Ownership of private\nproperty would destroy the loyalty of the Rulers to the state.  It would mean that the Rulers\nwould not put the state first, but become involved in internal disputes, thus endangering the\nstate. Private gain would take over from public interest.\n\nOne point. (10.)                                                            (10 marks)\n\n(c)   As for whether this could work out in real life, students may argue either way, as long as\nthey back up their ideas.\n\nObvious points for the argument could include: states have been run on this basis before, most\nnotably Sparta in the ancient world where the men lived in barracks and there was no ordinary\nfamily life; another example might be the communist ideal abolishing all private property for\nthe good of the state.\n\nAgainst: it could be argued that it is a basic human desire to live in a family setting with a\npartner and to rear one’s own children. Also, most societies favour the ownership of private\nproperty and the habitation of one’s own home. The lifestyle suggested here is very draconian\nand regimented and does not allow for any individuality or choice, a revolution might ensue.\n\nOne reason. (10.)                                                          (10 marks)\n\n(iii)\n\n(a)   These qualities are to be found as follows: wisdom is to be found in good judgement\nwhich is a form of knowledge. The best knowledge is that which is exercised on behalf of the\ncity as a whole. This wisdom will be found in those called the Guardians. Courage belongs to\nthe soldiers or the auxiliaries who fight for the interests and defence of the state. Self-\ndiscipline is a kind of order, a control of desires and appetites.  It involves control of our worse\nnature by our better nature. In the state it involves the Guardians controlling the mass of the\npeople. Self-discipline is not found in any one class but in the way the classes relate to one\nanother so that the wiser section rules and the others agree to being ruled.\n\nAn explanation of each of the three qualities. (12, 12, 11.)                     (35 marks)\n\n(b)   Justice is defined by a state that has its three classes who each do their own jobs in their\ndefined areas. Each group should stick to the job that they have a natural talent for. The rulers\nshould rule, and the others should agree to being ruled.  If everyone minds their own business,\nnot interfering in each other’s roles, justice will follow and the common good will be served.\n\nOne point. (15.)                                                            (15 marks)\n\n\n\n                                         24"
+        }
+      ],
+      "illustrationText": [],
+      "sourceImages": [
+        "pages/2021-ol-paper-07.png",
+        "pages/2021-ol-scheme-26.png"
+      ]
+    }
+  ],
+  "remainingCardIds": [],
+  "summary": {
+    "reviewedReferencesInBatch": 15,
+    "sourcePagesReviewed": 26,
+    "proposedSplitReferences": 4,
+    "proposedRetainedOpenResponses": 4,
+    "proposedRetainedDiagrams": 1,
+    "referencesWithBoundaryOrAllocationUnresolved": 6,
+    "referencesWithAllocationUnresolved": 5,
+    "referencesWithUnpricedBoundaryUnresolved": 1,
+    "firstReaderCandidateTasksAtReviewedReferences": 38,
+    "proposedPracticeUnitsAtResolvedReferences": 14,
+    "proposedPracticeUnitsAtAllReviewedReferences": null,
+    "aggregateSourceMarks": 300,
+    "appliedCardChanges": 0,
+    "independentReviewComplete": false,
+    "completionClaim": false
+  },
+  "sourcePageManifest": "2021-source-pages.json",
+  "releaseConstraints": [
+    "Frozen first ledgers, original cards and application/model files are unchanged.",
+    "Every proposal still needs independent boundary/category/scoring review. Resolved here means a proposed grouping exists, not release approval.",
+    "Seven cumulative allocations and one unpriced-demand boundary remain explicit decisions; no final unit total is claimed.",
+    "Shared Classical scoring changes remain coordinator-owned. The source review does not authorize an invented tariff or new rubric."
+  ]
+}

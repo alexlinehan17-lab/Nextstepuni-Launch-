@@ -1,0 +1,8 @@
+{
+  "originalExitCode": 2,
+  "originalOutput": "scripts/markbank/authoring/reviews/classical-studies-20261130/2016-ol/scheme.txt:1200: new blank line at EOF.\n",
+  "rawSourceTranscriptPreserved": true,
+  "sourceSha256": "f6659463d58a84ee1a69ac3bb84a544c185df92e3bdf5744c94137de7d9186fb",
+  "exception": "Only the raw source transcript final blank line is allowed; extracted source text is preserved exactly.",
+  "otherWhitespaceCheckExitCode": 0
+}

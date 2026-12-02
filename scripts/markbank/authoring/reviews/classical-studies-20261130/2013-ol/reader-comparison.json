@@ -1,0 +1,233 @@
+{
+  "readerPath": "scripts/markbank/authoring/cl_paper.py",
+  "readerSha256": "728548820a996266f2002037ff3aa00e315556c1d8b1e1ffa9e6e853c2cc87f1",
+  "readerRows": 90,
+  "readerUniqueKeys": 90,
+  "independentAsks": 97,
+  "difference": 7,
+  "changes": [
+    {
+      "address": "T5 Q(ii)(c)",
+      "delta": 1,
+      "paperPage": 4,
+      "schemePage": 11,
+      "reason": "Two requests, what was learned and resulting action, with two ten-mark points. Retain the whole compound prophecy in the first; independent mapping review required."
+    },
+    {
+      "address": "T7 Q(i)(a)",
+      "delta": 1,
+      "paperPage": 5,
+      "schemePage": 15,
+      "reason": "Both categories expressly required under 18+17. Preserve shared thirty-five without assigning unequal values by order; review category overlap."
+    },
+    {
+      "address": "T7 Q(ii)(a)",
+      "delta": 1,
+      "paperPage": 5,
+      "schemePage": 15,
+      "reason": "Two fixed requests five each; keep recipient with its request, no separate recipient tariff."
+    },
+    {
+      "address": "T8 Q(i)(a)",
+      "delta": 1,
+      "paperPage": 5,
+      "schemePage": 17,
+      "reason": "Building name and location under 10+5 printed before combined answer; no individually attached values. Preserve shared fifteen."
+    },
+    {
+      "address": "T8 Q(i)(b)",
+      "delta": 3,
+      "paperPage": 5,
+      "schemePage": 17,
+      "reason": "Identify and describe two orders with paired 5+8 and 5+7; four responses share twenty-five. Do not infer named order, operation or positional award mapping."
+    }
+  ],
+  "printedPartMarksAndPagesMatched": 90,
+  "printedPartPagesMatched": 90,
+  "pageFaults": [],
+  "textFaults": [
+    {
+      "key": [
+        "Topic 2(iv)",
+        null,
+        null,
+        null
+      ],
+      "text": "Write notes on any two of the following: Olympias, Alexander’s mother; Roxane, Alexander’s wife; Parmenio, Alexander’s general. GROUP 1: Topics 1 to 4 Page 2 of 8"
+    },
+    {
+      "key": [
+        "Topic 4(iv)",
+        null,
+        null,
+        null
+      ],
+      "text": "Write notes on any two of the following: Livia, wife of Augustus; Cleopatra, Queen of Egypt; Agrippina, wife of Claudius. Turn over Page 3 of 8"
+    },
+    {
+      "key": [
+        "Topic 6(iv)",
+        null,
+        "b",
+        null
+      ],
+      "text": "What does the ghost of Creusa, his wife, tell Aeneas when they meet? Page 4 of 8"
+    },
+    {
+      "key": [
+        "Topic 8(iv)",
+        null,
+        "d",
+        null
+      ],
+      "text": "Where might you find this type of relief sculpture? Page 5 of 8 Turn over"
+    },
+    {
+      "key": [
+        "Topic 10(iv)",
+        null,
+        "c",
+        null
+      ],
+      "text": "Give a full description of the interior of the Pantheon. Page 6 of 8 BLANK PAGE Page 7 of 8 BLANK PAGE Page 8 of 8"
+    }
+  ],
+  "contextFaults": [
+    {
+      "address": "T1 Q(ii)(b), T1 Q(iii)(b)",
+      "note": "Empty stems need preceding Sparta debate/date and Nicias letter/date context."
+    },
+    {
+      "address": "T3 Q(iv)(b)",
+      "note": "Carry preceding Sallust source context."
+    },
+    {
+      "address": "T5 Q(ii), T5 Q(iii)(b)",
+      "note": "Preserve relevant play context and first Jason/Medea meeting context; before this in ii(b) refers to the previous oracle episode."
+    },
+    {
+      "address": "T6 Q(i)(b), T6 Q(ii)(b), T6 Q(iv)(b)",
+      "note": "Empty stems need preceding bag-of-winds disaster, Hall battle and Troy escape/Creusa encounter context. Do not copy Venus Books 1–6 limit into neighbouring questions."
+    },
+    {
+      "address": "T7 Q(ii)(b), T7 Q(iii)(c)",
+      "note": "Carry Two Requests and The Bore titles respectively; do not constrain ii(c) open poem evidence to Two Requests."
+    },
+    {
+      "address": "T8 Q(i)–(iv) following parts, T10 Q(i)(c)",
+      "note": "Photograph A/B/C/D/E appears only inside first parts. Following empty-stem rows need original image/source context. Keep two column orders and their features identifiable without inserting names into prompts."
+    },
+    {
+      "address": "T9 Q(i)(b), T9 Q(ii)(b)/(c)",
+      "note": "Gender-occupation statement only in preceding i(a). The ii shared quotation lacks ban/harm task context, which must accompany opinions."
+    }
+  ],
+  "printedChoicesRetainedAsSingleRows": [
+    "T1 Q(iv)",
+    "T2 Q(iv)",
+    "T4 Q(iv)"
+  ],
+  "printedDiscrepancies": [],
+  "sourceConflicts": [
+    {
+      "address": "T4 Q(iv)",
+      "schemePage": 10,
+      "note": "Paper specifies Agrippina wife of Claudius; scheme describes wife of Germanicus/mother of Caligula. Preserve option and missing matching guidance."
+    },
+    {
+      "address": "T1 Q(iii)(a)",
+      "schemePage": 4,
+      "note": "Gylippus king designation conflicts with general elsewhere in paper/scheme."
+    },
+    {
+      "address": "T2 Q(iv)",
+      "schemePage": 7,
+      "note": "Extra Bessus biography not a paper option; never add a fourth choice."
+    },
+    {
+      "address": "T2 Q(i)(b)",
+      "schemePage": 5,
+      "note": "Darius/Hephaestion mistaken identity wording and mother royal-burial attribution need primary-text verification."
+    },
+    {
+      "address": "T2 Q(iii)",
+      "schemePage": 6,
+      "note": "Hyphasis/Opis speech material and Coenus battle reference need primary-text verification."
+    },
+    {
+      "address": "T2 Q(iv)",
+      "schemePage": 7,
+      "note": "Roxane son infancy claim needs primary-source verification."
+    },
+    {
+      "address": "T4 Q(i)",
+      "schemePage": 9,
+      "note": "Caesar/emperor terminology and Antony/Cleopatra death sequence need verification."
+    },
+    {
+      "address": "T4 Q(iii)",
+      "schemePage": 10,
+      "note": "Tiberius family relationships need verification."
+    },
+    {
+      "address": "T4 Q(iv)",
+      "schemePage": 10,
+      "note": "Livia pregnancy and Agrippina death-date claims need verification."
+    },
+    {
+      "address": "T5 Q(ii)(b)",
+      "schemePage": 11,
+      "note": "Exposure instruction attributed to oracle needs primary-text verification."
+    },
+    {
+      "address": "T5 Q(iv)(a)",
+      "schemePage": 12,
+      "note": "Burial location and Jason awareness need primary-text verification."
+    },
+    {
+      "address": "T6 Q(i)(a)",
+      "schemePage": 12,
+      "note": "Sicily location needs primary-text verification."
+    },
+    {
+      "address": "T6 Q(ii)(a)",
+      "schemePage": 13,
+      "note": "Helpers and weapons provenance need primary-text verification."
+    },
+    {
+      "address": "T6 Q(iv)",
+      "schemePage": 14,
+      "note": "Household-gods carrier and Creusa explanation need primary-text verification."
+    },
+    {
+      "address": "T7 Q(i)(a)",
+      "schemePage": 15,
+      "note": "Underworld/Tartarus scope requires primary-text verification."
+    },
+    {
+      "address": "T7 Q(ii)(a)",
+      "schemePage": 15,
+      "note": "Requests and recipient attribution require primary-text verification."
+    },
+    {
+      "address": "T7 Q(iv)(c)",
+      "schemePage": 17,
+      "note": "Tribune number requires primary-text verification."
+    },
+    {
+      "address": "T10 Q(i)(c)",
+      "schemePage": 21,
+      "note": "Column/pilaster terminology needs authoritative verification against image."
+    }
+  ],
+  "sharedReaderChanged": false,
+  "beforeReaderLedgerHashStillMatches": true,
+  "beforeReaderNoteArchive": "READING-before-reader.md",
+  "independentBoundaryReviewRequired": [
+    "All five boundaries and three unassigned shared groups",
+    "Oedipus revelation/response and compound prophecy, horrors/monsters overlap, paired column identification/description values",
+    "All three whole any-two pools, especially wrong Agrippina biography and extra unasked Bessus",
+    "Retained generic speeches, personality essays, supported judgments, narrative accounts and optional simile examples",
+    "All source flags, literal wording, image mappings and cross-part context"
+  ]
+}

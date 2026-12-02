@@ -1,0 +1,34 @@
+{
+  "reviewedHead": "b6866d4b2d95e44e4ca028f0527583318727cd2e",
+  "originalBase": "08a85f916420d1e4b6c7c9588e29c1e9cc0623de",
+  "idsOrderMarksAndAllOtherFieldsPreserved": true,
+  "subjects": [
+    {
+      "subject": "japanese",
+      "count": 1941,
+      "beforeSha256": "670ea004d57011a9956c2944e08f0013146f33203cddcb27ffa06dd84938b416",
+      "afterSha256": "c128c3a769b19af3340c9990c6f1e77ab43ad7a2d9e037a18e33a478e34d48ff",
+      "changedIds": [
+        "ja-2011-ol-3b-1"
+      ]
+    },
+    {
+      "subject": "agricultural-science",
+      "count": 2549,
+      "beforeSha256": "1373d6b9fd9050b55f9b39accad12ae6b04bcc5d1788b39c9b47a35da02da6d9",
+      "afterSha256": "43fff768835a56614030f1e7cc15166e450f14db7c733ae04091a7add2cd6d50",
+      "changedIds": [
+        "agsci-2025-hl-q1a"
+      ]
+    },
+    {
+      "subject": "german",
+      "count": 1776,
+      "beforeSha256": "00fa29fe5eef216745ad3a2691ac6f40efed858b076ff4164641650ab004c003",
+      "afterSha256": "945b168cf6b781c0a7cecc72265d53a3a462e0c097694ce07b2b7c3e5a1d9888",
+      "changedIds": [
+        "de-2014-ol-at-b"
+      ]
+    }
+  ]
+}
