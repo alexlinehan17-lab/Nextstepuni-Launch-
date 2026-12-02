@@ -3,8 +3,8 @@
   "designHead": "fc5a6d744093a2eaddd10c5c47b3928dd26d4592",
   "batches": {
     "construction": {
-      "head": "dcffb3b7d0d4773a3c5047460847aa437847c1c1",
-      "ready": false,
+      "head": "450a21542218654ff054e93f0a9d3eb3782fe7a9",
+      "ready": true,
       "cases": [
         {
           "id": "cons-2012-hl-q5-c",
@@ -12,8 +12,7 @@
           "level": "higher",
           "check": {
             "kind": "Restored scheme bullet",
-            "exactText": "• Hardcore – 15 to 35 mm diameter",
-            "boundaryRepairPending": true
+            "exactText": "• Hardcore – 15 to 35 mm diameter"
           }
         },
         {
@@ -22,8 +21,7 @@
           "level": "higher",
           "check": {
             "kind": "Restored scheme bullet",
-            "exactText": "• Solar power is silent.",
-            "boundaryRepairPending": true
+            "exactText": "• Solar power is silent."
           }
         },
         {
@@ -32,8 +30,7 @@
           "level": "ordinary",
           "check": {
             "kind": "Restored scheme bullet",
-            "exactText": "• Improves the BER rating",
-            "boundaryRepairPending": true
+            "exactText": "• Improves the BER rating"
           }
         },
         {
@@ -41,8 +38,7 @@
           "subjectId": "construction-studies",
           "level": "higher",
           "check": {
-            "kind": "Own-question crop, complete part(b) guide, two10-mark criteria",
-            "boundaryRepairPending": true
+            "kind": "Own-question crop, complete part(b) guide, two10-mark criteria"
           }
         },
         {
@@ -50,8 +46,7 @@
           "subjectId": "construction-studies",
           "level": "higher",
           "check": {
-            "kind": "Complete-question mirror preserves40+20 and correct part(b) guide",
-            "boundaryRepairPending": true
+            "kind": "Complete-question mirror preserves40+20 and correct part(b) guide"
           }
         },
         {
@@ -85,7 +80,7 @@
     },
     "maths": {
       "head": "e18f3f7427de4ac3052448594d40c4cea0166288",
-      "ready": true,
+      "ready": false,
       "cases": [
         {
           "id": "maths-2012-fl-p1-project-q6",
