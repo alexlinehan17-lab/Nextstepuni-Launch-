@@ -61,6 +61,10 @@ const AppliedMathematicsRubricPanel: React.FC<{
 }> = ({ card, scores, onScore }) => {
   const cut = card.rubric.allocations.some(item => item.region);
   const { pdf, failed } = useSchemePdf(card, cut);
+  const hasPlacement = card.rubric.allocations.some(item => {
+    const credit = scores[`applied:${item.id}:credit`];
+    return credit !== undefined && item.credit.includes(credit);
+  });
   return (
     <div className="mb-applied-scheme">
       <p>{cut ? 'Each step shows the scheme\u2019s own lines for it; place your credit on each.' : 'Compare your working with the official solution, including any diagrams.'}</p>
@@ -71,36 +75,42 @@ const AppliedMathematicsRubricPanel: React.FC<{
         paperFileid={card.rubric.solution.sourceFileid ?? card.paperFileid!}
       />
       <p>{card.rubric.markingGuideNote}</p>
-      {card.rubric.allocations.map(item => (
-        <fieldset key={item.id}>
-          <legend>{item.label} · {Math.max(...item.credit)} marks</legend>
-          {item.region && <StepCrop label={item.label} region={item.region} pdf={pdf} failed={failed} />}
-          {item.guidance && <p>{item.guidance}</p>}
-          <div className="mb-applied-credit" aria-label={`${item.label} credit`}>
-            {item.credit.map(mark => (
-              <button
-                type="button" key={mark}
-                aria-label={`Set ${item.label} to ${mark} marks`}
-                aria-pressed={(scores[`applied:${item.id}:credit`] ?? 0) === mark}
-                onClick={() => onScore(`applied:${item.id}:credit`, mark)}
-              >{mark}</button>
-            ))}
-          </div>
-          <div className="mb-applied-deductions">
-            {(['errors', 'slips'] as const).map(type => (
-              <label key={type}>
-                {type === 'errors' ? 'Mathematical errors (−3 each)' : 'Slips or minor misreadings (−1 each)'}
-                <input type="number" min={0} step={1}
-                  aria-label={`${item.label} ${type}`}
-                  value={scores[`applied:${item.id}:${type}`] ?? 0}
-                  onChange={event => onScore(`applied:${item.id}:${type}`, Math.max(0, Math.floor(Number(event.target.value) || 0)))}
-                />
-              </label>
-            ))}
-          </div>
-        </fieldset>
-      ))}
-      <p aria-live="polite"><strong>Your mark: {appliedMathematicsMarks(card, scores)} / {card.totalMarks}</strong></p>
+      {card.rubric.allocations.map(item => {
+        const credit = scores[`applied:${item.id}:credit`];
+        const hasCredit = credit !== undefined && item.credit.includes(credit);
+        return (
+          <fieldset key={item.id}>
+            <legend>{item.label} · {Math.max(...item.credit)} marks</legend>
+            {item.region && <StepCrop label={item.label} region={item.region} pdf={pdf} failed={failed} />}
+            {item.guidance && <p>{item.guidance}</p>}
+            <div className="mb-applied-credit" aria-label={`${item.label} credit`}>
+              {item.credit.map(mark => (
+                <button
+                  type="button" key={mark}
+                  aria-label={`Set ${item.label} to ${mark} marks`}
+                  aria-pressed={hasCredit && credit === mark}
+                  onClick={() => onScore(`applied:${item.id}:credit`, mark)}
+                >{mark}</button>
+              ))}
+            </div>
+            <div className="mb-applied-deductions">
+              {(['errors', 'slips'] as const).map(type => (
+                <label key={type}>
+                  {type === 'errors' ? 'Mathematical errors (−3 each)' : 'Slips or minor misreadings (−1 each)'}
+                  <input type="number" min={0} step={1} disabled={!hasCredit}
+                    aria-label={`${item.label} ${type}`}
+                    value={scores[`applied:${item.id}:${type}`] ?? 0}
+                    onChange={event => onScore(`applied:${item.id}:${type}`, Math.max(0, Math.floor(Number(event.target.value) || 0)))}
+                  />
+                </label>
+              ))}
+            </div>
+          </fieldset>
+        );
+      })}
+      <p aria-live="polite"><strong>{hasPlacement
+        ? `Your mark: ${appliedMathematicsMarks(card, scores)} / ${card.totalMarks}`
+        : 'No credit selected yet.'}</strong></p>
     </div>
   );
 };
