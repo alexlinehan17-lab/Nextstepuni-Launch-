@@ -13,6 +13,39 @@
       "overall": "PASS",
       "accepted": "Four Arabic desktop source cases at actual100percent layout",
       "limitation": "Existing desktop CSS hides zoom. Final multipage screenshots need scroll-settled capture; no navigation/panning assertion failed."
+    },
+    {
+      "id": 46792123240,
+      "commit": "96793634f4ba14b186dd55083c2834d52aad8955",
+      "overall": "PASS",
+      "accepted": "All8 Arabic source cases, settled page strip, phone200percent/desktop100percent; complete-note text assertions24LCVP cases. Actual LCVP viewport review identified 8-card authoring-note followup, not full final guidance acceptance.",
+      "artifacts": {
+        "390-dark": {
+          "id": 15562039711,
+          "sha256": "4a561d0cc4f4c621798bbbfb3bc1272d9c674d591fef1a5ff85b77b177a3553c"
+        },
+        "390-light": {
+          "id": 15563522552,
+          "sha256": "8be0f5f8121d12a137951ec344e013cd6d0e0fa0c05dc60f290934247738351c"
+        },
+        "1440-light": {
+          "id": 15563296347,
+          "sha256": "8ee8b90a75787513208333278cfb7c0211f540879e4a3f0d08878ed16d9974af"
+        },
+        "1440-dark": {
+          "id": 15563456813,
+          "sha256": "af3dc672bd9540c5230a11397eab51ac25d366787c6a5ce2e5292f1bc9157124"
+        }
+      },
+      "independentViews": [
+        "390light ArabicQ15settledpage2/right200percent",
+        "1440lightArabicQ15settledpage2fulloriginal",
+        "1440lightLCVP2024two-full-pools/2025longtable",
+        "1440darkLCVP2026longguidance/2023historicalunscored",
+        "390darkLCVP2016before-interview",
+        "390lightLCVP2018agencies/2024two-pools"
+      ],
+      "followup": "Phone immediate viewport captures omit numeric controls while full-pane captures show them. Replay after settled paint and actual explicit-zero selection before accepting numeric phone view. No new UI defect inferred from capture alone."
     }
   ],
   "media": "Actual hosted281.28-second1920x1080originalvideo loads; deliberately injectederror hidesgrade; actualretryrestoresgrade. Russian injectedrequestfailure retainsguidance/questionreader/Skip and noattempt. No realrecordingidentityinferredfromsyntheticfailure.",

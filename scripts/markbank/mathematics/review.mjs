@@ -1,4 +1,5 @@
 import { validReviewedMathematicsMarking } from './marking-rules.mjs';
+import { sourceBindingRegions } from '../sourceBindingRegions.mjs';
 /** Reviewed SEC Mathematics boundaries and placement, shared by both tools. */
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
@@ -48,6 +49,8 @@ export function applyMathematicsReview(authored) {
   if (!validReviewedMathematicsMarking(card, paper)) {
     throw new Error(`${authored.id}: incomplete reviewed Mathematics marking rules`);
   }
+  const questionRegions = sourceBindingRegions({ pages: card.sourcePages, regions: card.sourceRegions }, authored.id);
+  const schemeRegions = sourceBindingRegions({ pages: card.schemePages, regions: card.schemeRegions }, authored.id);
   return {
     ...authored,
     topicId: card.topicId,
@@ -60,6 +63,7 @@ export function applyMathematicsReview(authored) {
       fullCreditMinusOne: card.fullCreditMinusOne ?? paper.fullCreditMinusOne,
       schemeFileid: paper.schemeFileid,
       schemePages: card.schemePages,
+      ...(schemeRegions.regions ? { schemeRegions: schemeRegions.regions } : {}),
       generalNotesPages: card.generalNotesPages ?? paper.generalNotesPages,
     },
     sourceMaterial: {
@@ -67,6 +71,7 @@ export function applyMathematicsReview(authored) {
       label: 'OFFICIAL QUESTION PAGES',
       title: 'Question, diagrams and working space',
       pages: card.sourcePages,
+      ...questionRegions,
       sourceFileid: paper.paperFileid,
       ...(card.measurementRequired ? { measurementRequired: true } : {}),
       attribution: `SEC Mathematics ${paper.year} ${({ higher: 'Higher', ordinary: 'Ordinary', foundation: 'Foundation' })[paper.level]} Level examination paper — © State Examinations Commission.`,
