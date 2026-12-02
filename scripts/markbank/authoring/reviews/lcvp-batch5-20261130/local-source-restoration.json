@@ -1,0 +1,35 @@
+{
+  "at": "2026-11-30T11:23:41.849542+00:00",
+  "restored": [
+    {
+      "year": 2021,
+      "from": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/official-supplements/2021-LC462CLP044EV.pdf",
+      "to": "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/tmp/pdfs/lcvp-review/official-supplements/2021-LC462CLP044EV.pdf",
+      "sha256": "879eeb3af548ef46bbdd234f951882afbd9211b9dd9af34ded2b002897459a41",
+      "kind": "portfolio-markingscheme"
+    },
+    {
+      "year": 2022,
+      "from": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/official-supplements/2022-LC462CLP044EV.pdf",
+      "to": "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/tmp/pdfs/lcvp-review/official-supplements/2022-LC462CLP044EV.pdf",
+      "sha256": "d91116b1dcc1673849bd7c293c27856c96481aaad0abdbc02a480c6c53e27143",
+      "kind": "portfolio-markingscheme"
+    },
+    {
+      "year": 2023,
+      "from": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/official-supplements/2023-LC462CLP044EV.pdf",
+      "to": "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/tmp/pdfs/lcvp-review/official-supplements/2023-LC462CLP044EV.pdf",
+      "sha256": "efd814736f74804071eafbc07816ed6b012e1bd9f1de8f57aefeca905d5daf2b",
+      "kind": "portfolio-markingscheme"
+    },
+    {
+      "year": 2024,
+      "from": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/official-supplements/2024-LC462CLP044EV.pdf",
+      "to": "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/tmp/pdfs/lcvp-review/official-supplements/2024-LC462CLP044EV.pdf",
+      "sha256": "5352ea1be46e7bae2917994b0f2f8e38de37fb883e669058d0e16e07e0625409",
+      "kind": "portfolio-markingscheme"
+    }
+  ],
+  "noNetworkRequest": true,
+  "initialFailure": "prepare-approved.py 2021 stopped before application changes because the saved portfolio scheme was absent from this worktree."
+}

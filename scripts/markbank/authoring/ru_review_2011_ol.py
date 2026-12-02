@@ -73,7 +73,7 @@ def reading(docs):
     c['kind']='question';c['tariffModel']={'kind':'questionTotal'}
     c['rows']=[{'id':f'detail-{i}','kind':'point','verbatim':answer,'marks':None} for i,answer in enumerate(answers,1)]
    written_guidance(c,general);c['review']['questionPages']=[qp]
-   if not count:c['rows'][0]['contextNote']+=' Source allocation conflict: the scheme gives 6 marks for this question but prints six plus-separated start/end time, date and year entries under its general 2-marks-per-concept rule. All six entries and the published total are retained. No one-mark allocation or choose-three rule is inferred; numeric self-scoring is unavailable for this task.'
+   if not count:c['rows'][0]['contextNote']+=' Source allocation conflict: the scheme gives 6 marks for this question but prints six plus-separated start/end time, date and year entries under its general 2-marks-per-concept rule. All six entries and the published total are retained. Assess the complete response out of6 using all six printed entries. No one-mark allocation or choose-three rule is inferred.'
    cards.append(c)
  source=page_text(S,8);blocks=numbered_blocks(source)
  asks=numbered_blocks(page_text(Q,13,(295,30,580,793)))+numbered_blocks(page_text(Q,14,(295,30,580,793)))
@@ -147,6 +147,7 @@ def build():
  docs=opened_sources();cards=reading(docs)+language_and_matching(docs)+writing(docs)+listening(docs)
  assert len(cards)==42 and sum(c['totalMarks'] for c in cards)==320
  old={c['id'] for c in json.loads((ROOT/'scripts/markbank/authored/russian.json').read_text())};assert not any(c['id'] in old for c in cards)
- return cards
+ from ru_no_answer import annotate_no_answers
+ return annotate_no_answers(cards)
 
 if __name__=='__main__':save_reviewed(build())

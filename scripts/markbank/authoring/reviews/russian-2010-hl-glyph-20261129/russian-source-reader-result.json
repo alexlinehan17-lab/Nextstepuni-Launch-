@@ -1,0 +1,72 @@
+{
+  "at": "2026-11-29T19:56:20.258031+00:00",
+  "mode": "Original source builder, read-only; no save_reviewed or runtime deck writes.",
+  "sitting": "2010-hl",
+  "builtCards": 43,
+  "expectedCards": 43,
+  "offeredMarks": 300,
+  "otherCardsUnchanged": 42,
+  "changes": [
+    {
+      "id": "ru-2010-hl-gw",
+      "fields": [
+        "questionText"
+      ]
+    }
+  ],
+  "allExpectedFieldsMatch": true,
+  "sourceModuleSha256": "00602e4bc4c586b90b28def49bc9eedea6960efec11e7aacba0830b8c77e8757",
+  "expectedInputSha256": "7a2f8e849b6adfba0d16593fd0319cf07888dd5efebc1d3831456a8fd2e8f4e2",
+  "proposedCardSha256": "4e898024337d03fdd6d64cf46ca55f5d1a9eddd4e848e398863cef2162c34a92",
+  "dependencies": [
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Russian-Continuation-20261106/scripts/markbank/authoring/ru_2010_hl_fonts.py",
+      "sha256": "c99c813fe292180330545d669b7c56c75443fd2941f9160a9a3f398934c88a75"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Russian-Continuation-20261106/scripts/markbank/authoring/ru_language_part_split.py",
+      "sha256": "ebc3c6deb83c61579a8f801c250357afab8f4472c5e71163ac88c4c8b080c673"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Russian-Continuation-20261106/scripts/markbank/authoring/ru_no_answer.py",
+      "sha256": "e506e8b7e6d8ea181e782af58d213237f7bc443dffd3745d206b6965fc21c6ef"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Russian-Continuation-20261106/scripts/markbank/authoring/ru_paper.py",
+      "sha256": "13f21e278c63fc8a221270112bb11d028f8b7e1d482d9dce3ecc6550f09a6b2e"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Russian-Continuation-20261106/scripts/markbank/authoring/ru_review_2011_ol.py",
+      "sha256": "4d0f5a71ced139788812861dde01707a98db08837d9387738c432dffdcf33038"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Russian-Continuation-20261106/scripts/markbank/authoring/ru_review_2012_ol.py",
+      "sha256": "20bda7993dbc3eec8c54f5cca640b9dc1dd1730b728fea5608d728aca6575750"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Russian-Continuation-20261106/scripts/markbank/authoring/ru_review_2013_ol.py",
+      "sha256": "b71325761f6b46b99c08bc17014fb75342a87c324322c290cd5e595dde432224"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Russian-Continuation-20261106/scripts/markbank/authoring/ru_review_2015_ol.py",
+      "sha256": "9c8d952c5755e831c428811a0812ad43eca69d53e43227c2a7adc859092669eb"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Russian-Continuation-20261106/scripts/markbank/authoring/ru_review_2017_hl.py",
+      "sha256": "43927d90a17cd758331a35ab78521d3d0a348c20ed60dec4dd73c08bbd98430a"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Russian-Continuation-20261106/scripts/markbank/authoring/ru_review_2018_ol.py",
+      "sha256": "8dc6cb02d0dd613155d17e0229006c3e2d541a1dade0ea8371f19869c2bd5efe"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Russian-Continuation-20261106/scripts/markbank/authoring/ru_review_2026_hl.py",
+      "sha256": "3eeca851a1aaf5547abab121aec72005d993b42a81be8f14efb9b3877adb3655"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Russian-Continuation-20261106/scripts/markbank/authoring/ru_topics.py",
+      "sha256": "708f3cf8b2d850834ac7a81e97646cc5913aaa227b36d61572fbd6bee751a83b"
+    }
+  ],
+  "applicationChanged": false
+}

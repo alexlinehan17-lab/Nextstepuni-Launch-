@@ -630,7 +630,7 @@
       "examTopicIds": [
         "mathematics-ordinary-statistics"
       ],
-      "stem": "Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types.",
+      "stem": "The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011.",
       "questionText": "Show the annual total sales of cars over the six years, using a suitable chart."
     },
     {
@@ -657,7 +657,7 @@
       "examTopicIds": [
         "mathematics-ordinary-statistics"
       ],
-      "stem": "Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types.",
+      "stem": "The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011.",
       "questionText": "Find the mean number of cars sold per year over the six years."
     },
     {
@@ -685,7 +685,7 @@
       "examTopicIds": [
         "mathematics-ordinary-statistics"
       ],
-      "stem": "Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types.",
+      "stem": "The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011.",
       "questionText": "Calculate the percentage increase in annual car sales between 2009 and 2011."
     },
     {
@@ -712,7 +712,7 @@
       "examTopicIds": [
         "mathematics-ordinary-statistics"
       ],
-      "stem": "Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types. Part (a)(iii) calculates the increase from 2009 to 2011.",
+      "stem": "The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011. Aoife says that this increase shows car sales are currently going well. Paul says that car sales are currently going badly. He says that sales have fallen by 52% since 2007 and that they are well below average.",
       "questionText": "Aoife says the increase shows car sales are currently going well. Paul says they are going badly: sales have fallen by 52% since 2007 and are well below average. Complete the sentences to give a criticism of each argument."
     },
     {
@@ -739,7 +739,7 @@
       "examTopicIds": [
         "mathematics-ordinary-statistics"
       ],
-      "stem": "Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types.",
+      "stem": "The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011.",
       "questionText": "Give a more balanced description of the pattern of car sales over the six years."
     },
     {
@@ -766,7 +766,7 @@
       "examTopicIds": [
         "mathematics-ordinary-statistics"
       ],
-      "stem": "Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types.",
+      "stem": "The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011.",
       "questionText": "Describe how the sales of the cars are distributed over the four quarters of each year."
     },
     {
@@ -792,7 +792,7 @@
       "examTopicIds": [
         "mathematics-ordinary-statistics"
       ],
-      "stem": "Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types. Part (b)(i) describes the distribution over the four quarters.",
+      "stem": "The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011.",
       "questionText": "Suggest a reason for this pattern of sales."
     },
     {
@@ -819,7 +819,7 @@
       "examTopicIds": [
         "mathematics-ordinary-statistics"
       ],
-      "stem": "Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types.",
+      "stem": "The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011.",
       "questionText": "The sales for the first quarter of 2012 are 36 081. Find, with justification, an estimate for the total annual sales for 2012."
     },
     {
@@ -847,7 +847,7 @@
       "examTopicIds": [
         "mathematics-ordinary-statistics"
       ],
-      "stem": "Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types.",
+      "stem": "The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011. Two pie charts are being used to show the change from 2006 to 2011 in the popularity of petrol and diesel cars.",
       "questionText": "Two pie charts show the change from 2006 to 2011 in the popularity of petrol and diesel cars. Complete the second pie chart.",
       "measurementRequired": true
     },
@@ -875,7 +875,7 @@
       "examTopicIds": [
         "mathematics-ordinary-statistics"
       ],
-      "stem": "Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types.",
+      "stem": "The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011.",
       "questionText": "Which of statements A–E best describes the change over time in the popularity of diesel cars as a percentage of the total? Write the letter corresponding to the correct answer in the box."
     },
     {
@@ -902,7 +902,7 @@
       "examTopicIds": [
         "mathematics-ordinary-statistics"
       ],
-      "stem": "Use the original CO₂ emissions data (g/km) for the 12 diesel and 12 petrol models. Part (d)(i) asks for a back-to-back stem-and-leaf plot.",
+      "stem": "The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011. A survey of some of the most popular models of private cars sold in 2011 examined the CO₂ emissions in g/km from diesel engines and petrol engines. The data are as follows:",
       "questionText": "Construct a back-to-back stem-and-leaf plot of the above data."
     },
     {
@@ -929,7 +929,7 @@
       "examTopicIds": [
         "mathematics-ordinary-statistics"
       ],
-      "stem": "Use the original CO₂ emissions data (g/km) for the 12 diesel and 12 petrol models. Part (d)(i) asks for a back-to-back stem-and-leaf plot.",
+      "stem": "The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011. A survey of some of the most popular models of private cars sold in 2011 examined the CO₂ emissions in g/km from diesel engines and petrol engines. The data are as follows:",
       "questionText": "Does the information suggest that diesel engines produce lower CO₂ emissions than petrol engines? Refer to the stem-and-leaf plot and an appropriate measure of central tendency."
     },
     {
@@ -956,7 +956,7 @@
       "examTopicIds": [
         "mathematics-ordinary-statistics"
       ],
-      "stem": "Use the original CO₂ emissions data (g/km) for the 12 diesel and 12 petrol models. Part (d)(i) asks for a back-to-back stem-and-leaf plot.",
+      "stem": "The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011. A survey of some of the most popular models of private cars sold in 2011 examined the CO₂ emissions in g/km from diesel engines and petrol engines. The data are as follows:",
       "questionText": "Does the information suggest greater variation in the CO₂ emissions of diesel engines than petrol engines? Refer to the stem-and-leaf plot and an appropriate measure of variability."
     },
     {
@@ -982,7 +982,7 @@
       "examTopicIds": [
         "mathematics-ordinary-geometry"
       ],
-      "stem": "The planned roof supports form scalene triangles of different sizes.",
+      "stem": "The planned supports for the roof of a building form scalene triangles of different sizes.",
       "questionText": "Explain what is meant by a scalene triangle."
     },
     {
@@ -1010,7 +1010,7 @@
       "examTopicIds": [
         "mathematics-ordinary-geometry"
       ],
-      "stem": "Triangles ABC, CDE and EFG form roof supports. CDE is the enlargement of ABC and EFG is the enlargement of CDE under the same enlargement. |AB| = 7·2 m, |BC| = 8 m, |CD| = 9 m and |∠DCB| = 60°. Use the original diagram.",
+      "stem": "The planned supports for the roof of a building form scalene triangles of different sizes. The triangle EFG is the image of the triangle CDE under an enlargement and the triangle CDE is the image of the triangle ABC under the same enlargement. The proposed dimensions for the structure are |AB| = 7·2 m, |BC| = 8 m, |CD| = 9 m and |∠DCB| = 60°.",
       "questionText": "Find the length of [FG].",
       "fullCreditMinusOne": true
     },
@@ -1039,7 +1039,7 @@
       "examTopicIds": [
         "mathematics-ordinary-trigonometry"
       ],
-      "stem": "Triangles ABC, CDE and EFG form roof supports. CDE is the enlargement of ABC and EFG is the enlargement of CDE under the same enlargement. |AB| = 7·2 m, |BC| = 8 m, |CD| = 9 m and |∠DCB| = 60°. Use the original diagram.",
+      "stem": "The planned supports for the roof of a building form scalene triangles of different sizes. The triangle EFG is the image of the triangle CDE under an enlargement and the triangle CDE is the image of the triangle ABC under the same enlargement. The proposed dimensions for the structure are |AB| = 7·2 m, |BC| = 8 m, |CD| = 9 m and |∠DCB| = 60°.",
       "questionText": "Find the length of [BD], correct to three decimal places.",
       "fullCreditMinusOne": true
     },
@@ -1067,7 +1067,7 @@
       "examTopicIds": [
         "mathematics-ordinary-geometry"
       ],
-      "stem": "Triangles ABC, CDE and EFG form roof supports. CDE is the enlargement of ABC and EFG is the enlargement of CDE under the same enlargement. |AB| = 7·2 m, |BC| = 8 m, |CD| = 9 m and |∠DCB| = 60°. Use the original diagram.",
+      "stem": "The planned supports for the roof of a building form scalene triangles of different sizes. The triangle EFG is the image of the triangle CDE under an enlargement and the triangle CDE is the image of the triangle ABC under the same enlargement. The proposed dimensions for the structure are |AB| = 7·2 m, |BC| = 8 m, |CD| = 9 m and |∠DCB| = 60°.",
       "questionText": "The centre of the enlargement is O. Find the distance from O to the point B.",
       "fullCreditMinusOne": true
     },
@@ -1097,7 +1097,7 @@
       "examTopicIds": [
         "mathematics-ordinary-trigonometry"
       ],
-      "stem": "Triangles ABC, CDE and EFG form roof supports. CDE is the enlargement of ABC and EFG is the enlargement of CDE under the same enlargement. |AB| = 7·2 m, |BC| = 8 m, |CD| = 9 m and |∠DCB| = 60°. Use the original diagram.",
+      "stem": "The planned supports for the roof of a building form scalene triangles of different sizes. The triangle EFG is the image of the triangle CDE under an enlargement and the triangle CDE is the image of the triangle ABC under the same enlargement. The proposed dimensions for the structure are |AB| = 7·2 m, |BC| = 8 m, |CD| = 9 m and |∠DCB| = 60°. A condition of the planning is that the height of the point G above the horizontal line BF cannot exceed 11·6 m.",
       "questionText": "The height of G above the horizontal line BF cannot exceed 11·6 m. Does the plan meet this condition? Justify your answer by calculation."
     },
     {

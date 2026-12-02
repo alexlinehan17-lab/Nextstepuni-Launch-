@@ -1,0 +1,20 @@
+{
+  "at": "2026-11-30T00:16:27.747386+00:00",
+  "base": "7e6e4825c44aed4f812eab3edf93e7feb3f77a3d",
+  "year": 2013,
+  "sourceAsks": 41,
+  "newCards": 41,
+  "existingCardsUnchanged": 703,
+  "allExistingIdsConceptsAndMarksPreserved": true,
+  "newFilings": 41,
+  "patchSha256": "675068844dd82dc6bc343a7ee7f3a3b9ebc2ec5353e28b15b8d7f66e4f663809",
+  "originalReadingSha256": "80ecb3b60830b645ade932eb1cb502339bc025618dcbd2bdbdfa1fb1f28299cb",
+  "schemeTranscript": {
+    "sha256": "90e83e86bc4c3c639b058777c90d42ea6a7937ccbe1b211f0be13e4d4373be9f",
+    "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-release/june-transcripts/2013-cl.md"
+  },
+  "existingSourceReadingRevalidated": true,
+  "newReadingClaimed": false,
+  "backupEvidence": "0146dee2a62fe38e044b53ad0f58370a3e340d34",
+  "generationAndApplicationChecksPending": true
+}

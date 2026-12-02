@@ -1,0 +1,12 @@
+{
+  "at": "2026-11-30T17:55:29.074551+00:00",
+  "command": [
+    "python3",
+    "scripts/markbank/authoring/cl_paper.py",
+    "2016",
+    "hl",
+    "--json"
+  ],
+  "exitCode": 0,
+  "manualLedgerSha256BeforeRun": "3a40bb4e268b8ea9ad0ea1259683192ba6d1d9318ea7c0fa885254cc22d114bd"
+}

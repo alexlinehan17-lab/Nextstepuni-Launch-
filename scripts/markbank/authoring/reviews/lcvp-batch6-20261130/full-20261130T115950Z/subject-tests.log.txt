@@ -1,0 +1,38 @@
+
+ RUN  v4.1.11 /Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119
+
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+ ❯ test/studyclixQuestionParity.test.ts (3 tests | 1 failed) 722ms
+     × resolves every matched StudyClix heading to its official NextStepUni paper card and live-course topic 568ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/studyclixQuestionParity.test.ts > StudyClix official-question parity > resolves every matched StudyClix heading to its official NextStepUni paper card and live-course topic
+AssertionError: resolved: rewrite test/fixtures/studyclixModelTopicDifferences.json (STUDYCLIX_MODEL_DIFFERENCES_WRITE=1): expected [ …(2) ] to deeply equal []
+
+- Expected
++ Received
+
+- []
++ [
++   "link-modules|link-modules-common-2-enterprise-skills|2025 - Section C - Question 1 - Part (c),(d)|LC462CLP000EV.pdf|Q12",
++   "link-modules|link-modules-common-2-local-voluntarycommunity-enterprises|2025 - Section C - Question 1|LC462CLP000EV.pdf|Q12",
++ ]
+
+ ❯ test/studyclixQuestionParity.test.ts:238:144
+    236|     const resolved = Object.entries(modelPinned).flatMap(([s, keys]) =…
+    237|     expect(newlyDiffering.slice(0, 50), `${newlyDiffering.length} Stud…
+    238|     expect(resolved.slice(0, 50), 'resolved: rewrite test/fixtures/stu…
+       |                                                                                                                                                ^
+    239|   });
+    240|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 33 passed (34)
+      Tests  1 failed | 4502 passed (4503)
+   Start at  11:59:50
+   Duration  105.37s (transform 21.20s, setup 934ms, import 27.96s, tests 65.36s, environment 9.13s)
+

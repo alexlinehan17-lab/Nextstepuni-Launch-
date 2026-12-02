@@ -1137,7 +1137,7 @@
         "mathematics-ordinary-graphing-functions"
       ],
       "questionText": "Use the graph to estimate the values of x for which f(x) = 0.",
-      "stem": "The original diagram shows part of the graph of a function f.",
+      "stem": "The diagram shows part of the graph of a function f.",
       "markingNote": "Each incorrect or missing value loses 3; tolerance ±0.2. Graphical answers must be clearly identified. Merely copying the graph earns 0."
     },
     {
@@ -1172,7 +1172,7 @@
         "mathematics-ordinary-graphing-functions"
       ],
       "questionText": "Use the graph to estimate the values of x for which f′(x) = 0.",
-      "stem": "The original diagram shows part of the graph of a function f.",
+      "stem": "The diagram shows part of the graph of a function f.",
       "markingNote": "Each incorrect or missing value loses 3; tolerance ±0.2. Keep the distinction between f and its derivative."
     },
     {
@@ -1207,7 +1207,7 @@
         "mathematics-ordinary-graphing-functions"
       ],
       "questionText": "Use the graph to estimate the range of x for which f′(x) < 0.",
-      "stem": "The original diagram shows part of the graph of a function f. Part (ii) asks where f′(x) = 0.",
+      "stem": "The diagram shows part of the graph of a function f.",
       "markingNote": "Carry forward the turning-point values if part (ii) earned at least attempt marks. Including equality in the inequality loses 1."
     },
     {
@@ -1241,7 +1241,7 @@
         "mathematics-ordinary-differentiation"
       ],
       "questionText": "Find g′(x), the derivative of g(x).",
-      "stem": "g(x) = x(3x² − 9), where x is real."
+      "stem": "Let g(x) = x(3x² − 9), where x ∈ ℝ."
     },
     {
       "id": "maths-2012-ol-p1-q6-c-ii",
@@ -1274,7 +1274,7 @@
         "mathematics-ordinary-differentiation"
       ],
       "questionText": "Find the coordinates of the local maximum and local minimum of y = g(x).",
-      "stem": "g(x) = x(3x² − 9), where x is real.",
+      "stem": "Let g(x) = x(3x² − 9), where x ∈ ℝ.",
       "markingNote": "Only one point found earns 4. No requirement to identify which is the maximum or minimum. Reading from a graph without calculus earns 0."
     },
     {
@@ -1309,7 +1309,7 @@
         "mathematics-ordinary-graphing-functions"
       ],
       "questionText": "Draw g′(x), the derivative of g(x), for −2 ≤ x ≤ 2.",
-      "stem": "g(x) = x(3x² − 9), where x is real. Part (i) asks for g′(x).",
+      "stem": "Let g(x) = x(3x² − 9), where x ∈ ℝ.",
       "markingNote": "No penalty for extending the domain. Each missing or incorrectly plotted point loses 1, to a maximum of 3 slips."
     },
     {

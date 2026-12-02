@@ -1,0 +1,619 @@
+{
+  "recordedAt": "2026-11-19T16:51:53.530615+00:00",
+  "reader": "Codex root, independent original-page reading; no second-reader decisions inspected",
+  "status": "FIRST READING FROZEN: all 54 original images read. This is a proposed census and filing, awaiting independent comparison; no 2012 card authored.",
+  "printedLeafLabels": 42,
+  "allOfferedQuestionMarks": 210,
+  "examMaximumAfterChoice": 160,
+  "items": [
+    {
+      "ref": "A1",
+      "paperPages": [
+        3
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "readingNote": "Company name; one printed answer.",
+      "proposedCardMarks": [
+        1
+      ],
+      "headingId": "link-modules-common-audio-visual"
+    },
+    {
+      "ref": "A2",
+      "paperPages": [
+        3
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "readingNote": "Retain the full two printed qualification sentences with2 @1m. Do not turn studied engineering into an invented third separately marked qualification.",
+      "proposedCardMarks": [
+        2
+      ],
+      "headingId": "link-modules-common-1-career-investigation"
+    },
+    {
+      "ref": "A3",
+      "paperPages": [
+        3
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "readingNote": "3 @ 1m; five project-manager role options.",
+      "proposedCardMarks": [
+        3
+      ],
+      "headingId": "link-modules-common-2-enterprise-skills"
+    },
+    {
+      "ref": "A4",
+      "paperPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "readingNote": "4 @ 1m; six reasons for the meeting.",
+      "proposedCardMarks": [
+        4
+      ],
+      "headingId": "link-modules-common-2-enterprise-skills"
+    },
+    {
+      "ref": "A5",
+      "paperPages": [
+        4,
+        5
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "readingNote": "4 @ 1m; five employee-benefit options.",
+      "proposedCardMarks": [
+        4
+      ],
+      "headingId": "link-modules-common-1-introduction-to-working-life"
+    },
+    {
+      "ref": "A6",
+      "paperPages": [
+        5
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "readingNote": "2 @ 2m (1 + 1); four management/planning responses.",
+      "proposedCardMarks": [
+        4
+      ],
+      "headingId": "link-modules-common-2-enterprise-skills"
+    },
+    {
+      "ref": "A7",
+      "paperPages": [
+        6
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "readingNote": "3 @ 2m (1 + 1); communication rationale.",
+      "proposedCardMarks": [
+        6
+      ],
+      "headingId": "link-modules-common-2-enterprise-skills"
+    },
+    {
+      "ref": "A8",
+      "paperPages": [
+        7
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "readingNote": "3 @ 2m (1 + 1); retain printed acceptance of a No answer.",
+      "proposedCardMarks": [
+        6
+      ],
+      "headingId": "link-modules-common-2-enterprise-skills"
+    },
+    {
+      "ref": "B1",
+      "paperPages": [
+        9
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "readingNote": "3 @ 2m, one for stating and one for description; preserve Glencar case.",
+      "proposedCardMarks": [
+        6
+      ],
+      "headingId": "link-modules-common-2-local-voluntarycommunity-enterprises"
+    },
+    {
+      "ref": "B2(i)",
+      "paperPages": [
+        10
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "readingNote": "2 @ 2m (1 + 1); local community and business participation in committee.",
+      "proposedCardMarks": [
+        4
+      ],
+      "headingId": "link-modules-common-2-local-voluntarycommunity-enterprises"
+    },
+    {
+      "ref": "B2(ii)",
+      "paperPages": [
+        10
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "readingNote": "2 @ 2m (1 + 1); market research purpose.",
+      "proposedCardMarks": [
+        4
+      ],
+      "headingId": "link-modules-common-2-enterprise-skills"
+    },
+    {
+      "ref": "B2(iii)",
+      "paperPages": [
+        10
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "readingNote": "Separate Select a need 2m and implications 2 @ 1m. Retain chosen need and full case/graph context; five needs with separate implication pools.",
+      "proposedCardMarks": [
+        2,
+        2
+      ],
+      "headingId": "link-modules-common-2-local-voluntarycommunity-enterprises"
+    },
+    {
+      "ref": "B3(i)",
+      "paperPages": [
+        11
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "readingNote": "3 @ 1m; benefits of FAS Community Employment Scheme.",
+      "proposedCardMarks": [
+        3
+      ],
+      "headingId": "link-modules-common-1-introduction-to-working-life"
+    },
+    {
+      "ref": "B3(ii)",
+      "paperPages": [
+        11,
+        12
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "readingNote": "One finance-plan output; 3 @ 3m (1 + 1 + 1). Require two set-up points plus one running point OR reverse; no repeated points. Preserve all seven options and this restriction.",
+      "proposedCardMarks": [
+        9
+      ],
+      "headingId": "link-modules-common-2-an-enterprise-activity"
+    },
+    {
+      "ref": "C1(a)",
+      "paperPages": [
+        14
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "readingNote": "Any four job-advertising methods at 1m; preserve advertisement and other wording.",
+      "proposedCardMarks": [
+        4
+      ],
+      "headingId": "link-modules-common-1-job-seeking-skills"
+    },
+    {
+      "ref": "C1(b)(i)",
+      "paperPages": [
+        14
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "readingNote": "2 @ 1m; interpersonal/team skills for advertised employee.",
+      "proposedCardMarks": [
+        2
+      ],
+      "headingId": "link-modules-common-2-enterprise-skills"
+    },
+    {
+      "ref": "C1(b)(ii)",
+      "paperPages": [
+        14
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "readingNote": "2 @ 1m; references/referees in job selection.",
+      "proposedCardMarks": [
+        2
+      ],
+      "headingId": "link-modules-common-1-job-seeking-skills"
+    },
+    {
+      "ref": "C1(c)",
+      "paperPages": [
+        15
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "readingNote": "One letter, 9 marks. The image prints one mark beside sender address/addressee grouping and one beside the opening/closing grouping, plus date, reason, statement, enclosed CV, spelling, grammar and layout. No complete letter answer is printed; preserve the criteria and fixed R4 line.",
+      "proposedCardMarks": [
+        9
+      ],
+      "headingId": "link-modules-common-1-job-seeking-skills"
+    },
+    {
+      "ref": "C1(d)",
+      "paperPages": [
+        16
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "readingNote": "4 @ 2m (1 + 1); interview behaviour.",
+      "proposedCardMarks": [
+        8
+      ],
+      "headingId": "link-modules-common-1-job-seeking-skills"
+    },
+    {
+      "ref": "C2(a)",
+      "paperPages": [
+        17
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "readingNote": "2 @ 2m (1 + 1); reasons for volunteering.",
+      "proposedCardMarks": [
+        4
+      ],
+      "headingId": "link-modules-common-2-local-voluntarycommunity-enterprises"
+    },
+    {
+      "ref": "C2(b)",
+      "paperPages": [
+        17
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "readingNote": "3 @ 2m (1 + 1); volunteer responsibilities, valid expansion required.",
+      "proposedCardMarks": [
+        6
+      ],
+      "headingId": "link-modules-common-2-local-voluntarycommunity-enterprises"
+    },
+    {
+      "ref": "C2(c)",
+      "paperPages": [
+        18
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "readingNote": "3 @ 2m (1 + 1); organisation preparations for volunteers.",
+      "proposedCardMarks": [
+        6
+      ],
+      "headingId": "link-modules-common-2-local-voluntarycommunity-enterprises"
+    },
+    {
+      "ref": "C2(d)",
+      "paperPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "readingNote": "3 @ 3m (1 + 2); evaluating volunteers in community organisation.",
+      "proposedCardMarks": [
+        9
+      ],
+      "headingId": "link-modules-common-2-local-voluntarycommunity-enterprises"
+    },
+    {
+      "ref": "C3(a)",
+      "paperPages": [
+        20
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "readingNote": "Any relevant activity is the entire criterion; no named answer printed. R4 notice required.",
+      "proposedCardMarks": [
+        1
+      ],
+      "headingId": "link-modules-common-2-an-enterprise-activity"
+    },
+    {
+      "ref": "C3(b)",
+      "paperPages": [
+        20
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "readingNote": "3 @ 2m (1 + 1); teamwork benefits linked to named activity.",
+      "proposedCardMarks": [
+        6
+      ],
+      "headingId": "link-modules-common-2-enterprise-skills"
+    },
+    {
+      "ref": "C3(c)",
+      "paperPages": [
+        21
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "readingNote": "4 @ 2m (0, 2); successful-team characteristics. No one-mark award.",
+      "proposedCardMarks": [
+        8
+      ],
+      "headingId": "link-modules-common-2-enterprise-skills"
+    },
+    {
+      "ref": "C3(d)(i)",
+      "paperPages": [
+        22
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "readingNote": "State and explain 2 @ 3m (2 + 1); retain five paired challenge/response models.",
+      "proposedCardMarks": [
+        6
+      ],
+      "headingId": "link-modules-common-2-enterprise-skills"
+    },
+    {
+      "ref": "C3(d)(ii)",
+      "paperPages": [
+        22
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "readingNote": "Overcoming 2 @ 2m (0, 2); maintain selected challenge context. No separate cross-part deduction is printed.",
+      "proposedCardMarks": [
+        4
+      ],
+      "headingId": "link-modules-common-2-enterprise-skills"
+    },
+    {
+      "ref": "C4(a)",
+      "paperPages": [
+        23
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "readingNote": "2 @ 2m (1 + 1); planning an enterprise activity.",
+      "proposedCardMarks": [
+        4
+      ],
+      "headingId": "link-modules-common-2-an-enterprise-activity"
+    },
+    {
+      "ref": "C4(b)",
+      "paperPages": [
+        23
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "readingNote": "First-reader split is 2 marks for the two research-method names and 4 for analysing their usefulness. The scheme prints 2 @ 3m (1 + 2), with five named methods and their separate supporting detail. Unlike C4(c), it does not separately label Naming and Reason awards. Preserve this distinction for the second reading; no authored split yet.",
+      "proposedCardMarks": [
+        2,
+        4
+      ],
+      "headingId": "link-modules-common-2-enterprise-skills"
+    },
+    {
+      "ref": "C4(c)",
+      "paperPages": [
+        24
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "readingNote": "Explicit naming subject 1m and valid reason 2m, twice. Two naming marks plus four reason marks; no concrete subjects/reasons printed. Keep separate asks with R4 notices and linked choices.",
+      "proposedCardMarks": [
+        2,
+        4
+      ],
+      "headingId": "link-modules-common-2-an-enterprise-activity"
+    },
+    {
+      "ref": "C4(d)(i)",
+      "paperPages": [
+        24,
+        25
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "readingNote": "Three separately requested evaluation areas, one mark each, from the printed 3 @ 3m / 1 + 2m award. Keep all six numbered scheme entries.",
+      "proposedCardMarks": [
+        3
+      ],
+      "headingId": "link-modules-common-2-an-enterprise-activity"
+    },
+    {
+      "ref": "C4(d)(ii)",
+      "paperPages": [
+        24,
+        25
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "readingNote": "The six numbered scheme entries primarily identify evaluation areas. The first explicitly adds This shows that they were realistic. Do not invent why-statements for the other areas. Preserve the full printed material, 3 @ 3m / 1 + 2m / (0, 2), selected-area context, and the fixed no-answer line for the missing explanation content.",
+      "proposedCardMarks": [
+        6
+      ],
+      "headingId": "link-modules-common-2-an-enterprise-activity"
+    },
+    {
+      "ref": "C5(a)",
+      "paperPages": [
+        26
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "readingNote": "Explicit Name 1m, Products/service 2m. Two separately answered asks; no actual business/product model printed, so retain criteria and R4 notices.",
+      "proposedCardMarks": [
+        1,
+        2
+      ],
+      "headingId": "link-modules-common-2-local-business-enterprises"
+    },
+    {
+      "ref": "C5(b)",
+      "paperPages": [
+        26
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "readingNote": "Two named agencies at one mark each; supports two one-mark details per agency. Nine named agencies; some have no printed support examples. Preserve each complete printed pool and distinguish missing support answers; do not invent examples. Nine agency names. Local Area Partnerships, Udaras na Gaeltachta, IDA Ireland, Teagasc and Failte Ireland have no printed support details: five, not four. County Enterprise Boards, Enterprise Ireland, Leader Plus and FAS/Solas have printed support pools.",
+      "proposedCardMarks": [
+        2,
+        4
+      ],
+      "headingId": "link-modules-common-2-local-business-enterprises"
+    },
+    {
+      "ref": "C5(c)",
+      "paperPages": [
+        27
+      ],
+      "schemePhysicalPages": [
+        17
+      ],
+      "readingNote": "One agenda output: heading 1, layout 1, five items @1, with Election of committee compulsory. Preserve whole model and compulsory condition.",
+      "proposedCardMarks": [
+        7
+      ],
+      "headingId": "link-modules-common-2-enterprise-skills"
+    },
+    {
+      "ref": "C5(d)(i)",
+      "paperPages": [
+        28
+      ],
+      "schemePhysicalPages": [
+        17
+      ],
+      "readingNote": "5 @ 1m; practical arrangements for visit-in.",
+      "proposedCardMarks": [
+        5
+      ],
+      "headingId": "link-modules-common-2-enterprise-skills"
+    },
+    {
+      "ref": "C5(d)(ii)",
+      "paperPages": [
+        28
+      ],
+      "schemePhysicalPages": [
+        17
+      ],
+      "readingNote": "2 @ 2m (0, 2); successful-business factors.",
+      "proposedCardMarks": [
+        4
+      ],
+      "headingId": "link-modules-common-2-local-business-enterprises"
+    },
+    {
+      "ref": "C6(a)",
+      "paperPages": [
+        29
+      ],
+      "schemePhysicalPages": [
+        18
+      ],
+      "readingNote": "One diversity explanation: mix of people 1m plus two examples at1. These are components of one requested explanation, not separate printed asks.",
+      "proposedCardMarks": [
+        3
+      ],
+      "headingId": "link-modules-common-1-introduction-to-working-life"
+    },
+    {
+      "ref": "C6(b)",
+      "paperPages": [
+        29
+      ],
+      "schemePhysicalPages": [
+        18
+      ],
+      "readingNote": "2 @ 3m (2 + 1); diversity benefits.",
+      "proposedCardMarks": [
+        6
+      ],
+      "headingId": "link-modules-common-1-introduction-to-working-life"
+    },
+    {
+      "ref": "C6(c)",
+      "paperPages": [
+        30
+      ],
+      "schemePhysicalPages": [
+        18
+      ],
+      "readingNote": "4 @ 2m (0, 2); employment obligations as printed in this 2012 scheme. Historical source content, not current legal advice.",
+      "proposedCardMarks": [
+        8
+      ],
+      "headingId": "link-modules-common-1-introduction-to-working-life"
+    },
+    {
+      "ref": "C6(d)",
+      "paperPages": [
+        31
+      ],
+      "schemePhysicalPages": [
+        18
+      ],
+      "readingNote": "4 @ 2m (1 + 1); worker health/safety responsibilities.",
+      "proposedCardMarks": [
+        8
+      ],
+      "headingId": "link-modules-common-1-introduction-to-working-life"
+    }
+  ],
+  "sourceManifest": "source-manifest.json",
+  "archiveEvidenceLimit": "9 November listing identifies the files. Cached PDF byte counts differ from displayed archive KB labels; no newly fetched file or current SEC verification is claimed. SEC requests remain blocked.",
+  "frozenAt": "2026-11-19T17:08:00.690601+00:00",
+  "proposedSeparatelyMarkedAsks": 47,
+  "proposedExtraSplits": [
+    "B2(iii)",
+    "C4(b)",
+    "C4(c)",
+    "C5(a)",
+    "C5(b)"
+  ],
+  "visualEvidence": "visual-reading-progress.json"
+}

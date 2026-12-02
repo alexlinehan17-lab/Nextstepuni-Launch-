@@ -1,0 +1,7 @@
+{
+  "main": "cd09d2ef4d7e42557aaf396ae381ad9d1b4c7c7d",
+  "branchBeforeMerge": "a2fcfca015c8461a672245ae12e104b20488b9e0",
+  "commonBase": "08a85f916420d1e4b6c7c9588e29c1e9cc0623de",
+  "expectedCards": 1485,
+  "exactUnionPreserved": true
+}

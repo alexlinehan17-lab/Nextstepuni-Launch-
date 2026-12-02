@@ -1,0 +1,526 @@
+{
+  "reviewedAt": "2026-11-29T15:33:55.401704+00:00",
+  "subject": "lcvp",
+  "year": 2012,
+  "level": "common",
+  "sitting": "main",
+  "status": "Original sources recounted and selected layouts visually confirmed; candidate not installed",
+  "sources": [
+    {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pages": 32,
+      "pagesRead": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ]
+    },
+    {
+      "role": "case",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP016EV.pdf",
+      "sha256": "9ee1fa88948caf8b453fbde59d0ec4ea9e75eb2e7f1491c9ad83fdee978e8e74",
+      "pages": 2,
+      "pagesRead": [
+        1,
+        2
+      ]
+    },
+    {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pages": 20,
+      "pagesRead": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    }
+  ],
+  "printedLeafLabels": 42,
+  "asksCountedFromPapers": 47,
+  "candidateCards": 47,
+  "sections": [
+    {
+      "section": "A",
+      "asks": 8,
+      "marksOffered": 30
+    },
+    {
+      "section": "B",
+      "asks": 7,
+      "marksOffered": 30
+    },
+    {
+      "section": "C",
+      "asks": 32,
+      "marksOffered": 150
+    }
+  ],
+  "examMarksRequired": 160,
+  "allOptionsMarksOffered": 210,
+  "separateMarkedAsks": [
+    {
+      "reference": "B2(iii)",
+      "paperPages": [
+        10
+      ],
+      "schemePages": [
+        8
+      ],
+      "asks": 2,
+      "marks": [
+        2,
+        2
+      ],
+      "reason": "Selecting one community need is marked separately from its implications."
+    },
+    {
+      "reference": "C4(b)",
+      "paperPages": [
+        23
+      ],
+      "schemePages": [
+        14
+      ],
+      "asks": 2,
+      "marks": [
+        2,
+        4
+      ],
+      "reason": "Two separate instructions: state methods, then analyse their usefulness; the scheme gives 2 @ 3m (1+2)."
+    },
+    {
+      "reference": "C4(c)",
+      "paperPages": [
+        24
+      ],
+      "schemePages": [
+        15
+      ],
+      "asks": 2,
+      "marks": [
+        2,
+        4
+      ],
+      "reason": "Name two subjects, then give a reason for each; scheme names the one- and two-mark components."
+    },
+    {
+      "reference": "C5(a)",
+      "paperPages": [
+        26
+      ],
+      "schemePages": [
+        16
+      ],
+      "asks": 2,
+      "marks": [
+        1,
+        2
+      ],
+      "reason": "Name of enterprise and product/service have separate marks."
+    },
+    {
+      "reference": "C5(b)",
+      "paperPages": [
+        26
+      ],
+      "schemePages": [
+        16
+      ],
+      "asks": 2,
+      "marks": [
+        2,
+        4
+      ],
+      "reason": "Name two agencies, then outline support; scheme gives 1m and 2 @ 1m per agency."
+    }
+  ],
+  "readingNotes": [
+    "The paper index at page 13 repeats later questions and is not counted twice. Page 32 is examiner administration.",
+    "The case supplement repeats the community-centre source and graph; it adds no asks.",
+    "All six Section C questions are included, though the examination requires four.",
+    "B3(ii) stays one nine-mark finance-plan task: the scheme allows two set-up points plus one running point, or the reverse. No separate fixed set-up/running marks are invented.",
+    "C3(d)(i)/(ii), C4(d)(i)/(ii) and C5(d)(i)/(ii) are already distinct printed parts in the 42-leaf count.",
+    "C1(c) contains a nine-mark letter checklist, not a printed sample letter. Preserve the missing-answer line where required.",
+    "C5(c) prints an agenda with election of committee compulsory, plus heading and layout marks.",
+    "No live SEC request or recording download was made.",
+    "Visual check of scheme PDF page 10 confirms nine marked letter criteria. The addressee line has no separate mark printed; do not invent a tenth mark."
+  ],
+  "candidateReference": {
+    "gitRef": "8166f87df23e23d7f6f363ee910d4ec3cb32a77b",
+    "path": "docs/markbank/review/lcvp/2026-11-19/2012/candidate.json",
+    "sha256": "c3790d702477748be6a877a01f0e7bdb788671274aa762f208ee7ba8da2a69b9",
+    "countMatchesRecount": true,
+    "marksMatch": true
+  },
+  "asks": [
+    {
+      "id": "lcvp-2012-cl-a1",
+      "questionRef": "2012 CL Section A Q1",
+      "section": "A",
+      "marks": 1
+    },
+    {
+      "id": "lcvp-2012-cl-a2",
+      "questionRef": "2012 CL Section A Q2",
+      "section": "A",
+      "marks": 2
+    },
+    {
+      "id": "lcvp-2012-cl-a3",
+      "questionRef": "2012 CL Section A Q3",
+      "section": "A",
+      "marks": 3
+    },
+    {
+      "id": "lcvp-2012-cl-a4",
+      "questionRef": "2012 CL Section A Q4",
+      "section": "A",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2012-cl-a5",
+      "questionRef": "2012 CL Section A Q5",
+      "section": "A",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2012-cl-a6",
+      "questionRef": "2012 CL Section A Q6",
+      "section": "A",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2012-cl-a7",
+      "questionRef": "2012 CL Section A Q7",
+      "section": "A",
+      "marks": 6
+    },
+    {
+      "id": "lcvp-2012-cl-a8",
+      "questionRef": "2012 CL Section A Q8",
+      "section": "A",
+      "marks": 6
+    },
+    {
+      "id": "lcvp-2012-cl-b1",
+      "questionRef": "2012 CL Section B Q1",
+      "section": "B",
+      "marks": 6
+    },
+    {
+      "id": "lcvp-2012-cl-b2i",
+      "questionRef": "2012 CL Section B Q2(i)",
+      "section": "B",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2012-cl-b2ii",
+      "questionRef": "2012 CL Section B Q2(ii)",
+      "section": "B",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2012-cl-b2iii",
+      "questionRef": "2012 CL Section B Q2(iii)",
+      "section": "B",
+      "marks": 2
+    },
+    {
+      "id": "lcvp-2012-cl-b2iii-2",
+      "questionRef": "2012 CL Section B Q2(iii)",
+      "section": "B",
+      "marks": 2
+    },
+    {
+      "id": "lcvp-2012-cl-b3i",
+      "questionRef": "2012 CL Section B Q3(i)",
+      "section": "B",
+      "marks": 3
+    },
+    {
+      "id": "lcvp-2012-cl-b3ii",
+      "questionRef": "2012 CL Section B Q3(ii)",
+      "section": "B",
+      "marks": 9
+    },
+    {
+      "id": "lcvp-2012-cl-c1a",
+      "questionRef": "2012 CL Section C Q1(a)",
+      "section": "C",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2012-cl-c1bi",
+      "questionRef": "2012 CL Section C Q1(b)(i)",
+      "section": "C",
+      "marks": 2
+    },
+    {
+      "id": "lcvp-2012-cl-c1bii",
+      "questionRef": "2012 CL Section C Q1(b)(ii)",
+      "section": "C",
+      "marks": 2
+    },
+    {
+      "id": "lcvp-2012-cl-c1c",
+      "questionRef": "2012 CL Section C Q1(c)",
+      "section": "C",
+      "marks": 9
+    },
+    {
+      "id": "lcvp-2012-cl-c1d",
+      "questionRef": "2012 CL Section C Q1(d)",
+      "section": "C",
+      "marks": 8
+    },
+    {
+      "id": "lcvp-2012-cl-c2a",
+      "questionRef": "2012 CL Section C Q2(a)",
+      "section": "C",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2012-cl-c2b",
+      "questionRef": "2012 CL Section C Q2(b)",
+      "section": "C",
+      "marks": 6
+    },
+    {
+      "id": "lcvp-2012-cl-c2c",
+      "questionRef": "2012 CL Section C Q2(c)",
+      "section": "C",
+      "marks": 6
+    },
+    {
+      "id": "lcvp-2012-cl-c2d",
+      "questionRef": "2012 CL Section C Q2(d)",
+      "section": "C",
+      "marks": 9
+    },
+    {
+      "id": "lcvp-2012-cl-c3a",
+      "questionRef": "2012 CL Section C Q3(a)",
+      "section": "C",
+      "marks": 1
+    },
+    {
+      "id": "lcvp-2012-cl-c3b",
+      "questionRef": "2012 CL Section C Q3(b)",
+      "section": "C",
+      "marks": 6
+    },
+    {
+      "id": "lcvp-2012-cl-c3c",
+      "questionRef": "2012 CL Section C Q3(c)",
+      "section": "C",
+      "marks": 8
+    },
+    {
+      "id": "lcvp-2012-cl-c3di",
+      "questionRef": "2012 CL Section C Q3(d)(i)",
+      "section": "C",
+      "marks": 6
+    },
+    {
+      "id": "lcvp-2012-cl-c3dii",
+      "questionRef": "2012 CL Section C Q3(d)(ii)",
+      "section": "C",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2012-cl-c4a",
+      "questionRef": "2012 CL Section C Q4(a)",
+      "section": "C",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2012-cl-c4b",
+      "questionRef": "2012 CL Section C Q4(b)",
+      "section": "C",
+      "marks": 2
+    },
+    {
+      "id": "lcvp-2012-cl-c4b-2",
+      "questionRef": "2012 CL Section C Q4(b)",
+      "section": "C",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2012-cl-c4c",
+      "questionRef": "2012 CL Section C Q4(c)",
+      "section": "C",
+      "marks": 2
+    },
+    {
+      "id": "lcvp-2012-cl-c4c-2",
+      "questionRef": "2012 CL Section C Q4(c)",
+      "section": "C",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2012-cl-c4di",
+      "questionRef": "2012 CL Section C Q4(d)(i)",
+      "section": "C",
+      "marks": 3
+    },
+    {
+      "id": "lcvp-2012-cl-c4dii",
+      "questionRef": "2012 CL Section C Q4(d)(ii)",
+      "section": "C",
+      "marks": 6
+    },
+    {
+      "id": "lcvp-2012-cl-c5a",
+      "questionRef": "2012 CL Section C Q5(a)",
+      "section": "C",
+      "marks": 1
+    },
+    {
+      "id": "lcvp-2012-cl-c5a-2",
+      "questionRef": "2012 CL Section C Q5(a)",
+      "section": "C",
+      "marks": 2
+    },
+    {
+      "id": "lcvp-2012-cl-c5b",
+      "questionRef": "2012 CL Section C Q5(b)",
+      "section": "C",
+      "marks": 2
+    },
+    {
+      "id": "lcvp-2012-cl-c5b-2",
+      "questionRef": "2012 CL Section C Q5(b)",
+      "section": "C",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2012-cl-c5c",
+      "questionRef": "2012 CL Section C Q5(c)",
+      "section": "C",
+      "marks": 7
+    },
+    {
+      "id": "lcvp-2012-cl-c5di",
+      "questionRef": "2012 CL Section C Q5(d)(i)",
+      "section": "C",
+      "marks": 5
+    },
+    {
+      "id": "lcvp-2012-cl-c5dii",
+      "questionRef": "2012 CL Section C Q5(d)(ii)",
+      "section": "C",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2012-cl-c6a",
+      "questionRef": "2012 CL Section C Q6(a)",
+      "section": "C",
+      "marks": 3
+    },
+    {
+      "id": "lcvp-2012-cl-c6b",
+      "questionRef": "2012 CL Section C Q6(b)",
+      "section": "C",
+      "marks": 6
+    },
+    {
+      "id": "lcvp-2012-cl-c6c",
+      "questionRef": "2012 CL Section C Q6(c)",
+      "section": "C",
+      "marks": 8
+    },
+    {
+      "id": "lcvp-2012-cl-c6d",
+      "questionRef": "2012 CL Section C Q6(d)",
+      "section": "C",
+      "marks": 8
+    }
+  ],
+  "filingPreparation": {
+    "prepared": 45,
+    "needsMethodEvidence": [
+      "lcvp-2012-cl-a3",
+      "lcvp-2012-cl-a6"
+    ],
+    "note": "A3 and A6 have earlier recall/content disagreements; retain the original reading evidence until a final method is recorded."
+  },
+  "mediaRequired": {
+    "fileid": "LC462CLP031EV.mov",
+    "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2012/LC462CLP031EV.mov",
+    "localEvidence": "scripts/markbank/authoring/lcvp/media-inventory-20261110.json",
+    "downloadedNow": false,
+    "playbackVerifiedNow": false
+  },
+  "visualReview": {
+    "status": "complete",
+    "contactSheets": 7,
+    "allSheetsInspected": true,
+    "paperPages": [
+      8,
+      10,
+      23,
+      24,
+      26
+    ],
+    "schemePages": [
+      8,
+      9,
+      10,
+      14,
+      15,
+      16,
+      17
+    ],
+    "folder": "2012-main-contacts"
+  }
+}

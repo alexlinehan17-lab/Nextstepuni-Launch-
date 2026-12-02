@@ -1,0 +1,241 @@
+[
+  {
+    "cardId": "lcvp-2022-cl-c5c",
+    "before": [
+      [
+        "link-modules-common-1-work-placement"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "r2"
+    ],
+    "authority": "Coordinator 2026-11-29 19:17 FINDINGS: two independent readings then re-file; list for coordinator.",
+    "case": {
+      "cardId": "lcvp-2022-cl-c5c",
+      "questionText": "What is the value of completing a ‘My Own Place’ investigation? Give four reasons for your answer.",
+      "sourceBinding": {
+        "sourceAskId": "lcvp:2022:cl:main:C5c",
+        "cardId": "lcvp-2022-cl-c5c",
+        "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+        "conceptId": "value-completing-my-own-place-investigation",
+        "sourceIdentity": {
+          "subject": "lcvp",
+          "year": 2022,
+          "level": "cl",
+          "language": "ev",
+          "sitting": "main"
+        },
+        "marks": 8,
+        "questionRef": "2022 CL Section C Q5(c)",
+        "questionText": "What is the value of completing a ‘My Own Place’ investigation? Give four reasons for your answer.",
+        "questionTextSha256": "738a57dda9e941612010622b9a21457fb38e3b4fdc0c2e265581c1315b944ece",
+        "paper": {
+          "role": "paper",
+          "path": "paper-trail-corpus/exampapers/2022/LC462CLP000EV.pdf",
+          "sha256": "aed2d4bfd2d92123bb891bf3d139f0e256472209385b5884811ab1e1ef729600",
+          "pageCountFromReadingRecord": 40
+        },
+        "scheme": {
+          "role": "scheme",
+          "path": "paper-trail-corpus/markingschemes/2022/LC462CLP000EV.pdf",
+          "sha256": "34482210d864fc13e7d0c4b86a058a03108545a067ace49b82973a4db84b9338",
+          "pageCountFromReadingRecord": 23
+        },
+        "paperPhysicalPages": [
+          31
+        ],
+        "schemePhysicalPages": [
+          16
+        ],
+        "originalReadingEvidence": [
+          {
+            "copy": "inputs/d6081dfdd7f18083-census-root-frozen.json",
+            "sha256": "d6081dfdd7f18083f5f1d47c05692df9e0ae92bda1a4a92c13f595fe83413696",
+            "pointer": "/rows/35"
+          }
+        ],
+        "originalReadingNote": "Four reasons for My Own Place investigation"
+      },
+      "first": {
+        "ref": "C5c",
+        "marks": 8,
+        "paperPhysicalPages": [
+          31
+        ],
+        "schemePhysicalPages": [
+          16
+        ],
+        "headingIds": [
+          "link-modules-common-1-introduction-to-working-life"
+        ],
+        "scope": "Four reasons for My Own Place investigation",
+        "r4": "none"
+      },
+      "second": {
+        "sourceAddress": "C5(c)",
+        "marks": 8,
+        "headingCodes": [
+          "intro"
+        ],
+        "headingReason": "Value of investigating and understanding the local area.",
+        "literalQuestionSpan": "What is the value of completing a ‘My Own Place’ investigation? Give four reasons for your answer.",
+        "id": "lcvp-2022-cl-c5c",
+        "conceptId": "value-completing-my-own-place-investigation",
+        "headingIds": [
+          "link-modules-common-1-introduction-to-working-life"
+        ],
+        "identityStatus": "existing live identity preserved",
+        "fullQuestionContext": "What is the value of completing a ‘My Own Place’ investigation? Give four reasons for your answer.",
+        "precedingSourcePages": [
+          30
+        ],
+        "paperPages": [
+          31
+        ],
+        "schemePages": [
+          16
+        ]
+      },
+      "firstExposure": {
+        "at": "2026-11-20T00:14:55.507917+00:00",
+        "reader": "root",
+        "secondCensusSeen": false,
+        "earlierExposure": "Earlier selected 2022 readings and the exact coordinator C5(b) heading decision are already known. Original independent C5(b) heading retained here; coordinator reuse is applied separately. No second full-census results read before this freeze."
+      },
+      "secondExposure": {
+        "frozenAt": "2026-11-20T00:20:30.530568+00:00",
+        "stage": "Original-source units/marks/headings/R4 frozen before opening baseline cards.",
+        "exposure": "Prior selected2021/2022, linked/unlettered and extra-candidate reviews known; not pristine blindness to previously viewed cards. No parent2022 decisions or current baseline opened before this source freeze. Parent freeze/hash notification only received.",
+        "priorPacketPreservation": {
+          "pathsAndHashes": {
+            "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2021-2022/second-reader.json": "e4a1de772c1029ed5d5db86782e492ab0f7c45700f5705d91d8fdc5008b5188b",
+            "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2021-2022/additional-second-reader.json": "f4ea74b40b833c7f37d20af5fe6fd981592844372a8b3b64c356a2df2159ecd3",
+            "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-live-linked-parts/second-reader-frozen.json": "1c21c5e762aa17ed19288b95ddbe36fa5dc0b52d7756a2c52792e6babb564ffe",
+            "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-live-linked-parts/second-reader-filings.json": "922e91d012af6ff5279ff61ace414cf63685516c663a7e985205f8f261fbb531",
+            "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-unlettered-asks/second-reader.json": "85972b57c52852a4868921475ee707121e733ab544c917aacfd9b111f8740d51"
+          },
+          "selectedAndAdditionalBoundaryIdentityMarksUnchanged": [
+            "lcvp-2022-cl-a6",
+            "lcvp-2022-cl-a8",
+            "lcvp-2022-cl-c1d",
+            "lcvp-2022-cl-c2d",
+            "lcvp-2022-cl-c5b",
+            "lcvp-2022-cl-c5c",
+            "lcvp-2022-cl-c5d",
+            "lcvp-2022-cl-c7c"
+          ],
+          "unletteredBoundaryIdentityMarksHeadingsUnchanged": [
+            "lcvp-2022-cl-b2i"
+          ],
+          "linkedC2aBoundaryMarksR4HeadingsAndSuggestedIdsUnchanged": true,
+          "laterHeadingDifferences": [
+            {
+              "askId": "lcvp-2022-cl-c5b",
+              "earlierHeadingIds": [
+                "link-modules-common-2-local-business-enterprises"
+              ],
+              "fullCensusHeadingIds": [
+                "link-modules-common-1-introduction-to-working-life"
+              ],
+              "earlierReason": "Identifies and explains economic activities provided by local enterprises.",
+              "fullCensusReason": "Principal economic activities within a local-area profile."
+            },
+            {
+              "askId": "lcvp-2022-cl-c5c",
+              "earlierHeadingIds": [
+                "link-modules-common-2-local-voluntarycommunity-enterprises"
+              ],
+              "fullCensusHeadingIds": [
+                "link-modules-common-1-introduction-to-working-life"
+              ],
+              "earlierReason": "Evaluates the My Own Place investigation of the local community.",
+              "fullCensusReason": "Value of investigating and understanding the local area."
+            },
+            {
+              "askId": "lcvp-2022-cl-c5d",
+              "earlierHeadingIds": [
+                "link-modules-common-2-local-voluntarycommunity-enterprises"
+              ],
+              "fullCensusHeadingIds": [
+                "link-modules-common-1-introduction-to-working-life"
+              ],
+              "earlierReason": "Identifies challenges facing the local community.",
+              "fullCensusReason": "Challenges facing the local area."
+            },
+            {
+              "askId": "lcvp-2022-cl-c5d-2",
+              "earlierHeadingIds": [
+                "link-modules-common-2-local-voluntarycommunity-enterprises"
+              ],
+              "fullCensusHeadingIds": [
+                "link-modules-common-1-introduction-to-working-life"
+              ],
+              "earlierReason": "Proposes ways of addressing the same local community challenges.",
+              "fullCensusReason": "Responses to the selected local-area challenges."
+            }
+          ],
+          "laterR4Differences": [
+            {
+              "liveId": "lcvp-2022-cl-a8",
+              "earlierR4": [],
+              "freshR4": [
+                {
+                  "part": 1,
+                  "scope": "partial",
+                  "finding": "No model is printed for disagreeing that all involved benefit. Retain all six affirmative models and add only a scoped last notice for an unprinted disagreement response, with no additional marks.",
+                  "askId": "lcvp-2022-cl-a8",
+                  "fixedLine": "The scheme prints no answer for this part.",
+                  "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+                  "existingFixedNotice": false,
+                  "proposedTreatment": "Retain every printed model; scoped fixed-line last notice with zero extra marks."
+                }
+              ],
+              "status": "Separate later source judgment; earlier packet unchanged."
+            },
+            {
+              "liveId": "lcvp-2022-cl-c5b",
+              "earlierR4": [
+                {
+                  "askId": "lcvp-2022-cl-c5b",
+                  "scope": "partial",
+                  "finding": "Farming, Fishing, Mining, Forestry and Construction are only names; the scheme prints no explanation for these five alternatives. Retain them plus all six models with printed detail, and scope the notice to the missing explanations.",
+                  "fixedLine": "The scheme prints no answer for this part.",
+                  "treatment": "retain all printed models; scoped fixed-line last notice with zero additional marks",
+                  "archiveRecheck": "Not performed: SEC archive remains blocked; cached-source evidence only."
+                }
+              ],
+              "freshR4": [
+                {
+                  "part": 1,
+                  "scope": "partial",
+                  "finding": "Health services supplies only hospital/care home examples; Farming, Fishing, Mining, Forestry and Construction are names only. These last six options lack an explanation of the activity’s economic role, unlike options1–5. Preserve every printed word and add a scoped last fixed notice, no extra marks.",
+                  "askId": "lcvp-2022-cl-c5b",
+                  "fixedLine": "The scheme prints no answer for this part.",
+                  "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+                  "existingFixedNotice": false,
+                  "proposedTreatment": "Retain every printed model; scoped fixed-line last notice with zero extra marks."
+                }
+              ],
+              "status": "Separate later source judgment; earlier packet unchanged."
+            }
+          ],
+          "allPriorFrozenFilesUntouched": true,
+          "pendingThirdReaderCasesNotResolvedOrOverwritten": true
+        }
+      },
+      "firstEvidence": "evidence/2022-full-root.json",
+      "secondEvidence": "evidence/2022-full-second.json",
+      "fullReadingsAgree": true,
+      "existingPreparedFiling": [
+        [
+          "link-modules-common-1-work-placement"
+        ],
+        "xa"
+      ]
+    }
+  }
+]

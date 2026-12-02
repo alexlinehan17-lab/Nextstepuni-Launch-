@@ -95,6 +95,7 @@ describe('Music 2025 Higher, Question 5', () => {
     fireEvent.change(screen.getByRole('textbox', { name: 'Your answer to part (a)' }), { target: { value: 'the old unaccompanied style' } });
     fireEvent.click(screen.getByRole('button', { name: 'Next: Excerpt 2' }));
     fireEvent.click(screen.getByRole('button', { name: 'Next: Excerpt 3' }));
+    fireEvent.canPlay(document.querySelector('audio')!);
     fireEvent.click(screen.getByRole('button', { name: 'Mark my answers' }));
 
     // All six parts, each with the student's answer and its own marking points.
@@ -161,6 +162,7 @@ describe('a recording the app holds a copy of', () => {
     expect(play).toHaveBeenCalledTimes(1);
 
     // French parts are marked on the language grid, each on its own card.
+    fireEvent.canPlay(document.querySelector('audio')!);
     fireEvent.click(screen.getByRole('button', { name: 'Mark my answers' }));
     expect(screen.getAllByTestId('listening-studio-marking-part')).toHaveLength(section.cards.length);
     await waitFor(() => expect(screen.getByLabelText(`0 of ${section.marks} marks`)).toBeInTheDocument());
@@ -174,8 +176,14 @@ describe('Irish', () => {
     render(<StudioSitting subjectLabel="Irish" sittingLabel={paper.title} section={cuid} onGrade={vi.fn()} onClose={vi.fn()} />);
     expect(screen.getByRole('heading', { name: 'Fógra a hAon' })).toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: 'Next: Fógra a Dó' }));
+    fireEvent.canPlay(document.querySelector('audio')!);
     fireEvent.click(screen.getByRole('button', { name: 'Mark my answers' }));
     expect(screen.getAllByTestId('listening-studio-marking-part')).toHaveLength(cuid.cards.length);
-    await waitFor(() => expect(screen.getByLabelText(`0 of ${cuid.marks} marks`)).toBeInTheDocument());
+    if (document.querySelector('audio')?.getAttribute('src')) {
+      await waitFor(() => expect(screen.getByLabelText(`0 of ${cuid.marks} marks`)).toBeInTheDocument());
+    } else {
+      expect(screen.getByRole('button', { name: 'Recording needed before saving' })).toBeDisabled();
+      expect(screen.getByText('Marking guidance · no attempt saved.')).toBeInTheDocument();
+    }
   });
 });

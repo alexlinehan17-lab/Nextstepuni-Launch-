@@ -1,0 +1,24 @@
+{
+  "at": "2026-11-30T10:32:20.363921+00:00",
+  "base": "439c95072479d1b9473d3588bac49080c9703bdc",
+  "year": 2022,
+  "sitting": "deferred",
+  "sourceAsks": 48,
+  "newCards": 48,
+  "existingAuthoredCardsUnchanged": 563,
+  "newFilings": 48,
+  "sourceInputs": {
+    "scripts/markbank/authoring/lcvp/2022-cl-deferred-review.json": {
+      "sha256": "02a3037d30f1895ce3cb8bf886a76d10fb210c61fbdee9a5f4b86b7986df8676",
+      "source": "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/scripts/markbank/authoring/reviews/lcvp-resume-20261129/2022-deferred-replay-inputs/2022-cl-deferred-review.json"
+    },
+    "examiner-reports/lcvp/schemes/2022-cl-deferred.md": {
+      "sha256": "e9da40354eaed0d0d4acf20b51321510c3b71472e9f1f2b86c6807329035c467",
+      "source": "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/scripts/markbank/authoring/reviews/lcvp-resume-20261129/2022-deferred-replay-inputs/2022-cl-deferred.md"
+    }
+  },
+  "existingSourceReadingsRevalidated": true,
+  "newReadingClaimed": false,
+  "media": "2022 deferred recording identity remains unverified with the audio owner.",
+  "checksPending": true
+}

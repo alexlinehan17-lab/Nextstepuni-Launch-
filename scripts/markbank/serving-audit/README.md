@@ -52,7 +52,8 @@ Japanese Higher/Ordinary at phone/laptop widths in light/dark (run46752254036 at
 2538c6851); representative screenshots were visually inspected. That QA branch
 contains #432 and must never merge into main. The design release remains separately
 authorized by Alex. The original #463 head9d6bbd4ca passed all required CI checks;
-latest-head checks must be rerun after #464 is merged and main is brought in.
+latest35e722d9f also passed all required checks after #464/main9982663b.
+#463 merged as cf0939b2a on 1 December at23:23 UTC; deployment verification is pending.
 
 Completed-work discovery inspected 1,013 refs (701 distinct tips), all 55 subject
 trees and 37 worktrees. Current source/runtime IDs, full hashes and reviewed source
@@ -65,14 +66,14 @@ deck in that inventory; Agricultural Economics was intentionally removed by Alex
 
 ## Work still required
 
-Merge #463 only after #464, current-main integration and green latest-head checks,
-then verify the deployed Japanese headings and practice routes. Release #468 and
+Verify the deployed Japanese headings and practice routes after #463 deployment. Release #468 and
 verify the exact production card union. Refresh active worktree/PR readiness,
 including the 12 uncommitted Arabic2024 Ordinary candidates and other terminals'
 finished card repairs; confirm each release against live loaders. Recording access
 is separately tracked: the verified 2026 LCVP original is hosted for #468, while
 remaining recordings still need verification. No source or pre-release browser
 check here is described as a completed production deployment.
+
 
 ## Reproduction
 

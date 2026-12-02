@@ -1,0 +1,24 @@
+{
+  "at": "2026-11-30T10:35:20.125451+00:00",
+  "base": "23f86cc7d48834833a2340e2bcba3ec341eefd2c",
+  "year": 2023,
+  "sitting": "deferred",
+  "sourceAsks": 52,
+  "newCards": 52,
+  "existingAuthoredCardsUnchanged": 611,
+  "newFilings": 52,
+  "sourceInputs": {
+    "scripts/markbank/authoring/lcvp/2023-cl-deferred-review.json": {
+      "sha256": "e7c1ea045823f9809f490b13e1c7822ddabedc3e5d177d016057917b7ec01331",
+      "source": "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/scripts/markbank/authoring/reviews/lcvp-resume-20261129/2023-deferred-corrected-inputs/2023-cl-deferred-review.json"
+    },
+    "examiner-reports/lcvp/schemes/2023-cl-deferred.md": {
+      "sha256": "72c7532a75cad515921b1c960fb0940cb49e896ce466d66419f5c060cb9411ad",
+      "source": "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/scripts/markbank/authoring/reviews/lcvp-resume-20261129/2023-deferred-corrected-inputs/2023-cl-deferred.md"
+    }
+  },
+  "existingSourceReadingsRevalidated": true,
+  "newReadingClaimed": false,
+  "media": "Recording identity from saved SEC inventory; hosting and playback remain open.",
+  "checksPending": true
+}

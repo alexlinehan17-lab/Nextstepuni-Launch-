@@ -1,0 +1,202 @@
+{
+  "status": "active",
+  "branch": "codex/russian-batch6-20261129",
+  "base": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7",
+  "currentSitting": "Batch 6 four sitting replays complete; batch checks and PR next",
+  "remainingSittings": [
+    {
+      "year": 2014,
+      "level": "hl",
+      "asksCountedFromPapers": 40,
+      "candidateCards": 40,
+      "note": ""
+    },
+    {
+      "year": 2013,
+      "level": "ol",
+      "asksCountedFromPapers": 42,
+      "candidateCards": 42,
+      "note": ""
+    },
+    {
+      "year": 2013,
+      "level": "hl",
+      "asksCountedFromPapers": 40,
+      "candidateCards": 40,
+      "note": ""
+    },
+    {
+      "year": 2012,
+      "level": "ol",
+      "asksCountedFromPapers": 42,
+      "candidateCards": 42,
+      "note": ""
+    },
+    {
+      "year": 2012,
+      "level": "hl",
+      "asksCountedFromPapers": 42,
+      "candidateCards": 42,
+      "note": ""
+    },
+    {
+      "year": 2011,
+      "level": "ol",
+      "asksCountedFromPapers": 42,
+      "candidateCards": 42,
+      "note": ""
+    },
+    {
+      "year": 2011,
+      "level": "hl",
+      "asksCountedFromPapers": 39,
+      "candidateCards": 39,
+      "note": ""
+    },
+    {
+      "year": 2010,
+      "level": "ol",
+      "asksCountedFromPapers": 42,
+      "candidateCards": 42,
+      "note": ""
+    },
+    {
+      "year": 2010,
+      "level": "hl",
+      "asksCountedFromPapers": 43,
+      "candidateCards": 43,
+      "note": ""
+    }
+  ],
+  "mainMeasuredAsks": 1489,
+  "mainMeasuredCovered": 1489,
+  "mainCardCount": 1485,
+  "savedSourceTargetAsks": 1496,
+  "savedSourceTargetCards": 1495,
+  "countDifferences": [
+    {
+      "year": 2012,
+      "level": "hl",
+      "main": 40,
+      "sourceReview": 42
+    },
+    {
+      "year": 2010,
+      "level": "hl",
+      "main": 38,
+      "sourceReview": 43
+    }
+  ],
+  "next": "Run batch 6 checks and open its PR. Nine sitting replays remain, starting 2014 Higher. Preserve the five queued branch refs.",
+  "otherActiveWork": "#386 refreshed and pushed at 66244332255d9e2906510dedeaea9d4af3845ad9; 45 approved filings; final main refresh after MERGES LANDED.",
+  "constraints": [
+    "No main merge or deploy",
+    "One worker; every heavy command uses tools/heavy.sh",
+    "No SEC scripted requests or recording downloads",
+    "No closed subject changes",
+    "Commit and push each sitting"
+  ],
+  "completedSittings": [
+    {
+      "year": 2018,
+      "level": "ol",
+      "asksCarded": 43,
+      "asksCountedFromPapers": 43,
+      "changedCards": 4,
+      "checksPassed": 4429
+    },
+    {
+      "year": 2018,
+      "level": "hl",
+      "asksCarded": 39,
+      "asksCountedFromPapers": 39,
+      "changedCards": 2,
+      "newCards": 0,
+      "checksPassed": 4436
+    },
+    {
+      "year": 2017,
+      "level": "hl",
+      "asksCarded": 39,
+      "asksCountedFromPapers": 39,
+      "changedCards": 2,
+      "newCards": 0,
+      "checksPassed": 4433
+    },
+    {
+      "year": 2016,
+      "level": "ol",
+      "asksCarded": 73,
+      "asksCountedFromPapers": 73,
+      "changedCards": 3,
+      "newCards": 0,
+      "checksPassed": 4433
+    },
+    {
+      "year": 2016,
+      "level": "hl",
+      "asksCarded": 40,
+      "asksCountedFromPapers": 40,
+      "changedCards": 1,
+      "newCards": 0,
+      "checksPassed": 4444
+    },
+    {
+      "year": 2015,
+      "level": "ol",
+      "asksCarded": 54,
+      "asksCountedFromPapers": 54,
+      "changedCards": 3,
+      "newCards": 0,
+      "checksPassed": 4440
+    },
+    {
+      "year": 2015,
+      "level": "hl",
+      "asksCarded": 44,
+      "asksCountedFromPapers": 44,
+      "changedCards": 2,
+      "newCards": 0,
+      "checksPassed": 4444
+    },
+    {
+      "year": 2014,
+      "level": "ol",
+      "asksCarded": 50,
+      "asksCountedFromPapers": 50,
+      "changedCards": 4,
+      "newCards": 0,
+      "checksPassed": 4441
+    }
+  ],
+  "updatedAt": "2026-11-29T22:44:14.348673+00:00",
+  "pullRequest": {
+    "number": 446,
+    "url": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/446",
+    "status": "Refreshed on evening main; local verification complete, commit/push next."
+  },
+  "verification": "batch-5-checks/summary.json",
+  "nextSourceOnlyRecounts": {
+    "sittings": 13,
+    "asksCounted": 560,
+    "notYetReplayed": true,
+    "remainingSourceRechecks": 0
+  },
+  "futurePreparation": {
+    "futureBrowserEvidence": "future-browser-evidence/visual-review.json",
+    "scenariosPassed": 636,
+    "sampledCards": 159,
+    "visuallyReviewedContacts": 83,
+    "atlasProjection": "atlas-proposal/candidate-validation.json",
+    "noAnswerRegister": "no-answer-register.json",
+    "appliedToRuntime": false
+  },
+  "eveningMainRefresh": {
+    "main": "08a85f916420d1e4b6c7c9588e29c1e9cc0623de",
+    "preMergeHead": "62465e123a49ffa4e0b12db605f3d7caee047a64",
+    "checksPassed": 4854,
+    "testFiles": 54,
+    "verifiedAt": "2026-11-29T22:43:46.132468+00:00",
+    "reviewPath": "scripts/markbank/authoring/reviews/russian-evening-refresh-batch6-20261129"
+  }
+}

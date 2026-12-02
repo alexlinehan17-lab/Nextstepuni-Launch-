@@ -4225,7 +4225,8 @@ LCVP_SPLIT = re.compile(r'\s*(?=Q\.\s*\d{1,2}\b)')
 # Q.7 and every real question after them would be rejected as going backwards,
 # which is exactly how Business lost four sittings' Section 1. The listing rows
 # are the ones that carry their page range, and no real head does.
-LCVP_INDEX = re.compile(r'\bPages\s+\d+\s+to\s+\d+', re.I)
+# 2010 prints 'Pages 14-16'; its index must not advance question tracking.
+LCVP_INDEX = re.compile(r'\bPages\s+\d+\s*(?:to|[-–—])\s*\d+', re.I)
 # A section header the SEC sets over the section itself always prices it
 # ("Section A Audio Visual 30 marks"). The cover page's examiner mark table
 # and the instructions page name the same sections WITHOUT their marks, and

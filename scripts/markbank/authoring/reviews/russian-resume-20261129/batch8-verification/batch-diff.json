@@ -1,0 +1,30 @@
+{
+  "existingCards": 1485,
+  "currentCards": 1490,
+  "newIds": [
+    "ru-2011-hl-c2-2",
+    "ru-2011-hl-c2-3",
+    "ru-2011-hl-c2-4",
+    "ru-2012-hl-la1-ii",
+    "ru-2012-hl-la1-iii"
+  ],
+  "changedBodies": [
+    "ru-2010-ol-ew",
+    "ru-2010-ol-la1",
+    "ru-2010-ol-sa",
+    "ru-2011-hl-c2",
+    "ru-2011-hl-se",
+    "ru-2011-ol-ew",
+    "ru-2011-ol-ir1-i",
+    "ru-2011-ol-la2",
+    "ru-2011-ol-sa",
+    "ru-2012-hl-c1-2-ii",
+    "ru-2012-hl-ca1",
+    "ru-2012-hl-gw",
+    "ru-2012-hl-la1",
+    "ru-2012-hl-la2-1",
+    "ru-2012-hl-se"
+  ],
+  "qaOnlyChanges": [],
+  "removedIds": []
+}

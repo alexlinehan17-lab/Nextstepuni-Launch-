@@ -1,0 +1,39 @@
+{
+  "main": "25d2478fbf5d3c701cecac163d6b3fd86e104821",
+  "subject": "russian",
+  "time": "2026-11-30T09:52:42.324292+00:00",
+  "results": [
+    {
+      "check": "reviewed-deck",
+      "exitCode": 0
+    },
+    {
+      "check": "deck",
+      "exitCode": 0
+    },
+    {
+      "check": "tags",
+      "exitCode": 0
+    },
+    {
+      "check": "model",
+      "exitCode": 0
+    },
+    {
+      "check": "showcase",
+      "exitCode": 0
+    },
+    {
+      "check": "landing",
+      "exitCode": 0
+    },
+    {
+      "check": "reconcile",
+      "exitCode": 0
+    },
+    {
+      "check": "known-misses",
+      "exitCode": 0
+    }
+  ]
+}

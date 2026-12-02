@@ -1,0 +1,1577 @@
+{
+  "updatedAt": "2026-11-30T12:11:52.022059+00:00",
+  "status": "active",
+  "russian": {
+    "pullRequest": 434,
+    "head": "2534f0161a8059f58b504612efe4beb2e7c44b93",
+    "isDraft": false,
+    "asksCarded": 194,
+    "asksCountedFromPapers": 194,
+    "replaysRemaining": 0,
+    "sourceRechecksRemaining": 0,
+    "next": "Refresh active branches once after LATE MERGES LANDED; shared confidence scoring and canonical same-heading route remain with coordinator. Continue already-prepared LCVP sittings meanwhile.",
+    "waitingFor": null,
+    "totalSourceAsks": 1496,
+    "atlasProposal": "REVIEW/2026-11-29-russian-atlas-links",
+    "replayInputsPushed": true,
+    "refresh": {
+      "main": "6eeafaa8e2b13c8b1a109bd836b6a22f92206ebc",
+      "generationPassed": true,
+      "runtimeUnchangedFromPriorHead": true,
+      "knownMissesUnchanged": [
+        9,
+        215
+      ],
+      "verification": "passed",
+      "pushed": true,
+      "head": "2534f0161a8059f58b504612efe4beb2e7c44b93",
+      "checksPassed": 4852,
+      "testFiles": 54,
+      "typesPassed": true,
+      "buildPassed": true,
+      "distRemoved": true
+    },
+    "remoteVerifyWeb": {
+      "job": 141445044226,
+      "conclusion": "success",
+      "observedAt": "2026-11-29T19:04:59.672122+00:00"
+    },
+    "sourceLayoutFix": {
+      "id": "ru-2010-hl-gw",
+      "field": "questionText",
+      "paperPage": 14,
+      "privateGlyphs": 11,
+      "prepared": true,
+      "applied": true,
+      "head": "551a1f5eeea150ff6855c5a91e149c536cec9f97",
+      "sourceBuilderPassed": true,
+      "builtCards": 43,
+      "otherCardsUnchanged": 42,
+      "onlyFieldChanged": "questionText",
+      "sourceReaderBackup": "bcdbac6125b862de19f1b5729deb2b80a8c5f4eb",
+      "appliedHead": "43f3ddf3e1ba5203e4eecf99be056856f55e3f35",
+      "live": false
+    },
+    "pullRequestState": {
+      "merged": true,
+      "head": "19057140a5f0109a374d45bbe33fabb013872d5f",
+      "mergeCommit": "9ade7bcd3a043bded36e6bca946ef43008d417bb",
+      "observedAt": "2026-11-29T19:51:54.951728+00:00",
+      "source": "GitHub get_pr_info and fetched origin/main"
+    },
+    "activeBranch": "codex/russian-batch9-20261129",
+    "activeBase": "a7ff7d6b1eb90b0247e5a1313cfbcce2dae5dcf8",
+    "activeHead": "cc1661775ea14c162fc3957479db733de80d3e62",
+    "batch6": {
+      "completedSittings": [
+        {
+          "year": 2016,
+          "level": "hl",
+          "asks": 40,
+          "changedExistingCards": 1,
+          "newCards": 0,
+          "checksPassed": 4444,
+          "head": "f71b83516deb7483276e98e777a346ecb9ed7a0d",
+          "pushed": true
+        },
+        {
+          "year": 2015,
+          "level": "ol",
+          "asks": 54,
+          "changedExistingCards": 3,
+          "newCards": 0,
+          "checksPassed": 4440,
+          "head": "8dfcdb5b389cd77d24eb6c18b0d1ee5b814dd123",
+          "pushed": true
+        },
+        {
+          "year": 2015,
+          "level": "hl",
+          "asks": 44,
+          "cards": 43,
+          "changedExistingCards": 2,
+          "newCards": 0,
+          "checksPassed": 4444,
+          "head": "2ef7d632829152f45181eafc19afd6285f206eec",
+          "pushed": true
+        },
+        {
+          "year": 2014,
+          "level": "ol",
+          "asks": 50,
+          "cards": 50,
+          "changedExistingCards": 4,
+          "newCards": 0,
+          "checksPassed": 4441,
+          "head": "e8fd5f5acd34a85c67a636d70f78048cd297f010",
+          "pushed": true
+        }
+      ],
+      "base": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7",
+      "pullRequest": 446,
+      "draft": false,
+      "head": "4368ac1b6b10d24523ced435c378d16f0e2844f8",
+      "url": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/446",
+      "validationState": "Evening refresh complete: 54 files, 4854 tests, both types, card checks, production build pass. Exact combined Russian cards and all other subjects preserved. dist removed.",
+      "remoteVerified": true,
+      "verificationPath": "scripts/markbank/authoring/reviews/russian-resume-20261129/batch6-verification",
+      "remainingSittings": 9,
+      "remainingAsks": 372,
+      "remoteChecks": {
+        "runs": [
+          46319443307,
+          46319443315,
+          46319443321
+        ],
+        "status": "completed",
+        "conclusion": "success",
+        "observedAt": "2026-11-29T23:33:12.704678+00:00"
+      },
+      "eveningRefresh": {
+        "main": "08a85f916420d1e4b6c7c9588e29c1e9cc0623de",
+        "preMergeHead": "62465e123a49ffa4e0b12db605f3d7caee047a64",
+        "mergeStarted": true,
+        "mergeCommitted": true,
+        "phase": "complete",
+        "session": null,
+        "reviewPath": "scripts/markbank/authoring/reviews/russian-evening-refresh-batch6-20261129",
+        "generationPassed": true,
+        "otherSubjectsByteIdentical": true,
+        "exactRussianUnionPreserved": true,
+        "subjectTestsPassed": 4854,
+        "subjectTestFilesPassed": 54,
+        "bothTypeChecksPassed": true,
+        "pushed": true,
+        "head": "4368ac1b6b10d24523ced435c378d16f0e2844f8"
+      }
+    },
+    "sourceTaskCheck": {
+      "backupHead": "61f7731dac56d1b8230c668e15ef7f043835c349",
+      "remoteVerified": true,
+      "scopeAsks": 560,
+      "currentCoveredAsks": 547,
+      "openAsks": 13,
+      "missingCards": 10,
+      "retainedCombinedCards": 3,
+      "deletionProbes": 559,
+      "otherNegativeProbes": 11,
+      "path": "codex-resume-20261129/source-task-check",
+      "wholeSubjectCompletion": false,
+      "pendingSourcePromptAmendment": "When the separately source-verified 2010 Higher GW glyph repair is applied, add its exact question-only before/after binding with provenance. Do not overwrite the original approved target or silently weaken equality.",
+      "latestSubmittedCapture": {
+        "at": "2026-11-29T23:41:14.709542+00:00",
+        "fixedPins": {
+          "base-main": "a7ff7d6b1eb90b0247e5a1313cfbcce2dae5dcf8",
+          "batch6": "4368ac1b6b10d24523ced435c378d16f0e2844f8",
+          "batch7": "a2fcfca015c8461a672245ae12e104b20488b9e0",
+          "batch8": "a58ac986e63d852eaae6ce4b60c6d28dec88c633",
+          "batch9": "43f3ddf3e1ba5203e4eecf99be056856f55e3f35"
+        },
+        "actualExportResults": {
+          "base-main": {
+            "countedAsks": 560,
+            "coveredAsks": 547,
+            "openAsks": 13,
+            "gapCards": 13
+          },
+          "batch6": {
+            "countedAsks": 560,
+            "coveredAsks": 547,
+            "openAsks": 13,
+            "gapCards": 13
+          },
+          "batch7": {
+            "countedAsks": 560,
+            "coveredAsks": 547,
+            "openAsks": 13,
+            "gapCards": 13
+          },
+          "batch8": {
+            "countedAsks": 560,
+            "coveredAsks": 554,
+            "openAsks": 6,
+            "gapCards": 6
+          },
+          "batch9": {
+            "countedAsks": 560,
+            "coveredAsks": 553,
+            "openAsks": 7,
+            "gapCards": 7
+          }
+        },
+        "originalBindingSha256": "8b32b16f5085e9f18d4e3fe1f4e4e2965a923271e7b8427c1163b1323a25e71d",
+        "fontAmendmentSha256": "f65c5500b07c485e9c827989ea5a2749a24b3ac36f403cf408d4c63c8280c8f1",
+        "submittedChangedTaskFields": {
+          "ru-2012-hl-la1": [
+            "batch8"
+          ],
+          "ru-2011-hl-c2": [
+            "batch8"
+          ],
+          "ru-2012-hl-la1-ii": [
+            "batch8"
+          ],
+          "ru-2012-hl-la1-iii": [
+            "batch8"
+          ],
+          "ru-2011-hl-c2-2": [
+            "batch8"
+          ],
+          "ru-2011-hl-c2-3": [
+            "batch8"
+          ],
+          "ru-2011-hl-c2-4": [
+            "batch8"
+          ],
+          "ru-2010-hl-la1": [
+            "batch9"
+          ],
+          "ru-2010-hl-gw": [
+            "batch9"
+          ],
+          "ru-2010-hl-la1-1-ii": [
+            "batch9"
+          ],
+          "ru-2010-hl-la1-2-i": [
+            "batch9"
+          ],
+          "ru-2010-hl-la1-2-ii": [
+            "batch9"
+          ],
+          "ru-2010-hl-la1-3": [
+            "batch9"
+          ],
+          "ru-2010-hl-la1-4": [
+            "batch9"
+          ]
+        },
+        "prospectiveUnion": {
+          "countedAsks": 560,
+          "coveredAsks": 560,
+          "openAsks": 0
+        },
+        "prospectiveUnionIsMergedRuntime": false,
+        "wholeSubjectCompletion": false,
+        "scope": "Thirteen older sittings and exact task identity/boundary fields only. The union is a read-only projection, not a merged, live, answer, heading, recording or scoring verification."
+      },
+      "submittedUnionIsLive": false,
+      "latestCaptureBackupHead": "445c5e1303cda4ab33e881a0eb5f362bf2b788b3"
+    },
+    "batch7": {
+      "completedSittings": [
+        {
+          "year": 2014,
+          "level": "hl",
+          "asks": 40,
+          "cards": 40,
+          "changedExistingCards": 3,
+          "newCards": 0,
+          "checksPassed": 4446,
+          "head": "a64cfe4f3582cf6b0d678b475fb327acb9ccb257",
+          "pushed": true
+        },
+        {
+          "year": 2013,
+          "level": "ol",
+          "asks": 42,
+          "cards": 42,
+          "changedExistingCards": 4,
+          "newCards": 0,
+          "checksPassed": 4442,
+          "head": "97a267e0cb0b28db0d5336250b722ffe60f82449",
+          "pushed": true
+        },
+        {
+          "year": 2013,
+          "level": "hl",
+          "asks": 40,
+          "cards": 40,
+          "changedExistingCards": 3,
+          "newCards": 0,
+          "checksPassed": 4446,
+          "head": "45b57af0cede46996af75a5d37206ff365161cb1",
+          "pushed": true
+        },
+        {
+          "year": 2012,
+          "level": "ol",
+          "asks": 42,
+          "cards": 42,
+          "changedExistingCards": 7,
+          "newCards": 0,
+          "checksPassed": 4442,
+          "head": "2e4b888a23566a3b93b5edb7d6370316ecf2450c",
+          "pushed": true
+        }
+      ],
+      "base": "15ef7d378ce8261a8a869e23a6329f357c5c4dfe",
+      "pullRequest": 447,
+      "head": "a2fcfca015c8461a672245ae12e104b20488b9e0",
+      "draft": false,
+      "url": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/447",
+      "validationState": "Evening refresh complete: 54 files /4854 tests, both types, card checks, build pass; dist removed. Exact Russian union and all other subjects preserved.",
+      "sourceTaskCoverage": {
+        "actualRuntimeCards": 1485,
+        "scopeAsks": 164,
+        "covered": 164,
+        "open": 0,
+        "olderThirteenAsks": 560,
+        "olderThirteenOpen": 13,
+        "checkedHead": "2e4b888a23566a3b93b5edb7d6370316ecf2450c"
+      },
+      "eveningRefresh": {
+        "main": "08a85f916420d1e4b6c7c9588e29c1e9cc0623de",
+        "preMergeHead": "f79076fd688fe5308567f7faa910659670808656",
+        "mergeStarted": true,
+        "mergeCommitted": true,
+        "phase": "complete",
+        "session": null,
+        "reviewPath": "scripts/markbank/authoring/reviews/russian-evening-refresh-batch7-20261129",
+        "generationPassed": true,
+        "otherSubjectsByteIdentical": true,
+        "exactRussianUnionPreserved": true,
+        "pushed": true,
+        "head": "a2fcfca015c8461a672245ae12e104b20488b9e0",
+        "subjectTestsPassed": 4854,
+        "subjectTestFilesPassed": 54,
+        "bothTypeChecksPassed": true
+      },
+      "remoteVerified": true,
+      "readyVerified": true,
+      "remoteChecks": {
+        "runs": [
+          46320618383,
+          46320618406,
+          46320618405
+        ],
+        "status": "completed",
+        "conclusion": "success",
+        "observedAt": "2026-11-29T23:33:12.704678+00:00"
+      }
+    },
+    "finalSittingFontPreparation": {
+      "path": "codex-resume-20261129/batch9",
+      "applied": true,
+      "sourceTransformAndSyntaxVerified": true,
+      "originalApprovalUnchanged": true,
+      "existingFilingPreserved": true,
+      "sourceTaskIndexAmendmentPrepared": true
+    },
+    "batch8Preparation": {
+      "path": "codex-resume-20261129/batch8",
+      "sourceAsks": 165,
+      "newCards": 5,
+      "correctedExistingCards": 15,
+      "applied": false,
+      "helpersBackupHead": "6c0a3207ca66f9501e3c54c5d82f1717e753a8c0",
+      "preflightBackupHead": "75c4ffd2677c82f148e4c4bb7da382b7c13a0fd4"
+    },
+    "batch8": {
+      "branch": "codex/russian-batch8-20261129",
+      "worktree": "/Users/alexlinehan/Documents/Nextstepuni-Russian-Batch8-20261129/Nextstepuni-Russian-Release-20261119",
+      "base": "a7ff7d6b1eb90b0247e5a1313cfbcce2dae5dcf8",
+      "completedSittings": [
+        {
+          "year": 2012,
+          "level": "hl",
+          "asks": 42,
+          "cards": 42,
+          "changedExistingCards": 6,
+          "newCards": 2,
+          "checksPassed": 4447,
+          "head": "18368aac4814ada509fdada58df81254ceb27555",
+          "pushed": true
+        },
+        {
+          "year": 2011,
+          "level": "ol",
+          "asks": 42,
+          "cards": 42,
+          "changedExistingCards": 4,
+          "newCards": 0,
+          "checksPassed": 4443,
+          "head": "714ec5549829761f20f549bcb61ff678a3ae4273",
+          "pushed": true
+        },
+        {
+          "year": 2011,
+          "level": "hl",
+          "asks": 39,
+          "cards": 39,
+          "changedExistingCards": 2,
+          "newCards": 3,
+          "checksPassed": 4444,
+          "head": "edcee68e4a8d5e22b0f95ff6bf36871b64b64d0d",
+          "pushed": true
+        },
+        {
+          "year": 2010,
+          "level": "ol",
+          "asks": 42,
+          "cards": 42,
+          "changedExistingCards": 3,
+          "newCards": 0,
+          "checksPassed": 4444,
+          "head": "33aae16eae61c278b5ab2456c74b645e5a0882c8",
+          "pushed": true
+        }
+      ],
+      "currentSitting": "All four sittings pushed; initial batch tests have six failures",
+      "sourceAsks": 165,
+      "pendingChecks": true,
+      "checkSession": null,
+      "head": "d4a6a9cfc247a45ae9248c1a1151d6f3855d8b8e",
+      "pullRequest": 451,
+      "url": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/451",
+      "draft": false,
+      "batchCheckSession": null,
+      "validationState": "All 13 source/anchor checks and four summary screen cases pass; both prior test-type runs and final changed-file lint pass. Two unchanged confidence-wording assertions remain alongside the real shared scoring issue. Full-batch success not claimed.",
+      "remoteVerified": true,
+      "splitCheckSession": null,
+      "remainingTestFailures": 2,
+      "lateMainRefresh": {
+        "main": "25d2478fbf5d3c701cecac163d6b3fd86e104821",
+        "checksPassed": 4860,
+        "testFiles": 54,
+        "typeChecksPassed": true,
+        "buildPassed": true,
+        "distRemoved": true,
+        "head": "d4a6a9cfc247a45ae9248c1a1151d6f3855d8b8e",
+        "r3RequirementPassed": false,
+        "lintSessionId": 32955,
+        "next": "Coordinator queue; the shared R3 scoring requirement still fails.",
+        "lintPassed": true
+      }
+    },
+    "activeWorktree": "/Users/alexlinehan/Documents/Nextstepuni-Russian-Release-20261119",
+    "sourceScopeIndex": {
+      "path": "scripts/markbank/authoring/reviews/russian-resume-20261129/source-scope-index",
+      "head": "edcee68e4a8d5e22b0f95ff6bf36871b64b64d0d",
+      "archiveSittings": 33,
+      "savedPdfs": 99,
+      "linkedNov29ReadingRecords": 17,
+      "earlierReleaseValidationPointers": 16,
+      "documentedAsks": 1496,
+      "fullTaskCheckerStillNeedsEarlierSixteenReadingEvidence": true,
+      "2020": "Higher bilingual papers and English scheme; no Ordinary entry in saved31Auglisting.",
+      "applicationChanged": false
+    },
+    "batch9": {
+      "branch": "codex/russian-batch9-20261129",
+      "base": "a7ff7d6b1eb90b0247e5a1313cfbcce2dae5dcf8",
+      "worktree": "/Users/alexlinehan/Documents/Nextstepuni-Russian-Release-20261119",
+      "completedSittings": [
+        {
+          "year": 2010,
+          "level": "hl",
+          "asks": 43,
+          "cards": 43,
+          "newCards": 5,
+          "changedExistingCards": 4,
+          "checksPassed": 4450,
+          "sittingHead": "ad2a4efae80d94e04625eaec675133321ec1f7a4",
+          "head": "43f3ddf3e1ba5203e4eecf99be056856f55e3f35",
+          "pushed": true
+        }
+      ],
+      "currentSitting": "43/43 source asks committed and pushed; full batch checks pending",
+      "sourceFontFixPrepared": true,
+      "checksPassed": true,
+      "head": "3d780c9924034b2caa544f6eba2b84eee297f39d",
+      "pullRequest": 452,
+      "url": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/452",
+      "draft": false,
+      "batchChecksPending": false,
+      "remoteVerified": true,
+      "batchCheckSession": null,
+      "validationState": "All 54 files /4854 tests, generated known misses, both types and production build passed; dist removed. Evidence committed and pushed.",
+      "lateMainRefresh": {
+        "main": "25d2478fbf5d3c701cecac163d6b3fd86e104821",
+        "checksPassed": 4855,
+        "testFiles": 54,
+        "typeChecksPassed": true,
+        "buildPassed": true,
+        "distRemoved": true,
+        "head": "3d780c9924034b2caa544f6eba2b84eee297f39d"
+      }
+    },
+    "atlasCoordinatorPullRequest": {
+      "number": 450,
+      "head": "0de59cedda908d50a49c4aa065aa67c2b50486e7",
+      "merged": true,
+      "mergeCommit": "08ebc24130e4022c966279c7fcb692a802ec4e1a",
+      "observedAt": "2026-11-29T23:56:53.765372+00:00",
+      "canonicalSameHeadingRouteStillMissing": true
+    },
+    "wholeQuestionScoring": {
+      "status": "Still unresolved: shared subject predicate converts valid questionTotal cards to confidence-only with zero available marks. No shared change or test weakening applied.",
+      "review": "scripts/markbank/authoring/reviews/russian-resume-20261129/batch8-verification/whole-question-scoring",
+      "head": "a58ac986e63d852eaae6ce4b60c6d28dec88c633",
+      "coordinatorReviewRequired": true,
+      "preExistingReport": "20 November STATUS and SCOREBOARD"
+    },
+    "earlierReadingEvidence": {
+      "path": "codex-resume-20261129/earlier-reading-evidence",
+      "sittings": 16,
+      "asks": 742,
+      "pdfHashesVerified": 48,
+      "missingMainAuditSittings": [
+        [
+          2017,
+          "ol"
+        ],
+        [
+          2021,
+          "hl"
+        ]
+      ],
+      "freshSourceReading": false,
+      "pushed": true,
+      "backupHead": "f9c3f280c06e26a2f544421027462e8845c220b8",
+      "remoteVerified": true
+    },
+    "fullSourceTaskCheck": {
+      "at": "2026-11-29T23:51:38.860532+00:00",
+      "sittings": 33,
+      "sourceAsks": 1496,
+      "sourcePdfHashesVerified": 99,
+      "recordedWholePaperPageRangesVerified": 99,
+      "taskFields": [
+        "id",
+        "subjectId",
+        "year",
+        "level",
+        "conceptId",
+        "questionRef",
+        "questionText",
+        "totalMarks",
+        "paperFileid"
+      ],
+      "results": {
+        "base-main": {
+          "countedAsks": 1496,
+          "coveredAsks": 1482,
+          "openAsks": 14,
+          "gapCards": 14
+        },
+        "batch6": {
+          "countedAsks": 1496,
+          "coveredAsks": 1482,
+          "openAsks": 14,
+          "gapCards": 14
+        },
+        "batch7": {
+          "countedAsks": 1496,
+          "coveredAsks": 1482,
+          "openAsks": 14,
+          "gapCards": 14
+        },
+        "batch8": {
+          "countedAsks": 1496,
+          "coveredAsks": 1489,
+          "openAsks": 7,
+          "gapCards": 7
+        },
+        "batch9": {
+          "countedAsks": 1496,
+          "coveredAsks": 1489,
+          "openAsks": 7,
+          "gapCards": 7
+        },
+        "prospective-union": {
+          "countedAsks": 1496,
+          "coveredAsks": 1496,
+          "openAsks": 0,
+          "gapCards": 0
+        }
+      },
+      "additionalNegativeProbesCaught": 17,
+      "newReadingClaimed": false,
+      "applicationChanged": false,
+      "wholeSubjectCompletion": false,
+      "extraGapVersusPrevious13TaskReport": "This full-scope index also requires the separately source-verified 2010 Higher guided-writing font correction. Earlier split-only comparisons used the original text for branches without that correction.",
+      "backupHead": "0146dee2a62fe38e044b53ad0f58370a3e340d34",
+      "remoteVerified": true
+    }
+  },
+  "lcvp": {
+    "pullRequest": 386,
+    "head": "bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+    "next": "Recover live session54278. Inspect full report; preserve failures, resolve source-backed assertions only if needed, then record batch verification, push and mark456ready. Shared R3/media/navigation remain open. Next remaining sittings: approved2017\u20132026 corrections.",
+    "draftCorrections": {
+      "2011-main": "47 draft cards to 45 source asks: combine B1 and C1(b) single state-and-explain instructions under the final coordinator ruling",
+      "2023-deferred": "52 source asks versus 50 draft: C4(b) three named two-mark sections under the final named-item rule"
+    },
+    "approvedInputs": {
+      "existingCards": 81,
+      "resultingAsks": 128,
+      "sameMarks": 482,
+      "pushed": true,
+      "currentPartsFailures": 16,
+      "sourceLabelDrafts": 4,
+      "applied": false
+    },
+    "corrected2011": {
+      "asks": 45,
+      "offeredMarks": 210,
+      "builderBuilt": 45,
+      "builderDropped": 0,
+      "pushed": true,
+      "applied": false
+    },
+    "filingReview": {
+      "cases": 11,
+      "pushed": true,
+      "path": "REVIEW/2026-11-29-lcvp-source-counts/filing-review/eleven-source-cases.json"
+    },
+    "june2023WorkingCount": 52,
+    "june2025WorkingCount": 52,
+    "juneCountStatus": "2023 June, 2025 June and 2023 deferred: 52 asks each under existing final rules; source evidence and earlier differences preserved",
+    "deferredArchiveEvidence": "deferred-listing-evidence.json: dated 9 Nov lists 2023 deferred recording and no 2024/2025 Link Modules subject",
+    "selectAllFailure": {
+      "fixture": "lcvp-2011-cl-a6",
+      "expected": 4,
+      "observed": 0,
+      "pushed": true,
+      "sharedCodeChanged": false
+    },
+    "manual2011Preview": {
+      "scenariosPassed": 64,
+      "sampledCards": 16,
+      "visuallyReviewedContacts": 13,
+      "selectAllFailureStillOpen": true,
+      "applied": false
+    },
+    "sourceMeasurement": {
+      "workingAsks": 905,
+      "juneAsks": 805,
+      "deferredAsks": 100,
+      "availableSittings": 19,
+      "unreadAvailablePapers": 0,
+      "unsettledSittings": [],
+      "remainingLiveBoundaryCards": 11,
+      "remainingLiveBoundaryAsks": 25,
+      "remainingLiveBoundaryMarks": 67,
+      "approved": false,
+      "countedAsks": 905,
+      "countStatus": "Applied existing final 19 November rules; source count, not live-mark approval",
+      "liveMarkProposalApproved": true
+    },
+    "communicationFix": {
+      "id": "lcvp-2021-cl-a6i",
+      "sourcePage": 5,
+      "exactWord": "Communication",
+      "coordinatorReviewRequired": true,
+      "applied": false,
+      "coordinatorApproved": true,
+      "ruling": "Coordinator 29 Nov 17:54 UTC; apply next LCVP PR"
+    },
+    "eightLiveBoundaries": {
+      "existingCards": 8,
+      "proposedAsks": 17,
+      "sameMarks": 44,
+      "pushed": true,
+      "applied": false,
+      "coordinatorReviewPending": true,
+      "alexApprovalRequested": true,
+      "builderBuilt": 17,
+      "builderDropped": 0,
+      "completeGeneratorVerification": true,
+      "retry": "Complete",
+      "browser": "68 current scenarios passed; 34 contact sheets inspected",
+      "markAllocationsApproved": true,
+      "approvalReference": "remaining-eleven-live-review/approval.json"
+    },
+    "remainingElevenReview": {
+      "existingCards": 11,
+      "proposedAsks": 25,
+      "sameMarks": 67,
+      "builderBuilt": 25,
+      "dropped": 0,
+      "manualScenariosPassed": 100,
+      "contactsInspected": 43,
+      "alexApprovalRequested": true,
+      "applied": false,
+      "path": "REVIEW/2026-11-29-lcvp-source-counts/remaining-eleven-live-review/README.md",
+      "pushed": true,
+      "head": "0970dd1e5f63a10a0cd0abbf713d7ca5b80297bc",
+      "approvalRequestAt": "2026-11-29T17:28:28.681435+00:00",
+      "approvalStatus": "Approved exact listed mark allocations",
+      "approvalRecordedAt": "2026-11-29T17:29:57.679347+00:00",
+      "approvalPayloadSha256": "07eb51a461bd54b64b3b2fd52e969f1fb79f0c5598e42e549cda6e85c88b1273",
+      "approvalPushedAtHead": "d9910f80502a46eb14da023b256ecc5dd0576268"
+    },
+    "corrected2023Deferred": {
+      "asks": 52,
+      "offeredMarks": 235,
+      "other49CardsUnchanged": true,
+      "allIdsAbsentFromMain": true,
+      "builder": "Failed: shared DEFERRED_ID lacks LCVP; coordinator-owned repair required",
+      "applied": false,
+      "builderMain": "a2c2c1025d4682a4aed9a07ec4d8ce8297402199",
+      "sharedCodeChanged": false,
+      "pushed": true,
+      "head": "d9910f80502a46eb14da023b256ecc5dd0576268"
+    },
+    "juneReplayInputs": {
+      "2010": {
+        "asks": 48,
+        "marks": 210,
+        "filingMethodsPending": 1,
+        "pushed": true,
+        "builder": "Not started: AC preflight"
+      },
+      "2012": {
+        "asks": 47,
+        "marks": 210,
+        "filingMethodsPending": 2,
+        "pushed": true,
+        "builder": "Not started on battery"
+      },
+      "2013": {
+        "asks": 41,
+        "marks": 210,
+        "filingMethodsPending": 6,
+        "pushed": true,
+        "builder": "Not started on battery"
+      },
+      "2010QuestionRestoration": "Paper p20 exact instruction moved from stem to questionText; other 47 cards, all marks/answers unchanged; actual corrected check pending"
+    },
+    "deferred2022Inputs": {
+      "asks": 48,
+      "marks": 230,
+      "filingMethodsPending": 0,
+      "pushed": true,
+      "builder": "Not repeated while known shared recognizer omits LCVP"
+    },
+    "sixFutureSittings": {
+      "asksCounted": 281,
+      "asksPrepared": 281,
+      "appliedToRuntime": 0
+    },
+    "completeInputProjection": {
+      "sourceAsks": 905,
+      "preparedAsks": 905,
+      "sittings": 19,
+      "liveIdsPreserved": 518,
+      "unaffectedLiveCardsIdentical": 426,
+      "approvedBeforeCards": 92,
+      "approvedAfterAsks": 153,
+      "applicationChanged": false,
+      "pushed": true,
+      "head": "56105c73db7843f1d97697bc80638acde322c5b2"
+    },
+    "atlasAddressReview": {
+      "mainPin": "a2c2c1025d4682a4aed9a07ec4d8ce8297402199",
+      "existingCardAddressesMatched": 518,
+      "existingQuestionGaps": 85,
+      "allExistingQuestionGapsHavePreparedCards": true,
+      "deferredAsksMissingAtlasRows": 100,
+      "requiredDeferredQuestionRows": 36,
+      "sittings": [
+        2022,
+        2023
+      ],
+      "headingsVerified": false,
+      "actualModelExecuted": false,
+      "applicationChanged": false,
+      "pushed": true,
+      "head": "0362865aa07b4016903f817e16e1410f21549513"
+    },
+    "refresh": {
+      "main": "6eeafaa8e2b13c8b1a109bd836b6a22f92206ebc",
+      "sourceAndGenerationPassed": true,
+      "focusedChecks": 4380,
+      "testFiles": 16,
+      "runtimeUnchangedFromPriorHead": true,
+      "knownCardGaps": 0,
+      "knownQuestionGaps": 68,
+      "typecheck": "Passed after moving seven incomplete own fixtures outside the app; original failure preserved",
+      "pushed": true,
+      "head": "bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "typesPassed": true,
+      "buildPassed": true,
+      "distRemoved": true
+    },
+    "pendingJuneBuilderChecks": {
+      "2010": 48,
+      "2012": 47,
+      "2013": 41,
+      "location": "REVIEW/2026-11-29-lcvp-source-counts/*generator-check/",
+      "status": "finished with explicit failures",
+      "submittedHeadUnchanged": true,
+      "results": {
+        "2010": {
+          "built": 44,
+          "dropped": 4
+        },
+        "2012": {
+          "built": 42,
+          "dropped": 5
+        },
+        "2013": {
+          "built": 40,
+          "dropped": 1
+        }
+      }
+    },
+    "ledgerRepairReview": {
+      "sourceAsks": 905,
+      "automaticLeaves": 730,
+      "sourceSittings": 19,
+      "automaticPapers": 17,
+      "juneDifference": 75,
+      "deferredOmitted": 100,
+      "path": "REVIEW/2026-11-29-lcvp-source-counts/ledger-repair-review",
+      "actualCrossSittingProbe": "Fault reproduced: one deferred card covers June alone, or both June/deferred asks in a two-paper fixture",
+      "sharedCodeChanged": false,
+      "remoteEvidence": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/tree/6f1e5ab94e9a7acbf40c13febb0f35f4c5a6364a/scripts/markbank/authoring/reviews/lcvp-resume-20261129/ledger-repair-review"
+    },
+    "corrected2012References": {
+      "changedReferences": 5,
+      "otherCardsUnchanged": 42,
+      "idsConceptsQuestionsStemsAnswersMarksUnchanged": true,
+      "actualBuilder": {
+        "success": true,
+        "cards": 47,
+        "dropped": 0,
+        "marks": 210
+      },
+      "path": "REVIEW/2026-11-29-lcvp-source-counts/2012-reference-correction"
+    },
+    "sourceReviewBackup": {
+      "head": "074a89fd7fbf06643e0c1fee576b863df1c1a0a9",
+      "commits": 25,
+      "files": 494,
+      "remoteVerified": true,
+      "ref": "refs/heads/backup/codex-lcvp-source-checks-20261129"
+    },
+    "remoteWorkflows": {
+      "runs": [
+        46294779775,
+        46294779862,
+        46294779803
+      ],
+      "conclusion": "success",
+      "observedAt": "2026-11-29T19:04:59.672122+00:00"
+    },
+    "sourceCensusPreparation": {
+      "path": "REVIEW/2026-11-29-lcvp-source-counts/ledger-source-census",
+      "state": "verified and pushed; coordinator item 10 supporting data",
+      "asks": 905,
+      "sittings": 19,
+      "originalEvidenceFiles": 29,
+      "verifiedPdfHashes": 42,
+      "resolvedEvidencePointers": 991,
+      "bindingProposals": 722,
+      "unboundMultiAskGroups": 88,
+      "unboundAsks": 183,
+      "applicationChanged": false,
+      "backupHead": "299db43bbd440a5c0443c9dbaac0fc1491486ebc",
+      "remoteVerified": true
+    },
+    "sourceBindingReview": {
+      "head": "582d35173ac0f7db8685ec0f59b7930acfe37fb1",
+      "sourceAsks": 905,
+      "explicitBindings": 905,
+      "continuousLiteralQuestions": 900,
+      "segmentedLiteralQuestions": 5,
+      "unresolvedQuestionFlags": 0,
+      "restoredUnpublishedQuestionPrompts": 4,
+      "applied": false
+    },
+    "coordinatorRulings": {
+      "at": "2026-11-29T19:21:00Z",
+      "closedItems": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "preparing": false,
+      "prepared": true,
+      "backupHead": "034321ff11045444f8bcd5d934416d89ea8ec23e",
+      "finalFilings": 39,
+      "rowRepairs": 4,
+      "removed2016Notice": true
+    },
+    "myOwnPlace": {
+      "asks": 13,
+      "fullReadingAgreements": 8,
+      "fullReadingDifferences": 5,
+      "fourDifferencesHaveEarlierAgreedFilings": true,
+      "path": "REVIEW/2026-11-29-lcvp-source-counts/coordinator-decisions-1917",
+      "pendingCoordinator": true
+    },
+    "sourceAskAudit": {
+      "head": "45c4e83801ce31184c053d5556e77632cc679f34",
+      "mainObserved": "47fb0f0669d7877e9fd264c2c5b89f0b8b309072",
+      "mainCoveredAsks": 505,
+      "sourceAsks": 905,
+      "mainOpenAsks": 400,
+      "submittedCoveredAsks": 506,
+      "submittedOpenAsks": 399,
+      "preparedCoveredAsks": 905,
+      "preparedOpenAsks": 0,
+      "splitDeletionProbes": 183,
+      "otherNegativeProbes": 7,
+      "allNegativesCaught": true,
+      "sharedCodeChanged": false,
+      "path": "REVIEW/2026-11-29-lcvp-source-counts/ask-coverage-review",
+      "latestBindings": "answer-source-review/2011-question-labels/bindings-with-source-label-repairs.json"
+    },
+    "latestPreparedCandidate": "REVIEW/2026-11-29-lcvp-source-counts/answer-source-review/2011-paper-scheme-differences/candidate-905.json",
+    "sourceLayoutFix": {
+      "id": "lcvp-2020-cl-b1",
+      "field": "questionText",
+      "paperPage": 10,
+      "prepared": true,
+      "applied": false,
+      "head": "551a1f5eeea150ff6855c5a91e149c536cec9f97"
+    },
+    "pullRequestState": {
+      "merged": true,
+      "mergeCommit": "47fb0f0669d7877e9fd264c2c5b89f0b8b309072",
+      "head": "b4f9e5c3b1e8de9651c045670beec2cabd3281b9",
+      "mergedAt": "2026-11-29T20:16:02Z",
+      "observedAt": "2026-11-29T20:32:21.047001+00:00",
+      "source": "GitHub connector get_pr_info"
+    },
+    "deferredRestoredPromptChecks": {
+      "main": "9ade7bcd3a043bded36e6bca946ef43008d417bb",
+      "2022": {
+        "built": 48,
+        "dropped": 0,
+        "marks": 230
+      },
+      "2023": {
+        "built": 52,
+        "dropped": 0,
+        "marks": 235
+      },
+      "sourceFieldsPreserved": true,
+      "backupHead": "bcdbac6125b862de19f1b5729deb2b80a8c5f4eb"
+    },
+    "answerSourceScreen": {
+      "cards": 905,
+      "textAtoms": 5247,
+      "schemePdfs": 19,
+      "citedPages": 294,
+      "initialFlags": 267,
+      "tablePairsResolved": 14,
+      "remainingInspectionAtoms": 253,
+      "remainingInspectionCards": 115,
+      "noCardCorrections": true,
+      "path": "REVIEW/2026-11-29-lcvp-source-counts/answer-source-review",
+      "backupHead": "bcdbac6125b862de19f1b5729deb2b80a8c5f4eb",
+      "explicitAnswerOptions": {
+        "count": 1581,
+        "continuousSourceMatches": 1567,
+        "visuallyVerifiedTablePairs": 14,
+        "untraced": 0,
+        "head": "c4cfd7d499c8846d4c49241afa0d462dea50e3a1"
+      },
+      "guidanceFragments": {
+        "atoms": 149,
+        "fragments": 940,
+        "located": 779,
+        "uniqueUnlocated": 93,
+        "wholeAtomsApproved": 0,
+        "noNewCardChange": true,
+        "head": "45c4e83801ce31184c053d5556e77632cc679f34"
+      },
+      "guidanceSegments": {
+        "uniqueExcerpts": 93,
+        "declaredSegments": 167,
+        "located": 166,
+        "originalPagesInspected": 7,
+        "remainingDifference": "2023 C1(c) duplicated note: repetition vs printed repetitions; proposal pending coordinator",
+        "appendedControlsApproved": false,
+        "head": "7bc13866c8c8e3e9c6e7eff5ffb06aaf6df8f718"
+      }
+    },
+    "sourceLayout2021Followup": {
+      "id": "lcvp-2021-cl-b1",
+      "report": "Coordinator card-faults agent 2, 20:04 UTC",
+      "status": "Source page and four real-screen scenarios verified; all four screenshots inspected; prepared correction pushed",
+      "other904CardsUnchanged": true,
+      "marksUnchanged": 6,
+      "candidateSha256": "5941959e385f3b60a9619780f6c158a9280208680668ac532232c2b1f36e0d76",
+      "backupHead": "581a64bcc434bf0ec57ddda1297997bb7c8720ce",
+      "remoteVerified": true,
+      "browserScenarios": 4,
+      "head": "45c4e83801ce31184c053d5556e77632cc679f34"
+    },
+    "latestPreparedBindings": "REVIEW/2026-11-29-lcvp-source-counts/answer-source-review/2011-question-labels/bindings-with-source-label-repairs.json",
+    "questionLabel2011Repairs": {
+      "cards": [
+        "lcvp-2011-cl-b2ii",
+        "lcvp-2011-cl-b3ii"
+      ],
+      "onlyField": "rows[0].verbatim",
+      "marksUnchanged": 14,
+      "other903CardsIdentical": true,
+      "bothIdsAbsentFromMain": "47fb0f0669d7877e9fd264c2c5b89f0b8b309072",
+      "nativePaperVerified": true,
+      "visualReviewQueued": false,
+      "head": "45c4e83801ce31184c053d5556e77632cc679f34",
+      "visualReviewPassed": true,
+      "superseded": true,
+      "supersededBy": "2011-paper-scheme-differences: original scheme pages 7/9 confirm the original row labels; restored while retaining paper-exact front questions."
+    },
+    "mergedRuntimeEquivalence": {
+      "main": "47fb0f0669d7877e9fd264c2c5b89f0b8b309072",
+      "frozen": "bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "deckSha256": "ab71baa3ff028729d99420b4e859a6083fde98b1da21d4315577d2c7e27ca460",
+      "byteIdentical": true,
+      "updatedBindingAuditPending": false
+    },
+    "sittingPatches": {
+      "patches": 18,
+      "candidate": "answer-source-review/2011-paper-scheme-differences/candidate-905.json",
+      "backupHead": "074a89fd7fbf06643e0c1fee576b863df1c1a0a9",
+      "applied": false
+    },
+    "literalNoteReview": {
+      "id": "lcvp-2023-cl-c1c",
+      "field": "rows[0].contextNote",
+      "marksUnchanged": 6,
+      "coordinatorReviewPending": true,
+      "integratedIntoLatestCandidate": false,
+      "path": "REVIEW/2026-11-29-lcvp-source-counts/answer-source-review/2023-c1c-note-review",
+      "head": "7bc13866c8c8e3e9c6e7eff5ffb06aaf6df8f718"
+    },
+    "numericControlReview": {
+      "id": "lcvp-2020-cl-c4d",
+      "head": "dab6e009b4eb8a96ecb8415486b45c07531377e2",
+      "prepared": true,
+      "applied": false,
+      "sameMarks": 9,
+      "browserScenariosPassed": 8,
+      "screenshotsInspected": 10,
+      "coordinatorReviewPending": true
+    },
+    "singletonRuling": {
+      "at": "2026-11-29T21:00:00Z",
+      "action": "Remove redundant singleton parts in 52 rows on 21 prepared cards; keep row marks and steps.",
+      "status": "Applied to review inputs; actual main builder built all 21, zero drops, same 86 marks",
+      "preparedCandidate": "REVIEW/2026-11-29-lcvp-source-counts/singleton-ruling-2100/candidate-905.json",
+      "backupHead": "1a80458b9e9f9f686ae1a75aaa4a0f9a6e425418",
+      "sourceAskCheck": "905/905, zero open with 21 actual generated records overlaid"
+    },
+    "printedPartRuling": {
+      "automaticDenominator": 820,
+      "sourceAskDenominator": 905,
+      "status": "All 19 papers rerun through unchanged #440 reader; no deferred printed address omitted; 2010 C6(d) wrongly split into two using Q4 text. Shared correction remains coordinator-owned.",
+      "mergedCards": 563,
+      "mergedPrintedPartsCovered": 570,
+      "mergedPrintedPartsOpen": 250,
+      "preparedCards": 905,
+      "preparedPrintedPartsCovered": 820,
+      "readerPin": "31e23f4694cda09ad7aeca7dffcca42d8e2337c2",
+      "readerMerged": true,
+      "backupHead": "1a80458b9e9f9f686ae1a75aaa4a0f9a6e425418",
+      "mergeCommit": "a7ff7d6b1eb90b0247e5a1313cfbcce2dae5dcf8"
+    },
+    "completeDraftGenerator": {
+      "state": "Passed actual unchanged main builder: 905 built, zero drops; independent source-ask check 905/905 on actual serialized output.",
+      "path": "REVIEW/2026-11-29-lcvp-source-counts/complete-draft-generator-2118",
+      "candidate": "REVIEW/2026-11-29-lcvp-source-counts/answer-source-review/2011-paper-scheme-differences/candidate-905.json",
+      "mainPin": "e872dcbeec011d8b185c8568cbe1c5323ac45f13",
+      "offeredMarks": 4175,
+      "sourceAsks": 905,
+      "open": 0,
+      "backupHead": "074a89fd7fbf06643e0c1fee576b863df1c1a0a9",
+      "applicationChanged": false,
+      "priorFailuresPreserved": true
+    },
+    "activeBranch": "codex/lcvp-batch5-20261130",
+    "activeBase": "cd09d2ef4d7e42557aaf396ae381ad9d1b4c7c7d",
+    "batch2": {
+      "branch": "codex/lcvp-batch2-20261129",
+      "base": "08ebc24130e4022c966279c7fcb692a802ec4e1a",
+      "sittings": [
+        {
+          "year": 2010,
+          "asks": 48,
+          "head": "b4502645fbc51ddebb9b9a48ff5db1082652a5d2",
+          "remoteVerified": true
+        },
+        {
+          "year": 2011,
+          "asks": 45,
+          "head": "aceec3a75acadaf6272d65682e892d09c3463efe",
+          "remoteVerified": true
+        },
+        {
+          "year": 2012,
+          "asks": 47,
+          "head": "7e6e4825c44aed4f812eab3edf93e7feb3f77a3d",
+          "remoteVerified": true
+        },
+        {
+          "year": 2013,
+          "asks": 41,
+          "head": "cfe78a2cd455acae0838c247ad7d8b1d5e072603",
+          "remoteVerified": true
+        }
+      ],
+      "head": "5b79022883079ecb32c80c5f1aaa456e6f2aa78a",
+      "newCards": 181,
+      "submittedCoveredAsks": 686,
+      "sourceAsks": 905,
+      "remainingSourceAsks": 219,
+      "pullRequest": {
+        "number": 455,
+        "url": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/455",
+        "head": "5b79022883079ecb32c80c5f1aaa456e6f2aa78a",
+        "draft": false,
+        "remoteVerified": true
+      },
+      "next": "Coordinator queues ready PR455. Start batch3 from fresh origin/main: 2022 deferred, 2023 deferred, approved 2015 and 2016 corrections. See batch3Preparation; recording identity for 2022 deferred remains unverified.",
+      "remoteVerified": true,
+      "refreshedMain": "25d2478fbf5d3c701cecac163d6b3fd86e104821",
+      "validation": {
+        "testFiles": 33,
+        "checksPassed": 4501,
+        "typecheck": true,
+        "typecheckTest": true,
+        "build": true,
+        "distRemoved": true,
+        "onlyTestFixtureChangedAfterTypesAndBuild": true,
+        "exactPreRefreshRuntimePreserved": true,
+        "newSourceProvenHeadingDifferences": 25
+      },
+      "remoteChecks": {
+        "head": "5b79022883079ecb32c80c5f1aaa456e6f2aa78a",
+        "runs": [
+          46400132132,
+          46400132213,
+          46400132349
+        ],
+        "conclusion": "success",
+        "observedAt": "2026-11-30T11:12:39.245751+00:00"
+      }
+    },
+    "activeHead": "0592e4084cf156c11f24e26f4bf4b6c42e0a43c6",
+    "batch3Preparation": {
+      "path": "codex-resume-20261129/lcvp-batch3-preparation",
+      "questions": 36,
+      "asks": 100,
+      "applied": false,
+      "backupHead": "6023fb71990caa269c6bb8f01fe42cff07f2ed3f",
+      "remoteVerified": true
+    },
+    "batch3": {
+      "branch": "codex/lcvp-batch3-20261130",
+      "base": "439c95072479d1b9473d3588bac49080c9703bdc",
+      "sittings": [
+        {
+          "year": 2022,
+          "sitting": "deferred",
+          "asks": 48,
+          "head": "23f86cc7d48834833a2340e2bcba3ec341eefd2c",
+          "remoteVerified": true,
+          "testFiles": 11,
+          "checksPassed": 4356,
+          "mediaComplete": false
+        },
+        {
+          "year": 2023,
+          "sitting": "deferred",
+          "asks": 52,
+          "head": "85fad1e1e16638c0c0e59d6703ac427f3976d688",
+          "remoteVerified": true,
+          "testFiles": 13,
+          "checksPassed": 4372,
+          "mediaComplete": false
+        },
+        {
+          "year": 2015,
+          "sitting": "main",
+          "asks": 47,
+          "newCards": 4,
+          "retainedCorrections": 8,
+          "head": "6349f5252a551745e40c7fa76ea8c52e56385f56",
+          "remoteVerified": true,
+          "testFiles": 13,
+          "checksPassed": 4362
+        },
+        {
+          "year": 2016,
+          "sitting": "main",
+          "asks": 44,
+          "newCards": 5,
+          "retainedCorrections": 6,
+          "head": "b2f916b4e80e0ff37b157597c75fa3505c0dd80b",
+          "remoteVerified": true,
+          "testFiles": 13,
+          "checksPassed": 4364,
+          "screenChecksPassed": 7
+        }
+      ],
+      "currentSitting": null,
+      "currentAsks": 44,
+      "next": "Coordinator queues ready #456; continue approved 2017\u20132020 corrections on fresh main branch.",
+      "head": "22a0cf8cf9aee7307b1b2b9198f09e613c904da5",
+      "coveredSourceAsks": 622,
+      "totalSourceAsks": 905,
+      "openSourceAsks": 283,
+      "pullRequest": {
+        "number": 456,
+        "url": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/456",
+        "head": "a71370aa601ccd21da7f7f919db1ae2dad20753c",
+        "draft": false,
+        "remoteVerified": true
+      },
+      "combinedTaskProjection": {
+        "evidence": "scripts/markbank/authoring/reviews/lcvp-batch3-20261130/combined-submitted-source-task-check.json",
+        "coveredAsks": 803,
+        "sourceAsks": 905,
+        "openAsks": 102,
+        "runtimeCards": 853,
+        "scope": "Read-only combination of exact checked exports for455and456; task fields only, not merged/live/answers/scoring/navigation/media.",
+        "pushed": true
+      },
+      "validation": {
+        "testFiles": 34,
+        "checksPassed": 4503,
+        "lintPassed": true,
+        "typecheck": true,
+        "typecheckTest": true,
+        "build": true,
+        "distRemoved": true,
+        "typesAndBuildReusedAfterOnlyTwoIntegerExpectationsChanged": true
+      },
+      "remoteChecks": {
+        "head": "a71370aa601ccd21da7f7f919db1ae2dad20753c",
+        "browserReview": "success",
+        "codeQL": "success",
+        "verifyRun": 46404567406,
+        "verifyState": "in_progress",
+        "observedAt": "2026-11-30T11:12:39.245751+00:00"
+      },
+      "remoteRepair": {
+        "head": "a71370aa601ccd21da7f7f919db1ae2dad20753c",
+        "run": 46404567406,
+        "job": 141799421007,
+        "failure": "paperTrailSyllabus deferred allow-list omits newly carded LCVP 2022/2023",
+        "next": "Add only the two exact LCVP entries and assert both 18-question booklets, run checks, push updated PR456 head.",
+        "repairHead": "22a0cf8cf9aee7307b1b2b9198f09e613c904da5",
+        "focusedFiles": 2,
+        "focusedChecks": 10,
+        "lintPassed": true,
+        "remoteChecksPending": true
+      },
+      "remoteVerified": true
+    },
+    "batch4": {
+      "branch": "codex/lcvp-batch4-20261130",
+      "base": "cd09d2ef4d7e42557aaf396ae381ad9d1b4c7c7d",
+      "sittings": [
+        {
+          "year": 2017,
+          "sitting": "main",
+          "asks": 43,
+          "newCards": 5,
+          "retainedCorrections": 7,
+          "head": "8ee773d89b02e8bca240b0634451e86d7c801f75",
+          "remoteVerified": true,
+          "testFiles": 12,
+          "checksPassed": 4359
+        },
+        {
+          "year": 2018,
+          "sitting": "main",
+          "asks": 48,
+          "newCards": 8,
+          "retainedCorrections": 10,
+          "head": "83767adce077a70e8e4bbfe55db1784064df6b02",
+          "remoteVerified": true,
+          "testFiles": 12,
+          "checksPassed": 4362
+        },
+        {
+          "year": 2019,
+          "sitting": "main",
+          "asks": 49,
+          "newCards": 4,
+          "retainedCorrections": 6,
+          "head": "eb13928f6079ba45cdb458b61097c8b53c00360a",
+          "remoteVerified": true,
+          "testFiles": 12,
+          "checksPassed": 4364
+        },
+        {
+          "year": 2020,
+          "sitting": "main",
+          "asks": 47,
+          "newCards": 1,
+          "retainedCorrections": 2,
+          "head": "3b40a8aafc3702ec7360749c5ffcf147db26e719",
+          "remoteVerified": true,
+          "testFiles": 12,
+          "checksPassed": 4366
+        }
+      ],
+      "currentSitting": null,
+      "next": "Ready #457 is handed off. Fetch main; create codex/lcvp-batch5-20261130 from origin/main. Helpers are prepared locally and pushed under batch4/next-batch-preparation. Install the new Batch5 source test and adapt sitting tests before applying 2021\u20132024 one sitting at a time. No batch5 cards applied.",
+      "head": "bd7ebfbfcbe63a25718fbd524429c747e9058603",
+      "coveredSourceAsks": 541,
+      "totalSourceAsks": 905,
+      "openSourceAsks": 364,
+      "pullRequest": {
+        "number": 457,
+        "url": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/457",
+        "head": "bd7ebfbfcbe63a25718fbd524429c747e9058603",
+        "draft": false,
+        "remoteVerified": true
+      },
+      "combinedTaskProjection": {
+        "coveredAsks": 839,
+        "totalSourceAsks": 905,
+        "openAsks": 66,
+        "runtimeCards": 871,
+        "scope": "Read-only combination of exact checked exports; source task fields only, not live/answer/scoring/navigation/media.",
+        "pushed": true
+      },
+      "sharedR3Probe": {
+        "passed": false,
+        "cards": [
+          "lcvp-2018-cl-c6c",
+          "lcvp-2019-cl-c6b",
+          "lcvp-2020-cl-c3a",
+          "lcvp-2020-cl-c5ai"
+        ],
+        "path": "scripts/markbank/authoring/reviews/lcvp-batch4-20261130/shared-scoring",
+        "sharedCodeChanged": false
+      },
+      "validation": {
+        "testFiles": 33,
+        "checksPassed": 4501,
+        "typecheck": true,
+        "typecheckTest": true,
+        "build": true,
+        "distRemoved": true,
+        "typesAndBuildReusedAfterOnlyComparisonFixtureChanged": true,
+        "newSourceProvenComparisonEntries": 1
+      },
+      "remoteChecksPassed": true
+    },
+    "batch5Preparation": {
+      "path": "codex-resume-20261129/lcvp-batch5",
+      "securedInHead": "bd7ebfbfcbe63a25718fbd524429c747e9058603",
+      "applied": false,
+      "sittings": [
+        "2021-main",
+        "2022-main",
+        "2023-main",
+        "2024-main"
+      ],
+      "sourceAsks": 202
+    },
+    "batch5": {
+      "branch": "codex/lcvp-batch5-20261130",
+      "base": "cd09d2ef4d7e42557aaf396ae381ad9d1b4c7c7d",
+      "sittings": [
+        {
+          "year": 2021,
+          "sitting": "main",
+          "asks": 49,
+          "newCards": 4,
+          "retainedCorrections": 7,
+          "filingOnlyChanges": 2,
+          "head": "dcb7ceae160fa24cdcf0999ecaac7b440a116821",
+          "remoteVerified": true,
+          "testFiles": 12,
+          "checksPassed": 4360
+        },
+        {
+          "year": 2022,
+          "sitting": "main",
+          "asks": 49,
+          "newCards": 4,
+          "retainedCorrections": 5,
+          "filingOnlyChanges": 1,
+          "head": "e427bbdfdaddaf3784127a5a59b16c352a3b8315",
+          "remoteVerified": true,
+          "testFiles": 12,
+          "checksPassed": 4362
+        },
+        {
+          "year": 2023,
+          "sitting": "main",
+          "asks": 52,
+          "newCards": 9,
+          "retainedCorrections": 9,
+          "filingOnlyChanges": 0,
+          "head": "8bc19e644528730f224a13b0a904ff19e07a5912",
+          "remoteVerified": true,
+          "testFiles": 12,
+          "checksPassed": 4364
+        },
+        {
+          "year": 2024,
+          "sitting": "main",
+          "asks": 52,
+          "newCards": 7,
+          "retainedCorrections": 12,
+          "filingOnlyChanges": 2,
+          "head": "ec76a9d976403b752bc8fd7a346b7a57271135ca",
+          "remoteVerified": true,
+          "testFiles": 12,
+          "checksPassed": 4366
+        }
+      ],
+      "currentSitting": null,
+      "next": "Final 2025/2026 batch from fresh main.",
+      "head": "61c747362ae2afcee3a16cba9dd65c63b21bee52",
+      "coveredSourceAsks": 551,
+      "totalSourceAsks": 905,
+      "openSourceAsks": 354,
+      "pr": 458,
+      "prUrl": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/458",
+      "draft": false,
+      "combinedSubmittedSourceAsks": 885,
+      "combinedSourceAsks": 905,
+      "combinedOpenSourceAsks": 20,
+      "r3Passed": false,
+      "r3Card": "lcvp-2023-cl-a6",
+      "ready": true,
+      "remoteVerified": true,
+      "testFiles": 34,
+      "checksPassed": 4507,
+      "typesAndBuildPassed": true
+    },
+    "batch6": {
+      "branch": "codex/lcvp-batch6-20261130",
+      "base": "cd09d2ef4d7e42557aaf396ae381ad9d1b4c7c7d",
+      "head": "9b938558653d91e2c63d5e04c956b813cec90c85",
+      "years": [
+        2025,
+        2026
+      ],
+      "sittings": [
+        {
+          "year": 2025,
+          "sitting": "main",
+          "asks": 52,
+          "newCards": 7,
+          "retainedCorrections": 12,
+          "filingOnlyChanges": 3,
+          "head": "3e2732e19d68cac6bbf982a65a9f20ef7060482a",
+          "remoteVerified": true,
+          "testFiles": 12,
+          "checksPassed": 4360
+        },
+        {
+          "year": 2026,
+          "sitting": "main",
+          "asks": 47,
+          "newCards": 3,
+          "retainedCorrections": 10,
+          "filingOnlyChanges": 0,
+          "head": "0592e4084cf156c11f24e26f4bf4b6c42e0a43c6",
+          "remoteVerified": true,
+          "testFiles": 12,
+          "checksPassed": 4362
+        }
+      ],
+      "next": "Finish PR459 ready transition and coordinator handoff; begin Classical Studies source measurement while shared/release items remain tracked.",
+      "currentSitting": null,
+      "coveredSourceAsks": 525,
+      "totalSourceAsks": 905,
+      "openSourceAsks": 380,
+      "pr": 459,
+      "prUrl": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/459",
+      "draft": true,
+      "combinedSubmittedSourceAsks": 905,
+      "combinedOpenSourceAsks": 0,
+      "testFiles": 34,
+      "checksPassed": 4503,
+      "typesAndBuildPassed": true,
+      "wholeSubjectR3Passed": false,
+      "wholeSubjectR3Failures": 12
+    }
+  },
+  "review": "scripts/markbank/authoring/reviews/russian-resume-20261129/",
+  "russianHead": "2534f0161a8059f58b504612efe4beb2e7c44b93",
+  "russianFuturePreview": {
+    "sittings": 13,
+    "sampledCards": 159,
+    "scenariosPassed": 636,
+    "visuallyReviewedContacts": 83,
+    "appliedToRuntime": false
+  },
+  "russianAtlasProjection": "0 card gaps and 0 question gaps after approved future cards and coordinator shared-model changes; current live gaps remain",
+  "lcvpHead": "bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+  "lcvpSourceRecounts": {
+    "2013-main": 41,
+    "2012-main": 47,
+    "2011-main": 45,
+    "2010-main": 48,
+    "2022-deferred": 48,
+    "2023-deferred": 52,
+    "2026-main": 47
+  },
+  "diskHold": {
+    "active": false,
+    "withdrawnBy": "Alex",
+    "instruction": "Forget the disk rule lol, keep going",
+    "at": "2026-11-29T17:07:58.893403+00:00"
+  },
+  "power": {
+    "lastChecked": "2026-11-30T11:00:11.729280+00:00",
+    "status": "AC Power, 100%",
+    "diskRuleStillWithdrawn": true
+  },
+  "releaseQueue": {
+    "status": "No freeze. #455, #456 and #457 ready for coordinator; continue 2021\u20132024.",
+    "orderedPullRequests": [
+      436,
+      434,
+      386,
+      439,
+      441,
+      437,
+      438,
+      440
+    ],
+    "lastCoordinatorInstruction": "LATE MERGES LANDED 2026-11-30 09:36 UTC; required active branch refreshes finished.",
+    "russianHead": "2534f0161a8059f58b504612efe4beb2e7c44b93",
+    "lcvpHead": "bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+    "frozenPullRequests": [],
+    "releasedMain": "25d2478fbf5d3c701cecac163d6b3fd86e104821",
+    "lateOrderedPullRequests": [
+      444,
+      450,
+      448,
+      449
+    ]
+  },
+  "reviewBackup": {
+    "head": "0146dee2a62fe38e044b53ad0f58370a3e340d34",
+    "commits": 32,
+    "files": 582,
+    "remoteVerified": true
+  },
+  "activeChecks": [],
+  "previousGoalTurnClassification": "progress",
+  "sourcePromptBrowser": {
+    "scenariosPassed": 28,
+    "distinctScreenshotsInspected": 20,
+    "cards": 6,
+    "errors": 0,
+    "horizontalOverflow": 0,
+    "russianEndReachableAboveReveal": true,
+    "temporaryFilesRemoved": true,
+    "head": "c4cfd7d499c8846d4c49241afa0d462dea50e3a1",
+    "applicationChanged": false
+  },
+  "lateMergesLanded": {
+    "main": "25d2478fbf5d3c701cecac163d6b3fd86e104821",
+    "markerTime": "2026-11-30 09:36 UTC",
+    "acknowledgedAt": "2026-11-30T09:43:03.168366+00:00",
+    "next": "Finish and push 2013, open LCVP four-sitting PR; refresh Russian #451/#452 once and regenerate. Coordinator is queueing #446/#447. No work or push freeze."
+  }
+}

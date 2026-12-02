@@ -11,12 +11,15 @@
  * embedding its own address; the copy is credited to the SEC.
  */
 
-import React, { useState } from 'react';
+import React, { useRef } from 'react';
 import type { CardAudioMaterial } from '../../types/markBank';
 import { audioPlaybackUrl, hostedAudioPath } from './audioStorage';
+import { useMediaAvailability, type MediaAvailability } from './useMediaAvailability';
+import { Button } from '../approved-ui-runtime';
 
 interface AudioSourcePlayerProps {
   source: CardAudioMaterial;
+  onAvailabilityChange?: (status: MediaAvailability) => void;
 }
 
 const AudioWaveIcon = () => (
@@ -26,8 +29,10 @@ const AudioWaveIcon = () => (
   </svg>
 );
 
-const AudioSourcePlayer: React.FC<AudioSourcePlayerProps> = ({ source }) => {
-  const [failed, setFailed] = useState(false);
+const AudioSourcePlayer: React.FC<AudioSourcePlayerProps> = ({ source, onAvailabilityChange }) => {
+  const src = audioPlaybackUrl(source);
+  const player = useRef<HTMLAudioElement>(null);
+  const { status, ...events } = useMediaAvailability(src, onAvailabilityChange);
   const hosted = hostedAudioPath(source.canonicalUrl) !== null;
 
   return (
@@ -62,23 +67,25 @@ const AudioSourcePlayer: React.FC<AudioSourcePlayerProps> = ({ source }) => {
       </div>
 
       <audio
+        key={src}
+        ref={player}
         controls
         preload="metadata"
-        src={audioPlaybackUrl(source)}
-        onError={() => setFailed(true)}
-        onCanPlay={() => setFailed(false)}
+        src={src}
+        {...events}
         style={{ display: 'block', width: '100%', height: 40, marginTop: 11 }}
       >
         Your browser does not support audio playback.
       </audio>
 
-      {failed ? (
+      {status === 'unavailable' ? (
         <p style={{ margin: '8px 0 0', font: '400 13px/18px var(--font-ui)', color: 'var(--ink-secondary)' }}>
           The embedded recording could not be loaded.{' '}
           <a href={source.canonicalUrl} target="_blank" rel="noreferrer" style={{ color: 'var(--ink-primary)', textDecoration: 'underline', textUnderlineOffset: 3 }}>
             Open the SEC recording
           </a>
-          .
+          .{' '}
+          <Button type="button" variant="outline" onClick={() => player.current?.load()}>Retry recording</Button>
         </p>
       ) : (
         <p style={{ margin: '7px 0 0', font: '400 13px/18px var(--font-ui)', color: 'var(--ink-muted)' }}>

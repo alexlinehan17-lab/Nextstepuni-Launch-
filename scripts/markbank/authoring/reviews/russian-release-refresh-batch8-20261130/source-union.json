@@ -1,0 +1,58 @@
+{
+  "main": "cd09d2ef4d7e42557aaf396ae381ad9d1b4c7c7d",
+  "branchBeforeMerge": "d4a6a9cfc247a45ae9248c1a1151d6f3855d8b8e",
+  "commonBase": "25d2478fbf5d3c701cecac163d6b3fd86e104821",
+  "authored": {
+    "path": "scripts/markbank/authored/russian-reviewed.json",
+    "ownChangedIds": [
+      "ru-2011-ol-ir1-i",
+      "ru-2011-ol-la2",
+      "ru-2011-ol-sa",
+      "ru-2011-ol-ew",
+      "ru-2010-ol-la1",
+      "ru-2010-ol-sa",
+      "ru-2010-ol-ew",
+      "ru-2012-hl-la1",
+      "ru-2012-hl-ca1",
+      "ru-2012-hl-la2-1",
+      "ru-2012-hl-se",
+      "ru-2012-hl-gw",
+      "ru-2011-hl-c2",
+      "ru-2011-hl-se",
+      "ru-2012-hl-c1-2-ii",
+      "ru-2012-hl-la1-ii",
+      "ru-2012-hl-la1-iii",
+      "ru-2011-hl-c2-2",
+      "ru-2011-hl-c2-3",
+      "ru-2011-hl-c2-4"
+    ],
+    "incomingChangedIds": [
+      "ru-2015-ol-la1",
+      "ru-2015-ol-sa",
+      "ru-2015-ol-ew",
+      "ru-2014-ol-la1",
+      "ru-2014-ol-la2",
+      "ru-2014-ol-sa",
+      "ru-2014-ol-ew",
+      "ru-2016-hl-gw",
+      "ru-2015-hl-se",
+      "ru-2015-hl-gw"
+    ],
+    "exactUnion": true,
+    "rows": 1490,
+    "newIdsFromBranch": [
+      "ru-2011-hl-c2-2",
+      "ru-2011-hl-c2-3",
+      "ru-2011-hl-c2-4",
+      "ru-2012-hl-la1-ii",
+      "ru-2012-hl-la1-iii"
+    ]
+  },
+  "noticeEntries": 62,
+  "generatedResetAndWillRebuild": [
+    "components/MarkBank/cards/russian/reviewed.json",
+    "scripts/markbank/authoring/russian-reviewed-sources.json",
+    "scripts/markbank/coverage-baseline.json"
+  ],
+  "noNewCardContentOrMarks": true
+}

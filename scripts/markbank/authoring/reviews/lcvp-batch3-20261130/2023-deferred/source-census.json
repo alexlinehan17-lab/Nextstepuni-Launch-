@@ -1,0 +1,1605 @@
+{
+  "status": "Review-only source census; no live-card or filing completion claim",
+  "sitting": "2023-deferred",
+  "sources": [
+    {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    }
+  ],
+  "provenance": [
+    "Original first-reading paper groups, expanded only by the later dated paper-reading boundary record; draft card arrays are not read."
+  ],
+  "count": 52,
+  "offeredMarks": 235,
+  "rows": [
+    {
+      "readingRef": "A1",
+      "marks": 1,
+      "paperPhysicalPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/0"
+        }
+      ],
+      "readingNote": "Company name Meitheal Ltd; one mark.",
+      "sourceAskId": "lcvp:2023:cl:deferred:A1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "A2",
+      "marks": 2,
+      "paperPhysicalPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/1"
+        }
+      ],
+      "readingNote": "Original scheme4 confirms Ge to do the actual job as printed, alongside Work shadowing is observing and Work placement more interesting. Two of three one-mark points; no silent correction to source model.",
+      "sourceAskId": "lcvp:2023:cl:deferred:A2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "A3",
+      "marks": 3,
+      "paperPhysicalPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/2"
+        }
+      ],
+      "readingNote": "Whole social-enterprise definition, 3 x 1m, complete model.",
+      "sourceAskId": "lcvp:2023:cl:deferred:A3",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "A4",
+      "marks": 3,
+      "paperPhysicalPages": [
+        5
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/3"
+        }
+      ],
+      "readingNote": "Three of four one-mark health and safety examples.",
+      "sourceAskId": "lcvp:2023:cl:deferred:A4",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "A5",
+      "marks": 3,
+      "paperPhysicalPages": [
+        5
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/4"
+        }
+      ],
+      "readingNote": "Three of five one-mark financing examples.",
+      "sourceAskId": "lcvp:2023:cl:deferred:A5",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "A6",
+      "marks": 6,
+      "paperPhysicalPages": [
+        6
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/5"
+        }
+      ],
+      "readingNote": "Original paper6 has how and Give reasons sentences, but scheme5 gives3x2m(0/2) with five action-only models and no separate reason marks. Keep whole6; retain all actions and R4 line scoped to absent reason content. Do not invent a3+3 allocation.",
+      "sourceAskId": "lcvp:2023:cl:deferred:A6",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "A7",
+      "marks": 6,
+      "paperPhysicalPages": [
+        7
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/6"
+        }
+      ],
+      "readingNote": "Three feedback benefits at 2 (1+1); all five full models.",
+      "sourceAskId": "lcvp:2023:cl:deferred:A7",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "A8",
+      "marks": 6,
+      "paperPhysicalPages": [
+        8
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/7"
+        }
+      ],
+      "readingNote": "Three mentor benefits at 2 (1+1); seven full models, other than feedback.",
+      "sourceAskId": "lcvp:2023:cl:deferred:A8",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "B1",
+      "marks": 6,
+      "paperPhysicalPages": [
+        10
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/8"
+        }
+      ],
+      "readingNote": "Three festival advantages at 2 (1+1); all seven models with full Ballyfert case.",
+      "sourceAskId": "lcvp:2023:cl:deferred:B1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "B2(i)",
+      "marks": 3,
+      "paperPhysicalPages": [
+        11
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/9"
+        }
+      ],
+      "readingNote": "Three volunteer benefits at 1; nine full models.",
+      "sourceAskId": "lcvp:2023:cl:deferred:B2i",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "B2ii.1",
+      "marks": 3,
+      "paperPhysicalPages": [
+        11
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/10"
+        },
+        {
+          "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+          "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+          "pointer": "/separateMarkedAsks/0"
+        }
+      ],
+      "readingNote": "Separate instructions for three ways and reasons; confirmed by final third reader.",
+      "sourceAskId": "lcvp:2023:cl:deferred:B2ii.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "B2ii.2",
+      "marks": 3,
+      "paperPhysicalPages": [
+        11
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/10"
+        },
+        {
+          "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+          "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+          "pointer": "/separateMarkedAsks/0"
+        }
+      ],
+      "readingNote": "Separate instructions for three ways and reasons; confirmed by final third reader.",
+      "sourceAskId": "lcvp:2023:cl:deferred:B2ii.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "B3(i)",
+      "marks": 3,
+      "paperPhysicalPages": [
+        12
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/11"
+        }
+      ],
+      "readingNote": "Three research benefits at 1; seven full models.",
+      "sourceAskId": "lcvp:2023:cl:deferred:B3i",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "B3(ii)",
+      "marks": 6,
+      "paperPhysicalPages": [
+        12
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/12"
+        }
+      ],
+      "readingNote": "Paper12 has a distinct future-planning question between(i)and(iii) but no visible(ii) label. Scheme7 expressly labels it(ii),2x3m(1+1+1),six complete models. Count the distinct question once; retain the source numbering discrepancy.",
+      "sourceAskId": "lcvp:2023:cl:deferred:B3ii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "B3(iii)",
+      "marks": 6,
+      "paperPhysicalPages": [
+        12,
+        13
+      ],
+      "schemePhysicalPages": [
+        7,
+        8
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/13"
+        }
+      ],
+      "readingNote": "One advantages/disadvantages question, 3 x 2m (1+1). Seven advantage and five disadvantage models; no separate pool totals or prescribed mix printed.",
+      "sourceAskId": "lcvp:2023:cl:deferred:B3iii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "C1a.1",
+      "marks": 1,
+      "paperPhysicalPages": [
+        16
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/14"
+        },
+        {
+          "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+          "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+          "pointer": "/separateMarkedAsks/1"
+        }
+      ],
+      "readingNote": "Named enterprise and outline of its services have separate marks.",
+      "sourceAskId": "lcvp:2023:cl:deferred:C1a.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "C1a.2",
+      "marks": 3,
+      "paperPhysicalPages": [
+        16
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/14"
+        },
+        {
+          "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+          "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+          "pointer": "/separateMarkedAsks/1"
+        }
+      ],
+      "readingNote": "Named enterprise and outline of its services have separate marks.",
+      "sourceAskId": "lcvp:2023:cl:deferred:C1a.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "C1(b)",
+      "marks": 5,
+      "paperPhysicalPages": [
+        16
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/15"
+        }
+      ],
+      "readingNote": "Five suitable questions at 1; eight printed questions and Etc.; same chosen organisation.",
+      "sourceAskId": "lcvp:2023:cl:deferred:C1b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "C1(c)",
+      "marks": 8,
+      "paperPhysicalPages": [
+        17
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/16"
+        }
+      ],
+      "readingNote": "Four presentation points at 2 (1+1); all six models. Lift actual paper wording, which differs from scheme restatement.",
+      "sourceAskId": "lcvp:2023:cl:deferred:C1c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "C1(d)(i)",
+      "marks": 2,
+      "paperPhysicalPages": [
+        18
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/17"
+        }
+      ],
+      "readingNote": "Two one-mark evaluation reasons from three models.",
+      "sourceAskId": "lcvp:2023:cl:deferred:C1di",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "C1dii.1",
+      "marks": 3,
+      "paperPhysicalPages": [
+        18
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/18"
+        },
+        {
+          "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+          "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+          "pointer": "/separateMarkedAsks/2"
+        }
+      ],
+      "readingNote": "Separate sentences for methods and reasons; scheme prints one mark for each component.",
+      "sourceAskId": "lcvp:2023:cl:deferred:C1dii.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "C1dii.2",
+      "marks": 3,
+      "paperPhysicalPages": [
+        18
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/18"
+        },
+        {
+          "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+          "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+          "pointer": "/separateMarkedAsks/2"
+        }
+      ],
+      "readingNote": "Separate sentences for methods and reasons; scheme prints one mark for each component.",
+      "sourceAskId": "lcvp:2023:cl:deferred:C1dii.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "C2a.1",
+      "marks": 1,
+      "paperPhysicalPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/19"
+        },
+        {
+          "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+          "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+          "pointer": "/separateMarkedAsks/3"
+        }
+      ],
+      "readingNote": "Career name and two relevant qualities have separate marks.",
+      "sourceAskId": "lcvp:2023:cl:deferred:C2a.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "C2a.2",
+      "marks": 2,
+      "paperPhysicalPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/19"
+        },
+        {
+          "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+          "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+          "pointer": "/separateMarkedAsks/3"
+        }
+      ],
+      "readingNote": "Career name and two relevant qualities have separate marks.",
+      "sourceAskId": "lcvp:2023:cl:deferred:C2a.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "C2b.1",
+      "marks": 3,
+      "paperPhysicalPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/20"
+        },
+        {
+          "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+          "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+          "pointer": "/separateMarkedAsks/4"
+        }
+      ],
+      "readingNote": "Separate questions for sources and their relevance, each given one mark per source.",
+      "sourceAskId": "lcvp:2023:cl:deferred:C2b.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "C2b.2",
+      "marks": 3,
+      "paperPhysicalPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/20"
+        },
+        {
+          "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+          "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+          "pointer": "/separateMarkedAsks/4"
+        }
+      ],
+      "readingNote": "Separate questions for sources and their relevance, each given one mark per source.",
+      "sourceAskId": "lcvp:2023:cl:deferred:C2b.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "C2(c)",
+      "marks": 10,
+      "paperPhysicalPages": [
+        20
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/21"
+        }
+      ],
+      "readingNote": "One investigation output, 5 x 2m (1+1); six heading criteria, no completed career-specific model. Keep whole with R4 and full criteria.",
+      "sourceAskId": "lcvp:2023:cl:deferred:C2c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "C2(d)",
+      "marks": 6,
+      "paperPhysicalPages": [
+        21
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/22"
+        }
+      ],
+      "readingNote": "Three work-ethic benefits at 2 (1+1); all five models.",
+      "sourceAskId": "lcvp:2023:cl:deferred:C2d",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "C3(a)",
+      "marks": 2,
+      "paperPhysicalPages": [
+        22
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/23"
+        }
+      ],
+      "readingNote": "Four names - 2m; no named organisations. Whole total with R4, no invented half-mark-per-name allocation.",
+      "sourceAskId": "lcvp:2023:cl:deferred:C3a",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "C3b.1",
+      "marks": 2,
+      "paperPhysicalPages": [
+        22
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/24"
+        },
+        {
+          "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+          "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+          "pointer": "/separateMarkedAsks/5"
+        }
+      ],
+      "readingNote": "A named need and ways to meet it have separately specified marks.",
+      "sourceAskId": "lcvp:2023:cl:deferred:C3b.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "C3b.2",
+      "marks": 4,
+      "paperPhysicalPages": [
+        22
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/24"
+        },
+        {
+          "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+          "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+          "pointer": "/separateMarkedAsks/5"
+        }
+      ],
+      "readingNote": "A named need and ways to meet it have separately specified marks.",
+      "sourceAskId": "lcvp:2023:cl:deferred:C3b.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "C3(c)",
+      "marks": 8,
+      "paperPhysicalPages": [
+        23
+      ],
+      "schemePhysicalPages": [
+        13,
+        14
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/25"
+        }
+      ],
+      "readingNote": "One SWOT/SCOT output, two points per heading, no heading marks, no repetition; full pools 5/3/4/5.",
+      "sourceAskId": "lcvp:2023:cl:deferred:C3c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "C3(d)",
+      "marks": 9,
+      "paperPhysicalPages": [
+        24
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/26"
+        }
+      ],
+      "readingNote": "Four responses: one at 3 (1+1+1), three at 2 (1+1). Ten models; no named model assigned the larger award.",
+      "sourceAskId": "lcvp:2023:cl:deferred:C3d",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "C4(a)",
+      "marks": 2,
+      "paperPhysicalPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/27"
+        }
+      ],
+      "readingNote": "Four ways - 2m; full promotional pool, whole total, no invented half-mark split.",
+      "sourceAskId": "lcvp:2023:cl:deferred:C4a",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "C4b.1",
+      "marks": 2,
+      "paperPhysicalPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/28"
+        },
+        {
+          "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+          "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+          "pointer": "/separateMarkedAsks/6"
+        }
+      ],
+      "readingNote": "Three fixed content headings are named in the paper and each is assessed separately at two or zero marks. Applying the final named-item rule gives three asks; the saved candidate combines them into one account. Difference is recorded for coordinator review.",
+      "sourceAskId": "lcvp:2023:cl:deferred:C4b.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "C4b.2",
+      "marks": 2,
+      "paperPhysicalPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/28"
+        },
+        {
+          "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+          "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+          "pointer": "/separateMarkedAsks/6"
+        }
+      ],
+      "readingNote": "Three fixed content headings are named in the paper and each is assessed separately at two or zero marks. Applying the final named-item rule gives three asks; the saved candidate combines them into one account. Difference is recorded for coordinator review.",
+      "sourceAskId": "lcvp:2023:cl:deferred:C4b.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "C4b.3",
+      "marks": 2,
+      "paperPhysicalPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/28"
+        },
+        {
+          "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+          "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+          "pointer": "/separateMarkedAsks/6"
+        }
+      ],
+      "readingNote": "Three fixed content headings are named in the paper and each is assessed separately at two or zero marks. Applying the final named-item rule gives three asks; the saved candidate combines them into one account. Difference is recorded for coordinator review.",
+      "sourceAskId": "lcvp:2023:cl:deferred:C4b.3",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "C4(c)",
+      "marks": 8,
+      "paperPhysicalPages": [
+        26
+      ],
+      "schemePhysicalPages": [
+        15,
+        16
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/29"
+        }
+      ],
+      "readingNote": "Four volunteer obligations at 2 (1+1); eight complete models across two pages.",
+      "sourceAskId": "lcvp:2023:cl:deferred:C4c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "C4(d)",
+      "marks": 9,
+      "paperPhysicalPages": [
+        27
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/30"
+        }
+      ],
+      "readingNote": "Three evaluation responses at 3 (1+1+1); six models.",
+      "sourceAskId": "lcvp:2023:cl:deferred:C4d",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "C5(a)",
+      "marks": 3,
+      "paperPhysicalPages": [
+        28
+      ],
+      "schemePhysicalPages": [
+        17
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/31"
+        }
+      ],
+      "readingNote": "Whole diversification definition, 3 x 1m (1+1+1), full model.",
+      "sourceAskId": "lcvp:2023:cl:deferred:C5a",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "C5(b)",
+      "marks": 8,
+      "paperPhysicalPages": [
+        28
+      ],
+      "schemePhysicalPages": [
+        17
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/32"
+        }
+      ],
+      "readingNote": "Three requested ways, eight total marks, seven printed models, no per-response allocation. Keep whole eight-mark task and full indicative content; do not infer 3+3+2.",
+      "sourceAskId": "lcvp:2023:cl:deferred:C5b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "C5(c)",
+      "marks": 6,
+      "paperPhysicalPages": [
+        29
+      ],
+      "schemePhysicalPages": [
+        17
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/33"
+        }
+      ],
+      "readingNote": "Three diversification reasons at 2 (1+1); six complete models.",
+      "sourceAskId": "lcvp:2023:cl:deferred:C5c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "C5(d)",
+      "marks": 8,
+      "paperPhysicalPages": [
+        30
+      ],
+      "schemePhysicalPages": [
+        17
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/34"
+        }
+      ],
+      "readingNote": "Four ICT impacts at 2 (1+1); nine models and no repetition.",
+      "sourceAskId": "lcvp:2023:cl:deferred:C5d",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "C6(a)",
+      "marks": 4,
+      "paperPhysicalPages": [
+        31
+      ],
+      "schemePhysicalPages": [
+        18
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/35"
+        }
+      ],
+      "readingNote": "Whole entrepreneur definition, 4 x 1m; full model.",
+      "sourceAskId": "lcvp:2023:cl:deferred:C6a",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "C6b.1",
+      "marks": 2,
+      "paperPhysicalPages": [
+        31
+      ],
+      "schemePhysicalPages": [
+        18
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/36"
+        },
+        {
+          "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+          "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+          "pointer": "/separateMarkedAsks/7"
+        }
+      ],
+      "readingNote": "Two named skills and two qualities have their own lists and marks; confirmed by final third reader.",
+      "sourceAskId": "lcvp:2023:cl:deferred:C6b.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "C6b.2",
+      "marks": 2,
+      "paperPhysicalPages": [
+        31
+      ],
+      "schemePhysicalPages": [
+        18
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/36"
+        },
+        {
+          "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+          "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+          "pointer": "/separateMarkedAsks/7"
+        }
+      ],
+      "readingNote": "Two named skills and two qualities have their own lists and marks; confirmed by final third reader.",
+      "sourceAskId": "lcvp:2023:cl:deferred:C6b.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "C6(c)",
+      "marks": 8,
+      "paperPhysicalPages": [
+        32
+      ],
+      "schemePhysicalPages": [
+        18
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/37"
+        }
+      ],
+      "readingNote": "Four upskilling benefits at 2 (1+1); eight full models.",
+      "sourceAskId": "lcvp:2023:cl:deferred:C6c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "C6(d)",
+      "marks": 9,
+      "paperPhysicalPages": [
+        33
+      ],
+      "schemePhysicalPages": [
+        18
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/38"
+        }
+      ],
+      "readingNote": "Three teamwork benefits at 3 (1+1+1); seven models. Original paper33 prints9marks partly beyond its right edge; scheme18 confirms9.",
+      "sourceAskId": "lcvp:2023:cl:deferred:C6d",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "C7(a)",
+      "marks": 2,
+      "paperPhysicalPages": [
+        34
+      ],
+      "schemePhysicalPages": [
+        19
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/39"
+        }
+      ],
+      "readingNote": "Whole recruitment-agency definition, 2m (0/2).",
+      "sourceAskId": "lcvp:2023:cl:deferred:C7a",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "C7(b)",
+      "marks": 6,
+      "paperPhysicalPages": [
+        34
+      ],
+      "schemePhysicalPages": [
+        19
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/40"
+        }
+      ],
+      "readingNote": "Three employer benefits at 2 (0/2); six models.",
+      "sourceAskId": "lcvp:2023:cl:deferred:C7b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "C7(c)",
+      "marks": 9,
+      "paperPhysicalPages": [
+        35
+      ],
+      "schemePhysicalPages": [
+        19
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/41"
+        }
+      ],
+      "readingNote": "Three employee features at 3 (1+1+1); seven complete models.",
+      "sourceAskId": "lcvp:2023:cl:deferred:C7c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    },
+    {
+      "readingRef": "C7(d)",
+      "marks": 8,
+      "paperPhysicalPages": [
+        36
+      ],
+      "schemePhysicalPages": [
+        19
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+          "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+          "pointer": "/items/42"
+        }
+      ],
+      "readingNote": "Four Zoom-interview preparation responses at 2 (1+1); all ten models.",
+      "sourceAskId": "lcvp:2023:cl:deferred:C7d",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2023,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "deferred"
+      }
+    }
+  ],
+  "boundaryChanges": [
+    {
+      "sourceRef": "B2ii",
+      "before": [
+        6
+      ],
+      "after": [
+        3,
+        3
+      ],
+      "reason": "Separate instructions for three ways and reasons; confirmed by final third reader.",
+      "decisionEvidence": {
+        "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+        "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+        "pointer": "/separateMarkedAsks/0"
+      },
+      "sitting": "2023-deferred"
+    },
+    {
+      "sourceRef": "C1a",
+      "before": [
+        4
+      ],
+      "after": [
+        1,
+        3
+      ],
+      "reason": "Named enterprise and outline of its services have separate marks.",
+      "decisionEvidence": {
+        "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+        "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+        "pointer": "/separateMarkedAsks/1"
+      },
+      "sitting": "2023-deferred"
+    },
+    {
+      "sourceRef": "C1dii",
+      "before": [
+        6
+      ],
+      "after": [
+        3,
+        3
+      ],
+      "reason": "Separate sentences for methods and reasons; scheme prints one mark for each component.",
+      "decisionEvidence": {
+        "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+        "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+        "pointer": "/separateMarkedAsks/2"
+      },
+      "sitting": "2023-deferred"
+    },
+    {
+      "sourceRef": "C2a",
+      "before": [
+        3
+      ],
+      "after": [
+        1,
+        2
+      ],
+      "reason": "Career name and two relevant qualities have separate marks.",
+      "decisionEvidence": {
+        "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+        "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+        "pointer": "/separateMarkedAsks/3"
+      },
+      "sitting": "2023-deferred"
+    },
+    {
+      "sourceRef": "C2b",
+      "before": [
+        6
+      ],
+      "after": [
+        3,
+        3
+      ],
+      "reason": "Separate questions for sources and their relevance, each given one mark per source.",
+      "decisionEvidence": {
+        "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+        "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+        "pointer": "/separateMarkedAsks/4"
+      },
+      "sitting": "2023-deferred"
+    },
+    {
+      "sourceRef": "C3b",
+      "before": [
+        6
+      ],
+      "after": [
+        2,
+        4
+      ],
+      "reason": "A named need and ways to meet it have separately specified marks.",
+      "decisionEvidence": {
+        "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+        "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+        "pointer": "/separateMarkedAsks/5"
+      },
+      "sitting": "2023-deferred"
+    },
+    {
+      "sourceRef": "C4b",
+      "before": [
+        6
+      ],
+      "after": [
+        2,
+        2,
+        2
+      ],
+      "reason": "Three fixed content headings are named in the paper and each is assessed separately at two or zero marks. Applying the final named-item rule gives three asks; the saved candidate combines them into one account. Difference is recorded for coordinator review.",
+      "decisionEvidence": {
+        "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+        "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+        "pointer": "/separateMarkedAsks/6"
+      },
+      "sitting": "2023-deferred"
+    },
+    {
+      "sourceRef": "C6b",
+      "before": [
+        4
+      ],
+      "after": [
+        2,
+        2
+      ],
+      "reason": "Two named skills and two qualities have their own lists and marks; confirmed by final third reader.",
+      "decisionEvidence": {
+        "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+        "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+        "pointer": "/separateMarkedAsks/7"
+      },
+      "sitting": "2023-deferred"
+    }
+  ]
+}

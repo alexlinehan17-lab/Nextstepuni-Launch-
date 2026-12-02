@@ -1,0 +1,231 @@
+{
+  "readerPath": "scripts/markbank/authoring/cl_paper.py",
+  "readerSha256": "728548820a996266f2002037ff3aa00e315556c1d8b1e1ffa9e6e853c2cc87f1",
+  "readerRows": 95,
+  "readerUniqueKeys": 95,
+  "independentAsks": 105,
+  "difference": 10,
+  "changes": [
+    {
+      "address": "T8 Q(iii)(d)",
+      "delta": 1,
+      "paperPage": 5,
+      "schemePage": 18,
+      "reason": "Two separately requested treatments, poses and drapery, share fifteen with two point values 8/7. No unequal price is assigned by name; independent boundary/mapping review required."
+    },
+    {
+      "address": "T8 Q(iv)(a)",
+      "delta": 1,
+      "paperPage": 5,
+      "schemePage": 18,
+      "reason": "Scene explanation and central figure identification are separately requested, with two ten-mark awards. Preserve full image and source explanation."
+    },
+    {
+      "address": "T9 Q(iii)(a)",
+      "delta": 3,
+      "paperPage": 6,
+      "schemePage": 20,
+      "reason": "Paper stem names four qualities; scheme gives three ten-mark treatments for wisdom, courage and self-discipline only. Justice location remains an unallocated request under the original shared thirty. Never invent zero or a fourth ten, or merge the separate definition in part b."
+    },
+    {
+      "address": "T10 Q(ii)(b)",
+      "delta": 1,
+      "paperPage": 6,
+      "schemePage": 21,
+      "reason": "Two fixed pictured figures, five marks each. Source names are listed without positional mapping, so verify their correspondence rather than copying list order."
+    },
+    {
+      "address": "T10 Q(iv)(a)",
+      "delta": 4,
+      "paperPage": 6,
+      "schemePage": 22,
+      "reason": "Five fixed plan features, four marks each; repeated c labels represent one requested feature type."
+    }
+  ],
+  "printedPartMarksAndPagesMatched": 95,
+  "printedPartPagesMatched": 95,
+  "pageFaults": [],
+  "textFaults": [
+    {
+      "key": [
+        "Topic 2(iv)",
+        null,
+        "b",
+        null
+      ],
+      "text": "What happened to Darius after this battle? Page 2 of 8"
+    },
+    {
+      "key": [
+        "Topic 4(iv)",
+        null,
+        "b",
+        null
+      ],
+      "text": "Give one example of generosity shown by Tiberius. Page 3 of 8 Turn over"
+    },
+    {
+      "key": [
+        "Topic 6(iv)",
+        null,
+        "c",
+        null
+      ],
+      "text": "Describe the meeting of Aeneas and Dido in the Underworld. Page 4 of 8"
+    },
+    {
+      "key": [
+        "Topic 8(iv)",
+        null,
+        "c",
+        null
+      ],
+      "text": "What features of this sculpture are typical of that period? Page 5 of 8 Turn over"
+    },
+    {
+      "key": [
+        "Topic 10(iv)",
+        null,
+        "b",
+        null
+      ],
+      "text": "Why were baths like this important to the Romans in their daily lives? Page 6 of 8 BLANK PAGE Page 7 of 8 BLANK PAGE Page 8 of 8"
+    }
+  ],
+  "contextFaults": [
+    {
+      "address": "T1 Q(iii)(b)",
+      "note": "Reader retains Mytilene debate stem, but the terrible fate is specified inside preceding part a. Carry that printed context."
+    },
+    {
+      "address": "T1 Q(iv)(b), T2 Q(iv)(b)",
+      "note": "Empty stems omit preceding Amphipolis/Gaugamela battle names."
+    },
+    {
+      "address": "T3 Q(iii)(b), T4 Q(iv)(b)",
+      "note": "Carry preceding Cicero estate incident/text and Suetonius source context."
+    },
+    {
+      "address": "T5 Q(i)(b), T5 Q(ii)(b)/(c), T5 Q(iii)(b)/(c)",
+      "note": "Empty stems need preceding play, Chorus and Messenger/news context. Preserve source wording without supplying answers."
+    },
+    {
+      "address": "T6 Q(i)(b), T6 Q(iii)(b), T6 Q(iv)(b)/(c)",
+      "note": "Preserve Priam/Book 2, Odyssey/Ithaca and Aeneid context from preceding parts. Do not restrict the Underworld meeting to an unrelated book."
+    },
+    {
+      "address": "T7 Q(i)(b), T7 Q(ii)(b), T7 Q(iii)(b), T7 Q(iv)(b)",
+      "note": "Empty stems omit Propertius antecedent and preceding poem/story titles."
+    },
+    {
+      "address": "T9 Q(i)(b), T9 Q(iii)(c)",
+      "note": "Carry Powerful Animal title and preceding justice-definition question context; the four-quality stem is retained."
+    },
+    {
+      "address": "T10 Q(ii)(b)/(c)/(d)",
+      "note": "Photograph H appears only inside part a; these empty-stem rows need original figure/source context. Do not use the unlabelled answer-list order to map figures."
+    }
+  ],
+  "printedChoicesRetainedAsSingleRows": [
+    "T1 Q(ii)",
+    "T2 Q(iii)"
+  ],
+  "printedDiscrepancies": [],
+  "sourceConflicts": [
+    {
+      "address": "T1 Q(ii)",
+      "paperPage": 2,
+      "schemePage": 4,
+      "note": "Paper choices Alcibiades/Brasidas/Nicias conflict with scheme biographies Alcibiades/Cleon/Agis. Two missing corresponding answers. Preserve complete printed pool and source conflict."
+    },
+    {
+      "address": "T1 Q(ii)",
+      "paperPage": 2,
+      "schemePage": 4,
+      "note": "Categorical Alcibiades Hermae participation wording needs primary-text verification; not corrected here."
+    },
+    {
+      "address": "T2 Q(iv)(a)",
+      "paperPage": 2,
+      "schemePage": 7,
+      "note": "Gaugamela left/right direction needs primary-text verification."
+    },
+    {
+      "address": "T5 Q(ii)",
+      "paperPage": 4,
+      "schemePage": 12,
+      "note": "Opening Chorus/first-among-men wording needs comparison with priest/prologue attribution."
+    },
+    {
+      "address": "T5 Q(iii)(b)",
+      "paperPage": 4,
+      "schemePage": 12,
+      "note": "Broken-heart reassurance explanation requires primary-text review."
+    },
+    {
+      "address": "T5 Q(iv)(a)",
+      "paperPage": 4,
+      "schemePage": 13,
+      "note": "Both deaths with 13/12 is ambiguous against four named victims; no per-victim or episode mark assignment invented."
+    },
+    {
+      "address": "T7 Q(ii)(b)",
+      "paperPage": 5,
+      "schemePage": 16,
+      "note": "Two saviour identifications preserved as source alternatives; historical/textual attribution not independently verified."
+    },
+    {
+      "address": "T8 Q(iv)(a)",
+      "paperPage": 5,
+      "schemePage": 18,
+      "note": "Laocoon punishment attribution to Poseidon and Athene requires source review."
+    },
+    {
+      "address": "T9 Q(i)(a)",
+      "paperPage": 6,
+      "schemePage": 19,
+      "note": "Scheme supplies meaning/commentary rather than a full narrative of the Powerful Animal simile; review scope against primary text."
+    },
+    {
+      "address": "T9 Q(ii)(b)",
+      "paperPage": 6,
+      "schemePage": 19,
+      "note": "Wealth guidance focuses on character and relative poverty; check coverage of requested benefits against Cephalus text."
+    },
+    {
+      "address": "T9 Q(iii)(a)",
+      "paperPage": 6,
+      "schemePage": 20,
+      "note": "Four qualities in stem, three ten-mark answers in scheme; justice location unallocated/unanswered in a. Separate justice definition b remains ten, not transferred."
+    },
+    {
+      "address": "T9 Q(iv)",
+      "paperPage": 6,
+      "schemePage": 20,
+      "note": "Painting analogy as reality answer and broad class/family claims require primary-text scope review."
+    },
+    {
+      "address": "T10 Q(ii)(b)",
+      "paperPage": 6,
+      "schemePage": 21,
+      "note": "Paper positional order is chariot then rider; scheme lists Alexander then Darius without positional labels. Verify figure mapping, do not assume sequence."
+    },
+    {
+      "address": "T10 Q(ii)(d)",
+      "paperPage": 6,
+      "schemePage": 21,
+      "note": "Mosaic manufacturing description requires technical source verification before any correction; source text preserved."
+    }
+  ],
+  "sharedReaderChanged": false,
+  "beforeReaderLedgerHashStillMatches": true,
+  "beforeReaderNoteArchive": "READING-before-reader.md",
+  "independentBoundaryReviewRequired": [
+    "All five split boundaries, both shared groups and source mappings",
+    "Four-quality stem versus three priced answers; preserve justice request without assigning zero or reusing part b marks",
+    "Both any-two pools, especially wrong source biographies and missing Brasidas/Nicias guidance",
+    "Whole Medea account with ambiguous both-deaths wording; city aftermath, love narrative, relationship and artistic-effect responses",
+    "Open Catullus poem treatments 17/17/16, open episodes/examples and alternative accepted identities",
+    "Source flags, possible scope gaps, literal wording, all figures including paired views and duplicated plan c, cross-part context"
+  ]
+}

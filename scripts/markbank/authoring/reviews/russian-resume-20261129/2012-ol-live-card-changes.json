@@ -1,0 +1,2067 @@
+{
+  "approval": "../russian-after-release-20261119/approval.json",
+  "base": "45b57af0cede46996af75a5d37206ff365161cb1",
+  "allExistingIdsAndConceptIdsUnchanged": true,
+  "allExistingTotalsUnchanged": true,
+  "previouslyApprovedTotalChanges": [],
+  "cards": [
+    {
+      "id": "ru-2012-ol-ir1-iv-a",
+      "questionRef": "2012 OL Section IR1 Q(iv)(a)",
+      "schemeCitation": "SEC Russian 2012 Ordinary Level marking scheme, pages 4 — © State Examinations Commission.",
+      "schemePage": 4,
+      "before": {
+        "id": "ru-2012-ol-ir1-iv-a",
+        "subjectId": "russian",
+        "level": "ordinary",
+        "year": 2012,
+        "section": "IR1",
+        "topicId": "russian-3-4",
+        "conceptId": "menu-select-courses-more-than-section",
+        "questionRef": "2012 OL Section IR1 Q(iv)(a)",
+        "questionText": "From the menu select two courses (no more than one from any section) and one drink. Complete the following exercises based on your selection:\n\nWrite out in Russian / Cyrillic handwritten script the names of the dishes and drink which you have selected. Marks are awarded for the quality of your handwriting, not for your choice of dish.",
+        "totalMarks": 13,
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2012 Ordinary Russian — IR1",
+          "pages": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        },
+        "notes": "Source reviewed against the original paper and marking scheme, pages 4.",
+        "kind": "rubric",
+        "rubric": {
+          "system": "language-writing",
+          "taskRequirements": [
+            "Allocate 2 marks for each correct idea/concept unless otherwise stated (each idea/concept separated by +) and 1 mark for a partially correct idea/concept. Do not deduct marks for incorrect English (spelling, syntax) unless it impedes communication.",
+            "Do not penalise answers supplied in Russian.",
+            "Where a candidate uses the same information in response to two or more questions, accept the first answer only.",
+            "Marks are awarded for the quality of your handwriting, not for your choice of dish."
+          ],
+          "criteria": [
+            {
+              "id": "dish-1",
+              "label": "Dish one",
+              "maxMarks": 5,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "guidance": [],
+              "bands": [
+                {
+                  "label": "5",
+                  "marks": [
+                    5
+                  ],
+                  "guidance": [
+                    "perfectly formed letters, joined together appropriately"
+                  ]
+                },
+                {
+                  "label": "4",
+                  "marks": [
+                    4
+                  ],
+                  "guidance": [
+                    "well formed letters, some minor problems with joining letters"
+                  ]
+                },
+                {
+                  "label": "3",
+                  "marks": [
+                    3
+                  ],
+                  "guidance": [
+                    "combination of printed and cursive scripts; confusion between Cyrillic and Latin scripts"
+                  ]
+                },
+                {
+                  "label": "2",
+                  "marks": [
+                    2
+                  ],
+                  "guidance": [
+                    "some errors in transcription: letters omitted or confused"
+                  ]
+                },
+                {
+                  "label": "1",
+                  "marks": [
+                    1
+                  ],
+                  "guidance": [
+                    "correct rendition of letters in block capitals/printed script"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "dish-2",
+              "label": "Dish two",
+              "maxMarks": 5,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "guidance": [],
+              "bands": [
+                {
+                  "label": "5",
+                  "marks": [
+                    5
+                  ],
+                  "guidance": [
+                    "perfectly formed letters, joined together appropriately"
+                  ]
+                },
+                {
+                  "label": "4",
+                  "marks": [
+                    4
+                  ],
+                  "guidance": [
+                    "well formed letters, some minor problems with joining letters"
+                  ]
+                },
+                {
+                  "label": "3",
+                  "marks": [
+                    3
+                  ],
+                  "guidance": [
+                    "combination of printed and cursive scripts; confusion between Cyrillic and Latin scripts"
+                  ]
+                },
+                {
+                  "label": "2",
+                  "marks": [
+                    2
+                  ],
+                  "guidance": [
+                    "some errors in transcription: letters omitted or confused"
+                  ]
+                },
+                {
+                  "label": "1",
+                  "marks": [
+                    1
+                  ],
+                  "guidance": [
+                    "correct rendition of letters in block capitals/printed script"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "drink",
+              "label": "Drink",
+              "maxMarks": 3,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "guidance": [],
+              "bands": [
+                {
+                  "label": "3",
+                  "marks": [
+                    3
+                  ],
+                  "guidance": [
+                    "perfectly formed letters, joined together appropriately",
+                    "well formed letters, some minor problems with joining letters"
+                  ]
+                },
+                {
+                  "label": "2",
+                  "marks": [
+                    2
+                  ],
+                  "guidance": [
+                    "combination of printed and cursive scripts; confusion between Cyrillic and Latin scripts",
+                    "some errors in transcription: letters omitted or confused"
+                  ]
+                },
+                {
+                  "label": "1",
+                  "marks": [
+                    1
+                  ],
+                  "guidance": [
+                    "correct rendition of letters in block capitals/printed script"
+                  ]
+                }
+              ]
+            }
+          ],
+          "markingGuideNote": "Answer in English or Irish unless the task specifies otherwise. The scheme explicitly accepts Russian answers. Do not claim the same information again in another question. The scheme gives criteria for your own menu choices and no worked example. Select two courses from different menu sections and one drink. The two dish names carry 5 marks each and the drink name 3. No handwritten exemplar is supplied. The scheme’s English Text 1 heading gives 35 marks while its Irish heading gives 30; the priced subparts and original paper total 35."
+        },
+        "source": "sec",
+        "paperFileid": "LC099GLP000EV",
+        "specVersion": "lc-russian-syllabus",
+        "schemeCitation": "SEC Russian 2012 Ordinary Level marking scheme, pages 4 — © State Examinations Commission.",
+        "schemeRegion": {
+          "schemeFileid": "LC099GLP000EV.pdf",
+          "p": 4,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "qa": {
+          "gates": [
+            "original-pdf-review",
+            "printed-task-census",
+            "source-defined-tariff"
+          ],
+          "humanReviewedBy": "Codex source review; browser QA pending",
+          "humanReviewedAt": "2026-11-06"
+        }
+      },
+      "after": {
+        "id": "ru-2012-ol-ir1-iv-a",
+        "subjectId": "russian",
+        "level": "ordinary",
+        "year": 2012,
+        "section": "IR1",
+        "topicId": "russian-3-4",
+        "conceptId": "menu-select-courses-more-than-section",
+        "questionRef": "2012 OL Section IR1 Q(iv)(a)",
+        "questionText": "From the menu select two courses (no more than one from any section) and one drink. Complete the following exercises based on your selection:\n\nWrite out in Russian / Cyrillic handwritten script the names of the dishes and drink which you have selected. Marks are awarded for the quality of your handwriting, not for your choice of dish.",
+        "totalMarks": 13,
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2012 Ordinary Russian — IR1",
+          "pages": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        },
+        "notes": "Source reviewed against the original paper and marking scheme, pages 4.",
+        "kind": "rubric",
+        "rubric": {
+          "system": "language-writing",
+          "taskRequirements": [
+            "Allocate 2 marks for each correct idea/concept unless otherwise stated (each idea/concept separated by +) and 1 mark for a partially correct idea/concept. Do not deduct marks for incorrect English (spelling, syntax) unless it impedes communication.",
+            "Do not penalise answers supplied in Russian.",
+            "Where a candidate uses the same information in response to two or more questions, accept the first answer only.",
+            "Marks are awarded for the quality of your handwriting, not for your choice of dish."
+          ],
+          "criteria": [
+            {
+              "id": "dish-1",
+              "label": "Dish one",
+              "maxMarks": 5,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "guidance": [],
+              "bands": [
+                {
+                  "label": "5",
+                  "marks": [
+                    5
+                  ],
+                  "guidance": [
+                    "perfectly formed letters, joined together appropriately"
+                  ]
+                },
+                {
+                  "label": "4",
+                  "marks": [
+                    4
+                  ],
+                  "guidance": [
+                    "well formed letters, some minor problems with joining letters"
+                  ]
+                },
+                {
+                  "label": "3",
+                  "marks": [
+                    3
+                  ],
+                  "guidance": [
+                    "combination of printed and cursive scripts; confusion between Cyrillic and Latin scripts"
+                  ]
+                },
+                {
+                  "label": "2",
+                  "marks": [
+                    2
+                  ],
+                  "guidance": [
+                    "some errors in transcription: letters omitted or confused"
+                  ]
+                },
+                {
+                  "label": "1",
+                  "marks": [
+                    1
+                  ],
+                  "guidance": [
+                    "correct rendition of letters in block capitals/printed script"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "dish-2",
+              "label": "Dish two",
+              "maxMarks": 5,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "guidance": [],
+              "bands": [
+                {
+                  "label": "5",
+                  "marks": [
+                    5
+                  ],
+                  "guidance": [
+                    "perfectly formed letters, joined together appropriately"
+                  ]
+                },
+                {
+                  "label": "4",
+                  "marks": [
+                    4
+                  ],
+                  "guidance": [
+                    "well formed letters, some minor problems with joining letters"
+                  ]
+                },
+                {
+                  "label": "3",
+                  "marks": [
+                    3
+                  ],
+                  "guidance": [
+                    "combination of printed and cursive scripts; confusion between Cyrillic and Latin scripts"
+                  ]
+                },
+                {
+                  "label": "2",
+                  "marks": [
+                    2
+                  ],
+                  "guidance": [
+                    "some errors in transcription: letters omitted or confused"
+                  ]
+                },
+                {
+                  "label": "1",
+                  "marks": [
+                    1
+                  ],
+                  "guidance": [
+                    "correct rendition of letters in block capitals/printed script"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "drink",
+              "label": "Drink",
+              "maxMarks": 3,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "guidance": [],
+              "bands": [
+                {
+                  "label": "3",
+                  "marks": [
+                    3
+                  ],
+                  "guidance": [
+                    "perfectly formed letters, joined together appropriately",
+                    "well formed letters, some minor problems with joining letters"
+                  ]
+                },
+                {
+                  "label": "2",
+                  "marks": [
+                    2
+                  ],
+                  "guidance": [
+                    "combination of printed and cursive scripts; confusion between Cyrillic and Latin scripts",
+                    "some errors in transcription: letters omitted or confused"
+                  ]
+                },
+                {
+                  "label": "1",
+                  "marks": [
+                    1
+                  ],
+                  "guidance": [
+                    "correct rendition of letters in block capitals/printed script"
+                  ]
+                }
+              ]
+            }
+          ],
+          "markingGuideNote": "The scheme prints no answer for this part. Answer in English or Irish unless the task specifies otherwise. The scheme explicitly accepts Russian answers. Do not claim the same information again in another question. The scheme gives criteria for your own menu choices and no worked example. Select two courses from different menu sections and one drink. The two dish names carry 5 marks each and the drink name 3. No handwritten exemplar is supplied. The scheme’s English Text 1 heading gives 35 marks while its Irish heading gives 30; the priced subparts and original paper total 35."
+        },
+        "source": "sec",
+        "paperFileid": "LC099GLP000EV",
+        "specVersion": "lc-russian-syllabus",
+        "schemeCitation": "SEC Russian 2012 Ordinary Level marking scheme, pages 4 — © State Examinations Commission.",
+        "schemeRegion": {
+          "schemeFileid": "LC099GLP000EV.pdf",
+          "p": 4,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "qa": {
+          "gates": [
+            "original-pdf-review",
+            "printed-task-census",
+            "source-defined-tariff"
+          ],
+          "humanReviewedBy": "Codex source review; browser QA pending",
+          "humanReviewedAt": "2026-11-06"
+        }
+      }
+    },
+    {
+      "id": "ru-2012-ol-ir1-iv-b",
+      "questionRef": "2012 OL Section IR1 Q(iv)(b)",
+      "schemeCitation": "SEC Russian 2012 Ordinary Level marking scheme, pages 4 — © State Examinations Commission.",
+      "schemePage": 4,
+      "before": {
+        "id": "ru-2012-ol-ir1-iv-b",
+        "subjectId": "russian",
+        "level": "ordinary",
+        "year": 2012,
+        "section": "IR1",
+        "topicId": "russian-3-4",
+        "conceptId": "menu-select-courses-more-than-section",
+        "questionRef": "2012 OL Section IR1 Q(iv)(b)",
+        "questionText": "From the menu select two courses (no more than one from any section) and one drink. Complete the following exercises based on your selection:\n\nGive two ingredients in each of the dishes you have selected.",
+        "totalMarks": 8,
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2012 Ordinary Russian — IR1",
+          "pages": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        },
+        "notes": "Source reviewed against the original paper and marking scheme, pages 4.",
+        "kind": "rubric",
+        "rubric": {
+          "system": "language-writing",
+          "taskRequirements": [
+            "Allocate 2 marks for each correct idea/concept unless otherwise stated (each idea/concept separated by +) and 1 mark for a partially correct idea/concept. Do not deduct marks for incorrect English (spelling, syntax) unless it impedes communication.",
+            "Do not penalise answers supplied in Russian.",
+            "Where a candidate uses the same information in response to two or more questions, accept the first answer only."
+          ],
+          "criteria": [
+            {
+              "id": "dish-1-ingredient-1",
+              "label": "Dish 1: ingredient 1",
+              "maxMarks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "guidance": [
+                "2 marks for each ingredient"
+              ]
+            },
+            {
+              "id": "dish-1-ingredient-2",
+              "label": "Dish 1: ingredient 2",
+              "maxMarks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "guidance": [
+                "2 marks for each ingredient"
+              ]
+            },
+            {
+              "id": "dish-2-ingredient-1",
+              "label": "Dish 2: ingredient 1",
+              "maxMarks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "guidance": [
+                "2 marks for each ingredient"
+              ]
+            },
+            {
+              "id": "dish-2-ingredient-2",
+              "label": "Dish 2: ingredient 2",
+              "maxMarks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "guidance": [
+                "2 marks for each ingredient"
+              ]
+            }
+          ],
+          "markingGuideNote": "Answer in English or Irish unless the task specifies otherwise. The scheme explicitly accepts Russian answers. Do not claim the same information again in another question. The scheme gives criteria for your own menu choices and no worked example. Select two courses from different menu sections and one drink."
+        },
+        "source": "sec",
+        "paperFileid": "LC099GLP000EV",
+        "specVersion": "lc-russian-syllabus",
+        "schemeCitation": "SEC Russian 2012 Ordinary Level marking scheme, pages 4 — © State Examinations Commission.",
+        "schemeRegion": {
+          "schemeFileid": "LC099GLP000EV.pdf",
+          "p": 4,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "qa": {
+          "gates": [
+            "original-pdf-review",
+            "printed-task-census",
+            "source-defined-tariff"
+          ],
+          "humanReviewedBy": "Codex source review; browser QA pending",
+          "humanReviewedAt": "2026-11-06"
+        }
+      },
+      "after": {
+        "id": "ru-2012-ol-ir1-iv-b",
+        "subjectId": "russian",
+        "level": "ordinary",
+        "year": 2012,
+        "section": "IR1",
+        "topicId": "russian-3-4",
+        "conceptId": "menu-select-courses-more-than-section",
+        "questionRef": "2012 OL Section IR1 Q(iv)(b)",
+        "questionText": "From the menu select two courses (no more than one from any section) and one drink. Complete the following exercises based on your selection:\n\nGive two ingredients in each of the dishes you have selected.",
+        "totalMarks": 8,
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2012 Ordinary Russian — IR1",
+          "pages": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        },
+        "notes": "Source reviewed against the original paper and marking scheme, pages 4.",
+        "kind": "rubric",
+        "rubric": {
+          "system": "language-writing",
+          "taskRequirements": [
+            "Allocate 2 marks for each correct idea/concept unless otherwise stated (each idea/concept separated by +) and 1 mark for a partially correct idea/concept. Do not deduct marks for incorrect English (spelling, syntax) unless it impedes communication.",
+            "Do not penalise answers supplied in Russian.",
+            "Where a candidate uses the same information in response to two or more questions, accept the first answer only."
+          ],
+          "criteria": [
+            {
+              "id": "dish-1-ingredient-1",
+              "label": "Dish 1: ingredient 1",
+              "maxMarks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "guidance": [
+                "2 marks for each ingredient"
+              ]
+            },
+            {
+              "id": "dish-1-ingredient-2",
+              "label": "Dish 1: ingredient 2",
+              "maxMarks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "guidance": [
+                "2 marks for each ingredient"
+              ]
+            },
+            {
+              "id": "dish-2-ingredient-1",
+              "label": "Dish 2: ingredient 1",
+              "maxMarks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "guidance": [
+                "2 marks for each ingredient"
+              ]
+            },
+            {
+              "id": "dish-2-ingredient-2",
+              "label": "Dish 2: ingredient 2",
+              "maxMarks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "guidance": [
+                "2 marks for each ingredient"
+              ]
+            }
+          ],
+          "markingGuideNote": "The scheme prints no answer for this part. Answer in English or Irish unless the task specifies otherwise. The scheme explicitly accepts Russian answers. Do not claim the same information again in another question. The scheme gives criteria for your own menu choices and no worked example. Select two courses from different menu sections and one drink."
+        },
+        "source": "sec",
+        "paperFileid": "LC099GLP000EV",
+        "specVersion": "lc-russian-syllabus",
+        "schemeCitation": "SEC Russian 2012 Ordinary Level marking scheme, pages 4 — © State Examinations Commission.",
+        "schemeRegion": {
+          "schemeFileid": "LC099GLP000EV.pdf",
+          "p": 4,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "qa": {
+          "gates": [
+            "original-pdf-review",
+            "printed-task-census",
+            "source-defined-tariff"
+          ],
+          "humanReviewedBy": "Codex source review; browser QA pending",
+          "humanReviewedAt": "2026-11-06"
+        }
+      }
+    },
+    {
+      "id": "ru-2012-ol-ir1-iv-c",
+      "questionRef": "2012 OL Section IR1 Q(iv)(c)",
+      "schemeCitation": "SEC Russian 2012 Ordinary Level marking scheme, pages 4 — © State Examinations Commission.",
+      "schemePage": 4,
+      "before": {
+        "id": "ru-2012-ol-ir1-iv-c",
+        "subjectId": "russian",
+        "level": "ordinary",
+        "year": 2012,
+        "section": "IR1",
+        "topicId": "russian-3-4",
+        "conceptId": "menu-select-courses-more-than-section",
+        "questionRef": "2012 OL Section IR1 Q(iv)(c)",
+        "questionText": "From the menu select two courses (no more than one from any section) and one drink. Complete the following exercises based on your selection:\n\nHow much will your bill come to? Write out the cost of each item and indicate the total cost.",
+        "totalMarks": 4,
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2012 Ordinary Russian — IR1",
+          "pages": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        },
+        "notes": "Source reviewed against the original paper and marking scheme, pages 4.",
+        "kind": "rubric",
+        "rubric": {
+          "system": "language-writing",
+          "taskRequirements": [
+            "Allocate 2 marks for each correct idea/concept unless otherwise stated (each idea/concept separated by +) and 1 mark for a partially correct idea/concept. Do not deduct marks for incorrect English (spelling, syntax) unless it impedes communication.",
+            "Do not penalise answers supplied in Russian.",
+            "Where a candidate uses the same information in response to two or more questions, accept the first answer only."
+          ],
+          "criteria": [
+            {
+              "id": "bill",
+              "label": "Correct bill",
+              "maxMarks": 4,
+              "permittedMarks": [
+                0,
+                1,
+                4
+              ],
+              "guidance": [
+                "4 marks for correct bill"
+              ]
+            }
+          ],
+          "markingGuideNote": "Answer in English or Irish unless the task specifies otherwise. The scheme explicitly accepts Russian answers. Do not claim the same information again in another question. The scheme gives criteria for your own menu choices and no worked example. Select two courses from different menu sections and one drink. Four marks are for a correct bill; the general one-mark partial-answer rule is retained. No per-item price allocation is inferred."
+        },
+        "source": "sec",
+        "paperFileid": "LC099GLP000EV",
+        "specVersion": "lc-russian-syllabus",
+        "schemeCitation": "SEC Russian 2012 Ordinary Level marking scheme, pages 4 — © State Examinations Commission.",
+        "schemeRegion": {
+          "schemeFileid": "LC099GLP000EV.pdf",
+          "p": 4,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "qa": {
+          "gates": [
+            "original-pdf-review",
+            "printed-task-census",
+            "source-defined-tariff"
+          ],
+          "humanReviewedBy": "Codex source review; browser QA pending",
+          "humanReviewedAt": "2026-11-06"
+        }
+      },
+      "after": {
+        "id": "ru-2012-ol-ir1-iv-c",
+        "subjectId": "russian",
+        "level": "ordinary",
+        "year": 2012,
+        "section": "IR1",
+        "topicId": "russian-3-4",
+        "conceptId": "menu-select-courses-more-than-section",
+        "questionRef": "2012 OL Section IR1 Q(iv)(c)",
+        "questionText": "From the menu select two courses (no more than one from any section) and one drink. Complete the following exercises based on your selection:\n\nHow much will your bill come to? Write out the cost of each item and indicate the total cost.",
+        "totalMarks": 4,
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2012 Ordinary Russian — IR1",
+          "pages": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        },
+        "notes": "Source reviewed against the original paper and marking scheme, pages 4.",
+        "kind": "rubric",
+        "rubric": {
+          "system": "language-writing",
+          "taskRequirements": [
+            "Allocate 2 marks for each correct idea/concept unless otherwise stated (each idea/concept separated by +) and 1 mark for a partially correct idea/concept. Do not deduct marks for incorrect English (spelling, syntax) unless it impedes communication.",
+            "Do not penalise answers supplied in Russian.",
+            "Where a candidate uses the same information in response to two or more questions, accept the first answer only."
+          ],
+          "criteria": [
+            {
+              "id": "bill",
+              "label": "Correct bill",
+              "maxMarks": 4,
+              "permittedMarks": [
+                0,
+                1,
+                4
+              ],
+              "guidance": [
+                "4 marks for correct bill"
+              ]
+            }
+          ],
+          "markingGuideNote": "The scheme prints no answer for this part. Answer in English or Irish unless the task specifies otherwise. The scheme explicitly accepts Russian answers. Do not claim the same information again in another question. The scheme gives criteria for your own menu choices and no worked example. Select two courses from different menu sections and one drink. Four marks are for a correct bill; the general one-mark partial-answer rule is retained. No per-item price allocation is inferred."
+        },
+        "source": "sec",
+        "paperFileid": "LC099GLP000EV",
+        "specVersion": "lc-russian-syllabus",
+        "schemeCitation": "SEC Russian 2012 Ordinary Level marking scheme, pages 4 — © State Examinations Commission.",
+        "schemeRegion": {
+          "schemeFileid": "LC099GLP000EV.pdf",
+          "p": 4,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "qa": {
+          "gates": [
+            "original-pdf-review",
+            "printed-task-census",
+            "source-defined-tariff"
+          ],
+          "humanReviewedBy": "Codex source review; browser QA pending",
+          "humanReviewedAt": "2026-11-06"
+        }
+      }
+    },
+    {
+      "id": "ru-2012-ol-ir1-iv-d",
+      "questionRef": "2012 OL Section IR1 Q(iv)(d)",
+      "schemeCitation": "SEC Russian 2012 Ordinary Level marking scheme, pages 4 — © State Examinations Commission.",
+      "schemePage": 4,
+      "before": {
+        "id": "ru-2012-ol-ir1-iv-d",
+        "subjectId": "russian",
+        "level": "ordinary",
+        "year": 2012,
+        "section": "IR1",
+        "topicId": "russian-3-4",
+        "conceptId": "menu-select-courses-more-than-section",
+        "questionRef": "2012 OL Section IR1 Q(iv)(d)",
+        "questionText": "From the menu select two courses (no more than one from any section) and one drink. Complete the following exercises based on your selection:\n\nYou have gone to the café with a vegetarian friend. Select ONE appropriate dish for him/her. Supply the name of the dish in English or Russian.",
+        "totalMarks": 2,
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2012 Ordinary Russian — IR1",
+          "pages": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        },
+        "notes": "Source reviewed against the original paper and marking scheme, pages 4.",
+        "kind": "rubric",
+        "rubric": {
+          "system": "language-writing",
+          "taskRequirements": [
+            "Allocate 2 marks for each correct idea/concept unless otherwise stated (each idea/concept separated by +) and 1 mark for a partially correct idea/concept. Do not deduct marks for incorrect English (spelling, syntax) unless it impedes communication.",
+            "Do not penalise answers supplied in Russian.",
+            "Where a candidate uses the same information in response to two or more questions, accept the first answer only."
+          ],
+          "criteria": [
+            {
+              "id": "vegetarian",
+              "label": "Vegetarian dish",
+              "maxMarks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "guidance": [
+                "vegetarian dish"
+              ]
+            }
+          ],
+          "markingGuideNote": "Answer in English or Irish unless the task specifies otherwise. The scheme explicitly accepts Russian answers. Do not claim the same information again in another question. The scheme gives criteria for your own menu choices and no worked example. Select two courses from different menu sections and one drink."
+        },
+        "source": "sec",
+        "paperFileid": "LC099GLP000EV",
+        "specVersion": "lc-russian-syllabus",
+        "schemeCitation": "SEC Russian 2012 Ordinary Level marking scheme, pages 4 — © State Examinations Commission.",
+        "schemeRegion": {
+          "schemeFileid": "LC099GLP000EV.pdf",
+          "p": 4,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "qa": {
+          "gates": [
+            "original-pdf-review",
+            "printed-task-census",
+            "source-defined-tariff"
+          ],
+          "humanReviewedBy": "Codex source review; browser QA pending",
+          "humanReviewedAt": "2026-11-06"
+        }
+      },
+      "after": {
+        "id": "ru-2012-ol-ir1-iv-d",
+        "subjectId": "russian",
+        "level": "ordinary",
+        "year": 2012,
+        "section": "IR1",
+        "topicId": "russian-3-4",
+        "conceptId": "menu-select-courses-more-than-section",
+        "questionRef": "2012 OL Section IR1 Q(iv)(d)",
+        "questionText": "From the menu select two courses (no more than one from any section) and one drink. Complete the following exercises based on your selection:\n\nYou have gone to the café with a vegetarian friend. Select ONE appropriate dish for him/her. Supply the name of the dish in English or Russian.",
+        "totalMarks": 2,
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2012 Ordinary Russian — IR1",
+          "pages": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        },
+        "notes": "Source reviewed against the original paper and marking scheme, pages 4.",
+        "kind": "rubric",
+        "rubric": {
+          "system": "language-writing",
+          "taskRequirements": [
+            "Allocate 2 marks for each correct idea/concept unless otherwise stated (each idea/concept separated by +) and 1 mark for a partially correct idea/concept. Do not deduct marks for incorrect English (spelling, syntax) unless it impedes communication.",
+            "Do not penalise answers supplied in Russian.",
+            "Where a candidate uses the same information in response to two or more questions, accept the first answer only."
+          ],
+          "criteria": [
+            {
+              "id": "vegetarian",
+              "label": "Vegetarian dish",
+              "maxMarks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "guidance": [
+                "vegetarian dish"
+              ]
+            }
+          ],
+          "markingGuideNote": "The scheme prints no answer for this part. Answer in English or Irish unless the task specifies otherwise. The scheme explicitly accepts Russian answers. Do not claim the same information again in another question. The scheme gives criteria for your own menu choices and no worked example. Select two courses from different menu sections and one drink."
+        },
+        "source": "sec",
+        "paperFileid": "LC099GLP000EV",
+        "specVersion": "lc-russian-syllabus",
+        "schemeCitation": "SEC Russian 2012 Ordinary Level marking scheme, pages 4 — © State Examinations Commission.",
+        "schemeRegion": {
+          "schemeFileid": "LC099GLP000EV.pdf",
+          "p": 4,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "qa": {
+          "gates": [
+            "original-pdf-review",
+            "printed-task-census",
+            "source-defined-tariff"
+          ],
+          "humanReviewedBy": "Codex source review; browser QA pending",
+          "humanReviewedAt": "2026-11-06"
+        }
+      }
+    },
+    {
+      "id": "ru-2012-ol-la2",
+      "questionRef": "2012 OL Section LA2",
+      "schemeCitation": "SEC Russian 2012 Ordinary Level marking scheme, pages 5 — © State Examinations Commission.",
+      "schemePage": 5,
+      "before": {
+        "id": "ru-2012-ol-la2",
+        "subjectId": "russian",
+        "level": "ordinary",
+        "year": 2012,
+        "section": "LA2",
+        "topicId": "russian-3-2",
+        "conceptId": "avor-advertisement-find-following-supply-word",
+        "questionRef": "2012 OL Section LA2",
+        "questionText": "In the AVOR advertisement find ONE of each of the following. Supply the word in Russian.",
+        "totalMarks": 5,
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2012 Ordinary Russian — LA2",
+          "pages": [
+            6,
+            7
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        },
+        "notes": "Source reviewed against the original paper and marking scheme, pages 5.",
+        "kind": "rubric",
+        "rubric": {
+          "system": "language-writing",
+          "taskRequirements": [
+            "Award one marks for each correct answer"
+          ],
+          "criteria": [
+            {
+              "id": "word-1",
+              "label": "A masculine word",
+              "maxMarks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "guidance": []
+            },
+            {
+              "id": "word-2",
+              "label": "A feminine word",
+              "maxMarks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "guidance": []
+            },
+            {
+              "id": "word-3",
+              "label": "A neuter word",
+              "maxMarks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "guidance": []
+            },
+            {
+              "id": "word-4",
+              "label": "A plural word",
+              "maxMarks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "guidance": []
+            },
+            {
+              "id": "word-5",
+              "label": "A verb",
+              "maxMarks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "guidance": []
+            }
+          ],
+          "markingGuideNote": "Find one example of each category in the original AVOR advertisement. The scheme supplies no closed answer list."
+        },
+        "source": "sec",
+        "paperFileid": "LC099GLP000EV",
+        "specVersion": "lc-russian-syllabus",
+        "schemeCitation": "SEC Russian 2012 Ordinary Level marking scheme, pages 5 — © State Examinations Commission.",
+        "schemeRegion": {
+          "schemeFileid": "LC099GLP000EV.pdf",
+          "p": 5,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "qa": {
+          "gates": [
+            "original-pdf-review",
+            "printed-task-census",
+            "source-defined-tariff"
+          ],
+          "humanReviewedBy": "Codex source review; browser QA pending",
+          "humanReviewedAt": "2026-11-06"
+        }
+      },
+      "after": {
+        "id": "ru-2012-ol-la2",
+        "subjectId": "russian",
+        "level": "ordinary",
+        "year": 2012,
+        "section": "LA2",
+        "topicId": "russian-3-2",
+        "conceptId": "avor-advertisement-find-following-supply-word",
+        "questionRef": "2012 OL Section LA2",
+        "questionText": "In the AVOR advertisement find ONE of each of the following. Supply the word in Russian.",
+        "totalMarks": 5,
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2012 Ordinary Russian — LA2",
+          "pages": [
+            6,
+            7
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        },
+        "notes": "Source reviewed against the original paper and marking scheme, pages 5.",
+        "kind": "rubric",
+        "rubric": {
+          "system": "language-writing",
+          "taskRequirements": [
+            "Award one marks for each correct answer"
+          ],
+          "criteria": [
+            {
+              "id": "word-1",
+              "label": "A masculine word",
+              "maxMarks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "guidance": []
+            },
+            {
+              "id": "word-2",
+              "label": "A feminine word",
+              "maxMarks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "guidance": []
+            },
+            {
+              "id": "word-3",
+              "label": "A neuter word",
+              "maxMarks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "guidance": []
+            },
+            {
+              "id": "word-4",
+              "label": "A plural word",
+              "maxMarks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "guidance": []
+            },
+            {
+              "id": "word-5",
+              "label": "A verb",
+              "maxMarks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "guidance": []
+            }
+          ],
+          "markingGuideNote": "The scheme prints no answer for this part. Find one example of each category in the original AVOR advertisement. The scheme supplies no closed answer list."
+        },
+        "source": "sec",
+        "paperFileid": "LC099GLP000EV",
+        "specVersion": "lc-russian-syllabus",
+        "schemeCitation": "SEC Russian 2012 Ordinary Level marking scheme, pages 5 — © State Examinations Commission.",
+        "schemeRegion": {
+          "schemeFileid": "LC099GLP000EV.pdf",
+          "p": 5,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "qa": {
+          "gates": [
+            "original-pdf-review",
+            "printed-task-census",
+            "source-defined-tariff"
+          ],
+          "humanReviewedBy": "Codex source review; browser QA pending",
+          "humanReviewedAt": "2026-11-06"
+        }
+      }
+    },
+    {
+      "id": "ru-2012-ol-sa",
+      "questionRef": "2012 OL Section SA",
+      "schemeCitation": "SEC Russian 2012 Ordinary Level marking scheme, pages 9 — © State Examinations Commission.",
+      "schemePage": 9,
+      "before": {
+        "id": "ru-2012-ol-sa",
+        "subjectId": "russian",
+        "level": "ordinary",
+        "year": 2012,
+        "section": "SA",
+        "topicId": "russian-3-6",
+        "conceptId": "sentences-following-topics-russian-english-answer",
+        "questionRef": "2012 OL Section SA",
+        "questionText": "Write 3-5 sentences on TWO of the following topics in Russian or English. Each answer should contain three factual details. Marks are awarded for relevant content and textual coherence. Indicate which essays you are writing by supplying the essay titles. 1. Traditional Russian food and cooking/ Tрадиционная кухня русского народа 2. Holidays in Russia/ Отдых в РФ 3. Russians abroad/ Русские за границей 4. A Russian city of your choice / Российский город на выбор 5. Education in Russia/ Образование в РФ 6. Russian media/ Российские средства массовой информации 7. Russian Internet resources/ Русскоязычные веб-сайты 8. Culture in Russia today/ Культура в РФ сегодня",
+        "totalMarks": 30,
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2012 Ordinary Russian — SA",
+          "pages": [
+            13
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        },
+        "notes": "Source reviewed against the original paper and marking scheme, pages 9.",
+        "kind": "rubric",
+        "rubric": {
+          "system": "language-writing",
+          "taskRequirements": [
+            "Write 3-5 sentences on TWO of the following topics in Russian or English. Each answer should contain three factual details. Marks are awarded for relevant content and textual coherence.",
+            "The quality of the English/Russian will only be an assessment factor insofar as it impedes communication."
+          ],
+          "criteria": [
+            {
+              "id": "first-content",
+              "label": "First chosen topic: content",
+              "maxMarks": 12,
+              "permittedMarks": [
+                0,
+                2,
+                4,
+                6,
+                8,
+                10,
+                12
+              ],
+              "guidance": [
+                "Allocate 4 marks for each correct idea/concept up to a maximum of 12 marks; Allocate 2 marks for a partially correct idea/concept up to a maximum of 6 marks."
+              ]
+            },
+            {
+              "id": "first-coherence",
+              "label": "First chosen topic: textual coherence",
+              "maxMarks": 3,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "guidance": [],
+              "bands": [
+                {
+                  "label": "3",
+                  "marks": [
+                    3
+                  ],
+                  "guidance": [
+                    "Excellent organisation. A high degree of coherence throughout."
+                  ]
+                },
+                {
+                  "label": "2",
+                  "marks": [
+                    2
+                  ],
+                  "guidance": [
+                    "Material generally developed within a carefully planned framework. Generally well constructed but lacking coherence in places."
+                  ]
+                },
+                {
+                  "label": "1",
+                  "marks": [
+                    1
+                  ],
+                  "guidance": [
+                    "Satisfactory organisation of material. Development of ideas patchy and/or unambitious. Rambling and/or repetitive at times."
+                  ]
+                },
+                {
+                  "label": "0",
+                  "marks": [
+                    0
+                  ],
+                  "guidance": [
+                    "Limited ability to organise material and develop ideas. Structure lacks coherence."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "second-content",
+              "label": "Second chosen topic: content",
+              "maxMarks": 12,
+              "permittedMarks": [
+                0,
+                2,
+                4,
+                6,
+                8,
+                10,
+                12
+              ],
+              "guidance": [
+                "Allocate 4 marks for each correct idea/concept up to a maximum of 12 marks; Allocate 2 marks for a partially correct idea/concept up to a maximum of 6 marks."
+              ]
+            },
+            {
+              "id": "second-coherence",
+              "label": "Second chosen topic: textual coherence",
+              "maxMarks": 3,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "guidance": [],
+              "bands": [
+                {
+                  "label": "3",
+                  "marks": [
+                    3
+                  ],
+                  "guidance": [
+                    "Excellent organisation. A high degree of coherence throughout."
+                  ]
+                },
+                {
+                  "label": "2",
+                  "marks": [
+                    2
+                  ],
+                  "guidance": [
+                    "Material generally developed within a carefully planned framework. Generally well constructed but lacking coherence in places."
+                  ]
+                },
+                {
+                  "label": "1",
+                  "marks": [
+                    1
+                  ],
+                  "guidance": [
+                    "Satisfactory organisation of material. Development of ideas patchy and/or unambitious. Rambling and/or repetitive at times."
+                  ]
+                },
+                {
+                  "label": "0",
+                  "marks": [
+                    0
+                  ],
+                  "guidance": [
+                    "Limited ability to organise material and develop ideas. Structure lacks coherence."
+                  ]
+                }
+              ]
+            }
+          ],
+          "markingGuideNote": ""
+        },
+        "source": "sec",
+        "paperFileid": "LC099GLP000EV",
+        "specVersion": "lc-russian-syllabus",
+        "schemeCitation": "SEC Russian 2012 Ordinary Level marking scheme, pages 9 — © State Examinations Commission.",
+        "schemeRegion": {
+          "schemeFileid": "LC099GLP000EV.pdf",
+          "p": 9,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "qa": {
+          "gates": [
+            "original-pdf-review",
+            "printed-task-census",
+            "source-defined-tariff"
+          ],
+          "humanReviewedBy": "Codex source review; browser QA pending",
+          "humanReviewedAt": "2026-11-06"
+        }
+      },
+      "after": {
+        "id": "ru-2012-ol-sa",
+        "subjectId": "russian",
+        "level": "ordinary",
+        "year": 2012,
+        "section": "SA",
+        "topicId": "russian-3-6",
+        "conceptId": "sentences-following-topics-russian-english-answer",
+        "questionRef": "2012 OL Section SA",
+        "questionText": "Write 3-5 sentences on TWO of the following topics in Russian or English. Each answer should contain three factual details. Marks are awarded for relevant content and textual coherence. Indicate which essays you are writing by supplying the essay titles. 1. Traditional Russian food and cooking/ Tрадиционная кухня русского народа 2. Holidays in Russia/ Отдых в РФ 3. Russians abroad/ Русские за границей 4. A Russian city of your choice / Российский город на выбор 5. Education in Russia/ Образование в РФ 6. Russian media/ Российские средства массовой информации 7. Russian Internet resources/ Русскоязычные веб-сайты 8. Culture in Russia today/ Культура в РФ сегодня",
+        "totalMarks": 30,
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2012 Ordinary Russian — SA",
+          "pages": [
+            13
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        },
+        "notes": "Source reviewed against the original paper and marking scheme, pages 9.",
+        "kind": "rubric",
+        "rubric": {
+          "system": "language-writing",
+          "taskRequirements": [
+            "Write 3-5 sentences on TWO of the following topics in Russian or English. Each answer should contain three factual details. Marks are awarded for relevant content and textual coherence.",
+            "The quality of the English/Russian will only be an assessment factor insofar as it impedes communication."
+          ],
+          "criteria": [
+            {
+              "id": "first-content",
+              "label": "First chosen topic: content",
+              "maxMarks": 12,
+              "permittedMarks": [
+                0,
+                2,
+                4,
+                6,
+                8,
+                10,
+                12
+              ],
+              "guidance": [
+                "Allocate 4 marks for each correct idea/concept up to a maximum of 12 marks; Allocate 2 marks for a partially correct idea/concept up to a maximum of 6 marks."
+              ]
+            },
+            {
+              "id": "first-coherence",
+              "label": "First chosen topic: textual coherence",
+              "maxMarks": 3,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "guidance": [],
+              "bands": [
+                {
+                  "label": "3",
+                  "marks": [
+                    3
+                  ],
+                  "guidance": [
+                    "Excellent organisation. A high degree of coherence throughout."
+                  ]
+                },
+                {
+                  "label": "2",
+                  "marks": [
+                    2
+                  ],
+                  "guidance": [
+                    "Material generally developed within a carefully planned framework. Generally well constructed but lacking coherence in places."
+                  ]
+                },
+                {
+                  "label": "1",
+                  "marks": [
+                    1
+                  ],
+                  "guidance": [
+                    "Satisfactory organisation of material. Development of ideas patchy and/or unambitious. Rambling and/or repetitive at times."
+                  ]
+                },
+                {
+                  "label": "0",
+                  "marks": [
+                    0
+                  ],
+                  "guidance": [
+                    "Limited ability to organise material and develop ideas. Structure lacks coherence."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "second-content",
+              "label": "Second chosen topic: content",
+              "maxMarks": 12,
+              "permittedMarks": [
+                0,
+                2,
+                4,
+                6,
+                8,
+                10,
+                12
+              ],
+              "guidance": [
+                "Allocate 4 marks for each correct idea/concept up to a maximum of 12 marks; Allocate 2 marks for a partially correct idea/concept up to a maximum of 6 marks."
+              ]
+            },
+            {
+              "id": "second-coherence",
+              "label": "Second chosen topic: textual coherence",
+              "maxMarks": 3,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "guidance": [],
+              "bands": [
+                {
+                  "label": "3",
+                  "marks": [
+                    3
+                  ],
+                  "guidance": [
+                    "Excellent organisation. A high degree of coherence throughout."
+                  ]
+                },
+                {
+                  "label": "2",
+                  "marks": [
+                    2
+                  ],
+                  "guidance": [
+                    "Material generally developed within a carefully planned framework. Generally well constructed but lacking coherence in places."
+                  ]
+                },
+                {
+                  "label": "1",
+                  "marks": [
+                    1
+                  ],
+                  "guidance": [
+                    "Satisfactory organisation of material. Development of ideas patchy and/or unambitious. Rambling and/or repetitive at times."
+                  ]
+                },
+                {
+                  "label": "0",
+                  "marks": [
+                    0
+                  ],
+                  "guidance": [
+                    "Limited ability to organise material and develop ideas. Structure lacks coherence."
+                  ]
+                }
+              ]
+            }
+          ],
+          "markingGuideNote": "The scheme prints no answer for this part."
+        },
+        "source": "sec",
+        "paperFileid": "LC099GLP000EV",
+        "specVersion": "lc-russian-syllabus",
+        "schemeCitation": "SEC Russian 2012 Ordinary Level marking scheme, pages 9 — © State Examinations Commission.",
+        "schemeRegion": {
+          "schemeFileid": "LC099GLP000EV.pdf",
+          "p": 9,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "qa": {
+          "gates": [
+            "original-pdf-review",
+            "printed-task-census",
+            "source-defined-tariff"
+          ],
+          "humanReviewedBy": "Codex source review; browser QA pending",
+          "humanReviewedAt": "2026-11-06"
+        }
+      }
+    },
+    {
+      "id": "ru-2012-ol-ew",
+      "questionRef": "2012 OL Section EW",
+      "schemeCitation": "SEC Russian 2012 Ordinary Level marking scheme, pages 10, 11 — © State Examinations Commission.",
+      "schemePage": 10,
+      "before": {
+        "id": "ru-2012-ol-ew",
+        "subjectId": "russian",
+        "level": "ordinary",
+        "year": 2012,
+        "section": "EW",
+        "topicId": "russian-3-9",
+        "conceptId": "sentences-following-topics-russian-interview-questions",
+        "questionRef": "2012 OL Section EW",
+        "questionText": "Write 6-10 sentences on ONE of the following\ntopics IN RUSSIAN.\n\n1.  Write an interview (4-5 questions and answers)\n    with a Russian person living in Ireland.\n    Include:\n   •  how or why they came to Ireland\n   •  what they like the most about Ireland\n   •  what they dislike about living in Ireland\n   •  what plans they have for the future\n\n\n             OR\n\n2. You are away on a trip abroad and have\n    decided to write a blog. In your blog include:\n   •  where you are staying\n   •  what the weather is like\n   •  what you did today\n   •  who you are away with\n   •  what you are going to do tomorrow\n\n\n             OR\n\n 3.  Write a profile for your school year book.\n    Include:\n   •  personal information\n   •   interests and hobbies\n\n   •  your current studies or working life\n\n   •  plans for the future",
+        "totalMarks": 30,
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2012 Ordinary Russian — EW",
+          "pages": [
+            14
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        },
+        "notes": "Source reviewed against the original paper and marking scheme, pages 10, 11.",
+        "kind": "rubric",
+        "rubric": {
+          "system": "language-writing",
+          "taskRequirements": [
+            "Write 6-10 sentences on one of the following topics IN RUSSIAN.",
+            "No marks are awarded for additional information/content."
+          ],
+          "criteria": [
+            {
+              "id": "content",
+              "label": "Communication + content",
+              "maxMarks": 12,
+              "permittedMarks": [
+                0,
+                2,
+                4,
+                6,
+                8,
+                10,
+                12
+              ],
+              "guidance": [
+                "2 points for content details up to maximum of 12"
+              ]
+            },
+            {
+              "id": "expression",
+              "label": "Language + expression",
+              "maxMarks": 12,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12
+              ],
+              "guidance": [],
+              "bands": [
+                {
+                  "label": "12",
+                  "marks": [
+                    12
+                  ],
+                  "guidance": [
+                    "Almost flawless in terms of accuracy. Shows sophistication in the manipulation of the structures of the language."
+                  ]
+                },
+                {
+                  "label": "10-11",
+                  "marks": [
+                    10,
+                    11
+                  ],
+                  "guidance": [
+                    "A few errors, mostly of a minor nature. Successful manipulation of the language."
+                  ]
+                },
+                {
+                  "label": "7-9",
+                  "marks": [
+                    7,
+                    8,
+                    9
+                  ],
+                  "guidance": [
+                    "A number of major grammatical errors made, without impairing communication significantly. Satisfactory to good manipulation of the language."
+                  ]
+                },
+                {
+                  "label": "4-6",
+                  "marks": [
+                    4,
+                    5,
+                    6
+                  ],
+                  "guidance": [
+                    "Communication often impaired by basic error e.g. agreements, verb forms. Limited ability to manipulate language; mainly simple 'translated' language, which impedes communication."
+                  ]
+                },
+                {
+                  "label": "1-3",
+                  "marks": [
+                    1,
+                    2,
+                    3
+                  ],
+                  "guidance": [
+                    "Accuracy only in the simplest forms. A high incidence of basic error. Very little ability to manipulate language."
+                  ]
+                },
+                {
+                  "label": "0",
+                  "marks": [
+                    0
+                  ],
+                  "guidance": [
+                    "Knowledge and range so limited that no mark can be awarded"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "coherence",
+              "label": "Textual coherence",
+              "maxMarks": 6,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "guidance": [],
+              "bands": [
+                {
+                  "label": "6",
+                  "marks": [
+                    6
+                  ],
+                  "guidance": [
+                    "Excellent organisation. A high degree of coherence throughout."
+                  ]
+                },
+                {
+                  "label": "4-5",
+                  "marks": [
+                    4,
+                    5
+                  ],
+                  "guidance": [
+                    "Material generally developed within a carefully planned framework. Generally well constructed but lacking coherence in places."
+                  ]
+                },
+                {
+                  "label": "2-3",
+                  "marks": [
+                    2,
+                    3
+                  ],
+                  "guidance": [
+                    "Satisfactory organisation of material. Development of ideas patchy and/or unambitious. Rambling and/or repetitive at times."
+                  ]
+                },
+                {
+                  "label": "1",
+                  "marks": [
+                    1
+                  ],
+                  "guidance": [
+                    "Limited ability to organise material and develop ideas. Structure lacks coherence."
+                  ]
+                },
+                {
+                  "label": "0",
+                  "marks": [
+                    0
+                  ],
+                  "guidance": [
+                    "So ill-organised and lacking coherence that no credit can be given."
+                  ]
+                }
+              ]
+            }
+          ],
+          "markingGuideNote": ""
+        },
+        "source": "sec",
+        "paperFileid": "LC099GLP000EV",
+        "specVersion": "lc-russian-syllabus",
+        "schemeCitation": "SEC Russian 2012 Ordinary Level marking scheme, pages 10, 11 — © State Examinations Commission.",
+        "schemeRegion": {
+          "schemeFileid": "LC099GLP000EV.pdf",
+          "p": 10,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "qa": {
+          "gates": [
+            "original-pdf-review",
+            "printed-task-census",
+            "source-defined-tariff"
+          ],
+          "humanReviewedBy": "Codex source review; browser QA pending",
+          "humanReviewedAt": "2026-11-06"
+        }
+      },
+      "after": {
+        "id": "ru-2012-ol-ew",
+        "subjectId": "russian",
+        "level": "ordinary",
+        "year": 2012,
+        "section": "EW",
+        "topicId": "russian-3-9",
+        "conceptId": "sentences-following-topics-russian-interview-questions",
+        "questionRef": "2012 OL Section EW",
+        "questionText": "Write 6-10 sentences on ONE of the following\ntopics IN RUSSIAN.\n\n1.  Write an interview (4-5 questions and answers)\n    with a Russian person living in Ireland.\n    Include:\n   •  how or why they came to Ireland\n   •  what they like the most about Ireland\n   •  what they dislike about living in Ireland\n   •  what plans they have for the future\n\n\n             OR\n\n2. You are away on a trip abroad and have\n    decided to write a blog. In your blog include:\n   •  where you are staying\n   •  what the weather is like\n   •  what you did today\n   •  who you are away with\n   •  what you are going to do tomorrow\n\n\n             OR\n\n 3.  Write a profile for your school year book.\n    Include:\n   •  personal information\n   •   interests and hobbies\n\n   •  your current studies or working life\n\n   •  plans for the future",
+        "totalMarks": 30,
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2012 Ordinary Russian — EW",
+          "pages": [
+            14
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        },
+        "notes": "Source reviewed against the original paper and marking scheme, pages 10, 11.",
+        "kind": "rubric",
+        "rubric": {
+          "system": "language-writing",
+          "taskRequirements": [
+            "Write 6-10 sentences on one of the following topics IN RUSSIAN.",
+            "No marks are awarded for additional information/content."
+          ],
+          "criteria": [
+            {
+              "id": "content",
+              "label": "Communication + content",
+              "maxMarks": 12,
+              "permittedMarks": [
+                0,
+                2,
+                4,
+                6,
+                8,
+                10,
+                12
+              ],
+              "guidance": [
+                "2 points for content details up to maximum of 12"
+              ]
+            },
+            {
+              "id": "expression",
+              "label": "Language + expression",
+              "maxMarks": 12,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12
+              ],
+              "guidance": [],
+              "bands": [
+                {
+                  "label": "12",
+                  "marks": [
+                    12
+                  ],
+                  "guidance": [
+                    "Almost flawless in terms of accuracy. Shows sophistication in the manipulation of the structures of the language."
+                  ]
+                },
+                {
+                  "label": "10-11",
+                  "marks": [
+                    10,
+                    11
+                  ],
+                  "guidance": [
+                    "A few errors, mostly of a minor nature. Successful manipulation of the language."
+                  ]
+                },
+                {
+                  "label": "7-9",
+                  "marks": [
+                    7,
+                    8,
+                    9
+                  ],
+                  "guidance": [
+                    "A number of major grammatical errors made, without impairing communication significantly. Satisfactory to good manipulation of the language."
+                  ]
+                },
+                {
+                  "label": "4-6",
+                  "marks": [
+                    4,
+                    5,
+                    6
+                  ],
+                  "guidance": [
+                    "Communication often impaired by basic error e.g. agreements, verb forms. Limited ability to manipulate language; mainly simple 'translated' language, which impedes communication."
+                  ]
+                },
+                {
+                  "label": "1-3",
+                  "marks": [
+                    1,
+                    2,
+                    3
+                  ],
+                  "guidance": [
+                    "Accuracy only in the simplest forms. A high incidence of basic error. Very little ability to manipulate language."
+                  ]
+                },
+                {
+                  "label": "0",
+                  "marks": [
+                    0
+                  ],
+                  "guidance": [
+                    "Knowledge and range so limited that no mark can be awarded"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "coherence",
+              "label": "Textual coherence",
+              "maxMarks": 6,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "guidance": [],
+              "bands": [
+                {
+                  "label": "6",
+                  "marks": [
+                    6
+                  ],
+                  "guidance": [
+                    "Excellent organisation. A high degree of coherence throughout."
+                  ]
+                },
+                {
+                  "label": "4-5",
+                  "marks": [
+                    4,
+                    5
+                  ],
+                  "guidance": [
+                    "Material generally developed within a carefully planned framework. Generally well constructed but lacking coherence in places."
+                  ]
+                },
+                {
+                  "label": "2-3",
+                  "marks": [
+                    2,
+                    3
+                  ],
+                  "guidance": [
+                    "Satisfactory organisation of material. Development of ideas patchy and/or unambitious. Rambling and/or repetitive at times."
+                  ]
+                },
+                {
+                  "label": "1",
+                  "marks": [
+                    1
+                  ],
+                  "guidance": [
+                    "Limited ability to organise material and develop ideas. Structure lacks coherence."
+                  ]
+                },
+                {
+                  "label": "0",
+                  "marks": [
+                    0
+                  ],
+                  "guidance": [
+                    "So ill-organised and lacking coherence that no credit can be given."
+                  ]
+                }
+              ]
+            }
+          ],
+          "markingGuideNote": "The scheme prints no answer for this part."
+        },
+        "source": "sec",
+        "paperFileid": "LC099GLP000EV",
+        "specVersion": "lc-russian-syllabus",
+        "schemeCitation": "SEC Russian 2012 Ordinary Level marking scheme, pages 10, 11 — © State Examinations Commission.",
+        "schemeRegion": {
+          "schemeFileid": "LC099GLP000EV.pdf",
+          "p": 10,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "qa": {
+          "gates": [
+            "original-pdf-review",
+            "printed-task-census",
+            "source-defined-tariff"
+          ],
+          "humanReviewedBy": "Codex source review; browser QA pending",
+          "humanReviewedAt": "2026-11-06"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "base": "06cfb262ba673976f174f4b5a631eace101ca4bd",
+  "subjects": 55,
+  "decks": 95,
+  "total": 81445,
+  "changedFullHashes": 8,
+  "unchangedFullHashes": 81437,
+  "changedIds": [
+    "lcvp-2020-cl-c5d",
+    "lcvp-2026-cl-c2c",
+    "lcvp-2010-cl-c6b",
+    "lcvp-2012-cl-c4b-2",
+    "lcvp-2023-cl-deferred-b2ii",
+    "lcvp-2023-cl-deferred-b2ii-2",
+    "lcvp-2023-cl-deferred-b3ii",
+    "lcvp-2026-cl-c2c-2"
+  ],
+  "routes": "all fields exact, all card metadata except full hash exact"
+}

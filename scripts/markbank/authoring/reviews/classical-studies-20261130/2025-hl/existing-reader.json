@@ -1,0 +1,446 @@
+[
+ {
+  "key": [
+   null,
+   1,
+   "a",
+   "i"
+  ],
+  "marks": null,
+  "text": "Laocoön believed that the Trojan horse was a bad omen.",
+  "stem": "Image A is a sculpture of Laocoön and his sons from Virgil’s Aeneid. Put a tick in the appropriate box to indicate whether each statement is True or False. True False",
+  "page": 3
+ },
+ {
+  "key": [
+   null,
+   1,
+   "a",
+   "ii"
+  ],
+  "marks": null,
+  "text": "Laocoön was a priest of Apollo.",
+  "stem": "Image A is a sculpture of Laocoön and his sons from Virgil’s Aeneid. Put a tick in the appropriate box to indicate whether each statement is True or False. True False",
+  "page": 3
+ },
+ {
+  "key": [
+   null,
+   1,
+   "a",
+   "iii"
+  ],
+  "marks": null,
+  "text": "Jupiter sent snakes to punish Laocoön.",
+  "stem": "Image A is a sculpture of Laocoön and his sons from Virgil’s Aeneid. Put a tick in the appropriate box to indicate whether each statement is True or False. True False",
+  "page": 3
+ },
+ {
+  "key": [
+   null,
+   1,
+   "b",
+   null
+  ],
+  "marks": null,
+  "text": "Do you feel sympathy for Laocoön? Support your answer with evidence from Virgil’s Aeneid and Image A.",
+  "stem": "Image A is a sculpture of Laocoön and his sons from Virgil’s Aeneid.",
+  "page": 3
+ },
+ {
+  "key": [
+   null,
+   1,
+   "c",
+   null
+  ],
+  "marks": null,
+  "text": "Give an account of an example of divine intervention in Homer’s Odyssey.",
+  "stem": "Image A is a sculpture of Laocoön and his sons from Virgil’s Aeneid.",
+  "page": 3
+ },
+ {
+  "key": [
+   null,
+   2,
+   "a",
+   null
+  ],
+  "marks": null,
+  "text": "Give the name of the storytelling technique which is visually represented in Image B.",
+  "stem": "Image B shows a visual representation of the structure of Books 10-12 in Homer’s Odyssey.",
+  "page": 4
+ },
+ {
+  "key": [
+   null,
+   2,
+   "b",
+   null
+  ],
+  "marks": null,
+  "text": "Below are other storytelling techniques used in epic poetry. Complete the table below by writing the number beside each technique in the box next to its definition. 1. epithet 2. simile 3. ecphrasis 4. in medias res Definition Number The comparison of one thing with another thing of a different kind When the story starts in the middle of the narrative A characterising word or phrase A detailed description of a work of visual art",
+  "stem": "Image B shows a visual representation of the structure of Books 10-12 in Homer’s Odyssey.",
+  "page": 4
+ },
+ {
+  "key": [
+   null,
+   2,
+   "c",
+   null
+  ],
+  "marks": null,
+  "text": "Explain how one of the above techniques contributes to the storytelling in Homer’s Odyssey or Virgil’s Aeneid. Support your answer with at least one example from the text.",
+  "stem": "Image B shows a visual representation of the structure of Books 10-12 in Homer’s Odyssey.",
+  "page": 4
+ },
+ {
+  "key": [
+   null,
+   3,
+   "a",
+   null
+  ],
+  "marks": null,
+  "text": "Who is the speaker of this passage and who is being addressed? Speaker: Addressee:",
+  "stem": "Read the passage below, which is taken from Book 1 of Virgil’s Aeneid. Since this trouble gnaws at my heart, I’ll speak and unroll the secret scroll of destiny – this son of yours will wage a mighty war in Italy, destroy proud peoples, and establish laws and city walls for his warriors…. But the boy Ascanius, surnamed Iulus – he was Ilus while the Ilian kingdom was a reality – will rule complete for thirty great circles of the turning months, and transfer his throne from its site at Lavinium, mighty in power, and will build the walls of Alba Longa… From this glorious source a Trojan Caesar will be born, who will bound the empire with Ocean…",
+  "page": 5
+ },
+ {
+  "key": [
+   null,
+   3,
+   "b",
+   null
+  ],
+  "marks": null,
+  "text": "Why is Augustan propaganda important for understanding Virgil’s Aeneid?",
+  "stem": "Read the passage below, which is taken from Book 1 of Virgil’s Aeneid. Since this trouble gnaws at my heart, I’ll speak and unroll the secret scroll of destiny – this son of yours will wage a mighty war in Italy, destroy proud peoples, and establish laws and city walls for his warriors…. But the boy Ascanius, surnamed Iulus – he was Ilus while the Ilian kingdom was a reality – will rule complete for thirty great circles of the turning months, and transfer his throne from its site at Lavinium, mighty in power, and will build the walls of Alba Longa… From this glorious source a Trojan Caesar will be born, who will bound the empire with Ocean…",
+  "page": 5
+ },
+ {
+  "key": [
+   null,
+   3,
+   "c",
+   null
+  ],
+  "marks": null,
+  "text": "Give one other example of where Virgil uses propaganda in the Aeneid. Explain the significance of this propaganda to Augustan policy.",
+  "stem": "Read the passage below, which is taken from Book 1 of Virgil’s Aeneid. Since this trouble gnaws at my heart, I’ll speak and unroll the secret scroll of destiny – this son of yours will wage a mighty war in Italy, destroy proud peoples, and establish laws and city walls for his warriors…. But the boy Ascanius, surnamed Iulus – he was Ilus while the Ilian kingdom was a reality – will rule complete for thirty great circles of the turning months, and transfer his throne from its site at Lavinium, mighty in power, and will build the walls of Alba Longa… From this glorious source a Trojan Caesar will be born, who will bound the empire with Ocean…",
+  "page": 5
+ },
+ {
+  "key": [
+   null,
+   4,
+   "a",
+   null
+  ],
+  "marks": null,
+  "text": "What do you consider to be the most important phrase or sentence that foreshadows the plot development in your chosen extract? Explain your answer with analysis of the play.",
+  "stem": "Extract A is a from Euripides’ Medea and Extract B is from Sophocles’ Philoctetes. Tick the box next to the extract from the play which you have chosen: Extract A or Extract B. Extract A: Euripides’ Medea Extract B: Sophocles’ Philoctetes Do you think that I would ever have fawned so much on this man, Except to gain my purposes, carry out my schemes? Not one touch, not one word: yet he – oh, what a fool! By banishing me at once he could have thwarted me Utterly; instead he allows me to remain one day. “I know, my boy, it isn’t part of your nature To tell untruths or resort to double-dealing. But victory’s a prize worth gaining. Bring yourself to do it. We’ll prove our honesty later on. Now, for a few hours, put yourself in my hands and forgo your scruples. Then, for the rest of time, be called the most god-fearing man in the world!”",
+  "page": 6
+ },
+ {
+  "key": [
+   null,
+   4,
+   "b",
+   null
+  ],
+  "marks": null,
+  "text": "Briefly explain how your chosen extract gives insight into the character of the speaker.",
+  "stem": "Extract A is a from Euripides’ Medea and Extract B is from Sophocles’ Philoctetes. Tick the box next to the extract from the play which you have chosen: Extract A or Extract B. Extract A: Euripides’ Medea Extract B: Sophocles’ Philoctetes Do you think that I would ever have fawned so much on this man, Except to gain my purposes, carry out my schemes? Not one touch, not one word: yet he – oh, what a fool! By banishing me at once he could have thwarted me Utterly; instead he allows me to remain one day. “I know, my boy, it isn’t part of your nature To tell untruths or resort to double-dealing. But victory’s a prize worth gaining. Bring yourself to do it. We’ll prove our honesty later on. Now, for a few hours, put yourself in my hands and forgo your scruples. Then, for the rest of time, be called the most god-fearing man in the world!”",
+  "page": 6
+ },
+ {
+  "key": [
+   null,
+   5,
+   "a",
+   null
+  ],
+  "marks": null,
+  "text": "In your opinion, why would a person participate in these dangerous forms of entertainment?",
+  "stem": "Image C and Image D show different types of Roman entertainment.",
+  "page": 7
+ },
+ {
+  "key": [
+   null,
+   5,
+   "b",
+   null
+  ],
+  "marks": null,
+  "text": "Describe the audience experience at the Colosseum and the Circus Maximus.",
+  "stem": "Image C and Image D show different types of Roman entertainment.",
+  "page": 7
+ },
+ {
+  "key": [
+   null,
+   6,
+   "a",
+   null
+  ],
+  "marks": null,
+  "text": "Discuss the political importance of Roman entertainment, using evidence from this extract and your study of Roman spectacle.",
+  "stem": "The extract below is about a Roman politician. He was unsparing in his spending, and was thought to be purchasing a short-lived fame at a great price, though in reality he was buying things of the highest value at a small price. … During his aedileship, he furnished three hundred and twenty pairs of gladiators, and by lavish provision for theatrical performances, processions, and public banquets, he washed away all memory of the ambitious efforts of his predecessors in the office. By these means he put the people in such a humour that every man was seeking out new offices and new honours to give him.",
+  "page": 8
+ },
+ {
+  "key": [
+   null,
+   6,
+   "b",
+   null
+  ],
+  "marks": null,
+  "text": "Do you think that modern forms of public entertainment have political importance? Give a reason for your answer.",
+  "stem": "The extract below is about a Roman politician. He was unsparing in his spending, and was thought to be purchasing a short-lived fame at a great price, though in reality he was buying things of the highest value at a small price. … During his aedileship, he furnished three hundred and twenty pairs of gladiators, and by lavish provision for theatrical performances, processions, and public banquets, he washed away all memory of the ambitious efforts of his predecessors in the office. By these means he put the people in such a humour that every man was seeking out new offices and new honours to give him.",
+  "page": 8
+ },
+ {
+  "key": [
+   null,
+   7,
+   "a",
+   null
+  ],
+  "marks": null,
+  "text": "Explain three strategies that Alexander the Great used to expand his empire. In your answer refer to political and military strategy.",
+  "stem": "Image E shows the expansion of Alexander the Great’s empire. Image F shows the expansion of Roman territory by Julius Caesar.",
+  "page": 9
+ },
+ {
+  "key": [
+   null,
+   7,
+   "b",
+   null
+  ],
+  "marks": null,
+  "text": "Explain three strategies that Julius Caesar used to expand his power in Rome. In your answer refer to political and military strategy. 1. 2. 3.",
+  "stem": "Image E shows the expansion of Alexander the Great’s empire. Image F shows the expansion of Roman territory by Julius Caesar.",
+  "page": 9
+ },
+ {
+  "key": [
+   null,
+   8,
+   "a",
+   null
+  ],
+  "marks": null,
+  "text": "What two characteristics does your chosen extract reveal about the character of Alexander or Caesar? Support your answer with analysis of your chosen extract.",
+  "stem": "Choose Extract A or Extract B and answer the questions that follow. Tick the box to indicate the extract you have chosen. Extract A: Arrian, Alexander the Great Over and above this there was a legend about the wagon, that anyone who untied the knot of the yoke [the Gordian knot] would rule Asia. The knot was of cornel bark, and you could not see where it began or ended. Alexander was unable to find how to untie the knot but unwilling to leave it tied, in case this caused a disturbance among the masses; some say that he struck it with his sword, cut the knot, and said it was now untied—but Aristobulus says that he took out the pole-pin, a bolt driven right through the pole, holding the knot together, and so removed the yoke from the pole. I cannot say with confidence what Alexander actually did about this knot, but he and his companions certainly left the wagon with the impression that the oracle about the undoing of the knot had been fulfilled, and in fact that night there was thunder and lightning, a further sign from heaven; so Alexander in thanksgiving offered sacrifice next day to whatever gods had shown the signs and the way to undo the knot. Extract B: Plutarch, Julius Caesar On his voyage back, Caesar was captured by pirates. To begin with, then, when the pirates demanded twenty talents for his ransom, he laughed at them for not knowing who their captive was, and of his own accord agreed to give them fifty. After he had sent various followers to various cities to procure the money and was left with one friend and two attendants among the Cilicians, most murderous of men, he held them in such disdain that whenever he lay down to sleep he would order them to stop talking… He wrote poems and sundry speeches which he read aloud to them, and those who did not admire these he would call to their faces illiterate, and often laughingly threatened to hang them all. The pirates were delighted at this, and attributed his boldness of speech to a certain simplicity and boyish mirth. But after his ransom had come from Miletus and he had paid it and was set free, he immediately manned vessels and put to sea from the harbour of Miletus against the robbers. He caught them, too, still lying at anchor off the island, and got most of them into his power.",
+  "page": 10
+ },
+ {
+  "key": [
+   null,
+   8,
+   "b",
+   null
+  ],
+  "marks": null,
+  "text": "Explain whether you consider ancient authors to be reliable sources on Alexander or Caesar. Refer to the language of your chosen extract and your study of other texts.",
+  "stem": "Choose Extract A or Extract B and answer the questions that follow. Tick the box to indicate the extract you have chosen. Extract A: Arrian, Alexander the Great Over and above this there was a legend about the wagon, that anyone who untied the knot of the yoke [the Gordian knot] would rule Asia. The knot was of cornel bark, and you could not see where it began or ended. Alexander was unable to find how to untie the knot but unwilling to leave it tied, in case this caused a disturbance among the masses; some say that he struck it with his sword, cut the knot, and said it was now untied—but Aristobulus says that he took out the pole-pin, a bolt driven right through the pole, holding the knot together, and so removed the yoke from the pole. I cannot say with confidence what Alexander actually did about this knot, but he and his companions certainly left the wagon with the impression that the oracle about the undoing of the knot had been fulfilled, and in fact that night there was thunder and lightning, a further sign from heaven; so Alexander in thanksgiving offered sacrifice next day to whatever gods had shown the signs and the way to undo the knot. Extract B: Plutarch, Julius Caesar On his voyage back, Caesar was captured by pirates. To begin with, then, when the pirates demanded twenty talents for his ransom, he laughed at them for not knowing who their captive was, and of his own accord agreed to give them fifty. After he had sent various followers to various cities to procure the money and was left with one friend and two attendants among the Cilicians, most murderous of men, he held them in such disdain that whenever he lay down to sleep he would order them to stop talking… He wrote poems and sundry speeches which he read aloud to them, and those who did not admire these he would call to their faces illiterate, and often laughingly threatened to hang them all. The pirates were delighted at this, and attributed his boldness of speech to a certain simplicity and boyish mirth. But after his ransom had come from Miletus and he had paid it and was set free, he immediately manned vessels and put to sea from the harbour of Miletus against the robbers. He caught them, too, still lying at anchor off the island, and got most of them into his power.",
+  "page": 10
+ },
+ {
+  "key": [
+   null,
+   9,
+   "a",
+   null
+  ],
+  "marks": null,
+  "text": "Name four things that the ancient Greeks left as gifts on or in graves. 1. 2. 3. 4.",
+  "stem": "Image G shows an ancient Greek vase painting of a young woman leaving gifts at a gravestone.",
+  "page": 12
+ },
+ {
+  "key": [
+   null,
+   9,
+   "b",
+   null
+  ],
+  "marks": null,
+  "text": "Imagine that you are the young woman in Image G. Explain why you think that it is important to bring gifts to the ancient Greek person’s tomb.",
+  "stem": "Image G shows an ancient Greek vase painting of a young woman leaving gifts at a gravestone.",
+  "page": 12
+ },
+ {
+  "key": [
+   null,
+   9,
+   "c",
+   null
+  ],
+  "marks": null,
+  "text": "Why do you think that women had specific roles in ancient Greek or Roman funeral practices? Explain your answer.",
+  "stem": "Image G shows an ancient Greek vase painting of a young woman leaving gifts at a gravestone.",
+  "page": 12
+ },
+ {
+  "key": [
+   null,
+   10,
+   "a",
+   null
+  ],
+  "marks": null,
+  "text": "What type of building is shown in Image H?",
+  "stem": "Image H is a digital reconstruction of a building in ancient Greece.",
+  "page": 13
+ },
+ {
+  "key": [
+   null,
+   10,
+   "b",
+   null
+  ],
+  "marks": null,
+  "text": "Describe four different architectural elements of the building shown in Image H. You may support your answer with a labelled diagram or drawing using the space on the next page. Name of architectural element 1: Description: Name of architectural element 2: Description: Name of architectural element 3: Description: Name of architectural element 4: Description:",
+  "stem": "Image H is a digital reconstruction of a building in ancient Greece.",
+  "page": 13
+ },
+ {
+  "key": [
+   null,
+   11,
+   "a",
+   "i"
+  ],
+  "marks": 40,
+  "text": "In this poem, how does Horace show the relationship between human decision and divine will? Support your answer with analysis of at least two phrases or sentences.",
+  "stem": "Read this extract from Odes 3.29 by Horace and answer the questions which follow. God foresees all future time and hides What is to come in mist and darkness. He smiles if mortals fret too much. Make sure you deal calmly With what is here. Everything else Flows by like a river, now gliding peacefully In mid-channel down to the Tuscan sea… A man will be happy and in control Of his life if he can say at each day’s end, ‘I have lived’. Tomorrow Father Jupiter Can fill the sky with dark cloud Or cloudless sunlight, but he will not Annul what is behind us, nor Will he remake or cancel What the flying hour has brought.",
+  "page": 16
+ },
+ {
+  "key": [
+   null,
+   11,
+   "a",
+   "ii"
+  ],
+  "marks": 40,
+  "text": "Do you agree with the message of this poem? Explain your answer.",
+  "stem": "Read this extract from Odes 3.29 by Horace and answer the questions which follow. God foresees all future time and hides What is to come in mist and darkness. He smiles if mortals fret too much. Make sure you deal calmly With what is here. Everything else Flows by like a river, now gliding peacefully In mid-channel down to the Tuscan sea… A man will be happy and in control Of his life if he can say at each day’s end, ‘I have lived’. Tomorrow Father Jupiter Can fill the sky with dark cloud Or cloudless sunlight, but he will not Annul what is behind us, nor Will he remake or cancel What the flying hour has brought.",
+  "page": 16
+ },
+ {
+  "key": [
+   null,
+   11,
+   "b",
+   "i"
+  ],
+  "marks": 80,
+  "text": "How does Plato’s Crito explore the concept of ‘living well’ when faced with the inevitability of death? Support your answer with examples from the text.",
+  "stem": "Read this extract from Odes 3.29 by Horace and answer the questions which follow. God foresees all future time and hides What is to come in mist and darkness. He smiles if mortals fret too much. Make sure you deal calmly With what is here. Everything else Flows by like a river, now gliding peacefully In mid-channel down to the Tuscan sea… A man will be happy and in control Of his life if he can say at each day’s end, ‘I have lived’. Tomorrow Father Jupiter Can fill the sky with dark cloud Or cloudless sunlight, but he will not Annul what is behind us, nor Will he remake or cancel What the flying hour has brought.",
+  "page": 16
+ },
+ {
+  "key": [
+   null,
+   11,
+   "b",
+   "ii"
+  ],
+  "marks": 80,
+  "text": "Do you think that Socrates’ views on ‘living well’ are relevant today? Explain your answer using examples from Plato’s Crito.",
+  "stem": "Read this extract from Odes 3.29 by Horace and answer the questions which follow. God foresees all future time and hides What is to come in mist and darkness. He smiles if mortals fret too much. Make sure you deal calmly With what is here. Everything else Flows by like a river, now gliding peacefully In mid-channel down to the Tuscan sea… A man will be happy and in control Of his life if he can say at each day’s end, ‘I have lived’. Tomorrow Father Jupiter Can fill the sky with dark cloud Or cloudless sunlight, but he will not Annul what is behind us, nor Will he remake or cancel What the flying hour has brought.",
+  "page": 16
+ },
+ {
+  "key": [
+   null,
+   11,
+   "b",
+   "iii"
+  ],
+  "marks": 80,
+  "text": "Compare Socrates’ concept of justice in Plato’s Crito with the portrayal of justice in any other text you have studied on your course.",
+  "stem": "Read this extract from Odes 3.29 by Horace and answer the questions which follow. God foresees all future time and hides What is to come in mist and darkness. He smiles if mortals fret too much. Make sure you deal calmly With what is here. Everything else Flows by like a river, now gliding peacefully In mid-channel down to the Tuscan sea… A man will be happy and in control Of his life if he can say at each day’s end, ‘I have lived’. Tomorrow Father Jupiter Can fill the sky with dark cloud Or cloudless sunlight, but he will not Annul what is behind us, nor Will he remake or cancel What the flying hour has brought.",
+  "page": 16
+ },
+ {
+  "key": [
+   null,
+   12,
+   "a",
+   null
+  ],
+  "marks": null,
+  "text": "Explain the concept of what it means to be ‘civilised’ and ‘barbarian’ in the Greco-Roman world.",
+  "stem": "",
+  "page": 23
+ },
+ {
+  "key": [
+   null,
+   12,
+   "b",
+   null
+  ],
+  "marks": null,
+  "text": "Discuss this concept in regard to at least one text you have studied. You may use material from any of the four strands on your course.",
+  "stem": "",
+  "page": 23
+ },
+ {
+  "key": [
+   null,
+   13,
+   null,
+   null
+  ],
+  "marks": null,
+  "text": "Assess the civic, political, social, and religious importance of at least one temple on your course.",
+  "stem": "",
+  "page": 23
+ },
+ {
+  "key": [
+   null,
+   14,
+   null,
+   null
+  ],
+  "marks": null,
+  "text": "In your opinion, does Odysseus place his own interests or his men’s interests first in Homer’s Odyssey? Justify your answer with evidence from the Odyssey.",
+  "stem": "",
+  "page": 23
+ },
+ {
+  "key": [
+   null,
+   15,
+   null,
+   null
+  ],
+  "marks": null,
+  "text": "Evaluate the strategy, tactics and outcome of at least one major military engagement by either Alexander the Great or Julius Caesar.",
+  "stem": "",
+  "page": 23
+ },
+ {
+  "key": [
+   null,
+   16,
+   null,
+   null
+  ],
+  "marks": null,
+  "text": "“Tragedy is a performance of an action that is serious, complete, and of a certain magnitude. Through pity and fear Tragedy effects the proper catharsis of emotions.” (Aristotle) Discuss this quote with reference to your study of ancient Greek Tragedy. Support your answer with analysis of the text and/or performance of Euripides’ Medea or Sophocles’ Philoctetes. Additional Answer Space: Additional Answer Space: Additional Answer Space: Acknowledgements: Texts Page 5: Virgil. The Aeneid. Trans. David West. London: Penguin Books, 2003. Page 6: Euripides. Medea. Trans. Philip Vellacott. London: Penguin Books, 1963. Sophocles. Philoctetes. Trans. David Raeburn. London: Penguin Books, 2008. Page 8: Plutarch. Lives, Caesar. Trans. Bernadotte Perrin. Loeb 1969. Page 10: Extract A: Arrian, Anabasis 2.3. Trans. P. A. Brunt. Loeb 1976. Extract B: Plutarch. Lives, Caesar 2-3. Trans. Bernadotte Perrin. Loeb 1969. Page 16: Horace, The Complete Odes and Epodes. Trans. David West. Oxford 1997. (adapted) Page 23: Aristotle. Poetics. adapted from https://www.britannica.com/art/tragedy-literature/Theory-of- tragedy Copyright notice This examination paper may contain text or images for which the State Examinations Commission is not the copyright owner, and which may have been adapted, for the purpose of assessment, without the authors’ prior consent. This examination paper has been prepared in accordance with Section 53(5) of the Copyright and Related Rights Act, 2000. Any subsequent use for a purpose other than the intended purpose is not authorised. The Commission does not accept liability for any infringement of third-party rights arising from unauthorised distribution or use of this examination paper. Leaving Certificate – Higher Level Classical Studies Monday 23 June Afternoon 2:00 - 4:30",
+  "stem": "",
+  "page": 23
+ }
+]

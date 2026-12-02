@@ -1,0 +1,109 @@
+{
+  "at": "2026-11-30T18:51:28.197348+00:00",
+  "previousHead": "5314e2e93a9317dd46b089db72ec91b1a8aefbe6",
+  "earlierLedgersUnchanged": [
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2014-hl/reading.json",
+      "sha256": "e875ec41c3f18e8a6f8b37e5f9f43020eddad87ebfcd8e71f576232fa108ea5f"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2015-hl/reading.json",
+      "sha256": "548d19f11d6531dfd9b8b5176c0290d8789980a8f13ff20f439ef61fd5865908"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2015-ol/reading.json",
+      "sha256": "6c53e9bfdd7ae81f52da3c9eca80beda4afd22967c9ea14d689ddf95a75d0e3b"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2016-hl/reading.json",
+      "sha256": "3a40bb4e268b8ea9ad0ea1259683192ba6d1d9318ea7c0fa885254cc22d114bd"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2016-ol/reading.json",
+      "sha256": "34c73e39fb9edeed34694c0ca0380b655204b9857a69a989ea4a6567907f4d19"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2017-hl/reading.json",
+      "sha256": "a85e1d7ba494f10c438214d13d3bd06ea2f21383aa7a7e469e72db7df8bcbc8a"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2017-ol/reading.json",
+      "sha256": "5bd6fb939a240ed062cb6e98785281523700850c210dec25073c9a7357a72c23"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2018-hl/reading.json",
+      "sha256": "bfdaa2c51ffe3843eb4e0dc7411c27bc77349c1634117e4dfe47cea82457af04"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2018-ol/reading.json",
+      "sha256": "251854943ab0c880a7401c030050bbcf1885772a16a2f36c5679de9dee9911c9"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2019-hl/reading.json",
+      "sha256": "4a2b71a6623a7db167dc9de7d7930587cb43a168080a6d07d165c221baba1f24"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2019-ol/reading.json",
+      "sha256": "e5b310325b4b1c93cbdef89863377f34b2b1d6d1e93aacefe046ea8243d8f509"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2020-hl/reading.json",
+      "sha256": "311c4c3df9bf2e886a3224952bf1c14bc61e005d3694fc61039b18e99a1925d8"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2021-hl/reading.json",
+      "sha256": "029cbe2ef3959359de84be113408c9ba60ffdfe7696246f93dab6a599060c079"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2021-ol/reading.json",
+      "sha256": "72175a5294b4c7685449352ac35649a0ef8de735b09d8b7d0c6338f70b140192"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2022-hl/reading.json",
+      "sha256": "9ef05a532f2a63b6497978fa7d959f2b97a666b91152588873be422f6a6d37ba"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2022-ol/reading.json",
+      "sha256": "52928b80b9a92112c98e0cf186a46cf7c493ce1008eced25b48c6f0145259ccc"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2023-hl/reading.json",
+      "sha256": "5619881f3dd740a3e86127ca185c27ffcc350ab398361ca62ab856378c42733e"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2023-ol/reading.json",
+      "sha256": "fe8bfc3d8f6c1e5edaf554ae719844586d60afec3d56b34452d9a828b8b4fd08"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2024-hl/reading.json",
+      "sha256": "ce4efc5046df6d1212bdf4b0c445274072f8fd203c75d0ecdce502f0dd1ee1ed"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2024-ol/reading.json",
+      "sha256": "4b9015a97b3207b243a31abdebd6688dc7e7d3fb08ac10db375774c006620687"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2025-hl/reading.json",
+      "sha256": "8568daa0451a7066ea817d25fc4f413ee052c4ad2689f75ba9556e6d1f8f815f"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2025-ol/reading.json",
+      "sha256": "5991ccb093413fad0b8d9229f67b4a46541b183049bc903d8b29429efaa30a99"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2026-hl/reading.json",
+      "sha256": "fea53b75eb82adc804ecceb342bb8932e7c345263438299871688968932ea0e8"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2026-ol/reading.json",
+      "sha256": "876a64417fc24327c04ad568e67027a2167813be760b0accb8f0bbc8ef47fa05"
+    }
+  ],
+  "applicationAndSharedReaderDiffOutsideReview": [],
+  "requiredCheckEvidence": {
+    "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/first-four-required-checks.log",
+    "sha256": "fc3ce3fea8bcc8da04666bafbdcd354559964e1cd2f80a6ede64c4b51baf3b01",
+    "checksPassed": 259,
+    "reusedBecause": "Application, shared readers and required check files remain byte-identical to the checked source-only baseline."
+  }
+}

@@ -1,3 +1,4 @@
+import { signalRenderedMediaReady } from './fixtures/mediaReady';
 import { cleanup, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import SessionScreen from '../components/MarkBank/SessionScreen';
@@ -9,32 +10,35 @@ function reveal(suffix:string, level='hl', year=2026) {
   const card=REVIEWED_CARDS.find(c=>c.id===`ru-${year}-${level}-${suffix}`);
   if(!card)throw new Error(suffix);
   render(<SessionScreen cards={[card]} subjectLabel="Russian" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} />);
+    signalRenderedMediaReady();
   fireEvent.click(screen.getByRole('button',{name:'Reveal the marking scheme'}));
 }
 
 describe('Russian source directions visible in the practice session',()=>{
-  it('shows all four 2011 summary prompts and preserves manual language discretion beside the literal rules',async()=>{
-    reveal('c2','hl',2011);
-    await waitFor(()=>expect(screen.getByRole('button',{name:'Set Section 1 content (manual assessment) to 10 marks'})).toBeVisible());
-    expect(screen.getAllByText(/How did the writer end up spending two years/)[0]).toBeVisible();
-    expect(screen.getAllByText(/What benefits has Anna derived/)[0]).toBeVisible();
+  it.each([
+    {n:1,prompt:/How did the writer end up spending two years/},
+    {n:2,prompt:/Anna describes how the British educational system differs/},
+    {n:3,prompt:/Apart from classroom learning, what activities/},
+    {n:4,prompt:/What benefits has Anna derived/},
+  ])('shows summary $n with its own prompt and manual language discretion beside the literal rules',async({n,prompt})=>{
+    reveal(n===1?'c2':`c2-${n}`,'hl',2011);
+    await waitFor(()=>expect(screen.getByRole('button',{name:`Set Section ${n} content (manual assessment) to 10 marks`})).toBeVisible());
+    expect(screen.getAllByText(prompt)[0]).toBeVisible();
     expect(screen.getAllByText(/award NO marks/)[0]).toBeVisible();
     expect(screen.getAllByText(/Russian-\s*language words/)[0]).toBeVisible();
     expect(screen.getByText(/no numerical or wholly\/mixed-language threshold/)).toBeVisible();
     expect(screen.queryByRole('checkbox',{name:'All answers answered in another language'})).not.toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button',{name:'Assess the complete four-section response'}));
-    fireEvent.click(screen.getByRole('button',{name:'Set Section 1 discretionary marks to 2 marks'}));
-    await waitFor(()=>expect(screen.getByText(/placement is 2 of 45 marks/)).toBeVisible());
-    for(const n of [1,2,3,4]){
-      fireEvent.click(screen.getByRole('button',{name:`Set Section ${n} content (manual assessment) to 10 marks`}));
-      if(n!==1)fireEvent.click(screen.getByRole('button',{name:`Set Section ${n} discretionary marks to 2 marks`}));
-    }
-    await waitFor(()=>expect(screen.getByText(/placement is 45 of 45 marks/)).toBeVisible());
+    expect(screen.getByText(/Four individual maxima add to 48/)).toHaveTextContent('while the paper prints 40');
+    fireEvent.click(screen.getByRole('button',{name:`Section ${n}`}));
+    fireEvent.click(screen.getByRole('button',{name:`Set Section ${n} discretionary marks to 2 marks`}));
+    await waitFor(()=>expect(screen.getByText(/placement is 2 of 12 marks/)).toBeVisible());
+    fireEvent.click(screen.getByRole('button',{name:`Set Section ${n} content (manual assessment) to 10 marks`}));
+    await waitFor(()=>expect(screen.getByText(/placement is 12 of 12 marks/)).toBeVisible());
     const incomplete=screen.getByRole('checkbox',{name:/If a candidate fails to answer all sections/});
     fireEvent.click(incomplete);
-    await waitFor(()=>expect(screen.getByText(/placement is 40 of 45 marks/)).toBeVisible());
+    await waitFor(()=>expect(screen.getByText(/placement is 10 of 12 marks/)).toBeVisible());
     fireEvent.click(incomplete);
-    await waitFor(()=>expect(screen.getByText(/placement is 45 of 45 marks/)).toBeVisible());
+    await waitFor(()=>expect(screen.getByText(/placement is 12 of 12 marks/)).toBeVisible());
   });
   it('shows the 2012 derived both-girls ceiling without automatically awarding five',async()=>{
     reveal('c1-1-ii','hl',2012);
@@ -209,6 +213,7 @@ describe('Russian source directions visible in the practice session',()=>{
     const card=REVIEWED_CARDS.find(c=>c.id==='ru-2016-ol-ir2-v');
     if(!card)throw new Error('Missing pool card');
     render(<SessionScreen cards={[card]} subjectLabel="Russian" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} />);
+    signalRenderedMediaReady();
     fireEvent.click(screen.getByRole('button',{name:'Big pool'}));
     fireEvent.click(screen.getByRole('button',{name:'Reveal the marking scheme'}));
     fireEvent.click(screen.getByRole('button',{name:'Award 2 marks for length: 50 m'}));
@@ -386,7 +391,9 @@ describe('Russian source directions visible in the practice session',()=>{
   it('shows the 2011 unresolved festival allocation and the complete accepted answer',async()=>{
     reveal('ir1-i','ol',2011);
     await waitFor(()=>expect(screen.getByText(/Source allocation conflict: the scheme gives 6 marks/)).toBeVisible());
-    expect(screen.getByText(/numeric self-scoring is unavailable/)).toHaveTextContent('No one-mark allocation or choose-three rule is inferred');
+    const guidance=screen.getByText(/Assess the complete response out of\s*6 using all six printed entries/);
+    expect(guidance).toHaveTextContent('No one-mark allocation or choose-three rule is inferred');
+    expect(screen.queryByText(/numeric self-scoring is unavailable/)).not.toBeInTheDocument();
     expect(screen.getByText("20.00o'clock")).toBeVisible();
     await waitFor(()=>expect(screen.getByText("18.00o'clock")).toBeVisible());
     await waitFor(()=>expect(screen.getByText('27th of August')).toBeVisible());
@@ -434,6 +441,7 @@ describe('Russian source directions visible in the practice session',()=>{
     const card=REVIEWED_CARDS.find(c=>c.id==='ru-2014-ol-mm');
     if(!card)throw new Error('Missing matching card');
     render(<SessionScreen cards={[card]} subjectLabel="Russian" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} />);
+    signalRenderedMediaReady();
     fireEvent.click(screen.getByRole('button',{name:'Profession then position'}));
     fireEvent.click(screen.getByRole('button',{name:'Reveal the marking scheme'}));
     await waitFor(()=>expect(screen.getAllByRole('button',{name:/4 marks$/})).toHaveLength(10));

@@ -1,0 +1,1961 @@
+[
+  {
+    "sourceAskId": "lcvp:2016:cl:main:A1",
+    "cardId": "lcvp-2016-cl-a1",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "medical-device-business",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 2,
+    "questionRef": "2016 CL Section A Q1",
+    "questionText": "What type of product does TechMedPro make?",
+    "questionTextSha256": "5c56e50bb030a079d4bb3147ca842d3d0d0c6f0ce805775a513095f5b807f291",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      3
+    ],
+    "schemePhysicalPages": [
+      4
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/0"
+      }
+    ],
+    "originalReadingNote": "TechMedPro product"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:A2",
+    "cardId": "lcvp-2016-cl-a2",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "senior-team-leader-role",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 2,
+    "questionRef": "2016 CL Section A Q2",
+    "questionText": "What is a Senior Team Leader in TechMedPro expected to do?",
+    "questionTextSha256": "2debe39c746a7542d4d346d2c3232baa183dc524b81b4da5d7915eae6c2f797e",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      3
+    ],
+    "schemePhysicalPages": [
+      4
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/1"
+      }
+    ],
+    "originalReadingNote": "Senior Team Leader expectations"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:A3",
+    "cardId": "lcvp-2016-cl-a3",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "competent-employee",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 2,
+    "questionRef": "2016 CL Section A Q3",
+    "questionText": "Why does Siobhán consider herself to be a competent employee?",
+    "questionTextSha256": "54253b943254e991e1952772e9b60eb517e2637259144bab941edc126fa3d5e5",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      3
+    ],
+    "schemePhysicalPages": [
+      4
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/2"
+      }
+    ],
+    "originalReadingNote": "Siobhan competence reasons"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:A4",
+    "cardId": "lcvp-2016-cl-a4",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "effective-leadership-style",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 4,
+    "questionRef": "2016 CL Section A Q4",
+    "questionText": "Explain why Siobhán believes her leadership style is effective.",
+    "questionTextSha256": "a525d42804de42b512bd80da0ca76f66e6ef81974adddb3d693b1b8fafe7d15e",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      4
+    ],
+    "schemePhysicalPages": [
+      4
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/3"
+      }
+    ],
+    "originalReadingNote": "Why her leadership works"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:A5",
+    "cardId": "lcvp-2016-cl-a5",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "intrinsic-motivation",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 4,
+    "questionRef": "2016 CL Section A Q5",
+    "questionText": "Why is motivation from within considered more beneficial to employees?",
+    "questionTextSha256": "48a15cb33b4dcbd41f3c98db54b8295d282341cd609f3504c9f98daca450ee2c",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      4,
+      5
+    ],
+    "schemePhysicalPages": [
+      4
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/4"
+      }
+    ],
+    "originalReadingNote": "Intrinsic motivation benefits"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:A6",
+    "cardId": "lcvp-2016-cl-a6",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "team-motivation",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 4,
+    "questionRef": "2016 CL Section A Q6",
+    "questionText": "Explain some of the ways Siobhán could motivate her team to perform better.",
+    "questionTextSha256": "8a8052c0072ca10b8cfbcc0333162bc7c3beb3dacbc8312e5a3a0c9304c33afc",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      5
+    ],
+    "schemePhysicalPages": [
+      4
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/5"
+      }
+    ],
+    "originalReadingNote": "Ways to motivate team"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:A7",
+    "cardId": "lcvp-2016-cl-a7",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "manager-leader-contrasts",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2016 CL Section A Q7",
+    "questionText": "Outline the differences between a manager and a leader.",
+    "questionTextSha256": "78e3c0c6950aaa233b1b41990248f7539da0f29a4e547d916118484425286091",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      6
+    ],
+    "schemePhysicalPages": [
+      5
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/6"
+      }
+    ],
+    "originalReadingNote": "Manager versus leader"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:A8",
+    "cardId": "lcvp-2016-cl-a8",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "workplace-feedback-training",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2016 CL Section A Q8",
+    "questionText": "Explain the reasons why it is important for TechMedPro to provide appropriate staff training in relation to feedback in the workplace.",
+    "questionTextSha256": "161c74d2a07bf9d27bf47c40ef0887c5c891df24eccf5b0ce8c6ed677acbddae",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      7
+    ],
+    "schemePhysicalPages": [
+      5
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/7"
+      }
+    ],
+    "originalReadingNote": "Staff feedback training benefits"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:B1",
+    "cardId": "lcvp-2016-cl-b1",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "community-project-stakeholders",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2016 CL Section B Q1",
+    "questionText": "List three stakeholders that could be involved in Glenor’s Development Committee.",
+    "questionTextSha256": "b2b891c019bd04dba3bcf747ae4c48f9457c7c26ee2fd00a1c87942c5a754577",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      8,
+      9
+    ],
+    "schemePhysicalPages": [
+      6
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/8"
+      }
+    ],
+    "originalReadingNote": "Three community stakeholders"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:B2ai",
+    "cardId": "lcvp-2016-cl-b2a",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "linked-stakeholder-contributions-benefits",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 2,
+    "questionRef": "2016 CL Section B Q2(a)(i)",
+    "questionText": "Consider one of the stakeholders mentioned in Q1. (i) Outline what benefits he/she can bring to the committee.",
+    "questionTextSha256": "3b8096e76f44a502963b6cbb900faa8b4a012cfbc76b5438361a31d254c72fc8",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      8,
+      9,
+      10
+    ],
+    "schemePhysicalPages": [
+      6
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/9"
+      }
+    ],
+    "originalReadingNote": "Same stakeholder contributions"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:B2aii",
+    "cardId": "lcvp-2016-cl-b2aii",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "linked-stakeholder-benefits",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 4,
+    "questionRef": "2016 CL Section B Q2(a)(ii)",
+    "questionText": "Consider one of the stakeholders mentioned in Q1. (ii) Give two benefits to this stakeholder of becoming involved with the committee.",
+    "questionTextSha256": "ad457327fc478fc79bdf73d9c6363877dca38c1809bc667174d0e3cfb7f3bd22",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      8,
+      9,
+      10
+    ],
+    "schemePhysicalPages": [
+      6
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/10"
+      }
+    ],
+    "originalReadingNote": "Benefits to same stakeholder"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:B2b",
+    "cardId": "lcvp-2016-cl-b2b",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "community-development-benefits",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2016 CL Section B Q2(b)",
+    "questionText": "State and explain three benefits the development committee’s work brings to the area.",
+    "questionTextSha256": "433c4781038022589c7d1445315960f079ebf97a9da6b74028f230c783b4c98c",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      8,
+      10,
+      11
+    ],
+    "schemePhysicalPages": [
+      7
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/11"
+      }
+    ],
+    "originalReadingNote": "Three benefits to area explained"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:B3a",
+    "cardId": "lcvp-2016-cl-b3a",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "long-term-project-planning",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2016 CL Section B Q3(a)",
+    "questionText": "Why does the committee need to develop a plan for the long-term project?",
+    "questionTextSha256": "bcc5cef051a1d54a368e467cdfd0edcccfd3f6d8116712115267eeb0fa36ffcd",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      8,
+      11
+    ],
+    "schemePhysicalPages": [
+      7
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/12"
+      }
+    ],
+    "originalReadingNote": "Why committee needs long-term plan"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:C1ai",
+    "cardId": "lcvp-2016-cl-c1ai",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "named-entrepreneur",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 1,
+    "questionRef": "2016 CL Section C Q1(a)(i)",
+    "questionText": "Name an entrepreneur known to you.",
+    "questionTextSha256": "ac74cb7851ef50cec8761ef20223483bdde4beacd614f3c2ebd03b256dc5364f",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      14
+    ],
+    "schemePhysicalPages": [
+      8
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/15"
+      }
+    ],
+    "originalReadingNote": "Name known entrepreneur"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:C1aii",
+    "cardId": "lcvp-2016-cl-c1aii",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "enterprising-definition",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 4,
+    "questionRef": "2016 CL Section C Q1(a)(ii)",
+    "questionText": "Explain the term “enterprising”.",
+    "questionTextSha256": "9137470c4339a385ee01fe740aa4c3e089d2672be324507765deccaf5f951300",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      14
+    ],
+    "schemePhysicalPages": [
+      8
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/16"
+      }
+    ],
+    "originalReadingNote": "Explain enterprising"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:C1b",
+    "cardId": "lcvp-2016-cl-c1b",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "entrepreneur-characteristics",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2016 CL Section C Q1(b)",
+    "questionText": "Outline three characteristics of an entrepreneur.",
+    "questionTextSha256": "7cac4de5c1c277d616fa1b160ce837f6a740e5bee6f7b70fade507a9d4ab71df",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      14,
+      15
+    ],
+    "schemePhysicalPages": [
+      8
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/17"
+      }
+    ],
+    "originalReadingNote": "Outline three entrepreneur characteristics"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:C1c",
+    "cardId": "lcvp-2016-cl-c1c",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "entrepreneur-business-reasons",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2016 CL Section C Q1(c)",
+    "questionText": "Discuss three reasons why an entrepreneur would start his/her own business.",
+    "questionTextSha256": "ac9c25272419c1c1e005be981ed25f8c9beefe621e3979aea09bff48f051c212",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      15
+    ],
+    "schemePhysicalPages": [
+      8
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/18"
+      }
+    ],
+    "originalReadingNote": "Reasons to start business"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:C1d",
+    "cardId": "lcvp-2016-cl-c1d",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "starting-business-challenges",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 8,
+    "questionRef": "2016 CL Section C Q1(d)",
+    "questionText": "Describe four challenges an entrepreneur might encounter when setting up his/her own business.",
+    "questionTextSha256": "a03f62f8bad72850e29187d97ac3d00a0b23191301bb80f143c50a9ae5cbadca",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      16
+    ],
+    "schemePhysicalPages": [
+      9
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/19"
+      }
+    ],
+    "originalReadingNote": "Four business start-up challenges"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:C2a",
+    "cardId": "lcvp-2016-cl-c2a",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "carwash-advertising",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 4,
+    "questionRef": "2016 CL Section C Q2(a)",
+    "questionText": "List four methods you will use to advertise your fundraising activity.",
+    "questionTextSha256": "581fa62c69a8b1799b48c217cdb2fe9144f649a0c0334cd9988eb102a5a7d5c9",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      17
+    ],
+    "schemePhysicalPages": [
+      9
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/20"
+      }
+    ],
+    "originalReadingNote": "Four fundraising advertising methods"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:C2b",
+    "cardId": "lcvp-2016-cl-c2b",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "carwash-enterprise-planning",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2016 CL Section C Q2(b)",
+    "questionText": "Other than the purchased materials outline three other aspects of the enterprise you should plan for.",
+    "questionTextSha256": "532993afffe6458d46203d0fa836365616258edf02556937234d743054ff2ab0",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      17,
+      18
+    ],
+    "schemePhysicalPages": [
+      10
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/21"
+      }
+    ],
+    "originalReadingNote": "Three other car-wash planning aspects"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:C2c",
+    "cardId": "lcvp-2016-cl-c2c",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "carwash-student-benefits",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2016 CL Section C Q2(c)",
+    "questionText": "Explain three benefits to you and the students who have participated in this activity.",
+    "questionTextSha256": "94450b7011136684359c92dd4b6f357e7d96841b871e66e3ada23637ecda2398",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      18
+    ],
+    "schemePhysicalPages": [
+      10
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/22"
+      }
+    ],
+    "originalReadingNote": "Three benefits to activity participants"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:C2d",
+    "cardId": "lcvp-2016-cl-c2d",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "carwash-evaluation-methods",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 9,
+    "questionRef": "2016 CL Section C Q2(d)",
+    "questionText": "Discuss three methods you will use to evaluate the success of this activity.",
+    "questionTextSha256": "785bdd007d463242ec9e46581b8e53d4f6af90a83b06133bbfeb58e9f65b52e6",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      19
+    ],
+    "schemePhysicalPages": [
+      10
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/23"
+      }
+    ],
+    "originalReadingNote": "Three activity evaluation methods"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:C3a",
+    "cardId": "lcvp-2016-cl-c3a",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "work-placement-school-differences",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 4,
+    "questionRef": "2016 CL Section C Q3(a)",
+    "questionText": "Outline two ways work experience/work shadowing differs from school work.",
+    "questionTextSha256": "4fa5d0f415d30fcbe54366ee9ce014596778db2d3b72781db12d1648dbdbc5cf",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      20
+    ],
+    "schemePhysicalPages": [
+      11
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/24"
+      }
+    ],
+    "originalReadingNote": "Work placement versus school"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:C3b",
+    "cardId": "lcvp-2016-cl-c3b",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "work-placement-outcomes",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2016 CL Section C Q3(b)",
+    "questionText": "Identify three outcomes for you from participating in work experience/work shadowing placement.",
+    "questionTextSha256": "67bbfda778efa9853f415f1fd40fe09fb722c21d48a2080392d567b334004f41",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      20
+    ],
+    "schemePhysicalPages": [
+      11
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/25"
+      }
+    ],
+    "originalReadingNote": "Three personal placement outcomes"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:C3c",
+    "cardId": "lcvp-2016-cl-c3c",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "workplace-safety-benefits",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2016 CL Section C Q3(c)",
+    "questionText": "Discuss three benefits to employees and employers when a business complies with the Safety, Health & Welfare at Work Act.",
+    "questionTextSha256": "80007fea4b3edd612babfe9708f960bf8f315cd4af59492853a8ae1e0d97b57d",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      21
+    ],
+    "schemePhysicalPages": [
+      11
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/26"
+      }
+    ],
+    "originalReadingNote": "Workplace safety compliance benefits"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:C3d",
+    "cardId": "lcvp-2016-cl-c3d",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "work-placement-evaluation",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 9,
+    "questionRef": "2016 CL Section C Q3(d)",
+    "questionText": "Write out the evaluation you completed for your work experience/work shadowing placement.",
+    "questionTextSha256": "3169f34d0fb3b70e01694d9b824cf83eabea2ec821a5eb08ebcda92824282d58",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      22
+    ],
+    "schemePhysicalPages": [
+      12
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/27"
+      }
+    ],
+    "originalReadingNote": "Write placement evaluation"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:C4a",
+    "cardId": "lcvp-2016-cl-c4a",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "recruitment-advertising",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 4,
+    "questionRef": "2016 CL Section C Q4(a)",
+    "questionText": "State four ways Choco Ltd could advertise this position.",
+    "questionTextSha256": "0b74bd43edbcc03e1f935de441dd347bfd1a46cd0751e1a7a5b73b5d837be872",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      23
+    ],
+    "schemePhysicalPages": [
+      12
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/28"
+      }
+    ],
+    "originalReadingNote": "Four recruitment advertising channels"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:C4b",
+    "cardId": "lcvp-2016-cl-c4b",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "underlined-recruitment-terms",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2016 CL Section C Q4(b)",
+    "questionText": "Explain two of the words underlined in the advertisement.",
+    "questionTextSha256": "03d051620ac991818f1e8280e4917b7e015589dca2c3d007d9544ede2954a677",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      23,
+      24
+    ],
+    "schemePhysicalPages": [
+      12
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/29"
+      }
+    ],
+    "originalReadingNote": "Explain two underlined job terms"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:C4c",
+    "cardId": "lcvp-2016-cl-c4c",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "standout-job-application",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2016 CL Section C Q4(c)",
+    "questionText": "Choco Ltd has received 400 applications for this position. Explain how applicants could ensure that their application form, CV and covering letter would stand-out.",
+    "questionTextSha256": "0046701687a380131244d5946c49c20f70266beece2ca9c01897f49b1197e68b",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      24
+    ],
+    "schemePhysicalPages": [
+      13
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/30"
+      }
+    ],
+    "originalReadingNote": "Make application documents stand out"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:C5a",
+    "cardId": "lcvp-2016-cl-c5a",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "voluntary-visitor-meeting-planning",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 3,
+    "questionRef": "2016 CL Section C Q5(a)",
+    "questionText": "List three steps you should take to organise this meeting.",
+    "questionTextSha256": "0aef902e6e6bcd43c5e17ec5e202d92efdc1f2d00ff3fcb7caea7cbd57fcb767",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      26
+    ],
+    "schemePhysicalPages": [
+      14
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/34"
+      }
+    ],
+    "originalReadingNote": "Three meeting organisation steps"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:C5b",
+    "cardId": "lcvp-2016-cl-c5b",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "voluntary-visitor-agenda",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 8,
+    "questionRef": "2016 CL Section C Q5(b)",
+    "questionText": "Draw up an agenda for the first meeting of your class group.",
+    "questionTextSha256": "1a2be06ad39726bbb57d7153c135bf6ad9ddc1d1ac633915d56e81eb7e8c09e1",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      26,
+      27
+    ],
+    "schemePhysicalPages": [
+      14
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/35"
+      }
+    ],
+    "originalReadingNote": "Draw up meeting agenda"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:C5c",
+    "cardId": "lcvp-2016-cl-c5c",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "voluntary-visitor-advance-planning",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2016 CL Section C Q5(c)",
+    "questionText": "Explain three reasons why planning in advance for your visit-in is so important.",
+    "questionTextSha256": "c967b3e2f28acdf84773611a0248a624c2494c23450cf93b6e84c947996697b4",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      27
+    ],
+    "schemePhysicalPages": [
+      14
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/36"
+      }
+    ],
+    "originalReadingNote": "Three planning-ahead benefits"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:C5di",
+    "cardId": "lcvp-2016-cl-c5di",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "presentation-skills-importance",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 2,
+    "questionRef": "2016 CL Section C Q5(d)(i)",
+    "questionText": "Why is it important for the speaker to have good presentation skills?",
+    "questionTextSha256": "de3e93ade2fb41be3028ed27592afc60ebdb9fbf21f1d0af07e7e91a6ff80df1",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      28
+    ],
+    "schemePhysicalPages": [
+      15
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/37"
+      }
+    ],
+    "originalReadingNote": "Why presentation skills matter"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:C5dii",
+    "cardId": "lcvp-2016-cl-c5dii",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "effective-presentation",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2016 CL Section C Q5(d)(ii)",
+    "questionText": "How can he/she ensure the presentation is effective?",
+    "questionTextSha256": "d277db1cade16ce387c0ea8ffd3c94964bf2784025d51a552137239418435d8d",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      28
+    ],
+    "schemePhysicalPages": [
+      15
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/38"
+      }
+    ],
+    "originalReadingNote": "Make presentation effective"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:C6b",
+    "cardId": "lcvp-2016-cl-c6b",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "local-business-location",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2016 CL Section C Q6(b)",
+    "questionText": "Why do you think this enterprise has located itself in your locality?",
+    "questionTextSha256": "f4a44bd78ee6700b5bc7ea186b874c7f3d0fbddaead5f194c75b803066a04d51",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      29
+    ],
+    "schemePhysicalPages": [
+      15,
+      16
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/41"
+      }
+    ],
+    "originalReadingNote": "Reasons for local business location"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:C6c",
+    "cardId": "lcvp-2016-cl-c6c",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "business-success-measures",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2016 CL Section C Q6(c)",
+    "questionText": "Explain three ways the success of this business enterprise could be measured.",
+    "questionTextSha256": "a5522495d8735b4a86d8f06df716302951f7ef211b1b0702e84ead6a66ad2ca2",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      30
+    ],
+    "schemePhysicalPages": [
+      16
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/42"
+      }
+    ],
+    "originalReadingNote": "Three business success measures"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:C6d",
+    "cardId": "lcvp-2016-cl-c6d",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "business-education-training",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 9,
+    "questionRef": "2016 CL Section C Q6(d)",
+    "questionText": "Discuss three reasons why education and training are important to business enterprises.",
+    "questionTextSha256": "313833d6c05eb95f9cdc7d449829936d3ace8dec9f55aa1ee6b5dfa5ddc6301c",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      31
+    ],
+    "schemePhysicalPages": [
+      16
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/43"
+      }
+    ],
+    "originalReadingNote": "Business benefits of education and training"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:B3b.1",
+    "cardId": "lcvp-2016-cl-b3b",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Identify another project",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2016-main B3b",
+      "sourceRef": "B3b.1",
+      "cardSuffix": "b3b"
+    },
+    "conceptId": "other-community-project-evaluation",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 1,
+    "questionRef": "2016 CL Section B Q3(b) — Another project",
+    "questionText": "Identify one other possible project that could be developed.",
+    "questionTextSha256": "d8439957d5f404c5808aa50ee792cd2351504a98fe5b064549b917e8c18f34f6",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      8,
+      11,
+      12
+    ],
+    "schemePhysicalPages": [
+      7
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/13"
+      }
+    ],
+    "originalReadingNote": "Another community project identified"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:B3b.2",
+    "cardId": "lcvp-2016-cl-b3b-2",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Evaluate its short and long term success",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2016-main B3b",
+      "sourceRef": "B3b.2",
+      "cardSuffix": "b3b-2"
+    },
+    "conceptId": "other-community-project-evaluation-r7-part-2",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 5,
+    "questionRef": "2016 CL Section B Q3(b) — Short and long term evaluation",
+    "questionText": "How would you evaluate its short and long term success?",
+    "questionTextSha256": "472818046dc2ed06a55ffa10c13b27a3ebac6035f95f73ddef6c9cb6223fa024",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      8,
+      11,
+      12
+    ],
+    "schemePhysicalPages": [
+      7
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/14"
+      }
+    ],
+    "originalReadingNote": "Evaluate same project short and long term"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:C4d.1",
+    "cardId": "lcvp-2016-cl-c4d",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Before the interview",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2016-main C4d",
+      "sourceRef": "C4d.1",
+      "cardSuffix": "c4d"
+    },
+    "conceptId": "interview-preparation-periods",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 3,
+    "questionRef": "2016 CL Section C Q4(d) — Before interview",
+    "questionText": "Discuss how the shortlisted applicants can prepare themselves before the interview, on the day of the interview and be prepared for the interview itself.",
+    "questionTextSha256": "1fbaa73fc0e50f9c36f5f1da4b55d6fead023e950320a8672713435b9de97c5a",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      25
+    ],
+    "schemePhysicalPages": [
+      13
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/31"
+      }
+    ],
+    "originalReadingNote": "Preparation before interview"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:C4d.2",
+    "cardId": "lcvp-2016-cl-c4d-2",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "On the day of the interview",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2016-main C4d",
+      "sourceRef": "C4d.2",
+      "cardSuffix": "c4d-2"
+    },
+    "conceptId": "interview-preparation-periods-r7-part-2",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 3,
+    "questionRef": "2016 CL Section C Q4(d) — On the day",
+    "questionText": "Discuss how the shortlisted applicants can prepare themselves before the interview, on the day of the interview and be prepared for the interview itself.",
+    "questionTextSha256": "1fbaa73fc0e50f9c36f5f1da4b55d6fead023e950320a8672713435b9de97c5a",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      25
+    ],
+    "schemePhysicalPages": [
+      13
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/32"
+      }
+    ],
+    "originalReadingNote": "Preparation on interview day"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:C4d.3",
+    "cardId": "lcvp-2016-cl-c4d-3",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "During the interview",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2016-main C4d",
+      "sourceRef": "C4d.3",
+      "cardSuffix": "c4d-3"
+    },
+    "conceptId": "interview-preparation-periods-r7-part-3",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 3,
+    "questionRef": "2016 CL Section C Q4(d) — During interview",
+    "questionText": "Discuss how the shortlisted applicants can prepare themselves before the interview, on the day of the interview and be prepared for the interview itself.",
+    "questionTextSha256": "1fbaa73fc0e50f9c36f5f1da4b55d6fead023e950320a8672713435b9de97c5a",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      25
+    ],
+    "schemePhysicalPages": [
+      13
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/33"
+      }
+    ],
+    "originalReadingNote": "During interview preparation"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:C6a.1",
+    "cardId": "lcvp-2016-cl-c6a",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Name the business",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2016-main C6a",
+      "sourceRef": "C6a.1",
+      "cardSuffix": "c6a"
+    },
+    "conceptId": "local-business-product-service",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 1,
+    "questionRef": "2016 CL Section C Q6(a) — Business name",
+    "questionText": "Name a business enterprise in your local area and give a brief outline of the product/service they provide.",
+    "questionTextSha256": "8750ae616f9fc433ccb7f384ed8b302cb3d310d36d6acdc2411d313dd3168946",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      29
+    ],
+    "schemePhysicalPages": [
+      15
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/39"
+      }
+    ],
+    "originalReadingNote": "Name local business"
+  },
+  {
+    "sourceAskId": "lcvp:2016:cl:main:C6a.2",
+    "cardId": "lcvp-2016-cl-c6a-2",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Its product or service",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2016-main C6a",
+      "sourceRef": "C6a.2",
+      "cardSuffix": "c6a-2"
+    },
+    "conceptId": "local-business-product-service-r7-part-2",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2016,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 3,
+    "questionRef": "2016 CL Section C Q6(a) — Product or service",
+    "questionText": "Name a business enterprise in your local area and give a brief outline of the product/service they provide.",
+    "questionTextSha256": "8750ae616f9fc433ccb7f384ed8b302cb3d310d36d6acdc2411d313dd3168946",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      29
+    ],
+    "schemePhysicalPages": [
+      15
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+        "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "pointer": "/rows/40"
+      }
+    ],
+    "originalReadingNote": "Outline same business product or service"
+  }
+]

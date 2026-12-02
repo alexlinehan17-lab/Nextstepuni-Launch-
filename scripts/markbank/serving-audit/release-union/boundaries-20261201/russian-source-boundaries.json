@@ -1,0 +1,2213 @@
+{
+  "baseline": "62e424122",
+  "pdfs": {
+    "paper-trail-corpus/exampapers/2010/LC099ALP000EV.pdf": {
+      "pages": [
+        2,
+        5,
+        13,
+        14
+      ],
+      "sha256": "b31909e020b82ba2a6748f8b2ff59aa6bc5b0fc2c9351e7290d54c7e2215b475"
+    },
+    "paper-trail-corpus/exampapers/2011/LC099ALP000EV.pdf": {
+      "pages": [
+        6,
+        7,
+        8,
+        9,
+        13
+      ],
+      "sha256": "282f90bd9437359bb15917f4254fbd1e2c79b07912d7211abc7272c0be0429d9"
+    },
+    "paper-trail-corpus/exampapers/2012/LC099ALP000EV.pdf": {
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        12,
+        13
+      ],
+      "sha256": "b7757711e6c73bd6f4d7648501364cb252d771bce02177a4c52893137c6ff04a"
+    },
+    "paper-trail-corpus/exampapers/2010/LC099ALPA00EV.pdf": {
+      "pages": [
+        2
+      ],
+      "sha256": "98d9cd466281c69324f32e244a4734d9075c880d3d3850859dcc301120be03db"
+    },
+    "paper-trail-corpus/exampapers/2010/LC099GLP000EV.pdf": {
+      "pages": [
+        2,
+        3,
+        4,
+        14,
+        15
+      ],
+      "sha256": "8a4c29e76ab591c9d406b8cb3fcd57f57cbf7f4b178e32ea6c26614f1ac5502d"
+    },
+    "paper-trail-corpus/exampapers/2011/LC099GLP000EV.pdf": {
+      "pages": [
+        2,
+        3,
+        4,
+        6,
+        7,
+        16,
+        17
+      ],
+      "sha256": "66f722cae32f9fe493d4b0c6fc5c3ace6127e75d0ea70e588f14bd3af9c338b7"
+    },
+    "paper-trail-corpus/exampapers/2012/LC099GLP000EV.pdf": {
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        13,
+        14
+      ],
+      "sha256": "b6aba8df1ea656cf4efa1f1189ebfe6fb204c30969bc0a8d0645ddc3aadc9d61"
+    },
+    "paper-trail-corpus/exampapers/2013/LC099ALP000EV.pdf": {
+      "pages": [
+        5,
+        13,
+        14
+      ],
+      "sha256": "36835056dd0dbc40697f132b2a00484df1118ece3f364a8263992dc1a3c4dbc0"
+    },
+    "paper-trail-corpus/exampapers/2013/LC099GLP000EV.pdf": {
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        14,
+        15,
+        16
+      ],
+      "sha256": "48a29fa96259ea535913e07fde760949d91f854dacb10ae8a90cdb0eb9b18a07"
+    },
+    "paper-trail-corpus/exampapers/2014/LC099ALP000EV.pdf": {
+      "pages": [
+        5,
+        13,
+        14
+      ],
+      "sha256": "2260a53d30344848d06148108aac814aa7b99616d68dddec815ce79604877b91"
+    }
+  },
+  "reviewStatus": "ALL_52_REGIONS_AND_52_ORIGINAL_PAGES_VISUALLY_INSPECTED",
+  "originalPagesVisuallyInspected": 52,
+  "cards": {
+    "ru-2010-hl-la1-1-ii": {
+      "pdf": "paper-trail-corpus/exampapers/2010/LC099ALP000EV.pdf",
+      "disposition": "REPAIR_SOURCE_BINDING",
+      "reason": "Complete shared story; own named section and grammar prompt only.",
+      "pointRecipes": [
+        [
+          2,
+          127,
+          795
+        ],
+        [
+          5,
+          371,
+          390
+        ],
+        [
+          5,
+          399,
+          417
+        ],
+        [
+          5,
+          460,
+          492
+        ]
+      ],
+      "before": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2010 Higher Russian — LA1",
+        "pages": [
+          2,
+          5
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering."
+      },
+      "after": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2010 Higher Russian — LA1",
+        "pages": [
+          2,
+          5
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering.",
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.033601,
+              0.150831,
+              0.969759,
+              0.944181
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.033601,
+              0.440618,
+              0.969759,
+              0.463183
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.033601,
+              0.473872,
+              0.969759,
+              0.495249
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.033601,
+              0.546318,
+              0.969759,
+              0.584323
+            ]
+          }
+        ]
+      }
+    },
+    "ru-2010-hl-la1-2-i": {
+      "pdf": "paper-trail-corpus/exampapers/2010/LC099ALP000EV.pdf",
+      "disposition": "REPAIR_SOURCE_BINDING",
+      "reason": "Complete shared story; own named section and grammar prompt only.",
+      "pointRecipes": [
+        [
+          2,
+          127,
+          795
+        ],
+        [
+          5,
+          371,
+          390
+        ],
+        [
+          5,
+          515,
+          567
+        ]
+      ],
+      "before": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2010 Higher Russian — LA1",
+        "pages": [
+          2,
+          5
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering."
+      },
+      "after": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2010 Higher Russian — LA1",
+        "pages": [
+          2,
+          5
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering.",
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.033601,
+              0.150831,
+              0.969759,
+              0.944181
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.033601,
+              0.440618,
+              0.969759,
+              0.463183
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.033601,
+              0.611639,
+              0.969759,
+              0.673397
+            ]
+          }
+        ]
+      }
+    },
+    "ru-2010-hl-la1-2-ii": {
+      "pdf": "paper-trail-corpus/exampapers/2010/LC099ALP000EV.pdf",
+      "disposition": "REPAIR_SOURCE_BINDING",
+      "reason": "Complete shared story; own named section and grammar prompt only.",
+      "pointRecipes": [
+        [
+          2,
+          127,
+          795
+        ],
+        [
+          5,
+          371,
+          390
+        ],
+        [
+          5,
+          515,
+          534
+        ],
+        [
+          5,
+          590,
+          622
+        ]
+      ],
+      "before": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2010 Higher Russian — LA1",
+        "pages": [
+          2,
+          5
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering."
+      },
+      "after": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2010 Higher Russian — LA1",
+        "pages": [
+          2,
+          5
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering.",
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.033601,
+              0.150831,
+              0.969759,
+              0.944181
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.033601,
+              0.440618,
+              0.969759,
+              0.463183
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.033601,
+              0.611639,
+              0.969759,
+              0.634204
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.033601,
+              0.700713,
+              0.969759,
+              0.738717
+            ]
+          }
+        ]
+      }
+    },
+    "ru-2010-hl-la1-3": {
+      "pdf": "paper-trail-corpus/exampapers/2010/LC099ALP000EV.pdf",
+      "disposition": "REPAIR_SOURCE_BINDING",
+      "reason": "Complete shared story; own named section and grammar prompt only.",
+      "pointRecipes": [
+        [
+          2,
+          127,
+          795
+        ],
+        [
+          5,
+          371,
+          390
+        ],
+        [
+          5,
+          645,
+          698
+        ]
+      ],
+      "before": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2010 Higher Russian — LA1",
+        "pages": [
+          2,
+          5
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering."
+      },
+      "after": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2010 Higher Russian — LA1",
+        "pages": [
+          2,
+          5
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering.",
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.033601,
+              0.150831,
+              0.969759,
+              0.944181
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.033601,
+              0.440618,
+              0.969759,
+              0.463183
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.033601,
+              0.766033,
+              0.969759,
+              0.828979
+            ]
+          }
+        ]
+      }
+    },
+    "ru-2010-hl-la1-4": {
+      "pdf": "paper-trail-corpus/exampapers/2010/LC099ALP000EV.pdf",
+      "disposition": "REPAIR_SOURCE_BINDING",
+      "reason": "Complete shared story; own named section and grammar prompt only.",
+      "pointRecipes": [
+        [
+          2,
+          127,
+          795
+        ],
+        [
+          5,
+          371,
+          390
+        ],
+        [
+          5,
+          720,
+          773
+        ]
+      ],
+      "before": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2010 Higher Russian — LA1",
+        "pages": [
+          2,
+          5
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering."
+      },
+      "after": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2010 Higher Russian — LA1",
+        "pages": [
+          2,
+          5
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering.",
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.033601,
+              0.150831,
+              0.969759,
+              0.944181
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.033601,
+              0.440618,
+              0.969759,
+              0.463183
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.033601,
+              0.855107,
+              0.969759,
+              0.918052
+            ]
+          }
+        ]
+      }
+    },
+    "ru-2011-hl-c2-2": {
+      "pdf": "paper-trail-corpus/exampapers/2011/LC099ALP000EV.pdf",
+      "disposition": "REPAIR_SOURCE_BINDING",
+      "reason": "Common summary-writing instructions, own complete paragraph and ask. Fourth paragraph restored from preceding page where missing.",
+      "pointRecipes": [
+        [
+          6,
+          101,
+          217
+        ],
+        [
+          7,
+          26,
+          791
+        ]
+      ],
+      "before": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2011 Higher Russian — C2",
+        "pages": [
+          7
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering."
+      },
+      "after": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2011 Higher Russian — C2",
+        "pages": [
+          6,
+          7
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering.",
+        "regions": [
+          {
+            "p": 6,
+            "r": [
+              0.033601,
+              0.119952,
+              0.969759,
+              0.25772
+            ]
+          },
+          {
+            "p": 7,
+            "r": [
+              0.033601,
+              0.030879,
+              0.969759,
+              0.93943
+            ]
+          }
+        ]
+      }
+    },
+    "ru-2011-hl-c2-3": {
+      "pdf": "paper-trail-corpus/exampapers/2011/LC099ALP000EV.pdf",
+      "disposition": "REPAIR_SOURCE_BINDING",
+      "reason": "Common summary-writing instructions, own complete paragraph and ask. Fourth paragraph restored from preceding page where missing.",
+      "pointRecipes": [
+        [
+          6,
+          101,
+          217
+        ],
+        [
+          8,
+          26,
+          572
+        ]
+      ],
+      "before": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2011 Higher Russian — C2",
+        "pages": [
+          8
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering."
+      },
+      "after": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2011 Higher Russian — C2",
+        "pages": [
+          6,
+          8
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering.",
+        "regions": [
+          {
+            "p": 6,
+            "r": [
+              0.033601,
+              0.119952,
+              0.969759,
+              0.25772
+            ]
+          },
+          {
+            "p": 8,
+            "r": [
+              0.033601,
+              0.030879,
+              0.969759,
+              0.679335
+            ]
+          }
+        ]
+      }
+    },
+    "ru-2011-hl-c2-4": {
+      "pdf": "paper-trail-corpus/exampapers/2011/LC099ALP000EV.pdf",
+      "disposition": "REPAIR_SOURCE_BINDING",
+      "reason": "Common summary-writing instructions, own complete paragraph and ask. Fourth paragraph restored from preceding page where missing.",
+      "pointRecipes": [
+        [
+          6,
+          101,
+          217
+        ],
+        [
+          8,
+          580,
+          787
+        ],
+        [
+          9,
+          39,
+          295
+        ]
+      ],
+      "before": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2011 Higher Russian — C2",
+        "pages": [
+          9
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering."
+      },
+      "after": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2011 Higher Russian — C2",
+        "pages": [
+          6,
+          8,
+          9
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering.",
+        "regions": [
+          {
+            "p": 6,
+            "r": [
+              0.033601,
+              0.119952,
+              0.969759,
+              0.25772
+            ]
+          },
+          {
+            "p": 8,
+            "r": [
+              0.033601,
+              0.688836,
+              0.969759,
+              0.934679
+            ]
+          },
+          {
+            "p": 9,
+            "r": [
+              0.033601,
+              0.046318,
+              0.969759,
+              0.350356
+            ]
+          }
+        ]
+      }
+    },
+    "ru-2012-hl-la1-ii": {
+      "pdf": "paper-trail-corpus/exampapers/2012/LC099ALP000EV.pdf",
+      "disposition": "REPAIR_SOURCE_BINDING",
+      "reason": "Shared paragraph and common grammar instruction, with only this case prompt.",
+      "pointRecipes": [
+        [
+          4,
+          366,
+          578
+        ],
+        [
+          4,
+          628,
+          668
+        ]
+      ],
+      "before": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2012 Higher Russian — LA1",
+        "pages": [
+          4
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering."
+      },
+      "after": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2012 Higher Russian — LA1",
+        "pages": [
+          4
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering.",
+        "regions": [
+          {
+            "p": 4,
+            "r": [
+              0.033601,
+              0.434679,
+              0.969759,
+              0.686461
+            ]
+          },
+          {
+            "p": 4,
+            "r": [
+              0.033601,
+              0.745843,
+              0.969759,
+              0.793349
+            ]
+          }
+        ]
+      }
+    },
+    "ru-2012-hl-la1-iii": {
+      "pdf": "paper-trail-corpus/exampapers/2012/LC099ALP000EV.pdf",
+      "disposition": "REPAIR_SOURCE_BINDING",
+      "reason": "Shared paragraph and common grammar instruction, with only this case prompt.",
+      "pointRecipes": [
+        [
+          4,
+          366,
+          578
+        ],
+        [
+          4,
+          670,
+          710
+        ]
+      ],
+      "before": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2012 Higher Russian — LA1",
+        "pages": [
+          4
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering."
+      },
+      "after": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2012 Higher Russian — LA1",
+        "pages": [
+          4
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering.",
+        "regions": [
+          {
+            "p": 4,
+            "r": [
+              0.033601,
+              0.434679,
+              0.969759,
+              0.686461
+            ]
+          },
+          {
+            "p": 4,
+            "r": [
+              0.033601,
+              0.795724,
+              0.969759,
+              0.84323
+            ]
+          }
+        ]
+      }
+    },
+    "ru-2010-hl-gw": {
+      "pdf": "paper-trail-corpus/exampapers/2010/LC099ALP000EV.pdf",
+      "disposition": "ACCEPTED_WHOLE_TASK",
+      "reason": "Every attached page contains this one complete composition/cultural-awareness task, including its allowed alternatives. All original pages inspected.",
+      "pages": [
+        14
+      ]
+    },
+    "ru-2010-hl-l1-1-i": {
+      "pdf": "paper-trail-corpus/exampapers/2010/LC099ALPA00EV.pdf",
+      "disposition": "REPAIR_SOURCE_BINDING",
+      "reason": "Listening instructions and complete first ask; excludes later questions.",
+      "pointRecipes": [
+        [
+          2,
+          26,
+          252
+        ]
+      ],
+      "before": {
+        "kind": "source-question",
+        "label": "Official question and source",
+        "title": "2010 Higher Russian — L1",
+        "pages": [
+          2
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Listen to the official recording and answer the printed question. The transcript is not shown before answering."
+      },
+      "after": {
+        "kind": "source-question",
+        "label": "Official question and source",
+        "title": "2010 Higher Russian — L1",
+        "pages": [
+          2
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Listen to the official recording and answer the printed question. The transcript is not shown before answering.",
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.033601,
+              0.030879,
+              0.969759,
+              0.299287
+            ]
+          }
+        ]
+      }
+    },
+    "ru-2010-hl-la1": {
+      "pdf": "paper-trail-corpus/exampapers/2010/LC099ALP000EV.pdf",
+      "disposition": "REPAIR_SOURCE_BINDING",
+      "reason": "Complete shared story; own named section and grammar prompt only.",
+      "pointRecipes": [
+        [
+          2,
+          127,
+          795
+        ],
+        [
+          5,
+          371,
+          390
+        ],
+        [
+          5,
+          399,
+          451
+        ]
+      ],
+      "before": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2010 Higher Russian — LA1",
+        "pages": [
+          2,
+          5
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering."
+      },
+      "after": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2010 Higher Russian — LA1",
+        "pages": [
+          2,
+          5
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering.",
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.033601,
+              0.150831,
+              0.969759,
+              0.944181
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.033601,
+              0.440618,
+              0.969759,
+              0.463183
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.033601,
+              0.473872,
+              0.969759,
+              0.535629
+            ]
+          }
+        ]
+      }
+    },
+    "ru-2010-hl-se": {
+      "pdf": "paper-trail-corpus/exampapers/2010/LC099ALP000EV.pdf",
+      "disposition": "ACCEPTED_WHOLE_TASK",
+      "reason": "Every attached page contains this one complete composition/cultural-awareness task, including its allowed alternatives. All original pages inspected.",
+      "pages": [
+        13
+      ]
+    },
+    "ru-2010-ol-ew": {
+      "pdf": "paper-trail-corpus/exampapers/2010/LC099GLP000EV.pdf",
+      "disposition": "ACCEPTED_WHOLE_TASK",
+      "reason": "Every attached page contains this one complete composition/cultural-awareness task, including its allowed alternatives. All original pages inspected.",
+      "pages": [
+        15
+      ]
+    },
+    "ru-2010-ol-la1": {
+      "pdf": "paper-trail-corpus/exampapers/2010/LC099GLP000EV.pdf",
+      "disposition": "REPAIR_SOURCE_BINDING",
+      "reason": "Complete two-page holiday text and own language-awareness task.",
+      "pointRecipes": [
+        [
+          2,
+          164,
+          798
+        ],
+        [
+          3,
+          26,
+          437
+        ],
+        [
+          4,
+          587,
+          745
+        ]
+      ],
+      "before": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2010 Ordinary Russian — LA1",
+        "pages": [
+          2,
+          3,
+          4
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering."
+      },
+      "after": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2010 Ordinary Russian — LA1",
+        "pages": [
+          2,
+          3,
+          4
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering.",
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.033601,
+              0.194774,
+              0.969759,
+              0.947743
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.033601,
+              0.030879,
+              0.969759,
+              0.519002
+            ]
+          },
+          {
+            "p": 4,
+            "r": [
+              0.033601,
+              0.69715,
+              0.969759,
+              0.884798
+            ]
+          }
+        ]
+      }
+    },
+    "ru-2010-ol-sa": {
+      "pdf": "paper-trail-corpus/exampapers/2010/LC099GLP000EV.pdf",
+      "disposition": "ACCEPTED_WHOLE_TASK",
+      "reason": "Every attached page contains this one complete composition/cultural-awareness task, including its allowed alternatives. All original pages inspected.",
+      "pages": [
+        14
+      ]
+    },
+    "ru-2011-hl-c2": {
+      "pdf": "paper-trail-corpus/exampapers/2011/LC099ALP000EV.pdf",
+      "disposition": "REPAIR_SOURCE_BINDING",
+      "reason": "Common summary-writing instructions, own complete paragraph and ask. Fourth paragraph restored from preceding page where missing.",
+      "pointRecipes": [
+        [
+          6,
+          26,
+          784
+        ]
+      ],
+      "before": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2011 Higher Russian — C2",
+        "pages": [
+          6
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering."
+      },
+      "after": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2011 Higher Russian — C2",
+        "pages": [
+          6
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering.",
+        "regions": [
+          {
+            "p": 6,
+            "r": [
+              0.033601,
+              0.030879,
+              0.969759,
+              0.931116
+            ]
+          }
+        ]
+      }
+    },
+    "ru-2011-hl-se": {
+      "pdf": "paper-trail-corpus/exampapers/2011/LC099ALP000EV.pdf",
+      "disposition": "ACCEPTED_WHOLE_TASK",
+      "reason": "Every attached page contains this one complete composition/cultural-awareness task, including its allowed alternatives. All original pages inspected.",
+      "pages": [
+        13
+      ]
+    },
+    "ru-2011-ol-ew": {
+      "pdf": "paper-trail-corpus/exampapers/2011/LC099GLP000EV.pdf",
+      "disposition": "ACCEPTED_WHOLE_TASK",
+      "reason": "Every attached page contains this one complete composition/cultural-awareness task, including its allowed alternatives. All original pages inspected.",
+      "pages": [
+        17
+      ]
+    },
+    "ru-2011-ol-ir1-i": {
+      "pdf": "paper-trail-corpus/exampapers/2011/LC099GLP000EV.pdf",
+      "disposition": "REPAIR_SOURCE_BINDING",
+      "reason": "Festival publicity and first date/time question only; removes unrelated question pages.",
+      "pointRecipes": [
+        [
+          2,
+          147,
+          807
+        ],
+        [
+          3,
+          27,
+          105
+        ]
+      ],
+      "before": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2011 Ordinary Russian — IR1",
+        "pages": [
+          2,
+          3,
+          4
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering."
+      },
+      "after": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2011 Ordinary Russian — IR1",
+        "pages": [
+          2,
+          3
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering.",
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.033601,
+              0.174584,
+              0.969759,
+              0.958432
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.033601,
+              0.032067,
+              0.969759,
+              0.124703
+            ]
+          }
+        ]
+      }
+    },
+    "ru-2011-ol-la2": {
+      "pdf": "paper-trail-corpus/exampapers/2011/LC099GLP000EV.pdf",
+      "disposition": "REPAIR_SOURCE_BINDING",
+      "reason": "Complete Kaliningrad publicity and own four-word task.",
+      "pointRecipes": [
+        [
+          6,
+          109,
+          799
+        ],
+        [
+          7,
+          575,
+          740
+        ]
+      ],
+      "before": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2011 Ordinary Russian — LA2",
+        "pages": [
+          6,
+          7
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering."
+      },
+      "after": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2011 Ordinary Russian — LA2",
+        "pages": [
+          6,
+          7
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering.",
+        "regions": [
+          {
+            "p": 6,
+            "r": [
+              0.033601,
+              0.129454,
+              0.969759,
+              0.948931
+            ]
+          },
+          {
+            "p": 7,
+            "r": [
+              0.033601,
+              0.682898,
+              0.969759,
+              0.87886
+            ]
+          }
+        ]
+      }
+    },
+    "ru-2011-ol-sa": {
+      "pdf": "paper-trail-corpus/exampapers/2011/LC099GLP000EV.pdf",
+      "disposition": "ACCEPTED_WHOLE_TASK",
+      "reason": "Every attached page contains this one complete composition/cultural-awareness task, including its allowed alternatives. All original pages inspected.",
+      "pages": [
+        16
+      ]
+    },
+    "ru-2012-hl-c1-2-ii": {
+      "pdf": "paper-trail-corpus/exampapers/2012/LC099ALP000EV.pdf",
+      "disposition": "REPAIR_SOURCE_BINDING",
+      "reason": "Complete story, common answer language, and only the wife-feelings ask.",
+      "pointRecipes": [
+        [
+          2,
+          137,
+          797
+        ],
+        [
+          3,
+          26,
+          59
+        ],
+        [
+          3,
+          426,
+          512
+        ]
+      ],
+      "before": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2012 Higher Russian — C1",
+        "pages": [
+          2,
+          3,
+          4
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering."
+      },
+      "after": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2012 Higher Russian — C1",
+        "pages": [
+          2,
+          3
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering.",
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.033601,
+              0.162708,
+              0.969759,
+              0.946556
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.033601,
+              0.030879,
+              0.969759,
+              0.070071
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.033601,
+              0.505938,
+              0.969759,
+              0.608076
+            ]
+          }
+        ]
+      }
+    },
+    "ru-2012-hl-ca1": {
+      "pdf": "paper-trail-corpus/exampapers/2012/LC099ALP000EV.pdf",
+      "disposition": "ACCEPTED_WHOLE_TASK",
+      "reason": "Every attached page contains this one complete composition/cultural-awareness task, including its allowed alternatives. All original pages inspected.",
+      "pages": [
+        5
+      ]
+    },
+    "ru-2012-hl-gw": {
+      "pdf": "paper-trail-corpus/exampapers/2012/LC099ALP000EV.pdf",
+      "disposition": "ACCEPTED_WHOLE_TASK",
+      "reason": "Every attached page contains this one complete composition/cultural-awareness task, including its allowed alternatives. All original pages inspected.",
+      "pages": [
+        13
+      ]
+    },
+    "ru-2012-hl-la1": {
+      "pdf": "paper-trail-corpus/exampapers/2012/LC099ALP000EV.pdf",
+      "disposition": "REPAIR_SOURCE_BINDING",
+      "reason": "Shared paragraph and common grammar instruction, with only this case prompt.",
+      "pointRecipes": [
+        [
+          4,
+          366,
+          578
+        ],
+        [
+          4,
+          587,
+          627
+        ]
+      ],
+      "before": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2012 Higher Russian — LA1",
+        "pages": [
+          4
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering."
+      },
+      "after": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2012 Higher Russian — LA1",
+        "pages": [
+          4
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering.",
+        "regions": [
+          {
+            "p": 4,
+            "r": [
+              0.033601,
+              0.434679,
+              0.969759,
+              0.686461
+            ]
+          },
+          {
+            "p": 4,
+            "r": [
+              0.033601,
+              0.69715,
+              0.969759,
+              0.744656
+            ]
+          }
+        ]
+      }
+    },
+    "ru-2012-hl-la2-1": {
+      "pdf": "paper-trail-corpus/exampapers/2012/LC099ALP000EV.pdf",
+      "disposition": "REPAIR_SOURCE_BINDING",
+      "reason": "All four travel paragraphs, photographs and glossary, excluding interleaved comprehension asks; own five-word task.",
+      "pointRecipes": [
+        [
+          6,
+          26,
+          245
+        ],
+        [
+          6,
+          432,
+          644
+        ],
+        [
+          7,
+          26,
+          183
+        ],
+        [
+          7,
+          446,
+          534,
+          20,
+          426
+        ],
+        [
+          7,
+          434,
+          587,
+          428,
+          556
+        ],
+        [
+          8,
+          42,
+          262
+        ]
+      ],
+      "before": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2012 Higher Russian — LA2",
+        "pages": [
+          6,
+          7,
+          8
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering."
+      },
+      "after": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2012 Higher Russian — LA2",
+        "pages": [
+          6,
+          7,
+          8
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering.",
+        "regions": [
+          {
+            "p": 6,
+            "r": [
+              0.033601,
+              0.030879,
+              0.969759,
+              0.290974
+            ]
+          },
+          {
+            "p": 6,
+            "r": [
+              0.033601,
+              0.513064,
+              0.969759,
+              0.764846
+            ]
+          },
+          {
+            "p": 7,
+            "r": [
+              0.033601,
+              0.030879,
+              0.969759,
+              0.21734
+            ]
+          },
+          {
+            "p": 7,
+            "r": [
+              0.033601,
+              0.529691,
+              0.715702,
+              0.634204
+            ]
+          },
+          {
+            "p": 7,
+            "r": [
+              0.719062,
+              0.515439,
+              0.934108,
+              0.69715
+            ]
+          },
+          {
+            "p": 8,
+            "r": [
+              0.033601,
+              0.049881,
+              0.969759,
+              0.311164
+            ]
+          }
+        ]
+      }
+    },
+    "ru-2012-hl-se": {
+      "pdf": "paper-trail-corpus/exampapers/2012/LC099ALP000EV.pdf",
+      "disposition": "ACCEPTED_WHOLE_TASK",
+      "reason": "Every attached page contains this one complete composition/cultural-awareness task, including its allowed alternatives. All original pages inspected.",
+      "pages": [
+        12
+      ]
+    },
+    "ru-2012-ol-ew": {
+      "pdf": "paper-trail-corpus/exampapers/2012/LC099GLP000EV.pdf",
+      "disposition": "ACCEPTED_WHOLE_TASK",
+      "reason": "Every attached page contains this one complete composition/cultural-awareness task, including its allowed alternatives. All original pages inspected.",
+      "pages": [
+        14
+      ]
+    },
+    "ru-2012-ol-ir1-iv-a": {
+      "pdf": "paper-trail-corpus/exampapers/2012/LC099GLP000EV.pdf",
+      "disposition": "REPAIR_SOURCE_BINDING",
+      "reason": "Complete restaurant information and menu/prices; common course/drink choice plus own complete subtask.",
+      "pointRecipes": [
+        [
+          2,
+          152,
+          800
+        ],
+        [
+          3,
+          26,
+          801
+        ],
+        [
+          4,
+          385,
+          445
+        ],
+        [
+          4,
+          454,
+          694
+        ]
+      ],
+      "before": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2012 Ordinary Russian — IR1",
+        "pages": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering."
+      },
+      "after": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2012 Ordinary Russian — IR1",
+        "pages": [
+          2,
+          3,
+          4
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering.",
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.033601,
+              0.180523,
+              0.969759,
+              0.950119
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.033601,
+              0.030879,
+              0.969759,
+              0.951306
+            ]
+          },
+          {
+            "p": 4,
+            "r": [
+              0.033601,
+              0.457245,
+              0.969759,
+              0.528504
+            ]
+          },
+          {
+            "p": 4,
+            "r": [
+              0.033601,
+              0.539192,
+              0.969759,
+              0.824228
+            ]
+          }
+        ]
+      }
+    },
+    "ru-2012-ol-ir1-iv-b": {
+      "pdf": "paper-trail-corpus/exampapers/2012/LC099GLP000EV.pdf",
+      "disposition": "REPAIR_SOURCE_BINDING",
+      "reason": "Complete restaurant information and menu/prices; common course/drink choice plus own complete subtask.",
+      "pointRecipes": [
+        [
+          2,
+          152,
+          800
+        ],
+        [
+          3,
+          26,
+          801
+        ],
+        [
+          4,
+          385,
+          445
+        ],
+        [
+          5,
+          26,
+          266
+        ]
+      ],
+      "before": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2012 Ordinary Russian — IR1",
+        "pages": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering."
+      },
+      "after": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2012 Ordinary Russian — IR1",
+        "pages": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering.",
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.033601,
+              0.180523,
+              0.969759,
+              0.950119
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.033601,
+              0.030879,
+              0.969759,
+              0.951306
+            ]
+          },
+          {
+            "p": 4,
+            "r": [
+              0.033601,
+              0.457245,
+              0.969759,
+              0.528504
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.033601,
+              0.030879,
+              0.969759,
+              0.315914
+            ]
+          }
+        ]
+      }
+    },
+    "ru-2012-ol-ir1-iv-c": {
+      "pdf": "paper-trail-corpus/exampapers/2012/LC099GLP000EV.pdf",
+      "disposition": "REPAIR_SOURCE_BINDING",
+      "reason": "Complete restaurant information and menu/prices; common course/drink choice plus own complete subtask.",
+      "pointRecipes": [
+        [
+          2,
+          152,
+          800
+        ],
+        [
+          3,
+          26,
+          801
+        ],
+        [
+          4,
+          385,
+          445
+        ],
+        [
+          5,
+          274,
+          487
+        ]
+      ],
+      "before": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2012 Ordinary Russian — IR1",
+        "pages": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering."
+      },
+      "after": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2012 Ordinary Russian — IR1",
+        "pages": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering.",
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.033601,
+              0.180523,
+              0.969759,
+              0.950119
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.033601,
+              0.030879,
+              0.969759,
+              0.951306
+            ]
+          },
+          {
+            "p": 4,
+            "r": [
+              0.033601,
+              0.457245,
+              0.969759,
+              0.528504
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.033601,
+              0.325416,
+              0.969759,
+              0.578385
+            ]
+          }
+        ]
+      }
+    },
+    "ru-2012-ol-ir1-iv-d": {
+      "pdf": "paper-trail-corpus/exampapers/2012/LC099GLP000EV.pdf",
+      "disposition": "REPAIR_SOURCE_BINDING",
+      "reason": "Complete restaurant information and menu/prices; common course/drink choice plus own complete subtask.",
+      "pointRecipes": [
+        [
+          2,
+          152,
+          800
+        ],
+        [
+          3,
+          26,
+          801
+        ],
+        [
+          4,
+          385,
+          445
+        ],
+        [
+          5,
+          495,
+          598
+        ]
+      ],
+      "before": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2012 Ordinary Russian — IR1",
+        "pages": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering."
+      },
+      "after": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2012 Ordinary Russian — IR1",
+        "pages": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering.",
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.033601,
+              0.180523,
+              0.969759,
+              0.950119
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.033601,
+              0.030879,
+              0.969759,
+              0.951306
+            ]
+          },
+          {
+            "p": 4,
+            "r": [
+              0.033601,
+              0.457245,
+              0.969759,
+              0.528504
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.033601,
+              0.587886,
+              0.969759,
+              0.710214
+            ]
+          }
+        ]
+      }
+    },
+    "ru-2012-ol-la2": {
+      "pdf": "paper-trail-corpus/exampapers/2012/LC099GLP000EV.pdf",
+      "disposition": "REPAIR_SOURCE_BINDING",
+      "reason": "Complete AVOR advertisement and own language-awareness task.",
+      "pointRecipes": [
+        [
+          6,
+          82,
+          764
+        ],
+        [
+          7,
+          580,
+          788
+        ]
+      ],
+      "before": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2012 Ordinary Russian — LA2",
+        "pages": [
+          6,
+          7
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering."
+      },
+      "after": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2012 Ordinary Russian — LA2",
+        "pages": [
+          6,
+          7
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering.",
+        "regions": [
+          {
+            "p": 6,
+            "r": [
+              0.033601,
+              0.097387,
+              0.969759,
+              0.907363
+            ]
+          },
+          {
+            "p": 7,
+            "r": [
+              0.033601,
+              0.688836,
+              0.969759,
+              0.935867
+            ]
+          }
+        ]
+      }
+    },
+    "ru-2012-ol-sa": {
+      "pdf": "paper-trail-corpus/exampapers/2012/LC099GLP000EV.pdf",
+      "disposition": "ACCEPTED_WHOLE_TASK",
+      "reason": "Every attached page contains this one complete composition/cultural-awareness task, including its allowed alternatives. All original pages inspected.",
+      "pages": [
+        13
+      ]
+    },
+    "ru-2013-hl-ca1": {
+      "pdf": "paper-trail-corpus/exampapers/2013/LC099ALP000EV.pdf",
+      "disposition": "REPAIR_SOURCE_BINDING",
+      "reason": "Whole cultural-awareness choice task only; excludes separate verbs exercise.",
+      "pointRecipes": [
+        [
+          5,
+          388,
+          510
+        ]
+      ],
+      "before": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2013 Higher Russian — CA1",
+        "pages": [
+          5
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering."
+      },
+      "after": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2013 Higher Russian — CA1",
+        "pages": [
+          5
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering.",
+        "regions": [
+          {
+            "p": 5,
+            "r": [
+              0.033601,
+              0.460808,
+              0.969759,
+              0.605701
+            ]
+          }
+        ]
+      }
+    },
+    "ru-2013-hl-gw": {
+      "pdf": "paper-trail-corpus/exampapers/2013/LC099ALP000EV.pdf",
+      "disposition": "ACCEPTED_WHOLE_TASK",
+      "reason": "Every attached page contains this one complete composition/cultural-awareness task, including its allowed alternatives. All original pages inspected.",
+      "pages": [
+        14
+      ]
+    },
+    "ru-2013-hl-se": {
+      "pdf": "paper-trail-corpus/exampapers/2013/LC099ALP000EV.pdf",
+      "disposition": "ACCEPTED_WHOLE_TASK",
+      "reason": "Every attached page contains this one complete composition/cultural-awareness task, including its allowed alternatives. All original pages inspected.",
+      "pages": [
+        13
+      ]
+    },
+    "ru-2013-ol-ew": {
+      "pdf": "paper-trail-corpus/exampapers/2013/LC099GLP000EV.pdf",
+      "disposition": "ACCEPTED_WHOLE_TASK",
+      "reason": "Every attached page contains this one complete composition/cultural-awareness task, including its allowed alternatives. All original pages inspected.",
+      "pages": [
+        15,
+        16
+      ]
+    },
+    "ru-2013-ol-ir1-iii": {
+      "pdf": "paper-trail-corpus/exampapers/2013/LC099GLP000EV.pdf",
+      "disposition": "REPAIR_SOURCE_BINDING",
+      "reason": "Restore restaurant publicity needed for chosen-restaurant booking; retain entire own form and exclude other asks.",
+      "pointRecipes": [
+        [
+          2,
+          167,
+          795
+        ],
+        [
+          3,
+          18,
+          211
+        ],
+        [
+          4,
+          290,
+          615
+        ]
+      ],
+      "before": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2013 Ordinary Russian — IR1",
+        "pages": [
+          4
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering."
+      },
+      "after": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2013 Ordinary Russian — IR1",
+        "pages": [
+          2,
+          3,
+          4
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering.",
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.033601,
+              0.198337,
+              0.969759,
+              0.944181
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.033601,
+              0.021378,
+              0.969759,
+              0.250594
+            ]
+          },
+          {
+            "p": 4,
+            "r": [
+              0.033601,
+              0.344418,
+              0.969759,
+              0.730404
+            ]
+          }
+        ]
+      }
+    },
+    "ru-2013-ol-la1": {
+      "pdf": "paper-trail-corpus/exampapers/2013/LC099GLP000EV.pdf",
+      "disposition": "REPAIR_SOURCE_BINDING",
+      "reason": "Complete restaurant publicity plus own adjective/noun task and printed example.",
+      "pointRecipes": [
+        [
+          2,
+          167,
+          795
+        ],
+        [
+          3,
+          18,
+          211
+        ],
+        [
+          5,
+          42,
+          342
+        ]
+      ],
+      "before": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2013 Ordinary Russian — LA1",
+        "pages": [
+          2,
+          3,
+          5
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering."
+      },
+      "after": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2013 Ordinary Russian — LA1",
+        "pages": [
+          2,
+          3,
+          5
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering.",
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.033601,
+              0.198337,
+              0.969759,
+              0.944181
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.033601,
+              0.021378,
+              0.969759,
+              0.250594
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.033601,
+              0.049881,
+              0.969759,
+              0.406176
+            ]
+          }
+        ]
+      }
+    },
+    "ru-2013-ol-sa": {
+      "pdf": "paper-trail-corpus/exampapers/2013/LC099GLP000EV.pdf",
+      "disposition": "ACCEPTED_WHOLE_TASK",
+      "reason": "Every attached page contains this one complete composition/cultural-awareness task, including its allowed alternatives. All original pages inspected.",
+      "pages": [
+        14
+      ]
+    },
+    "ru-2014-hl-ca1": {
+      "pdf": "paper-trail-corpus/exampapers/2014/LC099ALP000EV.pdf",
+      "disposition": "REPAIR_SOURCE_BINDING",
+      "reason": "Whole cultural-awareness choice task only; excludes nominative-form exercise.",
+      "pointRecipes": [
+        [
+          5,
+          319,
+          761
+        ]
+      ],
+      "before": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2014 Higher Russian — CA1",
+        "pages": [
+          5
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering."
+      },
+      "after": {
+        "kind": "source-text",
+        "label": "Official question and source",
+        "title": "2014 Higher Russian — CA1",
+        "pages": [
+          5
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Read the complete printed source and instructions before answering.",
+        "regions": [
+          {
+            "p": 5,
+            "r": [
+              0.033601,
+              0.37886,
+              0.969759,
+              0.9038
+            ]
+          }
+        ]
+      }
+    },
+    "ru-2014-hl-gw": {
+      "pdf": "paper-trail-corpus/exampapers/2014/LC099ALP000EV.pdf",
+      "disposition": "ACCEPTED_WHOLE_TASK",
+      "reason": "Every attached page contains this one complete composition/cultural-awareness task, including its allowed alternatives. All original pages inspected.",
+      "pages": [
+        14
+      ]
+    },
+    "ru-2014-hl-se": {
+      "pdf": "paper-trail-corpus/exampapers/2014/LC099ALP000EV.pdf",
+      "disposition": "ACCEPTED_WHOLE_TASK",
+      "reason": "Every attached page contains this one complete composition/cultural-awareness task, including its allowed alternatives. All original pages inspected.",
+      "pages": [
+        13
+      ]
+    }
+  }
+}

@@ -476,6 +476,7 @@ describe('reviewed French listening tasks', () => {
     // The scheme's "• Camping (3rd option) — 5 Marks" is a row the student claims, not prose.
     fireEvent.click(screen.getByRole('button', { name: 'Camping (3rd option) · 5m' }));
     expect(screen.getByRole('button', { name: 'Camping (3rd option) · 5m' })).toHaveAttribute('aria-pressed', 'true');
+    fireEvent.canPlay(document.querySelector('audio')!);
     fireEvent.click(screen.getByRole('button', { name: 'Got it' }));
     expect(onGrade).toHaveBeenCalledTimes(1);
     expect(onGrade).toHaveBeenCalledWith(expect.objectContaining({ cardId: first.id, marksClaimed: 5, marksAvailable: 5 }));

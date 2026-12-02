@@ -1,0 +1,29 @@
+[
+  {
+    "role": "paper",
+    "path": "paper-trail-corpus/exampapers/2013/LC008ALP000EV.pdf",
+    "sha256": "162d5644a41f762f7c01ea466258bce66f366e4a0d1433aa7961e950162429fd",
+    "pdfPages": 8,
+    "officialFileid": "LC008ALP000EV.pdf",
+    "renderDpi": 108,
+    "renders": "tmp/pdfs/classical-2013-hl"
+  },
+  {
+    "role": "illustrations",
+    "path": "paper-trail-corpus/exampapers/2013/LC008ALP004EV.pdf",
+    "sha256": "799a7f284f58880c0a04815da400042296500179a49d981eac6ff3b0e4e8c5de",
+    "pdfPages": 8,
+    "officialFileid": "LC008ALP004EV.pdf",
+    "renderDpi": 108,
+    "renders": "tmp/pdfs/classical-2013-hl"
+  },
+  {
+    "role": "scheme",
+    "path": "paper-trail-corpus/markingschemes/2013/LC008ALP000EV.pdf",
+    "sha256": "b2c646a6ac5e98a2e11aa18152993f3201638115511afc14c3598cc0441687c6",
+    "pdfPages": 28,
+    "officialFileid": "LC008ALP000EV.pdf",
+    "renderDpi": 108,
+    "renders": "tmp/pdfs/classical-2013-hl"
+  }
+]

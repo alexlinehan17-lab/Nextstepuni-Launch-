@@ -1,0 +1,483 @@
+{
+  "run": 46797077574,
+  "qaHead": "bb9ed464dd9daea4e8f538fb3285c756acecac70",
+  "releaseHead": "73db81a7129b5669774e8221e56f9a0002f135f4",
+  "result": "PASS,40cases; independent representative actual viewports accepted",
+  "artifacts": [
+    {
+      "id": 15566000462,
+      "node_id": "MDg6QXJ0aWZhY3QxNTU2NjAwMDQ2Mg==",
+      "name": "serving-assessment-design-1440-dark",
+      "size_in_bytes": 5033887,
+      "url": "https://api.github.com/repos/alexlinehan17-lab/Nextstepuni-Launch-/actions/artifacts/15566000462",
+      "archive_download_url": "https://api.github.com/repos/alexlinehan17-lab/Nextstepuni-Launch-/actions/artifacts/15566000462/zip",
+      "expired": false,
+      "digest": "sha256:476009177a5edd7db99a1057f11bf717b717ff89cabace917df0b9a76dbd1629",
+      "created_at": "2026-12-02T02:56:20Z",
+      "updated_at": "2026-12-02T02:56:20Z",
+      "expires_at": "2026-12-09T02:56:18Z",
+      "workflow_run": {
+        "id": 46797077574,
+        "repository_id": 1152239417,
+        "head_repository_id": 1152239417,
+        "head_branch": "codex/markbank-serving-assessment-qa-20261202",
+        "head_sha": "bb9ed464dd9daea4e8f538fb3285c756acecac70"
+      }
+    },
+    {
+      "id": 15565625428,
+      "node_id": "MDg6QXJ0aWZhY3QxNTU2NTYyNTQyOA==",
+      "name": "serving-assessment-design-390-dark",
+      "size_in_bytes": 2134187,
+      "url": "https://api.github.com/repos/alexlinehan17-lab/Nextstepuni-Launch-/actions/artifacts/15565625428",
+      "archive_download_url": "https://api.github.com/repos/alexlinehan17-lab/Nextstepuni-Launch-/actions/artifacts/15565625428/zip",
+      "expired": false,
+      "digest": "sha256:65f646741bd1732ad995fefdb52885803b703b66ea817a4809fce3cf03736f30",
+      "created_at": "2026-12-02T02:55:30Z",
+      "updated_at": "2026-12-02T02:55:30Z",
+      "expires_at": "2026-12-09T02:55:28Z",
+      "workflow_run": {
+        "id": 46797077574,
+        "repository_id": 1152239417,
+        "head_repository_id": 1152239417,
+        "head_branch": "codex/markbank-serving-assessment-qa-20261202",
+        "head_sha": "bb9ed464dd9daea4e8f538fb3285c756acecac70"
+      }
+    },
+    {
+      "id": 15565097127,
+      "node_id": "MDg6QXJ0aWZhY3QxNTU2NTA5NzEyNw==",
+      "name": "serving-assessment-design-390-light",
+      "size_in_bytes": 2118361,
+      "url": "https://api.github.com/repos/alexlinehan17-lab/Nextstepuni-Launch-/actions/artifacts/15565097127",
+      "archive_download_url": "https://api.github.com/repos/alexlinehan17-lab/Nextstepuni-Launch-/actions/artifacts/15565097127/zip",
+      "expired": false,
+      "digest": "sha256:1f1e0b7989d19cee2bad49f588a0bf6b3c529abe4c8e447dbf6a695745316b88",
+      "created_at": "2026-12-02T02:57:51Z",
+      "updated_at": "2026-12-02T02:57:51Z",
+      "expires_at": "2026-12-09T02:57:50Z",
+      "workflow_run": {
+        "id": 46797077574,
+        "repository_id": 1152239417,
+        "head_repository_id": 1152239417,
+        "head_branch": "codex/markbank-serving-assessment-qa-20261202",
+        "head_sha": "bb9ed464dd9daea4e8f538fb3285c756acecac70"
+      }
+    },
+    {
+      "id": 15564697808,
+      "node_id": "MDg6QXJ0aWZhY3QxNTU2NDY5NzgwOA==",
+      "name": "serving-assessment-design-1440-light",
+      "size_in_bytes": 5005795,
+      "url": "https://api.github.com/repos/alexlinehan17-lab/Nextstepuni-Launch-/actions/artifacts/15564697808",
+      "archive_download_url": "https://api.github.com/repos/alexlinehan17-lab/Nextstepuni-Launch-/actions/artifacts/15564697808/zip",
+      "expired": false,
+      "digest": "sha256:8359a965ac6f7fb2779be5f56eb61398b7d6153ee9a1310468147904bfa07806",
+      "created_at": "2026-12-02T02:54:58Z",
+      "updated_at": "2026-12-02T02:54:58Z",
+      "expires_at": "2026-12-09T02:54:57Z",
+      "workflow_run": {
+        "id": 46797077574,
+        "repository_id": 1152239417,
+        "head_repository_id": 1152239417,
+        "head_branch": "codex/markbank-serving-assessment-qa-20261202",
+        "head_sha": "bb9ed464dd9daea4e8f538fb3285c756acecac70"
+      }
+    }
+  ],
+  "modes": [
+    {
+      "mode": "390-light",
+      "cases": 10,
+      "numericControls": [
+        {
+          "state": "explicit zero, unselected beforehand",
+          "geometry": {
+            "width": 45.265625,
+            "height": 36,
+            "opacity": "1",
+            "visibility": "visible"
+          }
+        },
+        {
+          "state": "explicit zero, unselected beforehand",
+          "geometry": {
+            "width": 45.265625,
+            "height": 36,
+            "opacity": "1",
+            "visibility": "visible"
+          }
+        },
+        {
+          "state": "explicit zero, unselected beforehand",
+          "geometry": {
+            "width": 45.265625,
+            "height": 36,
+            "opacity": "1",
+            "visibility": "visible"
+          }
+        },
+        {
+          "state": "explicit zero, unselected beforehand",
+          "geometry": {
+            "width": 45.265625,
+            "height": 36,
+            "opacity": "1",
+            "visibility": "visible"
+          }
+        },
+        {
+          "state": "explicit zero, unselected beforehand",
+          "geometry": {
+            "width": 45.265625,
+            "height": 36,
+            "opacity": "1",
+            "visibility": "visible"
+          }
+        },
+        {
+          "state": "explicit zero, unselected beforehand",
+          "geometry": {
+            "width": 45.265625,
+            "height": 36,
+            "opacity": "1",
+            "visibility": "visible"
+          }
+        },
+        {
+          "state": "explicit zero, unselected beforehand",
+          "geometry": {
+            "width": 45.265625,
+            "height": 36,
+            "opacity": "1",
+            "visibility": "visible"
+          }
+        },
+        {
+          "state": "explicit zero, unselected beforehand",
+          "geometry": {
+            "width": 45.265625,
+            "height": 36,
+            "opacity": "1",
+            "visibility": "visible"
+          }
+        },
+        {
+          "state": "explicit zero, unselected beforehand",
+          "geometry": {
+            "width": 45.265625,
+            "height": 36,
+            "opacity": "1",
+            "visibility": "visible"
+          }
+        },
+        {
+          "state": "explicit zero, unselected beforehand",
+          "geometry": {
+            "width": 45.265625,
+            "height": 36,
+            "opacity": "1",
+            "visibility": "visible"
+          }
+        }
+      ]
+    },
+    {
+      "mode": "390-dark",
+      "cases": 10,
+      "numericControls": [
+        {
+          "state": "explicit zero, unselected beforehand",
+          "geometry": {
+            "width": 45.265625,
+            "height": 36,
+            "opacity": "1",
+            "visibility": "visible"
+          }
+        },
+        {
+          "state": "explicit zero, unselected beforehand",
+          "geometry": {
+            "width": 45.265625,
+            "height": 36,
+            "opacity": "1",
+            "visibility": "visible"
+          }
+        },
+        {
+          "state": "explicit zero, unselected beforehand",
+          "geometry": {
+            "width": 45.265625,
+            "height": 36,
+            "opacity": "1",
+            "visibility": "visible"
+          }
+        },
+        {
+          "state": "explicit zero, unselected beforehand",
+          "geometry": {
+            "width": 45.265625,
+            "height": 36,
+            "opacity": "1",
+            "visibility": "visible"
+          }
+        },
+        {
+          "state": "explicit zero, unselected beforehand",
+          "geometry": {
+            "width": 45.265625,
+            "height": 36,
+            "opacity": "1",
+            "visibility": "visible"
+          }
+        },
+        {
+          "state": "explicit zero, unselected beforehand",
+          "geometry": {
+            "width": 45.265625,
+            "height": 36,
+            "opacity": "1",
+            "visibility": "visible"
+          }
+        },
+        {
+          "state": "explicit zero, unselected beforehand",
+          "geometry": {
+            "width": 45.265625,
+            "height": 36,
+            "opacity": "1",
+            "visibility": "visible"
+          }
+        },
+        {
+          "state": "explicit zero, unselected beforehand",
+          "geometry": {
+            "width": 45.265625,
+            "height": 36,
+            "opacity": "1",
+            "visibility": "visible"
+          }
+        },
+        {
+          "state": "explicit zero, unselected beforehand",
+          "geometry": {
+            "width": 45.265625,
+            "height": 36,
+            "opacity": "1",
+            "visibility": "visible"
+          }
+        },
+        {
+          "state": "explicit zero, unselected beforehand",
+          "geometry": {
+            "width": 45.265625,
+            "height": 36,
+            "opacity": "1",
+            "visibility": "visible"
+          }
+        }
+      ]
+    },
+    {
+      "mode": "1440-light",
+      "cases": 10,
+      "numericControls": [
+        {
+          "state": "explicit zero, unselected beforehand",
+          "geometry": {
+            "width": 45.265625,
+            "height": 36,
+            "opacity": "1",
+            "visibility": "visible"
+          }
+        },
+        {
+          "state": "explicit zero, unselected beforehand",
+          "geometry": {
+            "width": 45.265625,
+            "height": 36,
+            "opacity": "1",
+            "visibility": "visible"
+          }
+        },
+        {
+          "state": "explicit zero, unselected beforehand",
+          "geometry": {
+            "width": 45.265625,
+            "height": 36,
+            "opacity": "1",
+            "visibility": "visible"
+          }
+        },
+        {
+          "state": "explicit zero, unselected beforehand",
+          "geometry": {
+            "width": 45.265625,
+            "height": 36,
+            "opacity": "1",
+            "visibility": "visible"
+          }
+        },
+        {
+          "state": "explicit zero, unselected beforehand",
+          "geometry": {
+            "width": 45.265625,
+            "height": 36,
+            "opacity": "1",
+            "visibility": "visible"
+          }
+        },
+        {
+          "state": "explicit zero, unselected beforehand",
+          "geometry": {
+            "width": 45.265625,
+            "height": 36,
+            "opacity": "1",
+            "visibility": "visible"
+          }
+        },
+        {
+          "state": "explicit zero, unselected beforehand",
+          "geometry": {
+            "width": 45.265625,
+            "height": 36,
+            "opacity": "1",
+            "visibility": "visible"
+          }
+        },
+        {
+          "state": "explicit zero, unselected beforehand",
+          "geometry": {
+            "width": 45.265625,
+            "height": 36,
+            "opacity": "1",
+            "visibility": "visible"
+          }
+        },
+        {
+          "state": "explicit zero, unselected beforehand",
+          "geometry": {
+            "width": 45.265625,
+            "height": 36,
+            "opacity": "1",
+            "visibility": "visible"
+          }
+        },
+        {
+          "state": "explicit zero, unselected beforehand",
+          "geometry": {
+            "width": 45.265625,
+            "height": 36,
+            "opacity": "1",
+            "visibility": "visible"
+          }
+        }
+      ]
+    },
+    {
+      "mode": "1440-dark",
+      "cases": 10,
+      "numericControls": [
+        {
+          "state": "explicit zero, unselected beforehand",
+          "geometry": {
+            "width": 45.265625,
+            "height": 36,
+            "opacity": "1",
+            "visibility": "visible"
+          }
+        },
+        {
+          "state": "explicit zero, unselected beforehand",
+          "geometry": {
+            "width": 45.265625,
+            "height": 36,
+            "opacity": "1",
+            "visibility": "visible"
+          }
+        },
+        {
+          "state": "explicit zero, unselected beforehand",
+          "geometry": {
+            "width": 45.265625,
+            "height": 36,
+            "opacity": "1",
+            "visibility": "visible"
+          }
+        },
+        {
+          "state": "explicit zero, unselected beforehand",
+          "geometry": {
+            "width": 45.265625,
+            "height": 36,
+            "opacity": "1",
+            "visibility": "visible"
+          }
+        },
+        {
+          "state": "explicit zero, unselected beforehand",
+          "geometry": {
+            "width": 45.265625,
+            "height": 36,
+            "opacity": "1",
+            "visibility": "visible"
+          }
+        },
+        {
+          "state": "explicit zero, unselected beforehand",
+          "geometry": {
+            "width": 45.265625,
+            "height": 36,
+            "opacity": "1",
+            "visibility": "visible"
+          }
+        },
+        {
+          "state": "explicit zero, unselected beforehand",
+          "geometry": {
+            "width": 45.265625,
+            "height": 36,
+            "opacity": "1",
+            "visibility": "visible"
+          }
+        },
+        {
+          "state": "explicit zero, unselected beforehand",
+          "geometry": {
+            "width": 45.265625,
+            "height": 36,
+            "opacity": "1",
+            "visibility": "visible"
+          }
+        },
+        {
+          "state": "explicit zero, unselected beforehand",
+          "geometry": {
+            "width": 45.265625,
+            "height": 36,
+            "opacity": "1",
+            "visibility": "visible"
+          }
+        },
+        {
+          "state": "explicit zero, unselected beforehand",
+          "geometry": {
+            "width": 45.265625,
+            "height": 36,
+            "opacity": "1",
+            "visibility": "visible"
+          }
+        }
+      ]
+    }
+  ],
+  "views": [
+    "390light2018actualzero",
+    "390dark2024actualzero",
+    "1440light2026guidancetop",
+    "1440dark2012guidancetop",
+    "390dark2023deferredwholequestion",
+    "390light2020completeguidancebottom"
+  ],
+  "scope": "Eight corrected LCVP note cards plus two numeric phone representatives; full notes, settled paint, explicit-zero selection. Existing audit-owned generic numeric instruction and grouped untouched header are separate shared findings; no duplicate implementation."
+}

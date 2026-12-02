@@ -1,0 +1,20 @@
+[
+  {
+    "id": "lcvp-2025-cl-b1",
+    "marks": 6,
+    "confidenceOnly": true,
+    "requiredConfidenceOnly": false
+  },
+  {
+    "id": "lcvp-2026-cl-a2",
+    "marks": 2,
+    "confidenceOnly": true,
+    "requiredConfidenceOnly": false
+  },
+  {
+    "id": "lcvp-2026-cl-c5d",
+    "marks": 8,
+    "confidenceOnly": true,
+    "requiredConfidenceOnly": false
+  }
+]

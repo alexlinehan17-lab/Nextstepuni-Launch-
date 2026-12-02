@@ -1076,5 +1076,40 @@
    "russian"
   ],
   "year": 2026
+ },
+ "video/2026/LC462CLP031EV.mov": {
+  "bitRate": 125684,
+  "bytes": 458947916,
+  "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC462CLP031EV.mov",
+  "durationSeconds": 281.344,
+  "fileType": "MooV",
+  "format": "2 ch,  48000 Hz, aac  (0x00000000) 0 bits/channel, 0 bytes/packet, 1024 frames/packet, 0 bytes/frame",
+  "md5": "b2++WQ0BlxDpY1riflH1qQ==",
+  "path": "video/2026/LC462CLP031EV.mov",
+  "priorVerification": [
+   "scripts/markbank/authoring/lcvp/media-inventory-20261110.json"
+  ],
+  "secFileid": "LC462CLP031EV.mov",
+  "sha256": "a53c8a8f51e7c4f6817c4528c99ad5fb0d9a6b1f87e7acc5e01b15a563d3eeaa",
+  "sitting": "june",
+  "source": {
+   "localCopy": "~/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2026-main/LC462CLP031EV.mov",
+   "via": "copy already on this Mac from an earlier fetch of the SEC archive; sha256 matched that fetch's fingerprint"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=86400",
+   "contentType": "video/quicktime",
+   "crc32c": "ahVDmQ==",
+   "generation": "1796162730214261",
+   "md5Hash": "b2++WQ0BlxDpY1riflH1qQ==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/video/2026/LC462CLP031EV.mov",
+   "sha256Metadata": "a53c8a8f51e7c4f6817c4528c99ad5fb0d9a6b1f87e7acc5e01b15a563d3eeaa",
+   "size": 458947916,
+   "uploadedAt": "2026-12-01T22:05:31+00:00"
+  },
+  "subjects": [
+   "lcvp"
+  ],
+  "year": 2026
  }
 }
