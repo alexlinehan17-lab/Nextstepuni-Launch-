@@ -18,7 +18,7 @@ const runtime = text => {
 };
 // The historical516-card repair proof is retained verbatim on its exact subset.
 // The separately released109 additions are independently proved equal to main.
-const metadataMain = 'f630af38a755a29c86c704c49aeaa0da55ae450a';
+const metadataMain = '1a91cba0c743cc22c38bbfaba1e614e944b6ccdc';
 const incomingProof = {};
 const currentHistoricalSubset = (path, parse, historical) => {
   const current = parse(read(path));
