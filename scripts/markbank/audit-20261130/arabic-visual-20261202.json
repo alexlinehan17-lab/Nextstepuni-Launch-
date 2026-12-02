@@ -1,0 +1,838 @@
+{
+  "scope": "Two original Arabic examples, question/answer/reader/figure/scoring acceptance in all four approved-frame modes; not full audit or release acceptance",
+  "sourceCommit": "41e229e1bdc94ae60d6e4b3f5421694c342dc1f3",
+  "qaCommit": "0067fa0d9b4511703d5a86fd6d44f3da1fe2830d",
+  "run": 46868709674,
+  "runConclusion": "success",
+  "browserCases": 112,
+  "errors": 0,
+  "studentWrites": 0,
+  "artifactId": 15597028946,
+  "artifactSha256": "ab7be0e8fff5859d536cd97c36cbdcd1d5b501ea3f3ca65feea91c67792a4743",
+  "actualInspection": {
+    "sheets": 26,
+    "uniqueCaptures": 88,
+    "byteIdenticalDuplicateCaptures": 42,
+    "manifest": [
+      {
+        "sheet": "/tmp/markbank-arabic-visual-20261202/ara-2021-ol-q10-d-390-light-0.jpg",
+        "sha256": "a4c3cf32c2910352115569cc045888a666d19c40af0811c25a48421cc2a98f16",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-390-light-answer-full-0.png",
+            "sha256": "fb521ceedadbe8727cbcc58140f348667f60979badc37ebbf33ffbf7fe4b363c"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-390-light-answer-full-1.png",
+            "sha256": "11fcdf08d2908441ad870fccbebd25350954b3210ec1c5f8e1441a00d4a9e5c7"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-390-light-answer-untouched-0.png",
+            "sha256": "2c3508320d2245fc108037a3f5c00e92ded7022e70095132c6b3f49edc9dd76d"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-390-light-answer-untouched-1.png",
+            "sha256": "e7a4603c01df21790f6a578817fc60e30a859877db8ce8efd88867651df62fa4"
+          }
+        ],
+        "duplicateViews": [
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-390-light-guidance-reader-200-page1-1-left.png",
+            "sha256": "1073b6421d520b28b5e315af200ae85fec952616099dea15f3d245888ad4519b",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-390-light-guidance-reader-200-page1-0-left.png"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-390-light-guidance-reader-200-page1-1-right.png",
+            "sha256": "4db52aca83a712dd63a1ec11f424a88c11024f79708a7a6e4a74ee478cc5e776",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-390-light-guidance-reader-200-page1-0-right.png"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-390-light-question-1.png",
+            "sha256": "177093044995b1a48283cd7087a9371a543402bea5995491a24d881e48f1cb2c",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-390-light-question-0.png"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-390-light-question-reader-200-page1-1-left.png",
+            "sha256": "fbb480fb449ae3ac1fb431d8fcf11789bee3b29a7467a32446077a67f8436e19",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-390-light-question-reader-200-page1-0-left.png"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-390-light-question-reader-200-page1-1-right.png",
+            "sha256": "57ca4cb533401ed3029f2b0a31a6c08cda7ba006f8c26f1357d4e6ce7407e442",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-390-light-question-reader-200-page1-0-right.png"
+          }
+        ],
+        "actuallyViewed": true
+      },
+      {
+        "sheet": "/tmp/markbank-arabic-visual-20261202/ara-2021-ol-q10-d-390-light-1.jpg",
+        "sha256": "16d996b889b7bc88721c7cd6b4bdcba3cb3a1eed38849c982a2a12dcbc7aab5b",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-390-light-answer-untouched-2.png",
+            "sha256": "854c2b8877d032576c5b7c19783b0a077fc3ae1e4ee85d0e44ee803a7037b89d"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-390-light-guidance-reader-200-page1-0-left.png",
+            "sha256": "1073b6421d520b28b5e315af200ae85fec952616099dea15f3d245888ad4519b"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-390-light-guidance-reader-200-page1-0-right.png",
+            "sha256": "4db52aca83a712dd63a1ec11f424a88c11024f79708a7a6e4a74ee478cc5e776"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-390-light-question-0.png",
+            "sha256": "177093044995b1a48283cd7087a9371a543402bea5995491a24d881e48f1cb2c"
+          }
+        ],
+        "duplicateViews": [],
+        "actuallyViewed": true
+      },
+      {
+        "sheet": "/tmp/markbank-arabic-visual-20261202/ara-2021-ol-q10-d-390-light-2.jpg",
+        "sha256": "651453da6eaeed922afc703ee91852a963d04f21ac54aa3319ef3860f9a12331",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-390-light-question-reader-200-page1-0-left.png",
+            "sha256": "fbb480fb449ae3ac1fb431d8fcf11789bee3b29a7467a32446077a67f8436e19"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-390-light-question-reader-200-page1-0-right.png",
+            "sha256": "57ca4cb533401ed3029f2b0a31a6c08cda7ba006f8c26f1357d4e6ce7407e442"
+          }
+        ],
+        "duplicateViews": [],
+        "actuallyViewed": true
+      },
+      {
+        "sheet": "/tmp/markbank-arabic-visual-20261202/ara-2021-ol-q10-d-390-dark-0.jpg",
+        "sha256": "949f49d4b1759aeecab94f78448ad59839f477abe73ba64cfc974bfbd8d7f685",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-390-dark-answer-full-0.png",
+            "sha256": "fc29efeb0be117fc372867c9c67e25deba25c2a2ca1dea50c53450136dd7049a"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-390-dark-answer-full-1.png",
+            "sha256": "ff128fa41ccdd087b56a1efeb816dee6edfa4d2c3cae2214c8f9b71dd864cf04"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-390-dark-answer-untouched-0.png",
+            "sha256": "e0cb265f45b43f88210997e18adf6adc77aafc744de43f194d74cb39c4521de7"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-390-dark-answer-untouched-1.png",
+            "sha256": "ed4429056812bc4ff8781471f1ab1f814eaf2b450008d5379ab09c53fcb0a254"
+          }
+        ],
+        "duplicateViews": [
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-390-dark-guidance-reader-200-page1-1-left.png",
+            "sha256": "c4f32ff155955cff5a5babf0fa3fbc678ecb3b54cb6f6cda5b670fa6e82f9cb1",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-390-dark-guidance-reader-200-page1-0-left.png"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-390-dark-guidance-reader-200-page1-1-right.png",
+            "sha256": "4ecaa56f2c9b79f4f6fde40ffaba814ab5e02692b1937826c41701e0d654501d",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-390-dark-guidance-reader-200-page1-0-right.png"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-390-dark-question-1.png",
+            "sha256": "b4e03fd74392ac627bb060b90bf27e8024291eb862e5054e5dde9e560bdebbfc",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-390-dark-question-0.png"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-390-dark-question-reader-200-page1-1-left.png",
+            "sha256": "a2a72ff3c346953d6c942433a5707835c84d5f0cb6fb1a770a1f4c1a1768eca2",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-390-dark-question-reader-200-page1-0-left.png"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-390-dark-question-reader-200-page1-1-right.png",
+            "sha256": "521b0cae35a0a761ea14455f7bb095ce861a18e11c790c60b264b0350d6e8734",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-390-dark-question-reader-200-page1-0-right.png"
+          }
+        ],
+        "actuallyViewed": true
+      },
+      {
+        "sheet": "/tmp/markbank-arabic-visual-20261202/ara-2021-ol-q10-d-390-dark-1.jpg",
+        "sha256": "5c5dcd372ea4a25811b502ca477ad812eb21e2cab036453180a3aab6018bae9b",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-390-dark-answer-untouched-2.png",
+            "sha256": "84b2e3ad02bc28eac83b6151fafe31d3a78fc7003c09f6fd2c7a094b8540b3c0"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-390-dark-guidance-reader-200-page1-0-left.png",
+            "sha256": "c4f32ff155955cff5a5babf0fa3fbc678ecb3b54cb6f6cda5b670fa6e82f9cb1"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-390-dark-guidance-reader-200-page1-0-right.png",
+            "sha256": "4ecaa56f2c9b79f4f6fde40ffaba814ab5e02692b1937826c41701e0d654501d"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-390-dark-question-0.png",
+            "sha256": "b4e03fd74392ac627bb060b90bf27e8024291eb862e5054e5dde9e560bdebbfc"
+          }
+        ],
+        "duplicateViews": [],
+        "actuallyViewed": true
+      },
+      {
+        "sheet": "/tmp/markbank-arabic-visual-20261202/ara-2021-ol-q10-d-390-dark-2.jpg",
+        "sha256": "aa8497c4a0dc478a105cb2e55fba76dfc68f21b15ba89f8af9531da21d8da683",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-390-dark-question-reader-200-page1-0-left.png",
+            "sha256": "a2a72ff3c346953d6c942433a5707835c84d5f0cb6fb1a770a1f4c1a1768eca2"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-390-dark-question-reader-200-page1-0-right.png",
+            "sha256": "521b0cae35a0a761ea14455f7bb095ce861a18e11c790c60b264b0350d6e8734"
+          }
+        ],
+        "duplicateViews": [],
+        "actuallyViewed": true
+      },
+      {
+        "sheet": "/tmp/markbank-arabic-visual-20261202/ara-2021-ol-q10-d-1280-light-0.jpg",
+        "sha256": "84aa6a9c0999c003ab3a47c05ddc0fed3ab395db7ae2a5890f2f2ca95feacf3a",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-1280-light-answer-full-0.png",
+            "sha256": "d936eb5fe1ee40035449b1c09f25ae7eae51c44ea5b1b71683e81096fe3b9028"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-1280-light-answer-full-1.png",
+            "sha256": "2d5e9f498b0b7e2e57374e6b009ebb4aac396a7f276aff20fe28e62f7a2e91a3"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-1280-light-answer-untouched-0.png",
+            "sha256": "4f9c6db73fc875adea1280f96f6c453e91afd200905f17e8e2a9f09cd5d65c9f"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-1280-light-answer-untouched-1.png",
+            "sha256": "cb6b3948c1620bc626ab0f8a9bff26e59a1f0688a99d815c0009654c1d8829a9"
+          }
+        ],
+        "duplicateViews": [
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-1280-light-guidance-reader-100-page1-1-left.png",
+            "sha256": "dc3b0e950236dc4abe16600638adc81cefd695473b1e65651cc2fb182b45c3e5",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-1280-light-guidance-reader-100-page1-0-left.png"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-1280-light-question-1.png",
+            "sha256": "981946a17a1d1bfa237ae398be4e429c52f71b97cb19beb2aeb61be059cc2e7b",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-1280-light-question-0.png"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-1280-light-question-reader-100-page1-1-left.png",
+            "sha256": "cc2e2dfa958520f8c506e6ebcefe59effdcc6fff639ecbed385043ff4afd1ee0",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-1280-light-question-reader-100-page1-0-left.png"
+          }
+        ],
+        "actuallyViewed": true
+      },
+      {
+        "sheet": "/tmp/markbank-arabic-visual-20261202/ara-2021-ol-q10-d-1280-light-1.jpg",
+        "sha256": "cd9e8527563e317bd7bd46793e1af025d08d8c9359207394e9d6c52e8e22ad33",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-1280-light-guidance-reader-100-page1-0-left.png",
+            "sha256": "dc3b0e950236dc4abe16600638adc81cefd695473b1e65651cc2fb182b45c3e5"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-1280-light-question-0.png",
+            "sha256": "981946a17a1d1bfa237ae398be4e429c52f71b97cb19beb2aeb61be059cc2e7b"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-1280-light-question-reader-100-page1-0-left.png",
+            "sha256": "cc2e2dfa958520f8c506e6ebcefe59effdcc6fff639ecbed385043ff4afd1ee0"
+          }
+        ],
+        "duplicateViews": [],
+        "actuallyViewed": true
+      },
+      {
+        "sheet": "/tmp/markbank-arabic-visual-20261202/ara-2021-ol-q10-d-1280-dark-0.jpg",
+        "sha256": "59ca86b5bb5a10116f19671cdda17bfb73d1f5ae6024ae84d362371213a8f1c8",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-1280-dark-answer-full-0.png",
+            "sha256": "40f6c780d798d99a445b9547ede3f38c3caf4668dee261cb9eb7ba247dc4a460"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-1280-dark-answer-full-1.png",
+            "sha256": "d8de4938bd8d7d330e0dd9fda52d44b53872068e9a18966c4914eb54a6528662"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-1280-dark-answer-untouched-0.png",
+            "sha256": "a0eb9c1fcf9f143cdb07d0dc8dc7fdcfe9cb1d93cb21409beecbc6136fec423b"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-1280-dark-answer-untouched-1.png",
+            "sha256": "53d633b94d5092a12d4272092b20f94306a271b3b804854ba87268e5f8192f44"
+          }
+        ],
+        "duplicateViews": [
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-1280-dark-guidance-reader-100-page1-1-left.png",
+            "sha256": "b0f9253d3a0762fd6fd370327f3d4e027cc922b98568473d1b105fd79d9e23a3",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-1280-dark-guidance-reader-100-page1-0-left.png"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-1280-dark-question-1.png",
+            "sha256": "c9130b77b885307efc44746eda385afc0f7cb99efb9affe2c3de2d5cb0b57c75",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-1280-dark-question-0.png"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-1280-dark-question-reader-100-page1-1-left.png",
+            "sha256": "0c66bf8e051fdef3265bbf238223661058edac84e9e13d64f8decf98a73b7e50",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-1280-dark-question-reader-100-page1-0-left.png"
+          }
+        ],
+        "actuallyViewed": true
+      },
+      {
+        "sheet": "/tmp/markbank-arabic-visual-20261202/ara-2021-ol-q10-d-1280-dark-1.jpg",
+        "sha256": "9a4bd82564c5d5e2be6099c80b3c56fd91d107efa02f20fbf6f53bee9c732223",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-1280-dark-guidance-reader-100-page1-0-left.png",
+            "sha256": "b0f9253d3a0762fd6fd370327f3d4e027cc922b98568473d1b105fd79d9e23a3"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-1280-dark-question-0.png",
+            "sha256": "c9130b77b885307efc44746eda385afc0f7cb99efb9affe2c3de2d5cb0b57c75"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-1280-dark-question-reader-100-page1-0-left.png",
+            "sha256": "0c66bf8e051fdef3265bbf238223661058edac84e9e13d64f8decf98a73b7e50"
+          }
+        ],
+        "duplicateViews": [],
+        "actuallyViewed": true
+      },
+      {
+        "sheet": "/tmp/markbank-arabic-visual-20261202/ara-2023-ol-q12-b-390-light-0.jpg",
+        "sha256": "9728d0197cd2f1d8eaf04ef910756e693b0e0d27e8c364ee21b5863bc7bf5f4c",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-light-answer-full-0.png",
+            "sha256": "5ecf9eac77177fb9dc122af2a80a8e8f36159d1d3daa5882e4dd7a1a9fc1df42"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-light-answer-full-1.png",
+            "sha256": "b16b70d6fcfd260710a5b0c508c70a5facdb9ce71fc2b2687054e8f5061b9f62"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-light-answer-full-2.png",
+            "sha256": "34fee01f4329d2be0f83f2ae55f6eb43509f709b9fa96e08de8dce665e1cc092"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-light-answer-untouched-0.png",
+            "sha256": "69a13b243fe6148b6bda928d4e3bf3c2a8fa400453bd4ab75b82ecb0506c4861"
+          }
+        ],
+        "duplicateViews": [
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-light-guidance-reader-200-page1-1-left.png",
+            "sha256": "7498dbbe411f219ca2813b3f1a6ba8d597cda3c8eb05fbfe857013cf8cd414b2",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-light-guidance-reader-200-page1-0-left.png"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-light-guidance-reader-200-page1-1-right.png",
+            "sha256": "b2f2bd8d7848aac69249abb4279d7e0a094d74d2a396681ce13a5b478772ced6",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-light-guidance-reader-200-page1-0-right.png"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-light-question-figure-zoom-1-0.png",
+            "sha256": "0343ad8568f13adb6c95bf70ada046f73d35e149f5643fc9d832e37a0cdb4943",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-light-question-figure-zoom-0-0.png"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-light-question-figure-zoom-1-1.png",
+            "sha256": "a1f5afb04741b83622d9a22f9e1136abb9aedc95df50a08ae5c6a03299d73e09",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-light-question-figure-zoom-0-1.png"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-light-question-figure-zoom-1-2.png",
+            "sha256": "0602f10b06db7993967b57bb9a10526df970c07ce874a841fe92b535bef3290c",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-light-question-figure-zoom-0-2.png"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-light-question-figure-zoom-1-3.png",
+            "sha256": "80f91013c5f94f220c99b3facbbca1012f31b1f0c9385a6791a73ef4306fa255",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-light-question-figure-zoom-0-3.png"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-light-question-reader-200-page1-1-left.png",
+            "sha256": "70b6a3dd97c0f108afcad27c5fbe12607bf14bf6ec8a6ce17e78bc3078f80a50",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-light-question-reader-200-page1-0-left.png"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-light-question-reader-200-page1-1-right.png",
+            "sha256": "6b17a81bb0b7f576cb09224649a6fcc1e25e730a34cd94e05f966307ca3622b2",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-light-question-reader-200-page1-0-right.png"
+          }
+        ],
+        "actuallyViewed": true
+      },
+      {
+        "sheet": "/tmp/markbank-arabic-visual-20261202/ara-2023-ol-q12-b-390-light-1.jpg",
+        "sha256": "026ed35a35f45c9d323cb4d7be3ae49484f1f2b8b2556082e2331497471258ec",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-light-answer-untouched-1.png",
+            "sha256": "eac167e683e22bfbd83339645eb4963ed2b64501e93c6fb428cc5f46f697c52c"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-light-answer-untouched-2.png",
+            "sha256": "791c238c9377a0726345ab997790fd6a3b0a3fd3fbcf2d7db829f19dfb668744"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-light-guidance-reader-200-page1-0-left.png",
+            "sha256": "7498dbbe411f219ca2813b3f1a6ba8d597cda3c8eb05fbfe857013cf8cd414b2"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-light-guidance-reader-200-page1-0-right.png",
+            "sha256": "b2f2bd8d7848aac69249abb4279d7e0a094d74d2a396681ce13a5b478772ced6"
+          }
+        ],
+        "duplicateViews": [],
+        "actuallyViewed": true
+      },
+      {
+        "sheet": "/tmp/markbank-arabic-visual-20261202/ara-2023-ol-q12-b-390-light-2.jpg",
+        "sha256": "23b655ab3fa21c6253efa6faff1da56dff542b35d1c5a48931c22e5ba4c5a5d5",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-light-question-0.png",
+            "sha256": "0e8c3f26193a111f29baab86e9c985f70a4ff16a0d8bb351549703c7372f5d10"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-light-question-1.png",
+            "sha256": "2823116b3c4e82ce7d7d4850091eaf71a9faaee613b323610a16f926b07bffb4"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-light-question-figure-fit.png",
+            "sha256": "900442d2dd4f612d559deccfbb81df8a79f556cc69780581f60d56cca7a66877"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-light-question-figure-zoom-0-0.png",
+            "sha256": "0343ad8568f13adb6c95bf70ada046f73d35e149f5643fc9d832e37a0cdb4943"
+          }
+        ],
+        "duplicateViews": [],
+        "actuallyViewed": true
+      },
+      {
+        "sheet": "/tmp/markbank-arabic-visual-20261202/ara-2023-ol-q12-b-390-light-3.jpg",
+        "sha256": "b5e206a195c4722e75be6e9b0bff6822ad67ac4e577840dc9271461d432cf7fa",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-light-question-figure-zoom-0-1.png",
+            "sha256": "a1f5afb04741b83622d9a22f9e1136abb9aedc95df50a08ae5c6a03299d73e09"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-light-question-figure-zoom-0-2.png",
+            "sha256": "0602f10b06db7993967b57bb9a10526df970c07ce874a841fe92b535bef3290c"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-light-question-figure-zoom-0-3.png",
+            "sha256": "80f91013c5f94f220c99b3facbbca1012f31b1f0c9385a6791a73ef4306fa255"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-light-question-reader-200-page1-0-left.png",
+            "sha256": "70b6a3dd97c0f108afcad27c5fbe12607bf14bf6ec8a6ce17e78bc3078f80a50"
+          }
+        ],
+        "duplicateViews": [],
+        "actuallyViewed": true
+      },
+      {
+        "sheet": "/tmp/markbank-arabic-visual-20261202/ara-2023-ol-q12-b-390-light-4.jpg",
+        "sha256": "7d57406079e31dbd6995bbfa23660cc2fec1235cb36de03a2827baaedd81af32",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-light-question-reader-200-page1-0-right.png",
+            "sha256": "6b17a81bb0b7f576cb09224649a6fcc1e25e730a34cd94e05f966307ca3622b2"
+          }
+        ],
+        "duplicateViews": [],
+        "actuallyViewed": true
+      },
+      {
+        "sheet": "/tmp/markbank-arabic-visual-20261202/ara-2023-ol-q12-b-390-dark-0.jpg",
+        "sha256": "ab01fbf8d1fc065a1f6226590f29f21942520f77d83fbacf6c9f80fa23e51a1b",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-dark-answer-full-0.png",
+            "sha256": "4f027b52ce2512b32ca7cf95431321eb2da33b318ff2aa43a0971f5493122762"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-dark-answer-full-1.png",
+            "sha256": "ed74edf2062b62f360481c5713a2eca3e963345f9d31e93748e8a05d563162ae"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-dark-answer-full-2.png",
+            "sha256": "fb21f19b93e0f604c6c7cb754bdd4b60e952bea57e0383c88b270fe93cf7163a"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-dark-answer-untouched-0.png",
+            "sha256": "e7027019529574b5c0592d3108b46036f55872555883e9fbcb315d797cc866f7"
+          }
+        ],
+        "duplicateViews": [
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-dark-guidance-reader-200-page1-1-left.png",
+            "sha256": "889c07ac41f91737e1f35122b5e4b55f36391d18e203dce24fc856b638d819da",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-dark-guidance-reader-200-page1-0-left.png"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-dark-guidance-reader-200-page1-1-right.png",
+            "sha256": "c3c2f7b09ce60f174990949b6025c2a0ca1f3332eabe22bdd33557eeac1c732e",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-dark-guidance-reader-200-page1-0-right.png"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-dark-question-figure-zoom-1-0.png",
+            "sha256": "af1162337161bd2b0f67f010437f4c0c67276e01b8cb44ec0f0e33af9d174dd4",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-dark-question-figure-zoom-0-0.png"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-dark-question-figure-zoom-1-1.png",
+            "sha256": "c28825a7dbcd5c584f1574eb7195177da24cebe29f33ef4af0ffab69ee1a2d01",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-dark-question-figure-zoom-0-1.png"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-dark-question-figure-zoom-1-2.png",
+            "sha256": "928380270f3337b755a01b4ec306c04aa4984b6de79bfef0701a4bd590c181d4",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-dark-question-figure-zoom-0-2.png"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-dark-question-figure-zoom-1-3.png",
+            "sha256": "dbdb4ac7fdb6d9c51878f6900ca9114837d102586508144585a9f740c018351d",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-dark-question-figure-zoom-0-3.png"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-dark-question-reader-200-page1-1-left.png",
+            "sha256": "940e6830729b444d825c17aebde80bb09317d5802184d059c01f8ffa6f338e19",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-dark-question-reader-200-page1-0-left.png"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-dark-question-reader-200-page1-1-right.png",
+            "sha256": "f75e3ede0fe6ef10cacb5d7aeb57947151cd16153036b320840b1c21b40431f8",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-dark-question-reader-200-page1-0-right.png"
+          }
+        ],
+        "actuallyViewed": true
+      },
+      {
+        "sheet": "/tmp/markbank-arabic-visual-20261202/ara-2023-ol-q12-b-390-dark-1.jpg",
+        "sha256": "5b088e3eec4319f00fb53902ccdd0966b7e2cd2785890470c4552a4e1ac52e70",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-dark-answer-untouched-1.png",
+            "sha256": "4822d8159dec02c347e1c71a51ad34f55cdab66aef8c816867289fbc66f7131b"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-dark-answer-untouched-2.png",
+            "sha256": "6b7a9a5ebd96c081755f89f3f06ff0511ceea3371e4bea26f422ecfa732dee47"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-dark-guidance-reader-200-page1-0-left.png",
+            "sha256": "889c07ac41f91737e1f35122b5e4b55f36391d18e203dce24fc856b638d819da"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-dark-guidance-reader-200-page1-0-right.png",
+            "sha256": "c3c2f7b09ce60f174990949b6025c2a0ca1f3332eabe22bdd33557eeac1c732e"
+          }
+        ],
+        "duplicateViews": [],
+        "actuallyViewed": true
+      },
+      {
+        "sheet": "/tmp/markbank-arabic-visual-20261202/ara-2023-ol-q12-b-390-dark-2.jpg",
+        "sha256": "cbd99f953dfbe31dfb5b31994746c4be21dcb9a78c28c24517ba9294f560d971",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-dark-question-0.png",
+            "sha256": "e6626fcf5466066160c0ba9c96f0f942feca1e7551b06dc091b1189d7a48e661"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-dark-question-1.png",
+            "sha256": "a397ebc0622a154273c937fdab296a244b7c904b77ddb358f8744bb0d162d335"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-dark-question-figure-fit.png",
+            "sha256": "1722ef97e94aad6919f5fd476d80a853057e0c300e8f3618d5d4595c28270e73"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-dark-question-figure-zoom-0-0.png",
+            "sha256": "af1162337161bd2b0f67f010437f4c0c67276e01b8cb44ec0f0e33af9d174dd4"
+          }
+        ],
+        "duplicateViews": [],
+        "actuallyViewed": true
+      },
+      {
+        "sheet": "/tmp/markbank-arabic-visual-20261202/ara-2023-ol-q12-b-390-dark-3.jpg",
+        "sha256": "63326fa9836fbfcdf8f86e30a03b8516d70a5aa084207ff38c07441357f54a28",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-dark-question-figure-zoom-0-1.png",
+            "sha256": "c28825a7dbcd5c584f1574eb7195177da24cebe29f33ef4af0ffab69ee1a2d01"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-dark-question-figure-zoom-0-2.png",
+            "sha256": "928380270f3337b755a01b4ec306c04aa4984b6de79bfef0701a4bd590c181d4"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-dark-question-figure-zoom-0-3.png",
+            "sha256": "dbdb4ac7fdb6d9c51878f6900ca9114837d102586508144585a9f740c018351d"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-dark-question-reader-200-page1-0-left.png",
+            "sha256": "940e6830729b444d825c17aebde80bb09317d5802184d059c01f8ffa6f338e19"
+          }
+        ],
+        "duplicateViews": [],
+        "actuallyViewed": true
+      },
+      {
+        "sheet": "/tmp/markbank-arabic-visual-20261202/ara-2023-ol-q12-b-390-dark-4.jpg",
+        "sha256": "cb4d8d13d19ffd69653af41a80f48b9ebad95d2f6276c3696309280b09fe4484",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-390-dark-question-reader-200-page1-0-right.png",
+            "sha256": "f75e3ede0fe6ef10cacb5d7aeb57947151cd16153036b320840b1c21b40431f8"
+          }
+        ],
+        "duplicateViews": [],
+        "actuallyViewed": true
+      },
+      {
+        "sheet": "/tmp/markbank-arabic-visual-20261202/ara-2023-ol-q12-b-1280-light-0.jpg",
+        "sha256": "84224c740b791b9c0111b926cd9b15fdcad5b5b50442e5332164774295c147fc",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-light-answer-full-0.png",
+            "sha256": "69457d94fecd1a1ee696dda45068679f906afd35aff0616ebcf76c653930f0cf"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-light-answer-full-1.png",
+            "sha256": "a4f2a2fddcdf0858a740cb6185a7903f2ef7781be8a8e9a5d340b42a1af20652"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-light-answer-untouched-0.png",
+            "sha256": "d1007f0f321a688e8a480d82709a5b153f0b71399e9162c57abf3c70352b3bc6"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-light-answer-untouched-1.png",
+            "sha256": "5a50dca0821838e3dcb74b1da0027f057658fdfcd3df19edf7943cbbce5abe69"
+          }
+        ],
+        "duplicateViews": [
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-light-guidance-reader-100-page1-1-left.png",
+            "sha256": "8929889a69509cdec3c2701cf5984af1b0abede74a5e3cae3a94cbf30e1a2eeb",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-light-guidance-reader-100-page1-0-left.png"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-light-question-1.png",
+            "sha256": "c69d25bb9a49f0873aef070b6d112696e6c15aaad3f708190f2817e9523dd1be",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-light-question-0.png"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-light-question-figure-zoom-1-0.png",
+            "sha256": "70cc0dd6a2f23eecb19333b86d26d6fc82daf43dbc291fd79f47344db4689503",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-light-question-figure-zoom-0-0.png"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-light-question-figure-zoom-1-1.png",
+            "sha256": "3b8aebeac78b785db5c93aeaeee0fd43c2b93b9acee7f552336904ce605aea12",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-light-question-figure-zoom-0-1.png"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-light-question-reader-100-page1-1-left.png",
+            "sha256": "177be60173df5f5947511d1fe07bb554b4fd0e6574766e2412b0e40dbd293d9f",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-light-question-reader-100-page1-0-left.png"
+          }
+        ],
+        "actuallyViewed": true
+      },
+      {
+        "sheet": "/tmp/markbank-arabic-visual-20261202/ara-2023-ol-q12-b-1280-light-1.jpg",
+        "sha256": "30235811fdf2a3b822f8f18d2fa1b80e6f87e1fd9d0be66c20c1a1ef01d11b29",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-light-guidance-reader-100-page1-0-left.png",
+            "sha256": "8929889a69509cdec3c2701cf5984af1b0abede74a5e3cae3a94cbf30e1a2eeb"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-light-question-0.png",
+            "sha256": "c69d25bb9a49f0873aef070b6d112696e6c15aaad3f708190f2817e9523dd1be"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-light-question-figure-fit.png",
+            "sha256": "6861081b2ffe2dcab2894e8197fe2f03c0765de978c45eb6414d28aacd7e4ae3"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-light-question-figure-zoom-0-0.png",
+            "sha256": "70cc0dd6a2f23eecb19333b86d26d6fc82daf43dbc291fd79f47344db4689503"
+          }
+        ],
+        "duplicateViews": [],
+        "actuallyViewed": true
+      },
+      {
+        "sheet": "/tmp/markbank-arabic-visual-20261202/ara-2023-ol-q12-b-1280-light-2.jpg",
+        "sha256": "1734928039ee0bc6d2f787a869fd40107c895bdd2b29ecc0e1416a6b4eb7b583",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-light-question-figure-zoom-0-1.png",
+            "sha256": "3b8aebeac78b785db5c93aeaeee0fd43c2b93b9acee7f552336904ce605aea12"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-light-question-reader-100-page1-0-left.png",
+            "sha256": "177be60173df5f5947511d1fe07bb554b4fd0e6574766e2412b0e40dbd293d9f"
+          }
+        ],
+        "duplicateViews": [],
+        "actuallyViewed": true
+      },
+      {
+        "sheet": "/tmp/markbank-arabic-visual-20261202/ara-2023-ol-q12-b-1280-dark-0.jpg",
+        "sha256": "bd1302decd8f04310e9ecca0158d976568249a53054493b9f2437be396bd5e02",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-dark-answer-full-0.png",
+            "sha256": "e3ded99865d7447407f612fa5bb94c7ffb9a92f8663c5fa157f88c33b599dd43"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-dark-answer-full-1.png",
+            "sha256": "d1a271bd5178f1ad0d8fb9ab54b4bac7a1c8d7c3fae569408137e83804d1f088"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-dark-answer-untouched-0.png",
+            "sha256": "e795b445c01d005633b7a084d5137ee59652387d0ad773f2fe274028eb5c3682"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-dark-answer-untouched-1.png",
+            "sha256": "440b32964b3f48f661a45572575087f8e614a4bc55acde0905e5e6098e25f8b7"
+          }
+        ],
+        "duplicateViews": [
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-dark-guidance-reader-100-page1-1-left.png",
+            "sha256": "e6f2acc1f5450d0e4b2543440b9b6e9a3ed2b5d4f423838a34ada4f67a7a73c2",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-dark-guidance-reader-100-page1-0-left.png"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-dark-question-1.png",
+            "sha256": "6819432133e00f07f64182a22db4aecccc321d28de8e87837d6cff10627ef1cd",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-dark-question-0.png"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-dark-question-figure-zoom-1-0.png",
+            "sha256": "1a24ce2c2261a57958f3b4ca86e25d0da62282425b31cc97ec9557cf9d42bc82",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-dark-question-figure-zoom-0-0.png"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-dark-question-figure-zoom-1-1.png",
+            "sha256": "c25ca8d00276e4018d21679304c84b6ea7436526781fc4d7549fc1dd3b3c400a",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-dark-question-figure-zoom-0-1.png"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-dark-question-reader-100-page1-1-left.png",
+            "sha256": "a1d04d935e9accb032f3c64db457618ea5af329c713e2f382858251de16ce31d",
+            "identicalTo": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-dark-question-reader-100-page1-0-left.png"
+          }
+        ],
+        "actuallyViewed": true
+      },
+      {
+        "sheet": "/tmp/markbank-arabic-visual-20261202/ara-2023-ol-q12-b-1280-dark-1.jpg",
+        "sha256": "8d579cb25ae9d01206b0e5f5f457e04eb308d0883f0d948df77858000c8dd005",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-dark-guidance-reader-100-page1-0-left.png",
+            "sha256": "e6f2acc1f5450d0e4b2543440b9b6e9a3ed2b5d4f423838a34ada4f67a7a73c2"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-dark-question-0.png",
+            "sha256": "6819432133e00f07f64182a22db4aecccc321d28de8e87837d6cff10627ef1cd"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-dark-question-figure-fit.png",
+            "sha256": "b87635c1b0bede6c94eaf9cc8c8007db63222fc5379fb433adbd0d85e87c6677"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-dark-question-figure-zoom-0-0.png",
+            "sha256": "1a24ce2c2261a57958f3b4ca86e25d0da62282425b31cc97ec9557cf9d42bc82"
+          }
+        ],
+        "duplicateViews": [],
+        "actuallyViewed": true
+      },
+      {
+        "sheet": "/tmp/markbank-arabic-visual-20261202/ara-2023-ol-q12-b-1280-dark-2.jpg",
+        "sha256": "9f967ac0f0533f9d0ea1de91824eac4608782502b14bb4a6454b00595581eaa9",
+        "images": [
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-dark-question-figure-zoom-0-1.png",
+            "sha256": "c25ca8d00276e4018d21679304c84b6ea7436526781fc4d7549fc1dd3b3c400a"
+          },
+          {
+            "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-dark-question-reader-100-page1-0-left.png",
+            "sha256": "a1d04d935e9accb032f3c64db457618ea5af329c713e2f382858251de16ce31d"
+          }
+        ],
+        "duplicateViews": [],
+        "actuallyViewed": true
+      }
+    ],
+    "additionalFullSizeDesktopInspection": [
+      {
+        "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-1280-light-answer-full-1.png",
+        "sha256": "2d5e9f498b0b7e2e57374e6b009ebb4aac396a7f276aff20fe28e62f7a2e91a3"
+      },
+      {
+        "path": "/tmp/markbank-audit-design-46868709674/ara-2021-ol-q10-d-1280-dark-answer-full-1.png",
+        "sha256": "d8de4938bd8d7d330e0dd9fda52d44b53872068e9a18966c4914eb54a6528662"
+      },
+      {
+        "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-light-answer-full-1.png",
+        "sha256": "a4f2a2fddcdf0858a740cb6185a7903f2ef7781be8a8e9a5d340b42a1af20652"
+      },
+      {
+        "path": "/tmp/markbank-audit-design-46868709674/ara-2023-ol-q12-b-1280-dark-answer-full-1.png",
+        "sha256": "d1a271bd5178f1ad0d8fb9ab54b4bac7a1c8d7c3fae569408137e83804d1f088"
+      }
+    ]
+  },
+  "modes": [
+    "390 light",
+    "390 dark",
+    "1280 light",
+    "1280 dark"
+  ],
+  "findings": [
+    "2021 three printed vowel endings remain distinct in right-to-left question text; original common instruction and own (d) only in reader. Correct final answer vowel and three-mark award retained.",
+    "2023 original underline remains visible in fit and enlarged question image. Reader has common instruction and own (b) only. Complete original own scheme row after reveal; no adjacent task.",
+    "Both default questions, complete answer rows, untouched/selected states and footer are readable/reachable with no horizontal page overflow. Light/dark selected states have the approved outline.",
+    "Question sources and answer sources retain original bytes. Phone source readers at200% pan; all original own-task content remains reachable."
+  ],
+  "historicalFailures": [
+    {
+      "run": 46865500060,
+      "cause": "QA bundle omitted the existing2023 underline PNG; original asset copied byte-exact into review index. No application patch."
+    },
+    {
+      "run": 46867189650,
+      "cause": "QA requested Enlarge:Printed question although the existing partial-question image is correctly labelled Enlarge:Figure. Selector corrected; all fit/zoom/score checks retained."
+    }
+  ],
+  "result": "PASS in stated scope; release and live verification remain"
+}
