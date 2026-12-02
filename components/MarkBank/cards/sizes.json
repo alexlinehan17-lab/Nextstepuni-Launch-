@@ -66,7 +66,7 @@
   "ordinary": 409
  },
  "lcvp": {
-  "common": 563
+  "common": 905
  },
  "technology": {
   "higher": 1239,
@@ -97,7 +97,7 @@
   "ordinary": 1036
  },
  "russian": {
-  "higher": 704,
+  "higher": 714,
   "ordinary": 781
  },
  "japanese": {
@@ -105,8 +105,8 @@
   "ordinary": 888
  },
  "classical-studies": {
-  "higher": 240,
-  "ordinary": 276
+  "higher": 281,
+  "ordinary": 350
  },
  "latin": {
   "higher": 149,
@@ -117,8 +117,8 @@
   "ordinary": 337
  },
  "arabic": {
-  "higher": 125,
-  "ordinary": 125
+  "higher": 186,
+  "ordinary": 186
  },
  "portuguese": {
   "higher": 450,

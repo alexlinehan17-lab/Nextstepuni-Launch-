@@ -2508,7 +2508,7 @@ export const CARDS: SecCard[] = [
     id: "clas-2022-hl-t10ivc", topicId: "classical-studies-legacy-10", conceptId: "opinion-wheeler-justified-calling-painting-masterpiece",
     section: "Topic 10(iv)", questionRef: "2022 HL Topic 10(iv) Q(c)",
     stem: "Photograph I on Paper X shows a wall painting from Prima Porta.",
-    questionText: "In your opinion, is Wheeler justified in calling this painting a masterpiece? Give reasons for your answer.",
+    questionText: "In your opinion, is Wheeler justified in calling this painting a masterpiece? Give reasons for your answer. _____________________________________________________ Do not hand this up. This document will not be returned to the State Examinations Commission.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 25,
     rows: [
     { id: "r-1", kind: "point", verbatim: "If candidates agree, they might mention the love of landscape, especially of a garden", marks: null },
@@ -2530,15 +2530,7 @@ export const CARDS: SecCard[] = [
           ],
           "attribution": "SEC Classical Studies 2022 Higher Level Paper X — © State Examinations Commission.",
           "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
-          "sourceFileid": "LC008ALP004EV",
-          "regions": [
-                [
-                      0.09,
-                      0.09,
-                      0.9,
-                      0.42
-                ]
-          ]
+          "sourceFileid": "LC008ALP004EV"
     },
   } as SecCard,
   {
@@ -4120,7 +4112,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2023 Higher Level — © State Examinations Commission.",
     id: "clas-2023-hl-q10a", topicId: "classical-studies-0-3", conceptId: "feature-epic-poetry-found-text-text",
     section: "A", questionRef: "2023 HL Q10(a)",
-    stem: "Read the opening lines of the Odyssey and the Aeneid in Text A and Text B below. Text A: The Odyssey Tell me, Muse, the story of that resourceful man who was driven to wander far and wide after he had sacked the holy citadel of Troy. He saw the cities of many people and he learnt their ways. He suffered great anguish on the high seas in his struggles to preserve his life and bring his comrades home. But he failed to save those comrades, in spite of all his efforts. It was their own transgression that brought them to their doom, for in their folly they devoured the oxen of Hyperion the sun God and he saw to it that day would never return. Tell us this story, goddess daughter of Zeus, beginning at whatever point you will. Text B: The Aeneid I sing of arms and of the man, fated to be an exile, who long since left the land of Troy and came to Italy to the shores of Lavinium; and a great pounding he took by land and sea at the hands of the heavenly gods because of the fierce and unforgetting anger of Juno. Great too were his sufferings in war before he could find his city and carry his gods into Latium. This was the beginning of the Latin race, the Alban fathers and the high walls of Rome. Tell me, muse, the causes of her anger. How did he violate the will of the queen of the gods? What was his offence? Why did she drive a man famous for his piety to such endless hardship and suffering? Can there be so much anger in the hearts of the heavenly gods?",
+    stem: "Read the opening lines of the Odyssey and the Aeneid in Text A and Text B below. Text A: The Odyssey Tell me, Muse, the story of that resourceful man who was driven to wander far and wide after he had sacked the holy citadel of Troy. He saw the cities of many people and he learnt their ways. He suffered great anguish on the high seas in his struggles to preserve his life and bring his comrades home. But he failed to save those comrades, in spite of all his efforts. It was their own transgression that brought them to their doom, for in their folly they devoured the oxen of Hyperion the sun God ",
     questionText: "Name the feature of epic poetry found in both Text A and Text B.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
@@ -4134,16 +4126,7 @@ export const CARDS: SecCard[] = [
                 12
           ],
           "attribution": "SEC Classical Studies 2023 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
-          "regions": [
-                [
-                      0.09,
-                      0.09,
-                      0.91,
-                      0.465
-                ]
-          ],
-          "sourceFileid": "LC008ALP000EV"
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
     },
   } as SecCard,
   {
@@ -4153,11 +4136,11 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2023 Higher Level — © State Examinations Commission.",
     id: "clas-2023-hl-q10b", topicId: "classical-studies-0-3", conceptId: "other-storytelling-techniques-used-text-text",
     section: "A", questionRef: "2023 HL Q10(b)",
-    stem: "Read the opening lines of the Odyssey and the Aeneid in Text A and Text B below. Text A: The Odyssey Tell me, Muse, the story of that resourceful man who was driven to wander far and wide after he had sacked the holy citadel of Troy. He saw the cities of many people and he learnt their ways. He suffered great anguish on the high seas in his struggles to preserve his life and bring his comrades home. But he failed to save those comrades, in spite of all his efforts. It was their own transgression that brought them to their doom, for in their folly they devoured the oxen of Hyperion the sun God and he saw to it that day would never return. Tell us this story, goddess daughter of Zeus, beginning at whatever point you will. Text B: The Aeneid I sing of arms and of the man, fated to be an exile, who long since left the land of Troy and came to Italy to the shores of Lavinium; and a great pounding he took by land and sea at the hands of the heavenly gods because of the fierce and unforgetting anger of Juno. Great too were his sufferings in war before he could find his city and carry his gods into Latium. This was the beginning of the Latin race, the Alban fathers and the high walls of Rome. Tell me, muse, the causes of her anger. How did he violate the will of the queen of the gods? What was his offence? Why did she drive a man famous for his piety to such endless hardship and suffering? Can there be so much anger in the hearts of the heavenly gods?\n\nContext from part (a):\nthe feature of epic poetry found in both Text A and Text B.",
-    questionText: "What other storytelling techniques are used in Text A and Text B to engage the audience? Refer to one example from each text.",
+    stem: "Read the opening lines of the Odyssey and the Aeneid in Text A and Text B below. Text A: The Odyssey Tell me, Muse, the story of that resourceful man who was driven to wander far and wide after he had sacked the holy citadel of Troy. He saw the cities of many people and he learnt their ways. He suffered great anguish on the high seas in his struggles to preserve his life and bring his comrades home. But he failed to save those comrades, in spite of all his efforts. It was their own transgression that brought them to their doom, for in their folly they devoured the oxen of Hyperion the sun God ",
+    questionText: "What other storytelling techniques are used in Text A and Text B to engage the audience? Refer to one example from each text. Text A: Text B:",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "criterion", verbatim: "Examples: foreshadowing, in medias res, asking questions, epithets, etc.", marks: 6, contextNote: "Two techniques to be referenced, one from each text: 1-3 marks each.\n*Inclusion of correct term for storytelling technique is not required for full marks.", permittedMarks: [0,6], parts: [{"id":"a","verbatim":"Text A:","marks":3,"permittedMarks":[0,1,2,3]},{"id":"b","verbatim":"Text B:","marks":3,"permittedMarks":[0,1,2,3]}] },
+    { id: "r-1", kind: "point", verbatim: "foreshadowing, in medias res, asking questions, epithets, etc", marks: 6 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -4167,16 +4150,7 @@ export const CARDS: SecCard[] = [
                 12
           ],
           "attribution": "SEC Classical Studies 2023 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
-          "regions": [
-                [
-                      0.09,
-                      0.09,
-                      0.91,
-                      0.465
-                ]
-          ],
-          "sourceFileid": "LC008ALP000EV"
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
     },
   } as SecCard,
   {
@@ -4186,7 +4160,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2023 Higher Level — © State Examinations Commission.",
     id: "clas-2023-hl-q10c", topicId: "classical-studies-0-3", conceptId: "based-reading-odyssey-aeneid-think-opening",
     section: "A", questionRef: "2023 HL Q10(c)",
-    stem: "Read the opening lines of the Odyssey and the Aeneid in Text A and Text B below. Text A: The Odyssey Tell me, Muse, the story of that resourceful man who was driven to wander far and wide after he had sacked the holy citadel of Troy. He saw the cities of many people and he learnt their ways. He suffered great anguish on the high seas in his struggles to preserve his life and bring his comrades home. But he failed to save those comrades, in spite of all his efforts. It was their own transgression that brought them to their doom, for in their folly they devoured the oxen of Hyperion the sun God and he saw to it that day would never return. Tell us this story, goddess daughter of Zeus, beginning at whatever point you will. Text B: The Aeneid I sing of arms and of the man, fated to be an exile, who long since left the land of Troy and came to Italy to the shores of Lavinium; and a great pounding he took by land and sea at the hands of the heavenly gods because of the fierce and unforgetting anger of Juno. Great too were his sufferings in war before he could find his city and carry his gods into Latium. This was the beginning of the Latin race, the Alban fathers and the high walls of Rome. Tell me, muse, the causes of her anger. How did he violate the will of the queen of the gods? What was his offence? Why did she drive a man famous for his piety to such endless hardship and suffering? Can there be so much anger in the hearts of the heavenly gods?",
+    stem: "Read the opening lines of the Odyssey and the Aeneid in Text A and Text B below. Text A: The Odyssey Tell me, Muse, the story of that resourceful man who was driven to wander far and wide after he had sacked the holy citadel of Troy. He saw the cities of many people and he learnt their ways. He suffered great anguish on the high seas in his struggles to preserve his life and bring his comrades home. But he failed to save those comrades, in spite of all his efforts. It was their own transgression that brought them to their doom, for in their folly they devoured the oxen of Hyperion the sun God ",
     questionText: "Based on your reading of the Odyssey or the Aeneid, do you think that the opening lines give an accurate overview of what happens in the epic? Explain your answer with reference to Text A or Text B.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 12,
     rows: [
@@ -4204,16 +4178,7 @@ export const CARDS: SecCard[] = [
                 12
           ],
           "attribution": "SEC Classical Studies 2023 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
-          "regions": [
-                [
-                      0.09,
-                      0.09,
-                      0.91,
-                      0.465
-                ]
-          ],
-          "sourceFileid": "LC008ALP000EV"
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
     },
   } as SecCard,
   {
@@ -4769,7 +4734,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2023 Higher Level — © State Examinations Commission.",
     id: "clas-2023-hl-q9a", topicId: "classical-studies-0-4", conceptId: "who-speaker-passage-who-being-addressed",
     section: "A", questionRef: "2023 HL Q9(a)",
-    stem: "Read the passage below, which is taken from Book 2 of Virgil’s Aeneid. “O husband that I love, why do you choose to give yourself to such wild grief? These things do not happen without the approval of the gods. It is not their will that Creusa should go with you when you leave this place. The king of High Olympus does not allow it. Before you lies a long exile and a vast expanse of sea to plough before you reach the land of Hesperia where the Lydian river Thybris flows with smooth advance through a rich land of brave warriors. There prosperity is waiting for you, and a Kingdom and a royal bride. Wipe away the tears you are shedding for Creusa whom you loved. I shall not have to see proud palaces of the Myrmidons and Dolopians. I am a daughter of Dardanus and my husband was the son of Venus, and I shall never go to be a slave to any matron of Greece. The Great Mother of the Gods keeps me here in Troy. They fare you well. Do not fail in your love for our son.”",
+    stem: "Read the passage below, which is taken from Book 2 of Virgil’s Aeneid. “O husband that I love, why do you choose to give yourself to such wild grief? These things do not happen without the approval of the gods. It is not their will that Creusa should go with you when you leave this place. The king of High Olympus does not allow it. Before you lies a long exile and a vast expanse of sea to plough before you reach the land of Hesperia where the Lydian river Thybris flows with smooth advance through a rich land of brave warriors. There prosperity is waiting for you, and a Kingdom and a royal brid",
     questionText: "Who is the speaker of this passage and who is being addressed? Give their names. Speaker: Addressee:",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 4,
     rows: [
@@ -4784,16 +4749,7 @@ export const CARDS: SecCard[] = [
                 11
           ],
           "attribution": "SEC Classical Studies 2023 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
-          "regions": [
-                [
-                      0.09,
-                      0.09,
-                      0.91,
-                      0.31
-                ]
-          ],
-          "sourceFileid": "LC008ALP000EV"
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
     },
   } as SecCard,
   {
@@ -4803,7 +4759,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2023 Higher Level — © State Examinations Commission.",
     id: "clas-2023-hl-q9b", topicId: "classical-studies-0-4", conceptId: "passage-supports-view-virgil-aeneid-work",
     section: "A", questionRef: "2023 HL Q9(b)",
-    stem: "Read the passage below, which is taken from Book 2 of Virgil’s Aeneid. “O husband that I love, why do you choose to give yourself to such wild grief? These things do not happen without the approval of the gods. It is not their will that Creusa should go with you when you leave this place. The king of High Olympus does not allow it. Before you lies a long exile and a vast expanse of sea to plough before you reach the land of Hesperia where the Lydian river Thybris flows with smooth advance through a rich land of brave warriors. There prosperity is waiting for you, and a Kingdom and a royal bride. Wipe away the tears you are shedding for Creusa whom you loved. I shall not have to see proud palaces of the Myrmidons and Dolopians. I am a daughter of Dardanus and my husband was the son of Venus, and I shall never go to be a slave to any matron of Greece. The Great Mother of the Gods keeps me here in Troy. They fare you well. Do not fail in your love for our son.”",
+    stem: "Read the passage below, which is taken from Book 2 of Virgil’s Aeneid. “O husband that I love, why do you choose to give yourself to such wild grief? These things do not happen without the approval of the gods. It is not their will that Creusa should go with you when you leave this place. The king of High Olympus does not allow it. Before you lies a long exile and a vast expanse of sea to plough before you reach the land of Hesperia where the Lydian river Thybris flows with smooth advance through a rich land of brave warriors. There prosperity is waiting for you, and a Kingdom and a royal brid",
     questionText: "Examine how this passage supports the view that Virgil’s Aeneid is a work of propaganda on behalf of Augustus. In your answer, reference at least two examples from the passage.",
     tariffModel: {"kind":"fixed"}, totalMarks: 16,
     rows: [
@@ -4819,16 +4775,7 @@ export const CARDS: SecCard[] = [
                 11
           ],
           "attribution": "SEC Classical Studies 2023 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
-          "regions": [
-                [
-                      0.09,
-                      0.09,
-                      0.91,
-                      0.31
-                ]
-          ],
-          "sourceFileid": "LC008ALP000EV"
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
     },
   } as SecCard,
   {
@@ -5621,7 +5568,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2025 Higher Level — © State Examinations Commission.",
     id: "clas-2025-hl-q11ai", topicId: "classical-studies-3-3", conceptId: "poem-does-horace-show-relationship-between",
     section: "B", questionRef: "2025 HL Q11(a)(i)",
-    stem: "Read this extract from Odes 3.29 by Horace and answer the questions which follow. God foresees all future time and hides What is to come in mist and darkness. He smiles if mortals fret too much. Make sure you deal calmly With what is here. Everything else Flows by like a river, now gliding peacefully In mid-channel down to the Tuscan sea… A man will be happy and in control Of his life if he can say at each day’s end, ‘I have lived’. Tomorrow Father Jupiter Can fill the sky with dark cloud Or cloudless sunlight, but he will not Annul what is behind us, nor Will he remake or cancel What the flying hour has brought.",
+    stem: "Read this extract from Odes 3.29 by Horace and answer the questions which follow. God foresees all future time and hides What is to come in mist and darkness. He smiles if mortals fret too much. Make sure you deal calmly With what is here. Everything else Flows by like a river, now gliding peacefully In mid-channel down to the Tuscan sea… A man will be happy and in control Of his life if he can say at each day’s end, ‘I have lived’. Tomorrow Father Jupiter Can fill the sky with dark cloud Or cloudless sunlight, but he will not Annul what is behind us, nor Will he remake or cancel What the flyi",
     questionText: "In this poem, how does Horace show the relationship between human decision and divine will? Support your answer with analysis of at least two phrases or sentences.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 25,
     rows: [
@@ -5649,16 +5596,7 @@ export const CARDS: SecCard[] = [
                 16
           ],
           "attribution": "SEC Classical Studies 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
-          "regions": [
-                [
-                      0.09,
-                      0.14,
-                      0.91,
-                      0.495
-                ]
-          ],
-          "sourceFileid": "LC008ALP000EV"
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
     },
   } as SecCard,
   {
@@ -5668,7 +5606,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2025 Higher Level — © State Examinations Commission.",
     id: "clas-2025-hl-q11aii", topicId: "classical-studies-3-3", conceptId: "agree-message-poem",
     section: "B", questionRef: "2025 HL Q11(a)(ii)",
-    stem: "Read this extract from Odes 3.29 by Horace and answer the questions which follow. God foresees all future time and hides What is to come in mist and darkness. He smiles if mortals fret too much. Make sure you deal calmly With what is here. Everything else Flows by like a river, now gliding peacefully In mid-channel down to the Tuscan sea… A man will be happy and in control Of his life if he can say at each day’s end, ‘I have lived’. Tomorrow Father Jupiter Can fill the sky with dark cloud Or cloudless sunlight, but he will not Annul what is behind us, nor Will he remake or cancel What the flying hour has brought.",
+    stem: "Read this extract from Odes 3.29 by Horace and answer the questions which follow. God foresees all future time and hides What is to come in mist and darkness. He smiles if mortals fret too much. Make sure you deal calmly With what is here. Everything else Flows by like a river, now gliding peacefully In mid-channel down to the Tuscan sea… A man will be happy and in control Of his life if he can say at each day’s end, ‘I have lived’. Tomorrow Father Jupiter Can fill the sky with dark cloud Or cloudless sunlight, but he will not Annul what is behind us, nor Will he remake or cancel What the flyi",
     questionText: "Do you agree with the message of this poem? Explain your answer.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -5683,16 +5621,7 @@ export const CARDS: SecCard[] = [
                 16
           ],
           "attribution": "SEC Classical Studies 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
-          "regions": [
-                [
-                      0.09,
-                      0.14,
-                      0.91,
-                      0.495
-                ]
-          ],
-          "sourceFileid": "LC008ALP000EV"
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
     },
   } as SecCard,
   {
@@ -5752,7 +5681,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2025 Higher Level — © State Examinations Commission.",
     id: "clas-2025-hl-q3a", topicId: "classical-studies-0-4", conceptId: "who-speaker-passage-who-being-addressed",
     section: "A", questionRef: "2025 HL Q3(a)",
-    stem: "Read the passage below, which is taken from Book 1 of Virgil’s Aeneid. Since this trouble gnaws at my heart, I’ll speak and unroll the secret scroll of destiny – this son of yours will wage a mighty war in Italy, destroy proud peoples, and establish laws and city walls for his warriors…. But the boy Ascanius, surnamed Iulus – he was Ilus while the Ilian kingdom was a reality – will rule complete for thirty great circles of the turning months, and transfer his throne from its site at Lavinium, mighty in power, and will build the walls of Alba Longa… From this glorious source a Trojan Caesar will be born, who will bound the empire with Ocean…",
+    stem: "Read the passage below, which is taken from Book 1 of Virgil’s Aeneid. Since this trouble gnaws at my heart, I’ll speak and unroll the secret scroll of destiny – this son of yours will wage a mighty war in Italy, destroy proud peoples, and establish laws and city walls for his warriors…. But the boy Ascanius, surnamed Iulus – he was Ilus while the Ilian kingdom was a reality – will rule complete for thirty great circles of the turning months, and transfer his throne from its site at Lavinium, mighty in power, and will build the walls of Alba Longa… From this glorious source a Trojan Caesar wil",
     questionText: "Who is the speaker of this passage and who is being addressed? Speaker: Addressee:",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
@@ -5766,16 +5695,7 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC Classical Studies 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
-          "regions": [
-                [
-                      0.09,
-                      0.09,
-                      0.91,
-                      0.255
-                ]
-          ],
-          "sourceFileid": "LC008ALP000EV"
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
     },
   } as SecCard,
   {
@@ -5785,7 +5705,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2025 Higher Level — © State Examinations Commission.",
     id: "clas-2025-hl-q3c", topicId: "classical-studies-0-4", conceptId: "other-example-where-virgil-uses-propaganda",
     section: "A", questionRef: "2025 HL Q3(c)",
-    stem: "Read the passage below, which is taken from Book 1 of Virgil’s Aeneid. Since this trouble gnaws at my heart, I’ll speak and unroll the secret scroll of destiny – this son of yours will wage a mighty war in Italy, destroy proud peoples, and establish laws and city walls for his warriors…. But the boy Ascanius, surnamed Iulus – he was Ilus while the Ilian kingdom was a reality – will rule complete for thirty great circles of the turning months, and transfer his throne from its site at Lavinium, mighty in power, and will build the walls of Alba Longa… From this glorious source a Trojan Caesar will be born, who will bound the empire with Ocean…",
+    stem: "Read the passage below, which is taken from Book 1 of Virgil’s Aeneid. Since this trouble gnaws at my heart, I’ll speak and unroll the secret scroll of destiny – this son of yours will wage a mighty war in Italy, destroy proud peoples, and establish laws and city walls for his warriors…. But the boy Ascanius, surnamed Iulus – he was Ilus while the Ilian kingdom was a reality – will rule complete for thirty great circles of the turning months, and transfer his throne from its site at Lavinium, mighty in power, and will build the walls of Alba Longa… From this glorious source a Trojan Caesar wil",
     questionText: "Give one other example of where Virgil uses propaganda in the Aeneid. Explain the significance of this propaganda to Augustan policy.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 12,
     rows: [
@@ -5800,16 +5720,7 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC Classical Studies 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
-          "regions": [
-                [
-                      0.09,
-                      0.09,
-                      0.91,
-                      0.255
-                ]
-          ],
-          "sourceFileid": "LC008ALP000EV"
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
     },
   } as SecCard,
   {
@@ -5819,7 +5730,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2025 Higher Level — © State Examinations Commission.",
     id: "clas-2025-hl-q4a", topicId: "classical-studies-1-2", conceptId: "consider-most-important-phrase-sentence-foreshadows",
     section: "A", questionRef: "2025 HL Q4(a)",
-    stem: "Extract A is a from Euripides’ Medea and Extract B is from Sophocles’ Philoctetes. Tick the box next to the extract from the play which you have chosen: Extract A or Extract B. Extract A: Euripides’ Medea Do you think that I would ever have fawned so much on this man, Except to gain my purposes, carry out my schemes? Not one touch, not one word: yet he – oh, what a fool! By banishing me at once he could have thwarted me Utterly; instead he allows me to remain one day. Extract B: Sophocles’ Philoctetes “I know, my boy, it isn’t part of your nature To tell untruths or resort to double-dealing. But victory’s a prize worth gaining. Bring yourself to do it. We’ll prove our honesty later on. Now, for a few hours, put yourself in my hands and forgo your scruples. Then, for the rest of time, be called the most god-fearing man in the world!”",
+    stem: "Extract A is a from Euripides’ Medea and Extract B is from Sophocles’ Philoctetes. Tick the box next to the extract from the play which you have chosen: Extract A or Extract B. Extract A: Euripides’ Medea Extract B: Sophocles’ Philoctetes Do you think that I would ever have fawned so much on this man, Except to gain my purposes, carry out my schemes? Not one touch, not one word: yet he – oh, what a fool! By banishing me at once he could have thwarted me Utterly; instead he allows me to remain one day. “I know, my boy, it isn’t part of your nature To tell untruths or resort to double-dealing. B",
     questionText: "What do you consider to be the most important phrase or sentence that foreshadows the plot development in your chosen extract? Explain your answer with analysis of the play.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
@@ -5833,16 +5744,7 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC Classical Studies 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
-          "regions": [
-                [
-                      0.09,
-                      0.09,
-                      0.91,
-                      0.33
-                ]
-          ],
-          "sourceFileid": "LC008ALP000EV"
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
     },
   } as SecCard,
   {
@@ -5852,7 +5754,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2025 Higher Level — © State Examinations Commission.",
     id: "clas-2025-hl-q4b", topicId: "classical-studies-1-2", conceptId: "chosen-gives-insight-into-character-speaker",
     section: "A", questionRef: "2025 HL Q4(b)",
-    stem: "Extract A is a from Euripides’ Medea and Extract B is from Sophocles’ Philoctetes. Tick the box next to the extract from the play which you have chosen: Extract A or Extract B. Extract A: Euripides’ Medea Do you think that I would ever have fawned so much on this man, Except to gain my purposes, carry out my schemes? Not one touch, not one word: yet he – oh, what a fool! By banishing me at once he could have thwarted me Utterly; instead he allows me to remain one day. Extract B: Sophocles’ Philoctetes “I know, my boy, it isn’t part of your nature To tell untruths or resort to double-dealing. But victory’s a prize worth gaining. Bring yourself to do it. We’ll prove our honesty later on. Now, for a few hours, put yourself in my hands and forgo your scruples. Then, for the rest of time, be called the most god-fearing man in the world!”",
+    stem: "Extract A is a from Euripides’ Medea and Extract B is from Sophocles’ Philoctetes. Tick the box next to the extract from the play which you have chosen: Extract A or Extract B. Extract A: Euripides’ Medea Extract B: Sophocles’ Philoctetes Do you think that I would ever have fawned so much on this man, Except to gain my purposes, carry out my schemes? Not one touch, not one word: yet he – oh, what a fool! By banishing me at once he could have thwarted me Utterly; instead he allows me to remain one day. “I know, my boy, it isn’t part of your nature To tell untruths or resort to double-dealing. B",
     questionText: "Briefly explain how your chosen extract gives insight into the character of the speaker.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
@@ -5866,16 +5768,7 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC Classical Studies 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
-          "regions": [
-                [
-                      0.09,
-                      0.09,
-                      0.91,
-                      0.33
-                ]
-          ],
-          "sourceFileid": "LC008ALP000EV"
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
     },
   } as SecCard,
   {
@@ -5885,7 +5778,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2025 Higher Level — © State Examinations Commission.",
     id: "clas-2025-hl-q6a", topicId: "classical-studies-1-3", conceptId: "political-importance-roman-entertainment-using-evidence",
     section: "A", questionRef: "2025 HL Q6(a)",
-    stem: "The extract below is about a Roman politician. He was unsparing in his spending, and was thought to be purchasing a short-lived fame at a great price, though in reality he was buying things of the highest value at a small price. … During his aedileship, he furnished three hundred and twenty pairs of gladiators, and by lavish provision for theatrical performances, processions, and public banquets, he washed away all memory of the ambitious efforts of his predecessors in the office. By these means he put the people in such a humour that every man was seeking out new offices and new honours to give him.",
+    stem: "The extract below is about a Roman politician. He was unsparing in his spending, and was thought to be purchasing a short-lived fame at a great price, though in reality he was buying things of the highest value at a small price. … During his aedileship, he furnished three hundred and twenty pairs of gladiators, and by lavish provision for theatrical performances, processions, and public banquets, he washed away all memory of the ambitious efforts of his predecessors in the office. By these means he put the people in such a humour that every man was seeking out new offices and new honours to gi",
     questionText: "Discuss the political importance of Roman entertainment, using evidence from this extract and your study of Roman spectacle.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
@@ -5899,16 +5792,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC Classical Studies 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
-          "regions": [
-                [
-                      0.09,
-                      0.09,
-                      0.91,
-                      0.25
-                ]
-          ],
-          "sourceFileid": "LC008ALP000EV"
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
     },
   } as SecCard,
   {
@@ -5918,7 +5802,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2025 Higher Level — © State Examinations Commission.",
     id: "clas-2025-hl-q6b", topicId: "classical-studies-1-3", conceptId: "think-modern-forms-public-entertainment-political",
     section: "A", questionRef: "2025 HL Q6(b)",
-    stem: "The extract below is about a Roman politician. He was unsparing in his spending, and was thought to be purchasing a short-lived fame at a great price, though in reality he was buying things of the highest value at a small price. … During his aedileship, he furnished three hundred and twenty pairs of gladiators, and by lavish provision for theatrical performances, processions, and public banquets, he washed away all memory of the ambitious efforts of his predecessors in the office. By these means he put the people in such a humour that every man was seeking out new offices and new honours to give him.",
+    stem: "The extract below is about a Roman politician. He was unsparing in his spending, and was thought to be purchasing a short-lived fame at a great price, though in reality he was buying things of the highest value at a small price. … During his aedileship, he furnished three hundred and twenty pairs of gladiators, and by lavish provision for theatrical performances, processions, and public banquets, he washed away all memory of the ambitious efforts of his predecessors in the office. By these means he put the people in such a humour that every man was seeking out new offices and new honours to gi",
     questionText: "Do you think that modern forms of public entertainment have political importance? Give a reason for your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
@@ -5932,16 +5816,7 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC Classical Studies 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
-          "regions": [
-                [
-                      0.09,
-                      0.09,
-                      0.91,
-                      0.25
-                ]
-          ],
-          "sourceFileid": "LC008ALP000EV"
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
     },
   } as SecCard,
   {
@@ -5951,7 +5826,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2025 Higher Level — © State Examinations Commission.",
     id: "clas-2025-hl-q8a", topicId: "classical-studies-2-4", conceptId: "characteristics-does-chosen-reveal-character-alexander",
     section: "A", questionRef: "2025 HL Q8(a)",
-    stem: "Choose Extract A or Extract B and answer the questions that follow. Tick the box to indicate the extract you have chosen. Extract A: Arrian, Alexander the Great Over and above this there was a legend about the wagon, that anyone who untied the knot of the yoke [the Gordian knot] would rule Asia. The knot was of cornel bark, and you could not see where it began or ended. Alexander was unable to find how to untie the knot but unwilling to leave it tied, in case this caused a disturbance among the masses; some say that he struck it with his sword, cut the knot, and said it was now untied—but Aristobulus says that he took out the pole-pin, a bolt driven right through the pole, holding the knot together, and so removed the yoke from the pole. I cannot say with confidence what Alexander actually did about this knot, but he and his companions certainly left the wagon with the impression that the oracle about the undoing of the knot had been fulfilled, and in fact that night there was thunder and lightning, a further sign from heaven; so Alexander in thanksgiving offered sacrifice next day to whatever gods had shown the signs and the way to undo the knot. Extract B: Plutarch, Julius Caesar On his voyage back, Caesar was captured by pirates. To begin with, then, when the pirates demanded twenty talents for his ransom, he laughed at them for not knowing who their captive was, and of his own accord agreed to give them fifty. After he had sent various followers to various cities to procure the money and was left with one friend and two attendants among the Cilicians, most murderous of men, he held them in such disdain that whenever he lay down to sleep he would order them to stop talking… He wrote poems and sundry speeches which he read aloud to them, and those who did not admire these he would call to their faces illiterate, and often laughingly threatened to hang them all. The pirates were delighted at this, and attributed his boldness of speech to a certain simplicity and boyish mirth. But after his ransom had come from Miletus and he had paid it and was set free, he immediately manned vessels and put to sea from the harbour of Miletus against the robbers. He caught them, too, still lying at anchor off the island, and got most of them into his power.",
+    stem: "Choose Extract A or Extract B and answer the questions that follow. Tick the box to indicate the extract you have chosen. Extract A: Arrian, Alexander the Great Over and above this there was a legend about the wagon, that anyone who untied the knot of the yoke [the Gordian knot] would rule Asia. The knot was of cornel bark, and you could not see where it began or ended. Alexander was unable to find how to untie the knot but unwilling to leave it tied, in case this caused a disturbance among the masses; some say that he struck it with his sword, cut the knot, and said it was now untied—but Aris",
     questionText: "What two characteristics does your chosen extract reveal about the character of Alexander or Caesar? Support your answer with analysis of your chosen extract.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
@@ -5965,16 +5840,7 @@ export const CARDS: SecCard[] = [
                 10
           ],
           "attribution": "SEC Classical Studies 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
-          "regions": [
-                [
-                      0.09,
-                      0.09,
-                      0.92,
-                      0.63
-                ]
-          ],
-          "sourceFileid": "LC008ALP000EV"
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
     },
   } as SecCard,
   {
@@ -6001,6 +5867,1917 @@ export const CARDS: SecCard[] = [
           "attribution": "SEC Classical Studies 2025 Higher Level Paper X — © State Examinations Commission.",
           "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
           "sourceFileid": "LC008ALP004BV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q3a", topicId: "classical-studies-3-0", conceptId: "boys-shown-image",
+    section: "A", questionRef: "2026 HL Q3(a)",
+    stem: "Image C shows a mosaic of a famous Roman myth.",
+    questionText: "Name the two boys shown in Image C.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Romulus", marks: 1 },
+    { id: "r-2", kind: "point", verbatim: "Remus", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image C",
+          "title": "Image C",
+          "pages": [
+                3
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.175,
+                      0.915,
+                      0.63
+                ]
+          ],
+          "sourceFileid": "LC008ALP004BV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The original printed image required for this question."
+    },
+    questionFigure: {
+          "candId": "classical-studies-2026-hl-paper-x-p03-image-c",
+          "src": "/exam-figures/classical-studies/classical-studies-2026-hl-paper-x-p03-image-c.png",
+          "srcHash": "cf543a6d349bd4bf3ade611d66622bef",
+          "alt": "Image C: a mosaic showing a wolf standing over two small boys, with inscriptions beside the figures.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q3b", topicId: "classical-studies-3-0", conceptId: "write-roman-god-goddess-next-description",
+    section: "A", questionRef: "2026 HL Q3(b)",
+    stem: "Image C shows a mosaic of a famous Roman myth.",
+    questionText: "Write the Roman name of each god/ goddess next to their description in the table below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Mars", marks: 1, contextNote: "The god who fathered the boys in Image C." },
+    { id: "r-2", kind: "point", verbatim: "Juno", marks: 1, contextNote: "Aeneas’ greatest divine enemy; she hates the Trojans." },
+    { id: "r-3", kind: "point", verbatim: "Venus", marks: 1, contextNote: "Aeneas’ mother." },
+    { id: "r-4", kind: "point", verbatim: "Apollo", marks: 1, contextNote: "The Sybil of Cumae is this god’s priestess." },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image C",
+          "title": "Image C",
+          "pages": [
+                3
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.175,
+                      0.915,
+                      0.63
+                ]
+          ],
+          "sourceFileid": "LC008ALP004BV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The original printed image required for this question."
+    },
+    questionFigure: {
+          "candId": "classical-studies-2026-hl-paper-x-p03-image-c",
+          "src": "/exam-figures/classical-studies/classical-studies-2026-hl-paper-x-p03-image-c.png",
+          "srcHash": "cf543a6d349bd4bf3ade611d66622bef",
+          "alt": "Image C: a mosaic showing a wolf standing over two small boys, with inscriptions beside the figures.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+          "includesPrompt": false
+    },
+    figure: {
+          "candId": "classical-studies-2026-hl-q3b-matching-table",
+          "src": "/exam-figures/classical-studies/classical-studies-2026-hl-q3b-matching-table.png",
+          "srcHash": "ea8ef931bd40ddf62ccd1ae4f463b757",
+          "alt": "A table headed Description and Roman Name. The four Roman Name cells are blank. Descriptions: The god who fathered the boys in Image C.; Aeneas’ greatest divine enemy; she hates the Trojans.; Aeneas’ mother.; The Sybil of Cumae is this god’s priestess.",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q2a-feature", topicId: "classical-studies-3-1", conceptId: "architectural-feature-image",
+    section: "A", questionRef: "2026 HL Q2(a) — Feature",
+    stem: "Image B shows the front and back of an architectural feature from a Greek temple.",
+    questionText: "State the name of the architectural feature in Image B",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Caryatid", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image B",
+          "title": "Image B",
+          "pages": [
+                2
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.115,
+                      0.89,
+                      0.825
+                ]
+          ],
+          "sourceFileid": "LC008ALP004BV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+    questionFigure: {
+          "candId": "classical-studies-2026-hl-paper-x-p02-image-b",
+          "src": "/exam-figures/classical-studies/classical-studies-2026-hl-paper-x-p02-image-b.png",
+          "srcHash": "05e7e6671b82d31291c9c919b9a1da3e",
+          "alt": "Image B: front and back views of the same architectural feature, showing a standing sculpted female figure.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q2a-temple", topicId: "classical-studies-3-1", conceptId: "temple-comes",
+    section: "A", questionRef: "2026 HL Q2(a) — Temple",
+    stem: "Image B shows the front and back of an architectural feature from a Greek temple.",
+    questionText: "State the name of the temple it comes from.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Erechtheion", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image B",
+          "title": "Image B",
+          "pages": [
+                2
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.115,
+                      0.89,
+                      0.825
+                ]
+          ],
+          "sourceFileid": "LC008ALP004BV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+    questionFigure: {
+          "candId": "classical-studies-2026-hl-paper-x-p02-image-b",
+          "src": "/exam-figures/classical-studies/classical-studies-2026-hl-paper-x-p02-image-b.png",
+          "srcHash": "05e7e6671b82d31291c9c919b9a1da3e",
+          "alt": "Image B: front and back views of the same architectural feature, showing a standing sculpted female figure.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q4a-speaker", topicId: "classical-studies-0-3", conceptId: "who-speaker-passage",
+    section: "A", questionRef: "2026 HL Q4(a) — Speaker",
+    stem: "Read the passage below from Book 11 of the Odyssey.\n\n‘Don’t say a word,’ he answered, ‘in death's favour; I would rather be a paid servant in a poor man's house and be above ground than king of kings among the dead. But give me news about my son; is he gone to the wars and will he be a great soldier, or not? Tell me also if you have heard anything about my father Peleus – does he still rule among the Myrmidons, or do they show him no respect throughout Hellas and Phthia now that he is old and his limbs fail him? Could I but stand by his side, in the light of day, with the same strength that I had when I killed the bravest of our foes upon the plain of Troy – could I but be as I then was and go even for a short time to my father's house, any one who tried to do him violence or supersede him would soon have me to deal with.’",
+    questionText: "Who is the speaker of this passage",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Achilles", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The printed passage",
+          "pages": [
+                6
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.09,
+                      0.91,
+                      0.305
+                ]
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q4a-addressee", topicId: "classical-studies-0-3", conceptId: "who-being-addressed",
+    section: "A", questionRef: "2026 HL Q4(a) — Addressee",
+    stem: "Read the passage below from Book 11 of the Odyssey.\n\n‘Don’t say a word,’ he answered, ‘in death's favour; I would rather be a paid servant in a poor man's house and be above ground than king of kings among the dead. But give me news about my son; is he gone to the wars and will he be a great soldier, or not? Tell me also if you have heard anything about my father Peleus – does he still rule among the Myrmidons, or do they show him no respect throughout Hellas and Phthia now that he is old and his limbs fail him? Could I but stand by his side, in the light of day, with the same strength that I had when I killed the bravest of our foes upon the plain of Troy – could I but be as I then was and go even for a short time to my father's house, any one who tried to do him violence or supersede him would soon have me to deal with.’",
+    questionText: "who is being addressed?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Odysseus", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The printed passage",
+          "pages": [
+                6
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.09,
+                      0.91,
+                      0.305
+                ]
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q1a", topicId: "classical-studies-3-1", conceptId: "significance-temple-vesta-ancient-roman-society",
+    section: "A", questionRef: "2026 HL Q1(a)",
+    stem: "Image A shows the Temple of Vesta in ancient Rome.",
+    questionText: "Outline the significance of the Temple of Vesta to ancient Roman society.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "detailed information about the significance of the Temple of Vesta.", marks: 8, contextNote: "8 marks: full, detailed.\n6 marks: partial, lacking detail.\n4 marks: very basic, generic, no detail\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,4,6,8] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image A",
+          "title": "Image A",
+          "pages": [
+                1
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.425,
+                      0.91,
+                      0.885
+                ]
+          ],
+          "sourceFileid": "LC008ALP004BV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The original printed image required for this question."
+    },
+    questionFigure: {
+          "candId": "classical-studies-2026-hl-paper-x-p01-image-a",
+          "src": "/exam-figures/classical-studies/classical-studies-2026-hl-paper-x-p01-image-a.png",
+          "srcHash": "3c9508ee36ac5c6379b7cabeac2a8fb2",
+          "alt": "Image A: the complete printed Temple of Vesta illustration.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q1b", topicId: "classical-studies-3-1", conceptId: "role-duties-expectations-vestal-virgins",
+    section: "A", questionRef: "2026 HL Q1(b)",
+    stem: "Image A shows the Temple of Vesta in ancient Rome.",
+    questionText: "Discuss the role, duties and expectations of the Vestal Virgins.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "detailed information about roles, duties and expectations.", marks: 12, contextNote: "11-12 marks: full, very good and detailed discussion of all three aspects.\n8-10 marks: good, detailed discussion of all three aspects.\n5-7 marks: partial, general discussion or details about some aspects.\n1-4 marks: very basic, lacking detail with reference to at least one aspect.\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image A",
+          "title": "Image A",
+          "pages": [
+                1
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.425,
+                      0.91,
+                      0.885
+                ]
+          ],
+          "sourceFileid": "LC008ALP004BV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The original printed image required for this question."
+    },
+    questionFigure: {
+          "candId": "classical-studies-2026-hl-paper-x-p01-image-a",
+          "src": "/exam-figures/classical-studies/classical-studies-2026-hl-paper-x-p01-image-a.png",
+          "srcHash": "3c9508ee36ac5c6379b7cabeac2a8fb2",
+          "alt": "Image A: the complete printed Temple of Vesta illustration.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q2b", topicId: "classical-studies-3-1", conceptId: "description-image-include-key-terms",
+    section: "A", questionRef: "2026 HL Q2(b)",
+    stem: "Image B shows the front and back of an architectural feature from a Greek temple.",
+    questionText: "Give a detailed description of Image B. Include key terms in your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "detailed description with reference to the image using correct architectural/sculpture terms.", marks: 10, contextNote: "10 marks: full, very detailed answer.\n8 marks: good, detailed answer.\n4 marks: partial, generic answer.\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,4,8,10] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image B",
+          "title": "Image B",
+          "pages": [
+                2
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.115,
+                      0.89,
+                      0.825
+                ]
+          ],
+          "sourceFileid": "LC008ALP004BV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The original printed image required for this question."
+    },
+    questionFigure: {
+          "candId": "classical-studies-2026-hl-paper-x-p02-image-b",
+          "src": "/exam-figures/classical-studies/classical-studies-2026-hl-paper-x-p02-image-b.png",
+          "srcHash": "05e7e6671b82d31291c9c919b9a1da3e",
+          "alt": "Image B: front and back views of the same architectural feature, showing a standing sculpted female figure.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q2c", topicId: "classical-studies-3-1", conceptId: "did-architectural-feature-contribute-design-its",
+    section: "A", questionRef: "2026 HL Q2(c)",
+    stem: "Image B shows the front and back of an architectural feature from a Greek temple.",
+    questionText: "How did this architectural feature contribute to the design of its temple?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "detailed information about contribution to design, such as functionality and/or aesthetic value,", marks: 6, contextNote: "6 marks: full, very detailed answer\n4 marks: detailed answer.\n2 marks: generic answer.\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,2,4,6] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image B",
+          "title": "Image B",
+          "pages": [
+                2
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.115,
+                      0.89,
+                      0.825
+                ]
+          ],
+          "sourceFileid": "LC008ALP004BV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The original printed image required for this question."
+    },
+    questionFigure: {
+          "candId": "classical-studies-2026-hl-paper-x-p02-image-b",
+          "src": "/exam-figures/classical-studies/classical-studies-2026-hl-paper-x-p02-image-b.png",
+          "srcHash": "05e7e6671b82d31291c9c919b9a1da3e",
+          "alt": "Image B: front and back views of the same architectural feature, showing a standing sculpted female figure.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q3c", topicId: "classical-studies-3-0", conceptId: "values-think-reflected-roman-mythology-support",
+    section: "A", questionRef: "2026 HL Q3(c)",
+    questionText: "What values do you think are reflected in Roman mythology? Support your answer with reference to any Roman myths you have studied.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 14,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "developed points, focus on values.", marks: 14, contextNote: "12-14 marks: full, well-developed with evidence.\n9-11 marks: good development with good examples, specific points\n6-8 marks: partial development, some detail about an example\n1- 5 marks: very basic; lacking development, mostly generic points\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question",
+          "pages": [
+                5
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.36,
+                      0.91,
+                      0.395
+                ]
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q4b", topicId: "classical-studies-0-3", conceptId: "theme-passage-its-importance-odyssey",
+    section: "A", questionRef: "2026 HL Q4(b)",
+    stem: "Read the passage below from Book 11 of the Odyssey.\n\n‘Don’t say a word,’ he answered, ‘in death's favour; I would rather be a paid servant in a poor man's house and be above ground than king of kings among the dead. But give me news about my son; is he gone to the wars and will he be a great soldier, or not? Tell me also if you have heard anything about my father Peleus – does he still rule among the Myrmidons, or do they show him no respect throughout Hellas and Phthia now that he is old and his limbs fail him? Could I but stand by his side, in the light of day, with the same strength that I had when I killed the bravest of our foes upon the plain of Troy – could I but be as I then was and go even for a short time to my father's house, any one who tried to do him violence or supersede him would soon have me to deal with.’",
+    questionText: "Identify one theme in this passage and discuss its importance to the Odyssey.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 18,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "detailed discussion detail of theme’s importance, supported by examples in the Odyssey.", marks: 18, contextNote: "16-18 marks: valid theme, very good discussion, developed point about importance in broader context in the Odyssey, supported with evidence.\n11-15 marks: valid theme, good discussion of its broader context in the Odyssey with some supporting evidence.\n7-10 marks: valid theme, general discussion, lacking evidence of the theme’s importance to the text.\n1-6 marks: valid theme, attempt to discuss its importance to the text.\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The printed passage",
+          "pages": [
+                6
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.09,
+                      0.91,
+                      0.305
+                ]
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q5a", topicId: "classical-studies-1-2", conceptId: "based-study-medea-philoctetes-significance-these",
+    section: "A", questionRef: "2026 HL Q5(a)",
+    stem: "Image D and Image E are scenes from modern performances of Greek Tragedy. Image D is a scene from Euripides’ Medea. Image E is a scene from Sophocles’ Philoctetes.",
+    questionText: "Based on your study of Medea or Philoctetes, explain the significance of one of these scenes.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "focus on significance, support by details in the scene", marks: 12, contextNote: "11-12 marks: full; very good analysis of significance, very detailed information about scene\n8-10 marks: good analysis of significance, detailed information about scene\n5-7 marks: partial, some analysis with more generalised account of scene\n1-4 marks: very basic account of the scene, lacking analysis\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Images D and E",
+          "title": "Images D and E",
+          "pages": [
+                4
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.115,
+                      0.91,
+                      0.86
+                ]
+          ],
+          "sourceFileid": "LC008ALP004BV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+    questionFigure: {
+          "candId": "classical-studies-2026-hl-paper-x-p04-images-de",
+          "src": "/exam-figures/classical-studies/classical-studies-2026-hl-paper-x-p04-images-de.png",
+          "srcHash": "787fd63d4cbbf72021a5a102f32909a5",
+          "alt": "Images D and E: the complete printed scenes from modern performances of Greek Tragedy.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q5b", topicId: "classical-studies-1-0", conceptId: "use-masks-performance-tragedy-ancient-athens",
+    section: "A", questionRef: "2026 HL Q5(b)",
+    questionText: "Discuss the use of masks in the performance of Tragedy in ancient Athens.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "discuss use of masks in Greek tragedy.", marks: 8, contextNote: "8 marks: full, detailed.\n6 marks: partial, lacking detail.\n4 marks: very basic, generic, no detail\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,4,6,8] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question",
+          "pages": [
+                7
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.585,
+                      0.91,
+                      0.61
+                ]
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q6a", topicId: "classical-studies-1-1", conceptId: "does-map-tell-significance-theatres-ancient",
+    section: "A", questionRef: "2026 HL Q6(a)",
+    stem: "Image F is a map showing locations of ancient Greek theatres near the Aegean Sea.",
+    questionText: "What does this map tell us about the significance of theatres in the ancient Greek world?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "developed point about significance, using map as evidence", marks: 8, contextNote: "8 marks: well-developed point with reference to detail from the map.\n6 marks: good point.\n4 marks: very basic statement.\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,4,6,8] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image F",
+          "title": "Image F",
+          "pages": [
+                5
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.13,
+                      0.91,
+                      0.74
+                ]
+          ],
+          "sourceFileid": "LC008ALP004BV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+    questionFigure: {
+          "candId": "classical-studies-2026-hl-paper-x-p05-image-f",
+          "src": "/exam-figures/classical-studies/classical-studies-2026-hl-paper-x-p05-image-f.png",
+          "srcHash": "a82d6138557e3768d3c99550dd7582c9",
+          "alt": "Image F: the complete printed map showing locations of ancient Greek theatres near the Aegean Sea.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q6b", topicId: "classical-studies-1-1", conceptId: "ancient-greek-theatre-studied",
+    section: "A", questionRef: "2026 HL Q6(b)",
+    questionText: "Name one ancient Greek theatre that you have studied.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "any ancient Greek theatre, e.g. Theatre of Dionysus, Epidauros.", marks: 2, contextNote: "0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question",
+          "pages": [
+                8
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.315,
+                      0.91,
+                      0.338
+                ]
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q6c", topicId: "classical-studies-1-1", conceptId: "detail-ancient-greek-theatres-designed-including",
+    section: "A", questionRef: "2026 HL Q6(c)",
+    questionText: "Explain in detail how ancient Greek theatres were designed, including how sites were chosen.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "design and choosing a site must be included for full marks.", marks: 10, contextNote: "8-10 marks: full, very detailed explanation.\n5-7 marks: partial explanation.\n1-4 marks: basic explanation, lacking detail.\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question",
+          "pages": [
+                8
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.39,
+                      0.91,
+                      0.413
+                ]
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q9a", topicId: "classical-studies-3-2", conceptId: "learn-epitaph-importance-roman-funerary-practices",
+    section: "A", questionRef: "2026 HL Q9(a)",
+    stem: "Read the text below which is from the tomb of Diodorus the gladiator.\n\nHere I lie victorious, Diodorus the wretched. After breaking my opponent Demetrius, I did not kill him immediately. But murderous Fate and the cunning treachery of the referee killed me, and leaving the light I have gone to Hades… A good friend buried me here because of his piety.",
+    questionText: "Examine what we can learn from this epitaph about the importance of Roman funerary practices and how Romans commemorated the dead.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "analysis of text, focus on importance, understanding of funerary practice and commemoration.", marks: 12, contextNote: "11-12 marks: full, very good analysis and detailed information about practices and commemoration.\n8-10 marks: good analysis, specific information about practices or commemoration.\n5-7 marks: partial, attempt at analysis, lacking detail.\n1-4 marks: very basic, generic.\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The printed passage",
+          "pages": [
+                12
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.09,
+                      0.91,
+                      0.19
+                ]
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q9b", topicId: "classical-studies-3-2", conceptId: "think-inscriptions-important-sources-understanding-society",
+    section: "A", questionRef: "2026 HL Q9(b)",
+    questionText: "Do you think that inscriptions are important sources for understanding society in ancient Rome? Give reasons for your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "one developed point for full marks.", marks: 8, contextNote: "8 marks: full, very detailed answer.\n6 marks: partial, lacking detail.\n4 marks: very basic, generic.\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,4,6,8] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question",
+          "pages": [
+                12
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.55,
+                      0.91,
+                      0.59
+                ]
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q10a", topicId: "classical-studies-3-3", conceptId: "based-understanding-socrates-beliefs-line-better",
+    section: "A", questionRef: "2026 HL Q10(a)",
+    stem: "Read the following extract from Plato’s Crito and answer the questions that follow.\n\nNow, before we go farther, let us examine, upon the principles you have agreed to, whether my departure from here, without the permission of the Athenians, is just or unjust. If it be found just, we must do our utmost to bring it about... If this be an unjust thing, we need not reason much upon the point, since it is better to abide here and die than to undergo something more terrible than death.",
+    questionText: "Based on your understanding of Socrates’ beliefs, explain the line in this extract: ‘it is better to abide here and die than to undergo something more terrible than death.’",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "One developed point supported by analysis of the extract.", marks: 12, contextNote: "11-12 marks: full, very good analysis of extract, very detailed information about text\n8-10 marks: good analysis of extract, detailed information about text\n5-7 marks: partial, some analysis, with more generalised account of text\n1-4 marks: very basic account of the text, lacking analysis\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The printed passage",
+          "pages": [
+                13
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.09,
+                      0.91,
+                      0.215
+                ]
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q10b", topicId: "classical-studies-3-3", conceptId: "crito-counter-arguments",
+    section: "A", questionRef: "2026 HL Q10(b)",
+    stem: "Read the following extract from Plato’s Crito and answer the questions that follow.\n\nNow, before we go farther, let us examine, upon the principles you have agreed to, whether my departure from here, without the permission of the Athenians, is just or unjust. If it be found just, we must do our utmost to bring it about... If this be an unjust thing, we need not reason much upon the point, since it is better to abide here and die than to undergo something more terrible than death.",
+    questionText: "Outline two of Crito’s counter-arguments.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "arguments", kind: "criterion", verbatim: "4 marks each argument, clearly outlined.", marks: 8, contextNote: "4 marks: detailed information\n2 marks: generic information.\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,2,4,6,8], parts: [{"id":"argument-1","verbatim":"Argument 1","marks":4,"permittedMarks":[0,2,4]},{"id":"argument-2","verbatim":"Argument 2","marks":4,"permittedMarks":[0,2,4]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The printed passage",
+          "pages": [
+                13
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.09,
+                      0.91,
+                      0.215
+                ]
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q7", topicId: "classical-studies-2-2", conceptId: "influence-life-alexander-caesar-hephaestion-olympias",
+    section: "A", questionRef: "2026 HL Q7",
+    questionText: "Briefly discuss the influence that any two of the following had on the life of Alexander or Caesar.\n• Hephaestion; Olympias; Cleitus the Black.\n• Mark Antony; Brutus; Cleopatra.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "responses", kind: "criterion", verbatim: "10 marks each, choose any two. A detailed analysis of their impact on Alexander or Caesar.", marks: 20, contextNote: "8-10 marks: full, focused discussion of relationship, elaborates on influence, supported by evidence.\n5-7 marks: good discussion of influence, some supporting evidence. Lacking detail or focus.\n1-4 marks: attempt at discussion, lacking evidence.\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20], parts: [{"id":"person-1","verbatim":"Person 1","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"person-2","verbatim":"Person 2","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question",
+          "pages": [
+                9
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.14,
+                      0.91,
+                      0.2
+                ]
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q8a", topicId: "classical-studies-2-2", conceptId: "does-plutarch-reveal-character-alexander-caesar",
+    section: "A", questionRef: "2026 HL Q8(a)",
+    stem: "Read Extract A or Extract B and answer the questions that follow. Tick (✓) the box of your chosen extract.\n\nExtract A: Alexander the Great by Plutarch ☐\n\nFor when they brought him news that his father had taken some famous city, or had won some great battle, he was not glad to hear it, but would say to his friends: ‘Sirs, my father will have all, I shall have nothing left to conquer with you, of any worth.’ For he delighting neither in pleasure nor riches, but only in courage and honour, thought that the greater conquests and realms his father should leave him, the less he should have to do for himself. And therefore, seeing that his father’s dominions and empire increased daily more and more, perceiving all occasion taken from him to do anything great, he desired no riches nor pleasure, but wars and battles, and aspired to opportunities where he might win honour.\n\nExtract B: Julius Caesar by Plutarch ☐\n\nCaesar's friends advised him to return to Rome, but he went to Rhodes, and entered himself in the school of Apollonius, Molon's son, a famous rhetorician, one who had the reputation of a worthy man, and had Cicero for one of his scholars. Caesar is said to have been admirably fitted by nature to make a great statesman and orator, and to have taken such pains to improve his genius this way, that without dispute he might challenge the second place. More he did not aim at, choosing to be first amongst men of arms and power, and, therefore, never rose to that height of eloquence to which nature would have carried him, his attention being diverted to those expeditions and designs, which at length gained him the empire.",
+    questionText: "What does this extract from Plutarch reveal about the character of Alexander or Caesar? Support your answer with analysis of the text.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 7,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "detailed analysis of one extract.", marks: 7, contextNote: "7 marks: very good, well-developed analysis of what the extract reveals about the chosen character.\n4 marks: good analysis of what extract reveals about the chosen character, with some development.\n2 marks: general points about character, analysis lacking.\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,2,4,7] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "EXTRACTS A AND B",
+          "title": "Extracts A and B",
+          "pages": [
+                10
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.09,
+                      0.91,
+                      0.523
+                ]
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The complete original extracts and printed choice."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q8b", topicId: "classical-studies-2-4", conceptId: "another-ancient-author-study-alexander-caesar",
+    section: "A", questionRef: "2026 HL Q8(b)",
+    stem: "Extract A: Alexander the Great by Plutarch\n\nExtract B: Julius Caesar by Plutarch",
+    questionText: "Name another ancient author from your study of Alexander or Caesar.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "any valid primary source.", marks: 1, contextNote: "0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,1] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question",
+          "pages": [
+                11
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.065,
+                      0.91,
+                      0.088
+                ]
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q8c", topicId: "classical-studies-2-4", conceptId: "does-ancient-author-plutarch-source-alexander",
+    section: "A", questionRef: "2026 HL Q8(c)",
+    stem: "Read Extract A or Extract B and answer the questions that follow. Tick (✓) the box of your chosen extract.\n\nExtract A: Alexander the Great by Plutarch ☐\n\nFor when they brought him news that his father had taken some famous city, or had won some great battle, he was not glad to hear it, but would say to his friends: ‘Sirs, my father will have all, I shall have nothing left to conquer with you, of any worth.’ For he delighting neither in pleasure nor riches, but only in courage and honour, thought that the greater conquests and realms his father should leave him, the less he should have to do for himself. And therefore, seeing that his father’s dominions and empire increased daily more and more, perceiving all occasion taken from him to do anything great, he desired no riches nor pleasure, but wars and battles, and aspired to opportunities where he might win honour.\n\nExtract B: Julius Caesar by Plutarch ☐\n\nCaesar's friends advised him to return to Rome, but he went to Rhodes, and entered himself in the school of Apollonius, Molon's son, a famous rhetorician, one who had the reputation of a worthy man, and had Cicero for one of his scholars. Caesar is said to have been admirably fitted by nature to make a great statesman and orator, and to have taken such pains to improve his genius this way, that without dispute he might challenge the second place. More he did not aim at, choosing to be first amongst men of arms and power, and, therefore, never rose to that height of eloquence to which nature would have carried him, his attention being diverted to those expeditions and designs, which at length gained him the empire.\n\nContext from part (b):\nanother ancient author from your study of Alexander or Caesar.",
+    questionText: "How does this ancient author compare with Plutarch as a source on Alexander or Caesar? Support your answer with examples from your chosen author and Plutarch. You may refer to the above extracts.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "developed comparison with examples from both texts.", marks: 12, contextNote: "11-12 marks: full, very detailed answer, specific evidence from both texts.\n8-10 marks: good, mostly detailed answer, examples from both texts.\n5-7 marks: partial, lacking detail, example from one text.\n1-4 marks: very basic, generic, no detail.\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "EXTRACTS A AND B",
+          "title": "Extracts A and B",
+          "pages": [
+                10
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.09,
+                      0.91,
+                      0.523
+                ]
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The complete original extracts and printed choice."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q11a", topicId: "classical-studies-0-3", conceptId: "certain-characters-odyssey-suffer-because-own",
+    section: "B", questionRef: "2026 HL Q11(a)",
+    stem: "‘How surprising that men blame the gods, and say their troubles come from us, though they, through their own recklessness, find suffering beyond what is fated.’\n\n- Zeus, the Odyssey",
+    questionText: "Discuss how certain characters in the Odyssey ‘suffer because of their own recklessness’.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "discussion", kind: "criterion", verbatim: "A discussion of the statement, supported by specific, accurate, and relevant examples of characters in the Odyssey.", marks: 40, contextNote: "36-40 Excellent / Comprehensive\nDemonstrates a thorough and very detailed knowledge of the material.\nSelects excellent examples or evidence to support ideas /opinions.\nAddresses the question asked in a sustained and coherent manner.\nAll ideas and/or points are purposeful and relevant.\no Engages with full statement ‘suffering because of their own recklessness’\n\n31-35 Very Good / Full\nDemonstrates very good knowledge of the material\nSelects very good examples or evidence\nAddresses the question asked, but not always in a coherent manner.\nMost ideas/ points are purposeful and relevant.\no Engages with statement\n\n21-30 Good / Partial\nDemonstrates a good knowledge of the material, but some is not relevant.\nSelects good sources or evidence, but often not supportive of opinions /ideas.\nSome aspects of the question are not addressed in a coherent manner.\nSome ideas/ points are purposeful and relevant.\no Engages with statement\n\n11-20 Basic\nDemonstrates some knowledge or understanding of the material.\nSelects few or no examples or evidence to support points/ opinions.\nMost or all aspects of the question are not addressed, and there is no structure.\nMany ideas/ points lack purpose and relevance.\n\n1-10 Very Basic\nLack of understanding of the material and irrelevant / no details.\nNo examples or evidence to support points.\nMost or all ideas/ points lack purpose and relevance.\n\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question",
+          "pages": [
+                17
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.162,
+                      0.91,
+                      0.267
+                ]
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original quotation and printed question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2025 Higher Level — © State Examinations Commission.",
+    id: "clas-2025-hl-q2c", topicId: "classical-studies-0-3", conceptId: "techniques-contributes-storytelling-homer-odyssey-virgil",
+    section: "A", questionRef: "2025 HL Q2(c)",
+    stem: "Image B shows a visual representation of the structure of Books 10-12 in Homer’s Odyssey.\n\nBelow are other storytelling techniques used in epic poetry.\n1. epithet 2. simile 3. ecphrasis 4. in medias res",
+    questionText: "Explain how one of the above techniques contributes to the storytelling in Homer’s Odyssey or Virgil’s Aeneid. Support your answer with at least one example from the text.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 14,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "Can choose any one device from part (a) or (b) and explain how it contributes to Homer’s/Virgil’s storytelling.", marks: 14, contextNote: "12-14 marks – full; well-developed with evidence.\n9-11 marks – partial; good development, some evidence\n6-8 marks – incomplete; some development or evidence, mostly generic points\n1-5 marks – basic; one valid point\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image B",
+          "title": "Image B",
+          "pages": [
+                2
+          ],
+          "regions": [
+                [
+                      0.095,
+                      0.115,
+                      0.82,
+                      0.455
+                ]
+          ],
+          "sourceFileid": "LC008ALP004BV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level, Paper X — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+    questionFigure: {
+          "candId": "classical-studies-2025-hl-guidance-image-b",
+          "src": "/exam-figures/classical-studies/2025/higher/guidance-image-b.png",
+          "srcHash": "45ab655388361c432bb1fe02a8c03a5a",
+          "alt": "Image B: the printed structure of Books 10–12 of Homer’s Odyssey.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level, Paper X — © State Examinations Commission.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2025 Higher Level — © State Examinations Commission.",
+    id: "clas-2025-hl-q3b", topicId: "classical-studies-0-4", conceptId: "augustan-propaganda-important-understanding-virgil-aeneid",
+    section: "A", questionRef: "2025 HL Q3(b)",
+    stem: "Read the passage below, which is taken from Book 1 of Virgil’s Aeneid.\n\nSince this trouble gnaws at my heart, I’ll speak and unroll the secret scroll of destiny – this son of yours will wage a mighty war in Italy, destroy proud peoples, and establish laws and city walls for his warriors…. But the boy Ascanius, surnamed Iulus – he was Ilus while the Ilian kingdom was a reality – will rule complete for thirty great circles of the turning months, and transfer his throne from its site at Lavinium, mighty in power, and will build the walls of Alba Longa… From this glorious source a Trojan Caesar will be born, who will bound the empire with Ocean…",
+    questionText: "Why is Augustan propaganda important for understanding Virgil’s Aeneid?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "One well-developed point or two developed points for full marks.", marks: 6, contextNote: "6 marks – full, very detailed answer.\n4 marks – partial, detailed answer.\n2 marks – basic, generic answer.\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,2,4,6] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question",
+          "pages": [
+                5
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.326,
+                      0.91,
+                      0.345
+                ]
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2025 Higher Level — © State Examinations Commission.",
+    id: "clas-2025-hl-q5a", topicId: "classical-studies-1-3", conceptId: "opinion-person-participate-these-dangerous-forms",
+    section: "A", questionRef: "2025 HL Q5(a)",
+    stem: "Image C and Image D show different types of Roman entertainment.",
+    questionText: "In your opinion, why would a person participate in these dangerous forms of entertainment?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "Two developed points or one well-developed point for full marks.", marks: 10, contextNote: "8-10 marks – full, very good analysis, supported by evidence, detailed answer, addresses both forms of entertainment.\n5-7 marks – partial, good analysis, some evidence, generic details\n1-4 marks – basic, at least one accurate point, attempt to express opinion.\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Images C and D",
+          "title": "Images C and D",
+          "pages": [
+                3
+          ],
+          "regions": [
+                [
+                      0.12,
+                      0.103,
+                      0.79,
+                      0.898
+                ]
+          ],
+          "sourceFileid": "LC008ALP004BV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level, Paper X — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+    questionFigure: {
+          "candId": "classical-studies-2025-hl-guidance-images-c-d",
+          "src": "/exam-figures/classical-studies/2025/higher/guidance-images-c-d.png",
+          "srcHash": "9a98aa5ce6e7421b408b05d2aef40374",
+          "alt": "Images C and D: both original Roman entertainment images, with their printed labels.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level, Paper X — © State Examinations Commission.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2025 Higher Level — © State Examinations Commission.",
+    id: "clas-2025-hl-q5b", topicId: "classical-studies-1-3", conceptId: "audience-experience-colosseum-circus-maximus",
+    section: "A", questionRef: "2025 HL Q5(b)",
+    stem: "Image C and Image D show different types of Roman entertainment.",
+    questionText: "Describe the audience experience at the Colosseum and the Circus Maximus.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "Experience of audiences at both venues should be described for full marks.", marks: 10, contextNote: "10 marks – full, very detailed description, reference to both (not nec. in equal amount).\n8 marks – partial, detailed description, reference to both (not nec. in equal amount).\n4 marks – basic answer, lacking detail/ specifics, reference to at least one\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,4,8,10] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Images C and D",
+          "title": "Images C and D",
+          "pages": [
+                3
+          ],
+          "regions": [
+                [
+                      0.12,
+                      0.103,
+                      0.79,
+                      0.898
+                ]
+          ],
+          "sourceFileid": "LC008ALP004BV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level, Paper X — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+    questionFigure: {
+          "candId": "classical-studies-2025-hl-guidance-images-c-d",
+          "src": "/exam-figures/classical-studies/2025/higher/guidance-images-c-d.png",
+          "srcHash": "9a98aa5ce6e7421b408b05d2aef40374",
+          "alt": "Images C and D: both original Roman entertainment images, with their printed labels.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level, Paper X — © State Examinations Commission.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2025 Higher Level — © State Examinations Commission.",
+    id: "clas-2025-hl-q8b", topicId: "classical-studies-2-4", conceptId: "whether-consider-ancient-authors-reliable-sources",
+    section: "A", questionRef: "2025 HL Q8(b)",
+    stem: "Choose Extract A or Extract B and answer the questions that follow. Tick the box to indicate the extract you have chosen.\n\nExtract A: Arrian, Alexander the Great ☐\n\nOver and above this there was a legend about the wagon, that anyone who untied the knot of the yoke [the Gordian knot] would rule Asia. The knot was of cornel bark, and you could not see where it began or ended. Alexander was unable to find how to untie the knot but unwilling to leave it tied, in case this caused a disturbance among the masses; some say that he struck it with his sword, cut the knot, and said it was now untied—but Aristobulus says that he took out the pole-pin, a bolt driven right through the pole, holding the knot together, and so removed the yoke from the pole. I cannot say with confidence what Alexander actually did about this knot, but he and his companions certainly left the wagon with the impression that the oracle about the undoing of the knot had been fulfilled, and in fact that night there was thunder and lightning, a further sign from heaven; so Alexander in thanksgiving offered sacrifice next day to whatever gods had shown the signs and the way to undo the knot.\n\nExtract B: Plutarch, Julius Caesar ☐\n\nOn his voyage back, Caesar was captured by pirates. To begin with, then, when the pirates demanded twenty talents for his ransom, he laughed at them for not knowing who their captive was, and of his own accord agreed to give them fifty. After he had sent various followers to various cities to procure the money and was left with one friend and two attendants among the Cilicians, most murderous of men, he held them in such disdain that whenever he lay down to sleep he would order them to stop talking… He wrote poems and sundry speeches which he read aloud to them, and those who did not admire these he would call to their faces illiterate, and often laughingly threatened to hang them all. The pirates were delighted at this, and attributed his boldness of speech to a certain simplicity and boyish mirth. But after his ransom had come from Miletus and he had paid it and was set free, he immediately manned vessels and put to sea from the harbour of Miletus against the robbers. He caught them, too, still lying at anchor off the island, and got most of them into his power.",
+    questionText: "Explain whether you consider ancient authors to be reliable sources on Alexander or Caesar. Refer to the language of your chosen extract and your study of other texts.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "Two well-developed points or one very well-developed point for full marks. For full marks, should show an understanding of bias in the texts, reliability of ancient sources, etc., and give detailed examples.", marks: 10, contextNote: "10 marks – full, very good explanation, supported by specific evidence in extract and another text (not necessarily equal weighting)\n8 marks – partial, good explanation, more generic evidence, reference to extract and another text/ author.\n4 marks – basic, at least one accurate point, only one author/ text referenced (extract or another text)\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,4,8,10] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and source",
+          "pages": [
+                10,
+                11
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.091,
+                      0.92,
+                      0.629
+                ],
+                [
+                      0.09,
+                      0.314,
+                      0.92,
+                      0.352
+                ]
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2025 Higher Level — © State Examinations Commission.",
+    id: "clas-2025-hl-q9b", topicId: "classical-studies-3-2", conceptId: "imagine-young-woman-image-think-important",
+    section: "A", questionRef: "2025 HL Q9(b)",
+    stem: "Image G shows an ancient Greek vase painting of a young woman leaving gifts at a gravestone.",
+    questionText: "Imagine that you are the young woman in Image G. Explain why you think that it is important to bring gifts to the ancient Greek person’s tomb.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "Two well-developed points for full marks. Role of women can be implicit.", marks: 10, contextNote: "10 marks – full, very good understanding of importance in context of ancient Greek funerary practices, specific/ detailed evidence to support explanation\n8 marks – partial, good understanding of importance in context of ancient Greek funerary practices, evidence more generic, attempt at development or several different points stated\n4 marks – basic, at least one accurate point\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,4,8,10] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image G",
+          "title": "Image G",
+          "pages": [
+                5
+          ],
+          "regions": [
+                [
+                      0.12,
+                      0.115,
+                      0.81,
+                      0.706
+                ]
+          ],
+          "sourceFileid": "LC008ALP004BV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level, Paper X — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+    questionFigure: {
+          "candId": "classical-studies-2025-hl-guidance-image-g",
+          "src": "/exam-figures/classical-studies/2025/higher/guidance-image-g.png",
+          "srcHash": "a7ed6b20d3e2a351c271a83ef62ace6e",
+          "alt": "Image G: the original Greek vase painting of a young woman leaving gifts at a gravestone.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level, Paper X — © State Examinations Commission.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Higher Level — © State Examinations Commission.",
+    id: "clas-2024-hl-q1b", topicId: "classical-studies-2-1", conceptId: "term-part-contributed-success-its-army",
+    section: "A", questionRef: "2024 HL Q1(b)",
+    stem: "Image A shows the Macedonian Army and Image B shows the Roman Army.\n\nTerms from part (a):\nMacedonian Army: sarissa, phalanx, wedge, companion cavalry, skirmishers.\nRoman Army: legion, standard, gladius, palisade, auxiliary.",
+    questionText: "Briefly explain how one term from part (a) contributed to the success of its army.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "A brief explanation of one term’s contribution.", marks: 10, contextNote: "10 marks – full; clear explanation of contribution and fully accurate\n7 marks – partial; some explanation of contribution, mostly accurate\n4 marks – basic; only describes term, lacking engagement with contribution", permittedMarks: [0,4,7,10] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Images A and B",
+          "title": "Images A and B",
+          "pages": [
+                1
+          ],
+          "regions": [
+                [
+                      0.12,
+                      0.424,
+                      0.775,
+                      0.912
+                ]
+          ],
+          "sourceFileid": "LC008ALP004BV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level, Paper X — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+    questionFigure: {
+          "candId": "classical-studies-2024-hl-images-a-b",
+          "src": "/exam-figures/classical-studies/2024/higher/guidance-images-a-b.png",
+          "srcHash": "0bd4bf15f0b0fc0f386f5028f9e40e2b",
+          "alt": "Images A and B: the Macedonian and Roman armies, from the original Paper X.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level, Paper X — © State Examinations Commission.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Higher Level — © State Examinations Commission.",
+    id: "clas-2024-hl-q7a", topicId: "classical-studies-3-0", conceptId: "complete-table-ancient-greek-names-identifying",
+    section: "A", questionRef: "2024 HL Q7(a)",
+    stem: "Image I shows a mythological scene from a Roman fresco.",
+    questionText: "Complete the table below with the ancient Greek names and identifying features of three deities shown in Image I.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "grid", kind: "criterion", verbatim: "1 mark for Greek name of each goddess, 1 mark for each valid detail", marks: 6, permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"name-1","verbatim":"Greek name of god / goddess — row 1","marks":1,"permittedMarks":[0,1]},{"id":"feature-1","verbatim":"Identifying Feature — row 1","marks":1,"permittedMarks":[0,1]},{"id":"name-2","verbatim":"Greek name of god / goddess — row 2","marks":1,"permittedMarks":[0,1]},{"id":"feature-2","verbatim":"Identifying Feature — row 2","marks":1,"permittedMarks":[0,1]},{"id":"name-3","verbatim":"Greek name of god / goddess — row 3","marks":1,"permittedMarks":[0,1]},{"id":"feature-3","verbatim":"Identifying Feature — row 3","marks":1,"permittedMarks":[0,1]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image I",
+          "title": "Image I",
+          "pages": [
+                5
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.135,
+                      0.91,
+                      0.763
+                ]
+          ],
+          "sourceFileid": "LC008ALP004BV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level, Paper X — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+    questionFigure: {
+          "candId": "classical-studies-2024-hl-q7a-question-grid",
+          "src": "/exam-figures/classical-studies/2024/higher/q7a-question-grid.png",
+          "srcHash": "43b4892125e3d80f3848fadc4cbf39fb",
+          "alt": "The original Q7(a) instruction and blank three-row Greek-name and identifying-feature table.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level — © State Examinations Commission.",
+          "includesPrompt": true
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Higher Level — © State Examinations Commission.",
+    id: "clas-2024-hl-q9b", topicId: "classical-studies-0-4", conceptId: "evaluate-effect-language-used-examples",
+    section: "A", questionRef: "2024 HL Q9(b)",
+    stem: "Read the extract below, which is taken from Book 6 of Virgil’s Aeneid.\n\nHere all the crowd streams, hurrying to the shores, women and men, the lifeless bodies of noble heroes, boys and unmarried girls, sons laid on the pyre in front of their father’s eyes: as many as the leaves that fall in the woods at the first frost of autumn, as many as the birds that flock to land from ocean deeps, when the cold of the year drives them abroad and despatches them to sunnier countries. They stood there, pleading to be first to make the crossing, stretching out their hands in longing for the far shore.",
+    questionText: "Evaluate the effect of the language used in this extract, referring to two examples.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "A clear evaluation, with analysis of two examples from extract", marks: 12, contextNote: "11-12: full – very good evaluation, using analysis of two examples\n8-10: partial - good knowledge of text, using analysis of two examples.\n5-7: incomplete - good knowledge, refers to at least one example, lacking analysis\n1-4: basic - at least one accurate point", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and source",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.09,
+                            0.091,
+                            0.91,
+                            0.248
+                      ]
+                },
+                {
+                      "p": 11,
+                      "r": [
+                            0.09,
+                            0.327,
+                            0.91,
+                            0.347
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2010 Higher Level — © State Examinations Commission.",
+    id: "clas-2010-hl-t8iiia", topicId: "classical-studies-legacy-8", conceptId: "sculpture-shown-photograph-paper",
+    section: "Topic 8(iii)", questionRef: "2010 HL Topic 8(iii) Q(a)",
+    questionText: "Identify the sculpture shown in Photograph C on Paper X.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "response", kind: "point", verbatim: "Karyatid.", marks: 5 },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.13,
+                            0.693,
+                            0.97,
+                            0.711
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Photograph C",
+                "title": "Photograph C",
+                "pages": [
+                      2
+                ],
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0.62,
+                                  0.045,
+                                  0.97,
+                                  0.787
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP004EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level Paper X — © State Examinations Commission.",
+                "presentationNote": "The original printed material required for this question."
+          },
+          {
+                "kind": "marking-scheme",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The published marking guidance for this question",
+                "pages": [
+                      16
+                ],
+                "regions": [
+                      {
+                            "p": 16,
+                            "r": [
+                                  0.13,
+                                  0.729,
+                                  0.9,
+                                  0.754
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance for this question, including its continuation and applicable general instruction.",
+                "documentKind": "scheme"
+          }
+    ],
+    questionFigure: {
+          "candId": "classical-studies-2010-hl-photograph-c",
+          "src": "/exam-figures/classical-studies/classical-studies-2010-hl-photograph-c.png",
+          "srcHash": "f7a6eb17747f0fd9e735453b926c267c",
+          "alt": "Photograph C. The complete sculpture shown on Paper X.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level, Paper X — © State Examinations Commission.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2010 Higher Level — © State Examinations Commission.",
+    id: "clas-2010-hl-t8iiib-purpose", topicId: "classical-studies-legacy-8", conceptId: "photograph-paper-purpose-sculpture",
+    section: "Topic 8(iii)", questionRef: "2010 HL Topic 8(iii) Q(b) — purpose",
+    stem: "Photograph C on Paper X.",
+    questionText: "What was the purpose of this sculpture",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "response", kind: "point", verbatim: "Acted as a pillar (column)", marks: 5, contextNote: "10 marks. (5,5)." },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.205,
+                            0.716,
+                            0.499,
+                            0.74
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Photograph C",
+                "title": "Photograph C",
+                "pages": [
+                      2
+                ],
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0.62,
+                                  0.045,
+                                  0.97,
+                                  0.787
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP004EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level Paper X — © State Examinations Commission.",
+                "presentationNote": "The original printed material required for this question."
+          },
+          {
+                "kind": "marking-scheme",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The published allocation and this answer",
+                "pages": [
+                      16
+                ],
+                "regions": [
+                      {
+                            "p": 16,
+                            "r": [
+                                  0.198,
+                                  0.76,
+                                  0.39,
+                                  0.789
+                            ]
+                      },
+                      {
+                            "p": 16,
+                            "r": [
+                                  0.392,
+                                  0.76,
+                                  0.609,
+                                  0.789
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original shared allocation and the answer for this card.",
+                "documentKind": "scheme"
+          }
+    ],
+    questionFigure: {
+          "candId": "classical-studies-2010-hl-photograph-c",
+          "src": "/exam-figures/classical-studies/classical-studies-2010-hl-photograph-c.png",
+          "srcHash": "f7a6eb17747f0fd9e735453b926c267c",
+          "alt": "Photograph C. The complete sculpture shown on Paper X.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level, Paper X — © State Examinations Commission.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2010 Higher Level — © State Examinations Commission.",
+    id: "clas-2010-hl-t8iiib-location", topicId: "classical-studies-legacy-8", conceptId: "photograph-paper-where-located",
+    section: "Topic 8(iii)", questionRef: "2010 HL Topic 8(iii) Q(b) — location",
+    stem: "Photograph C on Paper X.",
+    questionText: "and where was it located?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "response", kind: "point", verbatim: "in the Erectheion.", marks: 5, contextNote: "10 marks. (5,5)." },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.5,
+                            0.716,
+                            0.697,
+                            0.74
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Photograph C",
+                "title": "Photograph C",
+                "pages": [
+                      2
+                ],
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0.62,
+                                  0.045,
+                                  0.97,
+                                  0.787
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP004EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level Paper X — © State Examinations Commission.",
+                "presentationNote": "The original printed material required for this question."
+          },
+          {
+                "kind": "marking-scheme",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The published allocation and this answer",
+                "pages": [
+                      16
+                ],
+                "regions": [
+                      {
+                            "p": 16,
+                            "r": [
+                                  0.198,
+                                  0.76,
+                                  0.39,
+                                  0.789
+                            ]
+                      },
+                      {
+                            "p": 16,
+                            "r": [
+                                  0.61,
+                                  0.76,
+                                  0.759,
+                                  0.789
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original shared allocation and the answer for this card.",
+                "documentKind": "scheme"
+          }
+    ],
+    questionFigure: {
+          "candId": "classical-studies-2010-hl-photograph-c",
+          "src": "/exam-figures/classical-studies/classical-studies-2010-hl-photograph-c.png",
+          "srcHash": "f7a6eb17747f0fd9e735453b926c267c",
+          "alt": "Photograph C. The complete sculpture shown on Paper X.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level, Paper X — © State Examinations Commission.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2010 Higher Level — © State Examinations Commission.",
+    id: "clas-2010-hl-t8iiic", topicId: "classical-studies-legacy-8", conceptId: "brief-description-temple-where-sculpture-located",
+    section: "Topic 8(iii)", questionRef: "2010 HL Topic 8(iii) Q(c)",
+    stem: "Photograph C on Paper X.",
+    questionText: "Give a brief description of the temple where this sculpture was located.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "features", kind: "anyN", verbatim: "Examiners will look for a description containing at least three features:", marks: null, contextNote: "15 marks. (5,5,5)", openList: true, group: {"claimMax":3,"perOption":5,"options":["the irregular plan of the three rooms on different levels","the Karyatid porch","the Ionic columns","the partly engaged columns on the western façade","the sculptured frieze along the outside with the marble figures attached to black limestone","the beautiful architectural decorations."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.17,
+                            0.749,
+                            0.97,
+                            0.769
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Photograph C",
+                "title": "Photograph C",
+                "pages": [
+                      2
+                ],
+                "regions": [
+                      {
+                            "p": 2,
+                            "r": [
+                                  0.62,
+                                  0.045,
+                                  0.97,
+                                  0.787
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP004EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level Paper X — © State Examinations Commission.",
+                "presentationNote": "The original printed material required for this question."
+          },
+          {
+                "kind": "marking-scheme",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The published marking guidance for this question",
+                "pages": [
+                      16
+                ],
+                "regions": [
+                      {
+                            "p": 16,
+                            "r": [
+                                  0.18,
+                                  0.797,
+                                  0.9,
+                                  0.898
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+    questionFigure: {
+          "candId": "classical-studies-2010-hl-photograph-c",
+          "src": "/exam-figures/classical-studies/classical-studies-2010-hl-photograph-c.png",
+          "srcHash": "f7a6eb17747f0fd9e735453b926c267c",
+          "alt": "Photograph C. The complete sculpture shown on Paper X.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level, Paper X — © State Examinations Commission.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2010 Higher Level — © State Examinations Commission.",
+    id: "clas-2010-hl-t8iva", topicId: "classical-studies-legacy-8", conceptId: "typical-features-doric-order",
+    section: "Topic 8(iv)", questionRef: "2010 HL Topic 8(iv) Q(a)",
+    stem: "Photograph D on Paper X shows the plan of the Doric temple of Zeus at Akragas (Agrigentum).",
+    questionText: "Describe the typical features of the Doric order.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "features", kind: "anyN", verbatim: "The usual features of a Doric temple are:", marks: null, contextNote: "20 marks. (4X5)", openList: true, group: {"claimMax":4,"perOption":5,"options":["a peristyle of Doric columns","a cella (naos)","pronaos","opisthodomos","two rows of columns inside the cella","pediments at either end."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.13,
+                            0.806,
+                            0.97,
+                            0.825
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.17,
+                            0.833,
+                            0.97,
+                            0.854
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Photograph D",
+                "title": "Photograph D",
+                "pages": [
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.06,
+                                  0.065,
+                                  0.5,
+                                  0.53
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP004EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level Paper X — © State Examinations Commission.",
+                "presentationNote": "The original printed material required for this question."
+          },
+          {
+                "kind": "marking-scheme",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The published marking guidance for this question",
+                "pages": [
+                      17
+                ],
+                "regions": [
+                      {
+                            "p": 17,
+                            "r": [
+                                  0.13,
+                                  0.238,
+                                  0.9,
+                                  0.31
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+    questionFigure: {
+          "candId": "classical-studies-2010-hl-photograph-d",
+          "src": "/exam-figures/classical-studies/classical-studies-2010-hl-photograph-d.png",
+          "srcHash": "b4d690786233b79d13a3eebb4dce6aa0",
+          "alt": "Photograph D. The complete temple plan and scale shown on Paper X.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level, Paper X — © State Examinations Commission.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2010 Higher Level — © State Examinations Commission.",
+    id: "clas-2010-hl-t8ivc", topicId: "classical-studies-legacy-8", conceptId: "period-greek-architecture-does-belong",
+    section: "Topic 8(iv)", questionRef: "2010 HL Topic 8(iv) Q(c)",
+    stem: "Photograph D on Paper X shows the plan of the Doric temple of Zeus at Akragas (Agrigentum).",
+    questionText: "To which period of Greek architecture does it belong?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "Early Classical.", marks: 5, contextNote: "5 marks = Early Classical. (3 marks = Classical.)", permittedMarks: [0,3,5] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.13,
+                            0.806,
+                            0.97,
+                            0.825
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.17,
+                            0.89,
+                            0.97,
+                            0.909
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Photograph D",
+                "title": "Photograph D",
+                "pages": [
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.06,
+                                  0.065,
+                                  0.5,
+                                  0.53
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP004EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level Paper X — © State Examinations Commission.",
+                "presentationNote": "The original printed material required for this question."
+          },
+          {
+                "kind": "marking-scheme",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The published marking guidance for this question",
+                "pages": [
+                      17
+                ],
+                "regions": [
+                      {
+                            "p": 17,
+                            "r": [
+                                  0.18,
+                                  0.421,
+                                  0.9,
+                                  0.44
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance for this question, including its continuation and applicable general instruction.",
+                "documentKind": "scheme"
+          }
+    ],
+    questionFigure: {
+          "candId": "classical-studies-2010-hl-photograph-d",
+          "src": "/exam-figures/classical-studies/classical-studies-2010-hl-photograph-d.png",
+          "srcHash": "b4d690786233b79d13a3eebb4dce6aa0",
+          "alt": "Photograph D. The complete temple plan and scale shown on Paper X.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level, Paper X — © State Examinations Commission.",
+          "includesPrompt": false
     },
   } as SecCard,
 ];

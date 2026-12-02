@@ -189,10 +189,10 @@ try {
       figureEnlarged++;
     }
 
-    const trigger = frame.locator('.mb-source-material-trigger').first();
+    const readSource = async (source, prefix, trigger) => {
     await trigger.click();
     const dialog = frame.locator('[role="dialog"][aria-labelledby="mb-source-reader-title"]');
-    const sourceCount = card.sourceMaterial.pages.length;
+    const sourceCount = source.pages.length;
     const waitForSources = () => frame.waitForFunction(count => {
       const dialog = document.querySelector('[role="dialog"][aria-labelledby="mb-source-reader-title"]');
       const renders = [...(dialog?.querySelectorAll('canvas[role="img"], .mb-source-reader-paper img') ?? [])];
@@ -205,11 +205,11 @@ try {
       width: element.width, height: element.height,
     })));
     assert.ok(renderedPages.every(item => item.width > 0 && item.height > 0), `${name}: non-empty source`);
-    await page.screenshot({ path: resolve(output, `${name}-reader.png`), animations: 'disabled' });
+    await page.screenshot({ path: resolve(output, `${name}-${prefix}.png`), animations: 'disabled' });
     const readerPan = dialog.locator('.mb-source-reader-page-pan').first();
     const readerBottom = await readerPan.evaluate(el => { el.scrollTop = el.scrollHeight; return { top: el.scrollTop, maximum: el.scrollHeight - el.clientHeight }; });
     assert.ok(Math.abs(readerBottom.top - readerBottom.maximum) <= 1, `${name}: complete source bottom reachable`);
-    await page.screenshot({ path: resolve(output, `${name}-reader-bottom.png`), animations: 'disabled' });
+    await page.screenshot({ path: resolve(output, `${name}-${prefix}-bottom.png`), animations: 'disabled' });
     const readerPages = [];
     const goToSource = async index => {
       if (sourceCount > 1) {
@@ -225,11 +225,11 @@ try {
       const pan = await goToSource(index);
       if (sourceCount > 1) {
         await pan.evaluate(el => { el.scrollTop = 0; el.scrollLeft = 0; });
-        await page.screenshot({ path: resolve(output, `${name}-reader-page-${index + 1}.png`), animations: 'disabled' });
+        await page.screenshot({ path: resolve(output, `${name}-${prefix}-page-${index + 1}.png`), animations: 'disabled' });
         const bottom = await pan.evaluate(el => { el.scrollTop = el.scrollHeight; return { top: el.scrollTop, maximum: el.scrollHeight - el.clientHeight }; });
         assert.ok(Math.abs(bottom.top - bottom.maximum) <= 1, `${name}: page ${index + 1} bottom reachable`);
-        await page.screenshot({ path: resolve(output, `${name}-reader-page-${index + 1}-bottom.png`), animations: 'disabled' });
-        readerPages.push({ page: card.sourceMaterial.pages[index], bottom });
+        await page.screenshot({ path: resolve(output, `${name}-${prefix}-page-${index + 1}-bottom.png`), animations: 'disabled' });
+        readerPages.push({ page: source.pages[index], bottom });
       }
     }
     if (width === 390 && card.reviewReaderZoom) {
@@ -240,18 +240,37 @@ try {
         const pan = await goToSource(index);
         const start = await pan.evaluate(el => { el.scrollTop = 0; el.scrollLeft = 0; return { x: el.scrollLeft, y: el.scrollTop }; });
         assert.deepEqual(start, { x: 0, y: 0 });
-        await page.screenshot({ path: resolve(output, `${name}-reader-page-${index + 1}-200-left-top.png`), animations: 'disabled' });
+        await page.screenshot({ path: resolve(output, `${name}-${prefix}-page-${index + 1}-200-left-top.png`), animations: 'disabled' });
         const end = await pan.evaluate(el => { el.scrollTop = el.scrollHeight; el.scrollLeft = el.scrollWidth; return { x: el.scrollLeft, y: el.scrollTop, maxX: el.scrollWidth - el.clientWidth, maxY: el.scrollHeight - el.clientHeight }; });
         assert.ok(Math.abs(end.x - end.maxX) <= 1 && Math.abs(end.y - end.maxY) <= 1, `${name}: page ${index + 1} 200% far edges reachable`);
-        await page.screenshot({ path: resolve(output, `${name}-reader-page-${index + 1}-200-right-bottom.png`), animations: 'disabled' });
-        readerPages.push({ page: card.sourceMaterial.pages[index], zoom: 2, start, end });
+        await page.screenshot({ path: resolve(output, `${name}-${prefix}-page-${index + 1}-200-right-bottom.png`), animations: 'disabled' });
+        readerPages.push({ page: source.pages[index], zoom: 2, start, end });
       }
     }
     await dialog.locator('.mb-source-reader-close').click();
 
+      return { source, renderedPages, readerBottom, readerPages };
+    };
+    const sourceButton = source => frame.locator('.mb-source-material-trigger').filter({ hasText: source.label });
+    const isScheme = source => source.documentKind === 'scheme' || ['marking-scheme', 'source-scheme'].includes(source.kind);
+    const additional = card.reviewAllReaders ? (card.additionalSourceMaterials ?? []) : [];
+    for (const source of additional.filter(isScheme)) {
+      assert.equal(await sourceButton(source).count(), 0, `${name}: marking guidance absent before reveal`);
+    }
+    const { renderedPages, readerBottom, readerPages } = await readSource(card.sourceMaterial, 'reader', frame.locator('.mb-source-material-trigger').first());
+    const additionalReaders = [];
+    for (const [index, source] of additional.filter(source => !isScheme(source)).entries()) {
+      assert.equal(await sourceButton(source).count(), 1, `${name}: unique own illustration reader`);
+      additionalReaders.push(await readSource(source, `illustration-reader-${index + 1}`, sourceButton(source)));
+    }
+
     await frame.getByRole('button', { name: 'Reveal the marking scheme', exact: true }).click();
     const scheme = frame.locator('.mb-scheme-reveal');
     await scheme.waitFor();
+    for (const [index, source] of additional.filter(isScheme).entries()) {
+      assert.equal(await sourceButton(source).count(), 1, `${name}: unique own scheme reader after reveal`);
+      additionalReaders.push(await readSource(source, `scheme-reader-${index + 1}`, sourceButton(source)));
+    }
     if (batch === 'ordinary2024Guidance') assert.ok(!(await scheme.innerText()).includes('Zero marks awarded.'), `${name}: no examiner legend presented as a current score`);
     if (batch === 'ordinary2024Guidance') {
       assert.equal(await frame.getByRole('button', { name: 'Select full marks', exact: true }).count(), 1, `${name}: numeric bulk action names marks`);
@@ -424,7 +443,7 @@ try {
       }
       assert.equal(await scheme.locator('button[aria-pressed="true"]').count(), 0);
     }
-    results.push({ id: card.id, width, theme, exactQuestion: true, printedSourceSha256, questionTail, geometry, renderedPages, source: card.sourceMaterial, figureEnlarged, panning, readerBottom, readerPages, revealed: true, claims, assessmentChecks });
+    results.push({ id: card.id, width, theme, exactQuestion: true, printedSourceSha256, questionTail, geometry, renderedPages, source: card.sourceMaterial, additionalReaders, schemeReadersHiddenBeforeReveal: additional.filter(isScheme).length, figureEnlarged, panning, readerBottom, readerPages, revealed: true, claims, assessmentChecks });
     console.log(`CLASSICAL ${name}: exact question, real source reader and marking scheme opened`);
   }
   assert.equal(results.length, cases.length * 4);

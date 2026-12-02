@@ -1,0 +1,26 @@
+{
+  "at": "2026-12-02T13:38:32.427603+00:00",
+  "sourceHead": "eac94a9936ba97b85d47832ae9e6c95a15d8c9c2",
+  "sourceTree": "37fe46c265907fb787402e51827edcfc99ec2cbb",
+  "approvedDesign": "901ec6850a14a0dfa882ef6b58613720b5a9186f",
+  "approvedQAParent": "ac64f489932267d48e77946208d5e75e58863adc",
+  "exactSourceOverlays": {
+    "components/MarkBank/cards/classical-studies/higher.ts": "e737a18cb43f3bd9372bf1bd3d9bd8dd56ac8323da5d5bdb43f25eeee4addf78",
+    "components/MarkBank/cards/classical-studies/ordinary.ts": "b98f111ab4695a7cdccd1f990540787597fe70fd541c55221a3b7a606d5e3d3f",
+    "components/MarkBank/cards/sizes.json": "d5b0448c3160422b8fb4e12d4b844ff0871a0db5fef2a218564a4499267a4378",
+    "data/atlasModel/classical-studies.json": "b7515ff3fa33a2d44cfbfe874ca2bd0a6635f08daa5532cf3d08c87192ca8c59",
+    "components/MarkBank/figures-classical-studies.json": "f0db29add18df9f43bd69a0da9bb70d9e2dfb43ce59d37b10dbccee60a62a943",
+    "test/classical2010Temples.test.tsx": "730910705b8bdec953ccae0a184cdaabc2af249d7a24427165e51d8ed1332a0a",
+    "public/exam-figures/classical-studies/classical-studies-2010-hl-photograph-c.png": "305436f169ae71a54817668621ce647cc935b0b19ae52f800902c64e643f74a1",
+    "public/exam-figures/classical-studies/classical-studies-2010-hl-photograph-d.png": "ccfcda87a37bca1a45e1e272a0a16e7ec17337adf66b3127dc149014bba81355"
+  },
+  "cards": 6,
+  "modes": 24,
+  "batch": "temples2010",
+  "readerSourcesPerCard": 3,
+  "questionReadersBeforeReveal": 2,
+  "schemeReadersAfterReveal": 1,
+  "sharedReaderReplay": "temples-reader-harness.json",
+  "notForMerge": true,
+  "visualAccepted": false
+}

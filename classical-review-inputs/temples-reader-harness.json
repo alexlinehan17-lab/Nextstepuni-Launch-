@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-02T13:27:36.585127+00:00",
+  "approvedQAParent": "ac64f489932267d48e77946208d5e75e58863adc",
+  "currentApprovedDesign": "901ec6850a14a0dfa882ef6b58613720b5a9186f",
+  "mainSchemeReaderDependency": "6f71917154833a229d3119e27b0e4a9aa0149f14",
+  "sourcePatchSha256": "d39f2268e0254a31fddc5924fdf27aba534a9e43b26e27260d47bc7112bea251",
+  "initialApplyCheck": "Failed cleanly: QA lacks the unrelated French listeningQuestionReaders block",
+  "adaptation": "Replayed exact shared scheme discriminator, question/answer partition, render function and post-reveal position; unrelated absent French block not introduced. Existing SourceMaterialReader properties/design classes retained.",
+  "sessionBeforeSha256": "098ea347aced7476c4132cccc8f576a689a4821e28dfb2531bb2351de70bd3ff",
+  "sessionAfterSha256": "6384c42aa9e55f43036bea5be20b3f38e8d3caf163273a29cca3e7516b461c21",
+  "harnessChanges": "Capture all own question/illustration/scheme readers; assert scheme absent before reveal and present after; retain primary capture behavior and original scoring/pan checks",
+  "cssChanged": false,
+  "visualAcceptance": false
+}

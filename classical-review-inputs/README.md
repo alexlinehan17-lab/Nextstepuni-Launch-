@@ -34,3 +34,5 @@ screenshot can move its iframe. The original 44-response run 46787148866
 passed and all 27 comparison sheets were inspected; shared copy/untouched
 aggregate findings remain open. No app styling changed. Never merge this
 branch, which includes the separately gated design branch.
+
+Six2010Higher temple tasks now replay exact sourceeac94a9936ba97b85d47832ae9e6c95a15d8c9c2 in24device/theme cases. Every card opens its own question reader, complete PhotographC/D reader, and own scheme reader only after reveal. All source pages/bottoms and phone200percent edges are captured. The main6f719 scheme-reader filter is replayed with approved design classes intact; the absent unrelated French block is outside this Classical-only review. All625old full source objects remain exactmain; #462repairs stay separate. Prior matrices remain historical, unmodified evidence. This QA branch must never merge.
