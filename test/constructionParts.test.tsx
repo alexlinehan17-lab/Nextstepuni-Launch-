@@ -65,6 +65,10 @@ describe('a row priced in named components', () => {
     fireEvent.click(screen.getByRole('button', { name: /Reveal the marking scheme/i }));
     const criterion = screen.getByRole('region', { name: 'Marking criterion 1' });
     expect(within(criterion).getByText('0m of 6m')).toBeInTheDocument();
+    expect(within(criterion).getAllByRole('button').every(button => button.getAttribute('aria-pressed') === 'false')).toBe(true);
+    fireEvent.click(within(criterion).getByRole('button', { name: 'Award 0 marks for point · Advantage 1 (3 for point, 3 for discussion)' }));
+    expect(within(criterion).getByRole('button', { name: 'Award 0 marks for point · Advantage 1 (3 for point, 3 for discussion)' })).toHaveAttribute('aria-pressed', 'true');
+    expect(within(criterion).getByRole('button', { name: 'Award 0 marks for discussion · Advantage 1 (3 for point, 3 for discussion)' })).toHaveAttribute('aria-pressed', 'false');
     fireEvent.click(within(criterion).getByRole('button', { name: 'Award 3 marks for point · Advantage 1 (3 for point, 3 for discussion)' }));
     fireEvent.click(within(criterion).getByRole('button', { name: 'Award 2 marks for discussion · Advantage 1 (3 for point, 3 for discussion)' }));
     expect(within(criterion).getByText('5m of 6m')).toBeInTheDocument();

@@ -881,10 +881,12 @@ const MarkRowView: React.FC<{
         {row.contextNote ? <p style={{ color: MUTED, font: `400 12px/1.5 ${SANS}`, whiteSpace: printedLines(row.contextNote) }}>{row.contextNote}</p> : null}
         <div style={{ display: 'grid', gap: 8, marginTop: 8 }}>
           {row.parts.map(part => {
-            const selected = partMarksClaimed(part, partClaims?.[part.id] ?? 'no');
+            const raw = partClaims?.[part.id];
+            const selected = raw === 'yes' ? part.marks
+              : typeof raw === 'number' && part.permittedMarks.includes(raw) ? raw : undefined;
             return (
               <div key={part.id} style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 8 }}>
-                <span style={{ minWidth: 96, color: selected > 0 ? SUCCESS_TEXT : INK_2, font: `500 13px/1.4 ${SANS}` }}>{part.verbatim}</span>
+                <span style={{ minWidth: 96, color: (selected ?? 0) > 0 ? SUCCESS_TEXT : INK_2, font: `500 13px/1.4 ${SANS}` }}>{part.verbatim}</span>
                 <div role="group" aria-label={`Marks for ${part.verbatim} · ${row.verbatim}`} style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
                   {part.permittedMarks.map(mark => (
                     <button key={mark} type="button" disabled={blocked} aria-pressed={selected === mark}
@@ -897,7 +899,7 @@ const MarkRowView: React.FC<{
                     </button>
                   ))}
                 </div>
-                {languageControl(answerLanguageClaimId(partClaimId(id, part.id)), `${part.verbatim} · ${row.verbatim}`, selected === 0)}
+                {languageControl(answerLanguageClaimId(partClaimId(id, part.id)), `${part.verbatim} · ${row.verbatim}`, !selected)}
               </div>
             );
           })}
@@ -908,7 +910,8 @@ const MarkRowView: React.FC<{
   }
 
   if (row.permittedMarks) {
-    const selected = criterionMarksClaimed(row, claim);
+    const selected = claim === 'yes' ? row.marks ?? 0
+      : typeof claim === 'number' && row.permittedMarks.includes(claim) ? claim : undefined;
     return (
       <section aria-label={`Marking criterion ${index + 1}`} style={{ padding: '16px 0', borderBottom: `1px solid ${HAIRLINE_2}` }}>
         <strong style={{ color: INK, font: `600 14px/1.5 ${SANS}`, whiteSpace: keepLines ? 'pre-line' : printedLines(row.verbatim) }}>{row.verbatim}</strong>
@@ -926,7 +929,7 @@ const MarkRowView: React.FC<{
             </button>
           ))}
         </div>
-        {languageControl(answerLanguageClaimId(id), row.verbatim, selected === 0)}
+        {languageControl(answerLanguageClaimId(id), row.verbatim, !selected)}
         {blocked && blockedReason ? <p>{blockedReason}</p> : null}
       </section>
     );
