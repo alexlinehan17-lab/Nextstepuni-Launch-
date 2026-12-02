@@ -65,13 +65,30 @@ try {
     }, { dark: theme === 'dark', phone: width === 390 });
     const tour = frame.getByRole('dialog', { name: 'Quick tour', exact: true });
     if (await tour.isVisible()) await tour.getByRole('button', { name: 'Skip', exact: true }).click();
-    assert.ok(normal(await pane.innerText()).includes(normal(card.questionText)), `${name}: exact question present`);
+    if (card.questionFigureIncludesPrompt === true) {
+      const printed = pane.locator('img[src*="true-false"]');
+      await printed.waitFor();
+      assert.ok(await printed.evaluate(img => img.complete && img.naturalWidth > 0), `${name}: exact printed grid loaded`);
+      assert.ok((await printed.getAttribute('alt')).includes('six blank answer boxes'));
+    } else assert.ok(normal(await pane.innerText()).includes(normal(card.questionText)), `${name}: exact question present`);
     const geometry = await frame.evaluate(() => ({ viewport: window.innerWidth, scroll: document.documentElement.scrollWidth }));
     assert.ok(geometry.scroll <= geometry.viewport + 1, `${name}: page overflow`);
     await page.screenshot({ path: resolve(output, `${name}-question.png`), animations: 'disabled' });
     await pane.screenshot({ path: resolve(output, `${name}-full-question.png`), animations: 'disabled' });
 
+    const questionText = pane.getByTestId('mark-bank-question-text');
+    if (await questionText.isVisible()) {
+      await questionText.scrollIntoViewIfNeeded();
+      await page.screenshot({ path: resolve(output, `${name}-question-ask-visible.png`), animations: 'disabled' });
+    }
+    const inlineImages = pane.locator('img[src*="exam-figures"]');
+    if (await inlineImages.count()) {
+      await inlineImages.last().scrollIntoViewIfNeeded();
+      await page.screenshot({ path: resolve(output, `${name}-last-figure-visible.png`), animations: 'disabled' });
+    }
+
     let figureEnlarged = 0;
+    const panning = [];
     const figureCount = Number(Boolean(card.questionFigureKey)) + Number(Boolean(card.figureKey));
     if (card.id === 'clas-2026-hl-q3b') {
       const prompt = await pane.getByTestId('mark-bank-question-text').boundingBox();
@@ -87,6 +104,18 @@ try {
       const zoom = enlarged.getByRole('button', { name: 'Zoom in', exact: true });
       for (let n = 0; n < 2; n++) if (await zoom.isEnabled()) await zoom.click();
       await page.screenshot({ path: resolve(output, `${name}-figure-${figureIndex + 1}-zoomed.png`), animations: 'disabled' });
+      if (width === 390 && ((card.id === 'clas-2026-hl-q3b' && figureIndex === 1) || card.id === 'clas-2026-ol-q4b')) {
+        const stage = enlarged.locator('.mb-figzoom-stage');
+        for (let n = 0; n < 10; n++) await page.keyboard.press('Shift+ArrowLeft');
+        const left = await stage.evaluate(el => el.scrollLeft);
+        assert.ok(left <= 1, `${name}: left edge reachable`);
+        await page.screenshot({ path: resolve(output, `${name}-figure-${figureIndex + 1}-zoomed-left.png`), animations: 'disabled' });
+        for (let n = 0; n < 10; n++) await page.keyboard.press('Shift+ArrowRight');
+        const end = await stage.evaluate(el => ({ left: el.scrollLeft, maximum: el.scrollWidth - el.clientWidth }));
+        assert.ok(Math.abs(end.left - end.maximum) <= 1, `${name}: right edge reachable`);
+        await page.screenshot({ path: resolve(output, `${name}-figure-${figureIndex + 1}-zoomed-right.png`), animations: 'disabled' });
+        panning.push({ figureIndex, left, end });
+      }
       await enlarged.getByRole('button', { name: 'Close enlarged figure', exact: true }).click();
       figureEnlarged++;
     }
@@ -102,6 +131,10 @@ try {
     })));
     assert.ok(renderedPages.every(item => item.width > 0 && item.height > 0), `${name}: non-empty source`);
     await page.screenshot({ path: resolve(output, `${name}-reader.png`), animations: 'disabled' });
+    const readerPan = dialog.locator('.mb-source-reader-page-pan').first();
+    const readerBottom = await readerPan.evaluate(el => { el.scrollTop = el.scrollHeight; return { top: el.scrollTop, maximum: el.scrollHeight - el.clientHeight }; });
+    assert.ok(Math.abs(readerBottom.top - readerBottom.maximum) <= 1, `${name}: complete source bottom reachable`);
+    await page.screenshot({ path: resolve(output, `${name}-reader-bottom.png`), animations: 'disabled' });
     await dialog.locator('.mb-source-reader-close').click();
 
     await frame.getByRole('button', { name: 'Reveal the marking scheme', exact: true }).click();
@@ -111,7 +144,7 @@ try {
     await page.screenshot({ path: resolve(output, `${name}-answer.png`), animations: 'disabled' });
     await scheme.screenshot({ path: resolve(output, `${name}-full-answer.png`), animations: 'disabled' });
     const claims = [];
-    if (batch === 'higher') {
+    if (batch === 'higher' || card.id === 'clas-2026-ol-q4b') {
       let total = 0;
       for (const row of card.rows) {
         const escaped = row.verbatim.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -131,7 +164,7 @@ try {
       }
       assert.equal(await scheme.locator('button[aria-pressed="true"]').count(), 0);
     }
-    results.push({ id: card.id, width, theme, exactQuestion: true, geometry, renderedPages, source: card.sourceMaterial, figureEnlarged, revealed: true, claims });
+    results.push({ id: card.id, width, theme, exactQuestion: true, geometry, renderedPages, source: card.sourceMaterial, figureEnlarged, panning, readerBottom, revealed: true, claims });
     console.log(`CLASSICAL ${name}: exact question, real source reader and marking scheme opened`);
   }
   assert.equal(results.length, cases.length * 4);

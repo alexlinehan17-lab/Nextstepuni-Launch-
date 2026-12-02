@@ -1830,7 +1830,9 @@
             0.53
           ]
         ]
-      }
+      },
+      "questionFigureKey": "classical-studies-2026-ol-q4b-true-false",
+      "questionFigureIncludesPrompt": true
     },
     {
       "id": "clas-2026-ol-q6a",
@@ -2305,6 +2307,121 @@
         "sourceFileid": "LC008ALP000EV",
         "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
         "presentationNote": "The original printed source required for this question."
+      }
+    }
+  ],
+  "grid": [
+    {
+      "id": "clas-2026-ol-q4b",
+      "subjectId": "classical-studies",
+      "level": "ordinary",
+      "year": 2026,
+      "section": "A",
+      "topicId": "classical-studies-3-2",
+      "conceptId": "these-true-false-questions-ticking-correct",
+      "questionRef": "2026 OL Q4(b)",
+      "questionText": "Answer these true or false questions by ticking (✓) the correct box for each one. True False\n(i) A stele is a carved piece of stone used to identify a grave.\n(ii) Male relatives were responsible for preparing the corpse for burial.\n(iii) A lekythos is a type of vase used in funerary rites.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 12,
+      "rows": [
+        {
+          "id": "r-i",
+          "kind": "point",
+          "verbatim": "(i) True",
+          "marks": 4,
+          "contextNote": "12 marks, 4 marks each. (i) True (ii) False (iii) True"
+        },
+        {
+          "id": "r-ii",
+          "kind": "point",
+          "verbatim": "(ii) False",
+          "marks": 4
+        },
+        {
+          "id": "r-iii",
+          "kind": "point",
+          "verbatim": "(iii) True",
+          "marks": 4
+        }
+      ],
+      "coversAsks": 1,
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "Question 4(b)",
+        "title": "Question 4(b)",
+        "pages": [
+          6
+        ],
+        "sourceFileid": "LC008GLP000EV",
+        "attribution": "SEC Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question.",
+        "regions": [
+          [
+            0.09,
+            0.415,
+            0.91,
+            0.53
+          ]
+        ]
+      },
+      "questionFigureKey": "classical-studies-2026-ol-q4b-true-false",
+      "questionFigureIncludesPrompt": true
+    },
+    {
+      "id": "clas-2026-ol-q7b",
+      "subjectId": "classical-studies",
+      "level": "ordinary",
+      "year": 2026,
+      "section": "A",
+      "topicId": "classical-studies-1-3",
+      "conceptId": "list-similarities-between-buildings-image-image",
+      "questionRef": "2026 OL Q7(b)",
+      "questionText": "List two similarities between the two buildings in Image J and Image K.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 8,
+      "rows": [
+        {
+          "id": "r-1",
+          "kind": "anyN",
+          "verbatim": "e.g.: shape, tiered seating, outdoors.",
+          "marks": null,
+          "openList": true,
+          "group": {
+            "claimMax": 2,
+            "perOption": 4,
+            "options": [
+              "shape",
+              "tiered seating",
+              "outdoors"
+            ]
+          },
+          "contextNote": "8 marks, 4 marks each: any valid point, e.g.: shape, tiered seating, outdoors."
+        }
+      ],
+      "coversAsks": 1,
+      "stem": "Image J shows a reconstruction of the Colosseum in Rome. Image K shows a photograph of the Aviva Stadium in Dublin.",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "Images J and K",
+        "title": "Images J and K",
+        "pages": [
+          6
+        ],
+        "sourceFileid": "LC008GLP004BV",
+        "attribution": "SEC Classical Studies 2026 Ordinary Level Paper X — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question.",
+        "regions": [
+          [
+            0.115,
+            0.115,
+            0.87,
+            0.905
+          ]
+        ]
       }
     }
   ]

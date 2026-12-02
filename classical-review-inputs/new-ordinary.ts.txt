@@ -6167,7 +6167,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
     id: "clas-2026-ol-q4b", topicId: "classical-studies-3-2", conceptId: "these-true-false-questions-ticking-correct",
     section: "A", questionRef: "2026 OL Q4(b)",
-    questionText: "Answer these true or false questions by ticking (✓) the correct box for each one. True False\n(i) A stele is a carved piece of stone used to identify a grave.\n(ii) Male relatives were responsible for preparing the corpse for burial.\n(iii) A lekythos is a type of vase used in funerary rites.",
+    questionText: "Answer these true or false questions by ticking (✓) the correct box for each one. True False (i) A stele is a carved piece of stone used to identify a grave. (ii) Male relatives were responsible for preparing the corpse for burial. (iii) A lekythos is a type of vase used in funerary rites.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
     { id: "r-i", kind: "point", verbatim: "(i) True", marks: 4, contextNote: "12 marks, 4 marks each. (i) True (ii) False (iii) True" },
@@ -6192,6 +6192,15 @@ export const CARDS: SecCard[] = [
                       0.53
                 ]
           ]
+    },
+    questionFigure: {
+          "candId": "classical-studies-2026-ol-q4b-true-false",
+          "src": "/exam-figures/classical-studies/classical-studies-2026-ol-q4b-true-false.png",
+          "srcHash": "e6f8ae2dd92653e84ddf8b21bfad8df0",
+          "alt": "Question 4(b). Answer these true or false questions by ticking (✓) the correct box for each one. True and False columns, with six blank answer boxes. (i) A stele is a carved piece of stone used to identify a grave. (ii) Male relatives were responsible for preparing the corpse for burial. (iii) A lekythos is a type of vase used in funerary rites.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+          "includesPrompt": true
     },
   } as SecCard,
   {
