@@ -52,6 +52,11 @@ for path in Path('scripts/markbank/authoring/translated/applied-maths').glob('*.
     for a, b in zip(old_translation['papers'], actual['papers']):
         a['canonicalReviewSha256'] = b['canonicalReviewSha256']
     assert old_translation == actual, f'Native Irish fields changed: {path}'
+path = 'scripts/markbank/authoring/translated/applied-maths-crop-review.json'
+old_crop_review = json.loads(before(path)); actual = json.loads(Path(path).read_text())
+for a, b in zip(old_crop_review['papers'], actual['papers']):
+    a['ledgerSha256'] = b['ledgerSha256']
+assert old_crop_review == actual, 'Native Irish crop-review fields changed'
 map_changes = json.loads((root / 'paper-trail-map-changes.json').read_text())
 for path in sorted({record['file'] for record in map_changes}):
     expected = json.loads(before(path)); actual = json.loads(Path(path).read_text())
