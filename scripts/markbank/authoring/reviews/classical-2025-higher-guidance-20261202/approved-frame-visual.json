@@ -1,0 +1,52 @@
+{
+  "checkedAt": "2026-12-02T05:07:05.950336+00:00",
+  "status": "SCOPED_CONTENT_SOURCE_SCORING_LAYOUT_PASS_SHARED_COPY_AND_RELEASE_PENDING",
+  "sourceHead": "de07fdca55e4e786d1fc5d5944f6d334e05fa9ec",
+  "latestComparedDesignHead": "622bff3d058c95569d60e65c90ba5b7e655bd0bf",
+  "designComparison": "Latest design changes are outside Mark Bank; approved Mark Bank home and session frame retained. This QA branch is never a release input.",
+  "runs": [
+    {
+      "runId": "46809372337",
+      "qaHead": "3b3fc1474f8019269b1fbfd4209ca98c03f6410f",
+      "modes": 24,
+      "artifact": {
+        "id": 15570881630,
+        "run": 46809372337,
+        "sha256": "ffb841ead76788a2b4469c76d76fbd0c0b97e1532b838c18b7726bb05584fcb1",
+        "bytes": 79451265,
+        "head": "3b3fc1474f8019269b1fbfd4209ca98c03f6410f"
+      },
+      "resultsSha256": "cbf2201d9f84cdce10fd20e07ef4d347f392447f655ceaa3bb45458c9fbf5fab"
+    },
+    {
+      "runId": "46811886530",
+      "qaHead": "70f3d16359b302ee777ceb4eed58430602dab8a7",
+      "modes": 4,
+      "artifact": {
+        "id": 15571862786,
+        "run": 46811886530,
+        "sha256": "b60a93908d1cfec01aa5375a75116369f4af21e0e7b120f65359b134d06a3a49",
+        "bytes": 7579138,
+        "head": "70f3d16359b302ee777ceb4eed58430602dab8a7"
+      },
+      "resultsSha256": "1da792f0e8401a50e20f6a294d8122834cf4a1373cff9c307180000d9777727b"
+    }
+  ],
+  "actuallyInspectedComparisonSheets": 68,
+  "inventorySha256": "25c519b947d0c188b1c64c61920815081e0e81dfb290e8ebe9850d6ae5ffc1bb",
+  "findings": [
+    "All six Higher cards inspected at laptop 1280 and phone 390, light and dark. Own task text, published marks, sparse/range awards, untouched and full-credit states are retained.",
+    "Q2c retains the complete epic ring diagram and neutral prior technique context, without earlier identification/matching asks. All four source bands and zero remain readable.",
+    "Q3b retains the complete Aeneid passage and its own Augustan propaganda question. The original-paper reader is clipped to its own printed task.",
+    "Q5a and Q5b each retain both complete entertainment photographs and their own independently priced task/guidance; no neighbouring ask is imported.",
+    "Q8b retains both complete Arrian and Plutarch extracts, both choice labels and its own reliability question. All eight actual scrolled passage segments were viewed in all four modes. The original reader shows only the two extracts and the own question crop.",
+    "Q9b retains the complete vase image and its own 10-mark tomb-gift task; the adjacent Q9c conditional rule is excluded.",
+    "All figures/readers and phone 200-percent pan edges were inspected. Full-element long-question PNGs have a capture limitation below the iframe viewport, so those images alone do not prove complete passages. Actual question-tail captures and Q8 segment run 46811886530 supply the missing evidence."
+  ],
+  "unresolved": [
+    "Generic Select points / Tap every point / Select all / No points selected copy is still unsuitable for numeric-only controls. This remains an audit-owner shared dependency; these screenshots do not clear it.",
+    "Production shared-support integration, current-main canonical regeneration, latest-head CI and actual live acceptance remain required."
+  ],
+  "releaseAcceptance": false,
+  "liveVerified": false
+}
