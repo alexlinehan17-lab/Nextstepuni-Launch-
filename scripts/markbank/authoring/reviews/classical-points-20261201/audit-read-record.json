@@ -1,0 +1,41 @@
+{
+  "checkedAt": "2026-12-01",
+  "allCategories": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S16",
+    "MATHS",
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "T1",
+    "T2",
+    "T3",
+    "T4"
+  ],
+  "issueExamplesRead": 203,
+  "newCardsNotInPinnedAudit": true,
+  "references": {
+    "/Users/alexlinehan/NextStepUni-MarkBank-Second-Opinion-20261130/dist/handoff/HANDOFF.md": "02efa2a995c483559f5b50ba1e785e52749f7e133f91a88631f8dca1f431445f",
+    "/Users/alexlinehan/NextStepUni-MarkBank-Second-Opinion-20261130/dist/handoff/catalog.json": "c3dc62cfe10e8c7926293407bd8f634e62a1163c5e60fa7a24077994f0881bbe",
+    "/Users/alexlinehan/NextStepUni-MarkBank-Second-Opinion-20261130/dist/handoff/issues.json": "a8100e355a73d2d12251bd1006920c578362fdc4cba1ca7397eef113b3125d81",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/CARD-STANDARD.md": "4328be8166e1d2a8f04f66a3b66884b077c0ba2b66ea7947d384103639976368"
+  },
+  "independentAcceptance": false,
+  "visualAcceptance": false,
+  "liveVerified": false
+}

@@ -1,0 +1,242 @@
+[
+  {
+    "role": "paper",
+    "pdfPage": 3,
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+    "sourceSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-points-20261201/pages/paper-03.png",
+    "imageSha256": "fac40d541e28a38961891ea442329c42768837d6925b2f9d089c470b872fe956",
+    "priorInspectedPacket": "classical-points-20261201",
+    "visuallyChecked": true
+  },
+  {
+    "role": "paper",
+    "pdfPage": 4,
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+    "sourceSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-ordinary-guidance-20261202/paper-04.png",
+    "imageSha256": "8f82d2c1166a7b2dd96203af35250d7dc5f616ce1b6e5e0c7b2d0fd5f887af8d",
+    "priorInspectedPacket": null,
+    "visuallyChecked": true
+  },
+  {
+    "role": "paper",
+    "pdfPage": 5,
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+    "sourceSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-points-20261201/pages/paper-05.png",
+    "imageSha256": "9f1c59d7db29e2a54baeb2b08687120429906407b0fe13ffdf777faeb96bb35a",
+    "priorInspectedPacket": "classical-points-20261201",
+    "visuallyChecked": true
+  },
+  {
+    "role": "paper",
+    "pdfPage": 6,
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+    "sourceSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-points-20261201/pages/paper-06.png",
+    "imageSha256": "b3d296cfbdc1845705c778c24ef753010d71ef6d40e856cdf865ecf3e4a476e1",
+    "priorInspectedPacket": "classical-points-20261201",
+    "visuallyChecked": true
+  },
+  {
+    "role": "paper",
+    "pdfPage": 7,
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+    "sourceSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-ordinary-guidance-20261202/paper-07.png",
+    "imageSha256": "445f15710ae5ff9e163d67aa8099a153843ed8a7b016cf68f7dbcb7ac420a45d",
+    "priorInspectedPacket": null,
+    "visuallyChecked": true
+  },
+  {
+    "role": "paper",
+    "pdfPage": 8,
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+    "sourceSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-points-20261201/pages/paper-08.png",
+    "imageSha256": "06397092f6ff923ce969b82fe7c806d1081f9483f956fcbf4a66b9b7fbce22e7",
+    "priorInspectedPacket": "classical-points-20261201",
+    "visuallyChecked": true
+  },
+  {
+    "role": "paper",
+    "pdfPage": 9,
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+    "sourceSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-points-20261201/pages/paper-09.png",
+    "imageSha256": "f1dd64c0cc3dfd2974cfbe6b95d64ff764432c4026f42577daa0e2e7eadd50f0",
+    "priorInspectedPacket": "classical-points-20261201",
+    "visuallyChecked": true
+  },
+  {
+    "role": "paper",
+    "pdfPage": 10,
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+    "sourceSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-ordinary-guidance-20261202/paper-10.png",
+    "imageSha256": "f37978b0b08526be4ba8111b3d5f121e96d4ea6a4a5ac3cab0c2f889e5b17e4c",
+    "priorInspectedPacket": null,
+    "visuallyChecked": true
+  },
+  {
+    "role": "paper",
+    "pdfPage": 11,
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+    "sourceSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-ordinary-guidance-20261202/paper-11.png",
+    "imageSha256": "fd2f3b4465bf5d44408d903e86211e7249e3d78f1615cad5f2ef5de8e873a7a9",
+    "priorInspectedPacket": null,
+    "visuallyChecked": true
+  },
+  {
+    "role": "paper",
+    "pdfPage": 12,
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+    "sourceSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-ordinary-guidance-20261202/paper-12.png",
+    "imageSha256": "f8cef905d653dda54b4563a01ffd2986c9081ecae88254f31f6f5a9884eb32d5",
+    "priorInspectedPacket": null,
+    "visuallyChecked": true
+  },
+  {
+    "role": "paper",
+    "pdfPage": 13,
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+    "sourceSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-ordinary-guidance-20261202/paper-13.png",
+    "imageSha256": "4e1e83bf5e6f7a7f5346e5e7d07e39eea27217619921d77c80e361710af3ae33",
+    "priorInspectedPacket": null,
+    "visuallyChecked": true
+  },
+  {
+    "role": "scheme",
+    "pdfPage": 7,
+    "sourcePath": "paper-trail-corpus/markingschemes/2026/LC008GLP000EV.pdf",
+    "sourceSha256": "d69ab0fd3a3059e3874f72bf344cbd21cab9070789505f00546378cd3dfc8c8e",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-points-20261201/pages/scheme-07.png",
+    "imageSha256": "af98414772024b1b25543c17d8301390e43d4957d1a610058d68bee9eff22d1d",
+    "priorInspectedPacket": "classical-points-20261201",
+    "visuallyChecked": true
+  },
+  {
+    "role": "scheme",
+    "pdfPage": 8,
+    "sourcePath": "paper-trail-corpus/markingschemes/2026/LC008GLP000EV.pdf",
+    "sourceSha256": "d69ab0fd3a3059e3874f72bf344cbd21cab9070789505f00546378cd3dfc8c8e",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-points-20261201/pages/scheme-08.png",
+    "imageSha256": "299416124b7534ee144d8eff391d47da1076e967bbd5b96c3c1406ed46420e88",
+    "priorInspectedPacket": "classical-points-20261201",
+    "visuallyChecked": true
+  },
+  {
+    "role": "scheme",
+    "pdfPage": 9,
+    "sourcePath": "paper-trail-corpus/markingschemes/2026/LC008GLP000EV.pdf",
+    "sourceSha256": "d69ab0fd3a3059e3874f72bf344cbd21cab9070789505f00546378cd3dfc8c8e",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-points-20261201/pages/scheme-09.png",
+    "imageSha256": "aef9d53cd36dcb496022ae81cbb551b229817d9ca7df85b829d3cc224c1a2d6e",
+    "priorInspectedPacket": "classical-points-20261201",
+    "visuallyChecked": true
+  },
+  {
+    "role": "scheme",
+    "pdfPage": 10,
+    "sourcePath": "paper-trail-corpus/markingschemes/2026/LC008GLP000EV.pdf",
+    "sourceSha256": "d69ab0fd3a3059e3874f72bf344cbd21cab9070789505f00546378cd3dfc8c8e",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-ordinary-guidance-20261202/scheme-10.png",
+    "imageSha256": "21754242f8bcb11df6aea19da04e627c2188a5d86bb6779839c7e623b5e6f96d",
+    "priorInspectedPacket": null,
+    "visuallyChecked": true
+  },
+  {
+    "role": "illustrations",
+    "pdfPage": 1,
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP004BV.pdf",
+    "sourceSha256": "fb9db94d528998b75b022dedb7e5dbe195940911c2625af7503932c39bb7b01e",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-points-20261201/pages/illustrations-01.png",
+    "imageSha256": "f36200ae1bba74eb8b074d3445e8d01ea9e21a32a27f1608c3aaed2f821a3236",
+    "priorInspectedPacket": "classical-points-20261201",
+    "visuallyChecked": true
+  },
+  {
+    "role": "illustrations",
+    "pdfPage": 2,
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP004BV.pdf",
+    "sourceSha256": "fb9db94d528998b75b022dedb7e5dbe195940911c2625af7503932c39bb7b01e",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-ordinary-guidance-20261202/illustrations-02.png",
+    "imageSha256": "8bc37e5fe180b96a8ce30626aa904f7638902183deb7c9d560052a4d68ba187a",
+    "priorInspectedPacket": null,
+    "visuallyChecked": true
+  },
+  {
+    "role": "illustrations",
+    "pdfPage": 3,
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP004BV.pdf",
+    "sourceSha256": "fb9db94d528998b75b022dedb7e5dbe195940911c2625af7503932c39bb7b01e",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-points-20261201/pages/illustrations-03.png",
+    "imageSha256": "e20a6209149d7a83091c3a0da3e2a8c5258358c26c9ddb1276dbd8230fd1ab00",
+    "priorInspectedPacket": "classical-points-20261201",
+    "visuallyChecked": true
+  },
+  {
+    "role": "illustrations",
+    "pdfPage": 4,
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP004BV.pdf",
+    "sourceSha256": "fb9db94d528998b75b022dedb7e5dbe195940911c2625af7503932c39bb7b01e",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-ordinary-guidance-20261202/illustrations-04.png",
+    "imageSha256": "6f2657cd0636982573da19828e7d3b04eff7dc516eb867aee9bc39169b15da16",
+    "priorInspectedPacket": null,
+    "visuallyChecked": true
+  },
+  {
+    "role": "illustrations",
+    "pdfPage": 5,
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP004BV.pdf",
+    "sourceSha256": "fb9db94d528998b75b022dedb7e5dbe195940911c2625af7503932c39bb7b01e",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-points-20261201/pages/illustrations-05.png",
+    "imageSha256": "7beb7486fcde30b4835c048bfd1a2912effd40e2841cefff3eaae270c64d59f3",
+    "priorInspectedPacket": "classical-points-20261201",
+    "visuallyChecked": true
+  },
+  {
+    "role": "illustrations",
+    "pdfPage": 6,
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP004BV.pdf",
+    "sourceSha256": "fb9db94d528998b75b022dedb7e5dbe195940911c2625af7503932c39bb7b01e",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-points-20261201/pages/illustrations-06.png",
+    "imageSha256": "b6678c583051eadf011222633da2e773f830906b1666bc7cac7dad30d1ea4ac4",
+    "priorInspectedPacket": "classical-points-20261201",
+    "visuallyChecked": true
+  },
+  {
+    "role": "illustrations",
+    "pdfPage": 7,
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP004BV.pdf",
+    "sourceSha256": "fb9db94d528998b75b022dedb7e5dbe195940911c2625af7503932c39bb7b01e",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-ordinary-guidance-20261202/illustrations-07.png",
+    "imageSha256": "bb8852d916a686f8b7ad8aeb0b0ffbedc0bd62b0554fd8bf21dc87cded275933",
+    "priorInspectedPacket": null,
+    "visuallyChecked": true
+  },
+  {
+    "role": "illustrations",
+    "pdfPage": 8,
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP004BV.pdf",
+    "sourceSha256": "fb9db94d528998b75b022dedb7e5dbe195940911c2625af7503932c39bb7b01e",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-ordinary-guidance-20261202/illustrations-08.png",
+    "imageSha256": "5a0ca5e1e9bfcd9189ced44a595ad9257c95c900092ec2e636640ba63f8b7f18",
+    "priorInspectedPacket": null,
+    "visuallyChecked": true
+  },
+  {
+    "role": "illustrations",
+    "pdfPage": 9,
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP004BV.pdf",
+    "sourceSha256": "fb9db94d528998b75b022dedb7e5dbe195940911c2625af7503932c39bb7b01e",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-ordinary-guidance-20261202/illustrations-09.png",
+    "imageSha256": "8425d72f057e9d43576467b5f039a7f73c7ef1fc854e89d75a30c5eb39c30123",
+    "priorInspectedPacket": null,
+    "visuallyChecked": true
+  }
+]

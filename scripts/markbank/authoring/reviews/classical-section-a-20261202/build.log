@@ -1,0 +1,4 @@
+Classical Studies: built 541 cards, dropped 0
+LEDGER classical-studies: 544/2599 paper asks covered (25.4%), 115 excluded, 1940 OPEN | 537 cards, 0 orphan(s), 0 unparsed, 1072 census flag(s)
+  higher: 265 cards -> components/MarkBank/cards/classical-studies/higher.ts
+  ordinary: 276 cards -> components/MarkBank/cards/classical-studies/ordinary.ts

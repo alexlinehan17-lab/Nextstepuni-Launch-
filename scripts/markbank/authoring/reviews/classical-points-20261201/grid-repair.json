@@ -1,0 +1,35 @@
+{
+  "checkedAt": "2026-12-02",
+  "sourceBefore": "0e22542b0309948043065ad586ead10b1508e198",
+  "mainIncluded": "cf0939b2a7d5f0ec9f95201d90cc0ab5ecb5e270",
+  "changedCard": "clas-2026-ol-q4b",
+  "rule": "CARD-STANDARD section 11 plus all 25 audit categories",
+  "sourceRegion": [
+    0.09,
+    0.415,
+    0.91,
+    0.53
+  ],
+  "printedGridSha256": "c2de34ed23b399b0fec518399dfcbee3d369683130282194bdfc178851f56b51",
+  "scope": "Existing inspected complete own-question crop bound inline as questionFigure includesPrompt=true. All authored text/rows/marks/IDs and Atlas joins unchanged. Generated typed fallback only normalizes whitespace under the existing build contract.",
+  "preservedRuntimeObjects": 522,
+  "totalCards": 523,
+  "tests": {
+    "files": 4,
+    "passed": 326,
+    "allVerdictCombinations": 8,
+    "configuredTestTypes": "PASS after linking already-installed functions dependencies",
+    "lint": "PASS",
+    "requiredMarkBankDeck": "Pending exact-release CI with full asset checkout"
+  },
+  "remaining": [
+    "Current approved-frame phone/laptop light/dark review of default/enlarged grid.",
+    "Independent source/category/scoring review of seven-card batch.",
+    "Five open-example menus and Q6 overlapping semantics remain shared dependencies.",
+    "Final-main required CI, serialized merge and live verification."
+  ],
+  "initialFailures": [
+    "Strict preservation guard rejected the documented printed-prompt whitespace normalization. Narrowed proof accepts only the exact whitespace transformation plus the figure. No wording/score changes allowed.",
+    "New worktree lacked functions/node_modules; configured test types passed after linking the identical existing installed tree. No code change or disabled check."
+  ]
+}

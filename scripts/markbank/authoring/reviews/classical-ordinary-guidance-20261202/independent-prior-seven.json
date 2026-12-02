@@ -1,0 +1,108 @@
+{
+  "reviewer": "Codex serving review, independent of authoring terminal",
+  "reviewedAt": "2026-12-02T02:20:17.711115+00:00",
+  "sourceCommit": "b97f38aeadcc3ad3a0c44fd511a1e6e136caf9ad",
+  "scope": "Independent source, content, category, boundary and published-scoring acceptance only; actual approved-design/main/latest-checks/live acceptance remains with authoring owner.",
+  "result": "PASS all seven source records / 55 marks",
+  "sourcePDFs": [
+    {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+      "sha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+      "pdfPages": 28,
+      "officialFileid": "LC008GLP000EV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-ol"
+    },
+    {
+      "role": "illustrations",
+      "path": "paper-trail-corpus/exampapers/2026/LC008GLP004BV.pdf",
+      "sha256": "fb9db94d528998b75b022dedb7e5dbe195940911c2625af7503932c39bb7b01e",
+      "pdfPages": 12,
+      "officialFileid": "LC008GLP004BV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-ol"
+    },
+    {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2026/LC008GLP000EV.pdf",
+      "sha256": "d69ab0fd3a3059e3874f72bf344cbd21cab9070789505f00546378cd3dfc8c8e",
+      "pdfPages": 13,
+      "officialFileid": "LC008GLP000EV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-ol"
+    }
+  ],
+  "independentlyRenderedAndViewed": {
+    "paper": [
+      3,
+      5,
+      6,
+      8,
+      9
+    ],
+    "illustrations": [
+      1,
+      3,
+      5,
+      6
+    ],
+    "scheme": [
+      7,
+      8,
+      9
+    ]
+  },
+  "cards": [
+    {
+      "id": "clas-2026-ol-q1a",
+      "marks": 4,
+      "cardHash": "d31e4703b652b0a043163de0fe7d6a4867fb75f898be926afea179106580a79f",
+      "finding": "Poseidon/Neptune: one four-mark alternative. Complete Image A and necessary Homer lead-in.",
+      "cropSha256": "de9e2472c34fe39fd514dbb5b7beb4293a6a65491572979ef7fca049b1cdc477"
+    },
+    {
+      "id": "clas-2026-ol-q1b",
+      "marks": 8,
+      "cardHash": "4a005b4c2c13813520bdda0fbe58f8c5c6790f8e2a201399da3d0ec346b405ab",
+      "finding": "Two valid symbols at four marks each; four examples retained as open, distinct answers; same complete Image A.",
+      "cropSha256": "de9e2472c34fe39fd514dbb5b7beb4293a6a65491572979ef7fca049b1cdc477"
+    },
+    {
+      "id": "clas-2026-ol-q3b",
+      "marks": 9,
+      "cardHash": "25917112c35e6638c7fff3f21951c2f55bff9bf8dd8fe5172c59378ec427c4d2",
+      "finding": "Three valid features at three marks each; D only, complete temple/label, no unrelated E or sibling asks.",
+      "cropSha256": "85599efe84d07381612c0201a640bf69d6c2e3b532e8e2bd6d98791dd0118f50"
+    },
+    {
+      "id": "clas-2026-ol-q4b",
+      "marks": 12,
+      "cardHash": "7d64580dd7e1eff5783f6cef7dcc191be97e1071bb5ad62ec9ff584485c8c514",
+      "finding": "One complete three-row true/false task; original six blank boxes and headings; (i)True,(ii)False,(iii)True at four marks each. No extra reason requirement or F/G dependency.",
+      "cropSha256": "c2de34ed23b399b0fec518399dfcbee3d369683130282194bdfc178851f56b51"
+    },
+    {
+      "id": "clas-2026-ol-q6a",
+      "marks": 10,
+      "cardHash": "7341169a72185c1fb7bf03fed50c796dae419f7b91eb3de487ab7b12f155977f",
+      "finding": "Three distinct features with printed 4+3+3 in any order: exact cumulative0/4/7/10, zero printed on scheme7. Count assessment avoids overlapping example ticks. Complete Image I; excludes Crito cartoon.",
+      "cropSha256": "72c7e266ba06aa18bd13ae22286b40c2e0a8d725e5a9d871440b6077cb7f6768"
+    },
+    {
+      "id": "clas-2026-ol-q7a",
+      "marks": 4,
+      "cardHash": "7a5740b4cce2d0ed30ff550acb58fe912bb93d7291ccdff7a3e3fc43c2725d91",
+      "finding": "One event at four marks, valid answers open; complete J only and exact necessary lead-in.",
+      "cropSha256": "42b1659bee5a90702d521743db9fb883b4c19d22cebb5250f7e17315259c9d93"
+    },
+    {
+      "id": "clas-2026-ol-q7b",
+      "marks": 8,
+      "cardHash": "d54efc36598428c6e729d5b1b1842180650e9261eaddbf1c112b6d10a9733529",
+      "finding": "Two valid similarities at four marks each; complete J/K buildings and labels, both source lead-in sentences, no unrelated ask.",
+      "cropSha256": "c9759d034fb69b9c36f4ffe4bdbfeb5da8a78b7d0fa680e7b25b3eab8a25bc5d"
+    }
+  ],
+  "audit": "All25categories and CARD-STANDARDsection11 considered. Four open example menus, one non-additive identification, one whole grid, one distinct-feature count. Source/scoring dispositions agree with final follow-up; older five-menu audit count is superseded. No duplicate/implicit mandatory example awards, no invented partial ladders, no missed required image or sibling ask."
+}

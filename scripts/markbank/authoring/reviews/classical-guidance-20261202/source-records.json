@@ -1,0 +1,119 @@
+{
+  "base": "4eb7f450dc994371a623a3c553c41196f892fa7b",
+  "sources": [
+    {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2026/LC008ALP000EV.pdf",
+      "sha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+      "pdfPages": 32,
+      "officialFileid": "LC008ALP000EV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-hl"
+    },
+    {
+      "role": "illustrations",
+      "path": "paper-trail-corpus/exampapers/2026/LC008ALP004BV.pdf",
+      "sha256": "bea6c17118f9026a036136a7e8132dc355038929bc223ec0f6e6ceb21707e2bb",
+      "pdfPages": 8,
+      "officialFileid": "LC008ALP004BV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-hl"
+    },
+    {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2026/LC008ALP000EV.pdf",
+      "sha256": "10c44004ee415e7918ee760f5ab3d9032238ceef7b89aedc13232a25c9e2e9cc",
+      "pdfPages": 16,
+      "officialFileid": "LC008ALP000EV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-hl"
+    }
+  ],
+  "cards": [
+    {
+      "id": "clas-2026-hl-q1a",
+      "paperPdfPage": 3,
+      "schemePdfPage": 7,
+      "rawQuestion": "   Outline the significance of the Temple of Vesta to ancient Roman society.\n\n\n\n\n\n",
+      "questionText": "Outline the significance of the Temple of Vesta to ancient Roman society.",
+      "sharedStem": "Image A shows the Temple of Vesta in ancient Rome.",
+      "completePublishedEntry": "8 marks: detailed information about the significance of the Temple of Vesta.\n8 marks: full, detailed.\n6 marks: partial, lacking detail.\n4 marks: very basic, generic, no detail",
+      "generalZeroRule": "0 marks given if an answer is not attempted or not valid according to marking scheme.",
+      "permittedMarks": [
+        0,
+        4,
+        6,
+        8
+      ],
+      "wholeResponseCriterion": true,
+      "filing": "Temples, following the source subject and established Temple of Vesta/Vestal tasks; x is not independent agreement.",
+      "boundary": "Only this printed part; the other part(s), answer spaces, page furniture and scheme entries are excluded. Complete shared Image A/B stays."
+    },
+    {
+      "id": "clas-2026-hl-q1b",
+      "paperPdfPage": 3,
+      "schemePdfPage": 7,
+      "rawQuestion": "   Discuss the role, duties and expectations of the Vestal Virgins.\n\n\n\n\n\n",
+      "questionText": "Discuss the role, duties and expectations of the Vestal Virgins.",
+      "sharedStem": "Image A shows the Temple of Vesta in ancient Rome.",
+      "completePublishedEntry": "12 marks: detailed information about roles, duties and expectations.\n11-12 marks: full, very good and detailed discussion of all three aspects.\n8-10 marks: good, detailed discussion of all three aspects.\n5-7 marks: partial, general discussion or details about some aspects.\n1-4 marks: very basic, lacking detail with reference to at least one aspect.",
+      "generalZeroRule": "0 marks given if an answer is not attempted or not valid according to marking scheme.",
+      "permittedMarks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "wholeResponseCriterion": true,
+      "filing": "Temples, following the source subject and established Temple of Vesta/Vestal tasks; x is not independent agreement.",
+      "boundary": "Only this printed part; the other part(s), answer spaces, page furniture and scheme entries are excluded. Complete shared Image A/B stays."
+    },
+    {
+      "id": "clas-2026-hl-q2b",
+      "paperPdfPage": 4,
+      "schemePdfPage": 7,
+      "rawQuestion": "   Give a detailed description of Image B. Include key terms in your answer.\n\n\n\n\n\n",
+      "questionText": "Give a detailed description of Image B. Include key terms in your answer.",
+      "sharedStem": "Image B shows the front and back of an architectural feature from a Greek temple.",
+      "completePublishedEntry": "10 marks: detailed description with reference to the image using correct architectural/sculpture terms.\n10 marks: full, very detailed answer.\n8 marks: good, detailed answer.\n4 marks: partial, generic answer.",
+      "generalZeroRule": "0 marks given if an answer is not attempted or not valid according to marking scheme.",
+      "permittedMarks": [
+        0,
+        4,
+        8,
+        10
+      ],
+      "wholeResponseCriterion": true,
+      "filing": "Temples, following the source subject and established Temple of Vesta/Vestal tasks; x is not independent agreement.",
+      "boundary": "Only this printed part; the other part(s), answer spaces, page furniture and scheme entries are excluded. Complete shared Image A/B stays."
+    },
+    {
+      "id": "clas-2026-hl-q2c",
+      "paperPdfPage": 4,
+      "schemePdfPage": 7,
+      "rawQuestion": "  How did this architectural feature contribute to the design of its temple?\n\n\n\n\n\n",
+      "questionText": "How did this architectural feature contribute to the design of its temple?",
+      "sharedStem": "Image B shows the front and back of an architectural feature from a Greek temple.",
+      "completePublishedEntry": "6 marks: detailed information about contribution to design, such as functionality and/or aesthetic value,\n6 marks: full, very detailed answer\n4 marks: detailed answer.\n2 marks: generic answer.",
+      "generalZeroRule": "0 marks given if an answer is not attempted or not valid according to marking scheme.",
+      "permittedMarks": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "wholeResponseCriterion": true,
+      "filing": "Temples, following the source subject and established Temple of Vesta/Vestal tasks; x is not independent agreement.",
+      "boundary": "Only this printed part; the other part(s), answer spaces, page furniture and scheme entries are excluded. Complete shared Image A/B stays."
+    }
+  ]
+}

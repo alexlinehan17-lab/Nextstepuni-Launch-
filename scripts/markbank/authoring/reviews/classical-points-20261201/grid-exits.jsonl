@@ -1,0 +1,7 @@
+{"step": "grid-author", "exitCode": 0}
+{"step": "grid-build", "exitCode": 0}
+{"step": "grid-verify", "exitCode": 0}
+{"step": "grid-tests", "exitCode": 0}
+{"step": "grid-types", "exitCode": 2}
+{"step": "grid-types", "exitCode": 0}
+{"step": "grid-lint", "exitCode": 0}

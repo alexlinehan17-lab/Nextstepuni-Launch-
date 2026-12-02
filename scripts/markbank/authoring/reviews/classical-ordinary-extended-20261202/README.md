@@ -1,0 +1,13 @@
+# Eight complete Ordinary Section B tasks
+
+Based on #473 b8aa01179. All545 prior full authored/runtime objects and Atlas joins stay exact. New total553:240Higher/313Ordinary. The eight additions represent300 published marks across alternatives, not300 compulsory SectionB marks. In the examination Q11is50(12+8+30), followed byONEofQ12–16(50), for100.
+
+Allfive complete relevant source pages andten bounded source/guidance crops were inspected. Both hero statements remain with each Q11(a) task; parent answer(a)+(b) instruction and sibling assessed asks are excluded. The initial local draft accidentally matched(a)inside the parent instruction; source review caught it before push. The final extractor anchors the actual printed(a)line and tests prohibit that leakage.
+
+Q11(b) keeps all3original choices, all3illustrative prompt sets and bothORseparators as one WorldofHeroes narrative task. A common20development+10quality guide applies. Two development units each permit0/4/7/10, with complete guidance once; quality permits0..10on its exact printed bands. The original common applicability introduction repeats11bii; source evidence preserves that typo while the complete operative guide is lifted unchanged.
+
+Q12–16are distinct50mark alternatives on distinct canonical topics. Each has the published30development aggregate and20quality component. The development guide explicitly gives indicative15+15,10+10+10,8+8+7+7structures, so no fixed number of equal-priced units is imposed. Each integer0..30is attainable from the printed1..15per-unit bands plus the explicit generalzero, and the total is capped30. All original unit descriptors and both quality bands remain visible. This does not borrow the Higher paper's conditional80mark scheme.
+
+See source-records.json for source identity, exact question and assessment data, selection decisions and boundaries. Reproduce with the author helper, canonical build/Atlas/reconcile and verify.mjs; run-checks.py records commands/exits under heavy.sh. Reconcile exit120 means coverage remains open, never completion. Independent source review, allfour actual current-design modes, exact-head fullDeck assets, shared UI support, currentmain/latestCI and live verification remain release gates. #432andQAbranches excluded.
+
+Final corrected validation: canonical553/drop0; all545 previous full objects/Atlas joins unchanged; zero unplaced. 375 tests/eight suites plus one showcase test, configured test types and lint PASS. Allsix removed known-miss entries are newly present2026OrdinaryQ11–16; unrelated entries unchanged. Required fullDeck asset provenance will run remotely on the committed head. Source/visual/live acceptance remains pending.

@@ -1,0 +1,41 @@
+{
+  "checkedAt": "2026-12-02T03:36:08.233657+00:00",
+  "preIntegrationHead": "30c804c57",
+  "main": "3e9ed38d05154b6e85d8db9481a32ef46ecb5bf8",
+  "generatedFileHashesBeforeAndAfter": {
+    "components/MarkBank/cards/classical-studies/higher.ts": "f1972eb80eb8e67bfb3b2186ea63338fbeea310d28e35387f29c7b51ce3583d0",
+    "components/MarkBank/cards/classical-studies/ordinary.ts": "68148d01afe933cbddc8a770393ae0707a6ced57552d826d8d5550013d451c7b",
+    "data/atlasModel/classical-studies.json": "82f5289f7e8bf9a842a04a2533ef48e235e50d0151f96988320e810ff8a806ab"
+  },
+  "canonicalCards": 542,
+  "dropped": 0,
+  "classicalRuntimeAndAtlasByteIdentical": true,
+  "otherBaselineRecordsEqualMain": true,
+  "exits": [
+    {
+      "step": "build",
+      "exitCode": 0
+    },
+    {
+      "step": "atlas",
+      "exitCode": 0
+    },
+    {
+      "step": "showcase",
+      "exitCode": 0
+    },
+    {
+      "step": "tests",
+      "exitCode": 0
+    },
+    {
+      "step": "types",
+      "exitCode": 0
+    },
+    {
+      "step": "lint",
+      "exitCode": 0
+    }
+  ],
+  "fullDeck": "required exact final head remote, complete assets"
+}

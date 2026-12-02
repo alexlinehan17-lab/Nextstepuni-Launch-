@@ -1,0 +1,133 @@
+{
+  "checkedAt": "2026-12-02T04:01:25.906261+00:00",
+  "sourceAcceptance": "self-checked; independent pending",
+  "categories": [
+    {
+      "id": "S1",
+      "title": "Source links, recordings and video",
+      "disposition": "Three original PDF hashes and exact sourceFileid routes pinned; browser route/assets pending. No recording."
+    },
+    {
+      "id": "S2",
+      "title": "Source pages open at the right question",
+      "disposition": "17 own-source regions inspected. Q8 reader begins with complete shared extracts then only part(b). No adjacent asks."
+    },
+    {
+      "id": "S3",
+      "title": "Printed questions are readable",
+      "disposition": "Exact six typed questions and three 144dpi original figure crops retained; current-frame phone/laptop review pending."
+    },
+    {
+      "id": "S4",
+      "title": "Required context stays with the question",
+      "disposition": "Q2 retains B and all four technique names; Q3 full Aeneid quote; Q5 both C/D; Q8 complete A/B; Q9 G. No omitted prior dependency."
+    },
+    {
+      "id": "S5",
+      "title": "Parts, choices and instructions keep their shape",
+      "disposition": "Q8 complete choose-A-or-B instruction and both blank boxes retained. Other open works/examples remain one response."
+    },
+    {
+      "id": "S6",
+      "title": "Complete gap-fill questions",
+      "disposition": "No gap fill in the six own tasks; earlier Q2 matching task deliberately excluded."
+    },
+    {
+      "id": "S7",
+      "title": "Tables, grids and lists",
+      "disposition": "No assessed table in these six tasks; Q2 earlier matching task is not imported."
+    },
+    {
+      "id": "S8",
+      "title": "Alternatives and independent marking points",
+      "disposition": "Whole-response quality criteria only; no synonym, alternative or sentence awarded separately."
+    },
+    {
+      "id": "S9",
+      "title": "Repeated guidance and answer pools",
+      "disposition": "Complete guidance appears once per sole criterion; no repeated pools."
+    },
+    {
+      "id": "S10",
+      "title": "Useful instructions without authoring notes",
+      "disposition": "Only original question, neutral prior-technique context and exact scheme wording shown. Audit/source notes stay in review records."
+    },
+    {
+      "id": "S11",
+      "title": "Correct marks, scope and terminology",
+      "disposition": "Exact six totals14/6/10/10/10/10; general zero read on original PDF6. No source total changed."
+    },
+    {
+      "id": "S12",
+      "title": "Scheme drawings appear with the answer",
+      "disposition": "No official solution drawing for these responses; original question diagrams/photos stay before reveal."
+    },
+    {
+      "id": "S13",
+      "title": "Published guidance and unscored practice",
+      "disposition": "Complete local marking bands and general zero; no borrowed essay grid or invented model."
+    },
+    {
+      "id": "S14",
+      "title": "Samples and extended answers",
+      "disposition": "Open analytical discussion remains one criterion, not sentence checkboxes or fabricated sample."
+    },
+    {
+      "id": "S15",
+      "title": "Complete, correctly associated answer content",
+      "disposition": "Each full descriptor and lower/upper band inspected against its own source crop. No adjacent marking rows."
+    },
+    {
+      "id": "S16",
+      "title": "Long sources and reading layout",
+      "disposition": "Both complete Q8 passages retain paragraphs and choice, full Q3 quote visible inline. Browser long-source check pending."
+    },
+    {
+      "id": "MATHS",
+      "title": "Maths uses original question print",
+      "disposition": "Not a Maths task; no mathematics representation changed."
+    },
+    {
+      "id": "O1",
+      "title": "Vector and unsupported glyphs",
+      "disposition": "No unsupported target glyph; exact source punctuation and original diagram labels retained."
+    },
+    {
+      "id": "O2",
+      "title": "Accounting apostrophe copy",
+      "disposition": "No Accounting component change."
+    },
+    {
+      "id": "O3",
+      "title": "Readable revealed answers",
+      "disposition": "Shared approved renderer used, visual answer-ink review pending."
+    },
+    {
+      "id": "O4",
+      "title": "Remove app-added question underlining",
+      "disposition": "No app-added command underlining introduced; original print emphasis retained in assets."
+    },
+    {
+      "id": "T1",
+      "title": "Pooled and whole-question scoring scope",
+      "disposition": "Each own part has an explicit independent whole total; alternative works do not multiply it."
+    },
+    {
+      "id": "T2",
+      "title": "Position plus matching reason",
+      "disposition": "No position-plus-matching-reason control; opinions require the full published discussion guidance."
+    },
+    {
+      "id": "T3",
+      "title": "Inferred or provisional allocations",
+      "disposition": "No inferred or provisional split. Source clauses specify full response, not fixed point slots."
+    },
+    {
+      "id": "T4",
+      "title": "Invalid numeric mark options",
+      "disposition": "0..14 and0..10 only where printed bands cover each integer; sparse0/2/4/6 and0/4/8/10 otherwise. Exhaustive half-integer/invalid checks PASS, including invalid/fractional values and caps."
+    }
+  ],
+  "section11": "All six own-question regions, three figure regions, complete required passages and six scheme regions inspected. No adjacent task is imported.",
+  "completion": false
+}
