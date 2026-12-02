@@ -9,6 +9,7 @@
       "path": "paper-trail-corpus/exampapers/2012/LC029ALP000EV.pdf",
       "sha256": "2a13b942b63a681f24f3a0a146afdd78e3020e620a3c63dac93a1c822d5bef20",
       "reviewedPages": [
+        1,
         3
       ]
     },
@@ -23,6 +24,7 @@
       "path": "paper-trail-corpus/exampapers/2013/LC029ALP000EV.pdf",
       "sha256": "ae15d2922194ca980c0f2cd89d011a1f8f54b26f2c9ef75a75538d84808b5693",
       "reviewedPages": [
+        1,
         3
       ]
     },
@@ -37,6 +39,7 @@
       "path": "paper-trail-corpus/exampapers/2018/LC029GLP000EV.pdf",
       "sha256": "ed26d3fbdb863826bd485e22ece6b7aeabc53e70ff7dce447d623b75c98352c3",
       "reviewedPages": [
+        1,
         2
       ]
     },
@@ -1907,5 +1910,899 @@
       "unchangedPreviousBoundaryRecords": 4,
       "unchangedOtherRecords": 1309
     }
-  }
+  },
+  "readerOnlyRecords": [
+    {
+      "cardId": "cons-2012-hl-q5-complete",
+      "rawAccepted": [
+        {
+          "id": "cons-2012-hl-q5-complete",
+          "subjectId": "construction-studies",
+          "year": 2012,
+          "level": "higher",
+          "section": "B",
+          "topicId": "cons-6-1",
+          "conceptId": "uninsulated-floor-u-value-complete",
+          "questionRef": "2012 HL Q5 — complete",
+          "stem": "A house built in the 1970s has an un-insulated solid concrete ground floor with a sand/cement fine screed finish.",
+          "questionText": "(a) Calculate the U-value of the concrete ground floor given the following data: Sand/cement fine screed thickness 60 mm; Concrete floor slab thickness 100 mm; Damp proof membrane (DPM) thickness 0.25 mm; Sand blinding thickness 50 mm; Hardcore thickness 225 mm; Subsoil thickness 300 mm. Thermal data of concrete ground floor: Resistance of internal surface (R) 0.104 m2 °C/W; Resistivity of fine screed (r) 0.710 m °C/W; Conductivity of concrete floor slab (k) 0.160 W/m °C; Conductivity of DPM (k) 0.250 W/m °C; Conductivity of sand blinding (k) 0.160 W/m °C; Conductivity of hardcore (k) 1.330 W/m °C; Conductivity of subsoil (k) 1.800 W/m °C.\n\n(b) Using the U-value of the concrete ground floor obtained at 5(a) above and the following data, calculate the cost of heat lost annually through the un-insulated concrete floor slab: Dimensions of floor 9.0 metres × 7.0 metres; Average internal temperature 20° C; Average external temperature of subsoil 5° C; Heating period 12 hours per day for 40 weeks per annum; Cost of oil 85 cent per litre; Calorific value of oil 37350 kJ per litre; 1000 Watts 1 kJ per second.\n\n(c) An insulated concrete ground floor is designed to prevent the penetration of radon gas through the floor and to meet the Passive House standard. Using notes and freehand sketches, show the typical design detailing for such a floor.",
+          "tariffModel": {
+            "kind": "fixed"
+          },
+          "totalMarks": 60,
+          "rows": [
+            {
+              "id": "a-tabulation",
+              "kind": "criterion",
+              "verbatim": "Correct tabulation",
+              "marks": 3,
+              "contextNote": "The calculation set out in a table of material, conductivity or resistivity, thickness and resistance.",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "id": "a-resistances",
+              "kind": "criterion",
+              "verbatim": "10 points × 3 marks for each point",
+              "marks": 21,
+              "contextNote": "Seven resistances, 3 each, by R = T/k (R = T × r for the screed): screed 0.060 × 0.710 = 0.0426; slab 0.100/0.160 = 0.625; DPM 0.00025/0.250 = 0.001; sand blinding 0.050/0.160 = 0.3125; hardcore 0.225/1.330 = 0.1692; subsoil 0.300/1.800 = 0.1667; internal surface 0.104 (given). All in m²°C/W.",
+              "permittedMarks": [
+                0,
+                3,
+                6,
+                9,
+                12,
+                15,
+                18,
+                21
+              ]
+            },
+            {
+              "id": "a-total-resistance",
+              "kind": "criterion",
+              "verbatim": "Total Resistance",
+              "marks": 3,
+              "contextNote": "Total resistance, the sum of R = 1.421 m²°C/W.",
+              "permittedMarks": [
+                0,
+                3
+              ]
+            },
+            {
+              "id": "a-u-value",
+              "kind": "criterion",
+              "verbatim": "U-value (1 mark for the formula)",
+              "marks": 3,
+              "contextNote": "U = 1/Rt = 1 ÷ 1.421 = 0.704 W/m²K (1 mark for the formula).",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "id": "b-heat-loss",
+              "kind": "criterion",
+              "verbatim": "Heat loss formula and calculation",
+              "marks": 3,
+              "contextNote": "Heat loss = U-value × area × temperature difference = 0.704 × 63 × 15 = 665.28 watts (joules per second).",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "id": "b-duration",
+              "kind": "criterion",
+              "verbatim": "Heating duration for one year",
+              "marks": 3,
+              "contextNote": "Heating period = 12 × 7 × 40 = 3,360 hours = 12,096,000 seconds.",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "id": "b-energy",
+              "kind": "criterion",
+              "verbatim": "k/joules calculation for one year",
+              "marks": 3,
+              "contextNote": "Energy = 12,096,000 × 665.28 ÷ 1000 = 8,047,226 kJ per year.",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "id": "b-oil",
+              "kind": "criterion",
+              "verbatim": "litres of oil for one year",
+              "marks": 3,
+              "contextNote": "Oil = 8,047,226 ÷ 37,350 = 215.45 litres per year.",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "id": "b-cost",
+              "kind": "criterion",
+              "verbatim": "Annual cost of heat lost",
+              "marks": 3,
+              "contextNote": "Annual cost = 215.45 × €0.85 = €183.13.",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "id": "c-notes",
+              "kind": "criterion",
+              "verbatim": "Passive insulated ground floor with radon barrier Notes",
+              "marks": 5,
+              "contextNote": "• 25 mm fine screed\n• 75 mm floor slab\n• Min 250 mm to 400 mm expanded polystyrene in floor U-value ≤ 0.15W/m²K\n• Radon barrier\n• Sand blinding – 3 to 8 mm diameter\n• Hardcore – 15 to 35 mm diameter\n• Low conductivity thermal block to inner leaf - and tanked\n• 300 mm insulation in cavity of wall.",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "id": "c-sketches",
+              "kind": "criterion",
+              "verbatim": "Sketches",
+              "marks": 10,
+              "contextNote": "A sketch of the floor and its junction with the wall, as in the scheme’s model detail.",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            }
+          ],
+          "questionFigureKey": "construction-studies-2012-HL-q5-original",
+          "questionFigureIncludesPrompt": true,
+          "figureKey": "construction-studies-2012-HL-q5-calculation",
+          "sourceMaterial": {
+            "kind": "source-illustration",
+            "label": "ORIGINAL QUESTION 5",
+            "title": "Uninsulated ground floor U-value, heat-loss cost and a Passive floor",
+            "pages": [
+              1,
+              3
+            ],
+            "attribution": "SEC Leaving Certificate Construction Studies 2012 Higher Level — © State Examinations Commission.",
+            "presentationNote": "All printed data are retained in the original question. Part (b) uses the U-value from (a); the scheme’s worked answers are U = 0.704 W/m²K and an annual cost of €183.13."
+          },
+          "taskGroups": [
+            {
+              "sourceCardId": "cons-2012-hl-q5-a",
+              "label": "a",
+              "marks": 30,
+              "rowIds": [
+                "a-tabulation",
+                "a-resistances",
+                "a-total-resistance",
+                "a-u-value"
+              ]
+            },
+            {
+              "sourceCardId": "cons-2012-hl-q5-b",
+              "label": "b",
+              "marks": 15,
+              "rowIds": [
+                "b-heat-loss",
+                "b-duration",
+                "b-energy",
+                "b-oil",
+                "b-cost"
+              ]
+            },
+            {
+              "sourceCardId": "cons-2012-hl-q5-c",
+              "label": "c",
+              "marks": 15,
+              "rowIds": [
+                "c-notes",
+                "c-sketches"
+              ]
+            }
+          ]
+        }
+      ],
+      "rawAcceptedSha256": [
+        "3ef7459355129d5bb0132928338df2d80d18e454d395bf0b51a94f0f4a0520cc"
+      ],
+      "readerPanels": [
+        {
+          "source": "paper-trail-corpus/exampapers/2012/LC029ALP000EV.pdf",
+          "page": 3,
+          "rect": [
+            30,
+            327,
+            580,
+            790
+          ],
+          "pixels": {
+            "width": 1100,
+            "height": 926,
+            "n": 3,
+            "sha256": "8bfdab0bd1154f5fe84ecd4a11458a363a5939ded613bdb5567cb82c4c812ea5"
+          }
+        },
+        {
+          "source": "paper-trail-corpus/exampapers/2012/LC029ALP000EV.pdf",
+          "page": 1,
+          "rect": [
+            95,
+            638,
+            510,
+            736
+          ],
+          "pixels": {
+            "width": 830,
+            "height": 196,
+            "n": 3,
+            "sha256": "5435f05198c3cce5cb8d0460959624b6271bf95887b901fd13709ace6f9030a3"
+          }
+        }
+      ],
+      "figureKey": "construction-studies-2012-HL-q5-original",
+      "retainedQuestionFigure": {
+        "src": "/exam-figures/construction-studies/markbank/construction-studies-2012-HL-q5-original.png",
+        "md5": "2bc41d7b377431138b26d5bc0d910d18",
+        "alt": "Original SEC 2012 Higher Construction Studies Question 5: the printed question with a sketch of the floor and all the thermal data.",
+        "attribution": "SEC Leaving Certificate Construction Studies 2012 Higher Level — © State Examinations Commission.",
+        "solution": false
+      },
+      "imageSha256": "a919d537d2f171c5dce47ca8d481d94be0ed65de7341a768cb201c3e09cb0595",
+      "bindingBefore": null,
+      "bindingAfter": {
+        "pages": [
+          3,
+          1
+        ],
+        "regions": [
+          {
+            "p": 3,
+            "r": [
+              0.05040153,
+              0.38836105,
+              0.97442967,
+              0.93824228
+            ]
+          },
+          {
+            "p": 1,
+            "r": [
+              0.15960486,
+              0.75771971,
+              0.85682609,
+              0.87410926
+            ]
+          }
+        ],
+        "sourceFileid": "LC029ALP000EV.pdf"
+      },
+      "visuallyInspected": true,
+      "inspection": "2 Dec 2026: original full cover and question pages plus all six final crops independently inspected. Open on complete own question with all parts, tables, figures and context. Follow with cover instructions(c)-(g) on writing, sketches and drawing labels; exclude selection rules, cover title and every neighbouring question. Existing question and solution figures, authored rows, restored bullets and all scoring retained. 2012 pre-reveal worked-answer hint removed with the obsolete full-page reader."
+    },
+    {
+      "cardId": "cons-2013-hl-q4-complete",
+      "rawAccepted": [
+        {
+          "id": "cons-2013-hl-q4-complete",
+          "subjectId": "construction-studies",
+          "year": 2013,
+          "level": "higher",
+          "section": "B",
+          "topicId": "cons-5-3",
+          "conceptId": "stove-solar-heating-complete",
+          "questionRef": "2013 HL Q4 — complete",
+          "stem": "It is proposed to use a wood-burning stove combined with a solar collector to provide central heating and hot water for a two-storey house.",
+          "questionText": "(a) Using notes and a single-line diagram, show a typical design layout for the heating system and the domestic hot water system. Show two independently controlled heating zones, one on each floor, and include three radiators on each floor. Indicate the location of the control valves and give the typical sizes of the pipework.\n\n(b) Using notes and freehand sketches, discuss two design considerations that should be taken into account when siting a solar collector, as shown, to ensure maximum efficiency.\n\n(c) Discuss in detail two advantages and two disadvantages of the heating system outlined at 4 above.",
+          "tariffModel": {
+            "kind": "fixed"
+          },
+          "totalMarks": 60,
+          "rows": [
+            {
+              "id": "a-items",
+              "kind": "criterion",
+              "verbatim": "9 × 4 marks (Sketch 3 Annotation 1)",
+              "marks": 36,
+              "contextNote": "Best nine items, 4 each (sketch 3, annotation 1). Menu: wood burning stove; radiators; zone control mechanism; zone thermostats; header or expansion tank; feed to the expansion tank; cold feed from it; expansion pipe or vessel; flow and return pipes to the radiators; radiator valves; pump and valves; solar panel with its flow and return and solar pump; twin-coil cylinder; control panel; expansion vessel; thermal reducing vessel.",
+              "permittedMarks": [
+                0,
+                4,
+                8,
+                12,
+                16,
+                20,
+                24,
+                28,
+                32,
+                36
+              ]
+            },
+            {
+              "id": "a-sizes",
+              "kind": "criterion",
+              "verbatim": "Sizes of pipework (any 2)",
+              "marks": 4,
+              "contextNote": "Any two typical pipe sizes, 2 each, such as 22 mm flow and return, 28 mm expansion and 15 mm upstands to the radiators.",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "id": "b-consideration-1",
+              "kind": "criterion",
+              "verbatim": "Design consideration 1 Note 3 marks & sketch 3 marks",
+              "marks": 6,
+              "contextNote": "Note 3 and sketch 3. Such as: orientation facing south, within 15° east or west of south; the angle of inclination, about 45° in Ireland.",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "parts": [
+                {
+                  "id": "note",
+                  "verbatim": "Note",
+                  "marks": 3,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3
+                  ]
+                },
+                {
+                  "id": "sketch",
+                  "verbatim": "sketch",
+                  "marks": 3,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "b-consideration-2",
+              "kind": "criterion",
+              "verbatim": "Design consideration 2 Note 3 marks & sketch 3 marks",
+              "marks": 6,
+              "contextNote": "A second, different consideration: note 3 and sketch 3. Such as: a location free of shading and close to the cylinder; sizing of about 1.0–1.5 m² of panel per person, avoiding oversizing.",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "parts": [
+                {
+                  "id": "note",
+                  "verbatim": "Note",
+                  "marks": 3,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3
+                  ]
+                },
+                {
+                  "id": "sketch",
+                  "verbatim": "sketch",
+                  "marks": 3,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c-advantage-1",
+              "kind": "criterion",
+              "verbatim": "Advantage 1",
+              "marks": 2,
+              "contextNote": "• Solar power is a renewable and natural resource.\n• Reduction in CO₂ emissions.\n• Solar power is silent.\n• Can provide up to 60% of hot water demand",
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "c-advantage-2",
+              "kind": "criterion",
+              "verbatim": "Advantage 2",
+              "marks": 2,
+              "contextNote": "A second, different advantage. Such as: wood is a renewable, carbon-neutral fuel; stoves are over 70% efficient; easy installation and grants available.",
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "c-disadvantage-1",
+              "kind": "criterion",
+              "verbatim": "Disadvantage 1",
+              "marks": 2,
+              "contextNote": "• Geographic limitations – further north less sunlight\n• Weather dependent\n• Initial capital cost significant\nAny other relevant information",
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "c-disadvantage-2",
+              "kind": "criterion",
+              "verbatim": "Disadvantage 2",
+              "marks": 2,
+              "contextNote": "A second, different disadvantage. Such as: disposal of the glycol solar fluid; stoves lit and cleaned by hand; dry storage needed for wood pellets.",
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ]
+            }
+          ],
+          "questionFigureKey": "construction-studies-2013-HL-q4-original",
+          "questionFigureIncludesPrompt": true,
+          "figureKey": "construction-studies-2013-HL-q4-system",
+          "sourceMaterial": {
+            "kind": "source-illustration",
+            "label": "ORIGINAL QUESTION 4",
+            "title": "Wood-burning stove and solar collector heating",
+            "pages": [
+              1,
+              3
+            ],
+            "attribution": "SEC Leaving Certificate Construction Studies 2013 Higher Level — © State Examinations Commission.",
+            "presentationNote": "Original sketch retained. The listed components are a marking menu, not a printed choice."
+          },
+          "taskGroups": [
+            {
+              "sourceCardId": "cons-2013-hl-q4-a",
+              "label": "a",
+              "marks": 40,
+              "rowIds": [
+                "a-items",
+                "a-sizes"
+              ]
+            },
+            {
+              "sourceCardId": "cons-2013-hl-q4-b",
+              "label": "b",
+              "marks": 12,
+              "rowIds": [
+                "b-consideration-1",
+                "b-consideration-2"
+              ]
+            },
+            {
+              "sourceCardId": "cons-2013-hl-q4-c",
+              "label": "c",
+              "marks": 8,
+              "rowIds": [
+                "c-advantage-1",
+                "c-advantage-2",
+                "c-disadvantage-1",
+                "c-disadvantage-2"
+              ]
+            }
+          ]
+        }
+      ],
+      "rawAcceptedSha256": [
+        "33c41268a02726f212c1b66b91f3b0308842272358506c05b109078cf6f086d3"
+      ],
+      "readerPanels": [
+        {
+          "source": "paper-trail-corpus/exampapers/2013/LC029ALP000EV.pdf",
+          "page": 3,
+          "rect": [
+            30,
+            50,
+            580,
+            236
+          ],
+          "pixels": {
+            "width": 1100,
+            "height": 372,
+            "n": 3,
+            "sha256": "c422db11dd4d14fa2404c854bd3b2b5f220077544211e00d0aecd4d3f54f63f9"
+          }
+        },
+        {
+          "source": "paper-trail-corpus/exampapers/2013/LC029ALP000EV.pdf",
+          "page": 1,
+          "rect": [
+            95,
+            638,
+            510,
+            736
+          ],
+          "pixels": {
+            "width": 830,
+            "height": 196,
+            "n": 3,
+            "sha256": "5435f05198c3cce5cb8d0460959624b6271bf95887b901fd13709ace6f9030a3"
+          }
+        }
+      ],
+      "figureKey": "construction-studies-2013-HL-q4-original",
+      "retainedQuestionFigure": {
+        "src": "/exam-figures/construction-studies/markbank/construction-studies-2013-HL-q4-original.png",
+        "md5": "40cfb42f1fe8ecde37178d29644dff23",
+        "alt": "Original SEC 2013 Higher Construction Studies Question 4: the printed question with a sketch of a solar collector on a pitched roof.",
+        "attribution": "SEC Leaving Certificate Construction Studies 2013 Higher Level — © State Examinations Commission.",
+        "solution": false
+      },
+      "imageSha256": "19097db780d0a1ed582db2bf56131fdff109b7a6f32556e0c07c35a090d86b3a",
+      "bindingBefore": null,
+      "bindingAfter": {
+        "pages": [
+          3,
+          1
+        ],
+        "regions": [
+          {
+            "p": 3,
+            "r": [
+              0.05040153,
+              0.05938242,
+              0.97442967,
+              0.28028504
+            ]
+          },
+          {
+            "p": 1,
+            "r": [
+              0.15960486,
+              0.75771971,
+              0.85682609,
+              0.87410926
+            ]
+          }
+        ],
+        "sourceFileid": "LC029ALP000EV.pdf"
+      },
+      "visuallyInspected": true,
+      "inspection": "2 Dec 2026: original full cover and question pages plus all six final crops independently inspected. Open on complete own question with all parts, tables, figures and context. Follow with cover instructions(c)-(g) on writing, sketches and drawing labels; exclude selection rules, cover title and every neighbouring question. Existing question and solution figures, authored rows, restored bullets and all scoring retained. 2012 pre-reveal worked-answer hint removed with the obsolete full-page reader."
+    },
+    {
+      "cardId": "cons-2018-ol-q2-complete",
+      "rawAccepted": [
+        {
+          "id": "cons-2018-ol-q2-complete",
+          "subjectId": "construction-studies",
+          "year": 2018,
+          "level": "ordinary",
+          "section": "B",
+          "topicId": "cons-6-2",
+          "conceptId": "external-wall-insulation-complete",
+          "questionRef": "2018 OL Q2 — complete",
+          "stem": "The external wall of a house built in the 1960s is of 215 mm single-leaf hollow block construction. The wall is plastered on both sides, as shown. It is proposed to improve the insulation properties of the house by fixing an external system of expanded polystyrene to the wall.",
+          "questionText": "(a) Using notes and freehand sketches show one suitable method of applying an external insulation system to the wall. Specify the typical thickness of the insulation.\n\n(b) On your sketch show clearly the steps to be followed in applying a surface finish to the insulation. Specify the materials to be used for the surface finish.\n\n(c) Discuss one advantage and one disadvantage of applying an external system of insulation to the walls of a house.",
+          "tariffModel": {
+            "kind": "fixed"
+          },
+          "totalMarks": 50,
+          "rows": [
+            {
+              "id": "a-description-1",
+              "kind": "criterion",
+              "verbatim": "Valid description one",
+              "marks": 4,
+              "contextNote": "• A stainless-steel track is fitted to the external wall at DPC level\n• The first row of insulation boards B is put in place resting on the track\n• The boards are fixed in place using a special proprietary adhesive C",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "id": "a-description-2",
+              "kind": "criterion",
+              "verbatim": "Valid description two",
+              "marks": 4,
+              "contextNote": "A second, different step. Such as: further rows staggered; stainless steel fixings drilled through each board into the wall, about seven per square metre.",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "id": "a-thickness",
+              "kind": "criterion",
+              "verbatim": "Thickness of insulation",
+              "marks": 4,
+              "contextNote": "• Minimum thickness of insulation used is 200 mm.",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "id": "a-presentation",
+              "kind": "criterion",
+              "verbatim": "Quality of sketch (excellent, good, fair)",
+              "marks": 8,
+              "contextNote": "Quality of the sketch: excellent 8, good 6, fair 4.",
+              "permittedMarks": [
+                0,
+                4,
+                6,
+                8
+              ]
+            },
+            {
+              "id": "b-step-1",
+              "kind": "criterion",
+              "verbatim": "Valid step one",
+              "marks": 4,
+              "contextNote": "• The heads of the fixings are filled with the base coat\n• A base coat of acrylic plaster A is applied to the surface of the insulation S",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "id": "b-step-2",
+              "kind": "criterion",
+              "verbatim": "Valid step two",
+              "marks": 4,
+              "contextNote": "A second, different step. Such as: reinforcing mesh pressed into the wet plaster, also around openings; a further coat before the finish.",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "id": "b-finish",
+              "kind": "criterion",
+              "verbatim": "Surface finish",
+              "marks": 4,
+              "contextNote": "• The final acrylic coat D is then applied using a steel trowel\n• The finish is available in a range of colours\n• Other proprietary finishes are available such as with a brick effect.",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "id": "b-presentation",
+              "kind": "criterion",
+              "verbatim": "Quality of sketch (excellent, good, fair)",
+              "marks": 8,
+              "contextNote": "Quality of the sketch: excellent 8, good 6, fair 4.",
+              "permittedMarks": [
+                0,
+                4,
+                6,
+                8
+              ]
+            },
+            {
+              "id": "c-advantage",
+              "kind": "criterion",
+              "verbatim": "Advantage",
+              "marks": 5,
+              "contextNote": "• Energy bills are reduced\n• Heat loss through external walls is reduced\n• Improves the BER rating\n• Improves the U-value\n• No loss of internal floor area\n• Improves the appearance of the house and looks well when complete",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "id": "c-disadvantage",
+              "kind": "criterion",
+              "verbatim": "Disadvantage",
+              "marks": 5,
+              "contextNote": "• It is an expensive method of adding insulation to a house\n• Changes are made to window cills to avoid cold bridge effect\n• Rainwater downpipes must be refitted\n• Fascia an soffit may need to be relocated\n• Maintenance is needed.",
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+              ]
+            }
+          ],
+          "questionFigureKey": "construction-studies-2018-OL-q2-original",
+          "questionFigureIncludesPrompt": true,
+          "figureKey": "construction-studies-2018-OL-q2-method",
+          "sourceMaterial": {
+            "kind": "source-illustration",
+            "label": "ORIGINAL QUESTION 2",
+            "title": "External insulation of a hollow block wall",
+            "pages": [
+              1,
+              2
+            ],
+            "attribution": "SEC Leaving Certificate Construction Studies 2018 Ordinary Level — © State Examinations Commission.",
+            "presentationNote": "Original sketch retained. The method, the finish and the advantage and disadvantage are open responses; the scheme lists typical examples."
+          },
+          "taskGroups": [
+            {
+              "sourceCardId": "cons-2018-ol-q2-a",
+              "label": "a",
+              "marks": 20,
+              "rowIds": [
+                "a-description-1",
+                "a-description-2",
+                "a-thickness",
+                "a-presentation"
+              ]
+            },
+            {
+              "sourceCardId": "cons-2018-ol-q2-b",
+              "label": "b",
+              "marks": 20,
+              "rowIds": [
+                "b-step-1",
+                "b-step-2",
+                "b-finish",
+                "b-presentation"
+              ]
+            },
+            {
+              "sourceCardId": "cons-2018-ol-q2-c",
+              "label": "c",
+              "marks": 10,
+              "rowIds": [
+                "c-advantage",
+                "c-disadvantage"
+              ]
+            }
+          ]
+        }
+      ],
+      "rawAcceptedSha256": [
+        "a6aa485c0808f3ab5dab8afbab44fa61deb8f55be0e01bab2f9125c30bf5b648"
+      ],
+      "readerPanels": [
+        {
+          "source": "paper-trail-corpus/exampapers/2018/LC029GLP000EV.pdf",
+          "page": 2,
+          "rect": [
+            35,
+            305,
+            580,
+            556
+          ],
+          "pixels": {
+            "width": 1090,
+            "height": 502,
+            "n": 3,
+            "sha256": "759a9f73c2f81bbf68c06a231378e518d4576304c4d2713ef821e9c227be8d70"
+          }
+        },
+        {
+          "source": "paper-trail-corpus/exampapers/2018/LC029GLP000EV.pdf",
+          "page": 1,
+          "rect": [
+            65,
+            678,
+            482,
+            775
+          ],
+          "pixels": {
+            "width": 834,
+            "height": 194,
+            "n": 3,
+            "sha256": "cebca029a76b60232b86da830176997e9032f13e7038d69ff390eef999957666"
+          }
+        }
+      ],
+      "figureKey": "construction-studies-2018-OL-q2-original",
+      "retainedQuestionFigure": {
+        "src": "/exam-figures/construction-studies/markbank/construction-studies-2018-OL-q2-original.png",
+        "md5": "e8602127bb3528503a165610329c399b",
+        "alt": "Original SEC 2018 Ordinary Construction Studies Question 2: the printed question with a sketch of a plastered hollow block wall.",
+        "attribution": "SEC Leaving Certificate Construction Studies 2018 Ordinary Level — © State Examinations Commission.",
+        "solution": false
+      },
+      "imageSha256": "feb6493d0dda21960dc5feff8532ab4caa10b7524f6ce8b238caeb6b7c56b709",
+      "bindingBefore": null,
+      "bindingAfter": {
+        "pages": [
+          2,
+          1
+        ],
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.05880179,
+              0.36223278,
+              0.97442967,
+              0.66033254
+            ]
+          },
+          {
+            "p": 1,
+            "r": [
+              0.10920333,
+              0.80522565,
+              0.80978466,
+              0.92042755
+            ]
+          }
+        ],
+        "sourceFileid": "LC029GLP000EV.pdf"
+      },
+      "visuallyInspected": true,
+      "inspection": "2 Dec 2026: original full cover and question pages plus all six final crops independently inspected. Open on complete own question with all parts, tables, figures and context. Follow with cover instructions(c)-(g) on writing, sketches and drawing labels; exclude selection rules, cover title and every neighbouring question. Existing question and solution figures, authored rows, restored bullets and all scoring retained. 2012 pre-reveal worked-answer hint removed with the obsolete full-page reader."
+    }
+  ]
 }

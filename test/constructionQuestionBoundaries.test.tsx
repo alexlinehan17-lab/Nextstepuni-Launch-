@@ -21,6 +21,29 @@ const byId = (id: string) => {
 const fileHash = (src: string) => createHash('sha256').update(readFileSync(resolve('public', src.slice(1)))).digest('hex');
 
 describe('Construction own-question release boundaries', () => {
+  it.each(review.readerOnlyRecords)('$cardId opens on its whole question and retains only relevant general instructions', async record => {
+    const card = byId(record.cardId);
+    const raw = record.rawAccepted[0];
+    expect(card.rows).toEqual(raw.rows);
+    expect(card.taskGroups).toEqual(raw.taskGroups);
+    expect(card.totalMarks).toBe(raw.totalMarks);
+    expect(card.questionFigure?.candId).toBe(record.figureKey);
+    expect(fileHash(record.retainedQuestionFigure.src)).toBe(record.imageSha256);
+    expect(card.sourceMaterial?.pages).toEqual(record.bindingAfter.pages);
+    expect(card.sourceMaterial?.regions).toEqual(record.bindingAfter.regions);
+    expect(card.sourceMaterial?.sourceFileid).toBe(record.bindingAfter.sourceFileid);
+    expect(card.sourceMaterial?.presentationNote).not.toMatch(/0\.704|183\.13/);
+    render(<SessionScreen cards={[card]} subjectLabel="Construction Studies" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} />);
+    fireEvent.click(screen.getByRole('button', { name: /Read OFFICIAL QUESTION PAGE/i }));
+    const dialog = screen.getByRole('dialog');
+    const regions = await within(dialog).findAllByTestId('original-region');
+    expect(regions.map(region => JSON.parse(region.textContent!))).toEqual(record.bindingAfter.regions.map(region => [region]));
+    expect(within(dialog).getByRole('button', { name: 'Previous source page' })).toBeDisabled();
+    expect(within(dialog).getByRole('button', { name: 'Next source page' })).toBeEnabled();
+    expect(record.bindingAfter.pages[0]).not.toBe(1);
+    expect(record.bindingAfter.pages[1]).toBe(1);
+  });
+
   it.each(review.records)('$cardId opens only its inspected question/context regions', async record => {
     const card = byId(record.cardId);
     expect(card.questionFigure?.candId).toBe(record.figureKey);

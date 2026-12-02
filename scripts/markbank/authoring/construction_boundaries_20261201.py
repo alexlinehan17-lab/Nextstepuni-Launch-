@@ -34,6 +34,8 @@ def assert_reviewed_overrides(overrides, prefix, filename):
     field = {'card-source-bindings.json': 'bindingAfter', 'card-corrections.json': 'correctionAfter'}[filename]
     review = json.loads(REVIEW.read_text())
     expected = {r['cardId']: r[field] for r in review['records'] if r['cardId'].startswith(prefix)}
+    if filename == 'card-source-bindings.json':
+        expected.update({r['cardId']: r[field] for r in review.get('readerOnlyRecords', []) if r['cardId'].startswith(prefix)})
     actual = {cid: value for cid, value in overrides.items() if cid.startswith(prefix)}
     assert actual == expected, f'Unreviewed or missing Construction override: {filename} {prefix}'
 
@@ -82,6 +84,32 @@ def apply(write=False):
             key = cid if subject else record['figureKey']
             assert records.get(key) in [record[name + 'Before'], record[name + 'After']], f'Later {name} needs reconciliation: {cid}'
             records[key] = record[name + 'After']
+    for record in review.get('readerOnlyRecords', []):
+        cid = record['cardId']
+        assert record['visuallyInspected'] and authored[cid] in record['rawAccepted'], cid
+        for raw, digest in zip(record['rawAccepted'], record['rawAcceptedSha256']):
+            assert sha(json.dumps(raw, sort_keys=True, ensure_ascii=False, separators=(',', ':')).encode()) == digest
+        regions = []
+        for panel in record['readerPanels']:
+            with fitz.open(ROOT / panel['source']) as doc:
+                page = doc[panel['page'] - 1]
+                assert page.rect.contains(fitz.Rect(panel['rect']))
+                pix = page.get_pixmap(matrix=fitz.Matrix(2, 2), clip=fitz.Rect(panel['rect']), alpha=False)
+                assert dict(width=pix.width, height=pix.height, n=pix.n, sha256=sha(pix.samples)) == panel['pixels'], cid
+                regions.append(dict(p=panel['page'], r=[round(v / (page.rect.width if i % 2 == 0 else page.rect.height), 8) for i, v in enumerate(panel['rect'])]))
+        assert regions == record['bindingAfter']['regions']
+        assert record['bindingAfter']['pages'] == [p['page'] for p in record['readerPanels']]
+        assert record['bindingAfter']['sourceFileid'] == Path(record['readerPanels'][0]['source']).name
+        figure = record['retainedQuestionFigure']
+        assert authored[cid]['questionFigureKey'] == record['figureKey']
+        assert loaded['figure'][record['figureKey']] == figure
+        question = record['readerPanels'][0]
+        buffer = io.BytesIO()
+        render([(question['source'], question['page'], question['rect'])]).save(buffer, format='PNG')
+        verify_inspected_pixels(buffer.getvalue(), ROOT / 'public' / figure['src'].lstrip('/'), record['imageSha256'])
+        bindings = loaded['binding']['construction-studies']
+        assert bindings.get(cid) in [record['bindingBefore'], record['bindingAfter']], cid
+        bindings[cid] = record['bindingAfter']
     for name, file, _, indent in files:
         path = ROOT / file
         expected = json.dumps(loaded[name], indent=indent, ensure_ascii=False) + '\n'
@@ -89,7 +117,7 @@ def apply(write=False):
             path.write_text(expected)
         else:
             assert path.read_text() == expected, f'Regeneration differs: {file}'
-    print(f'{len(review["records"])} Construction boundaries: source hashes, inspected pixels, exact regions and overlays verified.')
+    print(f'{len(review["records"]) + len(review.get("readerOnlyRecords", []))} Construction boundaries: source hashes, inspected pixels, exact regions and overlays verified.')
 
 
 if __name__ == '__main__':
