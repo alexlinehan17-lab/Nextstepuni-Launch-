@@ -42,6 +42,8 @@ jobs:
       - name: Required preservation and source consistency checks
         env:
           VITEST_MAX_WORKERS: 1
+          # Full-deck source compilation exceeds Node's default 2 GiB heap.
+          NODE_OPTIONS: --max-old-space-size=6144
         run: npx vitest run test/markBankCardPreservation.test.ts test/curriculumRegistry.test.ts test/markBankDeck.test.ts test/markBankCoverage.test.ts test/markBankConstructionReviewedPapers.test.ts test/constructionQuestionBoundaries.test.tsx test/sourceBindingRegions.test.ts
       - name: Retain exact historical figure replay diagnostics
         if: failure()
