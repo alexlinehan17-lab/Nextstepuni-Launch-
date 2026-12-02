@@ -1,0 +1,37 @@
+{
+  "at": "2026-12-02T12:20:02.837643+00:00",
+  "sourceMain": "7f74dd3c55442628c408e616e483d1bfb4e62b11",
+  "issue": "Biology Higher advertised3392 while loadCards returned3396; four retained original cards missing from eager total.",
+  "fix": "Canonical Biology build counts original card identities not superseded by a generated questionRef. Loader and every original card object remain unchanged.",
+  "preservedGeneratedFiles": {
+    "components/MarkBank/cards/biology/higher.ts": "d166b12b163813be44b444136f3b3e53ccabe6b027fea02958fd5d7273427cf5",
+    "components/MarkBank/cards/biology/ordinary.ts": "d36e695b3faa22e9d809e4f45bbb129680bb8c0666524a2e291a8032ae490805"
+  },
+  "onlyDeckSourceChange": "Export existing HAND_BUILT for exact registry regression; all other source bytes identical.",
+  "canonicalBuild": {
+    "built": 6597,
+    "dropped": 0,
+    "servedHigher": 3396,
+    "servedOrdinary": 3205,
+    "generatedBiologyDiff": false
+  },
+  "validation": {
+    "advertisedEqualsActualDecks": 95,
+    "tests": 283,
+    "suites": 6,
+    "configuredTestTypes": "PASS",
+    "scopedESLint": "PASS",
+    "logSha256": "6834eda08c4300afa5c86bb925217301faa6c9be7492817688cc0f280b8402dd"
+  },
+  "retainedOriginalCards": [
+    "bio-2025-hl-q6-bc",
+    "bio-2025-hl-q16a-i",
+    "bio-2025-hl-q16a-iv",
+    "bio-2025-hl-q7-abc"
+  ],
+  "failedAttempts": [
+    "Missing sparse mathematics review module: restored exact tracked modules.",
+    "Missing sparse Biology figures: original stopped diff/failure log retained; restored exact tracked figures then canonical zero-loss rebuild."
+  ],
+  "scope": "Serving count metadata only; no authored-card, question, score, source binding, topic filing or design change. No new whole-subject authoring completion claim."
+}

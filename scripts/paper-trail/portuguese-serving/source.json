@@ -1,0 +1,429 @@
+{
+  "sourceMain": "7f74dd3c55442628c408e616e483d1bfb4e62b11",
+  "year": 2022,
+  "subject": "portuguese",
+  "purpose": "Correct written-to-listening map collision without reassigning six shipped paragraph addresses or the five existing Atlas identities.",
+  "papers": [
+    {
+      "fileid": "LC018GLP000EV.pdf",
+      "reviewStatus": "accepted",
+      "legacySha256": "8d975dd0e0c10a4890911f28764d94e87d8a4d861ca554203fc9081d7525f265",
+      "unreleasedCandidateSha256": "6cb9029cb1dc2bf0d79effb742e8942198ef132506d634464422ecca667d7f4e",
+      "sourcePDFs": {
+        "exampapers": {
+          "path": "exampapers/2022/LC018GLP000EV.pdf",
+          "sha256": "17619cecee3595a9cffb75e3ec23f8b10d9cf9a3664a5b1df9fd2c79fd147bac"
+        },
+        "markingschemes": {
+          "path": "markingschemes/2022/LC018GLP000EV.pdf",
+          "sha256": "168ef3d9ca1456234fe176c5e2df2af5a505f16c47bd5d9a247752109ab1ba5c"
+        }
+      }
+    },
+    {
+      "fileid": "LC018GLP000IV.pdf",
+      "reviewStatus": "accepted",
+      "legacySha256": "b64c84a16a7545706b6484c138bb09aeb446c754bca78fec67b66131f909c3a2",
+      "unreleasedCandidateSha256": "b64c84a16a7545706b6484c138bb09aeb446c754bca78fec67b66131f909c3a2",
+      "sourcePDFs": {
+        "exampapers": {
+          "path": "exampapers/2022/LC018GLP000IV.pdf",
+          "sha256": "383fc777e599ad37d8b5e43cab8991cef3d4fcbdb79a894efdc070f290039715"
+        },
+        "markingschemes": {
+          "path": "markingschemes/2022/LC018GLP000IV.pdf",
+          "sha256": "369dcfd5bcd1f8b13b7861d1f88cb46a4a6bd2ac7f10fdd704b24079f7f507d4"
+        }
+      }
+    }
+  ],
+  "questionRegions": [
+    {
+      "topicN": "1",
+      "label": "Questão 1 · Texto 1",
+      "pP": 3,
+      "pY": [
+        0.07,
+        1
+      ],
+      "paperRegion": [
+        {
+          "p": 3,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "p": 4,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        }
+      ],
+      "schemePages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "topicN": "2",
+      "label": "Questão 2 · Texto 2",
+      "pP": 6,
+      "pY": [
+        0.07,
+        1
+      ],
+      "paperRegion": [
+        {
+          "p": 3,
+          "r": [
+            0,
+            0.07,
+            1,
+            0.14
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "p": 7,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        }
+      ],
+      "schemePages": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ]
+    },
+    {
+      "topicN": "3",
+      "label": "Questão 3 · Texto 3",
+      "pP": 8,
+      "pY": [
+        0.07,
+        1
+      ],
+      "paperRegion": [
+        {
+          "p": 8,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "p": 9,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "p": 10,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        }
+      ],
+      "schemePages": [
+        2,
+        3,
+        4,
+        10,
+        11,
+        12
+      ],
+      "schemeNote": "The original scheme labels the last four parts (g)–(j); these correspond to (e)–(h) in the paper. The question and scheme images are unchanged."
+    },
+    {
+      "topicN": "4",
+      "label": "Questão 4 · (a) ou (b) ou (c)",
+      "pP": 11,
+      "pY": [
+        0.07,
+        1
+      ],
+      "paperRegion": [
+        {
+          "p": 11,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "p": 12,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        }
+      ],
+      "schemePages": [
+        2,
+        3,
+        4,
+        13,
+        14
+      ]
+    },
+    {
+      "topicN": "5",
+      "label": "Questão 5 · (a) ou (b) ou (c)",
+      "pP": 13,
+      "pY": [
+        0.07,
+        1
+      ],
+      "paperRegion": [
+        {
+          "p": 11,
+          "r": [
+            0,
+            0.07,
+            1,
+            0.14
+          ]
+        },
+        {
+          "p": 13,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        }
+      ],
+      "schemePages": [
+        2,
+        3,
+        4,
+        15,
+        16
+      ]
+    }
+  ],
+  "acceptedEVImages": [
+    "exampapers-2.png",
+    "exampapers-4.png",
+    "exampapers-6.png",
+    "markingschemes-17.png",
+    "markingschemes-19.png",
+    "repair-exampapers-1.png",
+    "repair-exampapers-9.png",
+    "repair-exampapers-11.png",
+    "repair-exampapers-13.png",
+    "repair-markingschemes-1.png",
+    "repair-markingschemes-3.png",
+    "repair-markingschemes-5.png",
+    "repair-markingschemes-7.png",
+    "repair-markingschemes-9.png",
+    "repair-markingschemes-11.png",
+    "repair-markingschemes-13.png",
+    "repair-markingschemes-15.png"
+  ],
+  "preservedFilesSha256": {
+    "scripts/markbank/authored/portuguese.json": "f3b8c2d8c4251b56ea540df1fcafb72088e8fab89313fc2fd7363cde1efc9f42",
+    "components/MarkBank/cards/portuguese/higher.ts": "3ebcefadd39ab0c591a316d51877dbeb2f741229065faa878cfb5f4bf4559d25",
+    "components/MarkBank/cards/portuguese/ordinary.ts": "281d32071174d59015ec70a95d6fe61df18b58fad70b664b438973401d3637e0",
+    "scripts/paper-trail/topic-tags/tags/portuguese.json": "ac35506146a021d1c5d7fd33ffa4553e7b8de678cac03175f04fe0d569601005"
+  },
+  "reviewedAt": "2026-12-02T11:54:47.189559+00:00",
+  "acceptedIVImages": [
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/portuguese-map-review-20261202/iv-exampapers-2.png",
+      "pages": [
+        2,
+        3
+      ],
+      "kind": "exampapers",
+      "sha256": "f3503bce5906dbf96c171b73d5b2a21daa023eb4d327dea2dc2843ad49759359"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/portuguese-map-review-20261202/iv-exampapers-4.png",
+      "pages": [
+        4,
+        5
+      ],
+      "kind": "exampapers",
+      "sha256": "917fda7217408a6329f59eee42dda8720fbd1e74c2420b928327fc1ea33ac785"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/portuguese-map-review-20261202/iv-exampapers-6.png",
+      "pages": [
+        6,
+        7
+      ],
+      "kind": "exampapers",
+      "sha256": "d8a8e50095a43751503ccb642bceba4bc5fb24f9f6b2e1676016cec78cef5746"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/portuguese-map-review-20261202/iv-exampapers-8.png",
+      "pages": [
+        8,
+        9
+      ],
+      "kind": "exampapers",
+      "sha256": "04c0528cf063fabdd326dc07ba8d49b837b4bb21215aa7070d27f73d1577c9c9"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/portuguese-map-review-20261202/iv-exampapers-10.png",
+      "pages": [
+        10,
+        11
+      ],
+      "kind": "exampapers",
+      "sha256": "d7641ce7ab9707e62095f21a3847eed2e354194ec911e9b79a1414dfddeca543"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/portuguese-map-review-20261202/iv-exampapers-12.png",
+      "pages": [
+        12,
+        13
+      ],
+      "kind": "exampapers",
+      "sha256": "16dadc5ef01415e7881c93964ab7eab8e46af557c96b035c075ad3ee343dfe88"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/portuguese-map-review-20261202/iv-markingschemes-3.png",
+      "pages": [
+        3,
+        4
+      ],
+      "kind": "markingschemes",
+      "sha256": "0bbf45676b6a6b4432b983a12c85f57d17f305a84021d76bbd99c40ed669b03b"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/portuguese-map-review-20261202/iv-markingschemes-5.png",
+      "pages": [
+        5,
+        6
+      ],
+      "kind": "markingschemes",
+      "sha256": "baf7dffe23f6316ad30138b777bda252aa58fb812e1a71391edca1abfdb963eb"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/portuguese-map-review-20261202/iv-markingschemes-7.png",
+      "pages": [
+        7,
+        8
+      ],
+      "kind": "markingschemes",
+      "sha256": "f8331d794daa230589704d5268437117f5f2b94f1570e1e3395a0905e4a38aad"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/portuguese-map-review-20261202/iv-markingschemes-9.png",
+      "pages": [
+        9,
+        10
+      ],
+      "kind": "markingschemes",
+      "sha256": "8e89f3990f9c9f5a21d14d1e5c1bdf84fa84999fd93726f27d1ca55353c14c45"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/portuguese-map-review-20261202/iv-markingschemes-11.png",
+      "pages": [
+        11,
+        12
+      ],
+      "kind": "markingschemes",
+      "sha256": "764da62e590085d2347cc1ae524bff4821252e3bdd7ac3a4a30ea6bac18278e2"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/portuguese-map-review-20261202/iv-markingschemes-13.png",
+      "pages": [
+        13,
+        14
+      ],
+      "kind": "markingschemes",
+      "sha256": "9e8786b18a31e43ca0a043c3dd12a53205b44f5339d7b46c92effe553d8f8abe"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/portuguese-map-review-20261202/iv-markingschemes-15.png",
+      "pages": [
+        15,
+        16
+      ],
+      "kind": "markingschemes",
+      "sha256": "71cbf5496ed3dd9e4a3128c556ef45ce95a680f26d2be8bc920808f7c3398257"
+    }
+  ],
+  "acceptedIVAdditionalScheme2": {
+    "path": "/tmp/serving-portuguese-IV-scheme2.png",
+    "sha256": "afafc997ee71b2fbe41791b1deaadf276e6d145faba703092e225ccff9856298"
+  },
+  "findings": [
+    "All 26 IV paper/scheme pages in 13 sheets actually inspected, plus complete introductory scheme page2. EV17 sheets/34 pages actually inspected across prior and current review.",
+    "Q1 paper3–5→scheme5–7; Q2 paper6–7→scheme8–9; Q3 paper8–10→scheme10–12; Q4 paper11–12→scheme13–14; Q5 paper13→scheme15–16. General source guidance2–4 included complete.",
+    "Both printed Q3s label final parts e–h; both schemes call the same questions g–j. Original images retained and note shown only with scheme.",
+    "Both writing questions retain all three options and every image; no card, tariff, wording or topic tags edited."
+  ],
+  "acceptedSharedInstructionCrops": [
+    {
+      "image": "EV-shared-final-11.png",
+      "sha256": "ec9e55603c84664be2d207caa3baab7e34af65c9030f841b28218194fcb10bc8",
+      "actuallyInspected": true
+    },
+    {
+      "image": "EV-shared-final-3.png",
+      "sha256": "27b3e73f18eab799b3d2fa71c6870c3654f538afbf057ab93b09fa46be8f1134",
+      "actuallyInspected": true
+    },
+    {
+      "image": "IV-shared-final-11.png",
+      "sha256": "ec9e55603c84664be2d207caa3baab7e34af65c9030f841b28218194fcb10bc8",
+      "actuallyInspected": true
+    },
+    {
+      "image": "IV-shared-final-3.png",
+      "sha256": "a1d95695a9f095be19171bd090c2e745f69033739a8be8674cccad163ccc3016",
+      "actuallyInspected": true
+    }
+  ]
+}
