@@ -8,6 +8,7 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
+from lcvp_student_guidance import notes_version
 
 ROOT = Path(__file__).resolve().parents[3]
 PROOF = ROOT / 'scripts/markbank/serving-audit/release-union/boundaries-20261201/lcvp-preservation.json'
@@ -20,6 +21,9 @@ def digest(value):
 
 
 def review(cards, proof, apply=False):
+    # Validate the narrowly reviewed guidance overlay, then run the unchanged
+    # historical full-object/source proof against its original note strings.
+    cards = notes_version(cards, 'before')
     by_id = {card['id']: card for card in cards}
     expected = set(proof['changes']) | set(proof['unchangedHashes'])
     if len(cards) != proof['cardCount'] or len(by_id) != len(cards) or set(by_id) != expected:
@@ -42,7 +46,7 @@ def review(cards, proof, apply=False):
             card[field] = change['after'][field]
         if digest(card) != change['afterHash'] or card['totalMarks'] != change['marks']:
             raise ValueError(f'{cid}: final source proof failed')
-    return cards
+    return notes_version(cards, 'after')
 
 
 def main():
@@ -51,10 +55,10 @@ def main():
     args = parser.parse_args()
     cards = json.loads(AUTHORED.read_text())
     proof = json.loads(PROOF.read_text())
-    review(cards, proof, apply=args.apply)
+    cards = review(cards, proof, apply=args.apply)
     if args.apply:
         AUTHORED.write_text(json.dumps(cards, ensure_ascii=False, indent=2) + '\n')
-    print('LCVP: 905 IDs and marks retained; 467 unchanged cards; 438 exact source/stem repairs.')
+    print('LCVP: 905 IDs and marks retained; historical 467 unchanged/438 source repairs verified; student-guidance overlay verified.')
 
 
 if __name__ == '__main__':

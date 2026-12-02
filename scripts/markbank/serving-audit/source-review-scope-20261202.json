@@ -40,15 +40,18 @@
       "expectedFailure": "ru-2010-hl-l1-1-i"
     }
   ],
-  "sourcePreservation": "LCVP/Russian/Arabic authored data and LCVP generated module byte-identical through current main-integrated release.",
+  "sourcePreservation": "Questions, source bindings, published answers and score structures unchanged. Subsequent exact LCVP contextNote cleanup is independently guarded in lcvp-student-guidance-20261202; no source re-review is inferred from card hash equality.",
   "remainingSourceReplay": {
     "run": 46785744667,
     "cases": 117,
-    "scope": "Every Russian46/Arabic71 source case, four modes, with complete source panning and corrected Russian reader."
+    "scope": "Every Russian46/Arabic71 source case, four modes, with complete source panning and corrected Russian reader.",
+    "result": "PASS: 117 cases in each of four modes, zero errors/writes"
   },
   "assessmentFollowups": [
-    "Arabic72grid review46784627344",
-    "Real LCVP unlisted-answer and required-media check after shared source integration"
+    "Arabic72grid review46784627344 PASS, 288 cases",
+    "Real LCVP unlisted-answer and required-media46788234487 PASS16cases; Arabic phone200percent PASS4cases",
+    "Arabic desktop actual-layout replay46789822827 PASS4cases; no desktop zoom claim",
+    "Final LCVP student-note rendering pending"
   ],
   "independentInspectedCaptures": [
     "390-dark/lcvp-2016-cl-c4d-question.png",
@@ -56,5 +59,6 @@
     "390-light/lcvp-2010-cl-b2ii-answer.png",
     "1440-light/lcvp-2010-cl-b2ii-question.png"
   ],
-  "scopeNote": "Existing same-printed-question practice scopes and published allocations are unchanged; source attachments preserve each printed question boundary. This report does not waive remaining assessment or complete-reader acceptance."
+  "scopeNote": "Existing same-printed-question practice scopes and published allocations are unchanged; source attachments preserve each printed question boundary. This report does not waive remaining assessment or complete-reader acceptance.",
+  "acceptance": "All 555 source cases covered in four modes: 438 LCVP baseline plus 117 corrected Russian/Arabic replay. Earlier baseline remains an overall failure."
 }
