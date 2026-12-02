@@ -39,7 +39,7 @@ try {
   await page.route(`${origin}/__classical-review?*`, route => {
     const q = new URL(route.request().url()).searchParams;
     const params = new URLSearchParams({ view: 'innovation-zone', tool: 'mark-bank', mbsubject: 'classical-studies', mblevel: q.get('level'), cards: q.get('card') });
-    return route.fulfill({ contentType: 'text/html', body: `<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><style>html,body{margin:0;width:100%;height:100%}iframe{display:block;width:100%;height:100%;border:0}</style></head><body><iframe src="/?${params.toString().replaceAll('&', '&amp;')}" title="Classical source card review" data-demo-account="true" data-app-preview="${q.get('device')}"></iframe></body></html>` });
+    return route.fulfill({ contentType: 'text/html', body: `<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><style>html,body{margin:0;width:100%;height:100%}iframe{display:block;width:100%;height:100%;border:0}</style></head><body><iframe title="Classical source card review" data-demo-account="true" data-app-preview="${q.get('device')}"></iframe><script>const settings=JSON.stringify({darkMode:${q.get('theme') === 'dark'}});localStorage.setItem('nextstep-settings',settings);localStorage.setItem('nextstep-settings:demo-student',settings);document.querySelector('iframe').src=${JSON.stringify('/?' + params.toString())};</script></body></html>` });
   });
   await page.addInitScript(() => {
     if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) return;
@@ -57,18 +57,30 @@ try {
   for (const width of [1280, 390]) for (const theme of ['light', 'dark']) for (const card of cases) {
     const name = `${card.id}-${width}-${theme}`;
     await page.setViewportSize({ width, height: width === 390 ? 844 : 900 });
-    const params = new URLSearchParams({ card: card.id, level: card.level, device: width === 390 ? 'mobile' : 'desktop' });
+    const params = new URLSearchParams({ card: card.id, level: card.level, device: width === 390 ? 'mobile' : 'desktop', theme });
     await page.goto(`${origin}/__classical-review?${params}`);
     const frame = await (await page.locator('iframe').elementHandle()).contentFrame();
     const pane = frame.getByTestId('mark-bank-question-pane');
     await pane.waitFor();
-    await frame.evaluate(({ dark, phone }) => {
-      document.documentElement.classList.toggle('dark', dark);
+    const readTheme = async () => {
+      await frame.waitForFunction(expected => document.documentElement.classList.contains('dark') === expected, theme === 'dark');
+      const state = await frame.evaluate(() => ({
+        dark: document.documentElement.classList.contains('dark'),
+        savedDark: JSON.parse(localStorage.getItem('nextstep-settings:demo-student')).darkMode,
+        bodyColor: getComputedStyle(document.body).color,
+        bodyBackground: getComputedStyle(document.body).backgroundColor,
+      }));
+      assert.equal(state.dark, theme === 'dark', `${name}: actual root theme`);
+      assert.equal(state.savedDark, theme === 'dark', `${name}: persisted demo theme`);
+      return state;
+    };
+    const themeStart = await readTheme();
+    await frame.evaluate(({ phone }) => {
       if (phone) {
         document.documentElement.style.setProperty('--safe-top', '59px');
         document.documentElement.style.setProperty('--safe-bottom', '34px');
       }
-    }, { dark: theme === 'dark', phone: width === 390 });
+    }, { phone: width === 390 });
     const tour = frame.getByRole('dialog', { name: 'Quick tour', exact: true });
     if (await tour.isVisible()) await tour.getByRole('button', { name: 'Skip', exact: true }).click();
     let printedSourceSha256 = null;
@@ -515,7 +527,8 @@ try {
       }
       assert.equal(await scheme.locator('button[aria-pressed="true"]').count(), 0);
     }
-    results.push({ id: card.id, width, theme, exactQuestion: true, printedSourceSha256, questionTail, geometry, renderedPages, source: card.sourceMaterial, additionalReaders, schemeReadersHiddenBeforeReveal: additional.filter(isScheme).length, figureEnlarged, panning, readerBottom, readerPages, revealed: true, claims, assessmentChecks });
+    const themeEnd = await readTheme();
+    results.push({ id: card.id, width, theme, themeStart, themeEnd, exactQuestion: true, printedSourceSha256, questionTail, geometry, renderedPages, source: card.sourceMaterial, additionalReaders, schemeReadersHiddenBeforeReveal: additional.filter(isScheme).length, figureEnlarged, panning, readerBottom, readerPages, revealed: true, claims, assessmentChecks });
     console.log(`CLASSICAL ${name}: exact question, real source reader and marking scheme opened`);
   }
   assert.equal(results.length, cases.length * 4);

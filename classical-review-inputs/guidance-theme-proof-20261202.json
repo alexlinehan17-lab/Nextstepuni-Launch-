@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-02T17:25:28.159032+00:00",
+  "predecessorQA": "6e7a6e396bb9e22a1cba1cd49c4003b20e3cbd4e",
+  "predecessorRun": 46933134791,
+  "reason": "Serving discovered app settings can overwrite a one-time class toggle. Persist requested localhost demo theme before app mount and verify actual root/saved preference at start and end of every case.",
+  "sharedEvidenceCommit": "5f9c421aeb5dd244d8c44909e80fa8a9b0016c7c",
+  "beforeSha256": "b8372d0b8251c24f15f64c08f70a518129cb614dbc9705e1d578d0a7c76b77b7",
+  "afterSha256": "ca6efdeae511f0382b894c0590a3e21244febc6c310b0d0b9ecb800519136108",
+  "appSourceOrStylesChanged": false,
+  "previousClassicalActualDarkCapturesInvalidated": false,
+  "previousAcceptanceNote": "Existing actual Classical screenshots were inspected in both themes; this strengthens new-case evidence and does not infer a failure in unexamined prior runs."
+}
