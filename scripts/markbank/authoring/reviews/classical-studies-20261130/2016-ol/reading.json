@@ -1,0 +1,2783 @@
+{
+  "sitting": "2016-ol",
+  "readAt": "2026-11-30T18:03:10.155802+00:00",
+  "method": "Independent visual paper reading and full scheme-text cross-check, saved before existing-reader output",
+  "paperStructure": "Ten topics, four fifty-mark questions each; six questions from four topics across three groups for 300 candidate marks, 2000 offered marks.",
+  "printedPartsCount": 94,
+  "paperMarkBearingBlocksCount": 92,
+  "asksCounted": 101,
+  "newCardsAuthored": 0,
+  "questionPagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "paperXPagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "schemePagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+  ],
+  "individualQuestionRendersInspected": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "individualIllustrationRendersInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "individualWrittenSchemeRendersInspected": [
+    5,
+    9,
+    14,
+    17,
+    18,
+    19,
+    21,
+    22
+  ],
+  "inspectionNote": "Complete source texts and overviews inspected. All question-bearing and illustrated pages individually inspected. Paper X 8 labelled blank; scheme 24 back cover; no appendix in supplied scheme. First reading only.",
+  "sharedMarkingGroups": [
+    {
+      "id": "T6 Q(ii)(a)",
+      "topic": 6,
+      "question": 2,
+      "paperPage": 4,
+      "schemePage": 14,
+      "totalMarks": 15,
+      "addresses": [
+        "T6 Q(ii)(a-Scylla)",
+        "T6 Q(ii)(a-Charybdis)"
+      ],
+      "unassignedPointMarks": [
+        8,
+        7
+      ],
+      "reason": "Two fixed named entities separately requested and answered with two points. Shared fifteen retained without assigning eight to a named entity; independent boundary/mapping review required.",
+      "independentBoundaryReviewRequired": true
+    },
+    {
+      "id": "T8 Q(iii)(b)",
+      "topic": 8,
+      "question": 3,
+      "paperPage": 6,
+      "schemePage": 18,
+      "totalMarks": 10,
+      "addresses": [
+        "T8 Q(iii)(b-figure-1)",
+        "T8 Q(iii)(b-figure-2)",
+        "T8 Q(iii)(b-figure-3)"
+      ],
+      "unassignedPointMarks": [
+        4,
+        3,
+        3
+      ],
+      "reason": "Three fixed visible figures in Photograph D and three named gods in scheme. Shared ten retained; four-mark award not assigned to a named god. Independent fixed-figure versus open-slot boundary review required.",
+      "independentBoundaryReviewRequired": true
+    }
+  ],
+  "responseBoundaries": [
+    {
+      "address": "T6 Q(ii)(a)",
+      "delta": 1,
+      "paperPage": 4,
+      "schemePage": 14,
+      "reason": "Two fixed named entities separately requested and answered with two points. Shared fifteen retained without assigning eight to a named entity; independent boundary/mapping review required."
+    },
+    {
+      "address": "T8 Q(i)(a)",
+      "delta": 1,
+      "paperPage": 6,
+      "schemePage": 17,
+      "reason": "Theatre identity and Epidaurus location explicitly priced five each."
+    },
+    {
+      "address": "T8 Q(iii)(b)",
+      "delta": 2,
+      "paperPage": 6,
+      "schemePage": 18,
+      "reason": "Three fixed visible figures in Photograph D and three named gods in scheme. Shared ten retained; four-mark award not assigned to a named god. Independent fixed-figure versus open-slot boundary review required."
+    },
+    {
+      "address": "T10 Q(iv)(a)",
+      "delta": 3,
+      "paperPage": 8,
+      "schemePage": 22,
+      "reason": "Three principal identities explicitly allocated 4,3,3 by name, then ten for scene explanation. Full painting context retained; figure-to-field mapping requires independent review."
+    }
+  ],
+  "printedMarkConflicts": [],
+  "sourceConflicts": [
+    {
+      "address": "T1 Q(iv)",
+      "schemePage": 5,
+      "otherSchemePage": 4,
+      "note": "Alcibiades not allowed to go and standing trial conflicts apparently with earlier account of deserting Athenian fleet. Preserve both for primary-source verification."
+    },
+    {
+      "address": "T6 Q(i)(a)",
+      "schemePage": 14,
+      "note": "Oedipus appears where paper and surrounding answer name Odysseus; apparent name slip retained."
+    },
+    {
+      "address": "T6 Q(i)(b)",
+      "schemePage": 14,
+      "note": "Shipwreck, loss of all men and Calypso arrival attributed to Poseidon. Flag attribution/sequence for prescribed-text verification; no replacement narrative asserted."
+    },
+    {
+      "address": "T7 Q(iv)(b)",
+      "schemePage": 17,
+      "paperPage": 5,
+      "note": "Scheme discusses enjoyment but paper asks for a summary. Full wording retained for source-task review."
+    },
+    {
+      "address": "T8 Q(ii)(b)",
+      "schemePage": 18,
+      "note": "Pheidias named as Olympia west-pediment sculptor; attribution retained pending authoritative verification."
+    }
+  ],
+  "independentReviewRequired": [
+    "All four split decisions and mappings, including shared unequal monster and fixed-frieze-figure marks",
+    "Three lettered Catullus opinions with explicitly named 17/17/16 allocations versus required-heading rule",
+    "T2 leadership comparison and Philip/Alexander speech, T3 Caesar/Cato contrast retained as whole tasks",
+    "T6 two-monster encounter and Aeneas/descendant accounts retained; no category awards printed",
+    "T7 Q(i)(c) one simile account despite leaves/birds source examples; T7 chosen poem stays contextual",
+    "Eirene/Ploutos sculpture identity and relationship comment retained without invented figure prices",
+    "Aqueduct comparison, portrait opinion and baths description retain generic-point totals; plan labels are not separately asked",
+    "Three any-two pools, all source issues and figure mappings"
+  ],
+  "markTotalChecks": [
+    {
+      "topic": 1,
+      "question": 1,
+      "expectedMarks": 50,
+      "paperPage": 2
+    },
+    {
+      "topic": 1,
+      "question": 2,
+      "expectedMarks": 50,
+      "paperPage": 2
+    },
+    {
+      "topic": 1,
+      "question": 3,
+      "expectedMarks": 50,
+      "paperPage": 2
+    },
+    {
+      "topic": 1,
+      "question": 4,
+      "expectedMarks": 50,
+      "paperPage": 2
+    },
+    {
+      "topic": 2,
+      "question": 1,
+      "expectedMarks": 50,
+      "paperPage": 2
+    },
+    {
+      "topic": 2,
+      "question": 2,
+      "expectedMarks": 50,
+      "paperPage": 2
+    },
+    {
+      "topic": 2,
+      "question": 3,
+      "expectedMarks": 50,
+      "paperPage": 2
+    },
+    {
+      "topic": 2,
+      "question": 4,
+      "expectedMarks": 50,
+      "paperPage": 2
+    },
+    {
+      "topic": 3,
+      "question": 1,
+      "expectedMarks": 50,
+      "paperPage": 3
+    },
+    {
+      "topic": 3,
+      "question": 2,
+      "expectedMarks": 50,
+      "paperPage": 3
+    },
+    {
+      "topic": 3,
+      "question": 3,
+      "expectedMarks": 50,
+      "paperPage": 3
+    },
+    {
+      "topic": 3,
+      "question": 4,
+      "expectedMarks": 50,
+      "paperPage": 3
+    },
+    {
+      "topic": 4,
+      "question": 1,
+      "expectedMarks": 50,
+      "paperPage": 3
+    },
+    {
+      "topic": 4,
+      "question": 2,
+      "expectedMarks": 50,
+      "paperPage": 3
+    },
+    {
+      "topic": 4,
+      "question": 3,
+      "expectedMarks": 50,
+      "paperPage": 3
+    },
+    {
+      "topic": 4,
+      "question": 4,
+      "expectedMarks": 50,
+      "paperPage": 3
+    },
+    {
+      "topic": 5,
+      "question": 1,
+      "expectedMarks": 50,
+      "paperPage": 4
+    },
+    {
+      "topic": 5,
+      "question": 2,
+      "expectedMarks": 50,
+      "paperPage": 4
+    },
+    {
+      "topic": 5,
+      "question": 3,
+      "expectedMarks": 50,
+      "paperPage": 4
+    },
+    {
+      "topic": 5,
+      "question": 4,
+      "expectedMarks": 50,
+      "paperPage": 4
+    },
+    {
+      "topic": 6,
+      "question": 1,
+      "expectedMarks": 50,
+      "paperPage": 4
+    },
+    {
+      "topic": 6,
+      "question": 2,
+      "expectedMarks": 50,
+      "paperPage": 4
+    },
+    {
+      "topic": 6,
+      "question": 3,
+      "expectedMarks": 50,
+      "paperPage": 4
+    },
+    {
+      "topic": 6,
+      "question": 4,
+      "expectedMarks": 50,
+      "paperPage": 4
+    },
+    {
+      "topic": 7,
+      "question": 1,
+      "expectedMarks": 50,
+      "paperPage": 5
+    },
+    {
+      "topic": 7,
+      "question": 2,
+      "expectedMarks": 50,
+      "paperPage": 5
+    },
+    {
+      "topic": 7,
+      "question": 3,
+      "expectedMarks": 50,
+      "paperPage": 5
+    },
+    {
+      "topic": 7,
+      "question": 4,
+      "expectedMarks": 50,
+      "paperPage": 5
+    },
+    {
+      "topic": 8,
+      "question": 1,
+      "expectedMarks": 50,
+      "paperPage": 6
+    },
+    {
+      "topic": 8,
+      "question": 2,
+      "expectedMarks": 50,
+      "paperPage": 6
+    },
+    {
+      "topic": 8,
+      "question": 3,
+      "expectedMarks": 50,
+      "paperPage": 6
+    },
+    {
+      "topic": 8,
+      "question": 4,
+      "expectedMarks": 50,
+      "paperPage": 6
+    },
+    {
+      "topic": 9,
+      "question": 1,
+      "expectedMarks": 50,
+      "paperPage": 7
+    },
+    {
+      "topic": 9,
+      "question": 2,
+      "expectedMarks": 50,
+      "paperPage": 7
+    },
+    {
+      "topic": 9,
+      "question": 3,
+      "expectedMarks": 50,
+      "paperPage": 7
+    },
+    {
+      "topic": 9,
+      "question": 4,
+      "expectedMarks": 50,
+      "paperPage": 7
+    },
+    {
+      "topic": 10,
+      "question": 1,
+      "expectedMarks": 50,
+      "paperPage": 8
+    },
+    {
+      "topic": 10,
+      "question": 2,
+      "expectedMarks": 50,
+      "paperPage": 8
+    },
+    {
+      "topic": 10,
+      "question": 3,
+      "expectedMarks": 50,
+      "paperPage": 8
+    },
+    {
+      "topic": 10,
+      "question": 4,
+      "expectedMarks": 50,
+      "paperPage": 8
+    }
+  ],
+  "printedParts": [
+    {
+      "address": "T1 Q(i)(a)",
+      "topic": 1,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 2,
+      "schemePage": 4,
+      "marks": 30
+    },
+    {
+      "address": "T1 Q(i)(b)",
+      "topic": 1,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "b",
+      "paperPage": 2,
+      "schemePage": 4,
+      "marks": 20
+    },
+    {
+      "address": "T1 Q(ii)",
+      "topic": 1,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "whole",
+      "paperPage": 2,
+      "schemePage": 4,
+      "marks": 50
+    },
+    {
+      "address": "T1 Q(iii)(a)",
+      "topic": 1,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "a",
+      "paperPage": 2,
+      "schemePage": 5,
+      "marks": 35
+    },
+    {
+      "address": "T1 Q(iii)(b)",
+      "topic": 1,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "b",
+      "paperPage": 2,
+      "schemePage": 5,
+      "marks": 15
+    },
+    {
+      "address": "T1 Q(iv)",
+      "topic": 1,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "whole",
+      "paperPage": 2,
+      "schemePage": 5,
+      "marks": 50
+    },
+    {
+      "address": "T2 Q(i)(a)",
+      "topic": 2,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 2,
+      "schemePage": 5,
+      "marks": 20
+    },
+    {
+      "address": "T2 Q(i)(b)",
+      "topic": 2,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "b",
+      "paperPage": 2,
+      "schemePage": 6,
+      "marks": 15
+    },
+    {
+      "address": "T2 Q(i)(c)",
+      "topic": 2,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "c",
+      "paperPage": 2,
+      "schemePage": 6,
+      "marks": 15
+    },
+    {
+      "address": "T2 Q(ii)(a)",
+      "topic": 2,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "a",
+      "paperPage": 2,
+      "schemePage": 6,
+      "marks": 15
+    },
+    {
+      "address": "T2 Q(ii)(b)",
+      "topic": 2,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "b",
+      "paperPage": 2,
+      "schemePage": 6,
+      "marks": 15
+    },
+    {
+      "address": "T2 Q(ii)(c)",
+      "topic": 2,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "c",
+      "paperPage": 2,
+      "schemePage": 7,
+      "marks": 20
+    },
+    {
+      "address": "T2 Q(iii)",
+      "topic": 2,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "whole",
+      "paperPage": 2,
+      "schemePage": 7,
+      "marks": 50
+    },
+    {
+      "address": "T2 Q(iv)(a)",
+      "topic": 2,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "a",
+      "paperPage": 2,
+      "schemePage": 8,
+      "marks": 25
+    },
+    {
+      "address": "T2 Q(iv)(b)",
+      "topic": 2,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "b",
+      "paperPage": 2,
+      "schemePage": 8,
+      "marks": 25
+    },
+    {
+      "address": "T3 Q(i)(a)",
+      "topic": 3,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 3,
+      "schemePage": 8,
+      "marks": 20
+    },
+    {
+      "address": "T3 Q(i)(b)",
+      "topic": 3,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "b",
+      "paperPage": 3,
+      "schemePage": 8,
+      "marks": 30
+    },
+    {
+      "address": "T3 Q(ii)(a)",
+      "topic": 3,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "a",
+      "paperPage": 3,
+      "schemePage": 9,
+      "marks": 40
+    },
+    {
+      "address": "T3 Q(ii)(b)",
+      "topic": 3,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "b",
+      "paperPage": 3,
+      "schemePage": 9,
+      "marks": 10
+    },
+    {
+      "address": "T3 Q(iii)(a)",
+      "topic": 3,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "a",
+      "paperPage": 3,
+      "schemePage": 9,
+      "marks": 17,
+      "paperIndividualMarks": null,
+      "paperSharedTotalMarks": 50,
+      "markBasis": "Scheme PDF page 9 explicitly assigns Lover 17, Friend 17, Brother 16 to the three printed lettered parts; not individual paper marks."
+    },
+    {
+      "address": "T3 Q(iii)(b)",
+      "topic": 3,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "b",
+      "paperPage": 3,
+      "schemePage": 9,
+      "marks": 17,
+      "paperIndividualMarks": null,
+      "paperSharedTotalMarks": 50,
+      "markBasis": "Scheme PDF page 9 explicitly assigns Lover 17, Friend 17, Brother 16 to the three printed lettered parts; not individual paper marks."
+    },
+    {
+      "address": "T3 Q(iii)(c)",
+      "topic": 3,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "c",
+      "paperPage": 3,
+      "schemePage": 9,
+      "marks": 16,
+      "paperIndividualMarks": null,
+      "paperSharedTotalMarks": 50,
+      "markBasis": "Scheme PDF page 9 explicitly assigns Lover 17, Friend 17, Brother 16 to the three printed lettered parts; not individual paper marks."
+    },
+    {
+      "address": "T3 Q(iv)(a)",
+      "topic": 3,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "a",
+      "paperPage": 3,
+      "schemePage": 9,
+      "marks": 35
+    },
+    {
+      "address": "T3 Q(iv)(b)",
+      "topic": 3,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "b",
+      "paperPage": 3,
+      "schemePage": 10,
+      "marks": 15
+    },
+    {
+      "address": "T4 Q(i)(a)",
+      "topic": 4,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 3,
+      "schemePage": 10,
+      "marks": 35
+    },
+    {
+      "address": "T4 Q(i)(b)",
+      "topic": 4,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "b",
+      "paperPage": 3,
+      "schemePage": 10,
+      "marks": 15
+    },
+    {
+      "address": "T4 Q(ii)(a)",
+      "topic": 4,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "a",
+      "paperPage": 3,
+      "schemePage": 10,
+      "marks": 35
+    },
+    {
+      "address": "T4 Q(ii)(b)",
+      "topic": 4,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "b",
+      "paperPage": 3,
+      "schemePage": 10,
+      "marks": 15
+    },
+    {
+      "address": "T4 Q(iii)",
+      "topic": 4,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "whole",
+      "paperPage": 3,
+      "schemePage": 11,
+      "marks": 50
+    },
+    {
+      "address": "T4 Q(iv)",
+      "topic": 4,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "whole",
+      "paperPage": 3,
+      "schemePage": 11,
+      "marks": 50
+    },
+    {
+      "address": "T5 Q(i)(a)",
+      "topic": 5,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 4,
+      "schemePage": 12,
+      "marks": 35
+    },
+    {
+      "address": "T5 Q(i)(b)",
+      "topic": 5,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "b",
+      "paperPage": 4,
+      "schemePage": 12,
+      "marks": 15
+    },
+    {
+      "address": "T5 Q(ii)(a)",
+      "topic": 5,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "a",
+      "paperPage": 4,
+      "schemePage": 13,
+      "marks": 35
+    },
+    {
+      "address": "T5 Q(ii)(b)",
+      "topic": 5,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "b",
+      "paperPage": 4,
+      "schemePage": 13,
+      "marks": 15
+    },
+    {
+      "address": "T5 Q(iii)(a)",
+      "topic": 5,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "a",
+      "paperPage": 4,
+      "schemePage": 13,
+      "marks": 40
+    },
+    {
+      "address": "T5 Q(iii)(b)",
+      "topic": 5,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "b",
+      "paperPage": 4,
+      "schemePage": 13,
+      "marks": 10
+    },
+    {
+      "address": "T5 Q(iv)(a)",
+      "topic": 5,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "a",
+      "paperPage": 4,
+      "schemePage": 13,
+      "marks": 35
+    },
+    {
+      "address": "T5 Q(iv)(b)",
+      "topic": 5,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "b",
+      "paperPage": 4,
+      "schemePage": 14,
+      "marks": 15
+    },
+    {
+      "address": "T6 Q(i)(a)",
+      "topic": 6,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 4,
+      "schemePage": 14,
+      "marks": 20
+    },
+    {
+      "address": "T6 Q(i)(b)",
+      "topic": 6,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "b",
+      "paperPage": 4,
+      "schemePage": 14,
+      "marks": 20
+    },
+    {
+      "address": "T6 Q(i)(c)",
+      "topic": 6,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "c",
+      "paperPage": 4,
+      "schemePage": 14,
+      "marks": 10
+    },
+    {
+      "address": "T6 Q(ii)(a)",
+      "topic": 6,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "a",
+      "paperPage": 4,
+      "schemePage": 14,
+      "marks": 15
+    },
+    {
+      "address": "T6 Q(ii)(b)",
+      "topic": 6,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "b",
+      "paperPage": 4,
+      "schemePage": 14,
+      "marks": 20
+    },
+    {
+      "address": "T6 Q(ii)(c)",
+      "topic": 6,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "c",
+      "paperPage": 4,
+      "schemePage": 15,
+      "marks": 15
+    },
+    {
+      "address": "T6 Q(iii)(a)",
+      "topic": 6,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "a",
+      "paperPage": 4,
+      "schemePage": 15,
+      "marks": 25
+    },
+    {
+      "address": "T6 Q(iii)(b)",
+      "topic": 6,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "b",
+      "paperPage": 4,
+      "schemePage": 15,
+      "marks": 25
+    },
+    {
+      "address": "T6 Q(iv)(a)",
+      "topic": 6,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "a",
+      "paperPage": 4,
+      "schemePage": 15,
+      "marks": 30
+    },
+    {
+      "address": "T6 Q(iv)(b)",
+      "topic": 6,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "b",
+      "paperPage": 4,
+      "schemePage": 15,
+      "marks": 20
+    },
+    {
+      "address": "T7 Q(i)(a)",
+      "topic": 7,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 5,
+      "schemePage": 16,
+      "marks": 15
+    },
+    {
+      "address": "T7 Q(i)(b)",
+      "topic": 7,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "b",
+      "paperPage": 5,
+      "schemePage": 16,
+      "marks": 20
+    },
+    {
+      "address": "T7 Q(i)(c)",
+      "topic": 7,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "c",
+      "paperPage": 5,
+      "schemePage": 16,
+      "marks": 15
+    },
+    {
+      "address": "T7 Q(ii)(a)",
+      "topic": 7,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "a",
+      "paperPage": 5,
+      "schemePage": 16,
+      "marks": 25
+    },
+    {
+      "address": "T7 Q(ii)(b)",
+      "topic": 7,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "b",
+      "paperPage": 5,
+      "schemePage": 16,
+      "marks": 15
+    },
+    {
+      "address": "T7 Q(ii)(c)",
+      "topic": 7,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "c",
+      "paperPage": 5,
+      "schemePage": 16,
+      "marks": 10
+    },
+    {
+      "address": "T7 Q(iii)(a)",
+      "topic": 7,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "a",
+      "paperPage": 5,
+      "schemePage": 16,
+      "marks": 35
+    },
+    {
+      "address": "T7 Q(iii)(b)",
+      "topic": 7,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "b",
+      "paperPage": 5,
+      "schemePage": 17,
+      "marks": 15
+    },
+    {
+      "address": "T7 Q(iv)(a)",
+      "topic": 7,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "a",
+      "paperPage": 5,
+      "schemePage": 17,
+      "marks": 5
+    },
+    {
+      "address": "T7 Q(iv)(b)",
+      "topic": 7,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "b",
+      "paperPage": 5,
+      "schemePage": 17,
+      "marks": 25
+    },
+    {
+      "address": "T7 Q(iv)(c)",
+      "topic": 7,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "c",
+      "paperPage": 5,
+      "schemePage": 17,
+      "marks": 20
+    },
+    {
+      "address": "T8 Q(i)(a)",
+      "topic": 8,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 6,
+      "schemePage": 17,
+      "marks": 10
+    },
+    {
+      "address": "T8 Q(i)(b)",
+      "topic": 8,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "b",
+      "paperPage": 6,
+      "schemePage": 17,
+      "marks": 25
+    },
+    {
+      "address": "T8 Q(i)(c)",
+      "topic": 8,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "c",
+      "paperPage": 6,
+      "schemePage": 18,
+      "marks": 15
+    },
+    {
+      "address": "T8 Q(ii)(a)",
+      "topic": 8,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "a",
+      "paperPage": 6,
+      "schemePage": 18,
+      "marks": 10
+    },
+    {
+      "address": "T8 Q(ii)(b)",
+      "topic": 8,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "b",
+      "paperPage": 6,
+      "schemePage": 18,
+      "marks": 20
+    },
+    {
+      "address": "T8 Q(ii)(c)",
+      "topic": 8,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "c",
+      "paperPage": 6,
+      "schemePage": 18,
+      "marks": 10
+    },
+    {
+      "address": "T8 Q(ii)(d)",
+      "topic": 8,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "d",
+      "paperPage": 6,
+      "schemePage": 18,
+      "marks": 10
+    },
+    {
+      "address": "T8 Q(iii)(a)",
+      "topic": 8,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "a",
+      "paperPage": 6,
+      "schemePage": 18,
+      "marks": 5
+    },
+    {
+      "address": "T8 Q(iii)(b)",
+      "topic": 8,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "b",
+      "paperPage": 6,
+      "schemePage": 18,
+      "marks": 10
+    },
+    {
+      "address": "T8 Q(iii)(c)",
+      "topic": 8,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "c",
+      "paperPage": 6,
+      "schemePage": 18,
+      "marks": 10
+    },
+    {
+      "address": "T8 Q(iii)(d)",
+      "topic": 8,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "d",
+      "paperPage": 6,
+      "schemePage": 18,
+      "marks": 5
+    },
+    {
+      "address": "T8 Q(iii)(e)",
+      "topic": 8,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "e",
+      "paperPage": 6,
+      "schemePage": 19,
+      "marks": 20
+    },
+    {
+      "address": "T8 Q(iv)(a)",
+      "topic": 8,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "a",
+      "paperPage": 6,
+      "schemePage": 19,
+      "marks": 10
+    },
+    {
+      "address": "T8 Q(iv)(b)",
+      "topic": 8,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "b",
+      "paperPage": 6,
+      "schemePage": 19,
+      "marks": 10
+    },
+    {
+      "address": "T8 Q(iv)(c)",
+      "topic": 8,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "c",
+      "paperPage": 6,
+      "schemePage": 19,
+      "marks": 10
+    },
+    {
+      "address": "T8 Q(iv)(d)",
+      "topic": 8,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "d",
+      "paperPage": 6,
+      "schemePage": 19,
+      "marks": 20
+    },
+    {
+      "address": "T9 Q(i)(a)",
+      "topic": 9,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 7,
+      "schemePage": 19,
+      "marks": 30
+    },
+    {
+      "address": "T9 Q(i)(b)",
+      "topic": 9,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "b",
+      "paperPage": 7,
+      "schemePage": 19,
+      "marks": 20
+    },
+    {
+      "address": "T9 Q(ii)(a)",
+      "topic": 9,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "a",
+      "paperPage": 7,
+      "schemePage": 20,
+      "marks": 35
+    },
+    {
+      "address": "T9 Q(ii)(b)",
+      "topic": 9,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "b",
+      "paperPage": 7,
+      "schemePage": 20,
+      "marks": 15
+    },
+    {
+      "address": "T9 Q(iii)(a)",
+      "topic": 9,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "a",
+      "paperPage": 7,
+      "schemePage": 20,
+      "marks": 40
+    },
+    {
+      "address": "T9 Q(iii)(b)",
+      "topic": 9,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "b",
+      "paperPage": 7,
+      "schemePage": 20,
+      "marks": 10
+    },
+    {
+      "address": "T9 Q(iv)(a)",
+      "topic": 9,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "a",
+      "paperPage": 7,
+      "schemePage": 20,
+      "marks": 35
+    },
+    {
+      "address": "T9 Q(iv)(b)",
+      "topic": 9,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "b",
+      "paperPage": 7,
+      "schemePage": 21,
+      "marks": 15
+    },
+    {
+      "address": "T10 Q(i)(a)",
+      "topic": 10,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 8,
+      "schemePage": 21,
+      "marks": 10
+    },
+    {
+      "address": "T10 Q(i)(b)",
+      "topic": 10,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "b",
+      "paperPage": 8,
+      "schemePage": 21,
+      "marks": 20
+    },
+    {
+      "address": "T10 Q(i)(c)",
+      "topic": 10,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "c",
+      "paperPage": 8,
+      "schemePage": 21,
+      "marks": 20
+    },
+    {
+      "address": "T10 Q(ii)(a)",
+      "topic": 10,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "a",
+      "paperPage": 8,
+      "schemePage": 21,
+      "marks": 10
+    },
+    {
+      "address": "T10 Q(ii)(b)",
+      "topic": 10,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "b",
+      "paperPage": 8,
+      "schemePage": 21,
+      "marks": 15
+    },
+    {
+      "address": "T10 Q(ii)(c)",
+      "topic": 10,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "c",
+      "paperPage": 8,
+      "schemePage": 22,
+      "marks": 25
+    },
+    {
+      "address": "T10 Q(iii)(a)",
+      "topic": 10,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "a",
+      "paperPage": 8,
+      "schemePage": 22,
+      "marks": 30
+    },
+    {
+      "address": "T10 Q(iii)(b)",
+      "topic": 10,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "b",
+      "paperPage": 8,
+      "schemePage": 22,
+      "marks": 20
+    },
+    {
+      "address": "T10 Q(iv)(a)",
+      "topic": 10,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "a",
+      "paperPage": 8,
+      "schemePage": 22,
+      "marks": 20
+    },
+    {
+      "address": "T10 Q(iv)(b)",
+      "topic": 10,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "b",
+      "paperPage": 8,
+      "schemePage": 22,
+      "marks": 20
+    },
+    {
+      "address": "T10 Q(iv)(c)",
+      "topic": 10,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "c",
+      "paperPage": 8,
+      "schemePage": 23,
+      "marks": 10
+    }
+  ],
+  "asks": [
+    {
+      "address": "T1 Q(i)(a)",
+      "topic": 1,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 2,
+      "schemePage": 4,
+      "marks": 30,
+      "part": "a"
+    },
+    {
+      "address": "T1 Q(i)(b)",
+      "topic": 1,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "b",
+      "paperPage": 2,
+      "schemePage": 4,
+      "marks": 20,
+      "part": "b"
+    },
+    {
+      "address": "T1 Q(ii)",
+      "topic": 1,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "whole",
+      "paperPage": 2,
+      "schemePage": 4,
+      "marks": 50,
+      "part": "whole",
+      "choice": {
+        "kind": "anyN",
+        "choose": 2,
+        "options": [
+          "Cleon (the Athenian general)",
+          "Gylippus (the Spartan general)",
+          "Alcibiades (the Athenian politician)"
+        ],
+        "marksPerChosenResponse": 25,
+        "note": "One fifty-mark task with all three options and two answer slots retained."
+      }
+    },
+    {
+      "address": "T1 Q(iii)(a)",
+      "topic": 1,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "a",
+      "paperPage": 2,
+      "schemePage": 5,
+      "marks": 35,
+      "part": "a"
+    },
+    {
+      "address": "T1 Q(iii)(b)",
+      "topic": 1,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "b",
+      "paperPage": 2,
+      "schemePage": 5,
+      "marks": 15,
+      "part": "b"
+    },
+    {
+      "address": "T1 Q(iv)",
+      "topic": 1,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "whole",
+      "paperPage": 2,
+      "schemePage": 5,
+      "marks": 50,
+      "part": "whole"
+    },
+    {
+      "address": "T2 Q(i)(a)",
+      "topic": 2,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 2,
+      "schemePage": 5,
+      "marks": 20,
+      "part": "a",
+      "schemeContinuationPages": [
+        6
+      ]
+    },
+    {
+      "address": "T2 Q(i)(b)",
+      "topic": 2,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "b",
+      "paperPage": 2,
+      "schemePage": 6,
+      "marks": 15,
+      "part": "b"
+    },
+    {
+      "address": "T2 Q(i)(c)",
+      "topic": 2,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "c",
+      "paperPage": 2,
+      "schemePage": 6,
+      "marks": 15,
+      "part": "c"
+    },
+    {
+      "address": "T2 Q(ii)(a)",
+      "topic": 2,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "a",
+      "paperPage": 2,
+      "schemePage": 6,
+      "marks": 15,
+      "part": "a"
+    },
+    {
+      "address": "T2 Q(ii)(b)",
+      "topic": 2,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "b",
+      "paperPage": 2,
+      "schemePage": 6,
+      "marks": 15,
+      "part": "b"
+    },
+    {
+      "address": "T2 Q(ii)(c)",
+      "topic": 2,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "c",
+      "paperPage": 2,
+      "schemePage": 7,
+      "marks": 20,
+      "part": "c"
+    },
+    {
+      "address": "T2 Q(iii)",
+      "topic": 2,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "whole",
+      "paperPage": 2,
+      "schemePage": 7,
+      "marks": 50,
+      "part": "whole",
+      "choice": {
+        "kind": "anyN",
+        "choose": 2,
+        "options": [
+          "Cleitus (Alexander’s general)",
+          "Porus (Indian king)",
+          "Bessus (Persian commander)"
+        ],
+        "marksPerChosenResponse": 25,
+        "note": "One fifty-mark task with all three options and two answer slots retained."
+      }
+    },
+    {
+      "address": "T2 Q(iv)(a)",
+      "topic": 2,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "a",
+      "paperPage": 2,
+      "schemePage": 8,
+      "marks": 25,
+      "part": "a"
+    },
+    {
+      "address": "T2 Q(iv)(b)",
+      "topic": 2,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "b",
+      "paperPage": 2,
+      "schemePage": 8,
+      "marks": 25,
+      "part": "b"
+    },
+    {
+      "address": "T3 Q(i)(a)",
+      "topic": 3,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 3,
+      "schemePage": 8,
+      "marks": 20,
+      "part": "a"
+    },
+    {
+      "address": "T3 Q(i)(b)",
+      "topic": 3,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "b",
+      "paperPage": 3,
+      "schemePage": 8,
+      "marks": 30,
+      "part": "b"
+    },
+    {
+      "address": "T3 Q(ii)(a)",
+      "topic": 3,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "a",
+      "paperPage": 3,
+      "schemePage": 9,
+      "marks": 40,
+      "part": "a"
+    },
+    {
+      "address": "T3 Q(ii)(b)",
+      "topic": 3,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "b",
+      "paperPage": 3,
+      "schemePage": 9,
+      "marks": 10,
+      "part": "b"
+    },
+    {
+      "address": "T3 Q(iii)(a)",
+      "topic": 3,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "a",
+      "paperPage": 3,
+      "schemePage": 9,
+      "marks": 17,
+      "part": "a",
+      "paperIndividualMarks": null,
+      "paperSharedTotalMarks": 50,
+      "markBasis": "Scheme PDF page 9 explicitly assigns Lover 17, Friend 17, Brother 16 to the three printed lettered parts; not individual paper marks."
+    },
+    {
+      "address": "T3 Q(iii)(b)",
+      "topic": 3,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "b",
+      "paperPage": 3,
+      "schemePage": 9,
+      "marks": 17,
+      "part": "b",
+      "paperIndividualMarks": null,
+      "paperSharedTotalMarks": 50,
+      "markBasis": "Scheme PDF page 9 explicitly assigns Lover 17, Friend 17, Brother 16 to the three printed lettered parts; not individual paper marks."
+    },
+    {
+      "address": "T3 Q(iii)(c)",
+      "topic": 3,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "c",
+      "paperPage": 3,
+      "schemePage": 9,
+      "marks": 16,
+      "part": "c",
+      "paperIndividualMarks": null,
+      "paperSharedTotalMarks": 50,
+      "markBasis": "Scheme PDF page 9 explicitly assigns Lover 17, Friend 17, Brother 16 to the three printed lettered parts; not individual paper marks."
+    },
+    {
+      "address": "T3 Q(iv)(a)",
+      "topic": 3,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "a",
+      "paperPage": 3,
+      "schemePage": 9,
+      "marks": 35,
+      "part": "a"
+    },
+    {
+      "address": "T3 Q(iv)(b)",
+      "topic": 3,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "b",
+      "paperPage": 3,
+      "schemePage": 10,
+      "marks": 15,
+      "part": "b"
+    },
+    {
+      "address": "T4 Q(i)(a)",
+      "topic": 4,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 3,
+      "schemePage": 10,
+      "marks": 35,
+      "part": "a"
+    },
+    {
+      "address": "T4 Q(i)(b)",
+      "topic": 4,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "b",
+      "paperPage": 3,
+      "schemePage": 10,
+      "marks": 15,
+      "part": "b"
+    },
+    {
+      "address": "T4 Q(ii)(a)",
+      "topic": 4,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "a",
+      "paperPage": 3,
+      "schemePage": 10,
+      "marks": 35,
+      "part": "a"
+    },
+    {
+      "address": "T4 Q(ii)(b)",
+      "topic": 4,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "b",
+      "paperPage": 3,
+      "schemePage": 10,
+      "marks": 15,
+      "part": "b",
+      "schemeContinuationPages": [
+        11
+      ]
+    },
+    {
+      "address": "T4 Q(iii)",
+      "topic": 4,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "whole",
+      "paperPage": 3,
+      "schemePage": 11,
+      "marks": 50,
+      "part": "whole"
+    },
+    {
+      "address": "T4 Q(iv)",
+      "topic": 4,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "whole",
+      "paperPage": 3,
+      "schemePage": 11,
+      "marks": 50,
+      "part": "whole",
+      "schemeContinuationPages": [
+        12
+      ],
+      "choice": {
+        "kind": "anyN",
+        "choose": 2,
+        "options": [
+          "Livia (wife of Augustus)",
+          "Julia (daughter of Augustus)",
+          "Germanicus (nephew of Tiberius)"
+        ],
+        "marksPerChosenResponse": 25,
+        "note": "One fifty-mark task with all three options and two answer slots retained."
+      }
+    },
+    {
+      "address": "T5 Q(i)(a)",
+      "topic": 5,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 4,
+      "schemePage": 12,
+      "marks": 35,
+      "part": "a"
+    },
+    {
+      "address": "T5 Q(i)(b)",
+      "topic": 5,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "b",
+      "paperPage": 4,
+      "schemePage": 12,
+      "marks": 15,
+      "part": "b"
+    },
+    {
+      "address": "T5 Q(ii)(a)",
+      "topic": 5,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "a",
+      "paperPage": 4,
+      "schemePage": 13,
+      "marks": 35,
+      "part": "a"
+    },
+    {
+      "address": "T5 Q(ii)(b)",
+      "topic": 5,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "b",
+      "paperPage": 4,
+      "schemePage": 13,
+      "marks": 15,
+      "part": "b"
+    },
+    {
+      "address": "T5 Q(iii)(a)",
+      "topic": 5,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "a",
+      "paperPage": 4,
+      "schemePage": 13,
+      "marks": 40,
+      "part": "a"
+    },
+    {
+      "address": "T5 Q(iii)(b)",
+      "topic": 5,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "b",
+      "paperPage": 4,
+      "schemePage": 13,
+      "marks": 10,
+      "part": "b"
+    },
+    {
+      "address": "T5 Q(iv)(a)",
+      "topic": 5,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "a",
+      "paperPage": 4,
+      "schemePage": 13,
+      "marks": 35,
+      "part": "a",
+      "schemeContinuationPages": [
+        14
+      ]
+    },
+    {
+      "address": "T5 Q(iv)(b)",
+      "topic": 5,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "b",
+      "paperPage": 4,
+      "schemePage": 14,
+      "marks": 15,
+      "part": "b"
+    },
+    {
+      "address": "T6 Q(i)(a)",
+      "topic": 6,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 4,
+      "schemePage": 14,
+      "marks": 20,
+      "part": "a"
+    },
+    {
+      "address": "T6 Q(i)(b)",
+      "topic": 6,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "b",
+      "paperPage": 4,
+      "schemePage": 14,
+      "marks": 20,
+      "part": "b"
+    },
+    {
+      "address": "T6 Q(i)(c)",
+      "topic": 6,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "c",
+      "paperPage": 4,
+      "schemePage": 14,
+      "marks": 10,
+      "part": "c"
+    },
+    {
+      "address": "T6 Q(ii)(a-Scylla)",
+      "topic": 6,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "a",
+      "paperPage": 4,
+      "schemePage": 14,
+      "marks": null,
+      "part": "a-Scylla",
+      "sharedMarkingGroup": "T6 Q(ii)(a)"
+    },
+    {
+      "address": "T6 Q(ii)(a-Charybdis)",
+      "topic": 6,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "a",
+      "paperPage": 4,
+      "schemePage": 14,
+      "marks": null,
+      "part": "a-Charybdis",
+      "sharedMarkingGroup": "T6 Q(ii)(a)"
+    },
+    {
+      "address": "T6 Q(ii)(b)",
+      "topic": 6,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "b",
+      "paperPage": 4,
+      "schemePage": 14,
+      "marks": 20,
+      "part": "b",
+      "schemeContinuationPages": [
+        15
+      ]
+    },
+    {
+      "address": "T6 Q(ii)(c)",
+      "topic": 6,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "c",
+      "paperPage": 4,
+      "schemePage": 15,
+      "marks": 15,
+      "part": "c"
+    },
+    {
+      "address": "T6 Q(iii)(a)",
+      "topic": 6,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "a",
+      "paperPage": 4,
+      "schemePage": 15,
+      "marks": 25,
+      "part": "a"
+    },
+    {
+      "address": "T6 Q(iii)(b)",
+      "topic": 6,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "b",
+      "paperPage": 4,
+      "schemePage": 15,
+      "marks": 25,
+      "part": "b"
+    },
+    {
+      "address": "T6 Q(iv)(a)",
+      "topic": 6,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "a",
+      "paperPage": 4,
+      "schemePage": 15,
+      "marks": 30,
+      "part": "a"
+    },
+    {
+      "address": "T6 Q(iv)(b)",
+      "topic": 6,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "b",
+      "paperPage": 4,
+      "schemePage": 15,
+      "marks": 20,
+      "part": "b"
+    },
+    {
+      "address": "T7 Q(i)(a)",
+      "topic": 7,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 5,
+      "schemePage": 16,
+      "marks": 15,
+      "part": "a"
+    },
+    {
+      "address": "T7 Q(i)(b)",
+      "topic": 7,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "b",
+      "paperPage": 5,
+      "schemePage": 16,
+      "marks": 20,
+      "part": "b"
+    },
+    {
+      "address": "T7 Q(i)(c)",
+      "topic": 7,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "c",
+      "paperPage": 5,
+      "schemePage": 16,
+      "marks": 15,
+      "part": "c"
+    },
+    {
+      "address": "T7 Q(ii)(a)",
+      "topic": 7,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "a",
+      "paperPage": 5,
+      "schemePage": 16,
+      "marks": 25,
+      "part": "a"
+    },
+    {
+      "address": "T7 Q(ii)(b)",
+      "topic": 7,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "b",
+      "paperPage": 5,
+      "schemePage": 16,
+      "marks": 15,
+      "part": "b"
+    },
+    {
+      "address": "T7 Q(ii)(c)",
+      "topic": 7,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "c",
+      "paperPage": 5,
+      "schemePage": 16,
+      "marks": 10,
+      "part": "c"
+    },
+    {
+      "address": "T7 Q(iii)(a)",
+      "topic": 7,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "a",
+      "paperPage": 5,
+      "schemePage": 16,
+      "marks": 35,
+      "part": "a",
+      "schemeContinuationPages": [
+        17
+      ]
+    },
+    {
+      "address": "T7 Q(iii)(b)",
+      "topic": 7,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "b",
+      "paperPage": 5,
+      "schemePage": 17,
+      "marks": 15,
+      "part": "b"
+    },
+    {
+      "address": "T7 Q(iv)(a)",
+      "topic": 7,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "a",
+      "paperPage": 5,
+      "schemePage": 17,
+      "marks": 5,
+      "part": "a"
+    },
+    {
+      "address": "T7 Q(iv)(b)",
+      "topic": 7,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "b",
+      "paperPage": 5,
+      "schemePage": 17,
+      "marks": 25,
+      "part": "b"
+    },
+    {
+      "address": "T7 Q(iv)(c)",
+      "topic": 7,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "c",
+      "paperPage": 5,
+      "schemePage": 17,
+      "marks": 20,
+      "part": "c"
+    },
+    {
+      "address": "T8 Q(i)(a-identity)",
+      "topic": 8,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 6,
+      "schemePage": 17,
+      "marks": 5,
+      "part": "a-identity",
+      "allocationInterpretation": "Theatre identity and Epidaurus location explicitly priced five each.",
+      "paperXPages": [
+        1
+      ],
+      "paperXFigures": [
+        "A"
+      ]
+    },
+    {
+      "address": "T8 Q(i)(a-location)",
+      "topic": 8,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 6,
+      "schemePage": 17,
+      "marks": 5,
+      "part": "a-location",
+      "allocationInterpretation": "Theatre identity and Epidaurus location explicitly priced five each.",
+      "paperXPages": [
+        1
+      ],
+      "paperXFigures": [
+        "A"
+      ]
+    },
+    {
+      "address": "T8 Q(i)(b)",
+      "topic": 8,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "b",
+      "paperPage": 6,
+      "schemePage": 17,
+      "marks": 25,
+      "part": "b",
+      "paperXPages": [
+        1
+      ],
+      "paperXFigures": [
+        "A"
+      ]
+    },
+    {
+      "address": "T8 Q(i)(c)",
+      "topic": 8,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "c",
+      "paperPage": 6,
+      "schemePage": 18,
+      "marks": 15,
+      "part": "c",
+      "paperXPages": [
+        1
+      ],
+      "paperXFigures": [
+        "A"
+      ]
+    },
+    {
+      "address": "T8 Q(ii)(a)",
+      "topic": 8,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "a",
+      "paperPage": 6,
+      "schemePage": 18,
+      "marks": 10,
+      "part": "a",
+      "paperXPages": [
+        2
+      ],
+      "paperXFigures": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "address": "T8 Q(ii)(b)",
+      "topic": 8,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "b",
+      "paperPage": 6,
+      "schemePage": 18,
+      "marks": 20,
+      "part": "b",
+      "paperXPages": [
+        2
+      ],
+      "paperXFigures": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "address": "T8 Q(ii)(c)",
+      "topic": 8,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "c",
+      "paperPage": 6,
+      "schemePage": 18,
+      "marks": 10,
+      "part": "c",
+      "paperXPages": [
+        2
+      ],
+      "paperXFigures": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "address": "T8 Q(ii)(d)",
+      "topic": 8,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "d",
+      "paperPage": 6,
+      "schemePage": 18,
+      "marks": 10,
+      "part": "d",
+      "paperXPages": [
+        2
+      ],
+      "paperXFigures": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "address": "T8 Q(iii)(a)",
+      "topic": 8,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "a",
+      "paperPage": 6,
+      "schemePage": 18,
+      "marks": 5,
+      "part": "a",
+      "paperXPages": [
+        3
+      ],
+      "paperXFigures": [
+        "D"
+      ]
+    },
+    {
+      "address": "T8 Q(iii)(b-figure-1)",
+      "topic": 8,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "b",
+      "paperPage": 6,
+      "schemePage": 18,
+      "marks": null,
+      "part": "b-figure-1",
+      "sharedMarkingGroup": "T8 Q(iii)(b)",
+      "paperXPages": [
+        3
+      ],
+      "paperXFigures": [
+        "D"
+      ]
+    },
+    {
+      "address": "T8 Q(iii)(b-figure-2)",
+      "topic": 8,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "b",
+      "paperPage": 6,
+      "schemePage": 18,
+      "marks": null,
+      "part": "b-figure-2",
+      "sharedMarkingGroup": "T8 Q(iii)(b)",
+      "paperXPages": [
+        3
+      ],
+      "paperXFigures": [
+        "D"
+      ]
+    },
+    {
+      "address": "T8 Q(iii)(b-figure-3)",
+      "topic": 8,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "b",
+      "paperPage": 6,
+      "schemePage": 18,
+      "marks": null,
+      "part": "b-figure-3",
+      "sharedMarkingGroup": "T8 Q(iii)(b)",
+      "paperXPages": [
+        3
+      ],
+      "paperXFigures": [
+        "D"
+      ]
+    },
+    {
+      "address": "T8 Q(iii)(c)",
+      "topic": 8,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "c",
+      "paperPage": 6,
+      "schemePage": 18,
+      "marks": 10,
+      "part": "c",
+      "paperXPages": [
+        3
+      ],
+      "paperXFigures": [
+        "D"
+      ]
+    },
+    {
+      "address": "T8 Q(iii)(d)",
+      "topic": 8,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "d",
+      "paperPage": 6,
+      "schemePage": 18,
+      "marks": 5,
+      "part": "d",
+      "paperXPages": [
+        3
+      ],
+      "paperXFigures": [
+        "D"
+      ]
+    },
+    {
+      "address": "T8 Q(iii)(e)",
+      "topic": 8,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "e",
+      "paperPage": 6,
+      "schemePage": 19,
+      "marks": 20,
+      "part": "e",
+      "paperXPages": [
+        3
+      ],
+      "paperXFigures": [
+        "D"
+      ]
+    },
+    {
+      "address": "T8 Q(iv)(a)",
+      "topic": 8,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "a",
+      "paperPage": 6,
+      "schemePage": 19,
+      "marks": 10,
+      "part": "a",
+      "paperXPages": [
+        4
+      ],
+      "paperXFigures": [
+        "E"
+      ]
+    },
+    {
+      "address": "T8 Q(iv)(b)",
+      "topic": 8,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "b",
+      "paperPage": 6,
+      "schemePage": 19,
+      "marks": 10,
+      "part": "b",
+      "paperXPages": [
+        4
+      ],
+      "paperXFigures": [
+        "E"
+      ]
+    },
+    {
+      "address": "T8 Q(iv)(c)",
+      "topic": 8,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "c",
+      "paperPage": 6,
+      "schemePage": 19,
+      "marks": 10,
+      "part": "c",
+      "paperXPages": [
+        4
+      ],
+      "paperXFigures": [
+        "E"
+      ]
+    },
+    {
+      "address": "T8 Q(iv)(d)",
+      "topic": 8,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "d",
+      "paperPage": 6,
+      "schemePage": 19,
+      "marks": 20,
+      "part": "d",
+      "paperXPages": [
+        4
+      ],
+      "paperXFigures": [
+        "E"
+      ]
+    },
+    {
+      "address": "T9 Q(i)(a)",
+      "topic": 9,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 7,
+      "schemePage": 19,
+      "marks": 30,
+      "part": "a"
+    },
+    {
+      "address": "T9 Q(i)(b)",
+      "topic": 9,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "b",
+      "paperPage": 7,
+      "schemePage": 19,
+      "marks": 20,
+      "part": "b",
+      "schemeContinuationPages": [
+        20
+      ]
+    },
+    {
+      "address": "T9 Q(ii)(a)",
+      "topic": 9,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "a",
+      "paperPage": 7,
+      "schemePage": 20,
+      "marks": 35,
+      "part": "a"
+    },
+    {
+      "address": "T9 Q(ii)(b)",
+      "topic": 9,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "b",
+      "paperPage": 7,
+      "schemePage": 20,
+      "marks": 15,
+      "part": "b"
+    },
+    {
+      "address": "T9 Q(iii)(a)",
+      "topic": 9,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "a",
+      "paperPage": 7,
+      "schemePage": 20,
+      "marks": 40,
+      "part": "a"
+    },
+    {
+      "address": "T9 Q(iii)(b)",
+      "topic": 9,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "b",
+      "paperPage": 7,
+      "schemePage": 20,
+      "marks": 10,
+      "part": "b"
+    },
+    {
+      "address": "T9 Q(iv)(a)",
+      "topic": 9,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "a",
+      "paperPage": 7,
+      "schemePage": 20,
+      "marks": 35,
+      "part": "a",
+      "schemeContinuationPages": [
+        21
+      ]
+    },
+    {
+      "address": "T9 Q(iv)(b)",
+      "topic": 9,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "b",
+      "paperPage": 7,
+      "schemePage": 21,
+      "marks": 15,
+      "part": "b"
+    },
+    {
+      "address": "T10 Q(i)(a)",
+      "topic": 10,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 8,
+      "schemePage": 21,
+      "marks": 10,
+      "part": "a",
+      "paperXPages": [
+        5
+      ],
+      "paperXFigures": [
+        "F",
+        "G"
+      ]
+    },
+    {
+      "address": "T10 Q(i)(b)",
+      "topic": 10,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "b",
+      "paperPage": 8,
+      "schemePage": 21,
+      "marks": 20,
+      "part": "b",
+      "paperXPages": [
+        5
+      ],
+      "paperXFigures": [
+        "F",
+        "G"
+      ]
+    },
+    {
+      "address": "T10 Q(i)(c)",
+      "topic": 10,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "c",
+      "paperPage": 8,
+      "schemePage": 21,
+      "marks": 20,
+      "part": "c",
+      "paperXPages": [
+        5
+      ],
+      "paperXFigures": [
+        "F",
+        "G"
+      ]
+    },
+    {
+      "address": "T10 Q(ii)(a)",
+      "topic": 10,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "a",
+      "paperPage": 8,
+      "schemePage": 21,
+      "marks": 10,
+      "part": "a",
+      "paperXPages": [
+        6
+      ],
+      "paperXFigures": [
+        "H"
+      ]
+    },
+    {
+      "address": "T10 Q(ii)(b)",
+      "topic": 10,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "b",
+      "paperPage": 8,
+      "schemePage": 21,
+      "marks": 15,
+      "part": "b",
+      "paperXPages": [
+        6
+      ],
+      "paperXFigures": [
+        "H"
+      ]
+    },
+    {
+      "address": "T10 Q(ii)(c)",
+      "topic": 10,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "c",
+      "paperPage": 8,
+      "schemePage": 22,
+      "marks": 25,
+      "part": "c",
+      "paperXPages": [
+        6
+      ],
+      "paperXFigures": [
+        "H"
+      ]
+    },
+    {
+      "address": "T10 Q(iii)(a)",
+      "topic": 10,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "a",
+      "paperPage": 8,
+      "schemePage": 22,
+      "marks": 30,
+      "part": "a",
+      "paperXPages": [
+        6
+      ],
+      "paperXFigures": [
+        "I"
+      ]
+    },
+    {
+      "address": "T10 Q(iii)(b)",
+      "topic": 10,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "b",
+      "paperPage": 8,
+      "schemePage": 22,
+      "marks": 20,
+      "part": "b",
+      "paperXPages": [
+        6
+      ],
+      "paperXFigures": [
+        "I"
+      ]
+    },
+    {
+      "address": "T10 Q(iv)(a-Achilles)",
+      "topic": 10,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "a",
+      "paperPage": 8,
+      "schemePage": 22,
+      "marks": 4,
+      "part": "a-Achilles",
+      "allocationInterpretation": "Three principal identities explicitly allocated 4,3,3 by name, then ten for scene explanation. Full painting context retained; figure-to-field mapping requires independent review.",
+      "paperXPages": [
+        7
+      ],
+      "paperXFigures": [
+        "J"
+      ]
+    },
+    {
+      "address": "T10 Q(iv)(a-Diomedes)",
+      "topic": 10,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "a",
+      "paperPage": 8,
+      "schemePage": 22,
+      "marks": 3,
+      "part": "a-Diomedes",
+      "allocationInterpretation": "Three principal identities explicitly allocated 4,3,3 by name, then ten for scene explanation. Full painting context retained; figure-to-field mapping requires independent review.",
+      "paperXPages": [
+        7
+      ],
+      "paperXFigures": [
+        "J"
+      ]
+    },
+    {
+      "address": "T10 Q(iv)(a-Odysseus)",
+      "topic": 10,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "a",
+      "paperPage": 8,
+      "schemePage": 22,
+      "marks": 3,
+      "part": "a-Odysseus",
+      "allocationInterpretation": "Three principal identities explicitly allocated 4,3,3 by name, then ten for scene explanation. Full painting context retained; figure-to-field mapping requires independent review.",
+      "paperXPages": [
+        7
+      ],
+      "paperXFigures": [
+        "J"
+      ]
+    },
+    {
+      "address": "T10 Q(iv)(a-scene)",
+      "topic": 10,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "a",
+      "paperPage": 8,
+      "schemePage": 22,
+      "marks": 10,
+      "part": "a-scene",
+      "allocationInterpretation": "Three principal identities explicitly allocated 4,3,3 by name, then ten for scene explanation. Full painting context retained; figure-to-field mapping requires independent review.",
+      "paperXPages": [
+        7
+      ],
+      "paperXFigures": [
+        "J"
+      ]
+    },
+    {
+      "address": "T10 Q(iv)(b)",
+      "topic": 10,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "b",
+      "paperPage": 8,
+      "schemePage": 22,
+      "marks": 20,
+      "part": "b",
+      "paperXPages": [
+        7
+      ],
+      "paperXFigures": [
+        "J"
+      ]
+    },
+    {
+      "address": "T10 Q(iv)(c)",
+      "topic": 10,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "c",
+      "paperPage": 8,
+      "schemePage": 23,
+      "marks": 10,
+      "part": "c",
+      "paperXPages": [
+        7
+      ],
+      "paperXFigures": [
+        "J"
+      ]
+    }
+  ]
+}

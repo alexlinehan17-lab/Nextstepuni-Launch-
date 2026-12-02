@@ -1,0 +1,14 @@
+{
+  "at": "2026-11-30T13:29:32.469122+00:00",
+  "result": "pass",
+  "independentAsks": 54,
+  "readerRows": 52,
+  "sectionAMarks": 300,
+  "allReadingSourceHashesVerified": 24,
+  "allReadingAsksCounted": 354,
+  "uniqueAddressesAndPageSequences": true,
+  "applicationOrSharedReaderChanged": false,
+  "requiredCheckEvidenceReused": "../first-four-required-checks.log",
+  "requiredChecks": 259,
+  "scope": "Evidence integrity, not an independent second reading or application/live coverage."
+}

@@ -1,0 +1,118 @@
+{
+  "readerPath": "scripts/markbank/authoring/cl_paper.py",
+  "readerSha256": "728548820a996266f2002037ff3aa00e315556c1d8b1e1ffa9e6e853c2cc87f1",
+  "readerRows": 101,
+  "readerUniqueKeys": 101,
+  "independentAsks": 108,
+  "difference": 7,
+  "changes": [
+    {
+      "address": "T1 Q(iii)(a)",
+      "delta": 1,
+      "paperPage": 2,
+      "schemePage": 5,
+      "reason": "Two requested facts, both answered with 5+5. First-reader mapping requires independent review."
+    },
+    {
+      "address": "T4 Q(iv)(b)",
+      "delta": 1,
+      "paperPage": 3,
+      "schemePage": 13,
+      "reason": "Two named leaders responses to separate mutinies, with two point awards. Shared twenty-five retained; neither thirteen nor twelve is assigned to a leader. Boundary/mapping review required."
+    },
+    {
+      "address": "T7 Q(iv)(a)",
+      "delta": 1,
+      "paperPage": 5,
+      "schemePage": 20,
+      "reason": "Two requested facts, both answered with 10+10. First-reader mapping requires independent review."
+    },
+    {
+      "address": "T8 Q(iv)(a)",
+      "delta": 1,
+      "paperPage": 6,
+      "schemePage": 22,
+      "reason": "Figure name and event are separately requested. Shared fifteen retained with eight and seven unassigned to either response; independent review required."
+    },
+    {
+      "address": "T9 Q(i)(a)",
+      "delta": 1,
+      "paperPage": 7,
+      "schemePage": 23,
+      "reason": "Two specified fields, both answered under two point awards. Shared fifteen retained with eight and seven unassigned. Independent boundary review required."
+    },
+    {
+      "address": "T10 Q(i)(a)",
+      "delta": 1,
+      "paperPage": 8,
+      "schemePage": 25,
+      "reason": "Arch identity and location are separately requested and answered with 5+5."
+    },
+    {
+      "address": "T10 Q(iii)(a)",
+      "delta": 1,
+      "paperPage": 8,
+      "schemePage": 26,
+      "reason": "Descriptions of both fixed busts; scheme explicitly accompanies description of both statues with 10+10."
+    }
+  ],
+  "printedPartMarksAndPagesMatched": 101,
+  "pageFaults": [],
+  "textFaults": [
+    {
+      "key": [
+        "Topic 4(iv)",
+        null,
+        "b",
+        null
+      ],
+      "text": "Describe how Drusus and Germanicus put an end to the mutinies. ________________________________________ Turn Over GROUP II: Topics 5 to 7"
+    },
+    {
+      "key": [
+        "Topic 9(iv)",
+        null,
+        "b",
+        null
+      ],
+      "text": "According to Cephalus, how did being wealthy help in old age? ________________________________________ Topic 10 Turn Over"
+    }
+  ],
+  "printedDiscrepancies": [],
+  "sourceConflicts": [
+    {
+      "address": "T2 Q(iv)(b)",
+      "schemePage": 9,
+      "note": "Hephaestus is printed here; the earlier scheme account at page 8 names Hephaestion. Apparent typo retained."
+    },
+    {
+      "address": "T5 Q(ii)(c)",
+      "schemePage": 15,
+      "note": "Two points. (20) does not print separate ten-mark awards; preserve the total."
+    },
+    {
+      "address": "T8 Q(ii)(a)",
+      "paperPage": 6,
+      "schemePage": 21,
+      "note": "Paper asks name only for five. Scheme says Two points. (5.) and adds bronze material. Keep one five-mark ask."
+    },
+    {
+      "address": "T9 Q(ii)(a)",
+      "paperPage": 7,
+      "schemePage": 24,
+      "note": "Four qualities named, three points 12+12+11 printed. Retain one thirty-five-mark response and all four qualities; do not invent four prices or an any-three choice."
+    }
+  ],
+  "sharedReaderChanged": false,
+  "beforeReaderLedgerHashStillMatches": true,
+  "beforeReaderNoteArchive": "READING-before-reader.md",
+  "independentBoundaryReviewRequired": [
+    "All seven split boundaries and award mappings",
+    "T5 Q(i)(c) explained change in attitude kept together",
+    "T5 Q(ii)(a) common explanation for two people kept together",
+    "T7 Q(iii)(a) three poems in one advice response",
+    "T9 Q(ii)(a) four qualities retained in one response against three scheme points",
+    "T10 Q(iii)(b)/(c) general portrait features and supported opinion kept together",
+    "All three any-two choice pools and all source wording issues"
+  ]
+}

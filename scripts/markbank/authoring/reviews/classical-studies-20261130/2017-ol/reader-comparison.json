@@ -1,0 +1,160 @@
+{
+  "readerPath": "scripts/markbank/authoring/cl_paper.py",
+  "readerSha256": "728548820a996266f2002037ff3aa00e315556c1d8b1e1ffa9e6e853c2cc87f1",
+  "readerRows": 100,
+  "readerUniqueKeys": 100,
+  "independentAsks": 105,
+  "difference": 5,
+  "changes": [
+    {
+      "address": "T4 Q(iii)(b)",
+      "delta": 1,
+      "paperPage": 3,
+      "schemePage": 14,
+      "reason": "Deaths of two fixed named people answered with two five-mark point awards; first-reader mapping needs independent review."
+    },
+    {
+      "address": "T6 Q(iii)(b)",
+      "delta": 1,
+      "paperPage": 4,
+      "schemePage": 18,
+      "reason": "Two requested responses, how and why. Shared twenty-five retained; thirteen and twelve are not assigned to either response. Boundary/mapping review required."
+    },
+    {
+      "address": "T8 Q(i)(b)",
+      "delta": 1,
+      "paperPage": 6,
+      "schemePage": 22,
+      "reason": "Building identity and location are separately requested and answered with 5+5."
+    },
+    {
+      "address": "T9 Q(i)(a)",
+      "delta": 1,
+      "paperPage": 7,
+      "schemePage": 24,
+      "reason": "Scheme explicitly separates Names (5,5,5) and Roles (9,8,8). Two tasks retain three answer slots each; no nine-mark role assigned to a named class. Question supplies no fixed class labels; independent boundary review required."
+    },
+    {
+      "address": "T10 Q(ii)(b)",
+      "delta": 1,
+      "paperPage": 8,
+      "schemePage": 26,
+      "reason": "Two fixed terms separately requested and answered with two five-mark point awards; independent mapping review required."
+    }
+  ],
+  "printedPartMarksAndPagesMatched": 100,
+  "pageFaults": [],
+  "textFaults": [
+    {
+      "key": [
+        "Topic 2(iv)",
+        null,
+        "c",
+        null
+      ],
+      "text": "How did Alexander show his leadership qualities during the journey? Page 2 of 8"
+    },
+    {
+      "key": [
+        "Topic 4(iv)",
+        null,
+        "b",
+        null
+      ],
+      "text": "According to Suetonius, when Tiberius died, the Romans rejoiced, shouting, “To the Tiber with Tiberius!” Why did the Romans rejoice when Tiberius died? Page 3 of 8 Turn over GROUP II: Topics 5 to 7"
+    },
+    {
+      "key": [
+        "Topic 6(iv)",
+        null,
+        "c",
+        null
+      ],
+      "text": "Describe what happened to Aeneas’s wife Creusa that night. Page 4 of 8"
+    },
+    {
+      "key": [
+        "Topic 7(iv)",
+        null,
+        "c",
+        null
+      ],
+      "text": "Did you find this poem moving? Give a reason for your answer. Page 5 of 8"
+    },
+    {
+      "key": [
+        "Topic 8(iv)",
+        null,
+        "d",
+        null
+      ],
+      "text": "How has the sculptor managed to convey movement in this statue? Page 6 of 8"
+    },
+    {
+      "key": [
+        "Topic 9(iv)",
+        null,
+        "b",
+        null
+      ],
+      "text": "From your reading of Plato’s Republic, do you think that his ideal state could ever happen in reality? Give reasons for your answer. Topic 10 Turn over Page 7 of 8"
+    },
+    {
+      "key": [
+        "Topic 10(iv)",
+        null,
+        "c",
+        null
+      ],
+      "text": "Using the correct terms, give a full description of this temple. Page 8 of 8"
+    }
+  ],
+  "contextFaults": [
+    {
+      "address": "T10 Q(iv)(b)/(c)",
+      "note": "Empty stems despite reference to temple/Photograph H in a. Carry the full source context and figure when authoring."
+    },
+    {
+      "address": "Cross-part anaphora",
+      "note": "T2 Q(i)(b), T2 Q(ii)(c), T2 Q(iv)(b)/(c), T6 Q(i)(b), T6 Q(ii)(c), T7 Q(iii)(b) and T7 Q(iv)(c) also require preceding source context; empty stems must not be treated as standalone prompts."
+    }
+  ],
+  "printedDiscrepancies": [],
+  "sourceConflicts": [
+    {
+      "address": "T8 Q(iv)",
+      "paperPage": 6,
+      "schemePage": 23,
+      "note": "Scheme empty b then c/d/e correspond to paper b/c/d (10/15/15). Map by answer content; no fifth question."
+    },
+    {
+      "address": "T6 Q(ii)(c)",
+      "schemePage": 18,
+      "note": "At least one thing from each episode but One point, ten marks. Retain one combined answer; no invented five per episode."
+    },
+    {
+      "address": "T2 Q(i)(a)",
+      "schemePage": 8,
+      "note": "Five guideline awards but no explicit rescue account for saving Alexander; part b mentions narrow escape only. Apparent answer gap requires current-source R4 verification; no replacement answer invented."
+    },
+    {
+      "address": "T7 Q(ii)(a)",
+      "paperPage": 5,
+      "schemePage": 20,
+      "note": "Paper names The Bore and mouse poem; scheme account refers only to the mouse poem. Preserve both sources for coverage review."
+    }
+  ],
+  "sharedReaderChanged": false,
+  "beforeReaderLedgerHashStillMatches": true,
+  "beforeReaderNoteArchive": "READING-before-reader.md",
+  "independentBoundaryReviewRequired": [
+    "All five split decisions and award mappings, including the names/roles task-level distinction and shared Venus allocation",
+    "T1 Q(ii)(a)/(iv)(b) states/qualities kept together against generic point lines",
+    "T2 Q(i)(a) required narrative guidelines with five eights retained as one task under repository rule",
+    "T2 Q(ii)(b) both Gordian Knot versions retained without invented selection or per-version prices",
+    "T5 Q(i)(a) causal account; T6 Q(ii)(c) both episodes under one ten-mark point",
+    "T7 Q(ii)(a) common opinion across poems; T7 Q(iv)(a) coherent twice-lost account",
+    "T8 Q(i)(c) materials and T9 Q(i)(a) class entries treated as unnamed answer slots",
+    "Both any-two pools, all source issues and Paper X mappings"
+  ]
+}
