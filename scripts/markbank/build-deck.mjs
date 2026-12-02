@@ -1425,6 +1425,7 @@ for (const raw of rawCards) {
     const pages = Array.isArray(binding) ? binding : binding.pages;
     const sourceKind = !Array.isArray(binding) && binding.kind === 'text'
       ? 'source-text'
+      : !Array.isArray(binding) && binding.kind === 'question' ? 'source-question'
       : 'source-illustration';
     const sourceTitle = sourceKind === 'source-text' ? 'Source and question' : 'Official question page';
     card.sourceMaterial = {

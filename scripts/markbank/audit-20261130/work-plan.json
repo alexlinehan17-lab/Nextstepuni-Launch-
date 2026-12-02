@@ -17,7 +17,7 @@
     {
       "id": "original-issues",
       "status": "active",
-      "next": "Agricultural Science four original issues now have source/component dispositions with six scoped repairs. Continue every original issue and section11 boundary faults across subjects; Geography issue3 retains its archive follow-up."
+      "next": "Four original Biology issues now have source/component dispositions; nine scoped repairs include all seven2020Q5 own-cell boundaries. Continue all147remaining original issues and wider category/section11 faults; Geography archive follow-up and2012Biology allocation limitation remain explicit."
     },
     {
       "id": "source-dependencies",
@@ -70,7 +70,7 @@
         "O3",
         "O4"
       ],
-      "next": "Media guard/untouched-zero pushed1a8cc940; approved-frame20 tests/types pass. Browser46776825336 passes24 Agricultural Science cases, then test-only media locator failure; corrected rerun prepared. Classical bounded other-answer/paragraph fixes pass287 core,13 focused,26 existing route/language tests, configuredtypes/lint. Approved-frame review pending; authoring retains source-specific analytical criteria."
+      "next": "Media/assessment/open-answer approved-frame run46780007026 PASS36cases, fixture captures independently inspected. Arabic/French-grid untouched state pushedfdba8379 (23tests/types/lintPASS); actual Arabic card and nine Biology repairs are under four-mode review in46783259734."
     },
     {
       "id": "final-verification",
@@ -78,7 +78,7 @@
       "next": "After #464 and #453/#466, take main in once, regenerate outputs, pass final-head required checks, finish approved-design acceptance, merge checked batches under the STATUS queue and confirm live."
     }
   ],
-  "visualBlocker": "Agricultural Science 24 approved-frame cases pass technically; 48 question/answer captures inspected. Two shared findings addressed locally (untouched zero and false descending-price copy), retest in the approved frame pending. No full audit/live acceptance.",
+  "visualBlocker": "Agricultural Science and synthetic shared-media/open-answer four-mode checks accepted within their recorded scope. Biology and actual Arabic grid review pending. No full audit/main/live acceptance.",
   "issueLedger": "issue-resolution-ledger.json",
   "releaseAuthority": "Alex 1 Dec 21:32: publish each finished checked batch under R10 after #464 and Construction #453/#466 land. Before merging, post MERGING #n at the top of STATUS.md; wait if another merge is active, take main in and regenerate, pass latest-head required checks, merge and verify live, then post MERGED #n, main is <commit>. #432 still requires separate permission from Alex.",
   "coordination": {
@@ -88,7 +88,7 @@
     "authority": "Alex 1 Dec 22:09 UTC, STATUS.md and CARD-STANDARD.md section 11",
     "appliesTo": "Every existing repair and every newly discovered fault across all subjects, beyond the 203 original examples.",
     "check": "Question text, printed crop, figure, marking rows and attached source reader contain only the filed question. Retain the shared stem/passage/table/diagram needed to answer it; exclude neighbouring questions and unrelated subparts.",
-    "currentBatch": "All six Agricultural Science repairs visually checked against original pages and final crops; report context retained for each dependent part. Earlier repairs and wider source bindings remain to recheck."
+    "currentBatch": "Nine Biology repairs: thirteen source panels inspected; each of seven2020cells retains word bank/example plus only its own ask. Broader previous repairs still subject to the standing check."
   },
   "releaseBoundaryHandoffs": {
     "agriculturalScience": "174ac409 pushed, portable Q1(a) dependency for#442;512checks/types/lint/source replay pass.",

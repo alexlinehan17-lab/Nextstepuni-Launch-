@@ -430,6 +430,196 @@
    "set": {
     "questionText": "1. On the graph paper in your answerbook, plot line graphs to illustrate the data obtained by the botanist. Put the relative IAA concentrations (0, 10⁻¹, 10⁰, 10¹, 10²) on the horizontal axis."
    }
+  },
+  "bio-2017-hl-q12-b-ii": {
+   "reason": "Restore the original own-part genotype guidance. The source uses baseline N/n, not superscripts; its smaller raised underscore is a visible dash, restored as a dash in the typed fallback. Preserve the existing unscored Q12(b)(ii) practice and published shared27-mark allocation; exclude adjacent natural-selection and protein questions.",
+   "set": {
+    "rows": [
+     {
+      "id": "r1",
+      "kind": "point",
+      "verbatim": "Haemophilia gene recessive and sex-linked",
+      "marks": null,
+      "contextNote": "Published allocation for Q12(b)(i) and (ii): 3(4) + 3(3) + 3(2)."
+     },
+     {
+      "id": "r2",
+      "kind": "point",
+      "verbatim": "Son — XNY-",
+      "marks": null
+     },
+     {
+      "id": "r3",
+      "kind": "point",
+      "verbatim": "Mother — XNXN or XNXn",
+      "marks": null
+     },
+     {
+      "id": "r4",
+      "kind": "point",
+      "verbatim": "Father — XnY-",
+      "marks": null
+     },
+     {
+      "id": "r5",
+      "kind": "point",
+      "verbatim": "Son gets XN from egg (or from mother)",
+      "marks": null
+     },
+     {
+      "id": "r6",
+      "kind": "point",
+      "verbatim": "Son gets Y- from sperm (or from father)",
+      "marks": null,
+      "contextNote": "Award a maximum of two unit marks for an otherwise correct cross that has no indication of gender"
+     }
+    ],
+    "additionalSourceMaterials": [
+     {
+      "kind": "marking-scheme",
+      "documentKind": "scheme",
+      "displayInline": true,
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "Q12(b)(ii) — genotypes and explanation",
+      "pages": [
+       14
+      ],
+      "regions": [
+       {
+        "p": 14,
+        "r": [
+         0.17973527,
+         0.30644242,
+         0.85668211,
+         0.50479857
+        ]
+       }
+      ],
+      "sourceFileid": "LC025ALP000EV",
+      "attribution": "SEC Biology 2017 marking scheme — © State Examinations Commission.",
+      "presentationNote": "Original guidance for this question."
+     }
+    ]
+   }
+  },
+  "bio-2020-ol-q5-d": {
+   "reason": "Replace the whole-Q5 grid with its exact instruction/complete word bank/completed example and own(d)cell only. Remove neighbouring(a,b,c,e,f,g)tasks; keep the existing unscored subpart and shared20-mark allocation.",
+   "set": {
+    "questionFigureKey": null
+   }
+  },
+  "bio-2012-ol-q1": {
+   "reason": "Retain the complete Q1 stem/part hierarchy and exact own-question reader, excluding Q2. Group slash alternatives under their original seven asks and show them as complete reference guidance, never separate claimable points. Preserve the published20total and existing whole-question treatment. The source prints ascending2(1)+3(2)+2(6); no reordering, per-answer score or new intermediate award is inferred. General Section A surplus-answer rule retained verbatim.",
+   "set": {
+    "answerPresentation": "reference",
+    "rows": [
+     {
+      "id": "q1-guidance-1",
+      "kind": "point",
+      "verbatim": "(a)(i) — Tuna",
+      "marks": null,
+      "contextNote": "Published allocation for the whole question: 2(1) + 3(2) + 2(6). In Section A a surplus wrong answer cancels the marks awarded for a correct answer."
+     },
+     {
+      "id": "q1-guidance-2",
+      "kind": "point",
+      "verbatim": "(a)(ii) — Crisps / “Butter” (on bread) [not ‘spread’]",
+      "marks": null
+     },
+     {
+      "id": "q1-guidance-3",
+      "kind": "point",
+      "verbatim": "(b)(i) — B or C",
+      "marks": null
+     },
+     {
+      "id": "q1-guidance-4",
+      "kind": "point",
+      "verbatim": "(b)(ii) — Bread or Sweetcorn / Apple",
+      "marks": null
+     },
+     {
+      "id": "q1-guidance-5",
+      "kind": "point",
+      "verbatim": "(c) — Keratin / Myosin / Collagen",
+      "marks": null
+     },
+     {
+      "id": "q1-guidance-6",
+      "kind": "point",
+      "verbatim": "(d) — Energy (storage) / Insulation / Cell Membranes / (Storage of fat soluble) vitamins / Protection",
+      "marks": null
+     },
+     {
+      "id": "q1-guidance-7",
+      "kind": "point",
+      "verbatim": "(e) — Metabolism",
+      "marks": null
+     }
+    ],
+    "additionalSourceMaterials": [
+     {
+      "kind": "marking-scheme",
+      "documentKind": "scheme",
+      "displayInline": true,
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "Q1 — complete published answers and allocation",
+      "pages": [
+       5
+      ],
+      "regions": [
+       {
+        "p": 5,
+        "r": [
+         0.10919305,
+         0.11996816,
+         0.8903433,
+         0.28626067
+        ]
+       }
+      ],
+      "sourceFileid": "LC025GLP000EV",
+      "attribution": "SEC Biology 2012 marking scheme — © State Examinations Commission.",
+      "presentationNote": "Original guidance for this question."
+     }
+    ]
+   }
+  },
+  "bio-2020-ol-q5-a": {
+   "reason": "Retain the complete shared instruction, word bank and completed example, then only cell(a) and its answer box. Exclude all other assessed cells. Preserve the existing unscored practice, wording and shared20-mark allocation.",
+   "set": {
+    "questionFigureKey": null
+   }
+  },
+  "bio-2020-ol-q5-b": {
+   "reason": "Retain the complete shared instruction, word bank and completed example, then only cell(b) and its answer box. Exclude all other assessed cells. Preserve the existing unscored practice, wording and shared20-mark allocation.",
+   "set": {
+    "questionFigureKey": null
+   }
+  },
+  "bio-2020-ol-q5-c": {
+   "reason": "Retain the complete shared instruction, word bank and completed example, then only cell(c) and its answer box. Exclude all other assessed cells. Preserve the existing unscored practice, wording and shared20-mark allocation.",
+   "set": {
+    "questionFigureKey": null
+   }
+  },
+  "bio-2020-ol-q5-e": {
+   "reason": "Retain the complete shared instruction, word bank and completed example, then only cell(e) and its answer box. Exclude all other assessed cells. Preserve the existing unscored practice, wording and shared20-mark allocation.",
+   "set": {
+    "questionFigureKey": null
+   }
+  },
+  "bio-2020-ol-q5-f": {
+   "reason": "Retain the complete shared instruction, word bank and completed example, then only cell(f) and its answer box. Exclude all other assessed cells. Preserve the existing unscored practice, wording and shared20-mark allocation.",
+   "set": {
+    "questionFigureKey": null
+   }
+  },
+  "bio-2020-ol-q5-g": {
+   "reason": "Retain the complete shared instruction, word bank and completed example, then only cell(g) and its answer box. Exclude all other assessed cells. Preserve the existing unscored practice, wording and shared20-mark allocation.",
+   "set": {
+    "questionFigureKey": null
+   }
   }
  },
  "physics": {

@@ -19851,7 +19851,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Biology 2020 Ordinary Level — © State Examinations Commission.",
     id: "bio-2020-ol-q5-a", topicId: "bio-1-3", conceptId: "cheek-cell",
     section: "A", questionRef: "2020 OL Q5(a)",
-    stem: "A selection of different cells is shown below.",
     questionText: "Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.",
     practiceFocus: "Q5(a) only. The published allocation is shared across Q5.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
@@ -19859,13 +19858,45 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "Cheek cell", marks: null, contextNote: "Published allocation for Q5: 7+7+2+4(1)." },
     ],
-    questionFigure: {
-          "candId": "biology-2020-ol-q5-cells",
-          "src": "/exam-figures/biology/markbank/biology-2020-ol-q5-cells.png",
-          "srcHash": "78f9db4eec103812be15e3fca760d2a8",
-          "alt": "Question 5 as printed: the instruction, then the cell names Bacteria cell (struck through), Root hair, Amoeba, Cheek cell, Xylem vessel, Sperm cell, Red blood cell and Neuron above eight drawings in boxes: a bacterium labelled Bacteria cell, then (a) a round cell with a dark nucleus, (b) an irregular cell with extensions, (c) a cell with a long outgrowth, (d) a disc-shaped cell with no nucleus, (e) a long tube with spiral thickening, (f) a cell with a head and long tail, (g) a cell with many branches and a long fibre.",
-          "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Biology 2020 Ordinary Level examination paper — © State Examinations Commission"
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.09240281,
+                            0.42280285,
+                            0.90722762,
+                            0.55819477
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.1411243,
+                            0.5736342,
+                            0.30912941,
+                            0.72565321
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.30912941,
+                            0.5736342,
+                            0.48721484,
+                            0.72565321
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "SEC Biology 2020 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
     },
   } as SecCard,
   {
@@ -19875,7 +19906,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Biology 2020 Ordinary Level — © State Examinations Commission.",
     id: "bio-2020-ol-q5-b", topicId: "bio-1-1", conceptId: "amoeba",
     section: "A", questionRef: "2020 OL Q5(b)",
-    stem: "A selection of different cells is shown below.",
     questionText: "Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.",
     practiceFocus: "Q5(b) only. The published allocation is shared across Q5.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
@@ -19883,13 +19913,45 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "Amoeba", marks: null, contextNote: "Published allocation for Q5: 7+7+2+4(1)." },
     ],
-    questionFigure: {
-          "candId": "biology-2020-ol-q5-cells",
-          "src": "/exam-figures/biology/markbank/biology-2020-ol-q5-cells.png",
-          "srcHash": "78f9db4eec103812be15e3fca760d2a8",
-          "alt": "Question 5 as printed: the instruction, then the cell names Bacteria cell (struck through), Root hair, Amoeba, Cheek cell, Xylem vessel, Sperm cell, Red blood cell and Neuron above eight drawings in boxes: a bacterium labelled Bacteria cell, then (a) a round cell with a dark nucleus, (b) an irregular cell with extensions, (c) a cell with a long outgrowth, (d) a disc-shaped cell with no nucleus, (e) a long tube with spiral thickening, (f) a cell with a head and long tail, (g) a cell with many branches and a long fibre.",
-          "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Biology 2020 Ordinary Level examination paper — © State Examinations Commission"
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.09240281,
+                            0.42280285,
+                            0.90722762,
+                            0.55819477
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.1411243,
+                            0.5736342,
+                            0.30912941,
+                            0.72565321
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.48721484,
+                            0.5736342,
+                            0.69890128,
+                            0.72565321
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "SEC Biology 2020 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
     },
   } as SecCard,
   {
@@ -19899,7 +19961,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Biology 2020 Ordinary Level — © State Examinations Commission.",
     id: "bio-2020-ol-q5-c", topicId: "bio-2-6", conceptId: "root-hair",
     section: "A", questionRef: "2020 OL Q5(c)",
-    stem: "A selection of different cells is shown below.",
     questionText: "Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.",
     practiceFocus: "Q5(c) only. The published allocation is shared across Q5.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
@@ -19907,13 +19968,45 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "Root hair", marks: null, contextNote: "Published allocation for Q5: 7+7+2+4(1)." },
     ],
-    questionFigure: {
-          "candId": "biology-2020-ol-q5-cells",
-          "src": "/exam-figures/biology/markbank/biology-2020-ol-q5-cells.png",
-          "srcHash": "78f9db4eec103812be15e3fca760d2a8",
-          "alt": "Question 5 as printed: the instruction, then the cell names Bacteria cell (struck through), Root hair, Amoeba, Cheek cell, Xylem vessel, Sperm cell, Red blood cell and Neuron above eight drawings in boxes: a bacterium labelled Bacteria cell, then (a) a round cell with a dark nucleus, (b) an irregular cell with extensions, (c) a cell with a long outgrowth, (d) a disc-shaped cell with no nucleus, (e) a long tube with spiral thickening, (f) a cell with a head and long tail, (g) a cell with many branches and a long fibre.",
-          "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Biology 2020 Ordinary Level examination paper — © State Examinations Commission"
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.09240281,
+                            0.42280285,
+                            0.90722762,
+                            0.55819477
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.1411243,
+                            0.5736342,
+                            0.30912941,
+                            0.72565321
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.69890128,
+                            0.5736342,
+                            0.90722762,
+                            0.72565321
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "SEC Biology 2020 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
     },
   } as SecCard,
   {
@@ -19923,7 +20016,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Biology 2020 Ordinary Level — © State Examinations Commission.",
     id: "bio-2020-ol-q5-d", topicId: "bio-2-6", conceptId: "red-blood-cell",
     section: "A", questionRef: "2020 OL Q5(d)",
-    stem: "A selection of different cells is shown below.",
     questionText: "Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.",
     practiceFocus: "Q5(d) only. The published allocation is shared across Q5.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
@@ -19931,13 +20023,45 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "Red blood cell", marks: null, contextNote: "Published allocation for Q5: 7+7+2+4(1)." },
     ],
-    questionFigure: {
-          "candId": "biology-2020-ol-q5-cells",
-          "src": "/exam-figures/biology/markbank/biology-2020-ol-q5-cells.png",
-          "srcHash": "78f9db4eec103812be15e3fca760d2a8",
-          "alt": "Question 5 as printed: the instruction, then the cell names Bacteria cell (struck through), Root hair, Amoeba, Cheek cell, Xylem vessel, Sperm cell, Red blood cell and Neuron above eight drawings in boxes: a bacterium labelled Bacteria cell, then (a) a round cell with a dark nucleus, (b) an irregular cell with extensions, (c) a cell with a long outgrowth, (d) a disc-shaped cell with no nucleus, (e) a long tube with spiral thickening, (f) a cell with a head and long tail, (g) a cell with many branches and a long fibre.",
-          "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Biology 2020 Ordinary Level examination paper — © State Examinations Commission"
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.09240281,
+                            0.42280285,
+                            0.90722762,
+                            0.55819477
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.1411243,
+                            0.5736342,
+                            0.30912941,
+                            0.72565321
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.1411243,
+                            0.72565321,
+                            0.30912941,
+                            0.87292162
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "SEC Biology 2020 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
     },
   } as SecCard,
   {
@@ -19947,7 +20071,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Biology 2020 Ordinary Level — © State Examinations Commission.",
     id: "bio-2020-ol-q5-e", topicId: "bio-2-6", conceptId: "xylem-vessel",
     section: "A", questionRef: "2020 OL Q5(e)",
-    stem: "A selection of different cells is shown below.",
     questionText: "Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.",
     practiceFocus: "Q5(e) only. The published allocation is shared across Q5.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
@@ -19955,13 +20078,45 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "Xylem", marks: null, contextNote: "Published allocation for Q5: 7+7+2+4(1)." },
     ],
-    questionFigure: {
-          "candId": "biology-2020-ol-q5-cells",
-          "src": "/exam-figures/biology/markbank/biology-2020-ol-q5-cells.png",
-          "srcHash": "78f9db4eec103812be15e3fca760d2a8",
-          "alt": "Question 5 as printed: the instruction, then the cell names Bacteria cell (struck through), Root hair, Amoeba, Cheek cell, Xylem vessel, Sperm cell, Red blood cell and Neuron above eight drawings in boxes: a bacterium labelled Bacteria cell, then (a) a round cell with a dark nucleus, (b) an irregular cell with extensions, (c) a cell with a long outgrowth, (d) a disc-shaped cell with no nucleus, (e) a long tube with spiral thickening, (f) a cell with a head and long tail, (g) a cell with many branches and a long fibre.",
-          "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Biology 2020 Ordinary Level examination paper — © State Examinations Commission"
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.09240281,
+                            0.42280285,
+                            0.90722762,
+                            0.55819477
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.1411243,
+                            0.5736342,
+                            0.30912941,
+                            0.72565321
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.30912941,
+                            0.72565321,
+                            0.48721484,
+                            0.87292162
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "SEC Biology 2020 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
     },
   } as SecCard,
   {
@@ -19971,7 +20126,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Biology 2020 Ordinary Level — © State Examinations Commission.",
     id: "bio-2020-ol-q5-f", topicId: "bio-2-5", conceptId: "sperm-cell",
     section: "A", questionRef: "2020 OL Q5(f)",
-    stem: "A selection of different cells is shown below.",
     questionText: "Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.",
     practiceFocus: "Q5(f) only. The published allocation is shared across Q5.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
@@ -19979,13 +20133,45 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "Sperm", marks: null, contextNote: "Published allocation for Q5: 7+7+2+4(1)." },
     ],
-    questionFigure: {
-          "candId": "biology-2020-ol-q5-cells",
-          "src": "/exam-figures/biology/markbank/biology-2020-ol-q5-cells.png",
-          "srcHash": "78f9db4eec103812be15e3fca760d2a8",
-          "alt": "Question 5 as printed: the instruction, then the cell names Bacteria cell (struck through), Root hair, Amoeba, Cheek cell, Xylem vessel, Sperm cell, Red blood cell and Neuron above eight drawings in boxes: a bacterium labelled Bacteria cell, then (a) a round cell with a dark nucleus, (b) an irregular cell with extensions, (c) a cell with a long outgrowth, (d) a disc-shaped cell with no nucleus, (e) a long tube with spiral thickening, (f) a cell with a head and long tail, (g) a cell with many branches and a long fibre.",
-          "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Biology 2020 Ordinary Level examination paper — © State Examinations Commission"
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.09240281,
+                            0.42280285,
+                            0.90722762,
+                            0.55819477
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.1411243,
+                            0.5736342,
+                            0.30912941,
+                            0.72565321
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.48721484,
+                            0.72565321,
+                            0.69890128,
+                            0.87292162
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "SEC Biology 2020 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
     },
   } as SecCard,
   {
@@ -19995,7 +20181,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Biology 2020 Ordinary Level — © State Examinations Commission.",
     id: "bio-2020-ol-q5-g", topicId: "bio-2-4", conceptId: "neuron",
     section: "A", questionRef: "2020 OL Q5(g)",
-    stem: "A selection of different cells is shown below.",
     questionText: "Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.",
     practiceFocus: "Q5(g) only. The published allocation is shared across Q5.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
@@ -20003,13 +20188,45 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "Neuron", marks: null, contextNote: "Published allocation for Q5: 7+7+2+4(1)." },
     ],
-    questionFigure: {
-          "candId": "biology-2020-ol-q5-cells",
-          "src": "/exam-figures/biology/markbank/biology-2020-ol-q5-cells.png",
-          "srcHash": "78f9db4eec103812be15e3fca760d2a8",
-          "alt": "Question 5 as printed: the instruction, then the cell names Bacteria cell (struck through), Root hair, Amoeba, Cheek cell, Xylem vessel, Sperm cell, Red blood cell and Neuron above eight drawings in boxes: a bacterium labelled Bacteria cell, then (a) a round cell with a dark nucleus, (b) an irregular cell with extensions, (c) a cell with a long outgrowth, (d) a disc-shaped cell with no nucleus, (e) a long tube with spiral thickening, (f) a cell with a head and long tail, (g) a cell with many branches and a long fibre.",
-          "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Biology 2020 Ordinary Level examination paper — © State Examinations Commission"
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.09240281,
+                            0.42280285,
+                            0.90722762,
+                            0.55819477
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.1411243,
+                            0.5736342,
+                            0.30912941,
+                            0.72565321
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.69890128,
+                            0.72565321,
+                            0.90722762,
+                            0.87292162
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "SEC Biology 2020 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
     },
   } as SecCard,
   {
@@ -43566,25 +43783,65 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Biology 2012 Ordinary Level — © State Examinations Commission.",
     id: "bio-2012-ol-q1", topicId: "bio-1-2", conceptId: "food-and-nutrients",
     section: "A", questionRef: "2012 OL Q1",
-    stem: "A student brings a tuna and sweetcorn sandwich, an apple and a bag of crisps for her lunch.",
     questionText: "(a) What food in the student’s lunch is:\n(i) a good source of protein?\n(ii) a good source of fat?\n(b) Vitamins form part of a healthy diet and prevent many disorders.\n(i) Name one water-soluble vitamin.\n(ii) Suggest one food in the lunch that contains the water-soluble vitamin you have named.\n(c) Name one structural protein in humans.\n(d) Give one function of fat in the human body.\n(e) What term is used to describe all the chemical reactions in the human body?",
+    answerPresentation: "reference",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(a) (i) — Tuna", marks: null },
-    { id: "r2", kind: "point", verbatim: "(ii) — Crisps", marks: null },
-    { id: "r3", kind: "point", verbatim: "(ii) — “Butter” (on bread)", marks: null, contextNote: "not ‘spread’" },
-    { id: "r4", kind: "alt", verbatim: "(b) (i) — B or C", marks: null },
-    { id: "r5", kind: "alt", verbatim: "(ii) — Bread or Sweetcorn", marks: null },
-    { id: "r6", kind: "point", verbatim: "(ii) — Apple", marks: null },
-    { id: "r7", kind: "point", verbatim: "(c) — Keratin", marks: null },
-    { id: "r8", kind: "point", verbatim: "(c) — Myosin", marks: null },
-    { id: "r9", kind: "point", verbatim: "(c) — Collagen", marks: null },
-    { id: "r10", kind: "point", verbatim: "(d) — Energy (storage)", marks: null },
-    { id: "r11", kind: "point", verbatim: "(d) — Insulation", marks: null },
-    { id: "r12", kind: "point", verbatim: "(d) — Cell Membranes", marks: null },
-    { id: "r13", kind: "point", verbatim: "(d) — (Storage of fat soluble) vitamins", marks: null },
-    { id: "r14", kind: "point", verbatim: "(d) — Protection", marks: null },
-    { id: "r15", kind: "point", verbatim: "(e) — Metabolism", marks: null },
+    { id: "q1-guidance-1", kind: "point", verbatim: "(a)(i) — Tuna", marks: null, contextNote: "Published allocation for the whole question: 2(1) + 3(2) + 2(6). In Section A a surplus wrong answer cancels the marks awarded for a correct answer." },
+    { id: "q1-guidance-2", kind: "point", verbatim: "(a)(ii) — Crisps / “Butter” (on bread) [not ‘spread’]", marks: null },
+    { id: "q1-guidance-3", kind: "point", verbatim: "(b)(i) — B or C", marks: null },
+    { id: "q1-guidance-4", kind: "point", verbatim: "(b)(ii) — Bread or Sweetcorn / Apple", marks: null },
+    { id: "q1-guidance-5", kind: "point", verbatim: "(c) — Keratin / Myosin / Collagen", marks: null },
+    { id: "q1-guidance-6", kind: "point", verbatim: "(d) — Energy (storage) / Insulation / Cell Membranes / (Storage of fat soluble) vitamins / Protection", marks: null },
+    { id: "q1-guidance-7", kind: "point", verbatim: "(e) — Metabolism", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.09240281,
+                            0.11876485,
+                            0.93242839,
+                            0.43942993
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "SEC Biology 2012 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": true,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "Q1 — complete published answers and allocation",
+                "pages": [
+                      5
+                ],
+                "regions": [
+                      {
+                            "p": 5,
+                            "r": [
+                                  0.10919305,
+                                  0.11996816,
+                                  0.8903433,
+                                  0.28626067
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC025GLP000EV",
+                "attribution": "SEC Biology 2012 marking scheme — © State Examinations Commission.",
+                "presentationNote": "Original guidance for this question."
+          }
     ],
   } as SecCard,
   {

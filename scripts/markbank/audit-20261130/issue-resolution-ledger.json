@@ -3757,7 +3757,7 @@
       "categories": [
         "S11"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "bio-2017-hl-q12-b-ii",
@@ -3798,8 +3798,14 @@
           ]
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "biology-original-issues.json",
+        "biology-preservation.json",
+        "scripts/markbank/authoring/biology_audit_20261202.py",
+        "test/biologyAuditSources.test.tsx",
+        "test/markBankBiologyReview.test.ts"
+      ],
+      "remaining": "Approved-frame full question/answer/reader phone/laptop/light/dark acceptance, then final-main checks, merge and live verification.2012Q1allocation limitation retained explicitly; no invented intermediate awards. Broader subject-wide audit remains open."
     },
     {
       "id": "small-biology-2",
@@ -3808,7 +3814,7 @@
       "categories": [
         "S3"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "bio-2020-ol-q5-d",
@@ -3830,8 +3836,14 @@
           ]
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "biology-original-issues.json",
+        "biology-preservation.json",
+        "scripts/markbank/authoring/biology_audit_20261202.py",
+        "test/biologyAuditSources.test.tsx",
+        "test/markBankBiologyReview.test.ts"
+      ],
+      "remaining": "Approved-frame full question/answer/reader phone/laptop/light/dark acceptance, then final-main checks, merge and live verification.2012Q1allocation limitation retained explicitly; no invented intermediate awards. Broader subject-wide audit remains open."
     },
     {
       "id": "small-biology-3",
@@ -3841,12 +3853,12 @@
         "S5",
         "S8"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "bio-2012-ol-q1",
           "snapshotFingerprint": "512ead9e09608facf715c9eddbfab2ff9433bc084240773561251e1244ff3dfc",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": [
             {
               "status": "proposal_regression",
@@ -3863,8 +3875,14 @@
           ]
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "biology-original-issues.json",
+        "biology-preservation.json",
+        "scripts/markbank/authoring/biology_audit_20261202.py",
+        "test/biologyAuditSources.test.tsx",
+        "test/markBankBiologyReview.test.ts"
+      ],
+      "remaining": "Approved-frame full question/answer/reader phone/laptop/light/dark acceptance, then final-main checks, merge and live verification.2012Q1allocation limitation retained explicitly; no invented intermediate awards. Broader subject-wide audit remains open."
     },
     {
       "id": "small-biology-4",
@@ -3873,7 +3891,7 @@
       "categories": [
         "S12"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "bio-2017-hl-q12-b-ii",
@@ -3895,8 +3913,14 @@
           ]
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "biology-original-issues.json",
+        "biology-preservation.json",
+        "scripts/markbank/authoring/biology_audit_20261202.py",
+        "test/biologyAuditSources.test.tsx",
+        "test/markBankBiologyReview.test.ts"
+      ],
+      "remaining": "Approved-frame full question/answer/reader phone/laptop/light/dark acceptance, then final-main checks, merge and live verification.2012Q1allocation limitation retained explicitly; no invented intermediate awards. Broader subject-wide audit remains open."
     },
     {
       "id": "small-technology-1",

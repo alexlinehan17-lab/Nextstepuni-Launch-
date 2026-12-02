@@ -1,0 +1,1894 @@
+{
+  "scope": "Four original Biology issues; nine source/presentation repairs including all seven split2020Q5cells. Each card retains shared context and only its own assessed task. Existing unscored pool limits retained.",
+  "cards": [
+    {
+      "cardId": "bio-2017-hl-q12-b-ii",
+      "authoredBefore": {
+        "id": "bio-2017-hl-q12-b-ii",
+        "subjectId": "biology",
+        "topicId": "bio-1-4",
+        "conceptId": "sex-linkage",
+        "section": "C",
+        "questionRef": "2017 HL Q12(b)(ii)",
+        "questionText": "The son of a haemophiliac father was not haemophiliac. Explain in detail how this situation might have arisen.",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 0,
+        "rows": [
+          {
+            "id": "r1",
+            "kind": "point",
+            "verbatim": "Haemophilia gene recessive and sex-linked",
+            "marks": null,
+            "contextNote": "Published allocation for Q12(b)(i) and (ii): 3(4) + 3(3) + 3(2)."
+          },
+          {
+            "id": "r2",
+            "kind": "point",
+            "verbatim": "Son — XNY-",
+            "marks": null
+          },
+          {
+            "id": "r3",
+            "kind": "point",
+            "verbatim": "Mother — XNXN or XNXn",
+            "marks": null
+          },
+          {
+            "id": "r4",
+            "kind": "point",
+            "verbatim": "Father — XnY_",
+            "marks": null
+          },
+          {
+            "id": "r5",
+            "kind": "point",
+            "verbatim": "Son gets XN from egg (or from mother)",
+            "marks": null
+          },
+          {
+            "id": "r6",
+            "kind": "point",
+            "verbatim": "Son gets Y_ from sperm (or from father)",
+            "marks": null,
+            "contextNote": "Award a maximum of two unit marks for an otherwise correct cross that has no indication of gender"
+          }
+        ],
+        "notes": "Six printed answers, six responses on the ladder. The scheme sets the Y's dash as a small raised glyph, which the text layer reads as \"_\" (\"XnY_\", \"Y_\"). Reviewed 2026-10-24 against the paper and scheme; ledger bio_review_2017_hl.py.",
+        "year": 2017,
+        "level": "higher",
+        "unpricedSection": {
+          "label": "Q12(b)(i) and (ii)",
+          "totalMarks": 27,
+          "allocationSource": "scheme"
+        },
+        "practiceFocus": "Q12(b)(ii) only. The published allocation is shared across Q12(b)(i) and (ii)."
+      },
+      "bindingBefore": null,
+      "bindingAfter": {
+        "pages": [
+          12
+        ],
+        "regions": [
+          {
+            "p": 12,
+            "r": [
+              0.17136522,
+              0.1567696,
+              0.92402814,
+              0.1935867
+            ]
+          }
+        ]
+      },
+      "correctionBefore": null,
+      "correctionAfter": {
+        "reason": "Restore the original own-part genotype guidance. The source uses baseline N/n, not superscripts; its smaller raised underscore is a visible dash, restored as a dash in the typed fallback. Preserve the existing unscored Q12(b)(ii) practice and published shared27-mark allocation; exclude adjacent natural-selection and protein questions.",
+        "set": {
+          "rows": [
+            {
+              "id": "r1",
+              "kind": "point",
+              "verbatim": "Haemophilia gene recessive and sex-linked",
+              "marks": null,
+              "contextNote": "Published allocation for Q12(b)(i) and (ii): 3(4) + 3(3) + 3(2)."
+            },
+            {
+              "id": "r2",
+              "kind": "point",
+              "verbatim": "Son — XNY-",
+              "marks": null
+            },
+            {
+              "id": "r3",
+              "kind": "point",
+              "verbatim": "Mother — XNXN or XNXn",
+              "marks": null
+            },
+            {
+              "id": "r4",
+              "kind": "point",
+              "verbatim": "Father — XnY-",
+              "marks": null
+            },
+            {
+              "id": "r5",
+              "kind": "point",
+              "verbatim": "Son gets XN from egg (or from mother)",
+              "marks": null
+            },
+            {
+              "id": "r6",
+              "kind": "point",
+              "verbatim": "Son gets Y- from sperm (or from father)",
+              "marks": null,
+              "contextNote": "Award a maximum of two unit marks for an otherwise correct cross that has no indication of gender"
+            }
+          ],
+          "additionalSourceMaterials": [
+            {
+              "kind": "marking-scheme",
+              "documentKind": "scheme",
+              "displayInline": true,
+              "label": "ORIGINAL MARKING GUIDANCE",
+              "title": "Q12(b)(ii) — genotypes and explanation",
+              "pages": [
+                14
+              ],
+              "regions": [
+                {
+                  "p": 14,
+                  "r": [
+                    0.17973527,
+                    0.30644242,
+                    0.85668211,
+                    0.50479857
+                  ]
+                }
+              ],
+              "sourceFileid": "LC025ALP000EV",
+              "attribution": "SEC Biology 2017 marking scheme — © State Examinations Commission.",
+              "presentationNote": "Original guidance for this question."
+            }
+          ]
+        }
+      },
+      "regions": [
+        {
+          "name": "2017-question",
+          "source": "paper-trail-corpus/exampapers/2017/LC025ALP000EV.pdf",
+          "sha256": "d87229756fb90df6dab5d4f7703e9c749f34716fb633d20f76a75614a2a7fa64",
+          "page": 12,
+          "rect": [
+            102,
+            132,
+            550,
+            163
+          ],
+          "region": {
+            "p": 12,
+            "r": [
+              0.17136522,
+              0.1567696,
+              0.92402814,
+              0.1935867
+            ]
+          },
+          "pngSha256": "87684526d9c6761ca754f40c907400e402fb024cc50a6429748ce62ea604e0bf",
+          "pixels": {
+            "width": 872,
+            "height": 61,
+            "channels": 3,
+            "sha256": "10fa733e2ae0700f9d0d85d2f68b20db9709ff7a77b8d2d37fb228a31b0f4bf5"
+          },
+          "dpi": 140,
+          "visuallyInspected": true
+        },
+        {
+          "name": "2017-answer",
+          "source": "paper-trail-corpus/markingschemes/2017/LC025ALP000EV.pdf",
+          "sha256": "9a1d6777f5a1d9968787013a74698768febcb6af5cb01a4f4a848d335f20aadb",
+          "page": 14,
+          "rect": [
+            107,
+            258,
+            510,
+            425
+          ],
+          "region": {
+            "p": 14,
+            "r": [
+              0.17973527,
+              0.30644242,
+              0.85668211,
+              0.50479857
+            ]
+          },
+          "pngSha256": "b7c242b58ed553d4f96ec7a10c812d235fe8b63a00fe503a37c43266f6a3b3f5",
+          "pixels": {
+            "width": 784,
+            "height": 326,
+            "channels": 3,
+            "sha256": "46ad069111b373e688254e5bb402be97074d469903942f45b84171052768d28b"
+          },
+          "dpi": 140,
+          "visuallyInspected": true
+        }
+      ],
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2017/LC025ALP000EV.pdf",
+          "sha256": "d87229756fb90df6dab5d4f7703e9c749f34716fb633d20f76a75614a2a7fa64",
+          "term": "haemophiliac father",
+          "pages": [
+            12
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2017/LC025ALP000EV.pdf",
+          "sha256": "9a1d6777f5a1d9968787013a74698768febcb6af5cb01a4f4a848d335f20aadb",
+          "term": "haemophiliac father",
+          "pages": [
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "cardId": "bio-2020-ol-q5-d",
+      "authoredBefore": {
+        "id": "bio-2020-ol-q5-d",
+        "subjectId": "biology",
+        "topicId": "bio-2-6",
+        "conceptId": "red-blood-cell",
+        "section": "A",
+        "questionRef": "2020 OL Q5(d)",
+        "stem": "A selection of different cells is shown below.",
+        "questionText": "Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 0,
+        "rows": [
+          {
+            "id": "r1",
+            "kind": "point",
+            "verbatim": "Red blood cell",
+            "marks": null,
+            "contextNote": "Published allocation for Q5: 7+7+2+4(1)."
+          }
+        ],
+        "notes": "Each lettered box under a drawing is its own part; the drawing it names is shown in the question's own print. Reviewed 2026-10-14 against the paper and scheme; ledger bio_review_2020_ol.py.",
+        "year": 2020,
+        "level": "ordinary",
+        "questionFigureKey": "biology-2020-ol-q5-cells",
+        "unpricedSection": {
+          "label": "Q5",
+          "totalMarks": 20,
+          "allocationSource": "scheme"
+        },
+        "practiceFocus": "Q5(d) only. The published allocation is shared across Q5."
+      },
+      "bindingBefore": null,
+      "bindingAfter": {
+        "pages": [
+          5
+        ],
+        "regions": [
+          {
+            "p": 5,
+            "r": [
+              0.09240281,
+              0.42280285,
+              0.90722762,
+              0.55819477
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.1411243,
+              0.5736342,
+              0.30912941,
+              0.72565321
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.1411243,
+              0.72565321,
+              0.30912941,
+              0.87292162
+            ]
+          }
+        ],
+        "displayInline": true,
+        "stripStem": true,
+        "kind": "question"
+      },
+      "correctionBefore": null,
+      "correctionAfter": {
+        "reason": "Replace the whole-Q5 grid with its exact instruction/complete word bank/completed example and own(d)cell only. Remove neighbouring(a,b,c,e,f,g)tasks; keep the existing unscored subpart and shared20-mark allocation.",
+        "set": {
+          "questionFigureKey": null
+        }
+      },
+      "regions": [
+        {
+          "name": "2020-context",
+          "source": "paper-trail-corpus/exampapers/2020/LC025GLP038EV.pdf",
+          "sha256": "7f533d8ea97af0160bc297528779a24d9ba7a22bc6745d7e6406d52d21d4d847",
+          "page": 5,
+          "rect": [
+            55,
+            356,
+            540,
+            470
+          ],
+          "region": {
+            "p": 5,
+            "r": [
+              0.09240281,
+              0.42280285,
+              0.90722762,
+              0.55819477
+            ]
+          },
+          "pngSha256": "f549f39e0b0f977d09000799390d989b2bac5108602764014a2873bc49775593",
+          "pixels": {
+            "width": 944,
+            "height": 222,
+            "channels": 3,
+            "sha256": "badc781e4d36f0e761280bc390de394a3bc2755ef5b097396e51004b451ab212"
+          },
+          "dpi": 140,
+          "visuallyInspected": true
+        },
+        {
+          "name": "2020-example",
+          "source": "paper-trail-corpus/exampapers/2020/LC025GLP038EV.pdf",
+          "sha256": "7f533d8ea97af0160bc297528779a24d9ba7a22bc6745d7e6406d52d21d4d847",
+          "page": 5,
+          "rect": [
+            84,
+            483,
+            184,
+            611
+          ],
+          "region": {
+            "p": 5,
+            "r": [
+              0.1411243,
+              0.5736342,
+              0.30912941,
+              0.72565321
+            ]
+          },
+          "pngSha256": "76a5453e697d003d603a326ec79ef9d35f5af0ca9c00ecab0f204eed14452bf1",
+          "pixels": {
+            "width": 195,
+            "height": 250,
+            "channels": 3,
+            "sha256": "e1c6506116f2ae49e458030143a8a9074b2d19eb739c36432a04f3b184335a80"
+          },
+          "dpi": 140,
+          "visuallyInspected": true
+        },
+        {
+          "name": "2020-own-d",
+          "source": "paper-trail-corpus/exampapers/2020/LC025GLP038EV.pdf",
+          "sha256": "7f533d8ea97af0160bc297528779a24d9ba7a22bc6745d7e6406d52d21d4d847",
+          "page": 5,
+          "rect": [
+            84,
+            611,
+            184,
+            735
+          ],
+          "region": {
+            "p": 5,
+            "r": [
+              0.1411243,
+              0.72565321,
+              0.30912941,
+              0.87292162
+            ]
+          },
+          "pngSha256": "d5ea2a01033b9f548b219a0af88532f43f598f8b88cb473c66da1b8e3045ae94",
+          "pixels": {
+            "width": 195,
+            "height": 242,
+            "channels": 3,
+            "sha256": "83b9501748676749869aa8dea8892e7e2d6c6edca0ca029a750a7b75dc5c0ebb"
+          },
+          "dpi": 140,
+          "visuallyInspected": true
+        }
+      ],
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2020/LC025GLP038EV.pdf",
+          "sha256": "7f533d8ea97af0160bc297528779a24d9ba7a22bc6745d7e6406d52d21d4d847",
+          "term": "selection of different cells",
+          "pages": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "cardId": "bio-2012-ol-q1",
+      "authoredBefore": {
+        "id": "bio-2012-ol-q1",
+        "subjectId": "biology",
+        "topicId": "bio-1-2",
+        "conceptId": "food-and-nutrients",
+        "section": "A",
+        "questionRef": "2012 OL Q1",
+        "stem": "A student brings a tuna and sweetcorn sandwich, an apple and a bag of crisps for her lunch.",
+        "questionText": "(a) What food in the student’s lunch is:\n(i) a good source of protein?\n(ii) a good source of fat?\n(b) Vitamins form part of a healthy diet and prevent many disorders.\n(i) Name one water-soluble vitamin.\n(ii) Suggest one food in the lunch that contains the water-soluble vitamin you have named.\n(c) Name one structural protein in humans.\n(d) Give one function of fat in the human body.\n(e) What term is used to describe all the chemical reactions in the human body?",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 20,
+        "rows": [
+          {
+            "id": "r1",
+            "kind": "point",
+            "verbatim": "(a) (i) — Tuna",
+            "marks": null
+          },
+          {
+            "id": "r2",
+            "kind": "point",
+            "verbatim": "(ii) — Crisps",
+            "marks": null
+          },
+          {
+            "id": "r3",
+            "kind": "point",
+            "verbatim": "(ii) — “Butter” (on bread)",
+            "contextNote": "not ‘spread’",
+            "marks": null
+          },
+          {
+            "id": "r4",
+            "kind": "alt",
+            "verbatim": "(b) (i) — B or C",
+            "marks": null
+          },
+          {
+            "id": "r5",
+            "kind": "alt",
+            "verbatim": "(ii) — Bread or Sweetcorn",
+            "marks": null
+          },
+          {
+            "id": "r6",
+            "kind": "point",
+            "verbatim": "(ii) — Apple",
+            "marks": null
+          },
+          {
+            "id": "r7",
+            "kind": "point",
+            "verbatim": "(c) — Keratin",
+            "marks": null
+          },
+          {
+            "id": "r8",
+            "kind": "point",
+            "verbatim": "(c) — Myosin",
+            "marks": null
+          },
+          {
+            "id": "r9",
+            "kind": "point",
+            "verbatim": "(c) — Collagen",
+            "marks": null
+          },
+          {
+            "id": "r10",
+            "kind": "point",
+            "verbatim": "(d) — Energy (storage)",
+            "marks": null
+          },
+          {
+            "id": "r11",
+            "kind": "point",
+            "verbatim": "(d) — Insulation",
+            "marks": null
+          },
+          {
+            "id": "r12",
+            "kind": "point",
+            "verbatim": "(d) — Cell Membranes",
+            "marks": null
+          },
+          {
+            "id": "r13",
+            "kind": "point",
+            "verbatim": "(d) — (Storage of fat soluble) vitamins",
+            "marks": null
+          },
+          {
+            "id": "r14",
+            "kind": "point",
+            "verbatim": "(d) — Protection",
+            "marks": null
+          },
+          {
+            "id": "r15",
+            "kind": "point",
+            "verbatim": "(e) — Metabolism",
+            "marks": null
+          }
+        ],
+        "notes": "The scheme prints Q1 as \"2(1) + 3(2) + 2(6)\" over its seven points (p5). Read as the conventions page (p4, rule 4) defines an ordered split, the first correct answers would earn 1 and the last 6: the notation leads with its smallest rate, where every Section B and C ladder of this scheme leads with its largest, and no reading prices each printed answer on its own. So the whole question is one card at the Section A rubric's 20 (\"Each question carries 20 marks\"), every row unpriced (the coordinator's whole-part rule, as 2013 Higher Q5 and Q6); no response is carded at the first rate and no reordering is derived. Each row carries the scheme's own printed part marker or label. Brought to the coordinator. (a)(ii)'s bracketed \"[not ‘spread’]\" is its butter row's note. Reviewed 2026-10-25 against the paper and scheme; ledger bio_review_2012_ol.py.",
+        "year": 2012,
+        "level": "ordinary"
+      },
+      "bindingBefore": null,
+      "bindingAfter": {
+        "pages": [
+          2
+        ],
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.09240281,
+              0.11876485,
+              0.93242839,
+              0.43942993
+            ]
+          }
+        ],
+        "displayInline": true,
+        "stripStem": true,
+        "kind": "question"
+      },
+      "correctionBefore": null,
+      "correctionAfter": {
+        "reason": "Retain the complete Q1 stem/part hierarchy and exact own-question reader, excluding Q2. Group slash alternatives under their original seven asks and show them as complete reference guidance, never separate claimable points. Preserve the published20total and existing whole-question treatment. The source prints ascending2(1)+3(2)+2(6); no reordering, per-answer score or new intermediate award is inferred. General Section A surplus-answer rule retained verbatim.",
+        "set": {
+          "answerPresentation": "reference",
+          "rows": [
+            {
+              "id": "q1-guidance-1",
+              "kind": "point",
+              "verbatim": "(a)(i) — Tuna",
+              "marks": null,
+              "contextNote": "Published allocation for the whole question: 2(1) + 3(2) + 2(6). In Section A a surplus wrong answer cancels the marks awarded for a correct answer."
+            },
+            {
+              "id": "q1-guidance-2",
+              "kind": "point",
+              "verbatim": "(a)(ii) — Crisps / “Butter” (on bread) [not ‘spread’]",
+              "marks": null
+            },
+            {
+              "id": "q1-guidance-3",
+              "kind": "point",
+              "verbatim": "(b)(i) — B or C",
+              "marks": null
+            },
+            {
+              "id": "q1-guidance-4",
+              "kind": "point",
+              "verbatim": "(b)(ii) — Bread or Sweetcorn / Apple",
+              "marks": null
+            },
+            {
+              "id": "q1-guidance-5",
+              "kind": "point",
+              "verbatim": "(c) — Keratin / Myosin / Collagen",
+              "marks": null
+            },
+            {
+              "id": "q1-guidance-6",
+              "kind": "point",
+              "verbatim": "(d) — Energy (storage) / Insulation / Cell Membranes / (Storage of fat soluble) vitamins / Protection",
+              "marks": null
+            },
+            {
+              "id": "q1-guidance-7",
+              "kind": "point",
+              "verbatim": "(e) — Metabolism",
+              "marks": null
+            }
+          ],
+          "additionalSourceMaterials": [
+            {
+              "kind": "marking-scheme",
+              "documentKind": "scheme",
+              "displayInline": true,
+              "label": "ORIGINAL MARKING GUIDANCE",
+              "title": "Q1 — complete published answers and allocation",
+              "pages": [
+                5
+              ],
+              "regions": [
+                {
+                  "p": 5,
+                  "r": [
+                    0.10919305,
+                    0.11996816,
+                    0.8903433,
+                    0.28626067
+                  ]
+                }
+              ],
+              "sourceFileid": "LC025GLP000EV",
+              "attribution": "SEC Biology 2012 marking scheme — © State Examinations Commission.",
+              "presentationNote": "Original guidance for this question."
+            }
+          ]
+        }
+      },
+      "regions": [
+        {
+          "name": "2012-question",
+          "source": "paper-trail-corpus/exampapers/2012/LC025GLP000EV.pdf",
+          "sha256": "87549dd5cb4eb51d6f306c534bad3c0851cef5d83d40b8ea69e11de4f28882fc",
+          "page": 2,
+          "rect": [
+            55,
+            100,
+            555,
+            370
+          ],
+          "region": {
+            "p": 2,
+            "r": [
+              0.09240281,
+              0.11876485,
+              0.93242839,
+              0.43942993
+            ]
+          },
+          "pngSha256": "87d1e44e9ca964ee672b421becbeaef88e617a4634933232714ee589bdb96700",
+          "pixels": {
+            "width": 974,
+            "height": 526,
+            "channels": 3,
+            "sha256": "94a577fc64d62e56ec2a9d7a5b732b0d7764c64748994380677196775e699f7e"
+          },
+          "dpi": 140,
+          "visuallyInspected": true
+        },
+        {
+          "name": "2012-answer",
+          "source": "paper-trail-corpus/markingschemes/2012/LC025GLP000EV.pdf",
+          "sha256": "a05fa5fd32ba75c1d8152df900adae39dbf76c43e6cf35ab5e1e6bb7d2cc2aad",
+          "page": 5,
+          "rect": [
+            65,
+            101,
+            530,
+            241
+          ],
+          "region": {
+            "p": 5,
+            "r": [
+              0.10919305,
+              0.11996816,
+              0.8903433,
+              0.28626067
+            ]
+          },
+          "pngSha256": "a25325f0454fb4258e7fb04dd170f47bcbd4e8231743f4c5811b4a021d5808b5",
+          "pixels": {
+            "width": 905,
+            "height": 273,
+            "channels": 3,
+            "sha256": "28d2d8a50f0533e3b93c2d46714152b00a588929780b9ebdaafc280c894d672c"
+          },
+          "dpi": 140,
+          "visuallyInspected": true
+        }
+      ],
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2012/LC025GLP000EV.pdf",
+          "sha256": "87549dd5cb4eb51d6f306c534bad3c0851cef5d83d40b8ea69e11de4f28882fc",
+          "term": "tuna",
+          "pages": [
+            2
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2012/LC025GLP000EV.pdf",
+          "sha256": "a05fa5fd32ba75c1d8152df900adae39dbf76c43e6cf35ab5e1e6bb7d2cc2aad",
+          "term": "Tuna",
+          "pages": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "cardId": "bio-2020-ol-q5-a",
+      "authoredBefore": {
+        "id": "bio-2020-ol-q5-a",
+        "subjectId": "biology",
+        "topicId": "bio-1-3",
+        "conceptId": "cheek-cell",
+        "section": "A",
+        "questionRef": "2020 OL Q5(a)",
+        "stem": "A selection of different cells is shown below.",
+        "questionText": "Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 0,
+        "rows": [
+          {
+            "id": "r1",
+            "kind": "point",
+            "verbatim": "Cheek cell",
+            "marks": null,
+            "contextNote": "Published allocation for Q5: 7+7+2+4(1)."
+          }
+        ],
+        "notes": "Each lettered box under a drawing is its own part; the drawing it names is shown in the question's own print. Reviewed 2026-10-14 against the paper and scheme; ledger bio_review_2020_ol.py.",
+        "year": 2020,
+        "level": "ordinary",
+        "questionFigureKey": "biology-2020-ol-q5-cells",
+        "unpricedSection": {
+          "label": "Q5",
+          "totalMarks": 20,
+          "allocationSource": "scheme"
+        },
+        "practiceFocus": "Q5(a) only. The published allocation is shared across Q5."
+      },
+      "bindingBefore": null,
+      "bindingAfter": {
+        "pages": [
+          5
+        ],
+        "regions": [
+          {
+            "p": 5,
+            "r": [
+              0.09240281,
+              0.42280285,
+              0.90722762,
+              0.55819477
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.1411243,
+              0.5736342,
+              0.30912941,
+              0.72565321
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.30912941,
+              0.5736342,
+              0.48721484,
+              0.72565321
+            ]
+          }
+        ],
+        "displayInline": true,
+        "stripStem": true,
+        "kind": "question"
+      },
+      "correctionBefore": null,
+      "correctionAfter": {
+        "reason": "Retain the complete shared instruction, word bank and completed example, then only cell(a) and its answer box. Exclude all other assessed cells. Preserve the existing unscored practice, wording and shared20-mark allocation.",
+        "set": {
+          "questionFigureKey": null
+        }
+      },
+      "regions": [
+        {
+          "name": "2020-context",
+          "source": "paper-trail-corpus/exampapers/2020/LC025GLP038EV.pdf",
+          "sha256": "7f533d8ea97af0160bc297528779a24d9ba7a22bc6745d7e6406d52d21d4d847",
+          "page": 5,
+          "rect": [
+            55,
+            356,
+            540,
+            470
+          ],
+          "region": {
+            "p": 5,
+            "r": [
+              0.09240281,
+              0.42280285,
+              0.90722762,
+              0.55819477
+            ]
+          },
+          "pngSha256": "f549f39e0b0f977d09000799390d989b2bac5108602764014a2873bc49775593",
+          "pixels": {
+            "width": 944,
+            "height": 222,
+            "channels": 3,
+            "sha256": "badc781e4d36f0e761280bc390de394a3bc2755ef5b097396e51004b451ab212"
+          },
+          "dpi": 140,
+          "visuallyInspected": true
+        },
+        {
+          "name": "2020-example",
+          "source": "paper-trail-corpus/exampapers/2020/LC025GLP038EV.pdf",
+          "sha256": "7f533d8ea97af0160bc297528779a24d9ba7a22bc6745d7e6406d52d21d4d847",
+          "page": 5,
+          "rect": [
+            84,
+            483,
+            184,
+            611
+          ],
+          "region": {
+            "p": 5,
+            "r": [
+              0.1411243,
+              0.5736342,
+              0.30912941,
+              0.72565321
+            ]
+          },
+          "pngSha256": "76a5453e697d003d603a326ec79ef9d35f5af0ca9c00ecab0f204eed14452bf1",
+          "pixels": {
+            "width": 195,
+            "height": 250,
+            "channels": 3,
+            "sha256": "e1c6506116f2ae49e458030143a8a9074b2d19eb739c36432a04f3b184335a80"
+          },
+          "dpi": 140,
+          "visuallyInspected": true
+        },
+        {
+          "name": "2020-own-a",
+          "source": "paper-trail-corpus/exampapers/2020/LC025GLP038EV.pdf",
+          "sha256": "7f533d8ea97af0160bc297528779a24d9ba7a22bc6745d7e6406d52d21d4d847",
+          "page": 5,
+          "rect": [
+            184,
+            483,
+            290,
+            611
+          ],
+          "region": {
+            "p": 5,
+            "r": [
+              0.30912941,
+              0.5736342,
+              0.48721484,
+              0.72565321
+            ]
+          },
+          "dpi": 140,
+          "png": "/tmp/markbank-biology-crops/2020-own-a.png",
+          "pngSha256": "edc6b2b62c32d31b1cb17fce725a8e7514d9e7506931d11d58d297a55d454536",
+          "pixels": {
+            "width": 207,
+            "height": 250,
+            "channels": 3,
+            "sha256": "b90d46e7de84030c98d032d4416c436dfc6de64f34f8bfcbd1e5e8a1bf1bb473"
+          },
+          "visuallyInspected": true
+        }
+      ]
+    },
+    {
+      "cardId": "bio-2020-ol-q5-b",
+      "authoredBefore": {
+        "id": "bio-2020-ol-q5-b",
+        "subjectId": "biology",
+        "topicId": "bio-1-1",
+        "conceptId": "amoeba",
+        "section": "A",
+        "questionRef": "2020 OL Q5(b)",
+        "stem": "A selection of different cells is shown below.",
+        "questionText": "Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 0,
+        "rows": [
+          {
+            "id": "r1",
+            "kind": "point",
+            "verbatim": "Amoeba",
+            "marks": null,
+            "contextNote": "Published allocation for Q5: 7+7+2+4(1)."
+          }
+        ],
+        "notes": "Each lettered box under a drawing is its own part; the drawing it names is shown in the question's own print. Reviewed 2026-10-14 against the paper and scheme; ledger bio_review_2020_ol.py.",
+        "year": 2020,
+        "level": "ordinary",
+        "questionFigureKey": "biology-2020-ol-q5-cells",
+        "unpricedSection": {
+          "label": "Q5",
+          "totalMarks": 20,
+          "allocationSource": "scheme"
+        },
+        "practiceFocus": "Q5(b) only. The published allocation is shared across Q5."
+      },
+      "bindingBefore": null,
+      "bindingAfter": {
+        "pages": [
+          5
+        ],
+        "regions": [
+          {
+            "p": 5,
+            "r": [
+              0.09240281,
+              0.42280285,
+              0.90722762,
+              0.55819477
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.1411243,
+              0.5736342,
+              0.30912941,
+              0.72565321
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.48721484,
+              0.5736342,
+              0.69890128,
+              0.72565321
+            ]
+          }
+        ],
+        "displayInline": true,
+        "stripStem": true,
+        "kind": "question"
+      },
+      "correctionBefore": null,
+      "correctionAfter": {
+        "reason": "Retain the complete shared instruction, word bank and completed example, then only cell(b) and its answer box. Exclude all other assessed cells. Preserve the existing unscored practice, wording and shared20-mark allocation.",
+        "set": {
+          "questionFigureKey": null
+        }
+      },
+      "regions": [
+        {
+          "name": "2020-context",
+          "source": "paper-trail-corpus/exampapers/2020/LC025GLP038EV.pdf",
+          "sha256": "7f533d8ea97af0160bc297528779a24d9ba7a22bc6745d7e6406d52d21d4d847",
+          "page": 5,
+          "rect": [
+            55,
+            356,
+            540,
+            470
+          ],
+          "region": {
+            "p": 5,
+            "r": [
+              0.09240281,
+              0.42280285,
+              0.90722762,
+              0.55819477
+            ]
+          },
+          "pngSha256": "f549f39e0b0f977d09000799390d989b2bac5108602764014a2873bc49775593",
+          "pixels": {
+            "width": 944,
+            "height": 222,
+            "channels": 3,
+            "sha256": "badc781e4d36f0e761280bc390de394a3bc2755ef5b097396e51004b451ab212"
+          },
+          "dpi": 140,
+          "visuallyInspected": true
+        },
+        {
+          "name": "2020-example",
+          "source": "paper-trail-corpus/exampapers/2020/LC025GLP038EV.pdf",
+          "sha256": "7f533d8ea97af0160bc297528779a24d9ba7a22bc6745d7e6406d52d21d4d847",
+          "page": 5,
+          "rect": [
+            84,
+            483,
+            184,
+            611
+          ],
+          "region": {
+            "p": 5,
+            "r": [
+              0.1411243,
+              0.5736342,
+              0.30912941,
+              0.72565321
+            ]
+          },
+          "pngSha256": "76a5453e697d003d603a326ec79ef9d35f5af0ca9c00ecab0f204eed14452bf1",
+          "pixels": {
+            "width": 195,
+            "height": 250,
+            "channels": 3,
+            "sha256": "e1c6506116f2ae49e458030143a8a9074b2d19eb739c36432a04f3b184335a80"
+          },
+          "dpi": 140,
+          "visuallyInspected": true
+        },
+        {
+          "name": "2020-own-b",
+          "source": "paper-trail-corpus/exampapers/2020/LC025GLP038EV.pdf",
+          "sha256": "7f533d8ea97af0160bc297528779a24d9ba7a22bc6745d7e6406d52d21d4d847",
+          "page": 5,
+          "rect": [
+            290,
+            483,
+            416,
+            611
+          ],
+          "region": {
+            "p": 5,
+            "r": [
+              0.48721484,
+              0.5736342,
+              0.69890128,
+              0.72565321
+            ]
+          },
+          "dpi": 140,
+          "png": "/tmp/markbank-biology-crops/2020-own-b.png",
+          "pngSha256": "681d7f934513289c178b0dd30cd4eee028e15335f418e680c091db3157b5dc56",
+          "pixels": {
+            "width": 246,
+            "height": 250,
+            "channels": 3,
+            "sha256": "07c991ab5a978c451721ef1de980218517a8197fbe9cfef69264436fc6c036bb"
+          },
+          "visuallyInspected": true
+        }
+      ]
+    },
+    {
+      "cardId": "bio-2020-ol-q5-c",
+      "authoredBefore": {
+        "id": "bio-2020-ol-q5-c",
+        "subjectId": "biology",
+        "topicId": "bio-2-6",
+        "conceptId": "root-hair",
+        "section": "A",
+        "questionRef": "2020 OL Q5(c)",
+        "stem": "A selection of different cells is shown below.",
+        "questionText": "Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 0,
+        "rows": [
+          {
+            "id": "r1",
+            "kind": "point",
+            "verbatim": "Root hair",
+            "marks": null,
+            "contextNote": "Published allocation for Q5: 7+7+2+4(1)."
+          }
+        ],
+        "notes": "Each lettered box under a drawing is its own part; the drawing it names is shown in the question's own print. Reviewed 2026-10-14 against the paper and scheme; ledger bio_review_2020_ol.py.",
+        "year": 2020,
+        "level": "ordinary",
+        "questionFigureKey": "biology-2020-ol-q5-cells",
+        "unpricedSection": {
+          "label": "Q5",
+          "totalMarks": 20,
+          "allocationSource": "scheme"
+        },
+        "practiceFocus": "Q5(c) only. The published allocation is shared across Q5."
+      },
+      "bindingBefore": null,
+      "bindingAfter": {
+        "pages": [
+          5
+        ],
+        "regions": [
+          {
+            "p": 5,
+            "r": [
+              0.09240281,
+              0.42280285,
+              0.90722762,
+              0.55819477
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.1411243,
+              0.5736342,
+              0.30912941,
+              0.72565321
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.69890128,
+              0.5736342,
+              0.90722762,
+              0.72565321
+            ]
+          }
+        ],
+        "displayInline": true,
+        "stripStem": true,
+        "kind": "question"
+      },
+      "correctionBefore": null,
+      "correctionAfter": {
+        "reason": "Retain the complete shared instruction, word bank and completed example, then only cell(c) and its answer box. Exclude all other assessed cells. Preserve the existing unscored practice, wording and shared20-mark allocation.",
+        "set": {
+          "questionFigureKey": null
+        }
+      },
+      "regions": [
+        {
+          "name": "2020-context",
+          "source": "paper-trail-corpus/exampapers/2020/LC025GLP038EV.pdf",
+          "sha256": "7f533d8ea97af0160bc297528779a24d9ba7a22bc6745d7e6406d52d21d4d847",
+          "page": 5,
+          "rect": [
+            55,
+            356,
+            540,
+            470
+          ],
+          "region": {
+            "p": 5,
+            "r": [
+              0.09240281,
+              0.42280285,
+              0.90722762,
+              0.55819477
+            ]
+          },
+          "pngSha256": "f549f39e0b0f977d09000799390d989b2bac5108602764014a2873bc49775593",
+          "pixels": {
+            "width": 944,
+            "height": 222,
+            "channels": 3,
+            "sha256": "badc781e4d36f0e761280bc390de394a3bc2755ef5b097396e51004b451ab212"
+          },
+          "dpi": 140,
+          "visuallyInspected": true
+        },
+        {
+          "name": "2020-example",
+          "source": "paper-trail-corpus/exampapers/2020/LC025GLP038EV.pdf",
+          "sha256": "7f533d8ea97af0160bc297528779a24d9ba7a22bc6745d7e6406d52d21d4d847",
+          "page": 5,
+          "rect": [
+            84,
+            483,
+            184,
+            611
+          ],
+          "region": {
+            "p": 5,
+            "r": [
+              0.1411243,
+              0.5736342,
+              0.30912941,
+              0.72565321
+            ]
+          },
+          "pngSha256": "76a5453e697d003d603a326ec79ef9d35f5af0ca9c00ecab0f204eed14452bf1",
+          "pixels": {
+            "width": 195,
+            "height": 250,
+            "channels": 3,
+            "sha256": "e1c6506116f2ae49e458030143a8a9074b2d19eb739c36432a04f3b184335a80"
+          },
+          "dpi": 140,
+          "visuallyInspected": true
+        },
+        {
+          "name": "2020-own-c",
+          "source": "paper-trail-corpus/exampapers/2020/LC025GLP038EV.pdf",
+          "sha256": "7f533d8ea97af0160bc297528779a24d9ba7a22bc6745d7e6406d52d21d4d847",
+          "page": 5,
+          "rect": [
+            416,
+            483,
+            540,
+            611
+          ],
+          "region": {
+            "p": 5,
+            "r": [
+              0.69890128,
+              0.5736342,
+              0.90722762,
+              0.72565321
+            ]
+          },
+          "dpi": 140,
+          "png": "/tmp/markbank-biology-crops/2020-own-c.png",
+          "pngSha256": "ebb3052c80679cc2f360e6c21c3f1118f05fb357ae1a002e3ed12b7f9223f294",
+          "pixels": {
+            "width": 242,
+            "height": 250,
+            "channels": 3,
+            "sha256": "d450b3c946ff2bf79c6e6bc2566dcbdb27f13806455c1c0efc05d45e16a205f4"
+          },
+          "visuallyInspected": true
+        }
+      ]
+    },
+    {
+      "cardId": "bio-2020-ol-q5-e",
+      "authoredBefore": {
+        "id": "bio-2020-ol-q5-e",
+        "subjectId": "biology",
+        "topicId": "bio-2-6",
+        "conceptId": "xylem-vessel",
+        "section": "A",
+        "questionRef": "2020 OL Q5(e)",
+        "stem": "A selection of different cells is shown below.",
+        "questionText": "Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 0,
+        "rows": [
+          {
+            "id": "r1",
+            "kind": "point",
+            "verbatim": "Xylem",
+            "marks": null,
+            "contextNote": "Published allocation for Q5: 7+7+2+4(1)."
+          }
+        ],
+        "notes": "Each lettered box under a drawing is its own part; the drawing it names is shown in the question's own print. Reviewed 2026-10-14 against the paper and scheme; ledger bio_review_2020_ol.py.",
+        "year": 2020,
+        "level": "ordinary",
+        "questionFigureKey": "biology-2020-ol-q5-cells",
+        "unpricedSection": {
+          "label": "Q5",
+          "totalMarks": 20,
+          "allocationSource": "scheme"
+        },
+        "practiceFocus": "Q5(e) only. The published allocation is shared across Q5."
+      },
+      "bindingBefore": null,
+      "bindingAfter": {
+        "pages": [
+          5
+        ],
+        "regions": [
+          {
+            "p": 5,
+            "r": [
+              0.09240281,
+              0.42280285,
+              0.90722762,
+              0.55819477
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.1411243,
+              0.5736342,
+              0.30912941,
+              0.72565321
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.30912941,
+              0.72565321,
+              0.48721484,
+              0.87292162
+            ]
+          }
+        ],
+        "displayInline": true,
+        "stripStem": true,
+        "kind": "question"
+      },
+      "correctionBefore": null,
+      "correctionAfter": {
+        "reason": "Retain the complete shared instruction, word bank and completed example, then only cell(e) and its answer box. Exclude all other assessed cells. Preserve the existing unscored practice, wording and shared20-mark allocation.",
+        "set": {
+          "questionFigureKey": null
+        }
+      },
+      "regions": [
+        {
+          "name": "2020-context",
+          "source": "paper-trail-corpus/exampapers/2020/LC025GLP038EV.pdf",
+          "sha256": "7f533d8ea97af0160bc297528779a24d9ba7a22bc6745d7e6406d52d21d4d847",
+          "page": 5,
+          "rect": [
+            55,
+            356,
+            540,
+            470
+          ],
+          "region": {
+            "p": 5,
+            "r": [
+              0.09240281,
+              0.42280285,
+              0.90722762,
+              0.55819477
+            ]
+          },
+          "pngSha256": "f549f39e0b0f977d09000799390d989b2bac5108602764014a2873bc49775593",
+          "pixels": {
+            "width": 944,
+            "height": 222,
+            "channels": 3,
+            "sha256": "badc781e4d36f0e761280bc390de394a3bc2755ef5b097396e51004b451ab212"
+          },
+          "dpi": 140,
+          "visuallyInspected": true
+        },
+        {
+          "name": "2020-example",
+          "source": "paper-trail-corpus/exampapers/2020/LC025GLP038EV.pdf",
+          "sha256": "7f533d8ea97af0160bc297528779a24d9ba7a22bc6745d7e6406d52d21d4d847",
+          "page": 5,
+          "rect": [
+            84,
+            483,
+            184,
+            611
+          ],
+          "region": {
+            "p": 5,
+            "r": [
+              0.1411243,
+              0.5736342,
+              0.30912941,
+              0.72565321
+            ]
+          },
+          "pngSha256": "76a5453e697d003d603a326ec79ef9d35f5af0ca9c00ecab0f204eed14452bf1",
+          "pixels": {
+            "width": 195,
+            "height": 250,
+            "channels": 3,
+            "sha256": "e1c6506116f2ae49e458030143a8a9074b2d19eb739c36432a04f3b184335a80"
+          },
+          "dpi": 140,
+          "visuallyInspected": true
+        },
+        {
+          "name": "2020-own-e",
+          "source": "paper-trail-corpus/exampapers/2020/LC025GLP038EV.pdf",
+          "sha256": "7f533d8ea97af0160bc297528779a24d9ba7a22bc6745d7e6406d52d21d4d847",
+          "page": 5,
+          "rect": [
+            184,
+            611,
+            290,
+            735
+          ],
+          "region": {
+            "p": 5,
+            "r": [
+              0.30912941,
+              0.72565321,
+              0.48721484,
+              0.87292162
+            ]
+          },
+          "dpi": 140,
+          "png": "/tmp/markbank-biology-crops/2020-own-e.png",
+          "pngSha256": "a179052da523008e4cd067199be1ef1ce59474e58ba2be19c86fd1936b1b23c3",
+          "pixels": {
+            "width": 207,
+            "height": 242,
+            "channels": 3,
+            "sha256": "77158129ffbf20b42420d4eebd20fb9a007b1751d8c74c54f1d6f33b383151ac"
+          },
+          "visuallyInspected": true
+        }
+      ]
+    },
+    {
+      "cardId": "bio-2020-ol-q5-f",
+      "authoredBefore": {
+        "id": "bio-2020-ol-q5-f",
+        "subjectId": "biology",
+        "topicId": "bio-2-5",
+        "conceptId": "sperm-cell",
+        "section": "A",
+        "questionRef": "2020 OL Q5(f)",
+        "stem": "A selection of different cells is shown below.",
+        "questionText": "Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 0,
+        "rows": [
+          {
+            "id": "r1",
+            "kind": "point",
+            "verbatim": "Sperm",
+            "marks": null,
+            "contextNote": "Published allocation for Q5: 7+7+2+4(1)."
+          }
+        ],
+        "notes": "Each lettered box under a drawing is its own part; the drawing it names is shown in the question's own print. Reviewed 2026-10-14 against the paper and scheme; ledger bio_review_2020_ol.py.",
+        "year": 2020,
+        "level": "ordinary",
+        "questionFigureKey": "biology-2020-ol-q5-cells",
+        "unpricedSection": {
+          "label": "Q5",
+          "totalMarks": 20,
+          "allocationSource": "scheme"
+        },
+        "practiceFocus": "Q5(f) only. The published allocation is shared across Q5."
+      },
+      "bindingBefore": null,
+      "bindingAfter": {
+        "pages": [
+          5
+        ],
+        "regions": [
+          {
+            "p": 5,
+            "r": [
+              0.09240281,
+              0.42280285,
+              0.90722762,
+              0.55819477
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.1411243,
+              0.5736342,
+              0.30912941,
+              0.72565321
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.48721484,
+              0.72565321,
+              0.69890128,
+              0.87292162
+            ]
+          }
+        ],
+        "displayInline": true,
+        "stripStem": true,
+        "kind": "question"
+      },
+      "correctionBefore": null,
+      "correctionAfter": {
+        "reason": "Retain the complete shared instruction, word bank and completed example, then only cell(f) and its answer box. Exclude all other assessed cells. Preserve the existing unscored practice, wording and shared20-mark allocation.",
+        "set": {
+          "questionFigureKey": null
+        }
+      },
+      "regions": [
+        {
+          "name": "2020-context",
+          "source": "paper-trail-corpus/exampapers/2020/LC025GLP038EV.pdf",
+          "sha256": "7f533d8ea97af0160bc297528779a24d9ba7a22bc6745d7e6406d52d21d4d847",
+          "page": 5,
+          "rect": [
+            55,
+            356,
+            540,
+            470
+          ],
+          "region": {
+            "p": 5,
+            "r": [
+              0.09240281,
+              0.42280285,
+              0.90722762,
+              0.55819477
+            ]
+          },
+          "pngSha256": "f549f39e0b0f977d09000799390d989b2bac5108602764014a2873bc49775593",
+          "pixels": {
+            "width": 944,
+            "height": 222,
+            "channels": 3,
+            "sha256": "badc781e4d36f0e761280bc390de394a3bc2755ef5b097396e51004b451ab212"
+          },
+          "dpi": 140,
+          "visuallyInspected": true
+        },
+        {
+          "name": "2020-example",
+          "source": "paper-trail-corpus/exampapers/2020/LC025GLP038EV.pdf",
+          "sha256": "7f533d8ea97af0160bc297528779a24d9ba7a22bc6745d7e6406d52d21d4d847",
+          "page": 5,
+          "rect": [
+            84,
+            483,
+            184,
+            611
+          ],
+          "region": {
+            "p": 5,
+            "r": [
+              0.1411243,
+              0.5736342,
+              0.30912941,
+              0.72565321
+            ]
+          },
+          "pngSha256": "76a5453e697d003d603a326ec79ef9d35f5af0ca9c00ecab0f204eed14452bf1",
+          "pixels": {
+            "width": 195,
+            "height": 250,
+            "channels": 3,
+            "sha256": "e1c6506116f2ae49e458030143a8a9074b2d19eb739c36432a04f3b184335a80"
+          },
+          "dpi": 140,
+          "visuallyInspected": true
+        },
+        {
+          "name": "2020-own-f",
+          "source": "paper-trail-corpus/exampapers/2020/LC025GLP038EV.pdf",
+          "sha256": "7f533d8ea97af0160bc297528779a24d9ba7a22bc6745d7e6406d52d21d4d847",
+          "page": 5,
+          "rect": [
+            290,
+            611,
+            416,
+            735
+          ],
+          "region": {
+            "p": 5,
+            "r": [
+              0.48721484,
+              0.72565321,
+              0.69890128,
+              0.87292162
+            ]
+          },
+          "dpi": 140,
+          "png": "/tmp/markbank-biology-crops/2020-own-f.png",
+          "pngSha256": "faf80b576fe4e69cf828b475c0d38135ce62baeb55f57e80fc3ad8f64ca68b81",
+          "pixels": {
+            "width": 246,
+            "height": 242,
+            "channels": 3,
+            "sha256": "afdaa4f389eeaf55aa2525742d03d4d7304c863a60f7a22ef323dc8b10b4e805"
+          },
+          "visuallyInspected": true
+        }
+      ]
+    },
+    {
+      "cardId": "bio-2020-ol-q5-g",
+      "authoredBefore": {
+        "id": "bio-2020-ol-q5-g",
+        "subjectId": "biology",
+        "topicId": "bio-2-4",
+        "conceptId": "neuron",
+        "section": "A",
+        "questionRef": "2020 OL Q5(g)",
+        "stem": "A selection of different cells is shown below.",
+        "questionText": "Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 0,
+        "rows": [
+          {
+            "id": "r1",
+            "kind": "point",
+            "verbatim": "Neuron",
+            "marks": null,
+            "contextNote": "Published allocation for Q5: 7+7+2+4(1)."
+          }
+        ],
+        "notes": "Each lettered box under a drawing is its own part; the drawing it names is shown in the question's own print. Reviewed 2026-10-14 against the paper and scheme; ledger bio_review_2020_ol.py.",
+        "year": 2020,
+        "level": "ordinary",
+        "questionFigureKey": "biology-2020-ol-q5-cells",
+        "unpricedSection": {
+          "label": "Q5",
+          "totalMarks": 20,
+          "allocationSource": "scheme"
+        },
+        "practiceFocus": "Q5(g) only. The published allocation is shared across Q5."
+      },
+      "bindingBefore": null,
+      "bindingAfter": {
+        "pages": [
+          5
+        ],
+        "regions": [
+          {
+            "p": 5,
+            "r": [
+              0.09240281,
+              0.42280285,
+              0.90722762,
+              0.55819477
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.1411243,
+              0.5736342,
+              0.30912941,
+              0.72565321
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.69890128,
+              0.72565321,
+              0.90722762,
+              0.87292162
+            ]
+          }
+        ],
+        "displayInline": true,
+        "stripStem": true,
+        "kind": "question"
+      },
+      "correctionBefore": null,
+      "correctionAfter": {
+        "reason": "Retain the complete shared instruction, word bank and completed example, then only cell(g) and its answer box. Exclude all other assessed cells. Preserve the existing unscored practice, wording and shared20-mark allocation.",
+        "set": {
+          "questionFigureKey": null
+        }
+      },
+      "regions": [
+        {
+          "name": "2020-context",
+          "source": "paper-trail-corpus/exampapers/2020/LC025GLP038EV.pdf",
+          "sha256": "7f533d8ea97af0160bc297528779a24d9ba7a22bc6745d7e6406d52d21d4d847",
+          "page": 5,
+          "rect": [
+            55,
+            356,
+            540,
+            470
+          ],
+          "region": {
+            "p": 5,
+            "r": [
+              0.09240281,
+              0.42280285,
+              0.90722762,
+              0.55819477
+            ]
+          },
+          "pngSha256": "f549f39e0b0f977d09000799390d989b2bac5108602764014a2873bc49775593",
+          "pixels": {
+            "width": 944,
+            "height": 222,
+            "channels": 3,
+            "sha256": "badc781e4d36f0e761280bc390de394a3bc2755ef5b097396e51004b451ab212"
+          },
+          "dpi": 140,
+          "visuallyInspected": true
+        },
+        {
+          "name": "2020-example",
+          "source": "paper-trail-corpus/exampapers/2020/LC025GLP038EV.pdf",
+          "sha256": "7f533d8ea97af0160bc297528779a24d9ba7a22bc6745d7e6406d52d21d4d847",
+          "page": 5,
+          "rect": [
+            84,
+            483,
+            184,
+            611
+          ],
+          "region": {
+            "p": 5,
+            "r": [
+              0.1411243,
+              0.5736342,
+              0.30912941,
+              0.72565321
+            ]
+          },
+          "pngSha256": "76a5453e697d003d603a326ec79ef9d35f5af0ca9c00ecab0f204eed14452bf1",
+          "pixels": {
+            "width": 195,
+            "height": 250,
+            "channels": 3,
+            "sha256": "e1c6506116f2ae49e458030143a8a9074b2d19eb739c36432a04f3b184335a80"
+          },
+          "dpi": 140,
+          "visuallyInspected": true
+        },
+        {
+          "name": "2020-own-g",
+          "source": "paper-trail-corpus/exampapers/2020/LC025GLP038EV.pdf",
+          "sha256": "7f533d8ea97af0160bc297528779a24d9ba7a22bc6745d7e6406d52d21d4d847",
+          "page": 5,
+          "rect": [
+            416,
+            611,
+            540,
+            735
+          ],
+          "region": {
+            "p": 5,
+            "r": [
+              0.69890128,
+              0.72565321,
+              0.90722762,
+              0.87292162
+            ]
+          },
+          "dpi": 140,
+          "png": "/tmp/markbank-biology-crops/2020-own-g.png",
+          "pngSha256": "1087b35c6f495f5bbcf0a71d9941695c546671739f07d66f01f9755747005392",
+          "pixels": {
+            "width": 242,
+            "height": 242,
+            "channels": 3,
+            "sha256": "2d091c2325842dddd304fd3fbf35c249df4adef15ab7c78cb15dbf19a3e5080f"
+          },
+          "visuallyInspected": true
+        }
+      ]
+    }
+  ],
+  "sourceReview": [
+    {
+      "path": "paper-trail-corpus/exampapers/2012/LC025GLP000EV.pdf",
+      "sha256": "87549dd5cb4eb51d6f306c534bad3c0851cef5d83d40b8ea69e11de4f28882fc",
+      "term": "tuna",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "path": "paper-trail-corpus/markingschemes/2012/LC025GLP000EV.pdf",
+      "sha256": "a05fa5fd32ba75c1d8152df900adae39dbf76c43e6cf35ab5e1e6bb7d2cc2aad",
+      "term": "Tuna",
+      "pages": [
+        5
+      ]
+    },
+    {
+      "path": "paper-trail-corpus/exampapers/2017/LC025ALP000EV.pdf",
+      "sha256": "d87229756fb90df6dab5d4f7703e9c749f34716fb633d20f76a75614a2a7fa64",
+      "term": "haemophiliac father",
+      "pages": [
+        12
+      ]
+    },
+    {
+      "path": "paper-trail-corpus/markingschemes/2017/LC025ALP000EV.pdf",
+      "sha256": "9a1d6777f5a1d9968787013a74698768febcb6af5cb01a4f4a848d335f20aadb",
+      "term": "haemophiliac father",
+      "pages": [
+        14
+      ]
+    },
+    {
+      "path": "paper-trail-corpus/exampapers/2020/LC025GLP038EV.pdf",
+      "sha256": "7f533d8ea97af0160bc297528779a24d9ba7a22bc6745d7e6406d52d21d4d847",
+      "term": "selection of different cells",
+      "pages": [
+        5
+      ]
+    },
+    {
+      "path": "paper-trail-corpus/markingschemes/2020/LC025GLP000EV.pdf",
+      "sha256": "f9882d2413e659b8071ed262d09c18d2054f4b667194edf99a71dd4538b1c219",
+      "term": "Red blood cell",
+      "pages": [
+        6
+      ]
+    },
+    {
+      "path": "paper-trail-corpus/markingschemes/2021/LC025ALP000EV.pdf",
+      "sha256": "734448a721f9216d91ab7a07d2148339d9bff10245160aa3c20e4511f762031a",
+      "term": "function of mitosis",
+      "pages": [
+        8
+      ]
+    }
+  ],
+  "additionalGuidance": {
+    "path": "paper-trail-corpus/markingschemes/2012/LC025GLP000EV.pdf",
+    "pages": [
+      3,
+      4
+    ],
+    "note": "General surplus-answer rule and printed split conventions read; page4 inspected. Original2012authoring explicitly retains ascending Section A allocations as whole-question guidance."
+  },
+  "noChange": [
+    {
+      "cardId": "bio-2021-hl-q3-f",
+      "reason": "Source page8 explicitly pools20 acrossQ3(a–g). Current totalMarks0/unpricedSection20 correctly avoids inventing an isolated3-mark award."
+    }
+  ],
+  "pending": [
+    "Current approved-frame phone/laptop/light/dark review inQA7c045909/run46783259734",
+    "Final-main checks, merge and live verification"
+  ],
+  "checks": {
+    "canonical": {
+      "cards": 6597,
+      "dropped": 0,
+      "changed": 9,
+      "fullObjectsUnchanged": 6588
+    },
+    "sourceReplay": "PASS all7originalPDFhashes and13distinct inspected crop pixel hashes",
+    "requiredAndTargeted": {
+      "files": 5,
+      "tests": 581,
+      "result": "PASS",
+      "log": "/tmp/markbank-biology-final2.log"
+    },
+    "testTypes": "PASS",
+    "testLint": "PASS",
+    "generatorLint": "Build script is excluded by repository ESLint configuration; canonical execution and node syntax check used instead.",
+    "coverage": {
+      "result": "PASS",
+      "covered": 5876,
+      "leaves": 5876,
+      "cards": 6597,
+      "open": 0,
+      "orphans": 0,
+      "unparsed": 0,
+      "censusFlags": 0,
+      "tests": 167,
+      "beforeContentHash": "d24704aebc5d2fc8",
+      "afterContentHash": "78119b868f0014ae",
+      "otherBaselineFields": "unchanged",
+      "log": "/tmp/markbank-biology-coverage.log"
+    }
+  },
+  "allocationLimit": "2012Q1 remains one20-mark reference-guidance response. The source prints ascending2(1)+3(2)+2(6); existing authored review explicitly does not infer a descending reordered ladder or part-specific prices. This repair groups alternatives and preserves that limitation; it does not claim a new automatic scoring resolution.",
+  "categoryReview": {
+    "S1": "All seven official paper/scheme identities and hashes verified; no recording dependency.",
+    "S2": "Thirteen inspected own-question/answer panels exclude neighbouring asks. All seven cells carry their own bound reader.",
+    "S3": "Full original question binding replaces duplicate typed prompt; four-mode readability/enlargement review pending.",
+    "S4": "2020complete instruction, all eight names and completed example retained.2012complete lunch stem retained in original print.",
+    "S5": "2012printed(a)(i)/(ii),(b)(i)/(ii),(c),(d),(e) hierarchy retained; no sibling task imported into the cell/genotype cards.",
+    "S6": "2012answer blanks and2020owncell answer box retained in exact print.",
+    "S7": "Complete cell word-bank table retained; other assessed cells excluded.",
+    "S8": "2012slash/or alternatives grouped under seven original asks; no invented claimable split.",
+    "S9": "Reference guidance has no per-example ticks. Existing published pool note stays explicitly labelled as whole-question allocation.",
+    "S10": "Authoring notes remain data-only; source text checked for footer/instruction contamination.",
+    "S11": "All totals/allocations unchanged; isolated2017/2020/2021tasks remain unscored within shared27/20/20pools.",
+    "S12": "Own2017genotype and2012nutrition original scheme panels appear only after reveal; no adjacent scheme rows.",
+    "S13": "Explicit unscored pool copy retained;2012complete reference response saves no numeric score.",
+    "S14": "No sample or invented extended answer added.",
+    "S15": "Every own-row alternative and2017gender rule retained against original scheme.",
+    "S16": "Sources are bounded; complete reader and phone zoom inspection pending.",
+    "MATHS": "Not applicable to this Biology batch.",
+    "O1": "Source N/n are baseline; no superscript invented. Y extraction underscore restored to visible dash; original print included.",
+    "O2": "Published quote glyphs retained in original source; typed2012alternatives retain correct quotedButter/notspread.",
+    "O3": "Revealed reference rows/source panels require four-mode visual acceptance.",
+    "O4": "No app-added underlining introduced; printed struck-through example in word bank retained.",
+    "T1": "Shared pools remain unscored.2012ascending allocation limitation explicitly retained; no invented numeric whole-response placement.",
+    "T2": "No dependent position/reason pairing in these tasks.",
+    "T3": "No inferred or provisional part marks added.",
+    "T4": "Unpriced/reference guidance exposes no per-option marks; callbacks verified marksClaimed0/marksAvailable0."
+  }
+}

@@ -1635,7 +1635,13 @@ describe('Biology 2020 Ordinary — carded from a paper-by-paper review', () => 
       }
     }
     for (const x of ['a', 'b', 'c', 'd', 'e', 'f', 'g']) {
-      expect(ol20ById.get(`bio-2020-ol-q5-${x}`)!.questionFigure, x).toBeTruthy();
+      const card = ol20ById.get(`bio-2020-ol-q5-${x}`)!;
+      // The complete word bank, worked example and this cell replace the
+      // former whole-Q5 image, which also exposed six neighbouring tasks.
+      expect(card.questionFigure, x).toBeUndefined();
+      expect(card.sourceMaterial?.kind, x).toBe('source-question');
+      expect(card.sourceMaterial?.displayInline, x).toBe(true);
+      expect(card.sourceMaterial?.regions, x).toHaveLength(3);
     }
   });
 });
