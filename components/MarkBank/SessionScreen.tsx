@@ -33,6 +33,7 @@
  */
 
 import { archiveSubjectId, atlasLinkForCard } from '../PaperTrail/atlasModel';
+import { isPublishedAllocationRow, publishedAllocationLabel } from '../../utils/markBankPublishedAllocations.mjs';
 import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import ActionButton from '../ui/ActionButton';
 import { LogOut, Maximize2, Minimize2, X } from 'lucide-react';
@@ -881,6 +882,7 @@ const MarkRowView: React.FC<{
   if (row.permittedMarks && row.parts) {
     // "Design feature 1 (2 for point, 4 for discussion)": each named component
     // is placed on its own marks and the row scores their sum.
+    const allocations = isPublishedAllocationRow(row);
     const placed = row.parts.reduce((sum, part) => sum + partMarksClaimed(part, partClaims?.[part.id] ?? 'no'), 0);
     const hasPlacement = row.parts.some(part => {
       const raw = partClaims?.[part.id];
@@ -889,22 +891,26 @@ const MarkRowView: React.FC<{
     return (
       <section aria-label={`Marking criterion ${index + 1}`} style={{ padding: '16px 0', borderBottom: `1px solid ${HAIRLINE_2}` }}>
         <div style={{ display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', gap: 10 }}>
-          <strong style={{ color: INK, font: `600 14px/1.5 ${SANS}`, whiteSpace: keepLines ? 'pre-line' : printedLines(row.verbatim) }}>{row.verbatim}</strong>
+          <strong style={{ color: INK, font: `600 14px/1.5 ${SANS}`, whiteSpace: allocations || keepLines ? 'pre-line' : printedLines(row.verbatim) }}>{row.verbatim}</strong>
           <span style={{ font: `700 10.5px/1.7 ${MONO}`, color: placed > 0 ? SUCCESS_TEXT : MUTED, whiteSpace: 'nowrap' }}>{hasPlacement ? `${placed}m of ${row.marks}m` : `${row.marks}m available`}</span>
         </div>
         {row.contextNote ? <p style={{ color: MUTED, font: `400 12px/1.5 ${SANS}`, whiteSpace: printedLines(row.contextNote) }}>{row.contextNote}</p> : null}
+        {allocations ? <p style={{ color: INK_2, font: `400 13px/1.5 ${SANS}` }}>
+          Assess the complete account against the guidance above. The scheme prints {row.parts.map(part => part.marks).join(' + ')}; it does not assign those marks to individual events. Cover all required events and follow the guidance on combined treatment.
+        </p> : null}
         <div style={{ display: 'grid', gap: 8, marginTop: 8 }}>
-          {row.parts.map(part => {
+          {row.parts.map((part, partIndex) => {
+            const label = allocations ? publishedAllocationLabel(partIndex) : part.verbatim;
             const raw = partClaims?.[part.id];
             const selected = raw === 'yes' ? part.marks
               : typeof raw === 'number' && part.permittedMarks.includes(raw) ? raw : undefined;
             return (
               <div key={part.id} style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 8 }}>
-                <span style={{ minWidth: 96, color: (selected ?? 0) > 0 ? SUCCESS_TEXT : INK_2, font: `500 13px/1.4 ${SANS}` }}>{part.verbatim}</span>
-                <div role="group" aria-label={`Marks for ${part.verbatim} · ${row.verbatim}`} style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
+                <span style={{ minWidth: 96, color: (selected ?? 0) > 0 ? SUCCESS_TEXT : INK_2, font: `500 13px/1.4 ${SANS}` }}>{label}</span>
+                <div role="group" aria-label={`Marks for ${label} · ${row.verbatim}`} style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
                   {part.permittedMarks.map(mark => (
                     <button key={mark} type="button" disabled={blocked} aria-pressed={selected === mark}
-                      aria-label={`Award ${mark} marks for ${part.verbatim} · ${row.verbatim}`}
+                      aria-label={`Award ${mark} marks for ${label} · ${row.verbatim}`}
                       onClick={() => onClaim(partClaimId(id, part.id), mark)}
                       style={{ minWidth: 34, padding: '7px 10px', borderRadius: 6, border: `1px solid ${selected === mark ? CLAIM : MUTED_BORDER}`,
                         background: selected === mark ? CLAIM : 'var(--mb-paper)',
@@ -913,7 +919,7 @@ const MarkRowView: React.FC<{
                     </button>
                   ))}
                 </div>
-                {languageControl(answerLanguageClaimId(partClaimId(id, part.id)), `${part.verbatim} · ${row.verbatim}`, !selected)}
+                {languageControl(answerLanguageClaimId(partClaimId(id, part.id)), `${label} · ${row.verbatim}`, !selected)}
               </div>
             );
           })}
@@ -2862,7 +2868,12 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
      after two paragraphs. Every other rubric is placed in one go. */
   /* A translation is marked unit by unit: a grade suggested before every unit
      is marked would read the unmarked units as wrong. */
-  const placementPending = Boolean(assessmentCard && isRubricCard(assessmentCard)
+  const allocationPlacementPending = Boolean(assessmentCard && isPointCard(assessmentCard)
+    && assessmentCard.rows.some(row => isPublishedAllocationRow(row) && row.parts!.some(part => {
+      const value = claims[partClaimId(row.id, part.id)];
+      return value !== 'yes' && !(typeof value === 'number' && part.permittedMarks.includes(value));
+    })));
+  const placementPending = allocationPlacementPending || Boolean(assessmentCard && isRubricCard(assessmentCard)
     && ((assessmentCard.rubric.system === 'history-essay'
       && !historyEssayPlacementComplete(assessmentCard.rubric, rubricScores))
     || (assessmentCard.rubric.system === 'translation'
@@ -3999,6 +4010,8 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                             ? <>Your unit-by-unit marking is not finished. Mark every unit for a mark-based suggestion, or choose your own grade now.</>
                             : <>Your {rubricLabel} placement is not finished. Place the whole answer on an OE band for a mark-based suggestion, or choose your own grade now.</>
                           : <>Your {rubricLabel} placement is {got} of {total} marks — that looks like {GRADE_COPY[suggested]}.</>
+                        : allocationPlacementPending
+                          ? <>Your complete-account assessment is not finished. Assess each published allocation against the full guidance for a mark-based suggestion, or choose your own grade now.</>
                         : showsRowMarks(assessmentCard)
                         ? <>You claimed {got} of {total} marks — that looks like {GRADE_COPY[suggested]}.</>
                         : <>That looks like {GRADE_COPY[suggested]}.</>}
