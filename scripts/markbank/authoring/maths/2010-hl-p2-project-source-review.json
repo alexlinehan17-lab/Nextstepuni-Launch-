@@ -465,7 +465,7 @@
       "questionText": "Estimate the correlation coefficient from the diagram.",
       "scale": "5B",
       "totalMarks": 5,
-      "stem": "The scatter plot shows simulated data based on a 2001 study of the maximum heart rates of 514 adults, in beats per minute, compared with age. The original graph, best-fit line and source attribution are retained.",
+      "stem": "A person’s maximum heart rate is the highest rate at which their heart beats during certain extreme kinds of exercise. It is measured in beats per minute (bpm). It can be measured under controlled conditions. As part of a study in 2001, researchers measured the maximum heart rate of 514 adults and compared it to each person’s age. The results were like those shown in the scatter plot below.",
       "markingNote": "The accepted correlation range is −0.9 to −0.6. Retain the original direction and tolerance credit rules."
     },
     {
@@ -494,7 +494,7 @@
         }
       ],
       "totalMarks": 10,
-      "stem": "The scatter plot shows simulated data based on a 2001 study of the maximum heart rates of 514 adults, in beats per minute, compared with age. The original graph, best-fit line and source attribution are retained.",
+      "stem": "A person’s maximum heart rate is the highest rate at which their heart beats during certain extreme kinds of exercise. It is measured in beats per minute (bpm). It can be measured under controlled conditions. As part of a study in 2001, researchers measured the maximum heart rate of 514 adults and compared it to each person’s age. The results were like those shown in the scatter plot below.",
       "markingNote": "The outlier identification has a hit-or-miss 5A scale; both coordinate readings share a 5B scale. Accepted ranges: age 45–49 years and maximum heart rate 135–139 bpm."
     },
     {
@@ -512,7 +512,7 @@
       "questionText": "Use the line of best fit to estimate the maximum heart rate of a 44-year-old person.",
       "scale": "5B",
       "totalMarks": 5,
-      "stem": "The scatter plot shows simulated data based on a 2001 study of the maximum heart rates of 514 adults, in beats per minute, compared with age. The original graph, best-fit line and source attribution are retained.",
+      "stem": "A person’s maximum heart rate is the highest rate at which their heart beats during certain extreme kinds of exercise. It is measured in beats per minute (bpm). It can be measured under controlled conditions. As part of a study in 2001, researchers measured the maximum heart rate of 514 adults and compared it to each person’s age. The results were like those shown in the scatter plot below. The line of best fit is shown on the diagram.",
       "markingNote": "Accept 172–178 bpm; the source example is 176 bpm."
     },
     {
@@ -531,7 +531,7 @@
       "questionText": "Take suitable readings from the diagram and calculate the slope of the line of best fit.",
       "scale": "5B",
       "totalMarks": 5,
-      "stem": "The scatter plot shows simulated data based on a 2001 study of the maximum heart rates of 514 adults, in beats per minute, compared with age. The original graph, best-fit line and source attribution are retained.",
+      "stem": "A person’s maximum heart rate is the highest rate at which their heart beats during certain extreme kinds of exercise. It is measured in beats per minute (bpm). It can be measured under controlled conditions. As part of a study in 2001, researchers measured the maximum heart rate of 514 adults and compared it to each person’s age. The results were like those shown in the scatter plot below.",
       "markingNote": "Accept slopes from −0.8 to −0.6 with working. An answer in tolerance without working receives partial credit."
     },
     {
@@ -550,7 +550,7 @@
       "questionText": "Find the equation of the line of best fit in the form MHR = a − b × age.",
       "scale": "10C",
       "totalMarks": 10,
-      "stem": "The scatter plot shows simulated data based on a 2001 study of the maximum heart rates of 514 adults, in beats per minute, compared with age. The original graph, best-fit line and source attribution are retained. Part (d) asks for its slope."
+      "stem": "A person’s maximum heart rate is the highest rate at which their heart beats during certain extreme kinds of exercise. It is measured in beats per minute (bpm). It can be measured under controlled conditions. As part of a study in 2001, researchers measured the maximum heart rate of 514 adults and compared it to each person’s age. The results were like those shown in the scatter plot below."
     },
     {
       "suffix": "7-f",
@@ -568,7 +568,7 @@
       "questionText": "Compare the new rule with MHR = 220 − age. Describe how their agreement varies with age, and illustrate your answer with two examples.",
       "scale": "10C",
       "totalMarks": 10,
-      "stem": "The scatter plot shows simulated data based on a 2001 study of the maximum heart rates of 514 adults, in beats per minute, compared with age. The original graph, best-fit line and source attribution are retained. First find the best-fit equation in the form MHR = a − b × age.",
+      "stem": "A person’s maximum heart rate is the highest rate at which their heart beats during certain extreme kinds of exercise. It is measured in beats per minute (bpm). It can be measured under controlled conditions. As part of a study in 2001, researchers measured the maximum heart rate of 514 adults and compared it to each person’s age. The results were like those shown in the scatter plot below. The researchers compared their new rule for estimating maximum heart rate to an older rule. The older rule is: MHR = 220 − age. The two rules can give different estimates of a person’s maximum heart rate.",
       "markingNote": "Two examples and an explanation are required. The ages are open choices, not a finite printed answer pool; retain both original examples and all accepted explanations."
     },
     {
@@ -587,7 +587,7 @@
       "questionText": "In the stated exercise programme, a 65-year-old uses 75% of estimated MHR. What change does replacing the old rule with the researchers’ new rule imply?",
       "scale": "5B",
       "totalMarks": 5,
-      "stem": "The scatter plot shows simulated data based on a 2001 study of the maximum heart rates of 514 adults, in beats per minute, compared with age. The original graph, best-fit line and source attribution are retained. The older rule is MHR = 220 − age; first obtain the new rule from the fitted line."
+      "stem": "A person’s maximum heart rate is the highest rate at which their heart beats during certain extreme kinds of exercise. It is measured in beats per minute (bpm). It can be measured under controlled conditions. As part of a study in 2001, researchers measured the maximum heart rate of 514 adults and compared it to each person’s age. The results were like those shown in the scatter plot below. A particular exercise programme is based on the idea that a person will get most benefit by exercising at 75% of their estimated MHR. A 65-year-old man has been following this programme, using the old rule for estimating MHR."
     },
     {
       "suffix": "8-a",
@@ -604,7 +604,7 @@
       "questionText": "Draw the coordinate axes with the lighthouse as origin, the east–west line as the x-axis and kilometres as units.",
       "scale": "5B",
       "totalMarks": 5,
-      "stem": "At noon a ship is 10 km due south of a lighthouse. It travels at 15 km/h on a bearing θ = tan⁻¹(4/3). Use the original diagram; the lighthouse is the coordinate origin and the east–west line is the x-axis, with kilometres as units.",
+      "stem": "A ship is 10 km due South of a lighthouse at noon. The ship is travelling at 15 km/h on a bearing of θ, as shown below, where θ = tan⁻¹(4/3).",
       "fullCreditMinusOne": true
     },
     {
@@ -622,7 +622,7 @@
       "questionText": "Find the equation of the line along which the ship is moving.",
       "scale": "10C",
       "totalMarks": 10,
-      "stem": "At noon a ship is 10 km due south of a lighthouse. It travels at 15 km/h on a bearing θ = tan⁻¹(4/3). Use the original diagram; the lighthouse is the coordinate origin and the east–west line is the x-axis, with kilometres as units.",
+      "stem": "A ship is 10 km due South of a lighthouse at noon. The ship is travelling at 15 km/h on a bearing of θ, as shown below, where θ = tan⁻¹(4/3).",
       "markingNote": "Retain both original line-equation methods and the high-partial-credit rule for a solution with one error."
     },
     {
@@ -640,7 +640,7 @@
       "questionText": "Find the shortest distance between the ship and the lighthouse during the journey.",
       "scale": "10C",
       "totalMarks": 10,
-      "stem": "At noon a ship is 10 km due south of a lighthouse. It travels at 15 km/h on a bearing θ = tan⁻¹(4/3). Use the original diagram; the lighthouse is the coordinate origin and the east–west line is the x-axis, with kilometres as units.",
+      "stem": "A ship is 10 km due South of a lighthouse at noon. The ship is travelling at 15 km/h on a bearing of θ, as shown below, where θ = tan⁻¹(4/3).",
       "fullCreditMinusOne": true,
       "markingNote": "Both trigonometric and point-to-line distance solutions are retained. The shortest distance is 8 km."
     },
@@ -660,7 +660,7 @@
       "questionText": "At what time is the ship closest to the lighthouse?",
       "scale": "10C",
       "totalMarks": 10,
-      "stem": "At noon a ship is 10 km due south of a lighthouse. It travels at 15 km/h on a bearing θ = tan⁻¹(4/3). Use the original diagram; the lighthouse is the coordinate origin and the east–west line is the x-axis, with kilometres as units. Part (c) asks for the shortest distance.",
+      "stem": "A ship is 10 km due South of a lighthouse at noon. The ship is travelling at 15 km/h on a bearing of θ, as shown below, where θ = tan⁻¹(4/3).",
       "markingNote": "The full answer is a clock time, 12:24 pm. An estimate from 12:20 to 12:40 pm can receive low partial credit."
     },
     {
@@ -679,7 +679,7 @@
       "questionText": "Visibility is limited to 9 km. For how many minutes in total is the ship visible from the lighthouse?",
       "scale": "15C",
       "totalMarks": 15,
-      "stem": "At noon a ship is 10 km due south of a lighthouse. It travels at 15 km/h on a bearing θ = tan⁻¹(4/3). Use the original diagram; the lighthouse is the coordinate origin and the east–west line is the x-axis, with kilometres as units. Part (c) asks for the shortest distance.",
+      "stem": "A ship is 10 km due South of a lighthouse at noon. The ship is travelling at 15 km/h on a bearing of θ, as shown below, where θ = tan⁻¹(4/3).",
       "markingNote": "Count the complete visible chord, not just half of it. The answer is 8√17 minutes, about 33 minutes."
     },
     {
@@ -797,7 +797,7 @@
       "questionText": "Calculate AB in metres, correct to two decimal places.",
       "scale": "10C",
       "totalMarks": 10,
-      "stem": "The roof truss has AC = 6 m and pitch 35°. AD = DE = EC and AF = FB = BG = GC. Use the original complete truss diagram.",
+      "stem": "Roofs of buildings are often supported by frameworks of timber called roof trusses. A quantity surveyor needs to find the total length of timber needed in order to make the triangular truss shown below. The length of [AC] is 6 metres, and the pitch of the roof is 35°, as shown. |AD| = |DE| = |EC| and |AF| = |FB| = |BG| = |GC|.",
       "fullCreditMinusOne": true
     },
     {
@@ -832,7 +832,7 @@
         }
       ],
       "totalMarks": 20,
-      "stem": "The roof truss has AC = 6 m and pitch 35°. AD = DE = EC and AF = FB = BG = GC. Use the original complete truss diagram. Part (i) asks for AB to two decimal places.",
+      "stem": "Roofs of buildings are often supported by frameworks of timber called roof trusses. A quantity surveyor needs to find the total length of timber needed in order to make the triangular truss shown below. The length of [AC] is 6 metres, and the pitch of the roof is 35°, as shown. |AD| = |DE| = |EC| and |AF| = |FB| = |BG| = |GC|.",
       "markingNote": "Three named scoring steps remain in one total-length task. Only the final 5B component permits Full Credit Minus One. Retain the cosine-rule and similar-triangle alternatives."
     }
   ],

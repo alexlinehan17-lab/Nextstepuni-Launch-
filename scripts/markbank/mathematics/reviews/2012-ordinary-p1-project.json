@@ -310,7 +310,7 @@
       "examTopicIds": [
         "mathematics-ordinary-complex-numbers"
       ],
-      "stem": "The complex number z = 1 − 4i, where i² = −1. Part (a) asks you to plot z and −2z; use the original Argand diagram.",
+      "stem": "The complex number z = 1 − 4i, where i² = −1.",
       "questionText": "(b) Show that 2|z| = |−2z|. (c) What does this tell you about the points plotted in (a)? (d) Let k be real with |z + k| = 5. Find the two possible values of k."
     },
     {
@@ -365,7 +365,7 @@
       "examTopicIds": [
         "mathematics-ordinary-graphing-functions"
       ],
-      "stem": "Use the original graph of f. The graph of g is a straight line with g(−1) = −6 and g(3) = 6.",
+      "stem": "The diagram shows the graph of a function f. The graph of another function g is a straight line. g(−1) = −6 and g(3) = 6.",
       "questionText": "Draw the graph of g on the diagram."
     },
     {
@@ -392,7 +392,7 @@
       "examTopicIds": [
         "mathematics-ordinary-graphing-functions"
       ],
-      "stem": "Use the original graph of f. The graph of g is a straight line with g(−1) = −6 and g(3) = 6.",
+      "stem": "The diagram shows the graph of a function f.",
       "questionText": "Use the graphs to find both values of x for which g(x) = f(x)."
     },
     {
@@ -420,8 +420,69 @@
         "mathematics-ordinary-algebra-equations",
         "mathematics-ordinary-graphing-functions"
       ],
-      "stem": "Use the original graph of f. The graph of g is a straight line with g(−1) = −6 and g(3) = 6.",
-      "questionText": "For x ∈ ℝ, g(x) = ax + b and f(x) = x² + px + q, where a, b, p, q are constants. The graph of f crosses the x-axis at −1 and 3. Find a, b, p, q and use algebra to solve g(x) = f(x)."
+      "stem": "The diagram shows the graph of a function f. The functions g and f are defined for x ∈ ℝ by: g: x ↦ ax + b\nf: x ↦ x² + px + q\nwhere a, b, p, and q are constants. The graph of f crosses the x-axis at –1 and 3, as shown.",
+      "questionText": "For x ∈ ℝ, g(x) = ax + b and f(x) = x² + px + q, where a, b, p, q are constants. The graph of f crosses the x-axis at −1 and 3. Find a, b, p, q and use algebra to solve g(x) = f(x).",
+      "schemeRegions": [
+        {
+          "p": 11,
+          "r": [
+            0.08735444,
+            0.35990449,
+            0.92058138,
+            0.89322832
+          ]
+        },
+        {
+          "p": 29,
+          "r": [
+            0.08735444,
+            0.43473612,
+            0.92058138,
+            0.57608475
+          ]
+        }
+      ],
+      "generalNotesPages": [
+        24
+      ],
+      "sourceRegions": [
+        {
+          "p": 7,
+          "r": [
+            0.08736266,
+            0.08788599,
+            0.5124156,
+            0.11163895
+          ]
+        },
+        {
+          "p": 7,
+          "r": [
+            0.13776419,
+            0.12114014,
+            0.5124156,
+            0.18408551
+          ]
+        },
+        {
+          "p": 7,
+          "r": [
+            0.51913581,
+            0.09501188,
+            0.90722762,
+            0.35748219
+          ]
+        },
+        {
+          "p": 7,
+          "r": [
+            0.08736266,
+            0.47030879,
+            0.92066803,
+            0.59619952
+          ]
+        }
+      ]
     },
     {
       "id": "maths-2012-ol-p1-project-q6-a",
@@ -447,7 +508,7 @@
       "examTopicIds": [
         "mathematics-ordinary-functions"
       ],
-      "stem": "The original diagram shows f(x) = x³ − x² − x + 6 for x ∈ ℝ.",
+      "stem": "The diagram shows the graph of the cubic function f, defined for x ∈ ℝ as f: x ↦ x³ − x² − x + 6.",
       "questionText": "Find the coordinates of the point at which f cuts the y-axis."
     },
     {
@@ -474,7 +535,7 @@
       "examTopicIds": [
         "mathematics-ordinary-differentiation"
       ],
-      "stem": "The original diagram shows f(x) = x³ − x² − x + 6 for x ∈ ℝ.",
+      "stem": "The diagram shows the graph of the cubic function f, defined for x ∈ ℝ as f: x ↦ x³ − x² − x + 6.",
       "questionText": "f has a minimum turning point at (1, 5). Find the coordinates of the maximum turning point."
     },
     {
@@ -502,7 +563,7 @@
       "examTopicIds": [
         "mathematics-ordinary-differentiation"
       ],
-      "stem": "The original diagram shows f(x) = x³ − x² − x + 6 for x ∈ ℝ.",
+      "stem": "The diagram shows the graph of the cubic function f, defined for x ∈ ℝ as f: x ↦ x³ − x² − x + 6. The lines k and l are tangents to the curve y = f(x) and l is parallel to k. The equation of k is 4x − y + 9 = 0.",
       "questionText": "The lines k and l are parallel tangents to y = f(x). The equation of k is 4x − y + 9 = 0. Find the x-coordinate of the point where l is tangent to the curve."
     },
     {
@@ -528,9 +589,52 @@
       "examTopicIds": [
         "mathematics-ordinary-number-systems"
       ],
-      "stem": "In the examination model, Clark’s rule is C = (W/68) × A, where C is the child’s dose, A the adult dose and W the child’s weight in kg.",
+      "stem": "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. One rule for working out the child’s dose from the adult dose is called Clark’s rule. It is: C = (W/68) × A\nwhere C is the child’s dose, A is the adult’s dose, and W is the child’s weight in kilograms. The adult dose of a certain medicine is 125 mg per day.",
       "questionText": "The adult dose is 125 mg per day. Calculate the dose for a child weighing 30 kg using Clark’s rule, to the nearest 5 mg.",
-      "fullCreditMinusOne": true
+      "fullCreditMinusOne": true,
+      "schemeRegions": [
+        {
+          "p": 14,
+          "r": [
+            0.13439144,
+            0.42523369,
+            0.9138618,
+            0.58915059
+          ]
+        },
+        {
+          "p": 31,
+          "r": [
+            0.08735444,
+            0.10333891,
+            0.92058138,
+            0.22449488
+          ]
+        }
+      ],
+      "generalNotesPages": [
+        24
+      ],
+      "sourceRegions": [
+        {
+          "p": 10,
+          "r": [
+            0.08736266,
+            0.25178147,
+            0.68546087,
+            0.38004751
+          ]
+        },
+        {
+          "p": 10,
+          "r": [
+            0.08736266,
+            0.38004751,
+            0.92066803,
+            0.4216152
+          ]
+        }
+      ]
     },
     {
       "id": "maths-2012-ol-p1-project-q7-b-i",
@@ -555,7 +659,7 @@
       "examTopicIds": [
         "mathematics-ordinary-algebra"
       ],
-      "stem": "Write a formula that exactly matches the supplied description of Young’s rule. State clearly the meaning of any letters used.",
+      "stem": "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. Another rule for working out the child’s dose is called Young’s rule. Below are three different descriptions of Young’s rule, taken from the internet.",
       "questionText": "Divide the child’s age by the child’s age plus 12, then multiply by the usual adult dose."
     },
     {
@@ -583,7 +687,7 @@
       "examTopicIds": [
         "mathematics-ordinary-algebra"
       ],
-      "stem": "Write a formula that exactly matches the supplied description of Young’s rule. State clearly the meaning of any letters used.",
+      "stem": "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. Another rule for working out the child’s dose is called Young’s rule. Below are three different descriptions of Young’s rule, taken from the internet.",
       "questionText": "Add 12 to the child’s age, divide the sum by the child’s age, then divide the adult dose by the figure obtained."
     },
     {
@@ -611,7 +715,7 @@
       "examTopicIds": [
         "mathematics-ordinary-algebra"
       ],
-      "stem": "Write a formula that exactly matches the supplied description of Young’s rule. State clearly the meaning of any letters used.",
+      "stem": "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. Another rule for working out the child’s dose is called Young’s rule. Below are three different descriptions of Young’s rule, taken from the internet.",
       "questionText": "Multiply the adult dose by the child’s age in years and divide the result by the child’s age plus 12."
     },
     {
@@ -639,7 +743,7 @@
       "examTopicIds": [
         "mathematics-ordinary-algebra"
       ],
-      "stem": "Young’s rule is described three ways: divide age by (age + 12), then multiply by adult dose; divide adult dose by ((age + 12)/age); or divide (adult dose × age) by (age + 12).",
+      "stem": "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure.",
       "questionText": "Explain why the three formulae in part (b) all give the same result."
     },
     {
@@ -666,7 +770,7 @@
       "examTopicIds": [
         "mathematics-ordinary-algebra"
       ],
-      "stem": "Young’s rule is described three ways: divide age by (age + 12), then multiply by adult dose; divide adult dose by ((age + 12)/age); or divide (adult dose × age) by (age + 12).",
+      "stem": "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. The adult dose of a certain medicine is 150 mg per day.",
       "questionText": "The adult dose is 150 mg per day. According to Young’s rule, what is the correct dose for a six-year-old child?",
       "fullCreditMinusOne": true
     },
@@ -695,7 +799,7 @@
       "examTopicIds": [
         "mathematics-ordinary-algebra-equations"
       ],
-      "stem": "Young’s rule is described three ways: divide age by (age + 12), then multiply by adult dose; divide adult dose by ((age + 12)/age); or divide (adult dose × age) by (age + 12).",
+      "stem": "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. Young’s rule results in a certain child being given one fifth of the adult dose of a medicine.",
       "questionText": "Young’s rule gives a child one fifth of the adult dose. How old is the child?"
     },
     {
@@ -722,10 +826,42 @@
       "examTopicIds": [
         "mathematics-ordinary-graphing-functions"
       ],
-      "stem": "Use the original BSA chart and the examination rule: child’s dose = (child’s BSA in m² / 1·73) × adult dose. Join height on the left scale to weight on the right to read the BSA.",
+      "stem": "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. Another rule for working out a child’s dose is based on “body surface area” (BSA). The rule is: child's dose = (child's BSA in m²)/1·73 × adult dose\nBSA is difficult to measure directly, but an estimate can be calculated from a person’s height and weight. The chart below allows you to read off the BSA for a given height and weight, by drawing a straight line from the height on the left scale to the weight on the right. For example, the dotted line shows that a person of height 100 cm and weight 16 kg has a BSA of 0·67 m². The correct adult dose of a certain medicine is 200 mg per day.",
       "questionText": "The adult dose is 200 mg per day. Use the BSA rule to calculate the dose for a child of height 125 cm and weight 26 kg.",
       "fullCreditMinusOne": true,
-      "measurementRequired": true
+      "measurementRequired": true,
+      "schemeRegions": [
+        {
+          "p": 16,
+          "r": [
+            0.13439144,
+            0.67586026,
+            0.9138618,
+            0.84927958
+          ]
+        },
+        {
+          "p": 31,
+          "r": [
+            0.08735444,
+            0.75069188,
+            0.92058138,
+            0.89441612
+          ]
+        },
+        {
+          "p": 31,
+          "r": [
+            0.16294962,
+            0.18410956,
+            0.92058138,
+            0.22449488
+          ]
+        }
+      ],
+      "generalNotesPages": [
+        24
+      ]
     },
     {
       "id": "maths-2012-ol-p1-project-q7-g",
@@ -755,7 +891,7 @@
         "mathematics-ordinary-algebra-equations",
         "mathematics-ordinary-graphing-functions"
       ],
-      "stem": "In the examination model, Clark’s rule is C = (W/68) × A, where C is the child’s dose, A the adult dose and W the child’s weight in kg. Young’s rule is described three ways: divide age by (age + 12), then multiply by adult dose; divide adult dose by ((age + 12)/age); or divide (adult dose × age) by (age + 12). Use the original BSA chart and the examination rule: child’s dose = (child’s BSA in m² / 1·73) × adult dose. Join height on the left scale to weight on the right to read the BSA.",
+      "stem": "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. The following apply in the case of a certain medicine and a certain child: ▪ the child is nine years old ▪ Clark’s rule and Young’s rule both give a dose of 90 mg per day ▪ the BSA rule gives a dose of 130 mg per day.",
       "questionText": "A child is nine years old. Clark’s and Young’s rules both give 90 mg per day; the BSA rule gives 130 mg per day. Find the weight and height of the child.",
       "fullCreditMinusOne": true,
       "measurementRequired": true
@@ -783,7 +919,7 @@
       "examTopicIds": [
         "mathematics-ordinary-sequences-series"
       ],
-      "stem": "Lucy arranges 1-cent and 5-cent coins in rows. Use the original row pattern and table.",
+      "stem": "Lucy is arranging 1 cent and 5 cent coins in rows. The pattern of coins in each row is as shown below.",
       "questionText": "Draw the next row of coins, continuing the same pattern."
     },
     {
@@ -810,7 +946,7 @@
       "examTopicIds": [
         "mathematics-ordinary-sequences-series"
       ],
-      "stem": "Lucy arranges 1-cent and 5-cent coins in rows. Use the original row pattern and table.",
+      "stem": "Lucy is arranging 1 cent and 5 cent coins in rows. The pattern of coins in each row is as shown below. The table below gives the number of coins and the total value of the coins in each row.",
       "questionText": "Complete the table for rows 4 to 7, giving the number of each denomination, total number and total value."
     },
     {
@@ -839,7 +975,7 @@
       "examTopicIds": [
         "mathematics-ordinary-sequences-series"
       ],
-      "stem": "Lucy arranges 1-cent and 5-cent coins in rows. Use the original row pattern and table.",
+      "stem": "Lucy is arranging 1 cent and 5 cent coins in rows. The pattern of coins in each row is as shown below.",
       "questionText": "Complete both sentences in terms of n: (i) if n is odd, row n has ___ 1-cent coins and ___ 5-cent coins; (ii) if n is even, row n has ___ 1-cent coins and ___ 5-cent coins."
     },
     {
@@ -867,7 +1003,7 @@
       "examTopicIds": [
         "mathematics-ordinary-sequences-series"
       ],
-      "stem": "Lucy arranges 1-cent and 5-cent coins in rows. Use the original row pattern and table.",
+      "stem": "Lucy is arranging 1 cent and 5 cent coins in rows. The pattern of coins in each row is as shown below.",
       "questionText": "Find the total number of coins in the 40th row."
     },
     {
@@ -895,7 +1031,7 @@
       "examTopicIds": [
         "mathematics-ordinary-sequences-series"
       ],
-      "stem": "Lucy arranges 1-cent and 5-cent coins in rows. Use the original row pattern and table.",
+      "stem": "Lucy is arranging 1 cent and 5 cent coins in rows. The pattern of coins in each row is as shown below.",
       "questionText": "Find the total value of the coins in the 40th row."
     },
     {
@@ -924,7 +1060,7 @@
       "examTopicIds": [
         "mathematics-ordinary-sequences-series"
       ],
-      "stem": "Lucy arranges 1-cent and 5-cent coins in rows. Use the original row pattern and table.",
+      "stem": "Lucy is arranging 1 cent and 5 cent coins in rows. The pattern of coins in each row is as shown below.",
       "questionText": "(f) Which row has coins with a total value of 337 cent? (g) Find the total value of the coins in the first 40 rows."
     },
     {
