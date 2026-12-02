@@ -36,12 +36,19 @@ describe('Construction own-question release boundaries', () => {
     render(<SessionScreen cards={[card]} subjectLabel="Construction Studies" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} />);
     fireEvent.click(screen.getByRole('button', { name: /Read OFFICIAL QUESTION PAGE/i }));
     const dialog = screen.getByRole('dialog');
-    const regions = await within(dialog).findAllByTestId('original-region');
-    expect(regions.map(region => JSON.parse(region.textContent!))).toEqual(record.bindingAfter.regions.map(region => [region]));
+    expect(await within(dialog).findByTestId('original-region')).toHaveTextContent(JSON.stringify(record.bindingAfter.regions));
     expect(within(dialog).getByRole('button', { name: 'Previous source page' })).toBeDisabled();
-    expect(within(dialog).getByRole('button', { name: 'Next source page' })).toBeEnabled();
+    expect(within(dialog).getByRole('button', { name: 'Next source page' })).toBeDisabled();
     expect(record.bindingAfter.pages[0]).not.toBe(1);
-    expect(record.bindingAfter.pages[1]).toBe(1);
+    fireEvent.click(within(dialog).getByRole('button', { name: /Close/i }));
+    fireEvent.click(screen.getByRole('button', { name: /Read DRAWING INSTRUCTIONS/i }));
+    const instructions = record.correctionAfter.set.additionalSourceMaterials[0];
+    expect(card.additionalSourceMaterials).toEqual([instructions]);
+    expect(instructions.pages).toEqual([1]);
+    const instructionsDialog = screen.getByRole('dialog');
+    expect(await within(instructionsDialog).findByTestId('original-region')).toHaveTextContent(JSON.stringify(instructions.regions));
+    expect(within(instructionsDialog).getByRole('button', { name: 'Previous source page' })).toBeDisabled();
+    expect(within(instructionsDialog).getByRole('button', { name: 'Next source page' })).toBeDisabled();
   });
 
   it.each(review.records)('$cardId opens only its inspected question/context regions', async record => {

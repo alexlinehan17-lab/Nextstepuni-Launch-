@@ -34,8 +34,7 @@ def assert_reviewed_overrides(overrides, prefix, filename):
     field = {'card-source-bindings.json': 'bindingAfter', 'card-corrections.json': 'correctionAfter'}[filename]
     review = json.loads(REVIEW.read_text())
     expected = {r['cardId']: r[field] for r in review['records'] if r['cardId'].startswith(prefix)}
-    if filename == 'card-source-bindings.json':
-        expected.update({r['cardId']: r[field] for r in review.get('readerOnlyRecords', []) if r['cardId'].startswith(prefix)})
+    expected.update({r['cardId']: r[field] for r in review.get('readerOnlyRecords', []) if r['cardId'].startswith(prefix)})
     actual = {cid: value for cid, value in overrides.items() if cid.startswith(prefix)}
     assert actual == expected, f'Unreviewed or missing Construction override: {filename} {prefix}'
 
@@ -97,8 +96,14 @@ def apply(write=False):
                 pix = page.get_pixmap(matrix=fitz.Matrix(2, 2), clip=fitz.Rect(panel['rect']), alpha=False)
                 assert dict(width=pix.width, height=pix.height, n=pix.n, sha256=sha(pix.samples)) == panel['pixels'], cid
                 regions.append(dict(p=panel['page'], r=[round(v / (page.rect.width if i % 2 == 0 else page.rect.height), 8) for i, v in enumerate(panel['rect'])]))
-        assert regions == record['bindingAfter']['regions']
-        assert record['bindingAfter']['pages'] == [p['page'] for p in record['readerPanels']]
+        assert regions[:1] == record['bindingAfter']['regions']
+        assert record['bindingAfter']['pages'] == [record['readerPanels'][0]['page']]
+        assert len(record['readerPanels']) == 2
+        instructions = record['correctionAfter']['set']['additionalSourceMaterials']
+        assert len(instructions) == 1 and instructions[0]['regions'] == regions[1:]
+        assert instructions[0]['pages'] == [record['readerPanels'][1]['page']]
+        assert instructions[0]['sourceFileid'] == record['bindingAfter']['sourceFileid']
+        assert not authored[cid].get('additionalSourceMaterials')
         assert record['bindingAfter']['sourceFileid'] == Path(record['readerPanels'][0]['source']).name
         figure = record['retainedQuestionFigure']
         assert authored[cid]['questionFigureKey'] == record['figureKey']
@@ -110,6 +115,9 @@ def apply(write=False):
         bindings = loaded['binding']['construction-studies']
         assert bindings.get(cid) in [record['bindingBefore'], record['bindingAfter']], cid
         bindings[cid] = record['bindingAfter']
+        corrections = loaded['correction']['construction-studies']
+        assert corrections.get(cid) in [record['correctionBefore'], record['correctionAfter']], cid
+        corrections[cid] = record['correctionAfter']
     for name, file, _, indent in files:
         path = ROOT / file
         expected = json.dumps(loaded[name], indent=indent, ensure_ascii=False) + '\n'

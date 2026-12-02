@@ -84,17 +84,20 @@ for (const paper of CONSTRUCTION_REVIEWED_PAPERS) {
         // The later source review narrows only these reviewed tasks. The original
         // authoring/identity checks above remain pinned to their historical inputs.
         const boundary = ownQuestionBoundaries.records.find(record => record.cardId === card.id);
+        const readerBoundary = ownQuestionBoundaries.readerOnlyRecords.find(record => record.cardId === card.id);
+        const sourceBoundary = boundary ?? readerBoundary;
         expect(card.totalMarks).toBe(source.totalMarks);
         expect(card.rows).toEqual(boundary?.correctionAfter.set.rows ?? source.rows);
         expect(card.questionBonus).toEqual(source.questionBonus);
         expect(card.stem).toBe(boundary?.correctionAfter.set.stem === null ? undefined : source.stem || undefined);
-        expect(card.sourceMaterial?.label).toBe(boundary ? 'OFFICIAL QUESTION PAGE' : source.sourceMaterial?.label);
+        expect(card.sourceMaterial?.label).toBe(sourceBoundary ? 'OFFICIAL QUESTION PAGE' : source.sourceMaterial?.label);
         expect(card.questionFigure?.src).toContain(`${boundary?.figureKey ?? source.questionFigureKey}.png`);
-        if (boundary) {
-          expect(card.sourceMaterial?.pages).toEqual(boundary.bindingAfter.pages);
-          expect(card.sourceMaterial?.regions).toEqual(boundary.bindingAfter.regions);
+        if (sourceBoundary) {
+          expect(card.sourceMaterial?.pages).toEqual(sourceBoundary.bindingAfter.pages);
+          expect(card.sourceMaterial?.regions).toEqual(sourceBoundary.bindingAfter.regions);
           expect(card.questionFigure?.includesPrompt).toBe(true);
         }
+        if (readerBoundary) expect(card.additionalSourceMaterials).toEqual(readerBoundary.correctionAfter.set.additionalSourceMaterials);
         if (source.figureKey) {
           expect(card.figure?.src).toContain(`${boundary?.retainedSolution.key ?? source.figureKey}.png`);
           expect(card.figure?.solution).toBe(true);

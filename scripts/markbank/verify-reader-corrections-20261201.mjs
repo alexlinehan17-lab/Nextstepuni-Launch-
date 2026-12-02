@@ -91,6 +91,10 @@ if (subject === 'construction-studies') {
       card.rows = record.correctionAfter.set.rows;
     }
     if (record.correctionAfter?.set.stem === null) delete card.stem;
+    if (record.correctionAfter?.set.additionalSourceMaterials) {
+      assert.equal(card.additionalSourceMaterials, undefined, `${card.id}: existing supplementary source`);
+      card.additionalSourceMaterials = record.correctionAfter.set.additionalSourceMaterials;
+    }
     card.sourceMaterial = {
       kind: 'source-illustration', label: 'OFFICIAL QUESTION PAGE', title: 'Official question page',
       pages: record.bindingAfter.pages, regions: record.bindingAfter.regions,
