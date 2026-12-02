@@ -6,7 +6,9 @@ on:
     branches: [claude/markbank-applied-maths-ij-20261129]
 jobs:
   regenerate-and-check:
-    runs-on: ubuntu-latest
+    # Replay the inspected PDF pixels on their original macOS/arm64 platform.
+    # Source hashes, exact pixel hashes and every preservation assertion stay enabled.
+    runs-on: macos-26
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
@@ -15,6 +17,9 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.11'
       - run: python3 -m pip install PyMuPDF==1.26.5
       - name: Restore pinned source evidence
         run: |

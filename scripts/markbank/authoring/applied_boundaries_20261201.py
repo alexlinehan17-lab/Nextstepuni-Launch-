@@ -17,7 +17,7 @@ def inspect_pixels(page, rect, inspected):
     # PNG encoders differ between supported runner/local platforms. The exact
     # inspected RGB pixels and dimensions must match, irrespective of encoding.
     assert dict(width=pixmap.width, height=pixmap.height, channels=pixmap.n,
-                sha256=sha(pixmap.samples)) == inspected['pixels'], 'Inspected pixels changed'
+                sha256=sha(pixmap.samples)) == inspected['pixels'], f'Inspected pixels changed: page {page.number + 1}, rect {rect}'
 
 
 def apply(write=False):
