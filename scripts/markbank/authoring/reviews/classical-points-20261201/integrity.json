@@ -1,0 +1,32 @@
+{
+  "checkedAt": "2026-12-02T00:58:11.800Z",
+  "status": "passed",
+  "sourceReviewBase": "9f08a750dc947116a6d0a4c41f6c1be54138e0d8",
+  "existingRuntimeCardsUnchanged": 516,
+  "newDraftCards": 7,
+  "totalRuntimeCards": 523,
+  "newSourceMarks": 55,
+  "oldAtlasJoinsUnchanged": 516,
+  "newAtlasJoins": 7,
+  "unplaced": 0,
+  "retainedSourceImages": 12,
+  "otherSubjectBaselinesUnchanged": true,
+  "taskBoundaryCropsInspected": 7,
+  "contentHash": "7a5a82af3e373b71",
+  "all25AuditCategoriesReviewed": true,
+  "cardStandardSection11Checked": true,
+  "independentReviewComplete": false,
+  "visualReviewComplete": false,
+  "openExampleMenusAwaitSharedUi": 4,
+  "guidanceRepairBase": "524aee6409aba5d05fd553dcaaf9601719f4ec4b",
+  "fullObjectsUnchangedFromGuidanceBase": 516,
+  "changedOnlyReviewedRows": [
+    "clas-2026-ol-q1a",
+    "clas-2026-ol-q1b",
+    "clas-2026-ol-q3b",
+    "clas-2026-ol-q4b",
+    "clas-2026-ol-q6a",
+    "clas-2026-ol-q7a",
+    "clas-2026-ol-q7b"
+  ]
+}
