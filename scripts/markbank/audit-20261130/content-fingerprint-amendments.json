@@ -175,6 +175,14 @@
       "after": "305fa339fe1ab434",
       "sourceEvidence": "source-followup.json",
       "change": "One original six-mark partial-credit alternative restored; existing rows, card fields and all other Physics cards byte-equivalent in authored data."
+    },
+    {
+      "subject": "arabic",
+      "cardsUnchanged": 372,
+      "before": "cb1d0df8299dd238",
+      "after": "bfa00bcdee06175e",
+      "evidence": "arabic-preservation.json",
+      "reason": "Two source-reviewed original examples: restore question and answer vowel marks; own-task question/scheme readers. All372 IDs/order/totals/tariffs and370 other full objects unchanged; existing original underline asset unchanged."
     }
   ]
 }

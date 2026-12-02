@@ -853,5 +853,17 @@
     ],
     "sourceAndComponent": "verified; all published assessment unchanged, original print/context retained",
     "browserAndRelease": "pending"
+  },
+  "arabicOriginalIssues": {
+    "evidence": [
+      "arabic-original-issues.json",
+      "arabic-preservation.json"
+    ],
+    "cards": [
+      "ara-2021-ol-q10-d",
+      "ara-2023-ol-q12-b"
+    ],
+    "sourceAndComponent": "verified; question/answer vowel marks restored, exact own-task readers added, original underlining retained",
+    "browserAndRelease": "pending"
   }
 }

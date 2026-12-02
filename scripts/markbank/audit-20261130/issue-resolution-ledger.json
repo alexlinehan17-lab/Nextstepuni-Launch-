@@ -3241,17 +3241,21 @@
         "S3",
         "S15"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "ara-2021-ol-q10-d",
           "snapshotFingerprint": "5a3bd35eb1a34d5b766554909ca45e8d1c74d479930eeeb85fb4ae9e15021467",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": []
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "arabic-original-issues.json",
+        "arabic-preservation.json",
+        "test/arabicAuditSources.test.tsx"
+      ],
+      "remaining": "Exact original crops and372-card preservation pass; actual phone/laptop light/dark review and live verification remain."
     },
     {
       "id": "arabic-issue-2",
@@ -3260,17 +3264,21 @@
       "categories": [
         "S4"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "ara-2023-ol-q12-b",
           "snapshotFingerprint": "3cce9619be26a7d5a083bcbbe3d675fb2072c59f5a490c87e0818c4fcd3769b8",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": []
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "arabic-original-issues.json",
+        "arabic-preservation.json",
+        "test/arabicAuditSources.test.tsx"
+      ],
+      "remaining": "Exact original crops and372-card preservation pass; actual phone/laptop light/dark review and live verification remain."
     },
     {
       "id": "bulgarian-issue-1",
