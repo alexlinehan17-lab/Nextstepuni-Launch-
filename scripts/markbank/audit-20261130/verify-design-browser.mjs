@@ -142,6 +142,17 @@ try {
       if (questionImages) assert.equal(await page.getByTestId('mark-bank-question-text').count(), 0, 'Complete printed ask replaces duplicate text');
       await captureScrolls(name, 'question');
       await captureReader(page.getByRole('button', { name: questionImages ? 'Enlarge printed pages' : /Read OFFICIAL QUESTION PAGE/i }), `${name}-question`, item.bindingAfter);
+      if (item.cardId.startsWith('bio-2020-ol-q5-')) {
+        const transcript = page.locator('.mb-printed-source-transcript');
+        await transcript.locator('summary').waitFor();
+        await transcript.locator('summary').click();
+        const text = await transcript.locator('p').textContent();
+        const own = item.cardId.at(-1);
+        assert.ok(text.includes(`(${own})`), `${name}: own cell label remains in its text view`);
+        for (const other of 'abcdefg') if (other !== own) assert.ok(!text.includes(`(${other})`), `${name}: neighbour ${other} leaked into text view`);
+        await captureScrolls(name, 'bounded-text');
+        await transcript.locator('summary').click();
+      }
       if (viewport.width === 390 && item.cardId === 'bio-2020-ol-q5-d') {
         await captureReader(page.getByRole('button', { name: 'Enlarge printed pages' }), `${name}-question`, item.bindingAfter, 200);
       }
@@ -165,12 +176,15 @@ try {
       await page.getByRole('button',{name:'Reveal the marking scheme',exact:true}).click();
       const grid=page.locator('.mb-french-rubric');
       assert.equal(await grid.locator('[aria-pressed="true"]').count(),0);
+      await grid.getByLabel('No marks selected', {exact:true}).waitFor();
+      assert.equal(await grid.locator('.mb-french-total').textContent(),'Your placement— / 35');
       const slider=page.getByRole('slider',{name:'Communication and Content mark'});
       assert.equal(await slider.getAttribute('aria-valuetext'),'No mark selected');
       await captureScrolls(name,'untouched');
       await page.getByRole('button',{name:'Set Communication and Content to 0 marks',exact:true}).click();
       await page.getByRole('button',{name:'Set Accuracy of Language to 0 marks',exact:true}).click();
       assert.equal(await grid.locator('[aria-pressed="true"]').count(),2);
+      assert.equal(await grid.locator('.mb-french-total').textContent(),'Your placement0 / 35');
       await captureScrolls(name,'explicit-zero');
       await slider.focus();await slider.press('End');
       await page.getByRole('button',{name:'Set Knowledge and Application of Language to 6 marks',exact:true}).click();
@@ -194,6 +208,27 @@ try {
       await page.getByRole('button',{name:'Shaky',exact:true}).click();
       assert.deepEqual(await page.evaluate(()=>window.auditGrades),[{cardId:fixture,grade:'shaky',marksClaimed:2,marksAvailable:16}]);
       results.push({fixture:true,kind:'counted-grid',viewport,theme,explicitZeroAndRate:true});
+    }
+  }
+  for (const viewport of [{width:390,height:844},{width:1280,height:800}]) {
+    await page.setViewportSize(viewport);
+    for (const theme of ['light','dark']) for (const fixture of ['fixture-numeric-parts','fixture-mixed-marks']) {
+      const mixed=fixture==='fixture-mixed-marks', name=`${fixture}-${viewport.width}-${theme}`;
+      await page.goto(`http://127.0.0.1:8327/.audit-markbank.html?card=${fixture}${theme==='dark'?'&dark=1':''}`);
+      await page.getByRole('button',{name:'Reveal the marking scheme',exact:true}).click();
+      await page.getByText(mixed?'Mark your answer.':'Choose your marks.',{exact:true}).waitFor();
+      await page.getByText('8m available',{exact:true}).waitFor();
+      assert.equal(await page.getByText(/Tap every point/).count(),0);
+      await captureScrolls(name,'untouched');
+      await page.getByRole('button',{name:'Award 0 marks for First component · Response quality',exact:true}).click();
+      await page.getByText('0m of 8m',{exact:true}).waitFor();
+      await captureScrolls(name,'explicit-zero');
+      await page.getByRole('button',{name:mixed?'Select all — I had them all':'Select full marks',exact:true}).click();
+      await page.getByText('8m of 8m',{exact:true}).waitFor();
+      await captureScrolls(name,'full-award');
+      await page.getByRole('button',{name:'Got it',exact:true}).click();
+      assert.deepEqual(await page.evaluate(()=>window.auditGrades),[{cardId:fixture,grade:'got',marksClaimed:mixed?10:8,marksAvailable:mixed?10:8}]);
+      results.push({fixture:true,kind:fixture,viewport,theme,explicitNumericCopy:true,examSourceAcceptance:false});
     }
   }
   for (const viewport of [{ width: 390, height: 844 }, { width: 1280, height: 800 }]) {

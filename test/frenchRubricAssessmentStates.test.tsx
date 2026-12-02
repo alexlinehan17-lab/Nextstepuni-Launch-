@@ -14,12 +14,16 @@ describe('shared marking grids distinguish untouched from an explicit zero',()=>
  it('starts every short strip unselected, then accepts zero or a published positive mark',()=>{
   render(<Harness card={grid([criterion('Content',6),criterion('Accuracy',5)])}/>);
   expect(screen.queryAllByRole('button',{pressed:true})).toHaveLength(0);
+  expect(screen.getByLabelText('No marks selected')).toHaveTextContent('— / 11');
   fireEvent.click(screen.getByRole('button',{name:'Set Content to 0 marks'}));
+  expect(screen.queryByLabelText('No marks selected')).not.toBeInTheDocument();
+  expect(screen.getByText('0 / 11')).toBeInTheDocument();
   expect(screen.getByRole('button',{name:'Set Content to 0 marks'})).toHaveAttribute('aria-pressed','true');
   expect(within(screen.getByRole('group',{name:'Accuracy mark'})).queryAllByRole('button',{pressed:true})).toHaveLength(0);
   fireEvent.click(screen.getByRole('button',{name:'Set Content to 4 marks'}));
   expect(screen.getByRole('button',{name:'Set Content to 0 marks'})).toHaveAttribute('aria-pressed','false');
   expect(screen.getByLabelText('Saved marks')).toHaveTextContent('4');
+  expect(screen.getByText('4 / 11')).toBeInTheDocument();
  });
  it('shows no slider placement until input and offers an explicit zero without moving the thumb',()=>{
   render(<Harness card={grid([criterion('Communication',24)])}/>);

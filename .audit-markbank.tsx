@@ -33,7 +33,19 @@ reviewWindow.auditGrades = []; reviewWindow.auditFinishes = [];
 const onGrade = (result: unknown) => { reviewWindow.auditGrades.push(result); };
 const onFinish = (result: unknown) => { reviewWindow.auditFinishes.push(result); };
 // Explicitly synthetic media fixture: checks browser states, not an exam source.
-if (id === 'fixture-counted-grid') {
+if (id === 'fixture-numeric-parts' || id === 'fixture-mixed-marks') {
+  const mixed = id === 'fixture-mixed-marks';
+  const card: SecQuestionCard = { id, source: 'sec', kind: 'question', subjectId: 'classical-studies', year: 2026,
+    level: 'higher', section: 'A', paperFileid: null, topicId: 'fixture', conceptId: 'fixture', specVersion: 'fixture',
+    questionRef: 'Synthetic marking controls', questionText: 'Synthetic check of component marking instructions.',
+    schemeCitation: 'Browser test fixture', totalMarks: mixed ? 10 : 8, tariffModel: { kind: 'fixed' },
+    rows: [...(mixed ? [{ id: 'named', kind: 'point' as const, verbatim: 'Named feature', marks: 2 }] : []),
+      { id: 'parts', kind: 'criterion', verbatim: 'Response quality', marks: 8, permittedMarks: [0,2,4,6,8], parts: [
+        { id: 'first', verbatim: 'First component', marks: 4, permittedMarks: [0,2,4] },
+        { id: 'second', verbatim: 'Second component', marks: 4, permittedMarks: [0,2,4] },
+      ] }], qa: { gates: [], humanReviewedBy: 'fixture', humanReviewedAt: '2026-12-02' } };
+  root.render(<SessionScreen paperLayout cards={[card]} subjectLabel="Browser test fixture" onGrade={onGrade} onExit={()=>{}} onFinish={onFinish}/>);
+} else if (id === 'fixture-counted-grid') {
   const card = { id, source: 'sec', kind: 'rubric', subjectId: 'music', year: 2026, level: 'higher', section: 'B',
     paperFileid: null, topicId: 'fixture', conceptId: 'fixture', specVersion: 'fixture', questionRef: 'Synthetic counted response',
     questionText: 'Synthetic item count for shared-control review.', schemeCitation: 'Browser test fixture', totalMarks: 16,
