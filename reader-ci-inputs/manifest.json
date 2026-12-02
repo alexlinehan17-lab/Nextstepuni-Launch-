@@ -3,7 +3,7 @@
   "designHead": "fc5a6d744093a2eaddd10c5c47b3928dd26d4592",
   "batches": {
     "construction": {
-      "head": "143b67f6ca26ffd2e9106cb5335911604567f486",
+      "head": "8b85607d994a5faf3a82587d8c301eed90133f7d",
       "ready": true,
       "cases": [
         {
@@ -78,11 +78,10 @@
         }
       ],
       "targetedFollowup": false,
-      "reviewSubset": [
-        "cons-2012-hl-q5-complete",
-        "cons-2013-hl-q4-complete",
-        "cons-2018-ol-q2-complete"
-      ]
+      "sharedStatePatch": {
+        "auditCommit": "1a8cc9401ee110d326ab109b24c86ba6a3963e1c",
+        "scope": "Exact criterion/parts selected-state logic only; approved frame classes retained."
+      }
     },
     "maths": {
       "head": "660b1608583f5d599012787d9b9d86b97a170a24",

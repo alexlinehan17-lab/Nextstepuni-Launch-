@@ -14,4 +14,17 @@ for (const path of files) {
   const data = execFileSync('git', ['show', `${batch.head}:${path}`], { maxBuffer: 64 * 1024 * 1024 });
   mkdirSync(dirname(path), { recursive: true }); writeFileSync(path, data);
 }
-writeFileSync('reader-ci-inputs/prepared.json', JSON.stringify({ batch: process.env.READER_BATCH, head: batch.head, files }, null, 2));
+if (batch.sharedStatePatch) {
+  const path = 'components/MarkBank/SessionScreen.tsx';
+  const source = execFileSync('git', ['show', `${batch.head}:${path}`], { encoding: 'utf8' });
+  const frame = readFileSync(path, 'utf8');
+  for (const snippet of [
+    "const raw = partClaims?.[part.id];",
+    "const selected = raw === 'yes' ? part.marks : typeof raw === 'number' && part.permittedMarks.includes(raw) ? raw : undefined;",
+    "const selected = claim === 'yes' ? row.marks ?? 0 : typeof claim === 'number' && row.permittedMarks.includes(claim) ? claim : undefined;",
+  ]) {
+    assert.ok(source.replace(/\s+/g, ' ').includes(snippet), `Release lacks audited selection logic: ${snippet}`);
+    assert.ok(frame.replace(/\s+/g, ' ').includes(snippet), `Approved frame lacks audited selection logic: ${snippet}`);
+  }
+}
+writeFileSync('reader-ci-inputs/prepared.json', JSON.stringify({ batch: process.env.READER_BATCH, head: batch.head, files, sharedStatePatch: batch.sharedStatePatch }, null, 2));

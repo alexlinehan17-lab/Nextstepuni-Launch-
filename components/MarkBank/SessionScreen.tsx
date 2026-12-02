@@ -896,10 +896,12 @@ const MarkRowView: React.FC<{
         {row.contextNote ? <p className="mb-scheme-sub" style={{ whiteSpace: printedLines(row.contextNote) }}>{row.contextNote}</p> : null}
         <div className="mb-step-rows">
           {row.parts.map(part => {
-            const selected = partMarksClaimed(part, partClaims?.[part.id] ?? 'no');
+            const raw = partClaims?.[part.id];
+            const selected = raw === 'yes' ? part.marks
+              : typeof raw === 'number' && part.permittedMarks.includes(raw) ? raw : undefined;
             return (
               <div key={part.id} className="mb-step-row">
-                <span className="mb-step-part" data-on={selected > 0}>{part.verbatim}</span>
+                <span className="mb-step-part" data-on={(selected ?? 0) > 0}>{part.verbatim}</span>
                 <div role="group" aria-label={`Marks for ${part.verbatim} · ${row.verbatim}`} className="mb-mark-buttons">
                   {part.permittedMarks.map(mark => (
                     <button key={mark} type="button" className="mb-step mb-mark-btn" disabled={blocked} aria-pressed={selected === mark}
@@ -909,7 +911,7 @@ const MarkRowView: React.FC<{
                     </button>
                   ))}
                 </div>
-                {languageControl(answerLanguageClaimId(partClaimId(id, part.id)), `${part.verbatim} · ${row.verbatim}`, selected === 0)}
+                {languageControl(answerLanguageClaimId(partClaimId(id, part.id)), `${part.verbatim} · ${row.verbatim}`, !selected)}
               </div>
             );
           })}
@@ -920,7 +922,8 @@ const MarkRowView: React.FC<{
   }
 
   if (row.permittedMarks) {
-    const selected = criterionMarksClaimed(row, claim);
+    const selected = claim === 'yes' ? row.marks ?? 0
+      : typeof claim === 'number' && row.permittedMarks.includes(claim) ? claim : undefined;
     return (
       <section aria-label={`Marking criterion ${index + 1}`} className="mb-criterion">
         <strong className="mb-criterion-name" style={{ whiteSpace: keepLines ? 'pre-line' : printedLines(row.verbatim) }}>{row.verbatim}</strong>
@@ -935,7 +938,7 @@ const MarkRowView: React.FC<{
             </button>
           ))}
         </div>
-        {languageControl(answerLanguageClaimId(id), row.verbatim, selected === 0)}
+        {languageControl(answerLanguageClaimId(id), row.verbatim, !selected)}
         {blocked && blockedReason ? <p>{blockedReason}</p> : null}
       </section>
     );
