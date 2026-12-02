@@ -1,8 +1,9 @@
 /**
- * The daily quest as a row under today's plan on Home on a phone: an OPTION put to Alex on 2 December 2026, not
- * a decision. My Progress on a phone matches the board he approved, which has no "Today" block; that block held
- * the quest and the only button that claims its points. Until he says where the quest lives, Home does not draw
- * it (HOME_DAILY_QUEST in components/KnowledgeTree.tsx is false). This keeps the option working and off.
+ * The daily quest on Home on a phone, as a row under today's plan. The My Progress board Alex approved (25 Nov
+ * 2026) leaves "Today" off its Overview with the words "Today's plan and the daily quest (both on Home)". "Today"
+ * held the quest and the only button that claims its points, so with it gone from My Progress on a phone the
+ * quest is drawn on Home. The row is on (HOME_DAILY_QUEST in components/KnowledgeTree.tsx); the Home board does
+ * not draw it, which is put to him on the review page.
  */
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -14,9 +15,10 @@ afterEach(cleanup);
 const plan = { blocks: [{ subjectName: 'Irish', durationMinutes: 25, sessionType: 'revision' as const }], completions: [], hasProfile: true, onProgress: vi.fn(), part: 'today' as const };
 const done: HomeQuest = { quest: { title: 'Keep your streak alive', rewardPoints: 25, target: 1 }, current: 1, isCompleted: true, isClaimed: false, dayNumber: 3 };
 
-test('the option is off: Home passes no quest until Alex says yes', () => {
+test('Home on a phone passes the quest to today\'s plan; with no quest there is no row', () => {
   const home = readFileSync(join(process.cwd(), 'components/KnowledgeTree.tsx'), 'utf8');
-  expect(home).toMatch(/const HOME_DAILY_QUEST: boolean = false;/);
+  expect(home).toMatch(/const HOME_DAILY_QUEST: boolean = true;/);
+  expect(home).toMatch(/<HomeNextStep part="today" quest=\{HOME_DAILY_QUEST \? questState : undefined\} onClaimQuest=\{onClaimQuestReward\}/);
   render(<HomeNextStep {...plan} />);
   expect(screen.queryByRole('list', { name: 'Daily quest' })).toBeNull();
   expect(screen.queryByText('Daily quest')).toBeNull();

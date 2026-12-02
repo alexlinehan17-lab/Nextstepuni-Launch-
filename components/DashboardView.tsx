@@ -430,13 +430,15 @@ const DashboardView: React.FC<DashboardViewProps> = ({
     </Sheet>
   );
 
-  // My Progress on a phone, as the board he approved (25 and 26 Nov 2026: "This is all great, well done"): the
-  // Overview draws neither "Five climbs, all your own" nor "Today", so on a phone they are not shown (final pass,
-  // 2 Dec 2026; by his rule of 26 Nov a chosen design is built as chosen). A laptop keeps both. Known cost, put to
-  // him: "Today" holds the only button that claims the daily quest's points. PHONE_OVERVIEW_EXTRAS puts both back.
-  const PHONE_OVERVIEW_EXTRAS = false;
-  const showOverviewExtras = !mobileAppDesign || PHONE_OVERVIEW_EXTRAS;
-  const programme = !showOverviewExtras ? null : (
+  // My Progress on a phone, as the board he approved (25 and 26 Nov 2026: "This is all great, well done"). The
+  // board says in its own words what it leaves off: "Today's plan and the daily quest (both on Home) and the
+  // second chart of the same week." So on a phone "Today" is not drawn here, and the daily quest with its claim
+  // button is a row under today's plan on Home (HOME_DAILY_QUEST in KnowledgeTree.tsx). "Five climbs, all your
+  // own" is not in that list, so it stays (2 Dec 2026: it had been taken off with "Today" for a few hours, wrongly).
+  // A laptop keeps both. PHONE_OVERVIEW_TODAY puts "Today" back on a phone.
+  const PHONE_OVERVIEW_TODAY = false;
+  const showToday = !mobileAppDesign || PHONE_OVERVIEW_TODAY;
+  const programme = (
     <Section label="Programme progress" title="Five climbs, all your own." className="mp-programme">
       <p className="t-sub">{fiveWorldCompleted === 0
         ? 'Your first completed module paints the first mountain.'
@@ -455,7 +457,7 @@ const DashboardView: React.FC<DashboardViewProps> = ({
     </Section>
   );
 
-  const today = !showOverviewExtras ? null : (
+  const today = !showToday ? null : (
     <Section label="Today" title={nextBlock ? nextBlock.subjectName : 'Choose your next move'} className="mp-today">
       <p className="t-meta">{nextBlock ? `${nextBlock.durationMinutes} min · ${nextBlock.sessionType.replace('-', ' ')}` : 'Keep the momentum small and specific.'}</p>
       <p className="t-body">{recommendation?.reason === 'in-progress' ? 'Continue what you started.' : nextBlock ? 'One focused block is enough.' : 'Build evidence, one session at a time.'}</p>

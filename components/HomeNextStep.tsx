@@ -22,8 +22,9 @@ interface Props {
   /** Which part to draw: today's plan (straight under Start on a phone), the
    *  weekly goal (under the week), or both, one after the other. */
   part?: 'today' | 'goal' | 'both';
-  /** The daily quest, as one more row under today's plan: an option put to Alex on 2 Dec 2026, drawn only when
-   *  Home passes it (see HOME_DAILY_QUEST in KnowledgeTree.tsx). */
+  /** The daily quest, as one more row under today's plan, where the My Progress board he approved says it is
+   *  ("Today's plan and the daily quest (both on Home)"). Drawn when Home passes it (HOME_DAILY_QUEST in
+   *  KnowledgeTree.tsx). */
   quest?: HomeQuest | null;
   onClaimQuest?: () => void;
 }
