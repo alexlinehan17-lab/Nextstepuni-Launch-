@@ -1,0 +1,28 @@
+{
+  "checkedAt": "2026-12-02T10:24:44.842556+00:00",
+  "failedRun": 46858791898,
+  "completedModes": 79,
+  "expectedModes": 112,
+  "failure": "Observed: pane timeout after 79 completed modes; failure screenshot remains on the library. No pageerrors other than the timeout and no writes. The obsolete QA read/consume behavior is consistent with consuming a practice URL during an abandoned render or before its requested deck is ready.",
+  "sourceUnchanged": "534a24e3cd67ea1e873d36ab79cd478f42ee8ff0",
+  "design": "360a867dfe58cfad74ede05dcf837b8531704f68",
+  "fix": "Replay the existing current-design read/consume separation and nonempty-queue guard exactly. No new application fix or source scoring change.",
+  "files": [
+    {
+      "file": "components/MarkBank/MarkBank.tsx",
+      "beforeSha256": "4e5350fde201b2c3ecde51c0bf21ba3090dd7f0c968b686c8ce6ec163df11e1e",
+      "afterSha256": "8f71f5d05aeb2af3ad897075306bed7779e8ca4009646d77f0b9e9ff1eda188f",
+      "exactCurrentDesign": true
+    },
+    {
+      "file": "components/MarkBank/markBankDeepLink.ts",
+      "beforeSha256": "b6536b621b4e755fb41eeaa098e5345568b778e32991e7b60e9a60bf97df6303",
+      "afterSha256": "6414e97abd81067683a1b9bbf3c377bf12e897b0aef36861c489e5e18776467a",
+      "exactCurrentDesign": true
+    }
+  ],
+  "priorArtifact": 15593431224,
+  "artifactSha256": "4b5c52633e7c5e372ceb3c8b980ea18401f11d39b9dc261a2113e2fde878b467",
+  "newVisualAcceptance": false,
+  "neverMergeQA": true
+}

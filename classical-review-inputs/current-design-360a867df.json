@@ -2,7 +2,7 @@
   "checkedAt": "2026-12-02T10:08:38.121804+00:00",
   "design": "360a867dfe58cfad74ede05dcf837b8531704f68",
   "predecessor": "2ae18259216a7e57833ee01b9fbe6fd97b0acbcc",
-  "scope": "28 existing Classical repairs on fixed/whole-response routes. Source, answers and visual acceptance remain separate.",
+  "scope": "28 existing Classical repairs on fixed/whole-response routes, with current-design practice-link loading. Source, answers and visual acceptance remain separate.",
   "exact26Files": {
     "components/MarkBank/MarkBankLibrary.tsx": "b8c498b87e39217f63b7b09ce03f1db893cd4a521bf75833ace233c14b427392",
     "components/MarkBank/SourceMaterialReader.tsx": "43e1e2a6257a2a0014ea67e10e52c707ce9fca1f411a9d8676fb7106e446d6a2",
@@ -41,5 +41,33 @@
   ],
   "markBankSessionUnchangedSincePredecessor": true,
   "sessionDifferencesReviewed": "QA includes exact audit #482 numeric instructions. Existing difference for anyN open-answer hint is inactive: the single openList flag belongs to a point row, not an anyN row. Listening/media and orderedSplit reference conditions inactive for these cards. Atlas citation helper differs only in link questionRef metadata.",
-  "neverMergeQA": true
+  "neverMergeQA": true,
+  "practiceRouteRefresh": {
+    "checkedAt": "2026-12-02T10:24:44.842556+00:00",
+    "failedRun": 46858791898,
+    "completedModes": 79,
+    "expectedModes": 112,
+    "failure": "Observed: pane timeout after 79 completed modes; failure screenshot remains on the library. No pageerrors other than the timeout and no writes. The obsolete QA read/consume behavior is consistent with consuming a practice URL during an abandoned render or before its requested deck is ready.",
+    "sourceUnchanged": "534a24e3cd67ea1e873d36ab79cd478f42ee8ff0",
+    "design": "360a867dfe58cfad74ede05dcf837b8531704f68",
+    "fix": "Replay the existing current-design read/consume separation and nonempty-queue guard exactly. No new application fix or source scoring change.",
+    "files": [
+      {
+        "file": "components/MarkBank/MarkBank.tsx",
+        "beforeSha256": "4e5350fde201b2c3ecde51c0bf21ba3090dd7f0c968b686c8ce6ec163df11e1e",
+        "afterSha256": "8f71f5d05aeb2af3ad897075306bed7779e8ca4009646d77f0b9e9ff1eda188f",
+        "exactCurrentDesign": true
+      },
+      {
+        "file": "components/MarkBank/markBankDeepLink.ts",
+        "beforeSha256": "b6536b621b4e755fb41eeaa098e5345568b778e32991e7b60e9a60bf97df6303",
+        "afterSha256": "6414e97abd81067683a1b9bbf3c377bf12e897b0aef36861c489e5e18776467a",
+        "exactCurrentDesign": true
+      }
+    ],
+    "priorArtifact": 15593431224,
+    "artifactSha256": "4b5c52633e7c5e372ceb3c8b980ea18401f11d39b9dc261a2113e2fde878b467",
+    "newVisualAcceptance": false,
+    "neverMergeQA": true
+  }
 }

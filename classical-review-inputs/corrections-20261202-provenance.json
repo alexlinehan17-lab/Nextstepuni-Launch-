@@ -71,5 +71,6 @@
     "independentReview": "requested, pending",
     "visualAcceptance": "pending this new replay and actual inspection"
   },
-  "guidanceParagraphCaptures": 54
+  "guidanceParagraphCaptures": 54,
+  "practiceRouteRefresh": "practice-route-refresh-20261202.json; source unchanged; initial79/112 run failed on obsolete QA routing, not accepted."
 }
