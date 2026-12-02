@@ -120,7 +120,7 @@
       "examTopicIds": [
         "mathematics-ordinary-co-ordinate-geometry-of-the-line"
       ],
-      "stem": "A(6, 1) and B(2, −1) are shown on the original coordinate diagram.",
+      "stem": "The points A(6, 1) and B(2, –1) are shown on the diagram.",
       "questionText": "Find the equation of the line AB."
     },
     {
@@ -147,7 +147,7 @@
       "examTopicIds": [
         "mathematics-ordinary-co-ordinate-geometry-of-the-line"
       ],
-      "stem": "A(6, 1) and B(2, −1) are shown on the original coordinate diagram.",
+      "stem": "The points A(6, 1) and B(2, –1) are shown on the diagram.",
       "questionText": "The line AB crosses the y-axis at C. Find the coordinates of C."
     },
     {
@@ -174,7 +174,7 @@
       "examTopicIds": [
         "mathematics-ordinary-co-ordinate-geometry-of-the-line"
       ],
-      "stem": "A(6, 1) and B(2, −1) are shown on the original coordinate diagram. C is the y-axis intercept of AB; find it first if practising independently.",
+      "stem": "The points A(6, 1) and B(2, –1) are shown on the diagram.",
       "questionText": "Find |AB|/|AC| in the form p/q, where p and q are whole numbers."
     },
     {
@@ -412,7 +412,7 @@
       "examTopicIds": [
         "mathematics-ordinary-statistics"
       ],
-      "stem": "The original stem-and-leaf plot records the number of sweets in nineteen packets.",
+      "stem": "Below is a stem-and-leaf plot showing the number of sweets in each of nineteen packets of sweets. Key: 2 | 5 means 25 sweets.",
       "questionText": "What is the median number of sweets?"
     },
     {
@@ -439,7 +439,7 @@
       "examTopicIds": [
         "mathematics-ordinary-statistics"
       ],
-      "stem": "The original stem-and-leaf plot records the number of sweets in nineteen packets.",
+      "stem": "Below is a stem-and-leaf plot showing the number of sweets in each of nineteen packets of sweets. Key: 2 | 5 means 25 sweets.",
       "questionText": "What is the range of the data?"
     },
     {
@@ -466,7 +466,7 @@
       "examTopicIds": [
         "mathematics-ordinary-statistics"
       ],
-      "stem": "The original stem-and-leaf plot records the number of sweets in nineteen packets.",
+      "stem": "Below is a stem-and-leaf plot showing the number of sweets in each of nineteen packets of sweets. Key: 2 | 5 means 25 sweets.",
       "questionText": "Find the interquartile range of the data."
     },
     {
@@ -492,7 +492,7 @@
       "examTopicIds": [
         "mathematics-ordinary-statistics"
       ],
-      "stem": "The original stem-and-leaf plot records the number of sweets in nineteen packets.",
+      "stem": "Below is a stem-and-leaf plot showing the number of sweets in each of nineteen packets of sweets. Key: 2 | 5 means 25 sweets. The sentences below describe the type of data shown in the stem-and-leaf plot above.",
       "questionText": "Delete the incorrect word in each pair: [univariate / bivariate] data; [discrete / continuous] data."
     },
     {
@@ -652,7 +652,7 @@
       "examTopicIds": [
         "mathematics-ordinary-geometry-proofs-and-constructions"
       ],
-      "stem": "In the original diagram, ABCD is a cyclic quadrilateral and ABCF is a parallelogram.",
+      "stem": "In the diagram, ABCD is a cyclic quadrilateral and ABCF is a parallelogram.",
       "questionText": "Show that DEFG is a cyclic quadrilateral."
     },
     {
@@ -678,7 +678,7 @@
       "examTopicIds": [
         "mathematics-ordinary-statistics"
       ],
-      "stem": "Use the original census table of permanent private households in Ireland from 1926 to 2006. Ignore other types of household.",
+      "stem": "One of the items of information gathered in a census is the size of every household. The size of the household is the number of people living in it. The following table shows the number of “Permanent Private Households” of each size in Ireland, according to the census held in various years from 1926 to 2006. For the purposes of this question, you should ignore the fact that there are also other types of household in Ireland.",
       "questionText": "In 1966, how many households had exactly eight people?"
     },
     {
@@ -704,7 +704,7 @@
       "examTopicIds": [
         "mathematics-ordinary-statistics"
       ],
-      "stem": "Use the original census table of permanent private households in Ireland from 1926 to 2006. Ignore other types of household.",
+      "stem": "One of the items of information gathered in a census is the size of every household. The size of the household is the number of people living in it. The following table shows the number of “Permanent Private Households” of each size in Ireland, according to the census held in various years from 1926 to 2006. For the purposes of this question, you should ignore the fact that there are also other types of household in Ireland.",
       "questionText": "In 1986, how many people lived in households of exactly seven people?"
     },
     {
@@ -731,7 +731,7 @@
       "examTopicIds": [
         "mathematics-ordinary-statistics"
       ],
-      "stem": "Use the original census table of permanent private households in Ireland from 1926 to 2006. Ignore other types of household.",
+      "stem": "One of the items of information gathered in a census is the size of every household. The size of the household is the number of people living in it. The following table shows the number of “Permanent Private Households” of each size in Ireland, according to the census held in various years from 1926 to 2006. For the purposes of this question, you should ignore the fact that there are also other types of household in Ireland.",
       "questionText": "Estimate the mean number of people per household in 2006, correct to one decimal place.",
       "fullCreditMinusOne": true
     },
@@ -760,7 +760,7 @@
       "examTopicIds": [
         "mathematics-ordinary-statistics"
       ],
-      "stem": "Use the original census table of permanent private households in Ireland from 1926 to 2006. Ignore other types of household.",
+      "stem": "One of the items of information gathered in a census is the size of every household. The size of the household is the number of people living in it. The following table shows the number of “Permanent Private Households” of each size in Ireland, according to the census held in various years from 1926 to 2006. For the purposes of this question, you should ignore the fact that there are also other types of household in Ireland. Conor, Fiona, and Ray were each asked, separately, to make a presentation about the patterns they could see in the data. They each spoke for one minute and showed one slide. The slides they made are shown below.",
       "questionText": "State the main point or points that each of Conor, Fiona and Ray was trying to make in the three original slides.",
       "fullCreditMinusOne": true
     },
@@ -789,7 +789,7 @@
       "examTopicIds": [
         "mathematics-ordinary-probability"
       ],
-      "stem": "Use the original census table of permanent private households in Ireland from 1926 to 2006. Ignore other types of household.",
+      "stem": "One of the items of information gathered in a census is the size of every household. The size of the household is the number of people living in it. The following table shows the number of “Permanent Private Households” of each size in Ireland, according to the census held in various years from 1926 to 2006. For the purposes of this question, you should ignore the fact that there are also other types of household in Ireland. A household is randomly selected from among all the households in 2006.",
       "questionText": "A household is chosen randomly from all households in 2006. What is the probability that it has seven or eight people?"
     },
     {
@@ -817,7 +817,7 @@
       "examTopicIds": [
         "mathematics-ordinary-probability"
       ],
-      "stem": "Use the original census table of permanent private households in Ireland from 1926 to 2006. Ignore other types of household.",
+      "stem": "One of the items of information gathered in a census is the size of every household. The size of the household is the number of people living in it. The following table shows the number of “Permanent Private Households” of each size in Ireland, according to the census held in various years from 1926 to 2006. For the purposes of this question, you should ignore the fact that there are also other types of household in Ireland. 1000 households are to be randomly selected from among all the households in 2006. Let X represent the number of 4-person households selected.",
       "questionText": "1000 households are randomly selected from all households in 2006. If X is the number of four-person households selected, find E(X)."
     },
     {
@@ -843,7 +843,7 @@
       "examTopicIds": [
         "mathematics-ordinary-statistics"
       ],
-      "stem": "Use the original 2006 charts of household sizes in Dublin City and South Dublin. The vertical axes show percentages of households.",
+      "stem": "One of the items of information gathered in a census is the size of every household. The size of the household is the number of people living in it. The following table shows the number of “Permanent Private Households” of each size in Ireland, according to the census held in various years from 1926 to 2006. For the purposes of this question, you should ignore the fact that there are also other types of household in Ireland. Mary wonders whether there are differences in size between the households in South Dublin and those in Dublin City. She gets the relevant data for 2006 and makes the following charts.",
       "questionText": "Describe the differences between the two distributions."
     },
     {
@@ -871,7 +871,7 @@
       "examTopicIds": [
         "mathematics-ordinary-statistics"
       ],
-      "stem": "Use the original 2006 charts of household sizes in Dublin City and South Dublin. The vertical axes show percentages of households.",
+      "stem": "One of the items of information gathered in a census is the size of every household. The size of the household is the number of people living in it. The following table shows the number of “Permanent Private Households” of each size in Ireland, according to the census held in various years from 1926 to 2006. For the purposes of this question, you should ignore the fact that there are also other types of household in Ireland. Mary wonders whether there are differences in size between the households in South Dublin and those in Dublin City. She gets the relevant data for 2006 and makes the following charts. There are approximately 81,000 households in South Dublin.",
       "questionText": "There are about 81,000 households in South Dublin. Estimate how many people live in four-person households."
     },
     {
@@ -898,7 +898,7 @@
       "examTopicIds": [
         "mathematics-ordinary-statistics"
       ],
-      "stem": "Use the original 2006 charts of household sizes in Dublin City and South Dublin. The vertical axes show percentages of households.",
+      "stem": "One of the items of information gathered in a census is the size of every household. The size of the household is the number of people living in it. The following table shows the number of “Permanent Private Households” of each size in Ireland, according to the census held in various years from 1926 to 2006. For the purposes of this question, you should ignore the fact that there are also other types of household in Ireland. Mary wonders whether there are differences in size between the households in South Dublin and those in Dublin City. She gets the relevant data for 2006 and makes the following charts.",
       "questionText": "What is the median household size in Dublin City?"
     },
     {
@@ -926,7 +926,7 @@
       "examTopicIds": [
         "mathematics-ordinary-probability"
       ],
-      "stem": "Use the original 2006 charts of household sizes in Dublin City and South Dublin. The vertical axes show percentages of households.",
+      "stem": "One of the items of information gathered in a census is the size of every household. The size of the household is the number of people living in it. The following table shows the number of “Permanent Private Households” of each size in Ireland, according to the census held in various years from 1926 to 2006. For the purposes of this question, you should ignore the fact that there are also other types of household in Ireland. Mary wonders whether there are differences in size between the households in South Dublin and those in Dublin City. She gets the relevant data for 2006 and makes the following charts. A person is selected at random from among all those living in Dublin City.",
       "questionText": "A person is randomly selected from all people living in Dublin City. Is the person more likely to live alone or in a three-person household? Explain."
     },
     {

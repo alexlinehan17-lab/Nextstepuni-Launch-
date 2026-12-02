@@ -23100,7 +23100,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p1-q6-i", topicId: "maths-1-6", conceptId: "p1-q6-i",
     section: "A", questionRef: "2012 FL Paper 1 Q6(i)",
-    stem: "The original graph shows the number of houses sold by an estate agent each year from 2004 to 2010. For example, in 2006 the estate agent sold 24 houses.",
+    stem: "The graph below shows the number of houses sold by an estate agent each year from 2004 to 2010. For example in 2006 the estate agent sold 24 houses.",
     questionText: "How many houses were sold in 2007?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -23122,7 +23122,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p1-q6-i",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p1-q6-i.png",
           "srcHash": "582d309d794425fc44b747af74e0fd56",
-          "alt": "The question as printed on the paper — The original graph shows the number of houses sold by an estate agent each year from 2004 to 2010. For example, in 2006 the estate agent sold 24 houses. How many houses were sold in 2007?",
+          "alt": "The question as printed on the paper — The graph below shows the number of houses sold by an estate agent each year from 2004 to 2010. For example in 2006 the estate agent sold 24 houses. How many houses were sold in 2007?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level — © State Examinations Commission"
     },
@@ -23143,7 +23143,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p1-q6-ii", topicId: "maths-1-6", conceptId: "p1-q6-ii",
     section: "A", questionRef: "2012 FL Paper 1 Q6(ii)",
-    stem: "The original graph shows the number of houses sold by an estate agent each year from 2004 to 2010. For example, in 2006 the estate agent sold 24 houses.",
+    stem: "The graph below shows the number of houses sold by an estate agent each year from 2004 to 2010. For example in 2006 the estate agent sold 24 houses.",
     questionText: "In which two years were the same number of houses sold?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -23165,7 +23165,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p1-q6-ii",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p1-q6-ii.png",
           "srcHash": "4c23e60aff7561a5df7bd84ce5a5fa09",
-          "alt": "The question as printed on the paper — The original graph shows the number of houses sold by an estate agent each year from 2004 to 2010. For example, in 2006 the estate agent sold 24 houses. In which two years were the same number of houses sold?",
+          "alt": "The question as printed on the paper — The graph below shows the number of houses sold by an estate agent each year from 2004 to 2010. For example in 2006 the estate agent sold 24 houses. In which two years were the same number of houses sold?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level — © State Examinations Commission"
     },
@@ -23186,7 +23186,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p1-q6-iii", topicId: "maths-1-6", conceptId: "p1-q6-iii",
     section: "A", questionRef: "2012 FL Paper 1 Q6(iii)",
-    stem: "The original graph shows the number of houses sold by an estate agent each year from 2004 to 2010. For example, in 2006 the estate agent sold 24 houses.",
+    stem: "The graph below shows the number of houses sold by an estate agent each year from 2004 to 2010. For example in 2006 the estate agent sold 24 houses.",
     questionText: "What was the difference between the number of houses sold in 2008 and in 2009?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -23208,7 +23208,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p1-q6-iii",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p1-q6-iii.png",
           "srcHash": "3a5aef0c196126bb844ab45638166546",
-          "alt": "The question as printed on the paper — The original graph shows the number of houses sold by an estate agent each year from 2004 to 2010. For example, in 2006 the estate agent sold 24 houses. What was the difference between the number of houses sold in 2008 and in 2009?",
+          "alt": "The question as printed on the paper — The graph below shows the number of houses sold by an estate agent each year from 2004 to 2010. For example in 2006 the estate agent sold 24 houses. What was the difference between the number of houses sold in 2008 and in 2009?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level — © State Examinations Commission"
     },
@@ -23229,7 +23229,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p1-q6-iv", topicId: "maths-1-6", conceptId: "p1-q6-iv",
     section: "A", questionRef: "2012 FL Paper 1 Q6(iv)",
-    stem: "The original graph shows the number of houses sold by an estate agent each year from 2004 to 2010. For example, in 2006 the estate agent sold 24 houses.",
+    stem: "The graph below shows the number of houses sold by an estate agent each year from 2004 to 2010. For example in 2006 the estate agent sold 24 houses.",
     questionText: "Find the average number of houses sold per year from 2004 to 2010.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -23251,7 +23251,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p1-q6-iv",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p1-q6-iv.png",
           "srcHash": "6817cc36a2c59f66c3b395a0d3443ca0",
-          "alt": "The question as printed on the paper — The original graph shows the number of houses sold by an estate agent each year from 2004 to 2010. For example, in 2006 the estate agent sold 24 houses. Find the average number of houses sold per year from 2004 to 2010.",
+          "alt": "The question as printed on the paper — The graph below shows the number of houses sold by an estate agent each year from 2004 to 2010. For example in 2006 the estate agent sold 24 houses. Find the average number of houses sold per year from 2004 to 2010.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level — © State Examinations Commission"
     },
@@ -23272,7 +23272,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p1-q6-v", topicId: "maths-1-6", conceptId: "p1-q6-v",
     section: "A", questionRef: "2012 FL Paper 1 Q6(v)",
-    stem: "The original graph shows the number of houses sold by an estate agent each year from 2004 to 2010. For example, in 2006 the estate agent sold 24 houses.",
+    stem: "The graph below shows the number of houses sold by an estate agent each year from 2004 to 2010. For example in 2006 the estate agent sold 24 houses.",
     questionText: "If the average number of houses sold per year by the estate agent from 2004 to 2011 was 23, how many houses did he sell in 2011?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -23294,7 +23294,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p1-q6-v",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p1-q6-v.png",
           "srcHash": "fd05b3322271f941dc7823cf9e5ab76b",
-          "alt": "The question as printed on the paper — The original graph shows the number of houses sold by an estate agent each year from 2004 to 2010. For example, in 2006 the estate agent sold 24 houses. If the average number of houses sold per year by the estate agent from 2004 to 2011 was 23, how many houses did he sell in 2011?",
+          "alt": "The question as printed on the paper — The graph below shows the number of houses sold by an estate agent each year from 2004 to 2010. For example in 2006 the estate agent sold 24 houses. If the average number of houses sold per year by the estate agent from 2004 to 2011 was 23, how many houses did he sell in 2011?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level — © State Examinations Commission"
     },
@@ -23800,7 +23800,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-q3-a", topicId: "maths-2-2", conceptId: "p2-q3-a",
     section: "A", questionRef: "2012 FL Paper 2 Q3(a)",
-    stem: "Use the original diagram showing A, B and C.",
+    stem: "The diagram shows the points A, B and C.",
     questionText: "Write down the co-ordinates of A, B and C.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -23824,7 +23824,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-q3-a",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-q3-a.png",
           "srcHash": "3cd44d3cf83ad5e91ef3346ef708996b",
-          "alt": "The question as printed on the paper — Use the original diagram showing A, B and C. Write down the co-ordinates of A, B and C.",
+          "alt": "The question as printed on the paper — The diagram shows the points A, B and C. Write down the co-ordinates of A, B and C.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level — © State Examinations Commission"
     },
@@ -23845,7 +23845,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-q3-b", topicId: "maths-2-2", conceptId: "p2-q3-b",
     section: "A", questionRef: "2012 FL Paper 2 Q3(b)",
-    stem: "Use the original diagram showing A, B and C.",
+    stem: "The diagram shows the points A, B and C.",
     questionText: "Find the co-ordinates of the midpoint of [BC].",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -23869,7 +23869,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-q3-b",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-q3-b.png",
           "srcHash": "f51cd8355da290a28b0f52ef711ffc90",
-          "alt": "The question as printed on the paper — Use the original diagram showing A, B and C. Find the co-ordinates of the midpoint of [BC].",
+          "alt": "The question as printed on the paper — The diagram shows the points A, B and C. Find the co-ordinates of the midpoint of [BC].",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level — © State Examinations Commission"
     },
@@ -23890,7 +23890,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-q3-c", topicId: "maths-2-2", conceptId: "p2-q3-c",
     section: "A", questionRef: "2012 FL Paper 2 Q3(c)",
-    stem: "Use the original diagram showing A, B and C.",
+    stem: "The diagram shows the points A, B and C.",
     questionText: "Find the slope of AB.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -23913,7 +23913,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-q3-c",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-q3-c.png",
           "srcHash": "7ec533807e6e5e5c398e40e1f6c6f980",
-          "alt": "The question as printed on the paper — Use the original diagram showing A, B and C. Find the slope of AB.",
+          "alt": "The question as printed on the paper — The diagram shows the points A, B and C. Find the slope of AB.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level — © State Examinations Commission"
     },
@@ -23934,7 +23934,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-q3-d", topicId: "maths-2-2", conceptId: "p2-q3-d",
     section: "A", questionRef: "2012 FL Paper 2 Q3(d)",
-    stem: "Use the original diagram showing A, B and C. Part (c) asks for the slope of AB.",
+    stem: "The diagram shows the points A, B and C.",
     questionText: "The point X has co-ordinates (7, 17). Is the line AB parallel to the line CX? Give a reason for your answer.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -23957,7 +23957,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-q3-d",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-q3-d.png",
           "srcHash": "429dd9452b11c2502f6cfaf60f6507cb",
-          "alt": "The question as printed on the paper — Use the original diagram showing A, B and C. Part (c) asks for the slope of AB. The point X has co-ordinates (7, 17). Is the line AB parallel to the line CX? Give a reason for your answer.",
+          "alt": "The question as printed on the paper — The diagram shows the points A, B and C. The point X has co-ordinates (7, 17). Is the line AB parallel to the line CX? Give a reason for your answer.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level — © State Examinations Commission"
     },
@@ -24111,7 +24111,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-q4b-a", topicId: "maths-2-1", conceptId: "p2-q4b-a",
     section: "A", questionRef: "2012 FL Paper 2 Q4B(a)",
-    stem: "ABCD is a parallelogram inscribed in a circle with centre O. The diagonals meet at O. |AB| = 12, |BC| = 9 and ∠CDB = 37°. Use the original diagram.",
+    stem: "ABCD is a parallelogram. A circle of centre O passes through the four vertices of the parallelogram. The diagonals of the parallelogram intersect at O. |AB| = 12, |BC| = 9 and |∠CDB| = 37°.",
     questionText: "Write down ∠BCD.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -24133,7 +24133,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-q4B-a",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-q4B-a.png",
           "srcHash": "46e28896f5914c71552bf45b92f0b575",
-          "alt": "The question as printed on the paper — ABCD is a parallelogram inscribed in a circle with centre O. The diagonals meet at O. |AB| = 12, |BC| = 9 and ∠CDB = 37°. Use the original diagram. Write down ∠BCD.",
+          "alt": "The question as printed on the paper — ABCD is a parallelogram. A circle of centre O passes through the four vertices of the parallelogram. The diagonals of the parallelogram intersect at O. |AB| = 12, |BC| = 9 and |∠CDB| = 37°. Write down ∠BCD.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level — © State Examinations Commission"
     },
@@ -24154,7 +24154,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-q4b-b", topicId: "maths-2-1", conceptId: "p2-q4b-b",
     section: "A", questionRef: "2012 FL Paper 2 Q4B(b)",
-    stem: "ABCD is a parallelogram inscribed in a circle with centre O. The diagonals meet at O. |AB| = 12, |BC| = 9 and ∠CDB = 37°. Use the original diagram.",
+    stem: "ABCD is a parallelogram. A circle of centre O passes through the four vertices of the parallelogram. The diagonals of the parallelogram intersect at O. |AB| = 12, |BC| = 9 and |∠CDB| = 37°.",
     questionText: "Calculate |DB|.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -24177,7 +24177,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-q4B-b",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-q4B-b.png",
           "srcHash": "63b78edec59c502ddcb13e9a7a4e236b",
-          "alt": "The question as printed on the paper — ABCD is a parallelogram inscribed in a circle with centre O. The diagonals meet at O. |AB| = 12, |BC| = 9 and ∠CDB = 37°. Use the original diagram. Calculate |DB|.",
+          "alt": "The question as printed on the paper — ABCD is a parallelogram. A circle of centre O passes through the four vertices of the parallelogram. The diagonals of the parallelogram intersect at O. |AB| = 12, |BC| = 9 and |∠CDB| = 37°. Calculate |DB|.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level — © State Examinations Commission"
     },
@@ -24198,7 +24198,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-q4b-c-pair-01", topicId: "maths-2-1", conceptId: "p2-q4b-c-pair-01",
     section: "A", questionRef: "2012 FL Paper 2 Q4B(c)",
-    stem: "ABCD is a parallelogram inscribed in a circle with centre O. The diagonals meet at O. |AB| = 12, |BC| = 9 and ∠CDB = 37°. Use the original diagram.",
+    stem: "ABCD is a parallelogram. A circle of centre O passes through the four vertices of the parallelogram. The diagonals of the parallelogram intersect at O. |AB| = 12, |BC| = 9 and |∠CDB| = 37°.",
     questionText: "Name two isosceles triangles in the diagram.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -24221,7 +24221,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-q4B-c",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-q4B-c.png",
           "srcHash": "dcf51f4bc9af3f46796991d70f580a96",
-          "alt": "The question as printed on the paper — ABCD is a parallelogram inscribed in a circle with centre O. The diagonals meet at O. |AB| = 12, |BC| = 9 and ∠CDB = 37°. Use the original diagram. Name two isosceles triangles in the diagram.",
+          "alt": "The question as printed on the paper — ABCD is a parallelogram. A circle of centre O passes through the four vertices of the parallelogram. The diagonals of the parallelogram intersect at O. |AB| = 12, |BC| = 9 and |∠CDB| = 37°. Name two isosceles triangles in the diagram.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level — © State Examinations Commission"
     },
@@ -24242,7 +24242,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-q4b-d", topicId: "maths-2-1", conceptId: "p2-q4b-d",
     section: "A", questionRef: "2012 FL Paper 2 Q4B(d)",
-    stem: "ABCD is a parallelogram inscribed in a circle with centre O. The diagonals meet at O. |AB| = 12, |BC| = 9 and ∠CDB = 37°. Use the original diagram.",
+    stem: "ABCD is a parallelogram. A circle of centre O passes through the four vertices of the parallelogram. The diagonals of the parallelogram intersect at O. |AB| = 12, |BC| = 9 and |∠CDB| = 37°.",
     questionText: "Find ∠BOC.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -24265,7 +24265,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-q4B-d",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-q4B-d.png",
           "srcHash": "2e5765b175cb8ced90db77638d21b4c7",
-          "alt": "The question as printed on the paper — ABCD is a parallelogram inscribed in a circle with centre O. The diagonals meet at O. |AB| = 12, |BC| = 9 and ∠CDB = 37°. Use the original diagram. Find ∠BOC.",
+          "alt": "The question as printed on the paper — ABCD is a parallelogram. A circle of centre O passes through the four vertices of the parallelogram. The diagonals of the parallelogram intersect at O. |AB| = 12, |BC| = 9 and |∠CDB| = 37°. Find ∠BOC.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level — © State Examinations Commission"
     },
@@ -24286,7 +24286,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-q4b-e", topicId: "maths-3-4", conceptId: "p2-q4b-e",
     section: "A", questionRef: "2012 FL Paper 2 Q4B(e)",
-    stem: "ABCD is a parallelogram inscribed in a circle with centre O. The diagonals meet at O. |AB| = 12, |BC| = 9 and ∠CDB = 37°. Use the original diagram.",
+    stem: "ABCD is a parallelogram. A circle of centre O passes through the four vertices of the parallelogram. The diagonals of the parallelogram intersect at O. |AB| = 12, |BC| = 9 and |∠CDB| = 37°.",
     questionText: "Find the area of the triangle ABD.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -24309,7 +24309,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-q4B-e",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-q4B-e.png",
           "srcHash": "d94f314f1882d4ded30e896a1cfc8168",
-          "alt": "The question as printed on the paper — ABCD is a parallelogram inscribed in a circle with centre O. The diagonals meet at O. |AB| = 12, |BC| = 9 and ∠CDB = 37°. Use the original diagram. Find the area of the triangle ABD.",
+          "alt": "The question as printed on the paper — ABCD is a parallelogram. A circle of centre O passes through the four vertices of the parallelogram. The diagonals of the parallelogram intersect at O. |AB| = 12, |BC| = 9 and |∠CDB| = 37°. Find the area of the triangle ABD.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level — © State Examinations Commission"
     },
@@ -24330,7 +24330,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-q5-a", topicId: "maths-1-6", conceptId: "p2-q5-a",
     section: "B", questionRef: "2012 FL Paper 2 Q5(a)",
-    stem: "A researcher asks the Principal in her old school to choose students for a survey of weekly study hours among Leaving Certificate students in Ireland. Use the original 25 recorded values.",
+    stem: "A researcher is investigating the number of hours that Leaving Certificate students in Ireland spend studying each week. The researcher asks the Principal in her old school to pick some students to be surveyed. Each student was asked how many hours they spent studying, on average, each week. The results are as follows:",
     questionText: "Complete the grouped-frequency table. Each interval includes its lower endpoint and excludes its upper endpoint.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -24354,7 +24354,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-q5-a",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-q5-a.png",
           "srcHash": "7ce2d09fe1d2b54f376c4bbbace1272a",
-          "alt": "The question as printed on the paper — A researcher asks the Principal in her old school to choose students for a survey of weekly study hours among Leaving Certificate students in Ireland. Use the original 25 recorded values. Complete the grouped-frequency table. Each interval includes its lower endpoint and excludes its upper endpoint.",
+          "alt": "The question as printed on the paper — A researcher is investigating the number of hours that Leaving Certificate students in Ireland spend studying each week. The researcher asks the Principal in her old school to pick some students to be surveyed. Each student was asked how many hours they spent studying, on average, each week. The results are as follows: Complete the grouped-frequency table. Each interval includes its lower endpoint and excludes its upper endpoint.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level — © State Examinations Commission"
     },
@@ -24375,7 +24375,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-q5-b", topicId: "maths-1-6", conceptId: "p2-q5-b",
     section: "B", questionRef: "2012 FL Paper 2 Q5(b)",
-    stem: "A researcher asks the Principal in her old school to choose students for a survey of weekly study hours among Leaving Certificate students in Ireland. Use the original 25 recorded values.",
+    stem: "A researcher is investigating the number of hours that Leaving Certificate students in Ireland spend studying each week. The researcher asks the Principal in her old school to pick some students to be surveyed. Each student was asked how many hours they spent studying, on average, each week. The results are as follows:",
     questionText: "How many students took part in the research?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -24397,7 +24397,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-q5-b",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-q5-b.png",
           "srcHash": "b6a6901300348aa18298b961b2aeb9bb",
-          "alt": "The question as printed on the paper — A researcher asks the Principal in her old school to choose students for a survey of weekly study hours among Leaving Certificate students in Ireland. Use the original 25 recorded values. How many students took part in the research?",
+          "alt": "The question as printed on the paper — A researcher is investigating the number of hours that Leaving Certificate students in Ireland spend studying each week. The researcher asks the Principal in her old school to pick some students to be surveyed. Each student was asked how many hours they spent studying, on average, each week. The results are as follows: How many students took part in the research?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level — © State Examinations Commission"
     },
@@ -24418,7 +24418,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-q5-c", topicId: "maths-1-6", conceptId: "p2-q5-c",
     section: "B", questionRef: "2012 FL Paper 2 Q5(c)",
-    stem: "A researcher asks the Principal in her old school to choose students for a survey of weekly study hours among Leaving Certificate students in Ireland. Use the original 25 recorded values.",
+    stem: "A researcher is investigating the number of hours that Leaving Certificate students in Ireland spend studying each week. The researcher asks the Principal in her old school to pick some students to be surveyed. Each student was asked how many hours they spent studying, on average, each week. The results are as follows:",
     questionText: "Represent the data using a suitable chart.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -24441,7 +24441,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-q5-c",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-q5-c.png",
           "srcHash": "ee78e117d96d59c27ffeccfd1a63a168",
-          "alt": "The question as printed on the paper — A researcher asks the Principal in her old school to choose students for a survey of weekly study hours among Leaving Certificate students in Ireland. Use the original 25 recorded values. Represent the data using a suitable chart.",
+          "alt": "The question as printed on the paper — A researcher is investigating the number of hours that Leaving Certificate students in Ireland spend studying each week. The researcher asks the Principal in her old school to pick some students to be surveyed. Each student was asked how many hours they spent studying, on average, each week. The results are as follows: Represent the data using a suitable chart.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level — © State Examinations Commission"
     },
@@ -24462,7 +24462,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-q5-d", topicId: "maths-1-2", conceptId: "p2-q5-d",
     section: "B", questionRef: "2012 FL Paper 2 Q5(d)",
-    stem: "A researcher asks the Principal in her old school to choose students for a survey of weekly study hours among Leaving Certificate students in Ireland. Use the original 25 recorded values.",
+    stem: "A researcher is investigating the number of hours that Leaving Certificate students in Ireland spend studying each week. The researcher asks the Principal in her old school to pick some students to be surveyed. Each student was asked how many hours they spent studying, on average, each week. The results are as follows:",
     questionText: "A student is picked at random from the group. What is the probability that this student spends less than 10 hours a week studying?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -24486,7 +24486,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-q5-d",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-q5-d.png",
           "srcHash": "a2a86f54e600d415ac0b411a1082e2d1",
-          "alt": "The question as printed on the paper — A researcher asks the Principal in her old school to choose students for a survey of weekly study hours among Leaving Certificate students in Ireland. Use the original 25 recorded values. A student is picked at random from the group. What is the probability that this student spends less than 10 hours a week studying?",
+          "alt": "The question as printed on the paper — A researcher is investigating the number of hours that Leaving Certificate students in Ireland spend studying each week. The researcher asks the Principal in her old school to pick some students to be surveyed. Each student was asked how many hours they spent studying, on average, each week. The results are as follows: A student is picked at random from the group. What is the probability that this student spends less than 10 hours a week studying?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level — © State Examinations Commission"
     },
@@ -24507,7 +24507,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-q5-e", topicId: "maths-1-6", conceptId: "p2-q5-e",
     section: "B", questionRef: "2012 FL Paper 2 Q5(e)",
-    stem: "A researcher asks the Principal in her old school to choose students for a survey of weekly study hours among Leaving Certificate students in Ireland. Use the original 25 recorded values.",
+    stem: "A researcher is investigating the number of hours that Leaving Certificate students in Ireland spend studying each week. The researcher asks the Principal in her old school to pick some students to be surveyed. Each student was asked how many hours they spent studying, on average, each week. The results are as follows: A sample should always be chosen in a way that represents the population fairly. Otherwise, the sample may be biased.",
     questionText: "A sample should represent the population fairly. Give one reason why the sample in this case might be biased.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -24530,7 +24530,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-q5-e",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-q5-e.png",
           "srcHash": "0b7598f8aa52a5098266dc1cb99540af",
-          "alt": "The question as printed on the paper — A researcher asks the Principal in her old school to choose students for a survey of weekly study hours among Leaving Certificate students in Ireland. Use the original 25 recorded values. A sample should represent the population fairly. Give one reason why the sample in this case might be biased.",
+          "alt": "The question as printed on the paper — A researcher is investigating the number of hours that Leaving Certificate students in Ireland spend studying each week. The researcher asks the Principal in her old school to pick some students to be surveyed. Each student was asked how many hours they spent studying, on average, each week. The results are as follows: A sample should always be chosen in a way that represents the population fairly. Otherwise, the sample may be biased. A sample should represent the population fairly. Give one reason why the sample in this case might be biased.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level — © State Examinations Commission"
     },
@@ -24551,7 +24551,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-q5-f", topicId: "maths-1-6", conceptId: "p2-q5-f",
     section: "B", questionRef: "2012 FL Paper 2 Q5(f)",
-    stem: "A researcher asks the Principal in her old school to choose students for a survey of weekly study hours among Leaving Certificate students in Ireland. Use the original 25 recorded values.",
+    stem: "A researcher is investigating the number of hours that Leaving Certificate students in Ireland spend studying each week. The researcher asks the Principal in her old school to pick some students to be surveyed. Each student was asked how many hours they spent studying, on average, each week. The results are as follows:",
     questionText: "State one thing the researcher could have done to avoid bias in the sample.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -24574,7 +24574,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-q5-f",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-q5-f.png",
           "srcHash": "7a7a881d3c5a896b0f9f4bd4d082dd89",
-          "alt": "The question as printed on the paper — A researcher asks the Principal in her old school to choose students for a survey of weekly study hours among Leaving Certificate students in Ireland. Use the original 25 recorded values. State one thing the researcher could have done to avoid bias in the sample.",
+          "alt": "The question as printed on the paper — A researcher is investigating the number of hours that Leaving Certificate students in Ireland spend studying each week. The researcher asks the Principal in her old school to pick some students to be surveyed. Each student was asked how many hours they spent studying, on average, each week. The results are as follows: State one thing the researcher could have done to avoid bias in the sample.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level — © State Examinations Commission"
     },
@@ -24595,7 +24595,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-q6-a-i", topicId: "maths-2-4", conceptId: "p2-q6-a-i",
     section: "B", questionRef: "2012 FL Paper 2 Q6(a)(i)",
-    stem: "Two pictures hang from a horizontal rail. The smaller frame measures 42 cm by 28 cm. The larger is an enlargement with scale factor 2. Use the original diagram.",
+    stem: "John hangs two pictures from a horizontal rail. The smaller picture frame is a rectangle measuring 42 cm by 28 cm. The larger picture frame is an enlargement of the smaller picture frame. The scale factor of the enlargement is 2.",
     questionText: "On the diagram, find the centre of enlargement.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -24617,7 +24617,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-q6-a-i",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-q6-a-i.png",
           "srcHash": "f942bca2320354d64cc6e7043e21e11b",
-          "alt": "The question as printed on the paper — Two pictures hang from a horizontal rail. The smaller frame measures 42 cm by 28 cm. The larger is an enlargement with scale factor 2. Use the original diagram. On the diagram, find the centre of enlargement.",
+          "alt": "The question as printed on the paper — John hangs two pictures from a horizontal rail. The smaller picture frame is a rectangle measuring 42 cm by 28 cm. The larger picture frame is an enlargement of the smaller picture frame. The scale factor of the enlargement is 2. On the diagram, find the centre of enlargement.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level — © State Examinations Commission"
     },
@@ -24638,7 +24638,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-q6-a-ii", topicId: "maths-2-4", conceptId: "p2-q6-a-ii",
     section: "B", questionRef: "2012 FL Paper 2 Q6(a)(ii)",
-    stem: "Two pictures hang from a horizontal rail. The smaller frame measures 42 cm by 28 cm. The larger is an enlargement with scale factor 2. Use the original diagram.",
+    stem: "John hangs two pictures from a horizontal rail. The smaller picture frame is a rectangle measuring 42 cm by 28 cm. The larger picture frame is an enlargement of the smaller picture frame. The scale factor of the enlargement is 2.",
     questionText: "Find the measurements of the larger picture.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
     rows: [
@@ -24661,7 +24661,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-q6-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-q6-a-ii.png",
           "srcHash": "b15b4bb75f22547a3c30366a71dfb5fd",
-          "alt": "The question as printed on the paper — Two pictures hang from a horizontal rail. The smaller frame measures 42 cm by 28 cm. The larger is an enlargement with scale factor 2. Use the original diagram. Find the measurements of the larger picture.",
+          "alt": "The question as printed on the paper — John hangs two pictures from a horizontal rail. The smaller picture frame is a rectangle measuring 42 cm by 28 cm. The larger picture frame is an enlargement of the smaller picture frame. The scale factor of the enlargement is 2. Find the measurements of the larger picture.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level — © State Examinations Commission"
     },
@@ -24682,7 +24682,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-q6-a-iii", topicId: "maths-2-4", conceptId: "p2-q6-a-iii",
     section: "B", questionRef: "2012 FL Paper 2 Q6(a)(iii)",
-    stem: "Two pictures hang from a horizontal rail. The smaller frame measures 42 cm by 28 cm. The larger is an enlargement with scale factor 2. Use the original diagram.",
+    stem: "John hangs two pictures from a horizontal rail. The smaller picture frame is a rectangle measuring 42 cm by 28 cm. The larger picture frame is an enlargement of the smaller picture frame. The scale factor of the enlargement is 2.",
     questionText: "The centre of enlargement is 70 cm from the nearest corner of the smaller picture. Find x, the distance between the two pictures.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -24705,7 +24705,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-q6-a-iii",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-q6-a-iii.png",
           "srcHash": "ae2ff23b21294b66583e734b2831a62a",
-          "alt": "The question as printed on the paper — Two pictures hang from a horizontal rail. The smaller frame measures 42 cm by 28 cm. The larger is an enlargement with scale factor 2. Use the original diagram. The centre of enlargement is 70 cm from the nearest corner of the smaller picture. Find x, the distance between the two pictures.",
+          "alt": "The question as printed on the paper — John hangs two pictures from a horizontal rail. The smaller picture frame is a rectangle measuring 42 cm by 28 cm. The larger picture frame is an enlargement of the smaller picture frame. The scale factor of the enlargement is 2. The centre of enlargement is 70 cm from the nearest corner of the smaller picture. Find x, the distance between the two pictures.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level — © State Examinations Commission"
     },
@@ -24726,7 +24726,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-q6-b-i", topicId: "maths-2-1", conceptId: "p2-q6-b-i",
     section: "B", questionRef: "2012 FL Paper 2 Q6(b)(i)",
-    stem: "John moves the larger picture across and up. The original diagram shows the resulting triangle, with hypotenuse 75 cm and vertical side 14 cm.",
+    stem: "John decides that the pictures might look better if he moves the larger one across and up. To arrange them, he drew the triangle shown and noted the measurements, in centimetres.",
     questionText: "Use Pythagoras’ theorem to find d, correct to the nearest cm.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -24749,7 +24749,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-q6-b-i",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-q6-b-i.png",
           "srcHash": "e0c023aaafd4adde9e73c47cc0f02fab",
-          "alt": "The question as printed on the paper — John moves the larger picture across and up. The original diagram shows the resulting triangle, with hypotenuse 75 cm and vertical side 14 cm. Use Pythagoras’ theorem to find d, correct to the nearest cm.",
+          "alt": "The question as printed on the paper — John decides that the pictures might look better if he moves the larger one across and up. To arrange them, he drew the triangle shown and noted the measurements, in centimetres. Use Pythagoras’ theorem to find d, correct to the nearest cm.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level — © State Examinations Commission"
     },
@@ -24770,7 +24770,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-q6-b-ii", topicId: "maths-2-3", conceptId: "p2-q6-b-ii",
     section: "B", questionRef: "2012 FL Paper 2 Q6(b)(ii)",
-    stem: "John moves the larger picture across and up. The original diagram shows the resulting triangle, with hypotenuse 75 cm and vertical side 14 cm.",
+    stem: "John decides that the pictures might look better if he moves the larger one across and up. To arrange them, he drew the triangle shown and noted the measurements, in centimetres.",
     questionText: "Find the angle α, correct to the nearest degree.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -24793,7 +24793,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-q6-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-q6-b-ii.png",
           "srcHash": "e386d2d9472256d3d387dc043d2d66d5",
-          "alt": "The question as printed on the paper — John moves the larger picture across and up. The original diagram shows the resulting triangle, with hypotenuse 75 cm and vertical side 14 cm. Find the angle α, correct to the nearest degree.",
+          "alt": "The question as printed on the paper — John decides that the pictures might look better if he moves the larger one across and up. To arrange them, he drew the triangle shown and noted the measurements, in centimetres. Find the angle α, correct to the nearest degree.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level — © State Examinations Commission"
     },
@@ -24857,7 +24857,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-q7-b-i", topicId: "maths-3-4", conceptId: "p2-q7-b-i",
     section: "C", questionRef: "2012 FL Paper 2 Q7(b)(i)",
-    stem: "A cone has base radius 15 mm and height 36 mm. Its slant height is l. Use the original diagram.",
+    stem: "The diagram shows a cone with a base radius of 15 mm and a height of 36 mm.",
     questionText: "Find the volume of the cone, correct to the nearest mm³.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -24881,7 +24881,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-q7-b-i",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-q7-b-i.png",
           "srcHash": "9f182bde663aa17b549cb6a53866a389",
-          "alt": "The question as printed on the paper — A cone has base radius 15 mm and height 36 mm. Its slant height is l. Use the original diagram. Find the volume of the cone, correct to the nearest mm³.",
+          "alt": "The question as printed on the paper — The diagram shows a cone with a base radius of 15 mm and a height of 36 mm. Find the volume of the cone, correct to the nearest mm³.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level — © State Examinations Commission"
     },
@@ -24902,7 +24902,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-q7-b-ii", topicId: "maths-2-1", conceptId: "p2-q7-b-ii",
     section: "C", questionRef: "2012 FL Paper 2 Q7(b)(ii)",
-    stem: "A cone has base radius 15 mm and height 36 mm. Its slant height is l. Use the original diagram.",
+    stem: "The diagram shows a cone with a base radius of 15 mm and a height of 36 mm.",
     questionText: "Find l, the slant height of the cone.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -24925,7 +24925,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-q7-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-q7-b-ii.png",
           "srcHash": "4ebe18f682c2ece5e07aa904db9d71d4",
-          "alt": "The question as printed on the paper — A cone has base radius 15 mm and height 36 mm. Its slant height is l. Use the original diagram. Find l, the slant height of the cone.",
+          "alt": "The question as printed on the paper — The diagram shows a cone with a base radius of 15 mm and a height of 36 mm. Find l, the slant height of the cone.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level — © State Examinations Commission"
     },
@@ -24946,7 +24946,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-q7-c-i", topicId: "maths-3-4", conceptId: "p2-q7-c-i",
     section: "C", questionRef: "2012 FL Paper 2 Q7(c)(i)",
-    stem: "A solid wax sphere has diameter 12 cm.",
+    stem: "A solid wax sphere has a diameter of 12 cm.",
     questionText: "Find the volume of the sphere in terms of π.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -24970,7 +24970,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-q7-c-i",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-q7-c-i.png",
           "srcHash": "6fe38e2a03b86cc779e4e54977891811",
-          "alt": "The question as printed on the paper — A solid wax sphere has diameter 12 cm. Find the volume of the sphere in terms of π.",
+          "alt": "The question as printed on the paper — A solid wax sphere has a diameter of 12 cm. Find the volume of the sphere in terms of π.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level — © State Examinations Commission"
     },
@@ -24991,7 +24991,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-q7-c-ii", topicId: "maths-3-4", conceptId: "p2-q7-c-ii",
     section: "C", questionRef: "2012 FL Paper 2 Q7(c)(ii)",
-    stem: "A solid wax sphere has diameter 12 cm. Part (c)(i) asks for its volume in terms of π.",
+    stem: "A solid wax sphere has a diameter of 12 cm. A solid wax cylinder has a height of 8 cm. The volume of wax in four of these cylinders is the same as the volume of wax in the sphere.",
     questionText: "A solid wax cylinder has height 8 cm. Four of these cylinders contain the same volume of wax as the sphere. Find the radius of the cylinder.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -25014,7 +25014,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-q7-c-ii",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-q7-c-ii.png",
           "srcHash": "991adadf78eb44407f6fea09c8541366",
-          "alt": "The question as printed on the paper — A solid wax sphere has diameter 12 cm. Part (c)(i) asks for its volume in terms of π. A solid wax cylinder has height 8 cm. Four of these cylinders contain the same volume of wax as the sphere. Find the radius of the cylinder.",
+          "alt": "The question as printed on the paper — A solid wax sphere has a diameter of 12 cm. A solid wax cylinder has a height of 8 cm. The volume of wax in four of these cylinders is the same as the volume of wax in the sphere. A solid wax cylinder has height 8 cm. Four of these cylinders contain the same volume of wax as the sphere. Find the radius of the cylinder.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level — © State Examinations Commission"
     },
@@ -25035,7 +25035,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-q8-a-i", topicId: "maths-3-4", conceptId: "p2-q8-a-i",
     section: "C", questionRef: "2012 FL Paper 2 Q8(a)(i)",
-    stem: "A rectangular playing field has perimeter 440 m and shorter side 85 m.",
+    stem: "The perimeter of a rectangular playing field is 440 m. The length of the shorter side is 85 m.",
     questionText: "Find the length of the longer side.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -25058,7 +25058,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-q8-a-i",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-q8-a-i.png",
           "srcHash": "a0ea2a9b5f81345ce3a612d3c8bf853d",
-          "alt": "The question as printed on the paper — A rectangular playing field has perimeter 440 m and shorter side 85 m. Find the length of the longer side.",
+          "alt": "The question as printed on the paper — The perimeter of a rectangular playing field is 440 m. The length of the shorter side is 85 m. Find the length of the longer side.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level — © State Examinations Commission"
     },
@@ -25079,7 +25079,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-q8-a-ii", topicId: "maths-3-4", conceptId: "p2-q8-a-ii",
     section: "C", questionRef: "2012 FL Paper 2 Q8(a)(ii)",
-    stem: "A rectangular playing field has perimeter 440 m and shorter side 85 m.",
+    stem: "The perimeter of a rectangular playing field is 440 m. The length of the shorter side is 85 m.",
     questionText: "Find the area of the playing field.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -25102,7 +25102,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-q8-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-q8-a-ii.png",
           "srcHash": "6d7e90fd8224675b0037bca3a1a8bd0c",
-          "alt": "The question as printed on the paper — A rectangular playing field has perimeter 440 m and shorter side 85 m. Find the area of the playing field.",
+          "alt": "The question as printed on the paper — The perimeter of a rectangular playing field is 440 m. The length of the shorter side is 85 m. Find the area of the playing field.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level — © State Examinations Commission"
     },
@@ -25123,7 +25123,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-q8-b-i", topicId: "maths-3-4", conceptId: "p2-q8-b-i",
     section: "C", questionRef: "2012 FL Paper 2 Q8(b)(i)",
-    stem: "Use the original school-yard diagram. Offsets of 20 m, 15 m, 16 m, 17 m, 14 m and 8 m are measured at intervals of 9 m. The final endpoint lies on the baseline.",
+    stem: "A school yard is shown in the diagram. Offsets of lengths 20 m, 15 m, 16 m, 17 m, 14 m, and 8 m are measured at intervals of 9 m, as shown.",
     questionText: "Use Simpson’s rule to estimate the area of the school yard.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
     rows: [
@@ -25149,7 +25149,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-q8-b-i",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-q8-b-i.png",
           "srcHash": "2541b10ec7e3bf09944dd53c6dc7d7d9",
-          "alt": "The question as printed on the paper — Use the original school-yard diagram. Offsets of 20 m, 15 m, 16 m, 17 m, 14 m and 8 m are measured at intervals of 9 m. The final endpoint lies on the baseline. Use Simpson’s rule to estimate the area of the school… Full card prompt: Use the original school-yard diagram. Offsets of 20 m, 15 m, 16 m, 17 m, 14 m and 8 m are measured at intervals of 9 m. The final endpoint lies on the baseline. Use Simpson’s rule to estimate the area of the school yard.",
+          "alt": "The question as printed on the paper — A school yard is shown in the diagram. Offsets of lengths 20 m, 15 m, 16 m, 17 m, 14 m, and 8 m are measured at intervals of 9 m, as shown. Use Simpson’s rule to estimate the area of the school yard.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level — © State Examinations Commission"
     },
@@ -25170,7 +25170,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-q8-b-ii", topicId: "maths-3-3", conceptId: "p2-q8-b-ii",
     section: "C", questionRef: "2012 FL Paper 2 Q8(b)(ii)",
-    stem: "Use the original school-yard diagram. Offsets of 20 m, 15 m, 16 m, 17 m, 14 m and 8 m are measured at intervals of 9 m. The final endpoint lies on the baseline. Part (b)(i) asks for the area using Simpson’s rule.",
+    stem: "A school yard is shown in the diagram. Offsets of lengths 20 m, 15 m, 16 m, 17 m, 14 m, and 8 m are measured at intervals of 9 m, as shown.",
     questionText: "The yard is resurfaced at a cost of €185 for every 10 square metres. Find the cost of resurfacing the yard.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -25194,7 +25194,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-q8-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-q8-b-ii.png",
           "srcHash": "47e6271b1e9305e95fe1dcbc71d9eddd",
-          "alt": "The question as printed on the paper — Use the original school-yard diagram. Offsets of 20 m, 15 m, 16 m, 17 m, 14 m and 8 m are measured at intervals of 9 m. The final endpoint lies on the baseline. Part (b)(i) asks for the area using Simpson’s rule. The yard is resurfaced at a cost of €185 for every 10 square metres. Find the cost of resurfacing the yard.",
+          "alt": "The question as printed on the paper — A school yard is shown in the diagram. Offsets of lengths 20 m, 15 m, 16 m, 17 m, 14 m, and 8 m are measured at intervals of 9 m, as shown. The yard is resurfaced at a cost of €185 for every 10 square metres. Find the cost of resurfacing the yard.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level — © State Examinations Commission"
     },
@@ -25392,7 +25392,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p1-project-q3-b", topicId: "maths-3-4", conceptId: "p1-project-q3-b",
     section: "A", questionRef: "2012 FL Paper 1 Q3(b) — Project Maths",
-    stem: "The steel beam is 2·4 metres long. Its cross-section is the shaded region between two squares: inner side 11 cm and outer side 12 cm. The original diagrams are supplied.",
+    stem: "The diagram shows a steel beam that is 2·4 metres long. Its cross-section has the dimensions in part (a).",
     questionText: "Find the volume of steel in the beam, in cm³.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -25415,7 +25415,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p1-project-q3-b",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p1-project-q3-b.png",
           "srcHash": "41f0d705e856a7996cacb2c1d58a52dd",
-          "alt": "The question as printed on the paper — The steel beam is 2·4 metres long. Its cross-section is the shaded region between two squares: inner side 11 cm and outer side 12 cm. The original diagrams are supplied. Find the volume of steel in the beam, in cm³.",
+          "alt": "The question as printed on the paper — The diagram shows a steel beam that is 2·4 metres long. Its cross-section has the dimensions in part (a). Find the volume of steel in the beam, in cm³.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -25436,7 +25436,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p1-project-q3-c", topicId: "maths-3-4", conceptId: "p1-project-q3-c",
     section: "A", questionRef: "2012 FL Paper 1 Q3(c) — Project Maths",
-    stem: "The steel beam is 2·4 metres long. Its cross-section is the shaded region between two squares: inner side 11 cm and outer side 12 cm. The original diagrams are supplied.",
     questionText: "Each cm³ of steel weighs 7·9 grams. How much does the steel beam weigh, in kilograms?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -25460,7 +25459,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p1-project-q3-c",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p1-project-q3-c.png",
           "srcHash": "b87f2d0f092c5dd498e6c092025098a2",
-          "alt": "The question as printed on the paper — The steel beam is 2·4 metres long. Its cross-section is the shaded region between two squares: inner side 11 cm and outer side 12 cm. The original diagrams are supplied. Each cm³ of steel weighs 7·9 grams. How much does the steel beam weigh, in kilograms?",
+          "alt": "The question as printed on the paper — Each cm³ of steel weighs 7·9 grams. How much does the steel beam weigh, in kilograms?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -25671,7 +25670,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p1-project-q6", topicId: "maths-5-1", conceptId: "p1-project-q6",
     section: "A", questionRef: "2012 FL Paper 1 Q6(a), (b), (c), (d), (e) — Project Maths",
-    stem: "The original graphs show f(x) = 8 + 3x − x² and g(x) = 2x² − 5x − 2. Use the diagram and show your work on it.",
+    stem: "The graphs of two functions f and g are shown on the next page. The functions are: f(x) = 8 + 3x − x²\ng(x) = 2x² − 5x − 2\nUse the diagram to answer the questions below. Show your work on the diagram.",
     questionText: "(a) Find f(2·6). (b) Find the maximum value of f. (c) Find the values of x for which g(x) = 11. (d) Find the range of x for which g(x) ≤ 0. (e) Solve 8 + 3x − x² = 2x² − 5x − 2.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 25,
     rows: [
@@ -25681,7 +25680,7 @@ export const CARDS: SecCard[] = [
     { id: "maths-2012-fl-p1-project-q6-solution-4", kind: "point", verbatim: "High Partial Credit — 2 parts correct + work of merit in two other parts.", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
     { id: "maths-2012-fl-p1-project-q6-solution-5", kind: "point", verbatim: "Note — Accept use of candidates’ values from their work on the graph. Allow tolerance of ± 0·2.", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
     ],
-    mathematicsScale: {"code":"25D","marks":[0,15,19,22,25],"fullCreditMinusOne":false,"schemeFileid":"LC003BLP030EV.pdf","schemePages":[12,13,26],"generalNotesPages":[21,22]},
+    mathematicsScale: {"code":"25D","marks":[0,15,19,22,25],"fullCreditMinusOne":false,"schemeFileid":"LC003BLP030EV.pdf","schemePages":[12,13,26],"schemeRegions":[{"p":12,"r":[0.08735444,0.06176579,0.92058138,0.89204051]},{"p":13,"r":[0.10079358,0.0653292,0.88866341,0.89204051]},{"p":26,"r":[0.08399465,0.63309933,0.92562105,0.87303565]}],"generalNotesPages":[21]},
     sourceMaterial: {
           "kind": "source-question",
           "label": "OFFICIAL QUESTION PAGES",
@@ -25699,7 +25698,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p1-project-q6-a",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p1-project-q6-a.png",
           "srcHash": "cca091231b0f40d40641238945066d73",
-          "alt": "The question as printed on the paper — The original graphs show f(x) = 8 + 3x − x² and g(x) = 2x² − 5x − 2. Use the diagram and show your work on it. (a) Find f(2·6). (b) Find the maximum value of f. (c) Find the values of x for which g(x) = 11. (d) Find the range of x for which g(x) ≤ 0. (e) Solve 8 + 3x − x² = 2x² − 5x − 2.",
+          "alt": "The question as printed on the paper — The graphs of two functions f and g are shown on the next page. The functions are: f(x) = 8 + 3x − x²\ng(x) = 2x² − 5x − 2\nUse the diagram to answer the questions below. Show your work on the diagram. (a) Find f(2·6). (b) Find the maximum value of f. (c) Find the values of x for which g(x) = 11. (d) Find the range of x for which g(x) ≤ 0. (e) Solve 8 + 3x − x² = 2x² − 5x − 2.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -25720,7 +25719,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p1-project-q7-a-i-ii", topicId: "maths-3-1", conceptId: "p1-project-q7-a-i-ii",
     section: "B", questionRef: "2012 FL Paper 1 Q7(a)(i), (a)(ii) — Project Maths",
-    stem: "Mary works in a shop. Her original time card shows daily start/finish times, lunch breaks and some calculated hours. Her standard working week is 37 hours. Saturday: 10:30–17:30 with 1 hour lunch; Sunday: 11:30–14:00, no lunch; Monday: 14:00–19:00, no lunch; Tuesday: 08:50–18:10 with 1 hour lunch; Wednesday: 08:45–18:45 with 1 hour lunch; Thursday: 09:00–18:55 with 1 hour lunch; Friday: 09:35–18:20 with 1 hour lunch.",
+    stem: "Mary works in a shop. She has a time card for recording the hours she works every day, so that her pay for the week can be calculated. Her time card for one week is shown below. Some of the information is missing.",
     questionText: "(i) Calculate Monday, Wednesday and Friday hours and insert them on the time card. (ii) Complete the summary: Saturday/Sunday hours, total weekday hours and weekday overtime.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 25,
     rows: [
@@ -25746,7 +25745,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p1-project-q7-a-i",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p1-project-q7-a-i.png",
           "srcHash": "7bc9b31fb426fc818cd0bf656b0b443c",
-          "alt": "The question as printed on the paper — Mary works in a shop. Her original time card shows daily start/finish times, lunch breaks and some calculated hours. Her standard working week is 37 hours. Saturday: 10:30–17:30 with 1 hour lunch; Sunday: 11:30–14:00, no lunch; Monday: 14:00–19:00, no lunch; Tuesday: 08:50–18:10 with 1 hour lunch; Wednesday: 08:45–18:45 with 1 hour lunch; Thursday: 09:00–18:55 with 1 hour lunch; Friday: 09:35–18:20 with 1 hour lunch. (i) Calculate Monday, Wednesday and Friday hours and insert them on the time card. (ii) Complete the summary: Saturday/Sunday hours, total weekday hours and weekday overtime.",
+          "alt": "The question as printed on the paper — Mary works in a shop. She has a time card for recording the hours she works every day, so that her pay for the week can be calculated. Her time card for one week is shown below. Some of the information is missing. (i) Calculate Monday, Wednesday and Friday hours and insert them on the time card. (ii) Complete the summary: Saturday/Sunday hours, total weekday hours and weekday overtime.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -25767,7 +25766,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p1-project-q7-a-iii", topicId: "maths-3-3", conceptId: "p1-project-q7-a-iii",
     section: "B", questionRef: "2012 FL Paper 1 Q7(a)(iii) — Project Maths",
-    stem: "Mary works in a shop. Her original time card shows daily start/finish times, lunch breaks and some calculated hours. Her standard working week is 37 hours. Saturday: 10:30–17:30 with 1 hour lunch; Sunday: 11:30–14:00, no lunch; Monday: 14:00–19:00, no lunch; Tuesday: 08:50–18:10 with 1 hour lunch; Wednesday: 08:45–18:45 with 1 hour lunch; Thursday: 09:00–18:55 with 1 hour lunch; Friday: 09:35–18:20 with 1 hour lunch.",
+    stem: "Mary works in a shop. She has a time card for recording the hours she works every day, so that her pay for the week can be calculated. Her time card for one week is shown below. Some of the information is missing. Mary is paid €9·80 per hour for standard weekday hours. She is paid “time and a half” for weekday overtime. She is paid “double time” for work on Saturdays and Sundays.",
     questionText: "Mary is paid €9·80 per hour for standard weekday hours, time and a half for weekday overtime, and double time for Saturdays and Sundays. Calculate her gross pay for the week.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -25793,7 +25792,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p1-project-q7-a-iii",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p1-project-q7-a-iii.png",
           "srcHash": "8be603228de9d55832211d410bbce51c",
-          "alt": "The question as printed on the paper — Mary works in a shop. Her original time card shows daily start/finish times, lunch breaks and some calculated hours. Her standard working week is 37 hours. Saturday: 10:30–17:30 with 1 hour lunch; Sunday: 11:30–14:00, no lunch; Monday: 14:00–19:00, no lunch; Tuesday: 08:50–18:10 with 1 hour lunch; Wednesday: 08:45–18:45 with 1 hour lunch; Thursday: 09:00–18:55 with 1 hour lunch; Friday: 09:35–18:20 with 1 hour lunch. Mary is paid €9·80 per hour for standard weekday hours, time and a half for weekday overtime, and double time for Saturdays and Sundays. Calculate her gross pay for the week.",
+          "alt": "The question as printed on the paper — Mary works in a shop. She has a time card for recording the hours she works every day, so that her pay for the week can be calculated. Her time card for one week is shown below. Some of the information is missing. Mary is paid €9·80 per hour for standard weekday hours. She is paid “time and a half” for weekday overtime. She is paid “double time” for work on Saturdays and Sundays. Mary is paid €9·80 per hour for standard weekday hours, time and a half for weekday overtime, and double time for Saturdays and Sundays. Calculate her gross pay for the week.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -25857,7 +25856,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p1-project-q7-b-i", topicId: "maths-4-1", conceptId: "p1-project-q7-b-i",
     section: "B", questionRef: "2012 FL Paper 1 Q7(b)(i) — Project Maths",
-    stem: "A scientist grows bacteria in a dish. The number starts at 10 000 and doubles every hour. The original table uses thousands of bacteria and times 0–5 hours.",
+    stem: "A scientist is growing bacteria in a dish. The number of bacteria starts at 10 000 and doubles every hour.",
     questionText: "Complete the table to show the number of bacteria over the next five hours.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -25880,7 +25879,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p1-project-q7-b-i",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p1-project-q7-b-i.png",
           "srcHash": "4ea14cc47222149d69666b7efb7a1b41",
-          "alt": "The question as printed on the paper — A scientist grows bacteria in a dish. The number starts at 10 000 and doubles every hour. The original table uses thousands of bacteria and times 0–5 hours. Complete the table to show the number of bacteria over the next five hours.",
+          "alt": "The question as printed on the paper — A scientist is growing bacteria in a dish. The number of bacteria starts at 10 000 and doubles every hour. Complete the table to show the number of bacteria over the next five hours.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -25901,7 +25900,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p1-project-q7-b-ii", topicId: "maths-5-1", conceptId: "p1-project-q7-b-ii",
     section: "B", questionRef: "2012 FL Paper 1 Q7(b)(ii) — Project Maths",
-    stem: "A scientist grows bacteria in a dish. The number starts at 10 000 and doubles every hour. The original table uses thousands of bacteria and times 0–5 hours.",
+    stem: "A scientist is growing bacteria in a dish. The number of bacteria starts at 10 000 and doubles every hour.",
     questionText: "Draw a graph to show the number of bacteria over the five hours.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -25927,7 +25926,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p1-project-q7-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p1-project-q7-b-ii.png",
           "srcHash": "b69451c051d2bac468f7dfd85deb31d9",
-          "alt": "The question as printed on the paper — A scientist grows bacteria in a dish. The number starts at 10 000 and doubles every hour. The original table uses thousands of bacteria and times 0–5 hours. Draw a graph to show the number of bacteria over the five hours.",
+          "alt": "The question as printed on the paper — A scientist is growing bacteria in a dish. The number of bacteria starts at 10 000 and doubles every hour. Draw a graph to show the number of bacteria over the five hours.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -25948,7 +25947,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p1-project-q7-b-iii", topicId: "maths-5-1", conceptId: "p1-project-q7-b-iii",
     section: "B", questionRef: "2012 FL Paper 1 Q7(b)(iii) — Project Maths",
-    stem: "A scientist grows bacteria in a dish. The number starts at 10 000 and doubles every hour. The original table uses thousands of bacteria and times 0–5 hours.",
+    stem: "A scientist is growing bacteria in a dish. The number of bacteria starts at 10 000 and doubles every hour.",
     questionText: "Use your graph to estimate the number of bacteria after 2½ hours.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -25974,7 +25973,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p1-project-q7-b-iii",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p1-project-q7-b-iii.png",
           "srcHash": "887bf4f48261c7aece37d0851994e585",
-          "alt": "The question as printed on the paper — A scientist grows bacteria in a dish. The number starts at 10 000 and doubles every hour. The original table uses thousands of bacteria and times 0–5 hours. Use your graph to estimate the number of bacteria after 2½ hours.",
+          "alt": "The question as printed on the paper — A scientist is growing bacteria in a dish. The number of bacteria starts at 10 000 and doubles every hour. Use your graph to estimate the number of bacteria after 2½ hours.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -25995,7 +25994,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p1-project-q7-b-iv", topicId: "maths-5-1", conceptId: "p1-project-q7-b-iv",
     section: "B", questionRef: "2012 FL Paper 1 Q7(b)(iv) — Project Maths",
-    stem: "A scientist grows bacteria in a dish. The number starts at 10 000 and doubles every hour. The original table uses thousands of bacteria and times 0–5 hours.",
+    stem: "A scientist is growing bacteria in a dish. The number of bacteria starts at 10 000 and doubles every hour. The scientist is growing the bacteria in order to do an experiment. She needs at least 250 000 bacteria in the dish to do the experiment. She started growing the bacteria at 10:00 in the morning.",
     questionText: "The scientist needs at least 250 000 bacteria. She started growing them at 10:00 in the morning. At what time is the dish ready for the experiment?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -26020,7 +26019,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p1-project-q7-b-iv",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p1-project-q7-b-iv.png",
           "srcHash": "9021f1360ebf9360f92a5f8e3754858b",
-          "alt": "The question as printed on the paper — A scientist grows bacteria in a dish. The number starts at 10 000 and doubles every hour. The original table uses thousands of bacteria and times 0–5 hours. The scientist needs at least 250 000 bacteria. She started growing them at 10:00 in the morning. At what time is the dish ready for the experiment?",
+          "alt": "The question as printed on the paper — A scientist is growing bacteria in a dish. The number of bacteria starts at 10 000 and doubles every hour. The scientist is growing the bacteria in order to do an experiment. She needs at least 250 000 bacteria in the dish to do the experiment. She started growing the bacteria at 10:00 in the morning. The scientist needs at least 250 000 bacteria. She started growing them at 10:00 in the morning. At what time is the dish ready for the experiment?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -26852,7 +26851,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-project-q4-a", topicId: "maths-2-2", conceptId: "p2-project-q4-a",
     section: "A", questionRef: "2012 FL Paper 2 Q4(a) — Project Maths",
-    stem: "The original coordinate diagram shows the points A, B and C.",
+    stem: "The diagram shows the points A, B and C.",
     questionText: "Write down the co-ordinates of A, B and C.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -26877,7 +26876,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-project-q4-a",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-project-q4-a.png",
           "srcHash": "f5c8594414611ae759a5a985dba2ae4a",
-          "alt": "The question as printed on the paper — The original coordinate diagram shows the points A, B and C. Write down the co-ordinates of A, B and C.",
+          "alt": "The question as printed on the paper — The diagram shows the points A, B and C. Write down the co-ordinates of A, B and C.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -26898,7 +26897,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-project-q4-b", topicId: "maths-2-2", conceptId: "p2-project-q4-b",
     section: "A", questionRef: "2012 FL Paper 2 Q4(b) — Project Maths",
-    stem: "The original coordinate diagram shows the points A, B and C.",
+    stem: "The diagram shows the points A, B and C.",
     questionText: "Find the co-ordinates of the midpoint of [BC].",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -26922,7 +26921,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-project-q4-b",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-project-q4-b.png",
           "srcHash": "cdea48c927019e78ba8ad31d86c266ac",
-          "alt": "The question as printed on the paper — The original coordinate diagram shows the points A, B and C. Find the co-ordinates of the midpoint of [BC].",
+          "alt": "The question as printed on the paper — The diagram shows the points A, B and C. Find the co-ordinates of the midpoint of [BC].",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -26943,7 +26942,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-project-q4-c", topicId: "maths-2-2", conceptId: "p2-project-q4-c",
     section: "A", questionRef: "2012 FL Paper 2 Q4(c) — Project Maths",
-    stem: "The original coordinate diagram shows the points A, B and C.",
+    stem: "The diagram shows the points A, B and C.",
     questionText: "Find the slope of AB.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -26966,7 +26965,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-project-q4-c",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-project-q4-c.png",
           "srcHash": "e7991e698722b7bc359251226e3b9cd0",
-          "alt": "The question as printed on the paper — The original coordinate diagram shows the points A, B and C. Find the slope of AB.",
+          "alt": "The question as printed on the paper — The diagram shows the points A, B and C. Find the slope of AB.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -26987,7 +26986,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-project-q4-d", topicId: "maths-2-2", conceptId: "p2-project-q4-d",
     section: "A", questionRef: "2012 FL Paper 2 Q4(d) — Project Maths",
-    stem: "The original coordinate diagram shows the points A, B and C.",
+    stem: "The diagram shows the points A, B and C.",
     questionText: "The point X has co-ordinates (7, 17). Is the line AB parallel to the line CX? Give a reason.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -27010,7 +27009,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-project-q4-d",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-project-q4-d.png",
           "srcHash": "55a7e7fc1e4f113693b970d6ecc26664",
-          "alt": "The question as printed on the paper — The original coordinate diagram shows the points A, B and C. The point X has co-ordinates (7, 17). Is the line AB parallel to the line CX? Give a reason.",
+          "alt": "The question as printed on the paper — The diagram shows the points A, B and C. The point X has co-ordinates (7, 17). Is the line AB parallel to the line CX? Give a reason.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -27211,7 +27210,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-project-q6b-a", topicId: "maths-2-1", conceptId: "p2-project-q6b-a",
     section: "A", questionRef: "2012 FL Paper 2 Q6B(a) — Project Maths",
-    stem: "ABCD is a parallelogram. A circle with centre O passes through its four vertices. The diagonals intersect at O. |AB| = 12, |BC| = 9 and ∠CDB = 37°. Use the original diagram.",
+    stem: "ABCD is a parallelogram. A circle of centre O passes through the four vertices of the parallelogram. The diagonals of the parallelogram intersect at O. |AB| = 12, |BC| = 9 and |∠CDB| = 37°.",
     questionText: "Write down ∠BCD.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -27233,7 +27232,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-project-q6B-a",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-project-q6B-a.png",
           "srcHash": "1b45328acc120596b6e26162f31632bd",
-          "alt": "The question as printed on the paper — ABCD is a parallelogram. A circle with centre O passes through its four vertices. The diagonals intersect at O. |AB| = 12, |BC| = 9 and ∠CDB = 37°. Use the original diagram. Write down ∠BCD.",
+          "alt": "The question as printed on the paper — ABCD is a parallelogram. A circle of centre O passes through the four vertices of the parallelogram. The diagonals of the parallelogram intersect at O. |AB| = 12, |BC| = 9 and |∠CDB| = 37°. Write down ∠BCD.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -27254,7 +27253,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-project-q6b-b", topicId: "maths-2-1", conceptId: "p2-project-q6b-b",
     section: "A", questionRef: "2012 FL Paper 2 Q6B(b) — Project Maths",
-    stem: "ABCD is a parallelogram. A circle with centre O passes through its four vertices. The diagonals intersect at O. |AB| = 12, |BC| = 9 and ∠CDB = 37°. Use the original diagram.",
+    stem: "ABCD is a parallelogram. A circle of centre O passes through the four vertices of the parallelogram. The diagonals of the parallelogram intersect at O. |AB| = 12, |BC| = 9 and |∠CDB| = 37°.",
     questionText: "Calculate |DB|.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -27277,7 +27276,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-project-q6B-b",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-project-q6B-b.png",
           "srcHash": "f222e4650d18e48f9cdceb9d6b6616be",
-          "alt": "The question as printed on the paper — ABCD is a parallelogram. A circle with centre O passes through its four vertices. The diagonals intersect at O. |AB| = 12, |BC| = 9 and ∠CDB = 37°. Use the original diagram. Calculate |DB|.",
+          "alt": "The question as printed on the paper — ABCD is a parallelogram. A circle of centre O passes through the four vertices of the parallelogram. The diagonals of the parallelogram intersect at O. |AB| = 12, |BC| = 9 and |∠CDB| = 37°. Calculate |DB|.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -27298,7 +27297,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-project-q6b-c", topicId: "maths-2-1", conceptId: "p2-project-q6b-c",
     section: "A", questionRef: "2012 FL Paper 2 Q6B(c) — Project Maths",
-    stem: "ABCD is a parallelogram. A circle with centre O passes through its four vertices. The diagonals intersect at O. |AB| = 12, |BC| = 9 and ∠CDB = 37°. Use the original diagram.",
+    stem: "ABCD is a parallelogram. A circle of centre O passes through the four vertices of the parallelogram. The diagonals of the parallelogram intersect at O. |AB| = 12, |BC| = 9 and |∠CDB| = 37°.",
     questionText: "Name two isosceles triangles in the diagram.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -27321,7 +27320,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-project-q6B-c",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-project-q6B-c.png",
           "srcHash": "bf85123443aab96bdc40262f91dbcd4c",
-          "alt": "The question as printed on the paper — ABCD is a parallelogram. A circle with centre O passes through its four vertices. The diagonals intersect at O. |AB| = 12, |BC| = 9 and ∠CDB = 37°. Use the original diagram. Name two isosceles triangles in the diagram.",
+          "alt": "The question as printed on the paper — ABCD is a parallelogram. A circle of centre O passes through the four vertices of the parallelogram. The diagonals of the parallelogram intersect at O. |AB| = 12, |BC| = 9 and |∠CDB| = 37°. Name two isosceles triangles in the diagram.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -27342,7 +27341,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-project-q6b-d", topicId: "maths-2-1", conceptId: "p2-project-q6b-d",
     section: "A", questionRef: "2012 FL Paper 2 Q6B(d) — Project Maths",
-    stem: "ABCD is a parallelogram. A circle with centre O passes through its four vertices. The diagonals intersect at O. |AB| = 12, |BC| = 9 and ∠CDB = 37°. Use the original diagram.",
+    stem: "ABCD is a parallelogram. A circle of centre O passes through the four vertices of the parallelogram. The diagonals of the parallelogram intersect at O. |AB| = 12, |BC| = 9 and |∠CDB| = 37°.",
     questionText: "Find ∠BOC.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -27365,7 +27364,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-project-q6B-d",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-project-q6B-d.png",
           "srcHash": "65f9ebed7f73cc8b0cfc3282f9bcc4f6",
-          "alt": "The question as printed on the paper — ABCD is a parallelogram. A circle with centre O passes through its four vertices. The diagonals intersect at O. |AB| = 12, |BC| = 9 and ∠CDB = 37°. Use the original diagram. Find ∠BOC.",
+          "alt": "The question as printed on the paper — ABCD is a parallelogram. A circle of centre O passes through the four vertices of the parallelogram. The diagonals of the parallelogram intersect at O. |AB| = 12, |BC| = 9 and |∠CDB| = 37°. Find ∠BOC.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -27386,7 +27385,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-project-q6b-e", topicId: "maths-3-4", conceptId: "p2-project-q6b-e",
     section: "A", questionRef: "2012 FL Paper 2 Q6B(e) — Project Maths",
-    stem: "ABCD is a parallelogram. A circle with centre O passes through its four vertices. The diagonals intersect at O. |AB| = 12, |BC| = 9 and ∠CDB = 37°. Use the original diagram.",
+    stem: "ABCD is a parallelogram. A circle of centre O passes through the four vertices of the parallelogram. The diagonals of the parallelogram intersect at O. |AB| = 12, |BC| = 9 and |∠CDB| = 37°.",
     questionText: "Find the area of the triangle ABD.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -27409,7 +27408,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-project-q6B-e",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-project-q6B-e.png",
           "srcHash": "71b8d97420dcead930c08fb6a5e45bc6",
-          "alt": "The question as printed on the paper — ABCD is a parallelogram. A circle with centre O passes through its four vertices. The diagonals intersect at O. |AB| = 12, |BC| = 9 and ∠CDB = 37°. Use the original diagram. Find the area of the triangle ABD.",
+          "alt": "The question as printed on the paper — ABCD is a parallelogram. A circle of centre O passes through the four vertices of the parallelogram. The diagonals of the parallelogram intersect at O. |AB| = 12, |BC| = 9 and |∠CDB| = 37°. Find the area of the triangle ABD.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -27873,7 +27872,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-project-q8-a-i", topicId: "maths-2-4", conceptId: "p2-project-q8-a-i",
     section: "B", questionRef: "2012 FL Paper 2 Q8(a)(i) — Project Maths",
-    stem: "John hangs two pictures from a horizontal rail. The smaller rectangular frame measures 42 cm by 28 cm. The larger picture is an enlargement with scale factor 2. Use the original diagram.",
+    stem: "John hangs two pictures from a horizontal rail. The smaller picture frame is a rectangle measuring 42 cm by 28 cm. The larger picture frame is an enlargement of the smaller picture frame. The scale factor of the enlargement is 2.",
     questionText: "On the diagram, find the centre of enlargement.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -27896,7 +27895,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-project-q8-a-i",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-project-q8-a-i.png",
           "srcHash": "5d25b9c29237581f4245736d353e4a59",
-          "alt": "The question as printed on the paper — John hangs two pictures from a horizontal rail. The smaller rectangular frame measures 42 cm by 28 cm. The larger picture is an enlargement with scale factor 2. Use the original diagram. On the diagram, find the centre of enlargement.",
+          "alt": "The question as printed on the paper — John hangs two pictures from a horizontal rail. The smaller picture frame is a rectangle measuring 42 cm by 28 cm. The larger picture frame is an enlargement of the smaller picture frame. The scale factor of the enlargement is 2. On the diagram, find the centre of enlargement.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -27917,7 +27916,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-project-q8-a-ii", topicId: "maths-2-4", conceptId: "p2-project-q8-a-ii",
     section: "B", questionRef: "2012 FL Paper 2 Q8(a)(ii) — Project Maths",
-    stem: "John hangs two pictures from a horizontal rail. The smaller rectangular frame measures 42 cm by 28 cm. The larger picture is an enlargement with scale factor 2. Use the original diagram.",
+    stem: "John hangs two pictures from a horizontal rail. The smaller picture frame is a rectangle measuring 42 cm by 28 cm. The larger picture frame is an enlargement of the smaller picture frame. The scale factor of the enlargement is 2.",
     questionText: "Find the measurements of the larger picture.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
     rows: [
@@ -27940,7 +27939,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-project-q8-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-project-q8-a-ii.png",
           "srcHash": "c99ebef3a58b2e8b7a246be990ab3905",
-          "alt": "The question as printed on the paper — John hangs two pictures from a horizontal rail. The smaller rectangular frame measures 42 cm by 28 cm. The larger picture is an enlargement with scale factor 2. Use the original diagram. Find the measurements of the larger picture.",
+          "alt": "The question as printed on the paper — John hangs two pictures from a horizontal rail. The smaller picture frame is a rectangle measuring 42 cm by 28 cm. The larger picture frame is an enlargement of the smaller picture frame. The scale factor of the enlargement is 2. Find the measurements of the larger picture.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -27961,7 +27960,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-project-q8-a-iii", topicId: "maths-2-4", conceptId: "p2-project-q8-a-iii",
     section: "B", questionRef: "2012 FL Paper 2 Q8(a)(iii) — Project Maths",
-    stem: "John hangs two pictures from a horizontal rail. The smaller rectangular frame measures 42 cm by 28 cm. The larger picture is an enlargement with scale factor 2. Use the original diagram.",
+    stem: "John hangs two pictures from a horizontal rail. The smaller picture frame is a rectangle measuring 42 cm by 28 cm. The larger picture frame is an enlargement of the smaller picture frame. The scale factor of the enlargement is 2.",
     questionText: "The centre of enlargement is 70 cm from the nearest corner of the smaller picture. Find x, the distance between the two pictures.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -27984,7 +27983,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-project-q8-a-iii",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-project-q8-a-iii.png",
           "srcHash": "abedfc06de9101806ddec7cee51c872e",
-          "alt": "The question as printed on the paper — John hangs two pictures from a horizontal rail. The smaller rectangular frame measures 42 cm by 28 cm. The larger picture is an enlargement with scale factor 2. Use the original diagram. The centre of enlargement is 70 cm from the nearest corner of the smaller picture. Find x, the distance between the two pictures.",
+          "alt": "The question as printed on the paper — John hangs two pictures from a horizontal rail. The smaller picture frame is a rectangle measuring 42 cm by 28 cm. The larger picture frame is an enlargement of the smaller picture frame. The scale factor of the enlargement is 2. The centre of enlargement is 70 cm from the nearest corner of the smaller picture. Find x, the distance between the two pictures.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -28005,7 +28004,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-project-q8-a-iv", topicId: "maths-3-4", conceptId: "p2-project-q8-a-iv",
     section: "B", questionRef: "2012 FL Paper 2 Q8(a)(iv) — Project Maths",
-    stem: "John hangs two pictures from a horizontal rail. The smaller rectangular frame measures 42 cm by 28 cm. The larger picture is an enlargement with scale factor 2. Use the original diagram.",
+    stem: "John hangs two pictures from a horizontal rail. The smaller picture frame is a rectangle measuring 42 cm by 28 cm. The larger picture frame is an enlargement of the smaller picture frame. The scale factor of the enlargement is 2.",
     questionText: "Verify that the ratio of the area of the larger picture to the area of the smaller picture is equal to the square of the scale factor.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -28029,7 +28028,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-project-q8-a-iv",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-project-q8-a-iv.png",
           "srcHash": "11d4bd355b44159665e0f861d85e0364",
-          "alt": "The question as printed on the paper — John hangs two pictures from a horizontal rail. The smaller rectangular frame measures 42 cm by 28 cm. The larger picture is an enlargement with scale factor 2. Use the original diagram. Verify that the ratio of the area of the larger picture to the area of the smaller picture is equal to the square of the scale factor.",
+          "alt": "The question as printed on the paper — John hangs two pictures from a horizontal rail. The smaller picture frame is a rectangle measuring 42 cm by 28 cm. The larger picture frame is an enlargement of the smaller picture frame. The scale factor of the enlargement is 2. Verify that the ratio of the area of the larger picture to the area of the smaller picture is equal to the square of the scale factor.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -28051,7 +28050,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-project-q8-b-i", topicId: "maths-2-1", conceptId: "p2-project-q8-b-i",
     section: "B", questionRef: "2012 FL Paper 2 Q8(b)(i) — Project Maths",
-    stem: "John moves the larger picture across and up. The original diagram gives a right-angled triangle with hypotenuse 75 cm and vertical side 14 cm.",
+    stem: "John decides that the pictures might look better if he moves the larger one across and up. To arrange them, he drew the triangle shown and noted the measurements, in centimetres.",
     questionText: "Use Pythagoras’ theorem to find the horizontal length d, correct to the nearest cm.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -28074,7 +28073,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-project-q8-b-i",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-project-q8-b-i.png",
           "srcHash": "0e897b943236afb56197aee725ae884b",
-          "alt": "The question as printed on the paper — John moves the larger picture across and up. The original diagram gives a right-angled triangle with hypotenuse 75 cm and vertical side 14 cm. Use Pythagoras’ theorem to find the horizontal length d, correct to the nearest cm.",
+          "alt": "The question as printed on the paper — John decides that the pictures might look better if he moves the larger one across and up. To arrange them, he drew the triangle shown and noted the measurements, in centimetres. Use Pythagoras’ theorem to find the horizontal length d, correct to the nearest cm.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -28095,7 +28094,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-project-q8-b-ii", topicId: "maths-2-3", conceptId: "p2-project-q8-b-ii",
     section: "B", questionRef: "2012 FL Paper 2 Q8(b)(ii) — Project Maths",
-    stem: "John moves the larger picture across and up. The original diagram gives a right-angled triangle with hypotenuse 75 cm and vertical side 14 cm.",
+    stem: "John decides that the pictures might look better if he moves the larger one across and up. To arrange them, he drew the triangle shown and noted the measurements, in centimetres.",
     questionText: "Find the angle α between the horizontal and the 75 cm side, correct to the nearest degree.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -28119,7 +28118,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-project-q8-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-project-q8-b-ii.png",
           "srcHash": "129056b97531bfb9d6ad2f244a0f5e1f",
-          "alt": "The question as printed on the paper — John moves the larger picture across and up. The original diagram gives a right-angled triangle with hypotenuse 75 cm and vertical side 14 cm. Find the angle α between the horizontal and the 75 cm side, correct to the nearest degree.",
+          "alt": "The question as printed on the paper — John decides that the pictures might look better if he moves the larger one across and up. To arrange them, he drew the triangle shown and noted the measurements, in centimetres. Find the angle α between the horizontal and the 75 cm side, correct to the nearest degree.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -28140,7 +28139,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p2-project-q8-c", topicId: "maths-3-4", conceptId: "p2-project-q8-c",
     section: "B", questionRef: "2012 FL Paper 2 Q8(c) — Project Maths",
-    stem: "John hangs two pictures from a horizontal rail. The smaller rectangular frame measures 42 cm by 28 cm. The larger picture is an enlargement with scale factor 2. Use the original diagram.",
+    stem: "John decides to make a different frame for the larger picture. The framing material is sold by the metre. John estimates the length of framing material he needs by calculating the perimeter of the existing picture frame and adding 5%.",
     questionText: "John makes a different frame for the larger picture. Framing material is sold by the metre. He estimates the length needed by calculating the existing perimeter and adding 5%. How many metres of framing material does he need to buy?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -28165,7 +28164,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p2-project-q8-c",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p2-project-q8-c.png",
           "srcHash": "2fc3966f4e4093fe2dc65ead39caf169",
-          "alt": "The question as printed on the paper — John hangs two pictures from a horizontal rail. The smaller rectangular frame measures 42 cm by 28 cm. The larger picture is an enlargement with scale factor 2. Use the original diagram. John makes a different frame for the larger picture. Framing material is sold by the metre. He estimates the length needed by calculating the existing perimeter and adding 5%. How many metres of framing material does he need to buy?",
+          "alt": "The question as printed on the paper — John decides to make a different frame for the larger picture. The framing material is sold by the metre. John estimates the length of framing material he needs by calculating the perimeter of the existing picture frame and adding 5%. John makes a different frame for the larger picture. Framing material is sold by the metre. He estimates the length needed by calculating the existing perimeter and adding 5%. How many metres of framing material does he need to buy?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -33678,7 +33677,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Foundation Level — © State Examinations Commission.",
     id: "maths-2011-fl-p2-project-q3-a", topicId: "maths-1-6", conceptId: "p2-project-q3-a",
     section: "A", questionRef: "2011 FL Paper 2 Q3(a) — Project Maths",
-    stem: "The original split stem-and-leaf plot records the body lengths, in millimetres, of 39 ants. Key: 4 | 3 means 4.3 mm.",
+    stem: "Some scientists were studying a certain kind of ant. They selected a sample of 39 of these ants and measured the length of each ant’s body, in millimetres. The results are shown in this stem-and-leaf plot: Key: 4 | 3 means 4·3 mm.",
     questionText: "What is the length of the longest ant?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -33700,7 +33699,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-FL-ask-p2-project-q3-a",
           "src": "/exam-figures/maths/markbank/maths-2011-FL-ask-p2-project-q3-a.png",
           "srcHash": "d45a7ea910d315a603856f92a54c923a",
-          "alt": "The question as printed on the paper — The original split stem-and-leaf plot records the body lengths, in millimetres, of 39 ants. Key: 4 | 3 means 4.3 mm. What is the length of the longest ant?",
+          "alt": "The question as printed on the paper — Some scientists were studying a certain kind of ant. They selected a sample of 39 of these ants and measured the length of each ant’s body, in millimetres. The results are shown in this stem-and-leaf plot: Key: 4 | 3 means 4·3 mm. What is the length of the longest ant?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Foundation Level — © State Examinations Commission"
     },
@@ -33721,7 +33720,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Foundation Level — © State Examinations Commission.",
     id: "maths-2011-fl-p2-project-q3-b", topicId: "maths-1-6", conceptId: "p2-project-q3-b",
     section: "A", questionRef: "2011 FL Paper 2 Q3(b) — Project Maths",
-    stem: "The original split stem-and-leaf plot records the body lengths, in millimetres, of 39 ants. Key: 4 | 3 means 4.3 mm.",
+    stem: "Some scientists were studying a certain kind of ant. They selected a sample of 39 of these ants and measured the length of each ant’s body, in millimetres. The results are shown in this stem-and-leaf plot: Key: 4 | 3 means 4·3 mm.",
     questionText: "What is the median length of the ants in the sample?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -33743,7 +33742,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-FL-ask-p2-project-q3-b",
           "src": "/exam-figures/maths/markbank/maths-2011-FL-ask-p2-project-q3-b.png",
           "srcHash": "fbe3480f4245c579b9b5fa4af5dda934",
-          "alt": "The question as printed on the paper — The original split stem-and-leaf plot records the body lengths, in millimetres, of 39 ants. Key: 4 | 3 means 4.3 mm. What is the median length of the ants in the sample?",
+          "alt": "The question as printed on the paper — Some scientists were studying a certain kind of ant. They selected a sample of 39 of these ants and measured the length of each ant’s body, in millimetres. The results are shown in this stem-and-leaf plot: Key: 4 | 3 means 4·3 mm. What is the median length of the ants in the sample?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Foundation Level — © State Examinations Commission"
     },
@@ -33765,7 +33764,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Foundation Level — © State Examinations Commission.",
     id: "maths-2011-fl-p2-project-q3-c-d", topicId: "maths-1-6", conceptId: "p2-project-q3-c-d",
     section: "A", questionRef: "2011 FL Paper 2 Q3(c), (d) — Project Maths",
-    stem: "The original split stem-and-leaf plot records the body lengths, in millimetres, of 39 ants. Key: 4 | 3 means 4.3 mm.",
+    stem: "Some scientists were studying a certain kind of ant. They selected a sample of 39 of these ants and measured the length of each ant’s body, in millimetres. The results are shown in this stem-and-leaf plot: Key: 4 | 3 means 4·3 mm.",
     questionText: "(c) Describe the shape of the distribution. (d) Suggest a reason why it might have this shape.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -33787,7 +33786,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-FL-ask-p2-project-q3-c",
           "src": "/exam-figures/maths/markbank/maths-2011-FL-ask-p2-project-q3-c.png",
           "srcHash": "50386287ec846d6eb203f3888ca313ca",
-          "alt": "The question as printed on the paper — The original split stem-and-leaf plot records the body lengths, in millimetres, of 39 ants. Key: 4 | 3 means 4.3 mm. (c) Describe the shape of the distribution. (d) Suggest a reason why it might have this shape.",
+          "alt": "The question as printed on the paper — Some scientists were studying a certain kind of ant. They selected a sample of 39 of these ants and measured the length of each ant’s body, in millimetres. The results are shown in this stem-and-leaf plot: Key: 4 | 3 means 4·3 mm. (c) Describe the shape of the distribution. (d) Suggest a reason why it might have this shape.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Foundation Level — © State Examinations Commission"
     },
@@ -36337,7 +36336,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Foundation Level — © State Examinations Commission.",
     id: "maths-2010-fl-p1-q6-i", topicId: "maths-1-6", conceptId: "p1-q6-i",
     section: "A", questionRef: "2010 FL Paper 1 Q6(i)",
-    stem: "Use the original bar chart of newspaper sales from Monday to Saturday. On Thursday, 25 newspapers were sold.",
+    stem: "The bar chart shows the number of newspapers sold from Monday to Saturday in a shop. For example, on Thursday, 25 newspapers were sold.",
     questionText: "On what day was the lowest number of newspapers sold?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -36359,7 +36358,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-FL-ask-p1-q6-i",
           "src": "/exam-figures/maths/markbank/maths-2010-FL-ask-p1-q6-i.png",
           "srcHash": "9cead4f1810c708ee6c258249f5709f8",
-          "alt": "The question as printed on the paper — Use the original bar chart of newspaper sales from Monday to Saturday. On Thursday, 25 newspapers were sold. On what day was the lowest number of newspapers sold?",
+          "alt": "The question as printed on the paper — The bar chart shows the number of newspapers sold from Monday to Saturday in a shop. For example, on Thursday, 25 newspapers were sold. On what day was the lowest number of newspapers sold?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Foundation Level — © State Examinations Commission"
     },
@@ -36380,7 +36379,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Foundation Level — © State Examinations Commission.",
     id: "maths-2010-fl-p1-q6-ii", topicId: "maths-1-6", conceptId: "p1-q6-ii",
     section: "A", questionRef: "2010 FL Paper 1 Q6(ii)",
-    stem: "Use the original bar chart of newspaper sales from Monday to Saturday. On Thursday, 25 newspapers were sold.",
+    stem: "The bar chart shows the number of newspapers sold from Monday to Saturday in a shop. For example, on Thursday, 25 newspapers were sold.",
     questionText: "On which two days were the same number of newspapers sold?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -36402,7 +36401,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-FL-ask-p1-q6-ii",
           "src": "/exam-figures/maths/markbank/maths-2010-FL-ask-p1-q6-ii.png",
           "srcHash": "ad7dd13598f45df0f45b2cfcbc2233ad",
-          "alt": "The question as printed on the paper — Use the original bar chart of newspaper sales from Monday to Saturday. On Thursday, 25 newspapers were sold. On which two days were the same number of newspapers sold?",
+          "alt": "The question as printed on the paper — The bar chart shows the number of newspapers sold from Monday to Saturday in a shop. For example, on Thursday, 25 newspapers were sold. On which two days were the same number of newspapers sold?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Foundation Level — © State Examinations Commission"
     },
@@ -36423,7 +36422,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Foundation Level — © State Examinations Commission.",
     id: "maths-2010-fl-p1-q6-iii", topicId: "maths-1-6", conceptId: "p1-q6-iii",
     section: "A", questionRef: "2010 FL Paper 1 Q6(iii)",
-    stem: "Use the original bar chart of newspaper sales from Monday to Saturday. On Thursday, 25 newspapers were sold.",
+    stem: "The bar chart shows the number of newspapers sold from Monday to Saturday in a shop. For example, on Thursday, 25 newspapers were sold.",
     questionText: "What was the difference between the number sold on Saturday and on Monday?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -36445,7 +36444,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-FL-ask-p1-q6-iii",
           "src": "/exam-figures/maths/markbank/maths-2010-FL-ask-p1-q6-iii.png",
           "srcHash": "7536f3ebf07086ae0f902fa8b556b1a9",
-          "alt": "The question as printed on the paper — Use the original bar chart of newspaper sales from Monday to Saturday. On Thursday, 25 newspapers were sold. What was the difference between the number sold on Saturday and on Monday?",
+          "alt": "The question as printed on the paper — The bar chart shows the number of newspapers sold from Monday to Saturday in a shop. For example, on Thursday, 25 newspapers were sold. What was the difference between the number sold on Saturday and on Monday?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Foundation Level — © State Examinations Commission"
     },
@@ -36466,7 +36465,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Foundation Level — © State Examinations Commission.",
     id: "maths-2010-fl-p1-q6-iv", topicId: "maths-1-6", conceptId: "p1-q6-iv",
     section: "A", questionRef: "2010 FL Paper 1 Q6(iv)",
-    stem: "Use the original bar chart of newspaper sales from Monday to Saturday. On Thursday, 25 newspapers were sold.",
+    stem: "The bar chart shows the number of newspapers sold from Monday to Saturday in a shop. For example, on Thursday, 25 newspapers were sold.",
     questionText: "What was the average number of newspapers sold per day over the six days from Monday to Saturday?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -36488,7 +36487,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-FL-ask-p1-q6-iv",
           "src": "/exam-figures/maths/markbank/maths-2010-FL-ask-p1-q6-iv.png",
           "srcHash": "3437a5d17b06673e00c9354990dfd807",
-          "alt": "The question as printed on the paper — Use the original bar chart of newspaper sales from Monday to Saturday. On Thursday, 25 newspapers were sold. What was the average number of newspapers sold per day over the six days from Monday to Saturday?",
+          "alt": "The question as printed on the paper — The bar chart shows the number of newspapers sold from Monday to Saturday in a shop. For example, on Thursday, 25 newspapers were sold. What was the average number of newspapers sold per day over the six days from Monday to Saturday?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Foundation Level — © State Examinations Commission"
     },
@@ -36509,7 +36508,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Foundation Level — © State Examinations Commission.",
     id: "maths-2010-fl-p1-q6-v", topicId: "maths-1-6", conceptId: "p1-q6-v",
     section: "A", questionRef: "2010 FL Paper 1 Q6(v)",
-    stem: "Use the original bar chart of newspaper sales from Monday to Saturday. On Thursday, 25 newspapers were sold.",
+    stem: "The bar chart shows the number of newspapers sold from Monday to Saturday in a shop. For example, on Thursday, 25 newspapers were sold.",
     questionText: "If the average number sold per day over the seven days, including Sunday, was 35, how many newspapers were sold on Sunday?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -36531,7 +36530,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-FL-ask-p1-q6-v",
           "src": "/exam-figures/maths/markbank/maths-2010-FL-ask-p1-q6-v.png",
           "srcHash": "be43abe801861479e58a1064146466dd",
-          "alt": "The question as printed on the paper — Use the original bar chart of newspaper sales from Monday to Saturday. On Thursday, 25 newspapers were sold. If the average number sold per day over the seven days, including Sunday, was 35, how many newspapers were sold on Sunday?",
+          "alt": "The question as printed on the paper — The bar chart shows the number of newspapers sold from Monday to Saturday in a shop. For example, on Thursday, 25 newspapers were sold. If the average number sold per day over the seven days, including Sunday, was 35, how many newspapers were sold on Sunday?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Foundation Level — © State Examinations Commission"
     },
@@ -37157,7 +37156,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Foundation Level — © State Examinations Commission.",
     id: "maths-2010-fl-p2-q3-a", topicId: "maths-2-1", conceptId: "p2-q3-a",
     section: "A", questionRef: "2010 FL Paper 2 Q3(a)",
-    stem: "The original triangle shows interior angles 46°, 80° and x°, with exterior angle y°.",
     questionText: "Find the value of x and the value of y.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -37179,7 +37177,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-FL-ask-p2-q3-a",
           "src": "/exam-figures/maths/markbank/maths-2010-FL-ask-p2-q3-a.png",
           "srcHash": "d51dc0f8e623469a089231d06b3f6e5b",
-          "alt": "The question as printed on the paper — The original triangle shows interior angles 46°, 80° and x°, with exterior angle y°. Find the value of x and the value of y.",
+          "alt": "The question as printed on the paper — Find the value of x and the value of y.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Foundation Level — © State Examinations Commission"
     },
@@ -37200,7 +37198,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Foundation Level — © State Examinations Commission.",
     id: "maths-2010-fl-p2-q3-b-i", topicId: "maths-2-1", conceptId: "p2-q3-b-i",
     section: "A", questionRef: "2010 FL Paper 2 Q3(b)(i)",
-    stem: "The diagram shows a parallelogram with an exterior angle of 70° and a 38° angle at the diagonal.",
+    stem: "The diagram shows a parallelogram.",
     questionText: "Find the value of p.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -37222,7 +37220,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-FL-ask-p2-q3-b-i",
           "src": "/exam-figures/maths/markbank/maths-2010-FL-ask-p2-q3-b-i.png",
           "srcHash": "e71ac205659bb3280f863e2e1172c788",
-          "alt": "The question as printed on the paper — The diagram shows a parallelogram with an exterior angle of 70° and a 38° angle at the diagonal. Find the value of p.",
+          "alt": "The question as printed on the paper — The diagram shows a parallelogram. Find the value of p.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Foundation Level — © State Examinations Commission"
     },
@@ -37243,7 +37241,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Foundation Level — © State Examinations Commission.",
     id: "maths-2010-fl-p2-q3-b-ii", topicId: "maths-2-1", conceptId: "p2-q3-b-ii",
     section: "A", questionRef: "2010 FL Paper 2 Q3(b)(ii)",
-    stem: "The diagram shows a parallelogram with an exterior angle of 70° and a 38° angle at the diagonal.",
+    stem: "The diagram shows a parallelogram.",
     questionText: "Find the value of q.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -37265,7 +37263,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-FL-ask-p2-q3-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2010-FL-ask-p2-q3-b-ii.png",
           "srcHash": "760f55995c06f79760561f2996ea3350",
-          "alt": "The question as printed on the paper — The diagram shows a parallelogram with an exterior angle of 70° and a 38° angle at the diagonal. Find the value of q.",
+          "alt": "The question as printed on the paper — The diagram shows a parallelogram. Find the value of q.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Foundation Level — © State Examinations Commission"
     },
@@ -37286,7 +37284,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Foundation Level — © State Examinations Commission.",
     id: "maths-2010-fl-p2-q3-b-iii", topicId: "maths-2-1", conceptId: "p2-q3-b-iii",
     section: "A", questionRef: "2010 FL Paper 2 Q3(b)(iii)",
-    stem: "The diagram shows a parallelogram with an exterior angle of 70° and a 38° angle at the diagonal.",
+    stem: "The diagram shows a parallelogram.",
     questionText: "Find the value of r.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -37308,7 +37306,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-FL-ask-p2-q3-b-iii",
           "src": "/exam-figures/maths/markbank/maths-2010-FL-ask-p2-q3-b-iii.png",
           "srcHash": "31ec544c13e3046fe5d799369c562cd0",
-          "alt": "The question as printed on the paper — The diagram shows a parallelogram with an exterior angle of 70° and a 38° angle at the diagonal. Find the value of r.",
+          "alt": "The question as printed on the paper — The diagram shows a parallelogram. Find the value of r.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Foundation Level — © State Examinations Commission"
     },
@@ -37329,7 +37327,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Foundation Level — © State Examinations Commission.",
     id: "maths-2010-fl-p2-q3-b-iv", topicId: "maths-2-1", conceptId: "p2-q3-b-iv",
     section: "A", questionRef: "2010 FL Paper 2 Q3(b)(iv)",
-    stem: "The diagram shows a parallelogram with an exterior angle of 70° and a 38° angle at the diagonal.",
+    stem: "The diagram shows a parallelogram.",
     questionText: "Find the value of s.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -37351,7 +37349,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-FL-ask-p2-q3-b-iv",
           "src": "/exam-figures/maths/markbank/maths-2010-FL-ask-p2-q3-b-iv.png",
           "srcHash": "7c54e76f2172acf77b1e2c09b0f2f0e4",
-          "alt": "The question as printed on the paper — The diagram shows a parallelogram with an exterior angle of 70° and a 38° angle at the diagonal. Find the value of s.",
+          "alt": "The question as printed on the paper — The diagram shows a parallelogram. Find the value of s.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Foundation Level — © State Examinations Commission"
     },
@@ -37372,7 +37370,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Foundation Level — © State Examinations Commission.",
     id: "maths-2010-fl-p2-q3-c-i", topicId: "maths-2-1", conceptId: "p2-q3-c-i",
     section: "A", questionRef: "2010 FL Paper 2 Q3(c)(i)",
-    stem: "The circle has centre O and diameter [AB]. |∠AOC| = 104° and |OC| = 6 cm.",
+    stem: "The diagram shows a circle with centre at O. [AB] is a diameter of the circle. |∠AOC| = 104° and |OC| = 6 cm.",
     questionText: "Find |∠OBC|.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -37394,7 +37392,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-FL-ask-p2-q3-c-i",
           "src": "/exam-figures/maths/markbank/maths-2010-FL-ask-p2-q3-c-i.png",
           "srcHash": "c3c07c4b5c4b5f74390e023551dbea9f",
-          "alt": "The question as printed on the paper — The circle has centre O and diameter [AB]. |∠AOC| = 104° and |OC| = 6 cm. Find |∠OBC|.",
+          "alt": "The question as printed on the paper — The diagram shows a circle with centre at O. [AB] is a diameter of the circle. |∠AOC| = 104° and |OC| = 6 cm. Find |∠OBC|.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Foundation Level — © State Examinations Commission"
     },
@@ -37415,7 +37413,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Foundation Level — © State Examinations Commission.",
     id: "maths-2010-fl-p2-q3-c-ii", topicId: "maths-2-1", conceptId: "p2-q3-c-ii",
     section: "A", questionRef: "2010 FL Paper 2 Q3(c)(ii)",
-    stem: "The circle has centre O and diameter [AB]. |∠AOC| = 104° and |OC| = 6 cm.",
+    stem: "The diagram shows a circle with centre at O. [AB] is a diameter of the circle. |∠AOC| = 104° and |OC| = 6 cm.",
     questionText: "Find |∠CAO|.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -37437,7 +37435,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-FL-ask-p2-q3-c-ii",
           "src": "/exam-figures/maths/markbank/maths-2010-FL-ask-p2-q3-c-ii.png",
           "srcHash": "e173e62e36528900417e5145ae7bd446",
-          "alt": "The question as printed on the paper — The circle has centre O and diameter [AB]. |∠AOC| = 104° and |OC| = 6 cm. Find |∠CAO|.",
+          "alt": "The question as printed on the paper — The diagram shows a circle with centre at O. [AB] is a diameter of the circle. |∠AOC| = 104° and |OC| = 6 cm. Find |∠CAO|.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Foundation Level — © State Examinations Commission"
     },
@@ -37458,7 +37456,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Foundation Level — © State Examinations Commission.",
     id: "maths-2010-fl-p2-q3-c-iii", topicId: "maths-2-1", conceptId: "p2-q3-c-iii",
     section: "A", questionRef: "2010 FL Paper 2 Q3(c)(iii)",
-    stem: "The circle has centre O and diameter [AB]. |∠AOC| = 104° and |OC| = 6 cm.",
+    stem: "The diagram shows a circle with centre at O. [AB] is a diameter of the circle. |∠AOC| = 104° and |OC| = 6 cm.",
     questionText: "Find |AB|.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -37480,7 +37478,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-FL-ask-p2-q3-c-iii",
           "src": "/exam-figures/maths/markbank/maths-2010-FL-ask-p2-q3-c-iii.png",
           "srcHash": "6ceb8fff78677556bfd1e90ddd1602f1",
-          "alt": "The question as printed on the paper — The circle has centre O and diameter [AB]. |∠AOC| = 104° and |OC| = 6 cm. Find |AB|.",
+          "alt": "The question as printed on the paper — The diagram shows a circle with centre at O. [AB] is a diameter of the circle. |∠AOC| = 104° and |OC| = 6 cm. Find |AB|.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Foundation Level — © State Examinations Commission"
     },
@@ -40205,7 +40203,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Foundation Level — © State Examinations Commission.",
     id: "maths-2010-fl-p2-project-q8-a", topicId: "maths-2-1", conceptId: "p2-project-q8-a",
     section: "B", questionRef: "2010 FL Paper 2 Q8(a) — Project Maths",
-    stem: "Seán’s toy boat has |AB| = 24 cm, |BC| = 32 cm and |∠BCD| = 38°. The right angles and sail labels are shown in the original diagram.",
+    stem: "Seán is making a toy boat. His design is shown below. He is working on the sails. |AB| = 24 cm, |BC| = 32 cm and |∠BCD| = 38°.",
     questionText: "Use Pythagoras’ theorem to find |AC|.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -40227,7 +40225,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-FL-ask-p2-project-q8-a",
           "src": "/exam-figures/maths/markbank/maths-2010-FL-ask-p2-project-q8-a.png",
           "srcHash": "880f82fd9c3022e6a5e06438283941c9",
-          "alt": "The question as printed on the paper — Seán’s toy boat has |AB| = 24 cm, |BC| = 32 cm and |∠BCD| = 38°. The right angles and sail labels are shown in the original diagram. Use Pythagoras’ theorem to find |AC|.",
+          "alt": "The question as printed on the paper — Seán is making a toy boat. His design is shown below. He is working on the sails. |AB| = 24 cm, |BC| = 32 cm and |∠BCD| = 38°. Use Pythagoras’ theorem to find |AC|.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Foundation Level — © State Examinations Commission"
     },
@@ -40248,7 +40246,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Foundation Level — © State Examinations Commission.",
     id: "maths-2010-fl-p2-project-q8-b", topicId: "maths-2-3", conceptId: "p2-project-q8-b",
     section: "B", questionRef: "2010 FL Paper 2 Q8(b) — Project Maths",
-    stem: "Seán’s toy boat has |AB| = 24 cm, |BC| = 32 cm and |∠BCD| = 38°. The right angles and sail labels are shown in the original diagram.",
+    stem: "Seán is making a toy boat. His design is shown below. He is working on the sails. |AB| = 24 cm, |BC| = 32 cm and |∠BCD| = 38°.",
     questionText: "Use triangle BCD to find |BD|, correct to the nearest centimetre.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -40270,7 +40268,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-FL-ask-p2-project-q8-b",
           "src": "/exam-figures/maths/markbank/maths-2010-FL-ask-p2-project-q8-b.png",
           "srcHash": "7696ac0de7c2b8de428e0a12722b1632",
-          "alt": "The question as printed on the paper — Seán’s toy boat has |AB| = 24 cm, |BC| = 32 cm and |∠BCD| = 38°. The right angles and sail labels are shown in the original diagram. Use triangle BCD to find |BD|, correct to the nearest centimetre.",
+          "alt": "The question as printed on the paper — Seán is making a toy boat. His design is shown below. He is working on the sails. |AB| = 24 cm, |BC| = 32 cm and |∠BCD| = 38°. Use triangle BCD to find |BD|, correct to the nearest centimetre.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Foundation Level — © State Examinations Commission"
     },
@@ -40291,7 +40289,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Foundation Level — © State Examinations Commission.",
     id: "maths-2010-fl-p2-project-q8-c", topicId: "maths-2-4", conceptId: "p2-project-q8-c",
     section: "B", questionRef: "2010 FL Paper 2 Q8(c) — Project Maths",
-    stem: "Seán’s toy boat has |AB| = 24 cm, |BC| = 32 cm and |∠BCD| = 38°. The right angles and sail labels are shown in the original diagram.",
+    stem: "Seán is making a toy boat. His design is shown below. He is working on the sails. |AB| = 24 cm, |BC| = 32 cm and |∠BCD| = 38°. The sail DEF is a reduction of BCD. The scale factor is 3/5.",
     questionText: "The sail DEF is a reduction of BCD with scale factor 3/5. Find |DF|.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -40314,7 +40312,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-FL-ask-p2-project-q8-c",
           "src": "/exam-figures/maths/markbank/maths-2010-FL-ask-p2-project-q8-c.png",
           "srcHash": "b1463b50484498cec2d078897c8ff3c0",
-          "alt": "The question as printed on the paper — Seán’s toy boat has |AB| = 24 cm, |BC| = 32 cm and |∠BCD| = 38°. The right angles and sail labels are shown in the original diagram. The sail DEF is a reduction of BCD with scale factor 3/5. Find |DF|.",
+          "alt": "The question as printed on the paper — Seán is making a toy boat. His design is shown below. He is working on the sails. |AB| = 24 cm, |BC| = 32 cm and |∠BCD| = 38°. The sail DEF is a reduction of BCD. The scale factor is 3/5. The sail DEF is a reduction of BCD with scale factor 3/5. Find |DF|.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Foundation Level — © State Examinations Commission"
     },
@@ -40335,7 +40333,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Foundation Level — © State Examinations Commission.",
     id: "maths-2010-fl-p2-project-q8-d", topicId: "maths-2-4", conceptId: "p2-project-q8-d",
     section: "B", questionRef: "2010 FL Paper 2 Q8(d) — Project Maths",
-    stem: "Seán’s toy boat has |AB| = 24 cm, |BC| = 32 cm and |∠BCD| = 38°. The right angles and sail labels are shown in the original diagram. Sail DEF is a reduction of BCD with scale factor 3/5. Calculate BD to the nearest centimetre.",
+    stem: "Seán is making a toy boat. His design is shown below. He is working on the sails. |AB| = 24 cm, |BC| = 32 cm and |∠BCD| = 38°.",
     questionText: "Find the total distance from A to F.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -40358,7 +40356,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-FL-ask-p2-project-q8-d",
           "src": "/exam-figures/maths/markbank/maths-2010-FL-ask-p2-project-q8-d.png",
           "srcHash": "44c7d5ba7ad55bd99e830d0f4acddea4",
-          "alt": "The question as printed on the paper — Seán’s toy boat has |AB| = 24 cm, |BC| = 32 cm and |∠BCD| = 38°. The right angles and sail labels are shown in the original diagram. Sail DEF is a reduction of BCD with scale factor 3/5. Calculate BD to the nearest centimetre. Find the total distance from A to F.",
+          "alt": "The question as printed on the paper — Seán is making a toy boat. His design is shown below. He is working on the sails. |AB| = 24 cm, |BC| = 32 cm and |∠BCD| = 38°. Find the total distance from A to F.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Foundation Level — © State Examinations Commission"
     },
@@ -40380,7 +40378,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Foundation Level — © State Examinations Commission.",
     id: "maths-2010-fl-p2-project-q8-e", topicId: "maths-2-1", conceptId: "p2-project-q8-e",
     section: "B", questionRef: "2010 FL Paper 2 Q8(e) — Project Maths",
-    stem: "The triangle is the flag at the top of the toy boat’s mast.",
+    stem: "Seán is making a toy boat. His design is shown below. He is working on the sails. |AB| = 24 cm, |BC| = 32 cm and |∠BCD| = 38°. Seán needs to make an accurate drawing of the flag at the top of the mast. The flag is a triangle with sides of length 7 cm, 7 cm, and 4 cm.",
     questionText: "Construct an accurate triangle with sides 7 cm, 7 cm and 4 cm.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -40403,7 +40401,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-FL-ask-p2-project-q8-e",
           "src": "/exam-figures/maths/markbank/maths-2010-FL-ask-p2-project-q8-e.png",
           "srcHash": "7b996013f8eef82f46c8be8b12b871f0",
-          "alt": "The question as printed on the paper — The triangle is the flag at the top of the toy boat’s mast. Construct an accurate triangle with sides 7 cm, 7 cm and 4 cm.",
+          "alt": "The question as printed on the paper — Seán is making a toy boat. His design is shown below. He is working on the sails. |AB| = 24 cm, |BC| = 32 cm and |∠BCD| = 38°. Seán needs to make an accurate drawing of the flag at the top of the mast. The flag is a triangle with sides of length 7 cm, 7 cm, and 4 cm. Construct an accurate triangle with sides 7 cm, 7 cm and 4 cm.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Foundation Level — © State Examinations Commission"
     },
