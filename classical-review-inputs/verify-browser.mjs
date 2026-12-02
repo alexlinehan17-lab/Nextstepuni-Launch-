@@ -157,8 +157,8 @@ try {
     if (card.reviewBands) {
       assert.ok(normal(await scheme.innerText()).includes(normal(card.rows[0].contextNote)), `${name}: complete published quality guidance`);
       for (const [index, band] of card.reviewBands.entries()) {
-        const placement = await scheme.evaluate((element, heading) => {
-          const note = [...element.querySelectorAll('.mb-claim-note')].find(el => el.textContent.includes(heading));
+        const placement = await scheme.evaluate((element, { heading, expected }) => {
+          const note = [...element.querySelectorAll('p, span')].find(el => el.textContent === expected);
           if (!note || note.childNodes.length !== 1 || note.firstChild.nodeType !== 3) return null;
           const range = document.createRange();
           const start = note.firstChild.textContent.indexOf(heading);
@@ -172,7 +172,7 @@ try {
           scroller.scrollTo({ top: scroller.scrollTop + top - target, behavior: 'instant' });
           const box = range.getBoundingClientRect();
           return { top: box.top, bottom: box.bottom, height: window.innerHeight };
-        }, band);
+        }, { heading: band, expected: card.rows[0].contextNote });
         assert.ok(placement && placement.top >= 0 && placement.bottom <= placement.height, `${name}: band ${band} reachable`);
         await page.screenshot({ path: resolve(output, `${name}-quality-band-${index + 1}.png`), animations: 'disabled' });
       }
