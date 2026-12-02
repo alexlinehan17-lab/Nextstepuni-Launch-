@@ -442,7 +442,7 @@
    }
   },
   "chem-2012-hl-q1-a": {
-   "reason": "Original2012 paper PDF2 has full titration context, equation and underlined primary standard. Default phone print is too small. Replace only the redundant thumbnail binding with the exact own-question PDF crop and immediately visible source-reviewed reading copy retaining the original underline/equation. All original stem/question/rows/3+2tariff/total/IDs remain. No Q1(b) content.",
+   "reason": "Original2012 paper PDF2 has full titration context, equation and underlined primary standard. Default phone print is too small. Replace only the redundant thumbnail binding with the exact own-question PDF crop and immediately visible source-reviewed reading copy retaining the original underline/equation. All original stem/question/rows/3+2tariff/total/IDs remain. No Q1(b) content. Follow-up visual review found the old unpriced rows still advertised calculated marks. Keep the two printed //-separated groups intact and apply the source ANY TWO (3+2) ladder, with slash-separated equivalents contained inside each group. Retire the old unpriced claim IDs.",
    "set": {
     "questionFigureKey": null,
     "additionalSourceMaterials": [
@@ -470,7 +470,32 @@
       "attribution": "SEC Chemistry 2012 Higher Level marking scheme — © State Examinations Commission.",
       "presentationNote": "The original guidance prices the two points together at 3 + 2 marks."
      }
-    ]
+    ],
+    "tariffModel": {
+     "kind": "fixed"
+    },
+    "rows": [
+     {
+      "id": "primary-standard-points",
+      "kind": "anyN",
+      "verbatim": "Explain the underlined term.",
+      "marks": 5,
+      "group": {
+       "claimMax": 2,
+       "perOption": 3,
+       "perOptionSteps": [
+        3,
+        2
+       ],
+       "options": [
+        "can be dissolved (used) to make up a solution of exact (known) concentration / no need to standardise by titration (can be made up directly)",
+        "pure / stable / anhydrous (not hydrated) / no water loss (no efflorescence) / not deliquescent (not hygroscopic ) / does not sublime / high formula (molecular, molar) mass (Mr)"
+       ]
+      },
+      "contextNote": "The first correct point earns 3 marks; the second earns 2 more. Count at most one point from each printed group. Slash-separated phrases are alternatives for the same point; equivalent wording is acceptable."
+     }
+    ],
+    "notes": "The source prices two separate points together at 3 + 2 marks. Each group below contains alternative wording for one point."
    }
   },
   "chem-2015-ol-q11-b-kc": {

@@ -1,5 +1,5 @@
 {
-  "scope": "Readable default question, original print/emphasis and own-task readers; assessment unchanged.",
+  "scope": "Readable own original question and explicit published two-point 3+2 assessment; five-mark total unchanged.",
   "base": "a08a20eff7ed1a9223c62092da9ea8c181998a86",
   "cardId": "chem-2012-hl-q1-a",
   "authoredBefore": {
@@ -40,7 +40,7 @@
     "questionFigureKey": "chemistry-2012-HL-paper-q1a-print"
   },
   "correction": {
-    "reason": "Original2012 paper PDF2 has full titration context, equation and underlined primary standard. Default phone print is too small. Replace only the redundant thumbnail binding with the exact own-question PDF crop and immediately visible source-reviewed reading copy retaining the original underline/equation. All original stem/question/rows/3+2tariff/total/IDs remain. No Q1(b) content.",
+    "reason": "Original2012 paper PDF2 has full titration context, equation and underlined primary standard. Default phone print is too small. Replace only the redundant thumbnail binding with the exact own-question PDF crop and immediately visible source-reviewed reading copy retaining the original underline/equation. All original stem/question/rows/3+2tariff/total/IDs remain. No Q1(b) content. Follow-up visual review found the old unpriced rows still advertised calculated marks. Keep the two printed //-separated groups intact and apply the source ANY TWO (3+2) ladder, with slash-separated equivalents contained inside each group. Retire the old unpriced claim IDs.",
     "set": {
       "questionFigureKey": null,
       "additionalSourceMaterials": [
@@ -68,7 +68,32 @@
           "attribution": "SEC Chemistry 2012 Higher Level marking scheme — © State Examinations Commission.",
           "presentationNote": "The original guidance prices the two points together at 3 + 2 marks."
         }
-      ]
+      ],
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "rows": [
+        {
+          "id": "primary-standard-points",
+          "kind": "anyN",
+          "verbatim": "Explain the underlined term.",
+          "marks": 5,
+          "group": {
+            "claimMax": 2,
+            "perOption": 3,
+            "perOptionSteps": [
+              3,
+              2
+            ],
+            "options": [
+              "can be dissolved (used) to make up a solution of exact (known) concentration / no need to standardise by titration (can be made up directly)",
+              "pure / stable / anhydrous (not hydrated) / no water loss (no efflorescence) / not deliquescent (not hygroscopic ) / does not sublime / high formula (molecular, molar) mass (Mr)"
+            ]
+          },
+          "contextNote": "The first correct point earns 3 marks; the second earns 2 more. Count at most one point from each printed group. Slash-separated phrases are alternatives for the same point; equivalent wording is acceptable."
+        }
+      ],
+      "notes": "The source prices two separate points together at 3 + 2 marks. Each group below contains alternative wording for one point."
     }
   },
   "binding": {
@@ -152,5 +177,60 @@
   ],
   "sourceInspection": "Both complete original pages and final crops actually read. The paper underlines only primary standard; original equation arrows/subscripts restored in the reviewed reading copy. Q1(b), its answer, other tasks and page furniture excluded.",
   "transcriptionNote": "Paper glyphs cm3 and equation subscripts represented as Unicode superscripts/subscripts; the printed arrow is included even though PDF extraction omits it. All words match original crop.",
-  "validation": "Canonical3655/drop0; all IDs/order/totals and3653 other full objects preserved; both cards retain question/stem/tariff/scoring rows. Required preservation/curriculum/deck, source-reader/binding and all8Chemistry tests pass across final recorded runs (298 unique tests);167coverage checks, configured test types, scoped TypeScript lint and exact-source replay pass. One ignored-MJS lint warning; MJS syntax and behavior checked. Approved-frame replay and actual inspection remain pending."
+  "validation": "Canonical generation3655/zero drops; pinned original-source replay and3655-card preservation PASS (3654 other complete objects, every ID/order/total/question/source unchanged).437 tests in five suites including required three and coverage PASS; nine focused tests rerun PASS after removing unsupported Testing Library exact options, configured test types and scoped lint PASS. Fresh approved-frame award states run46865500060 pending.",
+  "readabilityOnlyCorrection": {
+    "reason": "Original2012 paper PDF2 has full titration context, equation and underlined primary standard. Default phone print is too small. Replace only the redundant thumbnail binding with the exact own-question PDF crop and immediately visible source-reviewed reading copy retaining the original underline/equation. All original stem/question/rows/3+2tariff/total/IDs remain. No Q1(b) content.",
+    "set": {
+      "questionFigureKey": null,
+      "additionalSourceMaterials": [
+        {
+          "kind": "marking-scheme",
+          "documentKind": "scheme",
+          "displayInline": false,
+          "label": "ORIGINAL MARKING GUIDANCE",
+          "title": "Q1(a) — primary standard",
+          "pages": [
+            5
+          ],
+          "regions": [
+            {
+              "p": 5,
+              "r": [
+                0.10079358,
+                0.07601943,
+                0.88698352,
+                0.16272909
+              ]
+            }
+          ],
+          "sourceFileid": "LC022ALP000EV",
+          "attribution": "SEC Chemistry 2012 Higher Level marking scheme — © State Examinations Commission.",
+          "presentationNote": "The original guidance prices the two points together at 3 + 2 marks."
+        }
+      ]
+    }
+  },
+  "assessmentFollowup": {
+    "trigger": "Actual approved-frame 46859280694 screenshots: old rows advertise mark-based feedback but both have null marks and produce zero.",
+    "publishedTotal": 5,
+    "publishedAllocation": "ANY TWO: (3 + 2)",
+    "separatePoints": [
+      "can be dissolved (used) to make up a solution of exact (known) concentration / no need to standardise by titration (can be made up directly)",
+      "pure / stable / anhydrous (not hydrated) / no water loss (no efflorescence) / not deliquescent (not hygroscopic ) / does not sublime / high formula (molecular, molar) mass (Mr)"
+    ],
+    "retiredRowIds": [
+      "r-1",
+      "r-2"
+    ],
+    "rule": "2012 scheme PDF3 rule4: // separates distinct points; / separates equivalent alternatives. Rule2 permits valid alternative wording. This is a fixed two-group task, not two selections from the slash-separated adjectives.",
+    "validation": "Canonical generation3655/zero drops; pinned original-source replay and3655-card preservation PASS (3654 other complete objects, every ID/order/total/question/source unchanged).437 tests in five suites including required three and coverage PASS; nine focused tests rerun PASS after removing unsupported Testing Library exact options, configured test types and scoped lint PASS. Fresh approved-frame award states run46865500060 pending."
+  },
+  "sourceGeneralRule": {
+    "path": "paper-trail-corpus/markingschemes/2012/LC022ALP000EV.pdf",
+    "sha256": "4869ea14305c14a9e5ac4d432ea08df0138fcdd87c8898e39d7178a0c9329185",
+    "page": 3,
+    "visuallyInspected": true,
+    "imagePath": "/tmp/markbank-chemistry-originals/2012-markingschemes-3.png",
+    "imageSha256": "b88799f4d7d480a62a1ff537a8999e8ed3921f0510d384d28fda841c0c5f4ef5"
+  }
 }

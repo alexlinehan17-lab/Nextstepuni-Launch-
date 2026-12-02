@@ -1,0 +1,24 @@
+{
+  "base": "829db85905c24c227cf469dd620ef236f07de5b9",
+  "cards": 3655,
+  "cardIdsAndOrder": "unchanged",
+  "allPublishedTotals": "unchanged",
+  "fullObjectsUnchanged": 3654,
+  "originalQuestionAndSources": "unchanged",
+  "originalAnswerGroups": "unchanged, each one selection; slash alternatives remain within their group",
+  "retiredClaims": [
+    "r-1",
+    "r-2"
+  ],
+  "changes": [
+    {
+      "cardId": "chem-2012-hl-q1-a",
+      "fields": [
+        "tariffModel",
+        "rows"
+      ],
+      "beforeSha256": "a03262014ef4104ea0fd7f5d08d06f910e094e26204847bf4d917cdb19aeae97",
+      "afterSha256": "ddb9cbd8577bf949fca2802bf8f86a73c4eb0cfe4b1e0fbd5f3718083c687bd7"
+    }
+  ]
+}

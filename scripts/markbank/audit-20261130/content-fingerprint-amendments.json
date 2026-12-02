@@ -55,7 +55,7 @@
       "cardsUnchanged": 3655,
       "refsHashUnchanged": "d5b9f16a1e1b4af7",
       "before": "4568d7443ae4904f",
-      "after": "155a50124b1beba6",
+      "after": "9d48e1e6de47f3d2",
       "followup": {
         "before": "95feecba8da23790",
         "after": "7cabc9980143d556",
@@ -73,6 +73,12 @@
         "after": "155a50124b1beba6",
         "evidence": "chemistry-readable-preservation.json",
         "reason": "Only two source readability repairs; all3655 IDs/order/totals retained,3653fullobjects unchanged; all assessment fields on both repairs unchanged"
+      },
+      "primaryScoringFollowup": {
+        "before": "155a50124b1beba6",
+        "after": "9d48e1e6de47f3d2",
+        "evidence": "chemistry-primary-scoring-preservation.json",
+        "reason": "One original ANY TWO (3+2) award restored, all3655 IDs/order/totals and3654 other full objects unchanged."
       }
     },
     {

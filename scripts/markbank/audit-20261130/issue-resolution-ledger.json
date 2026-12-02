@@ -593,9 +593,11 @@
         "chemistry-primary-standard.json",
         "chemistry-readable-preservation.json",
         "test/chemistryAuditSources.test.tsx",
-        "test/markBankSourceMaterialReader.test.tsx"
+        "test/markBankSourceMaterialReader.test.tsx",
+        "chemistry-readable-visual-20261202.json",
+        "chemistry-primary-scoring-preservation.json"
       ],
-      "remaining": "Approved-frame actual phone/laptop/light/dark question, answer and reader review; current-main checks, own merge and live verification. Required original print/context and published assessment preserved."
+      "remaining": "Exact question/context and source readers accepted from128actual captures across four modes. Fresh primary3+2 scoring states or Kc visible initial fit remain in run46865500060, then current-main checks, own merge and authenticated live verification."
     },
     {
       "id": "chemistry-issue-2",
@@ -680,9 +682,10 @@
         "chemistry-kc.json",
         "chemistry-readable-preservation.json",
         "test/chemistryAuditSources.test.tsx",
-        "test/markBankSourceMaterialReader.test.tsx"
+        "test/markBankSourceMaterialReader.test.tsx",
+        "chemistry-readable-visual-20261202.json"
       ],
-      "remaining": "Approved-frame actual phone/laptop/light/dark question, answer and reader review; current-main checks, own merge and live verification. Required original print/context and published assessment preserved."
+      "remaining": "Exact question/context and source readers accepted from128actual captures across four modes. Fresh primary3+2 scoring states or Kc visible initial fit remain in run46865500060, then current-main checks, own merge and authenticated live verification."
     },
     {
       "id": "agricultural-science-issue-1",

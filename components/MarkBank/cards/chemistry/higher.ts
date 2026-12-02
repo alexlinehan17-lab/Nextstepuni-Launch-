@@ -30272,10 +30272,9 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2012 HL Q1(a)",
     stem: "A student determined the concentration of a hydrochloric acid solution by titration with 25.0 cm³ portions of a 0.05 M primary standard solution of anhydrous sodium carbonate. The portions of sodium carbonate solution were measured into a conical flask using a 25 cm³ pipette. The hydrochloric acid solution was added from a burette. The mean titre was 20.8 cm³.",
     questionText: "Explain the underlined term.",
-    tariffModel: {"kind":"orderedSplit","notation":"[3 + 2]"}, totalMarks: 5,
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "can be dissolved (used) to make up a solution of exact (known) concentration / no need to standardise by titration (can be made up directly)", marks: null, contextNote: "The scheme prices its two points \"ANY TWO: (3 + 2)\".", openList: true },
-    { id: "r-2", kind: "point", verbatim: "pure / stable / anhydrous (not hydrated) / no water loss (no efflorescence) / not deliquescent (not hygroscopic ) / does not sublime / high formula (molecular, molar) mass (Mr)", marks: null, openList: true },
+    { id: "primary-standard-points", kind: "anyN", verbatim: "Explain the underlined term.", marks: 5, contextNote: "The first correct point earns 3 marks; the second earns 2 more. Count at most one point from each printed group. Slash-separated phrases are alternatives for the same point; equivalent wording is acceptable.", group: {"claimMax":2,"perOption":3,"perOptionSteps":[3,2],"options":["can be dissolved (used) to make up a solution of exact (known) concentration / no need to standardise by titration (can be made up directly)","pure / stable / anhydrous (not hydrated) / no water loss (no efflorescence) / not deliquescent (not hygroscopic ) / does not sublime / high formula (molecular, molar) mass (Mr)"]} },
     ],
     sourceMaterial: {
           "kind": "source-question",

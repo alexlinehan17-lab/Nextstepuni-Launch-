@@ -46,12 +46,12 @@ describe('Chemistry equilibrium expression stays with the revealed answer', () =
 
 describe('Chemistry primary-standard question remains readable with original emphasis', () => {
   const primary = HIGHER.find(c => c.id === primaryEvidence.cardId) as SecQuestionCard;
-  it('preserves the original task and assessment while replacing the small thumbnail with its exact reader', async () => {
+  it('preserves the original task and five-mark total with its readable exact source', async () => {
     expect(primary.questionText).toBe(primaryEvidence.authoredBefore.questionText);
     expect(primary.stem).toBe(primaryEvidence.authoredBefore.stem);
     expect(primary.totalMarks).toBe(5);
-    expect(primary.tariffModel).toEqual(primaryEvidence.authoredBefore.tariffModel);
-    expect(primary.rows.map(row => [row.id, row.verbatim, row.marks])).toEqual(primaryEvidence.authoredBefore.rows.map(row => [row.id, row.verbatim, row.marks]));
+    expect(primary.tariffModel).toEqual({ kind: 'fixed' });
+    expect(primary.rows[0].group?.options).toEqual(primaryEvidence.authoredBefore.rows.map(row => row.verbatim));
     expect(primary.questionFigure).toBeUndefined();
     expect(primary.sourceMaterial?.regions).toEqual([primaryEvidence.regions[0].region]);
     render(<SessionScreen cards={[primary]} subjectLabel="Chemistry" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} />);
@@ -62,10 +62,30 @@ describe('Chemistry primary-standard question remains readable with original emp
     expect(reading.textContent).toContain('2HCl + Na₂CO₃ → 2NaCl + H₂O + CO₂');
     expect(reading.textContent).toContain('(a) Explain the underlined term. (5)');
     expect(reading.textContent).not.toContain('Describe how the student');
-    // The existing orderedSplit card has no per-row prices; this readability
-    // repair must not introduce calculated marks through old saved claims.
+    // Retired unpriced claims cannot acquire the new point-group meaning.
     expect(marksClaimed(primary, { 'r-1': 'yes' })).toBe(0);
     expect(marksClaimed(primary, { 'r-1': 'yes', 'r-2': 'yes' })).toBe(0);
+  });
+
+  it('awards either source group three marks and both five without multiplying its alternatives', () => {
+    expect(primary.rows).toHaveLength(1);
+    expect(primary.rows[0].group?.options).toHaveLength(2);
+    expect(primary.rows[0].group?.perOptionSteps).toEqual([3, 2]);
+    const onGrade = vi.fn();
+    render(<SessionScreen cards={[primary]} subjectLabel="Chemistry" onGrade={onGrade} onFinish={vi.fn()} onExit={vi.fn()} />);
+    fireEvent.click(screen.getByRole('button', { name: 'Reveal the marking scheme' }));
+    const [definition, property] = primaryEvidence.authoredBefore.rows.map(row => row.verbatim);
+    fireEvent.click(screen.getByRole('button', { name: property }));
+    expect(screen.getByText(/You claimed 3 of 5 marks/)).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: property }));
+    fireEvent.click(screen.getByRole('button', { name: definition }));
+    expect(screen.getByText(/You claimed 3 of 5 marks/)).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: property }));
+    expect(screen.getByText(/You claimed 5 of 5 marks/)).toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: 'pure' })).not.toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: /Other valid answer/ })).not.toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Got it' }));
+    expect(onGrade).toHaveBeenCalledExactlyOnceWith({ cardId: primary.id, grade: 'got', marksClaimed: 5, marksAvailable: 5 });
   });
 });
 

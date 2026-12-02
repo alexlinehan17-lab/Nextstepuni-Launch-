@@ -849,10 +849,19 @@
     "evidence": [
       "chemistry-primary-standard.json",
       "chemistry-kc.json",
-      "chemistry-readable-preservation.json"
+      "chemistry-readable-preservation.json",
+      "chemistry-primary-scoring-preservation.json",
+      "chemistry-readable-visual-20261202.json"
     ],
-    "sourceAndComponent": "verified; all published assessment unchanged, original print/context retained",
-    "browserAndRelease": "pending"
+    "sourceAndComponent": "Verified readable original question/context and Kc placement; actual visual review caught the preserved unpriced primary-standard rows, now separately corrected to the printed two-group3+2 tariff. Published totals remain unchanged.",
+    "browserAndRelease": "All32 contact sheets/128captures actually inspected for e32/run46859280694: source/question readers accepted; primary scoring follow-up and four initial Kc fit frames require fresh run46865500060. No blanket acceptance or live claim.",
+    "assessmentFollowup": {
+      "cardId": "chem-2012-hl-q1-a",
+      "publishedAllocation": "ANY TWO: (3 + 2)",
+      "assessment": "One selection per printed group; slash alternatives stay within each group. First correct group3, both5; retired r-1/r-2 claims cannot score.",
+      "validation": "437tests plus nine focused rerun, configured types/scopedlint/source replay/preservation PASS",
+      "remaining": "Fresh approved-frame score review and release"
+    }
   },
   "arabicOriginalIssues": {
     "evidence": [
@@ -864,6 +873,6 @@
       "ara-2023-ol-q12-b"
     ],
     "sourceAndComponent": "verified; question/answer vowel marks restored, exact own-task readers added, original underlining retained",
-    "browserAndRelease": "pending"
+    "browserAndRelease": "Fresh eight-mode review is included in QA8c874147/run46865500060; not yet accepted or released."
   }
 }
