@@ -1974,6 +1974,12 @@ for (const c of cards) {
   } as SecCard,` });
     continue;
   }
+  if (c.answerPresentation !== undefined && (c.answerPresentation !== 'reference'
+      || c.tariffModel?.kind !== 'questionTotal' || !c.rows?.length
+      || c.rows.some(row => row.marks !== null || row.group || row.parts || row.route || row.permittedMarks)
+      || c.answerVariants?.length || c.questionBonus)) {
+    throw new Error(`${c.id}: reference answers require unpriced whole-response guidance`);
+  }
   if (c.questionFigureIncludesPrompt !== undefined
       && (typeof c.questionFigureIncludesPrompt !== 'boolean' || !c.questionFigureKey)) {
     throw new Error(`${c.id}: questionFigureIncludesPrompt requires a question figure and a boolean value`);
@@ -2336,7 +2342,7 @@ for (const c of cards) {
     : `Marking points quoted from the SEC marking scheme, ${SUBJECT.title} ${year} ${levelWord} Level${deferredEntry || reviewedSource?.sitting === 'deferred' ? ', deferred examination' : ''} — © State Examinations Commission.`)},
     id: ${q(c.id)}, topicId: ${q(c.topicId)},${c.additionalTopicIds?.length ? ` additionalTopicIds: ${JSON.stringify(c.additionalTopicIds)},` : ''} conceptId: ${q(c.conceptId)},
     section: ${q(c.section)}, questionRef: ${q(c.questionRef)},${c.stem ? `\n    stem: ${q(c.stem)},` : ''}
-    questionText: ${q(c.questionText)},${c.questionChoices?.length ? `\n    questionChoices: ${JSON.stringify(c.questionChoices)},` : ''}
+    questionText: ${q(c.questionText)},${c.answerPresentation ? `\n    answerPresentation: ${q(c.answerPresentation)},` : ''}${c.questionChoices?.length ? `\n    questionChoices: ${JSON.stringify(c.questionChoices)},` : ''}
     tariffModel: ${JSON.stringify(c.tariffModel)}, totalMarks: ${c.totalMarks},${c.noScheme ? '\n    noScheme: true,' : ''}${c.unpricedSection ? `\n    unpricedSection: ${JSON.stringify(c.unpricedSection)},` : ''}
     rows: [
 ${rows}
