@@ -22,9 +22,18 @@ interface Props {
   /** Which part to draw: today's plan (straight under Start on a phone), the
    *  weekly goal (under the week), or both, one after the other. */
   part?: 'today' | 'goal' | 'both';
+  /** The daily quest, as one more row under today's plan: an option put to Alex on 2 Dec 2026, drawn only when
+   *  Home passes it (see HOME_DAILY_QUEST in KnowledgeTree.tsx). */
+  quest?: HomeQuest | null;
+  onClaimQuest?: () => void;
 }
 
-export default function HomeNextStep({ blocks, completions, hasProfile, ready = true, error = false, gamification, onStudy, onPlannedStudy, onPlan, onProgress, part = 'both' }: Props) {
+export interface HomeQuest {
+  quest: { title: string; rewardPoints: number; target: number };
+  current: number; isCompleted: boolean; isClaimed: boolean; dayNumber: number; isOnboarding?: boolean;
+}
+
+export default function HomeNextStep({ blocks, completions, hasProfile, ready = true, error = false, gamification, onStudy, onPlannedStudy, onPlan, onProgress, part = 'both', quest, onClaimQuest }: Props) {
   const goal = gamification ? generateWeeklyGoals(gamification.currentRank.id, getWeekNumber()).find(item => item.metric === 'sessions') : undefined;
   const current = gamification?.weeklyGoalProgress.sessions ?? 0;
   const remaining = goal ? Math.max(0, goal.target - current) : 0;
@@ -51,6 +60,12 @@ export default function HomeNextStep({ blocks, completions, hasProfile, ready = 
       title={hasProfile ? 'Room to breathe today.' : 'Make a little room for learning.'}
       line={hasProfile ? 'Nothing scheduled. Take the day off, or start a session when you’re ready.' : 'Add your subjects to build a plan that fits your week.'}
       action={(hasProfile ? onStudy : onPlan) ? <Button onClick={hasProfile ? onStudy : onPlan} arrow="forward">{hasProfile ? 'Start a session' : 'Set up your plan'}</Button> : undefined} />}
+    {quest ? <List className="home-plan-list home-quest" label="Daily quest">
+      <Row className="home-plan-row" over={quest.isOnboarding ? `Day ${quest.dayNumber} quest` : 'Daily quest'} title={quest.quest.title}
+        progress={Math.min(1, quest.current / Math.max(1, quest.quest.target))}
+        meta={quest.isCompleted ? (quest.isClaimed ? 'Completed · points claimed' : 'Completed') : `${Math.min(quest.current, quest.quest.target)} of ${quest.quest.target}`}
+        trailing={quest.isCompleted && !quest.isClaimed && onClaimQuest ? <Button size="sm" onClick={onClaimQuest}>{`Claim ${quest.quest.rewardPoints} JP`}</Button> : undefined} />
+    </List> : null}
   </section>;
   const week = goal ? <section className="home-week" aria-label="Weekly study goal">
     <p className="t-label home-eyebrow">This week’s goal</p>

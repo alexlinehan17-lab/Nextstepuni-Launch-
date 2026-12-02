@@ -33,3 +33,8 @@
 .home-empty{padding:var(--space-4) 0 0}
 .home-next-step button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
 @media(max-width:360px){.home-resume{padding:16px}.home-resume-art{width:65px;height:78px}.home-resume h2{font-size:27px}}
+
+/* The daily quest row under today's plan (an option, off unless Home passes it). */
+.home-quest{margin-top:var(--space-2)}
+/* Straight after the plan's rows it reads as one more row of the same list: one rule between, not two. */
+.home-plan-list + .home-quest{margin-top:calc(-1 * var(--space-3));border-top:0}
