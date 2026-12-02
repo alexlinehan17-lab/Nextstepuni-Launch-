@@ -94,6 +94,7 @@ from cl_audit_corrections import apply_audit_corrections        # noqa: E402
 from cl_boundary_corrections import apply_boundary_corrections # noqa: E402
 from cl_source_paragraphs import restore_source_paragraphs     # noqa: E402
 from cl_analytical_scoring import restore_analytical_scoring   # noqa: E402
+from cl_answer_followup import restore_reviewed_answers   # noqa: E402
 
 YEARS = (2021, 2022, 2023, 2024, 2025)
 LEVELS = ('hl', 'ol')
@@ -710,6 +711,7 @@ def build():
     cards = apply_boundary_corrections(apply_audit_corrections(apply_context_corrections(
         restore_source_stems(apply_source_corrections(cards)))))
     cards = restore_analytical_scoring(restore_source_paragraphs(cards))
+    cards = restore_reviewed_answers(cards)
     return cards, exclusions, refused, examples, stats, joins
 
 

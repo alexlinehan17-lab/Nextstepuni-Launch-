@@ -1,0 +1,87 @@
+{
+  "base": "a35fae4f4e05c6d58790833fef37286d6f1a0c3e",
+  "cards": 516,
+  "unchangedFullObjects": 497,
+  "changedOnlyReviewedScoring": [
+    "clas-2021-ol-t8iib",
+    "clas-2021-ol-t8iic",
+    "clas-2023-hl-q9a",
+    "clas-2023-hl-q10a",
+    "clas-2023-hl-q10c",
+    "clas-2023-ol-q9a",
+    "clas-2023-ol-q9c",
+    "clas-2024-ol-q7a",
+    "clas-2024-ol-q7b",
+    "clas-2025-hl-q3a",
+    "clas-2025-hl-q3c",
+    "clas-2025-hl-q4a",
+    "clas-2025-hl-q4b",
+    "clas-2025-hl-q6a",
+    "clas-2025-hl-q6b",
+    "clas-2025-hl-q8a",
+    "clas-2025-hl-q11ai",
+    "clas-2025-hl-q11aii",
+    "clas-2025-ol-q10d"
+  ],
+  "questionWordingIdsAtlasAndSourcesUnchanged": true,
+  "unchangedTotals": 515,
+  "changedTotal": {
+    "id": "clas-2023-ol-q9a",
+    "before": 4,
+    "after": 10,
+    "approval": "pending"
+  },
+  "staleFragmentClaimsIgnored": true,
+  "sourceRegionsReverified": 12,
+  "contentHash": "1369baa5152d851d",
+  "cumulative": {
+    "main": "723187026853809ae985a90e939676ff634baa01",
+    "cards": 516,
+    "unchangedFullObjects": 488,
+    "changedIds": [
+      "clas-2021-ol-t8iia",
+      "clas-2021-ol-t8iib",
+      "clas-2021-ol-t8iic",
+      "clas-2021-ol-t8iid",
+      "clas-2022-hl-t10ivc",
+      "clas-2022-ol-t3ivb",
+      "clas-2023-hl-q10a",
+      "clas-2023-hl-q10b",
+      "clas-2023-hl-q10c",
+      "clas-2023-hl-q9a",
+      "clas-2023-hl-q9b",
+      "clas-2023-ol-q9a",
+      "clas-2023-ol-q9c",
+      "clas-2024-ol-q7a",
+      "clas-2024-ol-q7b",
+      "clas-2024-ol-q8c",
+      "clas-2025-hl-q11ai",
+      "clas-2025-hl-q11aii",
+      "clas-2025-hl-q3a",
+      "clas-2025-hl-q3c",
+      "clas-2025-hl-q4a",
+      "clas-2025-hl-q4b",
+      "clas-2025-hl-q6a",
+      "clas-2025-hl-q6b",
+      "clas-2025-hl-q8a",
+      "clas-2025-ol-q10a",
+      "clas-2025-ol-q10c",
+      "clas-2025-ol-q10d"
+    ],
+    "changedTotals": [
+      [
+        "clas-2023-ol-q9a",
+        4,
+        10
+      ],
+      [
+        "clas-2025-ol-q10a",
+        20,
+        4
+      ]
+    ]
+  },
+  "independentReview": false,
+  "approvedDesignVisualAcceptance": false,
+  "liveVerified": false
+}
