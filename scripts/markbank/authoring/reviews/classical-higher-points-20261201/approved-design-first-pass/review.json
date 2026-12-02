@@ -1,0 +1,50 @@
+{
+  "run": 46766945787,
+  "url": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/actions/runs/46766945787",
+  "qaHead": "99554579ad8b25b3f8b79745396d7f75701068ec",
+  "sourceHead": "9e1eb6c9e11c90b50ab6a6d113c8ab09b929ac3f",
+  "designHead": "9097d5783f84601b3412289b178b20eb5e1eadb6",
+  "automatedHigherCases": 8,
+  "wholeRunCases": 148,
+  "all756ScreenshotsRetainedAt": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46766945787",
+  "files": [
+    {
+      "original": "sheets/clas-2026-hl-q3a-question.jpg",
+      "file": "clas-2026-hl-q3a-question.jpg",
+      "sha256": "f42d8095955eb855fcd1123d9b25f28e49aea75d23d1a8f1fe930338c4e5a7bf"
+    },
+    {
+      "original": "sheets/clas-2026-hl-q3a-answer.jpg",
+      "file": "clas-2026-hl-q3a-answer.jpg",
+      "sha256": "db11601ffef5de3bc12417fb6436e59427697bd3562b6473e317221a5dd8971f"
+    },
+    {
+      "original": "sheets/clas-2026-hl-q3a-reader.jpg",
+      "file": "clas-2026-hl-q3a-reader.jpg",
+      "sha256": "876c7449c47723ef60b1c6bb7f8551904a1bd6a95d501bdecae034f44d38c0d7"
+    },
+    {
+      "original": "higher/clas-2026-hl-q3b-390-light-question.png",
+      "file": "clas-2026-hl-q3b-390-light-question.png",
+      "sha256": "3df5cf902af452a5239db8c7024a85773795969791c9a9e9d25b5d39b8141ca2"
+    },
+    {
+      "original": "higher/clas-2026-hl-q3b-390-dark-zoomed.png",
+      "file": "clas-2026-hl-q3b-390-dark-zoomed.png",
+      "sha256": "d27719b8aae57c19341e02e7980467b7b4961f9d985a08dc89513498e5a127f3"
+    },
+    {
+      "original": "higher/clas-2026-hl-q3b-1280-light-full-answer.png",
+      "file": "clas-2026-hl-q3b-1280-light-full-answer.png",
+      "sha256": "efb68378ec87b00a817fd14543c8c392100796518d5b798be73801fb696e7673"
+    }
+  ],
+  "observations": [
+    "Q3(a): four-mode question, answer and source-reader panels visually inspected; complete own task, mosaic, two answer rows, no neighbouring content.",
+    "Q3(b): exact grid and all four associated answers are present; phone zoom reaches 225% and can pan.",
+    "Q3(b) fails source ordering: the table appears above the instruction saying below. Fix uses existing non-solution post-instruction figure slot; no shared UI change. Also show required Image C inline."
+  ],
+  "independentReview": false,
+  "fullVisualAcceptance": false,
+  "newQ2Q4NotReviewedByThisRun": true
+}

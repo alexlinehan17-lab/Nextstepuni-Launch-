@@ -1,0 +1,577 @@
+[
+  {
+    "key": "q1c",
+    "id": "clas-2026-ol-q1c",
+    "paperPdfPage": 3,
+    "schemePdfPage": 7,
+    "questionText": "Name another god/goddess in Homer’s Odyssey.",
+    "stem": "Image A shows an Olympian god who plays a key role in Homer’s Odyssey.",
+    "totalMarks": 4,
+    "permittedMarks": [
+      0,
+      4
+    ],
+    "topicId": "classical-studies-0-3",
+    "heading": "classical-studies-ordinary-world-of-heroes",
+    "sourceKeys": [
+      "image-a"
+    ],
+    "descriptor": "name of god/goddess (Greek or Roman).",
+    "publishedEntry": "4 marks: name of god/goddess (Greek or Roman).",
+    "bands": []
+  },
+  {
+    "key": "q1d",
+    "id": "clas-2026-ol-q1d",
+    "paperPdfPage": 3,
+    "schemePdfPage": 7,
+    "questionText": "Write about any myth that involves an ancient Greek or Roman god/goddess.",
+    "stem": null,
+    "totalMarks": 14,
+    "permittedMarks": [
+      0,
+      6,
+      11,
+      14
+    ],
+    "topicId": "classical-studies-3-0",
+    "heading": "classical-studies-ordinary-mythology",
+    "sourceKeys": [
+      "q1d-question"
+    ],
+    "descriptor": "banded, based on level of detail and accuracy",
+    "publishedEntry": "14 marks banded, based on level of detail and accuracy\n14 marks: partial/full\n11 marks: basic\n6 marks: very basic; names a valid myth",
+    "bands": [
+      "14 marks: partial/full",
+      "11 marks: basic",
+      "6 marks: very basic; names a valid myth"
+    ]
+  },
+  {
+    "key": "q2a",
+    "id": "clas-2026-ol-q2a",
+    "paperPdfPage": 4,
+    "schemePdfPage": 7,
+    "questionText": "Why is Aeneas carrying his father in Image B?",
+    "stem": null,
+    "totalMarks": 10,
+    "permittedMarks": [
+      0,
+      5,
+      10
+    ],
+    "topicId": "classical-studies-0-4",
+    "heading": "classical-studies-ordinary-world-of-heroes",
+    "sourceKeys": [
+      "image-b"
+    ],
+    "descriptor": "based on level of knowledge about scene in Aeneid / character of Aeneas",
+    "publishedEntry": "10 marks, based on level of knowledge about scene in Aeneid / character of Aeneas\n10 marks: partial/full\n5 marks: basic/very basic",
+    "bands": [
+      "10 marks: partial/full",
+      "5 marks: basic/very basic"
+    ]
+  },
+  {
+    "key": "q2b",
+    "id": "clas-2026-ol-q2b",
+    "paperPdfPage": 4,
+    "schemePdfPage": 7,
+    "questionText": "Briefly explain the connection between Aeneas and Augustus.",
+    "stem": null,
+    "totalMarks": 12,
+    "permittedMarks": [
+      0,
+      6,
+      10,
+      12
+    ],
+    "topicId": "classical-studies-0-4",
+    "heading": "classical-studies-ordinary-world-of-heroes",
+    "sourceKeys": [
+      "q2b-question"
+    ],
+    "descriptor": "banded, based on level of detail and understanding",
+    "publishedEntry": "12 marks banded, based on level of detail and understanding\n12 marks: partial/full\n10 marks: basic\n6 marks: very basic",
+    "bands": [
+      "12 marks: partial/full",
+      "10 marks: basic",
+      "6 marks: very basic"
+    ]
+  },
+  {
+    "key": "q2c",
+    "id": "clas-2026-ol-q2c",
+    "paperPdfPage": 4,
+    "schemePdfPage": 7,
+    "questionText": "Why do you think that Augustus decided to issue a coin with these two images on it?",
+    "stem": "Image B and Image C show the two sides of an ancient Roman coin. Image B is a scene from Virgil’s Aeneid and Image C is the face of Emperor Augustus.",
+    "totalMarks": 8,
+    "permittedMarks": [
+      0,
+      2,
+      4,
+      8
+    ],
+    "topicId": "classical-studies-0-4",
+    "heading": "classical-studies-ordinary-world-of-heroes",
+    "sourceKeys": [
+      "images-bc"
+    ],
+    "descriptor": "based on expression of opinion and evidence used to support it.",
+    "publishedEntry": "8 marks, based on expression of opinion and evidence used to support it.\n8 marks: partial/full (specific)\n4 marks: basic (general)\n2 marks: very basic",
+    "bands": [
+      "8 marks: partial/full (specific)",
+      "4 marks: basic (general)",
+      "2 marks: very basic"
+    ]
+  },
+  {
+    "key": "q3a",
+    "id": "clas-2026-ol-q3a",
+    "paperPdfPage": 5,
+    "schemePdfPage": 8,
+    "questionText": "Complete the grid below with information about the goddess of the temple in Image D.",
+    "stem": null,
+    "totalMarks": 6,
+    "permittedMarks": [
+      0,
+      2,
+      4,
+      6
+    ],
+    "topicId": "classical-studies-3-0",
+    "heading": "classical-studies-ordinary-mythology",
+    "sourceKeys": [
+      "image-d"
+    ],
+    "descriptor": "2 marks each for name, domain and symbol (any valid answer)",
+    "publishedEntry": "6 marks: 2 marks each for name, domain and symbol (any valid answer)",
+    "bands": []
+  },
+  {
+    "key": "q3c",
+    "id": "clas-2026-ol-q3c",
+    "paperPdfPage": 5,
+    "schemePdfPage": 8,
+    "questionText": "Write a note about the lives of the priestesses shown in Image E. You may include points on the following:\n• duties; family background; importance in society.",
+    "stem": null,
+    "totalMarks": 15,
+    "permittedMarks": [
+      0,
+      3,
+      7,
+      12,
+      15
+    ],
+    "topicId": "classical-studies-3-1",
+    "heading": "classical-studies-ordinary-temples",
+    "sourceKeys": [
+      "image-e"
+    ],
+    "descriptor": "banded, based on level of detailed knowledge of Vestal Virgins",
+    "publishedEntry": "15 marks banded, based on level of detailed knowledge of Vestal Virgins\n15 marks: full (specific)\n12 marks: partial (more generalised)\n7 marks: basic (very general)\n3 marks: very basic; identified as Vestal Virgins",
+    "bands": [
+      "15 marks: full (specific)",
+      "12 marks: partial (more generalised)",
+      "7 marks: basic (very general)",
+      "3 marks: very basic; identified as Vestal Virgins"
+    ]
+  },
+  {
+    "key": "q4a",
+    "id": "clas-2026-ol-q4a",
+    "paperPdfPage": 6,
+    "schemePdfPage": 8,
+    "questionText": "How do Image F and Image G show the grief of the mourners? Refer to details in both images.",
+    "stem": "Image F and Image G show the prothesis (laying out) during an ancient Greek funeral.",
+    "totalMarks": 10,
+    "permittedMarks": [
+      0,
+      5,
+      10
+    ],
+    "topicId": "classical-studies-3-2",
+    "heading": "classical-studies-ordinary-funerary-practices",
+    "sourceKeys": [
+      "images-fg"
+    ],
+    "descriptor": "based on level of detail and focus on ‘grief’ in the image",
+    "publishedEntry": "10 marks, based on level of detail and focus on ‘grief’ in the image\n10 marks: partial/full (refers to both images)\n5 marks: basic/very basic",
+    "bands": [
+      "10 marks: partial/full (refers to both images)",
+      "5 marks: basic/very basic"
+    ]
+  },
+  {
+    "key": "q4c",
+    "id": "clas-2026-ol-q4c",
+    "paperPdfPage": 6,
+    "schemePdfPage": 8,
+    "questionText": "Which element of Greek or Roman funeral practices do you find most interesting? Give reasons for your answer.",
+    "stem": null,
+    "totalMarks": 8,
+    "permittedMarks": [
+      0,
+      4,
+      8
+    ],
+    "topicId": "classical-studies-3-2",
+    "heading": "classical-studies-ordinary-funerary-practices",
+    "sourceKeys": [
+      "q4c-question"
+    ],
+    "descriptor": "based on expression of opinion and the evidence used to support it.",
+    "publishedEntry": "8 marks, based on expression of opinion and the evidence used to support it.\n8 marks: partial/full (specific)\n4 marks: basic/very basic (general)",
+    "bands": [
+      "8 marks: partial/full (specific)",
+      "4 marks: basic/very basic (general)"
+    ]
+  },
+  {
+    "key": "q5c",
+    "id": "clas-2026-ol-q5c",
+    "paperPdfPage": 7,
+    "schemePdfPage": 8,
+    "questionText": "Do you agree with Socrates or Crito? Give a reason for your answer.",
+    "stem": "Context from parts (a) and (b):\narguments that Crito makes when trying to convince Socrates to escape from prison.\nreasons why Socrates will not let his friends take him out of prison.",
+    "totalMarks": 10,
+    "permittedMarks": [
+      0,
+      1,
+      5,
+      10
+    ],
+    "topicId": "classical-studies-3-3",
+    "heading": "classical-studies-ordinary-philosophy",
+    "sourceKeys": [
+      "q5c-question"
+    ],
+    "descriptor": "based on expression of opinion and the evidence used to support it.",
+    "publishedEntry": "10 marks, based on expression of opinion and the evidence used to support it.\n10 marks: partial/full (specific)\n5 marks: basic/very basic (general)\n1 mark: opinion stated",
+    "bands": [
+      "10 marks: partial/full (specific)",
+      "5 marks: basic/very basic (general)",
+      "1 mark: opinion stated"
+    ]
+  },
+  {
+    "key": "q6b",
+    "id": "clas-2026-ol-q6b",
+    "paperPdfPage": 8,
+    "schemePdfPage": 9,
+    "questionText": "Based on your study of Euripides’ Medea or Sophocles’ Philoctetes, give an account of your favourite scene from the play.",
+    "stem": null,
+    "totalMarks": 12,
+    "permittedMarks": [
+      0,
+      6,
+      10,
+      12
+    ],
+    "topicId": "classical-studies-1-2",
+    "heading": "classical-studies-ordinary-greek-drama",
+    "sourceKeys": [
+      "q6b-question"
+    ],
+    "descriptor": "banded, based on level of detail and accuracy in account.",
+    "publishedEntry": "12 marks banded, based on level of detail and accuracy in account.\n12 marks: partial/full (specific)\n10 marks: basic (more generalised)\n6 marks: very basic (very general)",
+    "bands": [
+      "12 marks: partial/full (specific)",
+      "10 marks: basic (more generalised)",
+      "6 marks: very basic (very general)"
+    ]
+  },
+  {
+    "key": "q6c",
+    "id": "clas-2026-ol-q6c",
+    "paperPdfPage": 8,
+    "schemePdfPage": 9,
+    "questionText": "Explain why the scene you chose for part (b) is your favourite scene.",
+    "stem": "Context from part (b):\nyour favourite scene from Euripides’ Medea or Sophocles’ Philoctetes.",
+    "totalMarks": 8,
+    "permittedMarks": [
+      0,
+      4,
+      8
+    ],
+    "topicId": "classical-studies-1-2",
+    "heading": "classical-studies-ordinary-greek-drama",
+    "sourceKeys": [
+      "q6c-question"
+    ],
+    "descriptor": "based on expression of opinion and the evidence used to support it.",
+    "publishedEntry": "8 marks, based on expression of opinion and the evidence used to support it.\n8 marks: partial/full (specific)\n4 marks: basic/very basic (general)",
+    "bands": [
+      "8 marks: partial/full (specific)",
+      "4 marks: basic/very basic (general)"
+    ]
+  },
+  {
+    "key": "q7c",
+    "id": "clas-2026-ol-q7c",
+    "paperPdfPage": 9,
+    "schemePdfPage": 9,
+    "questionText": "Based on your study of the Colosseum, which of these two buildings do you think is more impressive? Give reasons for your answer.",
+    "stem": "Image J shows a reconstruction of the Colosseum in Rome. Image K shows a photograph of the Aviva Stadium in Dublin.",
+    "totalMarks": 10,
+    "permittedMarks": [
+      0,
+      5,
+      10
+    ],
+    "topicId": "classical-studies-1-3",
+    "heading": "classical-studies-ordinary-roman-spectacle",
+    "sourceKeys": [
+      "images-jk"
+    ],
+    "descriptor": "based on expression of opinion and the evidence used to support it.",
+    "publishedEntry": "10 marks, based on expression of opinion and the evidence used to support it.\n10 marks: partial/full (specific)\n5 marks: basic/very basic (general)\n•  Indicative Material: engineering, architecture, seating capacity, events, significance of building to its society.",
+    "bands": [
+      "10 marks: partial/full (specific)",
+      "5 marks: basic/very basic (general)",
+      "•  Indicative Material: engineering, architecture, seating capacity, events, significance of building to its society."
+    ]
+  },
+  {
+    "key": "q7d",
+    "id": "clas-2026-ol-q7d",
+    "paperPdfPage": 9,
+    "schemePdfPage": 9,
+    "questionText": "Do you think that live entertainment is as important today as it was in ancient Rome? Explain your answer.",
+    "stem": null,
+    "totalMarks": 8,
+    "permittedMarks": [
+      0,
+      1,
+      4,
+      8
+    ],
+    "topicId": "classical-studies-1-3",
+    "heading": "classical-studies-ordinary-roman-spectacle",
+    "sourceKeys": [
+      "q7d-question"
+    ],
+    "descriptor": "based on expression of opinion and the evidence used to support it.",
+    "publishedEntry": "8 marks, based on expression of opinion and the evidence used to support it.\n8 marks: partial/full (specific)\n4 marks: basic/very basic (general)\n1 mark: yes/no",
+    "bands": [
+      "8 marks: partial/full (specific)",
+      "4 marks: basic/very basic (general)",
+      "1 mark: yes/no"
+    ]
+  },
+  {
+    "key": "q8a",
+    "id": "clas-2026-ol-q8a",
+    "paperPdfPage": 10,
+    "schemePdfPage": 10,
+    "questionText": "What can we learn about gladiators from Image L and Image M? Support your answer with details from both images.",
+    "stem": "Image L and Image M are visual sources of gladiators in ancient Rome. Image L shows a piece of graffiti and Image M is a mosaic.",
+    "totalMarks": 10,
+    "permittedMarks": [
+      0,
+      2,
+      5,
+      10
+    ],
+    "topicId": "classical-studies-1-3",
+    "heading": "classical-studies-ordinary-roman-spectacle",
+    "sourceKeys": [
+      "images-lm"
+    ],
+    "descriptor": "based on level of detail in analysis of both images",
+    "publishedEntry": "10 marks: based on level of detail in analysis of both images\n10 marks: partial/full (refers to both images)\n5 marks: basic/very basic (some reference to either image)\n2 marks: writes generally about gladiators, no reference to image",
+    "bands": [
+      "10 marks: partial/full (refers to both images)",
+      "5 marks: basic/very basic (some reference to either image)",
+      "2 marks: writes generally about gladiators, no reference to image"
+    ]
+  },
+  {
+    "key": "q8b",
+    "id": "clas-2026-ol-q8b",
+    "paperPdfPage": 10,
+    "schemePdfPage": 10,
+    "questionText": "Why do you think that graffiti and mosaics of gladiators were so popular in ancient Rome? Give reasons for your answer.",
+    "stem": null,
+    "totalMarks": 8,
+    "permittedMarks": [
+      0,
+      4,
+      8
+    ],
+    "topicId": "classical-studies-1-3",
+    "heading": "classical-studies-ordinary-roman-spectacle",
+    "sourceKeys": [
+      "q8b-question"
+    ],
+    "descriptor": "based on expression of opinion and the evidence used to support it.",
+    "publishedEntry": "8 marks, based on expression of opinion and the evidence used to support it.\n8 marks: partial/full (specific)\n4 marks: basic/very basic (general)",
+    "bands": [
+      "8 marks: partial/full (specific)",
+      "4 marks: basic/very basic (general)"
+    ]
+  },
+  {
+    "key": "q8c",
+    "id": "clas-2026-ol-q8c",
+    "paperPdfPage": 10,
+    "schemePdfPage": 10,
+    "questionText": "List four facts about chariot racing in the Circus Maximus.",
+    "stem": null,
+    "totalMarks": 12,
+    "permittedMarks": [
+      0,
+      3,
+      6,
+      9,
+      12
+    ],
+    "topicId": "classical-studies-1-3",
+    "heading": "classical-studies-ordinary-roman-spectacle",
+    "sourceKeys": [
+      "q8c-question"
+    ],
+    "descriptor": "3 marks for each valid fact.",
+    "publishedEntry": "12 marks, 3 marks for each valid fact.",
+    "bands": []
+  },
+  {
+    "key": "q9a",
+    "id": "clas-2026-ol-q9a",
+    "paperPdfPage": 11,
+    "schemePdfPage": 10,
+    "questionText": "Based on Image N and Image O, what impression do you get of Alexander’s and Caesar’s characters? Refer to details in both images to support your answer.",
+    "stem": "Image N shows Alexander with Darius’ body. Image O shows Caesar meeting with Vercingetorix.",
+    "totalMarks": 16,
+    "permittedMarks": [
+      0,
+      2,
+      6,
+      10,
+      12,
+      16
+    ],
+    "topicId": "classical-studies-2-2",
+    "heading": "classical-studies-ordinary-power-and-identity",
+    "sourceKeys": [
+      "image-n",
+      "image-o"
+    ],
+    "descriptor": "banded, based on expression of opinion and the evidence used to support it, including reference to detail in both images",
+    "publishedEntry": "16 marks banded, based on expression of opinion and the evidence used to support it, including reference to detail in both images\n16 marks: full (specific details both images)\n12 marks: partial (general details both images)\n10 marks: basic (reference to at least one image)\n6 marks: very basic (some reference to one image)\n2 marks: writes generally about Alexander or Caesar, no reference to image",
+    "bands": [
+      "16 marks: full (specific details both images)",
+      "12 marks: partial (general details both images)",
+      "10 marks: basic (reference to at least one image)",
+      "6 marks: very basic (some reference to one image)",
+      "2 marks: writes generally about Alexander or Caesar, no reference to image"
+    ]
+  },
+  {
+    "key": "q9b",
+    "id": "clas-2026-ol-q9b",
+    "paperPdfPage": 11,
+    "schemePdfPage": 10,
+    "questionText": "Answer (i) or (ii).\n(i) How does Alexander treat Darius and the Persians after he conquers them?\n\nOR\n\n(ii) How does Caesar treat Vercingetorix and the Gauls after he conquers them?",
+    "stem": null,
+    "totalMarks": 14,
+    "permittedMarks": [
+      0,
+      6,
+      11,
+      14
+    ],
+    "topicId": "classical-studies-2-3",
+    "heading": "classical-studies-ordinary-power-and-identity",
+    "sourceKeys": [
+      "q9b-question"
+    ],
+    "descriptor": "banded, based on level of understanding, supported by examples",
+    "publishedEntry": "14 marks banded, based on level of understanding, supported by examples\n14 marks: partial/full (specific, addresses full question)\n11 marks: basic (more generalised)\n6 marks: very basic (mostly general)",
+    "bands": [
+      "14 marks: partial/full (specific, addresses full question)",
+      "11 marks: basic (more generalised)",
+      "6 marks: very basic (mostly general)"
+    ]
+  },
+  {
+    "key": "q10a",
+    "id": "clas-2026-ol-q10a",
+    "paperPdfPage": 12,
+    "schemePdfPage": 10,
+    "questionText": "What impression do you get of Alexander’s or Caesar’s character from your chosen extract? Support your answer with reference to the extract.",
+    "stem": "Read Extract A or Extract B and answer the questions that follow. Tick (✓) the box of your chosen extract.\n\nExtract A: Plutarch, Alexander the Great ☐\n\nIn the matter of delicacies, too, Alexander himself, at all events, was master of his appetite, so that often, when the rarest fruits or fish were brought to him from the sea-coast, he would distribute them to each of his companions until he was the only one for whom nothing remained.\n\nExtract B: Plutarch, Julius Caesar ☐\n\nCaesar would distribute rewards and honours, and his own share in all this wealth was no greater than what he bestowed on his soldiers who deserved it. And secondly, he showed that there was no danger which he was not willing to face, no form of hard work from which he excused himself.",
+    "totalMarks": 10,
+    "permittedMarks": [
+      0,
+      5,
+      10
+    ],
+    "topicId": "classical-studies-2-2",
+    "heading": "classical-studies-ordinary-power-and-identity",
+    "sourceKeys": [
+      "q10-passages"
+    ],
+    "descriptor": "based on expression of opinion and the evidence used to support it.",
+    "publishedEntry": "10 marks, based on expression of opinion and the evidence used to support it.\n10 marks: partial/full (specific)\n5 marks: basic/very basic (general)",
+    "bands": [
+      "10 marks: partial/full (specific)",
+      "5 marks: basic/very basic (general)"
+    ]
+  },
+  {
+    "key": "q10b",
+    "id": "clas-2026-ol-q10b",
+    "paperPdfPage": 12,
+    "schemePdfPage": 10,
+    "questionText": "Do you find ancient sources on Alexander and/or Caesar reliable? Give a reason for your answer.",
+    "stem": null,
+    "totalMarks": 10,
+    "permittedMarks": [
+      0,
+      1,
+      5,
+      10
+    ],
+    "topicId": "classical-studies-2-4",
+    "heading": "classical-studies-ordinary-power-and-identity",
+    "sourceKeys": [
+      "q10b-question"
+    ],
+    "descriptor": "based on expression of opinion and the evidence used to support it.",
+    "publishedEntry": "10 marks, based on expression of opinion and the evidence used to support it.\n10 marks: partial/full (specific)\n5 marks: basic/very basic (general)\n1 mark: yes/no",
+    "bands": [
+      "10 marks: partial/full (specific)",
+      "5 marks: basic/very basic (general)",
+      "1 mark: yes/no"
+    ]
+  },
+  {
+    "key": "q10c",
+    "id": "clas-2026-ol-q10c",
+    "paperPdfPage": 13,
+    "schemePdfPage": 10,
+    "questionText": "What is your opinion of the achievements of Alexander or Caesar? Support your answer with at least one example.",
+    "stem": null,
+    "totalMarks": 10,
+    "permittedMarks": [
+      0,
+      2,
+      5,
+      10
+    ],
+    "topicId": "classical-studies-2-1",
+    "heading": "classical-studies-ordinary-power-and-identity",
+    "sourceKeys": [
+      "q10c-question"
+    ],
+    "descriptor": "based on expression of opinion and the evidence used to support it.",
+    "publishedEntry": "10 marks, based on expression of opinion and the evidence used to support it.\n10 marks: partial/full (specific example)\n5 marks: basic (example)\n2 marks: very basic (no example)",
+    "bands": [
+      "10 marks: partial/full (specific example)",
+      "5 marks: basic (example)",
+      "2 marks: very basic (no example)"
+    ]
+  }
+]

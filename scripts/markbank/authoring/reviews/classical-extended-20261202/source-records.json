@@ -1,0 +1,236 @@
+{
+  "base": "3e4adbed49e0531060eb19f06e2e1a7761d65111",
+  "sources": [
+    {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2026/LC008ALP000EV.pdf",
+      "sha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+      "pdfPages": 32,
+      "officialFileid": "LC008ALP000EV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-hl"
+    },
+    {
+      "role": "illustrations",
+      "path": "paper-trail-corpus/exampapers/2026/LC008ALP004BV.pdf",
+      "sha256": "bea6c17118f9026a036136a7e8132dc355038929bc223ec0f6e6ceb21707e2bb",
+      "pdfPages": 8,
+      "officialFileid": "LC008ALP004BV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-hl"
+    },
+    {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2026/LC008ALP000EV.pdf",
+      "sha256": "10c44004ee415e7918ee760f5ab3d9032238ceef7b89aedc13232a25c9e2e9cc",
+      "pdfPages": 16,
+      "officialFileid": "LC008ALP000EV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-hl"
+    }
+  ],
+  "cards": [
+    {
+      "id": "clas-2026-hl-q11a",
+      "paperPdfPage": 17,
+      "schemePdfPage": 11,
+      "generalZeroPdfPage": 7,
+      "questionText": "Discuss how certain characters in the Odyssey ‘suffer because of their own recklessness’.",
+      "stem": "‘How surprising that men blame the gods, and say their troubles come from us, though they, through their own recklessness, find suffering beyond what is fated.’\n\n- Zeus, the Odyssey",
+      "descriptor": "A discussion of the statement, supported by specific, accurate, and relevant examples of characters in the Odyssey.",
+      "bands": [
+        {
+          "printed": "36-40 Excellent / Comprehensive",
+          "descriptor": "Demonstrates a thorough and very detailed knowledge of the material.\nSelects excellent examples or evidence to support ideas /opinions.\nAddresses the question asked in a sustained and coherent manner.\nAll ideas and/or points are purposeful and relevant.\no Engages with full statement ‘suffering because of their own recklessness’",
+          "permittedMarks": [
+            36,
+            37,
+            38,
+            39,
+            40
+          ],
+          "sourceCells": [
+            [
+              0.09,
+              0.277,
+              0.242,
+              0.382
+            ],
+            [
+              0.249,
+              0.277,
+              0.922,
+              0.382
+            ]
+          ]
+        },
+        {
+          "printed": "31-35 Very Good / Full",
+          "descriptor": "Demonstrates very good knowledge of the material\nSelects very good examples or evidence\nAddresses the question asked, but not always in a coherent manner.\nMost ideas/ points are purposeful and relevant.\no Engages with statement",
+          "permittedMarks": [
+            31,
+            32,
+            33,
+            34,
+            35
+          ],
+          "sourceCells": [
+            [
+              0.09,
+              0.383,
+              0.242,
+              0.486
+            ],
+            [
+              0.249,
+              0.383,
+              0.922,
+              0.486
+            ]
+          ]
+        },
+        {
+          "printed": "21-30 Good / Partial",
+          "descriptor": "Demonstrates a good knowledge of the material, but some is not relevant.\nSelects good sources or evidence, but often not supportive of opinions /ideas.\nSome aspects of the question are not addressed in a coherent manner.\nSome ideas/ points are purposeful and relevant.\no Engages with statement",
+          "permittedMarks": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ],
+          "sourceCells": [
+            [
+              0.09,
+              0.487,
+              0.242,
+              0.591
+            ],
+            [
+              0.249,
+              0.487,
+              0.922,
+              0.591
+            ]
+          ]
+        },
+        {
+          "printed": "11-20 Basic",
+          "descriptor": "Demonstrates some knowledge or understanding of the material.\nSelects few or no examples or evidence to support points/ opinions.\nMost or all aspects of the question are not addressed, and there is no structure.\nMany ideas/ points lack purpose and relevance.",
+          "permittedMarks": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "sourceCells": [
+            [
+              0.09,
+              0.592,
+              0.242,
+              0.697
+            ],
+            [
+              0.249,
+              0.592,
+              0.922,
+              0.697
+            ]
+          ]
+        },
+        {
+          "printed": "1-10 Very Basic",
+          "descriptor": "Lack of understanding of the material and irrelevant / no details.\nNo examples or evidence to support points.\nMost or all ideas/ points lack purpose and relevance.",
+          "permittedMarks": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "sourceCells": [
+            [
+              0.09,
+              0.698,
+              0.242,
+              0.768
+            ],
+            [
+              0.249,
+              0.698,
+              0.922,
+              0.768
+            ]
+          ]
+        }
+      ],
+      "generalZeroRule": "0 marks given if an answer is not attempted or not valid according to marking scheme.",
+      "permittedMarks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "heading": "classical-studies-higher-world-of-heroes",
+      "topicId": "classical-studies-0-3",
+      "boundary": "One separately priced 40-mark discussion. Complete Zeus quotation and attribution stay; parent 120-mark heading, Q11(b) and writing lines omitted.",
+      "selection": "Open choice of relevant characters, not a finite selection or one card per character.",
+      "assessment": "One complete response on the exact five published bands; no descriptor sentence is an independent scoring point. Printed general zero retained.",
+      "filing": "The task explicitly assesses Homer’s Odyssey; canonical 2026 node classical-studies-0-3 maps uniquely to World of Heroes.",
+      "transcription": "PDF wrapping normalized; table cells associated geometrically. Every source word and its punctuation, including printed o list markers, retained."
+    }
+  ]
+}

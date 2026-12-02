@@ -1,0 +1,38 @@
+
+ RUN  v4.1.11 /Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130
+
+ ❯ test/atlasModelChecks.test.ts (6 tests | 1 failed) 7602ms
+     × every Topic Atlas question of a switched-on subject has a card (known misses may only shrink) 3ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/atlasModelChecks.test.ts > the single model: Mark Bank and Topic Atlas, both ways > every Topic Atlas question of a switched-on subject has a card (known misses may only shrink)
+AssertionError: fixed: take these questions off the known-miss list (ATLAS_MISSES_WRITE=1): expected [ …(5) ] to deeply equal []
+
+- Expected
++ Received
+
+- []
++ [
++   "classical-studies: 2026|ordinary|LC008GLP000EV.pdf|1",
++   "classical-studies: 2026|ordinary|LC008GLP000EV.pdf|3",
++   "classical-studies: 2026|ordinary|LC008GLP000EV.pdf|4",
++   "classical-studies: 2026|ordinary|LC008GLP000EV.pdf|6",
++   "classical-studies: 2026|ordinary|LC008GLP000EV.pdf|7",
++ ]
+
+ ❯ test/atlasModelChecks.test.ts:94:97
+     92|     const { grew, fixed } = compare(gated(result.questions), known!.qu…
+     93|     expect(grew, 'Atlas questions that newly have no card').toEqual([]…
+     94|     expect(fixed, 'fixed: take these questions off the known-miss list…
+       |                                                                                                 ^
+     95|   });
+     96|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 4 passed (5)
+      Tests  1 failed | 419 passed (420)
+   Start at  21:14:40
+   Duration  54.52s (transform 22.36s, setup 154ms, import 33.12s, tests 19.50s, environment 1.43s)

@@ -1,0 +1,16 @@
+{
+  "runId": 46815458804,
+  "jobId": 143235839537,
+  "sourceHead": "e1d486f01b58327bfba6e751004945cd18c6823b",
+  "documentationSuccessor": "525fc3cae75b93449df32ae7b3ed0c616413ab0d",
+  "conclusion": "success",
+  "suites": [
+    "markBankDeck",
+    "curriculumRegistry",
+    "markBankCardPreservation",
+    "classical2025OrdinaryGuidance",
+    "classical2025OrdinaryTopicFiling"
+  ],
+  "logSha256": "a8bebd98af52d8a7ac28ad5336b7a98be4761d92e88c300509702b76a9665f02",
+  "localTimeoutLimitsUnchanged": true
+}

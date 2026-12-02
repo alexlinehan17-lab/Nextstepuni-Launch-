@@ -1,0 +1,15 @@
+{
+  "higherHead": "d3bdad73e478bec04ae31186af928b165a3ff66b",
+  "ordinaryHead": "b0056e8ecf313f3999fdf01408d6f9a43fbe75e7",
+  "mainHead": "7f74dd3c55442628c408e616e483d1bfb4e62b11",
+  "authoredUnion": 625,
+  "originalCards": 516,
+  "higherAdditions": 35,
+  "ordinaryAdditions": 74,
+  "notes": "All 109 additions independently source-reviewed. Scoped critical visual acceptance covers all batches; newest 23 have exact-source 281 tests and 92 numeric browser modes. See explicit inspection inventories; not every redundant screenshot was manually viewed. Shared numeric #482 is included via main809a. No design or QA branch included. Latest Atlas handoff maineb96 integrated with all eight incoming files exact; numeric#482 remains included.",
+  "higherTotal": 275,
+  "ordinaryTotal": 350,
+  "independentlyReviewedAdditions": 109,
+  "independentReviewPending": 0,
+  "visualReviewPending": 0
+}

@@ -1,0 +1,10 @@
+
+> nextstepuni-app@0.0.0 typecheck:test
+> node --max-old-space-size=12288 ./node_modules/typescript/lib/tsc.js --noEmit -p tsconfig.test.json
+
+test/classical2026HigherPoints.test.ts(100,19): error TS2551: Property 'questionFigure' does not exist on type 'SecCard'. Did you mean 'questionRef'?
+  Property 'questionFigure' does not exist on type 'SecDiagramCard'.
+test/classical2026HigherPoints.test.ts(101,19): error TS2551: Property 'questionFigure' does not exist on type 'SecCard'. Did you mean 'questionRef'?
+  Property 'questionFigure' does not exist on type 'SecDiagramCard'.
+test/classical2026HigherPoints.test.ts(102,19): error TS2551: Property 'questionFigure' does not exist on type 'SecCard'. Did you mean 'questionRef'?
+  Property 'questionFigure' does not exist on type 'SecDiagramCard'.

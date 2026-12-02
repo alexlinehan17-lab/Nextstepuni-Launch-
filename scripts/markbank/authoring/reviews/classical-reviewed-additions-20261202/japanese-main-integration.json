@@ -1,0 +1,23 @@
+{
+  "checkedAt": "2026-12-02T09:16:45.790999+00:00",
+  "main": "723187026853809ae985a90e939676ff634baa01",
+  "priorMain": "316f27b4494450eff91061dd5670eaa7091fcecb",
+  "exactIncomingFiles": [
+    "components/PaperTrail/vaultResolve.ts",
+    "scripts/markbank/serving-audit/japanese-answer-maps-20261202.json",
+    "test/japaneseAnswerServing.test.ts"
+  ],
+  "canonicalGeneration": "japanese-main-exits.jsonl",
+  "all625ObjectsAndJoinsPreserved": true,
+  "independentSourceAcceptance": 109,
+  "criticalVisualAcceptance": 109,
+  "numericDependency": "#482",
+  "releaseAcceptance": false,
+  "liveVerified": false,
+  "localRegression": {
+    "suites": 6,
+    "passed": 333,
+    "log": "japanese-integration-tests.log",
+    "requiredDeckAssetChecks": "281 exact-source tests passed remotely; final full CI after integration still required"
+  }
+}

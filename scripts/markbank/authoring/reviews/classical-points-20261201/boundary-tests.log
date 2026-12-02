@@ -1,0 +1,7 @@
+RUN  v4.1.11 /Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130
+
+
+ Test Files  1 passed (1)
+      Tests  6 passed (6)
+   Start at  22:15:43
+   Duration  1.69s (transform 508ms, setup 64ms, import 1.18s, tests 3ms, environment 375ms)

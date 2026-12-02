@@ -1,0 +1,12 @@
+{
+  "essayDescriptorExtraction": {
+    "firstAttempt": "2025-style x0.245 cut sentence beginnings; assertion stopped before any card write",
+    "corrected": "Original2024 right-hand descriptor cells begin x0.1965; extract from0.18. Four complete sentences required in each band."
+  },
+  "q16Wording": "Re-inspected original crop reads on your course; earlier session summary of was wrong. Authored card uses on.",
+  "unprintedAnswers": {
+    "firstBuild": "620built/5Dido dropped: bare2marks each is a tariff, not an answer. No gate changed.",
+    "resolution": "Use established CARD-STANDARD3 UNPRINTED_ANSWER criterion/unprinted:true and quote exactscheme. Applied also to Q1a/Q8a/Q9d tariff-only entries. Preserve allpublished marks/parts without model answers.",
+    "printedPromptNormalization": "Dido accessible text uses whitespace-normalized ownprompt/options, matching the existing canonical printedPrompt normalizer."
+  }
+}
