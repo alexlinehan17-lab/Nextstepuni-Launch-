@@ -25,18 +25,28 @@ try {
     await new Promise(done => setTimeout(done, 500));
   }
   assert.ok(ready, serverOutput);
-  page = await browser.newPage({ viewport: { width: 1440, height: 1000 }, reducedMotion: 'reduce' });
-  page.setDefaultTimeout(60000);
-  page.on('pageerror', error => errors.push(error.message));
-  page.on('request', request => {
-    if (/firestore\.googleapis\.com.*(?:Commit|Write|batchWrite)/i.test(request.url())) writes.push(request.url());
-  });
+  // One browser page at a time, replaced when it stops answering and every 30 decks. A long run of fresh loads can
+  // leave a page unresponsive (2 Dec 2026: the 74th deck stalled on a commit where it opened normally elsewhere).
+  let frame, tour, library, practise;
+  let viewport = { width: 1440, height: 1000 };
+  async function openPage() {
+    if (page) await page.close().catch(() => {});
+    page = await browser.newPage({ viewport, reducedMotion: 'reduce' });
+    page.setDefaultTimeout(60000);
+    page.on('pageerror', error => errors.push(error.message));
+    page.on('request', request => {
+      if (/firestore\.googleapis\.com.*(?:Commit|Write|batchWrite)/i.test(request.url())) writes.push(request.url());
+    });
   await page.route(`${origin}/__serving-review`, route => route.fulfill({ contentType: 'text/html', body: '<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><style>html,body{margin:0;width:100%;height:100%}iframe{display:block;width:100%;height:100%;border:0}</style></head><body><iframe src="/?view=innovation-zone&amp;tool=mark-bank" title="Mark Bank serving review" data-demo-account="true" data-app-preview="desktop"></iframe></body></html>' }));
-  await page.goto(`${origin}/__serving-review`);
-  const frame = await (await page.locator('iframe').elementHandle()).contentFrame();
-  await frame.locator('.mb-library').waitFor();
-  const tour = frame.getByRole('dialog', { name: 'Quick tour', exact: true });
-  if (await tour.isVisible()) await tour.getByRole('button', { name: 'Skip', exact: true }).click();
+    await page.goto(`${origin}/__serving-review`);
+    frame = await (await page.locator('iframe').elementHandle()).contentFrame();
+    await frame.locator('.mb-library').waitFor();
+    tour = frame.getByRole('dialog', { name: 'Quick tour', exact: true });
+    if (await tour.isVisible()) await tour.getByRole('button', { name: 'Skip', exact: true }).click();
+    library = frame.locator('main.mb-library');
+    practise = frame.getByRole('button', { name: /^Practise [\d,]+ questions?$/ });
+  }
+  await openPage();
   const labels = { higher:'Higher', ordinary:'Ordinary', foundation:'Foundation', common:'Common' };
 
   // The design system's Mark Bank (design/screens): one subject button whose menu offers only the student's own
@@ -44,10 +54,8 @@ try {
   // a strand's topics with the first populated one open beside them on a laptop, and "Practise N questions".
   // So each deck is reached the way the app itself returns to one: the deck last opened (store.ts, mb:choice),
   // which Mark Bank reads when it mounts. demo-student is the localhost sample account (data/devStudent.ts).
-  const library = frame.locator('main.mb-library');
-  const practise = frame.getByRole('button', { name: /^Practise [\d,]+ questions?$/ });
   const EMPTY_TOPIC = 'No questions are available for this topic in the current corpus.';
-  async function choose(deck, theme) {
+  async function load(deck, theme) {
     await frame.evaluate(([choice, dark]) => {
       localStorage.setItem('mb:choice:demo-student', choice);
       if (dark !== null) for (const key of ['nextstep-settings', 'nextstep-settings:demo-student']) {
@@ -57,7 +65,15 @@ try {
     }, [JSON.stringify({ subjectId: deck.subjectId, level: deck.level }), theme ? theme === 'dark' : null]);
     // A fresh load of the tool, awaited: reading the page before the old one has gone would read the last deck.
     await frame.goto(`${origin}/?view=innovation-zone&tool=mark-bank`);
-    await frame.locator('main.mb-library[aria-busy="false"][data-page="home"]').waitFor();
+    await frame.locator('main.mb-library[aria-busy="false"][data-page="home"]').waitFor({ timeout: 45000 });
+  }
+  async function choose(deck, theme) {
+    try { await load(deck, theme); }
+    catch (error) {
+      console.log(`BROWSER ${deck.subjectId}/${deck.level}: the page did not answer, opening a fresh one (${String(error.message).split('\n')[0]})`);
+      await openPage();
+      await load(deck, theme); // a deck that truly cannot load fails here
+    }
     if (await tour.isVisible()) await tour.getByRole('button', { name: 'Skip', exact: true }).click();
     if (theme) await frame.evaluate(dark => document.documentElement.classList.toggle('dark', dark), theme === 'dark');
     const subject = frame.locator('.mb-subject').first();
@@ -89,7 +105,8 @@ try {
     await frame.locator('main.mb-library[aria-busy="false"]').waitFor();
     results.push({subjectId:deck.subjectId,level:deck.level,opened:true,started:true});
   }
-  for (const deck of inventory.decks) {
+  for (const [index, deck] of inventory.decks.entries()) {
+    if (index && index % 30 === 0) await openPage();
     await choose(deck);
     await startAndLeave(deck);
     console.log(`BROWSER ${deck.subjectId}/${deck.level}: populated menu and practice opened`);
@@ -97,7 +114,8 @@ try {
   // Preserve the approved current library and practice frame at both widths
   // and themes. No stylesheet or source-question modifications are made here.
   for (const width of [1440,390]) for (const theme of ['light','dark']) {
-    await page.setViewportSize({width,height:1000});
+    viewport = { width, height: 1000 };
+    await page.setViewportSize(viewport);
     for (const deck of inventory.decks.filter(d=>d.subjectId==='japanese')) {
       await choose(deck, theme);
       const name=`${deck.subjectId}-${deck.level}-${width}-${theme}`;
@@ -111,7 +129,8 @@ try {
   assert.deepEqual(errors,[],'uncaught browser errors');
 } catch (error) {
   errors.push(error.stack);
-  if (page) await page.screenshot({path:resolve(destination,'failure.png'),animations:'disabled'});
+  // Never let the picture of a failure hide the failure: a page that has stopped answering cannot be photographed.
+  if (page) await page.screenshot({path:resolve(destination,'failure.png'),animations:'disabled',timeout:15000}).catch(() => {});
   throw error;
 } finally {
   await writeFile(resolve(destination,'browser.json'),JSON.stringify({results,errors,writes,serverOutput},null,2)+'\n');
