@@ -110,7 +110,8 @@ describe('Settings, the page', () => {
     expect(screen.getByRole('button', { name: 'Select The Maker avatar' })).toHaveAttribute('aria-pressed', 'true');
     expect(within(screen.getByRole('group', { name: 'Appearance' })).getAllByRole('button')).toHaveLength(2);
     expect(screen.getByRole('switch', { name: 'Use Essentials Mode' })).toBeInTheDocument();
-    for (const name of ['Privacy notice', 'Terms of use', /Delete Account/, 'Change subjects', 'Edit North Star', 'Sign out']) {
+    // "Delete account" in sentence case since area 15 (the agreed board's words); it was "Delete Account".
+    for (const name of ['Privacy notice', 'Terms of use', /Delete account/, 'Change subjects', 'Edit North Star', 'Sign out']) {
       expect(screen.getByRole('button', { name })).toBeInTheDocument();
     }
     fireEvent.click(screen.getByRole('button', { name: 'Change subjects' }));

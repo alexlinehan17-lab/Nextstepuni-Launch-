@@ -321,12 +321,13 @@ const SettingsModal: React.FC<SettingsModalProps> = ({
                 Terms, and wore a database icon — so it read as a GDPR export
                 control and a reviewer scanning for the words "Delete Account"
                 went straight past it. The feature was never the problem; the
-                wording was. Keep "Delete Account" in this label. */}
+                wording was. Keep the words "Delete account" in this label (sentence
+                case, as the agreed Settings board draws it, 26 Nov 2026). */}
             <section className="st-group">
               <h3 className="st-eyebrow">Account</h3>
               <RowButton
                 icon={<Trash2 />}
-                label="Delete Account"
+                label="Delete account"
                 detail="Permanently erase your account, or download your data first."
                 onClick={() => setDataRightsOpen(true)}
               />
