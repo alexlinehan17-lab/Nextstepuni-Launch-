@@ -2,16 +2,17 @@ import React from 'react';
 import {createRoot} from 'react-dom/client';
 import './index.css';
 import SessionScreen from './components/MarkBank/SessionScreen';
-import type { SecQuestionCard } from './types/markBank';
+import type { SecQuestionCard, SecCard, SecRubricCard } from './types/markBank';
 const params = new URLSearchParams(location.search);
 const id=params.get('card') || 'maths-2026-hl-p2-q1-a';
 if(params.get('dark'))document.documentElement.classList.add('dark');
 const families = [
+  {prefix:'ara-',load:()=>import('./scripts/markbank/audit-20261130/arabic-grid-review.json').then(m=>[m.default.card as SecCard])},
   {prefix:'maths-',load:()=>Promise.all([import('./components/MarkBank/cards/maths/higher').then(m=>m.CARDS),import('./components/MarkBank/cards/maths/ordinary').then(m=>m.CARDS)]).then(decks=>decks.flat())},
   {prefix:'am-',load:()=>Promise.all([import('./components/MarkBank/cards/applied-maths/reviewed').then(m=>m.REVIEWED_CARDS)]).then(decks=>decks.flat())},
   {prefix:'agsci-',load:()=>Promise.all([import('./components/MarkBank/cards/agricultural-science/higher').then(m=>m.CARDS)]).then(decks=>decks.flat())},
   {prefix:'chem-',load:()=>Promise.all([import('./components/MarkBank/cards/chemistry/higher').then(m=>m.CARDS)]).then(decks=>decks.flat())},
-  {prefix:'bio-',load:()=>Promise.all([import('./components/MarkBank/cards/biology/higher').then(m=>m.CARDS)]).then(decks=>decks.flat())},
+  {prefix:'bio-',load:()=>Promise.all([import('./components/MarkBank/cards/biology/higher').then(m=>m.CARDS),import('./components/MarkBank/cards/biology/ordinary').then(m=>m.CARDS)]).then(decks=>decks.flat())},
   {prefix:'agr-',load:()=>Promise.all([import('./components/MarkBank/cards/ancient-greek/higher').then(m=>m.CARDS)]).then(decks=>decks.flat())},
   {prefix:'phys-',load:()=>Promise.all([import('./components/MarkBank/cards/physics/ordinary').then(m=>m.CARDS)]).then(decks=>decks.flat())},
   {prefix:'acc-',load:()=>Promise.all([import('./components/MarkBank/cards/accounting/higher').then(m=>m.CARDS),import('./components/MarkBank/cards/accounting/ordinary').then(m=>m.CARDS)]).then(decks=>decks.flat())},
@@ -32,7 +33,15 @@ reviewWindow.auditGrades = []; reviewWindow.auditFinishes = [];
 const onGrade = (result: unknown) => { reviewWindow.auditGrades.push(result); };
 const onFinish = (result: unknown) => { reviewWindow.auditFinishes.push(result); };
 // Explicitly synthetic media fixture: checks browser states, not an exam source.
-if (id === 'fixture-open-answers') {
+if (id === 'fixture-counted-grid') {
+  const card = { id, source: 'sec', kind: 'rubric', subjectId: 'music', year: 2026, level: 'higher', section: 'B',
+    paperFileid: null, topicId: 'fixture', conceptId: 'fixture', specVersion: 'fixture', questionRef: 'Synthetic counted response',
+    questionText: 'Synthetic item count for shared-control review.', schemeCitation: 'Browser test fixture', totalMarks: 16,
+    rubric: { system: 'french', taskRequirements: [], criteria: [{ id: 'notes', label: 'Bass notes', maxMarks: 16,
+      permittedMarks: [0,2,4,6,8,10,12,14,16], guidance: [], counted: { items: 8, rate: 2 } }], markingGuideNote: '' },
+    qa: { gates: [], humanReviewedBy: 'fixture', humanReviewedAt: '2026-12-02' } } as SecRubricCard;
+  root.render(<SessionScreen paperLayout cards={[card]} subjectLabel="Browser test fixture" onGrade={onGrade} onExit={()=>{}} onFinish={onFinish}/>);
+} else if (id === 'fixture-open-answers') {
   const card: SecQuestionCard = { id, source: 'sec', kind: 'question', subjectId: 'classical-studies', year: 2026,
     level: 'higher', section: 'A', paperFileid: null, topicId: 'fixture', conceptId: 'fixture', specVersion: 'fixture',
     questionRef: 'Synthetic response check', stem: 'Read the two extracts.\n\nText A\n\nFirst paragraph.\n\nText B\n\nSecond paragraph.',

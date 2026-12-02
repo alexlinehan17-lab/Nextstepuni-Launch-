@@ -27430,9 +27430,56 @@ export const CARDS: SecCard[] = [
     { id: "r1", kind: "point", verbatim: "Haemophilia gene recessive and sex-linked", marks: null, contextNote: "Published allocation for Q12(b)(i) and (ii): 3(4) + 3(3) + 3(2)." },
     { id: "r2", kind: "point", verbatim: "Son — XNY-", marks: null },
     { id: "r3", kind: "point", verbatim: "Mother — XNXN or XNXn", marks: null },
-    { id: "r4", kind: "point", verbatim: "Father — XnY_", marks: null },
+    { id: "r4", kind: "point", verbatim: "Father — XnY-", marks: null },
     { id: "r5", kind: "point", verbatim: "Son gets XN from egg (or from mother)", marks: null },
-    { id: "r6", kind: "point", verbatim: "Son gets Y_ from sperm (or from father)", marks: null, contextNote: "Award a maximum of two unit marks for an otherwise correct cross that has no indication of gender" },
+    { id: "r6", kind: "point", verbatim: "Son gets Y- from sperm (or from father)", marks: null, contextNote: "Award a maximum of two unit marks for an otherwise correct cross that has no indication of gender" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.17136522,
+                            0.1567696,
+                            0.92402814,
+                            0.1935867
+                      ]
+                }
+          ],
+          "attribution": "SEC Biology 2017 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": true,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "Q12(b)(ii) — genotypes and explanation",
+                "pages": [
+                      14
+                ],
+                "regions": [
+                      {
+                            "p": 14,
+                            "r": [
+                                  0.17973527,
+                                  0.30644242,
+                                  0.85668211,
+                                  0.50479857
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC025ALP000EV",
+                "attribution": "SEC Biology 2017 marking scheme — © State Examinations Commission.",
+                "presentationNote": "Original guidance for this question."
+          }
     ],
   } as SecCard,
   {

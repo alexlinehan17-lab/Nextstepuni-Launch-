@@ -104,6 +104,82 @@ try {
       console.log(`REVIEW ${name}: question, answer and scoring checked`);
     }
   }
+  const biology = JSON.parse(await readFile('scripts/markbank/audit-20261130/biology-original-issues.json', 'utf8'));
+  for (const viewport of [{ width: 390, height: 844 }, { width: 1280, height: 800 }]) {
+    await page.setViewportSize(viewport);
+    for (const theme of ['light', 'dark']) for (const item of biology.cards) {
+      const name = `${item.cardId}-${viewport.width}-${theme}`;
+      await page.goto(`http://127.0.0.1:8327/.audit-markbank.html?card=${item.cardId}${theme === 'dark' ? '&dark=1' : ''}`);
+      await page.locator('.mb-paper-session').waitFor({ state: 'visible' });
+      await page.evaluate(() => document.fonts.ready);
+      const questionImages = item.bindingAfter.displayInline ? item.bindingAfter.pages.length : 0;
+      await settledSources(questionImages);
+      assert.equal(await page.getByText('ORIGINAL MARKING GUIDANCE', { exact: true }).count(), 0, 'Own scheme hidden before reveal');
+      const geometry = await page.evaluate(() => ({ viewport: window.innerWidth, scroll: document.documentElement.scrollWidth }));
+      assert.ok(geometry.scroll <= geometry.viewport + 1, `${name}: page overflow`);
+      if (questionImages) assert.equal(await page.getByTestId('mark-bank-question-text').count(), 0, 'Complete printed ask replaces duplicate text');
+      await captureScrolls(name, 'question');
+      await captureReader(page.getByRole('button', { name: questionImages ? 'Enlarge printed pages' : /Read OFFICIAL QUESTION PAGE/i }), `${name}-question`);
+      if (viewport.width === 390 && item.cardId === 'bio-2020-ol-q5-d') {
+        await page.getByRole('button', { name: 'Enlarge printed pages' }).click();
+        for (let step=0; step<5; step++) await page.getByRole('button', { name: 'Zoom in', exact: true }).click();
+        await page.waitForFunction(()=>![...document.querySelectorAll('.mb-source-reader-dialog')].some(el=>/Loading source page/.test(el.textContent)) && [...document.querySelectorAll('.mb-source-reader-dialog canvas')].some(el=>el.width>0));
+        const pan=page.locator('.mb-source-reader-page-pan').first();
+        await pan.evaluate(el=>{el.scrollTop=el.scrollHeight;el.scrollLeft=el.scrollWidth;});
+        await page.screenshot({path:resolve(output,`${name}-reader-225-bottom.png`),animations:'disabled'});
+        await page.locator('.mb-source-reader-close').click();
+      }
+      await page.getByRole('button', { name: 'Reveal the marking scheme', exact: true }).click();
+      const answerSources = item.correctionAfter.set.additionalSourceMaterials ?? [];
+      await settledSources(questionImages + answerSources.reduce((n,source)=>n+source.pages.length,0));
+      if (item.cardId === 'bio-2012-ol-q1') {
+        const guide=page.getByRole('region',{name:'Published answer guidance'});
+        assert.equal(await guide.getByRole('button').count(),0,'Alternatives are not separate claimable points');
+        await guide.getByText(/surplus wrong answer cancels/).waitFor();
+      } else await page.getByText(/This question cannot be scored here/).waitFor();
+      if(answerSources.length) await captureReader(page.getByRole('button',{name:'Enlarge printed pages'}).last(),`${name}-answer`);
+      await captureScrolls(name,'answer');
+      await page.getByRole('button',{name:'Shaky',exact:true}).click();
+      assert.deepEqual(await page.evaluate(()=>window.auditGrades),[{cardId:item.cardId,grade:'shaky',marksClaimed:0,marksAvailable:0}]);
+      results.push({cardId:item.cardId,viewport,theme,geometry,sourceRegions:item.bindingAfter.regions,unscoredPreserved:true});
+    }
+    for (const theme of ['light','dark']) {
+      const id='ara-2024-hl-q7-c',name=`${id}-${viewport.width}-${theme}`;
+      await page.goto(`http://127.0.0.1:8327/.audit-markbank.html?card=${id}${theme==='dark'?'&dark=1':''}`);
+      await page.getByRole('button',{name:'Reveal the marking scheme',exact:true}).click();
+      const grid=page.locator('.mb-french-rubric');
+      assert.equal(await grid.locator('[aria-pressed="true"]').count(),0);
+      const slider=page.getByRole('slider',{name:'Communication and Content mark'});
+      assert.equal(await slider.getAttribute('aria-valuetext'),'No mark selected');
+      await captureScrolls(name,'untouched');
+      await page.getByRole('button',{name:'Set Communication and Content to 0 marks',exact:true}).click();
+      await page.getByRole('button',{name:'Set Accuracy of Language to 0 marks',exact:true}).click();
+      assert.equal(await grid.locator('[aria-pressed="true"]').count(),2);
+      await captureScrolls(name,'explicit-zero');
+      await slider.focus();await slider.press('End');
+      await page.getByRole('button',{name:'Set Knowledge and Application of Language to 6 marks',exact:true}).click();
+      await page.getByRole('button',{name:'Set Accuracy of Language to 5 marks',exact:true}).click();
+      await captureScrolls(name,'full-award');
+      await page.getByRole('button',{name:'Got it',exact:true}).click();
+      assert.deepEqual(await page.evaluate(()=>window.auditGrades),[{cardId:id,grade:'got',marksClaimed:35,marksAvailable:35}]);
+      results.push({cardId:id,viewport,theme,untouchedZeroAndFullAward:true,sourceOwner:'serving review #468 at9b8f63cbc'});
+      const fixture='fixture-counted-grid',fname=`${fixture}-${viewport.width}-${theme}`;
+      await page.goto(`http://127.0.0.1:8327/.audit-markbank.html?card=${fixture}${theme==='dark'?'&dark=1':''}`);
+      await page.getByRole('button',{name:'Reveal the marking scheme',exact:true}).click();
+      await page.getByText('Not selected',{exact:true}).waitFor();
+      assert.equal(await page.locator('.mb-french-rubric [aria-pressed="true"]').count(),0);
+      await captureScrolls(fname,'untouched');
+      await page.getByRole('button',{name:'Set Bass notes to 0 marks',exact:true}).click();
+      await page.getByText('0 of 8',{exact:true}).waitFor();
+      await captureScrolls(fname,'explicit-zero');
+      await page.getByRole('button',{name:'One more item right',exact:true}).click();
+      await page.getByText('1 of 8',{exact:true}).waitFor();
+      await captureScrolls(fname,'counted');
+      await page.getByRole('button',{name:'Shaky',exact:true}).click();
+      assert.deepEqual(await page.evaluate(()=>window.auditGrades),[{cardId:fixture,grade:'shaky',marksClaimed:2,marksAvailable:16}]);
+      results.push({fixture:true,kind:'counted-grid',viewport,theme,explicitZeroAndRate:true});
+    }
+  }
   for (const viewport of [{ width: 390, height: 844 }, { width: 1280, height: 800 }]) {
     await page.setViewportSize(viewport);
     for (const theme of ['light', 'dark']) for (const kind of ['audio', 'video']) {
