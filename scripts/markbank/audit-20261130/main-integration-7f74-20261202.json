@@ -1,0 +1,51 @@
+{
+  "priorAudit": "dafdb9124b59a01b8424bf40ec8a08a770b1d697",
+  "incomingMain": "7f74dd3c55442628c408e616e483d1bfb4e62b11",
+  "incomingFiles": [
+    "components/MarkBank/cards/lithuanian/higher.ts",
+    "scripts/markbank/authored/lithuanian.json",
+    "scripts/markbank/coverage-baseline.json",
+    "scripts/markbank/lithuanian-context-20261202/README.md",
+    "scripts/markbank/lithuanian-context-20261202/before-card.json",
+    "scripts/markbank/lithuanian-context-20261202/integrity.json",
+    "scripts/markbank/lithuanian-context-20261202/source-review.json",
+    "scripts/markbank/lithuanian-context-20261202/verify.mjs",
+    "test/lithuanianSourceContext.test.ts"
+  ],
+  "exactIncomingFiles": [
+    "scripts/markbank/lithuanian-context-20261202/README.md",
+    "scripts/markbank/lithuanian-context-20261202/before-card.json",
+    "scripts/markbank/lithuanian-context-20261202/integrity.json",
+    "scripts/markbank/lithuanian-context-20261202/source-review.json",
+    "scripts/markbank/lithuanian-context-20261202/verify.mjs",
+    "test/lithuanianSourceContext.test.ts"
+  ],
+  "authoredChangesFromPriorAudit": [
+    "lt-2025-hl-b-3-c"
+  ],
+  "authoredChangesFromMain": [
+    "lt-2024-hl-a-1-c"
+  ],
+  "lithuanianCombinedHash": "0638a61d97648a68",
+  "canonicalBuild": {
+    "cards": 775,
+    "dropped": 0,
+    "combinedGeneratedHashUnchanged": true
+  },
+  "preservation": "775 IDs/order retained; only the main source repair differs from the prior audit; only the prior audit assessment repair differs from main. All other authored objects and baseline fields unchanged.",
+  "runtimeComparison": {
+    "cards": 775,
+    "fromAudit": [
+      "lt-2025-hl-b-3-c"
+    ],
+    "fromMain": [
+      "lt-2024-hl-a-1-c"
+    ],
+    "others": "exact complete objects"
+  },
+  "validation": {
+    "tests": 210,
+    "suites": 5,
+    "configuredTestTypes": "pass"
+  }
+}

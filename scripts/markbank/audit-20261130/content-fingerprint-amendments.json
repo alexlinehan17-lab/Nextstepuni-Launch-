@@ -171,7 +171,12 @@
       "cardsUnchanged": 775,
       "refsHashUnchanged": "6a4935cdbbd3952d",
       "before": "227259acb8a171b5",
-      "after": "5b108d658ce0d75a"
+      "after": "0638a61d97648a68",
+      "mainIntegration": {
+        "main": "7f74dd3c55442628c408e616e483d1bfb4e62b11",
+        "mainContentHash": "d49b7296eaa63f68",
+        "reason": "Retain the prior audit assessment repair on lt-2024-hl-a-1-c and the merged own-source context repair on lt-2025-hl-b-3-c. Integration preservation receipt and tests are required."
+      }
     },
     {
       "subject": "physics",

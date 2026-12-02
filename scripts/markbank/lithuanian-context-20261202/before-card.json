@@ -1,0 +1,200 @@
+{
+  "id": "lt-2025-hl-b-3-c",
+  "kind": "rubric",
+  "subjectId": "lithuanian",
+  "level": "higher",
+  "year": 2025,
+  "section": "B",
+  "topicId": "lithuanian-2-4",
+  "conceptId": "abiejuose-tekstuose-herojai-kalba-tai-kad",
+  "questionRef": "2025 HL Section B Q3(c)",
+  "questionText": "Abiejuose tekstuose herojai kalba apie tai, kad užsiima sportu, dainavimu arba šokiais. Kodėl svarbu užsiimti panašia veikla?",
+  "stem": "Atsakykite į (a) arba (b), arba (c). Parašykite apie 200 žodžių.",
+  "totalMarks": 30,
+  "rubric": {
+    "system": "french",
+    "taskRequirements": [],
+    "criteria": [
+      {
+        "id": "content",
+        "label": "Content and Communication",
+        "maxMarks": 15,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "guidance": [],
+        "bands": [
+          {
+            "label": "TOP",
+            "marks": [
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "guidance": [
+              "Very good or excellent achievement of the task/s",
+              "High level of textual coherence",
+              "Clear argumentation",
+              "Full completion of communicative task",
+              "Little or no irrelevant material",
+              "Few mistakes in register"
+            ]
+          },
+          {
+            "label": "MIDDLE",
+            "marks": [
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "guidance": [
+              "Adequate achievement of the task/s",
+              "Reasonable level of textual coherence",
+              "Reasonably clear argumentation",
+              "Almost full completion of communicative task",
+              "Some irrelevant material",
+              "Not too many mistakes in register"
+            ]
+          },
+          {
+            "label": "BOTTOM",
+            "marks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "guidance": [
+              "Barely adequate or inadequate achievement of the task/s",
+              "Lack of textual coherence",
+              "Argumentation not always clear or unclear",
+              "Communicative task barely fulfilled or not fulfilled at all",
+              "A lot of irrelevant material",
+              "Mistakes in register"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "language",
+        "label": "Language",
+        "maxMarks": 15,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "guidance": [],
+        "bands": [
+          {
+            "label": "TOP",
+            "marks": [
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "guidance": [
+              "Very good range of vocabulary, appropriate words and phrases used",
+              "Verb endings, tenses, agreements nearly always correct",
+              "Grammar generally correct, cases nearly always correct",
+              "Spelling mistakes are rare, good level of accuracy in word formation",
+              "Punctuation nearly always correct",
+              "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+            ]
+          },
+          {
+            "label": "MIDDLE",
+            "marks": [
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "guidance": [
+              "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+              "Verb endings, tenses, agreements correct more often than not",
+              "Minor grammar errors, cases generally correct",
+              "At least half the words spelt correctly, only occasional word formation mistakes",
+              "Good attention to punctuation",
+              "Most sentences constructed in a clear and logical manner, the meaning is clear"
+            ]
+          },
+          {
+            "label": "BOTTOM",
+            "marks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "guidance": [
+              "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+              "Most verb endings, tenses, agreements incorrect",
+              "Serious grammar errors, cases generally incorrect",
+              "Most words misspelt, wrong word formation",
+              "Poor attention to punctuation",
+              "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+            ]
+          }
+        ]
+      }
+    ],
+    "markingGuideNote": "",
+    "practiceNotes": [
+      "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+    ]
+  },
+  "schemePages": [
+    9,
+    10
+  ],
+  "sourceMaterial": {
+    "kind": "source-text",
+    "label": "TREČIA UŽDUOTIS",
+    "title": "Trečia užduotis (c) — answer in Lithuanian",
+    "pages": [
+      10
+    ],
+    "attribution": "SEC Lithuanian 2025 Higher Level examination paper — © State Examinations Commission.",
+    "presentationNote": "The task exactly as the examination printed it."
+  }
+}

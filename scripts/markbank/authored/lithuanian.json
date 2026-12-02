@@ -32482,13 +32482,53 @@
   ],
   "sourceMaterial": {
    "kind": "source-text",
-   "label": "TREČIA UŽDUOTIS",
-   "title": "Trečia užduotis (c) — answer in Lithuanian",
+   "label": "TREČIA UŽDUOTIS (c)",
+   "title": "Trečia užduotis (c) — both referenced texts and printed task",
    "pages": [
+    4,
+    7,
     10
    ],
    "attribution": "SEC Lithuanian 2025 Higher Level examination paper — © State Examinations Commission.",
-   "presentationNote": "The task exactly as the examination printed it."
+   "presentationNote": "Both passages referred to by this task, followed by its original instruction and question.",
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.08,
+      0.198,
+      0.92,
+      0.88
+     ]
+    },
+    {
+     "p": 7,
+     "r": [
+      0.08,
+      0.109,
+      0.92,
+      0.882
+     ]
+    },
+    {
+     "p": 10,
+     "r": [
+      0.08,
+      0.112,
+      0.92,
+      0.168
+     ]
+    },
+    {
+     "p": 10,
+     "r": [
+      0.08,
+      0.386,
+      0.92,
+      0.431
+     ]
+    }
+   ]
   }
  },
  {
