@@ -28850,5 +28850,226 @@
       "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
       "presentationNote": "The original printed source required for this question."
     }
+  },
+  {
+    "id": "clas-2026-hl-q1a",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2026,
+    "section": "A",
+    "topicId": "classical-studies-3-1",
+    "conceptId": "significance-temple-vesta-ancient-roman-society",
+    "questionRef": "2026 HL Q1(a)",
+    "questionText": "Outline the significance of the Temple of Vesta to ancient Roman society.",
+    "stem": "Image A shows the Temple of Vesta in ancient Rome.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 8,
+    "rows": [
+      {
+        "id": "r-1",
+        "kind": "criterion",
+        "verbatim": "detailed information about the significance of the Temple of Vesta.",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          6,
+          8
+        ],
+        "contextNote": "8 marks: full, detailed.\n6 marks: partial, lacking detail.\n4 marks: very basic, generic, no detail\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+      }
+    ],
+    "coversAsks": 1,
+    "questionFigureKey": "classical-studies-2026-hl-paper-x-p01-image-a",
+    "questionFigureIncludesPrompt": false,
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image A",
+      "title": "Image A",
+      "pages": [
+        1
+      ],
+      "regions": [
+        [
+          0.09,
+          0.425,
+          0.91,
+          0.885
+        ]
+      ],
+      "sourceFileid": "LC008ALP004BV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+      "presentationNote": "The original printed image required for this question."
+    }
+  },
+  {
+    "id": "clas-2026-hl-q1b",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2026,
+    "section": "A",
+    "topicId": "classical-studies-3-1",
+    "conceptId": "role-duties-expectations-vestal-virgins",
+    "questionRef": "2026 HL Q1(b)",
+    "questionText": "Discuss the role, duties and expectations of the Vestal Virgins.",
+    "stem": "Image A shows the Temple of Vesta in ancient Rome.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 12,
+    "rows": [
+      {
+        "id": "r-1",
+        "kind": "criterion",
+        "verbatim": "detailed information about roles, duties and expectations.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "contextNote": "11-12 marks: full, very good and detailed discussion of all three aspects.\n8-10 marks: good, detailed discussion of all three aspects.\n5-7 marks: partial, general discussion or details about some aspects.\n1-4 marks: very basic, lacking detail with reference to at least one aspect.\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+      }
+    ],
+    "coversAsks": 1,
+    "questionFigureKey": "classical-studies-2026-hl-paper-x-p01-image-a",
+    "questionFigureIncludesPrompt": false,
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image A",
+      "title": "Image A",
+      "pages": [
+        1
+      ],
+      "regions": [
+        [
+          0.09,
+          0.425,
+          0.91,
+          0.885
+        ]
+      ],
+      "sourceFileid": "LC008ALP004BV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+      "presentationNote": "The original printed image required for this question."
+    }
+  },
+  {
+    "id": "clas-2026-hl-q2b",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2026,
+    "section": "A",
+    "topicId": "classical-studies-3-1",
+    "conceptId": "description-image-include-key-terms",
+    "questionRef": "2026 HL Q2(b)",
+    "questionText": "Give a detailed description of Image B. Include key terms in your answer.",
+    "stem": "Image B shows the front and back of an architectural feature from a Greek temple.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 10,
+    "rows": [
+      {
+        "id": "r-1",
+        "kind": "criterion",
+        "verbatim": "detailed description with reference to the image using correct architectural/sculpture terms.",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          8,
+          10
+        ],
+        "contextNote": "10 marks: full, very detailed answer.\n8 marks: good, detailed answer.\n4 marks: partial, generic answer.\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+      }
+    ],
+    "coversAsks": 1,
+    "questionFigureKey": "classical-studies-2026-hl-paper-x-p02-image-b",
+    "questionFigureIncludesPrompt": false,
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image B",
+      "title": "Image B",
+      "pages": [
+        2
+      ],
+      "regions": [
+        [
+          0.09,
+          0.115,
+          0.89,
+          0.825
+        ]
+      ],
+      "sourceFileid": "LC008ALP004BV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+      "presentationNote": "The original printed image required for this question."
+    }
+  },
+  {
+    "id": "clas-2026-hl-q2c",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2026,
+    "section": "A",
+    "topicId": "classical-studies-3-1",
+    "conceptId": "did-architectural-feature-contribute-design-its",
+    "questionRef": "2026 HL Q2(c)",
+    "questionText": "How did this architectural feature contribute to the design of its temple?",
+    "stem": "Image B shows the front and back of an architectural feature from a Greek temple.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r-1",
+        "kind": "criterion",
+        "verbatim": "detailed information about contribution to design, such as functionality and/or aesthetic value,",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "contextNote": "6 marks: full, very detailed answer\n4 marks: detailed answer.\n2 marks: generic answer.\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+      }
+    ],
+    "coversAsks": 1,
+    "questionFigureKey": "classical-studies-2026-hl-paper-x-p02-image-b",
+    "questionFigureIncludesPrompt": false,
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image B",
+      "title": "Image B",
+      "pages": [
+        2
+      ],
+      "regions": [
+        [
+          0.09,
+          0.115,
+          0.89,
+          0.825
+        ]
+      ],
+      "sourceFileid": "LC008ALP004BV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+      "presentationNote": "The original printed image required for this question."
+    }
   }
 ]
