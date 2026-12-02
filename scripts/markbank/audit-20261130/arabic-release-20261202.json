@@ -1,0 +1,50 @@
+{
+  "scope": "Two source-reviewed Arabic grammar repairs and the shared rule that marking-scheme readers appear after reveal. No design frame/CSS, totals, row IDs or tariff changes.",
+  "base": "eb96c1971bf16efe5b6e7ea3334e6c432519dc35",
+  "cards": [
+    "ara-2021-ol-q10-d",
+    "ara-2023-ol-q12-b"
+  ],
+  "sources": "arabic-original-issues.json",
+  "preservation": "arabic-release-preservation.json",
+  "approvedVisuals": "arabic-visual-20261202.json",
+  "currentChecks": {
+    "sourceReplay": "pass",
+    "canonicalArabicBuild": {
+      "cards": 372,
+      "dropped": 0
+    },
+    "regressions": {
+      "tests": 277,
+      "files": 6,
+      "result": "pass"
+    },
+    "coverage": {
+      "tests": 167,
+      "files": 1,
+      "result": "pass"
+    },
+    "configuredTestTypes": "pass",
+    "scopedTypeScriptLint": "pass"
+  },
+  "dependencies": [
+    "Accept the existing marking-scheme/source-scheme source kinds in the canonical generator.",
+    "Declare optional displayInline metadata, retaining the exact accepted false values.",
+    "Separate question and scheme readers; preserve the listening-question index after filtering."
+  ],
+  "failuresRetained": [
+    {
+      "log": "/tmp/markbank-arabic-release-build.log",
+      "finding": "Initial main generator rejected the additional scheme source kind, dropping two cards. The required shared validator support was then included; final372/drop0."
+    },
+    {
+      "log": "/tmp/markbank-arabic-release-source.log",
+      "finding": "Initial original-source replay lacked the local corpus alias. Linked the existing unchanged corpus; replay passes."
+    },
+    {
+      "log": "/tmp/markbank-arabic-release-types.log",
+      "finding": "First types exposed undeclared displayInline metadata and sparse checkout fixtures/dependencies. Added the exact optional type field, restored unchanged main fixtures and linked existing dependencies; configured types pass."
+    }
+  ],
+  "release": "Not merged; latest-main integration, required final-head CI and authenticated production verification remain."
+}
