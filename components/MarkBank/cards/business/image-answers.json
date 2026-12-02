@@ -1,0 +1,296 @@
+{
+  "reviewedAt": "2026-12-02",
+  "reviewer": "Codex independent original-source review; no human sign-off claimed",
+  "cards": {
+    "bus-2010-ol-s2-q3ai": {
+      "page": 14,
+      "region": [
+        0.205,
+        0.12,
+        0.79,
+        0.31
+      ],
+      "schemeFileid": "LC033GLP000EV",
+      "sourceSha256": "ac5bc2fed8c2d9f688983584ab64ab7350fb70f826f7cf5694a17b45cee58457",
+      "reviewedPages": [
+        5,
+        14
+      ],
+      "finding": "Four bars, all date labels, the thousands scale and the chart title are intact. Title 2 plus four bars at 2 marks.",
+      "supportRegions": [
+        {
+          "p": 5,
+          "r": [
+            0.08,
+            0.135,
+            0.88,
+            0.186
+          ]
+        }
+      ],
+      "paper": {
+        "fileid": "LC033GLP000EV",
+        "sourceSha256": "568ec0b2374c7dfa163159c2a8ec1736ab89578985b6f008462598c280ed5a31",
+        "pages": [
+          7
+        ],
+        "regions": [
+          {
+            "p": 7,
+            "r": [
+              0.08,
+              0.54,
+              0.94,
+              0.704
+            ]
+          }
+        ]
+      }
+    },
+    "bus-2011-hl-s3-q7c-i": {
+      "page": 42,
+      "region": [
+        0.12,
+        0.14,
+        0.92,
+        0.7
+      ],
+      "schemeFileid": "LC033ALP000EV",
+      "sourceSha256": "744bb813d9c8f9a6dfe574072fc1752cdd18975d3a5172da6ad69cac1d5632e3",
+      "reviewedPages": [
+        12,
+        41,
+        42
+      ],
+      "finding": "All three lines, break-even point, forecast profit, margin of safety, title, axes and scales are intact. Published chart allocation totals 20; calculations-only cap remains in guidance.",
+      "supportRegions": [
+        {
+          "p": 12,
+          "r": [
+            0.17,
+            0.318,
+            0.76,
+            0.635
+          ]
+        },
+        {
+          "p": 41,
+          "r": [
+            0.16,
+            0.11,
+            0.84,
+            0.71
+          ]
+        }
+      ],
+      "paper": {
+        "fileid": "LC033ALP000EV",
+        "sourceSha256": "6fe12df97af50b3a8b8bb9f25fb52ebf04395a9b2f76d734eefd0e20dcbd8861",
+        "pages": [
+          10
+        ],
+        "regions": [
+          {
+            "p": 10,
+            "r": [
+              0.09,
+              0.314,
+              0.93,
+              0.533
+            ]
+          }
+        ]
+      }
+    },
+    "bus-2015-hl-s3-q4a-i": {
+      "page": 34,
+      "region": [
+        0.205,
+        0.125,
+        0.81,
+        0.675
+      ],
+      "schemeFileid": "LC033ALP000EV",
+      "sourceSha256": "5cc537842c29fedddbb3e1df6621262adf810a04aedaedcd6c69647616bb90c7",
+      "reviewedPages": [
+        9,
+        34
+      ],
+      "finding": "Both permitted charts remain visible, with all six months, values, titles and axes. One choice card retains the 12-mark allocation.",
+      "supportRegions": [
+        {
+          "p": 9,
+          "r": [
+            0.06,
+            0.166,
+            0.85,
+            0.237
+          ]
+        }
+      ],
+      "paper": {
+        "fileid": "LC033ALP000EV",
+        "sourceSha256": "83196d5c4d60a0a83a0a063e972e4cad9c6a6f9b86c0cb2f26b7e1e46d1b42b0",
+        "pages": [
+          8
+        ],
+        "regions": [
+          {
+            "p": 8,
+            "r": [
+              0.08,
+              0.21,
+              0.95,
+              0.443
+            ]
+          }
+        ]
+      }
+    },
+    "bus-2020-hl-s3-q4b-i": {
+      "page": 47,
+      "region": [
+        0.29,
+        0.16,
+        0.78,
+        0.355
+      ],
+      "schemeFileid": "LC033ALP000EV",
+      "sourceSha256": "ff8717f2979ea9fcffef65e1457a6844846c06d0647d30b8940c968991cd02a9",
+      "reviewedPages": [
+        10,
+        47
+      ],
+      "finding": "The focused original diagram retains the managing director, all three departments, their employees and every connecting line. The 3,3,2,2 allocation remains on the supporting page and in the controls; the source does not bind those unequal awards to named boxes.",
+      "supportRegions": [
+        {
+          "p": 10,
+          "r": [
+            0.07,
+            0.337,
+            0.86,
+            0.393
+          ]
+        }
+      ],
+      "paper": {
+        "fileid": "LC033ALP041EV",
+        "sourceSha256": "ba941e068c4937174077152ad22a6b357facdf3898345718f9e49ad613bf1a94",
+        "pages": [
+          5
+        ],
+        "regions": [
+          {
+            "p": 5,
+            "r": [
+              0.08,
+              0.135,
+              0.93,
+              0.335
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.09,
+              0.397,
+              0.91,
+              0.435
+            ]
+          }
+        ]
+      }
+    },
+    "bus-2025-hl-s1-q1": {
+      "page": 12,
+      "region": [
+        0.355,
+        0.239,
+        0.585,
+        0.285
+      ],
+      "schemeFileid": "LC033ALP000EV",
+      "sourceSha256": "8e3735a5c8a289493b81aaca13219d1a83b436c5142afd6ffb96cdbeef041d57",
+      "reviewedPages": [
+        5,
+        12
+      ],
+      "finding": "The image key is 1 D, 2 E, 3 A, 4 C, 5 F. The cumulative 0,3,5,7,9,10 marking control agrees with the published sequence.",
+      "supportRegions": [
+        {
+          "p": 5,
+          "r": [
+            0.145,
+            0.233,
+            0.855,
+            0.312
+          ]
+        }
+      ],
+      "paper": {
+        "fileid": "LC033ALP032EV",
+        "sourceSha256": "8173521819ba5d7b9af6d135b0af2d3f90b349730216cb2b6b6f0e992a127e7a",
+        "pages": [
+          3
+        ],
+        "regions": [
+          {
+            "p": 3,
+            "r": [
+              0.09,
+              0.14,
+              0.915,
+              0.64
+            ]
+          }
+        ]
+      }
+    },
+    "bus-2025-ol-s1-q9": {
+      "page": 10,
+      "region": [
+        0.15,
+        0.25,
+        0.785,
+        0.576
+      ],
+      "schemeFileid": "LC033GLP000EV",
+      "sourceSha256": "836d29b0b2b3c8e632d3379cd9c982a00da7458f6559d68bf9387516b1b5b2c2",
+      "reviewedPages": [
+        4,
+        10
+      ],
+      "finding": "All department boxes, both project teams, staff boxes and dotted reporting lines remain intact. The 2+2, 1+1 and 2+1+1 groups agree with the existing controls.",
+      "supportRegions": [
+        {
+          "p": 4,
+          "r": [
+            0.12,
+            0.535,
+            0.88,
+            0.562
+          ]
+        }
+      ],
+      "paper": {
+        "fileid": "LC033GLP032EV",
+        "sourceSha256": "e20cc0484d4618c0ebbf33022885b869427a6856cbd1ad13aa5a6d3b82636676",
+        "pages": [
+          6
+        ],
+        "regions": [
+          {
+            "p": 6,
+            "r": [
+              0.08,
+              0.065,
+              0.915,
+              0.515
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "recoveredFrom": "PR317 exact5efb1ddfffa0da6a48a7680a2480e88ef3bfd86e; six unchanged answer crops; supporting and question regions independently bounded for current section11"
+}
