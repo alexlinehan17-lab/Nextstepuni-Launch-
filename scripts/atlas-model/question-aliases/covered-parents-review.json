@@ -4464,5 +4464,13 @@
     "subjects": 55,
     "canonicalRegeneration": "All five model hashes byte-exact; headings file unchanged.",
     "scope": "Parent navigation only. No card content, scoring, existing model question/topic/group, card filing, own question, or deep link changes."
+  },
+  "globalCoverageGuard": {
+    "checkedAt": "2026-12-02T16:11:36.946303+00:00",
+    "status": "PASS",
+    "checks": 9,
+    "suites": 2,
+    "rule": "Every active subject must have zero Atlas rows credited as covered without cards visible through the actual app resolver.",
+    "comparisonFixture": "All old StudyClix keys retain their original ordering; only169 reviewed additions in4subjects."
   }
 }

@@ -46,5 +46,13 @@
     "Production capture and native verification"
   ],
   "canonicalRegeneration": "Five model files byte-exact on second build; headings unchanged",
-  "lint": "Two changed test files pass configured lint; scripts ignored by repository lint configuration, covered by types/syntax instead"
+  "lint": "Two changed test files pass configured lint; scripts ignored by repository lint configuration, covered by types/syntax instead",
+  "globalCoverageGuard": {
+    "checkedAt": "2026-12-02T16:11:36.948703+00:00",
+    "status": "PASS",
+    "checks": 9,
+    "suites": 2,
+    "rule": "Every active subject must have zero Atlas rows credited as covered without cards visible through the actual app resolver.",
+    "comparisonFixture": "All old StudyClix keys retain their original ordering; only169 reviewed additions in4subjects."
+  }
 }
