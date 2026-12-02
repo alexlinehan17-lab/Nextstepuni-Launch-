@@ -93,4 +93,6 @@
   .frame-laptop-page .cr7-home { gap: clamp(56px, 9%, 96px); align-items: center; }
 }
 .frame-laptop-page .cr7-play { max-width: none; }
-.frame-laptop-page .cr7-play .cr7-stem { max-width: 80ch; }
+/* The survey's measure, as approved (spread/proto.css, cwr-2): 920px, about 85 characters at 24px. 80ch measured
+   about 105, because a ch is the width of a zero, wider than this typeface's average letter. */
+.frame-laptop-page .cr7-play .cr7-stem { max-width: 920px; }
