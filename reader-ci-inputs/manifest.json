@@ -3,7 +3,7 @@
   "designHead": "fc5a6d744093a2eaddd10c5c47b3928dd26d4592",
   "batches": {
     "construction": {
-      "head": "450a21542218654ff054e93f0a9d3eb3782fe7a9",
+      "head": "3c865e2e39c5fd9611279cceded1ec81664f0b2c",
       "ready": true,
       "cases": [
         {
@@ -79,8 +79,8 @@
       ]
     },
     "maths": {
-      "head": "e18f3f7427de4ac3052448594d40c4cea0166288",
-      "ready": false,
+      "head": "660b1608583f5d599012787d9b9d86b97a170a24",
+      "ready": true,
       "cases": [
         {
           "id": "maths-2012-fl-p1-project-q6",
@@ -326,5 +326,5 @@
       ]
     }
   },
-  "designEquivalentTo": "14ddc4eccfbdd0eba0c535bb539eb769dd955a43"
+  "designEquivalentTo": "edcab801fd28376e9bdd2ebc20434619559b0238"
 }

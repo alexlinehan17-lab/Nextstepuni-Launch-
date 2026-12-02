@@ -47,6 +47,12 @@ try {
     assert.ok(geometry.scroll <= geometry.viewport + 1, `${name}: horizontal overflow`);
     await shot(`${name}-question`);
     await pane.screenshot({ path: resolve(output, `${name}-full-question.png`), animations: 'disabled' });
+    await pane.evaluate(element => {
+      for (let node = element; node; node = node.parentElement) {
+        if (/auto|scroll/.test(getComputedStyle(node).overflowY)) node.scrollTop = node.scrollHeight;
+      }
+    });
+    await shot(`${name}-question-bottom`);
     const readers = [];
     async function readSource(trigger, tag) {
       await trigger.click();
@@ -72,6 +78,23 @@ try {
           const data = await canvas.first().evaluate(element => element.toDataURL('image/png').split(',')[1]);
           await writeFile(resolve(output, `${name}-${tag}-page-${i + 1}-pixels.png`), Buffer.from(data, 'base64'));
         }
+        const pan = slide.locator('.mb-source-reader-page-pan');
+        const scroll = await pan.evaluate(element => {
+          element.scrollTop = element.scrollHeight;
+          return { top: element.scrollTop, height: element.scrollHeight, client: element.clientHeight };
+        });
+        assert.ok(scroll.height - scroll.client - scroll.top < 2, `${name}/${tag}: reader bottom reached`);
+        await shot(`${name}-${tag}-page-${i + 1}-bottom`);
+        if (width === 390 && i === 0 && await dialog.getByRole('button', { name: 'Zoom in', exact: true }).count()) {
+          await dialog.getByRole('button', { name: 'Zoom in', exact: true }).click();
+          await dialog.getByText('125%', { exact: true }).waitFor();
+          await frame.waitForFunction(() => [...document.querySelectorAll('[aria-labelledby="mb-source-reader-title"] canvas[role="img"]')].every(canvas => canvas.width > 0 && canvas.height > 0));
+          await pan.evaluate(element => { element.scrollTop = element.scrollHeight; element.scrollLeft = element.scrollWidth; });
+          await shot(`${name}-${tag}-zoom125-bottom-right`);
+          await dialog.getByRole('button', { name: 'Zoom out', exact: true }).click();
+          await dialog.getByText('100%', { exact: true }).waitFor();
+        }
+        await pan.evaluate(element => { element.scrollTop = 0; element.scrollLeft = 0; });
         pages.push(await slide.locator('.mb-source-reader-page-meta').innerText());
       }
       await dialog.locator('.mb-source-reader-close').click();
@@ -87,6 +110,21 @@ try {
     if (card.check?.exactNote) assert.ok(normal(await scheme.innerText()).includes(normal(card.check.exactNote)), `${name}: restored guidance`);
     const schemeReaders = scheme.locator('.mb-source-material-trigger');
     for (let i = 0; i < await schemeReaders.count(); i++) await readSource(schemeReaders.nth(i), `scheme-source-${i + 1}`);
+    await scheme.evaluate(element => {
+      for (let node = element; node; node = node.parentElement) {
+        if (/auto|scroll/.test(getComputedStyle(node).overflowY)) node.scrollTop = node.scrollHeight;
+      }
+    });
+    await shot(`${name}-answer-bottom`);
+    if (card.subjectId === 'maths') {
+      const total = await frame.evaluate(() => window.__readerReviewCard.totalMarks);
+      const full = scheme.getByRole('radio', { name: `Full credit, ${total} of ${total} marks`, exact: true });
+      assert.equal(await full.count(), 1, `${name}: exact published full award`);
+      await full.locator('..').click();
+      assert.ok(await full.isChecked(), `${name}: full award selected`);
+      await frame.getByText(`Your SEC scale award is ${total} of ${total} marks`, { exact: false }).waitFor();
+      await shot(`${name}-selected-full-credit`);
+    }
     assert.ok(readers.length > 0, `${name}: inspected a real source attachment`);
     results.push({ id: card.id, head: batch.head, width, theme, geometry, readers, revealed: true });
     console.log(`READER ${name}: question, all source pages and scheme captured`);
