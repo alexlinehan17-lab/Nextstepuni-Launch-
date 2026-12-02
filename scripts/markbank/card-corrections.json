@@ -59600,5 +59600,325 @@
         }
       }
     }
+  },
+  "dcg": {
+    "dcg-2017-hl-c5a-7": {
+      "reason": "Original paper and scheme visually inspected. Replace the shared whole-question thumbnail with exact own-question regions, required drawing/context and an initially open readable transcript. Exclude neighbouring printed asks and marking rows. Original question/stem/identity/saved rows/tariff/total remain; own solution appears only after reveal. This card assesses the published LCD bracket component (1+2), not the whole42mark assembly.",
+      "set": {
+        "questionFigureKey": null,
+        "questionFigureIncludesPrompt": null,
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "ORIGINAL QUESTION",
+          "title": "LCD Mount Bracket · question and drawing",
+          "pages": [
+            9
+          ],
+          "regions": [
+            {
+              "p": 9,
+              "r": [
+                0.06720205,
+                0.08907363,
+                0.95426906,
+                0.29572447
+              ]
+            },
+            {
+              "p": 9,
+              "r": [
+                0.05040153,
+                0.36603325,
+                0.95426906,
+                0.78741093
+              ]
+            },
+            {
+              "p": 9,
+              "r": [
+                0.05040153,
+                0.78741093,
+                0.66866036,
+                0.94180523
+              ]
+            },
+            {
+              "p": 9,
+              "r": [
+                0.67034041,
+                0.78741093,
+                0.9458688,
+                0.94774347
+              ]
+            }
+          ],
+          "sourceFileid": "LC562ALP015EV",
+          "displayInline": true,
+          "transcripts": {
+            "9": "Details of a Desk Monitor Stand are shown in Fig. C-5. The parts list is given below together with a partially exploded 3D graphic of the stand and its constituent parts.\n\n(a) Draw a full-size sectional elevation on A-A, showing the parts fully assembled, with the Parallel Arms horizontal and the LCD Mount Bracket vertical. (Unless otherwise stated, fillets are 6mm and chamfers 1×1mm. Some dimensions have been removed for clarity and any omitted dimensions may be estimated.) Note: All assembly fits are loose, push or friction fit as required. Springs, which are required for the device to operate, have been omitted for clarity."
+          },
+          "transcriptInitiallyOpen": true,
+          "attribution": "SEC Design and Communication Graphics 2017 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The original question and the shared drawing needed for this task."
+        },
+        "additionalSourceMaterials": [
+          {
+            "kind": "marking-scheme",
+            "documentKind": "scheme",
+            "label": "ORIGINAL MARKING GUIDANCE",
+            "title": "LCD Mount Bracket · marking guidance",
+            "pages": [
+              13
+            ],
+            "regions": [
+              {
+                "p": 13,
+                "r": [
+                  0.17304527,
+                  0.65320665,
+                  0.92066803,
+                  0.72090261
+                ]
+              }
+            ],
+            "sourceFileid": "LC562ALP000EV",
+            "displayInline": false,
+            "attribution": "SEC Design and Communication Graphics 2017 Higher Level marking scheme — © State Examinations Commission.",
+            "presentationNote": "The original marking guidance for the assessed part."
+          },
+          {
+            "kind": "source-scheme",
+            "documentKind": "scheme",
+            "label": "OFFICIAL SOLUTION",
+            "title": "LCD Mount Bracket · official drawing",
+            "pages": [
+              22
+            ],
+            "regions": [
+              {
+                "p": 22,
+                "r": [
+                  0.09576292,
+                  0.06769596,
+                  0.62497903,
+                  0.22565321
+                ],
+                "rotate": 90
+              }
+            ],
+            "sourceFileid": "LC562ALP000EV",
+            "displayInline": true,
+            "attribution": "SEC Design and Communication Graphics 2017 Higher Level marking scheme — © State Examinations Commission.",
+            "presentationNote": "The LCD Mount Bracket in the original sectional elevation. Assess its hinged portion (1 mark) and vertical face plate (2 marks)."
+          }
+        ],
+        "practiceFocus": "LCD Mount Bracket only — 3 marks. Use the printed assembly and dimensions as context."
+      }
+    },
+    "dcg-2018-ol-a4a": {
+      "reason": "Original paper and scheme visually inspected. Replace the shared whole-question thumbnail with exact own-question regions, required drawing/context and an initially open readable transcript. Exclude neighbouring printed asks and marking rows. Original question/stem/identity/saved rows/tariff/total remain; own solution appears only after reveal. ",
+      "set": {
+        "questionFigureKey": null,
+        "questionFigureIncludesPrompt": null,
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "ORIGINAL QUESTION",
+          "title": "Part (a) · end view · question and drawing",
+          "pages": [
+            2
+          ],
+          "regions": [
+            {
+              "p": 2,
+              "r": [
+                0.51217464,
+                0.52019002,
+                0.9697733,
+                0.58907363
+              ]
+            },
+            {
+              "p": 2,
+              "r": [
+                0.5138539,
+                0.6175772,
+                0.97481108,
+                0.92755344
+              ]
+            }
+          ],
+          "sourceFileid": "LC562GLP014EV",
+          "displayInline": true,
+          "transcripts": {
+            "2": "The image below shows a concertina. The instrument is hexagonal in cross-section. The plan, elevation and the partially completed end view of the instrument are also shown.\n\n(a) Complete the end view."
+          },
+          "transcriptInitiallyOpen": true,
+          "attribution": "SEC Design and Communication Graphics 2018 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The original question and the shared drawing needed for this task."
+        },
+        "additionalSourceMaterials": [
+          {
+            "kind": "marking-scheme",
+            "documentKind": "scheme",
+            "label": "ORIGINAL MARKING GUIDANCE",
+            "title": "Part (a) · end view · marking guidance",
+            "pages": [
+              5
+            ],
+            "regions": [
+              {
+                "p": 5,
+                "r": [
+                  0.11760358,
+                  0.52019002,
+                  0.92066803,
+                  0.65320665
+                ]
+              }
+            ],
+            "sourceFileid": "LC562GLP000EV",
+            "displayInline": false,
+            "attribution": "SEC Design and Communication Graphics 2018 Ordinary Level marking scheme — © State Examinations Commission.",
+            "presentationNote": "The original marking guidance for the assessed part."
+          },
+          {
+            "kind": "source-scheme",
+            "documentKind": "scheme",
+            "label": "OFFICIAL SOLUTION",
+            "title": "Part (a) · end view · official drawing",
+            "pages": [
+              14
+            ],
+            "regions": [
+              {
+                "p": 14,
+                "r": [
+                  0.61321867,
+                  0.03325416,
+                  0.92066803,
+                  0.17220903
+                ],
+                "rotate": 90
+              }
+            ],
+            "sourceFileid": "LC562GLP000EV",
+            "displayInline": true,
+            "attribution": "SEC Design and Communication Graphics 2018 Ordinary Level marking scheme — © State Examinations Commission.",
+            "presentationNote": "The completed end view from the original solution; the given plan and elevation remain with the question."
+          }
+        ]
+      }
+    },
+    "dcg-2024-hl-c2d": {
+      "reason": "Original paper and scheme visually inspected. Replace the shared whole-question thumbnail with exact own-question regions, required drawing/context and an initially open readable transcript. Exclude neighbouring printed asks and marking rows. Original question/stem/identity/saved rows/tariff/total remain; own solution appears only after reveal. ",
+      "set": {
+        "questionFigureKey": null,
+        "questionFigureIncludesPrompt": null,
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "ORIGINAL QUESTION",
+          "title": "Part (d) · curvature through D and B · question and drawing",
+          "pages": [
+            6
+          ],
+          "regions": [
+            {
+              "p": 6,
+              "r": [
+                0.08064246,
+                0.08313539,
+                0.59473811,
+                0.21140143
+              ]
+            },
+            {
+              "p": 6,
+              "r": [
+                0.62161893,
+                0.08313539,
+                0.93746855,
+                0.30285036
+              ]
+            },
+            {
+              "p": 6,
+              "r": [
+                0.12768389,
+                0.35391924,
+                0.91562788,
+                0.39311164
+              ]
+            },
+            {
+              "p": 6,
+              "r": [
+                0.08232251,
+                0.39786223,
+                0.92570819,
+                0.82541568
+              ]
+            }
+          ],
+          "sourceFileid": "LC562ALP039EV",
+          "displayInline": true,
+          "transcripts": {
+            "6": "The image on the right shows a golf practice net. The shape of the net is based on a hyperbolic paraboloid. The projections of a similar practice net are shown in Fig. C-2 below. The surface of the net is formed by extending the hyperbolic paraboloid surface ABCD.\n\n(d) Show the curvature of the surface when intersected by a horizontal cutting plane passing through points D and B."
+          },
+          "transcriptInitiallyOpen": true,
+          "attribution": "SEC Design and Communication Graphics 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The original question and the shared drawing needed for this task."
+        },
+        "additionalSourceMaterials": [
+          {
+            "kind": "marking-scheme",
+            "documentKind": "scheme",
+            "label": "ORIGINAL MARKING GUIDANCE",
+            "title": "Part (d) · curvature through D and B · marking guidance",
+            "pages": [
+              10
+            ],
+            "regions": [
+              {
+                "p": 10,
+                "r": [
+                  0.11760358,
+                  0.53562945,
+                  0.91898798,
+                  0.66152019
+                ]
+              }
+            ],
+            "sourceFileid": "LC562ALP000EV",
+            "displayInline": false,
+            "attribution": "SEC Design and Communication Graphics 2024 Higher Level marking scheme — © State Examinations Commission.",
+            "presentationNote": "The original marking guidance for the assessed part."
+          },
+          {
+            "kind": "source-scheme",
+            "documentKind": "scheme",
+            "label": "OFFICIAL SOLUTION",
+            "title": "Part (d) · curvature through D and B · official drawing",
+            "pages": [
+              21
+            ],
+            "regions": [
+              {
+                "p": 21,
+                "r": [
+                  0.09263658,
+                  0.06720205,
+                  0.95961995,
+                  0.9492289
+                ]
+              }
+            ],
+            "sourceFileid": "LC562ALP000EV",
+            "displayInline": true,
+            "attribution": "SEC Design and Communication Graphics 2024 Higher Level marking scheme — © State Examinations Commission.",
+            "presentationNote": "The original curvature construction through D and B, with the shared projections needed to establish it. Assess part (d), worth 12 marks."
+          }
+        ]
+      }
+    }
   }
 }

@@ -1,0 +1,776 @@
+{
+  "reviewedAt": "2026-12-02T16:47:48.016735+00:00",
+  "sourceHead": "9985d7c5516d2faa63866ec30c251a94d7f1d094",
+  "qaHead": "628cd15e8ecb87b3af315025874cefffa2171587",
+  "run": 46925063831,
+  "artifactId": 15631288639,
+  "artifactSha256": "be7fd71b72021aeae81f13f6221c236b5d58846bc81e2694f90f9c1619780649",
+  "browserCases": 12,
+  "browserErrors": 0,
+  "studentWrites": 0,
+  "originalCaptures": 360,
+  "uniqueCaptures": 314,
+  "exactDuplicateCaptures": 46,
+  "actuallyInspectedUnscaledSheets": 78,
+  "phoneSheets": 31,
+  "laptopSheets": 47,
+  "distinctCapturesRepresented": 276,
+  "sheets": [
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/390-01.jpg",
+      "files": [
+        "dcg-2017-hl-c5a-7-390-dark-answer-full-0.png",
+        "dcg-2017-hl-c5a-7-390-dark-answer-full-1.png",
+        "dcg-2017-hl-c5a-7-390-dark-answer-full-2.png",
+        "dcg-2017-hl-c5a-7-390-dark-answer-full-3.png",
+        "dcg-2017-hl-c5a-7-390-dark-answer-full-4.png",
+        "dcg-2017-hl-c5a-7-390-dark-answer-full-5.png"
+      ],
+      "sha256": "c19fdab0e8d5ed5ea13dfb1cdea4bc63f3456d72c7c2f9568c417e2a63a93e32"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/390-02.jpg",
+      "files": [
+        "dcg-2017-hl-c5a-7-390-dark-answer-partial-0.png",
+        "dcg-2017-hl-c5a-7-390-dark-answer-partial-1.png",
+        "dcg-2017-hl-c5a-7-390-dark-answer-partial-2.png",
+        "dcg-2017-hl-c5a-7-390-dark-answer-partial-3.png",
+        "dcg-2017-hl-c5a-7-390-dark-answer-partial-4.png",
+        "dcg-2017-hl-c5a-7-390-dark-answer-partial-5.png"
+      ],
+      "sha256": "ae00bd52bfec5e1484342b1d14c7e26351f63c4e1459334e124b62aaf8ccd08d"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/390-03.jpg",
+      "files": [
+        "dcg-2017-hl-c5a-7-390-dark-answer-untouched-0.png",
+        "dcg-2017-hl-c5a-7-390-dark-answer-untouched-1.png",
+        "dcg-2017-hl-c5a-7-390-dark-answer-untouched-2.png",
+        "dcg-2017-hl-c5a-7-390-dark-answer-untouched-3.png",
+        "dcg-2017-hl-c5a-7-390-dark-answer-untouched-4.png",
+        "dcg-2017-hl-c5a-7-390-dark-answer-untouched-5.png"
+      ],
+      "sha256": "9fe17454c97d42e4741ca8af89dfa8433d57eb2f13290630551a8d99fcd17200"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/390-04.jpg",
+      "files": [
+        "dcg-2017-hl-c5a-7-390-dark-guidance-reader-200-page1-0-left.png",
+        "dcg-2017-hl-c5a-7-390-dark-guidance-reader-200-page1-0-right.png",
+        "dcg-2017-hl-c5a-7-390-dark-question-0.png",
+        "dcg-2017-hl-c5a-7-390-dark-question-1.png",
+        "dcg-2017-hl-c5a-7-390-dark-question-2.png",
+        "dcg-2017-hl-c5a-7-390-dark-question-reader-200-page1-0-left.png"
+      ],
+      "sha256": "f506cae3a71e1ebebd47b8ddba49a8c237ac4365a2dc67065193f0f8f40bc91a"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/390-05.jpg",
+      "files": [
+        "dcg-2017-hl-c5a-7-390-dark-question-reader-200-page1-0-right.png",
+        "dcg-2017-hl-c5a-7-390-dark-question-reader-200-page1-1-left.png",
+        "dcg-2017-hl-c5a-7-390-dark-question-reader-200-page1-1-right.png",
+        "dcg-2017-hl-c5a-7-390-dark-question-reader-200-page1-2-left.png",
+        "dcg-2017-hl-c5a-7-390-dark-question-reader-200-page1-2-right.png",
+        "dcg-2017-hl-c5a-7-390-dark-solution-reader-200-page1-0-left.png"
+      ],
+      "sha256": "473be090e21550239fe703137deb991b4cfba46c01c57b951ea9bdc822331e9a"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/390-06.jpg",
+      "files": [
+        "dcg-2017-hl-c5a-7-390-dark-solution-reader-200-page1-0-right.png",
+        "dcg-2017-hl-c5a-7-390-dark-solution-reader-200-page1-1-left.png",
+        "dcg-2017-hl-c5a-7-390-dark-solution-reader-200-page1-1-right.png",
+        "dcg-2017-hl-c5a-7-390-dark-solution-reader-200-page1-2-left.png",
+        "dcg-2017-hl-c5a-7-390-dark-solution-reader-200-page1-2-right.png",
+        "dcg-2017-hl-c5a-7-390-light-answer-full-0.png"
+      ],
+      "sha256": "ec9577f518064e0fd471582e74792f2a024c5edf4332b5a1d3a48f2b840edab7"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/390-07.jpg",
+      "files": [
+        "dcg-2017-hl-c5a-7-390-light-answer-full-1.png",
+        "dcg-2017-hl-c5a-7-390-light-answer-full-2.png",
+        "dcg-2017-hl-c5a-7-390-light-answer-full-3.png",
+        "dcg-2017-hl-c5a-7-390-light-answer-full-4.png",
+        "dcg-2017-hl-c5a-7-390-light-answer-full-5.png",
+        "dcg-2017-hl-c5a-7-390-light-answer-partial-0.png"
+      ],
+      "sha256": "42ab3912ab9e0419f15865302a54c3ca510142a50e14c9cc5466d486aa9e382e"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/390-08.jpg",
+      "files": [
+        "dcg-2017-hl-c5a-7-390-light-answer-partial-1.png",
+        "dcg-2017-hl-c5a-7-390-light-answer-partial-2.png",
+        "dcg-2017-hl-c5a-7-390-light-answer-partial-3.png",
+        "dcg-2017-hl-c5a-7-390-light-answer-partial-4.png",
+        "dcg-2017-hl-c5a-7-390-light-answer-partial-5.png",
+        "dcg-2017-hl-c5a-7-390-light-answer-untouched-0.png"
+      ],
+      "sha256": "1963e66078d5ed705168403b8a94f91335259658131186217b9b37ff6dd1fe2d"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/390-09.jpg",
+      "files": [
+        "dcg-2017-hl-c5a-7-390-light-answer-untouched-1.png",
+        "dcg-2017-hl-c5a-7-390-light-answer-untouched-2.png",
+        "dcg-2017-hl-c5a-7-390-light-answer-untouched-3.png",
+        "dcg-2017-hl-c5a-7-390-light-answer-untouched-4.png",
+        "dcg-2017-hl-c5a-7-390-light-answer-untouched-5.png",
+        "dcg-2017-hl-c5a-7-390-light-guidance-reader-200-page1-0-left.png"
+      ],
+      "sha256": "de14ba183b2d125ce8f3ea636591ee10476e082811b3e3fcf829e9d72733c691"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/390-10.jpg",
+      "files": [
+        "dcg-2017-hl-c5a-7-390-light-guidance-reader-200-page1-0-right.png",
+        "dcg-2017-hl-c5a-7-390-light-question-0.png",
+        "dcg-2017-hl-c5a-7-390-light-question-1.png",
+        "dcg-2017-hl-c5a-7-390-light-question-2.png",
+        "dcg-2017-hl-c5a-7-390-light-question-reader-200-page1-0-left.png",
+        "dcg-2017-hl-c5a-7-390-light-question-reader-200-page1-0-right.png"
+      ],
+      "sha256": "406ec33e1efeebe0a7e3ef56c2f6fc3d9ee6a183f8b3877da089b221106b4264"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/390-11.jpg",
+      "files": [
+        "dcg-2017-hl-c5a-7-390-light-question-reader-200-page1-1-left.png",
+        "dcg-2017-hl-c5a-7-390-light-question-reader-200-page1-1-right.png",
+        "dcg-2017-hl-c5a-7-390-light-question-reader-200-page1-2-left.png",
+        "dcg-2017-hl-c5a-7-390-light-question-reader-200-page1-2-right.png",
+        "dcg-2017-hl-c5a-7-390-light-solution-reader-200-page1-0-left.png",
+        "dcg-2017-hl-c5a-7-390-light-solution-reader-200-page1-0-right.png"
+      ],
+      "sha256": "8ed3bc87a6e35c5e4661e538007976401bcedb27c20746ac0945764b920f36fa"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/390-12.jpg",
+      "files": [
+        "dcg-2017-hl-c5a-7-390-light-solution-reader-200-page1-1-left.png",
+        "dcg-2017-hl-c5a-7-390-light-solution-reader-200-page1-1-right.png",
+        "dcg-2017-hl-c5a-7-390-light-solution-reader-200-page1-2-left.png",
+        "dcg-2017-hl-c5a-7-390-light-solution-reader-200-page1-2-right.png",
+        "dcg-2018-ol-a4a-390-dark-answer-full-0.png",
+        "dcg-2018-ol-a4a-390-dark-answer-full-1.png"
+      ],
+      "sha256": "22ac2111b072aefaa0528aa917b856fc9ac4da17808e0d2f75f5ea4643402d6c"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/390-13.jpg",
+      "files": [
+        "dcg-2018-ol-a4a-390-dark-answer-full-2.png",
+        "dcg-2018-ol-a4a-390-dark-answer-full-3.png",
+        "dcg-2018-ol-a4a-390-dark-answer-partial-0.png",
+        "dcg-2018-ol-a4a-390-dark-answer-partial-1.png",
+        "dcg-2018-ol-a4a-390-dark-answer-partial-2.png",
+        "dcg-2018-ol-a4a-390-dark-answer-partial-3.png"
+      ],
+      "sha256": "e0802f264d99de2edc11a8e9b2b6fe839ff96433d97871a7dcf68e0b5e1acbc5"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/390-14.jpg",
+      "files": [
+        "dcg-2018-ol-a4a-390-dark-answer-untouched-0.png",
+        "dcg-2018-ol-a4a-390-dark-answer-untouched-1.png",
+        "dcg-2018-ol-a4a-390-dark-answer-untouched-2.png",
+        "dcg-2018-ol-a4a-390-dark-answer-untouched-3.png",
+        "dcg-2018-ol-a4a-390-dark-answer-untouched-4.png",
+        "dcg-2018-ol-a4a-390-dark-guidance-reader-200-page1-0-left.png"
+      ],
+      "sha256": "e6564e7e8913f2d1b99035170b9788ef9f6ca779bc08d98602da59263014d04c"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/390-15.jpg",
+      "files": [
+        "dcg-2018-ol-a4a-390-dark-guidance-reader-200-page1-0-right.png",
+        "dcg-2018-ol-a4a-390-dark-question-0.png",
+        "dcg-2018-ol-a4a-390-dark-question-1.png",
+        "dcg-2018-ol-a4a-390-dark-question-reader-200-page1-0-left.png",
+        "dcg-2018-ol-a4a-390-dark-question-reader-200-page1-0-right.png",
+        "dcg-2018-ol-a4a-390-dark-solution-reader-200-page1-0-left.png"
+      ],
+      "sha256": "fa37d32927d60cc4f20c4fc60ce41e1abf0f7406d3aea748e458dfe68132e1aa"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/390-16.jpg",
+      "files": [
+        "dcg-2018-ol-a4a-390-dark-solution-reader-200-page1-0-right.png",
+        "dcg-2018-ol-a4a-390-dark-solution-reader-200-page1-1-left.png",
+        "dcg-2018-ol-a4a-390-dark-solution-reader-200-page1-1-right.png",
+        "dcg-2018-ol-a4a-390-light-answer-full-0.png",
+        "dcg-2018-ol-a4a-390-light-answer-full-1.png",
+        "dcg-2018-ol-a4a-390-light-answer-full-2.png"
+      ],
+      "sha256": "eb960a084815d14e2071fa905da753ee74ffff04eb8b644f2845ddb8aefffec4"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/390-17.jpg",
+      "files": [
+        "dcg-2018-ol-a4a-390-light-answer-full-3.png",
+        "dcg-2018-ol-a4a-390-light-answer-partial-0.png",
+        "dcg-2018-ol-a4a-390-light-answer-partial-1.png",
+        "dcg-2018-ol-a4a-390-light-answer-partial-2.png",
+        "dcg-2018-ol-a4a-390-light-answer-partial-3.png",
+        "dcg-2018-ol-a4a-390-light-answer-untouched-0.png"
+      ],
+      "sha256": "09e954e9d772fbdf42492b294008b2d7a55402d5d5e3eda54512d0eda6742a20"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/390-18.jpg",
+      "files": [
+        "dcg-2018-ol-a4a-390-light-answer-untouched-1.png",
+        "dcg-2018-ol-a4a-390-light-answer-untouched-2.png",
+        "dcg-2018-ol-a4a-390-light-answer-untouched-3.png",
+        "dcg-2018-ol-a4a-390-light-answer-untouched-4.png",
+        "dcg-2018-ol-a4a-390-light-guidance-reader-200-page1-0-left.png",
+        "dcg-2018-ol-a4a-390-light-guidance-reader-200-page1-0-right.png"
+      ],
+      "sha256": "039fb5189c16037e4448aceb504db336e4867c04d68aa6dd276c8ee36c9c9077"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/390-19.jpg",
+      "files": [
+        "dcg-2018-ol-a4a-390-light-question-0.png",
+        "dcg-2018-ol-a4a-390-light-question-1.png",
+        "dcg-2018-ol-a4a-390-light-question-reader-200-page1-0-left.png",
+        "dcg-2018-ol-a4a-390-light-question-reader-200-page1-0-right.png",
+        "dcg-2018-ol-a4a-390-light-solution-reader-200-page1-0-left.png",
+        "dcg-2018-ol-a4a-390-light-solution-reader-200-page1-0-right.png"
+      ],
+      "sha256": "6ef269408890bb6c04abdacdc378754b4cec6a51b076b1dd39c1f9171774e208"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/390-20.jpg",
+      "files": [
+        "dcg-2018-ol-a4a-390-light-solution-reader-200-page1-1-left.png",
+        "dcg-2018-ol-a4a-390-light-solution-reader-200-page1-1-right.png",
+        "dcg-2024-hl-c2d-390-dark-answer-curve-one-0.png",
+        "dcg-2024-hl-c2d-390-dark-answer-curve-one-1.png",
+        "dcg-2024-hl-c2d-390-dark-answer-curve-one-2.png",
+        "dcg-2024-hl-c2d-390-dark-answer-curve-one-3.png"
+      ],
+      "sha256": "1773f991c4a8858cc2307fed7153ddde5bbcadb608c51788ebd1ced2d2849abf"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/390-21.jpg",
+      "files": [
+        "dcg-2024-hl-c2d-390-dark-answer-curve-one-4.png",
+        "dcg-2024-hl-c2d-390-dark-answer-full-0.png",
+        "dcg-2024-hl-c2d-390-dark-answer-full-1.png",
+        "dcg-2024-hl-c2d-390-dark-answer-full-2.png",
+        "dcg-2024-hl-c2d-390-dark-answer-full-3.png",
+        "dcg-2024-hl-c2d-390-dark-answer-full-4.png"
+      ],
+      "sha256": "0fd9bb0bc2d3235c8264a484d6f693ca58855950bd2166c438c47f5da312244c"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/390-22.jpg",
+      "files": [
+        "dcg-2024-hl-c2d-390-dark-answer-partial-0.png",
+        "dcg-2024-hl-c2d-390-dark-answer-partial-1.png",
+        "dcg-2024-hl-c2d-390-dark-answer-partial-2.png",
+        "dcg-2024-hl-c2d-390-dark-answer-partial-3.png",
+        "dcg-2024-hl-c2d-390-dark-answer-partial-4.png",
+        "dcg-2024-hl-c2d-390-dark-answer-untouched-0.png"
+      ],
+      "sha256": "8c6a2ec6378e113f4c8260ab39c1815a50a29cf7135318e28fd6d0fe3351714b"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/390-23.jpg",
+      "files": [
+        "dcg-2024-hl-c2d-390-dark-answer-untouched-1.png",
+        "dcg-2024-hl-c2d-390-dark-answer-untouched-2.png",
+        "dcg-2024-hl-c2d-390-dark-answer-untouched-3.png",
+        "dcg-2024-hl-c2d-390-dark-answer-untouched-4.png",
+        "dcg-2024-hl-c2d-390-dark-guidance-reader-200-page1-0-left.png",
+        "dcg-2024-hl-c2d-390-dark-guidance-reader-200-page1-0-right.png"
+      ],
+      "sha256": "024d80455b4855f5a0f54050750717c7642dd9f13a54d4182c2ea6181ddb778e"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/390-24.jpg",
+      "files": [
+        "dcg-2024-hl-c2d-390-dark-question-0.png",
+        "dcg-2024-hl-c2d-390-dark-question-1.png",
+        "dcg-2024-hl-c2d-390-dark-question-2.png",
+        "dcg-2024-hl-c2d-390-dark-question-reader-200-page1-0-left.png",
+        "dcg-2024-hl-c2d-390-dark-question-reader-200-page1-0-right.png",
+        "dcg-2024-hl-c2d-390-dark-question-reader-200-page1-1-left.png"
+      ],
+      "sha256": "7c51b7aa31f66d54c2ac3f2abc0cbef6e113b14e275d67284fb7c4c1e9e8d951"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/390-25.jpg",
+      "files": [
+        "dcg-2024-hl-c2d-390-dark-question-reader-200-page1-1-right.png",
+        "dcg-2024-hl-c2d-390-dark-question-reader-200-page1-2-left.png",
+        "dcg-2024-hl-c2d-390-dark-question-reader-200-page1-2-right.png",
+        "dcg-2024-hl-c2d-390-dark-solution-reader-200-page1-0-left.png",
+        "dcg-2024-hl-c2d-390-dark-solution-reader-200-page1-0-right.png",
+        "dcg-2024-hl-c2d-390-light-answer-curve-one-0.png"
+      ],
+      "sha256": "517c01802651494dca8ebf280dff908cbad7f320b3ebd310c1abeeda2bdda272"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/390-26.jpg",
+      "files": [
+        "dcg-2024-hl-c2d-390-light-answer-curve-one-1.png",
+        "dcg-2024-hl-c2d-390-light-answer-curve-one-2.png",
+        "dcg-2024-hl-c2d-390-light-answer-curve-one-3.png",
+        "dcg-2024-hl-c2d-390-light-answer-curve-one-4.png",
+        "dcg-2024-hl-c2d-390-light-answer-full-0.png",
+        "dcg-2024-hl-c2d-390-light-answer-full-1.png"
+      ],
+      "sha256": "b3d4546871c35f632b1b68f95f76bcdc11655b24b9ad25895ee2141c2f43b6c0"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/390-27.jpg",
+      "files": [
+        "dcg-2024-hl-c2d-390-light-answer-full-2.png",
+        "dcg-2024-hl-c2d-390-light-answer-full-3.png",
+        "dcg-2024-hl-c2d-390-light-answer-full-4.png",
+        "dcg-2024-hl-c2d-390-light-answer-partial-0.png",
+        "dcg-2024-hl-c2d-390-light-answer-partial-1.png",
+        "dcg-2024-hl-c2d-390-light-answer-partial-2.png"
+      ],
+      "sha256": "b5c5b11e1c92e4977c87ce6163fdee5bc3a580081fa41ed771816414be8e60c4"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/390-28.jpg",
+      "files": [
+        "dcg-2024-hl-c2d-390-light-answer-partial-3.png",
+        "dcg-2024-hl-c2d-390-light-answer-partial-4.png",
+        "dcg-2024-hl-c2d-390-light-answer-untouched-0.png",
+        "dcg-2024-hl-c2d-390-light-answer-untouched-1.png",
+        "dcg-2024-hl-c2d-390-light-answer-untouched-2.png",
+        "dcg-2024-hl-c2d-390-light-answer-untouched-3.png"
+      ],
+      "sha256": "7e12c22ee61f1fc621edb227511b92d684edc4805f0c47c8a6fcfeb589388da4"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/390-29.jpg",
+      "files": [
+        "dcg-2024-hl-c2d-390-light-answer-untouched-4.png",
+        "dcg-2024-hl-c2d-390-light-guidance-reader-200-page1-0-left.png",
+        "dcg-2024-hl-c2d-390-light-guidance-reader-200-page1-0-right.png",
+        "dcg-2024-hl-c2d-390-light-question-0.png",
+        "dcg-2024-hl-c2d-390-light-question-1.png",
+        "dcg-2024-hl-c2d-390-light-question-2.png"
+      ],
+      "sha256": "05cbc74f0569aacbe00077837e696227d74211e35cdebe9adbd146491a20cc6a"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/390-30.jpg",
+      "files": [
+        "dcg-2024-hl-c2d-390-light-question-reader-200-page1-0-left.png",
+        "dcg-2024-hl-c2d-390-light-question-reader-200-page1-0-right.png",
+        "dcg-2024-hl-c2d-390-light-question-reader-200-page1-1-left.png",
+        "dcg-2024-hl-c2d-390-light-question-reader-200-page1-1-right.png",
+        "dcg-2024-hl-c2d-390-light-question-reader-200-page1-2-left.png",
+        "dcg-2024-hl-c2d-390-light-question-reader-200-page1-2-right.png"
+      ],
+      "sha256": "09ad97d6c84c736c4cb2a28299a2011479148df0b056da2a4ff1c0f088e474f7"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/390-31.jpg",
+      "files": [
+        "dcg-2024-hl-c2d-390-light-solution-reader-200-page1-0-left.png",
+        "dcg-2024-hl-c2d-390-light-solution-reader-200-page1-0-right.png"
+      ],
+      "sha256": "3aefb80ea0d262e242ff112073b1cd650b7bfbd8805e3f9d0caab47697494806"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-01.jpg",
+      "files": [
+        "dcg-2017-hl-c5a-7-1280-dark-answer-full-0.png",
+        "dcg-2017-hl-c5a-7-1280-dark-answer-full-1.png"
+      ],
+      "sha256": "83c5836187724b69c230d1e0db9878e4852fbde032af74216a1b3ee980425b17"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-02.jpg",
+      "files": [
+        "dcg-2017-hl-c5a-7-1280-dark-answer-full-2.png",
+        "dcg-2017-hl-c5a-7-1280-dark-answer-full-3.png"
+      ],
+      "sha256": "627faa1d4c6ba42806d4ea0c826cc1364debe47b9f73daa90eccc984a84bddea"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-07.jpg",
+      "files": [
+        "dcg-2017-hl-c5a-7-1280-dark-guidance-reader-100-page1-0-left.png",
+        "dcg-2017-hl-c5a-7-1280-dark-question-0.png"
+      ],
+      "sha256": "2e47293d95d78391cf2a2c9011c50d8723e46e501b0d2ed02726c8381c3a6623"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-08.jpg",
+      "files": [
+        "dcg-2017-hl-c5a-7-1280-dark-question-1.png",
+        "dcg-2017-hl-c5a-7-1280-dark-question-2.png"
+      ],
+      "sha256": "77d22d075ea17c8c7d4b6d784991884ef638651141e442a27209c66321c1a4f5"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-09.jpg",
+      "files": [
+        "dcg-2017-hl-c5a-7-1280-dark-question-reader-100-page1-0-left.png",
+        "dcg-2017-hl-c5a-7-1280-dark-question-reader-100-page1-1-left.png"
+      ],
+      "sha256": "402c6d2ef3f3f8cf4c67a5a36b54f467f6775c4bedef9f051b160d8e2e5a419c"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-10.jpg",
+      "files": [
+        "dcg-2017-hl-c5a-7-1280-dark-question-reader-100-page1-2-left.png",
+        "dcg-2017-hl-c5a-7-1280-dark-question-reader-100-page1-3-left.png"
+      ],
+      "sha256": "937d27c2c47154286437966b1e22c53ed8348e9a8aa0094c320572fbb6e0da63"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-11.jpg",
+      "files": [
+        "dcg-2017-hl-c5a-7-1280-dark-solution-reader-100-page1-0-left.png",
+        "dcg-2017-hl-c5a-7-1280-dark-solution-reader-100-page1-1-left.png"
+      ],
+      "sha256": "d6129f861eb47a855e6a2430f8fdf0a208310aa0873bc539e7997a49b8221afd"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-12.jpg",
+      "files": [
+        "dcg-2017-hl-c5a-7-1280-dark-solution-reader-100-page1-2-left.png",
+        "dcg-2017-hl-c5a-7-1280-dark-solution-reader-100-page1-3-left.png"
+      ],
+      "sha256": "d6462f617368162cdefae64bf15670079922385d9515adac12b3f25ca9fa8df4"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-13.jpg",
+      "files": [
+        "dcg-2017-hl-c5a-7-1280-dark-solution-reader-100-page1-4-left.png",
+        "dcg-2017-hl-c5a-7-1280-light-answer-full-0.png"
+      ],
+      "sha256": "4c61ece26adf52c874d20780aa19860b82c0af34ff4136fdb46eccb6ec25d682"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-14.jpg",
+      "files": [
+        "dcg-2017-hl-c5a-7-1280-light-answer-full-1.png",
+        "dcg-2017-hl-c5a-7-1280-light-answer-full-2.png"
+      ],
+      "sha256": "5124bfd631c4f484ffb9e71665ee16143bcd17ccc5185e07c5a4a7a25deb00a7"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-15.jpg",
+      "files": [
+        "dcg-2017-hl-c5a-7-1280-light-answer-full-3.png",
+        "dcg-2017-hl-c5a-7-1280-light-answer-partial-0.png"
+      ],
+      "sha256": "ce6e4a5924a7f5583289bde807374a61975b25531d90a725b1f5b3eb6069308e"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-19.jpg",
+      "files": [
+        "dcg-2017-hl-c5a-7-1280-light-answer-untouched-3.png",
+        "dcg-2017-hl-c5a-7-1280-light-guidance-reader-100-page1-0-left.png"
+      ],
+      "sha256": "b34dbfd67c1829ad46fc07e3b50f86e8eeac9eba8caa02e50d45f8cb45426144"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-20.jpg",
+      "files": [
+        "dcg-2017-hl-c5a-7-1280-light-question-0.png",
+        "dcg-2017-hl-c5a-7-1280-light-question-1.png"
+      ],
+      "sha256": "d3d2f126d6ffedc831ddabfab19f52fa2aae7af926c990db8dfd3c787b1da200"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-21.jpg",
+      "files": [
+        "dcg-2017-hl-c5a-7-1280-light-question-2.png",
+        "dcg-2017-hl-c5a-7-1280-light-question-reader-100-page1-0-left.png"
+      ],
+      "sha256": "c85f243fed24f24623ad1689bd7f91579c17f9b69a2805a59e4cdbaa46f50763"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-24.jpg",
+      "files": [
+        "dcg-2017-hl-c5a-7-1280-light-solution-reader-100-page1-1-left.png",
+        "dcg-2017-hl-c5a-7-1280-light-solution-reader-100-page1-2-left.png"
+      ],
+      "sha256": "709126a66f89f3ee6f84f5543db2d70f8f2fad4f6c9b08a38101b050bb74333c"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-25.jpg",
+      "files": [
+        "dcg-2017-hl-c5a-7-1280-light-solution-reader-100-page1-3-left.png",
+        "dcg-2017-hl-c5a-7-1280-light-solution-reader-100-page1-4-left.png"
+      ],
+      "sha256": "2cc0486270142162c06225f0287bfd8be7efe690bcbaef1df55e0151af08cfd7"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-26.jpg",
+      "files": [
+        "dcg-2018-ol-a4a-1280-dark-answer-full-0.png",
+        "dcg-2018-ol-a4a-1280-dark-answer-full-1.png"
+      ],
+      "sha256": "e96a920baec6359eb382c8820c1b0cd4933a9092e2421e8ea55e5dce25ebcefd"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-27.jpg",
+      "files": [
+        "dcg-2018-ol-a4a-1280-dark-answer-full-2.png",
+        "dcg-2018-ol-a4a-1280-dark-answer-full-3.png"
+      ],
+      "sha256": "bdc7c11c38d8c12e2e21d41f158ccbc166d433a977288ec62640c759e38f16ae"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-31.jpg",
+      "files": [
+        "dcg-2018-ol-a4a-1280-dark-answer-untouched-2.png",
+        "dcg-2018-ol-a4a-1280-dark-answer-untouched-3.png"
+      ],
+      "sha256": "9edcfe40dee27fed1daccb9ba5fa7f1f970bbcda11d85b27872161f152ffb6ee"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-32.jpg",
+      "files": [
+        "dcg-2018-ol-a4a-1280-dark-guidance-reader-100-page1-0-left.png",
+        "dcg-2018-ol-a4a-1280-dark-question-0.png"
+      ],
+      "sha256": "027a2600574e4215421e67957c89a8487afa5d0c2e0ef84f40293648ef56ce3f"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-33.jpg",
+      "files": [
+        "dcg-2018-ol-a4a-1280-dark-question-1.png",
+        "dcg-2018-ol-a4a-1280-dark-question-reader-100-page1-0-left.png"
+      ],
+      "sha256": "b15ee29eb3bb194696d9c665829a797343dc77eeb34e5a56473deb574edf8e73"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-34.jpg",
+      "files": [
+        "dcg-2018-ol-a4a-1280-dark-solution-reader-100-page1-0-left.png",
+        "dcg-2018-ol-a4a-1280-dark-solution-reader-100-page1-1-left.png"
+      ],
+      "sha256": "1fb2318e764472a7c6f5d8d68a7dc5b48b751151bead36327e0b99db7c22c314"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-35.jpg",
+      "files": [
+        "dcg-2018-ol-a4a-1280-dark-solution-reader-100-page1-2-left.png",
+        "dcg-2018-ol-a4a-1280-light-answer-full-0.png"
+      ],
+      "sha256": "74339ea50c3984f3b139575194c6bcbdb70abc70c991b2d8602859994975df17"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-36.jpg",
+      "files": [
+        "dcg-2018-ol-a4a-1280-light-answer-full-1.png",
+        "dcg-2018-ol-a4a-1280-light-answer-full-2.png"
+      ],
+      "sha256": "80aa92034f28aca4da5e8943254fb6370928c2dd129f66f61d306985a76c233e"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-37.jpg",
+      "files": [
+        "dcg-2018-ol-a4a-1280-light-answer-full-3.png",
+        "dcg-2018-ol-a4a-1280-light-answer-partial-0.png"
+      ],
+      "sha256": "67bf1c19607748c74b9fd98ddb203e1bc6e8d37cbb28d0356f8d478f97a6d13e"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-41.jpg",
+      "files": [
+        "dcg-2018-ol-a4a-1280-light-answer-untouched-3.png",
+        "dcg-2018-ol-a4a-1280-light-guidance-reader-100-page1-0-left.png"
+      ],
+      "sha256": "42fe6fc7c91bbf094b06e7fa6fdbcd091fdb7cfa33a56ec8bedfcd362a33ee8f"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-42.jpg",
+      "files": [
+        "dcg-2018-ol-a4a-1280-light-question-0.png",
+        "dcg-2018-ol-a4a-1280-light-question-1.png"
+      ],
+      "sha256": "155f2facb330ccde6f2a2e2997ac1cf11450129c3eb94bb90e9c0331a7b99608"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-43.jpg",
+      "files": [
+        "dcg-2018-ol-a4a-1280-light-question-reader-100-page1-0-left.png",
+        "dcg-2018-ol-a4a-1280-light-solution-reader-100-page1-0-left.png"
+      ],
+      "sha256": "5164276e89e6f5d1377174bceded314f64ea7e8211f7d9537f63758661d4f18a"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-44.jpg",
+      "files": [
+        "dcg-2018-ol-a4a-1280-light-solution-reader-100-page1-1-left.png",
+        "dcg-2018-ol-a4a-1280-light-solution-reader-100-page1-2-left.png"
+      ],
+      "sha256": "b862be857a1f621d304d3efbf21ab3b49e04140cf270c433e9babea3f94da96d"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-45.jpg",
+      "files": [
+        "dcg-2024-hl-c2d-1280-dark-answer-curve-one-0.png",
+        "dcg-2024-hl-c2d-1280-dark-answer-curve-one-1.png"
+      ],
+      "sha256": "4c86a5c94c5597b16827320ca435a3c70aef4058ba756129424470b28f1842a0"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-46.jpg",
+      "files": [
+        "dcg-2024-hl-c2d-1280-dark-answer-curve-one-2.png",
+        "dcg-2024-hl-c2d-1280-dark-answer-full-0.png"
+      ],
+      "sha256": "e10ebad58b6dd86603894e624dab5ef054b3b61cd07b2a8c6aea202a433abec0"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-47.jpg",
+      "files": [
+        "dcg-2024-hl-c2d-1280-dark-answer-full-1.png",
+        "dcg-2024-hl-c2d-1280-dark-answer-full-2.png"
+      ],
+      "sha256": "3806207de10d1c30faed72daccb3c32dbfa1118b536d5d5f578bed33c9bcb9f4"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-50.jpg",
+      "files": [
+        "dcg-2024-hl-c2d-1280-dark-answer-untouched-1.png",
+        "dcg-2024-hl-c2d-1280-dark-answer-untouched-2.png"
+      ],
+      "sha256": "b3026311b35edeeca0a3c4c2378d19f590f44bf8abc34335d0227c89ccfdee9f"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-51.jpg",
+      "files": [
+        "dcg-2024-hl-c2d-1280-dark-guidance-reader-100-page1-0-left.png",
+        "dcg-2024-hl-c2d-1280-dark-question-0.png"
+      ],
+      "sha256": "5f2d2506ec3441f8628dd8d77001e2da1616ebf1a1018377a2588a4ecaafe642"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-52.jpg",
+      "files": [
+        "dcg-2024-hl-c2d-1280-dark-question-1.png",
+        "dcg-2024-hl-c2d-1280-dark-question-2.png"
+      ],
+      "sha256": "087aa8eee1f53f64a99f047400dbb481d66980e246070b447cea17a99d0b4c2b"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-53.jpg",
+      "files": [
+        "dcg-2024-hl-c2d-1280-dark-question-reader-100-page1-0-left.png",
+        "dcg-2024-hl-c2d-1280-dark-question-reader-100-page1-1-left.png"
+      ],
+      "sha256": "441b3fd9215082df988a3b921385c70dcb6315bf4655c49607a935b4be4f9f7f"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-54.jpg",
+      "files": [
+        "dcg-2024-hl-c2d-1280-dark-question-reader-100-page1-2-left.png",
+        "dcg-2024-hl-c2d-1280-dark-question-reader-100-page1-3-left.png"
+      ],
+      "sha256": "d0460f7c28d16eee36abb1a9ab6184b82ae87254dc2a66896e901c7ad4b599ce"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-55.jpg",
+      "files": [
+        "dcg-2024-hl-c2d-1280-dark-solution-reader-100-page1-0-left.png",
+        "dcg-2024-hl-c2d-1280-dark-solution-reader-100-page1-1-left.png"
+      ],
+      "sha256": "591f59fb67102e93e24bdb99596f639174170752c74c2cb599fae073162b3823"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-56.jpg",
+      "files": [
+        "dcg-2024-hl-c2d-1280-light-answer-curve-one-0.png",
+        "dcg-2024-hl-c2d-1280-light-answer-curve-one-1.png"
+      ],
+      "sha256": "1bf578af74ac326effc6f32694817832fde2439e609f4a001df6ffae924e4656"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-57.jpg",
+      "files": [
+        "dcg-2024-hl-c2d-1280-light-answer-curve-one-2.png",
+        "dcg-2024-hl-c2d-1280-light-answer-full-0.png"
+      ],
+      "sha256": "c815de19c0d747299a11ceaecdcab31e1fa700be34b003871a78c100e254df03"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-58.jpg",
+      "files": [
+        "dcg-2024-hl-c2d-1280-light-answer-full-1.png",
+        "dcg-2024-hl-c2d-1280-light-answer-full-2.png"
+      ],
+      "sha256": "333343a414de566dc80d9be94cca488d5069f7e287c065a7f90c63a0137c23d4"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-61.jpg",
+      "files": [
+        "dcg-2024-hl-c2d-1280-light-answer-untouched-1.png",
+        "dcg-2024-hl-c2d-1280-light-answer-untouched-2.png"
+      ],
+      "sha256": "35b860f604f7d388c75380ef49b07f942ed887795fd329cbfa84807b85567495"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-62.jpg",
+      "files": [
+        "dcg-2024-hl-c2d-1280-light-guidance-reader-100-page1-0-left.png",
+        "dcg-2024-hl-c2d-1280-light-question-0.png"
+      ],
+      "sha256": "e7b1cc809093bd06afa85bf4f53d71a5fc104820ea6322dd96c02a1294167917"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-63.jpg",
+      "files": [
+        "dcg-2024-hl-c2d-1280-light-question-1.png",
+        "dcg-2024-hl-c2d-1280-light-question-2.png"
+      ],
+      "sha256": "82814c6cf960c8087ac08b7686c5a1d018d130a7bf1d2a04d707ec9a75fb2484"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-64.jpg",
+      "files": [
+        "dcg-2024-hl-c2d-1280-light-question-reader-100-page1-0-left.png",
+        "dcg-2024-hl-c2d-1280-light-question-reader-100-page1-1-left.png"
+      ],
+      "sha256": "8ad547d8737862675caa01e5bdaed270ec60b3dc47e04f2de98b018739f2c0bf"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-65.jpg",
+      "files": [
+        "dcg-2024-hl-c2d-1280-light-question-reader-100-page1-2-left.png",
+        "dcg-2024-hl-c2d-1280-light-question-reader-100-page1-3-left.png"
+      ],
+      "sha256": "aa32217eb93d1624990ae53b04023b269bc68c7d56940246898ff64fd14750d1"
+    },
+    {
+      "path": "/tmp/markbank-dcg-own-visual-20261202/1280-66.jpg",
+      "files": [
+        "dcg-2024-hl-c2d-1280-light-solution-reader-100-page1-0-left.png",
+        "dcg-2024-hl-c2d-1280-light-solution-reader-100-page1-1-left.png"
+      ],
+      "sha256": "e1124e932cf180020e54c3c8b18cd0abae0d0a867432d4f05783b29dca57d6b4"
+    }
+  ],
+  "acceptance": "PASS for the three scoped cards in phone/laptop light/dark; no blanket claim that every capture or all DCG cards was inspected.",
+  "findings": [
+    "2017 bracket: complete assembly wording, dimensioned parts, exploded view and all eight parts-table rows retained; explicit three-mark component focus; own 1+2 scheme and upright full bracket solution, no neighbouring (b).",
+    "2018 end view: own (a) with all necessary plan/elevation/end geometry and photograph; original 8+3+2+2=15, whole-question presentation marks excluded. Complete end view and adjacent construction arcs visible; full construction run back to plan is outside the solution crop and the given plan remains in the question.",
+    "2024 curvature: own (d), original common stem/photograph/all given dimensions and Scale1:10; neighbouring (a)-(c) asks excluded. Full curvature, necessary shared projection lines and full original legend retained. 2+3+4+3 and curvature 0/1/3 preserved.",
+    "Required printed fragments and transcriptions are readable; all three readers open at own region. Phone 200 percent pans and laptop 100 percent readers expose the source; question side never reveals solution early. Untouched, partial and full states retain exact published totals."
+  ],
+  "limits": [
+    "Scoped review only; larger shared-image inventory remains open.",
+    "Approved QA frame is not a production/native acceptance; QA and design branch #432 must not be merged."
+  ],
+  "provenanceReceipt": "dcg-own-qa-provenance-20261202.json"
+}

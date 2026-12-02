@@ -1,0 +1,31 @@
+{
+  "checkedAt": "2026-12-02T16:17:18.336Z",
+  "sourceHead": "9985d7c5516d2faa63866ec30c251a94d7f1d094",
+  "sourceBranch": "codex/markbank-audit-fixes-20261130",
+  "previousQaHead": "d324ca2be6d2b5164b31d9ce3ddbac028550de0c",
+  "approvedDesignHead": "901ec6850a14a0dfa882ef6b58613720b5a9186f",
+  "allApplicationFrameFilesUnchangedFromPreviousQa": true,
+  "all1284IdsAndOrderRetained": true,
+  "otherFullObjectsUnchanged": 1281,
+  "generatedModulesByteExactSource": true,
+  "changes": [
+    {
+      "cardId": "dcg-2017-hl-c5a-7",
+      "fullObjectSha256": "9e3f0e953b7c41c587a3275116954256b3095503567d1af640aec39dfc7230ab"
+    },
+    {
+      "cardId": "dcg-2024-hl-c2d",
+      "fullObjectSha256": "df809a214e1334d44167d0dd63990ee97e423c1aa80362dc216a0c93d99f2b39"
+    },
+    {
+      "cardId": "dcg-2018-ol-a4a",
+      "fullObjectSha256": "7ef940100ddc7ef21f29fe51f9dbbc95d1514cfe84ad1757a1c4ee4f5067e062"
+    }
+  ],
+  "focusedTests": 20,
+  "configuredTestTypes": true,
+  "scopedLint": true,
+  "browserRun": "pending",
+  "visualAcceptance": "pending",
+  "qaNeverMerge": true
+}
