@@ -2,7 +2,7 @@ const fs=require('node:fs'),cp=require('node:child_process'),crypto=require('nod
 const assert=require('node:assert/strict');
 const root=process.cwd();
 const ts=require(root+'/node_modules/typescript');
-const out=__dirname, main=process.argv[2]||'ca06b9785bbb5205f5a170639886fb591e6d52e5', source='855d3a8258b6a7cc256ce6f5728394cc35415f3c', repairs='906ea667581b8d7b5072714dedde89b2d982e48a';
+const out=__dirname, main=process.argv[2]||'6be1fc048e820bd8aa684c579382a1b2b0e581c1', source='855d3a8258b6a7cc256ce6f5728394cc35415f3c', repairs='906ea667581b8d7b5072714dedde89b2d982e48a';
 const get=(ref,path)=>cp.execFileSync('git',['show',ref+':'+path],{cwd:root,encoding:'utf8',maxBuffer:24*1024*1024});
 const current=path=>fs.readFileSync(root+'/'+path,'utf8');
 const runtime=text=>{const ex={};vm.runInNewContext(ts.transpileModule(text,{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022}}).outputText,{exports:ex});return JSON.parse(JSON.stringify(ex.CARDS));};

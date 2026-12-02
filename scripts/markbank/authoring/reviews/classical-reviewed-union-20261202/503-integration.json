@@ -1,0 +1,48 @@
+{
+  "at": "2026-12-02T23:48:35.463950+00:00",
+  "currentMain": "6be1fc048e820bd8aa684c579382a1b2b0e581c1",
+  "sharedFixPR": 503,
+  "all8SharedChangedFilesExactMain": true,
+  "files": [
+    {
+      "path": ".github/workflows/markbank-serving.yml",
+      "sha256": "316748a20c3987cde32d54a151372f03e5c06fd5e143c4c11e952a8a130213ef"
+    },
+    {
+      "path": "components/PaperTrail/VaultQuestionCard.tsx",
+      "sha256": "162cf40f8e29a2ceee2a31eb30158f99dc16aadad06477783e52d45c0c32c10a"
+    },
+    {
+      "path": "scripts/markbank/serving-audit/apply-own-question-practice.mjs",
+      "sha256": "82a5ddfeb4846ada6da5039388b98ab26b7288058a98b844e403b8d8f1a78767"
+    },
+    {
+      "path": "scripts/markbank/serving-audit/prepare-atlas-approved-design.mjs",
+      "sha256": "b2929e09839792308ab93d5c2fe17ab429ed42acae02e6714c6ca318f1a1bfe7"
+    },
+    {
+      "path": "scripts/markbank/serving-audit/verify-atlas-approved-provenance.mjs",
+      "sha256": "dff71566625ef435a3b64e8519a4b91bb40ac639aa6855c0323f74926de28e79"
+    },
+    {
+      "path": "scripts/markbank/serving-audit/verify-own-question-practice-browser.mjs",
+      "sha256": "c77f551bec4402d8e5c6ee3d9c5e6b83bf70fc714b8c343032400da04e42007b"
+    },
+    {
+      "path": "test/atlasQuestionAliases.test.tsx",
+      "sha256": "60852ba5c2e933a1de2c53f719a3293a2c7b6743d82b0f8974ce5da75f8ba6bb"
+    },
+    {
+      "path": "test/fixtures/atlasOwnQuestionPractice.json",
+      "sha256": "f7dee54788c6ae201a4b1ab971286f8aa2f85c25677f1faf7682c4b8fcc34dfe"
+    }
+  ],
+  "qaAdapter": "The exact owner adapter was used by accepted Athens QA8dc024332; no design or QA branch integrated.",
+  "validationPending": false,
+  "localTests": 679,
+  "suites": 21,
+  "applicationTypes": "PASS",
+  "testTypes": "PASS",
+  "scopedLint": "PASS",
+  "canonicalRebuild": "PASS byte-identical Classical runtime after503"
+}

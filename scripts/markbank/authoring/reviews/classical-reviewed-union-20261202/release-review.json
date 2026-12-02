@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-02T23:30:03.261934+00:00",
-  "currentMain": "ca06b9785bbb5205f5a170639886fb591e6d52e5",
+  "at": "2026-12-02T23:57:01.748002+00:00",
+  "currentMain": "6be1fc048e820bd8aa684c579382a1b2b0e581c1",
   "acceptedAdditionSource": "855d3a8258b6a7cc256ce6f5728394cc35415f3c",
   "acceptedRepairSource": "906ea667581b8d7b5072714dedde89b2d982e48a",
   "totalCards": 686,
@@ -14,59 +14,54 @@
   "generatedFiles": "Rebuilt with canonical deck/Atlas/showcase/coverage builders; generated conflicts never hand-merged.",
   "sharedConflictResolution": "Retains both accepted published-allocation and main Politics pending-assessment guards in callbacks, stored results, study review and pending grade UI. Twenty focused suites include both contracts.",
   "localValidation": {
-    "tests": 665,
-    "suites": 20,
+    "tests": 679,
+    "suites": 21,
     "applicationTypes": "PASS",
     "configuredTestTypes": "PASS",
     "scopedLint": "PASS",
     "exitLog": [
       {
-        "at": "2026-12-02T23:00:20.782326+00:00",
-        "step": "test-types",
-        "exitCode": 2
-      },
-      {
-        "at": "2026-12-02T23:06:44.818714+00:00",
+        "at": "2026-12-02T23:52:18.270637+00:00",
         "step": "deck",
         "exitCode": 0
       },
       {
-        "at": "2026-12-02T23:06:46.610376+00:00",
+        "at": "2026-12-02T23:52:20.085708+00:00",
         "step": "atlas",
         "exitCode": 0
       },
       {
-        "at": "2026-12-02T23:06:47.712988+00:00",
+        "at": "2026-12-02T23:52:21.140899+00:00",
         "step": "showcase",
         "exitCode": 0
       },
       {
-        "at": "2026-12-02T23:06:48.484461+00:00",
+        "at": "2026-12-02T23:52:21.915694+00:00",
         "step": "baseline",
         "exitCode": 120
       },
       {
-        "at": "2026-12-02T23:07:12.411382+00:00",
+        "at": "2026-12-02T23:52:46.468009+00:00",
         "step": "atlas-presence",
         "exitCode": 0
       },
       {
-        "at": "2026-12-02T23:08:32.956448+00:00",
+        "at": "2026-12-02T23:54:11.518122+00:00",
         "step": "tests",
         "exitCode": 0
       },
       {
-        "at": "2026-12-02T23:09:17.143430+00:00",
+        "at": "2026-12-02T23:54:59.461142+00:00",
         "step": "application-types",
         "exitCode": 0
       },
       {
-        "at": "2026-12-02T23:10:23.208506+00:00",
+        "at": "2026-12-02T23:56:20.645881+00:00",
         "step": "test-types",
         "exitCode": 0
       },
       {
-        "at": "2026-12-02T23:10:24.251820+00:00",
+        "at": "2026-12-02T23:56:21.802084+00:00",
         "step": "lint",
         "exitCode": 0
       }
@@ -110,7 +105,6 @@
     }
   ],
   "remaining": [
-    "Shared same-heading Practice fix #503 accepted and in main",
     "Latest-head required CI",
     "Serialized merge/deploy/public verification"
   ],
@@ -119,5 +113,11 @@
     "codex/classical-design-qa-20261201",
     "#432"
   ],
-  "all70ChangedCardsScopedVisualAccepted": true
+  "all70ChangedCardsScopedVisualAccepted": true,
+  "sharedPracticeFix": {
+    "pr": 503,
+    "main": "6be1fc048e820bd8aa684c579382a1b2b0e581c1",
+    "all8FilesExactMain": true,
+    "integrationReceipt": "503-integration.json"
+  }
 }
