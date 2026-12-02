@@ -3,7 +3,7 @@
   "designHead": "fc5a6d744093a2eaddd10c5c47b3928dd26d4592",
   "batches": {
     "construction": {
-      "head": "8b85607d994a5faf3a82587d8c301eed90133f7d",
+      "head": "bf03763b716566f7ba1fd5adc3b7665c8ea90c7f",
       "ready": true,
       "cases": [
         {
@@ -12,7 +12,7 @@
           "level": "higher",
           "check": {
             "kind": "Restored scheme bullet",
-            "exactText": "• Hardcore – 15 to 35 mm diameter"
+            "exactText": "\u2022 Hardcore \u2013 15 to 35 mm diameter"
           }
         },
         {
@@ -21,7 +21,7 @@
           "level": "higher",
           "check": {
             "kind": "Restored scheme bullet",
-            "exactText": "• Solar power is silent."
+            "exactText": "\u2022 Solar power is silent."
           }
         },
         {
@@ -30,7 +30,7 @@
           "level": "ordinary",
           "check": {
             "kind": "Restored scheme bullet",
-            "exactText": "• Improves the BER rating"
+            "exactText": "\u2022 Improves the BER rating"
           }
         },
         {
@@ -54,7 +54,7 @@
           "subjectId": "construction-studies",
           "level": "higher",
           "check": {
-            "exactText": "• Hardcore – 15 to 35 mm diameter",
+            "exactText": "\u2022 Hardcore \u2013 15 to 35 mm diameter",
             "kind": "Restored complete-card mirror"
           }
         },
@@ -63,7 +63,7 @@
           "subjectId": "construction-studies",
           "level": "higher",
           "check": {
-            "exactText": "• Solar power is silent.",
+            "exactText": "\u2022 Solar power is silent.",
             "kind": "Restored complete-card mirror"
           }
         },
@@ -72,15 +72,16 @@
           "subjectId": "construction-studies",
           "level": "ordinary",
           "check": {
-            "exactText": "• Improves the BER rating",
+            "exactText": "\u2022 Improves the BER rating",
             "kind": "Restored complete-card mirror"
           }
         }
       ],
-      "targetedFollowup": false,
+      "targetedFollowup": true,
       "sharedStatePatch": {
         "auditCommit": "1a8cc9401ee110d326ab109b24c86ba6a3963e1c",
-        "scope": "Exact criterion/parts selected-state logic only; approved frame classes retained."
+        "scope": "Exact criterion/parts selected-state logic only; approved frame classes retained.",
+        "headerCommit": "bf03763b716566f7ba1fd5adc3b7665c8ea90c7f"
       }
     },
     "maths": {
@@ -93,7 +94,7 @@
           "level": "foundation",
           "check": {
             "kind": "Printed line breaks",
-            "exactStem": "The graphs of two functions f and g are shown on the next page. The functions are: f(x) = 8 + 3x − x²\ng(x) = 2x² − 5x − 2\nUse the diagram to answer the questions below. Show your work on the diagram.",
+            "exactStem": "The graphs of two functions f and g are shown on the next page. The functions are: f(x) = 8 + 3x \u2212 x\u00b2\ng(x) = 2x\u00b2 \u2212 5x \u2212 2\nUse the diagram to answer the questions below. Show your work on the diagram.",
             "preserveGenuineDecimalDots": true
           }
         },
@@ -103,7 +104,7 @@
           "level": "ordinary",
           "check": {
             "kind": "Printed line breaks",
-            "exactStem": "The diagram shows the graph of a function f. The functions g and f are defined for x ∈ ℝ by: g: x ↦ ax + b\nf: x ↦ x² + px + q\nwhere a, b, p, and q are constants. The graph of f crosses the x-axis at –1 and 3, as shown.",
+            "exactStem": "The diagram shows the graph of a function f. The functions g and f are defined for x \u2208 \u211d by: g: x \u21a6 ax + b\nf: x \u21a6 x\u00b2 + px + q\nwhere a, b, p, and q are constants. The graph of f crosses the x-axis at \u20131 and 3, as shown.",
             "preserveGenuineDecimalDots": true
           }
         },
@@ -113,7 +114,7 @@
           "level": "ordinary",
           "check": {
             "kind": "Printed line breaks",
-            "exactStem": "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. One rule for working out the child’s dose from the adult dose is called Clark’s rule. It is: C = (W/68) × A\nwhere C is the child’s dose, A is the adult’s dose, and W is the child’s weight in kilograms. The adult dose of a certain medicine is 125 mg per day.",
+            "exactStem": "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child\u2019s age, weight, height, or some other measure. One rule for working out the child\u2019s dose from the adult dose is called Clark\u2019s rule. It is: C = (W/68) \u00d7 A\nwhere C is the child\u2019s dose, A is the adult\u2019s dose, and W is the child\u2019s weight in kilograms. The adult dose of a certain medicine is 125 mg per day.",
             "preserveGenuineDecimalDots": true
           }
         },
@@ -123,15 +124,15 @@
           "level": "ordinary",
           "check": {
             "kind": "Printed line breaks",
-            "exactStem": "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. Another rule for working out a child’s dose is based on “body surface area” (BSA). The rule is: child's dose = (child's BSA in m²)/1·73 × adult dose\nBSA is difficult to measure directly, but an estimate can be calculated from a person’s height and weight. The chart below allows you to read off the BSA for a given height and weight, by drawing a straight line from the height on the left scale to the weight on the right. For example, the dotted line shows that a person of height 100 cm and weight 16 kg has a BSA of 0·67 m². The correct adult dose of a certain medicine is 200 mg per day.",
+            "exactStem": "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child\u2019s age, weight, height, or some other measure. Another rule for working out a child\u2019s dose is based on \u201cbody surface area\u201d (BSA). The rule is: child's dose = (child's BSA in m\u00b2)/1\u00b773 \u00d7 adult dose\nBSA is difficult to measure directly, but an estimate can be calculated from a person\u2019s height and weight. The chart below allows you to read off the BSA for a given height and weight, by drawing a straight line from the height on the left scale to the weight on the right. For example, the dotted line shows that a person of height 100 cm and weight 16 kg has a BSA of 0\u00b767 m\u00b2. The correct adult dose of a certain medicine is 200 mg per day.",
             "preserveGenuineDecimalDots": true
           }
         }
       ]
     },
     "applied": {
-      "head": "065777c085fa5631451d0186b8a58753b644b6e9",
-      "ready": false,
+      "head": "6d559f77594bf27a4ed63f184d80fa03e2256ed1",
+      "ready": true,
       "cases": [
         {
           "id": "am-2011-ol-2-i",
@@ -141,7 +142,7 @@
             "kind": "Applied paper instruction",
             "paperFile": "exampapers/2011/LC020GLP000EV.pdf",
             "pdfPage": 1,
-            "exactSentence": "i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+            "exactSentence": "i\u20d7 and j\u20d7 are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
           }
         },
         {
@@ -152,7 +153,7 @@
             "kind": "Applied paper instruction",
             "paperFile": "exampapers/2012/LC020GLP000EV.pdf",
             "pdfPage": 1,
-            "exactSentence": "i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+            "exactSentence": "i\u20d7 and j\u20d7 are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
           }
         },
         {
@@ -163,7 +164,7 @@
             "kind": "Applied paper instruction",
             "paperFile": "exampapers/2013/LC020GLP000EV.pdf",
             "pdfPage": 1,
-            "exactSentence": "i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+            "exactSentence": "i\u20d7 and j\u20d7 are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
           }
         },
         {
@@ -174,7 +175,7 @@
             "kind": "Applied paper instruction",
             "paperFile": "exampapers/2014/LC020GLP000EV.pdf",
             "pdfPage": 1,
-            "exactSentence": "i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+            "exactSentence": "i\u20d7 and j\u20d7 are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
           }
         },
         {
@@ -185,7 +186,7 @@
             "kind": "Applied paper instruction",
             "paperFile": "exampapers/2015/LC020GLP000EV.pdf",
             "pdfPage": 1,
-            "exactSentence": "i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+            "exactSentence": "i\u20d7 and j\u20d7 are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
           }
         },
         {
@@ -196,7 +197,7 @@
             "kind": "Applied paper instruction",
             "paperFile": "exampapers/2016/LC020GLP000EV.pdf",
             "pdfPage": 1,
-            "exactSentence": "i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+            "exactSentence": "i\u20d7 and j\u20d7 are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
           }
         },
         {
@@ -207,7 +208,7 @@
             "kind": "Applied paper instruction",
             "paperFile": "exampapers/2017/LC020GLP000EV.pdf",
             "pdfPage": 1,
-            "exactSentence": "i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+            "exactSentence": "i\u20d7 and j\u20d7 are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
           }
         },
         {
@@ -218,7 +219,7 @@
             "kind": "Applied paper instruction",
             "paperFile": "exampapers/2018/LC020GLP000EV.pdf",
             "pdfPage": 1,
-            "exactSentence": "i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+            "exactSentence": "i\u20d7 and j\u20d7 are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
           }
         },
         {
@@ -229,7 +230,7 @@
             "kind": "Applied paper instruction",
             "paperFile": "exampapers/2019/LC020GLP000EV.pdf",
             "pdfPage": 1,
-            "exactSentence": "i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+            "exactSentence": "i\u20d7 and j\u20d7 are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
           }
         },
         {
@@ -240,7 +241,7 @@
             "kind": "Applied paper instruction",
             "paperFile": "exampapers/2021/LC020GLP000EV.pdf",
             "pdfPage": 1,
-            "exactSentence": "i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+            "exactSentence": "i\u20d7 and j\u20d7 are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
           }
         },
         {
@@ -251,7 +252,7 @@
             "kind": "Applied paper instruction",
             "paperFile": "exampapers/2022/LC020GLP000EV.pdf",
             "pdfPage": 1,
-            "exactSentence": "i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+            "exactSentence": "i\u20d7 and j\u20d7 are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
           }
         },
         {
@@ -262,7 +263,7 @@
             "kind": "Applied paper instruction",
             "paperFile": "exampapers/2023/LC020ALP000EV.pdf",
             "pdfPage": 2,
-            "exactSentence": "Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+            "exactSentence": "Unless otherwise indicated, i\u20d7 and j\u20d7 are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
           }
         },
         {
@@ -273,7 +274,7 @@
             "kind": "Applied paper instruction",
             "paperFile": "exampapers/2023/LC020GLP000EV.pdf",
             "pdfPage": 2,
-            "exactSentence": "Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+            "exactSentence": "Unless otherwise indicated, i\u20d7 and j\u20d7 are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
           }
         },
         {
@@ -284,7 +285,7 @@
             "kind": "Applied paper instruction",
             "paperFile": "exampapers/2024/LC020ALP000EV.pdf",
             "pdfPage": 2,
-            "exactSentence": "Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+            "exactSentence": "Unless otherwise indicated, i\u20d7 and j\u20d7 are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
           }
         },
         {
@@ -295,7 +296,7 @@
             "kind": "Applied paper instruction",
             "paperFile": "exampapers/2024/LC020GLP000EV.pdf",
             "pdfPage": 2,
-            "exactSentence": "Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+            "exactSentence": "Unless otherwise indicated, i\u20d7 and j\u20d7 are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
           }
         },
         {
@@ -306,7 +307,7 @@
             "kind": "Applied paper instruction",
             "paperFile": "exampapers/2025/LC020ALP000EV.pdf",
             "pdfPage": 2,
-            "exactSentence": "Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+            "exactSentence": "Unless otherwise indicated, i\u20d7 and j\u20d7 are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
           }
         },
         {
@@ -317,7 +318,7 @@
             "kind": "Applied paper instruction",
             "paperFile": "exampapers/2025/LC020GLP000EV.pdf",
             "pdfPage": 2,
-            "exactSentence": "Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+            "exactSentence": "Unless otherwise indicated, i\u20d7 and j\u20d7 are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
           }
         },
         {
@@ -352,7 +353,8 @@
             "kind": "Own 2015 task with shared ship context and exact 5+5 solution"
           }
         }
-      ]
+      ],
+      "stateDisplayCommit": "6d559f77594bf27a4ed63f184d80fa03e2256ed1"
     }
   },
   "designEquivalentTo": "edcab801fd28376e9bdd2ebc20434619559b0238"

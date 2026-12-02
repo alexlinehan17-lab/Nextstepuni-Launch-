@@ -164,11 +164,13 @@ try {
       }, undefined, { timeout: 90000 });
       assert.equal(await scheme.locator('.mb-applied-credit button[aria-pressed="true"]').count(), 0, `${name}: untouched allocations remain unselected`);
       assert.ok(!/Your mark:\s*0\s*\//.test(await scheme.innerText()), `${name}: untouched total is not an earned zero`);
+      for (const input of await scheme.getByRole('spinbutton').all()) assert.ok(await input.isDisabled(), `${name}: deductions wait for selected credit`);
     }
     if (card.subjectId === 'construction-studies') {
       const groups = scheme.getByRole('group', { name: /^Marks for / });
       assert.ok(await groups.count() > 0, `${name}: published criterion controls present`);
       assert.equal(await groups.locator('button[aria-pressed="true"]').count(), 0, `${name}: untouched criteria remain unselected`);
+      assert.equal(await scheme.getByText(/^0m of \d+m$/, { exact: true }).count(), 0, `${name}: untouched group totals do not imply zero`);
     }
     await shot(`${name}-answer`); await scheme.screenshot({ path: resolve(output, `${name}-full-answer.png`), animations: 'disabled' });
     if (card.check?.exactText) assert.ok(normal(await scheme.innerText()).includes(normal(card.check.exactText)), `${name}: restored answer text`);
@@ -194,6 +196,7 @@ try {
         assert.equal(await zero.getAttribute('aria-pressed'), 'true', `${name}: explicit criterion zero selected`);
       }
       await frame.getByText(`You claimed 0 of ${total} marks`, { exact: false }).waitFor();
+      await groups.first().evaluate(element => element.scrollIntoView({ block: 'center', inline: 'nearest', behavior: 'instant' }));
       await shot(`${name}-selected-zero`);
       await scheme.getByRole('button', { name: 'Select all — I had them all', exact: true }).click();
       await frame.getByText(`You claimed ${total} of ${total} marks`, { exact: false }).waitFor();
@@ -201,6 +204,10 @@ try {
         const chosen = groups.nth(i).locator('button[aria-pressed="true"]');
         assert.equal(await chosen.count(), 1, `${name}: exactly one chosen award per criterion`);
         assert.equal(Number((await chosen.innerText()).trim()), Math.max(...awards[i].options), `${name}: exact full criterion award`);
+      }
+      for (const [label, group] of [['first', groups.first()], ['last', groups.last()]]) {
+        await group.evaluate(element => element.scrollIntoView({ block: 'center', inline: 'nearest', behavior: 'instant' }));
+        await shot(`${name}-selected-full-credit-${label}`);
       }
       await shot(`${name}-selected-full-credit`);
       reviewedTargets.push({ kind: 'criterion-scoring', untouchedAndZeroDistinct: true, awards, full: total });
