@@ -1,0 +1,121 @@
+{
+  "sourceHead": "48f3bb43960e854b0051cf566e18195011a334eb",
+  "cases": [
+    {
+      "subjectId": "accounting",
+      "atlasId": "accounting",
+      "year": 2024,
+      "level": "higher",
+      "fileid": "LC032ALP000EV.pdf",
+      "n": "1",
+      "topicId": "accounting-higher-final-accounts-company",
+      "allCount": 4,
+      "selectedCards": [
+        "acc-2024-hl-q1A(a)",
+        "acc-2024-hl-q1A(b)"
+      ],
+      "firstQuestionText": "Prepare a trading and profit and loss account for the year ended 31/12/2023.",
+      "otherTopics": [
+        "accounting-higher-final-accounts-manufacturing"
+      ]
+    },
+    {
+      "subjectId": "agricultural-science",
+      "atlasId": "agricultural-science",
+      "year": 2024,
+      "level": "higher",
+      "fileid": "LC024ALP000EV.pdf",
+      "n": "10",
+      "topicId": "agricultural-science-higher-grassland",
+      "allCount": 3,
+      "selectedCards": [
+        "agsci-2024-hl-q10a",
+        "agsci-2024-hl-q10b"
+      ],
+      "firstQuestionText": "Identify which picture A or B is more likely to be a multi-species (polyculture) sward.",
+      "otherTopics": [
+        "agricultural-science-higher-soil-science"
+      ]
+    },
+    {
+      "subjectId": "french",
+      "atlasId": "french",
+      "year": 2022,
+      "level": "higher",
+      "fileid": "LC010ALP000BV-deferred.pdf",
+      "n": "A1",
+      "topicId": "french-higher-newspapermagazine-comprehension",
+      "allCount": 11,
+      "selectedCards": [
+        "fr-2022-hl-deferred-reading-a1-q1-a",
+        "fr-2022-hl-deferred-reading-a1-q1-b",
+        "fr-2022-hl-deferred-reading-a1-q2-a",
+        "fr-2022-hl-deferred-reading-a1-q2-b",
+        "fr-2022-hl-deferred-reading-a1-q3-a",
+        "fr-2022-hl-deferred-reading-a1-q3-b",
+        "fr-2022-hl-deferred-reading-a1-q4-a",
+        "fr-2022-hl-deferred-reading-a1-q4-b",
+        "fr-2022-hl-deferred-reading-a1-q5-a",
+        "fr-2022-hl-deferred-reading-a1-q5-b",
+        "fr-2022-hl-deferred-reading-a1-q6"
+      ],
+      "firstQuestionText": "Où Hadrien a‐t‐il grandi ? (Section 1)",
+      "otherTopics": []
+    },
+    {
+      "subjectId": "irish",
+      "atlasId": "irish",
+      "year": 2026,
+      "level": "foundation",
+      "fileid": "LC001BLP100IV.pdf",
+      "n": "3",
+      "topicId": "irish-foundation-write-a-letter",
+      "allCount": 4,
+      "selectedCards": [
+        "irish-2026-fl-w-4b"
+      ],
+      "firstQuestionText": "Féach ar na pictiúir thíos.\n\nPictiúr 1:\nTuras go Londain\nDé hAoine 9 Meitheamh – Dé Domhnaigh 11 Meitheamh\nCostas €200\n\nChuaigh tú ar thuras go Londain le déanaí. Scríobh litir chuig do chara ag insint dó/di:\n\n- Faoin bpóstaer a chonaic tú (dhá phointe eolais) — Pictiúr 1\n- Faoin taisteal ar an Aoine (dhá phointe eolais) — Pictiúr 2\n- Faoi na rudaí a rinne tú ar an Satharn (dhá phointe eolais) — Pictiúr 3\n- Faoi mar a chaith tú an lá deireanach (dhá phointe eolais) — Pictiúr 4\n\nN.B. Bíodh an leagan amach cuí ar do litir: seoladh, dáta, tús agus críoch oiriúnach.",
+      "otherTopics": [
+        "irish-foundation-write-a-notice",
+        "irish-foundation-write-from-pictures"
+      ]
+    },
+    {
+      "subjectId": "maths",
+      "atlasId": "mathematics",
+      "year": 2012,
+      "level": "foundation",
+      "fileid": "LC003BLP200EV.pdf",
+      "n": "4",
+      "topicId": "mathematics-foundation-area-volume",
+      "allCount": 8,
+      "selectedCards": [
+        "maths-2012-fl-p2-q4b-e"
+      ],
+      "firstQuestionText": "Find the area of the triangle ABD.",
+      "otherTopics": [
+        "mathematics-foundation-geometry"
+      ]
+    },
+    {
+      "subjectId": "irish",
+      "atlasId": "irish",
+      "year": 2026,
+      "level": "higher",
+      "fileid": "LC001ALP200IV.pdf",
+      "n": "1",
+      "topicId": "irish-higher-grammar",
+      "allCount": 56,
+      "selectedCards": [
+        "irish-2026-hl-p2-reading-a-q6",
+        "irish-2026-hl-p2-reading-a-q6-a",
+        "irish-2026-hl-p2-reading-b-q6",
+        "irish-2026-hl-p2-reading-b-q6-a"
+      ],
+      "firstQuestionText": "6. (a) Aimsigh sampla den bhriathar saor san Aimsir Chaite in Alt 2 agus sampla de bhreischéim na haidiachta in Alt 5. (b) ‘Chaith an tSiúr Stan a saol ar fad ag cabhrú le grúpaí éagsúla.’ Tabhair dhá phointe eolais, i d’fhocail féin, as an sliocht a léiríonn fírinne an ráitis sin, dar leat. (Is leor 60 focal.) (15 mharc)",
+      "otherTopics": [
+        "irish-higher-reading-comprehension"
+      ]
+    }
+  ]
+}

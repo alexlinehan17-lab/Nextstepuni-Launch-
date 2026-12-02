@@ -1,0 +1,50 @@
+{
+  "at": "2026-12-02T16:04:06.542566+00:00",
+  "status": "PASS_SOURCE_RUNTIME_PRESERVATION",
+  "sourceHead": "48f3bb43960e854b0051cf566e18195011a334eb",
+  "subjects": 55,
+  "decks": 95,
+  "cards": 81572,
+  "everyPreviousFullCardAndOrderExact": true,
+  "allDeckMenuAndStudioMetadataExact": true,
+  "models": {
+    "accounting": {
+      "aliases": 291,
+      "allOtherFieldsExact": true,
+      "sha256": "fc25cf61bc0a9254d9b7247556f210f03872e0c95c3e698fe633895dee69d874"
+    },
+    "agricultural-science": {
+      "aliases": 476,
+      "allOtherFieldsExact": true,
+      "sha256": "07a523000bbd21da779cec112c5267f4e8419a1a638b0065f47ad08d055d5ec5"
+    },
+    "french": {
+      "aliases": 832,
+      "allOtherFieldsExact": true,
+      "sha256": "09026c023e96530fbe3112ace9dd546f2d9fad0342dc7d922f4b37f7a333f68b"
+    },
+    "irish": {
+      "aliases": 837,
+      "allOtherFieldsExact": true,
+      "sha256": "36a8d388ed7707f55a17de085d36446084b11db5d8bd49b7cb538fb4a8c7907e"
+    },
+    "maths": {
+      "aliases": 12,
+      "allOtherFieldsExact": true,
+      "sha256": "25950e056547f7a1f175fc1d6837b6e8292e3dee73dfd3fc8f07202f249409cf"
+    }
+  },
+  "checks": {
+    "tests": 284,
+    "suites": 7,
+    "types": "PASS"
+  },
+  "initialFailure": "420 exact tracked sparse fixture/script files omitted; restored byte-for-byte from HEAD. No test/source assertion changed.",
+  "remaining": [
+    "Browser cases and actual screenshot inspection",
+    "Final-head CI and current-main integration",
+    "Production capture and native verification"
+  ],
+  "canonicalRegeneration": "Five model files byte-exact on second build; headings unchanged",
+  "lint": "Two changed test files pass configured lint; scripts ignored by repository lint configuration, covered by types/syntax instead"
+}

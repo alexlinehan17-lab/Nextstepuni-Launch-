@@ -1,0 +1,92 @@
+/* global document, window */
+import assert from 'node:assert/strict';
+import { spawn } from 'node:child_process';
+import { readFile, writeFile } from 'node:fs/promises';
+import { resolve } from 'node:path';
+import { pathToFileURL } from 'node:url';
+
+// Repository browser regression using the existing localhost-only sample
+// account. Production authentication and student records are never changed.
+const { chromium } = await import(pathToFileURL(process.env.PLAYWRIGHT_MODULE_PATH).href);
+const destination = resolve(process.env.SERVING_BROWSER_OUTPUT);
+const { cases } = JSON.parse(await readFile('test/fixtures/atlasCoveredParentNavigation.json', 'utf8'));
+const origin = 'http://127.0.0.1:5272';
+const server = spawn(process.execPath, ['node_modules/vite/bin/vite.js', '--host', '127.0.0.1', '--port', '5272', '--strictPort'], { stdio: ['ignore', 'pipe', 'pipe'] });
+let serverOutput = '';
+for (const stream of [server.stdout, server.stderr]) stream.on('data', data => { serverOutput = (serverOutput + data).slice(-12000); });
+const browser = await chromium.launch({ headless: true });
+const results = [], errors = [], writes = [];
+const normal = text => text.replace(/\s+/gu, ' ').trim();
+let page;
+try {
+  let ready = false;
+  for (let attempt = 0; attempt < 100; attempt++) {
+    try { ready = (await fetch(origin)).ok; } catch { /* Wait for Vite. */ }
+    if (ready) break;
+    await new Promise(done => setTimeout(done, 500));
+  }
+  assert.ok(ready, serverOutput);
+  page = await browser.newPage({ viewport: { width: 1280, height: 1000 }, reducedMotion: 'reduce' });
+  page.setDefaultTimeout(60000);
+  page.on('pageerror', error => errors.push(error.message));
+  page.on('request', request => {
+    if (/firestore\.googleapis\.com.*(?:Commit|Write|batchWrite)/i.test(request.url())) writes.push(request.url());
+  });
+  let appHref = '/', dark = false, phone = false;
+  await page.route(`${origin}/__serving-parent`, route => route.fulfill({ contentType: 'text/html', body:
+    `<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><style>html,body{margin:0;width:100%;height:100%}iframe{display:block;width:100%;height:100%;border:0}</style></head><body><iframe title="Atlas parent serving review" data-demo-account="true" data-app-preview="${phone ? 'mobile' : 'desktop'}"></iframe><script>const f=document.querySelector('iframe');f.addEventListener('load',()=>f.contentDocument.documentElement.classList.toggle('dark',${dark}));f.src=${JSON.stringify(appHref)};</script></body></html>` }));
+  async function open(href) {
+    appHref = href;
+    await page.goto(`${origin}/__serving-parent`);
+    const frame = await (await page.locator('iframe').elementHandle()).contentFrame();
+    await frame.locator('body').waitFor();
+    const tour = frame.getByRole('dialog', { name: 'Quick tour', exact: true });
+    if (await tour.isVisible()) await tour.getByRole('button', { name: 'Skip', exact: true }).click();
+    return frame;
+  }
+  for (const width of [1280, 390]) for (const theme of ['light', 'dark']) {
+    dark = theme === 'dark'; phone = width === 390;
+    await page.setViewportSize({ width, height: 1000 });
+    for (const c of cases) {
+      const name = `${c.subjectId}-${c.year}-${c.level}-${c.n}-${width}-${theme}`;
+      const query = new URLSearchParams({ view: 'innovation-zone', tool: 'paper-trail', subject: c.atlasId,
+        topic: c.topicId, year: String(c.year), level: c.level, q: c.n, fileid: c.fileid });
+      const frame = await open(`/?${query}`);
+      const parts = frame.getByTestId('atlas-parts-on-topic').first();
+      await parts.waitFor();
+      const practice = parts.getByRole('link', { name: /Practise .* in the Mark Bank/ });
+      const href = await practice.getAttribute('href');
+      const target = new URL(href, origin);
+      assert.equal(target.searchParams.get('mbsubject'), c.subjectId, name);
+      assert.equal(target.searchParams.get('mblevel'), c.level, name);
+      assert.deepEqual(target.searchParams.get('cards').split(',').sort(), c.selectedCards, name);
+      assert.ok(normal(await parts.innerText()).includes(`On this topic: ${c.selectedCards.length} of ${c.allCount} parts`), name);
+      await parts.getByText(c.firstQuestionText, { exact: true }).waitFor();
+      assert.equal(await parts.locator('ol > li').count(), c.selectedCards.length, name);
+      await parts.scrollIntoViewIfNeeded();
+      const geometry = await frame.evaluate(() => ({ viewport: window.innerWidth, scroll: document.documentElement.scrollWidth }));
+      assert.ok(geometry.scroll <= geometry.viewport + 1, `${name}: page overflow`);
+      await page.screenshot({ path: resolve(destination, `${name}-atlas.png`), animations: 'disabled' });
+      await parts.screenshot({ path: resolve(destination, `${name}-parts.png`), animations: 'disabled' });
+      // Reopen the exact UI-produced link in the same documented sample-account
+      // harness; a real user's new tab would carry their existing login.
+      const bank = await open(href);
+      await bank.getByTestId('mark-bank-question-pane').waitFor();
+      assert.ok(normal(await bank.getByTestId('mark-bank-question-pane').innerText()).includes(normal(c.firstQuestionText)), `${name}: the linked reviewed task opens`);
+      await page.screenshot({ path: resolve(destination, `${name}-practice.png`), animations: 'disabled' });
+      results.push({ ...c, width, theme, opened: true, exactPracticeLink: true, practiceOpened: true, geometry });
+      console.log(`ATLAS ${name}: parent parts and exact Mark Bank task opened`);
+    }
+  }
+  assert.equal(results.length, 24);
+  assert.deepEqual(writes, [], 'no production student writes');
+  assert.deepEqual(errors, [], 'no uncaught browser errors');
+} catch (error) {
+  errors.push(error.stack);
+  if (page) await page.screenshot({ path: resolve(destination, 'atlas-parent-failure.png'), animations: 'disabled' });
+  throw error;
+} finally {
+  await writeFile(resolve(destination, 'atlas-parent-browser.json'), JSON.stringify({ results, errors, writes, serverOutput }, null, 2) + '\n');
+  await browser.close();
+  server.kill('SIGTERM');
+}

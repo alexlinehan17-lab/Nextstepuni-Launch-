@@ -117,7 +117,7 @@ describe('the single model: Mark Bank and Topic Atlas, both ways', () => {
       const file = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'atlasModel', `${s.subjectId}.json`), 'utf8'));
       return Array.isArray(file.aliases);
     });
-    expect(onAliases.map(s => s.subjectId).sort()).toEqual(['japanese', 'russian']);
+    expect(onAliases.map(s => s.subjectId).sort()).toEqual(['accounting', 'agricultural-science', 'french', 'irish', 'japanese', 'maths', 'russian']);
     for (const s of onAliases) for (const atlasId of s.atlasIds) expect(result.creditOnly[atlasId] ?? [], atlasId).toEqual([]);
   });
 
