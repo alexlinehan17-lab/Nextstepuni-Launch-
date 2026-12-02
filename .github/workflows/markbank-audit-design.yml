@@ -7,7 +7,7 @@ on:
 jobs:
   card-review:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
       - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
@@ -24,11 +24,26 @@ jobs:
         run: |
           npm install --prefix "$RUNNER_TEMP/audit-browser" --no-package-lock --ignore-scripts playwright@1.63.0
           node "$RUNNER_TEMP/audit-browser/node_modules/playwright/cli.js" install --with-deps chromium
-      - name: Inspect repaired cards at phone and laptop sizes in both themes
+      - name: Inspect lcvp-own in the approved reader and card frame
+        run: node scripts/markbank/audit-20261130/verify-lcvp-own-design.mjs
+        env:
+          PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/audit-browser/node_modules/playwright/index.mjs
+          AUDIT_BROWSER_OUTPUT: ${{ runner.temp }}/audit-review/lcvp-own
+      - name: Inspect dcg-own in the approved reader and card frame
+        run: node scripts/markbank/audit-20261130/verify-dcg-own-design.mjs
+        env:
+          PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/audit-browser/node_modules/playwright/index.mjs
+          AUDIT_BROWSER_OUTPUT: ${{ runner.temp }}/audit-review/dcg-own
+      - name: Inspect reference-guidance in the approved reader and card frame
+        run: node scripts/markbank/audit-20261130/verify-reference-guidance-design.mjs
+        env:
+          PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/audit-browser/node_modules/playwright/index.mjs
+          AUDIT_BROWSER_OUTPUT: ${{ runner.temp }}/audit-review/reference-guidance
+      - name: Inspect politics-own in the approved reader and card frame
         run: node scripts/markbank/audit-20261130/verify-politics-own-design.mjs
         env:
           PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/audit-browser/node_modules/playwright/index.mjs
-          AUDIT_BROWSER_OUTPUT: ${{ runner.temp }}/audit-review
+          AUDIT_BROWSER_OUTPUT: ${{ runner.temp }}/audit-review/politics-own
       - name: Upload source, layout and screenshot evidence
         if: always()
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a

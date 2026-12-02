@@ -2,6 +2,7 @@
 // Review-only branch: the real approved SessionScreen and official source routes.
 // No production student data, writes, style overrides or mocked question images.
 import assert from 'node:assert/strict';
+import { assertApprovedSourceReader } from './assert-approved-source-reader.mjs';
 import { spawn } from 'node:child_process';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
@@ -36,6 +37,7 @@ try {
     await button.click();
     const dialog = page.locator('.mb-source-reader-dialog');
     await dialog.waitFor({ state: 'visible' });
+    await assertApprovedSourceReader(page, name);
     for (let current = 100; current < zoom; current += 25) {
       await dialog.getByRole('button', { name: 'Zoom in', exact: true }).click();
     }

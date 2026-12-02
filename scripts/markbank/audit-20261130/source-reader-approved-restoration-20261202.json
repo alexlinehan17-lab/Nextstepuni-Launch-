@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-02T19:29:15.541771+00:00",
+  "approvedHead": "901ec6850a14a0dfa882ef6b58613720b5a9186f",
+  "predecessorQa": "714c9939a9e63a4abdddc734b379f95cc6621d92",
+  "finding": "Actual LCVP phone reader01/02 exposed serif/orange/right close. Git tracing identifies 9ca53c72 removed the approved stylesheet import and restored old close position. Earlier scoped source-reader design acceptance after that commit is qualified; content/scoring/source proofs remain independently valid.",
+  "fix": "Restore exact approved CSS import and exact top-left close markup/order. CSS file byte-exact approved901. No card/source/scoring changes.",
+  "newGate": "All LCVP/DCG/Chemistry reference/Politics actual readers assert computed typeface, heading size, close position and touch targets, then capture full own source at four modes. Fresh captures pending; no full visual acceptance.",
+  "neverMergeQa": true,
+  "checks": {
+    "tests": 274,
+    "suites": 5,
+    "scopedLint": "PASS",
+    "fiveHarnessSyntaxChecks": "PASS",
+    "browser": "PENDING"
+  }
+}
