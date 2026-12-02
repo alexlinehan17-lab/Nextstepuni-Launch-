@@ -76,13 +76,12 @@
   ],
   "pending": [
     "Current approved four-mode checks",
-    "Shared exact-fragment scale correction",
     "Current-main integration and final CI",
     "Live verification"
   ],
   "runtimeChecks": {
-    "uniqueChecks": 550,
-    "suites": 16,
+    "uniqueChecks": 556,
+    "suites": 17,
     "mainTests": 549,
     "atlasPresence": 1,
     "otherAtlasTestsNotRun": 5,
@@ -103,6 +102,16 @@
       "historicExclusions": 65,
       "open": 1854
     },
-    "visualAccepted": false
+    "visualAccepted": false,
+    "exactScaleSuccessor": {
+      "tests": 314,
+      "suites": 8,
+      "types": "PASS",
+      "lint": "PASS",
+      "sourceReplay": "PASS",
+      "uniqueCumulativeChecks": 556,
+      "uniqueCumulativeSuites": 17,
+      "newChecks": "3exact CropView regressions and3source-reader regressions beyond initial550checks"
+    }
   }
 }
