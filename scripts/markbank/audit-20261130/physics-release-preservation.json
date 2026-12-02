@@ -1,0 +1,107 @@
+{
+  "base": "6f71917154833a229d3119e27b0e4a9aa0149f14",
+  "cards": 4059,
+  "changed": 5,
+  "fullObjectsUnchanged": 4054,
+  "cardIdsAndOrder": "unchanged",
+  "allPublishedTotalsAndTariffs": "unchanged",
+  "allQuestionWording": "unchanged",
+  "authoredInputs": "unchanged",
+  "originalPlug": {
+    "path": "public/exam-figures/physics/markbank/physics-2017-ol-q11-plug.png",
+    "sha256": "47d088f7f10898f994cb9d94e4dc87e492a1bd8b5d8adb797d99022fef727e48",
+    "unchanged": true
+  },
+  "differences": [
+    {
+      "cardId": "phys-2026-hl-q1-iv",
+      "fields": [
+        "sourceMaterial",
+        "additionalSourceMaterials"
+      ],
+      "beforeSha256": "783a650cc0d89d1a6811ae2db0e9b5eb67db918ef5ea8ec8c3240bad619fd3ed",
+      "afterSha256": "515cb86a63bf960bf940acc6744db0e0f7b0c92a5dea51e507321a039d31c46c"
+    },
+    {
+      "cardId": "phys-2026-hl-q4-vi-b",
+      "fields": [
+        "sourceMaterial",
+        "additionalSourceMaterials"
+      ],
+      "beforeSha256": "e0e992b28ca0863120f3c307625ebd9ccebe32b3cd0a2a7b030849f98da37d15",
+      "afterSha256": "0c53ef2bac61bc58d82e2de1aa49f131633c587e5d325b86c1c927cb680a0b11"
+    },
+    {
+      "cardId": "phys-2023-ol-q2-i",
+      "fields": [
+        "rows",
+        "sourceMaterial",
+        "additionalSourceMaterials"
+      ],
+      "beforeSha256": "be193169c81f5371605080df8b67abedcee1301375c8c233f4847ef80a54cf77",
+      "afterSha256": "bbfe80a4e39f4db5bd85d5898e9ce15288c205def83809602678af5920a34bee"
+    },
+    {
+      "cardId": "phys-2026-ol-q1-vi",
+      "fields": [
+        "figure",
+        "sourceMaterial",
+        "additionalSourceMaterials"
+      ],
+      "beforeSha256": "26eaf8676bc829aa6c8557b715155a5e6d61e6533dd9b723b2a8e6c12d408a0d",
+      "afterSha256": "beea0eaa803e2a33fca6cbb2422338f820b809900d297dd0b7b7f7ff29bcba4f"
+    },
+    {
+      "cardId": "phys-2017-ol-q11-h",
+      "fields": [
+        "stem",
+        "rows",
+        "sourceMaterial",
+        "additionalSourceMaterials"
+      ],
+      "beforeSha256": "9a8aafe9056f78de139090267b30f4759e22fe2f97a708963c58fba9d9c87ca0",
+      "afterSha256": "72dbe19e6dafa4ee8e5efc6f4dbc24c498f4a98ce8fcd257fa3358923259e4fd"
+    }
+  ],
+  "approvedFrame": {
+    "receipt": "physics-visual-20261202.json",
+    "equivalence": [
+      {
+        "cardId": "phys-2026-hl-q1-iv",
+        "allContentAndRulesExactAcceptedQa": true,
+        "fullRuntimeObjectExact": true,
+        "sha256": "515cb86a63bf960bf940acc6744db0e0f7b0c92a5dea51e507321a039d31c46c"
+      },
+      {
+        "cardId": "phys-2026-hl-q4-vi-b",
+        "allContentAndRulesExactAcceptedQa": true,
+        "fullRuntimeObjectExact": true,
+        "sha256": "0c53ef2bac61bc58d82e2de1aa49f131633c587e5d325b86c1c927cb680a0b11"
+      },
+      {
+        "cardId": "phys-2023-ol-q2-i",
+        "allContentAndRulesExactAcceptedQa": true,
+        "fullRuntimeObjectExact": true,
+        "sha256": "bbfe80a4e39f4db5bd85d5898e9ce15288c205def83809602678af5920a34bee"
+      },
+      {
+        "cardId": "phys-2026-ol-q1-vi",
+        "allContentAndRulesExactAcceptedQa": true,
+        "fullRuntimeObjectExact": true,
+        "sha256": "beea0eaa803e2a33fca6cbb2422338f820b809900d297dd0b7b7f7ff29bcba4f"
+      },
+      {
+        "cardId": "phys-2017-ol-q11-h",
+        "allContentAndRulesExactAcceptedQa": true,
+        "fullRuntimeObjectExact": true,
+        "sha256": "72dbe19e6dafa4ee8e5efc6f4dbc24c498f4a98ce8fcd257fa3358923259e4fd"
+      }
+    ]
+  },
+  "retainedSeparateAuditRepair": "2013 OL Q3(ii) remains unchanged from main in this release; its partial-route repair is a distinct pending batch.",
+  "release": "Pending current-head tests, CI, merge and live verification",
+  "coverageFingerprint": {
+    "previous": "70f52ffc394db870",
+    "current": "8a53201af29ec65f"
+  }
+}

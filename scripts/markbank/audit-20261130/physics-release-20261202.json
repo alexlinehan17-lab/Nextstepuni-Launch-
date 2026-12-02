@@ -1,0 +1,78 @@
+{
+  "scope": "Five original Physics task/source repairs and required bounded inline reading support; no other subject content or design-frame change.",
+  "base": "6f71917154833a229d3119e27b0e4a9aa0149f14",
+  "sourceAudit": "dafdb9124b59a01b8424bf40ec8a08a770b1d697",
+  "preservation": "physics-release-preservation.json",
+  "approvedVisual": "physics-visual-20261202.json",
+  "canonical": {
+    "cards": 4059,
+    "higher": 2189,
+    "ordinary": 1870,
+    "priorExclusions": 11,
+    "newDroppedCards": 0
+  },
+  "checks": {
+    "tests": 486,
+    "suites": 10,
+    "requiredSuites": [
+      "markBankCardPreservation",
+      "curriculumRegistry",
+      "markBankDeck"
+    ],
+    "configuredTestTypes": "PASS",
+    "scopedLint": "PASS; existing mjs ignore warning retained, zero errors",
+    "sourceReplay": "PASS: exact originals, crops, overlays and public source mappings"
+  },
+  "sharedSupport": {
+    "sourceReader": "Explicit displayInline source-question print and reviewed reading text; original bounded print stays visible and has enlargement/retry. Scheme readers remain after reveal.",
+    "scope": "No automatic subject-wide inline activation. Only explicit reviewed displayInline bindings opt in.",
+    "renderer": "15 added/changed SessionScreen lines integrate the opt-in source at its original question location. Frame/CSS layout unchanged;19 already-reviewed source-only CSS lines added.",
+    "transcripts": "Exact per-page source-reviewed text; fullyContained extraction rejects runs crossing crop boundaries; explicit original underlining validated.",
+    "paragraphs": "Physics retains original stored paragraph breaks; all4058 other rendered Physics stems were exactly compared unchanged in audit review."
+  },
+  "failureHistory": [
+    {
+      "step": "First generation command",
+      "cause": "Used unsupported --subject option; stopped before output changes. Corrected to documented authored JSON input.",
+      "log": {
+        "path": "/tmp/markbank-physics-release-build.log",
+        "sha256": "fa72ad6bec2367bae413f91df23d472c152bc2ef356651f8dedc8ce71b79aa59"
+      }
+    },
+    {
+      "step": "Sparse review-fixture restoration",
+      "cause": "Initial path omitted authoring/reviews; corrected to exact paths listed by git. Nine exact main fixtures restored before required tests."
+    }
+  ],
+  "logs": {
+    "build": {
+      "path": "/tmp/markbank-physics-release-build.log",
+      "sha256": "fa72ad6bec2367bae413f91df23d472c152bc2ef356651f8dedc8ce71b79aa59"
+    },
+    "build2": {
+      "path": "/tmp/markbank-physics-release-build2.log",
+      "sha256": "6ca73caaf724beb3cc0d3ab0376259a2ddfa7fad0da8708475da6a80ab87a189"
+    },
+    "source": {
+      "path": "/tmp/markbank-physics-release-source.log",
+      "sha256": "1f30f26ff4c201a976f183dc22c771c8ae85604f04d8e221934044214a967613"
+    },
+    "preservation": {
+      "path": "/tmp/markbank-physics-release-preservation.log",
+      "sha256": "aa33d5e06a2272bf1634afa8c2d533eddb6d487965687844b11966a2193e8033"
+    },
+    "tests": {
+      "path": "/tmp/markbank-physics-release-tests.log",
+      "sha256": "70a02d4259257aa8dbbfb56529d5a42267a867b614f2029e4a102045dac34938"
+    },
+    "types": {
+      "path": "/tmp/markbank-physics-release-types.log",
+      "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+    },
+    "lint": {
+      "path": "/tmp/markbank-physics-release-lint.log",
+      "sha256": "c4c97dbb7f31afeae18f88a12fbc4ff4edf319d7a3bb6f599ba62a6c3b0afa2d"
+    }
+  },
+  "release": "Final remote checks, merge and actual production/live verification pending; #432 and all QA excluded"
+}
