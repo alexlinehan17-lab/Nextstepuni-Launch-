@@ -1,0 +1,571 @@
+{
+  "at": "2026-12-02T19:08:28.663936+00:00",
+  "priorActuallyInspectedRun": 46935744400,
+  "unchangedEntireCaptures": [
+    "clas-2010-ol-t10ib-1280-dark-full-answer.png",
+    "clas-2010-ol-t10ib-1280-dark-full-question.png",
+    "clas-2010-ol-t10ib-1280-dark-reader.png",
+    "clas-2010-ol-t10ib-1280-dark-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t10ib-1280-light-full-answer.png",
+    "clas-2010-ol-t10ib-1280-light-full-question.png",
+    "clas-2010-ol-t10ib-1280-light-reader.png",
+    "clas-2010-ol-t10ib-1280-light-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t10ib-390-dark-full-answer.png",
+    "clas-2010-ol-t10ib-390-dark-reader.png",
+    "clas-2010-ol-t10ib-390-dark-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t10ib-390-light-full-answer.png",
+    "clas-2010-ol-t10ib-390-light-full-question.png",
+    "clas-2010-ol-t10ib-390-light-reader.png",
+    "clas-2010-ol-t10ib-390-light-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t10ic-1280-dark-full-answer.png",
+    "clas-2010-ol-t10ic-1280-dark-full-question.png",
+    "clas-2010-ol-t10ic-1280-dark-reader.png",
+    "clas-2010-ol-t10ic-1280-dark-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t10ic-1280-light-full-answer.png",
+    "clas-2010-ol-t10ic-1280-light-full-question.png",
+    "clas-2010-ol-t10ic-1280-light-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t10ic-390-dark-full-answer.png",
+    "clas-2010-ol-t10ic-390-dark-full-question.png",
+    "clas-2010-ol-t10ic-390-dark-reader.png",
+    "clas-2010-ol-t10ic-390-dark-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t10ic-390-light-full-answer.png",
+    "clas-2010-ol-t10ic-390-light-reader.png",
+    "clas-2010-ol-t10ic-390-light-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t10iic-1280-dark-full-answer.png",
+    "clas-2010-ol-t10iic-1280-dark-full-question.png",
+    "clas-2010-ol-t10iic-1280-dark-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t10iic-1280-light-full-answer.png",
+    "clas-2010-ol-t10iic-1280-light-full-question.png",
+    "clas-2010-ol-t10iic-1280-light-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t10iic-390-dark-full-answer.png",
+    "clas-2010-ol-t10iic-390-dark-reader.png",
+    "clas-2010-ol-t10iic-390-dark-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t10iic-390-light-full-answer.png",
+    "clas-2010-ol-t10iic-390-light-reader.png",
+    "clas-2010-ol-t10iic-390-light-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t10iiic-1280-dark-full-question.png",
+    "clas-2010-ol-t10iiic-1280-dark-question-ask-visible.png",
+    "clas-2010-ol-t10iiic-1280-dark-reader.png",
+    "clas-2010-ol-t10iiic-1280-light-full-question.png",
+    "clas-2010-ol-t10iiic-1280-light-reader.png",
+    "clas-2010-ol-t10iiic-390-dark-full-question.png",
+    "clas-2010-ol-t10iiic-390-dark-question-ask-visible.png",
+    "clas-2010-ol-t10iiic-390-dark-reader.png",
+    "clas-2010-ol-t10iiic-390-dark-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t10iiic-390-light-full-question.png",
+    "clas-2010-ol-t10iiic-390-light-question-ask-visible.png",
+    "clas-2010-ol-t10iiic-390-light-reader.png",
+    "clas-2010-ol-t10iiic-390-light-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t10ivb-chariot-1280-dark-full-answer.png",
+    "clas-2010-ol-t10ivb-chariot-1280-dark-full-question.png",
+    "clas-2010-ol-t10ivb-chariot-1280-dark-scheme-reader-1-page-1-region-1.png",
+    "clas-2010-ol-t10ivb-chariot-1280-dark-scheme-reader-1-page-1-region-2.png",
+    "clas-2010-ol-t10ivb-chariot-1280-dark-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t10ivb-chariot-1280-light-full-answer.png",
+    "clas-2010-ol-t10ivb-chariot-1280-light-full-question.png",
+    "clas-2010-ol-t10ivb-chariot-1280-light-scheme-reader-1-page-1-region-1.png",
+    "clas-2010-ol-t10ivb-chariot-1280-light-scheme-reader-1-page-1-region-2.png",
+    "clas-2010-ol-t10ivb-chariot-1280-light-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t10ivb-chariot-390-dark-full-answer.png",
+    "clas-2010-ol-t10ivb-chariot-390-dark-reader.png",
+    "clas-2010-ol-t10ivb-chariot-390-dark-scheme-reader-1-page-1-region-1.png",
+    "clas-2010-ol-t10ivb-chariot-390-dark-scheme-reader-1-page-1-region-2.png",
+    "clas-2010-ol-t10ivb-chariot-390-dark-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t10ivb-chariot-390-light-full-answer.png",
+    "clas-2010-ol-t10ivb-chariot-390-light-reader.png",
+    "clas-2010-ol-t10ivb-chariot-390-light-scheme-reader-1-page-1-region-1.png",
+    "clas-2010-ol-t10ivb-chariot-390-light-scheme-reader-1-page-1-region-2.png",
+    "clas-2010-ol-t10ivb-chariot-390-light-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t10ivb-horseback-1280-dark-answer.png",
+    "clas-2010-ol-t10ivb-horseback-1280-dark-full-answer.png",
+    "clas-2010-ol-t10ivb-horseback-1280-dark-full-question.png",
+    "clas-2010-ol-t10ivb-horseback-1280-dark-scheme-reader-1-page-1-region-1.png",
+    "clas-2010-ol-t10ivb-horseback-1280-dark-scheme-reader-1-page-1-region-2.png",
+    "clas-2010-ol-t10ivb-horseback-1280-dark-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t10ivb-horseback-1280-light-answer.png",
+    "clas-2010-ol-t10ivb-horseback-1280-light-full-answer.png",
+    "clas-2010-ol-t10ivb-horseback-1280-light-full-question.png",
+    "clas-2010-ol-t10ivb-horseback-1280-light-question-ask-visible.png",
+    "clas-2010-ol-t10ivb-horseback-1280-light-reader.png",
+    "clas-2010-ol-t10ivb-horseback-1280-light-scheme-reader-1-page-1-region-1.png",
+    "clas-2010-ol-t10ivb-horseback-1280-light-scheme-reader-1-page-1-region-2.png",
+    "clas-2010-ol-t10ivb-horseback-1280-light-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t10ivb-horseback-390-dark-answer.png",
+    "clas-2010-ol-t10ivb-horseback-390-dark-full-answer.png",
+    "clas-2010-ol-t10ivb-horseback-390-dark-reader.png",
+    "clas-2010-ol-t10ivb-horseback-390-dark-scheme-reader-1-page-1-region-1.png",
+    "clas-2010-ol-t10ivb-horseback-390-dark-scheme-reader-1-page-1-region-2.png",
+    "clas-2010-ol-t10ivb-horseback-390-dark-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t10ivb-horseback-390-light-answer.png",
+    "clas-2010-ol-t10ivb-horseback-390-light-full-answer.png",
+    "clas-2010-ol-t10ivb-horseback-390-light-reader.png",
+    "clas-2010-ol-t10ivb-horseback-390-light-scheme-reader-1-page-1-region-1.png",
+    "clas-2010-ol-t10ivb-horseback-390-light-scheme-reader-1-page-1-region-2.png",
+    "clas-2010-ol-t10ivb-horseback-390-light-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t9ia-1280-dark-answer.png",
+    "clas-2010-ol-t9ia-1280-dark-full-answer.png",
+    "clas-2010-ol-t9ia-1280-dark-full-question.png",
+    "clas-2010-ol-t9ia-1280-dark-question-ask-visible.png",
+    "clas-2010-ol-t9ia-1280-dark-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t9ia-1280-light-answer.png",
+    "clas-2010-ol-t9ia-1280-light-full-answer.png",
+    "clas-2010-ol-t9ia-1280-light-full-question.png",
+    "clas-2010-ol-t9ia-1280-light-question-ask-visible.png",
+    "clas-2010-ol-t9ia-1280-light-reader.png",
+    "clas-2010-ol-t9ia-1280-light-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t9ia-390-dark-answer.png",
+    "clas-2010-ol-t9ia-390-dark-full-answer.png",
+    "clas-2010-ol-t9ia-390-dark-full-question.png",
+    "clas-2010-ol-t9ia-390-dark-question-ask-visible.png",
+    "clas-2010-ol-t9ia-390-dark-reader.png",
+    "clas-2010-ol-t9ia-390-dark-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t9ia-390-light-answer.png",
+    "clas-2010-ol-t9ia-390-light-full-answer.png",
+    "clas-2010-ol-t9ia-390-light-full-question.png",
+    "clas-2010-ol-t9ia-390-light-question-ask-visible.png",
+    "clas-2010-ol-t9ia-390-light-reader.png",
+    "clas-2010-ol-t9ia-390-light-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t9ib-1280-dark-full-answer.png",
+    "clas-2010-ol-t9ib-1280-dark-full-question.png",
+    "clas-2010-ol-t9ib-1280-dark-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t9ib-1280-light-full-answer.png",
+    "clas-2010-ol-t9ib-1280-light-full-question.png",
+    "clas-2010-ol-t9ib-1280-light-reader.png",
+    "clas-2010-ol-t9ib-1280-light-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t9ib-390-dark-full-answer.png",
+    "clas-2010-ol-t9ib-390-dark-full-question.png",
+    "clas-2010-ol-t9ib-390-dark-reader.png",
+    "clas-2010-ol-t9ib-390-dark-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t9ib-390-light-full-answer.png",
+    "clas-2010-ol-t9ib-390-light-full-question.png",
+    "clas-2010-ol-t9ib-390-light-reader.png",
+    "clas-2010-ol-t9ib-390-light-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t9ic-1280-dark-full-answer.png",
+    "clas-2010-ol-t9ic-1280-dark-full-question.png",
+    "clas-2010-ol-t9ic-1280-dark-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t9ic-1280-light-full-answer.png",
+    "clas-2010-ol-t9ic-1280-light-full-question.png",
+    "clas-2010-ol-t9ic-1280-light-reader.png",
+    "clas-2010-ol-t9ic-1280-light-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t9ic-390-dark-full-answer.png",
+    "clas-2010-ol-t9ic-390-dark-full-question.png",
+    "clas-2010-ol-t9ic-390-dark-reader.png",
+    "clas-2010-ol-t9ic-390-dark-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t9ic-390-light-full-answer.png",
+    "clas-2010-ol-t9ic-390-light-full-question.png",
+    "clas-2010-ol-t9ic-390-light-reader.png",
+    "clas-2010-ol-t9ic-390-light-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t9iib-1280-dark-full-answer.png",
+    "clas-2010-ol-t9iib-1280-dark-full-question.png",
+    "clas-2010-ol-t9iib-1280-dark-reader.png",
+    "clas-2010-ol-t9iib-1280-dark-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t9iib-1280-light-full-answer.png",
+    "clas-2010-ol-t9iib-1280-light-full-question.png",
+    "clas-2010-ol-t9iib-1280-light-reader.png",
+    "clas-2010-ol-t9iib-1280-light-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t9iib-390-dark-full-answer.png",
+    "clas-2010-ol-t9iib-390-dark-full-question.png",
+    "clas-2010-ol-t9iib-390-dark-reader.png",
+    "clas-2010-ol-t9iib-390-dark-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t9iib-390-light-full-answer.png",
+    "clas-2010-ol-t9iib-390-light-full-question.png",
+    "clas-2010-ol-t9iib-390-light-reader.png",
+    "clas-2010-ol-t9iib-390-light-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t9iiia-1280-dark-full-answer.png",
+    "clas-2010-ol-t9iiia-1280-dark-full-question.png",
+    "clas-2010-ol-t9iiia-1280-dark-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t9iiia-1280-light-full-answer.png",
+    "clas-2010-ol-t9iiia-1280-light-full-question.png",
+    "clas-2010-ol-t9iiia-1280-light-reader.png",
+    "clas-2010-ol-t9iiia-1280-light-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t9iiia-390-dark-full-answer.png",
+    "clas-2010-ol-t9iiia-390-dark-full-question.png",
+    "clas-2010-ol-t9iiia-390-dark-reader.png",
+    "clas-2010-ol-t9iiia-390-dark-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t9iiia-390-light-full-answer.png",
+    "clas-2010-ol-t9iiia-390-light-full-question.png",
+    "clas-2010-ol-t9iiia-390-light-reader.png",
+    "clas-2010-ol-t9iiia-390-light-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t9iiib-1280-dark-full-question.png",
+    "clas-2010-ol-t9iiib-1280-dark-reader.png",
+    "clas-2010-ol-t9iiib-1280-light-full-question.png",
+    "clas-2010-ol-t9iiib-1280-light-reader.png",
+    "clas-2010-ol-t9iiib-390-dark-full-question.png",
+    "clas-2010-ol-t9iiib-390-dark-reader.png",
+    "clas-2010-ol-t9iiib-390-dark-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t9iiib-390-light-full-question.png",
+    "clas-2010-ol-t9iiib-390-light-reader.png",
+    "clas-2010-ol-t9iiib-390-light-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t9iva-1280-dark-full-answer.png",
+    "clas-2010-ol-t9iva-1280-dark-full-question.png",
+    "clas-2010-ol-t9iva-1280-dark-reader.png",
+    "clas-2010-ol-t9iva-1280-dark-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t9iva-1280-light-full-answer.png",
+    "clas-2010-ol-t9iva-1280-light-full-question.png",
+    "clas-2010-ol-t9iva-1280-light-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t9iva-390-dark-full-answer.png",
+    "clas-2010-ol-t9iva-390-dark-full-question.png",
+    "clas-2010-ol-t9iva-390-dark-reader.png",
+    "clas-2010-ol-t9iva-390-dark-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t9iva-390-light-full-answer.png",
+    "clas-2010-ol-t9iva-390-light-full-question.png",
+    "clas-2010-ol-t9iva-390-light-reader.png",
+    "clas-2010-ol-t9iva-390-light-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t9ivb-1280-dark-full-answer.png",
+    "clas-2010-ol-t9ivb-1280-dark-full-question.png",
+    "clas-2010-ol-t9ivb-1280-dark-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t9ivb-1280-light-full-answer.png",
+    "clas-2010-ol-t9ivb-1280-light-full-question.png",
+    "clas-2010-ol-t9ivb-1280-light-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t9ivb-390-dark-full-answer.png",
+    "clas-2010-ol-t9ivb-390-dark-full-question.png",
+    "clas-2010-ol-t9ivb-390-dark-reader.png",
+    "clas-2010-ol-t9ivb-390-dark-scheme-reader-1-page-1.png",
+    "clas-2010-ol-t9ivb-390-light-full-answer.png",
+    "clas-2010-ol-t9ivb-390-light-full-question.png",
+    "clas-2010-ol-t9ivb-390-light-reader.png",
+    "clas-2010-ol-t9ivb-390-light-scheme-reader-1-page-1.png"
+  ],
+  "unchangedSubstantivePixels": [
+    {
+      "file": "clas-2010-ol-t10ib-390-dark-full-question.png",
+      "scope": "Only two-pixel scroll-indicator strip differs; full question text and imagery pixel-identical.",
+      "differenceBounds": [
+        340,
+        393,
+        342,
+        417
+      ]
+    },
+    {
+      "file": "clas-2010-ol-t10ic-1280-light-reader.png",
+      "scope": "Entire reader modal [80,14,1200,887] pixel-identical to prior actual review; differences solely in underlying card outside modal.",
+      "differenceBounds": [
+        1216,
+        327,
+        1224,
+        337
+      ]
+    },
+    {
+      "file": "clas-2010-ol-t10ic-390-light-full-question.png",
+      "scope": "Only two-pixel scroll-indicator strip differs; full question text and imagery pixel-identical.",
+      "differenceBounds": [
+        340,
+        392,
+        342,
+        418
+      ]
+    },
+    {
+      "file": "clas-2010-ol-t10iic-1280-dark-reader.png",
+      "scope": "Entire reader modal [80,14,1200,887] pixel-identical to prior actual review; differences solely in underlying card outside modal.",
+      "differenceBounds": [
+        1212,
+        384,
+        1224,
+        394
+      ]
+    },
+    {
+      "file": "clas-2010-ol-t10iic-1280-light-reader.png",
+      "scope": "Entire reader modal [80,14,1200,887] pixel-identical to prior actual review; differences solely in underlying card outside modal.",
+      "differenceBounds": [
+        1216,
+        383,
+        1224,
+        393
+      ]
+    },
+    {
+      "file": "clas-2010-ol-t10iic-390-dark-full-question.png",
+      "scope": "Only two-pixel scroll-indicator strip differs; full question text and imagery pixel-identical.",
+      "differenceBounds": [
+        340,
+        315,
+        342,
+        339
+      ]
+    },
+    {
+      "file": "clas-2010-ol-t10iic-390-light-full-question.png",
+      "scope": "Only two-pixel scroll-indicator strip differs; full question text and imagery pixel-identical.",
+      "differenceBounds": [
+        340,
+        314,
+        342,
+        340
+      ]
+    },
+    {
+      "file": "clas-2010-ol-t10iiic-1280-dark-scheme-reader-1-page-1.png",
+      "scope": "Entire reader modal [80,14,1200,887] pixel-identical to prior actual review; differences solely in underlying card outside modal.",
+      "differenceBounds": [
+        1200,
+        768,
+        1224,
+        799
+      ]
+    },
+    {
+      "file": "clas-2010-ol-t10iiic-1280-light-question-ask-visible.png",
+      "scope": "Only two-pixel scroll-indicator strip differs; full question text and imagery pixel-identical.",
+      "differenceBounds": [
+        800,
+        183,
+        802,
+        186
+      ]
+    },
+    {
+      "file": "clas-2010-ol-t10iiic-1280-light-scheme-reader-1-page-1.png",
+      "scope": "Entire reader modal [80,14,1200,887] pixel-identical to prior actual review; differences solely in underlying card outside modal.",
+      "differenceBounds": [
+        1200,
+        768,
+        1224,
+        799
+      ]
+    },
+    {
+      "file": "clas-2010-ol-t10ivb-chariot-1280-dark-reader.png",
+      "scope": "Entire reader modal [80,14,1200,887] pixel-identical to prior actual review; differences solely in underlying card outside modal.",
+      "differenceBounds": [
+        1212,
+        384,
+        1224,
+        394
+      ]
+    },
+    {
+      "file": "clas-2010-ol-t10ivb-chariot-1280-light-reader.png",
+      "scope": "Entire reader modal [80,14,1200,887] pixel-identical to prior actual review; differences solely in underlying card outside modal.",
+      "differenceBounds": [
+        1216,
+        383,
+        1224,
+        393
+      ]
+    },
+    {
+      "file": "clas-2010-ol-t10ivb-chariot-390-dark-full-question.png",
+      "scope": "Only two-pixel scroll-indicator strip differs; full question text and imagery pixel-identical.",
+      "differenceBounds": [
+        340,
+        321,
+        342,
+        345
+      ]
+    },
+    {
+      "file": "clas-2010-ol-t10ivb-chariot-390-light-full-question.png",
+      "scope": "Only two-pixel scroll-indicator strip differs; full question text and imagery pixel-identical.",
+      "differenceBounds": [
+        340,
+        320,
+        342,
+        346
+      ]
+    },
+    {
+      "file": "clas-2010-ol-t10ivb-horseback-1280-dark-question-ask-visible.png",
+      "scope": "Only two-pixel scroll-indicator strip differs; full question text and imagery pixel-identical.",
+      "differenceBounds": [
+        800,
+        182,
+        802,
+        186
+      ]
+    },
+    {
+      "file": "clas-2010-ol-t10ivb-horseback-1280-dark-reader.png",
+      "scope": "Entire reader modal [80,14,1200,887] pixel-identical to prior actual review; differences solely in underlying card outside modal.",
+      "differenceBounds": [
+        1212,
+        384,
+        1224,
+        394
+      ]
+    },
+    {
+      "file": "clas-2010-ol-t10ivb-horseback-390-dark-full-question.png",
+      "scope": "Only two-pixel scroll-indicator strip differs; full question text and imagery pixel-identical.",
+      "differenceBounds": [
+        340,
+        321,
+        342,
+        345
+      ]
+    },
+    {
+      "file": "clas-2010-ol-t10ivb-horseback-390-dark-question-ask-visible.png",
+      "scope": "Only two-pixel scroll-indicator strip differs; full question text and imagery pixel-identical.",
+      "differenceBounds": [
+        364,
+        490,
+        366,
+        514
+      ]
+    },
+    {
+      "file": "clas-2010-ol-t10ivb-horseback-390-light-full-question.png",
+      "scope": "Only two-pixel scroll-indicator strip differs; full question text and imagery pixel-identical.",
+      "differenceBounds": [
+        340,
+        320,
+        342,
+        346
+      ]
+    },
+    {
+      "file": "clas-2010-ol-t10ivb-horseback-390-light-question-ask-visible.png",
+      "scope": "Only two-pixel scroll-indicator strip differs; full question text and imagery pixel-identical.",
+      "differenceBounds": [
+        364,
+        489,
+        366,
+        515
+      ]
+    },
+    {
+      "file": "clas-2010-ol-t9ia-1280-dark-reader.png",
+      "scope": "Entire reader modal [80,14,1200,887] pixel-identical to prior actual review; differences solely in underlying card outside modal.",
+      "differenceBounds": [
+        1212,
+        384,
+        1224,
+        394
+      ]
+    },
+    {
+      "file": "clas-2010-ol-t9ib-1280-dark-reader.png",
+      "scope": "Entire reader modal [80,14,1200,887] pixel-identical to prior actual review; differences solely in underlying card outside modal.",
+      "differenceBounds": [
+        1212,
+        384,
+        1224,
+        394
+      ]
+    },
+    {
+      "file": "clas-2010-ol-t9ic-1280-dark-reader.png",
+      "scope": "Entire reader modal [80,14,1200,887] pixel-identical to prior actual review; differences solely in underlying card outside modal.",
+      "differenceBounds": [
+        1212,
+        384,
+        1224,
+        394
+      ]
+    },
+    {
+      "file": "clas-2010-ol-t9iiia-1280-dark-reader.png",
+      "scope": "Entire reader modal [80,14,1200,887] pixel-identical to prior actual review; differences solely in underlying card outside modal.",
+      "differenceBounds": [
+        1212,
+        384,
+        1224,
+        394
+      ]
+    },
+    {
+      "file": "clas-2010-ol-t9iiib-1280-dark-scheme-reader-1-page-1.png",
+      "scope": "Entire reader modal [80,14,1200,887] pixel-identical to prior actual review; differences solely in underlying card outside modal.",
+      "differenceBounds": [
+        1200,
+        680,
+        1222,
+        768
+      ]
+    },
+    {
+      "file": "clas-2010-ol-t9iiib-1280-light-scheme-reader-1-page-1.png",
+      "scope": "Entire reader modal [80,14,1200,887] pixel-identical to prior actual review; differences solely in underlying card outside modal.",
+      "differenceBounds": [
+        1200,
+        680,
+        1222,
+        768
+      ]
+    },
+    {
+      "file": "clas-2010-ol-t9iva-1280-light-reader.png",
+      "scope": "Entire reader modal [80,14,1200,887] pixel-identical to prior actual review; differences solely in underlying card outside modal.",
+      "differenceBounds": [
+        1216,
+        383,
+        1224,
+        393
+      ]
+    },
+    {
+      "file": "clas-2010-ol-t9ivb-1280-dark-reader.png",
+      "scope": "Entire reader modal [80,14,1200,887] pixel-identical to prior actual review; differences solely in underlying card outside modal.",
+      "differenceBounds": [
+        1212,
+        384,
+        1224,
+        394
+      ]
+    },
+    {
+      "file": "clas-2010-ol-t9ivb-1280-light-reader.png",
+      "scope": "Entire reader modal [80,14,1200,887] pixel-identical to prior actual review; differences solely in underlying card outside modal.",
+      "differenceBounds": [
+        1216,
+        383,
+        1224,
+        393
+      ]
+    }
+  ],
+  "changedAnswerCaptures": [
+    "clas-2010-ol-t10iiic-1280-dark-answer.png",
+    "clas-2010-ol-t10iiic-1280-dark-full-answer.png",
+    "clas-2010-ol-t10iiic-1280-light-answer.png",
+    "clas-2010-ol-t10iiic-1280-light-full-answer.png",
+    "clas-2010-ol-t10iiic-390-dark-answer.png",
+    "clas-2010-ol-t10iiic-390-dark-full-answer.png",
+    "clas-2010-ol-t10iiic-390-light-answer.png",
+    "clas-2010-ol-t10iiic-390-light-full-answer.png",
+    "clas-2010-ol-t9iiib-1280-dark-full-answer.png",
+    "clas-2010-ol-t9iiib-1280-light-full-answer.png",
+    "clas-2010-ol-t9iiib-390-dark-full-answer.png",
+    "clas-2010-ol-t9iiib-390-light-full-answer.png"
+  ],
+  "changedAnswerDisposition": "All four-mode full-answer captures actually inspected in the two answer sheets, plus allfour actual instruction-visible views and both reference tail/theme sheets. No NBcheckbox/zeroaward, fullparagraphs readable.",
+  "extraRawActuallyInspected": [
+    {
+      "file": "clas-2010-ol-t10iiic-1280-light-instruction-visible.png",
+      "sha256": "3b84c93c962bd44a3fecb3d3755147d0e683a6cd8fe45f4d6337353b252fc009"
+    },
+    {
+      "file": "clas-2010-ol-t10iiic-1280-dark-instruction-visible.png",
+      "sha256": "192346dbf66d59e8df15fd4a528b9f71d16f8b2b60c43d7a28b3e703fc0526c9"
+    },
+    {
+      "file": "clas-2010-ol-t10iiic-390-light-instruction-visible.png",
+      "sha256": "9c65d592111991f429e9c77054897bda115222ace96d7f8ec2ddf362749018b8"
+    },
+    {
+      "file": "clas-2010-ol-t10iiic-390-dark-instruction-visible.png",
+      "sha256": "80620982b6a3665a7d6f615e0c10b08a0e4f952ed6252b1d2d35f1ad551cd221"
+    },
+    {
+      "file": "clas-2010-ol-t9ia-1280-dark-reader.png",
+      "sha256": "a87eb1af1121162a280854250a76b26a8ad1f7b59b6a56b0c5e9437d84261c61"
+    },
+    {
+      "file": "clas-2010-ol-t9iiib-1280-light-scheme-reader-1-page-1.png",
+      "sha256": "997942cff6e6279a2d091bf93caaefcc2a785817b7245ae656dabcc6ee195c1e"
+    },
+    {
+      "file": "clas-2010-ol-t9iiib-1280-dark-scheme-reader-1-page-1.png",
+      "sha256": "6fd5f2fbd9f5549f220a95a457ae13db4f832989e99bbdeab759218a6f713ef7"
+    },
+    {
+      "file": "clas-2010-ol-t10iiic-1280-light-scheme-reader-1-page-1.png",
+      "sha256": "e62e795dda24ddac9837faaa42cb501a02c9b075305f75eb7194bc7e7861c33d"
+    }
+  ],
+  "remaining": "Final workflow provenance status; lastdark comparison reader optional since its entiremodal already byte-identical to inspected predecessor."
+}

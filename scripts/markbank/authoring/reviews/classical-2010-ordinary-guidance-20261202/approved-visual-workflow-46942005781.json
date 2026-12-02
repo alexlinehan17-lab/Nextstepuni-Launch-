@@ -1,0 +1,184 @@
+{
+  "run": {
+    "id": 46942005781,
+    "head_sha": "ea844566180180a4c4d2248b07fd4edc7705ef5a",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/actions/runs/46942005781",
+    "updated_at": "2026-12-02T19:04:17Z"
+  },
+  "jobs": [
+    {
+      "id": 143678913060,
+      "name": "release-deck-provenance",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T18:35:39Z",
+      "completed_at": "2026-12-02T19:04:16Z",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-02T18:35:40Z",
+          "completed_at": "2026-12-02T18:35:41Z"
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-02T18:35:41Z",
+          "completed_at": "2026-12-02T19:01:35Z"
+        },
+        {
+          "name": "Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-02T19:01:35Z",
+          "completed_at": "2026-12-02T19:01:39Z"
+        },
+        {
+          "name": "Run npm ci",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-02T19:01:39Z",
+          "completed_at": "2026-12-02T19:02:00Z"
+        },
+        {
+          "name": "Verify the exact release deck with the full source asset checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-02T19:02:01Z",
+          "completed_at": "2026-12-02T19:04:13Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-02T19:04:13Z",
+          "completed_at": "2026-12-02T19:04:13Z"
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-02T19:04:13Z",
+          "completed_at": "2026-12-02T19:04:13Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-02T19:04:13Z",
+          "completed_at": "2026-12-02T19:04:13Z"
+        }
+      ]
+    },
+    {
+      "id": 143678913882,
+      "name": "classical-review",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T18:35:40Z",
+      "completed_at": "2026-12-02T18:43:34Z",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-02T18:35:41Z",
+          "completed_at": "2026-12-02T18:35:42Z"
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-02T18:35:42Z",
+          "completed_at": "2026-12-02T18:37:11Z"
+        },
+        {
+          "name": "Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-02T18:37:11Z",
+          "completed_at": "2026-12-02T18:37:18Z"
+        },
+        {
+          "name": "Run npm ci",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-02T18:37:18Z",
+          "completed_at": "2026-12-02T18:37:39Z"
+        },
+        {
+          "name": "Verify own scheme gating in the approved frame",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-02T18:37:39Z",
+          "completed_at": "2026-12-02T18:37:50Z"
+        },
+        {
+          "name": "Install isolated browser tools",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-02T18:37:50Z",
+          "completed_at": "2026-12-02T18:38:13Z"
+        },
+        {
+          "name": "Review fourteen2010 Ordinary tasks with complete reference guidance and own readers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-02T18:38:13Z",
+          "completed_at": "2026-12-02T18:43:25Z"
+        },
+        {
+          "name": "Upload screenshots and findings",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-02T18:43:25Z",
+          "completed_at": "2026-12-02T18:43:32Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-02T18:43:32Z",
+          "completed_at": "2026-12-02T18:43:32Z"
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-02T18:43:32Z",
+          "completed_at": "2026-12-02T18:43:32Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-02T18:43:32Z",
+          "completed_at": "2026-12-02T18:43:32Z"
+        }
+      ]
+    }
+  ]
+}

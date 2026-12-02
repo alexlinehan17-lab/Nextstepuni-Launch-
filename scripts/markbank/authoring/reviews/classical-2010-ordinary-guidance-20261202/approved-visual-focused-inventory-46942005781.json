@@ -1,0 +1,830 @@
+{
+  "count": 46,
+  "sheets": [
+    {
+      "file": "focused/t10iiic-answers.png",
+      "sha256": "440dd1b3dfc7a60db2bab60fe938b10e1ead974a4b58062632d39743e97f0e79",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t10iiic-1280-light-full-answer.png",
+          "sha256": "ee50ac22c577096f138e667dbc627b52cac1fe579328f4fcffe19eb96b8d159a"
+        },
+        {
+          "file": "clas-2010-ol-t10iiic-390-light-full-answer.png",
+          "sha256": "26c2755798ed11a8c8d03fe3c5bae08d385ab83208e7390ba9df22fb8ea4913c"
+        },
+        {
+          "file": "clas-2010-ol-t10iiic-1280-dark-full-answer.png",
+          "sha256": "33f9e4f219a26511c4ac26e054cfab21ac8c4e573eddf2310922add8675bf2dd"
+        },
+        {
+          "file": "clas-2010-ol-t10iiic-390-dark-full-answer.png",
+          "sha256": "5d39451f6888f0e2e42480be1a415c335b5bb869d75001f10268a265a3d82a8f"
+        }
+      ],
+      "actuallyInspected": true,
+      "finding": "Two answer corrections visible without a priced NB row, and original paragraph break retained; full enlarged figures visibly loaded and complete in both widths/themes. Phone-pan record verifies both edges at225percent."
+    },
+    {
+      "file": "focused/t9iiib-answers.png",
+      "sha256": "bd8ea662920aa328676c86eab24e5f76bac935e2e3375b7afa60107ee4bfefb6",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t9iiib-1280-light-full-answer.png",
+          "sha256": "9f1ce771bbc9754059b6149191fa74dfbbb7a4377d9778c4bfffd97629ebb535"
+        },
+        {
+          "file": "clas-2010-ol-t9iiib-390-light-full-answer.png",
+          "sha256": "a0efca34133041a71aa743e2ac3dcb81d04873715e0012b084dbc48f04edd52f"
+        },
+        {
+          "file": "clas-2010-ol-t9iiib-1280-dark-full-answer.png",
+          "sha256": "9d6d66d9aba6d38e686afc477c7b692940c6b8c89a85ee4879fcf00e485a55ad"
+        },
+        {
+          "file": "clas-2010-ol-t9iiib-390-dark-full-answer.png",
+          "sha256": "351cec0387bc89ac63860c4485018a06cce2abe4cea2e022894c232d5cd35eaa"
+        }
+      ],
+      "actuallyInspected": true,
+      "finding": "Two answer corrections visible without a priced NB row, and original paragraph break retained; full enlarged figures visibly loaded and complete in both widths/themes. Phone-pan record verifies both edges at225percent."
+    },
+    {
+      "file": "focused/t10ib-light-enlarged.png",
+      "sha256": "fdfe25c6c7c5e72afc5a35ed42a74c36a861441bb0e1e9d2140a0b4a94f06e60",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t10ib-1280-light-figure-1-enlarged.png",
+          "sha256": "1d45956aed6c951ba05447410b7e94864765d129ecb6a36eec2d5981b072a4f0"
+        },
+        {
+          "file": "clas-2010-ol-t10ib-390-light-figure-1-enlarged.png",
+          "sha256": "73e45d2e3b8ef800fb87baf4bd377ee239a1b2477f4de89fc86d029179f8f15d"
+        }
+      ],
+      "actuallyInspected": true,
+      "finding": "Two answer corrections visible without a priced NB row, and original paragraph break retained; full enlarged figures visibly loaded and complete in both widths/themes. Phone-pan record verifies both edges at225percent."
+    },
+    {
+      "file": "focused/t10ib-light-phone-pan.png",
+      "sha256": "9d01648a391641e632814d482bea036bc6a20b7b9b489cad6707e84f670e0807",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t10ib-390-light-figure-1-zoomed-left.png",
+          "sha256": "511a9c5140e071858d3f013a37335cbca4d6273ae40ba00ffa0ac20284c95fa4"
+        },
+        {
+          "file": "clas-2010-ol-t10ib-390-light-figure-1-zoomed-right.png",
+          "sha256": "572fa5ea5e6f694d06780125f20773961372b2910d9c5df56e74cd539bff2b54"
+        }
+      ],
+      "actuallyInspected": true,
+      "finding": "Both225percent pan extremes show required figure detail; inspected reference text and final guidance/citation remain reachable above footer in actual phone/laptop captures."
+    },
+    {
+      "file": "focused/t10ib-dark-enlarged.png",
+      "sha256": "347c2472b9b8c40c14c48a0c994686c6aa54dec977c59ac22c10ee94bdcafe96",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t10ib-1280-dark-figure-1-enlarged.png",
+          "sha256": "c24f98f58df6437180902e37ae30b0062bde706dfe599b5dc8a30b4b28bd9853"
+        },
+        {
+          "file": "clas-2010-ol-t10ib-390-dark-figure-1-enlarged.png",
+          "sha256": "dcbf191e181206954382016f8655b42ad8092b279626f175f274a38b2662b97b"
+        }
+      ],
+      "actuallyInspected": true,
+      "finding": "Two answer corrections visible without a priced NB row, and original paragraph break retained; full enlarged figures visibly loaded and complete in both widths/themes. Phone-pan record verifies both edges at225percent."
+    },
+    {
+      "file": "focused/t10ib-dark-phone-pan.png",
+      "sha256": "2254b58d7277d1c12b1940ecf0cdf21725b980dfcc1f8eb62ecd21ae742498ea",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t10ib-390-dark-figure-1-zoomed-left.png",
+          "sha256": "4c945b4a5d7447de8fb0aee873878d8b198159876af30161307d0f27639c7c0d"
+        },
+        {
+          "file": "clas-2010-ol-t10ib-390-dark-figure-1-zoomed-right.png",
+          "sha256": "d0b8e9887bf888f6526247293b28024839e928a93fdf0fbac4667d73935dac5f"
+        }
+      ],
+      "actuallyInspected": true,
+      "finding": "Both225percent pan extremes show required figure detail; inspected reference text and final guidance/citation remain reachable above footer in actual phone/laptop captures."
+    },
+    {
+      "file": "focused/t10ic-light-enlarged.png",
+      "sha256": "dccd6edc103acfc727353620caaad042a992db9b2d020e69402504f5767f9d4e",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t10ic-1280-light-figure-1-enlarged.png",
+          "sha256": "1d45956aed6c951ba05447410b7e94864765d129ecb6a36eec2d5981b072a4f0"
+        },
+        {
+          "file": "clas-2010-ol-t10ic-390-light-figure-1-enlarged.png",
+          "sha256": "73e45d2e3b8ef800fb87baf4bd377ee239a1b2477f4de89fc86d029179f8f15d"
+        }
+      ],
+      "actuallyInspected": true,
+      "finding": "Two answer corrections visible without a priced NB row, and original paragraph break retained; full enlarged figures visibly loaded and complete in both widths/themes. Phone-pan record verifies both edges at225percent."
+    },
+    {
+      "file": "focused/t10ic-light-phone-pan.png",
+      "sha256": "bf9ad049fa3ab16b5c743394d46abddc08d9e9fb997e475c52273f1d1beb4fdc",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t10ic-390-light-figure-1-zoomed-left.png",
+          "sha256": "511a9c5140e071858d3f013a37335cbca4d6273ae40ba00ffa0ac20284c95fa4"
+        },
+        {
+          "file": "clas-2010-ol-t10ic-390-light-figure-1-zoomed-right.png",
+          "sha256": "572fa5ea5e6f694d06780125f20773961372b2910d9c5df56e74cd539bff2b54"
+        }
+      ],
+      "actuallyInspected": true,
+      "finding": "Both225percent pan extremes show required figure detail; inspected reference text and final guidance/citation remain reachable above footer in actual phone/laptop captures."
+    },
+    {
+      "file": "focused/t10ic-dark-enlarged.png",
+      "sha256": "49810198c1b83ee367cd3d6f3935a354207e075177005dcc13c740f4e59ea9d5",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t10ic-1280-dark-figure-1-enlarged.png",
+          "sha256": "c24f98f58df6437180902e37ae30b0062bde706dfe599b5dc8a30b4b28bd9853"
+        },
+        {
+          "file": "clas-2010-ol-t10ic-390-dark-figure-1-enlarged.png",
+          "sha256": "dcbf191e181206954382016f8655b42ad8092b279626f175f274a38b2662b97b"
+        }
+      ],
+      "actuallyInspected": true,
+      "finding": "Two answer corrections visible without a priced NB row, and original paragraph break retained; full enlarged figures visibly loaded and complete in both widths/themes. Phone-pan record verifies both edges at225percent."
+    },
+    {
+      "file": "focused/t10ic-dark-phone-pan.png",
+      "sha256": "dded79262ccd9236bd0132742f7d10d1eb67e83e10a68d2b0f98a4c22c1a7ce3",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t10ic-390-dark-figure-1-zoomed-left.png",
+          "sha256": "4c945b4a5d7447de8fb0aee873878d8b198159876af30161307d0f27639c7c0d"
+        },
+        {
+          "file": "clas-2010-ol-t10ic-390-dark-figure-1-zoomed-right.png",
+          "sha256": "d0b8e9887bf888f6526247293b28024839e928a93fdf0fbac4667d73935dac5f"
+        }
+      ],
+      "actuallyInspected": true,
+      "finding": "Both225percent pan extremes show required figure detail; inspected reference text and final guidance/citation remain reachable above footer in actual phone/laptop captures."
+    },
+    {
+      "file": "focused/t10iic-light-enlarged.png",
+      "sha256": "3c44b3e3e473160276c51011bdcb3e9b5cc062f178ba5aea47cfb6d2e71a50db",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t10iic-1280-light-figure-1-enlarged.png",
+          "sha256": "449cec874f9c132e068905329f41c779d69bf6a878404c98042dcf3f58089fec"
+        },
+        {
+          "file": "clas-2010-ol-t10iic-390-light-figure-1-enlarged.png",
+          "sha256": "6a9991b02aa7441362117908a094eb67710f082ab5c65483d2a8c1ddacb063b7"
+        }
+      ],
+      "actuallyInspected": true,
+      "finding": "Two answer corrections visible without a priced NB row, and original paragraph break retained; full enlarged figures visibly loaded and complete in both widths/themes. Phone-pan record verifies both edges at225percent."
+    },
+    {
+      "file": "focused/t10iic-light-phone-pan.png",
+      "sha256": "c883b02f7138f63b4fdaaa2b12ea75c60ed54b15578d5bed735029c3009eaf96",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t10iic-390-light-figure-1-zoomed-left.png",
+          "sha256": "d557fc17308775cd7a71063f75c0d8efa2f05456ee310de5cab56e4172fde3a3"
+        },
+        {
+          "file": "clas-2010-ol-t10iic-390-light-figure-1-zoomed-right.png",
+          "sha256": "b17154defa6af723ec5bbd9fa37978f18ff95e31460555121f3e3d046d43364d"
+        }
+      ],
+      "actuallyInspected": true,
+      "finding": "Both225percent pan extremes show required figure detail; inspected reference text and final guidance/citation remain reachable above footer in actual phone/laptop captures."
+    },
+    {
+      "file": "focused/t10iic-dark-enlarged.png",
+      "sha256": "79f8dfe00201959191cc7249c90a530c870e784d328751c47795c7c0d65315f6",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t10iic-1280-dark-figure-1-enlarged.png",
+          "sha256": "6309814bcecab62c0c5c1f471424fdd0a522725d669a219b9432c7a342c36cd7"
+        },
+        {
+          "file": "clas-2010-ol-t10iic-390-dark-figure-1-enlarged.png",
+          "sha256": "40062348364790890cfe793597ff126a824f93e0a6e5f0a87d23bab5f68c76eb"
+        }
+      ],
+      "actuallyInspected": true,
+      "finding": "Two answer corrections visible without a priced NB row, and original paragraph break retained; full enlarged figures visibly loaded and complete in both widths/themes. Phone-pan record verifies both edges at225percent."
+    },
+    {
+      "file": "focused/t10iic-dark-phone-pan.png",
+      "sha256": "6c854a966051c9c68e68ce3ca6503d9f605adddacff593ab716e639bbf7329dd",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t10iic-390-dark-figure-1-zoomed-left.png",
+          "sha256": "cca444f682b19c073670e027f1fcb6fa5fae85a289cc7d1cfac91d29a55c7a3e"
+        },
+        {
+          "file": "clas-2010-ol-t10iic-390-dark-figure-1-zoomed-right.png",
+          "sha256": "a2dbcd581903e91a6f8309e39caed0a65a18c78d7fc9cdfee547f15da4153b30"
+        }
+      ],
+      "actuallyInspected": true,
+      "finding": "Both225percent pan extremes show required figure detail; inspected reference text and final guidance/citation remain reachable above footer in actual phone/laptop captures."
+    },
+    {
+      "file": "focused/t10iiic-light-enlarged.png",
+      "sha256": "13146c0de07eadf0e2f0297ac8bcadba0825008f2fcf55b3e20df1825f7ac555",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t10iiic-1280-light-figure-1-enlarged.png",
+          "sha256": "4abfae7b456505d0cfd525b8762d6c2191b15b9a97df3435c55b5db3dfd055e1"
+        },
+        {
+          "file": "clas-2010-ol-t10iiic-390-light-figure-1-enlarged.png",
+          "sha256": "13f7d45dfa5625b0c21fd0db8f7acef982cd78cef5493e0f09a2108997ac0b6a"
+        }
+      ],
+      "actuallyInspected": true,
+      "finding": "Two answer corrections visible without a priced NB row, and original paragraph break retained; full enlarged figures visibly loaded and complete in both widths/themes. Phone-pan record verifies both edges at225percent."
+    },
+    {
+      "file": "focused/t10iiic-light-phone-pan.png",
+      "sha256": "4fc814156eddc4edae113941d29029398cc608c3a26745543faf6f8a4b5f44e5",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t10iiic-390-light-figure-1-zoomed-left.png",
+          "sha256": "001eae83961a85a85c521bd6bbfbce528170c830b67327758dc9ad3fd2bb1b6d"
+        },
+        {
+          "file": "clas-2010-ol-t10iiic-390-light-figure-1-zoomed-right.png",
+          "sha256": "81f8295c66f03b3e62f26a53b9cd3cbb083ef8d4009b2e0bda3dc8ca2eab6beb"
+        }
+      ],
+      "actuallyInspected": true,
+      "finding": "Both225percent pan extremes show required figure detail; inspected reference text and final guidance/citation remain reachable above footer in actual phone/laptop captures."
+    },
+    {
+      "file": "focused/t10iiic-dark-enlarged.png",
+      "sha256": "d5c0770e6496e3b1e9e0f2d1ba954d684ce410e86293400ff8fba603376ba121",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t10iiic-1280-dark-figure-1-enlarged.png",
+          "sha256": "1150c313ec3d3add71b8b8dfb1eea89bae3d069c6492a79573bcf556fcb29928"
+        },
+        {
+          "file": "clas-2010-ol-t10iiic-390-dark-figure-1-enlarged.png",
+          "sha256": "3bb4ad4eee8ed8584fc44fe881a9f0422654040e940eb80c17ae8d9fa0aca447"
+        }
+      ],
+      "actuallyInspected": true,
+      "finding": "Two answer corrections visible without a priced NB row, and original paragraph break retained; full enlarged figures visibly loaded and complete in both widths/themes. Phone-pan record verifies both edges at225percent."
+    },
+    {
+      "file": "focused/t10iiic-dark-phone-pan.png",
+      "sha256": "39588707ac50d1ce18b7f9849b47138ae4395cb4f932da0e7fb29e4389c29e4b",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t10iiic-390-dark-figure-1-zoomed-left.png",
+          "sha256": "8e1d7e6cf6e641f7e821696e6905fd699804d3b2304e1b95cb0e0bcd81df8654"
+        },
+        {
+          "file": "clas-2010-ol-t10iiic-390-dark-figure-1-zoomed-right.png",
+          "sha256": "49b1edec76c555bc85e40f5820b5d568e83c816f7bfbce4635517e5d67a48701"
+        }
+      ],
+      "actuallyInspected": true,
+      "finding": "Both225percent pan extremes show required figure detail; inspected reference text and final guidance/citation remain reachable above footer in actual phone/laptop captures."
+    },
+    {
+      "file": "focused/t10ivb-chariot-light-enlarged.png",
+      "sha256": "f7895c46b62d649cdcb7db2e839b1c39fcbbba90d3437de27e4d51583eaf5084",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t10ivb-chariot-1280-light-figure-1-enlarged.png",
+          "sha256": "b8bb1ef8c757dbded23ac6e22a44d635b8d0a29cee7c8cb2a2f0fc7950eae182"
+        },
+        {
+          "file": "clas-2010-ol-t10ivb-chariot-390-light-figure-1-enlarged.png",
+          "sha256": "b605269a92b6692403439b9e5cc99a320e61012dc9a7ee07e19b22015d63040d"
+        }
+      ],
+      "actuallyInspected": true,
+      "finding": "Two answer corrections visible without a priced NB row, and original paragraph break retained; full enlarged figures visibly loaded and complete in both widths/themes. Phone-pan record verifies both edges at225percent."
+    },
+    {
+      "file": "focused/t10ivb-chariot-light-phone-pan.png",
+      "sha256": "0d1f4dd26360bc0f1b30fae7432832e4ef25f481635fdb67d025ea2f368f0207",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t10ivb-chariot-390-light-figure-1-zoomed-left.png",
+          "sha256": "8c4d20da515cd668d4faa0ddf50e3eec3d21082e70a8f5fd6abf95ac06eba207"
+        },
+        {
+          "file": "clas-2010-ol-t10ivb-chariot-390-light-figure-1-zoomed-right.png",
+          "sha256": "6b37628edcda19c88aeeee0a71b778432bb0b6b8748cfbce01a4805639a90de7"
+        }
+      ],
+      "actuallyInspected": true,
+      "finding": "Both225percent pan extremes show required figure detail; inspected reference text and final guidance/citation remain reachable above footer in actual phone/laptop captures."
+    },
+    {
+      "file": "focused/t10ivb-chariot-dark-enlarged.png",
+      "sha256": "e1c5caac3e9993ab112648790f967580924f71a577d08aa173ef01ee75866206",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t10ivb-chariot-1280-dark-figure-1-enlarged.png",
+          "sha256": "81f16d1ab4cd3264bccb2f57667e030773f578444bfa955da0baeb8d6bd11442"
+        },
+        {
+          "file": "clas-2010-ol-t10ivb-chariot-390-dark-figure-1-enlarged.png",
+          "sha256": "aeefc5323d00790e094b65967c676ddc393e95203d0c20b35f705a603ffa350b"
+        }
+      ],
+      "actuallyInspected": true,
+      "finding": "Two answer corrections visible without a priced NB row, and original paragraph break retained; full enlarged figures visibly loaded and complete in both widths/themes. Phone-pan record verifies both edges at225percent."
+    },
+    {
+      "file": "focused/t10ivb-chariot-dark-phone-pan.png",
+      "sha256": "f6338ff64ea73a1345df71f8ca28ff6d7818123d8f22f6d6bd2c4e0fe58af438",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t10ivb-chariot-390-dark-figure-1-zoomed-left.png",
+          "sha256": "61f16826577de7647badc7e7547bd4e66e141163caef3eb581fc3859a44a6ede"
+        },
+        {
+          "file": "clas-2010-ol-t10ivb-chariot-390-dark-figure-1-zoomed-right.png",
+          "sha256": "ab071ae0d8f6d5e423bb3be5cbdc349dda3493be6d5459cf3bffba9185e6122e"
+        }
+      ],
+      "actuallyInspected": true,
+      "finding": "Both225percent pan extremes show required figure detail; inspected reference text and final guidance/citation remain reachable above footer in actual phone/laptop captures."
+    },
+    {
+      "file": "focused/t10ivb-horseback-light-enlarged.png",
+      "sha256": "532d397d2ee4d8590fea1acb915546c82803c746b419a5ad8d5ab3d210783a26",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t10ivb-horseback-1280-light-figure-1-enlarged.png",
+          "sha256": "b8bb1ef8c757dbded23ac6e22a44d635b8d0a29cee7c8cb2a2f0fc7950eae182"
+        },
+        {
+          "file": "clas-2010-ol-t10ivb-horseback-390-light-figure-1-enlarged.png",
+          "sha256": "b605269a92b6692403439b9e5cc99a320e61012dc9a7ee07e19b22015d63040d"
+        }
+      ],
+      "actuallyInspected": true,
+      "finding": "Two answer corrections visible without a priced NB row, and original paragraph break retained; full enlarged figures visibly loaded and complete in both widths/themes. Phone-pan record verifies both edges at225percent."
+    },
+    {
+      "file": "focused/t10ivb-horseback-light-phone-pan.png",
+      "sha256": "b2c6a28c3fabeb132d21b811270da6e10a6f9654b87164a429146a4534cbfb1d",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t10ivb-horseback-390-light-figure-1-zoomed-left.png",
+          "sha256": "8c4d20da515cd668d4faa0ddf50e3eec3d21082e70a8f5fd6abf95ac06eba207"
+        },
+        {
+          "file": "clas-2010-ol-t10ivb-horseback-390-light-figure-1-zoomed-right.png",
+          "sha256": "6b37628edcda19c88aeeee0a71b778432bb0b6b8748cfbce01a4805639a90de7"
+        }
+      ],
+      "actuallyInspected": true,
+      "finding": "Both225percent pan extremes show required figure detail; inspected reference text and final guidance/citation remain reachable above footer in actual phone/laptop captures."
+    },
+    {
+      "file": "focused/t10ivb-horseback-dark-enlarged.png",
+      "sha256": "072cfd4f3ce670156b1f52fd0cb0cd61e64533be3311e1df9256c68e4c7ccf60",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t10ivb-horseback-1280-dark-figure-1-enlarged.png",
+          "sha256": "81f16d1ab4cd3264bccb2f57667e030773f578444bfa955da0baeb8d6bd11442"
+        },
+        {
+          "file": "clas-2010-ol-t10ivb-horseback-390-dark-figure-1-enlarged.png",
+          "sha256": "aeefc5323d00790e094b65967c676ddc393e95203d0c20b35f705a603ffa350b"
+        }
+      ],
+      "actuallyInspected": true,
+      "finding": "Two answer corrections visible without a priced NB row, and original paragraph break retained; full enlarged figures visibly loaded and complete in both widths/themes. Phone-pan record verifies both edges at225percent."
+    },
+    {
+      "file": "focused/t10ivb-horseback-dark-phone-pan.png",
+      "sha256": "ce7c6787be94bcb064deee06ccab4a6357a511f3e9dab32fb0d6c14665e4e33a",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t10ivb-horseback-390-dark-figure-1-zoomed-left.png",
+          "sha256": "61f16826577de7647badc7e7547bd4e66e141163caef3eb581fc3859a44a6ede"
+        },
+        {
+          "file": "clas-2010-ol-t10ivb-horseback-390-dark-figure-1-zoomed-right.png",
+          "sha256": "ab071ae0d8f6d5e423bb3be5cbdc349dda3493be6d5459cf3bffba9185e6122e"
+        }
+      ],
+      "actuallyInspected": true,
+      "finding": "Both225percent pan extremes show required figure detail; inspected reference text and final guidance/citation remain reachable above footer in actual phone/laptop captures."
+    },
+    {
+      "file": "focused/t9ia-light-guidance-tail.png",
+      "sha256": "c9a39c9e57d639e41285763c9a64f2a49c29abd0143f714de42eafe7dcf97349",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t9ia-1280-light-reference-row-1-chunk-4.png",
+          "sha256": "e8239a89f0d7746aade5665026323d0079a702e1e7a50d168ebe0b20c58eb6cf"
+        },
+        {
+          "file": "clas-2010-ol-t9ia-390-light-reference-row-1-chunk-4.png",
+          "sha256": "72e913030f07b2fbc30cf2c4d27f5737d3ca3d99910a5bcfa1e5f918f30cfe2d"
+        },
+        {
+          "file": "clas-2010-ol-t9ia-390-light-reference-footer.png",
+          "sha256": "72e913030f07b2fbc30cf2c4d27f5737d3ca3d99910a5bcfa1e5f918f30cfe2d"
+        }
+      ],
+      "actuallyInspected": true,
+      "finding": "Both225percent pan extremes show required figure detail; inspected reference text and final guidance/citation remain reachable above footer in actual phone/laptop captures."
+    },
+    {
+      "file": "focused/t9ia-dark-guidance-tail.png",
+      "sha256": "97f9c84f06196c92e039914770f1bf03680356927bcfba9ef2ba35186dbfc071",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t9ia-1280-dark-reference-row-1-chunk-4.png",
+          "sha256": "248536f56a32c4142e837a973bfd479002966d629f476f39a36939a39f49af9b"
+        },
+        {
+          "file": "clas-2010-ol-t9ia-390-dark-reference-row-1-chunk-4.png",
+          "sha256": "c84310c57635c9ea4d8d3e94c6b5898cb765cd85abad2618bf6517aebee7cae1"
+        },
+        {
+          "file": "clas-2010-ol-t9ia-390-dark-reference-footer.png",
+          "sha256": "c84310c57635c9ea4d8d3e94c6b5898cb765cd85abad2618bf6517aebee7cae1"
+        }
+      ],
+      "actuallyInspected": true,
+      "finding": "Both225percent pan extremes show required figure detail; inspected reference text and final guidance/citation remain reachable above footer in actual phone/laptop captures."
+    },
+    {
+      "file": "focused/t9ic-light-guidance-tail.png",
+      "sha256": "4adaa2bf42cff7bcbb4aaaa099f9654938f95fb77a1753430a451a423feb44ef",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t9ic-1280-light-reference-row-1-chunk-2.png",
+          "sha256": "4ef79080854abc4169b48e439eaf63015dd75d44903d025b47d7c2198975b1b5"
+        },
+        {
+          "file": "clas-2010-ol-t9ic-390-light-reference-row-1-chunk-2.png",
+          "sha256": "03e8080380a9c867a518d08eca41ed0cd3a0ea62868e9fdd7d172f12f4a9124a"
+        },
+        {
+          "file": "clas-2010-ol-t9ic-390-light-reference-footer.png",
+          "sha256": "03e8080380a9c867a518d08eca41ed0cd3a0ea62868e9fdd7d172f12f4a9124a"
+        }
+      ],
+      "actuallyInspected": true,
+      "finding": "Both225percent pan extremes show required figure detail; inspected reference text and final guidance/citation remain reachable above footer in actual phone/laptop captures."
+    },
+    {
+      "file": "focused/t9ic-dark-guidance-tail.png",
+      "sha256": "aff61d799e4c3c23fa91427b917931d442a91ee665fd811e164ac69052747e78",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t9ic-1280-dark-reference-row-1-chunk-2.png",
+          "sha256": "cf272e4594f164a68a31bb95d4177b9ab15ac8e76145c05e9e011e2fe26ea509"
+        },
+        {
+          "file": "clas-2010-ol-t9ic-390-dark-reference-row-1-chunk-2.png",
+          "sha256": "e74d4d3be7234ece39a6a2472f7a73877353a6e8efcd742f1ff79da818b604ea"
+        },
+        {
+          "file": "clas-2010-ol-t9ic-390-dark-reference-footer.png",
+          "sha256": "e74d4d3be7234ece39a6a2472f7a73877353a6e8efcd742f1ff79da818b604ea"
+        }
+      ],
+      "actuallyInspected": true,
+      "finding": "Both225percent pan extremes show required figure detail; inspected reference text and final guidance/citation remain reachable above footer in actual phone/laptop captures."
+    },
+    {
+      "file": "focused/t9iib-light-guidance-tail.png",
+      "sha256": "82b8b13ffa0312a96ac96af62781d6d33f233404f5ba6f343cfbd77974fddef3",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t9iib-1280-light-reference-row-1-chunk-2.png",
+          "sha256": "fbdb02c4e4aaa32949923a0a3ae05053d90047a0018fbd4a044e9601b8246aea"
+        },
+        {
+          "file": "clas-2010-ol-t9iib-390-light-reference-row-1-chunk-2.png",
+          "sha256": "b87bb708b767ffd3a04276c0e7c1c480c861cfff279470592027c8f2aa0f5900"
+        },
+        {
+          "file": "clas-2010-ol-t9iib-390-light-reference-footer.png",
+          "sha256": "b87bb708b767ffd3a04276c0e7c1c480c861cfff279470592027c8f2aa0f5900"
+        }
+      ],
+      "actuallyInspected": true,
+      "finding": "Both225percent pan extremes show required figure detail; inspected reference text and final guidance/citation remain reachable above footer in actual phone/laptop captures."
+    },
+    {
+      "file": "focused/t9iib-dark-guidance-tail.png",
+      "sha256": "1c9a6a21dd21544b58d41b2d1de7a83e04b0e704732588fda68726d5664e1847",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t9iib-1280-dark-reference-row-1-chunk-2.png",
+          "sha256": "c0d09568ad0440c1076cd2e558bc1f61f5aaf96728f41939f46d24cef9bfbfa3"
+        },
+        {
+          "file": "clas-2010-ol-t9iib-390-dark-reference-row-1-chunk-2.png",
+          "sha256": "1515b9cc718b947910180f0686616b32ee0c72ac2bd0d5ef27d0011610a0334e"
+        },
+        {
+          "file": "clas-2010-ol-t9iib-390-dark-reference-footer.png",
+          "sha256": "1515b9cc718b947910180f0686616b32ee0c72ac2bd0d5ef27d0011610a0334e"
+        }
+      ],
+      "actuallyInspected": true,
+      "finding": "Both225percent pan extremes show required figure detail; inspected reference text and final guidance/citation remain reachable above footer in actual phone/laptop captures."
+    },
+    {
+      "file": "focused/t9iiia-light-guidance-tail.png",
+      "sha256": "23e4944fe80ebe67496199cc5973d67bcaf5f8519a1f913464cd85f8573287b5",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t9iiia-1280-light-reference-row-1-chunk-2.png",
+          "sha256": "6fa80589afdb658c549df1f2d49c8b862405020d3d48edd9ea0a026e5822b2ee"
+        },
+        {
+          "file": "clas-2010-ol-t9iiia-390-light-reference-row-1-chunk-2.png",
+          "sha256": "267de953fc167c081adbf03e2a34b2387a0958cabfb5a24197ecae079ee89199"
+        },
+        {
+          "file": "clas-2010-ol-t9iiia-390-light-reference-footer.png",
+          "sha256": "267de953fc167c081adbf03e2a34b2387a0958cabfb5a24197ecae079ee89199"
+        }
+      ],
+      "actuallyInspected": true,
+      "finding": "Both225percent pan extremes show required figure detail; inspected reference text and final guidance/citation remain reachable above footer in actual phone/laptop captures."
+    },
+    {
+      "file": "focused/t9iiia-dark-guidance-tail.png",
+      "sha256": "b7c0b3c5bcb3c6f28ecc227b1b8d3874ab5a40f1f4b755aee4e8193df6692f9a",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t9iiia-1280-dark-reference-row-1-chunk-2.png",
+          "sha256": "ed8bdb75b79332e548e61181a96b784f87a048bd5a87e4bff3c152d7add2792d"
+        },
+        {
+          "file": "clas-2010-ol-t9iiia-390-dark-reference-row-1-chunk-2.png",
+          "sha256": "2a016b907abf958546cba848c0442d6679a633a821cedf558482299e54f40c1e"
+        },
+        {
+          "file": "clas-2010-ol-t9iiia-390-dark-reference-footer.png",
+          "sha256": "2a016b907abf958546cba848c0442d6679a633a821cedf558482299e54f40c1e"
+        }
+      ],
+      "actuallyInspected": true,
+      "finding": "Both225percent pan extremes show required figure detail; inspected reference text and final guidance/citation remain reachable above footer in actual phone/laptop captures."
+    },
+    {
+      "file": "focused/t9iiib-light-guidance-tail.png",
+      "sha256": "5e62f0d34d0938aa85e4bbf1bac96dd782032b5fc8d2d4961e814f2e21793506",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t9iiib-1280-light-reference-row-1-chunk-3.png",
+          "sha256": "1e1349895eb8a12a07aa164fcc47933814a16f7a3a51ad31584cd31ca80d12f4"
+        },
+        {
+          "file": "clas-2010-ol-t9iiib-390-light-reference-row-1-chunk-3.png",
+          "sha256": "3ec251d5fb2fcc70923c8098501332696376ddbf7b464c65d5b437c7df49e8b2"
+        },
+        {
+          "file": "clas-2010-ol-t9iiib-390-light-reference-footer.png",
+          "sha256": "3ec251d5fb2fcc70923c8098501332696376ddbf7b464c65d5b437c7df49e8b2"
+        }
+      ],
+      "actuallyInspected": true,
+      "finding": "Both225percent pan extremes show required figure detail; inspected reference text and final guidance/citation remain reachable above footer in actual phone/laptop captures."
+    },
+    {
+      "file": "focused/t9iiib-dark-guidance-tail.png",
+      "sha256": "83ac36207ea01f3f152779f9cc3fb8283d2de2e8bde88351b0d05527f70a3519",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t9iiib-1280-dark-reference-row-1-chunk-3.png",
+          "sha256": "078e90c993ad926017fd117714a45643e0247f682908244527060c3f13476338"
+        },
+        {
+          "file": "clas-2010-ol-t9iiib-390-dark-reference-row-1-chunk-3.png",
+          "sha256": "8af3fe0b077c4928759752cfdd8dcfff3edad59d8fd3c7367641adc0b93c7812"
+        },
+        {
+          "file": "clas-2010-ol-t9iiib-390-dark-reference-footer.png",
+          "sha256": "8af3fe0b077c4928759752cfdd8dcfff3edad59d8fd3c7367641adc0b93c7812"
+        }
+      ],
+      "actuallyInspected": true,
+      "finding": "Both225percent pan extremes show required figure detail; inspected reference text and final guidance/citation remain reachable above footer in actual phone/laptop captures."
+    },
+    {
+      "file": "focused/t9iva-light-guidance-tail.png",
+      "sha256": "fe0dac47b139e22a8799cdca14fa84b9fef9d3e11b082664964fa9143f2814d8",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t9iva-1280-light-reference-row-1-chunk-3.png",
+          "sha256": "8fe4937bddd9a95e452bf4519f4e4162edc9196cc5db71dc27326cc827826cb2"
+        },
+        {
+          "file": "clas-2010-ol-t9iva-390-light-reference-row-1-chunk-3.png",
+          "sha256": "104a039cad2f013aeb64ef9b6fdea7eca2b8485db76d23560faeb4b5f9ee6ede"
+        },
+        {
+          "file": "clas-2010-ol-t9iva-390-light-reference-footer.png",
+          "sha256": "104a039cad2f013aeb64ef9b6fdea7eca2b8485db76d23560faeb4b5f9ee6ede"
+        }
+      ],
+      "actuallyInspected": true
+    },
+    {
+      "file": "focused/t9iva-dark-guidance-tail.png",
+      "sha256": "09d2dde5f93e15dd1d6ccc9b231ddb00855e8a1187b5a5fe9905833ec6d6aea5",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t9iva-1280-dark-reference-row-1-chunk-3.png",
+          "sha256": "5369cdafb7d400c4936a94ea69f655f13b1a1af07ecd48c970b0e7d006b9f04c"
+        },
+        {
+          "file": "clas-2010-ol-t9iva-390-dark-reference-row-1-chunk-3.png",
+          "sha256": "514235b5b4c06d81ffe4bf0fe340726c045d1ee0838c6ea4950348cf9dec0136"
+        },
+        {
+          "file": "clas-2010-ol-t9iva-390-dark-reference-footer.png",
+          "sha256": "514235b5b4c06d81ffe4bf0fe340726c045d1ee0838c6ea4950348cf9dec0136"
+        }
+      ],
+      "actuallyInspected": true
+    },
+    {
+      "file": "focused/t9ivb-light-guidance-tail.png",
+      "sha256": "c2ed811f2deab6a550b7c3c083afc852ecb31af21c14a8699543df6dac299144",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t9ivb-1280-light-reference-row-1-chunk-2.png",
+          "sha256": "db31da53767450ee6d6da25258eba434aa16c455b05c8d0ac7b95ffa15987656"
+        },
+        {
+          "file": "clas-2010-ol-t9ivb-390-light-reference-row-1-chunk-2.png",
+          "sha256": "6715661d1ff29d9934d81786155b85ad1b078d51dc452e23b2a1a9b738bedd7d"
+        },
+        {
+          "file": "clas-2010-ol-t9ivb-390-light-reference-footer.png",
+          "sha256": "6715661d1ff29d9934d81786155b85ad1b078d51dc452e23b2a1a9b738bedd7d"
+        }
+      ],
+      "actuallyInspected": true
+    },
+    {
+      "file": "focused/t9ivb-dark-guidance-tail.png",
+      "sha256": "80d555398871209b979e57067e8c911e489e8472b64e5a483ae303343101562f",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t9ivb-1280-dark-reference-row-1-chunk-2.png",
+          "sha256": "9b929e40c8f76dd8b6f2dfaac918a91f890e1e6886ce9ba3076cb64acb55512c"
+        },
+        {
+          "file": "clas-2010-ol-t9ivb-390-dark-reference-row-1-chunk-2.png",
+          "sha256": "756c038a4585ed0622f6c0e416b81c4b5d9f171a73e8e8c928934902f7527c44"
+        },
+        {
+          "file": "clas-2010-ol-t9ivb-390-dark-reference-footer.png",
+          "sha256": "756c038a4585ed0622f6c0e416b81c4b5d9f171a73e8e8c928934902f7527c44"
+        }
+      ],
+      "actuallyInspected": true
+    },
+    {
+      "file": "focused/t10ib-light-guidance-tail.png",
+      "sha256": "510ecda35e575e9f6270944fc87163418534be8adf065b4051fafca6518842ce",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t10ib-1280-light-reference-row-1-chunk-1.png",
+          "sha256": "bae6b3238bd8fede2195a4e78c2c8ef1b0b8eed46a74b22aa5403e85a3cf1b13"
+        },
+        {
+          "file": "clas-2010-ol-t10ib-390-light-reference-row-1-chunk-1.png",
+          "sha256": "ab7542db253cfed4ac01e8318186f956f98101e73755f5b52461cad452247ebf"
+        },
+        {
+          "file": "clas-2010-ol-t10ib-390-light-reference-footer.png",
+          "sha256": "ab7542db253cfed4ac01e8318186f956f98101e73755f5b52461cad452247ebf"
+        }
+      ],
+      "actuallyInspected": true
+    },
+    {
+      "file": "focused/t10ib-dark-guidance-tail.png",
+      "sha256": "f78a99f00b87c486fc81118e9bdaa903e60536fe3bd38526bae8afcafa24e45a",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t10ib-1280-dark-reference-row-1-chunk-1.png",
+          "sha256": "370c2c2eca20fc112b7369259a4683068db7990859a06a90563a932429b7a0b4"
+        },
+        {
+          "file": "clas-2010-ol-t10ib-390-dark-reference-row-1-chunk-1.png",
+          "sha256": "88a16d8af0642bde313a237bdd33469b8b5c690c63e7d08b9122689f3bc31705"
+        },
+        {
+          "file": "clas-2010-ol-t10ib-390-dark-reference-footer.png",
+          "sha256": "88a16d8af0642bde313a237bdd33469b8b5c690c63e7d08b9122689f3bc31705"
+        }
+      ],
+      "actuallyInspected": true
+    },
+    {
+      "file": "focused/t10ic-light-guidance-tail.png",
+      "sha256": "b72c2390a52aac6040cdcb054729a8381ef94e7a471280b3e224871eb8afdd05",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t10ic-1280-light-reference-row-1-chunk-1.png",
+          "sha256": "4ae1f2edbae9f1719321c681423fb7f69e5d2300143d19982b53ca3f2be5643d"
+        },
+        {
+          "file": "clas-2010-ol-t10ic-390-light-reference-row-1-chunk-1.png",
+          "sha256": "5be539cd5abd9911b4592cce422d1b845a35a1db83f1160a101c170314fc0d45"
+        },
+        {
+          "file": "clas-2010-ol-t10ic-390-light-reference-footer.png",
+          "sha256": "5be539cd5abd9911b4592cce422d1b845a35a1db83f1160a101c170314fc0d45"
+        }
+      ],
+      "actuallyInspected": true
+    },
+    {
+      "file": "focused/t10ic-dark-guidance-tail.png",
+      "sha256": "adcde171a07a8a375ff84ab24e717f499a822012b7050f870a2142d87ec63f78",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t10ic-1280-dark-reference-row-1-chunk-1.png",
+          "sha256": "f2d01f98f873dd2d2cd81f09a35f7a1ddbc87ccaca36add740f72e4934ba3049"
+        },
+        {
+          "file": "clas-2010-ol-t10ic-390-dark-reference-row-1-chunk-1.png",
+          "sha256": "6870db040ad44ad018018d63fca31f9a6f3b9932151c63af17b6f0b775702c27"
+        },
+        {
+          "file": "clas-2010-ol-t10ic-390-dark-reference-footer.png",
+          "sha256": "6870db040ad44ad018018d63fca31f9a6f3b9932151c63af17b6f0b775702c27"
+        }
+      ],
+      "actuallyInspected": true
+    },
+    {
+      "file": "focused/t10iic-light-guidance-tail.png",
+      "sha256": "45e25cbce9571f0a54fbbcb62163428f7562fd30baf42f79d8c7464f726bdbaf",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t10iic-1280-light-reference-row-1-chunk-1.png",
+          "sha256": "b092c63972851388d2e8b3e7d712a03eac398a1a64cf9fbadee9540ced6547c9"
+        },
+        {
+          "file": "clas-2010-ol-t10iic-390-light-reference-row-1-chunk-1.png",
+          "sha256": "9022ffc7bbd302ba7a5b91d134aad56eef2dcf0d3a2a2474087f5a770f46a0e5"
+        },
+        {
+          "file": "clas-2010-ol-t10iic-390-light-reference-footer.png",
+          "sha256": "9022ffc7bbd302ba7a5b91d134aad56eef2dcf0d3a2a2474087f5a770f46a0e5"
+        }
+      ],
+      "actuallyInspected": true
+    },
+    {
+      "file": "focused/t10iic-dark-guidance-tail.png",
+      "sha256": "eecec7acf9a03206910d91355a988efa72b16021f5706a8dcd37b7c561b4f884",
+      "inputs": [
+        {
+          "file": "clas-2010-ol-t10iic-1280-dark-reference-row-1-chunk-1.png",
+          "sha256": "e075fd726d2e9b11ee4c1a3d8df1098d2b03bc912c597b0b79b41ac25a745387"
+        },
+        {
+          "file": "clas-2010-ol-t10iic-390-dark-reference-row-1-chunk-1.png",
+          "sha256": "56070c33d0817d43e58138f1c13a4ef8f4661f2a2d150eed3db6b799b6ac562e"
+        },
+        {
+          "file": "clas-2010-ol-t10iic-390-dark-reference-footer.png",
+          "sha256": "56070c33d0817d43e58138f1c13a4ef8f4661f2a2d150eed3db6b799b6ac562e"
+        }
+      ],
+      "actuallyInspected": true
+    }
+  ],
+  "method": "Unscaled actual PNGs, labels only, no cropping or resizing; previous223 pixel-identical captures reused only as prior inspected evidence.",
+  "actuallyInspectedCount": 46,
+  "finding": "Full figures at100percent and phone225percent edges visible. Full guidance and allreference footers remain reachable. ComparisonNB is unpriced/context-only; wealth answer keeps original paragraph break. No new issue found."
+}
