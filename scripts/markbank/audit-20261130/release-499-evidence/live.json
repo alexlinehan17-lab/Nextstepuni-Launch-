@@ -1,0 +1,220 @@
+{
+  "verifiedAt": "2026-12-02T23:21:27.515Z",
+  "pr": 499,
+  "checkedHead": "6b6669987546c4e88c3509e431077da31b2364fc",
+  "mergedMain": "ca06b9785bbb5205f5a170639886fb591e6d52e5",
+  "productionWorkflow": 46988429745,
+  "workflowConclusion": "success",
+  "method": "Executed the deployed public loader, identified by inspected unique signature and actual consumer import. Every full object, ID and order across five complete DCG, LCVP and Politics subject-level decks compared with checked source on both production domains. No account data or writes.",
+  "domains": [
+    {
+      "base": "https://nextstepuni.com/",
+      "main": "/assets/main-C-_m6Diz.js",
+      "entrySha256": "cb7bb457f48611a8e9098c381dc80c50f26202d3a84810665fe354ae87058d11",
+      "loaderAsset": "assets/curriculum-CosHXJCT.js",
+      "loaderExport": "h",
+      "actualConsumer": "assets/studyQuizPlan-BG5cowUj.js",
+      "decks": [
+        {
+          "subject": "dcg",
+          "level": "higher",
+          "cards": 767,
+          "fullObjectsIdsAndOrderExact": true,
+          "sha256": "4f2203d27c6f7fa62fb82181eb53722d9c872354f4a1aa66b91da8f36ac5da57"
+        },
+        {
+          "subject": "dcg",
+          "level": "ordinary",
+          "cards": 517,
+          "fullObjectsIdsAndOrderExact": true,
+          "sha256": "eca76ecb19ad74357c518837296d56b5e85b610ef3556f51663d72078c8f1c55"
+        },
+        {
+          "subject": "lcvp",
+          "level": "common",
+          "cards": 905,
+          "fullObjectsIdsAndOrderExact": true,
+          "sha256": "c1330cd56de99e8e5d3fff0b099408663ef07e0b74e6182081325120a7030cbc"
+        },
+        {
+          "subject": "politics-and-society",
+          "level": "higher",
+          "cards": 263,
+          "fullObjectsIdsAndOrderExact": true,
+          "sha256": "0a0ba453db2669815e89d8ff59d3fad2353a2c7eef9292a2d70ba27ffe45e21a"
+        },
+        {
+          "subject": "politics-and-society",
+          "level": "ordinary",
+          "cards": 360,
+          "fullObjectsIdsAndOrderExact": true,
+          "sha256": "d52d2ecb9b8a11f2d4f454cc8c626d2a1e75fba82af70c0296181906e0bc9855"
+        }
+      ],
+      "assets": [],
+      "sources": [
+        {
+          "url": "https://nextstepuni.com/assets/main-C-_m6Diz.js",
+          "bytes": 377800,
+          "sha256": "cb7bb457f48611a8e9098c381dc80c50f26202d3a84810665fe354ae87058d11"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/curriculum-CosHXJCT.js",
+          "bytes": 412540,
+          "sha256": "9e110a993feb10634e1efd49dcf3b8d75f4ba03275e8dde852a3638ad6b156dd"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/vendor-react-CrfVCe5O.js",
+          "bytes": 195574,
+          "sha256": "9648bbbaeb4b7029e43fc8026dacfd476b0265b98bc6abc6c68e98b69b8067ae"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/InnovationZone-BJzyHezL.js",
+          "bytes": 93585,
+          "sha256": "34a7826cb78b88b784be34b6bee58ab02cac33d124576477e04e56734089a0a2"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/studyQuizPlan-BG5cowUj.js",
+          "bytes": 76560,
+          "sha256": "0fe9d28d5bd3a3a79cf0b0bfa49e7697c52aa9704ed657a7772e7ba821e4fa06"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/higher-BvO2jcAj.js",
+          "bytes": 1588344,
+          "sha256": "f5a341c1a5c4d918b5536d97419efc8cfa23e4f7aaaf83bba2a266fa711270b8"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/ordinary-oxo1vk4p.js",
+          "bytes": 982147,
+          "sha256": "0e37385ea29081fef6231c4ab60d12e89e6ef7a67414d316929056a38bb451d4"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/common-BwqV3pTg.js",
+          "bytes": 2559763,
+          "sha256": "aa4e6c75b0813c5ebc564ca7954f9c2a2a18b61b86db262bd83e3656c60a2a80"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/higher-DMux0l5d.js",
+          "bytes": 201,
+          "sha256": "87c42dd2ce42e4863630b0ef78a56901cd850ac33a40bc66995fe3fc44a81df1"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/factory-DJUK2Gng.js",
+          "bytes": 1749703,
+          "sha256": "eb8b50573472bebdf986375167a219e58c4530fb93d58eecd38530e89e0d2ca7"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/ordinary-DlqXxwlF.js",
+          "bytes": 203,
+          "sha256": "95c2f1f1bc0c5cd6aa9702bbe393c1f5793e795b4235cd25d2b367158fdd4a4f"
+        }
+      ]
+    },
+    {
+      "base": "https://nextstepuni-app.web.app/",
+      "main": "/assets/main-C-_m6Diz.js",
+      "entrySha256": "cb7bb457f48611a8e9098c381dc80c50f26202d3a84810665fe354ae87058d11",
+      "loaderAsset": "assets/curriculum-CosHXJCT.js",
+      "loaderExport": "h",
+      "actualConsumer": "assets/studyQuizPlan-BG5cowUj.js",
+      "decks": [
+        {
+          "subject": "dcg",
+          "level": "higher",
+          "cards": 767,
+          "fullObjectsIdsAndOrderExact": true,
+          "sha256": "4f2203d27c6f7fa62fb82181eb53722d9c872354f4a1aa66b91da8f36ac5da57"
+        },
+        {
+          "subject": "dcg",
+          "level": "ordinary",
+          "cards": 517,
+          "fullObjectsIdsAndOrderExact": true,
+          "sha256": "eca76ecb19ad74357c518837296d56b5e85b610ef3556f51663d72078c8f1c55"
+        },
+        {
+          "subject": "lcvp",
+          "level": "common",
+          "cards": 905,
+          "fullObjectsIdsAndOrderExact": true,
+          "sha256": "c1330cd56de99e8e5d3fff0b099408663ef07e0b74e6182081325120a7030cbc"
+        },
+        {
+          "subject": "politics-and-society",
+          "level": "higher",
+          "cards": 263,
+          "fullObjectsIdsAndOrderExact": true,
+          "sha256": "0a0ba453db2669815e89d8ff59d3fad2353a2c7eef9292a2d70ba27ffe45e21a"
+        },
+        {
+          "subject": "politics-and-society",
+          "level": "ordinary",
+          "cards": 360,
+          "fullObjectsIdsAndOrderExact": true,
+          "sha256": "d52d2ecb9b8a11f2d4f454cc8c626d2a1e75fba82af70c0296181906e0bc9855"
+        }
+      ],
+      "assets": [],
+      "sources": [
+        {
+          "url": "https://nextstepuni-app.web.app/assets/main-C-_m6Diz.js",
+          "bytes": 377800,
+          "sha256": "cb7bb457f48611a8e9098c381dc80c50f26202d3a84810665fe354ae87058d11"
+        },
+        {
+          "url": "https://nextstepuni-app.web.app/assets/curriculum-CosHXJCT.js",
+          "bytes": 412540,
+          "sha256": "9e110a993feb10634e1efd49dcf3b8d75f4ba03275e8dde852a3638ad6b156dd"
+        },
+        {
+          "url": "https://nextstepuni-app.web.app/assets/vendor-react-CrfVCe5O.js",
+          "bytes": 195574,
+          "sha256": "9648bbbaeb4b7029e43fc8026dacfd476b0265b98bc6abc6c68e98b69b8067ae"
+        },
+        {
+          "url": "https://nextstepuni-app.web.app/assets/InnovationZone-BJzyHezL.js",
+          "bytes": 93585,
+          "sha256": "34a7826cb78b88b784be34b6bee58ab02cac33d124576477e04e56734089a0a2"
+        },
+        {
+          "url": "https://nextstepuni-app.web.app/assets/studyQuizPlan-BG5cowUj.js",
+          "bytes": 76560,
+          "sha256": "0fe9d28d5bd3a3a79cf0b0bfa49e7697c52aa9704ed657a7772e7ba821e4fa06"
+        },
+        {
+          "url": "https://nextstepuni-app.web.app/assets/higher-BvO2jcAj.js",
+          "bytes": 1588344,
+          "sha256": "f5a341c1a5c4d918b5536d97419efc8cfa23e4f7aaaf83bba2a266fa711270b8"
+        },
+        {
+          "url": "https://nextstepuni-app.web.app/assets/ordinary-oxo1vk4p.js",
+          "bytes": 982147,
+          "sha256": "0e37385ea29081fef6231c4ab60d12e89e6ef7a67414d316929056a38bb451d4"
+        },
+        {
+          "url": "https://nextstepuni-app.web.app/assets/common-BwqV3pTg.js",
+          "bytes": 2559763,
+          "sha256": "aa4e6c75b0813c5ebc564ca7954f9c2a2a18b61b86db262bd83e3656c60a2a80"
+        },
+        {
+          "url": "https://nextstepuni-app.web.app/assets/higher-DMux0l5d.js",
+          "bytes": 201,
+          "sha256": "87c42dd2ce42e4863630b0ef78a56901cd850ac33a40bc66995fe3fc44a81df1"
+        },
+        {
+          "url": "https://nextstepuni-app.web.app/assets/factory-DJUK2Gng.js",
+          "bytes": 1749703,
+          "sha256": "eb8b50573472bebdf986375167a219e58c4530fb93d58eecd38530e89e0d2ca7"
+        },
+        {
+          "url": "https://nextstepuni-app.web.app/assets/ordinary-DlqXxwlF.js",
+          "bytes": 203,
+          "sha256": "95c2f1f1bc0c5cd6aa9702bbe393c1f5793e795b4235cd25d2b367158fdd4a4f"
+        }
+      ]
+    }
+  ],
+  "nativeReview": "pending",
+  "checkedAndMergedTreesExact": true,
+  "treeComparison": "git diff 6b6669987546c4e88c3509e431077da31b2364fc ca06b9785bbb5205f5a170639886fb591e6d52e5: empty"
+}

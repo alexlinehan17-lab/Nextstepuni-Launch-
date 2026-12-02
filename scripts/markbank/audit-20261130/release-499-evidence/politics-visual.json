@@ -1,0 +1,31 @@
+{
+  "at": "2026-12-02T22:45:42.051125+00:00",
+  "status": "PASS_SCOPED_APPROVED_DESIGN",
+  "qaHead": "3d149a77",
+  "run": 46979828316,
+  "runOverall": "success",
+  "artifact": 15658988614,
+  "artifactSha256": "7518b0b6e146b8dcdbb981aff8c5182af4d4e45cbdf92363c68af69ce930ad0d",
+  "cases": 20,
+  "errors": [],
+  "writes": [],
+  "rawScreenshots": 852,
+  "actuallyViewedNewSheets": 246,
+  "newDistinctPixels": 694,
+  "exactDuplicates": 158,
+  "manifestSha256": "f43e7201eeb78dda1302877451032dbf43da1b70f961d9198feb0e299e3cce7d",
+  "scope": [
+    "politics-2018-ol-q1-e-i",
+    "politics-2020-hl-q4",
+    "politics-2021-hl-q2-e",
+    "politics-2024-ol-q3-e",
+    "politics-2026-hl-q3-a"
+  ],
+  "finding": "All 77 phone-card, 26 phone-reader, 106 laptop-card and 37 laptop-reader sheets actually inspected at native capture resolution. Exact own asks, complete necessary original context and published scoring retained. Neutral approved reader and top-left close in both sizes/themes. Phone pans and reader tails covered in predecessor session; all laptop sheets completed in resumed session. No neighbouring tasks or new visual defect found.",
+  "qualificationClosed": "Politics reader-frame styling and five repaired card states only; no blanket closure for other families or all audit issues.",
+  "live": false,
+  "reviewThreads": [
+    "01a22ebc-3365-7702-9828-232b9e93a0a1",
+    "01a238e9-5bfc-7c11-ab9c-02c3e12d5023"
+  ]
+}

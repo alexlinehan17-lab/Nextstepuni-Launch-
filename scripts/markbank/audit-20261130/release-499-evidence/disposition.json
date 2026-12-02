@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-02T23:42:16.237781+00:00",
+  "pr": 499,
+  "originalIssues": [
+    "design-and-communication-graphics-issue-2",
+    "design-and-communication-graphics-issue-4",
+    "link-modules-issue-1",
+    "link-modules-issue-2",
+    "link-modules-issue-3",
+    "link-modules-issue-4",
+    "politics-and-society-issue-1",
+    "politics-and-society-issue-2",
+    "politics-and-society-issue-3",
+    "politics-and-society-issue-4"
+  ],
+  "namedCards": [
+    "dcg-2017-hl-c5a-7",
+    "dcg-2018-ol-a4a",
+    "dcg-2024-hl-c2d",
+    "lcvp-2020-cl-b1",
+    "lcvp-2021-cl-c6d",
+    "lcvp-2023-cl-a6",
+    "lcvp-2026-cl-a6",
+    "politics-2018-ol-q1-e-i",
+    "politics-2020-hl-q4",
+    "politics-2021-hl-q2-e",
+    "politics-2024-ol-q3-e",
+    "politics-2026-hl-q3-a"
+  ],
+  "scope": "Ten original-issue examples gain source/design/live evidence. Wider categories, the unavailable 2023 recording and signed-in/native acceptance remain explicitly separate.",
+  "overallAuditComplete": false
+}

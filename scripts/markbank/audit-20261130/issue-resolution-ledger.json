@@ -443,7 +443,7 @@
       "categories": [
         "S3"
       ],
-      "status": "review_pending",
+      "status": "source_design_and_live_verified",
       "examples": [
         {
           "cardId": "dcg-2017-hl-c5a-7",
@@ -477,9 +477,11 @@
         "dcg-own-questions-20261202.json",
         "dcg-own-preservation-20261202.json",
         "scripts/markbank/authoring/dcg_own_questions_20261202.py",
-        "test/dcgOwnQuestions.test.tsx"
+        "test/dcgOwnQuestions.test.tsx",
+        "release-499-evidence/live.json",
+        "release-499-evidence/dcg-visual.json"
       ],
-      "remaining": "Original and published source hashes match. Own paper/art/table and bracket-only scheme/solution retain complete task/context and original3marks, with an explicit practice scope.453tests/types/source/lint pass. Approved-design readability and live acceptance remain pending."
+      "remaining": "Named examples have original-source, component, approved phone/laptop light/dark and exact deployed full-object evidence. Signed-in/native full-app acceptance is not claimed. Category-wide candidate inventories remain separate; this is not whole-subject certification."
     },
     {
       "id": "design-and-communication-graphics-issue-3",
@@ -533,7 +535,7 @@
       "categories": [
         "S3"
       ],
-      "status": "review_pending",
+      "status": "source_design_and_live_verified",
       "examples": [
         {
           "cardId": "dcg-2018-ol-a4a",
@@ -565,9 +567,11 @@
         "dcg-own-questions-20261202.json",
         "dcg-own-preservation-20261202.json",
         "scripts/markbank/authoring/dcg_own_questions_20261202.py",
-        "test/dcgOwnQuestions.test.tsx"
+        "test/dcgOwnQuestions.test.tsx",
+        "release-499-evidence/live.json",
+        "release-499-evidence/dcg-visual.json"
       ],
-      "remaining": "The two original examples now exclude neighbouring asks while keeping all necessary drawing context; exact own scheme rows and solutions bound.453tests/types/source/lint pass. The wider shared-image inventory, approved-design and live acceptance remain pending; three repaired examples do not certify every DCG card."
+      "remaining": "Named examples have original-source, component, approved phone/laptop light/dark and exact deployed full-object evidence. Signed-in/native full-app acceptance is not claimed. Category-wide candidate inventories remain separate; this is not whole-subject certification."
     },
     {
       "id": "chemistry-issue-1",
@@ -1379,7 +1383,7 @@
       "categories": [
         "S16"
       ],
-      "status": "review_pending",
+      "status": "source_design_and_live_verified",
       "examples": [
         {
           "cardId": "lcvp-2020-cl-b1",
@@ -1397,9 +1401,11 @@
       ],
       "evidence": [
         "lcvp-own-questions-20261202.json",
-        "lcvp-own-preservation-20261202.json"
+        "lcvp-own-preservation-20261202.json",
+        "release-499-evidence/live.json",
+        "release-499-evidence/lcvp-visual.json"
       ],
-      "remaining": "Original source and component repair checked; approve the exact inline/readable content and scoring in phone/laptop light/dark, then verify the checked release live.2023 video access remains separately explicit."
+      "remaining": "Named examples have original-source, component, approved phone/laptop light/dark and exact deployed full-object evidence. Signed-in/native full-app acceptance is not claimed. Category-wide candidate inventories remain separate; this is not whole-subject certification."
     },
     {
       "id": "link-modules-issue-2",
@@ -1408,7 +1414,7 @@
       "categories": [
         "S1"
       ],
-      "status": "review_pending",
+      "status": "source_design_and_live_verified",
       "examples": [
         {
           "cardId": "lcvp-2026-cl-a6",
@@ -1419,9 +1425,11 @@
       ],
       "evidence": [
         "lcvp-own-questions-20261202.json",
-        "lcvp-own-preservation-20261202.json"
+        "lcvp-own-preservation-20261202.json",
+        "release-499-evidence/live.json",
+        "release-499-evidence/lcvp-visual.json"
       ],
-      "remaining": "Actual hosted2026 video playback and live verification remain; existing official-source full hash/public206 verified."
+      "remaining": "Named examples have original-source, component, approved phone/laptop light/dark and exact deployed full-object evidence. Signed-in/native full-app acceptance is not claimed. Category-wide candidate inventories remain separate; this is not whole-subject certification. The 2026 MOV actually advanced in all four approved browser modes; this does not establish playback on every physical device."
     },
     {
       "id": "link-modules-issue-3",
@@ -1431,7 +1439,7 @@
         "S7",
         "S8"
       ],
-      "status": "review_pending",
+      "status": "source_design_and_live_verified",
       "examples": [
         {
           "cardId": "lcvp-2020-cl-b1",
@@ -1455,9 +1463,11 @@
       ],
       "evidence": [
         "lcvp-own-questions-20261202.json",
-        "lcvp-own-preservation-20261202.json"
+        "lcvp-own-preservation-20261202.json",
+        "release-499-evidence/live.json",
+        "release-499-evidence/lcvp-visual.json"
       ],
-      "remaining": "Original source and component repair checked; approve the exact inline/readable content and scoring in phone/laptop light/dark, then verify the checked release live.2023 video access remains separately explicit."
+      "remaining": "Named examples have original-source, component, approved phone/laptop light/dark and exact deployed full-object evidence. Signed-in/native full-app acceptance is not claimed. Category-wide candidate inventories remain separate; this is not whole-subject certification."
     },
     {
       "id": "link-modules-issue-4",
@@ -1467,7 +1477,7 @@
         "S10",
         "S11"
       ],
-      "status": "review_pending",
+      "status": "source_design_and_live_verified",
       "examples": [
         {
           "cardId": "lcvp-2023-cl-a6",
@@ -1505,9 +1515,11 @@
       ],
       "evidence": [
         "lcvp-own-questions-20261202.json",
-        "lcvp-own-preservation-20261202.json"
+        "lcvp-own-preservation-20261202.json",
+        "release-499-evidence/live.json",
+        "release-499-evidence/lcvp-visual.json"
       ],
-      "remaining": "Original source and component repair checked; approve the exact inline/readable content and scoring in phone/laptop light/dark, then verify the checked release live.2023 video access remains separately explicit."
+      "remaining": "Named examples have original-source, component, approved phone/laptop light/dark and exact deployed full-object evidence. Signed-in/native full-app acceptance is not claimed. Category-wide candidate inventories remain separate; this is not whole-subject certification. The 2023 original recording is still unavailable and grading stays blocked; media recovery remains open."
     },
     {
       "id": "geography-issue-1",
@@ -1752,7 +1764,7 @@
       "categories": [
         "S5"
       ],
-      "status": "review_pending",
+      "status": "source_design_and_live_verified",
       "examples": [
         {
           "cardId": "politics-2026-hl-q3-a",
@@ -1763,9 +1775,11 @@
       ],
       "evidence": [
         "politics-own-questions-20261202.json",
-        "../../../test/politicsOwnQuestions.test.tsx"
+        "../../../test/politicsOwnQuestions.test.tsx",
+        "release-499-evidence/live.json",
+        "release-499-evidence/politics-visual.json"
       ],
-      "remaining": "Source and component checks pass. Approve current-design phone/laptop light/dark, then release and verify live. Original2021/2024 schemes publish bands without content models; retain full descriptors and required source context, never invent examiner answers."
+      "remaining": "Named examples have original-source, component, approved phone/laptop light/dark and exact deployed full-object evidence. Signed-in/native full-app acceptance is not claimed. Category-wide candidate inventories remain separate; this is not whole-subject certification."
     },
     {
       "id": "politics-and-society-issue-2",
@@ -1774,7 +1788,7 @@
       "categories": [
         "S2"
       ],
-      "status": "review_pending",
+      "status": "source_design_and_live_verified",
       "examples": [
         {
           "cardId": "politics-2020-hl-q4",
@@ -1785,9 +1799,11 @@
       ],
       "evidence": [
         "politics-own-questions-20261202.json",
-        "../../../test/politicsOwnQuestions.test.tsx"
+        "../../../test/politicsOwnQuestions.test.tsx",
+        "release-499-evidence/live.json",
+        "release-499-evidence/politics-visual.json"
       ],
-      "remaining": "Source and component checks pass. Approve current-design phone/laptop light/dark, then release and verify live. Original2021/2024 schemes publish bands without content models; retain full descriptors and required source context, never invent examiner answers."
+      "remaining": "Named examples have original-source, component, approved phone/laptop light/dark and exact deployed full-object evidence. Signed-in/native full-app acceptance is not claimed. Category-wide candidate inventories remain separate; this is not whole-subject certification."
     },
     {
       "id": "politics-and-society-issue-3",
@@ -1796,7 +1812,7 @@
       "categories": [
         "S13"
       ],
-      "status": "review_pending",
+      "status": "source_design_and_live_verified",
       "examples": [
         {
           "cardId": "politics-2021-hl-q2-e",
@@ -1813,9 +1829,11 @@
       ],
       "evidence": [
         "politics-own-questions-20261202.json",
-        "../../../test/politicsOwnQuestions.test.tsx"
+        "../../../test/politicsOwnQuestions.test.tsx",
+        "release-499-evidence/live.json",
+        "release-499-evidence/politics-visual.json"
       ],
-      "remaining": "Source and component checks pass. Approve current-design phone/laptop light/dark, then release and verify live. Original2021/2024 schemes publish bands without content models; retain full descriptors and required source context, never invent examiner answers."
+      "remaining": "Named examples have original-source, component, approved phone/laptop light/dark and exact deployed full-object evidence. Signed-in/native full-app acceptance is not claimed. Category-wide candidate inventories remain separate; this is not whole-subject certification."
     },
     {
       "id": "politics-and-society-issue-4",
@@ -1825,7 +1843,7 @@
         "S4",
         "S15"
       ],
-      "status": "review_pending",
+      "status": "source_design_and_live_verified",
       "examples": [
         {
           "cardId": "politics-2018-ol-q1-e-i",
@@ -1836,9 +1854,11 @@
       ],
       "evidence": [
         "politics-own-questions-20261202.json",
-        "../../../test/politicsOwnQuestions.test.tsx"
+        "../../../test/politicsOwnQuestions.test.tsx",
+        "release-499-evidence/live.json",
+        "release-499-evidence/politics-visual.json"
       ],
-      "remaining": "Source and component checks pass. Approve current-design phone/laptop light/dark, then release and verify live. Original2021/2024 schemes publish bands without content models; retain full descriptors and required source context, never invent examiner answers."
+      "remaining": "Named examples have original-source, component, approved phone/laptop light/dark and exact deployed full-object evidence. Signed-in/native full-app acceptance is not claimed. Category-wide candidate inventories remain separate; this is not whole-subject certification."
     },
     {
       "id": "english-issue-1",
