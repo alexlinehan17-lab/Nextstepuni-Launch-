@@ -57,12 +57,16 @@ describe('Physics original-task boundaries, necessary context and published mark
     expect(card.stem).toContain('Home\n\nThe electricity');
     expect(card.stem).toContain('\n\nMaking the Connection – Plugs and Cable Colours\n\n');
     expect(card.stem).toContain('\n\n(Adapted from');
+    expect([...HIGHER, ...ORDINARY].filter(item => item.stem?.includes('\n')).map(item => item.id)).toEqual([card.id]);
     for (const mark of [0, 4, 7]) expect(marksClaimed(card, { r1: mark })).toBe(mark);
     for (const mark of [1, 2, 3, 5, 6, 8]) expect(marksClaimed(card, { r1: mark })).toBe(0);
     expect(marksClaimed(card, { r1: 'yes' })).toBe(7);
     const onGrade = vi.fn();
     render(<SessionScreen cards={[card]} subjectLabel="Physics" onGrade={onGrade} onFinish={vi.fn()} onExit={vi.fn()} />);
     fireEvent.click(screen.getByRole('button', { name: 'Reveal the marking scheme' }));
+    const passage = screen.getByText((_, element) => element?.tagName === 'P' && element.textContent === card.stem);
+    expect(passage).toHaveStyle({ whiteSpace: 'pre-line' });
+    expect(passage.textContent?.split('\n\n')).toHaveLength(5);
     fireEvent.click(screen.getByRole('button', { name: /Award 4 marks for/ }));
     fireEvent.click(screen.getByRole('button', { name: 'Got it' }));
     expect(onGrade).toHaveBeenCalledExactlyOnceWith({ cardId: card.id, grade: 'got', marksClaimed: 4, marksAvailable: 7 });

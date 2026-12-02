@@ -1120,5 +1120,17 @@
     "failureCapture": "/tmp/markbank-physics-failure-46871586233/failure.png",
     "actuallyInspected": true,
     "finding": "Printed source failed to load; local review basenames were mistakenly used as public sourceFileid. All five question bindings corrected; crop/image/text/scoring unchanged."
+  },
+  "passageRenderingFollowup": {
+    "runId": 46874375011,
+    "qaHead": "320c93caeb43089b3882f190cc73ddfe29463625",
+    "result": "132 automated cases pass; actual screenshot inspection exposes remaining paragraph flattening.",
+    "inspectedSheets": [
+      "390-01.jpg",
+      "390-02.jpg",
+      "390-03.jpg"
+    ],
+    "finding": "The 2017 electricity stem stores original paragraphs but the shared stem formatter collapses them. Preserve source-reviewed Physics breaks. This is the only one of4059 Physics stems with line breaks; the other4058 display strings are unaffected.",
+    "validation": "Rendered paragraph content and pre-line style asserted; fresh four-mode review required. Other four Physics source repairs remain under visual review."
   }
 }
