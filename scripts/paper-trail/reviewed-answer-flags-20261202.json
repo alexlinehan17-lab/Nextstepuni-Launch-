@@ -1,0 +1,248 @@
+{
+  "scope": "Reviewed existing maps omitted from the full-paper answer toggle. Exact paper identities only; publish and read back Physics maps before merging these flags.",
+  "sourceMain": "809a31e063b3a1290edac3d853408610e9dcdea5",
+  "papers": [
+    {
+      "subjectId": "irish",
+      "year": 2022,
+      "level": "ordinary",
+      "lang": "iv",
+      "fileid": "LC001GLP000IV.pdf",
+      "schemeFileid": "LC001GLP000IV.pdf",
+      "mapSha256": "88b30f3d5f40c77f6b4c011d8ddac397046d2c2900483a42ba81f53c5d23884a",
+      "questionEntries": 19,
+      "delivery": "hosting"
+    },
+    {
+      "subjectId": "irish",
+      "year": 2018,
+      "level": "foundation",
+      "lang": "iv",
+      "fileid": "LC001BLP000IV.pdf",
+      "schemeFileid": "LC001BLP000IV.pdf",
+      "mapSha256": "5b793caffbe0590ef34e63baf88b8e59e8add8cf2bafb5a2babd2b9c6d880a0a",
+      "questionEntries": 68,
+      "delivery": "hosting"
+    },
+    {
+      "subjectId": "irish",
+      "year": 2012,
+      "level": "higher",
+      "lang": "iv",
+      "fileid": "LC001ALP100IV.pdf",
+      "schemeFileid": "LC001ALP000IV.pdf",
+      "mapSha256": "2b8c9dba00948398bbfdb12b5bcd0e869921524d2825a3d3f1edc84c77084faf",
+      "questionEntries": 21,
+      "delivery": "hosting"
+    },
+    {
+      "subjectId": "irish",
+      "year": 2012,
+      "level": "ordinary",
+      "lang": "iv",
+      "fileid": "LC001GLP100IV.pdf",
+      "schemeFileid": "LC001GLP000IV.pdf",
+      "mapSha256": "5b04d6d97f818dc113a12324a1e3fa61f5e4834493b9f8274f0c577f46aabac4",
+      "questionEntries": 19,
+      "delivery": "hosting"
+    },
+    {
+      "subjectId": "irish",
+      "year": 2012,
+      "level": "foundation",
+      "lang": "iv",
+      "fileid": "LC001BLP000IV.pdf",
+      "schemeFileid": "LC001BLP000IV.pdf",
+      "mapSha256": "31c0c66905b10fa9c414b2333fc0e9ac45ec49a68315f3498f42ff62471b4070",
+      "questionEntries": 68,
+      "delivery": "hosting"
+    },
+    {
+      "subjectId": "irish",
+      "year": 2011,
+      "level": "higher",
+      "lang": "iv",
+      "fileid": "LC001ALP100IV.pdf",
+      "schemeFileid": "LC001ALP000IV.pdf",
+      "mapSha256": "5e9827444218b542001302a708b8c74b254af88d74616aabec8b616e95814b22",
+      "questionEntries": 41,
+      "delivery": "hosting"
+    },
+    {
+      "subjectId": "irish",
+      "year": 2011,
+      "level": "higher",
+      "lang": "iv",
+      "fileid": "LC001ALPA00IV.pdf",
+      "schemeFileid": "LC001ALP000IV.pdf",
+      "mapSha256": "81be9ad04a8b8ff87567da7053f46c26152a94ef6200759516ba4c2abc6b7948",
+      "questionEntries": 15,
+      "delivery": "hosting"
+    },
+    {
+      "subjectId": "irish",
+      "year": 2011,
+      "level": "ordinary",
+      "lang": "iv",
+      "fileid": "LC001GLP100IV.pdf",
+      "schemeFileid": "LC001GLP000IV.pdf",
+      "mapSha256": "e36424a8a1417fe50252b4ed1e6a3b39f883adbc03b0fb0b3d40063d2f527bd4",
+      "questionEntries": 21,
+      "delivery": "hosting"
+    },
+    {
+      "subjectId": "irish",
+      "year": 2011,
+      "level": "ordinary",
+      "lang": "iv",
+      "fileid": "LC001GLP200IV.pdf",
+      "schemeFileid": "LC001GLP000IV.pdf",
+      "mapSha256": "ff3c42dca0f1f2a1feffd3604e10d86dc6c28bc63779ed95b294d5a2ded0c744",
+      "questionEntries": 34,
+      "delivery": "hosting"
+    },
+    {
+      "subjectId": "irish",
+      "year": 2011,
+      "level": "ordinary",
+      "lang": "iv",
+      "fileid": "LC001GLPA00IV.pdf",
+      "schemeFileid": "LC001GLP000IV.pdf",
+      "mapSha256": "4ed8693ea90aeb823ad7aa4ba8f4a81e3d5d0e3ca38066051854bf572a48db06",
+      "questionEntries": 12,
+      "delivery": "hosting"
+    },
+    {
+      "subjectId": "irish",
+      "year": 2011,
+      "level": "foundation",
+      "lang": "iv",
+      "fileid": "LC001BLP100IV.pdf",
+      "schemeFileid": "LC001BLP000EV.pdf",
+      "mapSha256": "8ea5118f2c17d88a71358a9983fe4c559840cf2da24b982fc098f38a6d8a79f3",
+      "questionEntries": 55,
+      "delivery": "hosting"
+    },
+    {
+      "subjectId": "irish",
+      "year": 2011,
+      "level": "foundation",
+      "lang": "iv",
+      "fileid": "LC001BLPA00IV.pdf",
+      "schemeFileid": "LC001BLP000EV.pdf",
+      "mapSha256": "5115d0d45a5876f127deec4c18f239941bcffd2395d1e59ee792dc11fa3a5704",
+      "questionEntries": 34,
+      "delivery": "hosting"
+    },
+    {
+      "subjectId": "irish",
+      "year": 2010,
+      "level": "higher",
+      "lang": "iv",
+      "fileid": "LC001ALP100IV.pdf",
+      "schemeFileid": "LC001ALP000EV.pdf",
+      "mapSha256": "33e73e909ba6a908a1e643454aa4d579309af34631bf61641b58f3c955178400",
+      "questionEntries": 41,
+      "delivery": "hosting"
+    },
+    {
+      "subjectId": "irish",
+      "year": 2010,
+      "level": "higher",
+      "lang": "iv",
+      "fileid": "LC001ALP200IV.pdf",
+      "schemeFileid": "LC001ALP000EV.pdf",
+      "mapSha256": "de7012912f944dd1fd5adb53fb4b0f4fee693d93ad6418bd69851d4b998ce739",
+      "questionEntries": 18,
+      "delivery": "hosting"
+    },
+    {
+      "subjectId": "irish",
+      "year": 2010,
+      "level": "higher",
+      "lang": "iv",
+      "fileid": "LC001ALPA00IV.pdf",
+      "schemeFileid": "LC001ALP000EV.pdf",
+      "mapSha256": "c2bddab6e68608a68095dabdb5572154fb10d395745e3d6b10c762813ac48130",
+      "questionEntries": 15,
+      "delivery": "hosting"
+    },
+    {
+      "subjectId": "irish",
+      "year": 2010,
+      "level": "ordinary",
+      "lang": "iv",
+      "fileid": "LC001GLP100IV.pdf",
+      "schemeFileid": "LC001GLP000EV.pdf",
+      "mapSha256": "af769857cf307c2d63b19bb91cd7f5cdf0665999b1d64bf0a2e720a175d9ec32",
+      "questionEntries": 21,
+      "delivery": "hosting"
+    },
+    {
+      "subjectId": "irish",
+      "year": 2010,
+      "level": "ordinary",
+      "lang": "iv",
+      "fileid": "LC001GLP200IV.pdf",
+      "schemeFileid": "LC001GLP000EV.pdf",
+      "mapSha256": "8babb902677c5bd0c5d9b5b4e91af9dfd1923bc1e494df274c2fb67a65f2dbc5",
+      "questionEntries": 34,
+      "delivery": "hosting"
+    },
+    {
+      "subjectId": "irish",
+      "year": 2010,
+      "level": "ordinary",
+      "lang": "iv",
+      "fileid": "LC001GLPA00IV.pdf",
+      "schemeFileid": "LC001GLP000EV.pdf",
+      "mapSha256": "f164195863658c7e7976a1c0ac2e21a92d71e19438c6619c9f06eaaa13396664",
+      "questionEntries": 12,
+      "delivery": "hosting"
+    },
+    {
+      "subjectId": "irish",
+      "year": 2010,
+      "level": "foundation",
+      "lang": "iv",
+      "fileid": "LC001BLP100IV.pdf",
+      "schemeFileid": "LC001BLP000IV.pdf",
+      "mapSha256": "abdc88a0d03c2a9b7e82400a48619d277eb3c6ab0732e1d3deb938e4dac9dc1c",
+      "questionEntries": 55,
+      "delivery": "hosting"
+    },
+    {
+      "subjectId": "irish",
+      "year": 2010,
+      "level": "foundation",
+      "lang": "iv",
+      "fileid": "LC001BLPA00IV.pdf",
+      "schemeFileid": "LC001BLP000IV.pdf",
+      "mapSha256": "4c54f29c303930cfc8301f43288fb6b635df5474b94bb64d98973b7b3403d2e7",
+      "questionEntries": 34,
+      "delivery": "hosting"
+    },
+    {
+      "subjectId": "physics",
+      "year": 2023,
+      "level": "higher",
+      "lang": "ev",
+      "fileid": "LC021ALP000EV-deferred.pdf",
+      "schemeFileid": "LC021ALP000EV-deferred.pdf",
+      "mapSha256": "dc2a284a4f6bd4f26495b4bf35343f93c807dead2de4a4bbe5149b9ffba02b19",
+      "questionEntries": 14,
+      "delivery": "storage"
+    },
+    {
+      "subjectId": "physics",
+      "year": 2022,
+      "level": "higher",
+      "lang": "ev",
+      "fileid": "LC021ALP000EV-deferred.pdf",
+      "schemeFileid": "LC021ALP000EV-deferred.pdf",
+      "mapSha256": "5b0e9868c05ac5a7b30d64d370bde037230f629628b84c186d56d99e04ea082a",
+      "questionEntries": 14,
+      "delivery": "storage"
+    }
+  ]
+}
