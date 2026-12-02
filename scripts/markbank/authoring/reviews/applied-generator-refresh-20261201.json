@@ -1,0 +1,53 @@
+{
+  "purpose": "Restore strict canonical regeneration for the reviewed Applied Maths release; no guard is disabled.",
+  "reviewedHead": "3a3313d425c1a2f80625d8b827b4828a758295b8",
+  "guards": [
+    {
+      "ledger": "scripts/markbank/authoring/reviewed/applied-maths/2024.json",
+      "id": "am-2024-hl-2-b-ii",
+      "before": "ad259085820cdded06589fd9c815e8d5bab3b62678bcb16e24a452a9ff5ab711",
+      "actual": "7e68b78ba3f8e28713d481157cbad17fe939518a00cb82f298ade9e0cb3fcb18",
+      "historicalBlockCommit": "a305d633eb494d9fdbcc9d41523bd5b675968ae0",
+      "reason": "Only already-shipped spelling repairs in stem/questionText differ: atached/attached, writen/written or leters/letters. Identity fields and every other byte remain unchanged."
+    },
+    {
+      "ledger": "scripts/markbank/authoring/reviewed/applied-maths/2024.json",
+      "id": "am-2024-hl-8-b",
+      "before": "1bdefd9441c9d658c9cae0b08801321a5be95b51e4aefb7319836e87f0efb7ef",
+      "actual": "795733de8a76eb126c95be2bd58d4ac7da6c50521d269d1b5ae85cfbe8f779a6",
+      "historicalBlockCommit": "a305d633eb494d9fdbcc9d41523bd5b675968ae0",
+      "reason": "Only already-shipped spelling repairs in stem/questionText differ: atached/attached, writen/written or leters/letters. Identity fields and every other byte remain unchanged."
+    },
+    {
+      "ledger": "scripts/markbank/authoring/reviewed/applied-maths/2024.json",
+      "id": "am-2024-hl-10-a-ii",
+      "before": "06505ddadb9df2a338460009ea20733ea57679174da2f341219114e5b56cbcc3",
+      "actual": "e58c6b5c897aadc6cb8c0a670b995f4bda242738617bf84e540ebfbee4502598",
+      "historicalBlockCommit": "a305d633eb494d9fdbcc9d41523bd5b675968ae0",
+      "reason": "Only already-shipped spelling repairs in stem/questionText differ: atached/attached, writen/written or leters/letters. Identity fields and every other byte remain unchanged."
+    },
+    {
+      "ledger": "scripts/markbank/authoring/reviewed/applied-maths/2024.json",
+      "id": "am-2024-hl-10-a-iii",
+      "before": "a9b2328e4a5dcff884cd719d888d08f8649126be49e83f829373e3230406e11d",
+      "actual": "7dcebb9d86c4656a0d799fed1c60ae07761fe494238da6cef8bfe6d5a871a97e",
+      "historicalBlockCommit": "a305d633eb494d9fdbcc9d41523bd5b675968ae0",
+      "reason": "Only already-shipped spelling repairs in stem/questionText differ: atached/attached, writen/written or leters/letters. Identity fields and every other byte remain unchanged."
+    },
+    {
+      "ledger": "scripts/markbank/authoring/reviewed/applied-maths/2024.json",
+      "id": "am-2024-hl-10-a-iv",
+      "before": "0a2be549427c277a636e88177d07da92446225f9ebf55ee94b1e22577285c8dd",
+      "actual": "5dec3e73e77750e47b3735969defa3e362af1add23c6a0de5552cc409a2f9df5",
+      "historicalBlockCommit": "a305d633eb494d9fdbcc9d41523bd5b675968ae0",
+      "reason": "Only already-shipped spelling repairs in stem/questionText differ: atached/attached, writen/written or leters/letters. Identity fields and every other byte remain unchanged."
+    }
+  ],
+  "canonicalLedgerBeforeSha256": "ed0fc9f5347f2097df4d498701a3c93b7b8765717257584588bffe73c17e0510",
+  "canonicalLedgerAfterSha256": "8a5ad9b6c6506b94330bc80b12ba3b9dd9501af8d14631b079305d1ddb99ab97",
+  "servedCardChangeFromGuardRefresh": "none; runner must compare full regenerated reviewed.json with the independently reviewed head",
+  "otherFixes": [
+    "June/Irish matching excludes deferred sittings",
+    "Full generation uses existing June-then-deferred order"
+  ]
+}

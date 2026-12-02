@@ -2383,19 +2383,22 @@
             2
           ],
           "paperRegions": [
-            [
-              0.05,
-              0.484,
-              0.96,
-              0.772
-            ]
+            {
+              "p": 2,
+              "r": [
+                0.11424348,
+                0.48218527,
+                0.92402814,
+                0.67102138
+              ]
+            }
           ],
           "schemePage": 5,
           "schemeRegion": [
-            0.05,
-            0.33815,
-            0.96,
-            0.43406
+            0.08735444,
+            0.33733623,
+            0.80634865,
+            0.40230908
           ],
           "allocations": [
             {
@@ -2407,7 +2410,7 @@
               ]
             }
           ],
-          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are perpendicular unit vectors: horizontal and vertical, or east and north, as appropriate.",
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question.",
           "practiceFocus": "Velocity of A"
         },
         {
@@ -2422,19 +2425,22 @@
             2
           ],
           "paperRegions": [
-            [
-              0.05,
-              0.484,
-              0.96,
-              0.772
-            ]
+            {
+              "p": 2,
+              "r": [
+                0.11424348,
+                0.48218527,
+                0.92402814,
+                0.67102138
+              ]
+            }
           ],
           "schemePage": 5,
           "schemeRegion": [
-            0.05,
-            0.33815,
-            0.96,
-            0.439
+            0.08735444,
+            0.40266542,
+            0.80634865,
+            0.43592393
           ],
           "allocations": [
             {
@@ -2446,7 +2452,7 @@
               ]
             }
           ],
-          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are perpendicular unit vectors: horizontal and vertical, or east and north, as appropriate.",
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question.",
           "practiceFocus": "Velocity of B"
         },
         {
@@ -2461,19 +2467,31 @@
             2
           ],
           "paperRegions": [
-            [
-              0.05,
-              0.484,
-              0.96,
-              0.772
-            ]
+            {
+              "p": 2,
+              "r": [
+                0.11424348,
+                0.48218527,
+                0.92402814,
+                0.62114014
+              ]
+            },
+            {
+              "p": 2,
+              "r": [
+                0.16800512,
+                0.66983373,
+                0.92402814,
+                0.70071259
+              ]
+            }
           ],
           "schemePage": 5,
           "schemeRegion": [
-            0.05,
-            0.46,
-            0.96,
-            0.526
+            0.08735444,
+            0.45968,
+            0.79794919,
+            0.52857261
           ],
           "allocations": [
             {
@@ -2493,7 +2511,7 @@
               ]
             }
           ],
-          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are perpendicular unit vectors: horizontal and vertical, or east and north, as appropriate."
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q2(iii)",
@@ -2507,19 +2525,31 @@
             2
           ],
           "paperRegions": [
-            [
-              0.05,
-              0.484,
-              0.96,
-              0.772
-            ]
+            {
+              "p": 2,
+              "r": [
+                0.11424348,
+                0.48218527,
+                0.92402814,
+                0.62114014
+              ]
+            },
+            {
+              "p": 2,
+              "r": [
+                0.16800512,
+                0.70546318,
+                0.92402814,
+                0.7280285
+              ]
+            }
           ],
           "schemePage": 5,
           "schemeRegion": [
-            0.05,
-            0.553,
-            0.96,
-            0.64
+            0.08735444,
+            0.55232868,
+            0.79794919,
+            0.63785054
           ],
           "allocations": [
             {
@@ -2539,7 +2569,7 @@
               ]
             }
           ],
-          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are perpendicular unit vectors: horizontal and vertical, or east and north, as appropriate."
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q2(iv)",
@@ -2553,19 +2583,31 @@
             2
           ],
           "paperRegions": [
-            [
-              0.05,
-              0.484,
-              0.96,
-              0.772
-            ]
+            {
+              "p": 2,
+              "r": [
+                0.11424348,
+                0.48218527,
+                0.92402814,
+                0.62114014
+              ]
+            },
+            {
+              "p": 2,
+              "r": [
+                0.16800512,
+                0.73159145,
+                0.92402814,
+                0.77434679
+              ]
+            }
           ],
           "schemePage": 5,
           "schemeRegion": [
-            0.05,
-            0.666,
-            0.96,
-            0.82
+            0.08735444,
+            0.66398222,
+            0.79794919,
+            0.80651865
           ],
           "allocations": [
             {
@@ -2585,7 +2627,7 @@
               ]
             }
           ],
-          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are perpendicular unit vectors: horizontal and vertical, or east and north, as appropriate."
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q3(a)",
@@ -2631,7 +2673,7 @@
               ]
             }
           ],
-          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are perpendicular unit vectors: horizontal and vertical, or east and north, as appropriate."
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q3(b)(i)",
@@ -2677,7 +2719,7 @@
               ]
             }
           ],
-          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are perpendicular unit vectors: horizontal and vertical, or east and north, as appropriate."
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q3(b)(ii) — Speed at A",
@@ -2715,7 +2757,7 @@
               ]
             }
           ],
-          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are perpendicular unit vectors: horizontal and vertical, or east and north, as appropriate.",
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question.",
           "practiceFocus": "Speed at A"
         },
         {
@@ -2754,7 +2796,7 @@
               ]
             }
           ],
-          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are perpendicular unit vectors: horizontal and vertical, or east and north, as appropriate.",
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question.",
           "practiceFocus": "Direction at A"
         },
         {
@@ -2801,7 +2843,7 @@
               ]
             }
           ],
-          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are perpendicular unit vectors: horizontal and vertical, or east and north, as appropriate."
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q4(a)(i)",
