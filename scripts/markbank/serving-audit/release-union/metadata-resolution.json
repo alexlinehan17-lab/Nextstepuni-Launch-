@@ -1,0 +1,502 @@
+{
+  "method": "Resolve metadata for an exact union of already-reviewed release snapshots.\n\nThis replays their unchanged per-paper measurements; it does not claim a fresh\nPDF reading. The original paper inventories must agree. Runtime fingerprints\nand generated indexes still require regeneration on the combined checkout.\n",
+  "papers": {
+    "russian": [
+      {
+        "year": 2010,
+        "level": "hl",
+        "paper": null,
+        "leaves": 43,
+        "covered": 43,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2010,
+        "level": "ol",
+        "paper": null,
+        "leaves": 42,
+        "covered": 42,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2011,
+        "level": "hl",
+        "paper": null,
+        "leaves": 39,
+        "covered": 39,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2011,
+        "level": "ol",
+        "paper": null,
+        "leaves": 42,
+        "covered": 42,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2012,
+        "level": "hl",
+        "paper": null,
+        "leaves": 42,
+        "covered": 42,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2012,
+        "level": "ol",
+        "paper": null,
+        "leaves": 42,
+        "covered": 42,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2013,
+        "level": "hl",
+        "paper": null,
+        "leaves": 40,
+        "covered": 40,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2013,
+        "level": "ol",
+        "paper": null,
+        "leaves": 42,
+        "covered": 42,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2014,
+        "level": "hl",
+        "paper": null,
+        "leaves": 40,
+        "covered": 40,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2014,
+        "level": "ol",
+        "paper": null,
+        "leaves": 50,
+        "covered": 50,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2015,
+        "level": "hl",
+        "paper": null,
+        "leaves": 44,
+        "covered": 44,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2015,
+        "level": "ol",
+        "paper": null,
+        "leaves": 54,
+        "covered": 54,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2016,
+        "level": "hl",
+        "paper": null,
+        "leaves": 40,
+        "covered": 40,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2016,
+        "level": "ol",
+        "paper": null,
+        "leaves": 73,
+        "covered": 73,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2017,
+        "level": "hl",
+        "paper": null,
+        "leaves": 39,
+        "covered": 39,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2017,
+        "level": "ol",
+        "paper": null,
+        "leaves": 51,
+        "covered": 51,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2018,
+        "level": "hl",
+        "paper": null,
+        "leaves": 39,
+        "covered": 39,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2018,
+        "level": "ol",
+        "paper": null,
+        "leaves": 43,
+        "covered": 43,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2019,
+        "level": "hl",
+        "paper": null,
+        "leaves": 44,
+        "covered": 44,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2019,
+        "level": "ol",
+        "paper": null,
+        "leaves": 44,
+        "covered": 44,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2020,
+        "level": "hl",
+        "paper": null,
+        "leaves": 42,
+        "covered": 42,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2021,
+        "level": "hl",
+        "paper": null,
+        "leaves": 41,
+        "covered": 41,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2021,
+        "level": "ol",
+        "paper": null,
+        "leaves": 47,
+        "covered": 47,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2022,
+        "level": "hl",
+        "paper": null,
+        "leaves": 44,
+        "covered": 44,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2022,
+        "level": "ol",
+        "paper": null,
+        "leaves": 42,
+        "covered": 42,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2023,
+        "level": "hl",
+        "paper": null,
+        "leaves": 41,
+        "covered": 41,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2023,
+        "level": "ol",
+        "paper": null,
+        "leaves": 47,
+        "covered": 47,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2024,
+        "level": "hl",
+        "paper": null,
+        "leaves": 48,
+        "covered": 48,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2024,
+        "level": "ol",
+        "paper": null,
+        "leaves": 50,
+        "covered": 50,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2025,
+        "level": "hl",
+        "paper": null,
+        "leaves": 43,
+        "covered": 43,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2025,
+        "level": "ol",
+        "paper": null,
+        "leaves": 56,
+        "covered": 56,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2026,
+        "level": "hl",
+        "paper": null,
+        "leaves": 46,
+        "covered": 46,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2026,
+        "level": "ol",
+        "paper": null,
+        "leaves": 56,
+        "covered": 56,
+        "excluded": 0,
+        "open": []
+      }
+    ],
+    "lcvp": [
+      {
+        "year": 2010,
+        "level": "cl",
+        "paper": null,
+        "leaves": 41,
+        "covered": 41,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2011,
+        "level": "cl",
+        "paper": null,
+        "leaves": 39,
+        "covered": 39,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2012,
+        "level": "cl",
+        "paper": null,
+        "leaves": 42,
+        "covered": 42,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2013,
+        "level": "cl",
+        "paper": null,
+        "leaves": 38,
+        "covered": 38,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2014,
+        "level": "cl",
+        "paper": null,
+        "leaves": 39,
+        "covered": 39,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2015,
+        "level": "cl",
+        "paper": null,
+        "leaves": 43,
+        "covered": 43,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2016,
+        "level": "cl",
+        "paper": null,
+        "leaves": 40,
+        "covered": 40,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2017,
+        "level": "cl",
+        "paper": null,
+        "leaves": 38,
+        "covered": 38,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2018,
+        "level": "cl",
+        "paper": null,
+        "leaves": 43,
+        "covered": 43,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2019,
+        "level": "cl",
+        "paper": null,
+        "leaves": 45,
+        "covered": 45,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2020,
+        "level": "cl",
+        "paper": null,
+        "leaves": 46,
+        "covered": 46,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2021,
+        "level": "cl",
+        "paper": null,
+        "leaves": 49,
+        "covered": 49,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2022,
+        "level": "cl",
+        "paper": "Deferred",
+        "leaves": 47,
+        "covered": 47,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2022,
+        "level": "cl",
+        "paper": null,
+        "leaves": 46,
+        "covered": 46,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2023,
+        "level": "cl",
+        "paper": "Deferred",
+        "leaves": 43,
+        "covered": 43,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2023,
+        "level": "cl",
+        "paper": null,
+        "leaves": 43,
+        "covered": 43,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2024,
+        "level": "cl",
+        "paper": null,
+        "leaves": 47,
+        "covered": 47,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2025,
+        "level": "cl",
+        "paper": null,
+        "leaves": 46,
+        "covered": 46,
+        "excluded": 0,
+        "open": []
+      },
+      {
+        "year": 2026,
+        "level": "cl",
+        "paper": null,
+        "leaves": 45,
+        "covered": 45,
+        "excluded": 0,
+        "open": []
+      }
+    ]
+  },
+  "resolutions": {
+    "scripts/markbank/serving-audit/release-inputs/pr-447-resume.json": "verbatim original evidence snapshot",
+    "scripts/markbank/serving-audit/release-inputs/pr-451-resume.json": "verbatim original evidence snapshot",
+    "scripts/markbank/serving-audit/release-inputs/pr-452-resume.json": "verbatim original evidence snapshot",
+    "scripts/markbank/authoring/reviews/russian-resume-20261129/resume.json": "retain PR 452 historical snapshot; all three originals saved separately",
+    "components/MarkBank/cards/sizes.json": "count exact merged card identities; other subjects unchanged",
+    "scripts/markbank/coverage-baseline.json": "replay disjoint completed-paper ledgers with identical source inventories; fingerprints pending",
+    "test/markBankCardPreservation.test.ts": "combine approved addition fixtures; preserve frozen identity fingerprints",
+    "data/paperTrail/paperTopicTags-runtime.json": "base placeholder, generator must replace before release",
+    "data/paperTrail/topicTags.ts": "base placeholder, generator must replace before release",
+    "components/landing/subjectShowcase.json": "base placeholder, generator must replace before release"
+  },
+  "regenerationRequired": [
+    "data/paperTrail/paperTopicTags-runtime.json",
+    "data/paperTrail/topicTags.ts",
+    "components/landing/subjectShowcase.json",
+    "scripts/markbank/coverage-baseline.json: contentHash and refsHash"
+  ],
+  "ledgerSources": {
+    "455": "scripts/markbank/authoring/reviews/lcvp-batch2-20261129/2013/checks-20261130T094925Z/printed-part-ledger.json",
+    "456": "scripts/markbank/authoring/reviews/lcvp-batch3-20261130/2016-main/checks-20261130T104433Z/printed-part-ledger.json",
+    "457": "scripts/markbank/authoring/reviews/lcvp-batch4-20261130/2020-main/checks-20261130T111107Z/printed-part-ledger.json",
+    "458": "scripts/markbank/authoring/reviews/lcvp-batch5-20261130/2024-main/checks-20261130T113824Z/printed-part-ledger.json",
+    "459": "scripts/markbank/authoring/reviews/lcvp-batch6-20261130/2026-main/checks-20261130T115708Z/printed-part-ledger.json"
+  }
+}

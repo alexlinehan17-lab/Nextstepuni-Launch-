@@ -64,6 +64,7 @@ for name in ["source", "source-passages", "cardlint", "required", "changed-lint"
     if (out / f"{name}.log").exists():
         shutil.copy2(out / f"{name}.log", logs / f"{name}.log")
 shutil.copy2(out / "validation.json", logs / "validation.json")
+shutil.copy2(out / "ledger.json", logs / "ledger.json")
 test_log = (out / "required.log").read_text()
 passed = re.search(r"Tests\s+(\d+) passed", test_log)
 assert passed, test_log[-1000:]

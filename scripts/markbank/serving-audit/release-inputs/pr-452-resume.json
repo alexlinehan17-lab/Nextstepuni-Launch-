@@ -1,0 +1,316 @@
+{
+  "status": "active",
+  "branch": "codex/russian-batch9-20261129",
+  "base": "a7ff7d6b1eb90b0247e5a1313cfbcce2dae5dcf8",
+  "currentSitting": "Refreshing submitted batch 9 after #446 landed; no new sitting authoring",
+  "remainingSittings": [],
+  "mainMeasuredAsks": 1489,
+  "mainMeasuredCovered": 1489,
+  "mainCardCount": 1485,
+  "savedSourceTargetAsks": 1496,
+  "savedSourceTargetCards": 1495,
+  "countDifferences": [
+    {
+      "year": 2012,
+      "level": "hl",
+      "main": 40,
+      "sourceReview": 42
+    },
+    {
+      "year": 2010,
+      "level": "hl",
+      "main": 38,
+      "sourceReview": 43
+    }
+  ],
+  "next": "Commit/push this verified refresh and post its head for the coordinator. Keep all Russian/LCVP release, scoring, visible navigation, archive and recording requirements open; continue Classical Studies paper measurement.",
+  "otherActiveWork": "LCVP #455–#459 submitted: 905 paper-counted asks in the combined source candidate; shared repairs and coordinator release remain. Classical Studies measurement is ongoing in #460.",
+  "constraints": [
+    "No main merge or deploy",
+    "One worker; every heavy command uses tools/heavy.sh",
+    "No SEC scripted requests or recording downloads",
+    "No closed subject changes",
+    "Commit and push each sitting"
+  ],
+  "completedSittings": [
+    {
+      "year": 2018,
+      "level": "ol",
+      "asksCarded": 43,
+      "asksCountedFromPapers": 43,
+      "changedCards": 4,
+      "checksPassed": 4429
+    },
+    {
+      "year": 2018,
+      "level": "hl",
+      "asksCarded": 39,
+      "asksCountedFromPapers": 39,
+      "changedCards": 2,
+      "newCards": 0,
+      "checksPassed": 4436
+    },
+    {
+      "year": 2017,
+      "level": "hl",
+      "asksCarded": 39,
+      "asksCountedFromPapers": 39,
+      "changedCards": 2,
+      "newCards": 0,
+      "checksPassed": 4433
+    },
+    {
+      "year": 2016,
+      "level": "ol",
+      "asksCarded": 73,
+      "asksCountedFromPapers": 73,
+      "changedCards": 3,
+      "newCards": 0,
+      "checksPassed": 4433
+    },
+    {
+      "year": 2016,
+      "level": "hl",
+      "asksCarded": 40,
+      "asksCountedFromPapers": 40,
+      "changedCards": 1,
+      "newCards": 0,
+      "checksPassed": 4444
+    },
+    {
+      "year": 2015,
+      "level": "ol",
+      "asksCarded": 54,
+      "asksCountedFromPapers": 54,
+      "changedCards": 3,
+      "newCards": 0,
+      "checksPassed": 4440
+    },
+    {
+      "year": 2015,
+      "level": "hl",
+      "asksCarded": 44,
+      "asksCountedFromPapers": 44,
+      "changedCards": 2,
+      "newCards": 0,
+      "checksPassed": 4444
+    },
+    {
+      "year": 2014,
+      "level": "ol",
+      "asksCarded": 50,
+      "asksCountedFromPapers": 50,
+      "changedCards": 4,
+      "newCards": 0,
+      "checksPassed": 4441
+    },
+    {
+      "year": 2010,
+      "level": "hl",
+      "asksCarded": 43,
+      "asksCountedFromPapers": 43,
+      "changedCards": 4,
+      "newCards": 5,
+      "checksPassed": 4450
+    }
+  ],
+  "updatedAt": "2026-11-30T14:41:56.512889+00:00",
+  "pullRequest": {
+    "number": 452,
+    "url": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/452",
+    "status": "Draft pending GitHub production build after local ENOSPC; source checks passed."
+  },
+  "verification": "../russian-release-refresh-batch9-20261130/local-check-status.json",
+  "nextSourceOnlyRecounts": {
+    "sittings": 13,
+    "asksCounted": 560,
+    "notYetReplayed": true,
+    "remainingSourceRechecks": 0
+  },
+  "futurePreparation": {
+    "futureBrowserEvidence": "future-browser-evidence/visual-review.json",
+    "scenariosPassed": 636,
+    "sampledCards": 159,
+    "visuallyReviewedContacts": 83,
+    "atlasProjection": "atlas-proposal/candidate-validation.json",
+    "noAnswerRegister": "no-answer-register.json",
+    "appliedToRuntime": false
+  },
+  "submittedPendingMainBatches": [
+    {
+      "number": 447,
+      "head": "a2fcfca015c8461a672245ae12e104b20488b9e0",
+      "sittings": [
+        {
+          "year": 2014,
+          "level": "hl",
+          "asks": 40,
+          "cards": 40,
+          "changedExistingCards": 3,
+          "newCards": 0,
+          "checksPassed": 4446,
+          "head": "a64cfe4f3582cf6b0d678b475fb327acb9ccb257",
+          "pushed": true
+        },
+        {
+          "year": 2013,
+          "level": "ol",
+          "asks": 42,
+          "cards": 42,
+          "changedExistingCards": 4,
+          "newCards": 0,
+          "checksPassed": 4442,
+          "head": "97a267e0cb0b28db0d5336250b722ffe60f82449",
+          "pushed": true
+        },
+        {
+          "year": 2013,
+          "level": "hl",
+          "asks": 40,
+          "cards": 40,
+          "changedExistingCards": 3,
+          "newCards": 0,
+          "checksPassed": 4446,
+          "head": "45b57af0cede46996af75a5d37206ff365161cb1",
+          "pushed": true
+        },
+        {
+          "year": 2012,
+          "level": "ol",
+          "asks": 42,
+          "cards": 42,
+          "changedExistingCards": 7,
+          "newCards": 0,
+          "checksPassed": 4442,
+          "head": "2e4b888a23566a3b93b5edb7d6370316ecf2450c",
+          "pushed": true
+        }
+      ],
+      "state": "Submitted separately; not part of this worktree yet."
+    },
+    {
+      "number": 451,
+      "head": "33aae16eae61c278b5ab2456c74b645e5a0882c8",
+      "sittings": [
+        {
+          "year": 2012,
+          "level": "hl",
+          "asks": 42,
+          "cards": 42,
+          "changedExistingCards": 6,
+          "newCards": 2,
+          "checksPassed": 4447,
+          "head": "18368aac4814ada509fdada58df81254ceb27555",
+          "pushed": true
+        },
+        {
+          "year": 2011,
+          "level": "ol",
+          "asks": 42,
+          "cards": 42,
+          "changedExistingCards": 4,
+          "newCards": 0,
+          "checksPassed": 4443,
+          "head": "714ec5549829761f20f549bcb61ff678a3ae4273",
+          "pushed": true
+        },
+        {
+          "year": 2011,
+          "level": "hl",
+          "asks": 39,
+          "cards": 39,
+          "changedExistingCards": 2,
+          "newCards": 3,
+          "checksPassed": 4444,
+          "head": "edcee68e4a8d5e22b0f95ff6bf36871b64b64d0d",
+          "pushed": true
+        },
+        {
+          "year": 2010,
+          "level": "ol",
+          "asks": 42,
+          "cards": 42,
+          "changedExistingCards": 3,
+          "newCards": 0,
+          "checksPassed": 4444,
+          "head": "33aae16eae61c278b5ab2456c74b645e5a0882c8",
+          "pushed": true
+        }
+      ],
+      "state": "Submitted separately; not part of this worktree yet."
+    }
+  ],
+  "lateMainRefresh": {
+    "main": "25d2478fbf5d3c701cecac163d6b3fd86e104821",
+    "preMergeHead": "cc1661775ea14c162fc3957479db733de80d3e62",
+    "checksPassed": 4855,
+    "testFiles": 54,
+    "verifiedAt": "2026-11-30T10:08:12.618457+00:00",
+    "reviewPath": "scripts/markbank/authoring/reviews/russian-late-refresh-batch9-20261129"
+  },
+  "releaseRefresh": {
+    "main": "cd09d2ef4d7e42557aaf396ae381ad9d1b4c7c7d",
+    "preMergeHead": "3d780c9924034b2caa544f6eba2b84eee297f39d",
+    "checksPassed": 4855,
+    "testFiles": 54,
+    "verifiedAt": "2026-11-30T14:35:48.428084+00:00",
+    "reviewPath": "scripts/markbank/authoring/reviews/russian-release-refresh-batch9-20261130",
+    "phase": "Local source checks complete; push draft for exact-head GitHub production build",
+    "productionBuildPendingGitHub": true
+  },
+  "otherSubmittedPullRequests": [
+    447,
+    451
+  ],
+  "mergedDuringReleaseRefresh": [
+    {
+      "number": 446,
+      "head": "4368ac1b6b10d24523ced435c378d16f0e2844f8",
+      "sittings": [
+        {
+          "year": 2016,
+          "level": "hl",
+          "asks": 40,
+          "changedExistingCards": 1,
+          "newCards": 0,
+          "checksPassed": 4444,
+          "head": "f71b83516deb7483276e98e777a346ecb9ed7a0d",
+          "pushed": true
+        },
+        {
+          "year": 2015,
+          "level": "ol",
+          "asks": 54,
+          "changedExistingCards": 3,
+          "newCards": 0,
+          "checksPassed": 4440,
+          "head": "8dfcdb5b389cd77d24eb6c18b0d1ee5b814dd123",
+          "pushed": true
+        },
+        {
+          "year": 2015,
+          "level": "hl",
+          "asks": 44,
+          "cards": 43,
+          "changedExistingCards": 2,
+          "newCards": 0,
+          "checksPassed": 4444,
+          "head": "2ef7d632829152f45181eafc19afd6285f206eec",
+          "pushed": true
+        },
+        {
+          "year": 2014,
+          "level": "ol",
+          "asks": 50,
+          "cards": 50,
+          "changedExistingCards": 4,
+          "newCards": 0,
+          "checksPassed": 4441,
+          "head": "e8fd5f5acd34a85c67a636d70f78048cd297f010",
+          "pushed": true
+        }
+      ],
+      "state": "Merged into incoming main cd09d2ef4d7e42557aaf396ae381ad9d1b4c7c7d; inherited by this refresh."
+    }
+  ]
+}

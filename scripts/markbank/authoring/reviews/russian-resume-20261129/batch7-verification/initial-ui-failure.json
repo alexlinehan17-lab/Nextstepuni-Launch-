@@ -1,0 +1,9 @@
+{
+  "files": 54,
+  "filesPassed": 53,
+  "testsPassed": 4851,
+  "testsFailed": 2,
+  "file": "test/russian2013ConfidenceReview.test.tsx",
+  "cause": "Obsolete expectations of questionTotal/null row marks and disabled scoring; the approved card has a fixed missing-answer criterion out of eight with the complete printed conflict guidance.",
+  "applicationChangedByTestCorrection": false
+}

@@ -1,0 +1,8 @@
+{
+  "mergeExitCode": 1,
+  "conflicts": [
+    "scripts/markbank/authoring/reviews/russian-resume-20261129/resume.json",
+    "scripts/markbank/authoring/russian-no-answer.json",
+    "scripts/markbank/coverage-baseline.json"
+  ]
+}

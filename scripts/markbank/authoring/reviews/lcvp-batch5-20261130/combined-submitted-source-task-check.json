@@ -1,0 +1,347 @@
+{
+  "at": "2026-11-30T11:42:45.594257+00:00",
+  "scope": "Read-only combination of exact submitted runtime exports. Task fields only; not merged/live/answer/scoring/navigation/media completion.",
+  "inputs": [
+    {
+      "head": "ec76a9d976403b752bc8fd7a346b7a57271135ca",
+      "path": "scripts/markbank/authoring/reviews/lcvp-batch5-20261130/2021-main/checks-20261130T112736Z/runtime-before.json",
+      "sha256": "dedb36beea538cb04ab93626d03886a6cec43d4e16e29a3b3d4217daf3f601a5"
+    },
+    {
+      "head": "5b79022883079ecb32c80c5f1aaa456e6f2aa78a",
+      "path": "scripts/markbank/authoring/reviews/lcvp-batch2-20261129/late-main-refresh/runtime.json",
+      "sha256": "c0fdc82dbe0281238b6e85d6113573adad9ac97181cccac0664df281566cdaf6"
+    },
+    {
+      "head": "a71370aa601ccd21da7f7f919db1ae2dad20753c",
+      "path": "scripts/markbank/authoring/reviews/lcvp-batch3-20261130/2016-main/checks-20261130T104433Z/runtime-after.json",
+      "sha256": "2b5b8242bdb581cf4dcaec52081a10735a123a58247a181af34c95ea6744a6aa"
+    },
+    {
+      "head": "bd7ebfbfcbe63a25718fbd524429c747e9058603",
+      "path": "scripts/markbank/authoring/reviews/lcvp-batch4-20261130/2020-main/checks-20261130T111107Z/runtime-after.json",
+      "sha256": "fdfe1423079bba7a896d35a0b011ab6944c66823e0a91383e9a2866fe9716262"
+    },
+    {
+      "head": "ec76a9d976403b752bc8fd7a346b7a57271135ca",
+      "path": "scripts/markbank/authoring/reviews/lcvp-batch5-20261130/2024-main/checks-20261130T113824Z/runtime-after.json",
+      "sha256": "7657c2c4375d55a54a43ddcaf25f0381251c286da1b42c65718d80c685e39a64"
+    }
+  ],
+  "nonOverlappingDeltas": [
+    {
+      "batch": "455",
+      "newCards": 181,
+      "changedExisting": 0
+    },
+    {
+      "batch": "456",
+      "newCards": 109,
+      "changedExisting": 14
+    },
+    {
+      "batch": "457",
+      "newCards": 18,
+      "changedExisting": 25
+    },
+    {
+      "batch": "batch5",
+      "newCards": 24,
+      "changedExisting": 33
+    }
+  ],
+  "runtimeCards": 895,
+  "sourceAskAudit": {
+    "sourceAsks": 905,
+    "observedCards": 895,
+    "coveredAsks": 885,
+    "openAsks": 20,
+    "excluded": 0,
+    "orphans": 0,
+    "duplicateIdentities": 0,
+    "unreadSourceRecords": 0,
+    "papers": [
+      {
+        "sitting": "2010-main",
+        "asks": 48,
+        "covered": 48,
+        "open": 0
+      },
+      {
+        "sitting": "2011-main",
+        "asks": 45,
+        "covered": 45,
+        "open": 0
+      },
+      {
+        "sitting": "2012-main",
+        "asks": 47,
+        "covered": 47,
+        "open": 0
+      },
+      {
+        "sitting": "2013-main",
+        "asks": 41,
+        "covered": 41,
+        "open": 0
+      },
+      {
+        "sitting": "2014-main",
+        "asks": 45,
+        "covered": 45,
+        "open": 0
+      },
+      {
+        "sitting": "2015-main",
+        "asks": 47,
+        "covered": 47,
+        "open": 0
+      },
+      {
+        "sitting": "2016-main",
+        "asks": 44,
+        "covered": 44,
+        "open": 0
+      },
+      {
+        "sitting": "2017-main",
+        "asks": 43,
+        "covered": 43,
+        "open": 0
+      },
+      {
+        "sitting": "2018-main",
+        "asks": 48,
+        "covered": 48,
+        "open": 0
+      },
+      {
+        "sitting": "2019-main",
+        "asks": 49,
+        "covered": 49,
+        "open": 0
+      },
+      {
+        "sitting": "2020-main",
+        "asks": 47,
+        "covered": 47,
+        "open": 0
+      },
+      {
+        "sitting": "2021-main",
+        "asks": 49,
+        "covered": 49,
+        "open": 0
+      },
+      {
+        "sitting": "2022-main",
+        "asks": 49,
+        "covered": 49,
+        "open": 0
+      },
+      {
+        "sitting": "2022-deferred",
+        "asks": 48,
+        "covered": 48,
+        "open": 0
+      },
+      {
+        "sitting": "2023-main",
+        "asks": 52,
+        "covered": 52,
+        "open": 0
+      },
+      {
+        "sitting": "2023-deferred",
+        "asks": 52,
+        "covered": 52,
+        "open": 0
+      },
+      {
+        "sitting": "2024-main",
+        "asks": 52,
+        "covered": 52,
+        "open": 0
+      },
+      {
+        "sitting": "2025-main",
+        "asks": 52,
+        "covered": 38,
+        "open": 14
+      },
+      {
+        "sitting": "2026-main",
+        "asks": 47,
+        "covered": 41,
+        "open": 6
+      }
+    ],
+    "open": [
+      {
+        "sourceAskId": "lcvp:2025:cl:main:B3ii.1",
+        "cardId": "lcvp-2025-cl-b3ii",
+        "reasons": [
+          "totalMarks differs from the reviewed ask",
+          "questionRef differs from the reviewed ask"
+        ]
+      },
+      {
+        "sourceAskId": "lcvp:2025:cl:main:B3ii.2",
+        "cardId": "lcvp-2025-cl-b3ii-2",
+        "reasons": [
+          "missing card"
+        ]
+      },
+      {
+        "sourceAskId": "lcvp:2025:cl:main:C2ai",
+        "cardId": "lcvp-2025-cl-c2a",
+        "reasons": [
+          "totalMarks differs from the reviewed ask",
+          "questionRef differs from the reviewed ask",
+          "questionText differs from the reviewed source question"
+        ]
+      },
+      {
+        "sourceAskId": "lcvp:2025:cl:main:C2aii",
+        "cardId": "lcvp-2025-cl-c2aii",
+        "reasons": [
+          "missing card"
+        ]
+      },
+      {
+        "sourceAskId": "lcvp:2025:cl:main:C2b.1",
+        "cardId": "lcvp-2025-cl-c2b",
+        "reasons": [
+          "totalMarks differs from the reviewed ask",
+          "questionRef differs from the reviewed ask"
+        ]
+      },
+      {
+        "sourceAskId": "lcvp:2025:cl:main:C2b.2",
+        "cardId": "lcvp-2025-cl-c2b-2",
+        "reasons": [
+          "missing card"
+        ]
+      },
+      {
+        "sourceAskId": "lcvp:2025:cl:main:C2d.1",
+        "cardId": "lcvp-2025-cl-c2d",
+        "reasons": [
+          "totalMarks differs from the reviewed ask",
+          "questionRef differs from the reviewed ask",
+          "questionText differs from the reviewed source question"
+        ]
+      },
+      {
+        "sourceAskId": "lcvp:2025:cl:main:C2d.2",
+        "cardId": "lcvp-2025-cl-c2d-2",
+        "reasons": [
+          "missing card"
+        ]
+      },
+      {
+        "sourceAskId": "lcvp:2025:cl:main:C4a.1",
+        "cardId": "lcvp-2025-cl-c4a",
+        "reasons": [
+          "totalMarks differs from the reviewed ask",
+          "questionRef differs from the reviewed ask",
+          "questionText differs from the reviewed source question"
+        ]
+      },
+      {
+        "sourceAskId": "lcvp:2025:cl:main:C4a.2",
+        "cardId": "lcvp-2025-cl-c4a-2",
+        "reasons": [
+          "missing card"
+        ]
+      },
+      {
+        "sourceAskId": "lcvp:2025:cl:main:C4d.1",
+        "cardId": "lcvp-2025-cl-c4d",
+        "reasons": [
+          "totalMarks differs from the reviewed ask",
+          "questionRef differs from the reviewed ask"
+        ]
+      },
+      {
+        "sourceAskId": "lcvp:2025:cl:main:C4d.2",
+        "cardId": "lcvp-2025-cl-c4d-2",
+        "reasons": [
+          "missing card"
+        ]
+      },
+      {
+        "sourceAskId": "lcvp:2025:cl:main:C6c.1",
+        "cardId": "lcvp-2025-cl-c6c",
+        "reasons": [
+          "totalMarks differs from the reviewed ask",
+          "questionRef differs from the reviewed ask"
+        ]
+      },
+      {
+        "sourceAskId": "lcvp:2025:cl:main:C6c.2",
+        "cardId": "lcvp-2025-cl-c6c-2",
+        "reasons": [
+          "missing card"
+        ]
+      },
+      {
+        "sourceAskId": "lcvp:2026:cl:main:C2c.1",
+        "cardId": "lcvp-2026-cl-c2c",
+        "reasons": [
+          "totalMarks differs from the reviewed ask",
+          "questionRef differs from the reviewed ask"
+        ]
+      },
+      {
+        "sourceAskId": "lcvp:2026:cl:main:C2c.2",
+        "cardId": "lcvp-2026-cl-c2c-2",
+        "reasons": [
+          "missing card"
+        ]
+      },
+      {
+        "sourceAskId": "lcvp:2026:cl:main:C5ai",
+        "cardId": "lcvp-2026-cl-c5a",
+        "reasons": [
+          "totalMarks differs from the reviewed ask",
+          "questionRef differs from the reviewed ask",
+          "questionText differs from the reviewed source question"
+        ]
+      },
+      {
+        "sourceAskId": "lcvp:2026:cl:main:C5aii",
+        "cardId": "lcvp-2026-cl-c5aii",
+        "reasons": [
+          "missing card"
+        ]
+      },
+      {
+        "sourceAskId": "lcvp:2026:cl:main:C5c.1",
+        "cardId": "lcvp-2026-cl-c5c",
+        "reasons": [
+          "totalMarks differs from the reviewed ask",
+          "questionRef differs from the reviewed ask",
+          "questionText differs from the reviewed source question"
+        ]
+      },
+      {
+        "sourceAskId": "lcvp:2026:cl:main:C5c.2",
+        "cardId": "lcvp-2026-cl-c5c-2",
+        "reasons": [
+          "missing card"
+        ]
+      }
+    ],
+    "orphanIds": [],
+    "duplicateIds": [],
+    "exclusions": [],
+    "sourceErrors": [],
+    "limits": [
+      "Coverage of explicit written-paper asks, not an answer, Atlas, audio, video, deployment or browser check.",
+      "The archived absence records for 2024/2025 deferred papers remain separate; zero unread here describes the 19 available written papers.",
+      "The shared printed-part ledger is unchanged and must also be run."
+    ],
+    "passed": false
+  }
+}

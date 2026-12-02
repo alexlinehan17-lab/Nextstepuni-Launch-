@@ -1,0 +1,2 @@
+read 703 cards: lcvp 703
+clean

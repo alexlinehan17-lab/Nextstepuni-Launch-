@@ -1,0 +1,286 @@
+{
+  "lcvp-2020-cl-a1": [
+    [
+      "link-modules-common-audio-visual"
+    ],
+    "r1"
+  ],
+  "lcvp-2020-cl-a2": [
+    [
+      "link-modules-common-audio-visual"
+    ],
+    "r1"
+  ],
+  "lcvp-2020-cl-a3": [
+    [
+      "link-modules-common-audio-visual"
+    ],
+    "r1"
+  ],
+  "lcvp-2020-cl-a4": [
+    [
+      "link-modules-common-2-enterprise-skills"
+    ],
+    "r3"
+  ],
+  "lcvp-2020-cl-a5": [
+    [
+      "link-modules-common-2-enterprise-skills"
+    ],
+    "r3"
+  ],
+  "lcvp-2020-cl-a6i": [
+    [
+      "link-modules-common-audio-visual"
+    ],
+    "r1"
+  ],
+  "lcvp-2020-cl-a6ii": [
+    [
+      "link-modules-common-audio-visual"
+    ],
+    "r1"
+  ],
+  "lcvp-2020-cl-a7i": [
+    [
+      "link-modules-common-2-enterprise-skills"
+    ],
+    "r3"
+  ],
+  "lcvp-2020-cl-a7ii": [
+    [
+      "link-modules-common-2-enterprise-skills"
+    ],
+    "r3"
+  ],
+  "lcvp-2020-cl-a8i": [
+    [
+      "link-modules-common-2-enterprise-skills"
+    ],
+    "r3"
+  ],
+  "lcvp-2020-cl-a8ii": [
+    [
+      "link-modules-common-2-enterprise-skills"
+    ],
+    "r3"
+  ],
+  "lcvp-2020-cl-b1": [
+    [
+      "link-modules-common-2-local-business-enterprises",
+      "link-modules-common-1-introduction-to-working-life"
+    ],
+    "r2"
+  ],
+  "lcvp-2020-cl-b2i": [
+    [
+      "link-modules-common-case-study"
+    ],
+    "r1"
+  ],
+  "lcvp-2020-cl-b2ii": [
+    [
+      "link-modules-common-2-an-enterprise-activity"
+    ],
+    "r3"
+  ],
+  "lcvp-2020-cl-b3i": [
+    [
+      "link-modules-common-2-local-business-enterprises",
+      "link-modules-common-case-study"
+    ],
+    "r2"
+  ],
+  "lcvp-2020-cl-b3ii": [
+    [
+      "link-modules-common-case-study"
+    ],
+    "r1"
+  ],
+  "lcvp-2020-cl-c1a": [
+    [
+      "link-modules-common-1-job-seeking-skills"
+    ],
+    "xa"
+  ],
+  "lcvp-2020-cl-c1b": [
+    [
+      "link-modules-common-1-introduction-to-working-life"
+    ],
+    "rs"
+  ],
+  "lcvp-2020-cl-c1c": [
+    [
+      "link-modules-common-1-introduction-to-working-life"
+    ],
+    "xa"
+  ],
+  "lcvp-2020-cl-c1di": [
+    [
+      "link-modules-common-1-job-seeking-skills"
+    ],
+    "rs"
+  ],
+  "lcvp-2020-cl-c1dii": [
+    [
+      "link-modules-common-1-job-seeking-skills"
+    ],
+    "xa"
+  ],
+  "lcvp-2020-cl-c2ai": [
+    [
+      "link-modules-common-2-enterprise-skills"
+    ],
+    "xa"
+  ],
+  "lcvp-2020-cl-c2aii": [
+    [
+      "link-modules-common-2-enterprise-skills"
+    ],
+    "xa"
+  ],
+  "lcvp-2020-cl-c2b": [
+    [
+      "link-modules-common-2-enterprise-skills"
+    ],
+    "xa"
+  ],
+  "lcvp-2020-cl-c2c": [
+    [
+      "link-modules-common-2-enterprise-skills"
+    ],
+    "xa"
+  ],
+  "lcvp-2020-cl-c2d": [
+    [
+      "link-modules-common-2-enterprise-skills"
+    ],
+    "xa"
+  ],
+  "lcvp-2020-cl-c3a": [
+    [
+      "link-modules-common-1-work-placement"
+    ],
+    "xa"
+  ],
+  "lcvp-2020-cl-c3b": [
+    [
+      "link-modules-common-1-work-placement"
+    ],
+    "xa"
+  ],
+  "lcvp-2020-cl-c3c": [
+    [
+      "link-modules-common-1-work-placement"
+    ],
+    "xa"
+  ],
+  "lcvp-2020-cl-c3di": [
+    [
+      "link-modules-common-1-work-placement"
+    ],
+    "xa"
+  ],
+  "lcvp-2020-cl-c3dii": [
+    [
+      "link-modules-common-1-work-placement"
+    ],
+    "xa"
+  ],
+  "lcvp-2020-cl-c4ai": [
+    [
+      "link-modules-common-1-career-investigation"
+    ],
+    "r2"
+  ],
+  "lcvp-2020-cl-c4ai-2": [
+    [
+      "link-modules-common-1-career-investigation"
+    ],
+    "r2"
+  ],
+  "lcvp-2020-cl-c4aii": [
+    [
+      "link-modules-common-1-career-investigation"
+    ],
+    "xa"
+  ],
+  "lcvp-2020-cl-c4b": [
+    [
+      "link-modules-common-1-career-investigation"
+    ],
+    "xa"
+  ],
+  "lcvp-2020-cl-c4c": [
+    [
+      "link-modules-common-1-introduction-to-working-life"
+    ],
+    "xa"
+  ],
+  "lcvp-2020-cl-c4d": [
+    [
+      "link-modules-common-1-introduction-to-working-life"
+    ],
+    "xa"
+  ],
+  "lcvp-2020-cl-c5ai": [
+    [
+      "link-modules-common-2-enterprise-skills"
+    ],
+    "xa"
+  ],
+  "lcvp-2020-cl-c5aii": [
+    [
+      "link-modules-common-2-enterprise-skills"
+    ],
+    "xa"
+  ],
+  "lcvp-2020-cl-c5b": [
+    [
+      "link-modules-common-2-enterprise-skills"
+    ],
+    "xa"
+  ],
+  "lcvp-2020-cl-c5c": [
+    [
+      "link-modules-common-2-enterprise-skills"
+    ],
+    "xa"
+  ],
+  "lcvp-2020-cl-c5d": [
+    [
+      "link-modules-common-2-enterprise-skills"
+    ],
+    "xa"
+  ],
+  "lcvp-2020-cl-c6a": [
+    [
+      "link-modules-common-2-an-enterprise-activity"
+    ],
+    "xa"
+  ],
+  "lcvp-2020-cl-c6b": [
+    [
+      "link-modules-common-2-an-enterprise-activity"
+    ],
+    "xa"
+  ],
+  "lcvp-2020-cl-c6c": [
+    [
+      "link-modules-common-2-an-enterprise-activity"
+    ],
+    "xa"
+  ],
+  "lcvp-2020-cl-c6di": [
+    [
+      "link-modules-common-2-an-enterprise-activity"
+    ],
+    "xa"
+  ],
+  "lcvp-2020-cl-c6dii": [
+    [
+      "link-modules-common-2-an-enterprise-activity"
+    ],
+    "xa"
+  ]
+}

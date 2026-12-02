@@ -158,6 +158,13 @@ def prior_refs():
         if os.path.exists(f):
             for v in json.load(open(f)):
                 add(v.get("canonicalUrl"), v.get("sha256"), f)
+    # LCVP's original review distinguishes complete movie fingerprints from
+    # small range samples. A sampled prefix cannot certify a whole upload.
+    f = os.path.join(REPO, "scripts/markbank/authoring/lcvp/media-inventory-20261110.json")
+    if os.path.exists(f):
+        for v in json.load(open(f)):
+            if v.get("fullFileVerified") and v.get("fullFileHash"):
+                add(v.get("officialDownloadUrl"), v["fullFileHash"], f)
     return refs
 
 

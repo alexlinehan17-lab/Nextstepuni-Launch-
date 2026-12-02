@@ -1,0 +1,9 @@
+{
+  "exitCode": 1,
+  "failedAssertion": "branch == codex/lcvp-batch4-20261129",
+  "actualBranch": "codex/lcvp-batch4-20261130",
+  "cause": "Copied batch-two helper retained the previous date.",
+  "ranWriter": false,
+  "applicationChanged": false,
+  "fix": "Correct the branch and review path to the current 30 November batch."
+}

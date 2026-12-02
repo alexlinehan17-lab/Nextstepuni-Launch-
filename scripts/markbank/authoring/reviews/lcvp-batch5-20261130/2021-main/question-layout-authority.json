@@ -1,0 +1,9 @@
+{
+  "source": "STATUS.md, Card-faults agent 2, 2026-11-29 20:04 UTC FOR CODEX",
+  "instruction": "Fix the two-column term order in your lanes.",
+  "ids": [
+    "lcvp-2021-cl-b1"
+  ],
+  "onlyChangedField": "questionText",
+  "marksIdsConceptsUnchanged": true
+}

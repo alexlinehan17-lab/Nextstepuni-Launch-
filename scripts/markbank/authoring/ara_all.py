@@ -67,12 +67,36 @@ DIR = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, DIR)
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(DIR)))
 
-from ara_paper import AraPaper                                 # noqa: E402
+from ara_paper import (AraPaper, LETTERS, MARKS, PART_HEAD, QHEAD,  # noqa: E402
+                       arabic_int)
 from ara_scheme import AraScheme, INDICATIVE                   # noqa: E402
+from ara_grid import AraGrid                                   # noqa: E402
 import ara_text                                                # noqa: E402
+import ara_crops                                               # noqa: E402
 
 SUBJECT = 'arabic'
-YEARS = (2021, 2022, 2023, 2024, 2025)
+CROPS = (json.load(open(ara_crops.MANIFEST, encoding='utf-8'))
+         if os.path.exists(ara_crops.MANIFEST) else {})
+YEARS = (2021, 2022, 2023, 2024, 2025, 2026)
+# The ten sittings carded on 10 September 2026: their 250 cards are live and
+# are rebuilt here byte for byte (Q1-4, Q10-14), their grid asks excluded
+# until this lane cards them.
+LIVE = frozenset((y, l) for y in (2021, 2022, 2023, 2024, 2025)
+                 for l in ('hl', 'ol'))
+# Sittings the Arabic lane (29 Nov 2026) has carded WHOLE, newest first: every
+# printed ask a card, the grid asks (Q5, Q6, Q7-9's nine alternatives, Q15)
+# as rubric cards on the scheme's own three rows. Grows one sitting a commit.
+LANE_SITTINGS = (
+    (2026, 'hl'),
+    (2026, 'ol'),
+    (2025, 'hl'),
+    (2025, 'ol'),
+    (2024, 'hl'),
+    (2024, 'ol'),
+) + tuple(
+    # A review build may name more ("2026-hl,2026-ol"); never committed so.
+    (int(y), l) for y, l in (x.split('-') for x in
+                             os.environ.get('ARABIC_LANE_SITTINGS', '').split(',') if x))
 LEVELS = ('hl', 'ol')
 LEVEL_WORD = {'hl': 'higher', 'ol': 'ordinary'}
 LEVEL_TITLE = {'hl': 'Higher', 'ol': 'Ordinary'}
@@ -90,6 +114,28 @@ CARDED = {1: COMPREHENSION, 2: COMPREHENSION, 3: COMPREHENSION,
           4: COMPREHENSION, 10: GRAMMAR, 11: GRAMMAR, 12: GRAMMAR,
           13: SENTENCE, 14: GRAMMAR}
 GRID_QUESTIONS = (5, 6, 7, 8, 9, 15)
+# Where a grid ask is filed, by the part and section of the paper it is set in
+# (the current paper, 2021-2026): Q5 and Q6 are the directed written answers
+# on the reading passage; Q7, Q8 and Q9 are the Qur'an, poetry and modern
+# literature sections; Q15 is the composition.
+GRID_TOPIC = {5: 'arabic-3-6', 6: 'arabic-3-6', 7: 'arabic-6-0',
+              8: 'arabic-6-1', 9: 'arabic-6-2', 15: 'arabic-4-0'}
+# Held on 29 Nov 2026 while the marking-grid panel set Arabic list lines left
+# to right; the coordinator approved the panel's dir="auto" (pull request from
+# claude/rubric-list-dir-auto-20261129, merged before these cards ship), so no
+# grid ask is held now.
+GRID_HELD = ()
+GRID_IDS = {'Communication and Content': 'communication',
+            'Knowledge and Application of Language': 'knowledge',
+            'Accuracy of Language': 'accuracy'}
+GRID_PRACTICE = (
+    'Write your answer in Arabic, then place it on the scheme’s three '
+    'printed rows: Communication and Content, Knowledge and Application of '
+    'Language, Accuracy of Language.')
+INDICATIVE_PRACTICE = (
+    'The points the scheme lists under “تجدر الإشارة إلى” (“it should be '
+    'noted”) are its examples of what an answer may cover. They are not a '
+    'checklist and earn no marks of their own.')
 
 ANSWER_LANGUAGE = (
     'The paper is set in Arabic and the scheme answers in Arabic; this ask is '
@@ -98,6 +144,27 @@ ANSWER_LANGUAGE = (
 # The most rows one card may show. The parsing ask states four marking points;
 # nothing else here states more than one.
 MAX_ROWS = 8
+
+# Source-specific, visually checked restorations and exact reader boundaries.
+# Neither changes a tariff nor guesses a missing answer from its wording.
+_SERVING_REVIEW = os.path.join(ROOT, 'scripts/markbank/serving-audit/release-union/boundaries-20261201')
+_GRID_TEXT_REPAIRS = json.load(open(os.path.join(_SERVING_REVIEW, 'arabic-glyph-repairs.json'), encoding='utf-8'))
+_SOURCE_BOUNDARIES = json.load(open(os.path.join(_SERVING_REVIEW, 'arabic-source-boundaries.json'), encoding='utf-8'))['cards']
+
+
+def apply_reviewed_source_repairs(card):
+    repair = _GRID_TEXT_REPAIRS.get(card['id'])
+    if repair:
+        lines = card['rubric']['taskRequirements']
+        if lines.count(repair['before']) != 1:
+            raise ValueError(f"{card['id']}: reviewed scheme line changed")
+        card['rubric']['taskRequirements'] = [repair['after'] if line == repair['before'] else line for line in lines]
+    boundary = _SOURCE_BOUNDARIES.get(card['id'])
+    if boundary:
+        if not card.get('sourceMaterial'):
+            raise ValueError(f"{card['id']}: source binding disappeared")
+        card['sourceMaterial'] = {**card['sourceMaterial'], 'pages': boundary['pages'], 'regions': boundary['regions']}
+    return card
 
 
 def card_id(year, level, question, letter=None):
@@ -155,12 +222,15 @@ class Author:
     def run(self):
         for year in YEARS:
             for level in LEVELS:
+                if (year, level) not in LIVE and (year, level) not in LANE_SITTINGS:
+                    continue
                 try:
                     P = AraPaper(year, level)
                     S = AraScheme(year, level)
                 except FileNotFoundError:
                     continue
                 self.sitting(P, S, year, level)
+        self.cards = [apply_reviewed_source_repairs(card) for card in self.cards]
 
     def sitting(self, P, S, year, level):
         leaves = P.leaves
@@ -169,9 +239,19 @@ class Author:
         for a in leaves:
             by_q[a.question].append(a)
         src = source_material(P, year, level)
+        grid = AraGrid(year, level) if (year, level) in LANE_SITTINGS else None
         for q, asks in sorted(by_q.items()):
             if q in GRID_QUESTIONS:
-                self.exclude_grid(S, year, level, asks, q)
+                if grid is not None and q not in GRID_HELD:
+                    self.grid_cards(P, grid, year, level, asks, q, src)
+                elif (year, level) in LIVE:
+                    self.exclude_grid(S, year, level, asks, q)
+                else:
+                    for ask in asks:
+                        self.refuse('held: the grid panel shows an Arabic '
+                                    'scheme list left to right (coordinator)',
+                                    question_ref(year, level, q, ask.letter),
+                                    f'{year} {level.upper()} scheme Q{q}')
                 continue
             topic = CARDED.get(q)
             if topic is None:
@@ -190,6 +270,8 @@ class Author:
                 continue
             if q in (1, 2, 3, 4):
                 self.comprehension(P, S, year, level, asks[0], pairs, topic, src)
+            elif q == 14 and (year, level) not in LIVE:
+                self.parsing_table(P, year, level, asks[0], topic)
             elif q == 14:
                 self.parsing(P, S, year, level, asks[0], topic)
             else:
@@ -211,6 +293,17 @@ class Author:
             return
         chosen = [t for l, t in ask.options
                   if ara_text._normalise(l) == row.arabic_letter]
+        shown = row.arabic_letter
+        if not chosen:
+            # The same letter written another way: 2026 Higher's key prints
+            # its Q3 answer "(ا)", a bare alef, where the paper letters the
+            # option "(أ)". Both are the first letter (LETTERS: a); the card
+            # shows the paper's letter beside the paper's words and quotes
+            # the scheme's own in its note.
+            same = [(l, t) for l, t in ask.options
+                    if LETTERS.get(ara_text._normalise(l)) == row.letter]
+            if len(same) == 1:
+                shown, chosen = ara_text._normalise(same[0][0]), [same[0][1]]
         if not chosen:
             self.refuse('the option the scheme names is not one the paper '
                         'prints', ref,
@@ -246,7 +339,7 @@ class Author:
             'tariffModel': {'kind': 'fixed'},
             'totalMarks': marks,
             'rows': [{'id': 'r-1', 'kind': 'point',
-                      'verbatim': f'({row.arabic_letter}) {answer}',
+                      'verbatim': f'({shown}) {answer}',
                       'marks': marks, 'contextNote': note}],
             'notes': (f'The scheme prices this ask at {marks} marks. The paper '
                       f'prints it on page {ask.page} of the question booklet.'),
@@ -257,6 +350,10 @@ class Author:
     def grammar(self, P, S, year, level, asks, pairs, topic):
         stem = next((a.text for a in P.asks
                      if a.question == asks[0].question and a.letter is None), '')
+        # A vowelling ask names an UNDERLINED word, which typed text cannot
+        # show: the card keeps its text and gains the printed line as a crop
+        # (ara_crops.py; coordinator ruling 29 Nov 2026).
+        underlined = any(u in stem for u in ara_crops.UNDERLINED)
         notes = ' '.join(S.notes.get(asks[0].question, []))
         by_letter = {a.letter: a for a in asks}
         for letter, row in pairs:
@@ -286,6 +383,10 @@ class Author:
                 'questionText': (f'{stem}\n({ask.arabic_letter}) {ask.text}'
                                  if stem else
                                  f'({ask.arabic_letter}) {ask.text}'),
+                **({'questionFigureKey': ara_crops.key_for(year, level, ask.question, letter),
+                    'questionFigureIncludesPrompt': False}
+                   if underlined and ara_crops.key_for(year, level, ask.question, letter) in CROPS
+                   else {}),
                 'tariffModel': {'kind': 'fixed'},
                 'totalMarks': marks,
                 'rows': [{'id': 'r-1', 'kind': 'point',
@@ -353,6 +454,205 @@ class Author:
                       f'prints it on page {ask.page} of the question booklet.'),
         })
         self.covered.add(ref)
+
+    def parsing_table(self, P, year, level, ask, topic):
+        """Q14 read off the parsing table's own cells (ara_grid.parsing_rows):
+        a row is opened by the word column, so a parsing that wraps onto a
+        second line stays with its word whatever line its mark is set on. The
+        row is the word then its parsing, as the live cards print them, and,
+        as on those, without the line's closing full stop."""
+        ref = question_ref(year, level, ask.question)
+        rows = AraGrid(year, level).parsing_rows()
+        total = ask.marks
+        if not rows or total is None or sum(m for _w, _p, m in rows) != total:
+            self.refuse('the parsing table does not give one mark per word '
+                        'adding up to the tariff', ref,
+                        f'{year} {level.upper()} scheme: {rows!r}')
+            return
+        points = [(f'{w} {p}'.strip().rstrip(' .'), m) for w, p, m in rows]
+        self.cards.append({
+            'id': card_id(year, level, 14),
+            'subjectId': SUBJECT,
+            'level': LEVEL_WORD[level],
+            'year': year,
+            'section': str(ask.part),
+            'topicId': topic,
+            'conceptId': f'ara-parsing-{year}-{level}',
+            'questionRef': ref,
+            'questionText': ask.text,
+            'tariffModel': {'kind': 'fixed'},
+            'totalMarks': total,
+            'rows': [{'id': f'r-{i}', 'kind': 'point', 'verbatim': t,
+                      'marks': m,
+                      'contextNote': ANSWER_LANGUAGE if i == 1 else ''}
+                     for i, (t, m) in enumerate(points, 1)],
+            'notes': (f'The scheme splits this ask’s {total} marks over '
+                      f'{len(points)} marking points, at '
+                      f'{"/".join(str(m) for _t, m in points)}. The paper '
+                      f'prints it on page {ask.page} of the question booklet.'),
+        })
+        self.covered.add(ref)
+
+    # ------------------------------------------------------ the grid asks
+    @staticmethod
+    def _ask_words(ask):
+        """The ask as the paper prints it, up to the tariff that closes it."""
+        text = ask.text
+        m = MARKS.search(text)
+        return (text[:m.start()] if m else text).strip()
+
+    @staticmethod
+    def _part2_rubric(P):
+        """Part 2's printed instruction: the lines between its head and its
+        first section head ("هناك ٩ أسئلة ... اختر ٤ أسئلة فقط وأجب عنها")."""
+        out, started = [], False
+        for _pno, text in P.lines:
+            m = PART_HEAD.search(text)
+            if m:
+                if started:
+                    break
+                started = m.group(1) == 'الثاني'
+                continue
+            if not started:
+                continue
+            if text.startswith('القسم') or QHEAD.match(text):
+                break
+            out.append(text.strip())
+        return ' '.join(out)
+
+    @staticmethod
+    def _section_pages(P, ask):
+        """The pages a literature alternative is answered from: its section
+        head's page to its own. The text it is set on is printed there."""
+        head = None
+        for pno, text in P.lines:
+            if pno > ask.page:
+                break
+            if text.startswith('القسم'):
+                head = pno
+        return list(range(head or ask.page, ask.page + 1))
+
+    @staticmethod
+    def _composition(P, ask):
+        """Q15 line by line: its head, then each printed title on its own
+        line, a title's wrapped line joined back to it; and the pages it is
+        answered from (its own and the picture page its sixth title names)."""
+        head, titles, pages, on = [], [], [], False
+        for pno, text in P.lines:
+            if pno < ask.page:
+                continue
+            if 'There is no examination material' in text:
+                break
+            if pno not in pages:
+                pages.append(pno)
+            qm = QHEAD.match(text)
+            if not on:
+                if qm and arabic_int(qm.group(1)) == 15:
+                    on = True
+                    head.append(qm.group(2).strip())     # the number is the address
+                continue
+            if re.match(r'^\s*(Leaving Certificate|Arabic\s*[-–]|Source:|www\.)', text) \
+                    or re.fullmatch(r'\s*\d{1,2}\s*', text) or not any(
+                        ara_text.is_arabic(c) for c in text):
+                continue
+            if qm or re.match(r'^\s*[١-٦]\s*[).]', text):
+                titles.append(text.strip())
+            elif titles:
+                titles[-1] = f'{titles[-1]} {text.strip()}'
+            else:
+                head.append(text.strip())
+        return ' '.join(head), titles, pages
+
+    def grid_cards(self, P, G, year, level, asks, q, src):
+        blocks = {b.key: b for b in G.grid_blocks()}
+        for ask in asks:
+            ref = question_ref(year, level, q, ask.letter)
+            block = blocks.get((q, ask.letter))
+            tariff = ask.marks if ask.marks is not None else P.question_marks.get(q)
+            criteria = block.criteria() if block else None
+            if (block is None or not criteria or tariff is None
+                    or block.total() != tariff or block.tariff() != tariff
+                    or sum(m for _n, m in criteria) != tariff
+                    or [n for n, _m in criteria] != list(GRID_IDS)):
+                self.refuse('the scheme’s grid for this ask does not read as '
+                            'three printed rows adding up to the paper’s tariff',
+                            ref, f'{year} {level.upper()} scheme: '
+                                 f'{criteria!r} / {tariff!r}')
+                continue
+            # Q15's lead line ("For any answered essay title, the marks are
+            # allocated as follows:") is set in the MARKS cell, where the
+            # scheme's text layer welds the question label "Fifteen" into it,
+            # so it cannot be traced to the scheme as one line; its three rows
+            # and their marks are the allocation it introduces, and they show.
+            lines = block.indicative() + [
+                t for t in block.english_notes()
+                if not t.startswith('For any answered essay title')]
+            practice = [GRID_PRACTICE]
+            if block.indicative():
+                practice.append(INDICATIVE_PRACTICE)
+            card = {
+                'id': card_id(year, level, q, ask.letter),
+                'kind': 'rubric',
+                'subjectId': SUBJECT,
+                'level': LEVEL_WORD[level],
+                'year': year,
+                'section': str(ask.part),
+                'topicId': GRID_TOPIC[q],
+                'conceptId': (f'ara-literature-{q}-{ask.letter}' if ask.letter
+                              else 'ara-composition' if q == 15
+                              else f'ara-directed-writing-{q}'),
+                'questionRef': ref,
+            }
+            if q == 15:
+                head, titles, pages = self._composition(P, ask)
+                card['questionText'] = '\n'.join([head, *titles])
+            else:
+                card['questionText'] = self._ask_words(ask)
+                if ask.part == 2:
+                    card['stem'] = self._part2_rubric(P)
+            card['totalMarks'] = tariff
+            card['rubric'] = {
+                'system': 'french',
+                'taskRequirements': lines,
+                'criteria': [{'id': GRID_IDS[name], 'label': name,
+                              'maxMarks': marks,
+                              'permittedMarks': list(range(marks + 1)),
+                              'guidance': []} for name, marks in criteria],
+                'markingGuideNote': '',
+                'practiceNotes': practice,
+            }
+            card['schemePages'] = list(block.pages)
+            attribution = (f'SEC Arabic {year} {LEVEL_TITLE[level]} Level '
+                           f'examination paper — © State Examinations Commission.')
+            if q in (5, 6):
+                if src:
+                    card['sourceMaterial'] = src
+            elif q == 15:
+                card['sourceMaterial'] = {
+                    'kind': 'source-text',
+                    'label': 'الجزء الرابع — PART 4',
+                    'title': 'Question 15 — answer in Arabic',
+                    'pages': pages,
+                    'attribution': attribution,
+                    'presentationNote': (
+                        'The composition titles exactly as the examination '
+                        'printed them, with the picture the sixth title is '
+                        'written from. Arabic reads right to left.'),
+                }
+            else:
+                card['sourceMaterial'] = {
+                    'kind': 'source-text',
+                    'label': 'الجزء الثاني — PART 2',
+                    'title': f'Question {q} — answer in Arabic',
+                    'pages': self._section_pages(P, ask),
+                    'attribution': attribution,
+                    'presentationNote': (
+                        'Read the printed text exactly as the examination set '
+                        'it, then answer. It is printed in Arabic and reads '
+                        'right to left.'),
+                }
+            self.cards.append(card)
+            self.covered.add(ref)
 
     # -------------------------------------------------------- the exclusions
     def exclude_grid(self, S, year, level, asks, q):

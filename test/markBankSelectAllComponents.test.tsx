@@ -1,3 +1,4 @@
+import { signalRenderedMediaReady } from './fixtures/mediaReady';
 /**
  * @license
  * SPDX-License-Identifier: Apache-2.0
@@ -50,6 +51,7 @@ const card = (o: Partial<SecQuestionCard>): SecQuestionCard => ({
 const selectAndGrade = (c: SecQuestionCard, select: string | RegExp = 'Select all — I had them all') => {
   const onGrade = vi.fn<(result: SessionCardResult) => void>();
   render(<SessionScreen cards={[c]} subjectLabel="Mark Bank" onGrade={onGrade} onFinish={vi.fn()} onExit={vi.fn()} />);
+    signalRenderedMediaReady();
   fireEvent.click(screen.getByRole('button', { name: /Reveal the marking scheme/i }));
   fireEvent.click(screen.getByRole('button', { name: select }));
   const grade = () => {

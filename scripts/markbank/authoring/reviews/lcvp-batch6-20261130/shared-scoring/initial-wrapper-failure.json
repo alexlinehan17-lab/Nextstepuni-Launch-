@@ -1,0 +1,7 @@
+{
+  "session": 71282,
+  "error": "Node SyntaxError: Invalid or unexpected token before predicate execution. The Python string turned the final newline escape into a literal JavaScript string newline.",
+  "applicationChanged": false,
+  "scoringResultObtained": false,
+  "repair": "Use a raw Python string for the JavaScript source, preserving the newline escape."
+}

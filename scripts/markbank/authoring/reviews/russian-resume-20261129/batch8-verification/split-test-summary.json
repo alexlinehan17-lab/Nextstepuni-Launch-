@@ -1,0 +1,26 @@
+{
+  "jointSourceTestsPassed": 13,
+  "summaryUiCasesPassed": 4,
+  "summaryUiEvidence": "split-test-second-retry/focused-tests.log.txt",
+  "initialBatchPassed": 4847,
+  "initialBatchFailed": 6,
+  "firstTestRepairFailed": 12,
+  "secondTestRepairFailed": 5,
+  "finalJointRetryFailed": 0,
+  "remainingFailures": [
+    {
+      "file": "test/russian2012ConfidenceReview.test.tsx",
+      "card": "ru-2012-hl-c1-2-ii",
+      "issue": "Old confidence-only wording assertion; actual shared confidence-only scoring also remains."
+    },
+    {
+      "file": "test/russianVisibleGuidance.test.tsx",
+      "card": "ru-2011-ol-ir1-i",
+      "issue": "Old numeric-unavailable wording assertion; actual shared confidence-only scoring also remains."
+    }
+  ],
+  "testTypes": "Passed in both multi-file retries; final adjustment changes only the typed anchor lookup from card id to printed question key.",
+  "finalJointLintPassed": true,
+  "cardOrSharedCodeChanged": false,
+  "wholeBatchPassed": false
+}

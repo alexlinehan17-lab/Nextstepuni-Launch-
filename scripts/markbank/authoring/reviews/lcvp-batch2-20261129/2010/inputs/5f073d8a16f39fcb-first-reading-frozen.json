@@ -1,0 +1,804 @@
+{
+  "reader": "Codex root, original-page first reading; second-reader filing decisions unopened before this freeze",
+  "status": "All 52 original pages visually read. Proposed 48 asks require independent comparison and third reading of differences; no cards authored.",
+  "printedLeafLabels": 40,
+  "allOfferedQuestionMarks": 210,
+  "examMaximumAfterChoice": 160,
+  "items": [
+    {
+      "ref": "A1",
+      "paperPages": [
+        3
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "readingNote": "Career preference and HR experience, 1 @ 2m (1 + 1).",
+      "cardMarks": [
+        2
+      ],
+      "headingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "A2",
+      "paperPages": [
+        3
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "readingNote": "Any two of finance/staffing/marketing/negotiating at 1m.",
+      "cardMarks": [
+        2
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "A3",
+      "paperPages": [
+        3
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "readingNote": "Matching employees and understanding sectors, 2 @ 1m.",
+      "cardMarks": [
+        2
+      ],
+      "headingIds": [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "A4",
+      "paperPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "readingNote": "Two reasons emigration not an option, 2 @ 2m (0, 2).",
+      "cardMarks": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "A5",
+      "paperPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "readingNote": "Jobseeker weaknesses, 2 @ 2m (1 + 1), six options.",
+      "cardMarks": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "A6",
+      "paperPages": [
+        5
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "readingNote": "Good CV advice, 4 @ 1m, six options.",
+      "cardMarks": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "A7",
+      "paperPages": [
+        6
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "readingNote": "Interview preparation benefits, 3 @ 2m (1 + 1), four options.",
+      "cardMarks": [
+        6
+      ],
+      "headingIds": [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "A8",
+      "paperPages": [
+        7
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "readingNote": "Two statements, 1 @ 4m (2 + 2), 1 @ 2m (0, 2). Preserve both complete statements and unequal awards; one printed question.",
+      "cardMarks": [
+        6
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises",
+        "link-modules-common-1-career-investigation"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "B1(i)",
+      "paperPages": [
+        9
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "readingNote": "Three stakeholders other than CEB/Council, 3 @ 1m. Four stakeholder categories.",
+      "cardMarks": [
+        3
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "B1(ii)",
+      "paperPages": [
+        9
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "readingNote": "Three stakeholder reasons, 3 @ 1m; no repetition, any valid reason accepted. Keep chosen stakeholders and whole case.",
+      "cardMarks": [
+        3
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "B2(i)",
+      "paperPages": [
+        10
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "readingNote": "Paper asks about both specifically named organisations, with no choice. Original scheme page 6 supplies distinct CEB and County Council model answers, 2 @ 3m (2 + 1). R7: separate required answers receive 3 marks each. Keep whole Killmaloe case and both organisations in question context.",
+      "cardMarks": [
+        3,
+        3
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises",
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "originalPagesRead": true,
+      "perAskHeadingIds": [
+        [
+          "link-modules-common-2-local-business-enterprises"
+        ],
+        [
+          "link-modules-common-2-local-voluntarycommunity-enterprises"
+        ]
+      ],
+      "splitLabels": [
+        "County Enterprise Board",
+        "County Council"
+      ]
+    },
+    {
+      "ref": "B2(ii)",
+      "paperPages": [
+        10
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "readingNote": "Original paper has separate Identify three ways and Explain each sentences. Scheme gives 3 @ 2m (1 + 1). Proposed 3 naming + 3 explanation marks; allocation does not explicitly label each 1m, so preserve this boundary and independent comparison. Some printed ways lack an explanation: scope the R4 notice to those gaps.",
+      "cardMarks": [
+        3,
+        3
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "originalPagesRead": true,
+      "perAskHeadingIds": [
+        [
+          "link-modules-common-2-local-business-enterprises"
+        ],
+        [
+          "link-modules-common-2-local-business-enterprises"
+        ]
+      ]
+    },
+    {
+      "ref": "B3(i)",
+      "paperPages": [
+        11
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "readingNote": "Description 2m (1 + 1), advantages 2 @ 1m separately printed. Three method pools; selected method context on advantages.",
+      "cardMarks": [
+        2,
+        2
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "originalPagesRead": true,
+      "perAskHeadingIds": [
+        [
+          "link-modules-common-2-enterprise-skills"
+        ],
+        [
+          "link-modules-common-2-enterprise-skills"
+        ]
+      ]
+    },
+    {
+      "ref": "B3(ii)",
+      "paperPages": [
+        11
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "readingNote": "Relevant population trend 2m (0, 2), original table required. Young decreasing/old increasing printed.",
+      "cardMarks": [
+        2
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "B3(iii)",
+      "paperPages": [
+        11,
+        12
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "readingNote": "One outline of two prioritised projects. 2 @ 3m: project 1, meets challenge 1, retains good 1; no repetition. Eight project names only: no invented explanations, preserve fixed no-answer notice for absent content.",
+      "cardMarks": [
+        6
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C1(a)",
+      "paperPages": [
+        14
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "readingNote": "Only Name of product/service criterion, 2m. R4 notice with chosen business context.",
+      "cardMarks": [
+        2
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C1(b)",
+      "paperPages": [
+        14
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "readingNote": "One SWOT analysis, two points each of four headings, 4 @ 2m (1 + 1), no repeated examples. Preserve whole printed four-column material.",
+      "cardMarks": [
+        8
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C1(c)",
+      "paperPages": [
+        15
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "readingNote": "Five named characteristics, 3 @ 2m (1 + 1), no explanatory model. Keep source names and no-answer notice for missing explanations.",
+      "cardMarks": [
+        6
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C1(d)",
+      "paperPages": [
+        16
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "readingNote": "Three entrepreneur/manager contrasts, 3 @ 3m (1 + 2), no repetition; preserve all six contrasts, do not separate sides.",
+      "cardMarks": [
+        9
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C2(a)",
+      "paperPages": [
+        17
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "readingNote": "Explicit activity name 1m and role 3m (state + explain 1 + 2). No actual name or role model; R4 both. Heading separately activity for name, enterprise skills for role.",
+      "cardMarks": [
+        1,
+        3
+      ],
+      "headingIds": [
+        "link-modules-common-2-an-enterprise-activity",
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "originalPagesRead": true,
+      "perAskHeadingIds": [
+        [
+          "link-modules-common-2-an-enterprise-activity"
+        ],
+        [
+          "link-modules-common-2-enterprise-skills"
+        ]
+      ]
+    },
+    {
+      "ref": "C2(b)",
+      "paperPages": [
+        17
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "readingNote": "Three teamwork benefits, 3 @ 2m (1 + 1), eight options.",
+      "cardMarks": [
+        6
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C2(c)",
+      "paperPages": [
+        18
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "readingNote": "Three good-team-member qualities, 3 @ 2m (0, 2), seven options.",
+      "cardMarks": [
+        6
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C2(d)",
+      "paperPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "readingNote": "Three group evaluation ways, 3 @ 3m (1 + 1 + 1), seven options.",
+      "cardMarks": [
+        9
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C3(a)",
+      "paperPages": [
+        20
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "readingNote": "Original paper page 20 underlines exactly CV, referees and equal opportunities employer in the Gourmet Cafe advertisement. All three named definitions are required; this is not an any-three choice. Scheme page 11 prints three distinct definitions, 3 @ 2m (0, 2). R7: three separately answered, separately marked asks. Full advertisement retained with each.",
+      "cardMarks": [
+        2,
+        2,
+        2
+      ],
+      "headingIds": [
+        "link-modules-common-1-job-seeking-skills",
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "originalPagesRead": true,
+      "perAskHeadingIds": [
+        [
+          "link-modules-common-1-job-seeking-skills"
+        ],
+        [
+          "link-modules-common-1-job-seeking-skills"
+        ],
+        [
+          "link-modules-common-1-introduction-to-working-life"
+        ]
+      ],
+      "splitLabels": [
+        "CV",
+        "referees",
+        "equal opportunities employer"
+      ]
+    },
+    {
+      "ref": "C3(b)",
+      "paperPages": [
+        21
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "readingNote": "Customer focus reasons; three points, 2 @ 2m (0, 2) + 1 @ 1m. Four printed options.",
+      "cardMarks": [
+        5
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C3(c)",
+      "paperPages": [
+        21,
+        22
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "readingNote": "Application-form advice, 4 @ 2m (1 + 1); preserve full numbered support including unnumbered Submit in good time.",
+      "cardMarks": [
+        8
+      ],
+      "headingIds": [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C3(d)",
+      "paperPages": [
+        22
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "readingNote": "Four contract details, 2 @ 2m (1 + 1) + 2 @ 1m. Nine options; historical 2010 scheme content.",
+      "cardMarks": [
+        6
+      ],
+      "headingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C4(a)",
+      "paperPages": [
+        23
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "readingNote": "Explicit activity name 1m then successful Yes/No 2 @ 2m (0, 2). No specific activity or reasons printed; R4, selected activity context. Activity heading for name, skills for evaluation.",
+      "cardMarks": [
+        1,
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-2-an-enterprise-activity",
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "originalPagesRead": true,
+      "perAskHeadingIds": [
+        [
+          "link-modules-common-2-an-enterprise-activity"
+        ],
+        [
+          "link-modules-common-2-enterprise-skills"
+        ]
+      ]
+    },
+    {
+      "ref": "C4(b)",
+      "paperPages": [
+        23
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "readingNote": "Effective leader qualities, 3 @ 2m (1 + 1), eight options.",
+      "cardMarks": [
+        6
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C4(c)",
+      "paperPages": [
+        24
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "readingNote": "Organisational benefits of leadership, 3 @ 2m (1 + 1), four options.",
+      "cardMarks": [
+        6
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C4(d)(i)",
+      "paperPages": [
+        24
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "readingNote": "One good-communicator definition, 2m (1 + 1); sending/listening components remain one ask.",
+      "cardMarks": [
+        2
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C4(d)(ii)",
+      "paperPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "readingNote": "Three methods improving communication, 3 @ 2m (1 + 1), five options.",
+      "cardMarks": [
+        6
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C5(a)",
+      "paperPages": [
+        26
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "readingNote": "One agenda, 5 @ 1m, eight complete items. Election of officers and principal permission compulsory; no invented heading/layout marks.",
+      "cardMarks": [
+        5
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C5(b)",
+      "paperPages": [
+        26
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "readingNote": "Student benefits from fundraiser participation, 3 @ 2m (1 + 1), six options.",
+      "cardMarks": [
+        6
+      ],
+      "headingIds": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C5(c)",
+      "paperPages": [
+        27
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "readingNote": "Financial-planning importance; 1 @ 3m (2 + 1) plus 1 @ 2m (0, 2), four options.",
+      "cardMarks": [
+        5
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C5(d)",
+      "paperPages": [
+        27,
+        28
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "readingNote": "Three disagreement-resolution steps, 3 @ 3m (1 + 1 + 1), four complete options.",
+      "cardMarks": [
+        9
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C6(a)",
+      "paperPages": [
+        29
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "readingNote": "Two placement advantages, 2 @ 2m (1 + 1), nine options.",
+      "cardMarks": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-1-work-placement"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C6(b)",
+      "paperPages": [
+        29
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "readingNote": "Two employer health-and-safety obligations, 2 @ 3m; scheme explicitly labels explanation 2m and example 1m. One requested explanation task, no additional example ask. Preserve all six historical source examples.",
+      "cardMarks": [
+        6
+      ],
+      "headingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "originalPagesRead": true
+    },
+    {
+      "ref": "C6(c)",
+      "paperPages": [
+        30
+      ],
+      "schemePhysicalPages": [
+        17
+      ],
+      "readingNote": "Original scheme page 17 explicitly gives Planned for and organised 3 @ 1m and Evaluation 4 @ 1m. Paper separately asks for plan and evaluation: two cards 3+4. Evaluation prints only criteria (career choice/future studies; Home; School; Community), so preserve the R4 notice with printed criteria.",
+      "cardMarks": [
+        3,
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-1-work-placement"
+      ],
+      "originalPagesRead": true,
+      "perAskHeadingIds": [
+        [
+          "link-modules-common-1-work-placement"
+        ],
+        [
+          "link-modules-common-1-work-placement"
+        ]
+      ]
+    },
+    {
+      "ref": "C6(d)",
+      "paperPages": [
+        31
+      ],
+      "schemePhysicalPages": [
+        17
+      ],
+      "readingNote": "Four placement difficulties, 4 @ 2m (1 + 1), six options.",
+      "cardMarks": [
+        8
+      ],
+      "headingIds": [
+        "link-modules-common-1-work-placement"
+      ],
+      "originalPagesRead": true
+    }
+  ],
+  "sourceManifest": "source-manifest.json",
+  "sourceLimit": "Cached SEC originals. Archive recheck remains with audio/source coordinator under the active SEC block; no fresh requests made.",
+  "textReadingRecordedAt": "2026-11-19T17:16:07.383816+00:00",
+  "recordedAt": "2026-11-19T17:59:47.515856+00:00",
+  "provenanceLimit": "Root recorded the two new visual split findings before receiving the second reader summary. That summary disclosed its 45-ask count and five split groups before this formal freeze; no second-reader topic choices or source-reading file was opened. Root retains its independently recorded 48-ask interpretation.",
+  "proposedSeparatelyMarkedAsks": 48,
+  "visualCorrectionsToProvisional": [
+    {
+      "ref": "B2(i)",
+      "beforeMarks": [
+        6
+      ],
+      "afterMarks": [
+        3,
+        3
+      ],
+      "extraAsks": 1
+    },
+    {
+      "ref": "C3(a)",
+      "beforeMarks": [
+        6
+      ],
+      "afterMarks": [
+        2,
+        2,
+        2
+      ],
+      "extraAsks": 2
+    }
+  ]
+}

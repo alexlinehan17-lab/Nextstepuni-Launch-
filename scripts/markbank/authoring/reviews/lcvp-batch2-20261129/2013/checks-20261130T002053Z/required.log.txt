@@ -1,0 +1,56 @@
+
+ RUN  v4.1.11 /Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119
+
+ ❯ test/markBankDeck.test.ts (107 tests | 2 failed) 2916398ms
+     × every marking point appears in its own scheme 1991266ms
+     × marks reconcile against the printed tariff 924251ms
+ ❯ test/paperTrailAnswers.test.ts (3901 tests | 1 failed) 970918ms
+     × hosted/2024/LC098GLP014EV.pdf.json conforms to PaperAnswerMap and stays in-band 967787ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 3 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/markBankDeck.test.ts > every card traces to the marking scheme on disk > every marking point appears in its own scheme
+Error: Test timed out in 180000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ ❯ test/markBankDeck.test.ts:331:3
+    329|    * ceiling for the two whole-bank tests keeps the global thirty in p…
+    330|    * everything else, where a test that runs long really is hung. */
+    331|   test('every marking point appears in its own scheme', () => {
+       |   ^
+    332|     const bad: string[] = [];
+    333|     for (const card of SAMPLE_CARDS.filter(isPointCard)) {
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/3]⎯
+
+ FAIL  test/markBankDeck.test.ts > every card traces to the marking scheme on disk > marks reconcile against the printed tariff
+Error: Test timed out in 30000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ ❯ test/markBankDeck.test.ts:391:3
+    389|   }, 180_000);
+    390|
+    391|   test('marks reconcile against the printed tariff', () => {
+       |   ^
+    392|     const bad = SAMPLE_CARDS.filter(c => !tariffReconciles(c)).map(c =…
+    393|     expect(bad, show(bad)).toEqual([]);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/3]⎯
+
+ FAIL  test/paperTrailAnswers.test.ts > Paper Trail answer sidecars — shape > hosted/2024/LC098GLP014EV.pdf.json conforms to PaperAnswerMap and stays in-band
+Error: Test timed out in 30000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ ❯ test/paperTrailAnswers.test.ts:49:5
+     47|
+     48|   for (const { source, year, file, map } of sidecars) {
+     49|     it(`${source}/${year}/${file} conforms to PaperAnswerMap and stays…
+       |     ^
+     50|       expect(map.v, 'schema version').toBe(1);
+     51|       expect(typeof map.paperFileid).toBe('string');
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/3]⎯
+
+
+ Test Files  2 failed | 7 passed (9)
+      Tests  3 failed | 4341 passed (4344)
+   Start at  00:21:27
+   Duration  6890.15s (transform 23.37s, setup 386ms, import 2939.51s, tests 3945.93s, environment 3.49s)
+

@@ -22,6 +22,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type RefObject } from 'react';
 import type { CardAudioMaterial } from '../../types/markBank';
 import { audioPlaybackUrl } from '../MarkBank/audioStorage';
+import { useMediaAvailability, type MediaAvailability } from '../MarkBank/useMediaAvailability';
 
 const SEC_ADDRESS = /^https?:\/\/(www\.)?examinations\.ie\//i;
 const positionKey = (source: CardAudioMaterial) => `ls:position:${source.canonicalUrl}`;
@@ -56,11 +57,15 @@ export interface StudioAudio {
     onPause: () => void;
     onEnded: () => void;
     onError: () => void;
+    onCanPlay: () => void;
+    onPlaying: () => void;
+    onLoadStart: () => void;
   };
   /** False where the recording is still only at the SEC's own address. */
   playable: boolean;
   /** The recording should have played and did not load. */
   failed: boolean;
+  availability: MediaAvailability;
   playing: boolean;
   /** Whole seconds. */
   time: number;
@@ -76,7 +81,9 @@ export function useStudioAudio(source: CardAudioMaterial): StudioAudio {
   const ref = useRef<HTMLAudioElement | null>(null);
   const url = audioPlaybackUrl(source);
   const playable = !SEC_ADDRESS.test(url);
-  const [failed, setFailed] = useState(false);
+  const media = useMediaAvailability(url);
+  const { onError: reportFailure, onCanPlay, onPlaying, onLoadStart } = media;
+  const failed = media.status === 'unavailable';
   const [playing, setPlaying] = useState(false);
   const [time, setTime] = useState(0);
   const [duration, setDuration] = useState(0);
@@ -85,7 +92,6 @@ export function useStudioAudio(source: CardAudioMaterial): StudioAudio {
 
   // A different recording starts from its own remembered place.
   useEffect(() => {
-    setFailed(false);
     setPlaying(false);
     setDuration(0);
     setTime(playable ? readPosition(sourceRef.current) : 0);
@@ -102,7 +108,6 @@ export function useStudioAudio(source: CardAudioMaterial): StudioAudio {
     readDuration();
     const saved = readPosition(sourceRef.current);
     if (saved > 0 && Number.isFinite(el.duration) && saved < el.duration - 5) el.currentTime = saved;
-    setFailed(false);
   }, [readDuration]);
 
   const onTimeUpdate = useCallback(() => {
@@ -132,10 +137,10 @@ export function useStudioAudio(source: CardAudioMaterial): StudioAudio {
     const started = el.play();
     if (started && typeof started.catch === 'function') {
       started.catch((error: unknown) => {
-        if (error instanceof DOMException && error.name === 'NotSupportedError') setFailed(true);
+        if (error instanceof DOMException && error.name === 'NotSupportedError') reportFailure();
       });
     }
-  }, []);
+  }, [reportFailure]);
 
   const seek = useCallback((seconds: number) => {
     const el = ref.current;
@@ -162,10 +167,11 @@ export function useStudioAudio(source: CardAudioMaterial): StudioAudio {
     onPlay: () => setPlaying(true),
     onPause,
     onEnded: () => setPlaying(false),
-    onError: () => { setFailed(true); setPlaying(false); },
-  }), [playable, url, onLoadedMetadata, readDuration, onTimeUpdate, onPause]);
+    onError: () => { reportFailure(); setPlaying(false); },
+    onCanPlay, onPlaying, onLoadStart,
+  }), [playable, url, onLoadedMetadata, readDuration, onTimeUpdate, onPause, reportFailure, onCanPlay, onPlaying, onLoadStart]);
 
-  return { element, playable, failed, playing, time, duration, toggle, pause, seek, skip };
+  return { element, playable, failed, availability: playable ? media.status : 'unavailable', playing, time, duration, toggle, pause, seek, skip };
 }
 
 /** 83 -> "1:23"; 3725 -> "1:02:05". */

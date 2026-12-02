@@ -1,0 +1,193 @@
+{
+  "newCount": 1,
+  "resolvedCount": 0,
+  "newDifferences": [
+    {
+      "key": "link-modules|link-modules-common-case-study|2018 - Section B - Question 2|LC462CLP000EV.pdf|Q10",
+      "referenceTopic": "link-modules-common-case-study",
+      "actualHeading": "link-modules-common-2-local-voluntarycommunity-enterprises",
+      "asks": [
+        {
+          "binding": {
+            "sourceAskId": "lcvp:2018:cl:main:B2ii",
+            "cardId": "lcvp-2018-cl-b2ii",
+            "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+            "conceptId": "steps-recruitment-process-when-organisation-looking",
+            "sourceIdentity": {
+              "subject": "lcvp",
+              "year": 2018,
+              "level": "cl",
+              "language": "ev",
+              "sitting": "main"
+            },
+            "marks": 4,
+            "questionRef": "2018 CL Section B Q2(ii)",
+            "questionText": "Outline the steps in the recruitment process when an organisation is looking for a volunteer.",
+            "questionTextSha256": "f7275ae442d351ee9b077aa95e9502b04cd2c3c17b8f90c77c372deb505d8fb5",
+            "paper": {
+              "role": "paper",
+              "path": "paper-trail-corpus/exampapers/2018/LC462CLP000EV.pdf",
+              "sha256": "3e7b2a2c14343b958d854641b637afca191a22ba6ae674e7d0fcfc81cd9c1276",
+              "pageCountFromReadingRecord": 36
+            },
+            "scheme": {
+              "role": "scheme",
+              "path": "paper-trail-corpus/markingschemes/2018/LC462CLP000EV.pdf",
+              "sha256": "90aa2988c3fb84ca6fcea3ee15a371cb77b9b97da18ee1aad7dd3838c3ad7006",
+              "pageCountFromReadingRecord": 20
+            },
+            "paperPhysicalPages": [
+              11
+            ],
+            "schemePhysicalPages": [
+              7
+            ],
+            "originalReadingEvidence": [
+              {
+                "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+                "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+                "pointer": "/rows/12"
+              }
+            ],
+            "originalReadingNote": "Recruitment process for a volunteer"
+          },
+          "filing": [
+            [
+              "link-modules-common-2-local-voluntarycommunity-enterprises"
+            ],
+            "r2"
+          ],
+          "provenance": [
+            "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+          ]
+        },
+        {
+          "binding": {
+            "sourceAskId": "lcvp:2018:cl:main:B2i.1",
+            "cardId": "lcvp-2018-cl-b2i",
+            "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+            "reviewFocus": "Influences on Tommy's choice of volunteering",
+            "choiceEvidence": {
+              "file": "explicit-multi-ask-choices.json",
+              "group": "2018-main B2i",
+              "sourceRef": "B2i.1",
+              "cardSuffix": "b2i"
+            },
+            "conceptId": "might-have-influenced-tommy-when-choosing",
+            "sourceIdentity": {
+              "subject": "lcvp",
+              "year": 2018,
+              "level": "cl",
+              "language": "ev",
+              "sitting": "main"
+            },
+            "marks": 4,
+            "questionRef": "2018 CL Section B Q2(i) — Influences on volunteering",
+            "questionText": "What might have influenced Tommy when choosing where to volunteer?",
+            "questionTextSha256": "46ac2fff65ff0cd51fcebddb7c173da481120dba6c44644c2da73fafba1d61e6",
+            "paper": {
+              "role": "paper",
+              "path": "paper-trail-corpus/exampapers/2018/LC462CLP000EV.pdf",
+              "sha256": "3e7b2a2c14343b958d854641b637afca191a22ba6ae674e7d0fcfc81cd9c1276",
+              "pageCountFromReadingRecord": 36
+            },
+            "scheme": {
+              "role": "scheme",
+              "path": "paper-trail-corpus/markingschemes/2018/LC462CLP000EV.pdf",
+              "sha256": "90aa2988c3fb84ca6fcea3ee15a371cb77b9b97da18ee1aad7dd3838c3ad7006",
+              "pageCountFromReadingRecord": 20
+            },
+            "paperPhysicalPages": [
+              11
+            ],
+            "schemePhysicalPages": [
+              6
+            ],
+            "originalReadingEvidence": [
+              {
+                "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+                "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+                "pointer": "/rows/10"
+              }
+            ],
+            "originalReadingNote": "Tommy choice of volunteer placement; preserve complete case"
+          },
+          "filing": [
+            [
+              "link-modules-common-2-local-voluntarycommunity-enterprises"
+            ],
+            "r2"
+          ],
+          "provenance": [
+            "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+            "approved-inputs/effective-approved-filings.json"
+          ]
+        },
+        {
+          "binding": {
+            "sourceAskId": "lcvp:2018:cl:main:B2i.2",
+            "cardId": "lcvp-2018-cl-b2i-2",
+            "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+            "reviewFocus": "What Tommy might gain",
+            "choiceEvidence": {
+              "file": "explicit-multi-ask-choices.json",
+              "group": "2018-main B2i",
+              "sourceRef": "B2i.2",
+              "cardSuffix": "b2i-2"
+            },
+            "conceptId": "might-have-influenced-tommy-when-choosing-r7-part-2",
+            "sourceIdentity": {
+              "subject": "lcvp",
+              "year": 2018,
+              "level": "cl",
+              "language": "ev",
+              "sitting": "main"
+            },
+            "marks": 4,
+            "questionRef": "2018 CL Section B Q2(i) — Gains from volunteering",
+            "questionText": "What might Tommy gain from volunteering?",
+            "questionTextSha256": "e2dc58a311e3605b9f53d15fc5f425f84f68f28788e32abb7ea482fc3fe48fee",
+            "paper": {
+              "role": "paper",
+              "path": "paper-trail-corpus/exampapers/2018/LC462CLP000EV.pdf",
+              "sha256": "3e7b2a2c14343b958d854641b637afca191a22ba6ae674e7d0fcfc81cd9c1276",
+              "pageCountFromReadingRecord": 36
+            },
+            "scheme": {
+              "role": "scheme",
+              "path": "paper-trail-corpus/markingschemes/2018/LC462CLP000EV.pdf",
+              "sha256": "90aa2988c3fb84ca6fcea3ee15a371cb77b9b97da18ee1aad7dd3838c3ad7006",
+              "pageCountFromReadingRecord": 20
+            },
+            "paperPhysicalPages": [
+              11
+            ],
+            "schemePhysicalPages": [
+              7
+            ],
+            "originalReadingEvidence": [
+              {
+                "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+                "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+                "pointer": "/rows/11"
+              }
+            ],
+            "originalReadingNote": "Gains Tommy might get from volunteering"
+          },
+          "filing": [
+            [
+              "link-modules-common-2-local-voluntarycommunity-enterprises"
+            ],
+            "r2"
+          ],
+          "provenance": [
+            "approved-inputs/effective-approved-filings.json"
+          ]
+        }
+      ]
+    }
+  ],
+  "sourceFilingsSha256": "5e286d6c377438cc7797401b9c1fb713f8b11d4d6791d6f5571848f192deba93",
+  "reason": "The three asks concern volunteering choices, gains and recruitment. Every ask has the source-reviewed Local Voluntary/Community Enterprises filing; the generic Case Study comparison label no longer remains after the approved split.",
+  "noCardOrFilingChangedForComparison": true
+}

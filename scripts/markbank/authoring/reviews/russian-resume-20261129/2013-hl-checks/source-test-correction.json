@@ -1,0 +1,8 @@
+{
+  "initialSourceChecksPassed": 7,
+  "initialSourceChecksFailed": 1,
+  "cause": "Copied test still required the retired questionTotal/null-mark form; approved 19 November card uses one fixed eight-mark missing-answer criterion, preserves the printed 8-versus-4 conflict, and includes the full scheme guidance.",
+  "cardChangedByCorrection": false,
+  "approval": "scripts/markbank/authoring/reviews/russian-after-release-20261119/approval.json",
+  "proposal": "scripts/markbank/authoring/reviews/russian-resume-20261129/approved-proposal-20261119.json"
+}

@@ -1,0 +1,7 @@
+The existing shared confidence-only treatment still applies to approved whole-question cards.
+
+At batch-eight head 33aae16eae61c278b5ab2456c74b645e5a0882c8 (base main a7ff7d6b1eb90b0247e5a1313cfbcce2dae5dcf8), types/markBank.ts still treats Russian and Link Modules point cards with questionTotal as confidence-only. SessionScreen uses that predicate to hide the printed total and save zero available marks. The attached predicate is copied from this tree; affected-reviewed-cards.json lists matching reviewed JSON records, not a full source adjudication.
+
+The existing russian2012ConfidenceReview tests reproduce the issue for ru-2012-hl-c1-2-ii: their two screen cases still pass while explicitly expecting marksClaimed: 0 and marksAvailable: 0. Only the old context-text assertion fails after the approved source correction. Changing that assertion alone would not remove the prohibited hold. The complete raw test output and all three failing files are preserved alongside this note.
+
+The approved ru-2011-ol-ir1-i whole-question instruction likewise retains questionTotal, so it meets the same shared predicate. The whole-question scoring dependency was already reported on 20 November; it remains open. A source-approved total must not be turned into invented per-answer allocations to avoid the predicate. No shared code, card allocation or test expectation is changed by this packet. The coordinator owns the shared treatment; both subjects remain incomplete until the real numeric assessment is verified.

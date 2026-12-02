@@ -1,0 +1,652 @@
+[
+  {
+    "cardId": "lcvp-2024-cl-c3a",
+    "before": [
+      [
+        "link-modules-common-1-work-placement"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "r2"
+    ],
+    "authority": "Coordinator 2026-11-29 19:17 FINDINGS: two independent readings then re-file; list for coordinator.",
+    "case": {
+      "cardId": "lcvp-2024-cl-c3a",
+      "questionText": "List four key aspects of your local area.",
+      "sourceBinding": {
+        "sourceAskId": "lcvp:2024:cl:main:C3a",
+        "cardId": "lcvp-2024-cl-c3a",
+        "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+        "conceptId": "key-aspects-local-area",
+        "sourceIdentity": {
+          "subject": "lcvp",
+          "year": 2024,
+          "level": "cl",
+          "language": "ev",
+          "sitting": "main"
+        },
+        "marks": 4,
+        "questionRef": "2024 CL Section C Q3(a)",
+        "questionText": "List four key aspects of your local area.",
+        "questionTextSha256": "9a059021d5ded91522e4258d9d6a41d662234affff5bf5c88d974967dbaae834",
+        "paper": {
+          "role": "paper",
+          "path": "paper-trail-corpus/exampapers/2024/LC462CLP000EV.pdf",
+          "sha256": "59764baea4b1a88cfbe2be04276a3be6b21ff324ae113ec6da6bf1c4e9fecf74",
+          "pageCountFromReadingRecord": 40
+        },
+        "scheme": {
+          "role": "scheme",
+          "path": "paper-trail-corpus/markingschemes/2024/LC462CLP000EV.pdf",
+          "sha256": "62fa33261a67ea4c80cea654d4e33d49380281db4d34d002013ae9139c7cb7d4",
+          "pageCountFromReadingRecord": 16
+        },
+        "paperPhysicalPages": [
+          22
+        ],
+        "schemePhysicalPages": [
+          9
+        ],
+        "originalReadingEvidence": [
+          {
+            "copy": "inputs/147a0e3b2dc6f6b4-census-root-frozen.json",
+            "sha256": "147a0e3b2dc6f6b4982400b68f5b92ced3a7ebeed42d7cb498476fe0eec0658f",
+            "pointer": "/rows/28"
+          }
+        ],
+        "originalReadingNote": "Four aspects of own local area"
+      },
+      "first": {
+        "ref": "C3a",
+        "marks": 4,
+        "paperPhysicalPages": [
+          22
+        ],
+        "schemePhysicalPages": [
+          9
+        ],
+        "headingIds": [
+          "link-modules-common-1-introduction-to-working-life"
+        ],
+        "scope": "Four aspects of own local area",
+        "r4": "none"
+      },
+      "second": {
+        "sourceAddress": "C3(a)",
+        "marks": 4,
+        "headingCodes": [
+          "intro"
+        ],
+        "headingReason": "Aspects of the local-area profile.",
+        "literalQuestionSpan": "List four key aspects of your local area.",
+        "id": "lcvp-2024-cl-c3a",
+        "conceptId": "key-aspects-local-area",
+        "headingIds": [
+          "link-modules-common-1-introduction-to-working-life"
+        ],
+        "identityStatus": "existing live identity preserved",
+        "fullQuestionContext": "List four key aspects of your local area.",
+        "precedingSourcePages": [
+          22
+        ],
+        "paperPages": [
+          22
+        ],
+        "schemePages": [
+          9
+        ]
+      },
+      "firstExposure": {
+        "at": "2026-11-20T00:32:15.501412+00:00",
+        "reader": "root",
+        "secondCensusSeen": false,
+        "earlierExposure": "Earlier selected-source 2024 readings already known; previous approved split rules retained. No second full-census results read before freeze."
+      },
+      "secondExposure": {
+        "frozenAt": "2026-11-20T00:36:34.548141+00:00",
+        "stage": "Original-source units/marks/headings/R4 frozen before opening baseline cards.",
+        "exposure": "Earlier selected2023/2024 and linked-roman reviews known, including existing C7(a) combined ID ending aii; not pristine blindness to previous cards. No root2024 results, current baseline or own earlier decision files opened before this source freeze.",
+        "priorPacketPreservation": {
+          "pathsAndHashes": {
+            "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2023-2024/second-reader.json": "d94bad4edbc84a76930cada19fefccdff0ca78dd89e1536d0df69c7ef5faf0d1",
+            "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-live-linked-parts/second-reader-frozen.json": "1c21c5e762aa17ed19288b95ddbe36fa5dc0b52d7756a2c52792e6babb564ffe",
+            "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-live-linked-parts/second-reader-filings.json": "922e91d012af6ff5279ff61ace414cf63685516c663a7e985205f8f261fbb531"
+          },
+          "selectedBoundaryIdentityMarksUnchanged": [
+            "lcvp-2024-cl-c1bi",
+            "lcvp-2024-cl-c2d",
+            "lcvp-2024-cl-c3d",
+            "lcvp-2024-cl-c5c",
+            "lcvp-2024-cl-c6c",
+            "lcvp-2024-cl-c7d"
+          ],
+          "laterBoundaryDifferences": [
+            {
+              "liveId": "lcvp-2024-cl-b3iii",
+              "earlierDecision": "split",
+              "earlierAsks": [
+                {
+                  "id": "lcvp-2024-cl-b3iii",
+                  "conceptId": "b3iii",
+                  "marks": 1
+                },
+                {
+                  "id": "lcvp-2024-cl-b3iii-2",
+                  "conceptId": "b3iii-r7-part-2",
+                  "marks": 3
+                }
+              ],
+              "freshAsks": [
+                {
+                  "id": "lcvp-2024-cl-b3iii",
+                  "conceptId": "b3iii",
+                  "marks": 4
+                }
+              ],
+              "freshReason": "One printed choice: option1 plus three reasons3, preserving both complete pools (six sell/eight expand reasons), shared case and chosen route. R7 keeps a printed choice together; no separate option-selection card.",
+              "status": "Independent later interpretation only; no amendment to prior proposal or coordinator decision."
+            }
+          ],
+          "linkedRomanBoundariesMarksR4AndExistingIdentityAssignmentsUnchanged": [
+            "lcvp-2024-cl-c2a",
+            "lcvp-2024-cl-c7aii"
+          ],
+          "laterHeadingDifferences": [
+            {
+              "askId": "lcvp-2024-cl-c2d",
+              "earlierHeadingIds": [
+                "link-modules-common-2-enterprise-skills"
+              ],
+              "fullCensusHeadingIds": [
+                "link-modules-common-2-an-enterprise-activity"
+              ],
+              "earlierReason": "Tests methods for evaluating an organised learning activity.",
+              "fullCensusReason": "Describe methods for evaluating the visit activity."
+            },
+            {
+              "askId": "lcvp-2024-cl-c2d-2",
+              "earlierHeadingIds": [
+                "link-modules-common-2-enterprise-skills"
+              ],
+              "fullCensusHeadingIds": [
+                "link-modules-common-2-an-enterprise-activity"
+              ],
+              "earlierReason": "Justifies selected evaluation methods.",
+              "fullCensusReason": "Reasons for selecting those evaluation methods."
+            },
+            {
+              "askId": "lcvp-2024-cl-c3d",
+              "earlierHeadingIds": [
+                "link-modules-common-2-local-voluntarycommunity-enterprises"
+              ],
+              "fullCensusHeadingIds": [
+                "link-modules-common-1-introduction-to-working-life"
+              ],
+              "earlierReason": "Identifies issues affecting local communities.",
+              "fullCensusReason": "Identify issues facing the local area."
+            },
+            {
+              "askId": "lcvp-2024-cl-c3d-2",
+              "earlierHeadingIds": [
+                "link-modules-common-2-local-voluntarycommunity-enterprises"
+              ],
+              "fullCensusHeadingIds": [
+                "link-modules-common-1-introduction-to-working-life"
+              ],
+              "earlierReason": "Applies ways of addressing local community issues.",
+              "fullCensusReason": "Ways of addressing the selected local issues."
+            },
+            {
+              "askId": "lcvp-2024-cl-c7ai",
+              "earlierHeadingIds": [
+                "link-modules-common-2-an-enterprise-activity"
+              ],
+              "fullCensusHeadingIds": [
+                "link-modules-common-2-enterprise-skills"
+              ],
+              "earlierReason": "Names the student’s own LCVP team activity.",
+              "fullCensusReason": "Identify personal experience of teamwork.",
+              "status": "Earlier approved/pending filing remains unchanged; later independent difference for comparison only."
+            },
+            {
+              "askId": "lcvp-2024-cl-c7aii",
+              "earlierHeadingIds": [
+                "link-modules-common-2-an-enterprise-activity"
+              ],
+              "fullCensusHeadingIds": [
+                "link-modules-common-2-enterprise-skills"
+              ],
+              "earlierReason": "Reviews the student’s role in that specific team activity.",
+              "fullCensusReason": "Describe the participant’s role in the chosen team activity.",
+              "status": "Earlier approved/pending filing remains unchanged; later independent difference for comparison only."
+            }
+          ],
+          "r4SideBySide": [
+            {
+              "liveId": "lcvp-2024-cl-c3d",
+              "earlierR4": [
+                {
+                  "askId": "lcvp-2024-cl-c3d-2",
+                  "scope": "partial",
+                  "finding": "For Education/school places the only model is Contact Dept. of Education to increase places. A second way is not printed. Retain this model and every other table row; scope the notice to the missing additional way.",
+                  "fixedLine": "The scheme prints no answer for this part.",
+                  "treatment": "retain all printed models; scoped fixed-line last notice with zero additional marks",
+                  "archiveRecheck": "Not performed: SEC archive remains blocked; cached-source evidence only."
+                }
+              ],
+              "freshR4": [
+                {
+                  "part": 2,
+                  "scope": "partial",
+                  "finding": "The Education/school places row supplies only Contact Dept. of Education to increase places, one approach when two are required. Retain that approach and all other rows; scope the final notice to its missing second approach. Do not invent another remedy.",
+                  "askId": "lcvp-2024-cl-c3d-2",
+                  "fixedLine": "The scheme prints no answer for this part.",
+                  "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+                  "existingFixedNotice": false,
+                  "proposedTreatment": "Retain every printed model; scoped fixed-line last notice with zero extra marks."
+                }
+              ]
+            },
+            {
+              "liveId": "lcvp-2024-cl-c5c",
+              "earlierR4": [
+                {
+                  "askId": "lcvp-2024-cl-c5c-2",
+                  "scope": "partial",
+                  "finding": "Options 1 Exhibitors, 3 Materials, 4 Facilities and 5 Finance list people/items/examples without a model explaining why they are needed. Options 2 and 6 do supply purpose clauses. Keep all six and scope the fixed-line notice to absent reasons.",
+                  "fixedLine": "The scheme prints no answer for this part.",
+                  "treatment": "retain all printed models; scoped fixed-line last notice with zero additional marks",
+                  "archiveRecheck": "Not performed: SEC archive remains blocked; cached-source evidence only."
+                }
+              ],
+              "freshR4": [
+                {
+                  "part": 2,
+                  "scope": "partial",
+                  "finding": "Options1 Exhibitors,3 Materials,4 Facilities and5 Finance give people/items/venues/funding examples without a why-needed explanation. Options2 Staffing and6 Internet and ICT give actual purposes. Retain all printed text and scope the final notice to the unprinted why statements only.",
+                  "askId": "lcvp-2024-cl-c5c-2",
+                  "fixedLine": "The scheme prints no answer for this part.",
+                  "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+                  "existingFixedNotice": false,
+                  "proposedTreatment": "Retain every printed model; scoped fixed-line last notice with zero extra marks."
+                }
+              ]
+            },
+            {
+              "liveId": "lcvp-2024-cl-c7d",
+              "earlierR4": [
+                {
+                  "askId": "lcvp-2024-cl-c7d",
+                  "scope": "partial",
+                  "finding": "For actions 5 work from home, 6 holidays, 7 promotions, 8 upskilling, 10 inclusive hiring and 11 respect/fairness/equality, no explanatory expansion accompanies the action. Retain all fourteen models, including their examples, and scope the notice to the missing explanations.",
+                  "fixedLine": "The scheme prints no answer for this part.",
+                  "treatment": "retain all printed models; scoped fixed-line last notice with zero additional marks",
+                  "archiveRecheck": "Not performed: SEC archive remains blocked; cached-source evidence only."
+                }
+              ],
+              "freshR4": [
+                {
+                  "part": 1,
+                  "scope": "partial",
+                  "finding": "The scheme gives fourteen actions/examples but no developed reason explaining why several retain staff. Options1/3/5/6/7/8/10/11/12 are action statements without those explanations. Retain every printed example and detail, including benefits-in-kind and motivation methods; scope the notice to the unprinted explanatory material, not the whole answer pool.",
+                  "askId": "lcvp-2024-cl-c7d",
+                  "fixedLine": "The scheme prints no answer for this part.",
+                  "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+                  "existingFixedNotice": false,
+                  "proposedTreatment": "Retain every printed model; scoped fixed-line last notice with zero extra marks."
+                }
+              ]
+            }
+          ],
+          "laterR4Differences": [
+            {
+              "liveId": "lcvp-2024-cl-c7d",
+              "change": "Fresh scope adds action1 wage rates,3 working conditions and12 accommodation/rent support to the earlier5/6/7/8/10/11 missing-explanation scope. Preserve both interpretations and all fourteen models."
+            }
+          ],
+          "allPriorFrozenFilesUntouched": true,
+          "pendingThirdReaderCasesNotResolvedOrOverwritten": true,
+          "earlierExactApprovalsNotAmended": true
+        }
+      },
+      "firstEvidence": "evidence/2024-full-root.json",
+      "secondEvidence": "evidence/2024-full-second.json",
+      "fullReadingsAgree": true,
+      "existingPreparedFiling": [
+        [
+          "link-modules-common-1-work-placement"
+        ],
+        "xa"
+      ]
+    }
+  },
+  {
+    "cardId": "lcvp-2024-cl-c3c",
+    "before": [
+      [
+        "link-modules-common-1-work-placement"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ],
+    "authority": "Coordinator 2026-11-29 19:17 FINDINGS: two independent readings then re-file; list for coordinator.",
+    "case": {
+      "cardId": "lcvp-2024-cl-c3c",
+      "questionText": "Outline three benefits that businesses bring to your local area.",
+      "sourceBinding": {
+        "sourceAskId": "lcvp:2024:cl:main:C3c",
+        "cardId": "lcvp-2024-cl-c3c",
+        "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+        "conceptId": "benefits-businesses-bring-local-area",
+        "sourceIdentity": {
+          "subject": "lcvp",
+          "year": 2024,
+          "level": "cl",
+          "language": "ev",
+          "sitting": "main"
+        },
+        "marks": 6,
+        "questionRef": "2024 CL Section C Q3(c)",
+        "questionText": "Outline three benefits that businesses bring to your local area.",
+        "questionTextSha256": "98819eced7e96308175c2dacbe7023ab95bb1c0fc17549eb61447dc3a6037d52",
+        "paper": {
+          "role": "paper",
+          "path": "paper-trail-corpus/exampapers/2024/LC462CLP000EV.pdf",
+          "sha256": "59764baea4b1a88cfbe2be04276a3be6b21ff324ae113ec6da6bf1c4e9fecf74",
+          "pageCountFromReadingRecord": 40
+        },
+        "scheme": {
+          "role": "scheme",
+          "path": "paper-trail-corpus/markingschemes/2024/LC462CLP000EV.pdf",
+          "sha256": "62fa33261a67ea4c80cea654d4e33d49380281db4d34d002013ae9139c7cb7d4",
+          "pageCountFromReadingRecord": 16
+        },
+        "paperPhysicalPages": [
+          23
+        ],
+        "schemePhysicalPages": [
+          10
+        ],
+        "originalReadingEvidence": [
+          {
+            "copy": "inputs/147a0e3b2dc6f6b4-census-root-frozen.json",
+            "sha256": "147a0e3b2dc6f6b4982400b68f5b92ced3a7ebeed42d7cb498476fe0eec0658f",
+            "pointer": "/rows/30"
+          }
+        ],
+        "originalReadingNote": "Three business benefits for local area"
+      },
+      "first": {
+        "ref": "C3c",
+        "marks": 6,
+        "paperPhysicalPages": [
+          23
+        ],
+        "schemePhysicalPages": [
+          10
+        ],
+        "headingIds": [
+          "link-modules-common-2-local-business-enterprises"
+        ],
+        "scope": "Three business benefits for local area",
+        "r4": "partial: options4 improved infrastructure and7 provides service/product are stated without requested outlines"
+      },
+      "second": {
+        "sourceAddress": "C3(c)",
+        "marks": 6,
+        "headingCodes": [
+          "business"
+        ],
+        "headingReason": "Business contributions to a local area.",
+        "literalQuestionSpan": "Outline three benefits that businesses bring to your local area.",
+        "id": "lcvp-2024-cl-c3c",
+        "conceptId": "benefits-businesses-bring-local-area",
+        "headingIds": [
+          "link-modules-common-2-local-business-enterprises"
+        ],
+        "identityStatus": "existing live identity preserved",
+        "fullQuestionContext": "Outline three benefits that businesses bring to your local area.",
+        "precedingSourcePages": [
+          22
+        ],
+        "paperPages": [
+          23
+        ],
+        "schemePages": [
+          10
+        ]
+      },
+      "firstExposure": {
+        "at": "2026-11-20T00:32:15.501412+00:00",
+        "reader": "root",
+        "secondCensusSeen": false,
+        "earlierExposure": "Earlier selected-source 2024 readings already known; previous approved split rules retained. No second full-census results read before freeze."
+      },
+      "secondExposure": {
+        "frozenAt": "2026-11-20T00:36:34.548141+00:00",
+        "stage": "Original-source units/marks/headings/R4 frozen before opening baseline cards.",
+        "exposure": "Earlier selected2023/2024 and linked-roman reviews known, including existing C7(a) combined ID ending aii; not pristine blindness to previous cards. No root2024 results, current baseline or own earlier decision files opened before this source freeze.",
+        "priorPacketPreservation": {
+          "pathsAndHashes": {
+            "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2023-2024/second-reader.json": "d94bad4edbc84a76930cada19fefccdff0ca78dd89e1536d0df69c7ef5faf0d1",
+            "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-live-linked-parts/second-reader-frozen.json": "1c21c5e762aa17ed19288b95ddbe36fa5dc0b52d7756a2c52792e6babb564ffe",
+            "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-live-linked-parts/second-reader-filings.json": "922e91d012af6ff5279ff61ace414cf63685516c663a7e985205f8f261fbb531"
+          },
+          "selectedBoundaryIdentityMarksUnchanged": [
+            "lcvp-2024-cl-c1bi",
+            "lcvp-2024-cl-c2d",
+            "lcvp-2024-cl-c3d",
+            "lcvp-2024-cl-c5c",
+            "lcvp-2024-cl-c6c",
+            "lcvp-2024-cl-c7d"
+          ],
+          "laterBoundaryDifferences": [
+            {
+              "liveId": "lcvp-2024-cl-b3iii",
+              "earlierDecision": "split",
+              "earlierAsks": [
+                {
+                  "id": "lcvp-2024-cl-b3iii",
+                  "conceptId": "b3iii",
+                  "marks": 1
+                },
+                {
+                  "id": "lcvp-2024-cl-b3iii-2",
+                  "conceptId": "b3iii-r7-part-2",
+                  "marks": 3
+                }
+              ],
+              "freshAsks": [
+                {
+                  "id": "lcvp-2024-cl-b3iii",
+                  "conceptId": "b3iii",
+                  "marks": 4
+                }
+              ],
+              "freshReason": "One printed choice: option1 plus three reasons3, preserving both complete pools (six sell/eight expand reasons), shared case and chosen route. R7 keeps a printed choice together; no separate option-selection card.",
+              "status": "Independent later interpretation only; no amendment to prior proposal or coordinator decision."
+            }
+          ],
+          "linkedRomanBoundariesMarksR4AndExistingIdentityAssignmentsUnchanged": [
+            "lcvp-2024-cl-c2a",
+            "lcvp-2024-cl-c7aii"
+          ],
+          "laterHeadingDifferences": [
+            {
+              "askId": "lcvp-2024-cl-c2d",
+              "earlierHeadingIds": [
+                "link-modules-common-2-enterprise-skills"
+              ],
+              "fullCensusHeadingIds": [
+                "link-modules-common-2-an-enterprise-activity"
+              ],
+              "earlierReason": "Tests methods for evaluating an organised learning activity.",
+              "fullCensusReason": "Describe methods for evaluating the visit activity."
+            },
+            {
+              "askId": "lcvp-2024-cl-c2d-2",
+              "earlierHeadingIds": [
+                "link-modules-common-2-enterprise-skills"
+              ],
+              "fullCensusHeadingIds": [
+                "link-modules-common-2-an-enterprise-activity"
+              ],
+              "earlierReason": "Justifies selected evaluation methods.",
+              "fullCensusReason": "Reasons for selecting those evaluation methods."
+            },
+            {
+              "askId": "lcvp-2024-cl-c3d",
+              "earlierHeadingIds": [
+                "link-modules-common-2-local-voluntarycommunity-enterprises"
+              ],
+              "fullCensusHeadingIds": [
+                "link-modules-common-1-introduction-to-working-life"
+              ],
+              "earlierReason": "Identifies issues affecting local communities.",
+              "fullCensusReason": "Identify issues facing the local area."
+            },
+            {
+              "askId": "lcvp-2024-cl-c3d-2",
+              "earlierHeadingIds": [
+                "link-modules-common-2-local-voluntarycommunity-enterprises"
+              ],
+              "fullCensusHeadingIds": [
+                "link-modules-common-1-introduction-to-working-life"
+              ],
+              "earlierReason": "Applies ways of addressing local community issues.",
+              "fullCensusReason": "Ways of addressing the selected local issues."
+            },
+            {
+              "askId": "lcvp-2024-cl-c7ai",
+              "earlierHeadingIds": [
+                "link-modules-common-2-an-enterprise-activity"
+              ],
+              "fullCensusHeadingIds": [
+                "link-modules-common-2-enterprise-skills"
+              ],
+              "earlierReason": "Names the student’s own LCVP team activity.",
+              "fullCensusReason": "Identify personal experience of teamwork.",
+              "status": "Earlier approved/pending filing remains unchanged; later independent difference for comparison only."
+            },
+            {
+              "askId": "lcvp-2024-cl-c7aii",
+              "earlierHeadingIds": [
+                "link-modules-common-2-an-enterprise-activity"
+              ],
+              "fullCensusHeadingIds": [
+                "link-modules-common-2-enterprise-skills"
+              ],
+              "earlierReason": "Reviews the student’s role in that specific team activity.",
+              "fullCensusReason": "Describe the participant’s role in the chosen team activity.",
+              "status": "Earlier approved/pending filing remains unchanged; later independent difference for comparison only."
+            }
+          ],
+          "r4SideBySide": [
+            {
+              "liveId": "lcvp-2024-cl-c3d",
+              "earlierR4": [
+                {
+                  "askId": "lcvp-2024-cl-c3d-2",
+                  "scope": "partial",
+                  "finding": "For Education/school places the only model is Contact Dept. of Education to increase places. A second way is not printed. Retain this model and every other table row; scope the notice to the missing additional way.",
+                  "fixedLine": "The scheme prints no answer for this part.",
+                  "treatment": "retain all printed models; scoped fixed-line last notice with zero additional marks",
+                  "archiveRecheck": "Not performed: SEC archive remains blocked; cached-source evidence only."
+                }
+              ],
+              "freshR4": [
+                {
+                  "part": 2,
+                  "scope": "partial",
+                  "finding": "The Education/school places row supplies only Contact Dept. of Education to increase places, one approach when two are required. Retain that approach and all other rows; scope the final notice to its missing second approach. Do not invent another remedy.",
+                  "askId": "lcvp-2024-cl-c3d-2",
+                  "fixedLine": "The scheme prints no answer for this part.",
+                  "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+                  "existingFixedNotice": false,
+                  "proposedTreatment": "Retain every printed model; scoped fixed-line last notice with zero extra marks."
+                }
+              ]
+            },
+            {
+              "liveId": "lcvp-2024-cl-c5c",
+              "earlierR4": [
+                {
+                  "askId": "lcvp-2024-cl-c5c-2",
+                  "scope": "partial",
+                  "finding": "Options 1 Exhibitors, 3 Materials, 4 Facilities and 5 Finance list people/items/examples without a model explaining why they are needed. Options 2 and 6 do supply purpose clauses. Keep all six and scope the fixed-line notice to absent reasons.",
+                  "fixedLine": "The scheme prints no answer for this part.",
+                  "treatment": "retain all printed models; scoped fixed-line last notice with zero additional marks",
+                  "archiveRecheck": "Not performed: SEC archive remains blocked; cached-source evidence only."
+                }
+              ],
+              "freshR4": [
+                {
+                  "part": 2,
+                  "scope": "partial",
+                  "finding": "Options1 Exhibitors,3 Materials,4 Facilities and5 Finance give people/items/venues/funding examples without a why-needed explanation. Options2 Staffing and6 Internet and ICT give actual purposes. Retain all printed text and scope the final notice to the unprinted why statements only.",
+                  "askId": "lcvp-2024-cl-c5c-2",
+                  "fixedLine": "The scheme prints no answer for this part.",
+                  "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+                  "existingFixedNotice": false,
+                  "proposedTreatment": "Retain every printed model; scoped fixed-line last notice with zero extra marks."
+                }
+              ]
+            },
+            {
+              "liveId": "lcvp-2024-cl-c7d",
+              "earlierR4": [
+                {
+                  "askId": "lcvp-2024-cl-c7d",
+                  "scope": "partial",
+                  "finding": "For actions 5 work from home, 6 holidays, 7 promotions, 8 upskilling, 10 inclusive hiring and 11 respect/fairness/equality, no explanatory expansion accompanies the action. Retain all fourteen models, including their examples, and scope the notice to the missing explanations.",
+                  "fixedLine": "The scheme prints no answer for this part.",
+                  "treatment": "retain all printed models; scoped fixed-line last notice with zero additional marks",
+                  "archiveRecheck": "Not performed: SEC archive remains blocked; cached-source evidence only."
+                }
+              ],
+              "freshR4": [
+                {
+                  "part": 1,
+                  "scope": "partial",
+                  "finding": "The scheme gives fourteen actions/examples but no developed reason explaining why several retain staff. Options1/3/5/6/7/8/10/11/12 are action statements without those explanations. Retain every printed example and detail, including benefits-in-kind and motivation methods; scope the notice to the unprinted explanatory material, not the whole answer pool.",
+                  "askId": "lcvp-2024-cl-c7d",
+                  "fixedLine": "The scheme prints no answer for this part.",
+                  "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+                  "existingFixedNotice": false,
+                  "proposedTreatment": "Retain every printed model; scoped fixed-line last notice with zero extra marks."
+                }
+              ]
+            }
+          ],
+          "laterR4Differences": [
+            {
+              "liveId": "lcvp-2024-cl-c7d",
+              "change": "Fresh scope adds action1 wage rates,3 working conditions and12 accommodation/rent support to the earlier5/6/7/8/10/11 missing-explanation scope. Preserve both interpretations and all fourteen models."
+            }
+          ],
+          "allPriorFrozenFilesUntouched": true,
+          "pendingThirdReaderCasesNotResolvedOrOverwritten": true,
+          "earlierExactApprovalsNotAmended": true
+        }
+      },
+      "firstEvidence": "evidence/2024-full-root.json",
+      "secondEvidence": "evidence/2024-full-second.json",
+      "fullReadingsAgree": true,
+      "existingPreparedFiling": [
+        [
+          "link-modules-common-1-work-placement"
+        ],
+        "xa"
+      ]
+    }
+  }
+]
