@@ -1226,7 +1226,7 @@ const decks = [
    * 2023-2025 the specification first examined in 2023 — and 271 of its cards
    * bind an official SEC source, most of them the accompanying Paper X of
    * photographs and images. */
-  ['classical-studies:higher', CLAS_HIGHER, 240, 'c7ef8e6be63fdd3108213d5f94333eff67b067893036821eb3164bbedffe0c66'],
+  ['classical-studies:higher', CLAS_HIGHER, 272, '66b24d9533bb428e901df25bcd20945f3e623e5632cf98ea6b047d48e79b6596'],
   // 2 Dec 2026: 29 source-priced Section A tasks; all 276 legacy and seven prior-batch IDs retained.
   ['classical-studies:ordinary', CLAS_ORDINARY, 327, '83073417c697b374a0e0ea2b2019b1b8420bdfe0abc7cdf5ef9b87b25bad3ed6'],
   /* Latin, added 10 September 2026 — the twenty-second subject, and the
@@ -3823,10 +3823,10 @@ describe('Mark Bank card preservation', () => {
     expect(decks.reduce((total, [name, cards]) => (
       total + cards.length - businessAdded(name, cards) + economicsFrozenDelta(name, cards)
     ), 0)).toBe(24_087 + frenchAdditionIds.size + artNet + russianAdditionIds.size + accountingDeferredTotal
-      + appliedMathsDeferredTotal + peDeferredTotal + 51); // Thirty-seven 2026 and fourteen 2025 source-checked Classical Ordinary tasks, 2 Dec 2026.
+      + appliedMathsDeferredTotal + peDeferredTotal + 83); // Eighty-three independently source-checked Classical Higher and Ordinary additions, 2 Dec 2026.
     expect(decks.reduce((total, [, cards]) => total + cards.length, 0))
       .toBe(24_087 + frenchAdditionIds.size + businessAdditionIds.size + technologyAddedCount + dcgAddedCount
-        + russianAdditionIds.size + 51 // Thirty-seven 2026 and fourteen 2025 source-checked Classical Ordinary tasks, 2 Dec 2026.
+        + russianAdditionIds.size + 83 // Eighty-three independently source-checked Classical Higher and Ordinary additions, 2 Dec 2026.
         + economicsAdditionIds.size - economicsAliasIds.length + artNet + agriNet
         + constructionAdditionIds.size - constructionAliasIds.length
         + geographyAdditionIds.size - geographyAliasedIds.length

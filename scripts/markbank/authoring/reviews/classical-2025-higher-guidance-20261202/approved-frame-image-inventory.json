@@ -1,0 +1,1522 @@
+[
+  {
+    "file": "q2c-full-question.png",
+    "sha256": "ea6d072ae6a6dfb79a074c958fed33889c610f9ae3d7b61fc5b2b599f3bb04d1",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q2c-1280-light-full-question.png",
+        "sha256": "8d6e4018d1b5c50c1f17cf037d2592905e2b1c2ea0686673950951c966347995"
+      },
+      {
+        "file": "clas-2025-hl-q2c-1280-dark-full-question.png",
+        "sha256": "2f49a1aff947926150d2260ec7a19ebd3933cd421392515add67ceff6c8b49f0"
+      },
+      {
+        "file": "clas-2025-hl-q2c-390-light-full-question.png",
+        "sha256": "1e44228c0ebd039a52eae96f9a0b95784ca2edf7a2ac85665696358e858842cd"
+      },
+      {
+        "file": "clas-2025-hl-q2c-390-dark-full-question.png",
+        "sha256": "a9ca8e4f07a349e2dd6e037609afe9c66f4688e768dc77c8e67ba7dfb9a1b742"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q2c-full-answer.png",
+    "sha256": "4c79269242b1260e82b92c0051683c3ad1f2b86042c2b99374ade857efe05deb",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q2c-1280-light-full-answer.png",
+        "sha256": "d7854ef942d1955ba2b0a75efae54f97effbf8c8efac2d49b0b1d85645524409"
+      },
+      {
+        "file": "clas-2025-hl-q2c-1280-dark-full-answer.png",
+        "sha256": "2f1780f40d6f0d1fcdecc2682de5bef68eb1af2f0e813a56bd8df4033926fed0"
+      },
+      {
+        "file": "clas-2025-hl-q2c-390-light-full-answer.png",
+        "sha256": "b520aaa1ed38b166b4f64a05c5ef607b13e7181195e7306aad5937ab12843ba0"
+      },
+      {
+        "file": "clas-2025-hl-q2c-390-dark-full-answer.png",
+        "sha256": "0201884873d868eef35ca4ed6681f3d3fd1b089d65909d629fb9cda4e1fdbd66"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q2c-selected-answer.png",
+    "sha256": "962238e0a53d8d2374a493e79f9fe3bdae0fab1734dae10c88e484bf54954a54",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q2c-1280-light-selected-answer.png",
+        "sha256": "c4f641c79ddb945157ca815f433f826cebb203155e32dc48db5a13f0d764512a"
+      },
+      {
+        "file": "clas-2025-hl-q2c-1280-dark-selected-answer.png",
+        "sha256": "94a0dc6881c2d2b073de76d805cd940b4e9f41ae55caec4c41ac9e9e714deb00"
+      },
+      {
+        "file": "clas-2025-hl-q2c-390-light-selected-answer.png",
+        "sha256": "1d7aafa57755da874083a8e5c43903e4ae3f5caf02886575e6d67e57b6781a22"
+      },
+      {
+        "file": "clas-2025-hl-q2c-390-dark-selected-answer.png",
+        "sha256": "8d877ff4f08a906c2fa0c5c96fc3c11358613fdd02e91d7eb6b06393a760c899"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q2c-selected-answer-viewport.png",
+    "sha256": "59dbaf84a65ad5a3fcbdf304ce680086795a1a47b7a1ab2c419dca8493cdef23",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q2c-1280-light-selected-answer-viewport.png",
+        "sha256": "476862e8d43e0e5a4ef893aa9889a01c0ebf8bd53da36d69e940cc369b6968c7"
+      },
+      {
+        "file": "clas-2025-hl-q2c-390-light-selected-answer-viewport.png",
+        "sha256": "288d20d2cc028d7360a1192c22d298eac28dffa86c30fe2abf057eb54b0acce2"
+      },
+      {
+        "file": "clas-2025-hl-q2c-1280-dark-selected-answer-viewport.png",
+        "sha256": "772ce9e27fd9dd07bbc3ea8879f966f370c3a399bb5b70a98bf543604deafb8b"
+      },
+      {
+        "file": "clas-2025-hl-q2c-390-dark-selected-answer-viewport.png",
+        "sha256": "f431c6c766a47a9b9929c9fe4d3e4458f35374239e4cea4661ef189c9ed40286"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q2c-question-tail-visible.png",
+    "sha256": "b3c6d8ca1eb239466a5ac8dbcab089d074661d54390f6410bc85393a155d9cf5",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q2c-1280-light-question-tail-visible.png",
+        "sha256": "70defc6bdbad83ff5fd4954901c48229a1dfd0fd91ad29240e39b215e03e2533"
+      },
+      {
+        "file": "clas-2025-hl-q2c-390-light-question-tail-visible.png",
+        "sha256": "627ad6ba7c7305d67bcebd5c393b155e3394019ba82ed390d5ce1adf725ed0a8"
+      },
+      {
+        "file": "clas-2025-hl-q2c-1280-dark-question-tail-visible.png",
+        "sha256": "7e5dcd52be6b9ddcbbbc7cb82c1eadfb3cf1464f2104dfd8732a8ada87268cb9"
+      },
+      {
+        "file": "clas-2025-hl-q2c-390-dark-question-tail-visible.png",
+        "sha256": "9fa55975a1b739a7dabcbee4d6f5d68774ef01ba3ddc0dd4d599f57ad31fad94"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q2c-reader.png",
+    "sha256": "a1e2a0d56cd2dad9d7c69a212bc445c0a472c270ffc27f12f33799fc5790026c",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q2c-1280-light-reader.png",
+        "sha256": "194b60615ad4f1a761afd68a3c5e73b4953a7821056774e13010400b4e5aa0a9"
+      },
+      {
+        "file": "clas-2025-hl-q2c-390-light-reader.png",
+        "sha256": "ea172030df3c28230a80c573aaef2dc401a9fc436bf9e5f01a925313cc860096"
+      },
+      {
+        "file": "clas-2025-hl-q2c-1280-dark-reader.png",
+        "sha256": "3144ee54899226b268083b7f74edb02623b080a17a2e4744d73df825833e5805"
+      },
+      {
+        "file": "clas-2025-hl-q2c-390-dark-reader.png",
+        "sha256": "aed331b12ad4036bcf05cb6a14830ea696ce7f09fb44b2fc56a251ba98223e34"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q2c-reader-page-1-200-left-top.png",
+    "sha256": "26c3f3fe00af6ff9015b045d07f038274f2c25845b56d8087ef0e59696bf29e3",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q2c-390-light-reader-page-1-200-left-top.png",
+        "sha256": "161a3351cb8c12b27b562dd0a7896afa7ade2028fb2b81f036a2ea347781dfce"
+      },
+      {
+        "file": "clas-2025-hl-q2c-390-dark-reader-page-1-200-left-top.png",
+        "sha256": "3ddf112939c3cbfd093ab8e60cf8d74d89312c88e536c19693e56785f704a3fc"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q2c-reader-page-1-200-right-bottom.png",
+    "sha256": "6b43e71d1d8fa0b854526d871b4a85dad3ef74f2efae11b38f6c886a874f7426",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q2c-390-light-reader-page-1-200-right-bottom.png",
+        "sha256": "70711c3e9cef7a10e4ae67b5ada8f94d5333dd60da7886f277875c104930af80"
+      },
+      {
+        "file": "clas-2025-hl-q2c-390-dark-reader-page-1-200-right-bottom.png",
+        "sha256": "0e4b7bf556f63130946d3e3a316722720ef4f886a44785c71c463e1e28e2c813"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q2c-figure-1-zoomed.png",
+    "sha256": "e69c7665e8b0b514a3eeadc4e8ef573b5d5902688801feea568a051927f93629",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q2c-1280-light-figure-1-zoomed.png",
+        "sha256": "6a17f821f998ddcf96ac79351ce55a05e3801bc641308202408630a51111339a"
+      },
+      {
+        "file": "clas-2025-hl-q2c-390-light-figure-1-zoomed.png",
+        "sha256": "298b69a4add6364cf1ae4c5381c2aa6e47e23203a7cc50dde38ee5bd95c13ca9"
+      },
+      {
+        "file": "clas-2025-hl-q2c-1280-dark-figure-1-zoomed.png",
+        "sha256": "03fd00d4129c7f27607dca4abd179115a2c59a946347af607c7a4567d219ad6b"
+      },
+      {
+        "file": "clas-2025-hl-q2c-390-dark-figure-1-zoomed.png",
+        "sha256": "3de650476d94245695712fd39ad12ee5a3f90122676504d4dbea4d601034db44"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q2c-quality-band-1.png",
+    "sha256": "450a419add95a8abfa045d8325e419cc8ad791314e2e316865c0d3226c4b3645",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q2c-1280-light-quality-band-1.png",
+        "sha256": "350c2f9f077d8b9a61910eecfaaacf903e4695ace6e87cf32a2ff72a1da4ca89"
+      },
+      {
+        "file": "clas-2025-hl-q2c-390-light-quality-band-1.png",
+        "sha256": "5ed3275306fe03d670e13ad2e47fb10f22f6d264598064b684b3762bde84d0f0"
+      },
+      {
+        "file": "clas-2025-hl-q2c-1280-dark-quality-band-1.png",
+        "sha256": "2e0f6c6cd7d2421c5aec1b2c338ed485b534351b20a9338a89bf963f86ac2b02"
+      },
+      {
+        "file": "clas-2025-hl-q2c-390-dark-quality-band-1.png",
+        "sha256": "bf88a5c26f25122e4d25ce0f724da5cb57e19cdac8fc56618fac8036ac85e458"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q2c-quality-band-2.png",
+    "sha256": "8ffcc4532c55724ee81b9739fa1d30e2dd97c3ebc83b30bb4bf493c5c49b0dcd",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q2c-1280-light-quality-band-2.png",
+        "sha256": "350c2f9f077d8b9a61910eecfaaacf903e4695ace6e87cf32a2ff72a1da4ca89"
+      },
+      {
+        "file": "clas-2025-hl-q2c-390-light-quality-band-2.png",
+        "sha256": "5ed3275306fe03d670e13ad2e47fb10f22f6d264598064b684b3762bde84d0f0"
+      },
+      {
+        "file": "clas-2025-hl-q2c-1280-dark-quality-band-2.png",
+        "sha256": "2e0f6c6cd7d2421c5aec1b2c338ed485b534351b20a9338a89bf963f86ac2b02"
+      },
+      {
+        "file": "clas-2025-hl-q2c-390-dark-quality-band-2.png",
+        "sha256": "bf88a5c26f25122e4d25ce0f724da5cb57e19cdac8fc56618fac8036ac85e458"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q2c-quality-band-3.png",
+    "sha256": "53b6916071a3b40b8db11d71e3d215d96751bb8522730eed8f28e9532f6e3f0e",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q2c-1280-light-quality-band-3.png",
+        "sha256": "350c2f9f077d8b9a61910eecfaaacf903e4695ace6e87cf32a2ff72a1da4ca89"
+      },
+      {
+        "file": "clas-2025-hl-q2c-390-light-quality-band-3.png",
+        "sha256": "5ed3275306fe03d670e13ad2e47fb10f22f6d264598064b684b3762bde84d0f0"
+      },
+      {
+        "file": "clas-2025-hl-q2c-1280-dark-quality-band-3.png",
+        "sha256": "2e0f6c6cd7d2421c5aec1b2c338ed485b534351b20a9338a89bf963f86ac2b02"
+      },
+      {
+        "file": "clas-2025-hl-q2c-390-dark-quality-band-3.png",
+        "sha256": "bf88a5c26f25122e4d25ce0f724da5cb57e19cdac8fc56618fac8036ac85e458"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q2c-quality-band-4.png",
+    "sha256": "baed12f797edb167c18bfb263beb52de63fd9165d2b5a0dddde841964342b467",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q2c-1280-light-quality-band-4.png",
+        "sha256": "350c2f9f077d8b9a61910eecfaaacf903e4695ace6e87cf32a2ff72a1da4ca89"
+      },
+      {
+        "file": "clas-2025-hl-q2c-390-light-quality-band-4.png",
+        "sha256": "5ed3275306fe03d670e13ad2e47fb10f22f6d264598064b684b3762bde84d0f0"
+      },
+      {
+        "file": "clas-2025-hl-q2c-1280-dark-quality-band-4.png",
+        "sha256": "2e0f6c6cd7d2421c5aec1b2c338ed485b534351b20a9338a89bf963f86ac2b02"
+      },
+      {
+        "file": "clas-2025-hl-q2c-390-dark-quality-band-4.png",
+        "sha256": "bf88a5c26f25122e4d25ce0f724da5cb57e19cdac8fc56618fac8036ac85e458"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q3b-full-question.png",
+    "sha256": "4442e3769baee5ab69ad47d7ba9b3d8aa94b0a26a46cdc4f4132b5d8fd9c507c",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q3b-1280-light-full-question.png",
+        "sha256": "a1d2ec92763116d2395b3c74a272403ebbfe98f5a977254f9d61193d876bd592"
+      },
+      {
+        "file": "clas-2025-hl-q3b-1280-dark-full-question.png",
+        "sha256": "b42da96db4a59aeca10eff8576e3bc1caf3f3194b3be3377489c1d231e7a390d"
+      },
+      {
+        "file": "clas-2025-hl-q3b-390-light-full-question.png",
+        "sha256": "31f9c506d43c45ac9635c116220089505f476670d68b6c9b7def981afd939cfd"
+      },
+      {
+        "file": "clas-2025-hl-q3b-390-dark-full-question.png",
+        "sha256": "5320d9dda1e5a51b8dd064b00248fa7c8e99b53d9b070660a37c011cd6ff530c"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q3b-full-answer.png",
+    "sha256": "87969085c10682ed932f15572317ba0b38be075329e7c225874a83f00b0504e3",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q3b-1280-light-full-answer.png",
+        "sha256": "d2a2102524ed8b1b99c1e2a633b45721778605892f06d5cf19e8d8d46949a173"
+      },
+      {
+        "file": "clas-2025-hl-q3b-1280-dark-full-answer.png",
+        "sha256": "0a8fb130e70c3115717e9d0cd7f45af4dc3a9c688d2ea6a2b48a797cff7b0b58"
+      },
+      {
+        "file": "clas-2025-hl-q3b-390-light-full-answer.png",
+        "sha256": "9eb177f30e8f889ad2d82cd603e41f410e3f0147c46f08f8262012975ba7e96f"
+      },
+      {
+        "file": "clas-2025-hl-q3b-390-dark-full-answer.png",
+        "sha256": "9c61fddffe457703025f6665fb11814466f854897ce314e04583c9b4ed43e0f7"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q3b-selected-answer.png",
+    "sha256": "6313c4b9d32a5177c5ca1aa7921f7f484820d8df86f382da32e65fc4e44d89fa",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q3b-1280-light-selected-answer.png",
+        "sha256": "9c739c9f0afbb87380d3f9557e0099c3d532b721440e3eaadd14bb4af7f0d664"
+      },
+      {
+        "file": "clas-2025-hl-q3b-1280-dark-selected-answer.png",
+        "sha256": "428c5dad11d187ae1ae1511d22e9302e727793a9e299a4344fcffca54cbc0cf8"
+      },
+      {
+        "file": "clas-2025-hl-q3b-390-light-selected-answer.png",
+        "sha256": "fb8605e907e19a1419107ff4722e3ce199d518b8dfc4675100d2b41cd65aa813"
+      },
+      {
+        "file": "clas-2025-hl-q3b-390-dark-selected-answer.png",
+        "sha256": "f0803171b8c35aae640d3ed86d7f2301eaebcc3cfbaf64390176954e27428256"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q3b-selected-answer-viewport.png",
+    "sha256": "c55c5a127d587e3f7b04ae1b160cb6aeff067712707ebbc95e377cd099a2093e",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q3b-1280-light-selected-answer-viewport.png",
+        "sha256": "ad69c84c5a4d220fc5b29a5001ff2435f705c495050f48ffcef341709d31487e"
+      },
+      {
+        "file": "clas-2025-hl-q3b-390-light-selected-answer-viewport.png",
+        "sha256": "e74c5f70b20a59c0d43e352c3cfbfea70f735b9515e68981670cf3b1e322cab0"
+      },
+      {
+        "file": "clas-2025-hl-q3b-1280-dark-selected-answer-viewport.png",
+        "sha256": "6341ab38a4a6674ad5a87dfaaba405a0c064becae092ba502662c603ce6d7c17"
+      },
+      {
+        "file": "clas-2025-hl-q3b-390-dark-selected-answer-viewport.png",
+        "sha256": "dcfd32a25fc6bfab6c4acae3c24a612dfe181079a38727ec9138c38bcb5b0ee1"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q3b-question-tail-visible.png",
+    "sha256": "96df71a297fbd0004e061184662cc84c7a43a8b5a64418019912efb5ba4e4b55",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q3b-1280-light-question-tail-visible.png",
+        "sha256": "5ef5d0046efa94cd6d1e3418146eff674f8a88c97e2b6b8b283e2993cfcbbd36"
+      },
+      {
+        "file": "clas-2025-hl-q3b-390-light-question-tail-visible.png",
+        "sha256": "dd1620650f806e1fbebd95061ef808edef832672c3fd510d3240ab4d5baf996f"
+      },
+      {
+        "file": "clas-2025-hl-q3b-1280-dark-question-tail-visible.png",
+        "sha256": "4f4b307af196c7fe3bf580b249fdcfaed982d3c3c69af61319c175492c86cfbf"
+      },
+      {
+        "file": "clas-2025-hl-q3b-390-dark-question-tail-visible.png",
+        "sha256": "f2dec1dbaf686c08a3333df4e6360e63d068b0d13a732956b001914951f6a658"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q3b-reader.png",
+    "sha256": "927b373efb8efb5861a29812e50f1890a1c125c4a12db5d9fb18f64e1ec992c2",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q3b-1280-light-reader.png",
+        "sha256": "ec86c1694d6e97ff5a293ab7af8da44d5409f9c7c76f2a3ee37a39bff4eb40fb"
+      },
+      {
+        "file": "clas-2025-hl-q3b-390-light-reader.png",
+        "sha256": "d5c7874958c9cb49d6689605c9a3b13e45efe82c83b3d3e5a2dce812b9f74161"
+      },
+      {
+        "file": "clas-2025-hl-q3b-1280-dark-reader.png",
+        "sha256": "c7d9a5a818e302da106e5c5786353b092296497a26688d1a77471aea9eedccfc"
+      },
+      {
+        "file": "clas-2025-hl-q3b-390-dark-reader.png",
+        "sha256": "8238423c30750fc93cf519746b1569cc20fb239234b1baeb51ad944213ff00d0"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q3b-reader-page-1-200-left-top.png",
+    "sha256": "9c780852dadbd6471208b1bef2901cd95c8b663089e686fa3d79087cafa0d014",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q3b-390-light-reader-page-1-200-left-top.png",
+        "sha256": "3e04f25da8eb79db8c17eac90dc9f2e042fd7a3c6752c21e0456800a7f1267de"
+      },
+      {
+        "file": "clas-2025-hl-q3b-390-dark-reader-page-1-200-left-top.png",
+        "sha256": "33c397d9c06b76c7b1a87f51ebc58957e8da8fb1a0fdfd22a05bb391613f4324"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q3b-reader-page-1-200-right-bottom.png",
+    "sha256": "93e30b5e4bfbfb631f495c08f700ef58f7b63c5e1f6a9051cfbef7d4e2835153",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q3b-390-light-reader-page-1-200-right-bottom.png",
+        "sha256": "4360e581bbce63c84d0ebb449c05c223da1a7695a45a3572efb1ad61f470f4a3"
+      },
+      {
+        "file": "clas-2025-hl-q3b-390-dark-reader-page-1-200-right-bottom.png",
+        "sha256": "a94daa9c6b122ad88f0ad06a57690423c68d6305fabec79efed3774dd24d2df4"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q5a-full-question.png",
+    "sha256": "a8d3678807e5bc826f1c37bcc61431b3e2d7b224a910cae5ea38bc96213d6ce2",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q5a-1280-light-full-question.png",
+        "sha256": "fa07c9121b8175a92618c36894619074c1b0a4e8b96c130c7eb7a822372860a4"
+      },
+      {
+        "file": "clas-2025-hl-q5a-1280-dark-full-question.png",
+        "sha256": "2ba3785e3b41b383e10a135b3a0c1fc709b6a9ecfeb8077d8872c30bf3cc52db"
+      },
+      {
+        "file": "clas-2025-hl-q5a-390-light-full-question.png",
+        "sha256": "54bdd5340548ddb45b894a70303a4424c33aa54c997b0c8a6e9a07cf01d6129f"
+      },
+      {
+        "file": "clas-2025-hl-q5a-390-dark-full-question.png",
+        "sha256": "43a3d4b8de5b13c41f7535440529343b31e6975dc2167485f02671388ff24770"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q5a-full-answer.png",
+    "sha256": "c1f5884a81958522c4b85ca08515bb728635fb0b270bce538430eb09375eff29",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q5a-1280-light-full-answer.png",
+        "sha256": "6e592c491ca287a858c277f17c8c84b4f253b221901cf8476555c9e97f8bf77b"
+      },
+      {
+        "file": "clas-2025-hl-q5a-1280-dark-full-answer.png",
+        "sha256": "25a14177147c0d055f5cd7667dfbfef78168c145adff4e3bab7b148529d64264"
+      },
+      {
+        "file": "clas-2025-hl-q5a-390-light-full-answer.png",
+        "sha256": "7d1df44576a663e2ba2a27e4db6f7d1ea655ac986aab7c62df02535941e6fe00"
+      },
+      {
+        "file": "clas-2025-hl-q5a-390-dark-full-answer.png",
+        "sha256": "a285e76a06008694dcf2b310a9b71b2b3d97c8e44eda77d341d79aa76550d7a2"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q5a-selected-answer.png",
+    "sha256": "74110f613dddd4ac5b9c1c43bfd48e2573ea62c1b5a47499514e77a4837a37da",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q5a-1280-light-selected-answer.png",
+        "sha256": "dba42bee343efe1195704772d61244cba8875c1a81a3d841a89736e233bbe89c"
+      },
+      {
+        "file": "clas-2025-hl-q5a-1280-dark-selected-answer.png",
+        "sha256": "8b22936b2de2baa2cafb07ad7c5fdab19c4c316b6c7fc3f6bc4f80832642f490"
+      },
+      {
+        "file": "clas-2025-hl-q5a-390-light-selected-answer.png",
+        "sha256": "e55ff70d6702f00817c19d809315cc3405fdb93e627196d192aa4ee475181ea7"
+      },
+      {
+        "file": "clas-2025-hl-q5a-390-dark-selected-answer.png",
+        "sha256": "bae5ad3bab1ba5c0c42991cd31d79260898336398f84a307ff59861147fc9587"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q5a-selected-answer-viewport.png",
+    "sha256": "3282a52be18ea4f05751ee14b02277a72c4b1965a5e45b8dbf59f15d69d0b2dc",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q5a-1280-light-selected-answer-viewport.png",
+        "sha256": "7c0184814a15161bb9c08cf4a8c7e182a47e54f0d667981d8e43b79b7949585a"
+      },
+      {
+        "file": "clas-2025-hl-q5a-390-light-selected-answer-viewport.png",
+        "sha256": "7c8787f6c70019db79199e0fdb1d2fd8c4eec1aa7b68b83fc9e944a9f4b22a4a"
+      },
+      {
+        "file": "clas-2025-hl-q5a-1280-dark-selected-answer-viewport.png",
+        "sha256": "4819b0e37af4ba73dd6a4cdb8b51d03f9fad24e29b83123c19a7c73b5746af9d"
+      },
+      {
+        "file": "clas-2025-hl-q5a-390-dark-selected-answer-viewport.png",
+        "sha256": "37d7a5e0a36d7f418d2bae3e117b8def3ece2f21f22a47370044fdc662020c27"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q5a-question-tail-visible.png",
+    "sha256": "9600266d46b43f0335dd90dff3cb24dc526e2a0b5b7709c07e8f6579bcec244a",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q5a-1280-light-question-tail-visible.png",
+        "sha256": "a63973fabb7930f34e8f10efda13bd889de1c4797f2b46cc585e572e26dd9f53"
+      },
+      {
+        "file": "clas-2025-hl-q5a-390-light-question-tail-visible.png",
+        "sha256": "d3b6b96da1ca79c344ad8bbdb51893da4c561470a36225e02b8885ab643b03a9"
+      },
+      {
+        "file": "clas-2025-hl-q5a-1280-dark-question-tail-visible.png",
+        "sha256": "ef2ed3c4d9a3ce63508b309b17cd6b4fa89c067f82ba049f3c92b80b8806f12b"
+      },
+      {
+        "file": "clas-2025-hl-q5a-390-dark-question-tail-visible.png",
+        "sha256": "d74a37d49707a4580f66f27a055abd3b78b49e566850ced442f82cfa1cbf730c"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q5a-reader.png",
+    "sha256": "6f061ab72835db93117e342fbcfd15f9bc858cf20ff31a53296a0c97a0fcd1f9",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q5a-1280-light-reader.png",
+        "sha256": "7f03e336647bed0210e20fd7ee8f7a82209754f755f66455e64ba0cb532468d6"
+      },
+      {
+        "file": "clas-2025-hl-q5a-390-light-reader.png",
+        "sha256": "436c999e53283b18a2a2e1bf997e1b33a6bc22557ee32e4b7d5395a738e2dd46"
+      },
+      {
+        "file": "clas-2025-hl-q5a-1280-dark-reader.png",
+        "sha256": "d2d1d6a1dee7ab571702809e58cb3e0d128b51f8920ad0d1a7fc1e1647ce1db2"
+      },
+      {
+        "file": "clas-2025-hl-q5a-390-dark-reader.png",
+        "sha256": "0fdfa7bbb64a804bf192b6b4c65d69f7c6a4c413a1e82ceb8e52bab727b3be61"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q5a-reader-page-1-200-left-top.png",
+    "sha256": "a205133d8505f26eb88b0255fc061f46d1c497bd7b6bf7e6e3a0dc96a4f9f637",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q5a-390-light-reader-page-1-200-left-top.png",
+        "sha256": "7bb8208feb1de1068d178d2b1e64165b667da4ca5b52255c0218f1d875edbc39"
+      },
+      {
+        "file": "clas-2025-hl-q5a-390-dark-reader-page-1-200-left-top.png",
+        "sha256": "902ad76eaa16b34ee8a244af9be6d4cd419ba5b6c93f8d70c8102e6e36904225"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q5a-reader-page-1-200-right-bottom.png",
+    "sha256": "0bcd5a0fed45e60831a9372d555e74912f444d5374a36e4fb03cf7d4ac921c76",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q5a-390-light-reader-page-1-200-right-bottom.png",
+        "sha256": "9f6ec8115ebbc825b994b2eabdb1fcc08b7a36d9a32fce97b3f993e6cb2af126"
+      },
+      {
+        "file": "clas-2025-hl-q5a-390-dark-reader-page-1-200-right-bottom.png",
+        "sha256": "d088b697e28e1469581ec08b138d5b6eb5a5bc0d2b74d182697d2332a0603bac"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q5a-figure-1-zoomed.png",
+    "sha256": "f80fb2780a43299f8505845f2109381ba33e18441ca9f96c6bb414c6460ddcd3",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q5a-1280-light-figure-1-zoomed.png",
+        "sha256": "2501888885e88d25bf9d4c8f3cf71d5a14d3d0930332905609029361e3305f88"
+      },
+      {
+        "file": "clas-2025-hl-q5a-390-light-figure-1-zoomed.png",
+        "sha256": "1409f89b56beaf44817d1864a8bf3d49794b05c88abd8063b5927d25b7a1f2c7"
+      },
+      {
+        "file": "clas-2025-hl-q5a-1280-dark-figure-1-zoomed.png",
+        "sha256": "aae91cc49b47ee1ff1b27d1ab384abc45f4eddb376fce3c613808d551b688956"
+      },
+      {
+        "file": "clas-2025-hl-q5a-390-dark-figure-1-zoomed.png",
+        "sha256": "6dc7ae758027336bd011ea3b50e39c93d5695e3f0cc46238b33f7c56245b15d8"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q5b-full-question.png",
+    "sha256": "0da7bcc0619df7cfa7a5dc9d7b77361d192c3be45bab8a05eb7eb04378b08867",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q5b-1280-light-full-question.png",
+        "sha256": "fdfa6989420a1901285a876a2bbe35647b7539a9fa6b47ce607fd2422ee3847b"
+      },
+      {
+        "file": "clas-2025-hl-q5b-1280-dark-full-question.png",
+        "sha256": "a5869180dce01c3bb85e6e0c342829261555d1192a129a452881560328c1bec4"
+      },
+      {
+        "file": "clas-2025-hl-q5b-390-light-full-question.png",
+        "sha256": "01f06d9d2e21030278f0ef53759b73237aa25bdeb9c659f789cc4109dff3965a"
+      },
+      {
+        "file": "clas-2025-hl-q5b-390-dark-full-question.png",
+        "sha256": "f9e32c75603fff12e5cc1b8c4edfaa01da19112d257071a157f34f1d3eb5700a"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q5b-full-answer.png",
+    "sha256": "85658a5171030dd3c3fcbb862c63968f58f1182eafbfe6d7c8467509e7e4955c",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q5b-1280-light-full-answer.png",
+        "sha256": "40cd8fc12cac87318f3b2c5c3b61f3f3ed89292d9827595c811aca9abec5429c"
+      },
+      {
+        "file": "clas-2025-hl-q5b-1280-dark-full-answer.png",
+        "sha256": "f8efc10598cb98eed6214f975ff95d71ab6c2588da9eba90bbd7e63e3df614d6"
+      },
+      {
+        "file": "clas-2025-hl-q5b-390-light-full-answer.png",
+        "sha256": "5f91df5b76d3a8d8ed3c6a2d0effcb46809f4a375499f21e7c86f55a418e5a84"
+      },
+      {
+        "file": "clas-2025-hl-q5b-390-dark-full-answer.png",
+        "sha256": "7e421084e83730b8b08ae0db2284418cc1a35104ad52fc60f2dfffeb098bba9d"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q5b-selected-answer.png",
+    "sha256": "7b05d0dc2c4a42e36e4da932a5a8093e01d5bae3c81cf87194d76b6858b44dc9",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q5b-1280-light-selected-answer.png",
+        "sha256": "bc8f85f58a7a1cd1a17b4478b8321c8ca824b6d27b3ca6c8953a8698bb71e991"
+      },
+      {
+        "file": "clas-2025-hl-q5b-1280-dark-selected-answer.png",
+        "sha256": "02b807b8fc3c375edb518f6b1255c8001efa0ac1c338ed78f9f92ab728ad4a0b"
+      },
+      {
+        "file": "clas-2025-hl-q5b-390-light-selected-answer.png",
+        "sha256": "25aa0d754fd1377e0ae423fbf5db1b3cb779ba2d83b38d51097568157c414b57"
+      },
+      {
+        "file": "clas-2025-hl-q5b-390-dark-selected-answer.png",
+        "sha256": "2adca2c7708e4f4e157994f1da2576c1ebe880ac8744132c899a45c2c82c1e4f"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q5b-selected-answer-viewport.png",
+    "sha256": "9a0efe623b02544746c6076fdc28247e8f22479fa0de3ab1b5237a7c44f77343",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q5b-1280-light-selected-answer-viewport.png",
+        "sha256": "cdf56e46a0925c6b7b0759f5d88bc2bebc9d1e9114285732e336876d334bc3e2"
+      },
+      {
+        "file": "clas-2025-hl-q5b-390-light-selected-answer-viewport.png",
+        "sha256": "039a7c5d485e689f0fb96a1c936bfbc7e309728e3449908ecd97c3ae60cbb18a"
+      },
+      {
+        "file": "clas-2025-hl-q5b-1280-dark-selected-answer-viewport.png",
+        "sha256": "5ab3a168d354929039dd41dac2bd51f51c6e78179edc66cf01ca3bd5dc7858ed"
+      },
+      {
+        "file": "clas-2025-hl-q5b-390-dark-selected-answer-viewport.png",
+        "sha256": "1fd09cf3b96fb1483bd5a3f172b4e39f911910d42dc616c434e38a2339c4ac14"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q5b-question-tail-visible.png",
+    "sha256": "28b8651be1d1c29d5af3b90ce1b45d9aeb382ea2f5ad037e0bb3eb69aec30741",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q5b-1280-light-question-tail-visible.png",
+        "sha256": "4095d65ac5c626a0c81bde154b2bab82b753b74d464e44befbeb086889e1d248"
+      },
+      {
+        "file": "clas-2025-hl-q5b-390-light-question-tail-visible.png",
+        "sha256": "6dfdc569c40b16f7a28fadc51a69f8c4bbc10b640f58275e2811e1ea0209aa1e"
+      },
+      {
+        "file": "clas-2025-hl-q5b-1280-dark-question-tail-visible.png",
+        "sha256": "747f5bc630a1ef2865441e9864339fe03374be08eb14053929c6d7a75287fe53"
+      },
+      {
+        "file": "clas-2025-hl-q5b-390-dark-question-tail-visible.png",
+        "sha256": "a81c3acdd55c6faaa877344250a4bc20932277ac0daf29f8242c209a4beaef81"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q5b-reader.png",
+    "sha256": "740fce2c157b13c6494d28b36d5459c41ac328d4ed874971126c9443d51694ea",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q5b-1280-light-reader.png",
+        "sha256": "7f03e336647bed0210e20fd7ee8f7a82209754f755f66455e64ba0cb532468d6"
+      },
+      {
+        "file": "clas-2025-hl-q5b-390-light-reader.png",
+        "sha256": "436c999e53283b18a2a2e1bf997e1b33a6bc22557ee32e4b7d5395a738e2dd46"
+      },
+      {
+        "file": "clas-2025-hl-q5b-1280-dark-reader.png",
+        "sha256": "d2d1d6a1dee7ab571702809e58cb3e0d128b51f8920ad0d1a7fc1e1647ce1db2"
+      },
+      {
+        "file": "clas-2025-hl-q5b-390-dark-reader.png",
+        "sha256": "0fdfa7bbb64a804bf192b6b4c65d69f7c6a4c413a1e82ceb8e52bab727b3be61"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q5b-reader-page-1-200-left-top.png",
+    "sha256": "70d467b3abd1e67371c4aef7c5f5f8487e1ebb9f0729e455ff611ec318821ab8",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q5b-390-light-reader-page-1-200-left-top.png",
+        "sha256": "7bb8208feb1de1068d178d2b1e64165b667da4ca5b52255c0218f1d875edbc39"
+      },
+      {
+        "file": "clas-2025-hl-q5b-390-dark-reader-page-1-200-left-top.png",
+        "sha256": "902ad76eaa16b34ee8a244af9be6d4cd419ba5b6c93f8d70c8102e6e36904225"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q5b-reader-page-1-200-right-bottom.png",
+    "sha256": "4f8087c9d69755e3a0c01137c4b2334bcf51901a4225445b9936662b561c917e",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q5b-390-light-reader-page-1-200-right-bottom.png",
+        "sha256": "9f6ec8115ebbc825b994b2eabdb1fcc08b7a36d9a32fce97b3f993e6cb2af126"
+      },
+      {
+        "file": "clas-2025-hl-q5b-390-dark-reader-page-1-200-right-bottom.png",
+        "sha256": "d088b697e28e1469581ec08b138d5b6eb5a5bc0d2b74d182697d2332a0603bac"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q5b-figure-1-zoomed.png",
+    "sha256": "c4d780e17e8d4b9e49e373dee7de3f9021cdb47a5af2f29bb686ba008c96b98d",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q5b-1280-light-figure-1-zoomed.png",
+        "sha256": "2501888885e88d25bf9d4c8f3cf71d5a14d3d0930332905609029361e3305f88"
+      },
+      {
+        "file": "clas-2025-hl-q5b-390-light-figure-1-zoomed.png",
+        "sha256": "1409f89b56beaf44817d1864a8bf3d49794b05c88abd8063b5927d25b7a1f2c7"
+      },
+      {
+        "file": "clas-2025-hl-q5b-1280-dark-figure-1-zoomed.png",
+        "sha256": "aae91cc49b47ee1ff1b27d1ab384abc45f4eddb376fce3c613808d551b688956"
+      },
+      {
+        "file": "clas-2025-hl-q5b-390-dark-figure-1-zoomed.png",
+        "sha256": "6dc7ae758027336bd011ea3b50e39c93d5695e3f0cc46238b33f7c56245b15d8"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q8b-full-question.png",
+    "sha256": "fb5de007b1ae1f2e3f7a635d7b9d2374c52cafc727e69a2322da010044e6762e",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q8b-1280-light-full-question.png",
+        "sha256": "932cb4d62e62b946a4e1b6018cb553ef3177f9e917cafc38232a63b39021544d"
+      },
+      {
+        "file": "clas-2025-hl-q8b-1280-dark-full-question.png",
+        "sha256": "0354ef64dd7090ac425881191f0360826fe4005c879cdac05b7b002e8d3503a2"
+      },
+      {
+        "file": "clas-2025-hl-q8b-390-light-full-question.png",
+        "sha256": "310c5660921809b573c093d29f06c7c76549c54019fc0c9dbb2b7e7a94a47159"
+      },
+      {
+        "file": "clas-2025-hl-q8b-390-dark-full-question.png",
+        "sha256": "2ba9be353b40a74db78aa9d9b0c1e704c6623c1e48bc2825aefa12e523762d15"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q8b-full-answer.png",
+    "sha256": "e8da73102db8efe5883e264f1c92f24b4edc0540d0968b266c334ae71eaf1d85",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q8b-1280-light-full-answer.png",
+        "sha256": "79a32bd8a81de035d7dd23d023718d1ec4f92aa681c176cb8c1952d8ba2bb805"
+      },
+      {
+        "file": "clas-2025-hl-q8b-1280-dark-full-answer.png",
+        "sha256": "c3f696dd21cfbe1fd0cfcac1c5b7fa4eab2faf11c88977fcc71361e44c200dd8"
+      },
+      {
+        "file": "clas-2025-hl-q8b-390-light-full-answer.png",
+        "sha256": "e21b7192f0584f7d8c8fd884440f61d111341609e7cf7902ce9da6ec8e5fa7e5"
+      },
+      {
+        "file": "clas-2025-hl-q8b-390-dark-full-answer.png",
+        "sha256": "c7340327aa1f1274b2b20a2ac5bdc0375b1b98477936bf526d8ff6f92cdd3ab4"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q8b-selected-answer.png",
+    "sha256": "3391ff44d91ceb1fd1c168af1f15a8886b57b727959d1c935b70f9497ad3aebb",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q8b-1280-light-selected-answer.png",
+        "sha256": "3ca862163226eed49a0932656b1e8ca323b50d020a34c7f97dc3ef985fcd8e8a"
+      },
+      {
+        "file": "clas-2025-hl-q8b-1280-dark-selected-answer.png",
+        "sha256": "4c648182b5e5162e006b53b5d1baae27b66df94babad58c2d732a7d021c2e8de"
+      },
+      {
+        "file": "clas-2025-hl-q8b-390-light-selected-answer.png",
+        "sha256": "91e7ab973bef5066dcadd0a6f1761b38b6987c794babcea23a2dddf2cd382670"
+      },
+      {
+        "file": "clas-2025-hl-q8b-390-dark-selected-answer.png",
+        "sha256": "e097bf2edddf9086001c1e83f4c3d52c07533eeaccb5293dd16556e726fbf628"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q8b-selected-answer-viewport.png",
+    "sha256": "833214ef6b4570d59fe0897650f44e34f41d54cdc8a33c0c5ff8c5479916e1ff",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q8b-1280-light-selected-answer-viewport.png",
+        "sha256": "f1ede255471df83d64e19c87b565aa2fbd7ccbf9045bec6de5339f76a19e6314"
+      },
+      {
+        "file": "clas-2025-hl-q8b-390-light-selected-answer-viewport.png",
+        "sha256": "8a38aee0e1b8d01f364785f381a2e540f88ad72aa52497ab24a42ba805b9fffa"
+      },
+      {
+        "file": "clas-2025-hl-q8b-1280-dark-selected-answer-viewport.png",
+        "sha256": "e527818c0e42c376ccbe021b6116dcdb23ac66f601c72da6b870e89c45b276ce"
+      },
+      {
+        "file": "clas-2025-hl-q8b-390-dark-selected-answer-viewport.png",
+        "sha256": "61249fdbeb584dc2075c128920bc29fccfe9c34727aecc2c8ef494d9deaf2eca"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q8b-question-tail-visible.png",
+    "sha256": "142716d2cbb98ac23960272372dfd4ba0365ec4f3cca8554cd999a7b8bbd849e",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q8b-1280-light-question-tail-visible.png",
+        "sha256": "8b613dba2e1c0903522c9a845dae95479c969442d2dbff431cc10d93b9dae734"
+      },
+      {
+        "file": "clas-2025-hl-q8b-390-light-question-tail-visible.png",
+        "sha256": "5187ef7d9bf1f9d626ade90f12ea3190838cf2af70ab778833c994d9bb353526"
+      },
+      {
+        "file": "clas-2025-hl-q8b-1280-dark-question-tail-visible.png",
+        "sha256": "e95994fd08114dfd6ef180c66840d128e3123d1abce50fb626b86b94a9080554"
+      },
+      {
+        "file": "clas-2025-hl-q8b-390-dark-question-tail-visible.png",
+        "sha256": "314ec561e4a23ca03f6050016a3466a25d7b4e2fd5c35346f10cde55a2ac1e6c"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q8b-reader.png",
+    "sha256": "e0ea2ba22a1d67580c0b27a6627cb8b83b472dbc7d3518f9dc95e52ad10c621d",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q8b-1280-light-reader.png",
+        "sha256": "b6fd86b7e5b32772f1526adcd3d1913115ad939669ffe7001e1b8830ff2cbbd8"
+      },
+      {
+        "file": "clas-2025-hl-q8b-390-light-reader.png",
+        "sha256": "49c0821ef8f785ad9afe47409fd56abe3578f7714a51fb608f7fb5404c11f3c1"
+      },
+      {
+        "file": "clas-2025-hl-q8b-1280-dark-reader.png",
+        "sha256": "5d03b6eac0b3b0cee5de4b8c8e90ef5fc5374db60737ca9772dd08618ff78197"
+      },
+      {
+        "file": "clas-2025-hl-q8b-390-dark-reader.png",
+        "sha256": "f24b172cc191e12ee032b8aaf00f0078d2ab389750003e08fb0115bba350fc5e"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q8b-reader-page-1-200-left-top.png",
+    "sha256": "623b4c44c251f34c84d3e152930215caeecbba97cf99d20d7298654f5b560747",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q8b-390-light-reader-page-1-200-left-top.png",
+        "sha256": "333f957b9a42befe1a42dade98a527a37d8881dfc83344078ffbd11a7fd89a66"
+      },
+      {
+        "file": "clas-2025-hl-q8b-390-dark-reader-page-1-200-left-top.png",
+        "sha256": "f3a26f1260aba298cabad0f8f059d232ba0e65e5b9320f69372755867013440d"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q8b-reader-page-1-200-right-bottom.png",
+    "sha256": "71359d4ab8670e3d6e3a37d007729d7720b8174649d933f24ee9b475e7e62efc",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q8b-390-light-reader-page-1-200-right-bottom.png",
+        "sha256": "95fdfeb7d698160476fd05208981a1bb77ff31c657dd1b16db0cda5ce7c3576c"
+      },
+      {
+        "file": "clas-2025-hl-q8b-390-dark-reader-page-1-200-right-bottom.png",
+        "sha256": "7375f2a68dd8ed52ae94ef4ba2de59d0f7869b80d41fe76bedbe15653d1986b4"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q8b-reader-page-1-bottom.png",
+    "sha256": "4a13d145a282afeacc1574ad4bdc8c6093f3738f24688e640bb26380a63d6372",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q8b-1280-light-reader-page-1-bottom.png",
+        "sha256": "3bae2c3ccc6eb8c928a96aedc1faca9b9f174abd1f75c12811e16a7185fa5b6f"
+      },
+      {
+        "file": "clas-2025-hl-q8b-390-light-reader-page-1-bottom.png",
+        "sha256": "49c0821ef8f785ad9afe47409fd56abe3578f7714a51fb608f7fb5404c11f3c1"
+      },
+      {
+        "file": "clas-2025-hl-q8b-1280-dark-reader-page-1-bottom.png",
+        "sha256": "9c6af2754bd7eade51fc85e0d626f1515f205599dae67a94fea7a5bdb3b7fb71"
+      },
+      {
+        "file": "clas-2025-hl-q8b-390-dark-reader-page-1-bottom.png",
+        "sha256": "f24b172cc191e12ee032b8aaf00f0078d2ab389750003e08fb0115bba350fc5e"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q8b-reader-page-2.png",
+    "sha256": "a8716a28a28a0624bf5c2f1b716108ba931790113b57304f330d6da71329e065",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q8b-1280-light-reader-page-2.png",
+        "sha256": "8d7f67302680ccdd551df3a06ea070eb5482a19a6782f0f00bb73c640a56a946"
+      },
+      {
+        "file": "clas-2025-hl-q8b-390-light-reader-page-2.png",
+        "sha256": "0cea83b3d9441c313477bddd8d0af3455bd1292a85b7be97d546a37dd9500ec1"
+      },
+      {
+        "file": "clas-2025-hl-q8b-1280-dark-reader-page-2.png",
+        "sha256": "1fe65b02a69a6b21faef1662cbd338a65f6c2d9ec547c63c9ca5b06402714be2"
+      },
+      {
+        "file": "clas-2025-hl-q8b-390-dark-reader-page-2.png",
+        "sha256": "28ed6ffaffd38b1a585f2ca822b84beea696ad57170862c5acfb21fa1c2e690e"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q8b-reader-page-2-200-left-top.png",
+    "sha256": "c6dec67351c80423c133bb2ce7ba046c89954fe256781a5d912e3b9a5d9bd825",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q8b-390-light-reader-page-2-200-left-top.png",
+        "sha256": "44d84c4bceb16749f829693408059ca77d4ca91b54d4fd96a60f90720511e5cd"
+      },
+      {
+        "file": "clas-2025-hl-q8b-390-dark-reader-page-2-200-left-top.png",
+        "sha256": "7e7ced7e679414d2c8e78199dca3549d95c8b72a6d3b1f533e34e9f2a00bc494"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q8b-reader-page-2-200-right-bottom.png",
+    "sha256": "bac32c48bfca3c86935a76b77f8305b790eb7a4b7e5a42c73fca5a0a9fc1a7ce",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q8b-390-light-reader-page-2-200-right-bottom.png",
+        "sha256": "785b9e51678c7916f7ff4e72ca1a34e533b823209c01449c38926a37f3259583"
+      },
+      {
+        "file": "clas-2025-hl-q8b-390-dark-reader-page-2-200-right-bottom.png",
+        "sha256": "4ba664fb6adcb58c899a90f53c8dcb1ef6f87da4e2291a80562eaa3f319c0dd2"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q9b-full-question.png",
+    "sha256": "a014f99a40be5bce5b840203d44d6a86166087ed1e491999a867b36b0e557128",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q9b-1280-light-full-question.png",
+        "sha256": "1077e232598250b7c93a532234e84ba65fb07f35d081e0c76d13e894cac52599"
+      },
+      {
+        "file": "clas-2025-hl-q9b-1280-dark-full-question.png",
+        "sha256": "78e479957f684643367eeb05bbfd1c97cde84daef2b07f12e6e934ee909d70f1"
+      },
+      {
+        "file": "clas-2025-hl-q9b-390-light-full-question.png",
+        "sha256": "030482be418098f27fcfa8858089d3fd4d3b1f9d0ce958ae4293df951dd0b148"
+      },
+      {
+        "file": "clas-2025-hl-q9b-390-dark-full-question.png",
+        "sha256": "14a4c56ad89a05b5fee4ae0c37ec936e2521a1b01173b31a7b76ab6f1f634ea9"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q9b-full-answer.png",
+    "sha256": "ce0e47efd3bc6bcbdc0cd1b66ffa8c1135df8882d815b5b4592a40981ee45bf3",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q9b-1280-light-full-answer.png",
+        "sha256": "eecc72b76046abec745f77f1fbde498154ba3ce964e1778667c2f44f71b9de2f"
+      },
+      {
+        "file": "clas-2025-hl-q9b-1280-dark-full-answer.png",
+        "sha256": "73ca399d4d639dd23f85d15c694c2f6b36f9166a996ddf999e6e3308288776a5"
+      },
+      {
+        "file": "clas-2025-hl-q9b-390-light-full-answer.png",
+        "sha256": "f6106f9a3dafc0e43f4ae668d37f21d3d6e86698fd00d24bda84c41a4bb546a5"
+      },
+      {
+        "file": "clas-2025-hl-q9b-390-dark-full-answer.png",
+        "sha256": "f13e7039d219891f4b2af05ed431f8a8e4fa9c736a268e57d3fef79df3f141e6"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q9b-selected-answer.png",
+    "sha256": "502df7aa10dfa690eb5c2b453071a394808c84dddbe47cab04c240984eb6861e",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q9b-1280-light-selected-answer.png",
+        "sha256": "e31ea9bd53245543f937d6e07c69c81c6782f9867dd4874bdc064b7febca27ef"
+      },
+      {
+        "file": "clas-2025-hl-q9b-1280-dark-selected-answer.png",
+        "sha256": "8af4058aa37a4644c977429b8a30078ec9d21c2647311777557a0481fdf31370"
+      },
+      {
+        "file": "clas-2025-hl-q9b-390-light-selected-answer.png",
+        "sha256": "b45e8feaba50d674526c63d428c5780e7232e807732394c6676df255a73cd3da"
+      },
+      {
+        "file": "clas-2025-hl-q9b-390-dark-selected-answer.png",
+        "sha256": "7c2819d9a236828b9c1892eb57c56e1d575edbe1f03aa851db572d0c2776cd5c"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q9b-selected-answer-viewport.png",
+    "sha256": "ff783490ee0bf99bf0346c2a71b802855c8d2aee1c3098eb2aa5cb592fa89387",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q9b-1280-light-selected-answer-viewport.png",
+        "sha256": "6665bf1009b8f03e2c226b002a5a5582d00ed5b1526dabea5377b7d1f697d2b8"
+      },
+      {
+        "file": "clas-2025-hl-q9b-390-light-selected-answer-viewport.png",
+        "sha256": "f387e6f3488690622163c7b9093924276133174328c94090a40c99907296db60"
+      },
+      {
+        "file": "clas-2025-hl-q9b-1280-dark-selected-answer-viewport.png",
+        "sha256": "7845ee2192c45e283df86aa3ed90455a85944caa929a43b4f4b9afdfa7acf75b"
+      },
+      {
+        "file": "clas-2025-hl-q9b-390-dark-selected-answer-viewport.png",
+        "sha256": "ac50ec10be979020e775b7c0551465fb0d02f78f63d97dacd73b3bdd3528c776"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q9b-question-tail-visible.png",
+    "sha256": "417880c7518dcf129c5ae0ed16bdab797fe87c2c8e64bfc75ec59319b982b3b3",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q9b-1280-light-question-tail-visible.png",
+        "sha256": "a721a5fc2e51cda3ef7a27fd7b3f18408b2f94aa47ce1b853b3cadae48556cb5"
+      },
+      {
+        "file": "clas-2025-hl-q9b-390-light-question-tail-visible.png",
+        "sha256": "d4ba7e93ac07fbc49e5e6e757dc94c82ac3d8e6ee1465edf62a500abd8d0387b"
+      },
+      {
+        "file": "clas-2025-hl-q9b-1280-dark-question-tail-visible.png",
+        "sha256": "ca74eff5f4a63411ac43d039ecb357cf25ed27c1c946491e0e2d43b4ae59c75a"
+      },
+      {
+        "file": "clas-2025-hl-q9b-390-dark-question-tail-visible.png",
+        "sha256": "01e841f3f86de12243ae5cb88df0bb72f28a36479bdd15767ed9606e88671ca9"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q9b-reader.png",
+    "sha256": "45e73d146bf6d8a579c77cce5c0cf6eb81b32b1e8671695b4f99d91151be5919",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q9b-1280-light-reader.png",
+        "sha256": "18e7b333cc6b5dfc7b0a4677938da0f8588e8568fde3a9d7944fc7de01c08f61"
+      },
+      {
+        "file": "clas-2025-hl-q9b-390-light-reader.png",
+        "sha256": "a4426c7030c6023139d56d66e561379bfaf469a5d34f8145cd3b06654089f7c1"
+      },
+      {
+        "file": "clas-2025-hl-q9b-1280-dark-reader.png",
+        "sha256": "5ebda6eadc52ee58f89722e68586f67622df4764724567478ea681ab563720ad"
+      },
+      {
+        "file": "clas-2025-hl-q9b-390-dark-reader.png",
+        "sha256": "676193b8795f7c534884cf919c358feb76f945be0328195656ec54270d61dfcd"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q9b-reader-page-1-200-left-top.png",
+    "sha256": "7fca224e98fea956e5920e001e178a5d6e48c3261e4df936667e161940bda3e9",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q9b-390-light-reader-page-1-200-left-top.png",
+        "sha256": "39a807187ed5aa176c65a9d5fe23a35edb455824ef0684d7e7e297b267f4e834"
+      },
+      {
+        "file": "clas-2025-hl-q9b-390-dark-reader-page-1-200-left-top.png",
+        "sha256": "84c62f30b914b716f04b918a19bd8f048c456f6071591a58e489382596983508"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q9b-reader-page-1-200-right-bottom.png",
+    "sha256": "ebfae0d4ee803586114df3da122b830afcc5c71c58c2e73c207712150c36be5e",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q9b-390-light-reader-page-1-200-right-bottom.png",
+        "sha256": "c072ba5cd529f9087fde293cc9706da6ecbd9b41e8cf9401fd1d6f9c4c5e4372"
+      },
+      {
+        "file": "clas-2025-hl-q9b-390-dark-reader-page-1-200-right-bottom.png",
+        "sha256": "5db1d3ee571977d12b9e4ae7a26e98bcbd4ffda6b6d811f04d5fd6105aa093c5"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q9b-figure-1-zoomed.png",
+    "sha256": "f865cacab9b553b7404386e5109984cf223ab6a97d889ed94cbbe6c09b21ebe3",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q9b-1280-light-figure-1-zoomed.png",
+        "sha256": "a22a17d61b17d53fd33e9f39be935a538bf07ca0dffa4ad3b05edac7be97a87f"
+      },
+      {
+        "file": "clas-2025-hl-q9b-390-light-figure-1-zoomed.png",
+        "sha256": "3b28e5a76695473da3b297e2292372825d6882f1e2c6a2980a1630479185ef64"
+      },
+      {
+        "file": "clas-2025-hl-q9b-1280-dark-figure-1-zoomed.png",
+        "sha256": "55cec861b13ef073be91269befaa71ed46531fafbfdc276ba349c96ed043ba12"
+      },
+      {
+        "file": "clas-2025-hl-q9b-390-dark-figure-1-zoomed.png",
+        "sha256": "e52709623c8ced9d95f4ac6f676a233ea56859bce7c949a098bfe29dcc3caec6"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46809372337/classical-approved-design-review/higher2025Guidance",
+    "inspected": true
+  },
+  {
+    "file": "q8b-stem-chunk-1.png",
+    "sha256": "1dd30a6a931dccec160c6e549ab217a9c5995328a1f41ffb34494e409da13b43",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q8b-1280-light-stem-chunk-1.png",
+        "sha256": "fa7d09dd6d64f38421070268b6601c471f3f0357eba4b2e0873427de51e9feec"
+      },
+      {
+        "file": "clas-2025-hl-q8b-390-light-stem-chunk-1.png",
+        "sha256": "9bccaac2c635e27b1a3255b4ab6eea6619b260fa0c18bc5d702ea02e4afbde48"
+      },
+      {
+        "file": "clas-2025-hl-q8b-1280-dark-stem-chunk-1.png",
+        "sha256": "c94bbc99cd3714dd245396d4c7968cebfc1d245d3574b3052a28e3991ee15d5c"
+      },
+      {
+        "file": "clas-2025-hl-q8b-390-dark-stem-chunk-1.png",
+        "sha256": "272a26138977d34ebc712b71c78ec72eaacac95231e7a93fd6dc8f2e9c59f6b3"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46811886530/classical-approved-design-review/higher2025LongSource",
+    "inspected": true
+  },
+  {
+    "file": "q8b-stem-chunk-2.png",
+    "sha256": "4bc27ebdffc637326f5c245e6068c5157a4061f159d2572adda4804d82196efb",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q8b-1280-light-stem-chunk-2.png",
+        "sha256": "23f0ab1ef4b91cd123c3dfee24fafbbf0ac6a337105422be9abb2ae43e9357f2"
+      },
+      {
+        "file": "clas-2025-hl-q8b-390-light-stem-chunk-2.png",
+        "sha256": "2d2fb3e51c995a100da35bb52aa47818684ca4874fd4bfb881ebc407a19edd5c"
+      },
+      {
+        "file": "clas-2025-hl-q8b-1280-dark-stem-chunk-2.png",
+        "sha256": "ba6428e51bccdf7d5e18e7698e9d33491b1a02ed245f3eec35a3d0708d6f844b"
+      },
+      {
+        "file": "clas-2025-hl-q8b-390-dark-stem-chunk-2.png",
+        "sha256": "123399abb492a98a3e2fd33b65b20f6ab72a7ac5c40d2f5205b7c44ac092b291"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46811886530/classical-approved-design-review/higher2025LongSource",
+    "inspected": true
+  },
+  {
+    "file": "q8b-stem-chunk-3.png",
+    "sha256": "5b5ce40f988f95b16cbf690b5972dc071db649172ae7a17580b83f76e93b422f",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q8b-1280-light-stem-chunk-3.png",
+        "sha256": "fb87d45fbb804b96a9aa10b34036ea255ea7a4fa1e6ac04456af84481acf7395"
+      },
+      {
+        "file": "clas-2025-hl-q8b-390-light-stem-chunk-3.png",
+        "sha256": "f8e20002dcc3fd8cf34b8fdc5d333210790acc5c70458681fcf5059ed4f89339"
+      },
+      {
+        "file": "clas-2025-hl-q8b-1280-dark-stem-chunk-3.png",
+        "sha256": "7d61d5ad622fc1e8e78ad085c0cb35b9ddb1924894cc79445210240744c46a6e"
+      },
+      {
+        "file": "clas-2025-hl-q8b-390-dark-stem-chunk-3.png",
+        "sha256": "2f97211dbbf804cef488e59e0481e0371cc828a95b62f58ead3e5bb40a69ac12"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46811886530/classical-approved-design-review/higher2025LongSource",
+    "inspected": true
+  },
+  {
+    "file": "q8b-stem-chunk-4.png",
+    "sha256": "57e111a0e8d8008629583261fe456d34c1c1a1ff3f00622fc4567a5c46527ebc",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q8b-1280-light-stem-chunk-4.png",
+        "sha256": "c7da6bdf527de1e456852ac1cdc1931afe053a748e664c205faf0f1ec3ee8c29"
+      },
+      {
+        "file": "clas-2025-hl-q8b-390-light-stem-chunk-4.png",
+        "sha256": "f3da05cf90232263f5f8f51724d054222f982c37d76669148b9cbe1afcd4b23a"
+      },
+      {
+        "file": "clas-2025-hl-q8b-1280-dark-stem-chunk-4.png",
+        "sha256": "8901ec7656467e417a5ec20b34e1dfeeca1a7cad7d207361ba06fabe83b77e41"
+      },
+      {
+        "file": "clas-2025-hl-q8b-390-dark-stem-chunk-4.png",
+        "sha256": "5853ef257640ec6274e37c8fe6f592f082ef8c3c5b06903f29cff7e2b49dbd55"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46811886530/classical-approved-design-review/higher2025LongSource",
+    "inspected": true
+  },
+  {
+    "file": "q8b-stem-chunk-5.png",
+    "sha256": "d017c40c283ef67b217de2c2744536afd721f929e7daab7a2dbc97963267df72",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q8b-1280-light-stem-chunk-5.png",
+        "sha256": "cab9284ca2780f59da2d8b48b1aa66f167f59bb5d435c0f5209eaa18e17ddb86"
+      },
+      {
+        "file": "clas-2025-hl-q8b-390-light-stem-chunk-5.png",
+        "sha256": "19cb11f3401071310cd411f8a73d15c7900692ef3ecf146f4418eedd10c55471"
+      },
+      {
+        "file": "clas-2025-hl-q8b-1280-dark-stem-chunk-5.png",
+        "sha256": "9ec46ff9b88f46ed9fd46741280670fb8dee16818c8dd814b63661933d75667e"
+      },
+      {
+        "file": "clas-2025-hl-q8b-390-dark-stem-chunk-5.png",
+        "sha256": "12b278c8a5a7fb29db0c58f42b69498f1fc3796e23bd3dfb226e331d839b7d63"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46811886530/classical-approved-design-review/higher2025LongSource",
+    "inspected": true
+  },
+  {
+    "file": "q8b-stem-chunk-6.png",
+    "sha256": "1a00c3cdd2e9dea04b5616b164e816528838504d06b08ce5e319e7702991a085",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q8b-1280-light-stem-chunk-6.png",
+        "sha256": "9ada6721f7bac00ac5244b07cd13415c9a263d4ef43c060d298b6e896befe455"
+      },
+      {
+        "file": "clas-2025-hl-q8b-390-light-stem-chunk-6.png",
+        "sha256": "a2738514c8d7013b5d1c08f733ef7b9f33d13013dfc0d5a495c6cac3755e9e17"
+      },
+      {
+        "file": "clas-2025-hl-q8b-1280-dark-stem-chunk-6.png",
+        "sha256": "e95994fd08114dfd6ef180c66840d128e3123d1abce50fb626b86b94a9080554"
+      },
+      {
+        "file": "clas-2025-hl-q8b-390-dark-stem-chunk-6.png",
+        "sha256": "cb7b34693585d512cad7a4c69db2375673cbcf1abef76aa9f9771532579f73d4"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46811886530/classical-approved-design-review/higher2025LongSource",
+    "inspected": true
+  },
+  {
+    "file": "q8b-stem-chunk-7.png",
+    "sha256": "dbf5f18cef59e6d2d9138946fc7a322ee1113fb4a635d1d3fc36b44e8256195c",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q8b-1280-light-stem-chunk-7.png",
+        "sha256": "9ada6721f7bac00ac5244b07cd13415c9a263d4ef43c060d298b6e896befe455"
+      },
+      {
+        "file": "clas-2025-hl-q8b-390-light-stem-chunk-7.png",
+        "sha256": "3cb197e68c441863a59342acb69e778b3a0da85f405c9072bd6fbe07a739eb32"
+      },
+      {
+        "file": "clas-2025-hl-q8b-1280-dark-stem-chunk-7.png",
+        "sha256": "e95994fd08114dfd6ef180c66840d128e3123d1abce50fb626b86b94a9080554"
+      },
+      {
+        "file": "clas-2025-hl-q8b-390-dark-stem-chunk-7.png",
+        "sha256": "d6f28f4b097a46bae874e31e820f78e88ab5507680a19963fbc3444971fa04f2"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46811886530/classical-approved-design-review/higher2025LongSource",
+    "inspected": true
+  },
+  {
+    "file": "q8b-stem-chunk-8.png",
+    "sha256": "588dd3a0951c379cd96fe9e302f56a9c8740a65264b940bf1e389ec12609044a",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q8b-1280-light-stem-chunk-8.png",
+        "sha256": "9ada6721f7bac00ac5244b07cd13415c9a263d4ef43c060d298b6e896befe455"
+      },
+      {
+        "file": "clas-2025-hl-q8b-390-light-stem-chunk-8.png",
+        "sha256": "90a20c3846cd3a75151b8b8ef733b9236b6796098c6b9fdd8fcc333aa1ce0d56"
+      },
+      {
+        "file": "clas-2025-hl-q8b-1280-dark-stem-chunk-8.png",
+        "sha256": "e95994fd08114dfd6ef180c66840d128e3123d1abce50fb626b86b94a9080554"
+      },
+      {
+        "file": "clas-2025-hl-q8b-390-dark-stem-chunk-8.png",
+        "sha256": "265999e70b0b6a53c7468c05776b08671da9d52478cd87cd980e3a5eed863c7f"
+      }
+    ],
+    "sourceRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46811886530/classical-approved-design-review/higher2025LongSource",
+    "inspected": true
+  }
+]

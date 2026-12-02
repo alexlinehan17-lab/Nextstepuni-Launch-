@@ -1,0 +1,58 @@
+{
+  "reviewedAt": "2026-12-02T03:19:47.501513+00:00",
+  "ref": "af1af0d986ea743115aa2de8fee3d134ae9ba821",
+  "id": "clas-2026-hl-q11a",
+  "result": "PASS independent source/content/boundaries/scoring; not UI or production acceptance",
+  "authoredSha256": "73acd1c4b53ef359a6437aa3a95096464acba118c2a76667fa11a3b478934220",
+  "sources": [
+    {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2026/LC008ALP000EV.pdf",
+      "sha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+      "pdfPages": 32,
+      "officialFileid": "LC008ALP000EV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-hl"
+    },
+    {
+      "role": "illustrations",
+      "path": "paper-trail-corpus/exampapers/2026/LC008ALP004BV.pdf",
+      "sha256": "bea6c17118f9026a036136a7e8132dc355038929bc223ec0f6e6ceb21707e2bb",
+      "pdfPages": 8,
+      "officialFileid": "LC008ALP004BV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-hl"
+    },
+    {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2026/LC008ALP000EV.pdf",
+      "sha256": "10c44004ee415e7918ee760f5ab3d9032238ceef7b89aedc13232a25c9e2e9cc",
+      "pdfPages": 16,
+      "officialFileid": "LC008ALP000EV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-hl"
+    }
+  ],
+  "independentOriginalPages": [
+    "paper17",
+    "scheme7",
+    "scheme11"
+  ],
+  "finalRegions": [
+    "q11a-question",
+    "q11a-scheme"
+  ],
+  "findings": [
+    "Complete Zeus quotation/attribution and verbatim own40mark question, no parent120mark heading or sibling asks.",
+    "One open discussion, no finite-character expansion.",
+    "Allfive published bands and all descriptors exact:36–40,31–35,21–30,11–20,1–10.",
+    "Whole-response criterion, allinteger0–40awards; no descriptor becomes separate mark item.",
+    "Generalprintedzero retained fromschemePDF7.",
+    "Original question crop includes complete40marklabel; source scheme crop retains every band.",
+    "All25auditcategories/section11 considered; no source-content defect found."
+  ],
+  "limitations": [
+    "Genericnumericinstruction/sharedcontrolpresentation belongs to audit/authoring current-frame checks.",
+    "Current-main checks,approved-frame acceptance,deployment/live verification remain owner gates."
+  ]
+}

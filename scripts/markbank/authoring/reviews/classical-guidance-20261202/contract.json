@@ -1,0 +1,92 @@
+{
+  "preparedAt": "2026-12-01T23:45:52.838426+00:00",
+  "status": "Four authored guidance drafts now exist; see cards.json and source-records.json. Shared contract accepted, independent/design/live acceptance pending.",
+  "sourceFiles": [
+    {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2026/LC008ALP000EV.pdf",
+      "sha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+      "pdfPages": 32,
+      "officialFileid": "LC008ALP000EV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-hl"
+    },
+    {
+      "role": "illustrations",
+      "path": "paper-trail-corpus/exampapers/2026/LC008ALP004BV.pdf",
+      "sha256": "bea6c17118f9026a036136a7e8132dc355038929bc223ec0f6e6ceb21707e2bb",
+      "pdfPages": 8,
+      "officialFileid": "LC008ALP004BV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-hl"
+    },
+    {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2026/LC008ALP000EV.pdf",
+      "sha256": "10c44004ee415e7918ee760f5ab3d9032238ceef7b89aedc13232a25c9e2e9cc",
+      "pdfPages": 16,
+      "officialFileid": "LC008ALP000EV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-hl"
+    }
+  ],
+  "requiredSharedContext": "Image A shows the Temple of Vesta in ancient Rome.",
+  "contextDependency": "Image A from Paper X; exact image crop must be inspected before authoring",
+  "generalZeroRule": "0 marks given if an answer is not attempted or not valid according to marking scheme.",
+  "schemePdfPage": 7,
+  "paperPdfPage": 3,
+  "examples": [
+    {
+      "address": "Q1(a)",
+      "questionText": "Outline the significance of the Temple of Vesta to ancient Roman society.",
+      "publishedEntry": "8 marks: detailed information about the significance of the Temple of Vesta.\n      8 marks: full, detailed.\n      6 marks: partial, lacking detail.\n      4 marks: very basic, generic, no detail",
+      "totalMarks": 8,
+      "printedPositiveAwards": [
+        4,
+        6,
+        8
+      ],
+      "zeroFromPrintedGeneralRule": true
+    },
+    {
+      "address": "Q1(b)",
+      "questionText": "Discuss the role, duties and expectations of the Vestal Virgins.",
+      "publishedEntry": "12 marks: detailed information about roles, duties and expectations.\n       11-12 marks: full, very good and detailed discussion of all three aspects.\n       8-10 marks: good, detailed discussion of all three aspects.\n       5-7 marks: partial, general discussion or details about some aspects.\n       1-4 marks: very basic, lacking detail with reference to at least one aspect.",
+      "totalMarks": 12,
+      "printedPositiveRanges": [
+        [
+          1,
+          4
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          11,
+          12
+        ]
+      ],
+      "zeroFromPrintedGeneralRule": true
+    }
+  ],
+  "currentBuilderConstraint": {
+    "file": "scripts/markbank/build-deck.mjs",
+    "gridSubjectsOmitClassical": true,
+    "frenchGridGateRequiresDenseLadder": true
+  },
+  "constraints": [
+    "Use actual full band guidance; no invented named answers or per-point marks.",
+    "Keep Q1(a)/(b) separate with required shared Image A; no neighbouring task in text, figure or reader.",
+    "Do not invent intermediate marks for the discrete 4/6/8 ladder.",
+    "Preserve untouched versus explicitly awarded zero.",
+    "No new rubric system or shared implementation is claimed by this source-authoring lane."
+  ],
+  "sharedContractDisposition": "Audit #461, STATUS 2026-12-01 23:48: existing fixed whole-response criterion with exact permittedMarks and complete published band/zero guidance. No new rubric system.",
+  "extendedScope": "Q2(b) 0/4/8/10 and Q2(c) 0/2/4/6, on the same inspected scheme page7, use the same criterion contract. Full paper4 already inspected; original Q2(a) is excluded from both new questions.",
+  "originalStatus": "Source contract examples only; no authored/runtime cards added"
+}
