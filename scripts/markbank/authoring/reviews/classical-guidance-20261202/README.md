@@ -51,3 +51,8 @@ The Atlas presence ratchet removes only the newly represented Q1; it does not
 claim all other parts or the sitting complete. Required full-deck provenance,
 independent review and actual approved-frame guidance/zero/scrolling acceptance
 are still pending. Source/code check is not visual or live acceptance.
+
+Later #470 extension: ../classical-responses-20261202 records eleven further
+responses and proves these four full cards remain unchanged. This directory is
+the original four-card checkpoint; use that extension's verifier for the final
+537-card draft. Do not rerun this historical append helper against a later batch.

@@ -1227,7 +1227,7 @@ const decks = [
    * bind an official SEC source, most of them the accompanying Paper X of
    * photographs and images. */
   // 1 Dec 2026: add six Q2/Q3/Q4 responses; all 240 prior Higher IDs retained.
-  ['classical-studies:higher', CLAS_HIGHER, 250, '9a26a49c5891d234f73b02cdc8758f068157ae4313aa58252c91231814d4912e'],
+  ['classical-studies:higher', CLAS_HIGHER, 261, '1af3bc939caa78422912e5810bd85d3c1a7867fb71c87baae8eb446fe3818c21'],
   ['classical-studies:ordinary', CLAS_ORDINARY, 276, '363ae6d0a26308e5c8b7459143bdbfa9c66c07f203c4125a03b67dc319ebd211'],
   /* Latin, added 10 September 2026 — the twenty-second subject, and the
    * seventh language. Every card is new; none replaces anything. Its 227
@@ -3823,10 +3823,10 @@ describe('Mark Bank card preservation', () => {
     expect(decks.reduce((total, [name, cards]) => (
       total + cards.length - businessAdded(name, cards) + economicsFrozenDelta(name, cards)
     ), 0)).toBe(24_087 + frenchAdditionIds.size + artNet + russianAdditionIds.size + accountingDeferredTotal
-      + appliedMathsDeferredTotal + peDeferredTotal + 10); // Six fixed-point and four whole-response Classical 2026 Higher additions, 2 Dec 2026.
+      + appliedMathsDeferredTotal + peDeferredTotal + 21); // Six fixed-point and fifteen source-guided Classical 2026 Higher additions, 2 Dec 2026.
     expect(decks.reduce((total, [, cards]) => total + cards.length, 0))
       .toBe(24_087 + frenchAdditionIds.size + businessAdditionIds.size + technologyAddedCount + dcgAddedCount
-        + russianAdditionIds.size + 10 // Six fixed-point and four whole-response Classical 2026 Higher additions, 2 Dec 2026.
+        + russianAdditionIds.size + 21 // Six fixed-point and fifteen source-guided Classical 2026 Higher additions, 2 Dec 2026.
         + economicsAdditionIds.size - economicsAliasIds.length + artNet + agriNet
         + constructionAdditionIds.size - constructionAliasIds.length
         + geographyAdditionIds.size - geographyAliasedIds.length

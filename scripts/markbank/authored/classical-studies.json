@@ -29071,5 +29071,646 @@
       "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
       "presentationNote": "The original printed image required for this question."
     }
+  },
+  {
+    "id": "clas-2026-hl-q3c",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2026,
+    "section": "A",
+    "topicId": "classical-studies-3-0",
+    "conceptId": "values-think-reflected-roman-mythology-support",
+    "questionRef": "2026 HL Q3(c)",
+    "questionText": "What values do you think are reflected in Roman mythology? Support your answer with reference to any Roman myths you have studied.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 14,
+    "rows": [
+      {
+        "id": "r-1",
+        "kind": "criterion",
+        "verbatim": "developed points, focus on values.",
+        "marks": 14,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "contextNote": "12-14 marks: full, well-developed with evidence.\n9-11 marks: good development with good examples, specific points\n6-8 marks: partial development, some detail about an example\n1- 5 marks: very basic; lacking development, mostly generic points\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+      }
+    ],
+    "coversAsks": 1,
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question",
+      "pages": [
+        5
+      ],
+      "regions": [
+        [
+          0.09,
+          0.36,
+          0.91,
+          0.395
+        ]
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed question."
+    }
+  },
+  {
+    "id": "clas-2026-hl-q4b",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2026,
+    "section": "A",
+    "topicId": "classical-studies-0-3",
+    "conceptId": "theme-passage-its-importance-odyssey",
+    "questionRef": "2026 HL Q4(b)",
+    "questionText": "Identify one theme in this passage and discuss its importance to the Odyssey.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 18,
+    "rows": [
+      {
+        "id": "r-1",
+        "kind": "criterion",
+        "verbatim": "detailed discussion detail of theme’s importance, supported by examples in the Odyssey.",
+        "marks": 18,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "contextNote": "16-18 marks: valid theme, very good discussion, developed point about importance in broader context in the Odyssey, supported with evidence.\n11-15 marks: valid theme, good discussion of its broader context in the Odyssey with some supporting evidence.\n7-10 marks: valid theme, general discussion, lacking evidence of the theme’s importance to the text.\n1-6 marks: valid theme, attempt to discuss its importance to the text.\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+      }
+    ],
+    "coversAsks": 1,
+    "stem": "Read the passage below from Book 11 of the Odyssey.\n\n‘Don’t say a word,’ he answered, ‘in death's favour; I would rather be a paid servant in a poor man's house and be above ground than king of kings among the dead. But give me news about my son; is he gone to the wars and will he be a great soldier, or not? Tell me also if you have heard anything about my father Peleus – does he still rule among the Myrmidons, or do they show him no respect throughout Hellas and Phthia now that he is old and his limbs fail him? Could I but stand by his side, in the light of day, with the same strength that I had when I killed the bravest of our foes upon the plain of Troy – could I but be as I then was and go even for a short time to my father's house, any one who tried to do him violence or supersede him would soon have me to deal with.’",
+    "sourceMaterial": {
+      "kind": "source-text",
+      "label": "OFFICIAL EXTRACT",
+      "title": "The printed passage",
+      "pages": [
+        6
+      ],
+      "regions": [
+        [
+          0.09,
+          0.09,
+          0.91,
+          0.305
+        ]
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed source required for this question."
+    }
+  },
+  {
+    "id": "clas-2026-hl-q5a",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2026,
+    "section": "A",
+    "topicId": "classical-studies-1-2",
+    "conceptId": "based-study-medea-philoctetes-significance-these",
+    "questionRef": "2026 HL Q5(a)",
+    "questionText": "Based on your study of Medea or Philoctetes, explain the significance of one of these scenes.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 12,
+    "rows": [
+      {
+        "id": "r-1",
+        "kind": "criterion",
+        "verbatim": "focus on significance, support by details in the scene",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "contextNote": "11-12 marks: full; very good analysis of significance, very detailed information about scene\n8-10 marks: good analysis of significance, detailed information about scene\n5-7 marks: partial, some analysis with more generalised account of scene\n1-4 marks: very basic account of the scene, lacking analysis\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+      }
+    ],
+    "coversAsks": 1,
+    "stem": "Image D and Image E are scenes from modern performances of Greek Tragedy. Image D is a scene from Euripides’ Medea. Image E is a scene from Sophocles’ Philoctetes.",
+    "questionFigureKey": "classical-studies-2026-hl-paper-x-p04-images-de",
+    "questionFigureIncludesPrompt": false,
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Images D and E",
+      "title": "Images D and E",
+      "pages": [
+        4
+      ],
+      "regions": [
+        [
+          0.09,
+          0.115,
+          0.91,
+          0.86
+        ]
+      ],
+      "sourceFileid": "LC008ALP004BV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+      "presentationNote": "The original printed source required for this question."
+    }
+  },
+  {
+    "id": "clas-2026-hl-q5b",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2026,
+    "section": "A",
+    "topicId": "classical-studies-1-0",
+    "conceptId": "use-masks-performance-tragedy-ancient-athens",
+    "questionRef": "2026 HL Q5(b)",
+    "questionText": "Discuss the use of masks in the performance of Tragedy in ancient Athens.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 8,
+    "rows": [
+      {
+        "id": "r-1",
+        "kind": "criterion",
+        "verbatim": "discuss use of masks in Greek tragedy.",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          6,
+          8
+        ],
+        "contextNote": "8 marks: full, detailed.\n6 marks: partial, lacking detail.\n4 marks: very basic, generic, no detail\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+      }
+    ],
+    "coversAsks": 1,
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question",
+      "pages": [
+        7
+      ],
+      "regions": [
+        [
+          0.09,
+          0.585,
+          0.91,
+          0.61
+        ]
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed question."
+    }
+  },
+  {
+    "id": "clas-2026-hl-q6a",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2026,
+    "section": "A",
+    "topicId": "classical-studies-1-1",
+    "conceptId": "does-map-tell-significance-theatres-ancient",
+    "questionRef": "2026 HL Q6(a)",
+    "questionText": "What does this map tell us about the significance of theatres in the ancient Greek world?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 8,
+    "rows": [
+      {
+        "id": "r-1",
+        "kind": "criterion",
+        "verbatim": "developed point about significance, using map as evidence",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          6,
+          8
+        ],
+        "contextNote": "8 marks: well-developed point with reference to detail from the map.\n6 marks: good point.\n4 marks: very basic statement.\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+      }
+    ],
+    "coversAsks": 1,
+    "stem": "Image F is a map showing locations of ancient Greek theatres near the Aegean Sea.",
+    "questionFigureKey": "classical-studies-2026-hl-paper-x-p05-image-f",
+    "questionFigureIncludesPrompt": false,
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image F",
+      "title": "Image F",
+      "pages": [
+        5
+      ],
+      "regions": [
+        [
+          0.09,
+          0.13,
+          0.91,
+          0.74
+        ]
+      ],
+      "sourceFileid": "LC008ALP004BV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+      "presentationNote": "The original printed source required for this question."
+    }
+  },
+  {
+    "id": "clas-2026-hl-q6b",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2026,
+    "section": "A",
+    "topicId": "classical-studies-1-1",
+    "conceptId": "ancient-greek-theatre-studied",
+    "questionRef": "2026 HL Q6(b)",
+    "questionText": "Name one ancient Greek theatre that you have studied.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "r-1",
+        "kind": "criterion",
+        "verbatim": "any ancient Greek theatre, e.g. Theatre of Dionysus, Epidauros.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ],
+        "contextNote": "0 marks given if an answer is not attempted or not valid according to marking scheme."
+      }
+    ],
+    "coversAsks": 1,
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question",
+      "pages": [
+        8
+      ],
+      "regions": [
+        [
+          0.09,
+          0.315,
+          0.91,
+          0.338
+        ]
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed question."
+    }
+  },
+  {
+    "id": "clas-2026-hl-q6c",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2026,
+    "section": "A",
+    "topicId": "classical-studies-1-1",
+    "conceptId": "detail-ancient-greek-theatres-designed-including",
+    "questionRef": "2026 HL Q6(c)",
+    "questionText": "Explain in detail how ancient Greek theatres were designed, including how sites were chosen.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 10,
+    "rows": [
+      {
+        "id": "r-1",
+        "kind": "criterion",
+        "verbatim": "design and choosing a site must be included for full marks.",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "contextNote": "8-10 marks: full, very detailed explanation.\n5-7 marks: partial explanation.\n1-4 marks: basic explanation, lacking detail.\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+      }
+    ],
+    "coversAsks": 1,
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question",
+      "pages": [
+        8
+      ],
+      "regions": [
+        [
+          0.09,
+          0.39,
+          0.91,
+          0.413
+        ]
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed question."
+    }
+  },
+  {
+    "id": "clas-2026-hl-q9a",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2026,
+    "section": "A",
+    "topicId": "classical-studies-3-2",
+    "conceptId": "learn-epitaph-importance-roman-funerary-practices",
+    "questionRef": "2026 HL Q9(a)",
+    "questionText": "Examine what we can learn from this epitaph about the importance of Roman funerary practices and how Romans commemorated the dead.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 12,
+    "rows": [
+      {
+        "id": "r-1",
+        "kind": "criterion",
+        "verbatim": "analysis of text, focus on importance, understanding of funerary practice and commemoration.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "contextNote": "11-12 marks: full, very good analysis and detailed information about practices and commemoration.\n8-10 marks: good analysis, specific information about practices or commemoration.\n5-7 marks: partial, attempt at analysis, lacking detail.\n1-4 marks: very basic, generic.\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+      }
+    ],
+    "coversAsks": 1,
+    "stem": "Read the text below which is from the tomb of Diodorus the gladiator.\n\nHere I lie victorious, Diodorus the wretched. After breaking my opponent Demetrius, I did not kill him immediately. But murderous Fate and the cunning treachery of the referee killed me, and leaving the light I have gone to Hades… A good friend buried me here because of his piety.",
+    "sourceMaterial": {
+      "kind": "source-text",
+      "label": "OFFICIAL EXTRACT",
+      "title": "The printed passage",
+      "pages": [
+        12
+      ],
+      "regions": [
+        [
+          0.09,
+          0.09,
+          0.91,
+          0.19
+        ]
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed source required for this question."
+    }
+  },
+  {
+    "id": "clas-2026-hl-q9b",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2026,
+    "section": "A",
+    "topicId": "classical-studies-3-2",
+    "conceptId": "think-inscriptions-important-sources-understanding-society",
+    "questionRef": "2026 HL Q9(b)",
+    "questionText": "Do you think that inscriptions are important sources for understanding society in ancient Rome? Give reasons for your answer.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 8,
+    "rows": [
+      {
+        "id": "r-1",
+        "kind": "criterion",
+        "verbatim": "one developed point for full marks.",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          6,
+          8
+        ],
+        "contextNote": "8 marks: full, very detailed answer.\n6 marks: partial, lacking detail.\n4 marks: very basic, generic.\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+      }
+    ],
+    "coversAsks": 1,
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question",
+      "pages": [
+        12
+      ],
+      "regions": [
+        [
+          0.09,
+          0.55,
+          0.91,
+          0.59
+        ]
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed question."
+    }
+  },
+  {
+    "id": "clas-2026-hl-q10a",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2026,
+    "section": "A",
+    "topicId": "classical-studies-3-3",
+    "conceptId": "based-understanding-socrates-beliefs-line-better",
+    "questionRef": "2026 HL Q10(a)",
+    "questionText": "Based on your understanding of Socrates’ beliefs, explain the line in this extract: ‘it is better to abide here and die than to undergo something more terrible than death.’",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 12,
+    "rows": [
+      {
+        "id": "r-1",
+        "kind": "criterion",
+        "verbatim": "One developed point supported by analysis of the extract.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "contextNote": "11-12 marks: full, very good analysis of extract, very detailed information about text\n8-10 marks: good analysis of extract, detailed information about text\n5-7 marks: partial, some analysis, with more generalised account of text\n1-4 marks: very basic account of the text, lacking analysis\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+      }
+    ],
+    "coversAsks": 1,
+    "stem": "Read the following extract from Plato’s Crito and answer the questions that follow.\n\nNow, before we go farther, let us examine, upon the principles you have agreed to, whether my departure from here, without the permission of the Athenians, is just or unjust. If it be found just, we must do our utmost to bring it about... If this be an unjust thing, we need not reason much upon the point, since it is better to abide here and die than to undergo something more terrible than death.",
+    "sourceMaterial": {
+      "kind": "source-text",
+      "label": "OFFICIAL EXTRACT",
+      "title": "The printed passage",
+      "pages": [
+        13
+      ],
+      "regions": [
+        [
+          0.09,
+          0.09,
+          0.91,
+          0.215
+        ]
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed source required for this question."
+    }
+  },
+  {
+    "id": "clas-2026-hl-q10b",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2026,
+    "section": "A",
+    "topicId": "classical-studies-3-3",
+    "conceptId": "crito-counter-arguments",
+    "questionRef": "2026 HL Q10(b)",
+    "questionText": "Outline two of Crito’s counter-arguments.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 8,
+    "rows": [
+      {
+        "id": "arguments",
+        "kind": "criterion",
+        "verbatim": "4 marks each argument, clearly outlined.",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        "contextNote": "4 marks: detailed information\n2 marks: generic information.\n0 marks given if an answer is not attempted or not valid according to marking scheme.",
+        "parts": [
+          {
+            "id": "argument-1",
+            "verbatim": "Argument 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "argument-2",
+            "verbatim": "Argument 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "coversAsks": 1,
+    "stem": "Read the following extract from Plato’s Crito and answer the questions that follow.\n\nNow, before we go farther, let us examine, upon the principles you have agreed to, whether my departure from here, without the permission of the Athenians, is just or unjust. If it be found just, we must do our utmost to bring it about... If this be an unjust thing, we need not reason much upon the point, since it is better to abide here and die than to undergo something more terrible than death.",
+    "sourceMaterial": {
+      "kind": "source-text",
+      "label": "OFFICIAL EXTRACT",
+      "title": "The printed passage",
+      "pages": [
+        13
+      ],
+      "regions": [
+        [
+          0.09,
+          0.09,
+          0.91,
+          0.215
+        ]
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed source required for this question."
+    }
   }
 ]
