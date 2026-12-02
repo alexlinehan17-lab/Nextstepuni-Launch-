@@ -76,5 +76,17 @@
     "alt": "Image G: the original Greek vase painting of a young woman leaving gifts at a gravestone.",
     "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level, Paper X — © State Examinations Commission.",
     "md5": "a7ed6b20d3e2a351c271a83ef62ace6e"
+  },
+  "classical-studies-2024-hl-images-a-b": {
+    "src": "/exam-figures/classical-studies/2024/higher/guidance-images-a-b.png",
+    "alt": "Images A and B: the Macedonian and Roman armies, from the original Paper X.",
+    "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level, Paper X — © State Examinations Commission.",
+    "md5": "0bd4bf15f0b0fc0f386f5028f9e40e2b"
+  },
+  "classical-studies-2024-hl-q7a-question-grid": {
+    "src": "/exam-figures/classical-studies/2024/higher/q7a-question-grid.png",
+    "alt": "The original Q7(a) instruction and blank three-row Greek-name and identifying-feature table.",
+    "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level — © State Examinations Commission.",
+    "md5": "c931614042a7fe16cb206eddf36c3b02"
   }
 }

@@ -1,0 +1,229 @@
+[
+  {
+    "key": "q1-intro",
+    "role": "paper",
+    "pdfPage": 3,
+    "region": [
+      0.09,
+      0.176,
+      0.91,
+      0.195
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2024/LC008ALP000EV.pdf",
+    "sourceSha256": "f12c286ded053913fb009e3abb5383e17a851f2116fc15a59e413dd4f53f7ea9",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2024-higher-guidance-20261202/q1-intro.png",
+    "imageSha256": "136cc211614fd43db0250bff81796b2b1680d785057397d4c1f01df696021ff4",
+    "visuallyChecked": true,
+    "checkedAt": "2026-12-02T06:02:23.963300+00:00"
+  },
+  {
+    "key": "q1-macedonian-terms",
+    "role": "paper",
+    "pdfPage": 3,
+    "region": [
+      0.095,
+      0.252,
+      0.296,
+      0.408
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2024/LC008ALP000EV.pdf",
+    "sourceSha256": "f12c286ded053913fb009e3abb5383e17a851f2116fc15a59e413dd4f53f7ea9",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2024-higher-guidance-20261202/q1-macedonian-terms.png",
+    "imageSha256": "e504dc489b8be4b757749ec847776c1b1424ec2f9286c116373675fe0621d1a2",
+    "visuallyChecked": true,
+    "checkedAt": "2026-12-02T06:02:23.964009+00:00"
+  },
+  {
+    "key": "q1-roman-terms",
+    "role": "paper",
+    "pdfPage": 3,
+    "region": [
+      0.095,
+      0.459,
+      0.296,
+      0.615
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2024/LC008ALP000EV.pdf",
+    "sourceSha256": "f12c286ded053913fb009e3abb5383e17a851f2116fc15a59e413dd4f53f7ea9",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2024-higher-guidance-20261202/q1-roman-terms.png",
+    "imageSha256": "7d6e35296d473165ca5c2287b7203feaa77a0e4731388b4bf5eb30e64fe1c2f3",
+    "visuallyChecked": true,
+    "checkedAt": "2026-12-02T06:02:23.964171+00:00"
+  },
+  {
+    "key": "q1b-question",
+    "role": "paper",
+    "pdfPage": 3,
+    "region": [
+      0.09,
+      0.633,
+      0.91,
+      0.65
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2024/LC008ALP000EV.pdf",
+    "sourceSha256": "f12c286ded053913fb009e3abb5383e17a851f2116fc15a59e413dd4f53f7ea9",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2024-higher-guidance-20261202/q1b-question.png",
+    "imageSha256": "ae72b81538cbadeccba14b9e4f208874b1cd85c22b3de32c232a6fcce99cb44c",
+    "visuallyChecked": true,
+    "checkedAt": "2026-12-02T06:02:23.964310+00:00"
+  },
+  {
+    "key": "q7-intro",
+    "role": "paper",
+    "pdfPage": 9,
+    "region": [
+      0.09,
+      0.091,
+      0.91,
+      0.109
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2024/LC008ALP000EV.pdf",
+    "sourceSha256": "f12c286ded053913fb009e3abb5383e17a851f2116fc15a59e413dd4f53f7ea9",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2024-higher-guidance-20261202/q7-intro.png",
+    "imageSha256": "812d1afc8c31cd70ec922ca2c8b9de14db2a88b24fc115d669cc7b77a22d6a21",
+    "visuallyChecked": true,
+    "checkedAt": "2026-12-02T06:02:23.964443+00:00"
+  },
+  {
+    "key": "q7a-question-grid",
+    "role": "paper",
+    "pdfPage": 9,
+    "region": [
+      0.09,
+      0.122,
+      0.91,
+      0.299
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2024/LC008ALP000EV.pdf",
+    "sourceSha256": "f12c286ded053913fb009e3abb5383e17a851f2116fc15a59e413dd4f53f7ea9",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2024-higher-guidance-20261202/q7a-question-grid.png",
+    "imageSha256": "ecc1834df00a6dfbd2fccb733140883032a11feda3e039914e7536b1fb91556d",
+    "visuallyChecked": true,
+    "checkedAt": "2026-12-02T06:02:23.964605+00:00",
+    "src": "/exam-figures/classical-studies/2024/higher/q7a-question-grid.png",
+    "alt": "The original Q7(a) instruction and blank three-row Greek-name and identifying-feature table.",
+    "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level \u2014 \u00a9 State Examinations Commission."
+  },
+  {
+    "key": "q9-passage",
+    "role": "paper",
+    "pdfPage": 11,
+    "region": [
+      0.09,
+      0.091,
+      0.91,
+      0.248
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2024/LC008ALP000EV.pdf",
+    "sourceSha256": "f12c286ded053913fb009e3abb5383e17a851f2116fc15a59e413dd4f53f7ea9",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2024-higher-guidance-20261202/q9-passage.png",
+    "imageSha256": "62f65fd9f1f93ad74f647cfaaec4c0f3d6f81d92a5095049068db32dfd6cef6a",
+    "visuallyChecked": true,
+    "checkedAt": "2026-12-02T06:02:23.966335+00:00"
+  },
+  {
+    "key": "q9b-question",
+    "role": "paper",
+    "pdfPage": 11,
+    "region": [
+      0.09,
+      0.327,
+      0.91,
+      0.347
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2024/LC008ALP000EV.pdf",
+    "sourceSha256": "f12c286ded053913fb009e3abb5383e17a851f2116fc15a59e413dd4f53f7ea9",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2024-higher-guidance-20261202/q9b-question.png",
+    "imageSha256": "0bd7dfd6fe6ae6d0f0b3f4fd28751ec349b751855b73dceadaa3df66e7942938",
+    "visuallyChecked": true,
+    "checkedAt": "2026-12-02T06:02:23.966498+00:00"
+  },
+  {
+    "key": "images-a-b",
+    "role": "illustrations",
+    "pdfPage": 1,
+    "region": [
+      0.12,
+      0.424,
+      0.775,
+      0.912
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2024/LC008ALP004BV.pdf",
+    "sourceSha256": "c3ba78617650a0c8d7ec4802d16c1f2c9ed8f77cc2a3238e837c6a95186274aa",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2024-higher-guidance-20261202/images-a-b.png",
+    "imageSha256": "80c4dff948beb0c7bae18eeb7ce4cd925cd526e6268cfce6269b233c3b3ed05a",
+    "visuallyChecked": true,
+    "checkedAt": "2026-12-02T06:02:23.969025+00:00",
+    "src": "/exam-figures/classical-studies/2024/higher/guidance-images-a-b.png",
+    "alt": "Images A and B: the Macedonian and Roman armies, from the original Paper X.",
+    "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level, Paper X \u2014 \u00a9 State Examinations Commission."
+  },
+  {
+    "key": "image-i",
+    "role": "illustrations",
+    "pdfPage": 5,
+    "region": [
+      0.09,
+      0.135,
+      0.91,
+      0.763
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2024/LC008ALP004BV.pdf",
+    "sourceSha256": "c3ba78617650a0c8d7ec4802d16c1f2c9ed8f77cc2a3238e837c6a95186274aa",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2024-higher-guidance-20261202/image-i.png",
+    "imageSha256": "193023f554632a3a9ed9cceb4150df770617fb916990a6dbec5b72a72e29b2bc",
+    "visuallyChecked": true,
+    "checkedAt": "2026-12-02T06:02:23.975824+00:00"
+  },
+  {
+    "key": "q1b-scheme",
+    "role": "scheme",
+    "pdfPage": 6,
+    "region": [
+      0.125,
+      0.257,
+      0.935,
+      0.338
+    ],
+    "sourcePath": "paper-trail-corpus/markingschemes/2024/LC008ALP000EV.pdf",
+    "sourceSha256": "2fcf376f9e7d9ca72e55a207d492a245c865684e51a14dae23eec3d34fe096c8",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2024-higher-guidance-20261202/q1b-scheme.png",
+    "imageSha256": "26be8a2c80e58c9751b8058b6b6f05033c4d1fa973ae41c29b6d291665c46022",
+    "visuallyChecked": true,
+    "checkedAt": "2026-12-02T06:02:23.976044+00:00"
+  },
+  {
+    "key": "q7a-scheme",
+    "role": "scheme",
+    "pdfPage": 9,
+    "region": [
+      0.06,
+      0.409,
+      0.936,
+      0.44
+    ],
+    "sourcePath": "paper-trail-corpus/markingschemes/2024/LC008ALP000EV.pdf",
+    "sourceSha256": "2fcf376f9e7d9ca72e55a207d492a245c865684e51a14dae23eec3d34fe096c8",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2024-higher-guidance-20261202/q7a-scheme.png",
+    "imageSha256": "e8fe2d6e813ee25be7773d3a2121b1ba2c6c5350ed315113d43d2a01acfd44ec",
+    "visuallyChecked": true,
+    "checkedAt": "2026-12-02T06:02:23.976180+00:00"
+  },
+  {
+    "key": "q9b-scheme",
+    "role": "scheme",
+    "pdfPage": 10,
+    "region": [
+      0.125,
+      0.632,
+      0.935,
+      0.782
+    ],
+    "sourcePath": "paper-trail-corpus/markingschemes/2024/LC008ALP000EV.pdf",
+    "sourceSha256": "2fcf376f9e7d9ca72e55a207d492a245c865684e51a14dae23eec3d34fe096c8",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2024-higher-guidance-20261202/q9b-scheme.png",
+    "imageSha256": "2da900b91f5b5c1492bb07a5136f0399c3b9bb40bdf9209a044e54b3c2668160",
+    "visuallyChecked": true,
+    "checkedAt": "2026-12-02T06:02:23.976359+00:00"
+  }
+]

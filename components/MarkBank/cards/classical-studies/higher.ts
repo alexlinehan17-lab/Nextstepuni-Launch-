@@ -7064,4 +7064,133 @@ export const CARDS: SecCard[] = [
           "includesPrompt": false
     },
   } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Higher Level — © State Examinations Commission.",
+    id: "clas-2024-hl-q1b", topicId: "classical-studies-2-1", conceptId: "term-part-contributed-success-its-army",
+    section: "A", questionRef: "2024 HL Q1(b)",
+    stem: "Image A shows the Macedonian Army and Image B shows the Roman Army.\n\nTerms from part (a):\nMacedonian Army: sarissa, phalanx, wedge, companion cavalry, skirmishers.\nRoman Army: legion, standard, gladius, palisade, auxiliary.",
+    questionText: "Briefly explain how one term from part (a) contributed to the success of its army.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "A brief explanation of one term’s contribution.", marks: 10, contextNote: "10 marks – full; clear explanation of contribution and fully accurate\n7 marks – partial; some explanation of contribution, mostly accurate\n4 marks – basic; only describes term, lacking engagement with contribution", permittedMarks: [0,4,7,10] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Images A and B",
+          "title": "Images A and B",
+          "pages": [
+                1
+          ],
+          "regions": [
+                [
+                      0.12,
+                      0.424,
+                      0.775,
+                      0.912
+                ]
+          ],
+          "sourceFileid": "LC008ALP004BV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level, Paper X — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+    questionFigure: {
+          "candId": "classical-studies-2024-hl-images-a-b",
+          "src": "/exam-figures/classical-studies/2024/higher/guidance-images-a-b.png",
+          "srcHash": "0bd4bf15f0b0fc0f386f5028f9e40e2b",
+          "alt": "Images A and B: the Macedonian and Roman armies, from the original Paper X.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level, Paper X — © State Examinations Commission.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Higher Level — © State Examinations Commission.",
+    id: "clas-2024-hl-q7a", topicId: "classical-studies-3-0", conceptId: "complete-table-ancient-greek-names-identifying",
+    section: "A", questionRef: "2024 HL Q7(a)",
+    stem: "Image I shows a mythological scene from a Roman fresco.",
+    questionText: "Complete the table below with the ancient Greek names and identifying features of three deities shown in Image I.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "grid", kind: "criterion", verbatim: "1 mark for Greek name of each goddess, 1 mark for each valid detail", marks: 6, permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"name-1","verbatim":"Greek name of god / goddess — row 1","marks":1,"permittedMarks":[0,1]},{"id":"feature-1","verbatim":"Identifying Feature — row 1","marks":1,"permittedMarks":[0,1]},{"id":"name-2","verbatim":"Greek name of god / goddess — row 2","marks":1,"permittedMarks":[0,1]},{"id":"feature-2","verbatim":"Identifying Feature — row 2","marks":1,"permittedMarks":[0,1]},{"id":"name-3","verbatim":"Greek name of god / goddess — row 3","marks":1,"permittedMarks":[0,1]},{"id":"feature-3","verbatim":"Identifying Feature — row 3","marks":1,"permittedMarks":[0,1]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image I",
+          "title": "Image I",
+          "pages": [
+                5
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.135,
+                      0.91,
+                      0.763
+                ]
+          ],
+          "sourceFileid": "LC008ALP004BV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level, Paper X — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+    questionFigure: {
+          "candId": "classical-studies-2024-hl-q7a-question-grid",
+          "src": "/exam-figures/classical-studies/2024/higher/q7a-question-grid.png",
+          "srcHash": "c931614042a7fe16cb206eddf36c3b02",
+          "alt": "The original Q7(a) instruction and blank three-row Greek-name and identifying-feature table.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level — © State Examinations Commission.",
+          "includesPrompt": true
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Higher Level — © State Examinations Commission.",
+    id: "clas-2024-hl-q9b", topicId: "classical-studies-0-4", conceptId: "evaluate-effect-language-used-examples",
+    section: "A", questionRef: "2024 HL Q9(b)",
+    stem: "Read the extract below, which is taken from Book 6 of Virgil’s Aeneid.\n\nHere all the crowd streams, hurrying to the shores, women and men, the lifeless bodies of noble heroes, boys and unmarried girls, sons laid on the pyre in front of their father’s eyes: as many as the leaves that fall in the woods at the first frost of autumn, as many as the birds that flock to land from ocean deeps, when the cold of the year drives them abroad and despatches them to sunnier countries. They stood there, pleading to be first to make the crossing, stretching out their hands in longing for the far shore.",
+    questionText: "Evaluate the effect of the language used in this extract, referring to two examples.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "A clear evaluation, with analysis of two examples from extract", marks: 12, contextNote: "11-12: full – very good evaluation, using analysis of two examples\n8-10: partial - good knowledge of text, using analysis of two examples.\n5-7: incomplete - good knowledge, refers to at least one example, lacking analysis\n1-4: basic - at least one accurate point", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and source",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.09,
+                            0.091,
+                            0.91,
+                            0.248
+                      ]
+                },
+                {
+                      "p": 11,
+                      "r": [
+                            0.09,
+                            0.327,
+                            0.91,
+                            0.347
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+    },
+  } as SecCard,
 ];
