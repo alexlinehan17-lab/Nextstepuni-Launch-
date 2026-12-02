@@ -630,6 +630,9 @@ export interface MathematicsDeductionMethod {
 
 export interface SecPointCardBase extends SecCardBase {
   tariffModel: TariffModel;
+  /** Source-reviewed examples for a whole-response assessment. These rows are
+   * reading material, not required parts or individually claimable answers. */
+  answerPresentation?: 'reference';
   /** SEC credit scales, verified against the original scheme. Component scales
    * belong to one indivisible task; their awards sum to the question total. */
   mathematicsScale?: {

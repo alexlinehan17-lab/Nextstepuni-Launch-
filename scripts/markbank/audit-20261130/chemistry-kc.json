@@ -1,0 +1,226 @@
+{
+  "scope": "Own-question readable print, source fraction with revealed answer, six-mark scope retained.",
+  "base": "a08a20eff7ed1a9223c62092da9ea8c181998a86",
+  "cardId": "chem-2015-ol-q11-b-kc",
+  "authoredBefore": {
+    "id": "chem-2015-ol-q11-b-kc",
+    "topicId": "chem-3-3",
+    "conceptId": "kc-expression-for-the-haber-equilibrium",
+    "level": "ordinary",
+    "year": 2015,
+    "subjectId": "chemistry",
+    "section": "B",
+    "questionRef": "2015 OL Q11(b) — the Kc expression",
+    "questionText": "Write the equilibrium constant (Kc) expression for this reaction.",
+    "stem": "A chemical equilibrium between nitrogen gas, hydrogen gas and ammonia gas is set up at a certain temperature and pressure according to the following balanced equation.",
+    "figureKey": "chemistry-2015-OL-scheme-q11b-kc",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r-1",
+        "kind": "point",
+        "verbatim": "Write the equilibrium constant (Kc) expression for this reaction.",
+        "marks": 6,
+        "openList": true,
+        "contextNote": "The scheme answers this with the expression set as a fraction, which its text cannot carry; its own print is shown with the answer.",
+        "ask": true
+      }
+    ],
+    "questionFigureKey": "chemistry-2015-OL-paper-q11b-kc-print"
+  },
+  "correction": {
+    "reason": "Original2015 paper PDF7 and scheme PDF15 inspected. Default phone fraction was reduced to a tiny full-width scheme strip and an authoring note. Show a focussed original fraction behind reveal, plus its complete6mark scheme row in the reader; retain original six-mark row identity and scoring. Own paper reader preserves required equation and only the Kc ask, with a readable reviewed copy.",
+    "set": {
+      "questionFigureKey": null,
+      "figureKey": "chemistry-2015-OL-scheme-q11b-kc-fraction",
+      "rows": [
+        {
+          "id": "r-1",
+          "kind": "point",
+          "verbatim": "Write the equilibrium constant (Kc) expression for this reaction.",
+          "marks": 6,
+          "openList": true,
+          "contextNote": "Compare your complete expression with the original fraction above.",
+          "ask": true
+        }
+      ],
+      "additionalSourceMaterials": [
+        {
+          "kind": "marking-scheme",
+          "documentKind": "scheme",
+          "pages": [
+            15
+          ],
+          "sourceFileid": "LC022GLP000EV",
+          "attribution": "SEC Chemistry 2015 Ordinary Level marking scheme — © State Examinations Commission.",
+          "displayInline": false,
+          "label": "ORIGINAL MARKING GUIDANCE",
+          "title": "Q11(b) — the six-mark expression",
+          "regions": [
+            {
+              "p": 15,
+              "r": [
+                0.08735444,
+                0.29219969,
+                0.92058138,
+                0.34208744
+              ]
+            }
+          ],
+          "presentationNote": "The source gives six marks for the complete expression."
+        }
+      ]
+    }
+  },
+  "binding": {
+    "kind": "question",
+    "displayInline": true,
+    "pages": [
+      7
+    ],
+    "regions": [
+      {
+        "p": 7,
+        "r": [
+          0.11088338,
+          0.28503563,
+          0.92738824,
+          0.35154394
+        ]
+      },
+      {
+        "p": 7,
+        "r": [
+          0.16800512,
+          0.37410926,
+          0.88706701,
+          0.39548694
+        ]
+      }
+    ],
+    "transcripts": {
+      "7": "(b) A chemical equilibrium between nitrogen gas, hydrogen gas and ammonia gas is set up at a certain temperature and pressure according to the following balanced equation.\n\nN₂ + 3H₂ ⇌ 2NH₃\n\nWrite the equilibrium constant (Kc) expression for this reaction."
+    },
+    "transcriptInitiallyOpen": true,
+    "transcriptUnderlines": {
+      "7": [
+        "chemical equilibrium"
+      ]
+    }
+  },
+  "regions": [
+    {
+      "name": "kc-context",
+      "source": "paper-trail-corpus/exampapers/2015/LC022GLP000EV.pdf",
+      "sha256": "af826bc49bff23d9c110f660f6495a60b470763456c5504575894dcfb4a8fedc",
+      "page": 7,
+      "rect": [
+        66,
+        240,
+        552,
+        296
+      ],
+      "region": {
+        "p": 7,
+        "r": [
+          0.11088338,
+          0.28503563,
+          0.92738824,
+          0.35154394
+        ]
+      },
+      "text": "(b) \nA chemical equilibrium between nitrogen gas, hydrogen gas and ammonia gas is set up at a \ncertain temperature and pressure according to the following balanced equation. \nN2         +         3H2          ֖          2NH3 \n",
+      "dpi": 140,
+      "imageSha256": "9c3f5b219c9900514a469a230fe216e4b16937a93f0c30da342d34029fc5959b",
+      "visuallyInspected": true
+    },
+    {
+      "name": "kc-question",
+      "source": "paper-trail-corpus/exampapers/2015/LC022GLP000EV.pdf",
+      "sha256": "af826bc49bff23d9c110f660f6495a60b470763456c5504575894dcfb4a8fedc",
+      "page": 7,
+      "rect": [
+        100,
+        315,
+        528,
+        333
+      ],
+      "region": {
+        "p": 7,
+        "r": [
+          0.16800512,
+          0.37410926,
+          0.88706701,
+          0.39548694
+        ]
+      },
+      "text": "Write the equilibrium constant (Kc) expression for this reaction. \n",
+      "dpi": 140,
+      "imageSha256": "a59023b01526f999bea10469786348c97073f2993227ed7f57014b4866209361",
+      "visuallyInspected": true
+    },
+    {
+      "name": "kc-fraction",
+      "source": "paper-trail-corpus/markingschemes/2015/LC022GLP000EV.pdf",
+      "sha256": "6cd8ffd674e3be266c7fd2a886d1cc9ff0e5b48c193184e35d12ef031db48980",
+      "page": 15,
+      "rect": [
+        140,
+        248,
+        228,
+        285
+      ],
+      "region": {
+        "p": 15,
+        "r": [
+          0.23518502,
+          0.2945753,
+          0.38301561,
+          0.33852403
+        ]
+      },
+      "text": "Kc = \n[୒ୌయ]మ\n[୒మ][ୌమ]య   \n",
+      "dpi": 140,
+      "imageSha256": "99138774e75c0dbc83946b0434d639e6fe16362cfd0f5084e581b353c6d5faf9",
+      "visuallyInspected": true
+    },
+    {
+      "name": "kc-guidance",
+      "source": "paper-trail-corpus/markingschemes/2015/LC022GLP000EV.pdf",
+      "sha256": "6cd8ffd674e3be266c7fd2a886d1cc9ff0e5b48c193184e35d12ef031db48980",
+      "page": 15,
+      "rect": [
+        52,
+        246,
+        548,
+        288
+      ],
+      "region": {
+        "p": 15,
+        "r": [
+          0.08735444,
+          0.29219969,
+          0.92058138,
+          0.34208744
+        ]
+      },
+      "text": " \n \nWRITE: \nKc = \n[୒ୌయ]మ\n[୒మ][ୌమ]య   \n \n(6) \n",
+      "dpi": 140,
+      "imageSha256": "151887a8bbc40b040c7b81ac5174ea581d1e2d5e659ee465fb03ace9835dd29b",
+      "visuallyInspected": true
+    }
+  ],
+  "sourceInspection": "Both complete original pages and all four final crops actually read. The paper has required nitrogen/hydrogen/ammonia context and equilibrium equation; excludes the separate explain-equilibrium and pressure asks. Fraction and complete award row exclude all other scheme rows. Original underlining chemical equilibrium retained; Kc italic styling not recreated in plain reading copy, original print retained.",
+  "validation": "Canonical3655/drop0; all IDs/order/totals and3653 other full objects preserved; both cards retain question/stem/tariff/scoring rows. Required preservation/curriculum/deck, source-reader/binding and all8Chemistry tests pass across final recorded runs (298 unique tests);167coverage checks, configured test types, scoped TypeScript lint and exact-source replay pass. One ignored-MJS lint warning; MJS syntax and behavior checked. Approved-frame replay and actual inspection remain pending.",
+  "publishedFraction": {
+    "path": "public/exam-figures/chemistry/markbank/chemistry-2015-OL-scheme-q11b-kc-fraction.png",
+    "sha256": "93280df5e9384a08b0825ac506beea7ebc03ef83dc2afdc0bb79cf0d1b40e2cf",
+    "dpi": 288,
+    "sourceRegion": "kc-fraction",
+    "visuallyInspected": true,
+    "inspection": "Original fraction actually opened at 352×148: Kc, numerator [NH₃]² and denominator [N₂][H₂]³ complete; no adjoining answer. Original wider asset remains unchanged. Published through bind-figures.mjs."
+  }
+}

@@ -30,8 +30,8 @@
     "refsHash": "fa2d8993a6e34b69"
   },
   "ancient-greek": {
-    "cards": 404,
-    "contentHash": "20c4392f54a33e25",
+    "cards": 405,
+    "contentHash": "a1ab513b2cd874a1",
     "coveragePct": 100.0,
     "covered": 408,
     "excluded": 350,
@@ -42,7 +42,7 @@
       "count": 27,
       "hash": "211caedff97f5a80"
     },
-    "refsHash": "d07829765aae8bf1"
+    "refsHash": "209b4846abcd3a0f"
   },
   "applied-maths": {
     "cards": 1581,
@@ -139,7 +139,7 @@
   },
   "chemistry": {
     "cards": 3655,
-    "contentHash": "4568d7443ae4904f",
+    "contentHash": "9b8825f3e296a233",
     "coveragePct": 100.0,
     "covered": 3800,
     "excluded": 0,
@@ -634,7 +634,7 @@
   },
   "physics": {
     "cards": 4059,
-    "contentHash": "8a53201af29ec65f",
+    "contentHash": "c4d62e46be529c42",
     "coveragePct": 100.0,
     "covered": 3250,
     "excluded": 0,
