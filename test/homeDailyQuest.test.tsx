@@ -2,8 +2,8 @@
  * The daily quest on Home on a phone, as a row under today's plan. The My Progress board Alex approved (25 Nov
  * 2026) leaves "Today" off its Overview with the words "Today's plan and the daily quest (both on Home)". "Today"
  * held the quest and the only button that claims its points, so with it gone from My Progress on a phone the
- * quest is drawn on Home. The row is on (HOME_DAILY_QUEST in components/KnowledgeTree.tsx); the Home board does
- * not draw it, which is put to him on the review page.
+ * quest is drawn on Home. The Home board does not draw the row, so he was asked on 2 December 2026 and chose
+ * "Keep it on Home" (HOME_DAILY_QUEST in components/KnowledgeTree.tsx).
  */
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';

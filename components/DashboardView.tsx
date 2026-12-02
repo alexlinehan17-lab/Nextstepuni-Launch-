@@ -435,6 +435,7 @@ const DashboardView: React.FC<DashboardViewProps> = ({
   // second chart of the same week." So on a phone "Today" is not drawn here, and the daily quest with its claim
   // button is a row under today's plan on Home (HOME_DAILY_QUEST in KnowledgeTree.tsx). "Five climbs, all your
   // own" is not in that list, so it stays (2 Dec 2026: it had been taken off with "Today" for a few hours, wrongly).
+  // Asked the same day where the quest should live on a phone, he chose "Keep it on Home".
   // A laptop keeps both. PHONE_OVERVIEW_TODAY puts "Today" back on a phone.
   const PHONE_OVERVIEW_TODAY = false;
   const showToday = !mobileAppDesign || PHONE_OVERVIEW_TODAY;

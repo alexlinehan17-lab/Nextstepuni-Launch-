@@ -84,8 +84,8 @@ const noop = () => {};
 /** The daily quest as a row under today's plan on Home on a phone. The My Progress board Alex approved (25 Nov
  *  2026) leaves "Today" off its Overview with the words "Today's plan and the daily quest (both on Home)". Today's
  *  plan was on Home already; the quest and the button that claims its points were not, so they are drawn here with
- *  the shared list row. The Home board itself does not draw the row, which is put to him on the review page: false
- *  takes it off again. */
+ *  the shared list row. The Home board itself does not draw the row, so he was asked, and chose "Keep it on Home"
+ *  (2 Dec 2026). */
 const HOME_DAILY_QUEST: boolean = true;
 const MobileKnowledgeTree: React.FC<KnowledgeTreeProps> = ({ questState, onClaimQuestReward, onSelectCategory: _onSelectCategory, onGoToModules, onGoToInnovationZone, onGoToDashboard, onGoToLearningPaths, onGoToJourney, onGoToDirection, studySessions, onGoToStudy, onGoToInsights: _onGoToInsights, onGoToAccreditation: _onGoToAccreditation, onGoToYearPlans: _onGoToYearPlans, allCourses, onSelectModule, categoryTitles, userProgress, userName, userAvatarSeed, onLogout: _onLogout, onOpenSettings: _onOpenSettings, onOpenPassport: _onOpenPassport, onChangeSubjects: _onChangeSubjects, settings: _settings, updateSetting: _updateSetting, unlockedThemes: _unlockedThemes = [], completedCount: _completedCount, totalCount: _totalCount, pointsBalance, studentProfile, timetableCompletions, onOpenTool, uid, onOpenSiteGuide = noop, onOpenFeedback, onOpenMobileProfile = noop, hasUnreadNotifications = false, gamificationState, onPlannedStudy }) => {
   // Site Guide (the "?") + one-time first-visit coach marks.
