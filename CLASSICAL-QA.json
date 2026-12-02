@@ -26,7 +26,7 @@
   ],
   "currentRunLayoutCases": 8,
   "priorCompletedRun": 46766945787,
-  "releaseDeckProvenanceHead": "d4b9b50b5",
+  "releaseDeckProvenanceHead": "d4b9b50b5a86ce0f38a7b68ec0a4d98e5ce2bb85",
   "releaseDeckProvenanceReason": "Run required markBankDeck.test.ts against the exact release head with all asset files; local sparse checkout deliberately omits other subjects\u2019 figures.",
   "priorCompletedBrowserRun": 46773935085,
   "priorCompletedHigherBrowserRun": 46776450868,
