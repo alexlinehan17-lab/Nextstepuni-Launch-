@@ -6,7 +6,10 @@ on:
     branches: [codex/construction-reader-corrections-20261201, claude/markbank-construction-rows-20261129]
 jobs:
   regenerate-and-check:
-    runs-on: ubuntu-latest
+    # Historical inspected figure pixels were rendered on macOS/arm64.
+    # Keep exact pixel equality: the Linux/x64 renderer differs by one grey
+    # level in 131 pixels of an unchanged indexed raster in 2011 Q10.
+    runs-on: macos-26
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
@@ -15,6 +18,9 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.11'
       - run: python3 -m pip install PyMuPDF==1.26.5 Pillow==11.3.0
       - name: Restore pinned source evidence
         run: |
