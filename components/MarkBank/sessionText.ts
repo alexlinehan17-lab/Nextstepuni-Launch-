@@ -65,7 +65,10 @@ const GENERIC_MENU_LABEL = /^(?:The answers the scheme accepts|Any \d+ of the an
 export function menuLabel(row: Pick<MarkRow, 'verbatim' | 'group'>): string | null {
   const label = row.verbatim.trim();
   const options = (row.group?.options ?? []).map(option => option.trim());
-  if (!label || !options.length) return null;
+  if (!label) return null;
+  // An explicitly open task may print only the requirement, with no example
+  // answers. Its complete guidance is still needed above the response slots.
+  if (!options.length) return row.group?.unlistedAnswersOnly ? label : null;
   if (options.includes(label)) return null;
   if (label.startsWith(options[0].slice(0, 30))) return null;
   if (GENERIC_MENU_LABEL.test(label)) return null;

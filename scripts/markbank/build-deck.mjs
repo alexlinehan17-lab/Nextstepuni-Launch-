@@ -42,6 +42,7 @@ import { videoMaterialFault } from './videoMaterial.mjs';
 import { withLiveConceptId } from './liveConceptIds.mjs';
 import { sourceBindingRegions } from './sourceBindingRegions.mjs';
 import { ancientGreekPhotoChoiceFault } from './ancientGreekPhotoChoice.mjs';
+import { isUnlistedOnlyGroup, groupSourceClaims } from './unlistedAnswerGroup.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 
@@ -1652,7 +1653,10 @@ function groupFault(c) {
   for (const r of c.rows) {
     if (r.kind !== 'anyN' || !r.group) continue;
     const g = r.group;
-    if (g.options.length < g.claimMax) {
+    if (g.unlistedAnswersOnly && !isUnlistedOnlyGroup(r)) {
+      return `row "${r.id}" has an invalid unlisted-only response contract`;
+    }
+    if (g.options.length < g.claimMax && !isUnlistedOnlyGroup(r)) {
       return `row "${r.id}" lets a student claim ${g.claimMax} but lists ${g.options.length} option(s)`;
     }
     // The session prints "Any 2 of these — 7 marks each" from these two numbers,
@@ -2229,7 +2233,7 @@ for (const c of cards) {
       }
       continue;
     }
-    const claims = r.kind === 'anyN' && r.group ? r.group.options : [String(r.verbatim).split(/\s[—-]\s/).pop()];
+    const claims = r.kind === 'anyN' && r.group ? groupSourceClaims(r) : [String(r.verbatim).split(/\s[—-]\s/).pop()];
     for (const claim of claims) {
       // A menu option that pairs a label with its value ("thoracic — 12") was
       // read from a scheme TABLE, names in one row and numbers in the next
