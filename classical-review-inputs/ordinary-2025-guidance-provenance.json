@@ -1,0 +1,35 @@
+{
+  "sourceHead": "e1d486f01b58327bfba6e751004945cd18c6823b",
+  "cards": [
+    "clas-2025-ol-q1b",
+    "clas-2025-ol-q1c",
+    "clas-2025-ol-q2b",
+    "clas-2025-ol-q2c",
+    "clas-2025-ol-q7c",
+    "clas-2025-ol-q10b",
+    "clas-2025-ol-q11a-lines",
+    "clas-2025-ol-q11a-explanation",
+    "clas-2025-ol-q11b",
+    "clas-2025-ol-q12",
+    "clas-2025-ol-q13",
+    "clas-2025-ol-q14",
+    "clas-2025-ol-q15",
+    "clas-2025-ol-q16"
+  ],
+  "runtimeSHA256": "ba57f45f1a0046122a44e92def83293cdd6c4ebcdedfa11ab526fc4debd5120e",
+  "allFourteenAuthoredObjectsExact": true,
+  "modes": [
+    "phone-light",
+    "phone-dark",
+    "laptop-light",
+    "laptop-dark"
+  ],
+  "required": [
+    "complete own question and necessary source",
+    "every typed source segment",
+    "all component and overall-50 guidance",
+    "all published awards",
+    "phone 200 percent source pan"
+  ],
+  "neverMergeThisBranch": true
+}

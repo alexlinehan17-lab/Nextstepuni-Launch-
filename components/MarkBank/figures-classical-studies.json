@@ -64,5 +64,17 @@
     "alt": "Image G: the original Greek vase painting of a young woman leaving gifts at a gravestone.",
     "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level, Paper X — © State Examinations Commission.",
     "md5": "a7ed6b20d3e2a351c271a83ef62ace6e"
+  },
+  "classical-studies-2025-ol-guidance-image-a": {
+    "src": "/exam-figures/classical-studies/2025/ordinary/guidance-image-a.png",
+    "alt": "Image A: the complete printed statue of an ancient Greek god.",
+    "attribution": "SEC Leaving Certificate Classical Studies 2025 Ordinary Level, Paper X — © State Examinations Commission.",
+    "md5": "1606ed6121179eadd4c8787b9f588ee2"
+  },
+  "classical-studies-2025-ol-guidance-images-b-c": {
+    "src": "/exam-figures/classical-studies/2025/ordinary/guidance-images-b-c.png",
+    "alt": "Images B and C: both complete temple photographs and their printed labels.",
+    "attribution": "SEC Leaving Certificate Classical Studies 2025 Ordinary Level, Paper X — © State Examinations Commission.",
+    "md5": "a211ae3c493459296aeb6ef4651a3ce2"
   }
 }
