@@ -162,9 +162,6 @@
    "100vh": 1,
    "fixed": 1
   },
-  "components/feedback-listening-room.css": {
-   "env(safe-area-": 3
-  },
   "components/immersiveDeck/Celebration.tsx": {
    "inset-0": 1
   },
@@ -275,10 +272,6 @@
   },
   "components/study/studyMotion.ts": {
    "fixed": 1
-  },
-  "components/ui/ModalFrame.tsx": {
-   "fixed": 1,
-   "inset-0": 1
   },
   "components/war-room/CoveragePanel.tsx": {
    "inset-0": 1
