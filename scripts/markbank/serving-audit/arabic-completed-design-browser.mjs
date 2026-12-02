@@ -11,8 +11,10 @@ assert.ok([390,1440].includes(width));assert.ok(['light','dark'].includes(theme)
 const proof=JSON.parse(await readFile('scripts/markbank/serving-audit/arabic-completed-20261202/preservation.json','utf8'));
 const authored=JSON.parse(await readFile('scripts/markbank/authored/arabic.json','utf8'));
 const ids=new Set(proof.additions.map(c=>c.id));
-const cases=authored.filter(c=>ids.has(c.id));
-assert.equal(cases.length,12);
+const releaseChanges=JSON.parse(await readFile('scripts/markbank/serving-audit/release-union/boundaries-20261201/arabic-preservation-proposal.json','utf8')).changes.map(c=>c.id);
+const cases=authored.filter(c=>ids.has(c.id)||(releaseChanges.includes(c.id)&&c.rubric?.system==='french'&&c.rubric.criteria.length));
+assert.equal(cases.length,72);
+assert.equal(cases.filter(c=>ids.has(c.id)).length,12);
 let activeCard=null;
 
 const server=spawn(process.execPath,['node_modules/vite/bin/vite.js','--host','127.0.0.1','--port','5271','--strictPort'],{stdio:['ignore','pipe','pipe']});
@@ -57,7 +59,9 @@ try {
     await slide.evaluate(async(el,count)=>{for(let n=0;n<150;n++){const canvases=[...el.querySelectorAll('canvas')];if(canvases.length===count&&canvases.every(c=>c.width>0&&c.height>0))return;await new Promise(r=>setTimeout(r,50));}throw new Error('Not every original PDF region rendered');},expected);
     assert.equal(await dialog.locator('.mb-source-reader-failed').count(),0,`${card.id}/${n}: source load`);
     await page.screenshot({path:resolve(destination,`${card.id}-source-${n}-page-${index}.png`),animations:'disabled'});
-    await slide.evaluate(el=>{el.scrollTop=el.scrollHeight;});
+    const pan=slide.locator('.mb-source-reader-page-pan');
+    const scroll=await pan.evaluate(el=>{el.scrollTop=el.scrollHeight;return{top:el.scrollTop,height:el.clientHeight,total:el.scrollHeight};});
+    assert.ok(scroll.top+scroll.height>=scroll.total-2,`${card.id}/${n}/${index}: source bottom reachable`);
     await page.screenshot({path:resolve(destination,`${card.id}-source-${n}-page-${index}-bottom.png`),animations:'disabled'});
    }
    await page.screenshot({path:resolve(destination,`${card.id}-source-${n}.png`),animations:'disabled'});
@@ -69,6 +73,8 @@ try {
   assert.equal(await criteria.count(),3,`${card.id}: three published criteria`);
   const untouchedZeroButtons=await criteria.locator('button[aria-pressed="true"]').count();
   const untouchedPlacement=(await frame.locator('.mb-french-total').innerText()).trim();
+  assert.equal(untouchedZeroButtons,0,`${card.id}: untouched criteria must not select zero`);
+  for(const slider of await criteria.locator('input[type="range"]').all())assert.equal(await slider.getAttribute('aria-valuetext'),'No mark selected',`${card.id}: untouched slider`);
   const scheme=frame.locator('.mb-scheme-reveal');
   await scheme.screenshot({path:resolve(destination,`${card.id}-full-guidance.png`),animations:'disabled'});
   async function place(kind){
@@ -77,7 +83,10 @@ try {
     const criterion=card.rubric.criteria[index], group=criteria.nth(index);
     const mark=kind==='full'?criterion.maxMarks:kind==='partial'?1:0;total+=mark;
     const slider=group.locator('input[type="range"]');
-    if(await slider.count()){
+    if(kind==='zero'){
+     await group.getByRole('button',{name:`Set ${criterion.label} to 0 marks`,exact:true}).click();
+     assert.equal(await group.getByRole('button',{name:`Set ${criterion.label} to 0 marks`,exact:true}).getAttribute('aria-pressed'),'true');
+    }else if(await slider.count()){
      await slider.press(kind==='full'?'End':'Home');
      if(kind==='partial')await slider.press('ArrowRight');
      assert.equal(await slider.inputValue(),String(mark));
@@ -88,8 +97,8 @@ try {
    await page.screenshot({path:resolve(destination,`${card.id}-${kind}-placement.png`),animations:'disabled'});
    return total;
   }
-  const placements={full:await place('full'),partial:await place('partial'),zero:await place('zero')};
-  results.push({id:card.id,width,theme,opened:true,revealed:true,sources:checked,placements,untouchedZeroButtons,untouchedPlacement,untouchedStateAcceptance:'Pending shared audit fix; this run records the existing display separately from explicit score behavior.'});console.log(`SOURCE ${card.id}: ${checked.length} bindings rendered ${width}/${theme}`);
+  const placements={initialExplicitZero:await place('zero'),full:await place('full'),partial:await place('partial'),zero:await place('zero')};
+  results.push({id:card.id,width,theme,opened:true,revealed:true,sources:checked,placements,untouchedZeroButtons,untouchedPlacement,untouchedStateAcceptance:'PASS: no selected marks before input; explicit initial zero, full, partial and subsequent zero placements verified.'});console.log(`SOURCE ${card.id}: ${checked.length} bindings rendered ${width}/${theme}`);
  }
  assert.deepEqual(errors,[]);assert.deepEqual(writes,[]);
 }catch(error){errors.push(error.stack);if(page)await page.screenshot({path:resolve(destination,'failure.png'),animations:'disabled'});throw error;
