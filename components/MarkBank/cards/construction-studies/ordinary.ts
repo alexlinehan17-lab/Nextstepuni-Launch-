@@ -15723,15 +15723,50 @@ export const CARDS: SecCard[] = [
     taskGroups: [{"sourceCardId":"cons-2018-ol-q2-a","label":"a","marks":20,"rowIds":["a-description-1","a-description-2","a-thickness","a-presentation"]},{"sourceCardId":"cons-2018-ol-q2-b","label":"b","marks":20,"rowIds":["b-step-1","b-step-2","b-finish","b-presentation"]},{"sourceCardId":"cons-2018-ol-q2-c","label":"c","marks":10,"rowIds":["c-advantage","c-disadvantage"]}],
     sourceMaterial: {
           "kind": "source-illustration",
-          "label": "ORIGINAL QUESTION 2",
-          "title": "External insulation of a hollow block wall",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
           "pages": [
-                1,
                 2
           ],
-          "attribution": "SEC Leaving Certificate Construction Studies 2018 Ordinary Level — © State Examinations Commission.",
-          "presentationNote": "Original sketch retained. The method, the finish and the advantage and disadvantage are open responses; the scheme lists typical examples."
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.05880179,
+                            0.36223278,
+                            0.97442967,
+                            0.66033254
+                      ]
+                }
+          ],
+          "sourceFileid": "LC029GLP000EV.pdf",
+          "attribution": "SEC Construction Studies 2018 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "DRAWING INSTRUCTIONS",
+                "title": "Writing and drawing instructions",
+                "pages": [
+                      1
+                ],
+                "regions": [
+                      {
+                            "p": 1,
+                            "r": [
+                                  0.10920333,
+                                  0.80522565,
+                                  0.80978466,
+                                  0.92042755
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC029GLP000EV.pdf",
+                "attribution": "SEC Leaving Certificate Construction Studies 2018 Ordinary Level — © State Examinations Commission.",
+                "presentationNote": "Official instructions on writing, sketches and drawing labels."
+          }
+    ],
     questionFigure: {
           "candId": "construction-studies-2018-OL-q2-original",
           "src": "/exam-figures/construction-studies/markbank/construction-studies-2018-OL-q2-original.png",

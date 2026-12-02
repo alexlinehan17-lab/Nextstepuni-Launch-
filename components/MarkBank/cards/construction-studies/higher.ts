@@ -26037,15 +26037,50 @@ export const CARDS: SecCard[] = [
     taskGroups: [{"sourceCardId":"cons-2013-hl-q4-a","label":"a","marks":40,"rowIds":["a-items","a-sizes"]},{"sourceCardId":"cons-2013-hl-q4-b","label":"b","marks":12,"rowIds":["b-consideration-1","b-consideration-2"]},{"sourceCardId":"cons-2013-hl-q4-c","label":"c","marks":8,"rowIds":["c-advantage-1","c-advantage-2","c-disadvantage-1","c-disadvantage-2"]}],
     sourceMaterial: {
           "kind": "source-illustration",
-          "label": "ORIGINAL QUESTION 4",
-          "title": "Wood-burning stove and solar collector heating",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
           "pages": [
-                1,
                 3
           ],
-          "attribution": "SEC Leaving Certificate Construction Studies 2013 Higher Level — © State Examinations Commission.",
-          "presentationNote": "Original sketch retained. The listed components are a marking menu, not a printed choice."
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.05040153,
+                            0.05938242,
+                            0.97442967,
+                            0.28028504
+                      ]
+                }
+          ],
+          "sourceFileid": "LC029ALP000EV.pdf",
+          "attribution": "SEC Construction Studies 2013 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "DRAWING INSTRUCTIONS",
+                "title": "Writing and drawing instructions",
+                "pages": [
+                      1
+                ],
+                "regions": [
+                      {
+                            "p": 1,
+                            "r": [
+                                  0.15960486,
+                                  0.75771971,
+                                  0.85682609,
+                                  0.87410926
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC029ALP000EV.pdf",
+                "attribution": "SEC Leaving Certificate Construction Studies 2013 Higher Level — © State Examinations Commission.",
+                "presentationNote": "Official instructions on writing, sketches and drawing labels."
+          }
+    ],
     questionFigure: {
           "candId": "construction-studies-2013-HL-q4-original",
           "src": "/exam-figures/construction-studies/markbank/construction-studies-2013-HL-q4-original.png",
@@ -27981,15 +28016,50 @@ export const CARDS: SecCard[] = [
     taskGroups: [{"sourceCardId":"cons-2012-hl-q5-a","label":"a","marks":30,"rowIds":["a-tabulation","a-resistances","a-total-resistance","a-u-value"]},{"sourceCardId":"cons-2012-hl-q5-b","label":"b","marks":15,"rowIds":["b-heat-loss","b-duration","b-energy","b-oil","b-cost"]},{"sourceCardId":"cons-2012-hl-q5-c","label":"c","marks":15,"rowIds":["c-notes","c-sketches"]}],
     sourceMaterial: {
           "kind": "source-illustration",
-          "label": "ORIGINAL QUESTION 5",
-          "title": "Uninsulated ground floor U-value, heat-loss cost and a Passive floor",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
           "pages": [
-                1,
                 3
           ],
-          "attribution": "SEC Leaving Certificate Construction Studies 2012 Higher Level — © State Examinations Commission.",
-          "presentationNote": "All printed data are retained in the original question. Part (b) uses the U-value from (a); the scheme’s worked answers are U = 0.704 W/m²K and an annual cost of €183.13."
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.05040153,
+                            0.38836105,
+                            0.97442967,
+                            0.93824228
+                      ]
+                }
+          ],
+          "sourceFileid": "LC029ALP000EV.pdf",
+          "attribution": "SEC Construction Studies 2012 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "DRAWING INSTRUCTIONS",
+                "title": "Writing and drawing instructions",
+                "pages": [
+                      1
+                ],
+                "regions": [
+                      {
+                            "p": 1,
+                            "r": [
+                                  0.15960486,
+                                  0.75771971,
+                                  0.85682609,
+                                  0.87410926
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC029ALP000EV.pdf",
+                "attribution": "SEC Leaving Certificate Construction Studies 2012 Higher Level — © State Examinations Commission.",
+                "presentationNote": "Official instructions on writing, sketches and drawing labels."
+          }
+    ],
     questionFigure: {
           "candId": "construction-studies-2012-HL-q5-original",
           "src": "/exam-figures/construction-studies/markbank/construction-studies-2012-HL-q5-original.png",
