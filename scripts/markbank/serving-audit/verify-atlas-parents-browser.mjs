@@ -104,9 +104,25 @@ try {
       // Whole-element captures can be clipped by the app's own scroll area.
       // Capture each part in view as well, retaining the panel capture as context.
       const rows = parts.locator('ol > li');
+      const partVisibility = [];
       for (let index = 0; index < c.selectedCards.length; index++) {
-        await rows.nth(index).scrollIntoViewIfNeeded();
-        await rows.nth(index).screenshot({ path: resolve(destination, `${name}-part-${index + 1}.png`), animations: 'disabled' });
+        const row = rows.nth(index);
+        // A row can be inside the viewport yet covered by the fixed phone
+        // navigation. Centre it and prove that the captured pixels are clear.
+        await row.evaluate(async element => {
+          element.scrollIntoView({ block: 'center', inline: 'nearest', behavior: 'instant' });
+          await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+        });
+        const visible = await row.evaluate(element => {
+          const box = element.getBoundingClientRect();
+          const xs = [box.left + 2, box.left + box.width / 2, box.right - 2];
+          const ys = [box.top + 2, box.top + box.height / 2, box.bottom - 2];
+          return { top: box.top, bottom: box.bottom, height: box.height,
+            unobscured: xs.every(x => ys.every(y => element.contains(document.elementFromPoint(x, y)))) };
+        });
+        assert.ok(visible.unobscured, `${name}: part ${index + 1} is fully visible above fixed controls`);
+        partVisibility.push(visible);
+        await row.screenshot({ path: resolve(destination, `${name}-part-${index + 1}.png`), animations: 'disabled' });
       }
       await practice.scrollIntoViewIfNeeded();
       await page.screenshot({ path: resolve(destination, `${name}-practice-link.png`), animations: 'disabled' });
@@ -139,7 +155,7 @@ try {
       }
       const practiceTheme = await verifyTheme(bank);
       await page.screenshot({ path: resolve(destination, `${name}-practice.png`), animations: 'disabled' });
-      results.push({ ...c, width, theme, opened: true, exactPracticeLink: true, practiceOpened: true, actualInPlaceClick: inPlace, geometry, partGeometry, atlasTheme, practiceTheme });
+      results.push({ ...c, width, theme, opened: true, exactPracticeLink: true, practiceOpened: true, actualInPlaceClick: inPlace, geometry, partGeometry, partVisibility, atlasTheme, practiceTheme });
       console.log(`ATLAS ${name}: parent parts and exact Mark Bank task opened`);
     }
   }
