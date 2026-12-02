@@ -28569,8 +28569,7 @@
         "id": "r-1",
         "kind": "alt",
         "verbatim": "Poseidon/ Neptune",
-        "marks": 4,
-        "contextNote": "4 marks: Poseidon/ Neptune"
+        "marks": 4
       }
     ],
     "coversAsks": 1,
@@ -28613,7 +28612,7 @@
       {
         "id": "r-1",
         "kind": "anyN",
-        "verbatim": "e.g.: sea, trident, horses, dolphins.",
+        "verbatim": "sea, trident, horses, dolphins.",
         "marks": null,
         "openList": true,
         "group": {
@@ -28626,7 +28625,7 @@
             "dolphins"
           ]
         },
-        "contextNote": "8 marks: 4 marks each for valid symbol, e.g.: sea, trident, horses, dolphins."
+        "contextNote": "8 marks: 4 marks each for valid symbol"
       }
     ],
     "coversAsks": 1,
@@ -28669,7 +28668,7 @@
       {
         "id": "r-1",
         "kind": "anyN",
-        "verbatim": "e.g.: columns, podium, frieze, circular shape, etc.",
+        "verbatim": "columns, podium, frieze, circular shape, etc.",
         "marks": null,
         "openList": true,
         "group": {
@@ -28682,7 +28681,7 @@
             "circular shape"
           ]
         },
-        "contextNote": "9 marks: 3 marks each feature, e.g.: columns, podium, frieze, circular shape, etc."
+        "contextNote": "9 marks: 3 marks each feature"
       }
     ],
     "coversAsks": 1,
@@ -28725,8 +28724,7 @@
         "id": "r-i",
         "kind": "point",
         "verbatim": "(i) True",
-        "marks": 4,
-        "contextNote": "12 marks, 4 marks each. (i) True (ii) False (iii) True"
+        "marks": 4
       },
       {
         "id": "r-ii",
@@ -28780,27 +28778,17 @@
     "totalMarks": 10,
     "rows": [
       {
-        "id": "r-1",
-        "kind": "anyN",
-        "verbatim": "e.g.: tiered seats, theatron, stage, skene, etc.",
-        "marks": null,
-        "openList": true,
-        "group": {
-          "claimMax": 3,
-          "perOption": 4,
-          "options": [
-            "tiered seats",
-            "theatron",
-            "stage",
-            "skene"
-          ],
-          "perOptionSteps": [
-            4,
-            3,
-            3
-          ]
-        },
-        "contextNote": "10 marks: marks for each feature identified (4+3+3 marks, in any order), e.g.: tiered seats, theatron, stage, skene, etc."
+        "id": "distinct-features",
+        "kind": "criterion",
+        "verbatim": "marks for each feature identified",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          7,
+          10
+        ],
+        "contextNote": "(4+3+3 marks, in any order), e.g.: tiered seats, theatron, stage, skene, etc."
       }
     ],
     "coversAsks": 1,
@@ -28843,7 +28831,7 @@
       {
         "id": "r-1",
         "kind": "anyN",
-        "verbatim": "e.g.: gladiator combat, wild animal hunts, public executions, re-enactments of battles.",
+        "verbatim": "gladiator combat, wild animal hunts, public executions, re-enactments of battles.",
         "marks": null,
         "openList": true,
         "group": {
@@ -28856,7 +28844,7 @@
             "re-enactments of battles"
           ]
         },
-        "contextNote": "4 marks, any valid answer, e.g.: gladiator combat, wild animal hunts, public executions, re-enactments of battles."
+        "contextNote": "4 marks, any valid answer"
       }
     ],
     "coversAsks": 1,
@@ -28899,7 +28887,7 @@
       {
         "id": "r-1",
         "kind": "anyN",
-        "verbatim": "e.g.: shape, tiered seating, outdoors.",
+        "verbatim": "shape, tiered seating, outdoors.",
         "marks": null,
         "openList": true,
         "group": {
@@ -28911,7 +28899,7 @@
             "outdoors"
           ]
         },
-        "contextNote": "8 marks, 4 marks each: any valid point, e.g.: shape, tiered seating, outdoors."
+        "contextNote": "8 marks, 4 marks each: any valid point"
       }
     ],
     "coversAsks": 1,

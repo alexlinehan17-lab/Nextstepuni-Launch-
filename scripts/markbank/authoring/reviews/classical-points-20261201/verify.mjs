@@ -39,36 +39,30 @@ for (const level of ['higher', 'ordinary']) {
 }
 assert.equal(preserved, 516);
 assert.equal(all.length, 523);
-const previous = '0e22542b0309948043065ad586ead10b1508e198';
+const previous = '524aee6409aba5d05fd553dcaaf9601719f4ec4b';
 for (const level of ['higher', 'ordinary']) {
   const path = `components/MarkBank/cards/classical-studies/${level}.ts`;
   const before = cardsFrom(execFileSync('git', ['show', `${previous}:${path}`], { encoding: 'utf8' }));
   for (const card of before) {
     const after = all.find(c => c.id === card.id);
-    if (card.id === 'clas-2026-ol-q4b') {
-      const { questionFigure, ...rest } = after;
-      assert.equal(rest.questionText, card.questionText.replace(/\\n/g, ' ').replace(/\s+/g, ' ').trim(), 'Only generated whitespace normalization is permitted');
-      assert.equal(canonical(card), canonical({ ...rest, questionText: card.questionText }), 'Grid binding and generated whitespace must be the only runtime changes');
-      assert.equal(questionFigure.includesPrompt, true);
-      const figure = json('components/MarkBank/figures-classical-studies.json')['classical-studies-2026-ol-q4b-true-false'];
-      for (const key of ['src', 'alt', 'attribution']) assert.equal(questionFigure[key], figure[key]);
-      assert.equal(questionFigure.srcHash, figure.md5);
-      assert.equal(questionFigure.srcHash, createHash('md5').update(readFileSync('public' + figure.src)).digest('hex'));
-    } else assert.equal(canonical(card), canonical(after), card.id);
+    const addition = additions.find(c => c.id === card.id);
+    const expected = addition ? { ...card, rows: addition.rows } : card;
+    assert.equal(canonical(after), canonical(expected), `Only reviewed guidance/scoring rows change: ${card.id}`);
   }
 }
 const authoredBefore = JSON.parse(execFileSync('git', ['show', `${previous}:scripts/markbank/authored/classical-studies.json`], { encoding: 'utf8' }));
 const authoredAfter = json('scripts/markbank/authored/classical-studies.json');
 assert.equal(authoredBefore.length, authoredAfter.length);
 for (let i = 0; i < authoredBefore.length; i++) {
-  const card = authoredBefore[i], after = authoredAfter[i];
-  if (card.id === 'clas-2026-ol-q4b') {
-    const { questionFigureKey, questionFigureIncludesPrompt, ...rest } = after;
-    assert.equal(canonical(card), canonical(rest));
-    assert.equal(questionFigureKey, 'classical-studies-2026-ol-q4b-true-false');
-    assert.equal(questionFigureIncludesPrompt, true);
-  } else assert.equal(canonical(card), canonical(after), card.id);
+  const card = authoredBefore[i], after = authoredAfter[i], addition = additions.find(c => c.id === card.id);
+  assert.equal(canonical(after), canonical(addition ? { ...card, rows: addition.rows } : card));
 }
+const grid = all.find(c => c.id === 'clas-2026-ol-q4b').questionFigure;
+const figure = json('components/MarkBank/figures-classical-studies.json')['classical-studies-2026-ol-q4b-true-false'];
+assert.equal(grid.includesPrompt, true);
+for (const key of ['src', 'alt', 'attribution']) assert.equal(grid[key], figure[key]);
+assert.equal(grid.srcHash, figure.md5);
+assert.equal(grid.srcHash, createHash('md5').update(readFileSync('public' + figure.src)).digest('hex'));
 const oldAuthoredIds = new Set(JSON.parse(old('scripts/markbank/authored/classical-studies.json')).map(c => c.id));
 assert.deepEqual(all.filter(c => !oldAuthoredIds.has(c.id)).map(c => c.id).sort(), [...addedIds].sort());
 for (const input of additions) {
@@ -106,7 +100,7 @@ for (const subject of Object.keys(baselineBefore)) {
 assert.equal(baselineAfter['classical-studies'].cards, 523);
 const contentHash = hash(Buffer.concat(['higher', 'ordinary'].map(level =>
   readFileSync(`components/MarkBank/cards/classical-studies/${level}.ts`)))).slice(0, 16);
-if (process.argv.includes('--refresh-grid-fingerprint')) {
+if (process.argv.includes('--refresh-content-fingerprint')) {
   baselineAfter['classical-studies'].contentHash = contentHash;
   const originalText = read(baselinePath);
   const subjectStart = originalText.indexOf('  "classical-studies": {');
@@ -133,9 +127,9 @@ const report = {
   taskBoundaryCropsInspected: boundaries.length, contentHash,
   all25AuditCategoriesReviewed: true, cardStandardSection11Checked: true,
   independentReviewComplete: false, visualReviewComplete: false,
-  openExampleMenusAwaitSharedUi: 5,
-  gridPresentationBase: previous, fullObjectsUnchangedFromGridBase: 522,
-  changedOnlyQuestionFigure: 'clas-2026-ol-q4b',
+  openExampleMenusAwaitSharedUi: 4,
+  guidanceRepairBase: previous, fullObjectsUnchangedFromGuidanceBase: 516,
+  changedOnlyReviewedRows: additions.map(c => c.id),
 };
 writeFileSync(resolve(root, directory, 'integrity.json'), `${JSON.stringify(report, null, 2)}\n`);
 console.log(JSON.stringify(report));

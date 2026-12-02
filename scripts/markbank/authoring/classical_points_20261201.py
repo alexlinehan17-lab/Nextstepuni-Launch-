@@ -85,7 +85,7 @@ def build():
     assert glyphs["\uf0fc"] == "✓"
     ledger = {a["address"]: a for a in json.loads((SOURCE / "reading.json").read_text())["asks"]}
     # Page/price/topic decisions after full-page visual review; text below is
-    # sliced from those pages, not retyped. Five menus are deliberately open.
+    # sliced from those pages, not retyped. Four menus are deliberately open; the theatre uses its published count ladder.
     specs = [
         (1, "a", 3, 7, 4, "3-0", "mythology", 1, None),
         (1, "b", 3, 7, 8, "3-0", "mythology", 1, [4, 4]),
@@ -133,9 +133,26 @@ def build():
             group = {"claimMax": len(steps), "perOption": steps[0], "options": options}
             if len(set(steps)) > 1:
                 group["perOptionSteps"] = steps
-            rows = [{"id": "r-1", "kind": "anyN", "verbatim": example_text,
+            rows = [{"id": "r-1", "kind": "anyN", "verbatim": example_text.split("e.g.:", 1)[1].strip(),
                      "marks": None, "openList": True, "group": group}]
-        rows[0]["contextNote"] = entry
+        if q == 6:
+            # The illustrative terms may overlap (tiered seats/theatron). Score
+            # the number of distinct correct features, never individual example
+            # ticks. The printed4+3+3 in any order gives the exact cumulative
+            # ladder0,4,7,10; no other partial award is inferred.
+            assert steps == [4, 3, 3]
+            label = 'marks for each feature identified'
+            assert label in entry
+            rows = [{"id": "distinct-features", "kind": "criterion",
+                     "verbatim": label, "marks": marks,
+                     "permittedMarks": [0, 4, 7, 10],
+                     "contextNote": entry.split(label, 1)[1].strip()}]
+        elif steps:
+            # Examples already appear individually. Keep the published award
+            # rule once, without printing that same answer list below them.
+            rows[0]["contextNote"] = entry.split('e.g.:', 1)[0].rstrip(' ,')
+        # Single identifications and true/false verdicts already carry their
+        # exact answers and individual marks; the repeated scheme line adds none.
         card_id = f"clas-2026-ol-q{q}{part}"
         card = {"id": card_id, "subjectId": "classical-studies", "level": "ordinary", "year": 2026,
                 "section": "A", "topicId": f"classical-studies-{topic}", "conceptId": concept_for(question),
@@ -179,7 +196,7 @@ def build():
                         "illustrationPage": image_page, "filing": filings[card_id],
                         "questionBoundary": {"region": region, "reason": boundary_reason,
                                              "rule": "CARD-STANDARD section 11, 1 December 2026"},
-                        "openExampleMenuNeedsSharedUiReview": steps is not None})
+                        "openExampleMenuNeedsSharedUiReview": steps is not None and q != 6})
         cards.append(card)
     assert len(cards) == 7 and sum(c["totalMarks"] for c in cards) == 55
     return cards, filings, records
@@ -218,7 +235,7 @@ def main():
     print(json.dumps({"newDraftCards": 7, "sourceMarks": 55, "unchangedExistingCards": 516,
                       "unchangedExistingFilings": len(before_filing["asks"]),
                       "sourceReviewBase": BASE, "independentReviewComplete": False,
-                      "visualReviewComplete": False, "openExampleMenusPendingSharedUi": 5}))
+                      "visualReviewComplete": False, "openExampleMenusPendingSharedUi": 4}))
 
 
 if __name__ == "__main__":

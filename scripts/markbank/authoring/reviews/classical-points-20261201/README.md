@@ -90,22 +90,34 @@ readability/enlargement still needs actual screenshot inspection.
 Keep this batch draft. Independent boundary/category/scoring review and the
 approved laptop/phone design checks in light/dark remain outstanding.
 
-Five cards have open example menus: Q1(b), Q3(b), Q6(a), Q7(a), Q7(b). Their
-`openList: true` and exact guidance are retained, but the current shared
-`SessionScreen.tsx` anyN renderer returns before its synonym/other-answer
-control. Its score also accepts only published option indices. A student with
-a valid unlisted answer therefore cannot claim it through that menu. The
-shared-code owner must provide bounded claims for unlisted valid answers,
-preserving each task's limit and the 4+3+3 order-independent allocation. Do
-not convert the example list into an exhaustive answer key, invent answer
-options, or turn the cards into confidence-only holds.
+Four cards retain open example menus: Q1(b), Q3(b), Q7(a) and Q7(b).
+Audit#461's pushed bfd8946d supplies bounded unlisted-answer claims. Its
+integration with the exact source cards still needs approved-design checks
+and the serialized audit release; this branch changes no shared implementation.
 
-The current menu also repeats its full e.g. list across the heading/options/guidance; shared S9/T1 must present that pool once without losing its qualification.
+The 2December source follow-up removes repeated answer lists from menu labels
+and context notes, keeping every example in its option once and the complete
+allocation rule separately. Identification/true-false answers no longer
+repeat beneath the first row. The original complete scheme entries remain
+in source-records.json; qualifications are retained through openList and the
+explicit valid-answer rule.
 
-Q6(a)'s terms are reproduced as printed. The independent scorer should also
-review when descriptions overlap (for example a feature and its Greek name)
-so the same architectural feature is not credited twice. No unstated
-equivalence rule or named four-mark feature has been invented here.
+Q6(a)'s examples can describe the same feature. It now assesses the count of
+distinct correct features as0/4/7/10, the exact cumulative result of published
+4+3+3 in any order. The complete original example guidance remains once,
+without separate ticks on potentially overlapping terms. This introduces no
+equivalence mapping, no named four-mark feature and no unsupported intermediate
+award. Zero is explicit in the sitting's scheme PDF7. The new claim key ignores
+old example-index picks. Any correct feature can be the first; there are no
+position-specific controls that would misprice a single answer in a later slot.
+
+The source helper reproduces this follow-up. Current verify.mjs compares all
+523 prior objects against524aee640, allowing only the seven reviewed rows,
+and still proves every original516 object/Atlas join exactly against the
+addition base. grid-verify.mjs is the unchanged historical printed-grid proof.
+All 25 categories and section11 are rechecked: S9 removes repetition, S8/T1/T4
+retain distinct open answers and published count awards; question wording,
+marks, IDs, filings, images and own-question boundaries remain unchanged.
 
 No shared UI, scoring implementation or stylesheet is changed. No old-frame
 capture is offered as approved-design acceptance, and no browser retry or
@@ -116,3 +128,9 @@ Alex's 1 December ruling permits this terminal to merge its own completed
 work after #464, current-main integration/regeneration and latest-head required
 checks. Use STATUS.md's MERGING/MERGED protocol, then verify live. The #432
 design branch is excluded. No obsolete coordinator merge permission applies.
+
+Final guidance follow-up validation: 523/drop0, all 516 prior full objects and
+Atlas joins unchanged; all seven existing source boundaries/figures retained.
+327 tests, configured test types and lint pass. The original source helper
+reproduces all seven drafts with the reviewed rows. Current approved-design
+and independent acceptance remain open.

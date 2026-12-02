@@ -39,23 +39,36 @@ describe('Classical Studies 2026 Ordinary priced additions', () => {
     expect(c.sourceMaterial?.regions).toEqual([[0.09, 0.415, 0.91, 0.53]]);
   });
 
-  it('pays theatre features 4, then 3, then 3 without binding four marks to a named feature', () => {
+  it('scores distinct theatre features on the exact cumulative4+3+3 ladder', () => {
     const c = card('q6a');
-    expect(c.rows[0].group?.perOptionSteps).toEqual([4, 3, 3]);
-    for (let i = 0; i < 4; i++) expect(marksClaimed(c, {}, { 'r-1': [i] })).toBe(4);
-    expect(marksClaimed(c, {}, { 'r-1': [3, 0] })).toBe(7);
-    expect(marksClaimed(c, {}, { 'r-1': [3, 0, 1] })).toBe(10);
-    expect(marksClaimed(c, {}, { 'r-1': [3, 0, 1, 2] })).toBe(10);
-    expect(marksClaimed(c, {}, { 'r-1': [3, 3] })).toBe(4);
+    const row = c.rows[0];
+    expect(row.kind).toBe('criterion');
+    expect(row.group).toBeUndefined();
+    expect(row.permittedMarks).toEqual([0, 4, 7, 10]);
+    expect(row.contextNote).toBe('(4+3+3 marks, in any order), e.g.: tiered seats, theatron, stage, skene, etc.');
+    for (const mark of [0, 4, 7, 10]) expect(marksClaimed(c, { 'distinct-features': mark })).toBe(mark);
+    for (const mark of [-1, 1, 2, 3, 5, 6, 8, 9, 11]) expect(marksClaimed(c, { 'distinct-features': mark })).toBe(0);
+    expect(marksClaimed(c, { 'r-1': 'yes' }, { 'r-1': [0, 1, 2] })).toBe(0);
+  });
+
+  it('shows example answers once while retaining each published allocation rule', () => {
+    expect(card('q1a').rows[0].contextNote).toBeUndefined();
+    expect(card('q4b').rows.every(row => !row.contextNote)).toBe(true);
+    for (const part of ['q1b', 'q3b', 'q7a', 'q7b']) {
+      const row = card(part).rows[0];
+      expect(row.contextNote).not.toContain('e.g.:');
+      expect(row.contextNote).toMatch(/marks/);
+      expect(row.group!.options.every(option => !row.contextNote!.includes(option))).toBe(true);
+    }
   });
 
   it('retains the scheme’s non-exhaustive examples and their distinct limits', () => {
     for (const [part, count, marks] of [
-      ['q1b', 2, 4], ['q3b', 3, 3], ['q6a', 3, 4], ['q7a', 1, 4], ['q7b', 2, 4],
+      ['q1b', 2, 4], ['q3b', 3, 3], ['q7a', 1, 4], ['q7b', 2, 4],
     ] as const) {
       const row = card(part).rows[0];
       expect(row.openList).toBe(true);
-      expect(row.verbatim).toMatch(/^e\.g\.:/);
+      expect(row.verbatim.startsWith(row.group!.options[0])).toBe(true);
       expect(row.group?.claimMax).toBe(count);
       expect(row.group?.perOption).toBe(marks);
     }

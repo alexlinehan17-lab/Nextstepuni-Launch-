@@ -168,7 +168,7 @@
       "reason": "The complete theatre image I; exclude Question 5 and its Crito cartoon on the same page.",
       "rule": "CARD-STANDARD section 11, 1 December 2026"
     },
-    "openExampleMenuNeedsSharedUiReview": true
+    "openExampleMenuNeedsSharedUiReview": false
   },
   {
     "id": "clas-2026-ol-q7a",

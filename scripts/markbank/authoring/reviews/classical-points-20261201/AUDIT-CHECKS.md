@@ -34,3 +34,11 @@ The complete revised audit handoff, all 25 category recipes/acceptance checks an
 Release also requires independent review, the current approved design in laptop/phone/light/dark, #464/current-main integration, latest-head required checks, serialized own merge and live verification. #432 is not part of this release.
 
 2 December Q4(b) follow-up: original inspected blank grid is now the inline question. All source wording, three verdicts, marks, IDs, filings and 522 other runtime objects remain unchanged. Eight scoring combinations and 326 total checks pass, as do configured types/lint. See grid-repair.json; required full-deck CI and final visual/independent/live acceptance remain pending. Section11 rechecked: no(a)/(c), page furniture or other scheme row enters this card.
+
+
+2December follow-up: source guidance now appears once. Four open example
+menus remain; their audit-owned bounded other-answer path is pending actual
+source review. Q6(a) is an open distinct-feature count with the exact0/4/7/10
+ladder from4+3+3 in any order. Full original indicative material and explicit
+scheme-page7zero rule retained. No inferred synonym map or intermediate mark.
+All seven exact tasks, totals, stable identities and section11 boundaries stay.
