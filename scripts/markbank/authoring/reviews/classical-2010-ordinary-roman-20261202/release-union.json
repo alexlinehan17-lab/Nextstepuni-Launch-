@@ -1,8 +1,8 @@
 {
-  "at": "2026-12-02T16:21:53.103Z",
-  "mainBase": "296f9f6e0007cf02d5c7052deb7d4ad4dbe6c588",
+  "at": "2026-12-02T18:50:33.837Z",
+  "mainBase": "3239605362342327df026204d2abb7a2f20f3e8f",
   "acceptedEightHead": "dd131994cb9b97ac5629cc2585a716c63de62ad7",
-  "sourceHead": "8c253396473b65ff3d7e886e721df03ac3fcea16",
+  "sourceHead": "dbb6dfcc3674767021d5c284805e875398183cbe",
   "cards": 644,
   "priorMainFullObjectsAndOrderExact": 631,
   "priorMainJoinsExact": 631,
@@ -26,7 +26,7 @@
   "acceptedEightObjectSha256": "f58f2c914db79c8c1af3970f6024d7cfd3258a0140397c461ddbad9f749e4d7e",
   "runtimeFullObjectsSha256": "e2c83863014717a09e5b39ae73baf1cf26aee89bf9398abee634d2ba78b1b1b9",
   "unplaced": 0,
-  "releaseScope": "Candidate thirteen-card union; current-main integration after490/495 and finalCI required.",
+  "releaseScope": "Thirteen-card union integrated with actual main after495; final-headCI and serialized live release still required.",
   "romanVisualAcceptance": false,
   "productionAcceptance": false
 }

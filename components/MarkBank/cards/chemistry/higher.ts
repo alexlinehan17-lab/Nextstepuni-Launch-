@@ -9322,14 +9322,85 @@ export const CARDS: SecCard[] = [
     id: "chem-2026-hl-q2-b-i-iv", topicId: "chem-4-2", conceptId: "preparation-of-soap",
     section: "A", questionRef: "2026 HL Q2(b)(i)–(iv)",
     stem: "A sample of soap was prepared by a student by refluxing vegetable fat with excess sodium hydroxide in the presence of a suitable solvent.",
-    questionText: "(i) Name the type of reaction that occurred during reflux. (ii) Identify a suitable solvent for use in the preparation of soap. The solvent was removed by distillation. (iii) Why was it desirable to remove the solvent after the reflux? (iv) How was the soap isolated from the other substances left in the reaction mixture?",
-    tariffModel: {"kind":"orderedSplit","notation":"[6+3+2+2+2]"}, totalMarks: 15,
+    questionText: "(i) Name the type of reaction that occurred during reflux.\n(ii) Identify a suitable solvent for use in the preparation of soap.\n\nThe solvent was removed by distillation.\n(iii) Why was it desirable to remove the solvent after the reflux?\n(iv) How was the soap isolated from the other substances left in the reaction mixture?",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "saponification / base hydrolysis / substitution", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "ethanol / alcohol", marks: null, openList: true },
-    { id: "r-3", kind: "point", verbatim: "soap is soluble in the solvent / maximise yield of soap", marks: null, openList: true },
-    { id: "r-4", kind: "point", verbatim: "reference to using brine", marks: null, openList: true },
-    { id: "r-5", kind: "point", verbatim: "reference to filtration", marks: null, openList: true },
+    { id: "soap-guidance-1", kind: "point", verbatim: "saponification / base hydrolysis / substitution", marks: null, contextNote: "(i)" },
+    { id: "soap-guidance-2", kind: "point", verbatim: "ethanol / alcohol", marks: null, contextNote: "(ii)" },
+    { id: "soap-guidance-3", kind: "point", verbatim: "soap is soluble in the solvent / maximise yield of soap", marks: null, contextNote: "(iii)" },
+    { id: "soap-guidance-4", kind: "point", verbatim: "reference to using brine //\nreference to filtration", marks: null, contextNote: "(iv)" },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "OFFICIAL SOURCE",
+          "title": "Source and question",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.09072276,
+                            0.29691211,
+                            0.91562788,
+                            0.46793349
+                      ]
+                }
+          ],
+          "attribution": "SEC Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the concise prompt above."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": true,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "Q2(b)(i)–(iv) — preparation of soap",
+                "pages": [
+                      7
+                ],
+                "regions": [
+                      {
+                            "p": 7,
+                            "r": [
+                                  0.09072276,
+                                  0.40973872,
+                                  0.91562788,
+                                  0.62945368
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC022ALP000EV",
+                "attribution": "SEC Chemistry 2026 Higher Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The scheme prints five awards, [6+3+2+2+2], but marks the two answers to (iv) as alternatives. Use the original guidance to review your answer; no exam mark is calculated here."
+          },
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": false,
+                "label": "MARKING SYMBOLS",
+                "title": "General rules 2–4",
+                "pages": [
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.09072276,
+                                  0.23634204,
+                                  0.91562788,
+                                  0.37529691
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC022ALP000EV",
+                "attribution": "SEC Chemistry 2026 Higher Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "A single slash separates equivalent answers. A double slash separates mutually exclusive answers."
+          }
     ],
   } as SecCard,
   {
@@ -30177,19 +30248,67 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2012 HL Q1(a)",
     stem: "A student determined the concentration of a hydrochloric acid solution by titration with 25.0 cm³ portions of a 0.05 M primary standard solution of anhydrous sodium carbonate. The portions of sodium carbonate solution were measured into a conical flask using a 25 cm³ pipette. The hydrochloric acid solution was added from a burette. The mean titre was 20.8 cm³.",
     questionText: "Explain the underlined term.",
-    tariffModel: {"kind":"orderedSplit","notation":"[3 + 2]"}, totalMarks: 5,
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "can be dissolved (used) to make up a solution of exact (known) concentration / no need to standardise by titration (can be made up directly)", marks: null, contextNote: "The scheme prices its two points \"ANY TWO: (3 + 2)\".", openList: true },
-    { id: "r-2", kind: "point", verbatim: "pure / stable / anhydrous (not hydrated) / no water loss (no efflorescence) / not deliquescent (not hygroscopic ) / does not sublime / high formula (molecular, molar) mass (Mr)", marks: null, openList: true },
+    { id: "primary-standard-points", kind: "anyN", verbatim: "Explain the underlined term.", marks: 5, contextNote: "The first correct point earns 3 marks; the second earns 2 more. Count at most one point from each printed group. Slash-separated phrases are alternatives for the same point; equivalent wording is acceptable.", group: {"claimMax":2,"perOption":3,"perOptionSteps":[3,2],"options":["can be dissolved (used) to make up a solution of exact (known) concentration / no need to standardise by titration (can be made up directly)","pure / stable / anhydrous (not hydrated) / no water loss (no efflorescence) / not deliquescent (not hygroscopic ) / does not sublime / high formula (molecular, molar) mass (Mr)"]} },
     ],
-    questionFigure: {
-          "candId": "chemistry-2012-HL-paper-q1a-print",
-          "src": "/exam-figures/chemistry/markbank/chemistry-2012-HL-paper-q1a-print.png",
-          "srcHash": "a09aef091a20308136a2cecd1531f614",
-          "alt": "The paper's own print of 2012 HL Q1(a): \"A student determined the concentration of a hydrochloric acid solution by titration with 25.0 cm³ portions of a 0.05 M primary standard solution of anhydrous sodium carbonate. The portions of sodium carbonate solution were measured into a conical flask using a 25 cm³ pipette. The hydrochloric acid solution was added from a burette. The mean titre was 20.8 cm³.\", the words \"primary standard\" underlined; \"The balanced equation for the titration reaction was:\" and, in bold, \"2HCl + Na₂CO₃ → 2NaCl + H₂O + CO₂\", its arrow drawn; then \"(a) Explain the underlined term.\" and its mark \"(5)\".",
-          "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Chemistry 2012 Higher Level — © State Examinations Commission"
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.10080307,
+                            0.12589074,
+                            0.88706701,
+                            0.28503563
+                      ]
+                }
+          ],
+          "transcripts": {
+                "2": "A student determined the concentration of a hydrochloric acid solution by titration with 25.0 cm³ portions of a 0.05 M primary standard solution of anhydrous sodium carbonate. The portions of sodium carbonate solution were measured into a conical flask using a 25 cm³ pipette. The hydrochloric acid solution was added from a burette. The mean titre was 20.8 cm³.\n\nThe balanced equation for the titration reaction was:\n2HCl + Na₂CO₃ → 2NaCl + H₂O + CO₂\n\n(a) Explain the underlined term. (5)"
+          },
+          "transcriptInitiallyOpen": true,
+          "transcriptUnderlines": {
+                "2": [
+                      "primary standard"
+                ]
+          },
+          "displayInline": true,
+          "attribution": "SEC Chemistry 2012 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": false,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "Q1(a) — primary standard",
+                "pages": [
+                      5
+                ],
+                "regions": [
+                      {
+                            "p": 5,
+                            "r": [
+                                  0.10079358,
+                                  0.07601943,
+                                  0.88698352,
+                                  0.16272909
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC022ALP000EV",
+                "attribution": "SEC Chemistry 2012 Higher Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original guidance prices the two points together at 3 + 2 marks."
+          }
+    ],
   } as SecCard,
   {
     ...base, kind: "question",

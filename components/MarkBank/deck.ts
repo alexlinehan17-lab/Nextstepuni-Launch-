@@ -1965,7 +1965,7 @@ const scientificMethod: SecCard = {
  * reference collides with a generated one are dropped in favour of the generated
  * version, which went through independent verification.
  */
-const HAND_BUILT: SecCard[] = [
+export const HAND_BUILT: SecCard[] = [
   digestiveParts, peristalsis, rhizopus, rhizopusSexual, scientificMethod,
 ];
 

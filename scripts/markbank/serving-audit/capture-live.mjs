@@ -1,6 +1,7 @@
 /** Usage: node --experimental-vm-modules capture-live.mjs <output.json> */
 import fs from 'node:fs/promises';
 import { createHash } from 'node:crypto';
+import assert from 'node:assert/strict';
 import { liveModules } from './live-modules.mjs';
 
 const base = 'https://nextstepuni-app.web.app/';
@@ -23,16 +24,38 @@ const importGroup = (asset, text) => {
   const file = asset.split('/').pop();
   return text.match(new RegExp(`import\\{([^}]+)\\}from["']\\./${file.replaceAll('.', '\\.')}["']`))?.[1];
 };
-if (!importGroup(curriculumAsset, consumers.text)?.includes('h as z')
-    || !importGroup(atlasAsset, consumers.text)?.includes('f as M')
-    || !catalog.S?.find(s => s.id === 'japanese') || typeof catalog.h !== 'function'
-    || !atlas.f.toString().includes('.groups.filter') || !atlas.o.toString().includes('Promise.resolve')) {
-  throw new Error('Production export bindings changed: inspect consumers and update before continuing');
-}
+// Minified export letters change when unrelated exports are added. Identify
+// each inspected role uniquely, and require the deployed consumer to import
+// the same loader/group/card bindings. Ambiguity still fails closed.
+const bindings = {};
+const role = (namespace, name, check) => {
+  const matches = Object.entries(namespace).filter(([, value]) => check(value));
+  assert.equal(matches.length, 1, `${name}: production role must be unique`);
+  const [key, value] = matches[0];
+  bindings[name] = { key, ...(typeof value === 'function'
+    ? { functionSha256: createHash('sha256').update(value.toString()).digest('hex') } : {}) };
+  return value;
+};
+const subjects = role(catalog, 'subjects', value => Array.isArray(value)
+  && value.some(s => s?.id === 'japanese') && value.every(s => typeof s.id === 'string' && typeof s.title === 'string' && Array.isArray(s.strands)));
+const sizes = role(catalog, 'sizes', value => value && typeof value === 'object'
+  && typeof value.biology?.higher === 'number' && typeof value.japanese?.ordinary === 'number');
+const loadCards = role(catalog, 'loadCards', value => typeof value === 'function'
+  && value.toString().includes('.CARDS') && value.toString().includes('"biology"') && value.toString().includes('questionRef'));
+const modelGroups = role(atlas, 'modelGroups', value => typeof value === 'function'
+  && value.toString().includes('.groups.filter') && value.toString().includes('.topics.filter'));
+const ensureModelLoaded = role(atlas, 'ensureModelLoaded', value => typeof value === 'function'
+  && value.toString().includes('Promise.resolve') && value.toString().includes('.endsWith(') && value.toString().includes('.json'));
+const cardTopics = role(atlas, 'cardTopics', value => typeof value === 'function'
+  && value.toString().includes('.get(') && value.toString().includes('??null') && value.toString().length < 90);
+const imports = asset => new Set((importGroup(asset, consumers.text) ?? '').split(',').map(binding => binding.trim().split(/\s+as\s+/)[0]));
+assert.ok(imports(curriculumAsset).has(bindings.loadCards.key), 'consumer imports actual deck loader');
+assert.ok(imports(atlasAsset).has(bindings.modelGroups.key), 'consumer imports actual topic groups');
+assert.ok(imports(atlasAsset).has(bindings.cardTopics.key), 'consumer imports actual card topics');
 const canonical = value => Array.isArray(value) ? value.map(canonical)
   : value && typeof value === 'object' ? Object.fromEntries(Object.keys(value).sort().map(k => [k, canonical(value[k])])) : value;
 const hash = value => createHash('sha256').update(JSON.stringify(canonical(value))).digest('hex');
-const report = { capturedAt: new Date().toISOString(), base, main, curriculumAsset, atlasAsset,
+const report = { capturedAt: new Date().toISOString(), base, main, curriculumAsset, atlasAsset, bindings,
   method: 'Executed public production deck loaders and Atlas model in an isolated JS context. DOM bootstrap stubbed; no account or UI interaction. Actual UI and Listening Studio placement still require separate checks.',
   decks: [], subjectsWithoutDecks: [], failures: [], sources: [] };
 let previousSources = [];
@@ -44,22 +67,22 @@ if (process.argv.includes('--retry-failures')) {
   report.decks = previous.decks;
   previousSources = previous.sources;
 }
-for (const subject of catalog.S) {
-  const sizes = catalog.D[subject.id];
-  if (!sizes || !Object.values(sizes).some(n => n > 0)) { report.subjectsWithoutDecks.push({ id: subject.id, title: subject.title }); continue; }
-  for (const [level, advertisedCount] of Object.entries(sizes)) {
+for (const subject of subjects) {
+  const subjectSizes = sizes[subject.id];
+  if (!subjectSizes || !Object.values(subjectSizes).some(n => n > 0)) { report.subjectsWithoutDecks.push({ id: subject.id, title: subject.title }); continue; }
+  for (const [level, advertisedCount] of Object.entries(subjectSizes)) {
     if (!advertisedCount) continue;
     if (report.decks.some(d => d.subjectId === subject.id && d.level === level)) continue;
     try {
-      const cards = await catalog.h(subject.id, level);
-      await atlas.o(subject.id);
-      const groups = atlas.f(subject.id, level);
+      const cards = await loadCards(subject.id, level);
+      await ensureModelLoaded(subject.id);
+      const groups = modelGroups(subject.id, level);
       const topicIds = new Set(groups.flatMap(g => g.topics.map(t => t.id)));
       const written = cards.filter(c => !c.audioMaterial);
       const records = cards.map(c => ({ id: c.id, conceptId: c.conceptId, subjectId: c.subjectId,
         level: c.level, year: c.year, topicId: c.topicId, audio: Boolean(c.audioMaterial), hash: hash(c) }));
-      const unfiled = written.filter(c => !atlas.g(c.id)?.topics.length).map(c => c.id);
-      const missingFromModelMenu = written.filter(c => !atlas.g(c.id)?.topics.some(t => topicIds.has(t.id))).map(c => c.id);
+      const unfiled = written.filter(c => !cardTopics(c.id)?.topics.length).map(c => c.id);
+      const missingFromModelMenu = written.filter(c => !cardTopics(c.id)?.topics.some(t => topicIds.has(t.id))).map(c => c.id);
       const row = { subjectId: subject.id, title: subject.title, level, advertisedCount, loadedCount: cards.length,
         writtenCount: written.length, listeningCount: cards.length - written.length, modelGroups: groups.map(g => ({ id: g.id, label: g.label, level: g.level, topics: g.topics.length })),
         fallbackMenu: groups.length === 0, unfiled, missingFromModelMenu, cards: records };
@@ -71,6 +94,7 @@ for (const subject of catalog.S) {
     }
   }
 }
+assert.equal((await (await fetch(base)).text()).match(/src="(\/assets\/main-[^"]+\.js)"/)?.[1], main, 'Production changed during capture');
 report.sources = [...new Map([...previousSources, ...await live.evidence()].map(s => [s.url, s])).values()];
 report.totals = { subjects: new Set(report.decks.map(d => d.subjectId)).size, decks: report.decks.length,
   cards: report.decks.reduce((n, d) => n + d.loadedCount, 0), failures: report.failures.length };

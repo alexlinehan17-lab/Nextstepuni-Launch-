@@ -6,7 +6,7 @@ import { transformSync } from 'esbuild';
 import { runInNewContext } from 'node:vm';
 
 const dir = 'scripts/markbank/authoring/reviews/classical-2010-ordinary-roman-20261202/';
-const main = '296f9f6e0007cf02d5c7052deb7d4ad4dbe6c588';
+const main = '3239605362342327df026204d2abb7a2f20f3e8f';
 const eightHead = 'dd131994cb9b97ac5629cc2585a716c63de62ad7';
 const canonical = value => JSON.stringify(value, (_k, v) => v && typeof v === 'object' && !Array.isArray(v)
   ? Object.fromEntries(Object.keys(v).sort().map(k => [k, v[k]])) : v);
@@ -49,7 +49,7 @@ const receipt = {
   priorMainJoinsExact: Object.keys(mainJoins).length, addedIds: [...additions], addedPrintedPracticeMarks: 125,
   acceptedEightFullObjectsExact: true, acceptedEightObjectSha256: hash(canonical(all.filter(c => eight.includes(c.id)))),
   runtimeFullObjectsSha256: hash(canonical(all)), unplaced: 0,
-  releaseScope: 'Candidate thirteen-card union; current-main integration after490/495 and finalCI required.',
+  releaseScope: 'Thirteen-card union integrated with actual main after495; final-headCI and serialized live release still required.',
   romanVisualAcceptance: false, productionAcceptance: false,
 };
 writeFileSync(dir + 'release-union.json', JSON.stringify(receipt, null, 2) + '\n');

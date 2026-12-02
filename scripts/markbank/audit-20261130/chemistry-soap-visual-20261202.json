@@ -1,0 +1,266 @@
+{
+  "cardId": "chem-2026-hl-q2-b-i-iv",
+  "sourceHead": "a08a20eff7ed1a9223c62092da9ea8c181998a86",
+  "qaHead": "5423d88866036acff7e387930bfff25ebc057c25",
+  "run": 46853447297,
+  "artifact": 15591041823,
+  "artifactSha256": "2f7bd6ff6e864205bf5b16abee414d74bbb8ac8a011b85ebf237722af8fa50c5",
+  "reviewedAt": "2026-12-02T10:04:56.903309+00:00",
+  "automatedCases": 104,
+  "scope": "One soap card: question, revealed answer and own question/answer/general-rule readers, at390/1280px in light/dark. Not blanket acceptance of the other100 cases.",
+  "actualInspection": {
+    "contactSheetsOpened": 12,
+    "individualCapturesRepresented": 46,
+    "phoneScale": 1,
+    "laptopScale": 0.6,
+    "result": "PASS in scope: four asks and solvent-distillation context complete; exact own printed boundaries; original15total retained; no calculated-marks controls; readable answer transcription includes both mutually exclusive alternatives; confidence footer and actions reachable; original scheme and symbol rules retained.",
+    "sourceReadability": "Default original-page images are thumbnails on phone. The card question and guidance text are readable; original reader exposes zoom. This receipt does not claim that tiny print itself is legible without enlargement."
+  },
+  "production": "pending",
+  "images": [
+    {
+      "sheet": "/tmp/markbank-chemistry-soap-visual/390-light-card.jpg",
+      "images": [
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-390-light-question-0.png",
+          "sha256": "e19729510e788be36bd63410bd7090a247dcb77fbd235e5d0c96a4116684865a"
+        },
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-390-light-question-1.png",
+          "sha256": "5043d03cb946a172fd81fe7564df662751a4ce677f4382d2b3191d40e79d1c1a"
+        },
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-390-light-answer-0.png",
+          "sha256": "068753949ae102ac9d76fbd7f45cecaee918a14bea3bae59c685805ce84fa715"
+        },
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-390-light-answer-1.png",
+          "sha256": "c0829fa482c9082073a0b166119b579603d6f224902fde5c9c2c4b5c1ef0f01a"
+        },
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-390-light-answer-2.png",
+          "sha256": "464380fb735cb6b98446880a3161e2144575907bf619039fa6feb2d0a7a98062"
+        },
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-390-light-answer-3.png",
+          "sha256": "a47b377c34c75d742c4ac663dec386bc0745383c47cace1f61d3c95e585ff81e"
+        }
+      ]
+    },
+    {
+      "sheet": "/tmp/markbank-chemistry-soap-visual/390-light-own-readers.jpg",
+      "images": [
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-390-light-question-reader-100-page1-0-left.png",
+          "sha256": "7ddff56818e81772b952ba8fe27ecc74ab5d9dbdcff5fb8f1286c67469b4e6c4"
+        },
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-390-light-question-reader-100-page1-1-left.png",
+          "sha256": "7ddff56818e81772b952ba8fe27ecc74ab5d9dbdcff5fb8f1286c67469b4e6c4"
+        },
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-390-light-answer-reader-100-page1-0-left.png",
+          "sha256": "303b92645078c645f416f263aa6de5bd52405ae55ba5f1c832027d7dca2c7204"
+        },
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-390-light-answer-reader-100-page1-1-left.png",
+          "sha256": "303b92645078c645f416f263aa6de5bd52405ae55ba5f1c832027d7dca2c7204"
+        }
+      ]
+    },
+    {
+      "sheet": "/tmp/markbank-chemistry-soap-visual/390-light-rules.jpg",
+      "images": [
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-390-light-rules-reader-100-page1-0-left.png",
+          "sha256": "90934d4f2b23eac775d6d014d63b0ba10b59d0de4942b2b64dd69663a0ea0d36"
+        },
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-390-light-rules-reader-100-page1-1-left.png",
+          "sha256": "90934d4f2b23eac775d6d014d63b0ba10b59d0de4942b2b64dd69663a0ea0d36"
+        }
+      ]
+    },
+    {
+      "sheet": "/tmp/markbank-chemistry-soap-visual/390-dark-card.jpg",
+      "images": [
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-390-dark-question-0.png",
+          "sha256": "ab4a3bd8287ca9b979f8fdb34c41370feb19d5333c7477f1f8da79a8d409f001"
+        },
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-390-dark-question-1.png",
+          "sha256": "e9c9d23564d95c499ace1800d609ef36dca189ca0bc067dc5cf7ac8720363d94"
+        },
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-390-dark-answer-0.png",
+          "sha256": "9495b7471725f402ed767b78635866c768c17f718dabd12ed04b340ec152382f"
+        },
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-390-dark-answer-1.png",
+          "sha256": "4fd28a111cb0f89f16c46a17fc49580686989a0b50f4f0bae5022fe79e1102f9"
+        },
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-390-dark-answer-2.png",
+          "sha256": "f3c78b3737e2491ee40d8619496080085f37bbff6f24f6b8533d57330b0079ae"
+        },
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-390-dark-answer-3.png",
+          "sha256": "c0c61f25c477080acc5e8dd50f66da903c84e19eb20f0c3f330db87dd2159223"
+        }
+      ]
+    },
+    {
+      "sheet": "/tmp/markbank-chemistry-soap-visual/390-dark-own-readers.jpg",
+      "images": [
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-390-dark-question-reader-100-page1-0-left.png",
+          "sha256": "ad318ad14bb44edb1e1fa123203dc16ae60bbb091e539427d017c5520ab8ba42"
+        },
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-390-dark-question-reader-100-page1-1-left.png",
+          "sha256": "ad318ad14bb44edb1e1fa123203dc16ae60bbb091e539427d017c5520ab8ba42"
+        },
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-390-dark-answer-reader-100-page1-0-left.png",
+          "sha256": "3c07f7f6234251ffb0d96a11915d90b7fda0d3fb52d90189d3388bfe91ad4dd7"
+        },
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-390-dark-answer-reader-100-page1-1-left.png",
+          "sha256": "3c07f7f6234251ffb0d96a11915d90b7fda0d3fb52d90189d3388bfe91ad4dd7"
+        }
+      ]
+    },
+    {
+      "sheet": "/tmp/markbank-chemistry-soap-visual/390-dark-rules.jpg",
+      "images": [
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-390-dark-rules-reader-100-page1-0-left.png",
+          "sha256": "2866c087389708b7291a3e291da9638bfe3375631938b02758cec593a6aab812"
+        },
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-390-dark-rules-reader-100-page1-1-left.png",
+          "sha256": "2866c087389708b7291a3e291da9638bfe3375631938b02758cec593a6aab812"
+        }
+      ]
+    },
+    {
+      "sheet": "/tmp/markbank-chemistry-soap-visual/1280-light-card.jpg",
+      "images": [
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-1280-light-question-0.png",
+          "sha256": "668ad8bb83b643d503757503b613ca0252b6838a12c18e404c20cab192da8fb3"
+        },
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-1280-light-question-1.png",
+          "sha256": "d58dccd045348c563ab4a02495ab9e274a1cbe6c5dd1a0115f27a4fcd02c90cb"
+        },
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-1280-light-answer-0.png",
+          "sha256": "acee7f850cbd734ade6e007f499c68d529398b7d20b493dfebcae4d9d306a8a9"
+        },
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-1280-light-answer-1.png",
+          "sha256": "cc91e4f012e41f0258bf9c67e14dd398de1587dd8385bf2b3ba0dad8f9849890"
+        },
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-1280-light-answer-2.png",
+          "sha256": "096727c41a349fe145fdc581196dc59b7436b898ee40952329e4d54621fe0d6b"
+        }
+      ]
+    },
+    {
+      "sheet": "/tmp/markbank-chemistry-soap-visual/1280-light-own-readers.jpg",
+      "images": [
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-1280-light-question-reader-100-page1-0-left.png",
+          "sha256": "036964e71cb7df9a97e97f631638ede75d0c31adaa0a6c11960d87cc96b8b7d0"
+        },
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-1280-light-question-reader-100-page1-1-left.png",
+          "sha256": "036964e71cb7df9a97e97f631638ede75d0c31adaa0a6c11960d87cc96b8b7d0"
+        },
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-1280-light-answer-reader-100-page1-0-left.png",
+          "sha256": "b406f46b670c9f1a2565532d638cf2e3f8259433e848009d3c6d137d01f8fb30"
+        },
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-1280-light-answer-reader-100-page1-1-left.png",
+          "sha256": "b406f46b670c9f1a2565532d638cf2e3f8259433e848009d3c6d137d01f8fb30"
+        }
+      ]
+    },
+    {
+      "sheet": "/tmp/markbank-chemistry-soap-visual/1280-light-rules.jpg",
+      "images": [
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-1280-light-rules-reader-100-page1-0-left.png",
+          "sha256": "771efcf7670efef4eff34472c16a7d5cb8f213fdd876ad10ecb3f51c4a1a44af"
+        },
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-1280-light-rules-reader-100-page1-1-left.png",
+          "sha256": "771efcf7670efef4eff34472c16a7d5cb8f213fdd876ad10ecb3f51c4a1a44af"
+        }
+      ]
+    },
+    {
+      "sheet": "/tmp/markbank-chemistry-soap-visual/1280-dark-card.jpg",
+      "images": [
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-1280-dark-question-0.png",
+          "sha256": "a4f30e66729fceaca8e92c7b9d8fe3baa4b800cee9d4eb326addb532173f374c"
+        },
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-1280-dark-question-1.png",
+          "sha256": "c657d9753da113c58ea27108ab29236d9f1976eceb7e530d510469a3d9641470"
+        },
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-1280-dark-answer-0.png",
+          "sha256": "7747aaa2a195c89a611c227bcfbcd048c8ae96818e89f7238b6cec15f3af7198"
+        },
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-1280-dark-answer-1.png",
+          "sha256": "213e75bf53742a8f485d4a81ecc59f57db0e770c4097fac5e8d581f5e6873891"
+        },
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-1280-dark-answer-2.png",
+          "sha256": "ee8379921bf5872718ca8fedbeefc6233de5a689bde427b51a6b3b3fe975448c"
+        }
+      ]
+    },
+    {
+      "sheet": "/tmp/markbank-chemistry-soap-visual/1280-dark-own-readers.jpg",
+      "images": [
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-1280-dark-question-reader-100-page1-0-left.png",
+          "sha256": "81342869b2631c6290d3373f98e3632d4706f8af605143ca1bc435ccf8f5107e"
+        },
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-1280-dark-question-reader-100-page1-1-left.png",
+          "sha256": "81342869b2631c6290d3373f98e3632d4706f8af605143ca1bc435ccf8f5107e"
+        },
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-1280-dark-answer-reader-100-page1-0-left.png",
+          "sha256": "cb576a476c4fab7bcc14b033b353f1bde72f46d181dd167d0e1cdcb16cf93f54"
+        },
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-1280-dark-answer-reader-100-page1-1-left.png",
+          "sha256": "cb576a476c4fab7bcc14b033b353f1bde72f46d181dd167d0e1cdcb16cf93f54"
+        }
+      ]
+    },
+    {
+      "sheet": "/tmp/markbank-chemistry-soap-visual/1280-dark-rules.jpg",
+      "images": [
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-1280-dark-rules-reader-100-page1-0-left.png",
+          "sha256": "44b3e680171247998bd08af1bbf4378828550b97673fb076cc9845a44cead94b"
+        },
+        {
+          "file": "chem-2026-hl-q2-b-i-iv-1280-dark-rules-reader-100-page1-1-left.png",
+          "sha256": "44b3e680171247998bd08af1bbf4378828550b97673fb076cc9845a44cead94b"
+        }
+      ]
+    }
+  ]
+}

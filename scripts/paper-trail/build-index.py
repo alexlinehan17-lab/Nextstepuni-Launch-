@@ -24,6 +24,7 @@ import re
 import sys
 import unicodedata
 from collections import Counter, defaultdict
+from reviewed_answer_flags import load_reviewed, reviewed_answer
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(HERE))
@@ -35,6 +36,7 @@ CURRICULUM_TS = os.path.join(REPO, "curriculum.ts")
 TYPES_TS = os.path.join(REPO, "types", "paperTrail.ts")  # generator<->UI contract
 DATA_TS = os.path.join(REPO, "paperTrailData.ts")
 REPORT_MD = os.path.join(OUT_DIR, "index-report.md")
+REVIEWED_ANSWER_FLAGS = load_reviewed()
 
 # ─── Scope / decode constants ────────────────────────────────────────────────
 
@@ -1285,6 +1287,13 @@ def main():
                 # Reviewed map served from Hosting (public/paper-answers/), no
                 # Storage sidecar to upload — see HOSTED_ANSWER_FLAGS.
                 item["answers"] = 1
+            # Individually reviewed maps can predate the grammar-profile flag
+            # census. Exact virtual IDs keep deferred and June papers separate.
+            _reviewed = reviewed_answer(REVIEWED_ANSWER_FLAGS, sid, year, level, lang, item)
+            if _reviewed:
+                item["answers"] = 1
+                if _reviewed["delivery"] == "storage":
+                    answer_upload_rows[f"papers/{_cy}/{sid}/{year}/answers/{p['docId']}.json"] = _sidecar_local
             entries[sid][(year, level, lang, sitting)].append(item)
             bc = bilingual_counts[(sid, year, level, lang, sitting)]
             bc[0] += 1 if p["bilingual"] else 0

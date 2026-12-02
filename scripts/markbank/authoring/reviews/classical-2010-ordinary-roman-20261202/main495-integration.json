@@ -1,0 +1,156 @@
+{
+  "at": "2026-12-02T18:58:51.157565+00:00",
+  "integratedMain": "3239605362342327df026204d2abb7a2f20f3e8f",
+  "acceptedPreIntegrationHead": "dbb6dfcc3674767021d5c284805e875398183cbe",
+  "canonicalFullObjectsAndOrderExact": 644,
+  "runtimeFullObjectsSha256": "e2c83863014717a09e5b39ae73baf1cf26aee89bf9398abee634d2ba78b1b1b9",
+  "exactFiles": {
+    "scripts/markbank/authored/classical-studies.json": "7e049c3d8888660f8e71eab59c5ce9a6ed95e7fecf820ee601cfc122bf053215",
+    "components/MarkBank/cards/classical-studies/higher.ts": "e737a18cb43f3bd9372bf1bd3d9bd8dd56ac8323da5d5bdb43f25eeee4addf78",
+    "components/MarkBank/cards/classical-studies/ordinary.ts": "0768af8fbc9c5c2c9425b9693e3cad748fff1f52a108e454076341ee767e1059",
+    "components/MarkBank/figures-classical-studies.json": "b34027c90292744938549b0ddfd1d7d7b001d946996ca9dd5e3a8dd286fe217f",
+    "scripts/atlas-model/filings/classical-studies.json": "ff0cdcac2bb80b07649a5f289f3fcedeab911ab57a9b749ff27f638071eb1c0c",
+    "data/atlasModel/classical-studies.json": "fe77593b23c0b02045b0cc90eea39230ebb84ee639a0c3f3633fe411d55b07e9"
+  },
+  "priorMainCardsPreserved": 631,
+  "newCards": 13,
+  "printedPracticeMarks": 125,
+  "tests": 478,
+  "suites": 12,
+  "applicationAndTestTypes": "PASS",
+  "scopedLint": "PASS",
+  "canonicalAndFinalIntegrity": "PASS",
+  "baselineExit120": "Existing reconciler coverage flags retained; no orphans or unparsed records",
+  "exits": [
+    {
+      "at": "2026-12-02T18:50:31.665186+00:00",
+      "step": "canonical",
+      "exitCode": 0
+    },
+    {
+      "at": "2026-12-02T18:50:33.425332+00:00",
+      "step": "atlas",
+      "exitCode": 0
+    },
+    {
+      "at": "2026-12-02T18:50:33.642627+00:00",
+      "step": "verify",
+      "exitCode": 0
+    },
+    {
+      "at": "2026-12-02T18:50:33.855641+00:00",
+      "step": "union",
+      "exitCode": 0
+    },
+    {
+      "at": "2026-12-02T18:50:34.608047+00:00",
+      "step": "baseline",
+      "exitCode": 120
+    },
+    {
+      "at": "2026-12-02T18:50:35.656206+00:00",
+      "step": "showcase",
+      "exitCode": 0
+    },
+    {
+      "at": "2026-12-02T18:51:42.303091+00:00",
+      "step": "tests",
+      "exitCode": 0
+    },
+    {
+      "at": "2026-12-02T18:52:53.673317+00:00",
+      "step": "types",
+      "exitCode": 0
+    },
+    {
+      "at": "2026-12-02T18:52:54.356103+00:00",
+      "step": "lint",
+      "exitCode": 0
+    },
+    {
+      "at": "2026-12-02T18:52:54.626711+00:00",
+      "step": "final-integrity",
+      "exitCode": 0
+    }
+  ],
+  "logs": {
+    "main495-tests.log": {
+      "sha256": "3297e4f8a10d8ae30c252866784543f8fbb5c676c845455ee4088600d508896d",
+      "bytes": 270
+    },
+    "main495-showcase.log": {
+      "sha256": "1cf8089dcb4521f80daafcf97f8bad2811ac7bca8b04a685e1087a4bc5f65d4b",
+      "bytes": 81
+    },
+    "main495-baseline.log": {
+      "sha256": "a422ac72e0c46b82be42571224d03369d7ba9a39c16b328428f076c53110f4bd",
+      "bytes": 508
+    },
+    "main495-lint.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "main495-canonical.log": {
+      "sha256": "8439b684f6df8bda3080bef56b3fca8ab95da6ddbbd68f2634493712ad834e95",
+      "bytes": 577
+    },
+    "main495-atlas.log": {
+      "sha256": "9b25b868770b1de80b5d6b4d893a9d26d8be10376216eae524eaa50140edfff1",
+      "bytes": 797
+    },
+    "main495-final-integrity.log": {
+      "sha256": "76f0476fd05e957b1718d8c3c65911fc19a52619e9d10c82f5549b0a42df7d5a",
+      "bytes": 558
+    },
+    "main495-types.log": {
+      "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28",
+      "bytes": 143
+    },
+    "main495-union.log": {
+      "sha256": "5144655b5c8e24b0cf6584ce72b70b498bf7cae18d4f99fb0e3252caef6d9544",
+      "bytes": 1057
+    },
+    "main495-verify.log": {
+      "sha256": "76f0476fd05e957b1718d8c3c65911fc19a52619e9d10c82f5549b0a42df7d5a",
+      "bytes": 558
+    }
+  },
+  "approvedVisualEvidence": [
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2010-ordinary-roman-20261202/approved-visual-46915152224.json",
+      "sha256": "78141ff725e6bf340d4799530e8780eb178ea4a334e860944bb407aa3e8d0766",
+      "sourceHead": "dd131994cb9b97ac5629cc2585a716c63de62ad7",
+      "cards": [
+        "clas-2010-ol-t8ia-identify",
+        "clas-2010-ol-t8ia-location",
+        "clas-2010-ol-t8ib",
+        "clas-2010-ol-t8ic",
+        "clas-2010-ol-t8id",
+        "clas-2010-ol-t8iiia",
+        "clas-2010-ol-t8iiic",
+        "clas-2010-ol-t8iiid"
+      ],
+      "approvedDesign": "901ec6850a14a0dfa882ef6b58613720b5a9186f",
+      "cases": 32,
+      "actuallyInspectedSheets": 72
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2010-ordinary-roman-20261202/approved-visual-46925191787.json",
+      "sha256": "98cbe000eade5149832cc6490c271792824bff7ba9adfaa7da46870ddf2a4518",
+      "sourceHead": "dbb6dfcc3674767021d5c284805e875398183cbe",
+      "cards": [
+        "clas-2010-ol-t10iib",
+        "clas-2010-ol-t10iiia",
+        "clas-2010-ol-t10iiib",
+        "clas-2010-ol-t10iiid",
+        "clas-2010-ol-t10iva"
+      ],
+      "approvedDesign": "901ec6850a14a0dfa882ef6b58613720b5a9186f",
+      "cases": 20,
+      "actuallyInspectedSheets": 52
+    }
+  ],
+  "scope": "Historical actual approved-frame reviews reused only for exact unchanged source objects. Main integration changes no Classical authored/runtime/figures/joins. No design branch or QA branch imported.",
+  "requiredFinalHeadCI": "PENDING",
+  "productionAcceptance": false
+}
