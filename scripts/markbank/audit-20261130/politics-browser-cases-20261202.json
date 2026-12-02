@@ -1,0 +1,1324 @@
+[
+  {
+    "id": "politics-2018-ol-q1-e-i",
+    "totalMarks": 1,
+    "allocation": {
+      "parts": [
+        {
+          "id": "p1",
+          "label": "Complete response",
+          "max": 1,
+          "rows": [
+            {
+              "id": "r1",
+              "text": "Both non-Irish nationalities must be named",
+              "marks": 1
+            }
+          ],
+          "count": 1
+        }
+      ],
+      "examples": [],
+      "directions": [
+        "One strength and one limitation of census data",
+        "Good description",
+        "Fair description",
+        "Irrelevant description"
+      ]
+    },
+    "repair": {
+      "before": {
+        "questionText": "What were the top two non‐Irish nationalities recorded in the 2016 census?",
+        "stem": "Examine the 2016 Census data on migration and diversity in Ireland.",
+        "schemeGuidance": [
+          "Top two non-Irish nationalities\nBoth non-Irish nationalities must be named 1M\nOne strength and one limitation of census data\n2 marks + 2 marks\nGood description\n2M\nFair description\n1M\nIrrelevant description\n0M"
+        ],
+        "totalMarks": 1
+      },
+      "questionText": "What were the top two non‐Irish nationalities recorded in the 2016 census?",
+      "stem": "",
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "Original question",
+        "title": "Original question",
+        "sourceFileid": "LC568GLP000EV",
+        "documentKind": "paper",
+        "pages": [
+          4
+        ],
+        "regions": [
+          {
+            "p": 4,
+            "r": [
+              0.1344040924996134,
+              0.666270783847981,
+              0.9156278801536164,
+              0.6947743467933492
+            ]
+          }
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Original source for this question."
+      },
+      "additionalSourceMaterials": [
+        {
+          "kind": "source-data",
+          "label": "2016 Census — migration and diversity",
+          "title": "2016 Census — migration and diversity",
+          "sourceFileid": "LC568GLP000EV",
+          "documentKind": "paper",
+          "pages": [
+            4
+          ],
+          "regions": [
+            {
+              "p": 4,
+              "r": [
+                0.08400255781225839,
+                0.29097387173396677,
+                0.9156278801536164,
+                0.6437054631828979
+              ]
+            }
+          ],
+          "attribution": "© State Examinations Commission",
+          "presentationNote": "Original source for this question.",
+          "displayInline": true,
+          "transcripts": {
+            "4": "The top nationalities in Ireland\n\nPolish: 122,515\nUK: 103,113\nLithuanian: 36,552\nRomanian: 29,186\nLatvian: 19,933\nBrazilian: 13,640"
+          },
+          "transcriptInitiallyOpen": true
+        }
+      ],
+      "schemeSource": {
+        "kind": "marking-scheme",
+        "label": "Official marking guidance",
+        "title": "Official marking guidance",
+        "sourceFileid": "LC568GLP000EV",
+        "documentKind": "scheme",
+        "pages": [
+          5,
+          3,
+          4
+        ],
+        "regions": [
+          {
+            "p": 5,
+            "r": [
+              0.08398844215690768,
+              0.31832003686815813,
+              0.9154740195102936,
+              0.3800836261112336
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.08398844215690768,
+              0.061763589243075456,
+              0.9154740195102936,
+              0.44184721535430904
+            ]
+          },
+          {
+            "p": 4,
+            "r": [
+              0.08398844215690768,
+              0.061763589243075456,
+              0.9154740195102936,
+              0.2351767436563258
+            ]
+          }
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Original source for this question."
+      },
+      "schemeGuidance": [
+        "Top two non-Irish nationalities\nBoth non-Irish nationalities must be named 1M"
+      ],
+      "answerFromPaper": {
+        "text": "Polish and UK.",
+        "source": {
+          "kind": "source-data",
+          "label": "Census data in the question",
+          "title": "Census data in the question",
+          "sourceFileid": "LC568GLP000EV",
+          "documentKind": "paper",
+          "pages": [
+            4
+          ],
+          "regions": [
+            {
+              "p": 4,
+              "r": [
+                0.08400255781225839,
+                0.29097387173396677,
+                0.9156278801536164,
+                0.6437054631828979
+              ]
+            }
+          ],
+          "attribution": "© State Examinations Commission",
+          "presentationNote": "Original source for this question."
+        }
+      },
+      "markingGuideNote": "The published suggestions and examples are not exhaustive. Compare your response with the scheme and apply its stated allocations and quality descriptors. Other valid responses remain creditable. The complete short-answer item has a base tariff of 5; this separately priced part carries 1 mark. In the full exam, the best five of the fifteen counted items receive 3 additional marks, and the next five receive 2 additional marks. These section-level bonuses are not part of an individual practice score."
+    }
+  },
+  {
+    "id": "politics-2020-hl-q4",
+    "totalMarks": 100,
+    "allocation": {
+      "parts": [
+        {
+          "id": "p1",
+          "label": "Introduction",
+          "max": 10,
+          "bands": [
+            {
+              "label": "Excellent",
+              "marks": [
+                9,
+                10
+              ],
+              "descriptor": "Directly addresses, clarifies and contextualises the issue."
+            },
+            {
+              "label": "Very good",
+              "marks": [
+                7,
+                8
+              ],
+              "descriptor": "Directly addresses and contextualises the issue."
+            },
+            {
+              "label": "Good",
+              "marks": [
+                5,
+                6
+              ],
+              "descriptor": "Issue is reasonably addressed with limited contextualisation."
+            },
+            {
+              "label": "Fair",
+              "marks": [
+                3,
+                4
+              ],
+              "descriptor": "Issue is vaguely addressed with no contextualisation."
+            },
+            {
+              "label": "Weak",
+              "marks": [
+                0,
+                1,
+                2
+              ],
+              "descriptor": "Issue is vaguely or completely misunderstood."
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "label": "Knowledge",
+          "max": 20,
+          "bands": [
+            {
+              "label": "Excellent",
+              "marks": [
+                18,
+                19,
+                20
+              ],
+              "descriptor": "Clear and critical understanding. Extensive knowledge of the issue."
+            },
+            {
+              "label": "Very good",
+              "marks": [
+                14,
+                15,
+                16,
+                17
+              ],
+              "descriptor": "A very good logical essay based on a comprehensive knowledge and understanding of the issue. No significant omissions or errors."
+            },
+            {
+              "label": "Good",
+              "marks": [
+                10,
+                11,
+                12,
+                13
+              ],
+              "descriptor": "A reasonable essay based on a basic knowledge but limited understanding of the issue. Contains minor omissions and errors."
+            },
+            {
+              "label": "Fair",
+              "marks": [
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "descriptor": "A confused essay based on a vague understanding of the issue. Contains major omissions and errors."
+            },
+            {
+              "label": "Weak",
+              "marks": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "descriptor": "A weak essay showing little or no knowledge of the issue. Information may be incorrect or contradictory."
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "label": "Evidence",
+          "max": 20,
+          "bands": [
+            {
+              "label": "Excellent",
+              "marks": [
+                18,
+                19,
+                20
+              ],
+              "descriptor": "Identifies and interrogates convincingly a broad range of relevant, authoritative and credible sources of evidence."
+            },
+            {
+              "label": "Very good",
+              "marks": [
+                14,
+                15,
+                16,
+                17
+              ],
+              "descriptor": "Identifies and interrogates a sufficient range of relevant, authoritative and credible evidence."
+            },
+            {
+              "label": "Good",
+              "marks": [
+                10,
+                11,
+                12,
+                13
+              ],
+              "descriptor": "Identifies and interrogates a limited range of evidence with an over reliance on unsubstantiated data."
+            },
+            {
+              "label": "Fair",
+              "marks": [
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "descriptor": "Evidence presented is simplistic or confused. Evidence is only vaguely relevant to the topic."
+            },
+            {
+              "label": "Weak",
+              "marks": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "descriptor": "Little or no evidence presented / evidence is not relevant to the issue."
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "label": "Analysis and Synthesis",
+          "max": 15,
+          "bands": [
+            {
+              "label": "Excellent",
+              "marks": [
+                13,
+                14,
+                15
+              ],
+              "descriptor": "An excellent argument based on a critical and perceptive analysis of the evidence."
+            },
+            {
+              "label": "Very good",
+              "marks": [
+                10,
+                11,
+                12
+              ],
+              "descriptor": "A very good argument based on a critical and perceptive analysis of the evidence."
+            },
+            {
+              "label": "Good",
+              "marks": [
+                7,
+                8,
+                9
+              ],
+              "descriptor": "A good argument based on a basic analysis of the evidence."
+            },
+            {
+              "label": "Fair",
+              "marks": [
+                4,
+                5,
+                6
+              ],
+              "descriptor": "Argument is flawed with limited evidence of analysis / superficial analysis with significant inaccuracies."
+            },
+            {
+              "label": "Weak",
+              "marks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "descriptor": "Argument is poorly constructed, confused or illogical. Analysis is poor."
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "label": "Evaluation",
+          "max": 15,
+          "bands": [
+            {
+              "label": "Excellent",
+              "marks": [
+                13,
+                14,
+                15
+              ],
+              "descriptor": "Comprehensively integrates comparative / alternative perspectives. Draws insightful, independent conclusions & confidently justifies own position."
+            },
+            {
+              "label": "Very good",
+              "marks": [
+                10,
+                11,
+                12
+              ],
+              "descriptor": "Very good integration of comparative /alternative perspectives into the argument. Draws very good independent conclusions & clearly justifies own position."
+            },
+            {
+              "label": "Good",
+              "marks": [
+                7,
+                8,
+                9
+              ],
+              "descriptor": "Good integration of comparative / alternate viewpoints in to the argument. Draws independent conclusions & justifies own position"
+            },
+            {
+              "label": "Fair",
+              "marks": [
+                4,
+                5,
+                6
+              ],
+              "descriptor": "Limited comparative / alternative perspectives and viewpoints. Limited independent conclusions & justification of own position"
+            },
+            {
+              "label": "Weak",
+              "marks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "descriptor": "No comparative perspectives or viewpoints. No independent conclusions or justification of own position"
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "label": "Cohesion",
+          "max": 20,
+          "bands": [
+            {
+              "label": "Excellent",
+              "marks": [
+                18,
+                19,
+                20
+              ],
+              "descriptor": "Organisation and management of views and opinions is excellent. Excellent focus and clarity throughout. Excellent construction."
+            },
+            {
+              "label": "Very good",
+              "marks": [
+                14,
+                15,
+                16,
+                17
+              ],
+              "descriptor": "Organisation and management of views and opinion is very good. Very good focus and clarity throughout. Very good construction."
+            },
+            {
+              "label": "Good",
+              "marks": [
+                10,
+                11,
+                12,
+                13
+              ],
+              "descriptor": "Organisation and management of ideas is basic. Reasonable construction"
+            },
+            {
+              "label": "Fair",
+              "marks": [
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "descriptor": "Organisation and management of ideas is limited and confused Poor construction."
+            },
+            {
+              "label": "Weak",
+              "marks": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "descriptor": "Essay lacks structure, organisation, coherence, focus, context and clarity."
+            }
+          ]
+        }
+      ],
+      "examples": [],
+      "directions": []
+    },
+    "repair": {
+      "before": {
+        "questionText": "Is the role of TDs elected to the Dáil conflicted between legislating on national issues for the\ncommon good or delivering a personal service to the constituents who have voted for them?\n[Your answer should include contemporary evidence from a national context to support your\nargument.]",
+        "stem": "",
+        "schemeGuidance": [],
+        "totalMarks": 100
+      },
+      "questionText": "Is the role of TDs elected to the Dáil conflicted between legislating on national issues for the common good or delivering a personal service to the constituents who have voted for them?\n\n[Your answer should include contemporary evidence from a national context to support your argument.]",
+      "stem": "",
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "Original question",
+        "title": "Original question",
+        "sourceFileid": "LC568ALP000EV",
+        "documentKind": "paper",
+        "pages": [
+          12
+        ],
+        "regions": [
+          {
+            "p": 12,
+            "r": [
+              0.08400255781225839,
+              0.7719714964370546,
+              0.9156278801536164,
+              0.9014251781472684
+            ]
+          }
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Original source for this question."
+      },
+      "additionalSourceMaterials": [],
+      "schemeSource": {
+        "kind": "marking-scheme",
+        "label": "Official marking guidance",
+        "title": "Official marking guidance",
+        "sourceFileid": "LC568ALP000EV",
+        "documentKind": "scheme",
+        "pages": [
+          10,
+          11,
+          9,
+          3
+        ],
+        "regions": [
+          {
+            "p": 10,
+            "r": [
+              0.029691211401425176,
+              0.04872148353110986,
+              0.9465558194774347,
+              0.9441887498097843
+            ]
+          },
+          {
+            "p": 11,
+            "r": [
+              0.026128266033254157,
+              0.04872148353110986,
+              0.9501187648456056,
+              0.9324283917160681
+            ]
+          },
+          {
+            "p": 9,
+            "r": [
+              0.08400255781225839,
+              0.05819477434679335,
+              0.9156278801536164,
+              0.29572446555819476
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.08400255781225839,
+              0.06294536817102138,
+              0.9156278801536164,
+              0.4358669833729216
+            ]
+          }
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Original source for this question."
+      }
+    }
+  },
+  {
+    "id": "politics-2021-hl-q2-e",
+    "totalMarks": 20,
+    "allocation": {
+      "parts": [
+        {
+          "id": "p1",
+          "label": "Complete response",
+          "max": 20,
+          "bands": [
+            {
+              "label": "Very good",
+              "marks": [
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "descriptor": "independent, insightful conclusion"
+            },
+            {
+              "label": "Good",
+              "marks": [
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "descriptor": "relevant conclusion lacking insight"
+            },
+            {
+              "label": "Fair",
+              "marks": [
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "descriptor": "limited conclusion, lacking clarity"
+            },
+            {
+              "label": "Weak",
+              "marks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "descriptor": "contradictory or confused."
+            }
+          ]
+        }
+      ],
+      "examples": [],
+      "directions": []
+    },
+    "repair": {
+      "before": {
+        "questionText": "What conclusion can be drawn from the fact that ‘news organisations’ and the ‘national\ngovernment’ have the same levels of trust (59%) from those surveyed?",
+        "stem": "",
+        "schemeGuidance": [
+          "What conclusion can be drawn from the fact that ‘news organisations’ and the ‘national\ngovernment’ have the same levels of trust (59%) from those surveyed?\nVery good\n16 - 20M\nindependent, insightful conclusion\nGood\n11 - 15M\nrelevant conclusion lacking insight\nFair\n6 - 10M\nlimited conclusion, lacking clarity\nWeak\n0 - 5M\ncontradictory or confused."
+        ],
+        "totalMarks": 20
+      },
+      "questionText": "What conclusion can be drawn from the fact that ‘news organisations’ and the ‘national government’ have the same levels of trust (59%) from those surveyed?",
+      "stem": "",
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "Original question",
+        "title": "Original question",
+        "sourceFileid": "LC568ALP000EV",
+        "documentKind": "paper",
+        "pages": [
+          11
+        ],
+        "regions": [
+          {
+            "p": 11,
+            "r": [
+              0.08400255781225839,
+              0.3479809976247031,
+              0.9156278801536164,
+              0.38717339667458434
+            ]
+          }
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Original source for this question."
+      },
+      "additionalSourceMaterials": [
+        {
+          "kind": "source-data",
+          "label": "Document A — Reuters Institute Digital News Report 2020",
+          "title": "Document A — Reuters Institute Digital News Report 2020",
+          "sourceFileid": "LC568ALP000EV",
+          "documentKind": "paper",
+          "pages": [
+            8
+          ],
+          "regions": [
+            {
+              "p": 8,
+              "r": [
+                0.08400255781225839,
+                0.13657957244655583,
+                0.9156278801536164,
+                0.9002375296912114
+              ]
+            }
+          ],
+          "attribution": "© State Examinations Commission",
+          "presentationNote": "Original source for this question.",
+          "displayInline": true,
+          "transcripts": {
+            "8": "Document A: Reuters Institute Digital News Report 2020. \n\nMuch of the data in this annual publication was collected before the coronavirus hit many of the countries featured in the survey. However, Reuters repeated key parts of the survey in six countries (UK, USA, Germany, Spain, South Korea, and Argentina) in early April 2020. These responses show increased consumption of traditional sources of news, especially television, but also some online news sources. \n\nYouGov (commissioned by Reuters Institute for the Study of Journalism) conducted an online survey using something called Active Sampling to understand the impact of the novel coronavirus on the use of media in six countries. Sample sizes were approximately 2,000 in the UK and Germany, and 1,000 elsewhere. Samples in each country were assembled using nationally representative quotas for age, gender, region, and education. Anyone who said that they had not consumed any news in the past month, were filtered out in order to ensure that irrelevant responses didn’t adversely affect data quality. This category averaged around 3%. \n\nYouGov conducts its public opinion surveys online using Active Sampling and over the last fifteen years, have carefully recruited a panel of over one million British adults and over 6 million people worldwide to take part in their surveys. These panels are large enough to enable YouGov to select nationally representative samples that reflect the actual breakdown of the population on the key demographics. With Active Sampling only the relevant sample selected has access to the questionnaire via their username and password, and respondents can only ever answer each survey once.\n\nQ. How trustworthy would you say news and information about corona virus COVID-19 from the following is?\n\nTRUST IN DIFFERENT SOURCES OF NEWS AND INFORMATION ABOUT CORONAVIRUS (APRIL 2020) – AVERAGE OF SIX COUNTRIES\n\nTrust / Neither/don’t know / Don’t trust\n\nScientists, doctors: Trust 83%; Don’t trust 5%.\nNational health organisations: Trust 76%; Don’t trust 9%.\nGlobal health organisations: Trust 73%; Don’t trust 12%.\nNews organisations: Trust 59%; Don’t trust 18%.\nThe national government: Trust 59%; Don’t trust 23%.\nOrdinary people I know personally: Trust 43%; Don’t trust 21%.\nIndividual politicians: Trust 35%; Don’t trust 35%.\nOrdinary people that I do not know personally: Trust 17%; Don’t trust 45%.\nSearch engines (e.g. Google, Bing): Trust 45%; Don’t trust 18%.\nVideo sites (e.g. YouTube, Vimeo): Trust 29%; Don’t trust 34%.\nSocial media (e.g. Facebook, Twitter): Trust 26%; Don’t trust 40%.\nMessaging apps (e.g. WhatsApp, Facebook Messenger): Trust 24%; Don’t trust 40%."
+          },
+          "transcriptInitiallyOpen": true
+        }
+      ],
+      "schemeSource": {
+        "kind": "marking-scheme",
+        "label": "Official marking guidance",
+        "title": "Official marking guidance",
+        "sourceFileid": "LC568ALP000EV",
+        "documentKind": "scheme",
+        "pages": [
+          9,
+          3
+        ],
+        "regions": [
+          {
+            "p": 9,
+            "r": [
+              0.08400255781225839,
+              0.07007125890736342,
+              0.9156278801536164,
+              0.2209026128266033
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.08400255781225839,
+              0.07125890736342043,
+              0.9156278801536164,
+              0.4334916864608076
+            ]
+          }
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Original source for this question."
+      }
+    }
+  },
+  {
+    "id": "politics-2024-ol-q3-e",
+    "totalMarks": 15,
+    "allocation": {
+      "parts": [
+        {
+          "id": "p1",
+          "label": "Complete response",
+          "max": 15,
+          "bands": [
+            {
+              "label": "Very good explanation",
+              "marks": [
+                11,
+                12,
+                13,
+                14,
+                15
+              ]
+            },
+            {
+              "label": "Good explanation",
+              "marks": [
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            },
+            {
+              "label": "Fair explanation",
+              "marks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "examples": [],
+      "directions": []
+    },
+    "repair": {
+      "before": {
+        "questionText": "What can you learn from the evidence in Document A about the real‐life experiences of\npeople living in poverty?",
+        "stem": "",
+        "schemeGuidance": [
+          "What can you learn from the evidence in Document A about the real-life experiences of\npeople living in poverty?\nVery good explanation\n11 - 15M\nGood explanation\n6- 10M\nFair explanation\n0 - 5M"
+        ],
+        "totalMarks": 15
+      },
+      "questionText": "What can you learn from the evidence in Document A about the real‐life experiences of people living in poverty?",
+      "stem": "",
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "Original question",
+        "title": "Original question",
+        "sourceFileid": "LC568GLP000EV",
+        "documentKind": "paper",
+        "pages": [
+          13
+        ],
+        "regions": [
+          {
+            "p": 13,
+            "r": [
+              0.08400255781225839,
+              0.7066508313539193,
+              0.9156278801536164,
+              0.7458432304038005
+            ]
+          }
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Original source for this question."
+      },
+      "additionalSourceMaterials": [
+        {
+          "kind": "source-data",
+          "label": "Document A — Society of Saint Vincent de Paul",
+          "title": "Document A — Society of Saint Vincent de Paul",
+          "sourceFileid": "LC568GLP000EV",
+          "documentKind": "paper",
+          "pages": [
+            10
+          ],
+          "regions": [
+            {
+              "p": 10,
+              "r": [
+                0.08400255781225839,
+                0.14489311163895488,
+                0.9257081870910874,
+                0.8871733966745843
+              ]
+            }
+          ],
+          "attribution": "© State Examinations Commission",
+          "presentationNote": "Original source for this question.",
+          "displayInline": true,
+          "transcripts": {
+            "10": "Document A: The Cost of Surviving 2022: Proposals for an Equal Ireland, Society of Saint Vincent de Paul\n\nOUR RESPONSE IN 2022\n511 calls per day in the first three months\n66,246 food vouchers\n9,467 requests for assistance with education costs\n64,923 requests for assistance during winter months (November & December)\n\nThe Society of St Vincent de Paul (SVP) is the largest voluntary charitable organisation in Ireland. Our focus is on a practical approach to dealing with poverty, easing its effects on individuals and families by working mainly in person‐to‐person contact.\n\nIn addition to providing direct assistance to those in need, caring for the homeless, providing social housing, operating holiday homes and other social support activities, the Society promotes community self‐sufficiency, helping people to help themselves.\n\nThe Society respects the dignity of those who contact us, offering help and advice when sought while assisting them towards long‐term self‐sufficiency in a relationship of friendship, trust and confidentiality.\n\nWhat is the real-life experience of living in poverty?\n\n• I'm worried the car might break down or the children will become ill. I'm praying the fridge won't break. I don't have enough money to plan for these uncertainties. What will I do? I don't like borrowing.\n\n• I do as much planning and budgeting as I can. I'm happy if the rent, ESB and food bills are paid. I wish I could plan for months ahead…but it's difficult to plan when you're unsure about the basics.\n\n• I can't get control, we can't make plans, it's like being in a deep hole, no matter what we do we can’t get out of it. We climb up and fall back in.\n\n• The children look for money for school trips. We often have to say no to even five euro, we just don't have it, even though we budget carefully. We have to say, “Sorry we can't”…they are very good kids and we hate that they feel different.\n\n• I find life very hard, not being able to pay all my bills and always putting some on the long finger. The stress makes me sick. I’m always worrying knowing that my kids have to go without.\n\nwww.svp.ie/wp‐content/uploads/2023/12/AR‐2022‐Official.pdf and www.svp.ie/end‐poverty/key‐facts‐and‐figures/ ‐ Adapted"
+          },
+          "transcriptInitiallyOpen": true
+        }
+      ],
+      "schemeSource": {
+        "kind": "marking-scheme",
+        "label": "Official marking guidance",
+        "title": "Official marking guidance",
+        "sourceFileid": "LC568GLP000EV",
+        "documentKind": "scheme",
+        "pages": [
+          11,
+          3
+        ],
+        "regions": [
+          {
+            "p": 11,
+            "r": [
+              0.0839771547695272,
+              0.7852221544134371,
+              0.9153509869878464,
+              0.9004514266949853
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.0839771547695272,
+              0.06414825467220213,
+              0.9153509869878464,
+              0.44666192142125927
+            ]
+          }
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Original source for this question."
+      }
+    }
+  },
+  {
+    "id": "politics-2026-hl-q3-a",
+    "totalMarks": 100,
+    "allocation": {
+      "parts": [
+        {
+          "id": "p1",
+          "label": "Introduction",
+          "max": 10,
+          "bands": [
+            {
+              "label": "Excellent",
+              "marks": [
+                9,
+                10
+              ],
+              "descriptor": "Directly addresses, clarifies and contextualises the issue."
+            },
+            {
+              "label": "Very good",
+              "marks": [
+                7,
+                8
+              ],
+              "descriptor": "Directly addresses and contextualises the issue."
+            },
+            {
+              "label": "Good",
+              "marks": [
+                5,
+                6
+              ],
+              "descriptor": "Issue is reasonably addressed with limited contextualisation."
+            },
+            {
+              "label": "Fair",
+              "marks": [
+                3,
+                4
+              ],
+              "descriptor": "Issue is vaguely addressed with no contextualisation."
+            },
+            {
+              "label": "Weak",
+              "marks": [
+                0,
+                1,
+                2
+              ],
+              "descriptor": "Issue is vaguely or completely misunderstood."
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "label": "Knowledge",
+          "max": 20,
+          "bands": [
+            {
+              "label": "Excellent",
+              "marks": [
+                18,
+                19,
+                20
+              ],
+              "descriptor": "Clear and critical understanding. Extensive knowledge of the issue."
+            },
+            {
+              "label": "Very good",
+              "marks": [
+                14,
+                15,
+                16,
+                17
+              ],
+              "descriptor": "A very good logical essay based on a comprehensive knowledge and understanding of the issue. No significant omissions or errors."
+            },
+            {
+              "label": "Good",
+              "marks": [
+                10,
+                11,
+                12,
+                13
+              ],
+              "descriptor": "A reasonable essay based on a basic knowledge but limited understanding of the issue. Contains minor omissions and errors."
+            },
+            {
+              "label": "Fair",
+              "marks": [
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "descriptor": "A confused essay based on a vague understanding of the issue. Contains major omissions and errors."
+            },
+            {
+              "label": "Weak",
+              "marks": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "descriptor": "A weak essay showing little or no knowledge of the issue. Information may be incorrect or contradictory."
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "label": "Evidence",
+          "max": 20,
+          "bands": [
+            {
+              "label": "Excellent",
+              "marks": [
+                18,
+                19,
+                20
+              ],
+              "descriptor": "Identifies and interrogates convincingly a broad range of relevant, authoritative and credible sources of evidence."
+            },
+            {
+              "label": "Very good",
+              "marks": [
+                14,
+                15,
+                16,
+                17
+              ],
+              "descriptor": "Identifies and interrogates a sufficient range of relevant, authoritative and credible evidence."
+            },
+            {
+              "label": "Good",
+              "marks": [
+                10,
+                11,
+                12,
+                13
+              ],
+              "descriptor": "Identifies and interrogates a limited range of evidence with an over reliance on unsubstantiated data."
+            },
+            {
+              "label": "Fair",
+              "marks": [
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "descriptor": "Evidence presented is simplistic or confused. Evidence is only vaguely relevant to the topic."
+            },
+            {
+              "label": "Weak",
+              "marks": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "descriptor": "Little or no evidence presented / evidence is not relevant to the issue."
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "label": "Analysis and Synthesis",
+          "max": 15,
+          "bands": [
+            {
+              "label": "Excellent",
+              "marks": [
+                13,
+                14,
+                15
+              ],
+              "descriptor": "An excellent argument based on a critical and perceptive analysis of the evidence."
+            },
+            {
+              "label": "Very good",
+              "marks": [
+                10,
+                11,
+                12
+              ],
+              "descriptor": "A very good argument based on a critical and perceptive analysis of the evidence."
+            },
+            {
+              "label": "Good",
+              "marks": [
+                7,
+                8,
+                9
+              ],
+              "descriptor": "A good argument based on a basic analysis of the evidence."
+            },
+            {
+              "label": "Fair",
+              "marks": [
+                4,
+                5,
+                6
+              ],
+              "descriptor": "Argument is flawed with limited evidence of analysis / superficial analysis with significant inaccuracies."
+            },
+            {
+              "label": "Weak",
+              "marks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "descriptor": "Argument is poorly constructed, confused or illogical. Analysis is poor."
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "label": "Evaluation",
+          "max": 15,
+          "bands": [
+            {
+              "label": "Excellent",
+              "marks": [
+                13,
+                14,
+                15
+              ],
+              "descriptor": "Comprehensively integrates comparative / alternative perspectives. Draws insightful, independent conclusions & confidently justifies own position."
+            },
+            {
+              "label": "Very good",
+              "marks": [
+                10,
+                11,
+                12
+              ],
+              "descriptor": "Very good integration of comparative /alternative perspectives into the argument. Draws very good independent conclusions & clearly justifies own position."
+            },
+            {
+              "label": "Good",
+              "marks": [
+                7,
+                8,
+                9
+              ],
+              "descriptor": "Good integration of comparative / alternate viewpoints in to the argument. Draws independent conclusions & justifies own position"
+            },
+            {
+              "label": "Fair",
+              "marks": [
+                4,
+                5,
+                6
+              ],
+              "descriptor": "Limited comparative / alternative perspectives and viewpoints. Limited independent conclusions & justification of own position"
+            },
+            {
+              "label": "Weak",
+              "marks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "descriptor": "No comparative perspectives or viewpoints. No independent conclusions or justification of own position"
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "label": "Cohesion",
+          "max": 20,
+          "bands": [
+            {
+              "label": "Excellent",
+              "marks": [
+                18,
+                19,
+                20
+              ],
+              "descriptor": "Organisation and management of views and opinions is excellent. Excellent focus and clarity throughout. Excellent construction."
+            },
+            {
+              "label": "Very good",
+              "marks": [
+                14,
+                15,
+                16,
+                17
+              ],
+              "descriptor": "Organisation and management of views and opinion is very good. Very good focus and clarity throughout. Very good construction."
+            },
+            {
+              "label": "Good",
+              "marks": [
+                10,
+                11,
+                12,
+                13
+              ],
+              "descriptor": "Organisation and management of ideas is basic. Reasonable construction"
+            },
+            {
+              "label": "Fair",
+              "marks": [
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "descriptor": "Organisation and management of ideas is limited and confused Poor construction."
+            },
+            {
+              "label": "Weak",
+              "marks": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "descriptor": "Essay lacks structure, organisation, coherence, focus, context and clarity."
+            }
+          ]
+        }
+      ],
+      "examples": [],
+      "directions": []
+    },
+    "repair": {
+      "before": {
+        "questionText": "“Child poverty and housing shortage are destroying the Social Contract.”\nIrish Examiner, 13 March 2025\nDiscuss whether the state is failing in its responsibilities as part of the Social Contract, for\nexample in protecting citizens’ fundamental rights, providing essential public services and\ninfrastructure, and ensuring a minimum standard of living.\n[Your answer should include contemporary examples and evidence from a national context to\nsupport your argument. You should also refer to the ideas of at least two theorists, one of whom\nmust be named on your course.]",
+        "stem": "",
+        "schemeGuidance": [],
+        "totalMarks": 100
+      },
+      "questionText": "“Child poverty and housing shortage are destroying the Social Contract.”\nIrish Examiner, 13 March 2025\n\nDiscuss whether the state is failing in its responsibilities as part of the Social Contract, for example in protecting citizens’ fundamental rights, providing essential public services and infrastructure, and ensuring a minimum standard of living.\n\n[Your answer should include contemporary examples and evidence from a national context to support your argument. You should also refer to the ideas of at least two theorists, one of whom must be named on your course.]",
+      "stem": "",
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "Original question",
+        "title": "Original question",
+        "sourceFileid": "LC568ALP000EV",
+        "documentKind": "paper",
+        "pages": [
+          14
+        ],
+        "regions": [
+          {
+            "p": 14,
+            "r": [
+              0.08400255781225839,
+              0.14489311163895488,
+              0.9156278801536164,
+              0.43942992874109266
+            ]
+          }
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Original source for this question."
+      },
+      "additionalSourceMaterials": [],
+      "schemeSource": {
+        "kind": "marking-scheme",
+        "label": "Official marking guidance",
+        "title": "Official marking guidance",
+        "sourceFileid": "LC568ALP000EV",
+        "documentKind": "scheme",
+        "pages": [
+          14,
+          15,
+          13,
+          3
+        ],
+        "regions": [
+          {
+            "p": 14,
+            "r": [
+              0.029694033289940126,
+              0.030235839176486763,
+              0.9704010079152433,
+              0.9490693963730568
+            ]
+          },
+          {
+            "p": 15,
+            "r": [
+              0.026130749295147308,
+              0.03359537686276307,
+              0.9704010079152433,
+              0.9322717079416752
+            ]
+          },
+          {
+            "p": 13,
+            "r": [
+              0.08398844215690768,
+              0.058200305248282645,
+              0.9154740195102936,
+              0.3147567528733653
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.08398844215690768,
+              0.0712656798958563,
+              0.9154740195102936,
+              0.4561003513334803
+            ]
+          }
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Original source for this question."
+      }
+    }
+  }
+]

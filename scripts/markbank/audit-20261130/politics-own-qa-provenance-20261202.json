@@ -1,0 +1,38 @@
+{
+  "at": "2026-12-02T19:21:07.871853+00:00",
+  "sourceHead": "1c2eaaee4ee029294e8232294b2d5ebd525a34a9",
+  "previousQaHead": "e8f2cedbae7505a3b2a1c8ddbd4cc414c6d971f1",
+  "approvedDesignHead": "901ec6850a14a0dfa882ef6b58613720b5a9186f",
+  "exactSourceFiles": [
+    "components/MarkBank/politicsScoring.ts",
+    "components/MarkBank/PoliticsRubricPanel.tsx",
+    "components/MarkBank/cards/politics-and-society/factory.ts",
+    "components/MarkBank/cards/politics-and-society/ownQuestions.ts",
+    "components/MarkBank/cards/politics-and-society/ownQuestions.json",
+    "test/politicsOwnQuestions.test.tsx",
+    "scripts/markbank/audit-20261130/politics-own-questions-20261202.json",
+    "scripts/markbank/audit-20261130/verify-politics-own-sources.py"
+  ],
+  "sharedFilesExactAddedRemovedLines": [
+    "types/markBank.ts",
+    "components/MarkBank/ClaimRows.tsx",
+    "components/MarkBank/SessionScreen.tsx"
+  ],
+  "sharedApplicationChanges": "Exact source1c2 patch applied cleanly; source additions/removals independently compared. Types intentionally retain prior QA dependencies rather than replacing entire file. Other frame and every CSS file retained.",
+  "allOtherApplicationFrameAndStyleFilesUnchangedFromPreviousQa": true,
+  "all623AuthoredCardsAndIdsRetained": true,
+  "otherDeployedFullObjectsUnchanged": 618,
+  "checks": {
+    "testsPassed": 322,
+    "suites": 9,
+    "applicationAndTestTypes": "PASS",
+    "configuredSourceLint": "PASS",
+    "browserHarnessSyntax": "PASS",
+    "trackedArabic2026Fixture": "Exact current-main blob retained."
+  },
+  "reviewPlan": "Five cards x390/1280xlight/dark; every own source/each page/canvas/zoom/pan; all required reading copies; complete descriptor bands; untouched versuszero; paper-derived Census attribution; partial/full and actual normal callback. No simulated recording or student writes.",
+  "sourceOnlyComparisons": "Browser expected allocation metadata comes from frozen actual live623-card capture. Unit test verifies all original scoring parts exactly.",
+  "browserRun": null,
+  "visualAcceptance": false,
+  "qaNeverMerge": true
+}

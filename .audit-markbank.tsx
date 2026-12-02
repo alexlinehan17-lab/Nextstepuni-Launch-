@@ -7,6 +7,7 @@ const params = new URLSearchParams(location.search);
 const id=params.get('card') || 'maths-2026-hl-p2-q1-a';
 if(params.get('dark'))document.documentElement.classList.add('dark');
 const families = [
+  {prefix:'politics-',load:()=>Promise.all([import('./components/MarkBank/cards/politics-and-society/higher').then(m=>m.CARDS),import('./components/MarkBank/cards/politics-and-society/ordinary').then(m=>m.CARDS)]).then(decks=>decks.flat())},
   {prefix:'lcvp-',load:()=>import('./components/MarkBank/cards/lcvp/common').then(m=>m.CARDS)},
   {prefix:'ara-',load:()=>Promise.all([import('./scripts/markbank/audit-20261130/arabic-grid-review.json').then(m=>[m.default.card as SecCard]),import('./components/MarkBank/cards/arabic/ordinary').then(m=>m.CARDS)]).then(decks=>decks.flat())},
   {prefix:'maths-',load:()=>Promise.all([import('./components/MarkBank/cards/maths/higher').then(m=>m.CARDS),import('./components/MarkBank/cards/maths/ordinary').then(m=>m.CARDS)]).then(decks=>decks.flat())},

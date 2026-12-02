@@ -97,6 +97,7 @@ import WaysInPanel, {
 } from './WaysInPanel';
 import SourceMaterialReader from './SourceMaterialReader';
 import PoliticsRubricPanel, { politicsMarks, type PoliticsScoreId } from './PoliticsRubricPanel';
+import { politicsPlacementComplete } from './politicsScoring';
 import PhysicalEducationRubricPanel from './PhysicalEducationRubricPanel';
 import ArtRubricPanel from './ArtRubricPanel';
 import { artMarks, artScoreId, type ArtScoreId } from './artScoring';
@@ -2661,7 +2662,9 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
     && ((assessmentCard.rubric.system === 'history-essay'
       && !historyEssayPlacementComplete(assessmentCard.rubric, rubricScores))
     || (assessmentCard.rubric.system === 'translation'
-      && !translationPlacementComplete(assessmentCard.rubric, rubricScores))));
+      && !translationPlacementComplete(assessmentCard.rubric, rubricScores))
+    || (assessmentCard.rubric.system === 'politics'
+      && !politicsPlacementComplete(assessmentCard.rubric, rubricScores))));
   const rubricLabel = assessmentCard && isRubricCard(assessmentCard)
     ? assessmentCard.rubric.system === 'pclm' ? 'PCLM'
       : assessmentCard.rubric.system === 'irish' ? 'Irish rubric'
@@ -3860,6 +3863,8 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                         ? placementPending
                           ? assessmentCard.rubric.system === 'translation'
                             ? <>Your unit-by-unit marking is not finished. Mark every unit for a mark-based suggestion, or choose your own grade now.</>
+                            : assessmentCard.rubric.system === 'politics'
+                              ? <>Your Politics and Society placement is not finished. Place each remaining part on its bands for a mark-based suggestion, or choose your own grade now.</>
                             : <>Your {rubricLabel} placement is not finished. Place the whole answer on an OE band for a mark-based suggestion, or choose your own grade now.</>
                           : <>Your {rubricLabel} placement is {got} of {total} marks — that looks like {GRADE_COPY[suggested]}.</>
                         : showsRowMarks(assessmentCard)
