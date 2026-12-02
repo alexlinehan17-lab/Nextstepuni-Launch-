@@ -304,10 +304,6 @@
   "components/WorldIconBlob.tsx": {
    "hex": 5
   },
-  "components/YearTransitionFlow.tsx": {
-   "hex": 13,
-   "tailwind [#…]": 24
-  },
   "components/YourPossibleLife.tsx": {
    "hex": 1
   },

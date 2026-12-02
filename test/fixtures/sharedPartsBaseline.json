@@ -351,10 +351,6 @@
   "components/WelcomeCharacter.tsx": {
    "button": 1
   },
-  "components/YearTransitionFlow.tsx": {
-   "button": 8,
-   "pop-up": 1
-  },
   "components/YourPossibleLife.tsx": {
    "button": 6,
    "dropdown": 1
