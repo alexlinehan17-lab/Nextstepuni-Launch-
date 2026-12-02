@@ -1228,7 +1228,7 @@ const decks = [
    * photographs and images. */
   ['classical-studies:higher', CLAS_HIGHER, 240, 'c7ef8e6be63fdd3108213d5f94333eff67b067893036821eb3164bbedffe0c66'],
   // 2 Dec 2026: 29 source-priced Section A tasks; all 276 legacy and seven prior-batch IDs retained.
-  ['classical-studies:ordinary', CLAS_ORDINARY, 305, '3b655e666d8b2b744ca37b4fe0fd8c94ca5d1ec2b20b59ec15f57dbbf094f305'],
+  ['classical-studies:ordinary', CLAS_ORDINARY, 313, 'c0feda6bc2f170088704f29c1e62f98f8e79d20b27f04c7c2dcd28474869a3e9'],
   /* Latin, added 10 September 2026 — the twenty-second subject, and the
    * seventh language. Every card is new; none replaces anything. Its 227
    * cards cover 237 of the 328 asks its eight papers print, and the 91 that
@@ -3823,10 +3823,10 @@ describe('Mark Bank card preservation', () => {
     expect(decks.reduce((total, [name, cards]) => (
       total + cards.length - businessAdded(name, cards) + economicsFrozenDelta(name, cards)
     ), 0)).toBe(24_087 + frenchAdditionIds.size + artNet + russianAdditionIds.size + accountingDeferredTotal
-      + appliedMathsDeferredTotal + peDeferredTotal + 29); // Twenty-nine source-priced Classical 2026 Ordinary Section A tasks, 2 Dec 2026.
+      + appliedMathsDeferredTotal + peDeferredTotal + 37); // Thirty-seven source-priced Classical 2026 Ordinary tasks, 2 Dec 2026.
     expect(decks.reduce((total, [, cards]) => total + cards.length, 0))
       .toBe(24_087 + frenchAdditionIds.size + businessAdditionIds.size + technologyAddedCount + dcgAddedCount
-        + russianAdditionIds.size + 29 // Twenty-nine source-priced Classical 2026 Ordinary Section A tasks, 2 Dec 2026.
+        + russianAdditionIds.size + 37 // Thirty-seven source-priced Classical 2026 Ordinary tasks, 2 Dec 2026.
         + economicsAdditionIds.size - economicsAliasIds.length + artNet + agriNet
         + constructionAdditionIds.size - constructionAliasIds.length
         + geographyAdditionIds.size - geographyAliasedIds.length

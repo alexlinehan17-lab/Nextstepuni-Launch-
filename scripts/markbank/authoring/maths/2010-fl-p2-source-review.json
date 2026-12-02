@@ -393,7 +393,6 @@
         }
       ],
       "questionText": "Find the value of x and the value of y.",
-      "stem": "The original triangle shows interior angles 46°, 80° and x°, with exterior angle y°.",
       "markingNote": "Both angles are required in this single printed task. Mark x and y independently, five marks each with an attempt floor of two."
     },
     {
@@ -423,7 +422,7 @@
         }
       ],
       "questionText": "Find the value of p.",
-      "stem": "The diagram shows a parallelogram with an exterior angle of 70° and a 38° angle at the diagonal."
+      "stem": "The diagram shows a parallelogram."
     },
     {
       "suffix": "3-b-ii",
@@ -452,7 +451,7 @@
         }
       ],
       "questionText": "Find the value of q.",
-      "stem": "The diagram shows a parallelogram with an exterior angle of 70° and a 38° angle at the diagonal."
+      "stem": "The diagram shows a parallelogram."
     },
     {
       "suffix": "3-b-iii",
@@ -481,7 +480,7 @@
         }
       ],
       "questionText": "Find the value of r.",
-      "stem": "The diagram shows a parallelogram with an exterior angle of 70° and a 38° angle at the diagonal."
+      "stem": "The diagram shows a parallelogram."
     },
     {
       "suffix": "3-b-iv",
@@ -510,7 +509,7 @@
         }
       ],
       "questionText": "Find the value of s.",
-      "stem": "The diagram shows a parallelogram with an exterior angle of 70° and a 38° angle at the diagonal."
+      "stem": "The diagram shows a parallelogram."
     },
     {
       "suffix": "3-c-i",
@@ -539,7 +538,7 @@
         }
       ],
       "questionText": "Find |∠OBC|.",
-      "stem": "The circle has centre O and diameter [AB]. |∠AOC| = 104° and |OC| = 6 cm."
+      "stem": "The diagram shows a circle with centre at O. [AB] is a diameter of the circle. |∠AOC| = 104° and |OC| = 6 cm."
     },
     {
       "suffix": "3-c-ii",
@@ -568,7 +567,7 @@
         }
       ],
       "questionText": "Find |∠CAO|.",
-      "stem": "The circle has centre O and diameter [AB]. |∠AOC| = 104° and |OC| = 6 cm."
+      "stem": "The diagram shows a circle with centre at O. [AB] is a diameter of the circle. |∠AOC| = 104° and |OC| = 6 cm."
     },
     {
       "suffix": "3-c-iii",
@@ -597,7 +596,7 @@
         }
       ],
       "questionText": "Find |AB|.",
-      "stem": "The circle has centre O and diameter [AB]. |∠AOC| = 104° and |OC| = 6 cm."
+      "stem": "The diagram shows a circle with centre at O. [AB] is a diameter of the circle. |∠AOC| = 104° and |OC| = 6 cm."
     },
     {
       "suffix": "4-a",
