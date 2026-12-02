@@ -1,0 +1,33 @@
+{
+  "at": "2026-12-02T18:26:45.986892+00:00",
+  "status": "SOURCE_TRANSFORMATION_ACCEPTED_RUNTIME_AND_VISUAL_SUCCESSOR_PENDING",
+  "base": "f7322cd8cb6cd388527811638fada2b6438c682d",
+  "changedCard": "clas-2010-ol-t10iiic",
+  "predecessorSha256": "3aa34b71259a84c991c482d2e0eac70ff4d6c6301eb12e0127a2fd8073ec041c",
+  "successorSha256": "2a7b1f7f34da933a893269fab36d388443614d0840afc053cc8ed881be09b4b2",
+  "drafts": 14,
+  "otherFullDraftObjectsExact": 13,
+  "allNonRowFieldsExact": true,
+  "exactTransformation": "Original complete unpriced general instruction moves from standalone point row into the existing scored row contextNote. No source word, mark, response step, named context, own-reader region, question or other row changes.",
+  "totalMarks": 25,
+  "publishedSteps": [
+    9,
+    8,
+    8
+  ],
+  "sourceRecordsSha256": "5882d3a8a7f59b4313c7efa0509d4206b08aa959ddf7a0a8a7f31df364cd0109",
+  "sourceRecordsExactPredecessorBytes": true,
+  "sourceProofSha256": "acc20a976eb3b3a13b9ae816d0576cf77cdabcdb5e3db815c83d6c469816e49f",
+  "sourceProofExactExcept": [
+    "acceptedDraftSha256 points to reviewed successor",
+    "instructionContextSuccessor names the correction receipt",
+    "preInstructionContextDraftSha256 retains the frozen predecessor"
+  ],
+  "sourceBindingsAndOriginalsExact": true,
+  "initialReviewCheck": "Initial overly broad byte-equality assertion for source-proof.json failed. Reviewed recursive delta proves exactly the three declared provenance metadata fields above; every source/binding field unchanged. Original failure retained; no source validation weakened.",
+  "remaining": "Owner canonical generation and complete658-runtime preservation, approved genuinefourmode comparison review and final-main/release checks remain separate. Only14source draftobjects examined here; no claim to a fresh full-runtime/visual check.",
+  "sourceAccepted": true,
+  "runtimeAccepted": false,
+  "visualAccepted": false,
+  "liveAccepted": false
+}

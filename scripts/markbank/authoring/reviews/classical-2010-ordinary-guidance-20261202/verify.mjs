@@ -28,7 +28,13 @@ assert.equal(hash(readFileSync(dir + 'original-fourteen-source-drafts.json')), s
 assert.equal(hash(readFileSync(dir + 'paragraph-successor-drafts.json')), successor.successorDraftsSha256);
 const citationSuccessor = read(dir + 'citation-format-successor.json');
 assert.equal(hash(readFileSync(dir + 'paragraph-successor-drafts.json')), citationSuccessor.predecessorSha256);
-assert.equal(hash(readFileSync(dir + 'draft-cards.json')), citationSuccessor.successorSha256);
+assert.equal(hash(readFileSync(dir + 'pre-instruction-context-drafts.json')), citationSuccessor.successorSha256);
+const instructionSuccessor = read(dir + 'instruction-context-successor.json');
+assert.equal(hash(readFileSync(dir + instructionSuccessor.predecessor)), instructionSuccessor.predecessorSha256);
+assert.equal(hash(readFileSync(dir + 'pre-wealth-paragraph-drafts.json')), instructionSuccessor.successorSha256);
+const wealthSuccessor = read(dir + 'wealth-paragraph-successor.json');
+assert.equal(hash(readFileSync(dir + wealthSuccessor.predecessor)), wealthSuccessor.predecessorSha256);
+assert.equal(hash(readFileSync(dir + 'draft-cards.json')), wealthSuccessor.successorSha256);
 const expected = structuredClone(originalDrafts);
 for (const c of expected) if (c.answerPresentation === 'reference') {
   const [allocation, guidance, ...remaining] = c.rows;
@@ -42,6 +48,19 @@ for (const c of expected) {
   c.questionRef = c.questionRef.replace(/(Topic \d+\([ivx]+\))\(([a-z])\)/, '$1 Q($2)');
   c.section = c.questionRef.match(/(Topic \d+\([ivx]+\)) Q\([a-z]\)/)[1];
 }
+assert.equal(canonical(read(dir + 'pre-instruction-context-drafts.json')), canonical(expected));
+const comparisonSuccessor = expected.find(c => c.id === instructionSuccessor.changedCard);
+assert.equal(comparisonSuccessor.rows.length, 2);
+const instruction = comparisonSuccessor.rows.pop();
+assert.equal(instruction.id, 'other-valid-points'); assert.equal(instruction.marks, null);
+assert.equal(instruction.verbatim, instructionSuccessor.originalInstruction);
+comparisonSuccessor.rows[0].contextNote = instruction.verbatim;
+assert.equal(canonical(read(dir + 'pre-wealth-paragraph-drafts.json')), canonical(expected));
+const wealthGuidance = expected.find(c => c.id === wealthSuccessor.changedCard).rows[0];
+const wealthBefore = wealthGuidance.verbatim;
+assert.equal(wealthBefore.split('trade. At the other extreme').length, 2);
+wealthGuidance.verbatim = wealthBefore.replace('trade. At the other extreme', 'trade.\n\nAt the other extreme');
+assert.equal(wealthGuidance.verbatim.replace(/\s+/g, ' '), wealthBefore.replace(/\s+/g, ' '));
 assert.equal(canonical(drafts), canonical(expected));
 assert.equal(ids.size, 14); assert.equal(drafts.reduce((n, c) => n + c.totalMarks, 0), 240);
 assert.equal(drafts.filter(c => c.answerPresentation === 'reference').length, 10);

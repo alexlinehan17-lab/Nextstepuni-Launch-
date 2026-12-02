@@ -1,0 +1,28 @@
+{
+  "at": "2026-12-02T18:41:17.604012+00:00",
+  "priorOwnHead": "5ecc6f42d6cbabac7d8ae2df0aa8704025ffa3a3",
+  "sourceSuccessor": "9f1e7c499932d3540b8ccefa6b2b6074567f2ed6",
+  "canonicalCards": 666,
+  "higher": 289,
+  "ordinary": 377,
+  "allEightHigherPlatoObjectsUnchanged": true,
+  "prior658FullObjectsAndJoinsExactAgainstSuccessor": true,
+  "previous664OtherObjectsExactAgainstOwnHead": true,
+  "onlyDataChanges": [
+    "clas-2010-ol-t10iiic instruction in contextNote",
+    "clas-2010-ol-t9iiib original paragraphbreak"
+  ],
+  "checks": {
+    "tests": 322,
+    "suites": 5,
+    "types": "PASS",
+    "scopedLint": "PASS",
+    "canonicalSourceProof": "PASS"
+  },
+  "interruption": "Disk fell below8GiB after tests/types. Remaining lint/finalproof resumed only after duplicate screenshot hardlink cleanup restored headroom. No repeated tests.",
+  "temporaryFixtureCopiesRemoved": 1939,
+  "aliasesRemoved": 31,
+  "targetsRetained": true,
+  "approvedVisualAcceptance": false,
+  "released": false
+}

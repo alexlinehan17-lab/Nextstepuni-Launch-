@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-02T18:22:49.244856+00:00",
+  "base": "f7322cd8cb6cd388527811638fada2b6438c682d",
+  "finding": "Actual current-design review46935744400 showed general valid-other instruction as a selectable0mark answer on comparison task.",
+  "changedCard": "clas-2010-ol-t10iiic",
+  "predecessor": "pre-instruction-context-drafts.json",
+  "predecessorSha256": "3aa34b71259a84c991c482d2e0eac70ff4d6c6301eb12e0127a2fd8073ec041c",
+  "successorSha256": "2a7b1f7f34da933a893269fab36d388443614d0840afc053cc8ed881be09b4b2",
+  "transformation": "Move exact unpriced general instruction into differences.contextNote; remove only its standalone unpriced point row. Original full words,25total,9/8/8steps,threeempty-example response slots,own60bindings,allother657objects and alljoins retained.",
+  "originalInstruction": "NB Answers may contain valid points other than those listed.",
+  "sourceFieldsUnchanged": true,
+  "allOtherCardsExact": 657,
+  "visualSuccessorPending": true
+}
