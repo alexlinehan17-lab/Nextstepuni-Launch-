@@ -90,9 +90,30 @@ try {
         : practice.locator('xpath=../..');
       assert.equal(await card.getByTestId('atlas-parts-on-topic').count(), 0, 'same-topic print is not replaced by a parts list or summed alternative marks');
       assert.equal(await card.getByRole('button', { name: 'Show the whole printed question', exact: true }).count(), 0);
-      // A real paper crop is still decoded and available alongside the action.
-      await card.locator('canvas').first().waitFor();
-      await card.locator('canvas').first().evaluate(canvas => { if (!(canvas.width > 0 && canvas.height > 0)) throw new Error('Printed crop has no decoded pixels'); });
+      // Wait for real printed ink, not merely an allocated canvas. Reading the
+      // pixels also flushes the drawing before the screenshot is composed.
+      const printedPixels = await card.evaluate(async element => {
+        const deadline = performance.now() + 30000;
+        while (performance.now() < deadline) {
+          const canvas = element.querySelector('canvas');
+          if (canvas?.width > 0 && canvas.height > 0) {
+            const data = canvas.getContext('2d').getImageData(0, 0, canvas.width, canvas.height).data;
+            const stride = Math.max(1, Math.floor(data.length / 4 / 8192)) * 4;
+            let ink = 0, paper = 0;
+            for (let i = 0; i < data.length; i += stride) {
+              if (data[i + 3] < 250) continue;
+              if (Math.max(data[i], data[i + 1], data[i + 2]) < 180) ink++;
+              if (Math.min(data[i], data[i + 1], data[i + 2]) > 240) paper++;
+            }
+            if (ink > 20 && paper > 100) {
+              await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+              return { width: canvas.width, height: canvas.height, ink, paper };
+            }
+          }
+          await new Promise(resolve => setTimeout(resolve, 100));
+        }
+        throw new Error('Printed crop did not render visible ink on paper');
+      });
       await card.getByRole('button', { name: 'Full paper', exact: true }).waitFor();
       await practice.evaluate(async element => {
         element.scrollIntoView({ block: 'center', behavior: 'instant' });
@@ -130,7 +151,7 @@ try {
       const practiceTheme = await verifyTheme(bank);
       await page.screenshot({ path: resolve(destination, `${name}-practice.png`), animations: 'disabled' });
       results.push({ ...c, width, theme, exactPracticeLink: true, printedQuestionRetained: true,
-        practiceOpened: true, actualInPlaceClick: inPlace, geometry, hit, atlasTheme, practiceTheme });
+        practiceOpened: true, actualInPlaceClick: inPlace, printedPixels, geometry, hit, atlasTheme, practiceTheme });
       console.log(`OWN ${name}: exact practice and printed question retained`);
     }
   }
