@@ -119,7 +119,7 @@ describe('a notice row with no marks is a notice', () => {
 
   test('2016 Q1(b) shape: Select all claims the printed marks and the card completes without the notice', () => {
     const { grade } = reveal(zeroMark);
-    fireEvent.click(screen.getByRole('button', { name: 'Select all — I had them all' }));
+    fireEvent.click(screen.getByRole('button', { name: /^Select (?:full marks|all — I had them all)$/ }));
     expect(screen.getByText(/You claimed 6 of 6 marks — that looks like Got it/)).toBeInTheDocument();
     expect(grade()).toEqual({ cardId: zeroMark.id, grade: 'got', marksClaimed: 6, marksAvailable: 6 });
   });
@@ -151,7 +151,7 @@ describe('a notice row with no marks is a notice', () => {
     const { grade } = reveal(c);
     expect(noticeButtons()).toEqual([]);
     expect(screen.getByRole('region', { name: 'Scheme notice' })).toHaveTextContent(c.rows.at(-1)!.contextNote!.replace(/\s+/g, ' '));
-    fireEvent.click(screen.getByRole('button', { name: 'Select all — I had them all' }));
+    fireEvent.click(screen.getByRole('button', { name: /^Select (?:full marks|all — I had them all)$/ }));
     expect(grade()).toMatchObject({ grade: 'got', marksClaimed: c.totalMarks, marksAvailable: c.totalMarks });
   });
 
