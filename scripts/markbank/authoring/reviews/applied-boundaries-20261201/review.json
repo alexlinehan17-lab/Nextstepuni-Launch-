@@ -3330,6 +3330,118 @@
           }
         },
         "visuallyInspected": true
+      },
+      "allocationReview": {
+        "source": "paper-trail-corpus/markingschemes/2015/LC020GLP000EV.pdf",
+        "sourceSha256": "a33ddf8b0ee63084f8b83c7ad357870ec04357cb0d1027d11f2f48a42b86b90e",
+        "before": [
+          {
+            "id": "allocation-1",
+            "label": "Published step 1",
+            "credit": [
+              0,
+              2,
+              5
+            ],
+            "region": {
+              "p": 5,
+              "r": [
+                0.08735444,
+                0.664,
+                0.79794919,
+                0.7283
+              ]
+            }
+          },
+          {
+            "id": "allocation-2",
+            "label": "Published step 2",
+            "credit": [
+              0,
+              2,
+              5
+            ],
+            "region": {
+              "p": 5,
+              "r": [
+                0.08735444,
+                0.7263,
+                0.79794919,
+                0.8032
+              ]
+            }
+          }
+        ],
+        "after": [
+          {
+            "id": "allocation-1",
+            "label": "Published step 1",
+            "credit": [
+              0,
+              2,
+              5
+            ],
+            "region": {
+              "p": 5,
+              "r": [
+                0.08735444,
+                0.664,
+                0.79794919,
+                0.7245602
+              ]
+            }
+          },
+          {
+            "id": "allocation-2",
+            "label": "Published step 2",
+            "credit": [
+              0,
+              2,
+              5
+            ],
+            "region": {
+              "p": 5,
+              "r": [
+                0.08735444,
+                0.7263,
+                0.79794919,
+                0.8032
+              ]
+            }
+          }
+        ],
+        "panels": [
+          {
+            "id": "allocation-1",
+            "page": 5,
+            "rect": [
+              52.00000171074707,
+              559.0149697265625,
+              475.00000280568725,
+              609.9999973916748
+            ],
+            "region": {
+              "p": 5,
+              "r": [
+                0.08735444,
+                0.664,
+                0.79794919,
+                0.7245602
+              ]
+            },
+            "inspected": {
+              "dpi": 120,
+              "pixels": {
+                "width": 706,
+                "height": 86,
+                "channels": 3,
+                "sha256": "e1267e7216b3fbd50a8f3e3a023ce73688b5a777ab796ffdcc8d97f133775b70"
+              }
+            }
+          }
+        ],
+        "visuallyInspected": true,
+        "reason": "The first5-mark speed step ends after its full17.776km/h result and5-mark award; exclude the neighbouring diagram’s10 label. The second5-mark diagram/result region is unchanged and independently inspected complete."
       }
     }
   ],
