@@ -1,0 +1,79 @@
+import React from 'react';
+import { cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react';
+import { afterEach, describe, expect, it, vi } from 'vitest';
+import SessionScreen, { marksClaimed } from '../components/MarkBank/SessionScreen';
+import { CARDS as HIGHER } from '../components/MarkBank/cards/physics/higher';
+import { CARDS as ORDINARY } from '../components/MarkBank/cards/physics/ordinary';
+import type { SecQuestionCard } from '../types/markBank';
+import evidence from '../scripts/markbank/audit-20261130/physics-original-issues.json';
+
+vi.mock('../components/PaperTrail/vaultDocs', () => ({ vaultPdf: vi.fn().mockResolvedValue({ getPage: async () => ({ getTextContent: async () => ({ items: [] }) }) }) }));
+vi.mock('../components/PaperTrail/CropView', () => ({ default: ({ region }: { region: unknown }) => <div data-testid="original-region">{JSON.stringify(region)}</div> }));
+afterEach(cleanup);
+const find = (id: string) => [...HIGHER, ...ORDINARY].find(card => card.id === id) as SecQuestionCard;
+
+describe('Physics original-task boundaries, necessary context and published marks', () => {
+  it.each(evidence.cards)('$cardId preserves its identity, question and tariff with only its own original regions', async item => {
+    const card = find(item.cardId);
+    expect(card.questionText).toBe(item.authoredBefore.questionText);
+    expect(card.totalMarks).toBe(item.authoredBefore.totalMarks);
+    expect(card.tariffModel).toEqual(item.authoredBefore.tariffModel);
+    expect(card.sourceMaterial?.regions).toEqual(item.regions.filter(r => r.kind === 'paper').map(r => r.region));
+    expect(card.additionalSourceMaterials?.[0].regions).toEqual(item.regions.filter(r => r.kind === 'scheme').map(r => r.region));
+    expect(marksClaimed(card, {})).toBe(0);
+    render(<SessionScreen cards={[card]} subjectLabel="Physics" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} />);
+    expect(screen.queryByRole('button', { name: /Open ORIGINAL MARKING GUIDANCE/ })).not.toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Reveal the marking scheme' }));
+    fireEvent.click(screen.getByRole('button', { name: /Open ORIGINAL MARKING GUIDANCE/ }));
+    await waitFor(() => expect(screen.getAllByTestId('original-region').at(-1)?.textContent).toBe(JSON.stringify(card.additionalSourceMaterials![0].regions)));
+  });
+
+  it('keeps the original data and graph setup without the neighbouring questions or answers', () => {
+    const boyle = find('phys-2026-hl-q1-iv');
+    const text = boyle.sourceMaterial!.transcripts![2];
+    expect(text).toContain('(iii) Draw a suitable graph to show the relationship between the pressure and the volume of the gas.');
+    expect(text).toContain('(iv) Explain how your graph verifies Boyle’s law.');
+    expect(text).not.toContain('(v)');
+    expect(text).toContain('100   120   140   160   180   220');
+    const gravity = find('phys-2026-ol-q1-vi');
+    expect(gravity.figure).toBeUndefined();
+    expect(gravity.sourceMaterial!.regions).toHaveLength(3);
+    expect(gravity.sourceMaterial!.transcripts![2]).toContain('0.36   0.38   0.39   0.40   0.41   0.43');
+    expect(gravity.rows.map(row => [row.verbatim, row.marks])).toEqual([['labelled axis', 3], ['points plotted', 6], ['line of best fit', 3]]);
+    const steam = find('phys-2026-hl-q4-vi-b');
+    expect(steam.sourceMaterial!.transcripts![5]).toContain('final mass of calorimeter + water + condensed steam (g)  145.8');
+    expect(steam.sourceMaterial!.transcripts![5]).not.toMatch(/\([ac]\)/);
+  });
+
+  it('retains the two published passage headings, every word and the explicit four-mark partial answer', () => {
+    const card = find('phys-2017-ol-q11-h');
+    const before = evidence.cards.find(item => item.cardId === card.id)!.authoredBefore;
+    expect(card.stem?.split(/\s+/)).toEqual(before.stem.split(/\s+/));
+    expect(card.stem).toContain('Home\n\nThe electricity');
+    expect(card.stem).toContain('\n\nMaking the Connection – Plugs and Cable Colours\n\n');
+    expect(card.stem).toContain('\n\n(Adapted from');
+    for (const mark of [0, 4, 7]) expect(marksClaimed(card, { r1: mark })).toBe(mark);
+    for (const mark of [1, 2, 3, 5, 6, 8]) expect(marksClaimed(card, { r1: mark })).toBe(0);
+    expect(marksClaimed(card, { r1: 'yes' })).toBe(7);
+    const onGrade = vi.fn();
+    render(<SessionScreen cards={[card]} subjectLabel="Physics" onGrade={onGrade} onFinish={vi.fn()} onExit={vi.fn()} />);
+    fireEvent.click(screen.getByRole('button', { name: 'Reveal the marking scheme' }));
+    fireEvent.click(screen.getByRole('button', { name: /Award 4 marks for/ }));
+    fireEvent.click(screen.getByRole('button', { name: 'Got it' }));
+    expect(onGrade).toHaveBeenCalledExactlyOnceWith({ cardId: card.id, grade: 'got', marksClaimed: 4, marksAvailable: 7 });
+  });
+
+  it('permits only totals produced by the printed 6+3+3 award and minus-one label rule', () => {
+    const card = find('phys-2023-ol-q2-i');
+    expect(card.rows[0].contextNote).toContain('[–1 if no label present on diagram]');
+    for (const mark of [0, 5, 6, 8, 9, 11, 12]) expect(marksClaimed(card, { 'apparatus-diagram': mark })).toBe(mark);
+    for (const mark of [1, 2, 3, 4, 7, 10, 13]) expect(marksClaimed(card, { 'apparatus-diagram': mark })).toBe(0);
+    expect(marksClaimed(card, { r1: 'yes' }, { r1: [0, 1, 2] })).toBe(0);
+    const onGrade = vi.fn();
+    render(<SessionScreen cards={[card]} subjectLabel="Physics" onGrade={onGrade} onFinish={vi.fn()} onExit={vi.fn()} />);
+    fireEvent.click(screen.getByRole('button', { name: 'Reveal the marking scheme' }));
+    fireEvent.click(screen.getByRole('button', { name: /Award 11 marks for/ }));
+    fireEvent.click(screen.getByRole('button', { name: 'Got it' }));
+    expect(onGrade).toHaveBeenCalledExactlyOnceWith({ cardId: card.id, grade: 'got', marksClaimed: 11, marksAvailable: 12 });
+  });
+});

@@ -268,6 +268,54 @@ try {
     }
   }
 
+  const physics = JSON.parse(await readFile('scripts/markbank/audit-20261130/physics-original-issues.json', 'utf8'));
+  for (const viewport of [{ width: 390, height: 844 }, { width: 1280, height: 800 }]) {
+    await page.setViewportSize(viewport);
+    for (const theme of ['light', 'dark']) for (const item of physics.cards) {
+      const id = item.cardId, name = `${id}-${viewport.width}-${theme}`;
+      await page.goto(`http://127.0.0.1:8327/.audit-markbank.html?card=${id}${theme === 'dark' ? '&dark=1' : ''}`);
+      await page.locator('.mb-paper-session').waitFor({ state: 'visible' });
+      await page.evaluate(() => document.fonts.ready);
+      await page.waitForFunction(() => [...document.querySelectorAll('.mb-paper-session img')].every(img => img.complete && img.naturalWidth > 0));
+      const geometry = await page.evaluate(() => ({ viewport: window.innerWidth, scroll: document.documentElement.scrollWidth }));
+      assert.ok(geometry.scroll <= geometry.viewport + 1, `${name}: page overflow`);
+      assert.equal(await page.getByText('ORIGINAL MARKING GUIDANCE', { exact: true }).count(), 0);
+      if (item.binding.displayInline) {
+        await settledSources(item.binding.regions.length);
+        const reading = page.locator('.mb-printed-source-transcript');
+        assert.equal(await reading.getAttribute('open'), '');
+        assert.equal(await reading.locator('p').textContent(), item.binding.transcripts[item.binding.pages[0]]);
+      }
+      await captureScrolls(name, 'question');
+      const pane = page.getByTestId('mark-bank-question-pane');
+      const bounds = await pane.evaluate(el => ({ height: el.clientHeight, total: el.scrollHeight }));
+      const steps = Math.max(1, Math.ceil(bounds.total / Math.max(1, bounds.height * 0.8)));
+      assert.ok(steps < 25);
+      for (let step = 0; step < steps; step++) {
+        await pane.evaluate((el, y) => { el.scrollTop = y; }, step * bounds.height * 0.8);
+        await page.screenshot({ path: resolve(output, `${name}-question-pane-${step}.png`), animations: 'disabled' });
+      }
+      await pane.evaluate(el => { el.scrollTop = 0; });
+      const opener = item.binding.displayInline
+        ? page.getByRole('button', { name: 'Enlarge printed pages', exact: true })
+        : page.getByRole('button', { name: /Read OFFICIAL SOURCE/i });
+      await captureReader(opener, `${name}-question`, item.binding, viewport.width === 390 ? 200 : 100);
+      await page.getByRole('button', { name: 'Reveal the marking scheme', exact: true }).click();
+      if (id === 'phys-2026-ol-q1-vi') assert.equal(await page.locator('img[src*="physics-2026-ol-q1-scheme-tables"]').count(), 0);
+      await captureScrolls(name, 'answer-untouched');
+      await captureReader(page.getByRole('button', { name: /Open ORIGINAL MARKING GUIDANCE/i }), `${name}-guidance`, item.correction.set.additionalSourceMaterials[0], viewport.width === 390 ? 200 : 100);
+      if (id === 'phys-2017-ol-q11-h' || id === 'phys-2023-ol-q2-i') {
+        const mark = id === 'phys-2017-ol-q11-h' ? 4 : 11;
+        await page.getByRole('button', { name: new RegExp(`Award ${mark} marks for`) }).click();
+        await page.getByText(new RegExp(`You claimed ${mark} of ${item.authoredBefore.totalMarks} marks`)).waitFor();
+        await captureScrolls(name, 'answer-partial');
+      }
+      assert.equal(await page.evaluate(() => window.auditGrades.length), 0);
+      results.push({ cardId: id, viewport, theme, geometry, sourceScope: 'Own original task and necessary shared context; original own marking guidance', visualAcceptance: 'Requires actual screenshot inspection' });
+      console.log(`REVIEW ${name}: original context, own boundaries and published award states checked`);
+    }
+  }
+
   const soap = JSON.parse(await readFile('scripts/markbank/audit-20261130/chemistry-soap.json', 'utf8'));
   for (const viewport of [{ width: 390, height: 844 }, { width: 1280, height: 800 }]) {
     await page.setViewportSize(viewport);

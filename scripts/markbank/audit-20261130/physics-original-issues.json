@@ -1,0 +1,1035 @@
+{
+  "scope": "Five Physics cards covering all four original Physics audit examples, plus explicit published partial/deduction scoring. IDs, words of the questions and totals retained.",
+  "base": "41e229e1bdc94ae60d6e4b3f5421694c342dc1f3",
+  "sourceInspection": "Ten complete original paper/scheme pages and all 17 final own-task crops actually opened and read. Necessary preceding graph setup is context for Boyle’s law, not another assessed task.",
+  "cards": [
+    {
+      "cardId": "phys-2026-hl-q1-iv",
+      "regions": [
+        {
+          "kind": "paper",
+          "label": "context",
+          "source": "examiner-reports/physics/papers/2026-hl-paper.pdf",
+          "sha256": "fd1ff3286d201f396a282c38d4bf0f40adf71a1fca80d9111e763a4141a200d5",
+          "page": 2,
+          "rect": [
+            26,
+            157,
+            544,
+            283
+          ],
+          "region": {
+            "p": 2,
+            "r": [
+              0.04368133,
+              0.18646081,
+              0.91394783,
+              0.33610451
+            ]
+          },
+          "text": "1. \nIn an experiment to verify Boyle’s law, a student measured the volume V of a ﬁxed mass of gas at \ndiﬀerent values of the pressure p.  The temperature was kept constant. \nThe following data were recorded. \np (kPa) \n100 \n120 \n140 \n160 \n180 \n220 \nV (cm3) \n52 \n43 \n36 \n32 \n29 \n23 \n",
+          "image": "/tmp/markbank-physics-originals/phys-2026-hl-q1-iv-context.png",
+          "imageSha256": "3622fb2161e8438c6588220828240dae0cfc153d764e3533a96aabba86db6b5b",
+          "dpi": 144,
+          "visuallyInspected": true
+        },
+        {
+          "kind": "paper",
+          "label": "graph-setup",
+          "source": "examiner-reports/physics/papers/2026-hl-paper.pdf",
+          "sha256": "fd1ff3286d201f396a282c38d4bf0f40adf71a1fca80d9111e763a4141a200d5",
+          "page": 2,
+          "rect": [
+            54,
+            394,
+            543,
+            432
+          ],
+          "region": {
+            "p": 2,
+            "r": [
+              0.09072276,
+              0.46793349,
+              0.91226778,
+              0.51306413
+            ]
+          },
+          "text": "(iii) \nDraw a suitable graph to show the relaƟonship between the pressure and the volume of the \ngas. \n",
+          "image": "/tmp/markbank-physics-originals/phys-2026-hl-q1-iv-graph-setup.png",
+          "imageSha256": "f5df6581e594027bbec9279ffb98280cd9e424f161a1ef81f1d80b42edf722ea",
+          "dpi": 144,
+          "visuallyInspected": true
+        },
+        {
+          "kind": "paper",
+          "label": "question",
+          "source": "examiner-reports/physics/papers/2026-hl-paper.pdf",
+          "sha256": "fd1ff3286d201f396a282c38d4bf0f40adf71a1fca80d9111e763a4141a200d5",
+          "page": 2,
+          "rect": [
+            54,
+            434,
+            543,
+            454
+          ],
+          "region": {
+            "p": 2,
+            "r": [
+              0.09072276,
+              0.51543943,
+              0.91226778,
+              0.5391924
+            ]
+          },
+          "text": "(iv) \nExplain how your graph veriﬁes Boyle’s law. \n",
+          "image": "/tmp/markbank-physics-originals/phys-2026-hl-q1-iv-question.png",
+          "imageSha256": "03f23fbe3711087b43bdb45cdd1fe65996615c892e15ce968c9b01e1622dd414",
+          "dpi": 144,
+          "visuallyInspected": true
+        },
+        {
+          "kind": "scheme",
+          "label": "answer",
+          "source": "paper-trail-corpus/markingschemes/2026/LC021ALP000EV.pdf",
+          "sha256": "228dec63cad7a6c8653dfb8b84ac29e908ec34277869cafea69e9481ad199463",
+          "page": 6,
+          "rect": [
+            70,
+            532,
+            558,
+            567
+          ],
+          "region": {
+            "p": 6,
+            "r": [
+              0.11760358,
+              0.63182898,
+              0.93746855,
+              0.67339667
+            ]
+          },
+          "text": "(iv) \nExplain how your graph verifies Boyle’s law. \nstraight line through origin \nor \np ∝ 1/V \n[5] \n",
+          "image": "/tmp/markbank-physics-originals/phys-2026-hl-q1-iv-answer.png",
+          "imageSha256": "586b053421b4012c7b93042fed1e47fe9c88d81b611a64ff728775ad394abfdd",
+          "dpi": 144,
+          "visuallyInspected": true
+        }
+      ],
+      "sheet": "/tmp/markbank-physics-originals/phys-2026-hl-q1-iv-review.jpg",
+      "authoredBefore": {
+        "id": "phys-2026-hl-q1-iv",
+        "subjectId": "physics",
+        "topicId": "phys-2-1",
+        "conceptId": "boyles-law-graph-verifies",
+        "section": "A",
+        "questionRef": "2026 HL Q1(iv)",
+        "stem": "In an experiment to verify Boyle’s law, a student measured the volume V of a fixed mass of gas at different values of the pressure p. The temperature was kept constant. The following data were recorded. p (kPa) 100 120 140 160 180 220 V (cm³) 52 43 36 32 29 23",
+        "questionText": "Explain how your graph verifies Boyle’s law.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 5,
+        "rows": [
+          {
+            "id": "r1",
+            "kind": "alt",
+            "verbatim": "straight line through origin or p ∝ 1/V",
+            "marks": 5
+          }
+        ],
+        "notes": "Reviewed 2026-10-28 against the paper and scheme; ledger phys_review_2026_hl.py.",
+        "year": 2026,
+        "level": "higher"
+      },
+      "correction": {
+        "reason": "Retain only this task and the shared context needed to answer it, with its own original scheme region. Restore the original p/V table and the graph setup explicitly referenced by “your graph”; the preceding graph is context only, not a second assessment.",
+        "set": {
+          "additionalSourceMaterials": [
+            {
+              "kind": "marking-scheme",
+              "documentKind": "scheme",
+              "displayInline": false,
+              "label": "ORIGINAL MARKING GUIDANCE",
+              "title": "2026 HL Q1(iv)",
+              "pages": [
+                6
+              ],
+              "regions": [
+                {
+                  "p": 6,
+                  "r": [
+                    0.11760358,
+                    0.63182898,
+                    0.93746855,
+                    0.67339667
+                  ]
+                }
+              ],
+              "sourceFileid": "LC021ALP000EV",
+              "attribution": "SEC Physics 2026 Higher Level marking scheme — © State Examinations Commission.",
+              "presentationNote": "The original marking guidance for this part only."
+            }
+          ],
+          "notes": "The graph setup in part (iii) is necessary context for “your graph” in part (iv). This card assesses only part (iv), worth 5 marks."
+        }
+      },
+      "binding": {
+        "kind": "question",
+        "displayInline": true,
+        "pages": [
+          2
+        ],
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.04368133,
+              0.18646081,
+              0.91394783,
+              0.33610451
+            ]
+          },
+          {
+            "p": 2,
+            "r": [
+              0.09072276,
+              0.46793349,
+              0.91226778,
+              0.51306413
+            ]
+          },
+          {
+            "p": 2,
+            "r": [
+              0.09072276,
+              0.51543943,
+              0.91226778,
+              0.5391924
+            ]
+          }
+        ],
+        "sourceFileid": "2026-hl-paper",
+        "transcripts": {
+          "2": "In an experiment to verify Boyle’s law, a student measured the volume V of a fixed mass of gas at different values of the pressure p. The temperature was kept constant.\n\nThe following data were recorded.\np (kPa)     100   120   140   160   180   220\nV (cm³)      52    43    36    32    29    23\n\n(iii) Draw a suitable graph to show the relationship between the pressure and the volume of the gas.\n\n(iv) Explain how your graph verifies Boyle’s law."
+        },
+        "transcriptInitiallyOpen": true
+      },
+      "sourceFinding": "Retain only this task and the shared context needed to answer it, with its own original scheme region. Restore the original p/V table and the graph setup explicitly referenced by “your graph”; the preceding graph is context only, not a second assessment."
+    },
+    {
+      "cardId": "phys-2026-hl-q4-vi-b",
+      "regions": [
+        {
+          "kind": "paper",
+          "label": "context",
+          "source": "examiner-reports/physics/papers/2026-hl-paper.pdf",
+          "sha256": "fd1ff3286d201f396a282c38d4bf0f40adf71a1fca80d9111e763a4141a200d5",
+          "page": 5,
+          "rect": [
+            26,
+            54,
+            545,
+            277
+          ],
+          "region": {
+            "p": 5,
+            "r": [
+              0.04368133,
+              0.06413302,
+              0.91562788,
+              0.32897862
+            ]
+          },
+          "text": "4. \nIn an experiment to measure the speciﬁc latent heat of vaporisaƟon of water, a student used a \ncopper calorimeter containing water.  Before introducing dry steam to the water in the calorimeter, \nthe water was cooled to a temperature below room temperature. \nThe following data were recorded. \nmass of copper calorimeter (g) \n64.6 \niniƟal mass of calorimeter + water (g) \n144.7 \nﬁnal mass of calorimeter + water + condensed steam (g) \n145.8 \niniƟal temperature of calorimeter and cooled water (°C) \n13 \nﬁnal temperature of calorimeter and water (°C) \n21 \n",
+          "image": "/tmp/markbank-physics-originals/phys-2026-hl-q4-vi-b-context.png",
+          "imageSha256": "044199eabb3dbcdd17bfc62ce13c7341153050af359af11d383c8c351509160c",
+          "dpi": 144,
+          "visuallyInspected": true
+        },
+        {
+          "kind": "paper",
+          "label": "common",
+          "source": "examiner-reports/physics/papers/2026-hl-paper.pdf",
+          "sha256": "fd1ff3286d201f396a282c38d4bf0f40adf71a1fca80d9111e763a4141a200d5",
+          "page": 5,
+          "rect": [
+            54,
+            413,
+            543,
+            433
+          ],
+          "region": {
+            "p": 5,
+            "r": [
+              0.09072276,
+              0.49049881,
+              0.91226778,
+              0.51425178
+            ]
+          },
+          "text": "(vi) \nUse the data given to calculate \n",
+          "image": "/tmp/markbank-physics-originals/phys-2026-hl-q4-vi-b-common.png",
+          "imageSha256": "117a7b1896c8fdf8913862513cc9ae805310bf905dddbe45782d00ccd8d896bb",
+          "dpi": 144,
+          "visuallyInspected": true
+        },
+        {
+          "kind": "paper",
+          "label": "question",
+          "source": "examiner-reports/physics/papers/2026-hl-paper.pdf",
+          "sha256": "fd1ff3286d201f396a282c38d4bf0f40adf71a1fca80d9111e763a4141a200d5",
+          "page": 5,
+          "rect": [
+            83,
+            459,
+            543,
+            479
+          ],
+          "region": {
+            "p": 5,
+            "r": [
+              0.13944425,
+              0.54513064,
+              0.91226778,
+              0.56888361
+            ]
+          },
+          "text": "(b) \nthe mass of steam used, \n",
+          "image": "/tmp/markbank-physics-originals/phys-2026-hl-q4-vi-b-question.png",
+          "imageSha256": "3805142858b3761f13fa031852c794886b0e3ab2c7fd8d9961e89351edffb8e1",
+          "dpi": 144,
+          "visuallyInspected": true
+        },
+        {
+          "kind": "scheme",
+          "label": "answer",
+          "source": "paper-trail-corpus/markingschemes/2026/LC021ALP000EV.pdf",
+          "sha256": "228dec63cad7a6c8653dfb8b84ac29e908ec34277869cafea69e9481ad199463",
+          "page": 9,
+          "rect": [
+            98,
+            613,
+            561,
+            653
+          ],
+          "region": {
+            "p": 9,
+            "r": [
+              0.16464501,
+              0.7280285,
+              0.9425087,
+              0.77553444
+            ]
+          },
+          "text": "(b) \nthe mass of steam used, \n0.0011 (kg) \n[3] \n",
+          "image": "/tmp/markbank-physics-originals/phys-2026-hl-q4-vi-b-answer.png",
+          "imageSha256": "8c65e7820fff73f0fca3f275632f58d832eb5a25da723d309daea6a94284fde2",
+          "dpi": 144,
+          "visuallyInspected": true
+        }
+      ],
+      "sheet": "/tmp/markbank-physics-originals/phys-2026-hl-q4-vi-b-review.jpg",
+      "authoredBefore": {
+        "id": "phys-2026-hl-q4-vi-b",
+        "subjectId": "physics",
+        "topicId": "phys-2-1",
+        "conceptId": "mass-of-steam",
+        "section": "A",
+        "questionRef": "2026 HL Q4(vi)(b)",
+        "stem": "In an experiment to measure the specific latent heat of vaporisation of water, a student used a copper calorimeter containing water. Before introducing dry steam to the water in the calorimeter, the water was cooled to a temperature below room temperature. The following data were recorded. mass of copper calorimeter (g) 64.6 initial mass of calorimeter + water (g) 144.7 final mass of calorimeter + water + condensed steam (g) 145.8 initial temperature of calorimeter and cooled water (°C) 13 final temperature of calorimeter and water (°C) 21",
+        "questionText": "Use the data given to calculate the mass of steam used,",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 3,
+        "rows": [
+          {
+            "id": "r1",
+            "kind": "point",
+            "verbatim": "0.0011 (kg)",
+            "marks": 3
+          }
+        ],
+        "notes": "Reviewed 2026-10-28 against the paper and scheme; ledger phys_review_2026_hl.py.",
+        "year": 2026,
+        "level": "higher"
+      },
+      "correction": {
+        "reason": "Retain only this task and the shared context needed to answer it, with its own original scheme region. Restore the five measurement/value associations and common calculation directive, excluding (a), (c) and all other questions.",
+        "set": {
+          "additionalSourceMaterials": [
+            {
+              "kind": "marking-scheme",
+              "documentKind": "scheme",
+              "displayInline": false,
+              "label": "ORIGINAL MARKING GUIDANCE",
+              "title": "2026 HL Q4(vi)(b)",
+              "pages": [
+                9
+              ],
+              "regions": [
+                {
+                  "p": 9,
+                  "r": [
+                    0.16464501,
+                    0.7280285,
+                    0.9425087,
+                    0.77553444
+                  ]
+                }
+              ],
+              "sourceFileid": "LC021ALP000EV",
+              "attribution": "SEC Physics 2026 Higher Level marking scheme — © State Examinations Commission.",
+              "presentationNote": "The original marking guidance for this part only."
+            }
+          ]
+        }
+      },
+      "binding": {
+        "kind": "question",
+        "displayInline": true,
+        "pages": [
+          5
+        ],
+        "regions": [
+          {
+            "p": 5,
+            "r": [
+              0.04368133,
+              0.06413302,
+              0.91562788,
+              0.32897862
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.09072276,
+              0.49049881,
+              0.91226778,
+              0.51425178
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.13944425,
+              0.54513064,
+              0.91226778,
+              0.56888361
+            ]
+          }
+        ],
+        "sourceFileid": "2026-hl-paper",
+        "transcripts": {
+          "5": "In an experiment to measure the specific latent heat of vaporisation of water, a student used a copper calorimeter containing water. Before introducing dry steam to the water in the calorimeter, the water was cooled to a temperature below room temperature.\n\nThe following data were recorded.\nmass of copper calorimeter (g)  64.6\ninitial mass of calorimeter + water (g)  144.7\nfinal mass of calorimeter + water + condensed steam (g)  145.8\ninitial temperature of calorimeter and cooled water (°C)  13\nfinal temperature of calorimeter and water (°C)  21\n\n(vi) Use the data given to calculate\n(b) the mass of steam used,"
+        },
+        "transcriptInitiallyOpen": true
+      },
+      "sourceFinding": "Retain only this task and the shared context needed to answer it, with its own original scheme region. Restore the five measurement/value associations and common calculation directive, excluding (a), (c) and all other questions."
+    },
+    {
+      "cardId": "phys-2026-ol-q1-vi",
+      "regions": [
+        {
+          "kind": "paper",
+          "label": "apparatus",
+          "source": "examiner-reports/physics/papers/2026-ol-paper.pdf",
+          "sha256": "ea4a0664bb1f14de76db44a5ef8095d76f98baef5266856ce949e29d8c99579e",
+          "page": 2,
+          "rect": [
+            26,
+            148,
+            572,
+            327
+          ],
+          "region": {
+            "p": 2,
+            "r": [
+              0.04368133,
+              0.17577197,
+              0.96098926,
+              0.38836105
+            ]
+          },
+          "text": "1. \nA student carried out an experiment to measure the \nvalue for the acceleration due to gravity g. \nShe drew the following diagram to show the apparatus \nthat she used. \n \n \n \n \n \nball release mechanism \nball \ntrapdoor \ntimer \n",
+          "image": "/tmp/markbank-physics-originals/phys-2026-ol-q1-vi-apparatus.png",
+          "imageSha256": "87eded882e289df66c7548b269b9bc3283696cb7fbcec253e1ab33e1ad6f3f34",
+          "dpi": 144,
+          "visuallyInspected": true
+        },
+        {
+          "kind": "paper",
+          "label": "data",
+          "source": "examiner-reports/physics/papers/2026-ol-paper.pdf",
+          "sha256": "ea4a0664bb1f14de76db44a5ef8095d76f98baef5266856ce949e29d8c99579e",
+          "page": 2,
+          "rect": [
+            54,
+            404,
+            543,
+            483
+          ],
+          "region": {
+            "p": 2,
+            "r": [
+              0.09072276,
+              0.47980998,
+              0.91226778,
+              0.5736342
+            ]
+          },
+          "text": "The following data were recorded. \ns (cm) \n65 \n70 \n75 \n80 \n85 \n90 \nt (s) \n0.36 \n0.38 \n0.39 \n0.40 \n0.41 \n0.43 \n",
+          "image": "/tmp/markbank-physics-originals/phys-2026-ol-q1-vi-data.png",
+          "imageSha256": "d16c9704c7f2d579988e5eeceeebd4a54d68b2bca760278ed8837823e77b9ca6",
+          "dpi": 144,
+          "visuallyInspected": true
+        },
+        {
+          "kind": "paper",
+          "label": "question",
+          "source": "examiner-reports/physics/papers/2026-ol-paper.pdf",
+          "sha256": "ea4a0664bb1f14de76db44a5ef8095d76f98baef5266856ce949e29d8c99579e",
+          "page": 2,
+          "rect": [
+            54,
+            681,
+            543,
+            702
+          ],
+          "region": {
+            "p": 2,
+            "r": [
+              0.09072276,
+              0.8087886,
+              0.91226778,
+              0.83372922
+            ]
+          },
+          "text": "(vi) \nUse the data to draw a graph of 2s (y–axis) against t2 (x–axis). \n",
+          "image": "/tmp/markbank-physics-originals/phys-2026-ol-q1-vi-question.png",
+          "imageSha256": "b7c9d6723cb9f01e49082810c9977258b82d003a8929c81bb5b78ebb6a7a3511",
+          "dpi": 144,
+          "visuallyInspected": true
+        },
+        {
+          "kind": "scheme",
+          "label": "answer",
+          "source": "paper-trail-corpus/markingschemes/2026/LC021GLP000EV.pdf",
+          "sha256": "c7f984734a202b0fa5ef413b805d208c52cdb6bd3239a8513d4e8a6a6129f302",
+          "page": 6,
+          "rect": [
+            70,
+            603,
+            561,
+            678
+          ],
+          "region": {
+            "p": 6,
+            "r": [
+              0.11760358,
+              0.71615202,
+              0.9425087,
+              0.80522565
+            ]
+          },
+          "text": "(vi) \nUse the data to draw a graph of 2s (y–axis) against t2 (x–axis). \nlabelled axis \n[3] \npoints plotted  \n[6] \nline of best fit \n[3] \n",
+          "image": "/tmp/markbank-physics-originals/phys-2026-ol-q1-vi-answer.png",
+          "imageSha256": "ea59e7291df3938dc2a14fa4b93065f1ad48770765d16340e97c8b9f14820869",
+          "dpi": 144,
+          "visuallyInspected": true
+        }
+      ],
+      "sheet": "/tmp/markbank-physics-originals/phys-2026-ol-q1-vi-review.jpg",
+      "authoredBefore": {
+        "id": "phys-2026-ol-q1-vi",
+        "subjectId": "physics",
+        "topicId": "phys-1-5",
+        "conceptId": "graph-of-2s-against-t-squared",
+        "section": "A",
+        "questionRef": "2026 OL Q1(vi)",
+        "stem": "A student carried out an experiment to measure the value for the acceleration due to gravity g. She drew the following diagram to show the apparatus that she used. The following data were recorded. s (cm) 65 70 75 80 85 90 t (s) 0.36 0.38 0.39 0.40 0.41 0.43",
+        "questionText": "Use the data to draw a graph of 2s (y–axis) against t² (x–axis).",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 12,
+        "rows": [
+          {
+            "id": "r1",
+            "kind": "criterion",
+            "verbatim": "labelled axis",
+            "marks": 3,
+            "contextNote": "The scheme prints no answer here, only what earns the marks."
+          },
+          {
+            "id": "r2",
+            "kind": "criterion",
+            "verbatim": "points plotted",
+            "marks": 6,
+            "contextNote": "The scheme prints no answer here, only what earns the marks."
+          },
+          {
+            "id": "r3",
+            "kind": "criterion",
+            "verbatim": "line of best fit",
+            "marks": 3,
+            "contextNote": "The scheme prints no answer here, only what earns the marks."
+          }
+        ],
+        "notes": "Reviewed 2026-10-28 against the paper and scheme; ledger phys_review_2026_ol.py.",
+        "year": 2026,
+        "level": "ordinary",
+        "figureKey": "physics-2026-ol-q1-scheme-tables"
+      },
+      "correction": {
+        "reason": "Retain only this task and the shared context needed to answer it, with its own original scheme region. Restore the original apparatus and s/t table; remove the answer image containing the separately marked (iv)/(v) tables. Keep the published (vi) 3+6+3 criteria unchanged.",
+        "set": {
+          "additionalSourceMaterials": [
+            {
+              "kind": "marking-scheme",
+              "documentKind": "scheme",
+              "displayInline": false,
+              "label": "ORIGINAL MARKING GUIDANCE",
+              "title": "2026 OL Q1(vi)",
+              "pages": [
+                6
+              ],
+              "regions": [
+                {
+                  "p": 6,
+                  "r": [
+                    0.11760358,
+                    0.71615202,
+                    0.9425087,
+                    0.80522565
+                  ]
+                }
+              ],
+              "sourceFileid": "LC021GLP000EV",
+              "attribution": "SEC Physics 2026 Ordinary Level marking scheme — © State Examinations Commission.",
+              "presentationNote": "The original marking guidance for this part only."
+            }
+          ],
+          "figureKey": null
+        }
+      },
+      "binding": {
+        "kind": "question",
+        "displayInline": true,
+        "pages": [
+          2
+        ],
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.04368133,
+              0.17577197,
+              0.96098926,
+              0.38836105
+            ]
+          },
+          {
+            "p": 2,
+            "r": [
+              0.09072276,
+              0.47980998,
+              0.91226778,
+              0.5736342
+            ]
+          },
+          {
+            "p": 2,
+            "r": [
+              0.09072276,
+              0.8087886,
+              0.91226778,
+              0.83372922
+            ]
+          }
+        ],
+        "sourceFileid": "2026-ol-paper",
+        "transcripts": {
+          "2": "A student carried out an experiment to measure the value for the acceleration due to gravity g.\nShe drew the following diagram to show the apparatus that she used.\n\nThe following data were recorded.\ns (cm)    65     70     75     80     85     90\nt (s)     0.36   0.38   0.39   0.40   0.41   0.43\n\n(vi) Use the data to draw a graph of 2s (y–axis) against t² (x–axis)."
+        },
+        "transcriptInitiallyOpen": true
+      },
+      "sourceFinding": "Retain only this task and the shared context needed to answer it, with its own original scheme region. Restore the original apparatus and s/t table; remove the answer image containing the separately marked (iv)/(v) tables. Keep the published (vi) 3+6+3 criteria unchanged."
+    },
+    {
+      "cardId": "phys-2023-ol-q2-i",
+      "regions": [
+        {
+          "kind": "paper",
+          "label": "question-context",
+          "source": "examiner-reports/physics/papers/2023-ol-paper.pdf",
+          "sha256": "d6dff89c7bd732fffcd14557a3d16d71cf17f516ca380ae7234af028997e4511",
+          "page": 2,
+          "rect": [
+            54,
+            436,
+            545,
+            495
+          ],
+          "region": {
+            "p": 2,
+            "r": [
+              0.09072276,
+              0.51781473,
+              0.91562788,
+              0.58788599
+            ]
+          },
+          "text": "2. \nA student carried out an experiment to measure the focal length f of a concave mirror.  \nShe measured the object distance u to be 20 cm and the image distance v to be 61 cm. \n(i) \nDraw a labelled diagram of the apparatus used in this experiment. \n",
+          "image": "/tmp/markbank-physics-originals/phys-2023-ol-q2-i-question-context.png",
+          "imageSha256": "3fb5bbf5139ba214732220fd341bb41154c1400780a44e05d75f84494327066e",
+          "dpi": 144,
+          "visuallyInspected": true
+        },
+        {
+          "kind": "scheme",
+          "label": "answer",
+          "source": "paper-trail-corpus/markingschemes/2023/LC021GLP000EV.pdf",
+          "sha256": "8bd4e67afb47942be5dc8087860322d606b05a71009d89d2715a0f8fc7ab4b48",
+          "page": 7,
+          "rect": [
+            83,
+            87,
+            545,
+            140
+          ],
+          "region": {
+            "p": 7,
+            "r": [
+              0.13942081,
+              0.10333524,
+              0.91547402,
+              0.16628659
+            ]
+          },
+          "text": "(i) \nDraw a labelled diagram of the apparatus used in this experiment. \nobject, mirror, screen \n[6 + 3 + 3] \n \n[–1 if no label present on diagram] \n",
+          "image": "/tmp/markbank-physics-originals/phys-2023-ol-q2-i-answer.png",
+          "imageSha256": "beb82e1079aeac08aaff2e0f00bdfcf9ed3c323689272674db80f8220554ef6d",
+          "dpi": 144,
+          "visuallyInspected": true
+        }
+      ],
+      "sheet": "/tmp/markbank-physics-originals/phys-2023-ol-q2-i-review.jpg",
+      "authoredBefore": {
+        "id": "phys-2023-ol-q2-i",
+        "subjectId": "physics",
+        "topicId": "phys-u2",
+        "conceptId": "concave-mirror-focal-length-apparatus",
+        "section": "A",
+        "questionRef": "2023 OL Q2(i)",
+        "stem": "A student carried out an experiment to measure the focal length f of a concave mirror. She measured the object distance u to be 20 cm and the image distance v to be 61 cm.",
+        "questionText": "Draw a labelled diagram of the apparatus used in this experiment.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 12,
+        "rows": [
+          {
+            "id": "r1",
+            "kind": "anyN",
+            "verbatim": "object / mirror / screen",
+            "marks": null,
+            "group": {
+              "claimMax": 3,
+              "perOption": 6,
+              "options": [
+                "object",
+                "mirror",
+                "screen"
+              ],
+              "perOptionSteps": [
+                6,
+                3,
+                3
+              ]
+            },
+            "contextNote": "[–1 if no label present on diagram] The scheme prints these items under one sum, [6 + 3 + 3], and names no order: a response earns the marks step by step."
+          }
+        ],
+        "notes": "\"the image distance\" reads to the figure-pointer check as a printed figure; the ask is the student's own, so the card links its exam page. Reviewed 2026-10-28 against the paper and scheme; ledger phys_review_2023_ol.py.",
+        "year": 2023,
+        "level": "ordinary",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            2
+          ],
+          "attribution": "SEC Physics 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        }
+      },
+      "correction": {
+        "reason": "Retain only this task and the shared context needed to answer it, with its own original scheme region. The previous whole-page reader opened at unrelated Q1. Use only Q2 context and (i). Replace binary apparatus ticks with the exact totals prescribed by 6+3+3 and the printed minus-one rule; retire the previous claim key.",
+        "set": {
+          "additionalSourceMaterials": [
+            {
+              "kind": "marking-scheme",
+              "documentKind": "scheme",
+              "displayInline": false,
+              "label": "ORIGINAL MARKING GUIDANCE",
+              "title": "2023 OL Q2(i)",
+              "pages": [
+                7
+              ],
+              "regions": [
+                {
+                  "p": 7,
+                  "r": [
+                    0.13942081,
+                    0.10333524,
+                    0.91547402,
+                    0.16628659
+                  ]
+                }
+              ],
+              "sourceFileid": "LC021GLP000EV",
+              "attribution": "SEC Physics 2023 Ordinary Level marking scheme — © State Examinations Commission.",
+              "presentationNote": "The original marking guidance for this part only."
+            }
+          ],
+          "rows": [
+            {
+              "id": "apparatus-diagram",
+              "kind": "criterion",
+              "verbatim": "object, mirror, screen",
+              "marks": 12,
+              "permittedMarks": [
+                0,
+                5,
+                6,
+                8,
+                9,
+                11,
+                12
+              ],
+              "contextNote": "[6 + 3 + 3]\n[–1 if no label present on diagram]\nOne correct item earns 6 marks, two earn 9, and all three earn 12. If no label is present, subtract 1: the corresponding awards are 5, 8 and 11. No correct item earns 0."
+            }
+          ],
+          "notes": "Place the complete diagram using the original 6 + 3 + 3 award and the one-mark deduction when no label is present. The old apparatus ticks are retired because they could not record the deduction."
+        }
+      },
+      "binding": {
+        "kind": "question",
+        "displayInline": true,
+        "pages": [
+          2
+        ],
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.09072276,
+              0.51781473,
+              0.91562788,
+              0.58788599
+            ]
+          }
+        ],
+        "sourceFileid": "2023-ol-paper",
+        "transcripts": {
+          "2": "A student carried out an experiment to measure the focal length f of a concave mirror. She measured the object distance u to be 20 cm and the image distance v to be 61 cm.\n\n(i) Draw a labelled diagram of the apparatus used in this experiment."
+        },
+        "transcriptInitiallyOpen": true
+      },
+      "sourceFinding": "Retain only this task and the shared context needed to answer it, with its own original scheme region. The previous whole-page reader opened at unrelated Q1. Use only Q2 context and (i). Replace binary apparatus ticks with the exact totals prescribed by 6+3+3 and the printed minus-one rule; retire the previous claim key."
+    },
+    {
+      "cardId": "phys-2017-ol-q11-h",
+      "regions": [
+        {
+          "kind": "paper",
+          "label": "passage",
+          "source": "examiner-reports/physics/papers/2017-ol-paper.pdf",
+          "sha256": "918a5a2b1d6ce774cc40a9b0452a7ce11dc2ff4ffb271e1a05cb4d37a761e962",
+          "page": 9,
+          "rect": [
+            54,
+            55,
+            545,
+            526
+          ],
+          "region": {
+            "p": 9,
+            "r": [
+              0.09072276,
+              0.06532067,
+              0.91562788,
+              0.62470309
+            ]
+          },
+          "text": "11. \nRead the following passage and answer the questions below. \nThe Electricity Connection to your Home \nThe electricity connection to your home is an a.c. supply and comes through ESB \nNetworks’ main fuse and meter. The ordinary fuses or miniature circuit breakers in the \ndistribution board respond to overloaded circuits by ‘blowing’ and switching off the flow \nof electricity in the circuit. Additional protection against electric shock or fire is provided \nby a Residual Current Device, RCD. In simple terms, an RCD detects an abnormal flow of \nelectricity out of a circuit when, for instance, a cable is damaged or a fault develops in an \nappliance allowing electricity to ‘leak’ out. The RCD responds instantaneously to such \n‘leakage’ and disconnects the supply from the circuit. All RCDs have a test button to \ncheck that the mechanism is working properly. \nMaking the Connection – Plugs and Cable Colours  \nAlmost all new electric appliances now come complete \nwith a fitted 13 A 3-pin plug. The first thing to know is the \ncolour code for connecting the cables to the appropriate \npin/terminal in the plug. When you connect each wire to \nthe appropriate terminal, it is most important that no \nloose strands of wire are exposed and that all the screw \nconnections are fully tightened. You should also leave a \nlittle extra slack on the green/yellow wire within the plug \nin order to avoid strain on this vital connection. The \nordinary 13 A plug suits most of the commonly used \n‘non-fixed’ appliances in the home – heaters, washing machines, dryers, microwave \novens, tools, entertainment equipment, etc. Appliances with a higher loading should be \npermanently connected to their own circuit through a switch. The most vulnerable parts \nof many appliances are the connecting flex and the plug. Most electrical accidents \nassociated with electric appliances are caused either by damaged flexes or wrongly-\nwired plugs. For your own safety, keep electric appliances well maintained and don’t \nabuse them. \n(Adapted from The Safe Use of Electricity in the Home, ESB Networks) \n \nB \nC \nA \n",
+          "image": "/tmp/markbank-physics-originals/phys-2017-ol-q11-h-passage.png",
+          "imageSha256": "8767609620a4d5901f9a5ab813c8e552bb4b35f83bac87cb568b21e5e816a26d",
+          "dpi": 144,
+          "visuallyInspected": true
+        },
+        {
+          "kind": "paper",
+          "label": "question",
+          "source": "examiner-reports/physics/papers/2017-ol-paper.pdf",
+          "sha256": "918a5a2b1d6ce774cc40a9b0452a7ce11dc2ff4ffb271e1a05cb4d37a761e962",
+          "page": 9,
+          "rect": [
+            83,
+            690,
+            545,
+            729
+          ],
+          "region": {
+            "p": 9,
+            "r": [
+              0.13944425,
+              0.81947743,
+              0.91562788,
+              0.86579572
+            ]
+          },
+          "text": "(h) \nWhat is the maximum power that an appliance with a 13 A plug can use \nwhen connected to a 220 V supply? \n",
+          "image": "/tmp/markbank-physics-originals/phys-2017-ol-q11-h-question.png",
+          "imageSha256": "f0db4f1b8e73087d8009c178ab931ab89d729be0707138ee056bb658c2c52d91",
+          "dpi": 144,
+          "visuallyInspected": true
+        },
+        {
+          "kind": "scheme",
+          "label": "answer",
+          "source": "paper-trail-corpus/markingschemes/2017/LC021GLP000EV.pdf",
+          "sha256": "52edb2df4e641d707e1270c131c685bbf5efd3a7258b09625cb543c505579720",
+          "page": 14,
+          "rect": [
+            69,
+            700,
+            476,
+            759
+          ],
+          "region": {
+            "p": 14,
+            "r": [
+              0.11592742,
+              0.83155145,
+              0.79973117,
+              0.90163936
+            ]
+          },
+          "text": "(h) What is the maximum power that an appliance with a 13 A plug can use when \nconnected to a 220 V supply? \n7 or 4 \n \n(P=IV= 13  × 220= )  2860 W \n \n7 \n \npartial answer \n(4) \n",
+          "image": "/tmp/markbank-physics-originals/phys-2017-ol-q11-h-answer.png",
+          "imageSha256": "fb6671021ca426698abcc82ff97f5b1d29796f68ceb415620964ca2789c38372",
+          "dpi": 144,
+          "visuallyInspected": true
+        }
+      ],
+      "sheet": "/tmp/markbank-physics-originals/phys-2017-ol-q11-h-review.jpg",
+      "authoredBefore": {
+        "id": "phys-2017-ol-q11-h",
+        "subjectId": "physics",
+        "topicId": "phys-3-3",
+        "conceptId": "11h",
+        "section": "B",
+        "questionRef": "2017 OL Q11(h)",
+        "stem": "The Electricity Connection to your Home The electricity connection to your home is an a.c. supply and comes through ESB Networks’ main fuse and meter. The ordinary fuses or miniature circuit breakers in the distribution board respond to overloaded circuits by ‘blowing’ and switching off the flow of electricity in the circuit. Additional protection against electric shock or fire is provided by a Residual Current Device, RCD. In simple terms, an RCD detects an abnormal flow of electricity out of a circuit when, for instance, a cable is damaged or a fault develops in an appliance allowing electricity to ‘leak’ out. The RCD responds instantaneously to such ‘leakage’ and disconnects the supply from the circuit. All RCDs have a test button to check that the mechanism is working properly. Making the Connection – Plugs and Cable Colours Almost all new electric appliances now come complete with a fitted 13 A 3-pin plug. The first thing to know is the colour code for connecting the cables to the appropriate pin/terminal in the plug. When you connect each wire to the appropriate terminal, it is most important that no loose strands of wire are exposed and that all the screw connections are fully tightened. You should also leave a little extra slack on the green/yellow wire within the plug in order to avoid strain on this vital connection. The ordinary 13 A plug suits most of the commonly used ‘non-fixed’ appliances in the home – heaters, washing machines, dryers, microwave ovens, tools, entertainment equipment, etc. Appliances with a higher loading should be permanently connected to their own circuit through a switch. The most vulnerable parts of many appliances are the connecting flex and the plug. Most electrical accidents associated with electric appliances are caused either by damaged flexes or wrongly-wired plugs. For your own safety, keep electric appliances well maintained and don’t abuse them. (Adapted from The Safe Use of Electricity in the Home, ESB Networks)",
+        "questionText": "What is the maximum power that an appliance with a 13 A plug can use when connected to a 220 V supply?",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 7,
+        "rows": [
+          {
+            "id": "r1",
+            "kind": "point",
+            "verbatim": "(P=IV= 13 × 220= ) 2860 W",
+            "marks": 7,
+            "contextNote": "The scheme prices this “7 or 4”: partial answer (4). "
+          }
+        ],
+        "notes": "Reviewed 2026-10-31 against the paper and scheme; ledger phys_review_2017_ol.py.",
+        "year": 2017,
+        "level": "ordinary",
+        "figureKey": "physics-2017-ol-q11-plug"
+      },
+      "correction": {
+        "reason": "Retain only this task and the shared context needed to answer it, with its own original scheme region. Restore the two original headings and passage paragraphs without changing any words; retain the shared plug image. Make the explicitly printed 4-mark partial answer selectable alongside 0 and 7.",
+        "set": {
+          "additionalSourceMaterials": [
+            {
+              "kind": "marking-scheme",
+              "documentKind": "scheme",
+              "displayInline": false,
+              "label": "ORIGINAL MARKING GUIDANCE",
+              "title": "2017 OL Q11(h)",
+              "pages": [
+                14
+              ],
+              "regions": [
+                {
+                  "p": 14,
+                  "r": [
+                    0.11592742,
+                    0.83155145,
+                    0.79973117,
+                    0.90163936
+                  ]
+                }
+              ],
+              "sourceFileid": "LC021GLP000EV",
+              "attribution": "SEC Physics 2017 Ordinary Level marking scheme — © State Examinations Commission.",
+              "presentationNote": "The original marking guidance for this part only."
+            }
+          ],
+          "stem": "The Electricity Connection to your Home\n\nThe electricity connection to your home is an a.c. supply and comes through ESB Networks’ main fuse and meter. The ordinary fuses or miniature circuit breakers in the distribution board respond to overloaded circuits by ‘blowing’ and switching off the flow of electricity in the circuit. Additional protection against electric shock or fire is provided by a Residual Current Device, RCD. In simple terms, an RCD detects an abnormal flow of electricity out of a circuit when, for instance, a cable is damaged or a fault develops in an appliance allowing electricity to ‘leak’ out. The RCD responds instantaneously to such ‘leakage’ and disconnects the supply from the circuit. All RCDs have a test button to check that the mechanism is working properly.\n\nMaking the Connection – Plugs and Cable Colours\n\nAlmost all new electric appliances now come complete with a fitted 13 A 3-pin plug. The first thing to know is the colour code for connecting the cables to the appropriate pin/terminal in the plug. When you connect each wire to the appropriate terminal, it is most important that no loose strands of wire are exposed and that all the screw connections are fully tightened. You should also leave a little extra slack on the green/yellow wire within the plug in order to avoid strain on this vital connection. The ordinary 13 A plug suits most of the commonly used ‘non-fixed’ appliances in the home – heaters, washing machines, dryers, microwave ovens, tools, entertainment equipment, etc. Appliances with a higher loading should be permanently connected to their own circuit through a switch. The most vulnerable parts of many appliances are the connecting flex and the plug. Most electrical accidents associated with electric appliances are caused either by damaged flexes or wrongly-wired plugs. For your own safety, keep electric appliances well maintained and don’t abuse them.\n\n(Adapted from The Safe Use of Electricity in the Home, ESB Networks)",
+          "rows": [
+            {
+              "id": "r1",
+              "kind": "criterion",
+              "verbatim": "(P=IV= 13 × 220= ) 2860 W",
+              "marks": 7,
+              "contextNote": "7 or 4: partial answer (4).",
+              "permittedMarks": [
+                0,
+                4,
+                7
+              ]
+            }
+          ]
+        }
+      },
+      "binding": {
+        "kind": "text",
+        "displayInline": false,
+        "pages": [
+          9
+        ],
+        "regions": [
+          {
+            "p": 9,
+            "r": [
+              0.09072276,
+              0.06532067,
+              0.91562788,
+              0.62470309
+            ]
+          },
+          {
+            "p": 9,
+            "r": [
+              0.13944425,
+              0.81947743,
+              0.91562788,
+              0.86579572
+            ]
+          }
+        ],
+        "sourceFileid": "2017-ol-paper"
+      },
+      "sourceFinding": "Retain only this task and the shared context needed to answer it, with its own original scheme region. Restore the two original headings and passage paragraphs without changing any words; retain the shared plug image. Make the explicitly printed 4-mark partial answer selectable alongside 0 and 7."
+    }
+  ],
+  "validation": "Pending canonical generation, source replay, regression/preservation checks and approved phone/laptop light/dark review. No live claim."
+}
