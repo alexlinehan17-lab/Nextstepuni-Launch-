@@ -63,11 +63,29 @@ try {
       const slides = dialog.locator('.mb-source-reader-slide');
       const count = await slides.count();
       assert.ok(count > 0, `${name}/${tag}: has source pages`);
-      await frame.waitForFunction(() => {
-        const dialog = document.querySelector('[aria-labelledby="mb-source-reader-title"]');
-        const slides = [...dialog.querySelectorAll('.mb-source-reader-slide')];
-        return slides.length && slides.every(slide => { const canvas = slide.querySelector('canvas[role="img"]'), image = slide.querySelector('.mb-source-reader-paper img'); return canvas ? canvas.width > 0 && canvas.height > 0 : image?.complete && image.naturalWidth > 0; });
-      }, null, { timeout: 90000 });
+      const expected = await frame.evaluate(tag => {
+        const card = window.__readerReviewCard;
+        let source;
+        if (tag.startsWith('question')) source = [card.sourceMaterial, ...(card.additionalSourceMaterials ?? [])].filter(Boolean)[Number(tag.split('-').at(-1)) - 1];
+        else if (card.mathematicsScale) {
+          const scale = card.mathematicsScale;
+          source = { pages: [...new Set([...scale.schemePages, ...scale.generalNotesPages])], regions: scale.schemeRegions && [...scale.schemeRegions, ...scale.generalNotesPages.filter(p => !scale.schemePages.includes(p)).map(p => ({ p, r: [0, 0, 1, 1] }))] };
+        } else source = card.rubric?.solution;
+        if (!source?.pages?.length) throw new Error('Unmapped source reader: ' + tag);
+        return source.pages.map(p => ({ page: p, segments: !source.regions?.length || Array.isArray(source.regions[0]) ? 1 : source.regions.filter(r => r.p === p).length }));
+      }, tag);
+      assert.equal(count, expected.length, `${name}/${tag}: every authored source page`);
+      async function waitForCompletePages() {
+        await frame.waitForFunction(expected => {
+          const dialog = document.querySelector('[aria-labelledby="mb-source-reader-title"]');
+          const slides = [...dialog.querySelectorAll('.mb-source-reader-slide')];
+          return slides.length === expected.length && slides.every((slide, i) => {
+            const canvases = [...slide.querySelectorAll('canvas[role="img"]')], image = slide.querySelector('.mb-source-reader-paper img');
+            return image ? image.complete && image.naturalWidth > 0 : expected[i].segments > 0 && canvases.length === expected[i].segments && canvases.every(canvas => canvas.width > 0 && canvas.height > 0);
+          });
+        }, expected, { timeout: 90000 });
+      }
+      await waitForCompletePages();
       assert.equal(await dialog.locator('.mb-source-reader-failed').count(), 0);
       const pages = [];
       for (let i = 0; i < count; i++) {
@@ -76,9 +94,9 @@ try {
         await shot(`${name}-${tag}-page-${i + 1}`);
         await slide.screenshot({ path: resolve(output, `${name}-${tag}-page-${i + 1}-full.png`), animations: 'disabled' });
         const canvas = slide.locator('canvas[role="img"]');
-        if (await canvas.count()) {
-          const data = await canvas.first().evaluate(element => element.toDataURL('image/png').split(',')[1]);
-          await writeFile(resolve(output, `${name}-${tag}-page-${i + 1}-pixels.png`), Buffer.from(data, 'base64'));
+        for (let segment = 0; segment < await canvas.count(); segment++) {
+          const data = await canvas.nth(segment).evaluate(element => element.toDataURL('image/png').split(',')[1]);
+          await writeFile(resolve(output, `${name}-${tag}-page-${i + 1}-segment-${segment + 1}-pixels.png`), Buffer.from(data, 'base64'));
         }
         const pan = slide.locator('.mb-source-reader-page-pan');
         const scroll = await pan.evaluate(element => {
@@ -90,17 +108,31 @@ try {
         if (width === 390 && i === 0 && await dialog.getByRole('button', { name: 'Zoom in', exact: true }).count()) {
           await dialog.getByRole('button', { name: 'Zoom in', exact: true }).click();
           await dialog.getByText('125%', { exact: true }).waitFor();
-          await frame.waitForFunction(() => [...document.querySelectorAll('[aria-labelledby="mb-source-reader-title"] canvas[role="img"]')].every(canvas => canvas.width > 0 && canvas.height > 0));
-          await pan.evaluate(element => { element.scrollTop = element.scrollHeight; element.scrollLeft = element.scrollWidth; });
-          await shot(`${name}-${tag}-zoom125-bottom-right`);
-          await dialog.getByRole('button', { name: 'Zoom out', exact: true }).click();
+          await waitForCompletePages();
+          for (const zoom of [125, 200]) {
+            while (await dialog.locator('.mb-source-reader-tools').innerText().then(text => !text.includes(`${zoom}%`))) {
+              await dialog.getByRole('button', { name: 'Zoom in', exact: true }).click();
+            }
+            await waitForCompletePages();
+            for (const side of ['left', 'right']) {
+              const extent = await pan.evaluate((element, side) => {
+                element.scrollTop = element.scrollHeight; element.scrollLeft = side === 'right' ? element.scrollWidth : 0;
+                return { top: element.scrollTop, height: element.scrollHeight, client: element.clientHeight, left: element.scrollLeft, width: element.scrollWidth, clientWidth: element.clientWidth };
+              }, side);
+              assert.ok(extent.height - extent.client - extent.top < 2, `${name}/${tag}: zoomed bottom reached`);
+              assert.ok(side === 'left' ? extent.left === 0 : extent.width - extent.clientWidth - extent.left < 2, `${name}/${tag}: zoomed horizontal edge reached`);
+              await shot(`${name}-${tag}-zoom${zoom}-bottom-${side}`);
+            }
+          }
+          while (await dialog.getByRole('button', { name: 'Zoom out', exact: true }).isEnabled()) await dialog.getByRole('button', { name: 'Zoom out', exact: true }).click();
           await dialog.getByText('100%', { exact: true }).waitFor();
+          await waitForCompletePages();
         }
         await pan.evaluate(element => { element.scrollTop = 0; element.scrollLeft = 0; });
         pages.push(await slide.locator('.mb-source-reader-page-meta').innerText());
       }
       await dialog.locator('.mb-source-reader-close').click();
-      readers.push({ tag, count, pages });
+      readers.push({ tag, count, pages, expected });
     }
     const questionReaders = pane.locator('.mb-source-material-trigger');
     for (let i = 0; !batch.targetedFollowup && i < await questionReaders.count(); i++) await readSource(questionReaders.nth(i), `question-source-${i + 1}`);

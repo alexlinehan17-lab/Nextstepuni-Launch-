@@ -4,7 +4,7 @@
   "batches": {
     "construction": {
       "head": "3c865e2e39c5fd9611279cceded1ec81664f0b2c",
-      "ready": true,
+      "ready": false,
       "cases": [
         {
           "id": "cons-2012-hl-q5-c",
@@ -81,7 +81,7 @@
     },
     "maths": {
       "head": "660b1608583f5d599012787d9b9d86b97a170a24",
-      "ready": false,
+      "ready": true,
       "cases": [
         {
           "id": "maths-2012-fl-p1-project-q6",
