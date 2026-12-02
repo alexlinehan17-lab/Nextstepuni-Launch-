@@ -1,0 +1,541 @@
+{
+  "verifiedAt": "2026-12-02T14:50:36.435Z",
+  "pr": 489,
+  "checkedHead": "b92e898acf94b6a8e95998cfe775d19c10462f97",
+  "mergedMain": "1a91cba0c743cc22c38bbfaba1e614e944b6ccdc",
+  "productionWorkflow": 46900335239,
+  "workflowConclusion": "success",
+  "method": "Executed the deployed public loader, identified by its inspected unique semantic signature and actual consumer import. Compared every full Physics runtime object and order against the checked release. No account data read.",
+  "domains": [
+    {
+      "base": "https://nextstepuni.com/",
+      "main": "/assets/main-DhTUuz8K.js",
+      "entrySha256": "7565879405f2340c39b26b81497ac6595fe0b4e520df7572a999b455d820bf2d",
+      "loaderAsset": "assets/curriculum-Br_Lg4Xo.js",
+      "loaderExport": "h",
+      "actualConsumer": "assets/studyQuizPlan-B-f_gS9v.js",
+      "decks": [
+        {
+          "level": "higher",
+          "cards": 2189,
+          "fullObjectsIdsAndOrderExact": true,
+          "sha256": "b7a37f5f2f1ed1cc2b7f38820d63cfffab05af56e9332947e80a222eaca46665",
+          "repairs": [
+            {
+              "id": "phys-2026-hl-q1-iv",
+              "sha256": "515cb86a63bf960bf940acc6744db0e0f7b0c92a5dea51e507321a039d31c46c",
+              "question": "Explain how your graph verifies Boyle\u2019s law.",
+              "regions": [
+                {
+                  "p": 2,
+                  "r": [
+                    0.04368133,
+                    0.18646081,
+                    0.91394783,
+                    0.33610451
+                  ]
+                },
+                {
+                  "p": 2,
+                  "r": [
+                    0.09072276,
+                    0.46793349,
+                    0.91226778,
+                    0.51306413
+                  ]
+                },
+                {
+                  "p": 2,
+                  "r": [
+                    0.09072276,
+                    0.51543943,
+                    0.91226778,
+                    0.5391924
+                  ]
+                }
+              ],
+              "schemeRegions": [
+                {
+                  "p": 6,
+                  "r": [
+                    0.11760358,
+                    0.63182898,
+                    0.93746855,
+                    0.67339667
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "phys-2026-hl-q4-vi-b",
+              "sha256": "0c53ef2bac61bc58d82e2de1aa49f131633c587e5d325b86c1c927cb680a0b11",
+              "question": "Use the data given to calculate the mass of steam used,",
+              "regions": [
+                {
+                  "p": 5,
+                  "r": [
+                    0.04368133,
+                    0.06413302,
+                    0.91562788,
+                    0.32897862
+                  ]
+                },
+                {
+                  "p": 5,
+                  "r": [
+                    0.09072276,
+                    0.49049881,
+                    0.91226778,
+                    0.51425178
+                  ]
+                },
+                {
+                  "p": 5,
+                  "r": [
+                    0.13944425,
+                    0.54513064,
+                    0.91226778,
+                    0.56888361
+                  ]
+                }
+              ],
+              "schemeRegions": [
+                {
+                  "p": 9,
+                  "r": [
+                    0.16464501,
+                    0.7280285,
+                    0.9425087,
+                    0.77553444
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": "ordinary",
+          "cards": 1870,
+          "fullObjectsIdsAndOrderExact": true,
+          "sha256": "78e2b5a8fd8218a2d2614cc249128fec3b5ae8438f6848713e49fbd02d16e2d4",
+          "repairs": [
+            {
+              "id": "phys-2023-ol-q2-i",
+              "sha256": "bbfe80a4e39f4db5bd85d5898e9ce15288c205def83809602678af5920a34bee",
+              "question": "Draw a labelled diagram of the apparatus used in this experiment.",
+              "regions": [
+                {
+                  "p": 2,
+                  "r": [
+                    0.09072276,
+                    0.51781473,
+                    0.91562788,
+                    0.58788599
+                  ]
+                }
+              ],
+              "schemeRegions": [
+                {
+                  "p": 7,
+                  "r": [
+                    0.13942081,
+                    0.10333524,
+                    0.91547402,
+                    0.16628659
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "phys-2026-ol-q1-vi",
+              "sha256": "beea0eaa803e2a33fca6cbb2422338f820b809900d297dd0b7b7f7ff29bcba4f",
+              "question": "Use the data to draw a graph of 2s (y\u2013axis) against t\u00b2 (x\u2013axis).",
+              "regions": [
+                {
+                  "p": 2,
+                  "r": [
+                    0.04368133,
+                    0.17577197,
+                    0.96098926,
+                    0.38836105
+                  ]
+                },
+                {
+                  "p": 2,
+                  "r": [
+                    0.09072276,
+                    0.47980998,
+                    0.91226778,
+                    0.5736342
+                  ]
+                },
+                {
+                  "p": 2,
+                  "r": [
+                    0.09072276,
+                    0.8087886,
+                    0.91226778,
+                    0.83372922
+                  ]
+                }
+              ],
+              "schemeRegions": [
+                {
+                  "p": 6,
+                  "r": [
+                    0.11760358,
+                    0.71615202,
+                    0.9425087,
+                    0.80522565
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "phys-2017-ol-q11-h",
+              "sha256": "72dbe19e6dafa4ee8e5efc6f4dbc24c498f4a98ce8fcd257fa3358923259e4fd",
+              "question": "What is the maximum power that an appliance with a 13 A plug can use when connected to a 220 V supply?",
+              "regions": [
+                {
+                  "p": 9,
+                  "r": [
+                    0.09072276,
+                    0.06532067,
+                    0.91562788,
+                    0.62470309
+                  ]
+                },
+                {
+                  "p": 9,
+                  "r": [
+                    0.13944425,
+                    0.81947743,
+                    0.91562788,
+                    0.86579572
+                  ]
+                }
+              ],
+              "schemeRegions": [
+                {
+                  "p": 14,
+                  "r": [
+                    0.11592742,
+                    0.83155145,
+                    0.79973117,
+                    0.90163936
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "plugImageSha256": "47d088f7f10898f994cb9d94e4dc87e492a1bd8b5d8adb797d99022fef727e48",
+      "sources": [
+        {
+          "url": "https://nextstepuni.com/assets/main-DhTUuz8K.js",
+          "bytes": 377800,
+          "sha256": "7565879405f2340c39b26b81497ac6595fe0b4e520df7572a999b455d820bf2d"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/curriculum-Br_Lg4Xo.js",
+          "bytes": 412526,
+          "sha256": "3761677fb43d3186a48689e76a542acdf5dcea11de31c0e230de179421b16157"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/vendor-react-CrfVCe5O.js",
+          "bytes": 195574,
+          "sha256": "9648bbbaeb4b7029e43fc8026dacfd476b0265b98bc6abc6c68e98b69b8067ae"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/InnovationZone-BXZylf-2.js",
+          "bytes": 93585,
+          "sha256": "3245008b61dd1eda0283a8e84941901689c57e7eb6cc8a66f5ce0468eb8a260e"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/studyQuizPlan-B-f_gS9v.js",
+          "bytes": 76560,
+          "sha256": "5b90271c68c028d6d66b01d8c58ea8033976e585d33280b2ca6a64d9a8aac1ec"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/higher-HvCBgvbI.js",
+          "bytes": 2499540,
+          "sha256": "5d60d1bf27cfeb639855da465f66271add646acb55d7d792e59d226dee1690a7"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/ordinary-DriKLCyx.js",
+          "bytes": 2034814,
+          "sha256": "4ca4a64db0aae1633f3e4d3332221047a9bef6d7d0b246ec2d02b022ddcb6b1d"
+        }
+      ]
+    },
+    {
+      "base": "https://nextstepuni-app.web.app/",
+      "main": "/assets/main-DhTUuz8K.js",
+      "entrySha256": "7565879405f2340c39b26b81497ac6595fe0b4e520df7572a999b455d820bf2d",
+      "loaderAsset": "assets/curriculum-Br_Lg4Xo.js",
+      "loaderExport": "h",
+      "actualConsumer": "assets/studyQuizPlan-B-f_gS9v.js",
+      "decks": [
+        {
+          "level": "higher",
+          "cards": 2189,
+          "fullObjectsIdsAndOrderExact": true,
+          "sha256": "b7a37f5f2f1ed1cc2b7f38820d63cfffab05af56e9332947e80a222eaca46665",
+          "repairs": [
+            {
+              "id": "phys-2026-hl-q1-iv",
+              "sha256": "515cb86a63bf960bf940acc6744db0e0f7b0c92a5dea51e507321a039d31c46c",
+              "question": "Explain how your graph verifies Boyle\u2019s law.",
+              "regions": [
+                {
+                  "p": 2,
+                  "r": [
+                    0.04368133,
+                    0.18646081,
+                    0.91394783,
+                    0.33610451
+                  ]
+                },
+                {
+                  "p": 2,
+                  "r": [
+                    0.09072276,
+                    0.46793349,
+                    0.91226778,
+                    0.51306413
+                  ]
+                },
+                {
+                  "p": 2,
+                  "r": [
+                    0.09072276,
+                    0.51543943,
+                    0.91226778,
+                    0.5391924
+                  ]
+                }
+              ],
+              "schemeRegions": [
+                {
+                  "p": 6,
+                  "r": [
+                    0.11760358,
+                    0.63182898,
+                    0.93746855,
+                    0.67339667
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "phys-2026-hl-q4-vi-b",
+              "sha256": "0c53ef2bac61bc58d82e2de1aa49f131633c587e5d325b86c1c927cb680a0b11",
+              "question": "Use the data given to calculate the mass of steam used,",
+              "regions": [
+                {
+                  "p": 5,
+                  "r": [
+                    0.04368133,
+                    0.06413302,
+                    0.91562788,
+                    0.32897862
+                  ]
+                },
+                {
+                  "p": 5,
+                  "r": [
+                    0.09072276,
+                    0.49049881,
+                    0.91226778,
+                    0.51425178
+                  ]
+                },
+                {
+                  "p": 5,
+                  "r": [
+                    0.13944425,
+                    0.54513064,
+                    0.91226778,
+                    0.56888361
+                  ]
+                }
+              ],
+              "schemeRegions": [
+                {
+                  "p": 9,
+                  "r": [
+                    0.16464501,
+                    0.7280285,
+                    0.9425087,
+                    0.77553444
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": "ordinary",
+          "cards": 1870,
+          "fullObjectsIdsAndOrderExact": true,
+          "sha256": "78e2b5a8fd8218a2d2614cc249128fec3b5ae8438f6848713e49fbd02d16e2d4",
+          "repairs": [
+            {
+              "id": "phys-2023-ol-q2-i",
+              "sha256": "bbfe80a4e39f4db5bd85d5898e9ce15288c205def83809602678af5920a34bee",
+              "question": "Draw a labelled diagram of the apparatus used in this experiment.",
+              "regions": [
+                {
+                  "p": 2,
+                  "r": [
+                    0.09072276,
+                    0.51781473,
+                    0.91562788,
+                    0.58788599
+                  ]
+                }
+              ],
+              "schemeRegions": [
+                {
+                  "p": 7,
+                  "r": [
+                    0.13942081,
+                    0.10333524,
+                    0.91547402,
+                    0.16628659
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "phys-2026-ol-q1-vi",
+              "sha256": "beea0eaa803e2a33fca6cbb2422338f820b809900d297dd0b7b7f7ff29bcba4f",
+              "question": "Use the data to draw a graph of 2s (y\u2013axis) against t\u00b2 (x\u2013axis).",
+              "regions": [
+                {
+                  "p": 2,
+                  "r": [
+                    0.04368133,
+                    0.17577197,
+                    0.96098926,
+                    0.38836105
+                  ]
+                },
+                {
+                  "p": 2,
+                  "r": [
+                    0.09072276,
+                    0.47980998,
+                    0.91226778,
+                    0.5736342
+                  ]
+                },
+                {
+                  "p": 2,
+                  "r": [
+                    0.09072276,
+                    0.8087886,
+                    0.91226778,
+                    0.83372922
+                  ]
+                }
+              ],
+              "schemeRegions": [
+                {
+                  "p": 6,
+                  "r": [
+                    0.11760358,
+                    0.71615202,
+                    0.9425087,
+                    0.80522565
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "phys-2017-ol-q11-h",
+              "sha256": "72dbe19e6dafa4ee8e5efc6f4dbc24c498f4a98ce8fcd257fa3358923259e4fd",
+              "question": "What is the maximum power that an appliance with a 13 A plug can use when connected to a 220 V supply?",
+              "regions": [
+                {
+                  "p": 9,
+                  "r": [
+                    0.09072276,
+                    0.06532067,
+                    0.91562788,
+                    0.62470309
+                  ]
+                },
+                {
+                  "p": 9,
+                  "r": [
+                    0.13944425,
+                    0.81947743,
+                    0.91562788,
+                    0.86579572
+                  ]
+                }
+              ],
+              "schemeRegions": [
+                {
+                  "p": 14,
+                  "r": [
+                    0.11592742,
+                    0.83155145,
+                    0.79973117,
+                    0.90163936
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "plugImageSha256": "47d088f7f10898f994cb9d94e4dc87e492a1bd8b5d8adb797d99022fef727e48",
+      "sources": [
+        {
+          "url": "https://nextstepuni-app.web.app/assets/main-DhTUuz8K.js",
+          "bytes": 377800,
+          "sha256": "7565879405f2340c39b26b81497ac6595fe0b4e520df7572a999b455d820bf2d"
+        },
+        {
+          "url": "https://nextstepuni-app.web.app/assets/curriculum-Br_Lg4Xo.js",
+          "bytes": 412526,
+          "sha256": "3761677fb43d3186a48689e76a542acdf5dcea11de31c0e230de179421b16157"
+        },
+        {
+          "url": "https://nextstepuni-app.web.app/assets/vendor-react-CrfVCe5O.js",
+          "bytes": 195574,
+          "sha256": "9648bbbaeb4b7029e43fc8026dacfd476b0265b98bc6abc6c68e98b69b8067ae"
+        },
+        {
+          "url": "https://nextstepuni-app.web.app/assets/InnovationZone-BXZylf-2.js",
+          "bytes": 93585,
+          "sha256": "3245008b61dd1eda0283a8e84941901689c57e7eb6cc8a66f5ce0468eb8a260e"
+        },
+        {
+          "url": "https://nextstepuni-app.web.app/assets/studyQuizPlan-B-f_gS9v.js",
+          "bytes": 76560,
+          "sha256": "5b90271c68c028d6d66b01d8c58ea8033976e585d33280b2ca6a64d9a8aac1ec"
+        },
+        {
+          "url": "https://nextstepuni-app.web.app/assets/higher-HvCBgvbI.js",
+          "bytes": 2499540,
+          "sha256": "5d60d1bf27cfeb639855da465f66271add646acb55d7d792e59d226dee1690a7"
+        },
+        {
+          "url": "https://nextstepuni-app.web.app/assets/ordinary-DriKLCyx.js",
+          "bytes": 2034814,
+          "sha256": "4ca4a64db0aae1633f3e4d3332221047a9bef6d7d0b246ec2d02b022ddcb6b1d"
+        }
+      ]
+    }
+  ],
+  "nativeReview": {
+    "status": "pending",
+    "attemptedAt": "2026-12-02T14:55:49.162465+00:00",
+    "observed": "Browser access host unavailable; native Chrome getApp returned cgWindowNotFound. Existing shared sign-in question not duplicated.",
+    "noStudentWrites": true
+  }
+}

@@ -3204,9 +3204,11 @@
         "ancient-greek-preservation.json",
         "ancient-greek-atlas-20261202.json",
         "../../authoring/ancient_greek_audit_20261202.py",
-        "../../../test/ancientGreekAuditSources.test.tsx"
+        "../../../test/ancientGreekAuditSources.test.tsx",
+        "ancient-greek-visual-20261202.json",
+        "ancient-greek-reviewed-provenance-20261202.json"
       ],
-      "remaining": "Actual approved-frame phone/laptop light/dark review, final-main release and live verification. All original IDs retained; one separately priced metre addition. Existing broader Greek filing gaps remain separate and explicit."
+      "remaining": "Approved four-mode review PASS after actual crop/duplicate-label finding was fixed. #4931ab67c17 preserves all404oldIDs plus one metre addition;445checks/types/source PASS. Final-head CI, merge and live verification pending. Broader Greek filing gaps remain explicit."
     },
     {
       "id": "ancient-greek-issue-2",
@@ -3246,9 +3248,11 @@
         "ancient-greek-preservation.json",
         "ancient-greek-atlas-20261202.json",
         "../../authoring/ancient_greek_audit_20261202.py",
-        "../../../test/ancientGreekAuditSources.test.tsx"
+        "../../../test/ancientGreekAuditSources.test.tsx",
+        "ancient-greek-visual-20261202.json",
+        "ancient-greek-reviewed-provenance-20261202.json"
       ],
-      "remaining": "Actual approved-frame phone/laptop light/dark review, final-main release and live verification. All original IDs retained; one separately priced metre addition. Existing broader Greek filing gaps remain separate and explicit."
+      "remaining": "Approved four-mode review PASS after actual crop/duplicate-label finding was fixed. #4931ab67c17 preserves all404oldIDs plus one metre addition;445checks/types/source PASS. Final-head CI, merge and live verification pending. Broader Greek filing gaps remain explicit."
     },
     {
       "id": "arabic-issue-1",
@@ -3709,9 +3713,10 @@
         "physics-preservation.json",
         "../../authoring/physics_audit_20261202.py",
         "../../../test/physicsAuditSources.test.tsx",
-        "physics-visual-20261202.json"
+        "physics-visual-20261202.json",
+        "physics-production-20261202.json"
       ],
-      "remaining": "Approved four-mode source/context/scoring review accepted, with47earlier sheets plus23fresh2017sheets scoped in visual receipt. Narrow release#489 b92e898a onmainf630 passes436current-main tests/configuredtypes; final remote checks/merge/live remain."
+      "remaining": "Merged #489, production46900335239 and both-domain4059full-object/order/image parity PASS. Approved four-mode visual acceptance retained. Authenticated native verification pending existing shared browser/sign-in gate; no full goal completion claimed."
     },
     {
       "id": "small-physics-2",
@@ -3747,9 +3752,10 @@
         "physics-preservation.json",
         "../../authoring/physics_audit_20261202.py",
         "../../../test/physicsAuditSources.test.tsx",
-        "physics-visual-20261202.json"
+        "physics-visual-20261202.json",
+        "physics-production-20261202.json"
       ],
-      "remaining": "Approved four-mode source/context/scoring review accepted, with47earlier sheets plus23fresh2017sheets scoped in visual receipt. Narrow release#489 b92e898a onmainf630 passes436current-main tests/configuredtypes; final remote checks/merge/live remain."
+      "remaining": "Merged #489, production46900335239 and both-domain4059full-object/order/image parity PASS. Approved four-mode visual acceptance retained. Authenticated native verification pending existing shared browser/sign-in gate; no full goal completion claimed."
     },
     {
       "id": "small-physics-3",
@@ -3788,9 +3794,10 @@
         "physics-preservation.json",
         "../../authoring/physics_audit_20261202.py",
         "../../../test/physicsAuditSources.test.tsx",
-        "physics-visual-20261202.json"
+        "physics-visual-20261202.json",
+        "physics-production-20261202.json"
       ],
-      "remaining": "Approved four-mode source/context/scoring review accepted, with47earlier sheets plus23fresh2017sheets scoped in visual receipt. Narrow release#489 b92e898a onmainf630 passes436current-main tests/configuredtypes; final remote checks/merge/live remain."
+      "remaining": "Merged #489, production46900335239 and both-domain4059full-object/order/image parity PASS. Approved four-mode visual acceptance retained. Authenticated native verification pending existing shared browser/sign-in gate; no full goal completion claimed."
     },
     {
       "id": "small-physics-4",
@@ -3819,9 +3826,10 @@
         "physics-preservation.json",
         "../../authoring/physics_audit_20261202.py",
         "../../../test/physicsAuditSources.test.tsx",
-        "physics-visual-20261202.json"
+        "physics-visual-20261202.json",
+        "physics-production-20261202.json"
       ],
-      "remaining": "Approved four-mode source/context/scoring review accepted, with47earlier sheets plus23fresh2017sheets scoped in visual receipt. Narrow release#489 b92e898a onmainf630 passes436current-main tests/configuredtypes; final remote checks/merge/live remain."
+      "remaining": "Merged #489, production46900335239 and both-domain4059full-object/order/image parity PASS. Approved four-mode visual acceptance retained. Authenticated native verification pending existing shared browser/sign-in gate; no full goal completion claimed."
     },
     {
       "id": "small-biology-1",
