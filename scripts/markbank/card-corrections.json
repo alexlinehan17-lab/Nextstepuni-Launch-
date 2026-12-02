@@ -521,7 +521,607 @@
    }
   }
  },
- "construction-studies": {},
+ "construction-studies": {
+  "cons-2012-hl-q5-c": {
+   "reason": "1 Dec 2026 source review; CARD-STANDARD section 11. Q5(c) is self-contained: the 1970s uninsulated floor, thermal data and parts(a)/(b) are not needed.",
+   "set": {
+    "questionFigureKey": "construction-studies-2012-HL-q5-c-only-20261201",
+    "questionFigureIncludesPrompt": true,
+    "stem": null
+   }
+  },
+  "cons-2013-hl-q4-c": {
+   "reason": "1 Dec 2026 source review; CARD-STANDARD section 11. Shared heating-system description and collector illustration retained; separately priced(a)/(b) asks excluded.",
+   "set": {
+    "questionFigureKey": "construction-studies-2013-HL-q4-c-only-20261201",
+    "questionFigureIncludesPrompt": true
+   }
+  },
+  "cons-2018-ol-q2-c": {
+   "reason": "1 Dec 2026 source review; CARD-STANDARD section 11. Shared wall/insulation description and wall illustration retained; separately priced(a)/(b) asks excluded.",
+   "set": {
+    "questionFigureKey": "construction-studies-2018-OL-q2-c-only-20261201",
+    "questionFigureIncludesPrompt": true
+   }
+  },
+  "cons-2011-hl-q3-b": {
+   "reason": "1 Dec 2026 source review; CARD-STANDARD section 11. Both printed aims and full plan/elevation retained. Part(a) requests notes/sketches; its separate instruction is unnecessary to practise(b) and is excluded. No preceding Q1/Q2 or cover page. The complete original part(b) guide remains once in its existing solution figure. Remove per-row illustrative excerpts: the prior layout list borrowed three bullets from part(a), and the published part(b) guide is not partitioned into priced examples. Retain the published external-envelope and layout criteria at 10 each (scheme PDF32).",
+   "set": {
+    "questionFigureKey": "construction-studies-2011-HL-q3-b-only-20261201",
+    "questionFigureIncludesPrompt": true,
+    "rows": [
+     {
+      "id": "envelope-reasons",
+      "kind": "criterion",
+      "verbatim": "Reason - external envelope",
+      "marks": 10,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ]
+     },
+     {
+      "id": "layout-reasons",
+      "kind": "criterion",
+      "verbatim": "Reason - layout",
+      "marks": 10,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ]
+     }
+    ]
+   }
+  },
+  "cons-2011-hl-q3-complete": {
+   "reason": "Original scheme PDF8–11 and tariff grid32: the complete card needs both its design guide and discussion guide. Remove the mirrored part(b) excerpts that misattribute part(a) layout examples; retain the complete original part(b) guidance once in the full-question solution image. Both20-mark design criteria, their10+10subparts and both10-mark reasons remain. Narrow the question reader to its complete Q3; omit Q1/Q2 and the cover. CARD-STANDARD section11.",
+   "set": {
+    "questionFigureKey": "construction-studies-2011-HL-q3-complete-only-20261201",
+    "questionFigureIncludesPrompt": true,
+    "figureKey": "construction-studies-2011-HL-q3-complete-guide-20261201",
+    "rows": [
+     {
+      "id": "a-envelope",
+      "kind": "criterion",
+      "verbatim": "Design detailing :- External envelope",
+      "marks": 20,
+      "contextNote": "Note 10 and sketch 10. Such as: more high-performance low-e glazing on the south and west in thermally broken frames, sealed airtight; walls insulated to 0.21 W/m²K by external insulation, cavity fill or dry lining; more attic insulation; an insulated floor with upstands at the walls; rooflights or a sky tunnel.",
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ],
+      "parts": [
+       {
+        "id": "note",
+        "verbatim": "Note",
+        "marks": 10,
+        "permittedMarks": [
+         0,
+         1,
+         2,
+         3,
+         4,
+         5,
+         6,
+         7,
+         8,
+         9,
+         10
+        ]
+       },
+       {
+        "id": "sketch",
+        "verbatim": "sketch",
+        "marks": 10,
+        "permittedMarks": [
+         0,
+         1,
+         2,
+         3,
+         4,
+         5,
+         6,
+         7,
+         8,
+         9,
+         10
+        ]
+       }
+      ]
+     },
+     {
+      "id": "a-layout",
+      "kind": "criterion",
+      "verbatim": "Design detailing :- Layout",
+      "marks": 20,
+      "contextNote": "Note 10 and sketch 10. Such as: rarely used rooms, the bathroom and a bedroom moved to the north; the dining room moved to the south; open plan on the south side, with lintels in wall A-A; a tiled kitchen floor for thermal mass.",
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ],
+      "parts": [
+       {
+        "id": "note",
+        "verbatim": "Note",
+        "marks": 10,
+        "permittedMarks": [
+         0,
+         1,
+         2,
+         3,
+         4,
+         5,
+         6,
+         7,
+         8,
+         9,
+         10
+        ]
+       },
+       {
+        "id": "sketch",
+        "verbatim": "sketch",
+        "marks": 10,
+        "permittedMarks": [
+         0,
+         1,
+         2,
+         3,
+         4,
+         5,
+         6,
+         7,
+         8,
+         9,
+         10
+        ]
+       }
+      ]
+     },
+     {
+      "id": "b-envelope-reasons",
+      "kind": "criterion",
+      "verbatim": "Reason - external envelope",
+      "marks": 10,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ]
+     },
+     {
+      "id": "b-layout-reasons",
+      "kind": "criterion",
+      "verbatim": "Reason - layout",
+      "marks": 10,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ]
+     }
+    ]
+   }
+  },
+  "cons-2012-hl-q5-complete": {
+   "reason": "2 Dec 2026 source review: retain the original general drawing instructions in a separate bounded reader so the main reader opens directly on the assessed question.",
+   "set": {
+    "additionalSourceMaterials": [
+     {
+      "kind": "source-illustration",
+      "label": "DRAWING INSTRUCTIONS",
+      "title": "Writing and drawing instructions",
+      "pages": [
+       1
+      ],
+      "regions": [
+       {
+        "p": 1,
+        "r": [
+         0.15960486,
+         0.75771971,
+         0.85682609,
+         0.87410926
+        ]
+       }
+      ],
+      "sourceFileid": "LC029ALP000EV.pdf",
+      "attribution": "SEC Leaving Certificate Construction Studies 2012 Higher Level — © State Examinations Commission.",
+      "presentationNote": "Official instructions on writing, sketches and drawing labels."
+     }
+    ]
+   }
+  },
+  "cons-2013-hl-q4-complete": {
+   "reason": "2 Dec 2026 source review: retain the original general drawing instructions in a separate bounded reader so the main reader opens directly on the assessed question.",
+   "set": {
+    "additionalSourceMaterials": [
+     {
+      "kind": "source-illustration",
+      "label": "DRAWING INSTRUCTIONS",
+      "title": "Writing and drawing instructions",
+      "pages": [
+       1
+      ],
+      "regions": [
+       {
+        "p": 1,
+        "r": [
+         0.15960486,
+         0.75771971,
+         0.85682609,
+         0.87410926
+        ]
+       }
+      ],
+      "sourceFileid": "LC029ALP000EV.pdf",
+      "attribution": "SEC Leaving Certificate Construction Studies 2013 Higher Level — © State Examinations Commission.",
+      "presentationNote": "Official instructions on writing, sketches and drawing labels."
+     }
+    ],
+    "rows": [
+     {
+      "id": "a-items",
+      "kind": "criterion",
+      "verbatim": "9 × 4 marks (Sketch 3 Annotation 1)",
+      "marks": 36,
+      "contextNote": "Best nine items, 4 each (sketch 3, annotation 1). Menu: wood burning stove; radiators; zone control mechanism; zone thermostats; header or expansion tank; feed to the expansion tank; cold feed from it; expansion pipe or vessel; flow and return pipes to the radiators; radiator valves; pump and valves; solar panel with its flow and return and solar pump; twin-coil cylinder; control panel; expansion vessel; thermal reducing vessel.",
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21,
+       22,
+       23,
+       24,
+       25,
+       26,
+       27,
+       28,
+       29,
+       30,
+       31,
+       32,
+       33,
+       34,
+       35,
+       36
+      ]
+     },
+     {
+      "id": "a-sizes",
+      "kind": "criterion",
+      "verbatim": "Sizes of pipework (any 2)",
+      "marks": 4,
+      "contextNote": "Any two typical pipe sizes, 2 each, such as 22 mm flow and return, 28 mm expansion and 15 mm upstands to the radiators.",
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     },
+     {
+      "id": "b-consideration-1",
+      "kind": "criterion",
+      "verbatim": "Design consideration 1 Note 3 marks & sketch 3 marks",
+      "marks": 6,
+      "contextNote": "Note 3 and sketch 3. Such as: orientation facing south, within 15° east or west of south; the angle of inclination, about 45° in Ireland.",
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "parts": [
+       {
+        "id": "note",
+        "verbatim": "Note",
+        "marks": 3,
+        "permittedMarks": [
+         0,
+         1,
+         2,
+         3
+        ]
+       },
+       {
+        "id": "sketch",
+        "verbatim": "sketch",
+        "marks": 3,
+        "permittedMarks": [
+         0,
+         1,
+         2,
+         3
+        ]
+       }
+      ]
+     },
+     {
+      "id": "b-consideration-2",
+      "kind": "criterion",
+      "verbatim": "Design consideration 2 Note 3 marks & sketch 3 marks",
+      "marks": 6,
+      "contextNote": "A second, different consideration: note 3 and sketch 3. Such as: a location free of shading and close to the cylinder; sizing of about 1.0–1.5 m² of panel per person, avoiding oversizing.",
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "parts": [
+       {
+        "id": "note",
+        "verbatim": "Note",
+        "marks": 3,
+        "permittedMarks": [
+         0,
+         1,
+         2,
+         3
+        ]
+       },
+       {
+        "id": "sketch",
+        "verbatim": "sketch",
+        "marks": 3,
+        "permittedMarks": [
+         0,
+         1,
+         2,
+         3
+        ]
+       }
+      ]
+     },
+     {
+      "id": "c-advantage-1",
+      "kind": "criterion",
+      "verbatim": "Advantage 1",
+      "marks": 2,
+      "contextNote": "• Solar power is a renewable and natural resource.\n• Reduction in CO₂ emissions.\n• Solar power is silent.\n• Can provide up to 60% of hot water demand",
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ]
+     },
+     {
+      "id": "c-advantage-2",
+      "kind": "criterion",
+      "verbatim": "Advantage 2",
+      "marks": 2,
+      "contextNote": "A second, different advantage. Such as: wood is a renewable, carbon-neutral fuel; stoves are over 70% efficient; easy installation and grants available.",
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ]
+     },
+     {
+      "id": "c-disadvantage-1",
+      "kind": "criterion",
+      "verbatim": "Disadvantage 1",
+      "marks": 2,
+      "contextNote": "• Geographic limitations – further north less sunlight\n• Weather dependent\n• Initial capital cost significant\nAny other relevant information",
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ]
+     },
+     {
+      "id": "c-disadvantage-2",
+      "kind": "criterion",
+      "verbatim": "Disadvantage 2",
+      "marks": 2,
+      "contextNote": "A second, different disadvantage. Such as: disposal of the glycol solar fluid; stoves lit and cleaned by hand; dry storage needed for wood pellets.",
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ]
+     }
+    ]
+   }
+  },
+  "cons-2018-ol-q2-complete": {
+   "reason": "2 Dec 2026 source review: retain the original general drawing instructions in a separate bounded reader so the main reader opens directly on the assessed question.",
+   "set": {
+    "additionalSourceMaterials": [
+     {
+      "kind": "source-illustration",
+      "label": "DRAWING INSTRUCTIONS",
+      "title": "Writing and drawing instructions",
+      "pages": [
+       1
+      ],
+      "regions": [
+       {
+        "p": 1,
+        "r": [
+         0.10920333,
+         0.80522565,
+         0.80978466,
+         0.92042755
+        ]
+       }
+      ],
+      "sourceFileid": "LC029GLP000EV.pdf",
+      "attribution": "SEC Leaving Certificate Construction Studies 2018 Ordinary Level — © State Examinations Commission.",
+      "presentationNote": "Official instructions on writing, sketches and drawing labels."
+     }
+    ]
+   }
+  },
+  "cons-2013-hl-q4-a": {
+   "reason": "2 Dec 2026 source review; CARD-STANDARD section 11. Q4(a) retains the complete shared heating-system stem, its own design task and the complete solar-collector photograph; sibling (b)/(c) tasks are excluded.",
+   "set": {
+    "questionFigureKey": "construction-studies-2013-HL-q4-a-only-20261202",
+    "questionFigureIncludesPrompt": true,
+    "rows": [
+     {
+      "id": "items",
+      "kind": "criterion",
+      "verbatim": "9 × 4 marks (Sketch 3 Annotation 1)",
+      "marks": 36,
+      "contextNote": "Best nine items, 4 each (sketch 3, annotation 1). Menu: wood burning stove; radiators; zone control mechanism; zone thermostats; header or expansion tank; feed to the expansion tank; cold feed from it; expansion pipe or vessel; flow and return pipes to the radiators; radiator valves; pump and valves; solar panel with its flow and return and solar pump; twin-coil cylinder; control panel; expansion vessel; thermal reducing vessel.",
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21,
+       22,
+       23,
+       24,
+       25,
+       26,
+       27,
+       28,
+       29,
+       30,
+       31,
+       32,
+       33,
+       34,
+       35,
+       36
+      ]
+     },
+     {
+      "id": "sizes",
+      "kind": "criterion",
+      "verbatim": "Sizes of pipework (any 2)",
+      "marks": 4,
+      "contextNote": "Any two typical pipe sizes, 2 each, such as 22 mm flow and return, 28 mm expansion and 15 mm upstands to the radiators.",
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     }
+    ]
+   }
+  }
+ },
  "home-economics": {
   "he-2024-hl-sc-q2b-wool": {
    "reason": "Full 2024 Higher C source review: complete required prompts, all continued guidance, exact allocations and whole open profiles.",
