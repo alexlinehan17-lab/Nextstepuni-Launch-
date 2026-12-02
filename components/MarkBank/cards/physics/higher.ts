@@ -11410,7 +11410,7 @@ export const CARDS: SecCard[] = [
           },
           "transcriptInitiallyOpen": true,
           "displayInline": true,
-          "sourceFileid": "2026-hl-paper",
+          "sourceFileid": "LC021ALP000EV",
           "attribution": "SEC Physics 2026 Higher Level examination paper — © State Examinations Commission.",
           "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
     },
@@ -11848,7 +11848,7 @@ export const CARDS: SecCard[] = [
           },
           "transcriptInitiallyOpen": true,
           "displayInline": true,
-          "sourceFileid": "2026-hl-paper",
+          "sourceFileid": "LC021ALP000EV",
           "attribution": "SEC Physics 2026 Higher Level examination paper — © State Examinations Commission.",
           "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
     },
