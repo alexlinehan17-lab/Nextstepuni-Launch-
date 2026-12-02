@@ -1,0 +1,162 @@
+{
+  "at": "2026-12-02T16:53:19.301742+00:00",
+  "base": "dbb6dfcc3674767021d5c284805e875398183cbe",
+  "sharedReferenceOriginalCommit": "3bb188ae85de0ec208fcf3014b896a08421d319a",
+  "sharedReferenceLocalReplay": "d87f297ca",
+  "sharedReferenceReleasePrerequisite": 495,
+  "priorCards": 644,
+  "draftAdditions": 14,
+  "draftTotal": 658,
+  "newPrintedPracticeMarks": 240,
+  "referenceCards": 10,
+  "ids": [
+    "clas-2010-ol-t9ia",
+    "clas-2010-ol-t9ib",
+    "clas-2010-ol-t9ic",
+    "clas-2010-ol-t9iib",
+    "clas-2010-ol-t9iiia",
+    "clas-2010-ol-t9iiib",
+    "clas-2010-ol-t9iva",
+    "clas-2010-ol-t9ivb",
+    "clas-2010-ol-t10ib",
+    "clas-2010-ol-t10ic",
+    "clas-2010-ol-t10iic",
+    "clas-2010-ol-t10ivb-chariot",
+    "clas-2010-ol-t10ivb-horseback",
+    "clas-2010-ol-t10iiic"
+  ],
+  "newFigures": [
+    "classical-studies-2010-ol-photograph-e"
+  ],
+  "filings": [
+    {
+      "id": "clas-2010-ol-t9ia",
+      "heading": "classical-studies-ordinary-philosophy",
+      "legacyTopic": "9",
+      "reason": "This own ask examines Socrates/Plato philosophical claims in the Republic, including the ideal state, moral belief, old age, wealth or democracy; its assessed content fits Philosophy."
+    },
+    {
+      "id": "clas-2010-ol-t9ib",
+      "heading": "classical-studies-ordinary-philosophy",
+      "legacyTopic": "9",
+      "reason": "This own ask examines Socrates/Plato philosophical claims in the Republic, including the ideal state, moral belief, old age, wealth or democracy; its assessed content fits Philosophy."
+    },
+    {
+      "id": "clas-2010-ol-t9ic",
+      "heading": "classical-studies-ordinary-philosophy",
+      "legacyTopic": "9",
+      "reason": "This own ask examines Socrates/Plato philosophical claims in the Republic, including the ideal state, moral belief, old age, wealth or democracy; its assessed content fits Philosophy."
+    },
+    {
+      "id": "clas-2010-ol-t9iib",
+      "heading": "classical-studies-ordinary-philosophy",
+      "legacyTopic": "9",
+      "reason": "This own ask examines Socrates/Plato philosophical claims in the Republic, including the ideal state, moral belief, old age, wealth or democracy; its assessed content fits Philosophy."
+    },
+    {
+      "id": "clas-2010-ol-t9iiia",
+      "heading": "classical-studies-ordinary-philosophy",
+      "legacyTopic": "9",
+      "reason": "This own ask examines Socrates/Plato philosophical claims in the Republic, including the ideal state, moral belief, old age, wealth or democracy; its assessed content fits Philosophy."
+    },
+    {
+      "id": "clas-2010-ol-t9iiib",
+      "heading": "classical-studies-ordinary-philosophy",
+      "legacyTopic": "9",
+      "reason": "This own ask examines Socrates/Plato philosophical claims in the Republic, including the ideal state, moral belief, old age, wealth or democracy; its assessed content fits Philosophy."
+    },
+    {
+      "id": "clas-2010-ol-t9iva",
+      "heading": "classical-studies-ordinary-philosophy",
+      "legacyTopic": "9",
+      "reason": "This own ask examines Socrates/Plato philosophical claims in the Republic, including the ideal state, moral belief, old age, wealth or democracy; its assessed content fits Philosophy."
+    },
+    {
+      "id": "clas-2010-ol-t9ivb",
+      "heading": "classical-studies-ordinary-philosophy",
+      "legacyTopic": "9",
+      "reason": "This own ask examines Socrates/Plato philosophical claims in the Republic, including the ideal state, moral belief, old age, wealth or democracy; its assessed content fits Philosophy."
+    },
+    {
+      "id": "clas-2010-ol-t10ib",
+      "heading": "classical-studies-ordinary-roman-spectacle",
+      "reason": "Entertainment performed in Roman theatres, with the printed Eastern qualification retained.",
+      "originalSourceAsk": "t10ib"
+    },
+    {
+      "id": "clas-2010-ol-t10ic",
+      "heading": "classical-studies-ordinary-roman-spectacle",
+      "reason": "Comparison of Roman and modern theatre design or function.",
+      "originalSourceAsk": "t10ic"
+    },
+    {
+      "id": "clas-2010-ol-t10iic",
+      "heading": "classical-studies-ordinary-power-and-identity",
+      "reason": "Representation of the emperor in public religious imagery; Augustus and his sacrificial role are the own source explanation.",
+      "originalSourceAsk": "t10iic"
+    },
+    {
+      "id": "clas-2010-ol-t10ivb-chariot",
+      "heading": "classical-studies-ordinary-power-and-identity",
+      "reason": "Identification of the two historical rulers in the Alexander/Darius battle image; no mythological identification.",
+      "originalSourceAsk": "t10ivb"
+    },
+    {
+      "id": "clas-2010-ol-t10ivb-horseback",
+      "heading": "classical-studies-ordinary-power-and-identity",
+      "reason": "Identification of the two historical rulers in the Alexander/Darius battle image; no mythological identification.",
+      "originalSourceAsk": "t10ivb"
+    },
+    {
+      "id": "clas-2010-ol-t10iiic",
+      "heading": "classical-studies-ordinary-roman-spectacle",
+      "reason": "Comparison of Roman amphitheatre architecture, Colosseum and the pictured Pompeii venue.",
+      "originalSourceAsk": "t10iiic"
+    }
+  ],
+  "pending": [
+    "Current approved four-mode checks",
+    "Release only after495/current main/final CI",
+    "Cephalus30(15,15) remains separate pending contract",
+    "Four explicit art-heading drafts remain source-only, not excluded or served",
+    "Theatre30allocation remains separate pending contract"
+  ],
+  "unfiledRomanDrafts": [
+    "clas-2010-ol-t10iid-depth",
+    "clas-2010-ol-t10iid-variety",
+    "clas-2010-ol-t10ivc",
+    "clas-2010-ol-t10ivd"
+  ],
+  "sharedNoExampleOriginalCommit": "3091d0f577c868377c9724529cb75cf1f2363741",
+  "sharedNoExampleLocalReplay": "36d1777a2",
+  "sharedReplayNote": "Reference dependency replayed exactly; no-example import-only conflict resolved by importing its helper. Unrelated source-binding/AncientGreek imports wait for495/main integration.",
+  "finalRomanAuditObjectReviewPending": false,
+  "finalRomanAuditObjectReviewSha256": "7682c1bd8a82ef4cc6ec06bddccb3c00d8b4541b87aa88efe7e461239a70fecd",
+  "runtimeChecks": {
+    "uniqueChecks": 525,
+    "suites": 15,
+    "fullInitial": {
+      "passed": 499,
+      "failed": 25,
+      "tests": 524,
+      "suites": 14
+    },
+    "correctedFocused": {
+      "passed": 203,
+      "suites": 2
+    },
+    "atlasPresence": {
+      "passed": 1,
+      "otherUnselectedChecks": 5
+    },
+    "types": "PASS",
+    "scopedLint": "PASS",
+    "originalSourceReplay": "PASS",
+    "canonical": 658,
+    "higher": 281,
+    "ordinary": 377,
+    "drops": 0,
+    "previous644FullObjectsAndJoins": "EXACT",
+    "sourceOnlyNotes": "Excluded from runtime and interface"
+  }
+}

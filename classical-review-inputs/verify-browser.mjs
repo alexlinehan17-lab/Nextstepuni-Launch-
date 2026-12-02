@@ -407,7 +407,50 @@ try {
       await scheme.scrollIntoViewIfNeeded();
       await page.screenshot({ path: resolve(output, `${name}-selected-answer-viewport.png`), animations: 'disabled' });
     }
-    if (card.tariffModel.kind === 'questionTotal') {
+    if (card.answerPresentation === 'reference') {
+      const guidance = scheme.getByLabel('Published answer guidance', { exact: true });
+      assert.equal(await guidance.count(), 1, `${name}: published reference guidance`);
+      assert.equal(await guidance.getByRole('button').count(), 0, `${name}: no priced reference controls`);
+      assert.equal(await guidance.getByRole('checkbox').count(), 0, `${name}: no invented required-part ticks`);
+      assert.equal(await frame.getByRole('button', { name: 'Select all — I had them all', exact: true }).count(), 0);
+      const shown = normal(await guidance.innerText());
+      const chunks = [];
+      for (const [rowIndex, row] of card.rows.entries()) {
+        assert.ok(shown.includes(normal(row.verbatim)), `${name}: every original guidance word`);
+        assert.equal(row.marks, null);
+        for (let start = 0, chunk = 1; start < row.verbatim.length; chunk++) {
+          let end = Math.min(start + 180, row.verbatim.length);
+          if (end < row.verbatim.length) { const split = row.verbatim.lastIndexOf(' ', end); if (split > start + 80) end = split; }
+          const placement = await guidance.evaluate((element, { expected, start, end }) => {
+            const note = [...element.querySelectorAll('p')].find(el => el.textContent === expected);
+            if (!note || note.childNodes.length !== 1 || note.firstChild.nodeType !== 3) return null;
+            const range = document.createRange(); range.setStart(note.firstChild, start); range.setEnd(note.firstChild, end);
+            let scroller = note.parentElement;
+            while (scroller && !(scroller.scrollHeight > scroller.clientHeight + 1 && /auto|scroll/.test(getComputedStyle(scroller).overflowY))) scroller = scroller.parentElement;
+            scroller ??= document.scrollingElement;
+            const top = range.getBoundingClientRect().top;
+            let clipTop = 0;
+            for (let ancestor = note.parentElement; ancestor; ancestor = ancestor.parentElement) if (/auto|scroll|hidden|clip/.test(getComputedStyle(ancestor).overflowY)) clipTop = Math.max(clipTop, ancestor.getBoundingClientRect().top);
+            const target = Math.max(scroller.getBoundingClientRect().top + 20, clipTop + 24, 160);
+            scroller.scrollTo({ top: scroller.scrollTop + top - target, behavior: 'instant' });
+            const box = range.getBoundingClientRect();
+            const hit = document.elementFromPoint(box.left + Math.min(box.width / 2, 80), box.top + box.height / 2);
+            return { top: box.top, bottom: box.bottom, height: window.innerHeight, unobscured: Boolean(hit && note.contains(hit)) };
+          }, { expected: row.verbatim, start, end });
+          assert.ok(placement && placement.top >= 0 && placement.bottom <= placement.height && placement.unobscured, `${name}: ${row.id} chunk${chunk} reachable and unobscured`);
+          await page.screenshot({ path: resolve(output, `${name}-reference-row-${rowIndex + 1}-chunk-${chunk}.png`), animations: 'disabled' });
+          chunks.push({ row: row.id, start, end, ...placement }); start = end;
+        }
+      }
+      const printedTotal = scheme.getByText(new RegExp(`This question carries ${card.totalMarks} marks on the paper`));
+      await printedTotal.scrollIntoViewIfNeeded();
+      assert.ok((await frame.locator('#mark-bank-grade-guidance').innerText()).includes('Marks are not calculated for this task.'));
+      assert.equal(await frame.locator('button[data-suggested="true"]').count(), 0);
+      assert.ok(!(await scheme.innerText()).includes('Tick each part you completed'));
+      assert.ok(!(await scheme.innerText()).includes('Source-only draft'));
+      await page.screenshot({ path: resolve(output, `${name}-reference-footer.png`), animations: 'disabled' });
+      assessmentChecks.push({ reference: true, printedTotal: card.totalMarks, claimControls: 0, completeGuidanceChunks: chunks, noGradeSubmitted: true });
+    } else if (card.tariffModel.kind === 'questionTotal') {
       assert.ok((await scheme.innerText()).includes(`Assess your complete answer against the ${card.totalMarks}-mark total.`));
       await scheme.getByText(`Assess your complete answer against the ${card.totalMarks}-mark total.`, { exact: false }).scrollIntoViewIfNeeded();
       await page.screenshot({ path: resolve(output, `${name}-whole-response-bottom.png`), animations: 'disabled' });
@@ -429,7 +472,13 @@ try {
         stages.push(score);
       }
       assert.equal(score, card.totalMarks);
-      assert.ok(await all.first().isDisabled(), `${name}: examples share the same cap`);
+      if (row.group.options.length) assert.ok(await all.first().isDisabled(), `${name}: examples share the same cap`);
+      else {
+        assert.equal(row.group.unlistedAnswersOnly, true);
+        assert.equal(await all.count(), row.group.claimMax);
+        for (let n = 1; n <= row.group.claimMax; n++) assert.equal(await other(n).getAttribute('aria-pressed'), 'true');
+        assert.ok(normal(await menu.innerText()).includes(normal(row.verbatim)), `${name}: complete no-example requirement visible`);
+      }
       // Capture the real viewport: a tall iframe-element screenshot temporarily
       // resizes the page and can remount its responsive route during capture.
       await all.last().scrollIntoViewIfNeeded();
@@ -442,7 +491,7 @@ try {
       await all.first().scrollIntoViewIfNeeded();
       await page.screenshot({ path: resolve(output, `${name}-mixed-answers-selected.png`), animations: 'disabled' });
       assert.ok(await pane.isVisible(), `${name}: practice remains mounted after mixed viewport capture`);
-      assessmentChecks.push({ openAnswers: row.id, otherAnswerScores: stages, sharedCapAndReplacement: true });
+      assessmentChecks.push({ openAnswers: row.id, otherAnswerScores: stages, sharedCapAndReplacement: true, unlistedAnswersOnly: row.group.unlistedAnswersOnly === true });
     }
 
     const claims = [];

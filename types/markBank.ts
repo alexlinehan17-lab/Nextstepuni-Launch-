@@ -211,6 +211,10 @@ export interface MarkRow {
     claimMax: number;
     perOption: number;
     options: string[];
+    /** Reviewed scheme prints a response count and its prices, but no example
+     * answers. Requires openList and an empty options array; verbatim retains
+     * the complete printed requirement. Never inferred from a missing list. */
+    unlistedAnswersOnly?: true;
     /**
      * Ordered per-option values, where the scheme does not pay the same for
      * every option claimed. Preserve their printed order: Agricultural Science
@@ -618,6 +622,9 @@ export interface MathematicsDeductionMethod {
 
 export interface SecPointCardBase extends SecCardBase {
   tariffModel: TariffModel;
+  /** Source-reviewed examples for a whole-response assessment. These rows are
+   * reading material, not required parts or individually claimable answers. */
+  answerPresentation?: 'reference';
   /** SEC credit scales, verified against the original scheme. Component scales
    * belong to one indivisible task; their awards sum to the question total. */
   mathematicsScale?: {
