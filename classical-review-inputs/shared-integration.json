@@ -1,0 +1,13 @@
+{
+  "sourceCommits": [
+    "1a8cc9401ee110d326ab109b24c86ba6a3963e1c",
+    "bfd8946d966e1f60a3bb69834627ac694a457726"
+  ],
+  "focusedTests": 29,
+  "appTypes": "pass",
+  "scopedLint": "pass",
+  "fullLocalTestTypes": "Not passed: sparse-excluded unrelated source fixtures/functions dependencies; full release CI remains required.",
+  "approvedDesignClassesPreserved": true,
+  "stylesChanged": false,
+  "qaOnlyNeverMerge": true
+}

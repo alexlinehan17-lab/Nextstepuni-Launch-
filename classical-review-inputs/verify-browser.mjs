@@ -1,4 +1,4 @@
-/* global document, window, location, localStorage */
+/* global document, window, location, localStorage, getComputedStyle, process, fetch, setTimeout, URL, URLSearchParams, console */
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
@@ -71,6 +71,14 @@ try {
       assert.ok(await printed.evaluate(img => img.complete && img.naturalWidth > 0), `${name}: exact printed grid loaded`);
       assert.ok((await printed.getAttribute('alt')).includes('six blank answer boxes'));
     } else assert.ok(normal(await pane.innerText()).includes(normal(card.questionText)), `${name}: exact question present`);
+    if (card.stem?.includes('\n\n')) {
+      const stemState = await pane.evaluate((el, stem) => {
+        const paragraph = [...el.querySelectorAll('p')].find(p => p.textContent === stem);
+        return paragraph ? { text: paragraph.textContent, whitespace: getComputedStyle(paragraph).whiteSpace } : null;
+      }, card.stem);
+      assert.equal(stemState?.text, card.stem, `${name}: complete source-authored paragraphs`);
+      assert.equal(stemState?.whitespace, 'pre-line', `${name}: paragraph breaks remain visible`);
+    }
     const geometry = await frame.evaluate(() => ({ viewport: window.innerWidth, scroll: document.documentElement.scrollWidth }));
     assert.ok(geometry.scroll <= geometry.viewport + 1, `${name}: page overflow`);
     await page.screenshot({ path: resolve(output, `${name}-question.png`), animations: 'disabled' });
@@ -144,6 +152,59 @@ try {
     await scheme.scrollIntoViewIfNeeded();
     await page.screenshot({ path: resolve(output, `${name}-answer.png`), animations: 'disabled' });
     await scheme.screenshot({ path: resolve(output, `${name}-full-answer.png`), animations: 'disabled' });
+    const assessmentChecks = [];
+    const criteria = card.rows.flatMap(row => row.parts
+      ? row.parts.map(part => ({ ...part, groupLabel: `Marks for ${part.verbatim} · ${row.verbatim}` }))
+      : row.permittedMarks ? [{ ...row, groupLabel: `Marks for ${row.verbatim}` }] : []);
+    if (criteria.length) {
+      let total = 0;
+      for (const criterion of criteria) {
+        const group = scheme.getByRole('group', { name: criterion.groupLabel, exact: true });
+        assert.equal(await group.locator('button[aria-pressed="true"]').count(), 0, `${name}: untouched is not zero`);
+        assert.equal(await group.getByRole('button').count(), criterion.permittedMarks.length);
+        const selected = [];
+        for (const mark of criterion.permittedMarks) {
+          const button = group.getByRole('button', { name: new RegExp(`^Award ${mark} marks for `) });
+          await button.click();
+          assert.equal(await button.getAttribute('aria-pressed'), 'true');
+          assert.equal(await group.locator('button[aria-pressed="true"]').count(), 1);
+          const guidance = await frame.locator('#mark-bank-grade-guidance').innerText();
+          assert.ok(guidance.includes(`You claimed ${total + mark} of ${card.totalMarks} marks`), guidance);
+          selected.push(mark);
+        }
+        total += criterion.marks;
+        assessmentChecks.push({ label: criterion.groupLabel, allowedAndSelected: selected });
+      }
+      assert.equal(total, card.totalMarks);
+      await scheme.screenshot({ path: resolve(output, `${name}-selected-answer.png`), animations: 'disabled' });
+    }
+    const openRows = card.rows.filter(row => row.kind === 'anyN' && row.openList && row.group);
+    for (const [index, row] of openRows.entries()) {
+      const menu = scheme.locator('.mb-anyn').nth(index);
+      const other = n => menu.getByRole('button', { name: new RegExp(`^Other valid answer ${n}(?:\\s|$)`) });
+      const all = menu.getByRole('button');
+      assert.equal(await all.count(), row.group.options.length + row.group.claimMax);
+      let score = 0;
+      const stages = [];
+      for (let n = 1; n <= row.group.claimMax; n++) {
+        await other(n).click();
+        score += row.group.perOptionSteps?.[n - 1] ?? row.group.perOption;
+        assert.equal(await other(n).getAttribute('aria-pressed'), 'true');
+        const guidance = await frame.locator('#mark-bank-grade-guidance').innerText();
+        assert.ok(guidance.includes(`You claimed ${score} of ${card.totalMarks} marks`), guidance);
+        stages.push(score);
+      }
+      assert.equal(score, card.totalMarks);
+      assert.ok(await all.first().isDisabled(), `${name}: examples share the same cap`);
+      await scheme.screenshot({ path: resolve(output, `${name}-other-answers-selected.png`), animations: 'disabled' });
+      await other(1).click();
+      assert.ok(await all.first().isEnabled());
+      await all.first().click();
+      assert.ok((await frame.locator('#mark-bank-grade-guidance').innerText()).includes(`You claimed ${card.totalMarks} of ${card.totalMarks} marks`));
+      await scheme.screenshot({ path: resolve(output, `${name}-mixed-answers-selected.png`), animations: 'disabled' });
+      assessmentChecks.push({ openAnswers: row.id, otherAnswerScores: stages, sharedCapAndReplacement: true });
+    }
+
     const claims = [];
     if (batch === 'higher' || card.id === 'clas-2026-ol-q4b') {
       let total = 0;
@@ -165,7 +226,7 @@ try {
       }
       assert.equal(await scheme.locator('button[aria-pressed="true"]').count(), 0);
     }
-    results.push({ id: card.id, width, theme, exactQuestion: true, geometry, renderedPages, source: card.sourceMaterial, figureEnlarged, panning, readerBottom, revealed: true, claims });
+    results.push({ id: card.id, width, theme, exactQuestion: true, geometry, renderedPages, source: card.sourceMaterial, figureEnlarged, panning, readerBottom, revealed: true, claims, assessmentChecks });
     console.log(`CLASSICAL ${name}: exact question, real source reader and marking scheme opened`);
   }
   assert.equal(results.length, cases.length * 4);

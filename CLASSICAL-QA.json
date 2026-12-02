@@ -1,14 +1,14 @@
 {
-  "purpose": "Isolated current approved-design QA; never merge this branch. Scroll/pan follow-up and repaired Ordinary grid.",
+  "purpose": "Isolated current approved-design QA of Classical scoring, source paragraphs and open answers; never merge.",
   "designHead": "9097d5783f84601b3412289b178b20eb5e1eadb6",
-  "correctionHead": "20d849839d1b0a35342d820719939e53b17fed49",
-  "newCardsHead": "524aee6409aba5d05fd553dcaaf9601719f4ec4b",
+  "correctionHead": "f3b611736033370e83c821ccdca096ad18a221ae",
+  "newCardsHead": "6149b6d26ac1bcab1dfaf865ae365da53d96e6e5",
   "unchangedProductionReaderAndSourceURLs": true,
   "overlaidFiles": {
     "components/MarkBank/cards/classical-studies/higher.ts": "12d5c0f156bcdb0ddeae4e6102e0292deaf145d93ee39e31cd42d4db183aca22",
     "components/MarkBank/cards/classical-studies/ordinary.ts": "4237b4fdda63b529e16f29df89a6ca47cbfde92172494ccaef0ecc64f7f34886"
   },
-  "newOrdinaryGeneratedInputSha256": "5dc31008cef4cc4225b17f88ef81dfc09ab920044f20bb228625e03d49a0f48e",
+  "newOrdinaryGeneratedInputSha256": "605d9be5b3507926726b14d8e443b95a121a47edea26f0db2daa949db3605c01",
   "cases": {
     "corrections": 28,
     "new": 7,
@@ -19,16 +19,38 @@
   "nativeAttempt": "In-app browser host unavailable; native browser returned to active user browsing before card content appeared. No visual acceptance. Use isolated CI review.",
   "higherCardsHead": "4eb7f450dc994371a623a3c553c41196f892fa7b",
   "higherGeneratedInputSha256": "53dce713acea5817872a92f904dd86f94ae818bca106cfd8ba4bfbdcc250ee50",
-  "currentDesignCheckedThrough": "edcab801f",
-  "currentDesignNote": "No Mark Bank, App, styles or index.css changes after design9097d5783; intervening changes are other-room/onboarding screens and their tests.",
+  "currentDesignCheckedThrough": "f4b78e9c97aa65422bcac959a1e6b4997b1d5430",
+  "currentDesignNote": "Only other-subject card/figure data changed after edcab801f in the inspected MarkBank/App/global-style/model paths; approved frame source is unchanged.",
   "currentRunBatches": [
-    "grid"
+    "repairs",
+    "new",
+    "guidance",
+    "paragraph2026"
   ],
-  "currentRunLayoutCases": 8,
+  "currentRunLayoutCases": 80,
   "priorCompletedRun": 46766945787,
-  "releaseDeckProvenanceHead": "d4b9b50b5a86ce0f38a7b68ec0a4d98e5ce2bb85",
+  "releaseDeckProvenanceHead": "f3b611736033370e83c821ccdca096ad18a221ae",
   "releaseDeckProvenanceReason": "Run required markBankDeck.test.ts against the exact release head with all asset files; local sparse checkout deliberately omits other subjects\u2019 figures.",
   "priorCompletedBrowserRun": 46773935085,
   "priorCompletedHigherBrowserRun": 46776450868,
-  "selectorRepair": "The actual printed-question Enlarge button is labelled Enlarge: Printed question; previous selector incorrectly requested Figure. No app behavior changed."
+  "selectorRepair": "The actual printed-question Enlarge button is labelled Enlarge: Printed question; previous selector incorrectly requested Figure. No app behavior changed.",
+  "guidanceHead": "d4b9b50b5a86ce0f38a7b68ec0a4d98e5ce2bb85",
+  "guidanceGeneratedInputSha256": "c5c784fdd836ffe00c9685a4d4e8c78adb9f7d83d240d2ddcaacf962f676cf92",
+  "sharedSourceCommits": [
+    "1a8cc9401ee110d326ab109b24c86ba6a3963e1c",
+    "bfd8946d966e1f60a3bb69834627ac694a457726"
+  ],
+  "sharedIntegrationScope": "MarkBank source files only, applied with three-way reconciliation preserving existing approved design classes/buttons. No production release of these QA integrations. A structural answerPresentation check preserves the audit reference guard without importing its unrelated earlier model/feature; this matrix certifies Classical paths only.",
+  "correctionGeneratedInputs": {
+    "higher": "55b5184e9f6accad7d8413c67bcab3f7defa7335e37f2aa3e41695e116f10c1d",
+    "ordinary": "1417873fdc1e277c3bb886cf2538f546cb16a072e526bf2f01810a6c6d28560f"
+  },
+  "priorCompletedGridBrowserRun": 46779607358,
+  "guidanceFullDeckProvenanceRun": 46779607358,
+  "sharedIntegrationChecks": {
+    "focusedTests": 29,
+    "appTypes": "pass",
+    "scopedLint": "pass",
+    "fullTestTypes": "sparse checkout lacks unrelated inputs/functions dependencies; not claimed"
+  }
 }

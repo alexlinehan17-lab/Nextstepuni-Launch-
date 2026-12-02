@@ -7,3 +7,22 @@ The review opens the real app through its existing localhost demo account and To
 Each card opens at phone 390×844 and laptop 1280×900, in light and dark. Phone safe areas are 59/34. The runner checks exact question presence, horizontal overflow, actual source rendering and marking-scheme reveal. Question, answer and source-reader captures are retained for visual inspection; the two Higher cards also exercise enlargement and zoom of their exact original-print figures. A successful runner is not by itself visual acceptance, independent source review, scoring acceptance or live confirmation.
 
 The 25-category and section 11 evidence is on the respective release branches. Shared discursive/open-example scoring remains with #461. Neither release is declared ready by this verification branch.
+
+
+2December follow-up integrates audit-owned1a8cc940/bfd8946d in this isolated
+approved frame. Existing design classes and UiButton controls are retained;
+no stylesheet is replaced. The source files are reconciled for this review,
+not a substitute shared release. The first copied patch referenced an earlier
+audit-only answerPresentation variable; its structural guard is now explicit
+without importing that unrelated earlier model. The29focused shared behavior
+checks pass. Full local test types encountered sparse-excluded unrelated input
+files/functions dependencies; app types and lint are checked separately, and
+release CI still runs with complete inputs. No full test-type pass is claimed.
+
+The next matrix covers seven existing repaired cards, all seven new Ordinary
+cards, four new Higher guidance cards, and both Higher Odyssey responses in
+four modes (80cases). It checks every permitted numeric award, untouched versus
+explicit zero, bounded unlisted answers mixed with examples, exact source
+paragraphs and complete source scrolling. Each batch copies its exact pinned
+generated module; it never creates a merged release deck. Full-deck provenance
+for#470passed separately in46779607358; the new release-deck step checks#462.

@@ -6073,7 +6073,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the Greek god shown in Image A.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "alt", verbatim: "Poseidon/ Neptune", marks: 4, contextNote: "4 marks: Poseidon/ Neptune" },
+    { id: "r-1", kind: "alt", verbatim: "Poseidon/ Neptune", marks: 4 },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -6106,7 +6106,7 @@ export const CARDS: SecCard[] = [
     questionText: "List two symbols of the god in image A.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "e.g.: sea, trident, horses, dolphins.", marks: null, contextNote: "8 marks: 4 marks each for valid symbol, e.g.: sea, trident, horses, dolphins.", openList: true, group: {"claimMax":2,"perOption":4,"options":["sea","trident","horses","dolphins"]} },
+    { id: "r-1", kind: "anyN", verbatim: "sea, trident, horses, dolphins.", marks: null, contextNote: "8 marks: 4 marks each for valid symbol", openList: true, group: {"claimMax":2,"perOption":4,"options":["sea","trident","horses","dolphins"]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -6138,7 +6138,7 @@ export const CARDS: SecCard[] = [
     questionText: "List three architectural features of the temple shown in Image D.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "e.g.: columns, podium, frieze, circular shape, etc.", marks: null, contextNote: "9 marks: 3 marks each feature, e.g.: columns, podium, frieze, circular shape, etc.", openList: true, group: {"claimMax":3,"perOption":3,"options":["columns","podium","frieze","circular shape"]} },
+    { id: "r-1", kind: "anyN", verbatim: "columns, podium, frieze, circular shape, etc.", marks: null, contextNote: "9 marks: 3 marks each feature", openList: true, group: {"claimMax":3,"perOption":3,"options":["columns","podium","frieze","circular shape"]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -6170,7 +6170,7 @@ export const CARDS: SecCard[] = [
     questionText: "Answer these true or false questions by ticking (✓) the correct box for each one. True False (i) A stele is a carved piece of stone used to identify a grave. (ii) Male relatives were responsible for preparing the corpse for burial. (iii) A lekythos is a type of vase used in funerary rites.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r-i", kind: "point", verbatim: "(i) True", marks: 4, contextNote: "12 marks, 4 marks each. (i) True (ii) False (iii) True" },
+    { id: "r-i", kind: "point", verbatim: "(i) True", marks: 4 },
     { id: "r-ii", kind: "point", verbatim: "(ii) False", marks: 4 },
     { id: "r-iii", kind: "point", verbatim: "(iii) True", marks: 4 },
     ],
@@ -6214,7 +6214,7 @@ export const CARDS: SecCard[] = [
     questionText: "List three architectural features of the theatre.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "e.g.: tiered seats, theatron, stage, skene, etc.", marks: null, contextNote: "10 marks: marks for each feature identified (4+3+3 marks, in any order), e.g.: tiered seats, theatron, stage, skene, etc.", openList: true, group: {"claimMax":3,"perOption":4,"options":["tiered seats","theatron","stage","skene"],"perOptionSteps":[4,3,3]} },
+    { id: "distinct-features", kind: "criterion", verbatim: "marks for each feature identified", marks: 10, contextNote: "(4+3+3 marks, in any order), e.g.: tiered seats, theatron, stage, skene, etc.", permittedMarks: [0,4,7,10] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -6247,7 +6247,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name one event that took place in the Colosseum in ancient Rome.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "e.g.: gladiator combat, wild animal hunts, public executions, re-enactments of battles.", marks: null, contextNote: "4 marks, any valid answer, e.g.: gladiator combat, wild animal hunts, public executions, re-enactments of battles.", openList: true, group: {"claimMax":1,"perOption":4,"options":["gladiator combat","wild animal hunts","public executions","re-enactments of battles"]} },
+    { id: "r-1", kind: "anyN", verbatim: "gladiator combat, wild animal hunts, public executions, re-enactments of battles.", marks: null, contextNote: "4 marks, any valid answer", openList: true, group: {"claimMax":1,"perOption":4,"options":["gladiator combat","wild animal hunts","public executions","re-enactments of battles"]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -6280,7 +6280,7 @@ export const CARDS: SecCard[] = [
     questionText: "List two similarities between the two buildings in Image J and Image K.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "e.g.: shape, tiered seating, outdoors.", marks: null, contextNote: "8 marks, 4 marks each: any valid point, e.g.: shape, tiered seating, outdoors.", openList: true, group: {"claimMax":2,"perOption":4,"options":["shape","tiered seating","outdoors"]} },
+    { id: "r-1", kind: "anyN", verbatim: "shape, tiered seating, outdoors.", marks: null, contextNote: "8 marks, 4 marks each: any valid point", openList: true, group: {"claimMax":2,"perOption":4,"options":["shape","tiered seating","outdoors"]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",

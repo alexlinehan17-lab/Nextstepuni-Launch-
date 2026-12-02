@@ -87,7 +87,7 @@ import {
 import type { MarkBankGrade } from './scheduler';
 import { figureUrl } from '../../utils/figureUrl';
 import { getSubjectHex } from '../../utils/subjectColors';
-import { anyNHeading, marksWord, menuLabel, unclaimedName, uniformSplit } from './sessionText';
+import { anyNHeading, marksWord, menuLabel, unclaimedName, descendingSplit } from './sessionText';
 import RouteHeading from './RouteHeading';
 import FigureZoom from './FigureZoom';
 import { cardRoutes, routeDisplayOrder, routeHeadAt, routeSelection } from './routes';
@@ -115,6 +115,8 @@ import AppliedMathematicsRubricPanel, {
 import MathematicsScalePanel, { mathematicsScaleMarks, type MathematicsScaleCard } from './MathematicsScalePanel';
 import AudioSourcePlayer from './AudioSourcePlayer';
 import VideoSourcePlayer from './VideoSourcePlayer';
+import { audioPlaybackUrl } from './audioStorage';
+import type { MediaAvailability } from './useMediaAvailability';
 import AccountingAssessment, { accountingMarks, accountingScoreId } from './AccountingAssessment';
 import type { AccountingScoreId } from './AccountingAssessment';
 import BusinessRubricPanel from './BusinessRubricPanel';
@@ -427,15 +429,22 @@ export const showsRowMarks = (card: SecCard) =>
 /** A menu's saved picks that still name distinct, published options, at most
  *  the number the examiner marks. A duplicated or stale saved index never
  *  counts twice or manufactures credit. */
-const validOptionIndices = (group: NonNullable<MarkRow['group']>, picks: number[] = []) =>
-  [...new Set(picks)]
-    .filter(option => Number.isInteger(option) && option >= 0 && option < group.options.length);
-const selectedOptionIndices = (group: NonNullable<MarkRow['group']>, picks: number[] = []) =>
-  validOptionIndices(group, picks).slice(0, group.claimMax);
+// Negative indices are explicit other-answer slots, never an extension of
+// the scheme's example list. Differently priced named options require their
+// own reviewed award; openList alone cannot invent a price for those.
+const otherAnswerSlots = (row?: MarkRow): number => row?.kind === 'anyN' && row.openList
+  && !row.exactTermRequired && row.group && !row.group.optionMarks && !row.group.optionOf
+  ? row.group.claimMax : 0;
+const validOptionIndices = (group: NonNullable<MarkRow['group']>, picks: number[] = [], row?: MarkRow) =>
+  [...new Set(picks)].filter(option => Number.isInteger(option)
+    && ((option >= 0 && option < group.options.length)
+      || (option < 0 && option >= -otherAnswerSlots(row))));
+const selectedOptionIndices = (group: NonNullable<MarkRow['group']>, picks: number[] = [], row?: MarkRow) =>
+  validOptionIndices(group, picks, row).slice(0, group.claimMax);
 
 /** How many of a menu row's options the student has picked; 0 for any other row. */
 const menuPicks = (row: MarkRow, picks: Record<string, number[]>, id: string) =>
-  row.kind === 'anyN' && row.group ? selectedOptionIndices(row.group, picks[id]).length : 0;
+  row.kind === 'anyN' && row.group ? selectedOptionIndices(row.group, picks[id], row).length : 0;
 
 /**
  * Which mutually exclusive answer route the student has committed to, if any.
@@ -490,7 +499,7 @@ export function marksClaimed(
       // capped at its own price where it carries one (ladderGroupMarks): a
       // "1 mark only" option in a "3 + 1" menu earns 1 alone, and 3 + 1 with a
       // full answer. Without option prices it is the first steps, as before.
-      const selected = selectedOptionIndices(r.group, picks[id]);
+      const selected = selectedOptionIndices(r.group, picks[id], r);
       // A published answer-language or extraneous-material rule adjusts each
       // chosen answer on its own (Japanese, Russian), at its step in the
       // allocation. Cards without one score exactly as before.
@@ -501,11 +510,11 @@ export function marksClaimed(
             * answerCreditMultiplier(card, claims, id, option), 0);
       }
       if (r.group.perOptionSteps) {
-        return n + ladderGroupMarks({ ...r.group, perOptionSteps: r.group.perOptionSteps }, validOptionIndices(r.group, picks[id]));
+        return n + ladderGroupMarks({ ...r.group, perOptionSteps: r.group.perOptionSteps }, validOptionIndices(r.group, picks[id], r));
       }
       // Options priced one by one: every answer once, at the best of it claimed.
       const optionMarks = r.group.optionMarks;
-      if (optionMarks) return n + optionGroupMarks({ ...r.group, optionMarks }, validOptionIndices(r.group, picks[id]));
+      if (optionMarks) return n + optionGroupMarks({ ...r.group, optionMarks }, validOptionIndices(r.group, picks[id], r));
       // Distinct published options only: a duplicated saved index never pays twice.
       return n + claimedMarks(r.group, selected.length);
     }
@@ -896,10 +905,12 @@ const MarkRowView: React.FC<{
         {row.contextNote ? <p className="mb-scheme-sub" style={{ whiteSpace: printedLines(row.contextNote) }}>{row.contextNote}</p> : null}
         <div className="mb-step-rows">
           {row.parts.map(part => {
-            const selected = partMarksClaimed(part, partClaims?.[part.id] ?? 'no');
+            const raw = partClaims?.[part.id];
+            const selected = raw === 'yes' ? part.marks
+              : typeof raw === 'number' && part.permittedMarks.includes(raw) ? raw : undefined;
             return (
               <div key={part.id} className="mb-step-row">
-                <span className="mb-step-part" data-on={selected > 0}>{part.verbatim}</span>
+                <span className="mb-step-part" data-on={(selected ?? 0) > 0}>{part.verbatim}</span>
                 <div role="group" aria-label={`Marks for ${part.verbatim} · ${row.verbatim}`} className="mb-mark-buttons">
                   {part.permittedMarks.map(mark => (
                     <button key={mark} type="button" className="mb-step mb-mark-btn" disabled={blocked} aria-pressed={selected === mark}
@@ -909,7 +920,7 @@ const MarkRowView: React.FC<{
                     </button>
                   ))}
                 </div>
-                {languageControl(answerLanguageClaimId(partClaimId(id, part.id)), `${part.verbatim} · ${row.verbatim}`, selected === 0)}
+                {languageControl(answerLanguageClaimId(partClaimId(id, part.id)), `${part.verbatim} · ${row.verbatim}`, !selected)}
               </div>
             );
           })}
@@ -920,7 +931,8 @@ const MarkRowView: React.FC<{
   }
 
   if (row.permittedMarks) {
-    const selected = criterionMarksClaimed(row, claim);
+    const selected = claim === 'yes' ? row.marks ?? 0
+      : typeof claim === 'number' && row.permittedMarks.includes(claim) ? claim : undefined;
     return (
       <section aria-label={`Marking criterion ${index + 1}`} className="mb-criterion">
         <strong className="mb-criterion-name" style={{ whiteSpace: keepLines ? 'pre-line' : printedLines(row.verbatim) }}>{row.verbatim}</strong>
@@ -935,7 +947,7 @@ const MarkRowView: React.FC<{
             </button>
           ))}
         </div>
-        {languageControl(answerLanguageClaimId(id), row.verbatim, selected === 0)}
+        {languageControl(answerLanguageClaimId(id), row.verbatim, !selected)}
         {blocked && blockedReason ? <p>{blockedReason}</p> : null}
       </section>
     );
@@ -947,9 +959,14 @@ const MarkRowView: React.FC<{
   // of them no way to say so.
   if (row.kind === 'anyN' && row.group) {
     const g = row.group;
-    const chosen = Math.min(picks.length, g.claimMax);
+    const others = otherAnswerSlots(row);
+    const options = [
+      ...g.options.map((text, optionIndex) => ({ text, optionIndex })),
+      ...Array.from({ length: others }, (_, index) => ({ text: `Other valid answer ${index + 1}`, optionIndex: -index - 1 })),
+    ];
+    const chosen = selectedOptionIndices(g, picks, row).length;
     const atCap = chosen >= g.claimMax;
-    const requiresAll = g.claimMax === g.options.length;
+    const requiresAll = !others && g.claimMax === g.options.length;
     const label = menuLabel(row);
     return (
       <MotionDiv
@@ -978,14 +995,14 @@ const MarkRowView: React.FC<{
                 card) has no value per option, and printed "undefined marks
                 each" on 34 shipped cards; it states the choice alone and the
                 card's footnote says how the marks are given. */}
-            {anyNHeading(g)}
+            {anyNHeading(others ? { ...g, options: options.map(option => option.text) } : g)}
           </span>
           {showMarks && (
             <span className="mb-claim-count">{chosen} of {g.claimMax}</span>
           )}
         </div>
         <div className="mb-anyn-options">
-          {g.options.map((option, oi) => {
+          {options.map(({ text: option, optionIndex: oi }) => {
             const on = picks.includes(oi);
             // A question marked "7 + 7 + 6" for three answers is carried as one
             // menu per ANSWER POSITION, each listing everything the examiner
@@ -993,12 +1010,15 @@ const MarkRowView: React.FC<{
             // item you picked. Nothing stopped the same item being ticked in
             // two of those menus, which banked one answer twice and told the
             // student they had scored marks the examiner never gave.
-            const usedAlready = !on && takenElsewhere?.has(option);
+            const usedAlready = oi >= 0 && !on && takenElsewhere?.has(option);
             // A menu on a route the student did not take is locked like a
             // row is: its picks would score nothing (routes.ts).
             const disabled = blocked || (!on && (atCap || Boolean(usedAlready)));
             return (
               <React.Fragment key={oi}>
+              {oi === -1 && <p style={{ margin: '8px 0 4px', color: MUTED, font: `400 12px/1.45 ${SANS}` }}>
+                The scheme also accepts other valid answers. Count each different answer once.
+              </p>}
               <button
                 type="button"
                 className="ui-choice mb-claim-row mb-anyn-option"
@@ -2507,6 +2527,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
   const [answerVariantId, setAnswerVariantId] = useState<string | null>(null);
   const [results, setResults] = useState<SessionCardResult[]>([]);
   const [whisper, setWhisper] = useState<string | null>(null);
+  const [mediaAvailability, setMediaAvailability] = useState<Record<string, MediaAvailability>>({});
 
   const [confirmExit, setConfirmExit] = useState(false);
   const [waysInOpen, setWaysInOpen] = useState(false);
@@ -2575,9 +2596,26 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
     );
     return selected ? { ...baseAssessmentCard, rows: selected.rows } : baseAssessmentCard;
   }, [answerVariantId, baseAssessmentCard]);
+  const audioUrl = assessmentCard?.audioMaterial ? audioPlaybackUrl(assessmentCard.audioMaterial) : null;
+  const videoUrl = assessmentCard?.videoMaterial ? audioPlaybackUrl(assessmentCard.videoMaterial) : null;
+  const updateMedia = useCallback((url: string | null, status: MediaAvailability) => {
+    if (!url) return;
+    setMediaAvailability(previous => previous[url] === status ? previous : { ...previous, [url]: status });
+  }, []);
+  const updateAudio = useCallback((status: MediaAvailability) => updateMedia(audioUrl, status), [audioUrl, updateMedia]);
+  const updateVideo = useCallback((status: MediaAvailability) => updateMedia(videoUrl, status), [videoUrl, updateMedia]);
+  const recordingUnpublished = Boolean(assessmentCard?.sourceMaterial?.recordingUnpublished
+    || assessmentCard?.additionalSourceMaterials?.some(source => source.recordingUnpublished));
+  // Embedded schemes are saved by Listening Studio, which owns its recording.
+  const mediaBlocked = !embedded && (recordingUnpublished
+    || [audioUrl, videoUrl].some(url => url && mediaAvailability[url] !== 'ready'));
+  const mediaFailed = recordingUnpublished
+    || [audioUrl, videoUrl].some(url => url && mediaAvailability[url] === 'unavailable');
   const atlasLink = useMemo(() => (assessmentCard ? atlasLinkForCard(assessmentCard.id) : null), [assessmentCard]);
   const wholeResponseAssessment = Boolean(assessmentCard && isPointCard(assessmentCard)
     && assessmentCard.tariffModel.kind === 'questionTotal');
+  const referenceAnswer = wholeResponseAssessment && isPointCard(assessmentCard)
+    && 'answerPresentation' in assessmentCard && assessmentCard.answerPresentation === 'reference';
   // A held task (isConfidenceReviewCard) is reviewed against its guidance with
   // no mark total: the reviewed sources do not settle one.
   const confidenceReview = Boolean(assessmentCard && isConfidenceReviewCard(assessmentCard));
@@ -2610,6 +2648,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
       };
       copyLanguageClaim(id);
       r.group?.options.forEach((_, optionIndex) => copyLanguageClaim(id, optionIndex));
+      for (let other = 1; other <= otherAnswerSlots(r); other++) copyLanguageClaim(id, -other);
       for (const part of r.parts ?? []) {
         const partId = partClaimId(id, part.id);
         out[partId] = claimOf(partId);
@@ -2790,7 +2829,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
     if (!card || !studyReview || advancedStudyCard.current === card.id) return;
     advancedStudyCard.current = card.id;
     if (!revisit) {
-      studyReview.onResponse(card.id, { claims, picks, rubricScores, requirementChecks, answerVariantId, draft: drafts[card.id] ?? '', waysInWork });
+      if (!mediaBlocked) studyReview.onResponse(card.id, { claims, picks, rubricScores, requirementChecks, answerVariantId, draft: drafts[card.id] ?? '', waysInWork });
       if (result) onGrade(result);
     }
     const nextResults = result ? [...results, result] : results;
@@ -2801,10 +2840,21 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
     setAnswerVariantId(null); setRevealed(false); setWaysInOpen(false);
     setWaysInFocusMode(false); setWaysInWork(emptyWaysInWork()); setSchemeInteracted(false);
     setPosition(position + 1);
-  }, [card, studyReview, revisit, claims, picks, rubricScores, requirementChecks, answerVariantId, drafts, waysInWork, onGrade, results, position, queue.length, onFinish]);
+  }, [card, studyReview, revisit, mediaBlocked, claims, picks, rubricScores, requirementChecks, answerVariantId, drafts, waysInWork, onGrade, results, position, queue.length, onFinish]);
+
+  const skipUnavailableMedia = useCallback(() => {
+    if (!card || !mediaBlocked) return;
+    if (studyReview) { advanceStudy(); return; }
+    setClaims({}); setPicks({}); setRubricScores({}); setRequirementChecks({});
+    setAnswerVariantId(null); setRevealed(false); setWaysInOpen(false);
+    setWaysInFocusMode(false); setWaysInWork(emptyWaysInWork()); setSchemeInteracted(false);
+    setWhisper(null);
+    if (position + 1 >= queue.length) onFinish(results);
+    else setPosition(position + 1);
+  }, [card, mediaBlocked, studyReview, advanceStudy, position, queue.length, onFinish, results]);
 
   const commit = useCallback((grade: MarkBankGrade) => {
-    if (!card) return;
+    if (!card || mediaBlocked) return;
     if (studyReview) {
       advanceStudy({ cardId: card.id, grade, marksClaimed: got, marksAvailable: total });
       return;
@@ -2870,7 +2920,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
     else setPosition(position + 1);
   }, [
     card, got, hasCombinedListeningAssessment, listeningAssessmentCards,
-    rubricScores, onGrade, results, queue, position, onFinish, studyReview, advanceStudy, total,
+    rubricScores, onGrade, results, queue, position, onFinish, studyReview, advanceStudy, total, mediaBlocked,
   ]);
 
   useEffect(() => {
@@ -3268,11 +3318,11 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
             {/* The recording stays playable when the SEC's printed question replaces
                 the typed text (a Japanese listening crop): hiding it withheld the one
                 thing the student has to hear. */}
-            {printedQuestionReplacesText && audioMaterial && <AudioSourcePlayer source={audioMaterial} />}
-            {assessmentCard.videoMaterial && <VideoSourcePlayer source={assessmentCard.videoMaterial} />}
+            {printedQuestionReplacesText && audioMaterial && <AudioSourcePlayer source={audioMaterial} onAvailabilityChange={updateAudio} />}
+            {assessmentCard.videoMaterial && <VideoSourcePlayer source={assessmentCard.videoMaterial} onAvailabilityChange={updateVideo} />}
             {!printedQuestionReplacesText && (audioMaterial && listeningScoredAlone(assessmentCard) ? (
               <>
-                <AudioSourcePlayer source={audioMaterial} />
+                <AudioSourcePlayer source={audioMaterial} onAvailabilityChange={updateAudio} />
                 {/* A Music listening question is answered against the listening booklet's
                     own page (staves, lyric sheets, grids), so its reader stays beside the
                     recording, where Music showed it before each card became its own
@@ -3283,7 +3333,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
               </>
             ) : audioMaterial ? (
               <>
-                <AudioSourcePlayer source={audioMaterial} />
+                <AudioSourcePlayer source={audioMaterial} onAvailabilityChange={updateAudio} />
                 {sourceReaders}
                 <ListeningQuestionSet cards={listeningCards} />
               </>
@@ -3583,7 +3633,8 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
 
                       {/* Said only of a split that falls: "4 + 4" pays every answer
                           the same, and "higher than the rest" would be false of it. */}
-                      {assessmentCard.tariffModel.kind === 'orderedSplit' && !uniformSplit(assessmentCard.tariffModel.notation) && (
+                      {!confidenceReview && !unpricedSection && !referenceAnswer
+                        && assessmentCard.tariffModel.kind === 'orderedSplit' && descendingSplit(assessmentCard.tariffModel.notation) && (
                         <p style={{ margin: '2px 0 0', font: `400 12px/1.45 ${SANS}`, color: MUTED }}>
                           The examiner marks the first correct answers higher than the rest
                           ({assessmentCard.tariffModel.notation}) — so what these are worth depends on how many you got.
@@ -3682,10 +3733,17 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
 
         {/* The action. Reveal and grade occupy the same band, so nothing shifts
             at the moment the student's attention moves to the marking points. */}
+        {mediaBlocked && <div style={{ maxWidth: wide ? SURFACE : COLUMN, margin: '0 auto', padding: '12px 16px' }}>
+          <p role="status" style={{ color: INK_2, margin: '0 0 8px' }}>
+            {mediaFailed ? 'The required recording is unavailable.' : 'The required recording has not loaded yet.'}
+            {' '}You can read the marking guidance or skip this question. No attempt will be saved.
+          </p>
+          {!studyReview && <UiButton size="lg" onClick={skipUnavailableMedia}>Skip question</UiButton>}
+        </div>}
         {!revealed && (
           <div className="mb-reveal-area" style={{ padding: `16px 16px calc(16px + var(--sab, 0px))` }}>
             <div className="mb-reveal-inner" style={{ maxWidth: wide ? SURFACE : COLUMN, margin: '0 auto' }}>
-              {studyReview?.requireAttempt && <label className="mb-starting-attempt">
+              {studyReview?.requireAttempt && !mediaBlocked && <label className="mb-starting-attempt">
                 <input type="checkbox" checked={paperAttempts[card.id] ?? false}
                   onChange={event => setPaperAttempts(previous => ({ ...previous, [card.id]: event.target.checked }))} />
                 I tried this on paper or in my head, even if I couldn’t recall an answer.
@@ -3696,7 +3754,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                 autoFocus={answerVariants.length === 0}
                 // Focus lands here on arrival as it always did, without a ring until a key is pressed (area 9).
                 data-quiet-focus={answerVariants.length === 0 ? quietFocus() : undefined}
-                disabled={needsAttempt || (answerVariants.length > 0 && !answerVariantId)}
+                disabled={(!mediaBlocked && needsAttempt) || (answerVariants.length > 0 && !answerVariantId)}
                 // Clear any lingering whisper so the schedule note for the card
                 // just graded does not hang over the one now in front of them.
                 onClick={() => {
@@ -3712,11 +3770,11 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                   background: ACCENT, color: '#FFFFFF', border: 'none',
                   boxShadow: '0 5px 14px rgba(181,77,20,.22)',
                   font: `650 15px/1 ${SANS}`,
-                  cursor: needsAttempt || (answerVariants.length > 0 && !answerVariantId) ? 'not-allowed' : 'pointer',
-                  opacity: needsAttempt || (answerVariants.length > 0 && !answerVariantId) ? .48 : 1,
+                  cursor: (!mediaBlocked && needsAttempt) || (answerVariants.length > 0 && !answerVariantId) ? 'not-allowed' : 'pointer',
+                  opacity: (!mediaBlocked && needsAttempt) || (answerVariants.length > 0 && !answerVariantId) ? .48 : 1,
                 }}
               >
-                {needsAttempt ? 'Try the question first'
+                {!mediaBlocked && needsAttempt ? 'Try the question first'
                   : answerVariants.length > 0 && !answerVariantId
                   ? 'Choose your answer route first'
                   : 'Reveal the marking scheme'}
@@ -3727,10 +3785,10 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
         )}
 
       {studyReview && <div className="sq-question-actions">
-        <span aria-live="polite">{revisit ? 'Reviewing your answers' : revealed ? `${got} / ${total} self-assessed marks` : 'Try the question before revealing the scheme.'}</span>
+        <span aria-live="polite">{revisit ? 'Reviewing your answers' : mediaBlocked ? 'No attempt will be saved.' : revealed ? `${got} / ${total} self-assessed marks` : 'Try the question before revealing the scheme.'}</span>
         <div>
           {!revisit && <UiButton size="lg" onClick={() => advanceStudy()}>Skip question</UiButton>}
-          {revealed && <UiButton kind="main" size="lg" onClick={() => revisit ? advanceStudy() : commit(suggested)}>
+          {revealed && (!mediaBlocked || revisit) && <UiButton kind="main" size="lg" onClick={() => revisit ? advanceStudy() : commit(suggested)}>
             {position + 1 < queue.length ? 'Next question' : revisit ? 'Back to summary' : 'See review summary'}
           </UiButton>}
         </div>
@@ -3738,7 +3796,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
 
       {/* Grade bar. Solid white, never translucent — blurred glass over a
           saturated colour goes muddy and reads as generated UI. */}
-      {revealed && !studyReview && (
+      {revealed && !studyReview && !mediaBlocked && (
         <div className="mb-grade-area" style={{ padding: `12px 16px calc(12px + var(--sab, 0px))` }}>
           <div className="mb-grade-inner" style={{ maxWidth: wide ? SURFACE : COLUMN, margin: '0 auto' }}>
             {showsRowMarks(assessmentCard) && (

@@ -1639,8 +1639,7 @@
           "id": "r-1",
           "kind": "alt",
           "verbatim": "Poseidon/ Neptune",
-          "marks": 4,
-          "contextNote": "4 marks: Poseidon/ Neptune"
+          "marks": 4
         }
       ],
       "coversAsks": 1,
@@ -1683,7 +1682,7 @@
         {
           "id": "r-1",
           "kind": "anyN",
-          "verbatim": "e.g.: sea, trident, horses, dolphins.",
+          "verbatim": "sea, trident, horses, dolphins.",
           "marks": null,
           "openList": true,
           "group": {
@@ -1696,7 +1695,7 @@
               "dolphins"
             ]
           },
-          "contextNote": "8 marks: 4 marks each for valid symbol, e.g.: sea, trident, horses, dolphins."
+          "contextNote": "8 marks: 4 marks each for valid symbol"
         }
       ],
       "coversAsks": 1,
@@ -1739,7 +1738,7 @@
         {
           "id": "r-1",
           "kind": "anyN",
-          "verbatim": "e.g.: columns, podium, frieze, circular shape, etc.",
+          "verbatim": "columns, podium, frieze, circular shape, etc.",
           "marks": null,
           "openList": true,
           "group": {
@@ -1752,7 +1751,7 @@
               "circular shape"
             ]
           },
-          "contextNote": "9 marks: 3 marks each feature, e.g.: columns, podium, frieze, circular shape, etc."
+          "contextNote": "9 marks: 3 marks each feature"
         }
       ],
       "coversAsks": 1,
@@ -1795,8 +1794,7 @@
           "id": "r-i",
           "kind": "point",
           "verbatim": "(i) True",
-          "marks": 4,
-          "contextNote": "12 marks, 4 marks each. (i) True (ii) False (iii) True"
+          "marks": 4
         },
         {
           "id": "r-ii",
@@ -1850,27 +1848,17 @@
       "totalMarks": 10,
       "rows": [
         {
-          "id": "r-1",
-          "kind": "anyN",
-          "verbatim": "e.g.: tiered seats, theatron, stage, skene, etc.",
-          "marks": null,
-          "openList": true,
-          "group": {
-            "claimMax": 3,
-            "perOption": 4,
-            "options": [
-              "tiered seats",
-              "theatron",
-              "stage",
-              "skene"
-            ],
-            "perOptionSteps": [
-              4,
-              3,
-              3
-            ]
-          },
-          "contextNote": "10 marks: marks for each feature identified (4+3+3 marks, in any order), e.g.: tiered seats, theatron, stage, skene, etc."
+          "id": "distinct-features",
+          "kind": "criterion",
+          "verbatim": "marks for each feature identified",
+          "marks": 10,
+          "permittedMarks": [
+            0,
+            4,
+            7,
+            10
+          ],
+          "contextNote": "(4+3+3 marks, in any order), e.g.: tiered seats, theatron, stage, skene, etc."
         }
       ],
       "coversAsks": 1,
@@ -1913,7 +1901,7 @@
         {
           "id": "r-1",
           "kind": "anyN",
-          "verbatim": "e.g.: gladiator combat, wild animal hunts, public executions, re-enactments of battles.",
+          "verbatim": "gladiator combat, wild animal hunts, public executions, re-enactments of battles.",
           "marks": null,
           "openList": true,
           "group": {
@@ -1926,7 +1914,7 @@
               "re-enactments of battles"
             ]
           },
-          "contextNote": "4 marks, any valid answer, e.g.: gladiator combat, wild animal hunts, public executions, re-enactments of battles."
+          "contextNote": "4 marks, any valid answer"
         }
       ],
       "coversAsks": 1,
@@ -1969,7 +1957,7 @@
         {
           "id": "r-1",
           "kind": "anyN",
-          "verbatim": "e.g.: shape, tiered seating, outdoors.",
+          "verbatim": "shape, tiered seating, outdoors.",
           "marks": null,
           "openList": true,
           "group": {
@@ -1981,7 +1969,7 @@
               "outdoors"
             ]
           },
-          "contextNote": "8 marks, 4 marks each: any valid point, e.g.: shape, tiered seating, outdoors."
+          "contextNote": "8 marks, 4 marks each: any valid point"
         }
       ],
       "coversAsks": 1,
@@ -2330,8 +2318,7 @@
           "id": "r-i",
           "kind": "point",
           "verbatim": "(i) True",
-          "marks": 4,
-          "contextNote": "12 marks, 4 marks each. (i) True (ii) False (iii) True"
+          "marks": 4
         },
         {
           "id": "r-ii",
@@ -2387,7 +2374,7 @@
         {
           "id": "r-1",
           "kind": "anyN",
-          "verbatim": "e.g.: shape, tiered seating, outdoors.",
+          "verbatim": "shape, tiered seating, outdoors.",
           "marks": null,
           "openList": true,
           "group": {
@@ -2399,7 +2386,7 @@
               "outdoors"
             ]
           },
-          "contextNote": "8 marks, 4 marks each: any valid point, e.g.: shape, tiered seating, outdoors."
+          "contextNote": "8 marks, 4 marks each: any valid point"
         }
       ],
       "coversAsks": 1,
@@ -2422,6 +2409,861 @@
             0.905
           ]
         ]
+      }
+    }
+  ],
+  "guidance": [
+    {
+      "id": "clas-2026-hl-q1a",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2026,
+      "section": "A",
+      "topicId": "classical-studies-3-1",
+      "conceptId": "significance-temple-vesta-ancient-roman-society",
+      "questionRef": "2026 HL Q1(a)",
+      "questionText": "Outline the significance of the Temple of Vesta to ancient Roman society.",
+      "stem": "Image A shows the Temple of Vesta in ancient Rome.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 8,
+      "rows": [
+        {
+          "id": "r-1",
+          "kind": "criterion",
+          "verbatim": "detailed information about the significance of the Temple of Vesta.",
+          "marks": 8,
+          "permittedMarks": [
+            0,
+            4,
+            6,
+            8
+          ],
+          "contextNote": "8 marks: full, detailed.\n6 marks: partial, lacking detail.\n4 marks: very basic, generic, no detail\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+        }
+      ],
+      "coversAsks": 1,
+      "questionFigureKey": "classical-studies-2026-hl-paper-x-p01-image-a",
+      "questionFigureIncludesPrompt": false,
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "Image A",
+        "title": "Image A",
+        "pages": [
+          1
+        ],
+        "regions": [
+          [
+            0.09,
+            0.425,
+            0.91,
+            0.885
+          ]
+        ],
+        "sourceFileid": "LC008ALP004BV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+        "presentationNote": "The original printed image required for this question."
+      }
+    },
+    {
+      "id": "clas-2026-hl-q1b",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2026,
+      "section": "A",
+      "topicId": "classical-studies-3-1",
+      "conceptId": "role-duties-expectations-vestal-virgins",
+      "questionRef": "2026 HL Q1(b)",
+      "questionText": "Discuss the role, duties and expectations of the Vestal Virgins.",
+      "stem": "Image A shows the Temple of Vesta in ancient Rome.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 12,
+      "rows": [
+        {
+          "id": "r-1",
+          "kind": "criterion",
+          "verbatim": "detailed information about roles, duties and expectations.",
+          "marks": 12,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "contextNote": "11-12 marks: full, very good and detailed discussion of all three aspects.\n8-10 marks: good, detailed discussion of all three aspects.\n5-7 marks: partial, general discussion or details about some aspects.\n1-4 marks: very basic, lacking detail with reference to at least one aspect.\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+        }
+      ],
+      "coversAsks": 1,
+      "questionFigureKey": "classical-studies-2026-hl-paper-x-p01-image-a",
+      "questionFigureIncludesPrompt": false,
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "Image A",
+        "title": "Image A",
+        "pages": [
+          1
+        ],
+        "regions": [
+          [
+            0.09,
+            0.425,
+            0.91,
+            0.885
+          ]
+        ],
+        "sourceFileid": "LC008ALP004BV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+        "presentationNote": "The original printed image required for this question."
+      }
+    },
+    {
+      "id": "clas-2026-hl-q2b",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2026,
+      "section": "A",
+      "topicId": "classical-studies-3-1",
+      "conceptId": "description-image-include-key-terms",
+      "questionRef": "2026 HL Q2(b)",
+      "questionText": "Give a detailed description of Image B. Include key terms in your answer.",
+      "stem": "Image B shows the front and back of an architectural feature from a Greek temple.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 10,
+      "rows": [
+        {
+          "id": "r-1",
+          "kind": "criterion",
+          "verbatim": "detailed description with reference to the image using correct architectural/sculpture terms.",
+          "marks": 10,
+          "permittedMarks": [
+            0,
+            4,
+            8,
+            10
+          ],
+          "contextNote": "10 marks: full, very detailed answer.\n8 marks: good, detailed answer.\n4 marks: partial, generic answer.\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+        }
+      ],
+      "coversAsks": 1,
+      "questionFigureKey": "classical-studies-2026-hl-paper-x-p02-image-b",
+      "questionFigureIncludesPrompt": false,
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "Image B",
+        "title": "Image B",
+        "pages": [
+          2
+        ],
+        "regions": [
+          [
+            0.09,
+            0.115,
+            0.89,
+            0.825
+          ]
+        ],
+        "sourceFileid": "LC008ALP004BV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+        "presentationNote": "The original printed image required for this question."
+      }
+    },
+    {
+      "id": "clas-2026-hl-q2c",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2026,
+      "section": "A",
+      "topicId": "classical-studies-3-1",
+      "conceptId": "did-architectural-feature-contribute-design-its",
+      "questionRef": "2026 HL Q2(c)",
+      "questionText": "How did this architectural feature contribute to the design of its temple?",
+      "stem": "Image B shows the front and back of an architectural feature from a Greek temple.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 6,
+      "rows": [
+        {
+          "id": "r-1",
+          "kind": "criterion",
+          "verbatim": "detailed information about contribution to design, such as functionality and/or aesthetic value,",
+          "marks": 6,
+          "permittedMarks": [
+            0,
+            2,
+            4,
+            6
+          ],
+          "contextNote": "6 marks: full, very detailed answer\n4 marks: detailed answer.\n2 marks: generic answer.\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+        }
+      ],
+      "coversAsks": 1,
+      "questionFigureKey": "classical-studies-2026-hl-paper-x-p02-image-b",
+      "questionFigureIncludesPrompt": false,
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "Image B",
+        "title": "Image B",
+        "pages": [
+          2
+        ],
+        "regions": [
+          [
+            0.09,
+            0.115,
+            0.89,
+            0.825
+          ]
+        ],
+        "sourceFileid": "LC008ALP004BV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+        "presentationNote": "The original printed image required for this question."
+      }
+    }
+  ],
+  "paragraph2026": [
+    {
+      "id": "clas-2026-hl-q4a-speaker",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2026,
+      "section": "A",
+      "topicId": "classical-studies-0-3",
+      "conceptId": "who-speaker-passage",
+      "questionRef": "2026 HL Q4(a) — Speaker",
+      "questionText": "Who is the speaker of this passage",
+      "stem": "Read the passage below from Book 11 of the Odyssey.\n\n‘Don’t say a word,’ he answered, ‘in death's favour; I would rather be a paid servant in a poor man's house and be above ground than king of kings among the dead. But give me news about my son; is he gone to the wars and will he be a great soldier, or not? Tell me also if you have heard anything about my father Peleus – does he still rule among the Myrmidons, or do they show him no respect throughout Hellas and Phthia now that he is old and his limbs fail him? Could I but stand by his side, in the light of day, with the same strength that I had when I killed the bravest of our foes upon the plain of Troy – could I but be as I then was and go even for a short time to my father's house, any one who tried to do him violence or supersede him would soon have me to deal with.’",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 1,
+      "rows": [
+        {
+          "id": "r-1",
+          "kind": "point",
+          "verbatim": "Achilles",
+          "marks": 1
+        }
+      ],
+      "coversAsks": 1,
+      "sourceMaterial": {
+        "kind": "source-text",
+        "label": "OFFICIAL EXTRACT",
+        "title": "The printed passage",
+        "pages": [
+          6
+        ],
+        "regions": [
+          [
+            0.09,
+            0.09,
+            0.91,
+            0.305
+          ]
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original printed source required for this question."
+      }
+    },
+    {
+      "id": "clas-2026-hl-q4a-addressee",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2026,
+      "section": "A",
+      "topicId": "classical-studies-0-3",
+      "conceptId": "who-being-addressed",
+      "questionRef": "2026 HL Q4(a) — Addressee",
+      "questionText": "who is being addressed?",
+      "stem": "Read the passage below from Book 11 of the Odyssey.\n\n‘Don’t say a word,’ he answered, ‘in death's favour; I would rather be a paid servant in a poor man's house and be above ground than king of kings among the dead. But give me news about my son; is he gone to the wars and will he be a great soldier, or not? Tell me also if you have heard anything about my father Peleus – does he still rule among the Myrmidons, or do they show him no respect throughout Hellas and Phthia now that he is old and his limbs fail him? Could I but stand by his side, in the light of day, with the same strength that I had when I killed the bravest of our foes upon the plain of Troy – could I but be as I then was and go even for a short time to my father's house, any one who tried to do him violence or supersede him would soon have me to deal with.’",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 1,
+      "rows": [
+        {
+          "id": "r-1",
+          "kind": "point",
+          "verbatim": "Odysseus",
+          "marks": 1
+        }
+      ],
+      "coversAsks": 1,
+      "sourceMaterial": {
+        "kind": "source-text",
+        "label": "OFFICIAL EXTRACT",
+        "title": "The printed passage",
+        "pages": [
+          6
+        ],
+        "regions": [
+          [
+            0.09,
+            0.09,
+            0.91,
+            0.305
+          ]
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original printed source required for this question."
+      }
+    }
+  ],
+  "repairs": [
+    {
+      "id": "clas-2021-ol-t8iid",
+      "subjectId": "classical-studies",
+      "level": "ordinary",
+      "year": 2021,
+      "section": "Topic 8(ii)",
+      "topicId": "classical-studies-legacy-8",
+      "conceptId": "ways-sculpture-typical-its-period",
+      "questionRef": "2021 OL Topic 8(ii) Q(d)",
+      "questionText": "In what ways is this sculpture typical of its period?",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 20,
+      "rows": [
+        {
+          "id": "points",
+          "kind": "criterion",
+          "verbatim": "Two points.",
+          "marks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "parts": [
+            {
+              "id": "point-1",
+              "verbatim": "Point 1",
+              "marks": 10,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            },
+            {
+              "id": "point-2",
+              "verbatim": "Point 2",
+              "marks": 10,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            }
+          ],
+          "contextNote": "Two points. (10, 10.) (20 marks)\n\nIndications of its period include the following: the figures in the sculpture are not to scale. They get smaller as they move further from the centre. The figure of Medusa is in a very archaic running pose which shows her with one knee on the ground and the other up in the air, her torso is in frontal view as is her head, but her legs are in profile. It is not a realistic pose but a stylised depiction of running, as in a cartoon. Her figure and hair are also archaic, simple but not totally natural. The composition of the sculpture is disjointed, it shows three different, seemingly unrelated scenes whereas later relief sculpture shows the figures to scale and relating to each other. The figures of the leopards/panthers are very stylised rather than naturalistic.\n\nIn discursive questions examiners look for developed points in candidates’ answers and award marks to the degree in which these points are developed. These points must be individual and substantial.\n\nExaminers will approach the marking of a candidate’s work with an open mind in the understanding that a candidate may present material, argument or views which are not set out in the marking scheme but which are equally valid.\n\nExaminers will make use of the full range of marks available for each question or sub-question."
+        }
+      ],
+      "stem": "Photograph B on Paper X shows a relief sculpture from the Temple of Artemis at Korkyra.",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "PAPER X — Photograph B",
+        "title": "Paper X — the printed images",
+        "pages": [
+          1
+        ],
+        "sourceLabel": "Picture/Illustration",
+        "attribution": "SEC Classical Studies 2021 Ordinary Level Paper X — © State Examinations Commission.",
+        "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+        "sourceFileid": "LC008GLP004EV",
+        "regions": [
+          [
+            0.09,
+            0.575,
+            0.79,
+            0.885
+          ]
+        ]
+      }
+    },
+    {
+      "id": "clas-2022-hl-t10ivc",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2022,
+      "section": "Topic 10(iv)",
+      "topicId": "classical-studies-legacy-10",
+      "conceptId": "opinion-wheeler-justified-calling-painting-masterpiece",
+      "questionRef": "2022 HL Topic 10(iv) Q(c)",
+      "questionText": "In your opinion, is Wheeler justified in calling this painting a masterpiece? Give reasons for your answer.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 25,
+      "rows": [
+        {
+          "id": "reasons",
+          "kind": "criterion",
+          "verbatim": "Three reasons.",
+          "marks": 25,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "parts": [
+            {
+              "id": "reason-1",
+              "verbatim": "Reason 1",
+              "marks": 9,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            },
+            {
+              "id": "reason-2",
+              "verbatim": "Reason 2",
+              "marks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            },
+            {
+              "id": "reason-3",
+              "verbatim": "Reason 3",
+              "marks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            }
+          ],
+          "contextNote": "Three reasons. (9, 8, 8.) (25 marks)\n\nIf candidates agree, they might mention the love of landscape, especially of a garden. It shows great attention to the detail of the natural world in the freshness of the depiction of leaves, fruit birds and flowers. There is a desire to bring the outside inside in a kind of optical illusion with a sense of depth. The colours are subtle, there is elegance and grace. We see a division of the plane of the painting into three distinct areas (garden fence, greenery, and sky). It transports us into a green, shady garden full of birdsong. If candidates disagree, they might argue that it is a perfectly pleasant painting but not a masterpiece. If they do argue this, they would need to give an example of what does constitute a masterpiece. Either stance is fine if it is argued with evidence of observation of the painting.\n\nIn discursive questions examiners look for developed points in candidates’ answers and award marks to the degree in which these points are developed. These points must be individual and substantial.\n\nExaminers will approach the marking of a candidate’s work with an open mind in the understanding that a candidate may present material, argument or views which are not set out in the marking scheme but which are equally valid.\n\nExaminers will make use of the full range of marks available for each question or sub-question."
+        }
+      ],
+      "stem": "Photograph I on Paper X shows a wall painting from Prima Porta.",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "PAPER X — Photograph I",
+        "title": "Paper X — the printed images",
+        "pages": [
+          7
+        ],
+        "sourceLabel": "Picture/Illustration",
+        "attribution": "SEC Classical Studies 2022 Higher Level Paper X — © State Examinations Commission.",
+        "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+        "sourceFileid": "LC008ALP004EV",
+        "regions": [
+          [
+            0.09,
+            0.09,
+            0.9,
+            0.42
+          ]
+        ]
+      }
+    },
+    {
+      "id": "clas-2022-ol-t3ivb",
+      "subjectId": "classical-studies",
+      "level": "ordinary",
+      "year": 2022,
+      "section": "Topic 3(iv)",
+      "topicId": "classical-studies-legacy-3",
+      "conceptId": "opinion-behaviour-pompey-battle",
+      "questionRef": "2022 OL Topic 3(iv) Q(b)",
+      "questionText": "What is your opinion of the behaviour of Pompey in that battle?",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 10,
+      "rows": [
+        {
+          "id": "r-1",
+          "kind": "criterion",
+          "verbatim": "Plutarch paints a picture of a thoroughly disunited republican force with Pompey being the target of scorn and derision, already on the back foot after Dyrrachium, and more or less forced to fight. On the day, he was probably wrong (a) to put so much trust in an inexperienced cavalry and (b) to order his line not to advance at a run. Worst of all, he abandoned his men and left them to their fate. His leadership was weak and lacking in conviction.",
+          "marks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "contextNote": "One point. (10.) (10 marks)\nExaminers will make use of the full range of marks available for each question or sub-question."
+        }
+      ],
+      "notes": "One point. (10.) (10 marks)",
+      "stem": "Context from part (a):\nthe Battle of Pharsalus in 48 BC in which the army of Julius Caesar defeated the army of Pompey.",
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "Topic 3(iv)(b)",
+        "title": "The printed question (b)",
+        "pages": [
+          3
+        ],
+        "regions": [
+          [
+            0.09,
+            0.373,
+            0.92,
+            0.391
+          ]
+        ],
+        "sourceFileid": "LC008GLP000EV",
+        "attribution": "SEC Classical Studies 2022 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+      }
+    },
+    {
+      "id": "clas-2023-hl-q10a",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2023,
+      "section": "A",
+      "topicId": "classical-studies-0-3",
+      "conceptId": "feature-epic-poetry-found-text-text",
+      "questionRef": "2023 HL Q10(a)",
+      "questionText": "Name the feature of epic poetry found in both Text A and Text B.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 2,
+      "rows": [
+        {
+          "id": "r-1",
+          "kind": "point",
+          "verbatim": "An invocation to the muse:",
+          "marks": 2
+        }
+      ],
+      "notes": "The scheme prints 'An invocation to the muse: 2 marks.' for this ask.",
+      "stem": "Read the opening lines of the Odyssey and the Aeneid in Text A and Text B below.\n\nText A: The Odyssey\n\nTell me, Muse, the story of that resourceful man who was driven to wander far and wide after he had sacked the holy citadel of Troy. He saw the cities of many people and he learnt their ways. He suffered great anguish on the high seas in his struggles to preserve his life and bring his comrades home. But he failed to save those comrades, in spite of all his efforts. It was their own transgression that brought them to their doom, for in their folly they devoured the oxen of Hyperion the sun God and he saw to it that day would never return. Tell us this story, goddess daughter of Zeus, beginning at whatever point you will.\n\nText B: The Aeneid\n\nI sing of arms and of the man, fated to be an exile, who long since left the land of Troy and came to Italy to the shores of Lavinium; and a great pounding he took by land and sea at the hands of the heavenly gods because of the fierce and unforgetting anger of Juno. Great too were his sufferings in war before he could find his city and carry his gods into Latium. This was the beginning of the Latin race, the Alban fathers and the high walls of Rome. Tell me, muse, the causes of her anger. How did he violate the will of the queen of the gods? What was his offence? Why did she drive a man famous for his piety to such endless hardship and suffering? Can there be so much anger in the hearts of the heavenly gods?",
+      "sourceMaterial": {
+        "kind": "source-text",
+        "label": "OFFICIAL EXTRACT",
+        "title": "The printed passage",
+        "pages": [
+          12
+        ],
+        "attribution": "SEC Classical Studies 2023 Higher Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
+        "regions": [
+          [
+            0.09,
+            0.09,
+            0.91,
+            0.465
+          ]
+        ],
+        "sourceFileid": "LC008ALP000EV"
+      }
+    },
+    {
+      "id": "clas-2023-hl-q10b",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2023,
+      "section": "A",
+      "topicId": "classical-studies-0-3",
+      "conceptId": "other-storytelling-techniques-used-text-text",
+      "questionRef": "2023 HL Q10(b)",
+      "questionText": "What other storytelling techniques are used in Text A and Text B to engage the audience? Refer to one example from each text.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 6,
+      "rows": [
+        {
+          "id": "r-1",
+          "kind": "criterion",
+          "verbatim": "Examples: foreshadowing, in medias res, asking questions, epithets, etc.",
+          "marks": 6,
+          "permittedMarks": [
+            0,
+            6
+          ],
+          "contextNote": "Two techniques to be referenced, one from each text: 1-3 marks each.\n*Inclusion of correct term for storytelling technique is not required for full marks.",
+          "parts": [
+            {
+              "id": "a",
+              "verbatim": "Text A:",
+              "marks": 3,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "id": "b",
+              "verbatim": "Text B:",
+              "marks": 3,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "notes": "Two techniques to be referenced, one from each text: 1-3 marks each.",
+      "stem": "Read the opening lines of the Odyssey and the Aeneid in Text A and Text B below.\n\nText A: The Odyssey\n\nTell me, Muse, the story of that resourceful man who was driven to wander far and wide after he had sacked the holy citadel of Troy. He saw the cities of many people and he learnt their ways. He suffered great anguish on the high seas in his struggles to preserve his life and bring his comrades home. But he failed to save those comrades, in spite of all his efforts. It was their own transgression that brought them to their doom, for in their folly they devoured the oxen of Hyperion the sun God and he saw to it that day would never return. Tell us this story, goddess daughter of Zeus, beginning at whatever point you will.\n\nText B: The Aeneid\n\nI sing of arms and of the man, fated to be an exile, who long since left the land of Troy and came to Italy to the shores of Lavinium; and a great pounding he took by land and sea at the hands of the heavenly gods because of the fierce and unforgetting anger of Juno. Great too were his sufferings in war before he could find his city and carry his gods into Latium. This was the beginning of the Latin race, the Alban fathers and the high walls of Rome. Tell me, muse, the causes of her anger. How did he violate the will of the queen of the gods? What was his offence? Why did she drive a man famous for his piety to such endless hardship and suffering? Can there be so much anger in the hearts of the heavenly gods?\n\nContext from part (a):\nthe feature of epic poetry found in both Text A and Text B.",
+      "sourceMaterial": {
+        "kind": "source-text",
+        "label": "OFFICIAL EXTRACT",
+        "title": "The printed passage",
+        "pages": [
+          12
+        ],
+        "attribution": "SEC Classical Studies 2023 Higher Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
+        "regions": [
+          [
+            0.09,
+            0.09,
+            0.91,
+            0.465
+          ]
+        ],
+        "sourceFileid": "LC008ALP000EV"
+      }
+    },
+    {
+      "id": "clas-2023-hl-q10c",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2023,
+      "section": "A",
+      "topicId": "classical-studies-0-3",
+      "conceptId": "based-reading-odyssey-aeneid-think-opening",
+      "questionRef": "2023 HL Q10(c)",
+      "questionText": "Based on your reading of the Odyssey or the Aeneid, do you think that the opening lines give an accurate overview of what happens in the epic? Explain your answer with reference to Text A or Text B.",
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "totalMarks": 12,
+      "rows": [
+        {
+          "id": "r-1",
+          "kind": "point",
+          "verbatim": "8-10: At least two points relating to later events in the chosen epic associated with opening lines",
+          "marks": null
+        },
+        {
+          "id": "r-2",
+          "kind": "point",
+          "verbatim": "Reference to text provided to support opinion presented",
+          "marks": null
+        },
+        {
+          "id": "r-3",
+          "kind": "point",
+          "verbatim": "1-4: Mention of event(s), not engaging with accuracy of opening lines",
+          "marks": null
+        },
+        {
+          "id": "r-4",
+          "kind": "point",
+          "verbatim": "No reference to text A or B",
+          "marks": null
+        },
+        {
+          "id": "r-5",
+          "kind": "point",
+          "verbatim": "SECTION B: EXTENDED ANSWERS",
+          "marks": null
+        }
+      ],
+      "notes": "The scheme prints 'A coherent explanation referencing one text: 12 marks. 12' for this ask. Partial credit: 11-12: Full explanation. At least two developed points relating to later events in the 5-7: A reference to a relevant event from later in the epic, connection with text",
+      "stem": "Read the opening lines of the Odyssey and the Aeneid in Text A and Text B below.\n\nText A: The Odyssey\n\nTell me, Muse, the story of that resourceful man who was driven to wander far and wide after he had sacked the holy citadel of Troy. He saw the cities of many people and he learnt their ways. He suffered great anguish on the high seas in his struggles to preserve his life and bring his comrades home. But he failed to save those comrades, in spite of all his efforts. It was their own transgression that brought them to their doom, for in their folly they devoured the oxen of Hyperion the sun God and he saw to it that day would never return. Tell us this story, goddess daughter of Zeus, beginning at whatever point you will.\n\nText B: The Aeneid\n\nI sing of arms and of the man, fated to be an exile, who long since left the land of Troy and came to Italy to the shores of Lavinium; and a great pounding he took by land and sea at the hands of the heavenly gods because of the fierce and unforgetting anger of Juno. Great too were his sufferings in war before he could find his city and carry his gods into Latium. This was the beginning of the Latin race, the Alban fathers and the high walls of Rome. Tell me, muse, the causes of her anger. How did he violate the will of the queen of the gods? What was his offence? Why did she drive a man famous for his piety to such endless hardship and suffering? Can there be so much anger in the hearts of the heavenly gods?",
+      "sourceMaterial": {
+        "kind": "source-text",
+        "label": "OFFICIAL EXTRACT",
+        "title": "The printed passage",
+        "pages": [
+          12
+        ],
+        "attribution": "SEC Classical Studies 2023 Higher Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above.",
+        "regions": [
+          [
+            0.09,
+            0.09,
+            0.91,
+            0.465
+          ]
+        ],
+        "sourceFileid": "LC008ALP000EV"
+      }
+    },
+    {
+      "id": "clas-2024-ol-q8c",
+      "subjectId": "classical-studies",
+      "level": "ordinary",
+      "year": 2024,
+      "section": "A",
+      "topicId": "classical-studies-3-3",
+      "conceptId": "opinion-socrates-key-message-plato-crito",
+      "questionRef": "2024 OL Q8(c)",
+      "questionText": "In your opinion, what is Socrates’ key message in Plato’s Crito? Explain your answer.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 12,
+      "rows": [
+        {
+          "id": "key-message",
+          "kind": "criterion",
+          "verbatim": "Key message",
+          "marks": 2,
+          "permittedMarks": [
+            0,
+            2
+          ],
+          "contextNote": "12 marks, 2 marks for key message + 10 marks banded for explanation:\n\nIndicative Material: Key Message - duty to one’s-beliefs, duty of citizen to follow the law, good life means doing what is just."
+        },
+        {
+          "id": "explanation",
+          "kind": "criterion",
+          "verbatim": "Explanation",
+          "marks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "contextNote": "1-5: very basic/basic (general); 6-10: partial/full (specific points, quality of analysis/ use of examples from text)"
+        }
+      ],
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "OFFICIAL QUESTION",
+        "title": "Original question",
+        "pages": [
+          12
+        ],
+        "attribution": "SEC Classical Studies 2024 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the original examination page to review this task in context.",
+        "regions": [
+          [
+            0.09,
+            0.645,
+            0.91,
+            0.665
+          ]
+        ],
+        "sourceFileid": "LC008GLP000EV"
       }
     }
   ]
