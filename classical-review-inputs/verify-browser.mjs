@@ -66,7 +66,7 @@ try {
     const tour = frame.getByRole('dialog', { name: 'Quick tour', exact: true });
     if (await tour.isVisible()) await tour.getByRole('button', { name: 'Skip', exact: true }).click();
     if (card.questionFigureIncludesPrompt === true) {
-      const printed = pane.locator(`img[src*="${card.questionFigureKey}"]`);
+      const printed = pane.locator(`img[src*="${card.reviewPrintedSrc ?? card.questionFigureKey}"]`);
       await printed.waitFor();
       assert.ok(await printed.evaluate(img => img.complete && img.naturalWidth > 0), `${name}: exact printed grid loaded`);
       if (card.reviewPrintedAlt) assert.equal(await printed.getAttribute('alt'), card.reviewPrintedAlt);
@@ -165,7 +165,7 @@ try {
       const zoom = enlarged.getByRole('button', { name: 'Zoom in', exact: true });
       for (let n = 0; n < 2; n++) if (await zoom.isEnabled()) await zoom.click();
       await page.screenshot({ path: resolve(output, `${name}-figure-${figureIndex + 1}-zoomed.png`), animations: 'disabled' });
-      if (width === 390 && ((card.id === 'clas-2026-hl-q3b' && figureIndex === 1) || ['clas-2026-ol-q4b', 'clas-2026-ol-q3a'].includes(card.id))) {
+      if (width === 390 && (card.reviewFigurePan || (card.id === 'clas-2026-hl-q3b' && figureIndex === 1) || ['clas-2026-ol-q4b', 'clas-2026-ol-q3a'].includes(card.id))) {
         const stage = enlarged.locator('.mb-figzoom-stage');
         for (let n = 0; n < 10; n++) await page.keyboard.press('Shift+ArrowLeft');
         const left = await stage.evaluate(el => el.scrollLeft);
