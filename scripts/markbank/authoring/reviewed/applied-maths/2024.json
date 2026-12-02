@@ -2480,7 +2480,7 @@
         },
         {
           "cardId": "am-2024-hl-2-b-ii",
-          "originalBlockSha256": "ad259085820cdded06589fd9c815e8d5bab3b62678bcb16e24a452a9ff5ab711",
+          "originalBlockSha256": "7e68b78ba3f8e28713d481157cbad17fe939518a00cb82f298ade9e0cb3fcb18",
           "reason": "Independently rechecked against the paper and scheme. Restore the precise prompt, complete source context and published scoring while retaining this shipped identity. Separately marked outputs have explicit new identities."
         },
         {
@@ -2590,7 +2590,7 @@
         },
         {
           "cardId": "am-2024-hl-8-b",
-          "originalBlockSha256": "1bdefd9441c9d658c9cae0b08801321a5be95b51e4aefb7319836e87f0efb7ef",
+          "originalBlockSha256": "795733de8a76eb126c95be2bd58d4ac7da6c50521d269d1b5ae85cfbe8f779a6",
           "reason": "Independently rechecked against the paper and scheme. Restore the precise prompt, complete source context and published scoring while retaining this shipped identity. Separately marked outputs have explicit new identities."
         },
         {
@@ -2620,17 +2620,17 @@
         },
         {
           "cardId": "am-2024-hl-10-a-ii",
-          "originalBlockSha256": "06505ddadb9df2a338460009ea20733ea57679174da2f341219114e5b56cbcc3",
+          "originalBlockSha256": "e58c6b5c897aadc6cb8c0a670b995f4bda242738617bf84e540ebfbee4502598",
           "reason": "Independently rechecked against the paper and scheme. Restore the precise prompt, complete source context and published scoring while retaining this shipped identity. Separately marked outputs have explicit new identities."
         },
         {
           "cardId": "am-2024-hl-10-a-iii",
-          "originalBlockSha256": "a9b2328e4a5dcff884cd719d888d08f8649126be49e83f829373e3230406e11d",
+          "originalBlockSha256": "7dcebb9d86c4656a0d799fed1c60ae07761fe494238da6cef8bfe6d5a871a97e",
           "reason": "Independently rechecked against the paper and scheme. Restore the precise prompt, complete source context and published scoring while retaining this shipped identity. Separately marked outputs have explicit new identities."
         },
         {
           "cardId": "am-2024-hl-10-a-iv",
-          "originalBlockSha256": "0a2be549427c277a636e88177d07da92446225f9ebf55ee94b1e22577285c8dd",
+          "originalBlockSha256": "5dec3e73e77750e47b3735969defa3e362af1add23c6a0de5552cc409a2f9df5",
           "reason": "Independently rechecked against the paper and scheme. Restore the precise prompt, complete source context and published scoring while retaining this shipped identity. Separately marked outputs have explicit new identities."
         },
         {
@@ -2708,12 +2708,15 @@
             3
           ],
           "paperRegions": [
-            [
-              0.05,
-              0.06,
-              0.97,
-              0.915
-            ]
+            {
+              "p": 3,
+              "r": [
+                0.08736266,
+                0.06888361,
+                0.91394783,
+                0.24703088
+              ]
+            }
           ],
           "schemePage": 6,
           "schemeRegion": [
