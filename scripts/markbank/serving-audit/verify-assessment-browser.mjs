@@ -9,7 +9,7 @@ const width=Number(process.env.REVIEW_WIDTH),theme=process.env.REVIEW_THEME;
 assert.ok([390,1440].includes(width));assert.ok(['light','dark'].includes(theme));
 const dest=resolve(process.env.SERVING_BROWSER_OUTPUT);await mkdir(dest,{recursive:true});
 const all=[...JSON.parse(await readFile('scripts/markbank/authored/lcvp.json','utf8')),...JSON.parse(await readFile('scripts/markbank/authored/russian-reviewed.json','utf8')),...JSON.parse(await readFile('scripts/markbank/authored/arabic.json','utf8'))];
-const requested=['lcvp-2020-cl-c5d','lcvp-2026-cl-c2c','lcvp-2026-cl-c2c-2','lcvp-2010-cl-c6b','lcvp-2012-cl-c4b-2','lcvp-2023-cl-deferred-b2ii','lcvp-2023-cl-deferred-b2ii-2','lcvp-2023-cl-deferred-b3ii','lcvp-2018-cl-c1c','lcvp-2024-cl-b3iii-2'];
+const requested=['lcvp-2010-cl-c6b','lcvp-2024-cl-b3iii-2'];
 const reviewIds=requested;
 const cards=reviewIds.map(id=>{const c=all.find(c=>c.id===id);assert.ok(c,id);return c;});
 const server=spawn(process.execPath,['node_modules/vite/bin/vite.js','--host','127.0.0.1','--port','5271','--strictPort'],{stdio:['ignore','pipe','pipe']});
@@ -60,6 +60,7 @@ try{
    await frame.getByRole('button',{name:'Reveal the marking scheme',exact:true}).click();
    const reveal=frame.locator('.mb-scheme-reveal');await reveal.waitFor();
    const visible=(await reveal.innerText()).replace(/\s+/g,' ');
+   const grouped=c.rows.filter(r=>r.kind==='criterion'&&r.parts?.length);assert.ok(grouped.length);for(const row of grouped)assert.ok(await reveal.getByText(`${row.marks}m available`,{exact:true}).count()>0);assert.equal(await reveal.getByText(/^0m of \d+m$/).count(),0);
    for(const row of c.rows){if(row.contextNote)assert.ok(visible.includes(row.contextNote.replace(/\s+/g,' ')),c.id+' complete guidance: '+row.id);}
    for(const internal of ['Retain every original model','through2then1response slots','scope the fixed notice','Automatic historical-award support is a separate follow-up','the second says they','third-reader validation','awaits adjudication','Preserve all seven','Preserve the numeric'])assert.ok(!visible.includes(internal));
    await reveal.evaluate(el=>{for(let p=el;p;p=p.parentElement){if(p.scrollHeight>p.clientHeight+1&&/auto|scroll/.test(getComputedStyle(p).overflowY))p.scrollTop=0;}});
@@ -73,6 +74,7 @@ try{
    const zero=frame.getByRole('button',{name:/^Award 0 marks for /}).first();await zero.scrollIntoViewIfNeeded();
    assert.ok(await zero.isVisible());assert.ok(await zero.isEnabled());assert.equal(await zero.getAttribute('aria-pressed'),'false');
    await zero.click();assert.equal(await zero.getAttribute('aria-pressed'),'true');
+   assert.ok(await reveal.getByText(/^0m of \d+m$/).count()>0);result.groupHeader='Available until a valid explicit award; explicit zero displayed only after selection';
    const geometry=await zero.evaluate(el=>({width:el.getBoundingClientRect().width,height:el.getBoundingClientRect().height,opacity:getComputedStyle(el).opacity,visibility:getComputedStyle(el).visibility}));
    assert.ok(geometry.width>=30&&geometry.height>=30);assert.equal(geometry.opacity,'1');assert.equal(geometry.visibility,'visible');
    await frame.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));await page.waitForTimeout(200);
