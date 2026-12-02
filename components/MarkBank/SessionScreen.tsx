@@ -3099,7 +3099,10 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
     ...(sourceMaterial ? [sourceMaterial] : []),
     ...(assessmentCard.additionalSourceMaterials ?? []),
   ];
-  const sourceReaders = sourceMaterials.map((source, index) => {
+  const isSchemeSource = (source: CardSourceMaterial) => source.documentKind === 'scheme'
+    || source.kind === 'marking-scheme' || source.kind === 'source-scheme';
+  const questionSources = sourceMaterials.filter(source => !isSchemeSource(source));
+  const renderSourceReader = (source: CardSourceMaterial, index: number) => {
     const sourceFileid = source.sourceFileid ?? assessmentCard.paperFileid;
     return sourceFileid ? (
       <SourceMaterialReader
@@ -3111,10 +3114,12 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
         paperFileid={sourceFileid}
       />
     ) : null;
-  });
+  };
+  const sourceReaders = questionSources.map(renderSourceReader);
+  const answerSourceReaders = sourceMaterials.filter(isSchemeSource).map(renderSourceReader);
   // The printed listening task is safe to open before answering. A language
   // transcript is a different source kind and must not be exposed here.
-  const listeningQuestionReaders = sourceReaders.filter((_, index) => sourceMaterials[index].kind === 'source-question');
+  const listeningQuestionReaders = sourceReaders.filter((_, index) => questionSources[index].kind === 'source-question');
   const audioMaterial = assessmentCard.audioMaterial;
   const labelKey = assessmentCard.kind === 'diagram' ? assessmentCard.labelKey : undefined;
 
@@ -3595,6 +3600,8 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                       </button>
                     )}
                   </div>
+
+                  {answerSourceReaders}
 
                   {isNoSchemeCard(assessmentCard) ? (
                     /* No scheme was published for this paper (PLAN R4): the

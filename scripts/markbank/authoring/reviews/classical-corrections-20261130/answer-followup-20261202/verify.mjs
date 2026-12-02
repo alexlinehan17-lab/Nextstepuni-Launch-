@@ -91,7 +91,7 @@ const baseline = JSON.parse(read(baselinePath)), previous = JSON.parse(old(basel
 previous['classical-studies'].contentHash = baseline['classical-studies'].contentHash;
 // The independently reviewed Classical baseline is unchanged. Other subjects
 // follow the exact integrated main, including Lithuanian's reviewed source hash.
-const metadataMain = '7f74dd3c55442628c408e616e483d1bfb4e62b11';
+const metadataMain = '6f71917154833a229d3119e27b0e4a9aa0149f14';
 const mainBaseline = JSON.parse(execFileSync('git', ['show', `${metadataMain}:${baselinePath}`], { encoding: 'utf8' }));
 assert.equal(canonical(baseline['classical-studies']), canonical(previous['classical-studies']));
 const otherSubjects = value => Object.fromEntries(Object.entries(value).filter(([subject]) => subject !== 'classical-studies'));

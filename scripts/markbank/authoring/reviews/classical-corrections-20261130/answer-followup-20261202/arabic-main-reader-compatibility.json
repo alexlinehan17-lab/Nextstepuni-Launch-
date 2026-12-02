@@ -1,0 +1,9 @@
+{
+  "at": "2026-12-02T12:43:47.656545+00:00",
+  "main": "6f71917154833a229d3119e27b0e4a9aa0149f14",
+  "cards": 516,
+  "sourceBindings": 253,
+  "schemeBindings": 0,
+  "result": "PASS_SCOPE",
+  "basis": "New reader filter retains every Classical question/illustration source in order and has no answer-source reader for this accepted batch. Existing actual source-reader visual scope remains valid; no new screenshot claim."
+}
