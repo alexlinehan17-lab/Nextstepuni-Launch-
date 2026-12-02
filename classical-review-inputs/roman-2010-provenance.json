@@ -1,0 +1,52 @@
+{
+  "at": "2026-12-02T16:18:31.908781+00:00",
+  "status": "COMMITTED_SOURCE_QA_INPUTS",
+  "sourceHead": "dbb6dfcc3674767021d5c284805e875398183cbe",
+  "approvedDesign": "901ec6850a14a0dfa882ef6b58613720b5a9186f",
+  "approvedQAParent": "e922dcfa7225c285d855b7e46bd6a66fbc9535aa",
+  "exactSourceOverlays": {
+    "components/MarkBank/cards/classical-studies/higher.ts": "e737a18cb43f3bd9372bf1bd3d9bd8dd56ac8323da5d5bdb43f25eeee4addf78",
+    "components/MarkBank/cards/classical-studies/ordinary.ts": "0768af8fbc9c5c2c9425b9693e3cad748fff1f52a108e454076341ee767e1059",
+    "components/MarkBank/cards/sizes.json": "ef3ea6edc45a020148a49f75ce90262a1e0c7bb8de13ea186cf7cce2803e338b",
+    "data/atlasModel/classical-studies.json": "fe77593b23c0b02045b0cc90eea39230ebb84ee639a0c3f3633fe411d55b07e9",
+    "components/MarkBank/figures-classical-studies.json": "b34027c90292744938549b0ddfd1d7d7b001d946996ca9dd5e3a8dd286fe217f",
+    "test/classical2010OrdinaryRoman.test.tsx": "5024728b62cbf201657fff2e1c04da7514b15d91aba8d451e766c5fd5eb6a5ab",
+    "public/exam-figures/classical-studies/classical-studies-2010-ol-photograph-f.png": "565d2eb885e053b62740f5aa8ecfdda4a22f3824c14659712ff1a212a869d9c6",
+    "public/exam-figures/classical-studies/classical-studies-2010-ol-photograph-g.png": "66ab498eac2a01a2fbda7cb02d1d85669864318c2a6eb327f4a7d8666d3944da",
+    "public/exam-figures/classical-studies/classical-studies-2010-ol-photograph-h.png": "c8611c22a9d3c753f0f0055c48d1bc7a28ebe4a837dba398190575301c6ec6d7"
+  },
+  "cards": 5,
+  "modes": 20,
+  "batch": "ordinaryRoman2010",
+  "readerSourcesPerCard": 3,
+  "questionReadersBeforeReveal": 2,
+  "schemeReadersAfterReveal": 1,
+  "schemePagesPerCard": 2,
+  "sharedReaderReplay": "temples-reader-harness.json",
+  "notForMerge": true,
+  "visualAccepted": false,
+  "releaseFinalCIPending": true,
+  "localSourceChecks": {
+    "checks": 475,
+    "suites": 12,
+    "types": "PASS",
+    "scopedLint": "PASS",
+    "canonical": 644,
+    "drops": 0
+  },
+  "harnessChanges": [
+    "Wait for enlargedimage decode and2animationframes beforeinitialcapture, resolving measured earliercapture race",
+    "Assert andcapture complete shared-noun group label"
+  ],
+  "appFrameChanged": false,
+  "approvedFrameLocalChecksPending": false,
+  "sourceImplementationHead": "8c253396473b65ff3d7e886e721df03ac3fcea16",
+  "sourceDocumentationOnlySuccessor": true,
+  "approvedFrameLocalChecks": {
+    "tests": 11,
+    "types": "PASS",
+    "scopedLint": "PASS",
+    "frameFilesReplayed": 28,
+    "sessionReaderHarnessExact": true
+  }
+}

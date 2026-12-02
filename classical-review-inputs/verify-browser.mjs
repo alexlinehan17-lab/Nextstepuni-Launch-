@@ -174,6 +174,11 @@ try {
       await pane.getByRole('button', { name: label, exact: true }).nth(card.questionFigureIncludesPrompt === true ? 0 : figureIndex).click();
       const enlarged = frame.locator('.mb-figzoom-dialog');
       await enlarged.waitFor();
+      await enlarged.locator('img').evaluate(async img => {
+        await img.decode();
+        await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+      });
+      assert.ok(await enlarged.locator('img').evaluate(img => img.complete && img.naturalWidth > 0 && img.getBoundingClientRect().width > 0), `${name}: enlarged source image decoded before capture`);
       await page.screenshot({ path: resolve(output, `${name}-figure-${figureIndex + 1}-enlarged.png`), animations: 'disabled' });
       const zoom = enlarged.getByRole('button', { name: 'Zoom in', exact: true });
       for (let n = 0; n < 2; n++) if (await zoom.isEnabled()) await zoom.click();
@@ -275,6 +280,13 @@ try {
     for (const [index, source] of additional.filter(isScheme).entries()) {
       assert.equal(await sourceButton(source).count(), 1, `${name}: unique own scheme reader after reveal`);
       additionalReaders.push(await readSource(source, `scheme-reader-${index + 1}`, sourceButton(source)));
+    }
+    if (card.reviewRequiredVisibleLabel) {
+      const label = scheme.getByText(card.reviewRequiredVisibleLabel, { exact: true });
+      assert.equal(await label.count(), 1, `${name}: complete shared-noun phrase retained`);
+      await label.scrollIntoViewIfNeeded();
+      assert.ok(await label.isVisible(), `${name}: complete shared-noun phrase visible`);
+      await page.screenshot({ path: resolve(output, `${name}-shared-noun-label.png`), animations: 'disabled' });
     }
     if (batch === 'ordinary2024Guidance') assert.ok(!(await scheme.innerText()).includes('Zero marks awarded.'), `${name}: no examiner legend presented as a current score`);
     if (batch === 'ordinary2024Guidance') {
