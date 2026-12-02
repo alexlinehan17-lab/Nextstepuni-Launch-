@@ -1589,8 +1589,13 @@ function patchLegacySpecification(spec: CanonicalCurriculumSpecification): Canon
        * follows, and the mapping is stated rather than guessed at read time. */
       legacyTopicAliases: {
         'arabic-3-2': 'arabic-2026-reading-comprehension',
+        'arabic-3-6': 'arabic-2026-directed-writing',
+        'arabic-4-0': 'arabic-2026-experience-ideas',
         'arabic-5-0': 'arabic-2026-grammar-syntax',
         'arabic-5-4': 'arabic-2026-grammar-syntax',
+        'arabic-6-0': 'arabic-2026-prescribed-literature',
+        'arabic-6-1': 'arabic-2026-prescribed-literature',
+        'arabic-6-2': 'arabic-2026-prescribed-literature',
       },
       coverageNodeLevel: 'topic',
       notes: [

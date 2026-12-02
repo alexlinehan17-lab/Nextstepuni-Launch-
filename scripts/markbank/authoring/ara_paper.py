@@ -307,6 +307,13 @@ class AraPaper:
                 continue
             if part:
                 self.part_pages.setdefault(part, []).append(pno)
+            if part == 2 and re.match(r'^القسم\s+(الأول|الثاني|الثالث)\b', text):
+                # A literature section opens its own source passage. It must
+                # not become the tail of the preceding question (e.g. Q7(c)
+                # swallowed Q8's poem). Keep the passage in the source reader;
+                # the next printed question head opens its own ask as usual.
+                current = None
+                continue
             if MCQ_RUBRIC in text:
                 mcq = True
                 continue
@@ -547,7 +554,9 @@ class AraPaper:
 
     @staticmethod
     def _is_furniture(text):
-        return bool(re.match(r'^\s*(Leaving Certificate|Arabic\s*[-–]|Source:)',
+        # 2024 Higher's original text layer spells its running footer
+        # "Leaving Certificat Examination". It is not part of the last ask.
+        return bool(re.match(r'^\s*(Leaving Certificat(?:e)?(?:\s|$)|Arabic\s*[-–]|Source:)',
                              text)) or re.fullmatch(r'\s*\d{1,2}\s*', text)
 
     def _open(self, question, arabic_letter, text, page, part):

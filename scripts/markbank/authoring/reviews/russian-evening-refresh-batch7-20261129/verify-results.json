@@ -1,0 +1,31 @@
+{
+  "main": "08a85f916420d1e4b6c7c9588e29c1e9cc0623de",
+  "subject": "russian",
+  "time": "2026-11-29T22:56:40.112242+00:00",
+  "results": [
+    {
+      "check": "cardlint",
+      "exitCode": 0
+    },
+    {
+      "check": "subject-checks",
+      "exitCode": 0
+    },
+    {
+      "check": "typecheck",
+      "exitCode": 0
+    },
+    {
+      "check": "typecheck-test",
+      "exitCode": 0
+    },
+    {
+      "check": "build",
+      "exitCode": 0
+    },
+    {
+      "check": "whitespace",
+      "exitCode": 0
+    }
+  ]
+}

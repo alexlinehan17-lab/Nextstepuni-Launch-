@@ -1,0 +1,90 @@
+{
+  "source": "https://www.curriculumonline.ie/getmedia/babdd7c7-96fb-443b-b2b9-bb21d7da63a4/SCSEC_Leaving_Cert_Vocational_programme.pdf",
+  "changes": [
+    {
+      "id": "lcvp-2021-cl-c3b",
+      "before": [
+        [
+          "link-modules-common-2-enterprise-skills"
+        ],
+        "r2"
+      ],
+      "after": [
+        [
+          "link-modules-common-2-enterprise-skills",
+          "link-modules-common-2-an-enterprise-activity"
+        ],
+        "r2"
+      ],
+      "decision": "Questionnaire research method/design: enterprise skills applied in a community survey, explicitly a Unit 4 enterprise activity in the programme statement (PDF p43 / printed p44). Both prior readers supported one of these headings. No work-placement context appears in the original 2021 question on paper pp24–25."
+    },
+    {
+      "id": "lcvp-2021-cl-c3b-2",
+      "before": [
+        [
+          "link-modules-common-2-enterprise-skills"
+        ],
+        "r2"
+      ],
+      "after": [
+        [
+          "link-modules-common-2-enterprise-skills",
+          "link-modules-common-2-an-enterprise-activity"
+        ],
+        "r2"
+      ],
+      "decision": "Questionnaire research method/design: enterprise skills applied in a community survey, explicitly a Unit 4 enterprise activity in the programme statement (PDF p43 / printed p44). Both prior readers supported one of these headings. No work-placement context appears in the original 2021 question on paper pp24–25."
+    },
+    {
+      "id": "lcvp-2021-cl-c3c",
+      "before": [
+        [
+          "link-modules-common-1-work-placement"
+        ],
+        "xa"
+      ],
+      "after": [
+        [
+          "link-modules-common-2-enterprise-skills",
+          "link-modules-common-2-an-enterprise-activity"
+        ],
+        "r2"
+      ],
+      "decision": "Questionnaire research method/design: enterprise skills applied in a community survey, explicitly a Unit 4 enterprise activity in the programme statement (PDF p43 / printed p44). Both prior readers supported one of these headings. No work-placement context appears in the original 2021 question on paper pp24–25."
+    },
+    {
+      "id": "lcvp-2024-cl-c3d",
+      "before": [
+        [
+          "link-modules-common-2-local-voluntarycommunity-enterprises"
+        ],
+        "r2"
+      ],
+      "after": [
+        [
+          "link-modules-common-2-local-voluntarycommunity-enterprises",
+          "link-modules-common-1-introduction-to-working-life"
+        ],
+        "r2"
+      ],
+      "decision": "My Own Place local issues/remedies: the programme statement expressly integrates the local community unit with Introduction to Working Life (PDF pp28,41 / printed pp29,42). Preserve both supported access routes, one stable card."
+    },
+    {
+      "id": "lcvp-2024-cl-c3d-2",
+      "before": [
+        [
+          "link-modules-common-2-local-voluntarycommunity-enterprises"
+        ],
+        "r2"
+      ],
+      "after": [
+        [
+          "link-modules-common-2-local-voluntarycommunity-enterprises",
+          "link-modules-common-1-introduction-to-working-life"
+        ],
+        "r2"
+      ],
+      "decision": "My Own Place local issues/remedies: the programme statement expressly integrates the local community unit with Introduction to Working Life (PDF pp28,41 / printed pp29,42). Preserve both supported access routes, one stable card."
+    }
+  ]
+}

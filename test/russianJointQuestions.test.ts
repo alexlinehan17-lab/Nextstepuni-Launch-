@@ -7,17 +7,35 @@ const sources = read('scripts/markbank/authoring/russian-reviewed-sources.json')
 const card = cards.find((c: {id:string}) => c.id === 'ru-2011-hl-c2');
 const source = sources.find((c: {id:string}) => c.id === card?.id);
 const map = read('scripts/paper-trail/answers/2011/LC099ALP000EV.pdf.json');
+const summaries = [1, 2, 3, 4].map(n => {
+  const id = n === 1 ? 'ru-2011-hl-c2' : `ru-2011-hl-c2-${n}`;
+  return { n, card: cards.find((c: {id:string}) => c.id === id),
+    source: sources.find((s: {id:string}) => s.id === id) };
+});
 
 describe('reviewed Russian shared-question coverage and Atlas identities', () => {
-  it('resolves each original summary question to one joint card with complete source context', () => {
+  it.each(summaries)('resolves summary $n to its own approved card and passage', ({ n, card, source }) => {
+    expect(card).toBeDefined();
+    expect(source).toBeDefined();
     const questions = reviewedRussianJointTask(source,card);
-    expect(questions.map((q: {n:string}) => q.n)).toEqual(['c2-1','c2-2','c2-3','c2-4']);
-    expect(() => verifyRussianJointAnchors(source,card,map)).not.toThrow();
-    const anchors = map.q.filter((q: {markBankCardId?:string}) => q.markBankCardId === card.id);
-    expect(anchors).toHaveLength(4);
-    expect(anchors.map((q: {pP:number}) => q.pP)).toEqual([6,7,8,9]);
+    if (n === 1) {
+      expect(questions.map((q: {n:string}) => q.n)).toEqual(['c2-1']);
+      expect(() => verifyRussianJointAnchors(source,card,map)).not.toThrow();
+    } else {
+      // Newly split IDs use the normal source/anchor path. Only the retained
+      // first ID carries the old joint manifest's explicit question identity.
+      expect(questions).toBeNull();
+    }
+    // Common instructions are on p6; paragraph 4 is on p8 before its p9 ask.
+      expect(card.sourceMaterial.pages).toEqual({1:[6],2:[6,7],3:[6,8],4:[6,8,9]}[n]);
+    expect(source.questionPages).toEqual([n + 5]);
+    const anchors = map.q.filter((q: {n:string}) => q.n === `c2-${n}`);
+    expect(anchors).toHaveLength(1);
+    if (n === 1) expect(anchors[0].markBankCardId).toBe(card.id);
+    expect(anchors[0]).toMatchObject({n:`c2-${n}`,label:`Section C2 Q${n}`,pP:n + 5,
+      paperRegion:[{p:n + 5,r:[0,0,1,1]}],region:[{p:8,r:[0,0,1,1]},{p:9,r:[0,0,1,1]}]});
     const tags = read('scripts/paper-trail/topic-tags/tags/russian.json').find((p: {year:number;fileid:string;level:string}) => p.year === 2011 && p.level === 'higher' && p.fileid === 'LC099ALP000EV.pdf');
-    for (const question of questions) expect(tags.q.filter((q: {n:string}) => q.n === question.n)).toHaveLength(1);
+    expect(tags.q.filter((q: {n:string}) => q.n === `c2-${n}`)).toHaveLength(1);
     // The hosted answer map (served by HOSTED_ANSWER_OVERRIDES) is the source map; the release does not
     // bring Codex's paper-anchors copies, which claimed a scheme a paper-only sidecar must not.
     expect(read('public/paper-answers/2011/LC099ALP000EV.pdf.json')).toEqual(map);
@@ -43,15 +61,16 @@ describe('reviewed Russian shared-question coverage and Atlas identities', () =>
     }
     expect(() => reviewedRussianJointTask({...source,id:'ru-2011-hl-invented'},card)).toThrow();
     expect(() => reviewedRussianJointTask(source,{...card,section:'C1'})).toThrow();
-    expect(() => reviewedRussianJointTask(source,{...card,questionText:card.questionText.split('Section 4')[0]})).toThrow();
+    expect(() => reviewedRussianJointTask(source,{...card,questionText:''})).toThrow();
   });
-  it('rejects missing or duplicate anchors, wrong card targets and lost passage pages', () => {
+  it('rejects missing or duplicate anchors, wrong targets and lost pages for the retained joint-manifest identity', () => {
+    const key = 'c2-1';
     for (const change of [
-      (m: typeof map) => {m.q = m.q.filter((q:{n:string}) => q.n !== 'c2-4');},
-      (m: typeof map) => {m.q.push(structuredClone(m.q.find((q:{n:string}) => q.n === 'c2-1')));},
-      (m: typeof map) => {m.q.find((q:{n:string}) => q.n === 'c2-2').markBankCardId = 'ru-2011-hl-c1-1-i';},
-      (m: typeof map) => {m.q.find((q:{n:string}) => q.n === 'c2-3').paperRegion.pop();},
-      (m: typeof map) => {m.q.find((q:{n:string}) => q.n === 'c2-4').region[0].p = 10;},
+      (m: typeof map) => {m.q = m.q.filter((q:{n:string}) => q.n !== key);},
+      (m: typeof map) => {m.q.push(structuredClone(m.q.find((q:{n:string}) => q.n === key)));},
+      (m: typeof map) => {m.q.find((q:{n:string}) => q.n === key).markBankCardId = 'ru-2011-hl-c1-1-i';},
+      (m: typeof map) => {m.q.find((q:{n:string}) => q.n === key).paperRegion.pop();},
+      (m: typeof map) => {m.q.find((q:{n:string}) => q.n === key).region[0].p = 10;},
     ]) {
       const changed = structuredClone(map); change(changed);
       expect(() => verifyRussianJointAnchors(source,card,changed)).toThrow();

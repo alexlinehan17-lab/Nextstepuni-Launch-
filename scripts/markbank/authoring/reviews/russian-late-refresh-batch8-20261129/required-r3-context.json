@@ -1,0 +1,8 @@
+{
+  "recordedAt": "2026-11-30T10:16:01.498166+00:00",
+  "workingTreeMergeHead": "25d2478fbf5d3c701cecac163d6b3fd86e104821",
+  "predicateFile": "types/markBank.ts",
+  "predicateSha256": "97955979d1466c560fbb3f8029eba9ebba3d453473d9eb6543faf0c99a6c0877",
+  "probeSha256": "a94a54f6875e16dbd3900906120d543fbaab3d2aa00fea277549ab6da3114631",
+  "result": "Two actual source-approved six-mark cards still meet the shared confidence-only predicate. This requirement fails; the standard suite success does not close it."
+}

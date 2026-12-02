@@ -365,9 +365,11 @@ describe('Mark Bank paper-coverage ratchet', () => {
         h.update(readFileSync(resolve(
           __dirname, '..', 'components', 'MarkBank', 'cards', subject, name)));
       }
-      // The deferred sittings' cards (deferred-authored.json), last, as reconcile.py reads them.
+      // Deferred cards and source-image bindings follow the same order as reconcile.py.
       const deferred = resolve(__dirname, '..', 'components', 'MarkBank', 'cards', subject, 'deferred-authored.json');
       if (existsSync(deferred)) h.update(readFileSync(deferred));
+      const imageAnswers = resolve(__dirname, '..', 'components', 'MarkBank', 'cards', subject, 'image-answers.json');
+      if (existsSync(imageAnswers)) h.update(readFileSync(imageAnswers));
     }
     if (subject === 'french') {
       // Same files and order as reconcile.py's content hash, listening included.

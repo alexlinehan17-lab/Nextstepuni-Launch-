@@ -1,0 +1,49 @@
+{
+  "main": "25d2478fbf5d3c701cecac163d6b3fd86e104821",
+  "branchBeforeMerge": "cfe78a2cd455acae0838c247ad7d8b1d5e072603",
+  "results": [
+    {
+      "check": "deck",
+      "exitCode": 0
+    },
+    {
+      "check": "runtime",
+      "exitCode": 0
+    },
+    {
+      "check": "model",
+      "exitCode": 0
+    },
+    {
+      "check": "cardlint",
+      "exitCode": 0
+    },
+    {
+      "check": "reconcile",
+      "exitCode": 90
+    },
+    {
+      "check": "showcase",
+      "exitCode": 0
+    },
+    {
+      "check": "landing",
+      "exitCode": 0
+    },
+    {
+      "check": "known-misses",
+      "exitCode": 0
+    }
+  ],
+  "at": "2026-11-30T10:08:45.728806+00:00",
+  "runtimeCards": 744,
+  "exactPreRefreshRuntimePreserved": true,
+  "sourceAsksCovered": 686,
+  "sourceAsksTotal": 905,
+  "otherSubjectCardsAndGeneratedEntriesPreserved": true,
+  "fullBatchChecksPending": false,
+  "checkedAt": "2026-11-30T10:26:55.084656+00:00",
+  "testFiles": 33,
+  "checksPassed": 4501,
+  "distRemoved": true
+}

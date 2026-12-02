@@ -156,6 +156,9 @@ const ADMITTED_DEFERRED = new Set([
   // Irish). The Listening booklet is carded for Q5 Part B; its other questions wait on the deferred recordings.
   ...MUSIC_DEFERRED_PAPERS.map(paper => `music|${paper}`),
   'music|2023|LC067ALP006IV-deferred.pdf', 'music|2023|LC067ALP008IV-deferred.pdf',
+  // Link Modules: both source-reviewed deferred papers, 48 asks in 2022 and 52 in 2023.
+  'link-modules|2022|LC462CLP000EV-deferred.pdf',
+  'link-modules|2023|LC462CLP000EV-deferred.pdf',
 ]);
 
 describe('Topic Atlas stays on the reviewed June papers', () => {
@@ -181,6 +184,11 @@ describe('Topic Atlas stays on the reviewed June papers', () => {
       }
     }
     expect(checked).toBeGreaterThan(1000);
+    // Each Link Modules deferred booklet keeps all 18 question groups apart from June's.
+    const lcvpDeferred = questionsForTopics('link-modules', null).filter(q => q.fileid.endsWith('-deferred.pdf'));
+    expect(lcvpDeferred.map(q => `${q.year}|${q.fileid}|${q.n}`).sort()).toEqual(
+      [2022, 2023].flatMap(year => Array.from({ length: 18 }, (_, i) => `${year}|LC462CLP000EV-deferred.pdf|${i + 1}`)).sort(),
+    );
     // The admitted deferred paper surfaces as its own 16 questions, not as June's.
     const deferred = questionsForTopics('economics', null).filter(q => q.fileid === 'LC034ALP000EV-deferred.pdf');
     expect(deferred.map(q => q.n)).toEqual(Array.from({ length: 16 }, (_, i) => String(i + 1)));

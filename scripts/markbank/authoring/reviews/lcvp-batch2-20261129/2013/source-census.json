@@ -1,0 +1,1106 @@
+{
+  "status": "Review-only source census; no live-card or filing completion claim",
+  "sitting": "2013-main",
+  "sources": [
+    {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2013/LC462CLP000EV.pdf",
+      "sha256": "7c3a6eaa8ed56a8d3ebddc4d804ad4e23d8975a8959c5f75b9cef2ac979e39ae",
+      "pageCountFromReadingRecord": 32
+    },
+    {
+      "role": "case-supplement",
+      "path": "paper-trail-corpus/exampapers/2013/LC462CLP016EV.pdf",
+      "sha256": "887e61fc2f8ed9186f117ea1b1fe975182dce995e9342e5a7b53e01e743d8a58",
+      "pageCountFromReadingRecord": 2
+    },
+    {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2013/LC462CLP000EV.pdf",
+      "sha256": "845f04a8a1ba044fa372deed3e6c16f8aad714fe0bff0af2c069eaeb7f378aa4",
+      "pageCountFromReadingRecord": 20
+    }
+  ],
+  "provenance": [
+    "Completed visual source preflight records 41 tasks before any 2013 cards were authored; original 29 November full rereading verifies its count."
+  ],
+  "count": 41,
+  "offeredMarks": 210,
+  "rows": [
+    {
+      "readingRef": "A1",
+      "marks": 1,
+      "paperPhysicalPages": [
+        3
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+          "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f",
+          "pointer": "/tasks/0"
+        }
+      ],
+      "readingNote": null,
+      "sourceAskId": "lcvp:2013:cl:main:A1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2013,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A2",
+      "marks": 2,
+      "paperPhysicalPages": [
+        3
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+          "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f",
+          "pointer": "/tasks/1"
+        }
+      ],
+      "readingNote": null,
+      "sourceAskId": "lcvp:2013:cl:main:A2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2013,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A3",
+      "marks": 3,
+      "paperPhysicalPages": [
+        3
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+          "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f",
+          "pointer": "/tasks/2"
+        }
+      ],
+      "readingNote": null,
+      "sourceAskId": "lcvp:2013:cl:main:A3",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2013,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A4",
+      "marks": 4,
+      "paperPhysicalPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+          "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f",
+          "pointer": "/tasks/3"
+        }
+      ],
+      "readingNote": null,
+      "sourceAskId": "lcvp:2013:cl:main:A4",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2013,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A5",
+      "marks": 4,
+      "paperPhysicalPages": [
+        4,
+        5
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+          "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f",
+          "pointer": "/tasks/4"
+        }
+      ],
+      "readingNote": null,
+      "sourceAskId": "lcvp:2013:cl:main:A5",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2013,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A6",
+      "marks": 4,
+      "paperPhysicalPages": [
+        5
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+          "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f",
+          "pointer": "/tasks/5"
+        }
+      ],
+      "readingNote": null,
+      "sourceAskId": "lcvp:2013:cl:main:A6",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2013,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A7",
+      "marks": 6,
+      "paperPhysicalPages": [
+        6
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+          "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f",
+          "pointer": "/tasks/6"
+        }
+      ],
+      "readingNote": null,
+      "sourceAskId": "lcvp:2013:cl:main:A7",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2013,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A8",
+      "marks": 6,
+      "paperPhysicalPages": [
+        7
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+          "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f",
+          "pointer": "/tasks/7"
+        }
+      ],
+      "readingNote": null,
+      "sourceAskId": "lcvp:2013:cl:main:A8",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2013,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B1",
+      "marks": 6,
+      "paperPhysicalPages": [
+        9
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+          "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f",
+          "pointer": "/tasks/8"
+        }
+      ],
+      "readingNote": null,
+      "sourceAskId": "lcvp:2013:cl:main:B1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2013,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B2i",
+      "marks": 2,
+      "paperPhysicalPages": [
+        10,
+        11
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+          "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f",
+          "pointer": "/tasks/9"
+        }
+      ],
+      "readingNote": null,
+      "sourceAskId": "lcvp:2013:cl:main:B2i",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2013,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B2ii",
+      "marks": 8,
+      "paperPhysicalPages": [
+        10,
+        11
+      ],
+      "schemePhysicalPages": [
+        6,
+        7
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+          "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f",
+          "pointer": "/tasks/10"
+        }
+      ],
+      "readingNote": null,
+      "sourceAskId": "lcvp:2013:cl:main:B2ii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2013,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B2iii",
+      "marks": 2,
+      "paperPhysicalPages": [
+        10,
+        11
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+          "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f",
+          "pointer": "/tasks/11"
+        }
+      ],
+      "readingNote": null,
+      "sourceAskId": "lcvp:2013:cl:main:B2iii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2013,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B3i",
+      "marks": 6,
+      "paperPhysicalPages": [
+        11,
+        12
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+          "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f",
+          "pointer": "/tasks/12"
+        }
+      ],
+      "readingNote": null,
+      "sourceAskId": "lcvp:2013:cl:main:B3i",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2013,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B3ii",
+      "marks": 6,
+      "paperPhysicalPages": [
+        11,
+        12
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+          "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f",
+          "pointer": "/tasks/13"
+        }
+      ],
+      "readingNote": null,
+      "sourceAskId": "lcvp:2013:cl:main:B3ii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2013,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1a",
+      "marks": 4,
+      "paperPhysicalPages": [
+        14
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+          "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f",
+          "pointer": "/tasks/14"
+        }
+      ],
+      "readingNote": null,
+      "sourceAskId": "lcvp:2013:cl:main:C1a",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2013,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1b-benefits",
+      "marks": 2,
+      "paperPhysicalPages": [
+        14
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+          "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f",
+          "pointer": "/tasks/15"
+        }
+      ],
+      "readingNote": null,
+      "sourceAskId": "lcvp:2013:cl:main:C1b-benefits",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2013,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1b-challenges",
+      "marks": 2,
+      "paperPhysicalPages": [
+        14
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+          "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f",
+          "pointer": "/tasks/16"
+        }
+      ],
+      "readingNote": null,
+      "sourceAskId": "lcvp:2013:cl:main:C1b-challenges",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2013,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1c",
+      "marks": 8,
+      "paperPhysicalPages": [
+        15
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+          "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f",
+          "pointer": "/tasks/17"
+        }
+      ],
+      "readingNote": null,
+      "sourceAskId": "lcvp:2013:cl:main:C1c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2013,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1d-characteristics",
+      "marks": 3,
+      "paperPhysicalPages": [
+        16
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+          "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f",
+          "pointer": "/tasks/18"
+        }
+      ],
+      "readingNote": null,
+      "sourceAskId": "lcvp:2013:cl:main:C1d-characteristics",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2013,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1d-importance",
+      "marks": 6,
+      "paperPhysicalPages": [
+        16
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+          "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f",
+          "pointer": "/tasks/19"
+        }
+      ],
+      "readingNote": null,
+      "sourceAskId": "lcvp:2013:cl:main:C1d-importance",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2013,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2a",
+      "marks": 6,
+      "paperPhysicalPages": [
+        17
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+          "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f",
+          "pointer": "/tasks/20"
+        }
+      ],
+      "readingNote": null,
+      "sourceAskId": "lcvp:2013:cl:main:C2a",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2013,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2b",
+      "marks": 4,
+      "paperPhysicalPages": [
+        17
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+          "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f",
+          "pointer": "/tasks/21"
+        }
+      ],
+      "readingNote": null,
+      "sourceAskId": "lcvp:2013:cl:main:C2b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2013,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2c",
+      "marks": 7,
+      "paperPhysicalPages": [
+        18
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+          "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f",
+          "pointer": "/tasks/22"
+        }
+      ],
+      "readingNote": null,
+      "sourceAskId": "lcvp:2013:cl:main:C2c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2013,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2d",
+      "marks": 8,
+      "paperPhysicalPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+          "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f",
+          "pointer": "/tasks/23"
+        }
+      ],
+      "readingNote": null,
+      "sourceAskId": "lcvp:2013:cl:main:C2d",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2013,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C3a",
+      "marks": 4,
+      "paperPhysicalPages": [
+        20
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+          "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f",
+          "pointer": "/tasks/24"
+        }
+      ],
+      "readingNote": null,
+      "sourceAskId": "lcvp:2013:cl:main:C3a",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2013,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C3b",
+      "marks": 6,
+      "paperPhysicalPages": [
+        20
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+          "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f",
+          "pointer": "/tasks/25"
+        }
+      ],
+      "readingNote": null,
+      "sourceAskId": "lcvp:2013:cl:main:C3b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2013,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C3c-name",
+      "marks": 1,
+      "paperPhysicalPages": [
+        21
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+          "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f",
+          "pointer": "/tasks/26"
+        }
+      ],
+      "readingNote": null,
+      "sourceAskId": "lcvp:2013:cl:main:C3c-name",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2013,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C3c-account",
+      "marks": 8,
+      "paperPhysicalPages": [
+        21
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+          "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f",
+          "pointer": "/tasks/27"
+        }
+      ],
+      "readingNote": null,
+      "sourceAskId": "lcvp:2013:cl:main:C3c-account",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2013,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C3d",
+      "marks": 6,
+      "paperPhysicalPages": [
+        22
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+          "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f",
+          "pointer": "/tasks/28"
+        }
+      ],
+      "readingNote": null,
+      "sourceAskId": "lcvp:2013:cl:main:C3d",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2013,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4a",
+      "marks": 1,
+      "paperPhysicalPages": [
+        23
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+          "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f",
+          "pointer": "/tasks/29"
+        }
+      ],
+      "readingNote": null,
+      "sourceAskId": "lcvp:2013:cl:main:C4a",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2013,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4b",
+      "marks": 8,
+      "paperPhysicalPages": [
+        23
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+          "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f",
+          "pointer": "/tasks/30"
+        }
+      ],
+      "readingNote": null,
+      "sourceAskId": "lcvp:2013:cl:main:C4b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2013,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4c",
+      "marks": 8,
+      "paperPhysicalPages": [
+        24
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+          "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f",
+          "pointer": "/tasks/31"
+        }
+      ],
+      "readingNote": null,
+      "sourceAskId": "lcvp:2013:cl:main:C4c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2013,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4d",
+      "marks": 8,
+      "paperPhysicalPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+          "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f",
+          "pointer": "/tasks/32"
+        }
+      ],
+      "readingNote": null,
+      "sourceAskId": "lcvp:2013:cl:main:C4d",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2013,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C5a",
+      "marks": 2,
+      "paperPhysicalPages": [
+        26
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+          "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f",
+          "pointer": "/tasks/33"
+        }
+      ],
+      "readingNote": null,
+      "sourceAskId": "lcvp:2013:cl:main:C5a",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2013,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C5b",
+      "marks": 6,
+      "paperPhysicalPages": [
+        26
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+          "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f",
+          "pointer": "/tasks/34"
+        }
+      ],
+      "readingNote": null,
+      "sourceAskId": "lcvp:2013:cl:main:C5b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2013,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C5c",
+      "marks": 11,
+      "paperPhysicalPages": [
+        27
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+          "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f",
+          "pointer": "/tasks/35"
+        }
+      ],
+      "readingNote": null,
+      "sourceAskId": "lcvp:2013:cl:main:C5c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2013,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C5d",
+      "marks": 6,
+      "paperPhysicalPages": [
+        28
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+          "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f",
+          "pointer": "/tasks/36"
+        }
+      ],
+      "readingNote": null,
+      "sourceAskId": "lcvp:2013:cl:main:C5d",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2013,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C6a",
+      "marks": 4,
+      "paperPhysicalPages": [
+        29
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+          "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f",
+          "pointer": "/tasks/37"
+        }
+      ],
+      "readingNote": null,
+      "sourceAskId": "lcvp:2013:cl:main:C6a",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2013,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C6b",
+      "marks": 5,
+      "paperPhysicalPages": [
+        29
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+          "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f",
+          "pointer": "/tasks/38"
+        }
+      ],
+      "readingNote": null,
+      "sourceAskId": "lcvp:2013:cl:main:C6b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2013,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C6c",
+      "marks": 7,
+      "paperPhysicalPages": [
+        30
+      ],
+      "schemePhysicalPages": [
+        17
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+          "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f",
+          "pointer": "/tasks/39"
+        }
+      ],
+      "readingNote": null,
+      "sourceAskId": "lcvp:2013:cl:main:C6c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2013,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C6d",
+      "marks": 9,
+      "paperPhysicalPages": [
+        31
+      ],
+      "schemePhysicalPages": [
+        17,
+        18
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+          "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f",
+          "pointer": "/tasks/40"
+        }
+      ],
+      "readingNote": null,
+      "sourceAskId": "lcvp:2013:cl:main:C6d",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2013,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    }
+  ],
+  "boundaryChanges": []
+}

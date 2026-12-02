@@ -1,0 +1,30 @@
+
+ RUN  v4.1.11 /Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119
+
+ ❯ test/markBankLcvp2018.test.ts (8 tests | 1 failed) 11ms
+     × keeps all eight original video tasks, binary steps and both components of A8 3ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/markBankLcvp2018.test.ts > LCVP 2018: source asks, preserved identities and approved marketing guidance > keeps all eight original video tasks, binary steps and both components of A8
+AssertionError: expected 'What evidence is there that Evan is a…' to contain 'How can he ensure that IT development…'
+
+Expected: "How can he ensure that IT development continues to be beneficial?"
+Received: "What evidence is there that Evan is aware of the positive impact of IT on a business."
+
+ ❯ test/markBankLcvp2018.test.ts:69:36
+     67|     expect(get('a8-2').rows[0].parts?.map(p => p.permittedMarks)).toEq…
+     68|     expect(get('a8-2').rows[0].contextNote).toContain('creating hyperl…
+     69|     expect(get('a8').questionText).toContain('How can he ensure that I…
+       |                                    ^
+     70|   });
+     71|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 11 passed (12)
+      Tests  1 failed | 4361 passed (4362)
+   Start at  11:04:44
+   Duration  77.57s (transform 20.65s, setup 308ms, import 16.92s, tests 56.83s, environment 2.89s)
+

@@ -1,0 +1,1572 @@
+{
+  "sourceSitting": "2015-main",
+  "countedAsks": 47,
+  "baseMain": "47fb0f0669d7877e9fd264c2c5b89f0b8b309072",
+  "before": [
+    {
+      "id": "lcvp-2015-cl-a3",
+      "subjectId": "lcvp",
+      "topicId": "lcvp-link-modules-1-1",
+      "conceptId": "wedding-band-niche-market",
+      "level": "common",
+      "year": 2015,
+      "section": "A",
+      "questionRef": "2015 CL Section A Q3",
+      "questionText": "State the niche market identified by Sylvia as a result of her feasibility study. Outline why this market might be successful for Sylvia.",
+      "stem": "",
+      "figureKey": "",
+      "labelKey": [],
+      "totalMarks": 3,
+      "rows": [
+        {
+          "id": "market",
+          "kind": "point",
+          "verbatim": "To record professional wedding bands playing live at a wedding.",
+          "marks": 1
+        },
+        {
+          "id": "reason",
+          "kind": "anyN",
+          "verbatim": "State the niche market identified by Sylvia as a result of her feasibility study. Outline why this market might be successful for Sylvia.",
+          "marks": 2,
+          "openList": true,
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "There are not many bands which have a good professional recording of themselves playing at a wedding.",
+              "Sylvia and her friend already have the equipment to record the wedding bands.",
+              "Bands would be willing to pay for a good professional recording of themselves.",
+              "It saves time and money to record bands at a wedding and remaster the recording in the studio later."
+            ]
+          },
+          "contextNote": "One complete compound task: niche market 1m plus reason 2m (0/2). All four reason models remain; no 1-mark partial for the reason."
+        }
+      ],
+      "tariffModel": {
+        "kind": "fixed",
+        "notation": "Original 2015 marking scheme allocation."
+      },
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original question",
+        "pages": [
+          3
+        ],
+        "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      },
+      "videoMaterial": {
+        "kind": "source-video",
+        "label": "OFFICIAL VIDEO",
+        "title": "2015 LCVP audiovisual examination",
+        "playbackUrl": "https://www.examinations.ie/archive/exampapers/2015/LC462CLPO31EV.mp4",
+        "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2015/LC462CLPO31EV.mp4",
+        "secFileid": "LC462CLPO31EV.mp4",
+        "attribution": "State Examinations Commission — original 2015 Common Level English audiovisual recording.",
+        "presentationNote": "Watch the original enterprise sequence with its sound before answering. Follow the printed viewing instructions. Use the original source link if embedded playback is unavailable."
+      },
+      "additionalSourceMaterials": [
+        {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original audiovisual instructions",
+          "pages": [
+            2
+          ],
+          "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2015-cl-a7",
+      "subjectId": "lcvp",
+      "topicId": "lcvp-link-modules-1-1",
+      "conceptId": "business-plan-importance-improvements",
+      "level": "common",
+      "year": 2015,
+      "section": "A",
+      "questionRef": "2015 CL Section A Q7",
+      "questionText": "Seán was critical of some aspects of Sylvia’s business plan. Explain the importance of a business plan. Suggest how Sylvia could improve her business plan for the next meeting with Seán.",
+      "stem": "",
+      "figureKey": "",
+      "labelKey": [],
+      "totalMarks": 6,
+      "rows": [
+        {
+          "id": "importance",
+          "kind": "anyN",
+          "verbatim": "Explain the importance of a business plan.",
+          "marks": 2,
+          "openList": true,
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "A business plan is important to show the viability of the business/highlights problems/weaknesses.",
+              "It is an important document to encourage investors.",
+              "It is a good guide to managing a business/staffing/resources.",
+              "Setting aims/objectives/can be used to check progress."
+            ]
+          },
+          "contextNote": "Original importance 1@2m (0/2); retain all four models."
+        },
+        {
+          "id": "improvements",
+          "kind": "anyN",
+          "verbatim": "Suggest how Sylvia could improve her business plan for the next meeting with Seán.",
+          "marks": 4,
+          "openList": true,
+          "group": {
+            "claimMax": 2,
+            "perOption": 2,
+            "options": [
+              "Sylvia needs to demonstrate that there is a demand for professional live performance and that there is repeat business/write down the names of actual bands/how much they are willing to pay.",
+              "She needs to show how income will be earned/their website could sell advertisement space to other wedding services/there is a click per view option on YouTube.",
+              "They need to emphasis their profile on Facebook and Twitter.",
+              "The product, finance and marketing sections of the plan require more development.",
+              "Record the band before the next meeting to show a sample of their work."
+            ]
+          },
+          "contextNote": "Original improvements 2@2m (0/2); retain all five models. The complete two-part paper question remains one 6-mark task."
+        }
+      ],
+      "tariffModel": {
+        "kind": "fixed",
+        "notation": "Original 2015 marking scheme allocation."
+      },
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original question",
+        "pages": [
+          6
+        ],
+        "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      },
+      "videoMaterial": {
+        "kind": "source-video",
+        "label": "OFFICIAL VIDEO",
+        "title": "2015 LCVP audiovisual examination",
+        "playbackUrl": "https://www.examinations.ie/archive/exampapers/2015/LC462CLPO31EV.mp4",
+        "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2015/LC462CLPO31EV.mp4",
+        "secFileid": "LC462CLPO31EV.mp4",
+        "attribution": "State Examinations Commission — original 2015 Common Level English audiovisual recording.",
+        "presentationNote": "Watch the original enterprise sequence with its sound before answering. Follow the printed viewing instructions. Use the original source link if embedded playback is unavailable."
+      },
+      "additionalSourceMaterials": [
+        {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original audiovisual instructions",
+          "pages": [
+            2
+          ],
+          "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2015-cl-b3ii",
+      "subjectId": "lcvp",
+      "topicId": "lcvp-link-modules-1-1",
+      "conceptId": "diversification-reasons",
+      "level": "common",
+      "year": 2015,
+      "section": "B",
+      "questionRef": "2015 CL Section B Q3(ii)",
+      "questionText": "Discuss the reasons why it is important for a business to diversify.",
+      "stem": "Recruit Me Ltd Robert and Maria Nolan established a recruitment agency, Recruit Me Ltd, in 1998. The company is well known and respected in the recruitment industry in Ireland. The main office is located in Dublin but there are also six sub offices throughout the country. The company has been quite successful. However, the economic downturn has had a very serious impact on the business. The core business for Recruit Me Ltd is recruitment for four large multinational companies. Robert and Maria know that in order to survive, a major change of direction is required. A restructuring programme within the company has just been completed. Employees were offered voluntary redundancy packages and job sharing opportunities. Having reduced the workforce the task of reinventing the company began in earnest. A meeting of the senior management team was held to assess the situation and to discuss the future direction of the company. A SWOT analysis of the business was conducted. There were very detailed discussions of new ideas and ways to diversify in the new economic environment. This led to the development of a new business plan and mission statement. Corporate Social Responsibility (CSR) is a business practice which involves participating in initiatives that benefit society. Recruit Me Ltd has always had a very strong CSR programme. To further their CSR strategy they have decided to try to meet the needs of a new type of jobseeker in the Irish market i.e. the professional, skilled person, who having been employed for many years, is now struggling to find work. To achieve this, Recruit Me Ltd has introduced a free Careers Programme, provided by staff volunteers, which is available to jobseekers one day each week. They provide a range of services including, developing a professional profile, preparing a CV and practising successful interview techniques. They also offer free employment search and job matching supports. Another potential growth area identified by Recruit Me Ltd is a programme to assist other companies to develop a CSR strategy. While output and profitability continue to be priorities for any successful company, the stakeholders in those companies also need to deliver a level of social responsibility which will impact on business practice. Recruit Me Ltd will emphasise to these companies that a CSR strategy will require consultation with staff and with the local community, as well as environmental awareness. Significantly, working conditions for employees, recruitment procedures, training and promotion practices and people management need to recognise the importance of fairness, equality of opportunity and the value of all types of work including volunteer work. Recruit Me Ltd has also taken the opportunity to offer support for new start-up enterprises. With excess space available in their offices, they now offer fully serviced desks for a nominal rent. It is a professional space where entrepreneurs have access to printing, broadband and communication facilities, while being surrounded by likeminded people. Recruit Me Ltd offer these fledgling businesses support in accessing grants from government agencies, as well as dealing with the legal and tax implications of starting a business. It is hoped that once these businesses are established they will move to their own premises and employ more workers. Recruit Me Ltd believes that even though this aspect of the business is currently non-profit making it should generate more clients for them in the future. Robert and Maria believe that the strategy of diversification has had a huge impact on themselves, their employees and their company. They were prepared to take measured risks and to make a commitment to change. They saw the value of drawing on innovation and creativity within the company. They consider that their action plan for job creation is a positive way to help society. The highly effective, talented and committed team at Recruit Me Ltd, led by Robert and Maria, have weathered the worst of the downturn in the economy. Because of their visionary leadership and the supports they have given to employees, individuals and other companies they have been nominated for a national social entrepreneur’s award.",
+      "figureKey": "",
+      "labelKey": [],
+      "totalMarks": 8,
+      "rows": [
+        {
+          "id": "responses",
+          "kind": "criterion",
+          "verbatim": "Discuss the reasons why it is important for a business to diversify.",
+          "marks": 8,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "contextNote": "Original 4 responses, each 2 marks in printed 1-mark components.  Keep each response distinct and credit it only once. Complete original guidance: To protect the company in an economic downturn + valid expansion. | Spread the risk of the company by not relying on one or two products/depending on just one or two sources of income/e.g. if one supplier goes out of business they still have enough business to remain profitable. | To avoid relying on products which have seasonal fluctuations by producing goods/services which have different demand cycles. | To enable the company to expand so that greater profits are earned. | To provide protection from competing firms e.g. Tesco and Dunnes Stores expanded into offers on electrical goods to compete with the special offers made by Aldi/Lidl/competition. | To make better use of the existing resources of the firm. The firm may not be using all its staff and equipment to the full potential.",
+          "parts": [
+            {
+              "id": "response-1",
+              "verbatim": "Response 1",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "response-2",
+              "verbatim": "Response 2",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "response-3",
+              "verbatim": "Response 3",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "response-4",
+              "verbatim": "Response 4",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "tariffModel": {
+        "kind": "fixed",
+        "notation": "Original 2015 marking scheme allocation."
+      },
+      "sourceMaterial": {
+        "kind": "source-text",
+        "label": "OFFICIAL SOURCE",
+        "title": "Recruit Me Ltd — complete case study",
+        "pages": [
+          8
+        ],
+        "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context. Preserve the original Social Entrepreneurs Ireland logo and full five-paragraph context."
+      },
+      "additionalSourceMaterials": [
+        {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            11,
+            12
+          ],
+          "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2015-cl-c1a",
+      "subjectId": "lcvp",
+      "topicId": "lcvp-link-modules-1-3",
+      "conceptId": "planned-lcvp-activity",
+      "level": "common",
+      "year": 2015,
+      "section": "C",
+      "questionRef": "2015 CL Section C Q1(a)",
+      "questionText": "Name and give a brief outline of an LCVP activity that involved planning.",
+      "stem": "Planning is an essential element to the success of any activity.",
+      "figureKey": "",
+      "labelKey": [],
+      "totalMarks": 4,
+      "rows": [
+        {
+          "id": "name",
+          "kind": "point",
+          "verbatim": "Name",
+          "marks": 2,
+          "contextNote": "Name 2m has no internal 1-mark split."
+        },
+        {
+          "id": "outline",
+          "kind": "criterion",
+          "verbatim": "Outline of activity",
+          "marks": 2,
+          "permittedMarks": [
+            0,
+            1,
+            2
+          ],
+          "contextNote": "Original Outline of activity 2m (1+1). Use the same named activity; no personal example is invented."
+        }
+      ],
+      "tariffModel": {
+        "kind": "fixed",
+        "notation": "Original 2015 marking scheme allocation."
+      },
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original question",
+        "pages": [
+          14
+        ],
+        "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    },
+    {
+      "id": "lcvp-2015-cl-c2ai",
+      "subjectId": "lcvp",
+      "topicId": "lcvp-link-modules-1-2",
+      "conceptId": "named-voluntary-body",
+      "level": "common",
+      "year": 2015,
+      "section": "C",
+      "questionRef": "2015 CL Section C Q2(a)(i)",
+      "questionText": "Name a local voluntary body in your area.",
+      "stem": "Voluntary bodies carry out an important role in our local communities.",
+      "figureKey": "",
+      "labelKey": [],
+      "totalMarks": 1,
+      "rows": [
+        {
+          "id": "name",
+          "kind": "point",
+          "verbatim": "Name of voluntary body",
+          "marks": 1
+        }
+      ],
+      "tariffModel": {
+        "kind": "fixed",
+        "notation": "Original 2015 marking scheme allocation."
+      },
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original question",
+        "pages": [
+          17
+        ],
+        "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    },
+    {
+      "id": "lcvp-2015-cl-c5bi",
+      "subjectId": "lcvp",
+      "topicId": "lcvp-link-modules-0-2",
+      "conceptId": "investigated-career-name",
+      "level": "common",
+      "year": 2015,
+      "section": "C",
+      "questionRef": "2015 CL Section C Q5(b)(i)",
+      "questionText": "Name a career you investigated.",
+      "stem": "You have been asked to complete an investigation on a career of your choice.",
+      "figureKey": "",
+      "labelKey": [],
+      "totalMarks": 1,
+      "rows": [
+        {
+          "id": "career",
+          "kind": "point",
+          "verbatim": "Name of career.",
+          "marks": 1
+        }
+      ],
+      "tariffModel": {
+        "kind": "fixed",
+        "notation": "Original 2015 marking scheme allocation."
+      },
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original question",
+        "pages": [
+          26
+        ],
+        "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    },
+    {
+      "id": "lcvp-2015-cl-c5c",
+      "subjectId": "lcvp",
+      "topicId": "lcvp-link-modules-0-2",
+      "conceptId": "career-subjects-relevance",
+      "level": "common",
+      "year": 2015,
+      "section": "C",
+      "questionRef": "2015 CL Section C Q5(c)",
+      "questionText": "State two Leaving Certificate subjects required for this career. Explain the relevance of these subjects to your career choice.",
+      "stem": "You have been asked to complete an investigation on a career of your choice. Name a career you investigated.",
+      "figureKey": "",
+      "labelKey": [],
+      "totalMarks": 6,
+      "rows": [
+        {
+          "id": "subject-1",
+          "kind": "criterion",
+          "verbatim": "State two Leaving Certificate subjects required for this career. Explain the relevance of these subjects to your career choice.",
+          "marks": 3,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "parts": [
+            {
+              "id": "subject",
+              "verbatim": "Subject",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ]
+            },
+            {
+              "id": "relevance",
+              "verbatim": "Relevance",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ]
+            }
+          ],
+          "contextNote": "Subject/relevance profile 1 of 2 for the SAME named career. Source: State the two subjects 2@1m; Explain the relevance of the subjects 2@2m (1+1). Keep both complete profiles; no specific subjects are invented."
+        },
+        {
+          "id": "subject-2",
+          "kind": "criterion",
+          "verbatim": "State two Leaving Certificate subjects required for this career. Explain the relevance of these subjects to your career choice.",
+          "marks": 3,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "parts": [
+            {
+              "id": "subject",
+              "verbatim": "Subject",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ]
+            },
+            {
+              "id": "relevance",
+              "verbatim": "Relevance",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ]
+            }
+          ],
+          "contextNote": "Subject/relevance profile 2 of 2 for the SAME named career. Source: State the two subjects 2@1m; Explain the relevance of the subjects 2@2m (1+1). Keep both complete profiles; no specific subjects are invented."
+        }
+      ],
+      "tariffModel": {
+        "kind": "fixed",
+        "notation": "Original 2015 marking scheme allocation."
+      },
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original question",
+        "pages": [
+          27
+        ],
+        "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    },
+    {
+      "id": "lcvp-2015-cl-c5d",
+      "subjectId": "lcvp",
+      "topicId": "lcvp-link-modules-0-2",
+      "conceptId": "two-career-pathways",
+      "level": "common",
+      "year": 2015,
+      "section": "C",
+      "questionRef": "2015 CL Section C Q5(d)",
+      "questionText": "Describe two pathways into your chosen career, using suitable headings.",
+      "stem": "You have been asked to complete an investigation on a career of your choice. Name a career you investigated.",
+      "figureKey": "",
+      "labelKey": [],
+      "totalMarks": 12,
+      "rows": [
+        {
+          "id": "pathway-1",
+          "kind": "criterion",
+          "verbatim": "Describe two pathways into your chosen career, using suitable headings.",
+          "marks": 6,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "parts": [
+            {
+              "id": "heading-1",
+              "verbatim": "Course Title",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ]
+            },
+            {
+              "id": "heading-2",
+              "verbatim": "Duration",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ]
+            },
+            {
+              "id": "heading-3",
+              "verbatim": "College name/location",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ]
+            },
+            {
+              "id": "heading-4",
+              "verbatim": "Entry points/requirements",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ]
+            },
+            {
+              "id": "heading-5",
+              "verbatim": "Details of course",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ]
+            },
+            {
+              "id": "heading-6",
+              "verbatim": "End qualification/name of qualification",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ]
+            }
+          ],
+          "contextNote": "Pathway 1 of TWO complete pathways to the same chosen career. Original [6@1m]x2; every one of the six named headings receives one mark in each pathway. No choose-some rule or invented course is introduced."
+        },
+        {
+          "id": "pathway-2",
+          "kind": "criterion",
+          "verbatim": "Describe two pathways into your chosen career, using suitable headings.",
+          "marks": 6,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "parts": [
+            {
+              "id": "heading-1",
+              "verbatim": "Course Title",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ]
+            },
+            {
+              "id": "heading-2",
+              "verbatim": "Duration",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ]
+            },
+            {
+              "id": "heading-3",
+              "verbatim": "College name/location",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ]
+            },
+            {
+              "id": "heading-4",
+              "verbatim": "Entry points/requirements",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ]
+            },
+            {
+              "id": "heading-5",
+              "verbatim": "Details of course",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ]
+            },
+            {
+              "id": "heading-6",
+              "verbatim": "End qualification/name of qualification",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ]
+            }
+          ],
+          "contextNote": "Pathway 2 of TWO complete pathways to the same chosen career. Original [6@1m]x2; every one of the six named headings receives one mark in each pathway. No choose-some rule or invented course is introduced."
+        }
+      ],
+      "tariffModel": {
+        "kind": "fixed",
+        "notation": "Original 2015 marking scheme allocation."
+      },
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original question",
+        "pages": [
+          27,
+          28
+        ],
+        "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    }
+  ],
+  "after": [
+    {
+      "id": "lcvp-2015-cl-a3",
+      "subjectId": "lcvp",
+      "topicId": "lcvp-link-modules-1-1",
+      "conceptId": "wedding-band-niche-market",
+      "level": "common",
+      "year": 2015,
+      "section": "A",
+      "questionRef": "2015 CL Section A Q3 — Niche market",
+      "questionText": "State the niche market identified by Sylvia as a result of her feasibility study.",
+      "stem": "",
+      "figureKey": "",
+      "labelKey": [],
+      "totalMarks": 1,
+      "rows": [
+        {
+          "id": "market",
+          "kind": "point",
+          "verbatim": "To record professional wedding bands playing live at a wedding.",
+          "marks": 1,
+          "contextNote": "Practice scope: Niche market. One mark for the printed wedding-band recording answer. "
+        }
+      ],
+      "tariffModel": {
+        "kind": "fixed",
+        "notation": "1m | 2m (0/2)"
+      },
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original question",
+        "pages": [
+          3
+        ],
+        "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      },
+      "videoMaterial": {
+        "kind": "source-video",
+        "label": "OFFICIAL VIDEO",
+        "title": "2015 LCVP audiovisual examination",
+        "playbackUrl": "https://www.examinations.ie/archive/exampapers/2015/LC462CLPO31EV.mp4",
+        "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2015/LC462CLPO31EV.mp4",
+        "secFileid": "LC462CLPO31EV.mp4",
+        "attribution": "State Examinations Commission — original 2015 Common Level English audiovisual recording.",
+        "presentationNote": "Watch the original enterprise sequence with its sound before answering. Follow the printed viewing instructions. Use the original source link if embedded playback is unavailable."
+      },
+      "additionalSourceMaterials": [
+        {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original audiovisual instructions",
+          "pages": [
+            2
+          ],
+          "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2015-cl-a3-2",
+      "subjectId": "lcvp",
+      "topicId": "lcvp-link-modules-1-1",
+      "conceptId": "wedding-band-niche-market-r7-part-2",
+      "level": "common",
+      "year": 2015,
+      "section": "A",
+      "questionRef": "2015 CL Section A Q3 — Why it could succeed",
+      "questionText": "Outline why this market might be successful for Sylvia.",
+      "stem": "\n\nState the niche market identified by Sylvia as a result of her feasibility study. Outline why this market might be successful for Sylvia.",
+      "figureKey": "",
+      "labelKey": [],
+      "totalMarks": 2,
+      "rows": [
+        {
+          "id": "reason",
+          "kind": "anyN",
+          "verbatim": "State the niche market identified by Sylvia as a result of her feasibility study. Outline why this market might be successful for Sylvia.",
+          "marks": 2,
+          "openList": true,
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "There are not many bands which have a good professional recording of themselves playing at a wedding.",
+              "Sylvia and her friend already have the equipment to record the wedding bands.",
+              "Bands would be willing to pay for a good professional recording of themselves.",
+              "It saves time and money to record bands at a wedding and remaster the recording in the studio later."
+            ]
+          },
+          "contextNote": "Practice scope: Why it could succeed. One explanation at two or zero marks. One reason for the same niche market,2marks(0/2). All four printed models remain; no1mark step."
+        }
+      ],
+      "tariffModel": {
+        "kind": "fixed",
+        "notation": "1m | 2m (0/2)"
+      },
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original question",
+        "pages": [
+          3
+        ],
+        "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      },
+      "videoMaterial": {
+        "kind": "source-video",
+        "label": "OFFICIAL VIDEO",
+        "title": "2015 LCVP audiovisual examination",
+        "playbackUrl": "https://www.examinations.ie/archive/exampapers/2015/LC462CLPO31EV.mp4",
+        "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2015/LC462CLPO31EV.mp4",
+        "secFileid": "LC462CLPO31EV.mp4",
+        "attribution": "State Examinations Commission — original 2015 Common Level English audiovisual recording.",
+        "presentationNote": "Watch the original enterprise sequence with its sound before answering. Follow the printed viewing instructions. Use the original source link if embedded playback is unavailable."
+      },
+      "additionalSourceMaterials": [
+        {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original audiovisual instructions",
+          "pages": [
+            2
+          ],
+          "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2015-cl-a7",
+      "subjectId": "lcvp",
+      "topicId": "lcvp-link-modules-1-1",
+      "conceptId": "business-plan-importance-improvements",
+      "level": "common",
+      "year": 2015,
+      "section": "A",
+      "questionRef": "2015 CL Section A Q7 — Business plan importance",
+      "questionText": "Explain the importance of a business plan.",
+      "stem": "",
+      "figureKey": "",
+      "labelKey": [],
+      "totalMarks": 2,
+      "rows": [
+        {
+          "id": "importance",
+          "kind": "anyN",
+          "verbatim": "Explain the importance of a business plan.",
+          "marks": 2,
+          "openList": true,
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "A business plan is important to show the viability of the business/highlights problems/weaknesses.",
+              "It is an important document to encourage investors.",
+              "It is a good guide to managing a business/staffing/resources.",
+              "Setting aims/objectives/can be used to check progress."
+            ]
+          },
+          "contextNote": "Practice scope: Business plan importance. One explanation at two or zero marks. Original importance 1@2m (0/2); retain all four models."
+        }
+      ],
+      "tariffModel": {
+        "kind": "fixed",
+        "notation": "1 @ 2m (0/2) | 2 @ 2m (0/2)"
+      },
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original question",
+        "pages": [
+          6
+        ],
+        "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      },
+      "videoMaterial": {
+        "kind": "source-video",
+        "label": "OFFICIAL VIDEO",
+        "title": "2015 LCVP audiovisual examination",
+        "playbackUrl": "https://www.examinations.ie/archive/exampapers/2015/LC462CLPO31EV.mp4",
+        "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2015/LC462CLPO31EV.mp4",
+        "secFileid": "LC462CLPO31EV.mp4",
+        "attribution": "State Examinations Commission — original 2015 Common Level English audiovisual recording.",
+        "presentationNote": "Watch the original enterprise sequence with its sound before answering. Follow the printed viewing instructions. Use the original source link if embedded playback is unavailable."
+      },
+      "additionalSourceMaterials": [
+        {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original audiovisual instructions",
+          "pages": [
+            2
+          ],
+          "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2015-cl-a7-2",
+      "subjectId": "lcvp",
+      "topicId": "lcvp-link-modules-1-1",
+      "conceptId": "business-plan-importance-improvements-r7-part-2",
+      "level": "common",
+      "year": 2015,
+      "section": "A",
+      "questionRef": "2015 CL Section A Q7 — Sylvia improvements",
+      "questionText": "Suggest how Sylvia could improve her business plan for the next meeting with Seán.",
+      "stem": "\n\nSeán was critical of some aspects of Sylvia’s business plan. Explain the importance of a business plan. Suggest how Sylvia could improve her business plan for the next meeting with Seán.",
+      "figureKey": "",
+      "labelKey": [],
+      "totalMarks": 4,
+      "rows": [
+        {
+          "id": "improvements",
+          "kind": "anyN",
+          "verbatim": "Suggest how Sylvia could improve her business plan for the next meeting with Seán.",
+          "marks": 4,
+          "openList": true,
+          "group": {
+            "claimMax": 2,
+            "perOption": 2,
+            "options": [
+              "Sylvia needs to demonstrate that there is a demand for professional live performance and that there is repeat business/write down the names of actual bands/how much they are willing to pay.",
+              "She needs to show how income will be earned/their website could sell advertisement space to other wedding services/there is a click per view option on YouTube.",
+              "They need to emphasis their profile on Facebook and Twitter.",
+              "The product, finance and marketing sections of the plan require more development.",
+              "Record the band before the next meeting to show a sample of their work."
+            ]
+          },
+          "contextNote": "Practice scope: Sylvia improvements. Two improvements at two or zero marks each. Two improvements,2marks(0/2)each. Retain all five printed models."
+        }
+      ],
+      "tariffModel": {
+        "kind": "fixed",
+        "notation": "1 @ 2m (0/2) | 2 @ 2m (0/2)"
+      },
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original question",
+        "pages": [
+          6
+        ],
+        "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      },
+      "videoMaterial": {
+        "kind": "source-video",
+        "label": "OFFICIAL VIDEO",
+        "title": "2015 LCVP audiovisual examination",
+        "playbackUrl": "https://www.examinations.ie/archive/exampapers/2015/LC462CLPO31EV.mp4",
+        "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2015/LC462CLPO31EV.mp4",
+        "secFileid": "LC462CLPO31EV.mp4",
+        "attribution": "State Examinations Commission — original 2015 Common Level English audiovisual recording.",
+        "presentationNote": "Watch the original enterprise sequence with its sound before answering. Follow the printed viewing instructions. Use the original source link if embedded playback is unavailable."
+      },
+      "additionalSourceMaterials": [
+        {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original audiovisual instructions",
+          "pages": [
+            2
+          ],
+          "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2015-cl-b3ii",
+      "subjectId": "lcvp",
+      "topicId": "lcvp-link-modules-1-1",
+      "conceptId": "diversification-reasons",
+      "level": "common",
+      "year": 2015,
+      "section": "B",
+      "questionRef": "2015 CL Section B Q3(ii)",
+      "questionText": "Discuss the reasons why it is important for a business to diversify.",
+      "stem": "Recruit Me Ltd Robert and Maria Nolan established a recruitment agency, Recruit Me Ltd, in 1998. The company is well known and respected in the recruitment industry in Ireland. The main office is located in Dublin but there are also six sub offices throughout the country. The company has been quite successful. However, the economic downturn has had a very serious impact on the business. The core business for Recruit Me Ltd is recruitment for four large multinational companies. Robert and Maria know that in order to survive, a major change of direction is required. A restructuring programme within the company has just been completed. Employees were offered voluntary redundancy packages and job sharing opportunities. Having reduced the workforce the task of reinventing the company began in earnest. A meeting of the senior management team was held to assess the situation and to discuss the future direction of the company. A SWOT analysis of the business was conducted. There were very detailed discussions of new ideas and ways to diversify in the new economic environment. This led to the development of a new business plan and mission statement. Corporate Social Responsibility (CSR) is a business practice which involves participating in initiatives that benefit society. Recruit Me Ltd has always had a very strong CSR programme. To further their CSR strategy they have decided to try to meet the needs of a new type of jobseeker in the Irish market i.e. the professional, skilled person, who having been employed for many years, is now struggling to find work. To achieve this, Recruit Me Ltd has introduced a free Careers Programme, provided by staff volunteers, which is available to jobseekers one day each week. They provide a range of services including, developing a professional profile, preparing a CV and practising successful interview techniques. They also offer free employment search and job matching supports. Another potential growth area identified by Recruit Me Ltd is a programme to assist other companies to develop a CSR strategy. While output and profitability continue to be priorities for any successful company, the stakeholders in those companies also need to deliver a level of social responsibility which will impact on business practice. Recruit Me Ltd will emphasise to these companies that a CSR strategy will require consultation with staff and with the local community, as well as environmental awareness. Significantly, working conditions for employees, recruitment procedures, training and promotion practices and people management need to recognise the importance of fairness, equality of opportunity and the value of all types of work including volunteer work. Recruit Me Ltd has also taken the opportunity to offer support for new start-up enterprises. With excess space available in their offices, they now offer fully serviced desks for a nominal rent. It is a professional space where entrepreneurs have access to printing, broadband and communication facilities, while being surrounded by likeminded people. Recruit Me Ltd offer these fledgling businesses support in accessing grants from government agencies, as well as dealing with the legal and tax implications of starting a business. It is hoped that once these businesses are established they will move to their own premises and employ more workers. Recruit Me Ltd believes that even though this aspect of the business is currently non-profit making it should generate more clients for them in the future. Robert and Maria believe that the strategy of diversification has had a huge impact on themselves, their employees and their company. They were prepared to take measured risks and to make a commitment to change. They saw the value of drawing on innovation and creativity within the company. They consider that their action plan for job creation is a positive way to help society. The highly effective, talented and committed team at Recruit Me Ltd, led by Robert and Maria, have weathered the worst of the downturn in the economy. Because of their visionary leadership and the supports they have given to employees, individuals and other companies they have been nominated for a national social entrepreneur’s award.",
+      "figureKey": "",
+      "labelKey": [],
+      "totalMarks": 8,
+      "rows": [
+        {
+          "id": "responses",
+          "kind": "criterion",
+          "verbatim": "Discuss the reasons why it is important for a business to diversify.",
+          "marks": 8,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "contextNote": "Original 4 responses, each 2 marks in printed 1-mark components.  Keep each response distinct and credit it only once. Complete original guidance: To protect the company in an economic downturn + valid expansion. | Spread the risk of the company by not relying on one or two products/depending on just one or two sources of income/e.g. if one supplier goes out of business they still have enough business to remain profitable. | To avoid relying on products which have seasonal fluctuations by producing goods/services which have different demand cycles. | To enable the company to expand so that greater profits are earned. | To provide protection from competing firms e.g. Tesco and Dunnes Stores expanded into offers on electrical goods to compete with the special offers made by Aldi/Lidl/competition. | To make better use of the existing resources of the firm. The firm may not be using all its staff and equipment to the full potential.",
+          "parts": [
+            {
+              "id": "response-1",
+              "verbatim": "Response 1",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "response-2",
+              "verbatim": "Response 2",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "response-3",
+              "verbatim": "Response 3",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "response-4",
+              "verbatim": "Response 4",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "unprinted-answer",
+          "kind": "criterion",
+          "verbatim": "The scheme prints no answer for this part.",
+          "marks": 0,
+          "unprinted": true,
+          "contextNote": "Notice scope: the first printed model requires a valid expansion of the economic-downturn answer, but that expansion is not printed. Keep all six printed models and the original eight marks. This notice adds no marks."
+        }
+      ],
+      "tariffModel": {
+        "kind": "fixed",
+        "notation": "Original 2015 marking scheme allocation."
+      },
+      "sourceMaterial": {
+        "kind": "source-text",
+        "label": "OFFICIAL SOURCE",
+        "title": "Recruit Me Ltd — complete case study",
+        "pages": [
+          8
+        ],
+        "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context. Preserve the original Social Entrepreneurs Ireland logo and full five-paragraph context."
+      },
+      "additionalSourceMaterials": [
+        {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            11,
+            12
+          ],
+          "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2015-cl-c1a",
+      "subjectId": "lcvp",
+      "topicId": "lcvp-link-modules-1-3",
+      "conceptId": "planned-lcvp-activity",
+      "level": "common",
+      "year": 2015,
+      "section": "C",
+      "questionRef": "2015 CL Section C Q1(a) — Activity name",
+      "questionText": "Name and give a brief outline of an LCVP activity that involved planning.",
+      "stem": "Planning is an essential element to the success of any activity.",
+      "figureKey": "",
+      "labelKey": [],
+      "totalMarks": 2,
+      "rows": [
+        {
+          "id": "unprinted-answer",
+          "kind": "criterion",
+          "verbatim": "The scheme prints no answer for this part.",
+          "marks": 2,
+          "contextNote": "Practice scope: Activity name. Original criterion: Name. Name 2m has no internal 1-mark split.",
+          "unprinted": true,
+          "permittedMarks": [
+            0,
+            2
+          ]
+        }
+      ],
+      "tariffModel": {
+        "kind": "fixed",
+        "notation": "Original scheme allocation; practice scope: Activity name."
+      },
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original question",
+        "pages": [
+          14
+        ],
+        "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    },
+    {
+      "id": "lcvp-2015-cl-c1a-2",
+      "subjectId": "lcvp",
+      "topicId": "lcvp-link-modules-1-3",
+      "conceptId": "planned-lcvp-activity-r7-part-2",
+      "level": "common",
+      "year": 2015,
+      "section": "C",
+      "questionRef": "2015 CL Section C Q1(a) — Activity outline",
+      "questionText": "Name and give a brief outline of an LCVP activity that involved planning.",
+      "stem": "Planning is an essential element to the success of any activity.",
+      "figureKey": "",
+      "labelKey": [],
+      "totalMarks": 2,
+      "rows": [
+        {
+          "id": "unprinted-answer",
+          "kind": "criterion",
+          "verbatim": "The scheme prints no answer for this part.",
+          "marks": 2,
+          "permittedMarks": [
+            0,
+            1,
+            2
+          ],
+          "contextNote": "Practice scope: Activity outline. Original criterion: Outline of activity. Original Outline of activity 2m (1+1). Use the same named activity; no personal example is invented.",
+          "unprinted": true
+        }
+      ],
+      "tariffModel": {
+        "kind": "fixed",
+        "notation": "Original scheme allocation; practice scope: Activity outline."
+      },
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original question",
+        "pages": [
+          14
+        ],
+        "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    },
+    {
+      "id": "lcvp-2015-cl-c2ai",
+      "subjectId": "lcvp",
+      "topicId": "lcvp-link-modules-1-2",
+      "conceptId": "named-voluntary-body",
+      "level": "common",
+      "year": 2015,
+      "section": "C",
+      "questionRef": "2015 CL Section C Q2(a)(i)",
+      "questionText": "Name a local voluntary body in your area.",
+      "stem": "Voluntary bodies carry out an important role in our local communities.",
+      "figureKey": "",
+      "labelKey": [],
+      "totalMarks": 1,
+      "rows": [
+        {
+          "id": "name",
+          "kind": "criterion",
+          "verbatim": "The scheme prints no answer for this part.",
+          "marks": 1,
+          "unprinted": true,
+          "permittedMarks": [
+            0,
+            1
+          ],
+          "contextNote": "Printed criterion: Name of voluntary body.  The scheme gives marks for the response but supplies no model answer."
+        }
+      ],
+      "tariffModel": {
+        "kind": "fixed",
+        "notation": "Original 2015 marking scheme allocation."
+      },
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original question",
+        "pages": [
+          17
+        ],
+        "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    },
+    {
+      "id": "lcvp-2015-cl-c5bi",
+      "subjectId": "lcvp",
+      "topicId": "lcvp-link-modules-0-2",
+      "conceptId": "investigated-career-name",
+      "level": "common",
+      "year": 2015,
+      "section": "C",
+      "questionRef": "2015 CL Section C Q5(b)(i)",
+      "questionText": "Name a career you investigated.",
+      "stem": "You have been asked to complete an investigation on a career of your choice.",
+      "figureKey": "",
+      "labelKey": [],
+      "totalMarks": 1,
+      "rows": [
+        {
+          "id": "career",
+          "kind": "criterion",
+          "verbatim": "The scheme prints no answer for this part.",
+          "marks": 1,
+          "unprinted": true,
+          "permittedMarks": [
+            0,
+            1
+          ],
+          "contextNote": "Printed criterion: Name of career..  The scheme gives marks for the response but supplies no model answer."
+        }
+      ],
+      "tariffModel": {
+        "kind": "fixed",
+        "notation": "Original 2015 marking scheme allocation."
+      },
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original question",
+        "pages": [
+          26
+        ],
+        "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    },
+    {
+      "id": "lcvp-2015-cl-c5c",
+      "subjectId": "lcvp",
+      "topicId": "lcvp-link-modules-0-2",
+      "conceptId": "career-subjects-relevance",
+      "level": "common",
+      "year": 2015,
+      "section": "C",
+      "questionRef": "2015 CL Section C Q5(c) — Two subjects",
+      "questionText": "State two Leaving Certificate subjects required for this career.",
+      "stem": "You have been asked to complete an investigation on a career of your choice. Name a career you investigated.",
+      "figureKey": "",
+      "labelKey": [],
+      "totalMarks": 2,
+      "rows": [
+        {
+          "id": "unprinted-answer",
+          "kind": "criterion",
+          "verbatim": "The scheme prints no answer for this part.",
+          "marks": 2,
+          "permittedMarks": [
+            0,
+            1,
+            2
+          ],
+          "unprinted": true,
+          "contextNote": "Practice scope: Two subjects. Two subject names at one mark each. Printed criterion: State the two subjects2@1m. Use the same two subjects for the same chosen career across both asks.",
+          "parts": [
+            {
+              "id": "subject-1",
+              "verbatim": "Subject 1",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ]
+            },
+            {
+              "id": "subject-2",
+              "verbatim": "Subject 2",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "tariffModel": {
+        "kind": "fixed",
+        "notation": "State the two subjects 2 @ 1m | Explain the relevance of the subjects 2 @ 2m (1 + 1)"
+      },
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original question",
+        "pages": [
+          27
+        ],
+        "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    },
+    {
+      "id": "lcvp-2015-cl-c5c-2",
+      "subjectId": "lcvp",
+      "topicId": "lcvp-link-modules-0-2",
+      "conceptId": "career-subjects-relevance-r7-part-2",
+      "level": "common",
+      "year": 2015,
+      "section": "C",
+      "questionRef": "2015 CL Section C Q5(c) — Relevance to the career",
+      "questionText": "Explain the relevance of these subjects to your career choice.",
+      "stem": "You have been asked to complete an investigation on a career of your choice. Name a career you investigated.\n\nState two Leaving Certificate subjects required for this career. Explain the relevance of these subjects to your career choice.",
+      "figureKey": "",
+      "labelKey": [],
+      "totalMarks": 4,
+      "rows": [
+        {
+          "id": "unprinted-answer",
+          "kind": "criterion",
+          "verbatim": "The scheme prints no answer for this part.",
+          "marks": 4,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "unprinted": true,
+          "contextNote": "Practice scope: Relevance to the career. Two relevance explanations at two marks each, 1+1. Printed criterion: Explain the relevance of the subjects2@2m(1+1). Use the same two subjects for the same chosen career across both asks.",
+          "parts": [
+            {
+              "id": "subject-1",
+              "verbatim": "Relevance of subject 1",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "subject-2",
+              "verbatim": "Relevance of subject 2",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "tariffModel": {
+        "kind": "fixed",
+        "notation": "State the two subjects 2 @ 1m | Explain the relevance of the subjects 2 @ 2m (1 + 1)"
+      },
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original question",
+        "pages": [
+          27
+        ],
+        "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    },
+    {
+      "id": "lcvp-2015-cl-c5d",
+      "subjectId": "lcvp",
+      "topicId": "lcvp-link-modules-0-2",
+      "conceptId": "two-career-pathways",
+      "level": "common",
+      "year": 2015,
+      "section": "C",
+      "questionRef": "2015 CL Section C Q5(d)",
+      "questionText": "Describe two pathways into your chosen career, using suitable headings.",
+      "stem": "You have been asked to complete an investigation on a career of your choice. Name a career you investigated.",
+      "figureKey": "",
+      "labelKey": [],
+      "totalMarks": 12,
+      "rows": [
+        {
+          "id": "pathway-1",
+          "kind": "criterion",
+          "verbatim": "Describe two pathways into your chosen career, using suitable headings.",
+          "marks": 6,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "parts": [
+            {
+              "id": "heading-1",
+              "verbatim": "Course Title",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ]
+            },
+            {
+              "id": "heading-2",
+              "verbatim": "Duration",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ]
+            },
+            {
+              "id": "heading-3",
+              "verbatim": "College name/location",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ]
+            },
+            {
+              "id": "heading-4",
+              "verbatim": "Entry points/requirements",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ]
+            },
+            {
+              "id": "heading-5",
+              "verbatim": "Details of course",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ]
+            },
+            {
+              "id": "heading-6",
+              "verbatim": "End qualification/name of qualification",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ]
+            }
+          ],
+          "contextNote": "Pathway 1 of TWO complete pathways to the same chosen career. Original [6@1m]x2; every one of the six named headings receives one mark in each pathway. No choose-some rule or invented course is introduced."
+        },
+        {
+          "id": "pathway-2",
+          "kind": "criterion",
+          "verbatim": "Describe two pathways into your chosen career, using suitable headings.",
+          "marks": 6,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "parts": [
+            {
+              "id": "heading-1",
+              "verbatim": "Course Title",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ]
+            },
+            {
+              "id": "heading-2",
+              "verbatim": "Duration",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ]
+            },
+            {
+              "id": "heading-3",
+              "verbatim": "College name/location",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ]
+            },
+            {
+              "id": "heading-4",
+              "verbatim": "Entry points/requirements",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ]
+            },
+            {
+              "id": "heading-5",
+              "verbatim": "Details of course",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ]
+            },
+            {
+              "id": "heading-6",
+              "verbatim": "End qualification/name of qualification",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ]
+            }
+          ],
+          "contextNote": "Pathway 2 of TWO complete pathways to the same chosen career. Original [6@1m]x2; every one of the six named headings receives one mark in each pathway. No choose-some rule or invented course is introduced."
+        },
+        {
+          "id": "unprinted-answer",
+          "kind": "criterion",
+          "verbatim": "The scheme prints no answer for this part.",
+          "marks": 0,
+          "unprinted": true,
+          "contextNote": "The scheme prints the headings and marking criteria but no completed career pathway. All original scoring rows remain unchanged; this final notice adds no marks."
+        }
+      ],
+      "tariffModel": {
+        "kind": "fixed",
+        "notation": "Original 2015 marking scheme allocation."
+      },
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original question",
+        "pages": [
+          27,
+          28
+        ],
+        "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    }
+  ],
+  "newIds": [
+    "lcvp-2015-cl-a3-2",
+    "lcvp-2015-cl-a7-2",
+    "lcvp-2015-cl-c1a-2",
+    "lcvp-2015-cl-c5c-2"
+  ],
+  "retainedIds": [
+    "lcvp-2015-cl-a3",
+    "lcvp-2015-cl-a7",
+    "lcvp-2015-cl-b3ii",
+    "lcvp-2015-cl-c1a",
+    "lcvp-2015-cl-c2ai",
+    "lcvp-2015-cl-c5bi",
+    "lcvp-2015-cl-c5c",
+    "lcvp-2015-cl-c5d"
+  ],
+  "deletionIds": [],
+  "applicationChanged": false
+}

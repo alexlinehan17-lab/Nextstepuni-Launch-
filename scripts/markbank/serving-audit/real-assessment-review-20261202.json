@@ -1,0 +1,63 @@
+{
+  "runs": [
+    {
+      "id": 46788234487,
+      "commit": "72f002024c3eb9a6c91038dcd65d2079db9f9ed7",
+      "overall": "FAIL from desktop Zoom in assumption",
+      "accepted": "16 LCVP/Russian cases plus four phone Arabic200percent source cases",
+      "errorsOutsideDesktopZoomAssumption": []
+    },
+    {
+      "id": 46789822827,
+      "commit": "12028452b4191f0e5e9c3d5e79c43ee63576f138",
+      "overall": "PASS",
+      "accepted": "Four Arabic desktop source cases at actual100percent layout",
+      "limitation": "Existing desktop CSS hides zoom. Final multipage screenshots need scroll-settled capture; no navigation/panning assertion failed."
+    },
+    {
+      "id": 46792123240,
+      "commit": "96793634f4ba14b186dd55083c2834d52aad8955",
+      "overall": "PASS",
+      "accepted": "All8 Arabic source cases, settled page strip, phone200percent/desktop100percent; complete-note text assertions24LCVP cases. Actual LCVP viewport review identified 8-card authoring-note followup, not full final guidance acceptance.",
+      "artifacts": {
+        "390-dark": {
+          "id": 15562039711,
+          "sha256": "4a561d0cc4f4c621798bbbfb3bc1272d9c674d591fef1a5ff85b77b177a3553c"
+        },
+        "390-light": {
+          "id": 15563522552,
+          "sha256": "8be0f5f8121d12a137951ec344e013cd6d0e0fa0c05dc60f290934247738351c"
+        },
+        "1440-light": {
+          "id": 15563296347,
+          "sha256": "8ee8b90a75787513208333278cfb7c0211f540879e4a3f0d08878ed16d9974af"
+        },
+        "1440-dark": {
+          "id": 15563456813,
+          "sha256": "af3dc672bd9540c5230a11397eab51ac25d366787c6a5ce2e5292f1bc9157124"
+        }
+      },
+      "independentViews": [
+        "390light ArabicQ15settledpage2/right200percent",
+        "1440lightArabicQ15settledpage2fulloriginal",
+        "1440lightLCVP2024two-full-pools/2025longtable",
+        "1440darkLCVP2026longguidance/2023historicalunscored",
+        "390darkLCVP2016before-interview",
+        "390lightLCVP2018agencies/2024two-pools"
+      ],
+      "followup": "Phone immediate viewport captures omit numeric controls while full-pane captures show them. Replay after settled paint and actual explicit-zero selection before accepting numeric phone view. No new UI defect inferred from capture alone."
+    }
+  ],
+  "media": "Actual hosted281.28-second1920x1080originalvideo loads; deliberately injectederror hidesgrade; actualretryrestoresgrade. Russian injectedrequestfailure retainsguidance/questionreader/Skip and noattempt. No realrecordingidentityinferredfromsyntheticfailure.",
+  "openAnswers": "Actual LCVP2010b2ii1+1+1 and2016c4d2+1 mix known/unlistedanswersunderexactcap",
+  "browserErrors": 0,
+  "writes": 0,
+  "artifactHashes": {
+    "390-dark": "82974ab51bcb15b52709d9d70f4732879ca3b95335d7e73a6b164ce36b916aac",
+    "390-light": "2196a1eaa86abcc30617762c19f2d1c967d8bafd038c9efb6a8bfab7bc7bc2c1",
+    "1440-light-original": "c8b50be3d6a95342aefc48b2ea0a81f6ffb4b15e07c6d755841e29c17a8f145c",
+    "1440-dark-original": "cca695d676621816b5e089209cb113d3a7b7d44f2596d79f4e1acc66cf57c4f2",
+    "1440-dark-replay": "fb6bfcc1c7e9d0b5b32120dda8ed75f7a11bde618b61515c3a3809b0286b1268",
+    "1440-light-replay": "f18c99eda69528f5ab787f66e25451606ef3dc0b05945f9dcb4d347e921dc6a5"
+  }
+}

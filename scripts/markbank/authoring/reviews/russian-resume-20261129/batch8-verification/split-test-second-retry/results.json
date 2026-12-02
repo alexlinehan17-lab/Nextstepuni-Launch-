@@ -1,0 +1,19 @@
+{
+  "checkedAt": "2026-11-29T23:42:34.913223+00:00",
+  "head": "a58ac986e63d852eaae6ce4b60c6d28dec88c633",
+  "results": [
+    {
+      "check": "focused-tests",
+      "exitCode": 1
+    },
+    {
+      "check": "test-types",
+      "exitCode": 0
+    },
+    {
+      "check": "changed-test-lint",
+      "exitCode": 0
+    }
+  ],
+  "scope": "Only the approved 2011 split assertions changed; the two old confidence wording failures remain pending the shared scoring fix."
+}

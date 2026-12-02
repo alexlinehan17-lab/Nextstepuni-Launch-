@@ -1,0 +1,27 @@
+{
+  "checkedAt": "2026-11-29T23:38:29.509521+00:00",
+  "head": "43f3ddf3e1ba5203e4eecf99be056856f55e3f35",
+  "results": [
+    {
+      "check": "known-misses",
+      "exitCode": 0
+    },
+    {
+      "check": "subject-tests",
+      "exitCode": 0
+    },
+    {
+      "check": "typecheck",
+      "exitCode": 0
+    },
+    {
+      "check": "typecheck-test",
+      "exitCode": 0
+    },
+    {
+      "check": "build",
+      "exitCode": 0
+    }
+  ],
+  "distRemoved": true
+}

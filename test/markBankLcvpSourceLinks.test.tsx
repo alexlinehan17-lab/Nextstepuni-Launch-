@@ -37,7 +37,7 @@ describe('LCVP question paper beside a separate case-study booklet', () => {
 
   it('keeps every generated 2016 card attached to the whole question paper', () => {
     const cards = CARDS.filter(card => card.year === 2016);
-    expect(cards).toHaveLength(39);
+    expect(cards).toHaveLength(44);
     expect(new Set(cards.map(card => card.paperFileid))).toEqual(new Set(['LC462CLPO00EV']));
   });
 

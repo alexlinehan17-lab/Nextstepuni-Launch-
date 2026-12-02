@@ -1,0 +1,2132 @@
+{
+  "createdAt": "2026-11-29T23:07:44.618755+00:00",
+  "archivePath": "sources-tools/sec-archive-manifest-20260831.jsonl",
+  "archiveSha256": "c9a0e23fcf6492894caf87cc88ab1177243f18b07da5393f63c8f6f274fb70b9",
+  "archiveDate": "2026-08-31",
+  "sittings": [
+    {
+      "year": 2010,
+      "level": "hl",
+      "sources": [
+        {
+          "kind": "paper",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2010",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALP000EV.pdf",
+            "label": "Higher Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2010-hl-000-paper.pdf",
+          "sha256": "b31909e020b82ba2a6748f8b2ff59aa6bc5b0fc2c9351e7290d54c7e2215b475",
+          "pages": 16,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/reviews/russian-resume-20261129/2010-hl-reading.json"
+        },
+        {
+          "kind": "aural",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2010",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALPA00EV.pdf",
+            "label": "Aural Paper / Higher Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2010-hl-A00-paper.pdf",
+          "sha256": "98d9cd466281c69324f32e244a4734d9075c880d3d3850859dcc301120be03db",
+          "pages": 8,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/reviews/russian-resume-20261129/2010-hl-reading.json"
+        },
+        {
+          "kind": "scheme",
+          "archiveRow": {
+            "view": "markingschemes",
+            "exam": "lc",
+            "year": "2010",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALP000EV.pdf",
+            "label": "Higher Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/schemes/2010-hl.pdf",
+          "sha256": "15607f22c24d4502dee8d28cd319711c880d27d06eac33b1da96fa6554a0672c",
+          "pages": 20,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/reviews/russian-resume-20261129/2010-hl-reading.json"
+        }
+      ],
+      "recordedAsks": 43,
+      "countEvidenceKind": "Original-paper reading record, 29 November",
+      "readingRecord": "scripts/markbank/authoring/reviews/russian-resume-20261129/2010-hl-reading.json",
+      "releaseValidation": null
+    },
+    {
+      "year": 2010,
+      "level": "ol",
+      "sources": [
+        {
+          "kind": "paper",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2010",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLP000EV.pdf",
+            "label": "Ordinary Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2010-ol-000-paper.pdf",
+          "sha256": "8a4c29e76ab591c9d406b8cb3fcd57f57cbf7f4b178e32ea6c26614f1ac5502d",
+          "pages": 16,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/reviews/russian-resume-20261129/2010-ol-reading.json"
+        },
+        {
+          "kind": "aural",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2010",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLPA00EV.pdf",
+            "label": "Aural Paper / Ordinary Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2010-ol-A00-paper.pdf",
+          "sha256": "0fb3329b722ebca3bcd74cd30fac7df55ed2b5ba7ab4d267d19a2af60f021844",
+          "pages": 8,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/reviews/russian-resume-20261129/2010-ol-reading.json"
+        },
+        {
+          "kind": "scheme",
+          "archiveRow": {
+            "view": "markingschemes",
+            "exam": "lc",
+            "year": "2010",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLP000EV.pdf",
+            "label": "Ordinary Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/schemes/2010-ol.pdf",
+          "sha256": "a9fa632484624a15aab956313b463260948d60ae1deaeb4f6344ef4dff2da67e",
+          "pages": 16,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/reviews/russian-resume-20261129/2010-ol-reading.json"
+        }
+      ],
+      "recordedAsks": 42,
+      "countEvidenceKind": "Original-paper reading record, 29 November",
+      "readingRecord": "scripts/markbank/authoring/reviews/russian-resume-20261129/2010-ol-reading.json",
+      "releaseValidation": null
+    },
+    {
+      "year": 2011,
+      "level": "hl",
+      "sources": [
+        {
+          "kind": "paper",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2011",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALP000EV.pdf",
+            "label": "Higher Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2011-hl-000-paper.pdf",
+          "sha256": "282f90bd9437359bb15917f4254fbd1e2c79b07912d7211abc7272c0be0429d9",
+          "pages": 16,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/reviews/russian-resume-20261129/2011-hl-reading.json"
+        },
+        {
+          "kind": "aural",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2011",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALPA00EV.pdf",
+            "label": "Aural Paper / Higher Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2011-hl-A00-paper.pdf",
+          "sha256": "d914563a421a1aeb5dcadcd0a70e5d0e0c4c2c538075452df12be1445645ee1d",
+          "pages": 8,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/reviews/russian-resume-20261129/2011-hl-reading.json"
+        },
+        {
+          "kind": "scheme",
+          "archiveRow": {
+            "view": "markingschemes",
+            "exam": "lc",
+            "year": "2011",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALP000EV.pdf",
+            "label": "Higher Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/schemes/2011-hl.pdf",
+          "sha256": "0e0ba4dc7e9bffee7675b899d8380ed4102c50d5c0c84ffb7decf39362e5979e",
+          "pages": 24,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/reviews/russian-resume-20261129/2011-hl-reading.json"
+        }
+      ],
+      "recordedAsks": 39,
+      "countEvidenceKind": "Original-paper reading record, 29 November",
+      "readingRecord": "scripts/markbank/authoring/reviews/russian-resume-20261129/2011-hl-reading.json",
+      "releaseValidation": null
+    },
+    {
+      "year": 2011,
+      "level": "ol",
+      "sources": [
+        {
+          "kind": "paper",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2011",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLP000EV.pdf",
+            "label": "Ordinary Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2011-ol-000-paper.pdf",
+          "sha256": "66f722cae32f9fe493d4b0c6fc5c3ace6127e75d0ea70e588f14bd3af9c338b7",
+          "pages": 20,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/reviews/russian-resume-20261129/2011-ol-reading.json"
+        },
+        {
+          "kind": "aural",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2011",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLPA00EV.pdf",
+            "label": "Aural Paper / Ordinary Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2011-ol-A00-paper.pdf",
+          "sha256": "714fb158cd3dbeeb8c556fb529881376db8154a1c6615ad8a3c8a4f4da8bb8ed",
+          "pages": 8,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/reviews/russian-resume-20261129/2011-ol-reading.json"
+        },
+        {
+          "kind": "scheme",
+          "archiveRow": {
+            "view": "markingschemes",
+            "exam": "lc",
+            "year": "2011",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLP000EV.pdf",
+            "label": "Ordinary Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/schemes/2011-ol.pdf",
+          "sha256": "e4160e18369177d720c75bfba145a13289b352affa583db0881a37b058df1716",
+          "pages": 16,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/reviews/russian-resume-20261129/2011-ol-reading.json"
+        }
+      ],
+      "recordedAsks": 42,
+      "countEvidenceKind": "Original-paper reading record, 29 November",
+      "readingRecord": "scripts/markbank/authoring/reviews/russian-resume-20261129/2011-ol-reading.json",
+      "releaseValidation": null
+    },
+    {
+      "year": 2012,
+      "level": "hl",
+      "sources": [
+        {
+          "kind": "paper",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2012",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALP000EV.pdf",
+            "label": "Higher Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2012-hl-000-paper.pdf",
+          "sha256": "b7757711e6c73bd6f4d7648501364cb252d771bce02177a4c52893137c6ff04a",
+          "pages": 16,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/reviews/russian-resume-20261129/2012-hl-reading.json"
+        },
+        {
+          "kind": "aural",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2012",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALPA00EV.pdf",
+            "label": "Aural Paper / Higher Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2012-hl-A00-paper.pdf",
+          "sha256": "6391789ba2e09bca4df17e74473f2355d32c0fa11516b9e824bebb82aad8efad",
+          "pages": 8,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/reviews/russian-resume-20261129/2012-hl-reading.json"
+        },
+        {
+          "kind": "scheme",
+          "archiveRow": {
+            "view": "markingschemes",
+            "exam": "lc",
+            "year": "2012",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALP000EV.pdf",
+            "label": "Higher Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/schemes/2012-hl.pdf",
+          "sha256": "eb369d55edcd65c40ace69eac2206c44ba545ddd0118658364537e5f9ac2e4fe",
+          "pages": 28,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/reviews/russian-resume-20261129/2012-hl-reading.json"
+        }
+      ],
+      "recordedAsks": 42,
+      "countEvidenceKind": "Original-paper reading record, 29 November",
+      "readingRecord": "scripts/markbank/authoring/reviews/russian-resume-20261129/2012-hl-reading.json",
+      "releaseValidation": null
+    },
+    {
+      "year": 2012,
+      "level": "ol",
+      "sources": [
+        {
+          "kind": "paper",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2012",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLP000EV.pdf",
+            "label": "Ordinary Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2012-ol-000-paper.pdf",
+          "sha256": "b6aba8df1ea656cf4efa1f1189ebfe6fb204c30969bc0a8d0645ddc3aadc9d61",
+          "pages": 16,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/reviews/russian-resume-20261129/2012-ol-reading.json"
+        },
+        {
+          "kind": "aural",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2012",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLPA00EV.pdf",
+            "label": "Aural Paper / Ordinary Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2012-ol-A00-paper.pdf",
+          "sha256": "45db827722fbc93fcea8970edde10c6e30cd8011d343a33ffc2caedaf25d4fa6",
+          "pages": 8,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/reviews/russian-resume-20261129/2012-ol-reading.json"
+        },
+        {
+          "kind": "scheme",
+          "archiveRow": {
+            "view": "markingschemes",
+            "exam": "lc",
+            "year": "2012",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLP000EV.pdf",
+            "label": "Ordinary Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/schemes/2012-ol.pdf",
+          "sha256": "8dfb1ad867bbb88bbbaf13a5608bd0c0c9c94eae8a792f6f4104e13cb17d0071",
+          "pages": 20,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/reviews/russian-resume-20261129/2012-ol-reading.json"
+        }
+      ],
+      "recordedAsks": 42,
+      "countEvidenceKind": "Original-paper reading record, 29 November",
+      "readingRecord": "scripts/markbank/authoring/reviews/russian-resume-20261129/2012-ol-reading.json",
+      "releaseValidation": "scripts/markbank/authoring/reviews/russian-2012-ol-release-20261119/validation.json"
+    },
+    {
+      "year": 2013,
+      "level": "hl",
+      "sources": [
+        {
+          "kind": "paper",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2013",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALP000EV.pdf",
+            "label": "Higher Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2013-hl-000-paper.pdf",
+          "sha256": "36835056dd0dbc40697f132b2a00484df1118ece3f364a8263992dc1a3c4dbc0",
+          "pages": 16,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/reviews/russian-resume-20261129/2013-hl-reading.json"
+        },
+        {
+          "kind": "aural",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2013",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALPA00EV.pdf",
+            "label": "Aural Paper / Higher Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2013-hl-A00-paper.pdf",
+          "sha256": "849f2d530c3a5d5cfc2667bff1f4b38be719483beab856f06d826b51b1640f02",
+          "pages": 8,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/reviews/russian-resume-20261129/2013-hl-reading.json"
+        },
+        {
+          "kind": "scheme",
+          "archiveRow": {
+            "view": "markingschemes",
+            "exam": "lc",
+            "year": "2013",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALP000EV.pdf",
+            "label": "Higher Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/schemes/2013-hl.pdf",
+          "sha256": "b14c59425b38ee71743c5b59b119baad4071759692f069d143abc421b5ac4b6d",
+          "pages": 20,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/reviews/russian-resume-20261129/2013-hl-reading.json"
+        }
+      ],
+      "recordedAsks": 40,
+      "countEvidenceKind": "Original-paper reading record, 29 November",
+      "readingRecord": "scripts/markbank/authoring/reviews/russian-resume-20261129/2013-hl-reading.json",
+      "releaseValidation": "scripts/markbank/authoring/reviews/russian-2013-hl-release-20261119/validation.json"
+    },
+    {
+      "year": 2013,
+      "level": "ol",
+      "sources": [
+        {
+          "kind": "paper",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2013",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLP000EV.pdf",
+            "label": "Ordinary Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2013-ol-000-paper.pdf",
+          "sha256": "48a29fa96259ea535913e07fde760949d91f854dacb10ae8a90cdb0eb9b18a07",
+          "pages": 20,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/reviews/russian-resume-20261129/2013-ol-reading.json"
+        },
+        {
+          "kind": "aural",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2013",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLPA00EV.pdf",
+            "label": "Aural Paper / Ordinary Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2013-ol-A00-paper.pdf",
+          "sha256": "3aa28cebff239c2f82bdbf2d82e085112eaf1b8d514d0931e1d1bd37b8d79de2",
+          "pages": 8,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/reviews/russian-resume-20261129/2013-ol-reading.json"
+        },
+        {
+          "kind": "scheme",
+          "archiveRow": {
+            "view": "markingschemes",
+            "exam": "lc",
+            "year": "2013",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLP000EV.pdf",
+            "label": "Ordinary Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/schemes/2013-ol.pdf",
+          "sha256": "0aafd6dfe0224a50fd53f45934ebb0e32e9241b05ba51c2854e8b712a792a0be",
+          "pages": 16,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/reviews/russian-resume-20261129/2013-ol-reading.json"
+        }
+      ],
+      "recordedAsks": 42,
+      "countEvidenceKind": "Original-paper reading record, 29 November",
+      "readingRecord": "scripts/markbank/authoring/reviews/russian-resume-20261129/2013-ol-reading.json",
+      "releaseValidation": "scripts/markbank/authoring/reviews/russian-2013-ol-release-20261119/validation.json"
+    },
+    {
+      "year": 2014,
+      "level": "hl",
+      "sources": [
+        {
+          "kind": "paper",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2014",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALP000EV.pdf",
+            "label": "Higher Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2014-hl-000-paper.pdf",
+          "sha256": "2260a53d30344848d06148108aac814aa7b99616d68dddec815ce79604877b91",
+          "pages": 16,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/reviews/russian-resume-20261129/2014-hl-reading.json"
+        },
+        {
+          "kind": "aural",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2014",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALPA00EV.pdf",
+            "label": "Aural Paper / Higher Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2014-hl-A00-paper.pdf",
+          "sha256": "3cf21d1f34576eda4ce0b6bc126152ea7f8b289c105cd5e7e711774bf10f1f66",
+          "pages": 8,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/reviews/russian-resume-20261129/2014-hl-reading.json"
+        },
+        {
+          "kind": "scheme",
+          "archiveRow": {
+            "view": "markingschemes",
+            "exam": "lc",
+            "year": "2014",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALP000EV.pdf",
+            "label": "Higher Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/schemes/2014-hl.pdf",
+          "sha256": "fb5cfc36f2f64fc1a8fc068bbad392ff99eb2ff5792c37267dfcabc0d0ad1f48",
+          "pages": 20,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/reviews/russian-resume-20261129/2014-hl-reading.json"
+        }
+      ],
+      "recordedAsks": 40,
+      "countEvidenceKind": "Original-paper reading record, 29 November",
+      "readingRecord": "scripts/markbank/authoring/reviews/russian-resume-20261129/2014-hl-reading.json",
+      "releaseValidation": "scripts/markbank/authoring/reviews/russian-2014-hl-release-20261119/validation.json"
+    },
+    {
+      "year": 2014,
+      "level": "ol",
+      "sources": [
+        {
+          "kind": "paper",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2014",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLP000EV.pdf",
+            "label": "Ordinary Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2014-ol-000-paper.pdf",
+          "sha256": "fa8c43f85b8c65aa24a0989c22213a548c729106057965052908d8a887107eef",
+          "pages": 20,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/reviews/russian-resume-20261129/2014-ol-reading.json"
+        },
+        {
+          "kind": "aural",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2014",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLPA00EV.pdf",
+            "label": "Aural Paper / Ordinary Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2014-ol-A00-paper.pdf",
+          "sha256": "1e2b3340b53b7ecd8f8e2deeb9ff5ed3b96914f41f3c77aafe21e13f37468720",
+          "pages": 8,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/reviews/russian-resume-20261129/2014-ol-reading.json"
+        },
+        {
+          "kind": "scheme",
+          "archiveRow": {
+            "view": "markingschemes",
+            "exam": "lc",
+            "year": "2014",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLP000EV.pdf",
+            "label": "Ordinary Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/schemes/2014-ol.pdf",
+          "sha256": "b3186b37ad28e970e617c4c9fc3710628400da21c59a2dd18e51f444799e2d3c",
+          "pages": 16,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/reviews/russian-resume-20261129/2014-ol-reading.json"
+        }
+      ],
+      "recordedAsks": 50,
+      "countEvidenceKind": "Original-paper reading record, 29 November",
+      "readingRecord": "scripts/markbank/authoring/reviews/russian-resume-20261129/2014-ol-reading.json",
+      "releaseValidation": null
+    },
+    {
+      "year": 2015,
+      "level": "hl",
+      "sources": [
+        {
+          "kind": "paper",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2015",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALP000EV.pdf",
+            "label": "Higher Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2015-hl-000-paper.pdf",
+          "sha256": "119308b8b944f4a21dab09cf461ebb94c84cb4289458b38925634cc74ed45e66",
+          "pages": 16,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/reviews/russian-resume-20261129/2015-hl-reading.json"
+        },
+        {
+          "kind": "aural",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2015",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALPA00EV.pdf",
+            "label": "Aural Paper / Higher Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2015-hl-A00-paper.pdf",
+          "sha256": "ffc5916d6a67988ce34ebc982b8d10c62e420e01593ae9c953008e0035439dbd",
+          "pages": 8,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/reviews/russian-resume-20261129/2015-hl-reading.json"
+        },
+        {
+          "kind": "scheme",
+          "archiveRow": {
+            "view": "markingschemes",
+            "exam": "lc",
+            "year": "2015",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALP000EV.pdf",
+            "label": "Higher Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/schemes/2015-hl.pdf",
+          "sha256": "210b81b664cfac3107aed4c750d839c70c82777d40b92c805f7f5db60d1c730c",
+          "pages": 20,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/reviews/russian-resume-20261129/2015-hl-reading.json"
+        }
+      ],
+      "recordedAsks": 44,
+      "countEvidenceKind": "Original-paper reading record, 29 November",
+      "readingRecord": "scripts/markbank/authoring/reviews/russian-resume-20261129/2015-hl-reading.json",
+      "releaseValidation": null
+    },
+    {
+      "year": 2015,
+      "level": "ol",
+      "sources": [
+        {
+          "kind": "paper",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2015",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLP000EV.pdf",
+            "label": "Ordinary Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2015-ol-000-paper.pdf",
+          "sha256": "6ac6846e912d21fb2bb26784c390da98e538e0ca6ec40aabfd43acf23025cd1f",
+          "pages": 20,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/reviews/russian-resume-20261129/2015-ol-reading.json"
+        },
+        {
+          "kind": "aural",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2015",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLPA00EV.pdf",
+            "label": "Aural Paper / Ordinary Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2015-ol-A00-paper.pdf",
+          "sha256": "aef9d92ffb824252084ce34575e43d03ebe224d7840c9c5f27ca3f7732e24064",
+          "pages": 8,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/reviews/russian-resume-20261129/2015-ol-reading.json"
+        },
+        {
+          "kind": "scheme",
+          "archiveRow": {
+            "view": "markingschemes",
+            "exam": "lc",
+            "year": "2015",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLP000EV.pdf",
+            "label": "Ordinary Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/schemes/2015-ol.pdf",
+          "sha256": "6dab67571e6bf05778257e96590973615860ba212d718eb19742c73cfdf5ef88",
+          "pages": 16,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/reviews/russian-resume-20261129/2015-ol-reading.json"
+        }
+      ],
+      "recordedAsks": 54,
+      "countEvidenceKind": "Original-paper reading record, 29 November",
+      "readingRecord": "scripts/markbank/authoring/reviews/russian-resume-20261129/2015-ol-reading.json",
+      "releaseValidation": null
+    },
+    {
+      "year": 2016,
+      "level": "hl",
+      "sources": [
+        {
+          "kind": "paper",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2016",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALP000EV.pdf",
+            "label": "Higher Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2016-hl-000-paper.pdf",
+          "sha256": "37d0b278496335fe827bea49c8f89ccc1c77baa706815493557379e4466012d4",
+          "pages": 16,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/reviews/russian-resume-20261129/2016-hl-reading.json"
+        },
+        {
+          "kind": "aural",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2016",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALPA00EV.pdf",
+            "label": "Aural Paper / Higher Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2016-hl-A00-paper.pdf",
+          "sha256": "34402a6c1c8c769f9383e5c93d1c71b5b3e2fac9703ca8045ccb4c89491a623b",
+          "pages": 8,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/reviews/russian-resume-20261129/2016-hl-reading.json"
+        },
+        {
+          "kind": "scheme",
+          "archiveRow": {
+            "view": "markingschemes",
+            "exam": "lc",
+            "year": "2016",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALP000EV.pdf",
+            "label": "Higher Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/schemes/2016-hl.pdf",
+          "sha256": "ec7771b35c2c806b9e0f2cc8a35626cd3a8e85a9c991afc8089f4319decc19e4",
+          "pages": 20,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/reviews/russian-resume-20261129/2016-hl-reading.json"
+        }
+      ],
+      "recordedAsks": 40,
+      "countEvidenceKind": "Original-paper reading record, 29 November",
+      "readingRecord": "scripts/markbank/authoring/reviews/russian-resume-20261129/2016-hl-reading.json",
+      "releaseValidation": null
+    },
+    {
+      "year": 2016,
+      "level": "ol",
+      "sources": [
+        {
+          "kind": "paper",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2016",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLP000EV.pdf",
+            "label": "Ordinary Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2016-ol-000-paper.pdf",
+          "sha256": "c664fa1ab4abdf8fc3eaec74dbde93201a196141aba9deb2b04744d3d048c7f8",
+          "pages": 20,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/ru_review_2016_ol.py"
+        },
+        {
+          "kind": "aural",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2016",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLPA00EV.pdf",
+            "label": "Aural Paper / Ordinary Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2016-ol-A00-paper.pdf",
+          "sha256": "b40b68b3174a9a4191343d4b01a7dc257730fc3df790c5f48a00b65e6dfe7ee4",
+          "pages": 8,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/ru_review_2016_ol.py"
+        },
+        {
+          "kind": "scheme",
+          "archiveRow": {
+            "view": "markingschemes",
+            "exam": "lc",
+            "year": "2016",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLP000EV.pdf",
+            "label": "Ordinary Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/schemes/2016-ol.pdf",
+          "sha256": "4242b1be879b2ff9973f75aabf3135478afe1e59b098d2c694ff581d1ce84616",
+          "pages": 16,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/ru_review_2016_ol.py"
+        }
+      ],
+      "recordedAsks": 73,
+      "countEvidenceKind": "Original-paper reading record, 29 November",
+      "readingRecord": "scripts/markbank/authoring/reviews/russian-resume-20261129/2016-ol-reading.json",
+      "releaseValidation": "scripts/markbank/authoring/reviews/russian-2016-ol-release-20261119/validation.json"
+    },
+    {
+      "year": 2017,
+      "level": "hl",
+      "sources": [
+        {
+          "kind": "paper",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2017",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALP000EV.pdf",
+            "label": "Higher Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2017-hl-000-paper.pdf",
+          "sha256": "f25024625e703cada8bdaf6f3acb2713be820b6d5e9e5ce640087fdcbcd65815",
+          "pages": 16,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/ru_review_2017_hl.py"
+        },
+        {
+          "kind": "aural",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2017",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALPA00EV.pdf",
+            "label": "Aural Paper / Higher Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2017-hl-A00-paper.pdf",
+          "sha256": "d704a57c8d5b3bded04a8c0da5f3ebacbbea06968dcdb2db2c14f164d1ca262b",
+          "pages": 8,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/ru_review_2017_hl.py"
+        },
+        {
+          "kind": "scheme",
+          "archiveRow": {
+            "view": "markingschemes",
+            "exam": "lc",
+            "year": "2017",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALP000EV.pdf",
+            "label": "Higher Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/schemes/2017-hl.pdf",
+          "sha256": "4436cf9e87767e3d7092bedbb38ad8818b731d232565d2d0fca1976621e95abd",
+          "pages": 20,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/ru_review_2017_hl.py"
+        }
+      ],
+      "recordedAsks": 39,
+      "countEvidenceKind": "Original-paper reading record, 29 November",
+      "readingRecord": "scripts/markbank/authoring/reviews/russian-resume-20261129/2017-hl-reading.json",
+      "releaseValidation": "scripts/markbank/authoring/reviews/russian-2017-hl-release-20261119/validation.json"
+    },
+    {
+      "year": 2017,
+      "level": "ol",
+      "sources": [
+        {
+          "kind": "paper",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2017",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLP000EV.pdf",
+            "label": "Ordinary Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2017-ol-000-paper.pdf",
+          "sha256": "2b705ed6fdff983ac7effe1b4d3737fdaca5a1cd893f19b8b58946f544d713f6",
+          "pages": 20,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        },
+        {
+          "kind": "aural",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2017",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLPA00EV.pdf",
+            "label": "Aural Paper / Ordinary Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2017-ol-A00-paper.pdf",
+          "sha256": "98fbb84beb3eb52c85dc18ccca198dfb964a2b7727444aa42634a041f3bcdd61",
+          "pages": 8,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        },
+        {
+          "kind": "scheme",
+          "archiveRow": {
+            "view": "markingschemes",
+            "exam": "lc",
+            "year": "2017",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLP000EV.pdf",
+            "label": "Ordinary Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/schemes/2017-ol.pdf",
+          "sha256": "27ccb0243cfcc6e793f3abfff15dab61fe0d7b2a575a624629770bf1d1fa447f",
+          "pages": 16,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        }
+      ],
+      "recordedAsks": 51,
+      "countEvidenceKind": "Earlier release validation; independent reading proof must be followed separately",
+      "readingRecord": null,
+      "releaseValidation": "scripts/markbank/authoring/reviews/russian-2017-ol-release-20261119/validation.json"
+    },
+    {
+      "year": 2018,
+      "level": "hl",
+      "sources": [
+        {
+          "kind": "paper",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2018",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALP000EV.pdf",
+            "label": "Higher Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2018-hl-000-paper.pdf",
+          "sha256": "d6687ec578dd821b52da934b60d69713a76c9d22bfe2740bc57572f335a35da7",
+          "pages": 16,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/ru_review_2018_hl.py"
+        },
+        {
+          "kind": "aural",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2018",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALPA00EV.pdf",
+            "label": "Aural Paper / Higher Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2018-hl-A00-paper.pdf",
+          "sha256": "4168e975614c8d0dcdcf5399c36e2b28e91413519faf87f828974ce1043baf79",
+          "pages": 8,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/ru_review_2018_hl.py"
+        },
+        {
+          "kind": "scheme",
+          "archiveRow": {
+            "view": "markingschemes",
+            "exam": "lc",
+            "year": "2018",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALP000EV.pdf",
+            "label": "Higher Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/schemes/2018-hl.pdf",
+          "sha256": "3a850731dfc2acd40b0df080a8910776105b541dee97dadaa94c353331a5360a",
+          "pages": 20,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/ru_review_2018_hl.py"
+        }
+      ],
+      "recordedAsks": 39,
+      "countEvidenceKind": "Original-paper reading record, 29 November",
+      "readingRecord": "scripts/markbank/authoring/reviews/russian-resume-20261129/2018-hl-reading.json",
+      "releaseValidation": "scripts/markbank/authoring/reviews/russian-2018-hl-release-20261119/validation.json"
+    },
+    {
+      "year": 2018,
+      "level": "ol",
+      "sources": [
+        {
+          "kind": "paper",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2018",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLP000EV.pdf",
+            "label": "Ordinary Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2018-ol-000-paper.pdf",
+          "sha256": "ecdc14883748d1b8784886a5a8daa9215273c90f666d88a4750cf31958b4e018",
+          "pages": 20,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/ru_review_2018_ol.py"
+        },
+        {
+          "kind": "aural",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2018",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLPA00EV.pdf",
+            "label": "Aural Paper / Ordinary Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2018-ol-A00-paper.pdf",
+          "sha256": "d5f944ddcacabec032c48ee1bfc130b4cdf60e96905e27376570afe5297d5c9c",
+          "pages": 8,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/ru_review_2018_ol.py"
+        },
+        {
+          "kind": "scheme",
+          "archiveRow": {
+            "view": "markingschemes",
+            "exam": "lc",
+            "year": "2018",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLP000EV.pdf",
+            "label": "Ordinary Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/schemes/2018-ol.pdf",
+          "sha256": "fcb24b1b07dc2d5369a4c27506485b2e0670f79dfdfb68b556efc289fac62bc3",
+          "pages": 16,
+          "matchesNov29RecordedPageRead": true,
+          "sourceHashEvidence": "scripts/markbank/authoring/ru_review_2018_ol.py"
+        }
+      ],
+      "recordedAsks": 43,
+      "countEvidenceKind": "Original-paper reading record, 29 November",
+      "readingRecord": "scripts/markbank/authoring/reviews/russian-resume-20261129/2018-ol-reading.json",
+      "releaseValidation": "scripts/markbank/authoring/reviews/russian-2018-ol-release-20261119/validation.json"
+    },
+    {
+      "year": 2019,
+      "level": "hl",
+      "sources": [
+        {
+          "kind": "paper",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2019",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALP000BV.pdf",
+            "label": "Higher Level (BV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2019-hl-000-paper.pdf",
+          "sha256": "539997eea0823aaf3f93224cc764ec9904cb57ef8afbe3de2048c413e153ecc8",
+          "pages": 16,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        },
+        {
+          "kind": "aural",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2019",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALPA00BV.pdf",
+            "label": "Aural Paper / Higher Level (BV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2019-hl-A00-paper.pdf",
+          "sha256": "b2353a68203d0fd57e2e1d1f78ece5b024db3f251308502c599100b990e2662e",
+          "pages": 8,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        },
+        {
+          "kind": "scheme",
+          "archiveRow": {
+            "view": "markingschemes",
+            "exam": "lc",
+            "year": "2019",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALP000EV.pdf",
+            "label": "Higher Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/schemes/2019-hl.pdf",
+          "sha256": "ea686213de8d50b2b3d44fbb18b9d95226b181d01602e6540f09331f74eb5216",
+          "pages": 24,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        }
+      ],
+      "recordedAsks": 44,
+      "countEvidenceKind": "Earlier release validation; independent reading proof must be followed separately",
+      "readingRecord": null,
+      "releaseValidation": "scripts/markbank/authoring/reviews/russian-2019-hl-release-20261119/validation.json"
+    },
+    {
+      "year": 2019,
+      "level": "ol",
+      "sources": [
+        {
+          "kind": "paper",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2019",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLP000BV.pdf",
+            "label": "Ordinary Level (BV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2019-ol-000-paper.pdf",
+          "sha256": "41d32895142e7d84b407db7aba924b55c6f436cf04f8e5d42752008d52766857",
+          "pages": 20,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        },
+        {
+          "kind": "aural",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2019",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLPA00BV.pdf",
+            "label": "Aural Paper / Ordinary Level (BV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2019-ol-A00-paper.pdf",
+          "sha256": "f0a5627680ab08fd5249384d34e2d95dd67eba058144feb7c6458ea1683f2dbb",
+          "pages": 8,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        },
+        {
+          "kind": "scheme",
+          "archiveRow": {
+            "view": "markingschemes",
+            "exam": "lc",
+            "year": "2019",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLP000EV.pdf",
+            "label": "Ordinary Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/schemes/2019-ol.pdf",
+          "sha256": "8622b34ca8c3a357141ced0ff917e9ebeea56e3f3783e86f3f1403d5e32a3237",
+          "pages": 20,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        }
+      ],
+      "recordedAsks": 44,
+      "countEvidenceKind": "Earlier release validation; independent reading proof must be followed separately",
+      "readingRecord": null,
+      "releaseValidation": "scripts/markbank/authoring/reviews/russian-2019-ol-release-20261119/validation.json"
+    },
+    {
+      "year": 2020,
+      "level": "hl",
+      "sources": [
+        {
+          "kind": "paper",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2020",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALP000BV.pdf",
+            "label": "Higher Level (BV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2020-hl-000-paper.pdf",
+          "sha256": "29eb6fbdfe4d43b0f85912a87ba9589710417a5e39794c630f0ff70949c37251",
+          "pages": 16,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        },
+        {
+          "kind": "aural",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2020",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALPA00BV.pdf",
+            "label": "Aural Paper / Higher Level (BV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2020-hl-A00-paper.pdf",
+          "sha256": "d9394291088173c4590d88db20bb6c5380dec243a2c50cebc37ea12c4d53e3a8",
+          "pages": 8,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        },
+        {
+          "kind": "scheme",
+          "archiveRow": {
+            "view": "markingschemes",
+            "exam": "lc",
+            "year": "2020",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALP000EV.pdf",
+            "label": "Higher Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/schemes/2020-hl.pdf",
+          "sha256": "7ac8daeec37224d7082fe61f3e6a6bf5c6c99429580bc25bfa5efd2ff888d55f",
+          "pages": 27,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        }
+      ],
+      "recordedAsks": 42,
+      "countEvidenceKind": "Earlier release validation; independent reading proof must be followed separately",
+      "readingRecord": null,
+      "releaseValidation": "scripts/markbank/authoring/reviews/russian-2020-hl-release-20261119/validation.json"
+    },
+    {
+      "year": 2021,
+      "level": "hl",
+      "sources": [
+        {
+          "kind": "paper",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2021",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALP000BV.pdf",
+            "label": "Higher Level (BV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2021-hl-000-paper.pdf",
+          "sha256": "cc1ccca7e039ac3d38af858cdf842bd549c42183c392684f368e67cc952cca22",
+          "pages": 16,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        },
+        {
+          "kind": "aural",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2021",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALPA00BV.pdf",
+            "label": "Aural Paper / Higher Level (BV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2021-hl-A00-paper.pdf",
+          "sha256": "b635aff4288709c732cc1cdc18e891ab13517d8ee21643f8578ff363266b5bf4",
+          "pages": 8,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        },
+        {
+          "kind": "scheme",
+          "archiveRow": {
+            "view": "markingschemes",
+            "exam": "lc",
+            "year": "2021",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALP000EV.pdf",
+            "label": "Higher Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/schemes/2021-hl.pdf",
+          "sha256": "7339c36919457d79424b100fb782372daf99d8c790dbe26ca5d69900779d3b41",
+          "pages": 28,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        }
+      ],
+      "recordedAsks": 41,
+      "countEvidenceKind": "Earlier release validation; independent reading proof must be followed separately",
+      "readingRecord": null,
+      "releaseValidation": "scripts/markbank/authoring/reviews/russian-2021-hl-release-20261119/validation.json"
+    },
+    {
+      "year": 2021,
+      "level": "ol",
+      "sources": [
+        {
+          "kind": "paper",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2021",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLP000BV.pdf",
+            "label": "Ordinary Level (BV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2021-ol-000-paper.pdf",
+          "sha256": "9f52fa220c7d5e407d32de63d657e8e43b822d782872c57b4e8f84b9b3c4f796",
+          "pages": 20,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        },
+        {
+          "kind": "aural",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2021",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLPA00BV.pdf",
+            "label": "Aural Paper / Ordinary Level (BV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2021-ol-A00-paper.pdf",
+          "sha256": "bab6aad288773bf503848dc4e868b6c0c5dbac13ae118e4bc19e03f9ac0521c4",
+          "pages": 8,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        },
+        {
+          "kind": "scheme",
+          "archiveRow": {
+            "view": "markingschemes",
+            "exam": "lc",
+            "year": "2021",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLP000EV.pdf",
+            "label": "Ordinary Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/schemes/2021-ol.pdf",
+          "sha256": "2a4833b1c9cda239dac9671a3a9a7a6bbdf2d93d5ab58954e928dc0c49f9bc14",
+          "pages": 24,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        }
+      ],
+      "recordedAsks": 47,
+      "countEvidenceKind": "Earlier release validation; independent reading proof must be followed separately",
+      "readingRecord": null,
+      "releaseValidation": "scripts/markbank/authoring/reviews/russian-2021-ol-release-20261119/validation.json"
+    },
+    {
+      "year": 2022,
+      "level": "hl",
+      "sources": [
+        {
+          "kind": "paper",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2022",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALP000BV.pdf",
+            "label": "Higher Level (BV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2022-hl-000-paper.pdf",
+          "sha256": "73b129f223b597be6e096ded274e54b6fbc43260ee0f0b4c356b9477e956b273",
+          "pages": 16,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        },
+        {
+          "kind": "aural",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2022",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALPA00BV.pdf",
+            "label": "Aural Paper / Higher Level (BV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2022-hl-A00-paper.pdf",
+          "sha256": "86914ac9598814d8c89db30655a24271c4d5f97ddbfe1d0e976938d495f7bb6d",
+          "pages": 8,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        },
+        {
+          "kind": "scheme",
+          "archiveRow": {
+            "view": "markingschemes",
+            "exam": "lc",
+            "year": "2022",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALP000EV.pdf",
+            "label": "Higher Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/schemes/2022-hl.pdf",
+          "sha256": "7f539dcb7b70c18e30b1047e463426bd2715926ddfe16a6daa0a93b995907071",
+          "pages": 27,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        }
+      ],
+      "recordedAsks": 44,
+      "countEvidenceKind": "Earlier release validation; independent reading proof must be followed separately",
+      "readingRecord": null,
+      "releaseValidation": "scripts/markbank/authoring/reviews/russian-2022-hl-release-20261119/validation.json"
+    },
+    {
+      "year": 2022,
+      "level": "ol",
+      "sources": [
+        {
+          "kind": "paper",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2022",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLP000BV.pdf",
+            "label": "Ordinary Level (BV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2022-ol-000-paper.pdf",
+          "sha256": "a706a1a3b4a1898ebe170609a5b699388178b8dd45461a60a546e4381b8882cd",
+          "pages": 20,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        },
+        {
+          "kind": "aural",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2022",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLPA00BV.pdf",
+            "label": "Aural Paper / Ordinary Level (BV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2022-ol-A00-paper.pdf",
+          "sha256": "ed8dc696911237310a16ce4e7ed7bc2c16381aecf33ecc78fc976469119796fd",
+          "pages": 8,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        },
+        {
+          "kind": "scheme",
+          "archiveRow": {
+            "view": "markingschemes",
+            "exam": "lc",
+            "year": "2022",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLP000EV.pdf",
+            "label": "Ordinary Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/schemes/2022-ol.pdf",
+          "sha256": "184ff292e15bf7702b94bdb4e7626d7bfb538bfb948bed4c85ae4efe01df7399",
+          "pages": 25,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        }
+      ],
+      "recordedAsks": 42,
+      "countEvidenceKind": "Earlier release validation; independent reading proof must be followed separately",
+      "readingRecord": null,
+      "releaseValidation": "scripts/markbank/authoring/reviews/russian-2022-ol-release-20261119/validation.json"
+    },
+    {
+      "year": 2023,
+      "level": "hl",
+      "sources": [
+        {
+          "kind": "paper",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2023",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALP000BV.pdf",
+            "label": "Higher Level (BV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2023-hl-000-paper.pdf",
+          "sha256": "84c1b64263f16512a296609cc8e6725dccc9c1256ada024183e8f7b2cc29e5b4",
+          "pages": 16,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        },
+        {
+          "kind": "aural",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2023",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALPA00BV.pdf",
+            "label": "Aural Paper / Higher Level (BV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2023-hl-A00-paper.pdf",
+          "sha256": "37f2bd651bc04a93dbd619085ba3eecb44e1976e21d224b87c677b7fdcb284b6",
+          "pages": 8,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        },
+        {
+          "kind": "scheme",
+          "archiveRow": {
+            "view": "markingschemes",
+            "exam": "lc",
+            "year": "2023",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALP000EV.pdf",
+            "label": "Higher Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/schemes/2023-hl.pdf",
+          "sha256": "63933208c9846387f93bba3f48c13ec4d8821d7f3af1597998bcc8c531d983de",
+          "pages": 27,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        }
+      ],
+      "recordedAsks": 41,
+      "countEvidenceKind": "Earlier release validation; independent reading proof must be followed separately",
+      "readingRecord": null,
+      "releaseValidation": "scripts/markbank/authoring/reviews/russian-2023-hl-release-20261119/validation.json"
+    },
+    {
+      "year": 2023,
+      "level": "ol",
+      "sources": [
+        {
+          "kind": "paper",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2023",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLP000BV.pdf",
+            "label": "Ordinary Level (BV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2023-ol-000-paper.pdf",
+          "sha256": "28b5a7cf5e15f3c2da6f6938f3b2f13abd888eab5dabd16f28b6966fb1e0e4ce",
+          "pages": 20,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        },
+        {
+          "kind": "aural",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2023",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLPA00BV.pdf",
+            "label": "Aural Paper / Ordinary Level (BV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2023-ol-A00-paper.pdf",
+          "sha256": "a5ecc7cb74169bcd00d5bc69fe2ce083c96019f449d31515ada7041d2a298b32",
+          "pages": 8,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        },
+        {
+          "kind": "scheme",
+          "archiveRow": {
+            "view": "markingschemes",
+            "exam": "lc",
+            "year": "2023",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLP000EV.pdf",
+            "label": "Ordinary Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/schemes/2023-ol.pdf",
+          "sha256": "da5064b6da1f3906e010bf0ae0610add8100a8b00964149bb6d2ca97593e1b5b",
+          "pages": 25,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        }
+      ],
+      "recordedAsks": 47,
+      "countEvidenceKind": "Earlier release validation; independent reading proof must be followed separately",
+      "readingRecord": null,
+      "releaseValidation": "scripts/markbank/authoring/reviews/russian-2023-ol-release-20261119/validation.json"
+    },
+    {
+      "year": 2024,
+      "level": "hl",
+      "sources": [
+        {
+          "kind": "paper",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2024",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALP000BV.pdf",
+            "label": "Higher Level (BV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2024-hl-000-paper.pdf",
+          "sha256": "c154f981d7a257665eb0a71e24e2246dc5e0e14431297819ff91017da79fc1c7",
+          "pages": 16,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        },
+        {
+          "kind": "aural",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2024",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALPA00BV.pdf",
+            "label": "Aural Paper / Higher Level (BV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2024-hl-A00-paper.pdf",
+          "sha256": "98df8494df03f7ff48a5438d5202036813c4d9a7525d102ca75c9201c95a54c9",
+          "pages": 8,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        },
+        {
+          "kind": "scheme",
+          "archiveRow": {
+            "view": "markingschemes",
+            "exam": "lc",
+            "year": "2024",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALP000EV.pdf",
+            "label": "Higher Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/schemes/2024-hl.pdf",
+          "sha256": "3fd5f06ee6dbc78e1ef53bcaa1e1e6f9a6d822c6ee898a69f16ec34cf0aac999",
+          "pages": 28,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        }
+      ],
+      "recordedAsks": 48,
+      "countEvidenceKind": "Earlier release validation; independent reading proof must be followed separately",
+      "readingRecord": null,
+      "releaseValidation": "scripts/markbank/authoring/reviews/russian-2024-hl-release-20261119/validation.json"
+    },
+    {
+      "year": 2024,
+      "level": "ol",
+      "sources": [
+        {
+          "kind": "paper",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2024",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLP000BV.pdf",
+            "label": "Ordinary Level (BV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2024-ol-000-paper.pdf",
+          "sha256": "7ca7754d00496ebdc9ce022665c6eba8f7378bf7325d02d46ceab168f3761970",
+          "pages": 20,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        },
+        {
+          "kind": "aural",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2024",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLPA00BV.pdf",
+            "label": "Aural Paper / Ordinary Level (BV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2024-ol-A00-paper.pdf",
+          "sha256": "9384428ab46b24725f66f30afafdfb22048b4507de24e6307eb2df4fe1ea547c",
+          "pages": 8,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        },
+        {
+          "kind": "scheme",
+          "archiveRow": {
+            "view": "markingschemes",
+            "exam": "lc",
+            "year": "2024",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLP000EV.pdf",
+            "label": "Ordinary Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/schemes/2024-ol.pdf",
+          "sha256": "ecba77fed2ef00afe4503bb1d4ed4b5ea0c5803a53727338592764406fbee44a",
+          "pages": 25,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        }
+      ],
+      "recordedAsks": 50,
+      "countEvidenceKind": "Earlier release validation; independent reading proof must be followed separately",
+      "readingRecord": null,
+      "releaseValidation": "scripts/markbank/authoring/reviews/russian-2024-ol-release-20261119/validation.json"
+    },
+    {
+      "year": 2025,
+      "level": "hl",
+      "sources": [
+        {
+          "kind": "paper",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2025",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALP000BV.pdf",
+            "label": "Higher Level (BV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2025-hl-000-paper.pdf",
+          "sha256": "671650c672d92ab191f615700de4dfd7077835d86223a2e976a8818809c8d97f",
+          "pages": 16,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        },
+        {
+          "kind": "aural",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2025",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALPA00BV.pdf",
+            "label": "Aural Paper / Higher Level (BV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2025-hl-A00-paper.pdf",
+          "sha256": "edcc2149eddeababbeb62a5e471c22de654b4fb74bbf671b2e12c0e5abb921fe",
+          "pages": 8,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        },
+        {
+          "kind": "scheme",
+          "archiveRow": {
+            "view": "markingschemes",
+            "exam": "lc",
+            "year": "2025",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALP000EV.pdf",
+            "label": "Higher Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/schemes/2025-hl.pdf",
+          "sha256": "3c74de1d1d5d35a4e0e9ada2b5e7754446722444003f480a2bd876c90c27a52b",
+          "pages": 27,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        }
+      ],
+      "recordedAsks": 43,
+      "countEvidenceKind": "Earlier release validation; independent reading proof must be followed separately",
+      "readingRecord": null,
+      "releaseValidation": "scripts/markbank/authoring/reviews/russian-2025-hl-release-20261119/validation.json"
+    },
+    {
+      "year": 2025,
+      "level": "ol",
+      "sources": [
+        {
+          "kind": "paper",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2025",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLP000BV.pdf",
+            "label": "Ordinary Level (BV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2025-ol-000-paper.pdf",
+          "sha256": "a32ab3a53c7d4b97e511656c01384558307700f6d4874dc34337f067c988acc4",
+          "pages": 20,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        },
+        {
+          "kind": "aural",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2025",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLPA00BV.pdf",
+            "label": "Aural Paper / Ordinary Level (BV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2025-ol-A00-paper.pdf",
+          "sha256": "5621c29b27d2a9b226e8f239a058e24cebe90aa904f18d6bb4fcab31f7454a77",
+          "pages": 8,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        },
+        {
+          "kind": "scheme",
+          "archiveRow": {
+            "view": "markingschemes",
+            "exam": "lc",
+            "year": "2025",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLP000EV.pdf",
+            "label": "Ordinary Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/schemes/2025-ol.pdf",
+          "sha256": "2da580d0bece12bce51802feedb9117cc96d0a28ba5a334d61cd93055f3104d3",
+          "pages": 26,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        }
+      ],
+      "recordedAsks": 56,
+      "countEvidenceKind": "Earlier release validation; independent reading proof must be followed separately",
+      "readingRecord": null,
+      "releaseValidation": "scripts/markbank/authoring/reviews/russian-2025-ol-release-20261119/validation.json"
+    },
+    {
+      "year": 2026,
+      "level": "hl",
+      "sources": [
+        {
+          "kind": "paper",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2026",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALP000BV.pdf",
+            "label": "Higher Level (BV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2026-hl-000-paper.pdf",
+          "sha256": "e9fd3cede429b88a1f530fe18a494af3e2cdeb98ba218c932c3d4a72fe147992",
+          "pages": 16,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        },
+        {
+          "kind": "aural",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2026",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALPA00BV.pdf",
+            "label": "Aural Paper / Higher Level (BV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2026-hl-A00-paper.pdf",
+          "sha256": "c0c4ed2e47c5476de8d68179f90acf383c79d2648e77b7bc34589d32caeccb6d",
+          "pages": 8,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        },
+        {
+          "kind": "scheme",
+          "archiveRow": {
+            "view": "markingschemes",
+            "exam": "lc",
+            "year": "2026",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099ALP000EV.pdf",
+            "label": "Higher Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/schemes/2026-hl.pdf",
+          "sha256": "e56810faf2cb2b34e30216c07b4ff771d1cc6f99b91fb6fcf1d47d045d8265be",
+          "pages": 30,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        }
+      ],
+      "recordedAsks": 46,
+      "countEvidenceKind": "Earlier release validation; independent reading proof must be followed separately",
+      "readingRecord": null,
+      "releaseValidation": "scripts/markbank/authoring/reviews/russian-2026-hl-release-20261119/validation.json"
+    },
+    {
+      "year": 2026,
+      "level": "ol",
+      "sources": [
+        {
+          "kind": "paper",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2026",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLP000BV.pdf",
+            "label": "Ordinary Level (BV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2026-ol-000-paper.pdf",
+          "sha256": "118ab2d6814246c2a9f071945a888fd1ec7be42a46d2d9cf996a25703103f070",
+          "pages": 20,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        },
+        {
+          "kind": "aural",
+          "archiveRow": {
+            "view": "exampapers",
+            "exam": "lc",
+            "year": "2026",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLPA00BV.pdf",
+            "label": "Aural Paper / Ordinary Level (BV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/papers/2026-ol-A00-paper.pdf",
+          "sha256": "d6a8bb9334a155937d15c2287001e5e5e9bd0606993df7f449185cb3837df966",
+          "pages": 8,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        },
+        {
+          "kind": "scheme",
+          "archiveRow": {
+            "view": "markingschemes",
+            "exam": "lc",
+            "year": "2026",
+            "subjectId": "99",
+            "subjectName": "Russian",
+            "fileid": "LC099GLP000EV.pdf",
+            "label": "Ordinary Level (EV)",
+            "sizeHint": ""
+          },
+          "localPath": "examiner-reports/russian/schemes/2026-ol.pdf",
+          "sha256": "7fb47439b0e1322e592da32dc160f2f164a84c8ac4810d02b18e7a17d3d89047",
+          "pages": 29,
+          "matchesNov29RecordedPageRead": false,
+          "sourceHashEvidence": null
+        }
+      ],
+      "recordedAsks": 56,
+      "countEvidenceKind": "Earlier release validation; independent reading proof must be followed separately",
+      "readingRecord": null,
+      "releaseValidation": "scripts/markbank/authoring/reviews/russian-2026-ol-release-20261119/validation.json"
+    }
+  ],
+  "sittingCount": 33,
+  "savedPdfFilesHashed": 99,
+  "nov29ReadingRecordsLinked": 17,
+  "earlierValidationRecordsLinked": 16,
+  "sumOfDocumentedCounts": 1496,
+  "missingCountPointers": [],
+  "2020ArchiveObservation": "Higher bilingual written and aural papers, and an English Higher scheme. No Ordinary entry in this saved listing.",
+  "deferredObservation": "No Russian deferred entry in this saved listing; this is not a fresh archive check or a claim of non-publication.",
+  "applicationChanged": false,
+  "freshSourceReading": false,
+  "wholeSubjectCompletion": false,
+  "nextAuditWork": "Follow the earlier sixteen sittings to their independent original-paper reading evidence before extending the existing 560-ask task checker to all 1496 asks. This index does not make those sixteen new reading records."
+}

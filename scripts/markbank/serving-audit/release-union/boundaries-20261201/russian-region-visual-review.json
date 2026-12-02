@@ -1,0 +1,1047 @@
+{
+  "regions": [
+    {
+      "index": 1,
+      "cardIds": [
+        "ru-2010-hl-la1-1-ii",
+        "ru-2010-hl-la1-2-i",
+        "ru-2010-hl-la1-2-ii",
+        "ru-2010-hl-la1-3",
+        "ru-2010-hl-la1-4",
+        "ru-2010-hl-la1"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2010/LC099ALP000EV.pdf",
+      "page": 2,
+      "region": [
+        0.033601,
+        0.150831,
+        0.969759,
+        0.944181
+      ],
+      "image": "region-001.png",
+      "sha256": "399436e9b21f748e4918aa2f8bc5eb3fd804133b93a0eb4d51d8cb3f02d6c9db",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 2,
+      "cardIds": [
+        "ru-2010-hl-la1-1-ii",
+        "ru-2010-hl-la1-2-i",
+        "ru-2010-hl-la1-2-ii",
+        "ru-2010-hl-la1-3",
+        "ru-2010-hl-la1-4",
+        "ru-2010-hl-la1"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2010/LC099ALP000EV.pdf",
+      "page": 5,
+      "region": [
+        0.033601,
+        0.440618,
+        0.969759,
+        0.463183
+      ],
+      "image": "region-002.png",
+      "sha256": "0b81649ee67bc3fabcedd40db2c5368e9a7eefb6ee7b42298057bdd18cb3e293",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 3,
+      "cardIds": [
+        "ru-2010-hl-la1-1-ii"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2010/LC099ALP000EV.pdf",
+      "page": 5,
+      "region": [
+        0.033601,
+        0.473872,
+        0.969759,
+        0.495249
+      ],
+      "image": "region-003.png",
+      "sha256": "d559c63da4ef1bdd62efc67a7c299d84d4c734533755702771208157ea2da200",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 4,
+      "cardIds": [
+        "ru-2010-hl-la1-1-ii"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2010/LC099ALP000EV.pdf",
+      "page": 5,
+      "region": [
+        0.033601,
+        0.546318,
+        0.969759,
+        0.584323
+      ],
+      "image": "region-004.png",
+      "sha256": "a5121b825b1be3b55254f8053cd77e31d79ff1f7a851edb74a843c6b65d4fb6c",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 5,
+      "cardIds": [
+        "ru-2010-hl-la1-2-i"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2010/LC099ALP000EV.pdf",
+      "page": 5,
+      "region": [
+        0.033601,
+        0.611639,
+        0.969759,
+        0.673397
+      ],
+      "image": "region-005.png",
+      "sha256": "593f7d288545cc8f466ea1264f8e086c221a75f33d9bb1fd2d8479d95e624454",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 6,
+      "cardIds": [
+        "ru-2010-hl-la1-2-ii"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2010/LC099ALP000EV.pdf",
+      "page": 5,
+      "region": [
+        0.033601,
+        0.611639,
+        0.969759,
+        0.634204
+      ],
+      "image": "region-006.png",
+      "sha256": "13750de95db8c32c71b14851a8805b0107a49afcf2991aecf917393dc7dc1892",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 7,
+      "cardIds": [
+        "ru-2010-hl-la1-2-ii"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2010/LC099ALP000EV.pdf",
+      "page": 5,
+      "region": [
+        0.033601,
+        0.700713,
+        0.969759,
+        0.738717
+      ],
+      "image": "region-007.png",
+      "sha256": "f4fec54e0f40129bb964e14b8cfe54ab95dbe2db6c58e1adf449378a66eebcd9",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 8,
+      "cardIds": [
+        "ru-2010-hl-la1-3"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2010/LC099ALP000EV.pdf",
+      "page": 5,
+      "region": [
+        0.033601,
+        0.766033,
+        0.969759,
+        0.828979
+      ],
+      "image": "region-008.png",
+      "sha256": "d055ef551645fa5131f6b2824b998f465206a98f54be0bd5026f2c38ee35d372",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 9,
+      "cardIds": [
+        "ru-2010-hl-la1-4"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2010/LC099ALP000EV.pdf",
+      "page": 5,
+      "region": [
+        0.033601,
+        0.855107,
+        0.969759,
+        0.918052
+      ],
+      "image": "region-009.png",
+      "sha256": "78e1629edd74a291b3f70434de9afbdcefdb492404b7a12e52599eaa7df5e6ca",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 10,
+      "cardIds": [
+        "ru-2011-hl-c2-2",
+        "ru-2011-hl-c2-3",
+        "ru-2011-hl-c2-4"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2011/LC099ALP000EV.pdf",
+      "page": 6,
+      "region": [
+        0.033601,
+        0.119952,
+        0.969759,
+        0.25772
+      ],
+      "image": "region-010.png",
+      "sha256": "e9e8a3e818c81a0663789cb58dc6f11e3d12f7a45b324274bedbb0282d70fe3e",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 11,
+      "cardIds": [
+        "ru-2011-hl-c2-2"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2011/LC099ALP000EV.pdf",
+      "page": 7,
+      "region": [
+        0.033601,
+        0.030879,
+        0.969759,
+        0.93943
+      ],
+      "image": "region-011.png",
+      "sha256": "c65b8105eea8f38b8783f4bafebe8ba03779cd78aa9d2d57d770808ac2b2f806",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 12,
+      "cardIds": [
+        "ru-2011-hl-c2-3"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2011/LC099ALP000EV.pdf",
+      "page": 8,
+      "region": [
+        0.033601,
+        0.030879,
+        0.969759,
+        0.679335
+      ],
+      "image": "region-012.png",
+      "sha256": "5efbc1f244ec7db856d911859bb6e6bdee373920c065ee78dd2cd94a3d6e39c3",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 13,
+      "cardIds": [
+        "ru-2011-hl-c2-4"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2011/LC099ALP000EV.pdf",
+      "page": 8,
+      "region": [
+        0.033601,
+        0.688836,
+        0.969759,
+        0.934679
+      ],
+      "image": "region-013.png",
+      "sha256": "8078d2d7b5f1aa458259a904ec011eed62fceb0b0ffaf01856bba327e53b4041",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 14,
+      "cardIds": [
+        "ru-2011-hl-c2-4"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2011/LC099ALP000EV.pdf",
+      "page": 9,
+      "region": [
+        0.033601,
+        0.046318,
+        0.969759,
+        0.350356
+      ],
+      "image": "region-014.png",
+      "sha256": "4ca39c5588b45e03e8440d8c1499286509cb0352da756d6a85303a0514fe1772",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 15,
+      "cardIds": [
+        "ru-2012-hl-la1-ii",
+        "ru-2012-hl-la1-iii",
+        "ru-2012-hl-la1"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2012/LC099ALP000EV.pdf",
+      "page": 4,
+      "region": [
+        0.033601,
+        0.434679,
+        0.969759,
+        0.686461
+      ],
+      "image": "region-015.png",
+      "sha256": "888084d5cbadd52e95b0edbd40c2ec315e2ee2fa0ac2af1ef1a1a7232f5e5060",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 16,
+      "cardIds": [
+        "ru-2012-hl-la1-ii"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2012/LC099ALP000EV.pdf",
+      "page": 4,
+      "region": [
+        0.033601,
+        0.745843,
+        0.969759,
+        0.793349
+      ],
+      "image": "region-016.png",
+      "sha256": "12aed85daca0a30a9995a7f160f4e41ab94cdf0537e5ec48895ed406771e315c",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 17,
+      "cardIds": [
+        "ru-2012-hl-la1-iii"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2012/LC099ALP000EV.pdf",
+      "page": 4,
+      "region": [
+        0.033601,
+        0.795724,
+        0.969759,
+        0.84323
+      ],
+      "image": "region-017.png",
+      "sha256": "e22090521aeb14ef7eaca07e0d149ee72fc4b429269b95ba2e4f7c3d9af9be64",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 18,
+      "cardIds": [
+        "ru-2010-hl-l1-1-i"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2010/LC099ALPA00EV.pdf",
+      "page": 2,
+      "region": [
+        0.033601,
+        0.030879,
+        0.969759,
+        0.299287
+      ],
+      "image": "region-018.png",
+      "sha256": "1b560f85862d7fc7063be63e9e8a67d6de9881b35c7d510f53f33c4b5f4b6395",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 19,
+      "cardIds": [
+        "ru-2010-hl-la1"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2010/LC099ALP000EV.pdf",
+      "page": 5,
+      "region": [
+        0.033601,
+        0.473872,
+        0.969759,
+        0.535629
+      ],
+      "image": "region-019.png",
+      "sha256": "f312ff10e0e8f9c62e840786bc47655e97a6c0250999814619c120a846c0c9b9",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 20,
+      "cardIds": [
+        "ru-2010-ol-la1"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2010/LC099GLP000EV.pdf",
+      "page": 2,
+      "region": [
+        0.033601,
+        0.194774,
+        0.969759,
+        0.947743
+      ],
+      "image": "region-020.png",
+      "sha256": "b30eb7f3d363d66165869a20e23e7d7325981dc81c42f02489fdf25341c35185",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 21,
+      "cardIds": [
+        "ru-2010-ol-la1"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2010/LC099GLP000EV.pdf",
+      "page": 3,
+      "region": [
+        0.033601,
+        0.030879,
+        0.969759,
+        0.519002
+      ],
+      "image": "region-021.png",
+      "sha256": "bfd77a2cf6228abd7a5cc360bb543bb1c1f558ba11d3e3f9f2463d05affc7d10",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 22,
+      "cardIds": [
+        "ru-2010-ol-la1"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2010/LC099GLP000EV.pdf",
+      "page": 4,
+      "region": [
+        0.033601,
+        0.69715,
+        0.969759,
+        0.884798
+      ],
+      "image": "region-022.png",
+      "sha256": "17e97160915211f5561784e2e77a2b6c426ccfd40d5e466a038b47458f52efae",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 23,
+      "cardIds": [
+        "ru-2011-hl-c2"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2011/LC099ALP000EV.pdf",
+      "page": 6,
+      "region": [
+        0.033601,
+        0.030879,
+        0.969759,
+        0.931116
+      ],
+      "image": "region-023.png",
+      "sha256": "b6b9805b1987e9cffd778ea2aa7ab4625c50907bf459c234302cd5b037441dd3",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 24,
+      "cardIds": [
+        "ru-2011-ol-ir1-i"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2011/LC099GLP000EV.pdf",
+      "page": 2,
+      "region": [
+        0.033601,
+        0.174584,
+        0.969759,
+        0.958432
+      ],
+      "image": "region-024.png",
+      "sha256": "90e8760d6329761878bc829aed2e1a9473d503e023cd28081524cea02232dc9d",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 25,
+      "cardIds": [
+        "ru-2011-ol-ir1-i"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2011/LC099GLP000EV.pdf",
+      "page": 3,
+      "region": [
+        0.033601,
+        0.032067,
+        0.969759,
+        0.124703
+      ],
+      "image": "region-025.png",
+      "sha256": "c72e2e79b4fa16eb75eb413125e1bf12747c030b1aabd111d5ee98d2e3629c92",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 26,
+      "cardIds": [
+        "ru-2011-ol-la2"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2011/LC099GLP000EV.pdf",
+      "page": 6,
+      "region": [
+        0.033601,
+        0.129454,
+        0.969759,
+        0.948931
+      ],
+      "image": "region-026.png",
+      "sha256": "2c4558d5c896bbd042d6c550efb17af904cbb0a1615fe1b02da6e926ada0b567",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 27,
+      "cardIds": [
+        "ru-2011-ol-la2"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2011/LC099GLP000EV.pdf",
+      "page": 7,
+      "region": [
+        0.033601,
+        0.682898,
+        0.969759,
+        0.87886
+      ],
+      "image": "region-027.png",
+      "sha256": "38207c5b28dca68c1704b48376d5889fd56cb44251edab0a46fd7ad9cc63b424",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 28,
+      "cardIds": [
+        "ru-2012-hl-c1-2-ii"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2012/LC099ALP000EV.pdf",
+      "page": 2,
+      "region": [
+        0.033601,
+        0.162708,
+        0.969759,
+        0.946556
+      ],
+      "image": "region-028.png",
+      "sha256": "78d8b637ff01f04b34c8c63d6186a6a274ee0680d2f88756704e1ba9ba0cb3fa",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 29,
+      "cardIds": [
+        "ru-2012-hl-c1-2-ii"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2012/LC099ALP000EV.pdf",
+      "page": 3,
+      "region": [
+        0.033601,
+        0.030879,
+        0.969759,
+        0.070071
+      ],
+      "image": "region-029.png",
+      "sha256": "cb44e9bf9e937ed968e457983b953c4162717d363fe81f26bc5eca83682b0f7b",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 30,
+      "cardIds": [
+        "ru-2012-hl-c1-2-ii"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2012/LC099ALP000EV.pdf",
+      "page": 3,
+      "region": [
+        0.033601,
+        0.505938,
+        0.969759,
+        0.608076
+      ],
+      "image": "region-030.png",
+      "sha256": "ef5ac798b951dd2ead044fa8e3ddb3e45ccfa1b34ac5a8d7f08056e78bd7afde",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 31,
+      "cardIds": [
+        "ru-2012-hl-la1"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2012/LC099ALP000EV.pdf",
+      "page": 4,
+      "region": [
+        0.033601,
+        0.69715,
+        0.969759,
+        0.744656
+      ],
+      "image": "region-031.png",
+      "sha256": "054f49746db29dae647784857d2576e041ba29d44d216fe54b9572d8bf18fc1c",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 32,
+      "cardIds": [
+        "ru-2012-hl-la2-1"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2012/LC099ALP000EV.pdf",
+      "page": 6,
+      "region": [
+        0.033601,
+        0.030879,
+        0.969759,
+        0.290974
+      ],
+      "image": "region-032.png",
+      "sha256": "57e957ec4b4808814b331731ae883180d5c4c04cd1d2f122a4cccd7690eb2748",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 33,
+      "cardIds": [
+        "ru-2012-hl-la2-1"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2012/LC099ALP000EV.pdf",
+      "page": 6,
+      "region": [
+        0.033601,
+        0.513064,
+        0.969759,
+        0.764846
+      ],
+      "image": "region-033.png",
+      "sha256": "e2b1efc870eecd75c58a28f4d560088bc2e8993db7d9ed5dbd6b7db386af8917",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 34,
+      "cardIds": [
+        "ru-2012-hl-la2-1"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2012/LC099ALP000EV.pdf",
+      "page": 7,
+      "region": [
+        0.033601,
+        0.030879,
+        0.969759,
+        0.21734
+      ],
+      "image": "region-034.png",
+      "sha256": "e07646f19cabbad4d920c3ed5c02026be2e016487f24d9469eb52b32455c937c",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 35,
+      "cardIds": [
+        "ru-2012-hl-la2-1"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2012/LC099ALP000EV.pdf",
+      "page": 7,
+      "region": [
+        0.033601,
+        0.529691,
+        0.715702,
+        0.634204
+      ],
+      "image": "region-035.png",
+      "sha256": "93945eed6ec9e1b0242e9fd4b7f2a316a92ff267d50be2c9f39f27a962338bf9",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 36,
+      "cardIds": [
+        "ru-2012-hl-la2-1"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2012/LC099ALP000EV.pdf",
+      "page": 7,
+      "region": [
+        0.719062,
+        0.515439,
+        0.934108,
+        0.69715
+      ],
+      "image": "region-036.png",
+      "sha256": "88adb58e27d2e235739250c4c053ffe74e253df2839bfd2634ff3578447b993e",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 37,
+      "cardIds": [
+        "ru-2012-hl-la2-1"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2012/LC099ALP000EV.pdf",
+      "page": 8,
+      "region": [
+        0.033601,
+        0.049881,
+        0.969759,
+        0.311164
+      ],
+      "image": "region-037.png",
+      "sha256": "d7d6341a2eaf6791797d9070c7679c45827ae6abddc79373e8e56e63d4169cbd",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 38,
+      "cardIds": [
+        "ru-2012-ol-ir1-iv-a",
+        "ru-2012-ol-ir1-iv-b",
+        "ru-2012-ol-ir1-iv-c",
+        "ru-2012-ol-ir1-iv-d"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2012/LC099GLP000EV.pdf",
+      "page": 2,
+      "region": [
+        0.033601,
+        0.180523,
+        0.969759,
+        0.950119
+      ],
+      "image": "region-038.png",
+      "sha256": "78f9fa0fba47097101f3f2aaab0b4569886c78a9ecf552d2f1acf3d435c95b69",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 39,
+      "cardIds": [
+        "ru-2012-ol-ir1-iv-a",
+        "ru-2012-ol-ir1-iv-b",
+        "ru-2012-ol-ir1-iv-c",
+        "ru-2012-ol-ir1-iv-d"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2012/LC099GLP000EV.pdf",
+      "page": 3,
+      "region": [
+        0.033601,
+        0.030879,
+        0.969759,
+        0.951306
+      ],
+      "image": "region-039.png",
+      "sha256": "66433baba93f459a42b0dd3b3bf44ca23965398b1a59eabe7d8edc9bb9c1f2bb",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 40,
+      "cardIds": [
+        "ru-2012-ol-ir1-iv-a",
+        "ru-2012-ol-ir1-iv-b",
+        "ru-2012-ol-ir1-iv-c",
+        "ru-2012-ol-ir1-iv-d"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2012/LC099GLP000EV.pdf",
+      "page": 4,
+      "region": [
+        0.033601,
+        0.457245,
+        0.969759,
+        0.528504
+      ],
+      "image": "region-040.png",
+      "sha256": "1d75e6816d8c7cc4b12f7ba0a0f7bea9929a06146b2ca9c3fec95cd9cb11aa71",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 41,
+      "cardIds": [
+        "ru-2012-ol-ir1-iv-a"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2012/LC099GLP000EV.pdf",
+      "page": 4,
+      "region": [
+        0.033601,
+        0.539192,
+        0.969759,
+        0.824228
+      ],
+      "image": "region-041.png",
+      "sha256": "59310574c824cf7693b307c8597d233c9856900afbba65067a5caf14d234e189",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 42,
+      "cardIds": [
+        "ru-2012-ol-ir1-iv-b"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2012/LC099GLP000EV.pdf",
+      "page": 5,
+      "region": [
+        0.033601,
+        0.030879,
+        0.969759,
+        0.315914
+      ],
+      "image": "region-042.png",
+      "sha256": "e5e331f822c99c8def4880df71322ca3e449a16886931e6a59fd9b185e85da7b",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 43,
+      "cardIds": [
+        "ru-2012-ol-ir1-iv-c"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2012/LC099GLP000EV.pdf",
+      "page": 5,
+      "region": [
+        0.033601,
+        0.325416,
+        0.969759,
+        0.578385
+      ],
+      "image": "region-043.png",
+      "sha256": "2a587ab11d29a6290f225e42df093857aa0e0a1874f4927248f0c8d3be61ae5e",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 44,
+      "cardIds": [
+        "ru-2012-ol-ir1-iv-d"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2012/LC099GLP000EV.pdf",
+      "page": 5,
+      "region": [
+        0.033601,
+        0.587886,
+        0.969759,
+        0.710214
+      ],
+      "image": "region-044.png",
+      "sha256": "3df728526f7efefd73e6f805fbcc724d60641be5415ce4da5dce5311d7af2962",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 45,
+      "cardIds": [
+        "ru-2012-ol-la2"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2012/LC099GLP000EV.pdf",
+      "page": 6,
+      "region": [
+        0.033601,
+        0.097387,
+        0.969759,
+        0.907363
+      ],
+      "image": "region-045.png",
+      "sha256": "54a3ea5a76869716dc2ce98590b71a1a8589ee9e5fb65a4d50de9865b6fffcc0",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 46,
+      "cardIds": [
+        "ru-2012-ol-la2"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2012/LC099GLP000EV.pdf",
+      "page": 7,
+      "region": [
+        0.033601,
+        0.688836,
+        0.969759,
+        0.935867
+      ],
+      "image": "region-046.png",
+      "sha256": "57441f1b02be4fb3d8a57835ea8cd1eb21702d70d9ae13d8b179befca4a935d3",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 47,
+      "cardIds": [
+        "ru-2013-hl-ca1"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2013/LC099ALP000EV.pdf",
+      "page": 5,
+      "region": [
+        0.033601,
+        0.460808,
+        0.969759,
+        0.605701
+      ],
+      "image": "region-047.png",
+      "sha256": "4676eada55c48c1f65bf9b3d0f3570b90eeba12aa26d8ad3d768bf063ae2d088",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 48,
+      "cardIds": [
+        "ru-2013-ol-ir1-iii",
+        "ru-2013-ol-la1"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2013/LC099GLP000EV.pdf",
+      "page": 2,
+      "region": [
+        0.033601,
+        0.198337,
+        0.969759,
+        0.944181
+      ],
+      "image": "region-048.png",
+      "sha256": "05992cb0725104eadf1859973636c51cd2db2b9fd73a888ee65726ac4b81cfb7",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 49,
+      "cardIds": [
+        "ru-2013-ol-ir1-iii",
+        "ru-2013-ol-la1"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2013/LC099GLP000EV.pdf",
+      "page": 3,
+      "region": [
+        0.033601,
+        0.021378,
+        0.969759,
+        0.250594
+      ],
+      "image": "region-049.png",
+      "sha256": "c449ce11dd7fc82ecc18d5dba7482b9cded4c16513950ef3714107430861b5f2",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 50,
+      "cardIds": [
+        "ru-2013-ol-ir1-iii"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2013/LC099GLP000EV.pdf",
+      "page": 4,
+      "region": [
+        0.033601,
+        0.344418,
+        0.969759,
+        0.730404
+      ],
+      "image": "region-050.png",
+      "sha256": "519b0f61e31b14ad90f97efbafd5eb5500470e00bc07033aa35074d4c8842ecc",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 51,
+      "cardIds": [
+        "ru-2013-ol-la1"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2013/LC099GLP000EV.pdf",
+      "page": 5,
+      "region": [
+        0.033601,
+        0.049881,
+        0.969759,
+        0.406176
+      ],
+      "image": "region-051.png",
+      "sha256": "e16dd5ab661df53fe608b8499457a4479aa7e7959bae82a8acd83a095e019f1a",
+      "reviewOnlyWhiteGapCompaction": true
+    },
+    {
+      "index": 52,
+      "cardIds": [
+        "ru-2014-hl-ca1"
+      ],
+      "pdf": "paper-trail-corpus/exampapers/2014/LC099ALP000EV.pdf",
+      "page": 5,
+      "region": [
+        0.033601,
+        0.37886,
+        0.969759,
+        0.9038
+      ],
+      "image": "region-052.png",
+      "sha256": "cdcd26059d69b392f003abd65d611b715f520ebdd625bfe0f98b935e2a4333f4",
+      "reviewOnlyWhiteGapCompaction": true
+    }
+  ],
+  "sheets": [
+    {
+      "file": "sheet-001.png",
+      "regions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "file": "sheet-002.png",
+      "regions": [
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "file": "sheet-003.png",
+      "regions": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "file": "sheet-004.png",
+      "regions": [
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "file": "sheet-005.png",
+      "regions": [
+        21,
+        22
+      ]
+    },
+    {
+      "file": "sheet-006.png",
+      "regions": [
+        23
+      ]
+    },
+    {
+      "file": "sheet-007.png",
+      "regions": [
+        24,
+        25
+      ]
+    },
+    {
+      "file": "sheet-008.png",
+      "regions": [
+        26,
+        27
+      ]
+    },
+    {
+      "file": "sheet-009.png",
+      "regions": [
+        28,
+        29,
+        30,
+        31,
+        32
+      ]
+    },
+    {
+      "file": "sheet-010.png",
+      "regions": [
+        33,
+        34,
+        35,
+        36,
+        37
+      ]
+    },
+    {
+      "file": "sheet-011.png",
+      "regions": [
+        38
+      ]
+    },
+    {
+      "file": "sheet-012.png",
+      "regions": [
+        39,
+        40,
+        41
+      ]
+    },
+    {
+      "file": "sheet-013.png",
+      "regions": [
+        42,
+        43,
+        44
+      ]
+    },
+    {
+      "file": "sheet-014.png",
+      "regions": [
+        45,
+        46,
+        47
+      ]
+    },
+    {
+      "file": "sheet-015.png",
+      "regions": [
+        48,
+        49
+      ]
+    },
+    {
+      "file": "sheet-016.png",
+      "regions": [
+        50,
+        51,
+        52
+      ]
+    }
+  ]
+}

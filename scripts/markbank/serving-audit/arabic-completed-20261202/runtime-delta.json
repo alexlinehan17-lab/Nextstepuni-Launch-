@@ -1,0 +1,68 @@
+{
+  "retainedCards": 81445,
+  "finalCards": 81457,
+  "decks": 95,
+  "additions": [
+    {
+      "id": "ara-2024-ol-q5",
+      "hash": "c6188841e94fd724341e695dc7303048fd87d475a18c35450e586b8204e90047",
+      "deck": "arabic/ordinary"
+    },
+    {
+      "id": "ara-2024-ol-q6",
+      "hash": "4b3baeb962df084002c34989f895aa2cb9618979ac7f82d2d503eedf4ad42285",
+      "deck": "arabic/ordinary"
+    },
+    {
+      "id": "ara-2024-ol-q7-a",
+      "hash": "3d0a06b2df4905d01eafa1567f32b3399210a1ccc554eb573030b247492a0d34",
+      "deck": "arabic/ordinary"
+    },
+    {
+      "id": "ara-2024-ol-q7-b",
+      "hash": "3bc00f31ab9d45010626acf0757b336106e6345a4d185a93ab7987ef89d3b1e3",
+      "deck": "arabic/ordinary"
+    },
+    {
+      "id": "ara-2024-ol-q7-c",
+      "hash": "a363050d1d4d0b97dde9246a4957c5195029ca622beb6f92926bbccdfe976ca3",
+      "deck": "arabic/ordinary"
+    },
+    {
+      "id": "ara-2024-ol-q8-a",
+      "hash": "bfc639ea65ab72f8b6484ed08dfd962c68ef61d955f4c4a8cd204d4b911a0dbd",
+      "deck": "arabic/ordinary"
+    },
+    {
+      "id": "ara-2024-ol-q8-b",
+      "hash": "b8f9e9e4c80b480921c6939e53f1e59175efc51192419ce712c21bf82958a06f",
+      "deck": "arabic/ordinary"
+    },
+    {
+      "id": "ara-2024-ol-q8-c",
+      "hash": "f4f4cdb5343dde3727bedda4e51e92e4c0a9ea53d6377d2962141e8a4ad1feac",
+      "deck": "arabic/ordinary"
+    },
+    {
+      "id": "ara-2024-ol-q9-a",
+      "hash": "1877d8e6781e689f0ab4aa69cfec6830d86b0b41f39cc096336dde00e920071e",
+      "deck": "arabic/ordinary"
+    },
+    {
+      "id": "ara-2024-ol-q9-b",
+      "hash": "e8620d4c8e312804b36addaa8888b75c6e2e8bfce338cb5a304c54135dce15a5",
+      "deck": "arabic/ordinary"
+    },
+    {
+      "id": "ara-2024-ol-q9-c",
+      "hash": "d14f888e5905adc38bf838b165934ef46d72050dfbbf0fba43f1f11b926e91a8",
+      "deck": "arabic/ordinary"
+    },
+    {
+      "id": "ara-2024-ol-q15",
+      "hash": "dd47d5b46cbb2629a50d58ff3d1876a580c0fab5a49e4d082fde7bd45f21b018",
+      "deck": "arabic/ordinary"
+    }
+  ],
+  "allRoutesPresent": true
+}

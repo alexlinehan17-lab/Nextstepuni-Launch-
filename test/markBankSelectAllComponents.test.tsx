@@ -1,3 +1,4 @@
+import { signalRenderedMediaReady } from './fixtures/mediaReady';
 /**
  * @license
  * SPDX-License-Identifier: Apache-2.0
@@ -50,6 +51,7 @@ const card = (o: Partial<SecQuestionCard>): SecQuestionCard => ({
 const selectAndGrade = (c: SecQuestionCard, select: string | RegExp = 'Select all — I had them all') => {
   const onGrade = vi.fn<(result: SessionCardResult) => void>();
   render(<SessionScreen cards={[c]} subjectLabel="Mark Bank" onGrade={onGrade} onFinish={vi.fn()} onExit={vi.fn()} />);
+    signalRenderedMediaReady();
   fireEvent.click(screen.getByRole('button', { name: /Reveal the marking scheme/i }));
   fireEvent.click(screen.getByRole('button', { name: select }));
   const grade = () => {
@@ -149,11 +151,13 @@ describe('menus, ordinary rows and routes keep what "Select all" did for them', 
     expect(pressed(/^Award 2 marks for discussion ·/)).toBe('true');
     expect([pressed(/Raft foundation/), pressed(/Strip foundation/)]).toEqual(['false', 'false']);
     expect(screen.getByText(/You claimed 8 of 8 marks/)).toBeInTheDocument();
-    // The other route: route A's components go back to zero with its other
-    // row, so the student never holds marks on both alternatives.
+    // The other route clears A's claims without making an explicit zero
+    // assessment. The student never holds marks on both alternatives.
     fireEvent.click(screen.getByRole('button', { name: 'Select all in Route B' }));
-    expect(pressed(/^Award 0 marks for point ·/)).toBe('true');
-    expect(pressed(/^Award 0 marks for discussion ·/)).toBe('true');
+    expect(pressed(/^Award 0 marks for point ·/)).toBe('false');
+    expect(pressed(/^Award 0 marks for discussion ·/)).toBe('false');
+    expect(pressed(/^Award 2 marks for point ·/)).toBe('false');
+    expect(pressed(/^Award 2 marks for discussion ·/)).toBe('false');
     expect(pressed(/Pad foundation/)).toBe('false');
     expect([pressed(/Raft foundation/), pressed(/Strip foundation/), pressed(/Sketch the detail/)]).toEqual(['true', 'true', 'true']);
     expect(screen.getByText(/You claimed 8 of 8 marks/)).toBeInTheDocument();

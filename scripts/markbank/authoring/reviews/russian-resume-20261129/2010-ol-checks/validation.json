@@ -1,0 +1,20 @@
+{
+  "checkedAt": "2026-11-29T23:10:40.158774+00:00",
+  "base": "edcee68e4a8d5e22b0f95ff6bf36871b64b64d0d",
+  "sitting": "Russian 2010 Ordinary",
+  "asksCarded": 42,
+  "cards": 42,
+  "newCards": 0,
+  "changedExistingCards": 3,
+  "unchangedReviewedCards": 39,
+  "allPreviousIdsAndConceptIdsPreserved": true,
+  "otherRussianCardsByteIdentical": true,
+  "selectedCardsExactlyMatchApprovedProposalExceptQaDate": true,
+  "allOtherSubjectCardFilesByteIdentical": true,
+  "selectedCardAtlasPrimaryMismatches": 0,
+  "supersededExclusionsRemoved": 0,
+  "subjectReconciliation": "ledger.json; later approved sittings still to replay",
+  "sourceFilingsProvidedThisSitting": 0,
+  "sourceFilingsProvidedInBatch": 1490,
+  "generatedModel": "Regenerated with the existing single-model generator; existing filings preserved."
+}

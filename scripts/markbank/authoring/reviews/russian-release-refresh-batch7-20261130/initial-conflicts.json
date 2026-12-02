@@ -1,0 +1,11 @@
+{
+  "conflicts": [
+    "scripts/markbank/authoring/reviews/russian-resume-20261129/check-russian-batch.py",
+    "scripts/markbank/authoring/reviews/russian-resume-20261129/check-russian-sitting.py",
+    "scripts/markbank/authoring/reviews/russian-resume-20261129/prepare-russian-sitting.py",
+    "scripts/markbank/authoring/reviews/russian-resume-20261129/resume.json",
+    "scripts/markbank/authoring/russian-no-answer.json",
+    "scripts/markbank/coverage-baseline.json"
+  ],
+  "mergeExitCode": 1
+}
