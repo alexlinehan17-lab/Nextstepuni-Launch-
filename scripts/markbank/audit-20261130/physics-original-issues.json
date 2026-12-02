@@ -208,13 +208,29 @@
             ]
           }
         ],
-        "sourceFileid": "2026-hl-paper",
+        "sourceFileid": "LC021ALP000EV",
         "transcripts": {
           "2": "In an experiment to verify Boyle’s law, a student measured the volume V of a fixed mass of gas at different values of the pressure p. The temperature was kept constant.\n\nThe following data were recorded.\np (kPa)     100   120   140   160   180   220\nV (cm³)      52    43    36    32    29    23\n\n(iii) Draw a suitable graph to show the relationship between the pressure and the volume of the gas.\n\n(iv) Explain how your graph verifies Boyle’s law."
         },
         "transcriptInitiallyOpen": true
       },
-      "sourceFinding": "Retain only this task and the shared context needed to answer it, with its own original scheme region. Restore the original p/V table and the graph setup explicitly referenced by “your graph”; the preceding graph is context only, not a second assessment."
+      "sourceFinding": "Retain only this task and the shared context needed to answer it, with its own original scheme region. Restore the original p/V table and the graph setup explicitly referenced by “your graph”; the preceding graph is context only, not a second assessment.",
+      "publishedSources": [
+        {
+          "path": "papers/lc/physics/2026/paper/LC021ALP000EV.pdf",
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fphysics%2F2026%2Fpaper%2FLC021ALP000EV.pdf?alt=media",
+          "sha256": "fd1ff3286d201f396a282c38d4bf0f40adf71a1fca80d9111e763a4141a200d5",
+          "bytes": 2551792,
+          "matchesInspectedOriginal": true
+        },
+        {
+          "path": "papers/lc/physics/2026/scheme/LC021ALP000EV.pdf",
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fphysics%2F2026%2Fscheme%2FLC021ALP000EV.pdf?alt=media",
+          "sha256": "228dec63cad7a6c8653dfb8b84ac29e908ec34277869cafea69e9481ad199463",
+          "bytes": 531345,
+          "matchesInspectedOriginal": true
+        }
+      ]
     },
     {
       "cardId": "phys-2026-hl-q4-vi-b",
@@ -420,13 +436,29 @@
             ]
           }
         ],
-        "sourceFileid": "2026-hl-paper",
+        "sourceFileid": "LC021ALP000EV",
         "transcripts": {
           "5": "In an experiment to measure the specific latent heat of vaporisation of water, a student used a copper calorimeter containing water. Before introducing dry steam to the water in the calorimeter, the water was cooled to a temperature below room temperature.\n\nThe following data were recorded.\nmass of copper calorimeter (g)  64.6\ninitial mass of calorimeter + water (g)  144.7\nfinal mass of calorimeter + water + condensed steam (g)  145.8\ninitial temperature of calorimeter and cooled water (°C)  13\nfinal temperature of calorimeter and water (°C)  21\n\n(vi) Use the data given to calculate\n(b) the mass of steam used,"
         },
         "transcriptInitiallyOpen": true
       },
-      "sourceFinding": "Retain only this task and the shared context needed to answer it, with its own original scheme region. Restore the five measurement/value associations and common calculation directive, excluding (a), (c) and all other questions."
+      "sourceFinding": "Retain only this task and the shared context needed to answer it, with its own original scheme region. Restore the five measurement/value associations and common calculation directive, excluding (a), (c) and all other questions.",
+      "publishedSources": [
+        {
+          "path": "papers/lc/physics/2026/paper/LC021ALP000EV.pdf",
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fphysics%2F2026%2Fpaper%2FLC021ALP000EV.pdf?alt=media",
+          "sha256": "fd1ff3286d201f396a282c38d4bf0f40adf71a1fca80d9111e763a4141a200d5",
+          "bytes": 2551792,
+          "matchesInspectedOriginal": true
+        },
+        {
+          "path": "papers/lc/physics/2026/scheme/LC021ALP000EV.pdf",
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fphysics%2F2026%2Fscheme%2FLC021ALP000EV.pdf?alt=media",
+          "sha256": "228dec63cad7a6c8653dfb8b84ac29e908ec34277869cafea69e9481ad199463",
+          "bytes": 531345,
+          "matchesInspectedOriginal": true
+        }
+      ]
     },
     {
       "cardId": "phys-2026-ol-q1-vi",
@@ -649,13 +681,29 @@
             ]
           }
         ],
-        "sourceFileid": "2026-ol-paper",
+        "sourceFileid": "LC021GLP000EV",
         "transcripts": {
           "2": "A student carried out an experiment to measure the value for the acceleration due to gravity g.\nShe drew the following diagram to show the apparatus that she used.\n\nThe following data were recorded.\ns (cm)    65     70     75     80     85     90\nt (s)     0.36   0.38   0.39   0.40   0.41   0.43\n\n(vi) Use the data to draw a graph of 2s (y–axis) against t² (x–axis)."
         },
         "transcriptInitiallyOpen": true
       },
-      "sourceFinding": "Retain only this task and the shared context needed to answer it, with its own original scheme region. Restore the original apparatus and s/t table; remove the answer image containing the separately marked (iv)/(v) tables. Keep the published (vi) 3+6+3 criteria unchanged."
+      "sourceFinding": "Retain only this task and the shared context needed to answer it, with its own original scheme region. Restore the original apparatus and s/t table; remove the answer image containing the separately marked (iv)/(v) tables. Keep the published (vi) 3+6+3 criteria unchanged.",
+      "publishedSources": [
+        {
+          "path": "papers/lc/physics/2026/paper/LC021GLP000EV.pdf",
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fphysics%2F2026%2Fpaper%2FLC021GLP000EV.pdf?alt=media",
+          "sha256": "ea4a0664bb1f14de76db44a5ef8095d76f98baef5266856ce949e29d8c99579e",
+          "bytes": 2180451,
+          "matchesInspectedOriginal": true
+        },
+        {
+          "path": "papers/lc/physics/2026/scheme/LC021GLP000EV.pdf",
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fphysics%2F2026%2Fscheme%2FLC021GLP000EV.pdf?alt=media",
+          "sha256": "c7f984734a202b0fa5ef413b805d208c52cdb6bd3239a8513d4e8a6a6129f302",
+          "bytes": 658748,
+          "matchesInspectedOriginal": true
+        }
+      ]
     },
     {
       "cardId": "phys-2023-ol-q2-i",
@@ -833,13 +881,29 @@
             ]
           }
         ],
-        "sourceFileid": "2023-ol-paper",
+        "sourceFileid": "LC021GLP000EV",
         "transcripts": {
           "2": "A student carried out an experiment to measure the focal length f of a concave mirror. She measured the object distance u to be 20 cm and the image distance v to be 61 cm.\n\n(i) Draw a labelled diagram of the apparatus used in this experiment."
         },
         "transcriptInitiallyOpen": true
       },
-      "sourceFinding": "Retain only this task and the shared context needed to answer it, with its own original scheme region. The previous whole-page reader opened at unrelated Q1. Use only Q2 context and (i). Replace binary apparatus ticks with the exact totals prescribed by 6+3+3 and the printed minus-one rule; retire the previous claim key."
+      "sourceFinding": "Retain only this task and the shared context needed to answer it, with its own original scheme region. The previous whole-page reader opened at unrelated Q1. Use only Q2 context and (i). Replace binary apparatus ticks with the exact totals prescribed by 6+3+3 and the printed minus-one rule; retire the previous claim key.",
+      "publishedSources": [
+        {
+          "path": "papers/lc/physics/2023/paper/LC021GLP000EV.pdf",
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fphysics%2F2023%2Fpaper%2FLC021GLP000EV.pdf?alt=media",
+          "sha256": "d6dff89c7bd732fffcd14557a3d16d71cf17f516ca380ae7234af028997e4511",
+          "bytes": 2424116,
+          "matchesInspectedOriginal": true
+        },
+        {
+          "path": "papers/lc/physics/2023/scheme/LC021GLP000EV.pdf",
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fphysics%2F2023%2Fscheme%2FLC021GLP000EV.pdf?alt=media",
+          "sha256": "8bd4e67afb47942be5dc8087860322d606b05a71009d89d2715a0f8fc7ab4b48",
+          "bytes": 545201,
+          "matchesInspectedOriginal": true
+        }
+      ]
     },
     {
       "cardId": "phys-2017-ol-q11-h",
@@ -1026,16 +1090,35 @@
             ]
           }
         ],
-        "sourceFileid": "2017-ol-paper"
+        "sourceFileid": "LC021GLP000EV"
       },
-      "sourceFinding": "Retain only this task and the shared context needed to answer it, with its own original scheme region. Restore the two original headings and passage paragraphs without changing any words; retain the shared plug image. Make the explicitly printed 4-mark partial answer selectable alongside 0 and 7."
+      "sourceFinding": "Retain only this task and the shared context needed to answer it, with its own original scheme region. Restore the two original headings and passage paragraphs without changing any words; retain the shared plug image. Make the explicitly printed 4-mark partial answer selectable alongside 0 and 7.",
+      "publishedSources": [
+        {
+          "path": "papers/lc/physics/2017/paper/LC021GLP000EV.pdf",
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fphysics%2F2017%2Fpaper%2FLC021GLP000EV.pdf?alt=media",
+          "sha256": "918a5a2b1d6ce774cc40a9b0452a7ce11dc2ff4ffb271e1a05cb4d37a761e962",
+          "bytes": 591473,
+          "matchesInspectedOriginal": true
+        },
+        {
+          "path": "papers/lc/physics/2017/scheme/LC021GLP000EV.pdf",
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fphysics%2F2017%2Fscheme%2FLC021GLP000EV.pdf?alt=media",
+          "sha256": "52edb2df4e641d707e1270c131c685bbf5efd3a7258b09625cb543c505579720",
+          "bytes": 1271782,
+          "matchesInspectedOriginal": true
+        }
+      ]
     }
   ],
-  "validation": {
-    "canonical": "4059 served cards retained; 2189 higher +1870 ordinary. Existing historical authored exclusions remain. All17crops replay source/hash/text/image exact.",
-    "preservation": "All4059IDs/order/totals/tariffs/questions and4054othercompleteobjects unchanged; authored input unchanged.",
-    "tests": "436tests/5suites PASS, then8focused tests/configuredtypes/scopedlint PASS",
-    "initialFailure": "Type check rejected test-only saved picks in row-claim argument. Corrected to third argument, stale-claim zero assertion retained; no implementation change.",
-    "remaining": "Approved-frame132-case QA7a22d7d1 running, then final-head/main/release/live verification."
+  "validation": "Source, preservation and component checks pass. First approved-frame run46871586233 exposed local review filenames in the question bindings. Corrected to published SEC document IDs; all eight public PDFs match the inspected originals byte-for-byte. Fresh source checks and visual replay required; no visual or live acceptance.",
+  "sourceLoadingFailure": {
+    "runId": 46871586233,
+    "qaHead": "7a22d7d11b7d6aaf41ff91a3f2efe6787dda16ec",
+    "artifactId": 15599581434,
+    "artifactSha256": "b67777f1d97fb9d2f7fa951020c0424f125ea16e285a29739bd1d34f8bf0a839",
+    "failureCapture": "/tmp/markbank-physics-failure-46871586233/failure.png",
+    "actuallyInspected": true,
+    "finding": "Printed source failed to load; local review basenames were mistakenly used as public sourceFileid. All five question bindings corrected; crop/image/text/scoring unchanged."
   }
 }

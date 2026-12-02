@@ -14,6 +14,14 @@ for card in evidence['cards']:
     assert authored[cid] == card['authoredBefore']
     assert corrections[cid] == card['correction']
     assert bindings[cid] == card['binding']
+    published = card['publishedSources']
+    assert len(published) == 2 and all(source['matchesInspectedOriginal'] for source in published)
+    expected_fileid = 'LC021ALP000EV' if card['authoredBefore']['level'] == 'higher' else 'LC021GLP000EV'
+    assert bindings[cid]['sourceFileid'] == expected_fileid
+    for source in published:
+        kind = 'paper' if '/paper/' in source['path'] else 'scheme'
+        assert source['path'] == f"papers/lc/physics/{card['authoredBefore']['year']}/{kind}/{expected_fileid}.pdf"
+        assert source['sha256'] == next(region['sha256'] for region in card['regions'] if region['kind'] == kind)
     for region in card['regions']:
         path = ROOT / region['source']
         assert hashlib.sha256(path.read_bytes()).hexdigest() == region['sha256']

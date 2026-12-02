@@ -16,6 +16,11 @@ describe('Physics original-task boundaries, necessary context and published mark
   it.each(evidence.cards)('$cardId preserves its identity, question and tariff with only its own original regions', async item => {
     const card = find(item.cardId);
     expect(card.questionText).toBe(item.authoredBefore.questionText);
+    const paper = item.publishedSources.find(source => source.path.includes('/paper/'))!;
+    expect(paper.matchesInspectedOriginal).toBe(true);
+    expect(card.sourceMaterial?.sourceFileid).toBe(card.paperFileid);
+    expect(paper.path).toBe(`papers/lc/physics/${card.year}/paper/${card.sourceMaterial!.sourceFileid}.pdf`);
+    expect(paper.sha256).toBe(item.regions.find(region => region.kind === 'paper')!.sha256);
     expect(card.totalMarks).toBe(item.authoredBefore.totalMarks);
     expect(card.tariffModel).toEqual(item.authoredBefore.tariffModel);
     expect(card.sourceMaterial?.regions).toEqual(item.regions.filter(r => r.kind === 'paper').map(r => r.region));

@@ -20,7 +20,7 @@
         "additionalSourceMaterials"
       ],
       "beforeSha256": "783a650cc0d89d1a6811ae2db0e9b5eb67db918ef5ea8ec8c3240bad619fd3ed",
-      "afterSha256": "99203f446f46d71e1672656d3e7b53049d611adeaec665620ed01b2bf9419e2a"
+      "afterSha256": "515cb86a63bf960bf940acc6744db0e0f7b0c92a5dea51e507321a039d31c46c"
     },
     {
       "cardId": "phys-2026-hl-q4-vi-b",
@@ -29,7 +29,7 @@
         "additionalSourceMaterials"
       ],
       "beforeSha256": "e0e992b28ca0863120f3c307625ebd9ccebe32b3cd0a2a7b030849f98da37d15",
-      "afterSha256": "706cdab9c7a88d40cbf405d0713c6dfdad778118236f6740e1f9603b84e37ee2"
+      "afterSha256": "0c53ef2bac61bc58d82e2de1aa49f131633c587e5d325b86c1c927cb680a0b11"
     },
     {
       "cardId": "phys-2023-ol-q2-i",
@@ -39,7 +39,7 @@
         "additionalSourceMaterials"
       ],
       "beforeSha256": "be193169c81f5371605080df8b67abedcee1301375c8c233f4847ef80a54cf77",
-      "afterSha256": "70ca580e22ea3fef038617b073d5d6f7fe974141bdde0473bde0cfa9c14aaf58"
+      "afterSha256": "bbfe80a4e39f4db5bd85d5898e9ce15288c205def83809602678af5920a34bee"
     },
     {
       "cardId": "phys-2026-ol-q1-vi",
@@ -49,7 +49,7 @@
         "additionalSourceMaterials"
       ],
       "beforeSha256": "26eaf8676bc829aa6c8557b715155a5e6d61e6533dd9b723b2a8e6c12d408a0d",
-      "afterSha256": "785962b8c807b7cbc4b99b88fb3baf3aa7ba8f3465d80e86ce168c381fd626ec"
+      "afterSha256": "beea0eaa803e2a33fca6cbb2422338f820b809900d297dd0b7b7f7ff29bcba4f"
     },
     {
       "cardId": "phys-2017-ol-q11-h",
@@ -60,7 +60,7 @@
         "additionalSourceMaterials"
       ],
       "beforeSha256": "9a8aafe9056f78de139090267b30f4759e22fe2f97a708963c58fba9d9c87ca0",
-      "afterSha256": "12b3f2fb77e5e8444657a82e17f6e1ccd9478a03e050f2d5b705834d15674547"
+      "afterSha256": "72dbe19e6dafa4ee8e5efc6f4dbc24c498f4a98ce8fcd257fa3358923259e4fd"
     }
   ]
 }

@@ -9096,7 +9096,7 @@ export const CARDS: SecCard[] = [
           },
           "transcriptInitiallyOpen": true,
           "displayInline": true,
-          "sourceFileid": "2023-ol-paper",
+          "sourceFileid": "LC021GLP000EV",
           "attribution": "SEC Physics 2023 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
     },
@@ -10815,7 +10815,7 @@ export const CARDS: SecCard[] = [
           },
           "transcriptInitiallyOpen": true,
           "displayInline": true,
-          "sourceFileid": "2026-ol-paper",
+          "sourceFileid": "LC021GLP000EV",
           "attribution": "SEC Physics 2026 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
     },
@@ -19965,7 +19965,7 @@ export const CARDS: SecCard[] = [
                 }
           ],
           "displayInline": false,
-          "sourceFileid": "2017-ol-paper",
+          "sourceFileid": "LC021GLP000EV",
           "attribution": "SEC Physics 2017 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the concise prompt above."
     },

@@ -178,12 +178,12 @@
       "cardsUnchanged": 4059,
       "refsHashUnchanged": "c8412e48ab29b939",
       "before": "70f52ffc394db870",
-      "after": "31092350de0ad454",
+      "after": "1372bdf8976f9af1",
       "sourceEvidence": "source-followup.json",
       "change": "One original six-mark partial-credit alternative restored; existing rows, card fields and all other Physics cards byte-equivalent in authored data.",
       "originalIssuesFollowup": {
-        "before": "305fa339fe1ab434",
-        "after": "31092350de0ad454",
+        "before": "31092350de0ad454",
+        "after": "1372bdf8976f9af1",
         "evidence": "physics-preservation.json",
         "reason": "Five source-bound repairs; all 4059 identities/order/totals/tariffs/questions and 4054 other complete objects preserved."
       }
