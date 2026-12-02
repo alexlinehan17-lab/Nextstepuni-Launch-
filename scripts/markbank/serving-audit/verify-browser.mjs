@@ -39,20 +39,45 @@ try {
   if (await tour.isVisible()) await tour.getByRole('button', { name: 'Skip', exact: true }).click();
   const labels = { higher:'Higher', ordinary:'Ordinary', foundation:'Foundation', common:'Common' };
 
-  async function choose(deck) {
-    const picker = frame.getByRole('combobox', { name:'Choose subject' });
-    if ((await picker.innerText()).trim() !== deck.title) {
-      await picker.click();
-      await frame.getByRole('option', { name:deck.title, exact:true }).click();
+  // The design system's Mark Bank (design/screens): one subject button whose menu offers only the student's own
+  // subjects (Alex, 26 Nov 2026: "it should only show you your subjects, not every subject"), then All topics,
+  // a strand's topics with the first populated one open beside them on a laptop, and "Practise N questions".
+  // So each deck is reached the way the app itself returns to one: the deck last opened (store.ts, mb:choice),
+  // which Mark Bank reads when it mounts. demo-student is the localhost sample account (data/devStudent.ts).
+  const library = frame.locator('main.mb-library');
+  const practise = frame.getByRole('button', { name: /^Practise [\d,]+ questions?$/ });
+  const EMPTY_TOPIC = 'No questions are available for this topic in the current corpus.';
+  async function choose(deck, theme) {
+    await frame.evaluate(([choice, dark]) => {
+      localStorage.setItem('mb:choice:demo-student', choice);
+      if (dark !== null) for (const key of ['nextstep-settings', 'nextstep-settings:demo-student']) {
+        let settings = {}; try { settings = JSON.parse(localStorage.getItem(key) || '{}') || {}; } catch { /* start clean */ }
+        settings.darkMode = dark; localStorage.setItem(key, JSON.stringify(settings));
+      }
+    }, [JSON.stringify({ subjectId: deck.subjectId, level: deck.level }), theme ? theme === 'dark' : null]);
+    await page.evaluate(() => { document.querySelector('iframe').contentWindow.location.reload(); });
+    await frame.locator('main.mb-library[aria-busy="false"][data-page="home"]').waitFor();
+    if (await tour.isVisible()) await tour.getByRole('button', { name: 'Skip', exact: true }).click();
+    if (theme) await frame.evaluate(dark => document.documentElement.classList.toggle('dark', dark), theme === 'dark');
+    const subject = frame.locator('.mb-subject').first();
+    const named = ((await subject.getAttribute('aria-label')) || (await subject.innerText())).replace(/\s+/g, ' ');
+    const count = deck.writtenCount.toLocaleString('en-US');
+    assert.ok(named.includes(`${deck.title}, ${labels[deck.level]} level`), `${deck.subjectId}/${deck.level} opens its own deck (the subject button reads "${named}")`);
+    assert.ok(new RegExp(`· ${count} questions?$`).test(named), `${deck.subjectId}/${deck.level} reports the actual written count (the subject button reads "${named}")`);
+    assert.ok((await frame.locator('[aria-labelledby="mb-all-topics"] .mb-sec-head .t-readout').first().innerText()).includes(`/ ${count} tried`), `${deck.subjectId}/${deck.level} reports the actual written count beside All topics`);
+    // A populated topic opens: the first strand with questions, whose first populated topic shows beside the
+    // list on a laptop; on a phone the topic is one press further in.
+    await frame.locator('ul[aria-label="All topics"] button').filter({ hasNotText: /(^|\D)0 questions/ }).first().click();
+    await frame.locator('main.mb-library[data-page="strand"]').waitFor();
+    if (!(await practise.isVisible())) {
+      await library.locator('button[aria-label$=" tried"]').first().click();
+      await frame.locator('main.mb-library[data-page="topic"]').waitFor();
     }
-    await frame.getByRole('tab', { name:labels[deck.level], exact:true }).click();
-    await frame.locator('.mb-start:not([disabled])').waitFor();
-    assert.match(await frame.locator('.mb-practice-paper > .mb-kicker').innerText(), new RegExp(labels[deck.level], 'i'));
-    assert.ok(await frame.locator('.mb-sample').count(), `${deck.subjectId}/${deck.level} opens a populated topic`);
-    assert.ok((await frame.locator('.mb-index-note').innerText()).includes(deck.writtenCount.toLocaleString('en-US')), `${deck.subjectId}/${deck.level} reports the actual written count`);
+    await practise.waitFor();
+    assert.equal(await frame.getByText(EMPTY_TOPIC).count(), 0, `${deck.subjectId}/${deck.level} opens a populated topic`);
   }
   async function startAndLeave(deck, capture) {
-    await frame.locator('.mb-start').click();
+    await practise.click();
     await frame.getByTestId('mark-bank-question-pane').waitFor();
     if (capture) await page.screenshot({path:resolve(destination,capture),animations:'disabled'});
     const close = frame.getByRole('button', { name:'Close practice', exact:true });
@@ -60,7 +85,7 @@ try {
     else await frame.getByRole('button', { name:'Leave review',exact:true }).first().click();
     await frame.locator('#mark-bank-exit-title').waitFor();
     await frame.getByRole('button', { name:'Leave review',exact:true }).last().click();
-    await frame.locator('.mb-start:not([disabled])').waitFor();
+    await frame.locator('main.mb-library[aria-busy="false"]').waitFor();
     results.push({subjectId:deck.subjectId,level:deck.level,opened:true,started:true});
   }
   for (const deck of inventory.decks) {
@@ -72,9 +97,8 @@ try {
   // and themes. No stylesheet or source-question modifications are made here.
   for (const width of [1440,390]) for (const theme of ['light','dark']) {
     await page.setViewportSize({width,height:1000});
-    await frame.evaluate(dark=>document.documentElement.classList.toggle('dark',dark),theme==='dark');
     for (const deck of inventory.decks.filter(d=>d.subjectId==='japanese')) {
-      await choose(deck);
+      await choose(deck, theme);
       const name=`${deck.subjectId}-${deck.level}-${width}-${theme}`;
       const geometry=await frame.evaluate(()=>({viewport:window.innerWidth,scroll:document.documentElement.scrollWidth}));
       assert.ok(geometry.scroll<=geometry.viewport+1,`${name}: page overflow`);
