@@ -1055,7 +1055,7 @@
       "examTopicIds": [
         "mathematics-foundation-geometry"
       ],
-      "stem": "Seán’s toy boat has |AB| = 24 cm, |BC| = 32 cm and |∠BCD| = 38°. The right angles and sail labels are shown in the original diagram.",
+      "stem": "Seán is making a toy boat. His design is shown below. He is working on the sails. |AB| = 24 cm, |BC| = 32 cm and |∠BCD| = 38°.",
       "questionText": "Use Pythagoras’ theorem to find |AC|.",
       "fullCreditMinusOne": true,
       "generalNotesPages": [
@@ -1087,7 +1087,7 @@
       "examTopicIds": [
         "mathematics-foundation-trigonometry"
       ],
-      "stem": "Seán’s toy boat has |AB| = 24 cm, |BC| = 32 cm and |∠BCD| = 38°. The right angles and sail labels are shown in the original diagram.",
+      "stem": "Seán is making a toy boat. His design is shown below. He is working on the sails. |AB| = 24 cm, |BC| = 32 cm and |∠BCD| = 38°.",
       "questionText": "Use triangle BCD to find |BD|, correct to the nearest centimetre.",
       "fullCreditMinusOne": true,
       "generalNotesPages": [
@@ -1121,7 +1121,7 @@
       "examTopicIds": [
         "mathematics-foundation-geometry"
       ],
-      "stem": "Seán’s toy boat has |AB| = 24 cm, |BC| = 32 cm and |∠BCD| = 38°. The right angles and sail labels are shown in the original diagram.",
+      "stem": "Seán is making a toy boat. His design is shown below. He is working on the sails. |AB| = 24 cm, |BC| = 32 cm and |∠BCD| = 38°. The sail DEF is a reduction of BCD. The scale factor is 3/5.",
       "questionText": "The sail DEF is a reduction of BCD with scale factor 3/5. Find |DF|.",
       "fullCreditMinusOne": true,
       "generalNotesPages": [
@@ -1154,7 +1154,7 @@
       "examTopicIds": [
         "mathematics-foundation-geometry"
       ],
-      "stem": "Seán’s toy boat has |AB| = 24 cm, |BC| = 32 cm and |∠BCD| = 38°. The right angles and sail labels are shown in the original diagram. Sail DEF is a reduction of BCD with scale factor 3/5. Calculate BD to the nearest centimetre.",
+      "stem": "Seán is making a toy boat. His design is shown below. He is working on the sails. |AB| = 24 cm, |BC| = 32 cm and |∠BCD| = 38°.",
       "questionText": "Find the total distance from A to F.",
       "fullCreditMinusOne": true,
       "markingNote": "The summary table (PDF page 59) labels Q8(d) 10C*, but the detailed notes (page 64) explicitly use 10B* with one partial-credit band. This card follows the detailed rule: 0, 6, 9 or 10 marks. The nine-mark allowance is the starred full-credit-minus-one award. Accept consistent answers carried from earlier parts.",
@@ -1187,7 +1187,7 @@
       "examTopicIds": [
         "mathematics-foundation-geometry"
       ],
-      "stem": "The triangle is the flag at the top of the toy boat’s mast.",
+      "stem": "Seán is making a toy boat. His design is shown below. He is working on the sails. |AB| = 24 cm, |BC| = 32 cm and |∠BCD| = 38°. Seán needs to make an accurate drawing of the flag at the top of the mast. The flag is a triangle with sides of length 7 cm, 7 cm, and 4 cm.",
       "questionText": "Construct an accurate triangle with sides 7 cm, 7 cm and 4 cm.",
       "measurementRequired": true,
       "generalNotesPages": [

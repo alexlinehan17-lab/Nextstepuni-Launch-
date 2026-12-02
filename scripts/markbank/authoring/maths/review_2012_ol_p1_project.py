@@ -17,7 +17,7 @@ def build_paper():
               reviewed_at='2026-10-30', edition='project', full_credit_minus_one=False)
     for task in SOURCE['tasks']:
         view = PRESENTATION['tasks'][task['suffix']]
-        extra = {k: task[k] for k in ('fullCreditMinusOne', 'measurementRequired') if k in task}
+        extra = {k: task[k] for k in ('fullCreditMinusOne', 'measurementRequired', 'sourceRegions', 'schemeRegions', 'generalNotesPages') if k in task}
         writer = p.C if 'components' in task else p.A
         writer(task['suffix'], ','.join(task['printedParts']), task.get('components', task.get('scale')),
                task['schemePages'], task['sourcePages'], view['topic'], view['atlas'],

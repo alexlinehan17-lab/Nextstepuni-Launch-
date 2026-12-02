@@ -353,7 +353,7 @@
       "examTopicIds": [
         "mathematics-foundation-co-ordinate-geometry-of-the-line"
       ],
-      "stem": "The original coordinate diagram shows the points A, B and C.",
+      "stem": "The diagram shows the points A, B and C.",
       "questionText": "Write down the co-ordinates of A, B and C.",
       "measurementRequired": true
     },
@@ -381,7 +381,7 @@
       "examTopicIds": [
         "mathematics-foundation-co-ordinate-geometry-of-the-line"
       ],
-      "stem": "The original coordinate diagram shows the points A, B and C.",
+      "stem": "The diagram shows the points A, B and C.",
       "questionText": "Find the co-ordinates of the midpoint of [BC]."
     },
     {
@@ -408,7 +408,7 @@
       "examTopicIds": [
         "mathematics-foundation-co-ordinate-geometry-of-the-line"
       ],
-      "stem": "The original coordinate diagram shows the points A, B and C.",
+      "stem": "The diagram shows the points A, B and C.",
       "questionText": "Find the slope of AB."
     },
     {
@@ -435,7 +435,7 @@
       "examTopicIds": [
         "mathematics-foundation-co-ordinate-geometry-of-the-line"
       ],
-      "stem": "The original coordinate diagram shows the points A, B and C.",
+      "stem": "The diagram shows the points A, B and C.",
       "questionText": "The point X has co-ordinates (7, 17). Is the line AB parallel to the line CX? Give a reason."
     },
     {
@@ -572,7 +572,7 @@
       "examTopicIds": [
         "mathematics-foundation-geometry"
       ],
-      "stem": "ABCD is a parallelogram. A circle with centre O passes through its four vertices. The diagonals intersect at O. |AB| = 12, |BC| = 9 and ∠CDB = 37°. Use the original diagram.",
+      "stem": "ABCD is a parallelogram. A circle of centre O passes through the four vertices of the parallelogram. The diagonals of the parallelogram intersect at O. |AB| = 12, |BC| = 9 and |∠CDB| = 37°.",
       "questionText": "Write down ∠BCD."
     },
     {
@@ -599,7 +599,7 @@
       "examTopicIds": [
         "mathematics-foundation-geometry"
       ],
-      "stem": "ABCD is a parallelogram. A circle with centre O passes through its four vertices. The diagonals intersect at O. |AB| = 12, |BC| = 9 and ∠CDB = 37°. Use the original diagram.",
+      "stem": "ABCD is a parallelogram. A circle of centre O passes through the four vertices of the parallelogram. The diagonals of the parallelogram intersect at O. |AB| = 12, |BC| = 9 and |∠CDB| = 37°.",
       "questionText": "Calculate |DB|."
     },
     {
@@ -626,7 +626,7 @@
       "examTopicIds": [
         "mathematics-foundation-geometry"
       ],
-      "stem": "ABCD is a parallelogram. A circle with centre O passes through its four vertices. The diagonals intersect at O. |AB| = 12, |BC| = 9 and ∠CDB = 37°. Use the original diagram.",
+      "stem": "ABCD is a parallelogram. A circle of centre O passes through the four vertices of the parallelogram. The diagonals of the parallelogram intersect at O. |AB| = 12, |BC| = 9 and |∠CDB| = 37°.",
       "questionText": "Name two isosceles triangles in the diagram."
     },
     {
@@ -653,7 +653,7 @@
       "examTopicIds": [
         "mathematics-foundation-geometry"
       ],
-      "stem": "ABCD is a parallelogram. A circle with centre O passes through its four vertices. The diagonals intersect at O. |AB| = 12, |BC| = 9 and ∠CDB = 37°. Use the original diagram.",
+      "stem": "ABCD is a parallelogram. A circle of centre O passes through the four vertices of the parallelogram. The diagonals of the parallelogram intersect at O. |AB| = 12, |BC| = 9 and |∠CDB| = 37°.",
       "questionText": "Find ∠BOC."
     },
     {
@@ -680,7 +680,7 @@
       "examTopicIds": [
         "mathematics-foundation-area-volume"
       ],
-      "stem": "ABCD is a parallelogram. A circle with centre O passes through its four vertices. The diagonals intersect at O. |AB| = 12, |BC| = 9 and ∠CDB = 37°. Use the original diagram.",
+      "stem": "ABCD is a parallelogram. A circle of centre O passes through the four vertices of the parallelogram. The diagonals of the parallelogram intersect at O. |AB| = 12, |BC| = 9 and |∠CDB| = 37°.",
       "questionText": "Find the area of the triangle ABD."
     },
     {
@@ -978,7 +978,7 @@
       "examTopicIds": [
         "mathematics-foundation-geometry"
       ],
-      "stem": "John hangs two pictures from a horizontal rail. The smaller rectangular frame measures 42 cm by 28 cm. The larger picture is an enlargement with scale factor 2. Use the original diagram.",
+      "stem": "John hangs two pictures from a horizontal rail. The smaller picture frame is a rectangle measuring 42 cm by 28 cm. The larger picture frame is an enlargement of the smaller picture frame. The scale factor of the enlargement is 2.",
       "questionText": "On the diagram, find the centre of enlargement.",
       "measurementRequired": true
     },
@@ -1006,7 +1006,7 @@
       "examTopicIds": [
         "mathematics-foundation-geometry"
       ],
-      "stem": "John hangs two pictures from a horizontal rail. The smaller rectangular frame measures 42 cm by 28 cm. The larger picture is an enlargement with scale factor 2. Use the original diagram.",
+      "stem": "John hangs two pictures from a horizontal rail. The smaller picture frame is a rectangle measuring 42 cm by 28 cm. The larger picture frame is an enlargement of the smaller picture frame. The scale factor of the enlargement is 2.",
       "questionText": "Find the measurements of the larger picture.",
       "fullCreditMinusOne": true
     },
@@ -1034,7 +1034,7 @@
       "examTopicIds": [
         "mathematics-foundation-geometry"
       ],
-      "stem": "John hangs two pictures from a horizontal rail. The smaller rectangular frame measures 42 cm by 28 cm. The larger picture is an enlargement with scale factor 2. Use the original diagram.",
+      "stem": "John hangs two pictures from a horizontal rail. The smaller picture frame is a rectangle measuring 42 cm by 28 cm. The larger picture frame is an enlargement of the smaller picture frame. The scale factor of the enlargement is 2.",
       "questionText": "The centre of enlargement is 70 cm from the nearest corner of the smaller picture. Find x, the distance between the two pictures.",
       "fullCreditMinusOne": true
     },
@@ -1063,7 +1063,7 @@
       "examTopicIds": [
         "mathematics-foundation-area-volume"
       ],
-      "stem": "John hangs two pictures from a horizontal rail. The smaller rectangular frame measures 42 cm by 28 cm. The larger picture is an enlargement with scale factor 2. Use the original diagram.",
+      "stem": "John hangs two pictures from a horizontal rail. The smaller picture frame is a rectangle measuring 42 cm by 28 cm. The larger picture frame is an enlargement of the smaller picture frame. The scale factor of the enlargement is 2.",
       "questionText": "Verify that the ratio of the area of the larger picture to the area of the smaller picture is equal to the square of the scale factor.",
       "fullCreditMinusOne": true
     },
@@ -1091,7 +1091,7 @@
       "examTopicIds": [
         "mathematics-foundation-geometry"
       ],
-      "stem": "John moves the larger picture across and up. The original diagram gives a right-angled triangle with hypotenuse 75 cm and vertical side 14 cm.",
+      "stem": "John decides that the pictures might look better if he moves the larger one across and up. To arrange them, he drew the triangle shown and noted the measurements, in centimetres.",
       "questionText": "Use Pythagoras’ theorem to find the horizontal length d, correct to the nearest cm.",
       "fullCreditMinusOne": true
     },
@@ -1120,7 +1120,7 @@
       "examTopicIds": [
         "mathematics-foundation-trigonometry"
       ],
-      "stem": "John moves the larger picture across and up. The original diagram gives a right-angled triangle with hypotenuse 75 cm and vertical side 14 cm.",
+      "stem": "John decides that the pictures might look better if he moves the larger one across and up. To arrange them, he drew the triangle shown and noted the measurements, in centimetres.",
       "questionText": "Find the angle α between the horizontal and the 75 cm side, correct to the nearest degree.",
       "fullCreditMinusOne": true
     },
@@ -1150,7 +1150,7 @@
       "examTopicIds": [
         "mathematics-foundation-area-volume"
       ],
-      "stem": "John hangs two pictures from a horizontal rail. The smaller rectangular frame measures 42 cm by 28 cm. The larger picture is an enlargement with scale factor 2. Use the original diagram.",
+      "stem": "John decides to make a different frame for the larger picture. The framing material is sold by the metre. John estimates the length of framing material he needs by calculating the perimeter of the existing picture frame and adding 5%.",
       "questionText": "John makes a different frame for the larger picture. Framing material is sold by the metre. He estimates the length needed by calculating the existing perimeter and adding 5%. How many metres of framing material does he need to buy?",
       "fullCreditMinusOne": true
     }
