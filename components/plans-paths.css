@@ -33,7 +33,10 @@
 .pp-bar-track { flex: 1; height: 3px; border-radius: 2px; background: var(--hairline); overflow: hidden; }
 .pp-bar-track > i { display: block; height: 100%; border-radius: inherit; background: var(--ink-primary); }
 .pp-prog .t-meta { white-space: nowrap; }
-.pp-acts { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); }
+/* "View modules (12)" stays on one line beside Continue (three across on a laptop, the current year's sheet is the
+   narrowest); if a column is ever too narrow for both, the link moves under Continue whole rather than breaking. */
+.pp-acts { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-3) var(--space-2); }
+.pp-toggle { white-space: nowrap; }
 .pp-go { min-width: 132px; justify-content: space-between; }
 .pp-toggle[aria-expanded='true'] .ui-icon { transform: rotate(180deg); }
 .pp-done { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font-size: 15px; color: var(--ink-primary); }
