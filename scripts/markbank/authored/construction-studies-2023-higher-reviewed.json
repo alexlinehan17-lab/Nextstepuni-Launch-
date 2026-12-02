@@ -5061,7 +5061,7 @@
             "kind": "criterion",
             "verbatim": "Notes / discussion",
             "marks": 5,
-            "contextNote": "Such as: thermal blocks and continuity of insulation at the junction of the flat roof and the external block wall, as in the scheme’s model detail.",
+            "contextNote": "Thermal blocks and continuity of insulation",
             "permittedMarks": [
               0,
               1,
@@ -5283,7 +5283,7 @@
             "kind": "criterion",
             "verbatim": "Notes / discussion",
             "marks": 5,
-            "contextNote": "Such as: thermal blocks and continuity of insulation at the junction of the flat roof and the external block wall, as in the scheme’s model detail.",
+            "contextNote": "Thermal blocks and continuity of insulation",
             "permittedMarks": [
               0,
               1,
@@ -6609,7 +6609,7 @@
             "kind": "criterion",
             "verbatim": "Design detailing to prevent ingress of moisture",
             "marks": 4,
-            "contextNote": "Such as: a threshold drainage channel; a sloped threshold cill; a threshold upstand.",
+            "contextNote": "• Threshold drainage channel\n• Sloped threshold cill\n• Threshold upstand\nAny other relevant detail",
             "permittedMarks": [
               0,
               1,
@@ -6827,7 +6827,7 @@
             "kind": "criterion",
             "verbatim": "Design detailing to prevent ingress of moisture",
             "marks": 4,
-            "contextNote": "Such as: a threshold drainage channel; a sloped threshold cill; a threshold upstand.",
+            "contextNote": "• Threshold drainage channel\n• Sloped threshold cill\n• Threshold upstand\nAny other relevant detail",
             "permittedMarks": [
               0,
               1,
@@ -12448,12 +12448,15 @@
     {
       "cardId": "cons-2023-hl-q7-b",
       "priorSha256": "6cbee5550e55aae83e5a830f329a1f532e52744716adeb14a4d5b214920b8466",
-      "correctedSha256": "f6d3cbf24e95eddbaa8badf9fc00b17747186ba2374ef2ce689fbd6e9a4f162d",
+      "correctedSha256": "ac03f251ba7665c53ceb2c3dd0d7e55060dd50193c2958cc84a42163fd105763",
       "priorTotalMarks": 4,
       "correctedTotalMarks": 4,
       "priorTopicId": "cons-3-4",
       "correctedTopicId": "cons-3-7",
-      "reason": "Question wording lifted from the paper. Reshaped to the printed design-detail row; tariff unchanged (4)."
+      "reason": "Question wording lifted from the paper. Reshaped to the printed design-detail row; tariff unchanged (4). 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "f6d3cbf24e95eddbaa8badf9fc00b17747186ba2374ef2ce689fbd6e9a4f162d"
+      ]
     },
     {
       "cardId": "cons-2023-hl-q8-a",
@@ -12886,8 +12889,11 @@
     {
       "cardId": "cons-2023-hl-q7-complete",
       "priorSha256": "3e8df4d3b40a0016ed606e7d7ac6a6d23d42db3a77492de21fc6dd6a519683da",
-      "correctedSha256": "66380a733d7e4a1b3699a6cccb65f4c292a36c3d880db5723937d2fa4e34b916",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+      "correctedSha256": "72fcd88dd423d62209f97c176c1c274e5d2096f08e1488a9fd577520cfa90d17",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "66380a733d7e4a1b3699a6cccb65f4c292a36c3d880db5723937d2fa4e34b916"
+      ]
     },
     {
       "cardId": "cons-2023-hl-q8-complete",
@@ -12933,6 +12939,18 @@
       "priorSha256": "4c1e59b7efdcc0cd9ac73f7a0d7d59ec1642cdac494ad384ae2107db5c58a9ae",
       "correctedSha256": "84f444ede619f7f5b6a6afc6118020d46d0c6e4c0c7d0d5cbb819f44ce5ba122",
       "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+    },
+    {
+      "cardId": "cons-2023-hl-q5-c",
+      "priorSha256": "9274854472503588d088ab2dff6fac1f28d3e0a1c851737f9d6744aa1f97bc82",
+      "correctedSha256": "a9dd0522e83aa41703497b7ff411e3c2e2b49c110dd8e9a7c8f37e7a4452fd4d",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2023-hl-q5-complete",
+      "priorSha256": "7dc86b3095425f136adca9a7d371366e3079df68caaed1201797cbb5b4045743",
+      "correctedSha256": "2b4ee6acbd5509d0f29a060220e64ade59d305a8eaa0847e612d6380649b196d",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
     }
   ]
 }

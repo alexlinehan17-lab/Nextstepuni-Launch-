@@ -499,9 +499,12 @@ def validate(d, m, images=True, figure_dir=FIGURE_DIR, integrated=True):
         for cid, x in merged.items():  # live per-item cards withdrawn through a recorded progress alias to the kept card
             assert cid not in by_id and gone[cid]['aliasOf'] == x['aliasOf'] == aliases[cid], cid
             assert gone[cid]['priorSha256'] == x['preCorrectionSha256'] == prior['cards'][cid], cid
-        for name in ['card-source-bindings.json', 'card-corrections.json']:  # no build-time override may replace reviewed content
+        from construction_boundaries_20261201 import assert_reviewed_overrides
+        for name in ['card-source-bindings.json', 'card-corrections.json']:
             overrides = json.loads((R / 'scripts/markbank' / name).read_text()).get('construction-studies', {})
-            assert not [k for k in overrides if of_paper(k, PREFIX)], name
+            # Only the four exact, later own-question reviews may supplement
+            # these historical inputs. Unknown, changed or missing overlays fail.
+            assert_reviewed_overrides(overrides, PREFIX, name)
         assert sorted((x['file'], x['cardId']) for x in d.get('retiredBuildOverrides', [])) == sorted((f'scripts/markbank/{f}', PREFIX + k) for f, k in retired)
         assert all(x['reason'].strip() and 'override' in x for x in d.get('retiredBuildOverrides', []))
     elif integrated is False:  # before integration (None skips authored checks)

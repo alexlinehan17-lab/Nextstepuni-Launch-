@@ -468,7 +468,7 @@
             "kind": "criterion",
             "verbatim": "Preferred insulation type for attic",
             "marks": 4,
-            "contextNote": "Such as: fibreglass, blown-in cellulose, spray foam or hemp insulation.",
+            "contextNote": "• Fibreglass insulation\n• Blow in Cellulose\n• Spray-foam insulation\n• Hemp insulation",
             "permittedMarks": [
               0,
               1,
@@ -905,7 +905,7 @@
             "kind": "criterion",
             "verbatim": "Preferred insulation type for attic",
             "marks": 4,
-            "contextNote": "Such as: fibreglass, blown-in cellulose, spray foam or hemp insulation.",
+            "contextNote": "• Fibreglass insulation\n• Blow in Cellulose\n• Spray-foam insulation\n• Hemp insulation",
             "permittedMarks": [
               0,
               1,
@@ -1176,7 +1176,7 @@
             "kind": "criterion",
             "verbatim": "Pipework to collect water from roof",
             "marks": 4,
-            "contextNote": "Such as: a 125 mm eaves gutter and 65 mm downpipe.",
+            "contextNote": "• 125 mm eaves gutter\n• 65 mm downpipe",
             "permittedMarks": [
               0,
               1,
@@ -1190,7 +1190,7 @@
             "kind": "criterion",
             "verbatim": "Pipework from roof to storage tank",
             "marks": 4,
-            "contextNote": "Such as: a 100 mm underground pipe to the storage tank.",
+            "contextNote": "• 100 mm underground pipe to storage tank",
             "permittedMarks": [
               0,
               1,
@@ -1204,7 +1204,7 @@
             "kind": "criterion",
             "verbatim": "Filters and overflow pipe",
             "marks": 4,
-            "contextNote": "Such as: a debris filter and an overflow pipe from the underground tank.",
+            "contextNote": "• Debris filter\n• Overflow pipe.",
             "permittedMarks": [
               0,
               1,
@@ -1405,7 +1405,7 @@
             "kind": "criterion",
             "verbatim": "Advantage",
             "marks": 6,
-            "contextNote": "Such as: sustainable living; less flooding around the property; lower water treatment costs from reduced use.",
+            "contextNote": "• Sustainable living\n• Reduces flooding around property\n• Reduce the cost of water treatment due to reduced usage.\nAny other suitable reason will be accepted",
             "permittedMarks": [
               0,
               1,
@@ -1512,7 +1512,7 @@
             "kind": "criterion",
             "verbatim": "Pipework to collect water from roof",
             "marks": 4,
-            "contextNote": "Such as: a 125 mm eaves gutter and 65 mm downpipe.",
+            "contextNote": "• 125 mm eaves gutter\n• 65 mm downpipe",
             "permittedMarks": [
               0,
               1,
@@ -1526,7 +1526,7 @@
             "kind": "criterion",
             "verbatim": "Pipework from roof to storage tank",
             "marks": 4,
-            "contextNote": "Such as: a 100 mm underground pipe to the storage tank.",
+            "contextNote": "• 100 mm underground pipe to storage tank",
             "permittedMarks": [
               0,
               1,
@@ -1540,7 +1540,7 @@
             "kind": "criterion",
             "verbatim": "Filters and overflow pipe",
             "marks": 4,
-            "contextNote": "Such as: a debris filter and an overflow pipe from the underground tank.",
+            "contextNote": "• Debris filter\n• Overflow pipe.",
             "permittedMarks": [
               0,
               1,
@@ -1587,7 +1587,7 @@
             "kind": "criterion",
             "verbatim": "Advantage",
             "marks": 6,
-            "contextNote": "Such as: sustainable living; less flooding around the property; lower water treatment costs from reduced use.",
+            "contextNote": "• Sustainable living\n• Reduces flooding around property\n• Reduce the cost of water treatment due to reduced usage.\nAny other suitable reason will be accepted",
             "permittedMarks": [
               0,
               1,
@@ -1844,7 +1844,7 @@
             "kind": "criterion",
             "verbatim": "Advantage",
             "marks": 5,
-            "contextNote": "Such as: quick to install; cheaper than a block partition; services easily run in the wall; an environmentally friendly material.",
+            "contextNote": "Quick to install\nCheaper option than block built partition\nEasy to install services in the wall\nEnvironmentally friendly material",
             "permittedMarks": [
               0,
               1,
@@ -1859,7 +1859,7 @@
             "kind": "criterion",
             "verbatim": "Disadvantage",
             "marks": 5,
-            "contextNote": "Such as: sound travels through easily; shrinkage and swelling; heavy items hard to fix; easily damaged.",
+            "contextNote": "Difficult to stop sound travelling through\nPossibility of shrinkage and swelling\nDifficult to hang and fix heavy items on the wall\nEasier to damage partition",
             "permittedMarks": [
               0,
               1,
@@ -1951,7 +1951,7 @@
             "kind": "criterion",
             "verbatim": "Reason 1",
             "marks": 5,
-            "contextNote": "Such as: less noise in the living room; privacy for the occupants of each room.",
+            "contextNote": "• To reduce noise pollution to the living room.\n• Allow privacy to the occupants of either room\nAny other suitable reason will be accepted.",
             "permittedMarks": [
               0,
               1,
@@ -2115,7 +2115,7 @@
             "kind": "criterion",
             "verbatim": "Advantage",
             "marks": 5,
-            "contextNote": "Such as: quick to install; cheaper than a block partition; services easily run in the wall; an environmentally friendly material.",
+            "contextNote": "Quick to install\nCheaper option than block built partition\nEasy to install services in the wall\nEnvironmentally friendly material",
             "permittedMarks": [
               0,
               1,
@@ -2130,7 +2130,7 @@
             "kind": "criterion",
             "verbatim": "Disadvantage",
             "marks": 5,
-            "contextNote": "Such as: sound travels through easily; shrinkage and swelling; heavy items hard to fix; easily damaged.",
+            "contextNote": "Difficult to stop sound travelling through\nPossibility of shrinkage and swelling\nDifficult to hang and fix heavy items on the wall\nEasier to damage partition",
             "permittedMarks": [
               0,
               1,
@@ -2145,7 +2145,7 @@
             "kind": "criterion",
             "verbatim": "Reason 1",
             "marks": 5,
-            "contextNote": "Such as: less noise in the living room; privacy for the occupants of each room.",
+            "contextNote": "• To reduce noise pollution to the living room.\n• Allow privacy to the occupants of either room\nAny other suitable reason will be accepted.",
             "permittedMarks": [
               0,
               1,
@@ -2817,7 +2817,7 @@
             "kind": "criterion",
             "verbatim": "Risk 1",
             "marks": 5,
-            "contextNote": "Such as: hearing damage from excessive noise; electrical injury from exposed live cables.",
+            "contextNote": "• Damage to hearing due to excessive noise\n• Electrical injury due to encountering exposed live cables\nAny other suitable reason will be accepted.",
             "permittedMarks": [
               0,
               1,
@@ -3149,7 +3149,7 @@
             "kind": "criterion",
             "verbatim": "Risk 1",
             "marks": 5,
-            "contextNote": "Such as: hearing damage from excessive noise; electrical injury from exposed live cables.",
+            "contextNote": "• Damage to hearing due to excessive noise\n• Electrical injury due to encountering exposed live cables\nAny other suitable reason will be accepted.",
             "permittedMarks": [
               0,
               1,
@@ -3344,7 +3344,7 @@
             "kind": "criterion",
             "verbatim": "Reason 1",
             "marks": 5,
-            "contextNote": "Such as: a safe area to socialise and entertain; a private area to enjoy the outdoors.",
+            "contextNote": "• Safe area to socialise and entertain\n• Private area for the family to enjoy the outdoors",
             "permittedMarks": [
               0,
               1,
@@ -3714,7 +3714,7 @@
             "kind": "criterion",
             "verbatim": "Advantage 1",
             "marks": 5,
-            "contextNote": "Such as: wellbeing; better air quality; pollinators attracted to the garden.",
+            "contextNote": "• Promotes wellbeing\n• Improves air quality\n• Attracts pollinators to the garden\nAny other valid reason",
             "permittedMarks": [
               0,
               1,
@@ -3826,7 +3826,7 @@
             "kind": "criterion",
             "verbatim": "Reason 1",
             "marks": 5,
-            "contextNote": "Such as: a safe area to socialise and entertain; a private area to enjoy the outdoors.",
+            "contextNote": "• Safe area to socialise and entertain\n• Private area for the family to enjoy the outdoors",
             "permittedMarks": [
               0,
               1,
@@ -4032,7 +4032,7 @@
             "kind": "criterion",
             "verbatim": "Advantage 1",
             "marks": 5,
-            "contextNote": "Such as: wellbeing; better air quality; pollinators attracted to the garden.",
+            "contextNote": "• Promotes wellbeing\n• Improves air quality\n• Attracts pollinators to the garden\nAny other valid reason",
             "permittedMarks": [
               0,
               1,
@@ -4285,7 +4285,7 @@
             "kind": "criterion",
             "verbatim": "Suitable wood",
             "marks": 4,
-            "contextNote": "Such as: cedar, larch, Douglas fir, oak or teak.",
+            "contextNote": "• Cedar\n• Larch\n• Douglas Fir\n• Oak\n• Teak",
             "permittedMarks": [
               0,
               1,
@@ -4527,7 +4527,7 @@
             "kind": "criterion",
             "verbatim": "Advantage 1",
             "marks": 6,
-            "contextNote": "Such as: more usable space; an extra draught barrier.",
+            "contextNote": "• Increase the usable space\n• Create an extra draught barrier\nAny other valid reason",
             "permittedMarks": [
               0,
               1,
@@ -4636,7 +4636,7 @@
             "kind": "criterion",
             "verbatim": "Suitable wood",
             "marks": 4,
-            "contextNote": "Such as: cedar, larch, Douglas fir, oak or teak.",
+            "contextNote": "• Cedar\n• Larch\n• Douglas Fir\n• Oak\n• Teak",
             "permittedMarks": [
               0,
               1,
@@ -4724,7 +4724,7 @@
             "kind": "criterion",
             "verbatim": "Advantage 1",
             "marks": 6,
-            "contextNote": "Such as: more usable space; an extra draught barrier.",
+            "contextNote": "• Increase the usable space\n• Create an extra draught barrier\nAny other valid reason",
             "permittedMarks": [
               0,
               1,
@@ -5842,12 +5842,15 @@
     {
       "cardId": "cons-2022-ol-q3-a",
       "priorSha256": "e7b0c25a4e8a68f9e7ee3609632a08f2e3cf97f9884b6b60ede336ddd9887dc9",
-      "correctedSha256": "70866a3340432a2095e1f8353dc2c05044dd4bc15a49002e67154e4102eb6fad",
+      "correctedSha256": "1307a6157e7ac9f5465859ac343a91c2284599ef127db73cfaa8ac9926a0b030",
       "priorTotalMarks": 16,
       "correctedTotalMarks": 16,
       "priorTopicId": "cons-5-4",
       "correctedTopicId": "cons-5-4",
-      "reason": "Question wording lifted from the paper. Reshaped to the printed sketch and three pipework rows (4 each); tariff unchanged (16)."
+      "reason": "Question wording lifted from the paper. Reshaped to the printed sketch and three pipework rows (4 each); tariff unchanged (16). 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "70866a3340432a2095e1f8353dc2c05044dd4bc15a49002e67154e4102eb6fad"
+      ]
     },
     {
       "cardId": "cons-2022-ol-q3-b",
@@ -5865,12 +5868,15 @@
     {
       "cardId": "cons-2022-ol-q3-c",
       "priorSha256": "0714d506a365fd9bdd05b5a943bd80c638a2326b5ece97b3ed551330effb26a9",
-      "correctedSha256": "e0807532f764c6a1147b4ccfeecabaf1de8c7b2034119a06a4b8411e03ab42fb",
+      "correctedSha256": "5c8750e2331e917c2e8a8db51ffcab9917c58bfc6806b6af659c770e882fc228",
       "priorTotalMarks": 6,
       "correctedTotalMarks": 6,
       "priorTopicId": "cons-5-4",
       "correctedTopicId": "cons-5-4",
-      "reason": "Question wording lifted from the paper. Reshaped to the printed advantage row; tariff unchanged (6)."
+      "reason": "Question wording lifted from the paper. Reshaped to the printed advantage row; tariff unchanged (6). 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "e0807532f764c6a1147b4ccfeecabaf1de8c7b2034119a06a4b8411e03ab42fb"
+      ]
     },
     {
       "cardId": "cons-2022-ol-q4-a",
@@ -5885,12 +5891,15 @@
     {
       "cardId": "cons-2022-ol-q4-c",
       "priorSha256": "7c4a822feb8ea2daa453b4a50ad9f47b5bd7c7704e330cfeb480948ef217fd1c",
-      "correctedSha256": "697a668db4d9f37afeede78c7c67bc025b15772a9b1e25f7b4223502e1d41083",
+      "correctedSha256": "73188b2308314df9b7d4e168267e7c82f5c83b7d5fee86a4b8fd1b8aad51a535",
       "priorTotalMarks": 10,
       "correctedTotalMarks": 10,
       "priorTopicId": "cons-1-1",
       "correctedTopicId": "cons-1-2",
-      "reason": "Question wording lifted from the paper. Split into the two printed reasons (5 each); tariff unchanged (10)."
+      "reason": "Question wording lifted from the paper. Split into the two printed reasons (5 each); tariff unchanged (10). 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "697a668db4d9f37afeede78c7c67bc025b15772a9b1e25f7b4223502e1d41083"
+      ]
     },
     {
       "cardId": "cons-2022-ol-q5-a",
@@ -5921,12 +5930,15 @@
     {
       "cardId": "cons-2022-ol-q6-b",
       "priorSha256": "2615745c69e46d5ebce3d444de1b1bc1534828c63a80c47ef7014febca2fb9f7",
-      "correctedSha256": "58a0b96c5ccae42280a132eb1576f0c70dc6824ca6f3d8d8e643bc000edad40e",
+      "correctedSha256": "ec88b665ad4b391d6b6c0f4d376e9506f531081a61aeef74a3e10fffde865eb0",
       "priorTotalMarks": 10,
       "correctedTotalMarks": 10,
       "priorTopicId": "cons-9-4",
       "correctedTopicId": "cons-1-8",
-      "reason": "Question wording lifted from the paper. Split into the two printed risks (5 each); tariff unchanged (10)."
+      "reason": "Question wording lifted from the paper. Split into the two printed risks (5 each); tariff unchanged (10). 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "58a0b96c5ccae42280a132eb1576f0c70dc6824ca6f3d8d8e643bc000edad40e"
+      ]
     },
     {
       "cardId": "cons-2022-ol-q6-c",
@@ -5944,12 +5956,15 @@
     {
       "cardId": "cons-2022-ol-q7-a",
       "priorSha256": "aa0ba1cea4b670009f6c0f184cd5c657162a0793833ab5c8537a3d07b50d8a1a",
-      "correctedSha256": "b13a3b9a5ea1ed7d38cb32d0afb01bdd469530cda4b32d641f37d929a0408da4",
+      "correctedSha256": "ff947247e861563e2d8cef186a043a8a29ee1b44d32723b2a6bd8ac8e1981d72",
       "priorTotalMarks": 10,
       "correctedTotalMarks": 10,
       "priorTopicId": "cons-1-1",
       "correctedTopicId": "cons-1-2",
-      "reason": "Question wording lifted from the paper. Split into the two printed reasons (5 each); tariff unchanged (10)."
+      "reason": "Question wording lifted from the paper. Split into the two printed reasons (5 each); tariff unchanged (10). 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "b13a3b9a5ea1ed7d38cb32d0afb01bdd469530cda4b32d641f37d929a0408da4"
+      ]
     },
     {
       "cardId": "cons-2022-ol-q7-b",
@@ -5967,12 +5982,15 @@
     {
       "cardId": "cons-2022-ol-q7-c",
       "priorSha256": "4b10d8dce8673603bcd01c8b80388f18a961c904c0aac93ec2272be7535f451b",
-      "correctedSha256": "3ddfd980700d2ec3a4291b982451178cb9bae87c16758134258b2776fc9eba0e",
+      "correctedSha256": "3e78931e2d95c03569bacad2b878b03871f70dc5e3c7f2758599c9047cac981e",
       "priorTotalMarks": 10,
       "correctedTotalMarks": 10,
       "priorTopicId": "cons-1-1",
       "correctedTopicId": "cons-1-2",
-      "reason": "Question wording lifted from the paper. Split into the two printed advantages (5 each); tariff unchanged (10)."
+      "reason": "Question wording lifted from the paper. Split into the two printed advantages (5 each); tariff unchanged (10). 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "3ddfd980700d2ec3a4291b982451178cb9bae87c16758134258b2776fc9eba0e"
+      ]
     },
     {
       "cardId": "cons-2022-ol-q8-None-strip-foundation",
@@ -5987,12 +6005,15 @@
     {
       "cardId": "cons-2022-ol-q9-a",
       "priorSha256": "c85fbfbe8ab91863b5063d75fabbb83b4d00bc31d60aa9751ee6e7da90879d55",
-      "correctedSha256": "1c5bacd8d70608ea10ab94a5877d05f798262a0c87c1ba71b9c5e0d7c4ddc3b2",
+      "correctedSha256": "e8cdbe1a160e841de6e6c3e1ac216669c9647ee3c36e8812941d4966dde6d729",
       "priorTotalMarks": 12,
       "correctedTotalMarks": 12,
       "priorTopicId": "cons-3-3",
       "correctedTopicId": "cons-3-2",
-      "reason": "Question wording lifted from the paper. Split into the printed wood (4) and two reasons (4 each); tariff unchanged (12)."
+      "reason": "Question wording lifted from the paper. Split into the printed wood (4) and two reasons (4 each); tariff unchanged (12). 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "1c5bacd8d70608ea10ab94a5877d05f798262a0c87c1ba71b9c5e0d7c4ddc3b2"
+      ]
     },
     {
       "cardId": "cons-2022-ol-q9-b",
@@ -6007,12 +6028,15 @@
     {
       "cardId": "cons-2022-ol-q9-c",
       "priorSha256": "2b81edd0212d67d60c8fdb2dd779f9fb39bc24251c12d09bfd81d3d4b7c31b9e",
-      "correctedSha256": "66c6ad24250e87c166aa24d94c7a0695e3b988b16a383b77e6f49cbd96b03b58",
+      "correctedSha256": "5cb8f035e21cb69fe88b133b81100affaed2adbe0db1cc436211d2577e818911",
       "priorTotalMarks": 12,
       "correctedTotalMarks": 12,
       "priorTopicId": "cons-1-1",
       "correctedTopicId": "cons-1-2",
-      "reason": "Question wording lifted from the paper. Split into the two printed reasons (6 each); tariff unchanged (12)."
+      "reason": "Question wording lifted from the paper. Split into the two printed reasons (6 each); tariff unchanged (12). 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "66c6ad24250e87c166aa24d94c7a0695e3b988b16a383b77e6f49cbd96b03b58"
+      ]
     }
   ],
   "selectionLedger": {
@@ -6340,29 +6364,39 @@
     {
       "cardId": "cons-2022-ol-q2-a",
       "priorSha256": "a0449a0f7be9b03a9d117068a595d1a9747fa3aae5274b5da80dee57f90fd6a4",
-      "correctedSha256": "6807444d28986d0e14650c05a98be1e60c29e8b74725c6fd1e545bb033bf24a7",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+      "correctedSha256": "bbc167f648ee0818fbb11759d0edcd6609316e581f4151629dfb6a7f71723912",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "6807444d28986d0e14650c05a98be1e60c29e8b74725c6fd1e545bb033bf24a7"
+      ]
     },
     {
       "cardId": "cons-2022-ol-q2-complete",
       "priorSha256": "cc7fbdb4794a9ab309187340e270a4ae7f45765f74d3800ac0c2f11c572e0917",
-      "correctedSha256": "dc393944ceaaadb22bdacce8cbee4269663abb40cb57d41664f304f020fcff91",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+      "correctedSha256": "6c96fc0c0c7b06a363252ae9dc89d344f7563652286da431c90b19a3f9cd91bc",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "dc393944ceaaadb22bdacce8cbee4269663abb40cb57d41664f304f020fcff91"
+      ]
     },
     {
       "cardId": "cons-2022-ol-q6-complete",
       "priorSha256": "5a11e905dac4c1947a363e05d1bf18eae315a1226afab982272bf4e816736586",
-      "correctedSha256": "5d053b35978985b6120d2e58f3411667787972e63e63840b5ffe2d652a7ed090",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged.",
+      "correctedSha256": "3cd3e7a2e936f47c4ecb569c8869c49a7768f577dd8abb6b97f17e7dba50840d",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
       "supersededSha256": [
-        "799e4607bf6741d2dd98303b04aa7e80a5d65c46f37e2c192e83fddf160c7827"
+        "799e4607bf6741d2dd98303b04aa7e80a5d65c46f37e2c192e83fddf160c7827",
+        "5d053b35978985b6120d2e58f3411667787972e63e63840b5ffe2d652a7ed090"
       ]
     },
     {
       "cardId": "cons-2022-ol-q7-complete",
       "priorSha256": "7b6a7f3ccb9e7e4b6ebcc7b6fa2e087ae7740a2ff003d95ab08c4491ada002aa",
-      "correctedSha256": "bf0ada9cfdd91307155db25c7aa657ccd930fb79b265475723b1b95d7c18cf7a",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+      "correctedSha256": "d277e0c1f0df8a85b6f9aa0b33775bbd47a5cf2ac26846f8e128f14469ce0525",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "bf0ada9cfdd91307155db25c7aa657ccd930fb79b265475723b1b95d7c18cf7a"
+      ]
     },
     {
       "cardId": "cons-2022-ol-q1-complete",
@@ -6373,14 +6407,35 @@
     {
       "cardId": "cons-2022-ol-q3-complete",
       "priorSha256": "986fcd64d3c93b41d4b1f8f39a4185128c49d5b562559e34e7fc5c6d57a040c0",
-      "correctedSha256": "dc8aad225b0cf3fdf2f822ce24c506ce157918fedf620e952933096d30acf2c5",
-      "reason": "The details the scheme lists for the drawing, each at its printed price, are the options of the row's group; the row itself, its text and its marks are unchanged."
+      "correctedSha256": "705c4b91f34e12b813ac0e546de5155712e33a37911c5a53b183996babcf2d58",
+      "reason": "The details the scheme lists for the drawing, each at its printed price, are the options of the row's group; the row itself, its text and its marks are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "dc8aad225b0cf3fdf2f822ce24c506ce157918fedf620e952933096d30acf2c5"
+      ]
     },
     {
       "cardId": "cons-2022-ol-q5-complete",
       "priorSha256": "5e7c38203d10c722cf9ced0f565bc3fbfdcbebd2965c103b53ca67163f536328",
       "correctedSha256": "44730914ef6946d8fb8e69fcbc1d12372f5283912ed80fcfcbb1f46ec4586bf1",
       "reason": "The details the scheme lists for the drawing, each at its printed price, are the options of the row's group; the row itself, its text and its marks are unchanged."
+    },
+    {
+      "cardId": "cons-2022-ol-q4-b",
+      "priorSha256": "a65af6bd9395633e6fce6e46a820ee07ada3eb9ae0ce89673833e7310137aaca",
+      "correctedSha256": "7b821958b0b011e091edd1c36877a77cec5fbdf125ae703e1a65a6e311312562",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2022-ol-q4-complete",
+      "priorSha256": "4c172bc53cbe378f531dec1769c58f5dddcaa7443c997b29243373f2514916a4",
+      "correctedSha256": "81ed3a34082aeb2747b3eefe0e956211ede67d86570826d4d42462ff80bfbe08",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2022-ol-q9-complete",
+      "priorSha256": "19ad3c0b93a040b723093378b5c26befa8d936b850d836d21f8e210b5d719f13",
+      "correctedSha256": "10faee6c715a0acc2091058d8e36b729566af33650abcb4c88cd2ed14bf98f85",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
     }
   ]
 }
