@@ -174,7 +174,8 @@ try {
 
     let figureEnlarged = 0;
     const panning = [];
-    const figureCount = Number(Boolean(card.questionFigureKey)) + Number(Boolean(card.figureKey));
+    const figureCount = Number(Boolean(card.questionFigureKey || card.questionFigure)) + Number(Boolean(card.figureKey || card.figure));
+    assert.equal(await pane.getByRole('button', { name: /^Enlarge:/ }).count(), figureCount, `${name}: every supplied figure is exercised`);
     if (card.id === 'clas-2026-hl-q3b') {
       const prompt = await pane.getByTestId('mark-bank-question-text').boundingBox();
       const table = await pane.locator('img[src*="matching-table"]').boundingBox();
@@ -451,6 +452,14 @@ try {
       for (const [rowIndex, row] of card.rows.entries()) {
         assert.ok(shown.includes(normal(row.verbatim)), `${name}: every original guidance word`);
         assert.equal(row.marks, null);
+        if (row.verbatim.includes('\n\n')) {
+          const paragraph = await guidance.locator('p').evaluateAll((nodes, expected) => {
+            const node = nodes.find(p => p.textContent === expected);
+            return node ? { text: node.textContent, whitespace: getComputedStyle(node).whiteSpace } : null;
+          }, row.verbatim);
+          assert.equal(paragraph?.text, row.verbatim, `${name}: original paragraphs complete`);
+          assert.equal(paragraph?.whitespace, 'pre-line', `${name}: original paragraph spacing visible`);
+        }
         for (let start = 0, chunk = 1; start < row.verbatim.length; chunk++) {
           let end = Math.min(start + 180, row.verbatim.length);
           if (end < row.verbatim.length) { const split = row.verbatim.lastIndexOf(' ', end); if (split > start + 80) end = split; }
@@ -487,6 +496,18 @@ try {
       assert.ok((await scheme.innerText()).includes(`Assess your complete answer against the ${card.totalMarks}-mark total.`));
       await scheme.getByText(`Assess your complete answer against the ${card.totalMarks}-mark total.`, { exact: false }).scrollIntoViewIfNeeded();
       await page.screenshot({ path: resolve(output, `${name}-whole-response-bottom.png`), animations: 'disabled' });
+    }
+    if (card.id === 'clas-2010-ol-t10iiic') {
+      const instruction = 'NB Answers may contain valid points other than those listed.';
+      assert.equal(card.rows.length, 1);
+      assert.equal(card.rows[0].contextNote, instruction);
+      assert.equal(await scheme.getByRole('button', { name: /NB Answers may contain/ }).count(), 0, `${name}: general instruction is not an answer claim`);
+      assert.equal(await scheme.getByRole('checkbox', { name: /NB Answers may contain/ }).count(), 0);
+      assert.equal(await scheme.getByText('0 marks', { exact: true }).count(), 0);
+      const note = scheme.getByText(instruction, { exact: true });
+      await note.scrollIntoViewIfNeeded();
+      assert.ok(await note.isVisible(), `${name}: complete unpriced general instruction`);
+      await page.screenshot({ path: resolve(output, `${name}-instruction-visible.png`), animations: 'disabled' });
     }
     const openRows = card.rows.filter(row => row.kind === 'anyN' && row.openList && row.group);
     for (const [index, row] of openRows.entries()) {

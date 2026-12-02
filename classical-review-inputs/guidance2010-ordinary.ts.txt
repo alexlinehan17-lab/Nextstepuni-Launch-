@@ -10600,7 +10600,7 @@ export const CARDS: SecCard[] = [
     answerPresentation: "reference",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "30 marks. There are two main factors here. The workers are the only group that are allowed to own property. However, Socrates insists that extremes of wealth and poverty must not be countenanced. He claims that workers who become rich will become idle and careless and worse at their trade. At the other extreme, the really poverty-stricken worker will be unable to provide himself with tools and other necessities of his trade. Thus, his work will deteriorate and he will not be able to pass on his skills to his son and pupils.", marks: null },
+    { id: "guidance", kind: "point", verbatim: "30 marks. There are two main factors here. The workers are the only group that are allowed to own property. However, Socrates insists that extremes of wealth and poverty must not be countenanced. He claims that workers who become rich will become idle and careless and worse at their trade.\n\nAt the other extreme, the really poverty-stricken worker will be unable to provide himself with tools and other necessities of his trade. Thus, his work will deteriorate and he will not be able to pass on his skills to his son and pupils.", marks: null },
     { id: "other-valid-points", kind: "point", verbatim: "NB Answers may contain valid points other than those listed.", marks: null },
     ],
     sourceMaterial: {
@@ -11414,8 +11414,7 @@ export const CARDS: SecCard[] = [
     questionText: "How does the Colosseum in Rome differ from the amphitheatre shown in Photograph G?",
     tariffModel: {"kind":"fixed"}, totalMarks: 25,
     rows: [
-    { id: "differences", kind: "anyN", verbatim: "25 marks. (9,8,8) Three significant differences required.", marks: 25, openList: true, group: {"claimMax":3,"perOption":9,"perOptionSteps":[9,8,8],"options":[],"unlistedAnswersOnly":true} },
-    { id: "other-valid-points", kind: "point", verbatim: "NB Answers may contain valid points other than those listed.", marks: null },
+    { id: "differences", kind: "anyN", verbatim: "25 marks. (9,8,8) Three significant differences required.", marks: 25, contextNote: "NB Answers may contain valid points other than those listed.", openList: true, group: {"claimMax":3,"perOption":9,"perOptionSteps":[9,8,8],"options":[],"unlistedAnswersOnly":true} },
     ],
     sourceMaterial: {
           "kind": "source-question",

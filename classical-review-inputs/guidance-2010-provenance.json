@@ -1,15 +1,15 @@
 {
-  "at": "2026-12-02T17:15:28.861577+00:00",
-  "sourceHead": "f7322cd8cb6cd388527811638fada2b6438c682d",
+  "at": "2026-12-02T18:32:47.793032+00:00",
+  "sourceHead": "9f1e7c499932d3540b8ccefa6b2b6074567f2ed6",
   "approvedDesign": "901ec6850a14a0dfa882ef6b58613720b5a9186f",
   "approvedQAParent": "0b9b582155ad9936b41ef002fb042479e50b72a1",
   "exactSourceOverlays": {
     "components/MarkBank/cards/classical-studies/higher.ts": "e737a18cb43f3bd9372bf1bd3d9bd8dd56ac8323da5d5bdb43f25eeee4addf78",
-    "components/MarkBank/cards/classical-studies/ordinary.ts": "67dc2491d11836da0bd3ed0b06be473e2375c1f7d93f578aed23efb4e81fd1de",
+    "components/MarkBank/cards/classical-studies/ordinary.ts": "974f1b75e420596159ba15e206d62c77fd04c953554c5d1d95f1e16acc9b3e5a",
     "components/MarkBank/cards/sizes.json": "15199b385e1bdd1f2751714b47137358b7100776e107306da24c3493abc334cb",
     "data/atlasModel/classical-studies.json": "26b3ab487d182a235a318a2c8865e3e69092a1ac9e8c1b177edb57ef975ca493",
     "components/MarkBank/figures-classical-studies.json": "fd8b3801ae5b228e1b13176cde7b564d743431e43ef57dd2aea9fe336bd6b33b",
-    "test/classical2010OrdinaryGuidance.test.tsx": "ee4cec48a33ebefebf80a444488f9581a25d42a39c3e3f949370735810fd789b",
+    "test/classical2010OrdinaryGuidance.test.tsx": "d24fe8d1dcdbd5ff30a955b00f61de46654b325462661973f278d618b282954d",
     "test/markBankReferenceGuidance.test.tsx": "6b3264ea4be7eea0367d7573e9179d964a206dc9b64ba92b1a0d6fd1297364cd",
     "test/markBankUnlistedOnlyAnswers.test.tsx": "8586d47243098005045405ba2d25b85fe87e53a105cec60454e391a0879e65d1",
     "scripts/markbank/unlistedAnswerGroup.mjs": "d78ae1e697d99431c451cbe0667c522c33900ed79dd152f5f743619e90d9efe8",
@@ -121,5 +121,26 @@
     "browserSyntax": "PASS",
     "initialSparseFixtureFailuresRetained": true,
     "exactHEADTypeFixturesRestored": 439
+  },
+  "previousSourceHead": "f7322cd8cb6cd388527811638fada2b6438c682d",
+  "previousVisualRun": 46935744400,
+  "priorVisualNotAcceptedBecause": [
+    "Comparison general instruction was selectable at0marks.",
+    "Wealth/poverty original paragraph break missing.",
+    "Harness checked only authored figure keys, not generated figure objects, so Enlarge was skipped."
+  ],
+  "freshVisualAcceptancePending": true,
+  "narrowVisualSuccessorChecks": {
+    "at": "2026-12-02T18:34:50.057434+00:00",
+    "affectedTests": 36,
+    "suites": 1,
+    "scopedLint": "PASS",
+    "browserSyntax": "PASS",
+    "sharedFrameAndReaderUnchangedSincePrior59Checks": true,
+    "sourceSuccessorMandatoryChecks": 297,
+    "sourceTypes": "PASS",
+    "sourceLint": "PASS",
+    "figureCoverageCorrection": "Recognise runtime questionFigure/figure objects as well as authored keys; require every Enlarge control to be exercised. Six actual figures now covered in four modes.",
+    "originalParagraphAndUnpricedInstructionBrowserAssertions": true
   }
 }
