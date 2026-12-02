@@ -31,6 +31,7 @@ import review2022 from '../scripts/markbank/authoring/reviewed/applied-maths/202
 import review2023 from '../scripts/markbank/authoring/reviewed/applied-maths/2023.json';
 import review2024 from '../scripts/markbank/authoring/reviewed/applied-maths/2024.json';
 import review2025 from '../scripts/markbank/authoring/reviewed/applied-maths/2025.json';
+import generatorRefresh from '../scripts/markbank/authoring/reviews/applied-generator-refresh-20261201.json';
 
 vi.mock('../components/PaperTrail/vaultDocs', () => ({ vaultPdf: vi.fn(async () => ({})) }));
 const crop = vi.hoisted(() => vi.fn());
@@ -359,7 +360,9 @@ describe('Applied Mathematics independently reviewed 2024 tasks', () => {
     // The ligature repair (scripts/markbank/authoring/patch_deck_ligatures.py)
     // restored letters the SEC PDFs' "tt" glyph had dropped in five of these
     // superseded legacy blocks. Undoing exactly that repair must give back the
-    // block each correction recorded, so nothing else in the block has moved.
+    // historical block each correction recorded, so nothing else has moved.
+    // The generator now pins the current corrected bytes as well; retain both
+    // checks so refreshing those guards cannot erase their original evidence.
     const LIGATURE_REPAIRED: Record<string, [string, string][]> = {
       'am-2024-hl-2-b-ii': [['is attached to', 'is atached to']],
       'am-2024-hl-8-b': [['is written in terms', 'is writen in terms']],
@@ -369,6 +372,7 @@ describe('Applied Mathematics independently reviewed 2024 tasks', () => {
     };
     const asRecorded = (cardId: string, block: string) => (LIGATURE_REPAIRED[cardId] ?? [])
       .reduce((text, [printed, misread]) => text.split(printed).join(misread), block);
+    expect(generatorRefresh.guards.map(item => item.id).sort()).toEqual(Object.keys(LIGATURE_REPAIRED).sort());
     for (const paper of review2024.papers) {
       const deck = paper.level === 'higher' ? HIGHER : ORDINARY;
       const source = readFileSync(`components/MarkBank/cards/applied-maths/${paper.level}.ts`, 'utf8');
@@ -376,8 +380,14 @@ describe('Applied Mathematics independently reviewed 2024 tasks', () => {
       expect(paper.cardCorrections).toHaveLength(paper.level === 'higher' ? 37 : 47);
       for (const correction of paper.cardCorrections) {
         const block = blocks.find(value => value.match(/^ {4}id: "([^"]+)"/m)?.[1] === correction.cardId)!;
-        expect(createHash('sha256').update(asRecorded(correction.cardId, block)).digest('hex'), correction.cardId)
+        expect(createHash('sha256').update(block).digest('hex'), correction.cardId)
           .toBe(correction.originalBlockSha256);
+        const refresh = generatorRefresh.guards.find(item => item.id === correction.cardId);
+        if (refresh) {
+          expect(refresh.actual).toBe(correction.originalBlockSha256);
+          expect(createHash('sha256').update(asRecorded(correction.cardId, block)).digest('hex'), correction.cardId)
+            .toBe(refresh.before);
+        }
         const matches = deck.filter(item => item.id === correction.cardId);
         expect(matches).toHaveLength(1);
         expect(matches[0]).toBe(card(correction.cardId));

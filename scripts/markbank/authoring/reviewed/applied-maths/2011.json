@@ -2104,12 +2104,15 @@
             2
           ],
           "paperRegions": [
-            [
-              0.05,
-              0.325,
-              0.96,
-              0.67
-            ]
+            {
+              "p": 2,
+              "r": [
+                0.08736266,
+                0.33847981,
+                0.92402814,
+                0.51425178
+              ]
+            }
           ],
           "schemePage": 5,
           "schemeRegion": [
@@ -2136,7 +2139,7 @@
               ]
             }
           ],
-          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are perpendicular unit vectors: horizontal and vertical, or east and north, as appropriate."
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q2(ii)",
@@ -2174,7 +2177,7 @@
               ]
             }
           ],
-          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are perpendicular unit vectors: horizontal and vertical, or east and north, as appropriate."
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q2(iii)",
@@ -2220,7 +2223,7 @@
               ]
             }
           ],
-          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are perpendicular unit vectors: horizontal and vertical, or east and north, as appropriate."
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q2(iv)",
@@ -2258,7 +2261,7 @@
               ]
             }
           ],
-          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are perpendicular unit vectors: horizontal and vertical, or east and north, as appropriate."
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q2(v) — Distance travelled by ship A",
@@ -2296,7 +2299,7 @@
               ]
             }
           ],
-          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are perpendicular unit vectors: horizontal and vertical, or east and north, as appropriate.",
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question.",
           "practiceFocus": "Distance travelled by ship A"
         },
         {
@@ -2335,7 +2338,7 @@
               ]
             }
           ],
-          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are perpendicular unit vectors: horizontal and vertical, or east and north, as appropriate.",
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question.",
           "practiceFocus": "Distance travelled by ship B"
         },
         {
@@ -2374,7 +2377,7 @@
               ]
             }
           ],
-          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are perpendicular unit vectors: horizontal and vertical, or east and north, as appropriate."
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q3(ii)",
@@ -2412,7 +2415,7 @@
               ]
             }
           ],
-          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are perpendicular unit vectors: horizontal and vertical, or east and north, as appropriate."
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q3(iii)",
@@ -2450,7 +2453,7 @@
               ]
             }
           ],
-          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are perpendicular unit vectors: horizontal and vertical, or east and north, as appropriate."
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q3(iv)",
@@ -2488,7 +2491,7 @@
               ]
             }
           ],
-          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are perpendicular unit vectors: horizontal and vertical, or east and north, as appropriate."
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q3(v)",
@@ -2526,7 +2529,7 @@
               ]
             }
           ],
-          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are perpendicular unit vectors: horizontal and vertical, or east and north, as appropriate."
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q4(a)(i)",

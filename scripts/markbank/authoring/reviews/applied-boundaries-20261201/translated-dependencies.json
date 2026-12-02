@@ -1,0 +1,128 @@
+[
+  {
+    "year": 2011,
+    "path": "scripts/markbank/authoring/translated/applied-maths/2011.json",
+    "acceptedCropLedgerSha256": [
+      "5a01358eed81cc16a287adc11e0e781c9aa2e3acb5988b6b975b9ef0d7de3e7d",
+      "815b9191caf737d43fb5801040806b9df5483377247d27afc197262f935e2681"
+    ],
+    "nativeContentSha256": "940eff49116055246ba80cde8610a72f310a4a703211b5a6ae35ec8e9fda6ef5"
+  },
+  {
+    "year": 2012,
+    "path": "scripts/markbank/authoring/translated/applied-maths/2012.json",
+    "acceptedCropLedgerSha256": [
+      "3c924147d726de2384458252a16dcc78a93f31b2194ba26726c3da5d4f6b5fec",
+      "f896232059d93d5f286262600d3014035ff0ef37e82f8c8f15f81bde00abdbb3"
+    ],
+    "nativeContentSha256": "549b1e4fdf01c5c70e45248ced698d610d63538ed3bb2bf4a961f329ef536ce7"
+  },
+  {
+    "year": 2013,
+    "path": "scripts/markbank/authoring/translated/applied-maths/2013.json",
+    "acceptedCropLedgerSha256": [
+      "320f376318fa928522488201804355882421365e45e6ba8be136b5d033f50899",
+      "cd36b2465675fd25e293fd713af4494a6c2f75a72f3e7438f55d344b7cdd95b6"
+    ],
+    "nativeContentSha256": "842238343c6a7fb0384826de8128aa28b8b66afcd1a252984f76e25dbf5e21fb"
+  },
+  {
+    "year": 2014,
+    "path": "scripts/markbank/authoring/translated/applied-maths/2014.json",
+    "acceptedCropLedgerSha256": [
+      "4fcd79c5eb2e4aa7434c8b945ea76c62dcfdce80fee6f2c5c45c1bf41ccda9a0",
+      "95f35bc3bba35323123751097c1c55be8e1c78da2aead97bc6e60557821597bb"
+    ],
+    "nativeContentSha256": "e4a0b1aa9b2e8f569d98cb3854a871c96f97ec8cf60eda0f24f8ab38e1b8cd8d"
+  },
+  {
+    "year": 2015,
+    "path": "scripts/markbank/authoring/translated/applied-maths/2015.json",
+    "acceptedCropLedgerSha256": [
+      "149e12cf868e3a89df7cd0d031e9ff275278046258335e6aa692a9629fe9c8a9",
+      "33c3237bfcf3eec5819bffd97eba09e6ea8209bdd1a67af48e0705dbae797e33"
+    ],
+    "nativeContentSha256": "ae050008fc324bdd31b997d54de4401f3bd57c16277857e4181fa668a1debd80"
+  },
+  {
+    "year": 2016,
+    "path": "scripts/markbank/authoring/translated/applied-maths/2016.json",
+    "acceptedCropLedgerSha256": [
+      "441e8984cab6f906cbc3c372c98d80dc5c8d2129d892c3de3ac368ea9a6705dd",
+      "da716c7a939df0d85943ec3c8c5abcf88596802deb2450933f28439d895dcd62"
+    ],
+    "nativeContentSha256": "ef5d9b54cf7cf9ef0d860b733b7a868752b582b183ac261245dbec4fc7c5760b"
+  },
+  {
+    "year": 2017,
+    "path": "scripts/markbank/authoring/translated/applied-maths/2017.json",
+    "acceptedCropLedgerSha256": [
+      "1c236c026bf53fe150b5c27d3be78001965781cab1b2ca5b5526588a92577831",
+      "96e045752f4cdc50e913f652fd48f75bb1fce25151d9b4e50422380e66f4e60a"
+    ],
+    "nativeContentSha256": "bba00f2c8ec8ba2bb12bac19279b56abf72434452c4942834f85cd4d3dca1a62"
+  },
+  {
+    "year": 2018,
+    "path": "scripts/markbank/authoring/translated/applied-maths/2018.json",
+    "acceptedCropLedgerSha256": [
+      "2c01233c4dd286ad7559cf739c0020240e9367d5b449fe67bbee3acc42b21836",
+      "cbcd0c57f19b18202a3ee507f0054ade824afe4b36c927943f09d3906a9a6322"
+    ],
+    "nativeContentSha256": "f2654fa3420ce85916a2d087da3ac5985ff049c0c99b24f6f04fa8de500967aa"
+  },
+  {
+    "year": 2019,
+    "path": "scripts/markbank/authoring/translated/applied-maths/2019.json",
+    "acceptedCropLedgerSha256": [
+      "0cc06d1f781432adebf9141aa8230a83530ab0b0c5566b6086e11411f2fd19de",
+      "af3ccfe9700bf0a64e263c41899687c23926154409ea6a4f2476e4193bd6699c"
+    ],
+    "nativeContentSha256": "33f38ca9ffc34c4a6cfd304894787674613bee48d085ec40c02e3c944c348d3f"
+  },
+  {
+    "year": 2021,
+    "path": "scripts/markbank/authoring/translated/applied-maths/2021.json",
+    "acceptedCropLedgerSha256": [
+      "12dccc63ebe5bbb2b14b7e0829ba42f5cc58bccf9ce0bad859235bc7f03efba3",
+      "f42dc4469cc637f1f83abd42475d753b6bf5d37ae2bb63c900e21bc1315a3d28"
+    ],
+    "nativeContentSha256": "6728c800cb527e279c1ea05c49f42a6f0a6b06c04fdd9eba9c3efd412ad8ab75"
+  },
+  {
+    "year": 2022,
+    "path": "scripts/markbank/authoring/translated/applied-maths/2022.json",
+    "acceptedCropLedgerSha256": [
+      "14b73a28d35568dc33ba032eec5eb4242cf19735f7ddf12b4215fc7e07ae899f",
+      "261d350db9a720a9c09dcdd9c65fafa77596603a9aa1545d414c3c4199ca3ca6"
+    ],
+    "nativeContentSha256": "26223f2c1771647cfaff648037d1a399a59c089cb2a7529a73b268fbaeca1ca8"
+  },
+  {
+    "year": 2023,
+    "path": "scripts/markbank/authoring/translated/applied-maths/2023.json",
+    "acceptedCropLedgerSha256": [
+      "14610fe004dd65a42a3a235baf4b8024163c95664dcefb84148b0a9c3c16ac28",
+      "8548d8920b6c8a8762a846cdf6b671c17da68de95c7af1adf415f5a04a060911"
+    ],
+    "nativeContentSha256": "bf8d439ffedf7fe849d9c31503ce98018ba93a8e516d76301e8bacf8eabdabe2"
+  },
+  {
+    "year": 2024,
+    "path": "scripts/markbank/authoring/translated/applied-maths/2024.json",
+    "acceptedCropLedgerSha256": [
+      "298b33c39f2c8f308fca07177b5144ed5e18a74cdf40505a39ee1cfafc3c7e2e",
+      "f706a9a2d7de1a3831d2f2b8079f3befce8ee1c82f72008f66a91e32733dd0ac"
+    ],
+    "nativeContentSha256": "a3dc6aa15f88bb1b52ce25716b9eff768bf847331e0d3c489f71f4217f333c64"
+  },
+  {
+    "year": 2025,
+    "path": "scripts/markbank/authoring/translated/applied-maths/2025.json",
+    "acceptedCropLedgerSha256": [
+      "1cb25b3b853af1571ebbc5ed7ac272263950135d755a2b36a0032872dc8e96ee",
+      "c6811a191438b956800b9a6a1fe057572d650e81d622f353f4262151f3d2ca8e"
+    ],
+    "nativeContentSha256": "29f3c9c93fb12c6b19158dd3ed8615c9befb6c8a8cda27a02d0b0e352f5dd977"
+  }
+]

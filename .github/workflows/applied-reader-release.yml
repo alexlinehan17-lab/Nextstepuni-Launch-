@@ -1,0 +1,75 @@
+name: Regenerate reviewed Applied Maths release
+permissions:
+  contents: read
+on:
+  push:
+    branches: [claude/markbank-applied-maths-ij-20261129]
+jobs:
+  regenerate-and-check:
+    # Replay the inspected PDF pixels on their original macOS/arm64 platform.
+    # Source hashes, exact pixel hashes and every preservation assertion stay enabled.
+    runs-on: macos-26
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          # Keep all code, test fixtures and published figures. These 2.4 GiB
+          # archival handoff bundles are unused by the builders and tests;
+          # original PDFs are restored and hash-checked from the pinned input.
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/docs/subject-handoffs/
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.11'
+      - run: python3 -m pip install PyMuPDF==1.26.5
+      - name: Restore pinned source evidence
+        run: |
+          mkdir -p "$RUNNER_TEMP/reader-inputs" "$RUNNER_TEMP/reader-release"
+          git fetch --no-tags --depth=1 origin dac4ccf0c0364f734cff4b802d172904a3ee3ca7
+          git archive dac4ccf0c0364f734cff4b802d172904a3ee3ca7 | tar -x -C "$RUNNER_TEMP/reader-inputs"
+          python3 scripts/markbank/restore-reader-inputs-20261201.py "$RUNNER_TEMP/reader-inputs"
+          git fetch --no-tags --depth=1 origin 3a3313d425c1a2f80625d8b827b4828a758295b8
+      - name: Recheck exact printed instruction sentences
+        run: |
+          python3 - <<'PY' > "$RUNNER_TEMP/reader-release/source-check.json"
+          import json, sys
+          sys.path.insert(0, 'scripts/markbank/authoring')
+          import lift_applied_maths_ij_20261129 as source
+          result = source.apply(source.lift(), False)
+          assert not result['changed'], 'Reviewed stems differ from source'
+          assert len(result['already']) == 500, len(result['already'])
+          result['missingLine'] = [{'paper': list(key), 'cards': value} for key, value in result['missingLine'].items()]
+          print(json.dumps(result, indent=2, ensure_ascii=False))
+          PY
+      - name: Regenerate with every source guard enabled
+        run: |
+          python3 scripts/markbank/authoring/applied_boundaries_20261201.py --write > "$RUNNER_TEMP/reader-release/boundary-replay.log" 2>&1
+          node scripts/markbank/build-applied-reviewed.mjs > "$RUNNER_TEMP/reader-release/build.log" 2>&1
+          python3 scripts/markbank/authoring/am_steps.py --write > "$RUNNER_TEMP/reader-release/steps.log" 2>&1
+          python3 scripts/markbank/verify-applied-reader-release-20261201.py "$RUNNER_TEMP/reader-release/preservation.json"
+      - name: Required subject and preservation checks
+        env:
+          VITEST_MAX_WORKERS: 1
+          # Full-deck source compilation exceeds Node's default 2 GiB heap.
+          NODE_OPTIONS: --max-old-space-size=6144
+        run: npx vitest run --maxWorkers=1 test/markBankCardPreservation.test.ts test/curriculumRegistry.test.ts test/markBankDeck.test.ts test/markBankCoverage.test.ts test/markBankAppliedMathematics.test.tsx test/appliedQuestionBoundaries.test.tsx
+      - name: Capture generated changes
+        if: always()
+        run: |
+          mkdir -p "$RUNNER_TEMP/reader-release"
+          git diff --binary > "$RUNNER_TEMP/reader-release/generated.patch"
+      - name: Upload verification evidence
+        if: always()
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        with:
+          name: applied-reader-release
+          path: ${{ runner.temp }}/reader-release
+          if-no-files-found: error
+          retention-days: 7
