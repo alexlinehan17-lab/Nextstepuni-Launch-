@@ -528,12 +528,10 @@ export const preferredAnswersUrl = (
  * and the corrected answers/ sidecars go live, remove 'irish' from this map
  * to restore the richer crop+reveal maps.
  *
- * Japanese: the complete audited repair set currently lives in the repo while
- * Storage still carries a mixture of absent and pre-repair sidecars. Generated
- * hosted anchors preserve all 93 paper variants plus the additive
- * section-restart/end-bound metadata, so prefer those honest paper crops until
- * the audited Storage upload completes. This temporarily withholds inline
- * Japanese answer reveals rather than serving stale or mismatched scheme crops.
+ * Japanese's reviewed Storage maps were published on 2 December 2026. All 101
+ * maps match the committed source bytes, so it uses the normal Storage-first
+ * route. The hosted paper anchors still overlay their audited crop metadata;
+ * japaneseAnswerServing.test.ts preserves all 1,374 tagged question crops.
  *
  * German: the legacy Topic Atlas numbering enumerates reading questions while
  * several Storage maps insert grammar and short-writing cards into the same
@@ -560,7 +558,6 @@ export const VAULT_PREFER_ANCHORS = new Map<string, (fileid: string) => boolean>
   ['geography', fileid => fileid.includes('LP000')],
   ['german', () => true],
   ['irish', () => true],
-  ['japanese', () => true],
   ['religious-education', () => true],
 ]);
 
