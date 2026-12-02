@@ -87,4 +87,33 @@ describe('complete account with published allocations', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Got it' }));
     expect(onGrade).toHaveBeenCalledExactlyOnceWith({ cardId: card.id, grade: 'got', marksClaimed: 35, marksAvailable: 35 });
   });
+  it.each([false, true])('preserves an unassessed result until complete, study=%s', study => {
+    for (const [values, available, scored] of [
+      [[], 0, 0], [[0], 0, 0], [[6], 0, 0], [[0, 0, 0], 35, 0], [[6, 8, 7], 35, 21], [[12, 12, 11], 35, 35],
+    ] as [number[], number, number][]) {
+      const onGrade = vi.fn(), onFinish = vi.fn();
+      render(<SessionScreen cards={[card]} subjectLabel="Classical Studies" onGrade={onGrade} onFinish={onFinish} onExit={vi.fn()}
+        studyReview={study ? { banner: null, topicTitle: () => 'Classical Studies', onCue: vi.fn(), onResponse: vi.fn() } : undefined} />);
+      fireEvent.click(screen.getByRole('button', { name: 'Reveal the marking scheme' }));
+      values.forEach((value, index) => choose(index, value));
+      if (study && available === 0) expect(screen.getByText('Assessment not finished. You can continue without assessed marks.')).toBeInTheDocument();
+      fireEvent.click(screen.getByRole('button', { name: study ? 'See review summary' : 'Got it' }));
+      const grade = study ? available === 0 ? 'shaky' : scored === 35 ? 'got' : scored === 0 ? 'missed' : 'shaky' : 'got';
+      const result = { cardId: card.id, grade, marksClaimed: scored, marksAvailable: available };
+      expect(onGrade).toHaveBeenCalledExactlyOnceWith(result);
+      expect(onFinish).toHaveBeenCalledExactlyOnceWith([result]);
+      cleanup();
+    }
+  });
+
+  it('reports an embedded numeric assessment only when every allocation is placed', () => {
+    const onAssessment = vi.fn();
+    render(<SessionScreen cards={[card]} subjectLabel="Classical Studies" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} embedded={{ onAssessment }} />);
+    expect(onAssessment.mock.lastCall![0]).toMatchObject({ marksClaimed: 0, marksAvailable: 0, touched: false });
+    choose(0, 6);
+    expect(onAssessment.mock.lastCall![0]).toMatchObject({ marksClaimed: 0, marksAvailable: 0, touched: false });
+    choose(1, 8); choose(2, 7);
+    expect(onAssessment.mock.lastCall![0]).toMatchObject({ marksClaimed: 21, marksAvailable: 35, touched: true });
+  });
+
 });
