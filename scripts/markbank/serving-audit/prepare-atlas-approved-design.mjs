@@ -33,10 +33,9 @@ assert.deepEqual(await readFile(resolve(source, modelPath)), await readFile(reso
 const classicalFiles = git(source, 'ls-tree', '-r', '--name-only', 'HEAD', '--',
   'components/MarkBank/cards/classical-studies', 'public/exam-figures/classical-studies').split('\n').filter(Boolean);
 const additionalData = [...classicalFiles, 'data/atlasModel/classical-studies.json', 'components/MarkBank/cards/sizes.json'];
-const expectedDataChanges = additionalData.filter(path => {
-  try { return git(approved, 'rev-parse', `HEAD:${path}`) !== git(source, 'rev-parse', `HEAD:${path}`); }
-  catch { return false; } // A new copied asset is untracked in the isolated checkout.
-});
+const trackedData = new Set(git(approved, 'ls-tree', '-r', '--name-only', 'HEAD', '--', ...additionalData).split('\n'));
+const expectedDataChanges = additionalData.filter(path => trackedData.has(path)
+  && git(approved, 'rev-parse', `HEAD:${path}`) !== git(source, 'rev-parse', `HEAD:${path}`));
 const copied = {};
 for (const path of [
   ...additionalData,

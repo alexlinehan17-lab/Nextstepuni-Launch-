@@ -87,9 +87,15 @@ try {
       });
       const hit = await practice.evaluate(element => {
         const box = element.getBoundingClientRect();
-        return { width: box.width, height: box.height,
-          clear: [box.left + 2, box.left + box.width / 2, box.right - 2].every(x =>
-            [box.top + 2, box.top + box.height / 2, box.bottom - 2].every(y => element.contains(document.elementFromPoint(x, y)))) };
+        const style = getComputedStyle(element);
+        const radius = Math.max(...['borderTopLeftRadius', 'borderTopRightRadius', 'borderBottomLeftRadius', 'borderBottomRightRadius'].map(key => parseFloat(style[key]) || 0));
+        // Sample the actual rounded hit area, not transparent corner pixels.
+        const ix = Math.min(box.width / 4, Math.max(4, radius));
+        const iy = Math.min(box.height / 4, Math.max(4, radius));
+        const samples = [box.left + ix, box.left + box.width / 2, box.right - ix].flatMap(x =>
+          [box.top + iy, box.top + box.height / 2, box.bottom - iy].map(y => ({ x, y, clear: element.contains(document.elementFromPoint(x, y)) })));
+        return { width: box.width, height: box.height, radius, samples,
+          clear: box.left >= 0 && box.right <= window.innerWidth && box.top >= 0 && box.bottom <= window.innerHeight && samples.every(point => point.clear) };
       });
       assert.ok(hit.clear, `${name}: Practice link unobscured`);
       if (inPlace) {
