@@ -1911,7 +1911,7 @@
         "mathematics-higher-differentiation-applications"
       ],
       "questionText": "Express a in terms of k.",
-      "stem": "f(x) = x² + k, where k is positive. The tangent at (a, f(a)) passes through the origin and a > 0. The original diagram shows the curve and both tangents."
+      "stem": "The function f is given by f(x) = x² + k, where k is a positive constant. The tangent to the curve y = f(x) at the point (a, f(a)) passes through the origin, where a > 0."
     },
     {
       "id": "maths-2012-hl-p1-q8-c-ii",
@@ -1951,7 +1951,7 @@
         "mathematics-higher-integration"
       ],
       "questionText": "The tangent at (−a, f(−a)) also passes through the origin. Find, in terms of k, the area enclosed by the two tangents and the curve.",
-      "stem": "f(x) = x² + k, where k is positive. The tangent at (a, f(a)) passes through the origin and a > 0. The original diagram shows the curve and both tangents. Part (i) asks for a in terms of k."
+      "stem": "The function f is given by f(x) = x² + k, where k is a positive constant."
     }
   ],
   "selectionReview": [

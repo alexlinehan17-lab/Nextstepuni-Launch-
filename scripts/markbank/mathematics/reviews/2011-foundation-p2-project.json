@@ -219,7 +219,7 @@
       "examTopicIds": [
         "mathematics-foundation-data-statistics"
       ],
-      "stem": "The original split stem-and-leaf plot records the body lengths, in millimetres, of 39 ants. Key: 4 | 3 means 4.3 mm.",
+      "stem": "Some scientists were studying a certain kind of ant. They selected a sample of 39 of these ants and measured the length of each ant’s body, in millimetres. The results are shown in this stem-and-leaf plot: Key: 4 | 3 means 4·3 mm.",
       "questionText": "What is the length of the longest ant?"
     },
     {
@@ -245,7 +245,7 @@
       "examTopicIds": [
         "mathematics-foundation-data-statistics"
       ],
-      "stem": "The original split stem-and-leaf plot records the body lengths, in millimetres, of 39 ants. Key: 4 | 3 means 4.3 mm.",
+      "stem": "Some scientists were studying a certain kind of ant. They selected a sample of 39 of these ants and measured the length of each ant’s body, in millimetres. The results are shown in this stem-and-leaf plot: Key: 4 | 3 means 4·3 mm.",
       "questionText": "What is the median length of the ants in the sample?"
     },
     {
@@ -273,7 +273,7 @@
       "examTopicIds": [
         "mathematics-foundation-data-statistics"
       ],
-      "stem": "The original split stem-and-leaf plot records the body lengths, in millimetres, of 39 ants. Key: 4 | 3 means 4.3 mm.",
+      "stem": "Some scientists were studying a certain kind of ant. They selected a sample of 39 of these ants and measured the length of each ant’s body, in millimetres. The results are shown in this stem-and-leaf plot: Key: 4 | 3 means 4·3 mm.",
       "questionText": "(c) Describe the shape of the distribution. (d) Suggest a reason why it might have this shape.",
       "markingNote": "The shape and possible reason share one five-mark scale. Both are required for full credit; either correct earns high partial credit. Explanations are open, not a finite choice between the model examples."
     },

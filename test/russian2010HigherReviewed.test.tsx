@@ -1,3 +1,4 @@
+import { signalRenderedMediaReady } from './fixtures/mediaReady';
 import { cleanup, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import LanguageRubricPanel from '../components/MarkBank/LanguageRubricPanel';
@@ -52,6 +53,7 @@ describe('Russian 2010 Higher original-source tasks',()=>{
   it.each([false,true])('saves the actual source award for blank LA1 in paper layout=%s',async paperLayout=>{
     const c=writing('la1-2-ii'),onGrade=vi.fn();
     render(<SessionScreen paperLayout={paperLayout} cards={[c]} subjectLabel="Russian" onGrade={onGrade} onFinish={vi.fn()} onExit={vi.fn()}/>);
+    signalRenderedMediaReady();
     fireEvent.click(screen.getByRole('button',{name:'Reveal the marking scheme'}));
     await waitFor(()=>expect(screen.getByText('2 marks awarded to all candidates')).toBeVisible());
     fireEvent.click(screen.getByRole('button',{name:'Got it'}));
@@ -126,6 +128,7 @@ describe('Russian 2010 Higher original-source tasks',()=>{
     expect(c.rows[0]).toMatchObject({kind:'criterion',marks:4,unprinted:true,permittedMarks:[0,2,4],verbatim:'The scheme prints no answer for this part.'});
     expect(c.rows[0].contextNote).toContain('no separate task total is printed');
     const onGrade=vi.fn();render(<SessionScreen cards={[c]} subjectLabel="Russian" onGrade={onGrade} onFinish={vi.fn()} onExit={vi.fn()}/>);
+    signalRenderedMediaReady();
     fireEvent.click(screen.getByRole('button',{name:'Reveal the marking scheme'}));
     await waitFor(()=>expect(screen.getByText(/No accepted city-answer pool is printed/)).toBeVisible());
     fireEvent.click(screen.getByRole('button',{name:'Award 2 marks for The scheme prints no answer for this part.'}));

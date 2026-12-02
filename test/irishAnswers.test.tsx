@@ -1,3 +1,4 @@
+import { signalRenderedMediaReady } from './fixtures/mediaReady';
 /**
  * @license
  * SPDX-License-Identifier: Apache-2.0
@@ -129,6 +130,7 @@ describe('Irish rows score', () => {
     const second = byId('irish-2021-hl-p1-listening-b-c1-second');
     const onGrade = vi.fn();
     render(<SessionScreen cards={[first, second]} subjectLabel="Irish" onGrade={onGrade} onFinish={vi.fn()} onExit={vi.fn()} />);
+    signalRenderedMediaReady();
     fireEvent.click(screen.getByRole('button', { name: /Reveal the marking scheme/i }));
     fireEvent.click(screen.getByRole('button', { name: 'Gan taisteal thar lear · 2m' }));
     fireEvent.click(screen.getByRole('button', { name: 'Ghlac siad rothair ar cíos · 2m' }));

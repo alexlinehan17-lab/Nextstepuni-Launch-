@@ -1,3 +1,4 @@
+import { signalRenderedMediaReady } from './fixtures/mediaReady';
 import { cleanup, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import SessionScreen from '../components/MarkBank/SessionScreen';
@@ -9,6 +10,7 @@ function reveal(suffix:string, level='hl', year=2026) {
   const card=REVIEWED_CARDS.find(c=>c.id===`ru-${year}-${level}-${suffix}`);
   if(!card)throw new Error(suffix);
   render(<SessionScreen cards={[card]} subjectLabel="Russian" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} />);
+    signalRenderedMediaReady();
   fireEvent.click(screen.getByRole('button',{name:'Reveal the marking scheme'}));
 }
 
@@ -211,6 +213,7 @@ describe('Russian source directions visible in the practice session',()=>{
     const card=REVIEWED_CARDS.find(c=>c.id==='ru-2016-ol-ir2-v');
     if(!card)throw new Error('Missing pool card');
     render(<SessionScreen cards={[card]} subjectLabel="Russian" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} />);
+    signalRenderedMediaReady();
     fireEvent.click(screen.getByRole('button',{name:'Big pool'}));
     fireEvent.click(screen.getByRole('button',{name:'Reveal the marking scheme'}));
     fireEvent.click(screen.getByRole('button',{name:'Award 2 marks for length: 50 m'}));
@@ -438,6 +441,7 @@ describe('Russian source directions visible in the practice session',()=>{
     const card=REVIEWED_CARDS.find(c=>c.id==='ru-2014-ol-mm');
     if(!card)throw new Error('Missing matching card');
     render(<SessionScreen cards={[card]} subjectLabel="Russian" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} />);
+    signalRenderedMediaReady();
     fireEvent.click(screen.getByRole('button',{name:'Profession then position'}));
     fireEvent.click(screen.getByRole('button',{name:'Reveal the marking scheme'}));
     await waitFor(()=>expect(screen.getAllByRole('button',{name:/4m$/})).toHaveLength(10));

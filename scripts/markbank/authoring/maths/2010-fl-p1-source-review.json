@@ -1179,7 +1179,7 @@
         }
       ],
       "questionText": "On what day was the lowest number of newspapers sold?",
-      "stem": "Use the original bar chart of newspaper sales from Monday to Saturday. On Thursday, 25 newspapers were sold.",
+      "stem": "The bar chart shows the number of newspapers sold from Monday to Saturday in a shop. For example, on Thursday, 25 newspapers were sold.",
       "markingNote": "The special case Saturday earns 12 marks; other incorrect answers without work receive zero."
     },
     {
@@ -1209,7 +1209,7 @@
         }
       ],
       "questionText": "On which two days were the same number of newspapers sold?",
-      "stem": "Use the original bar chart of newspaper sales from Monday to Saturday. On Thursday, 25 newspapers were sold.",
+      "stem": "The bar chart shows the number of newspapers sold from Monday to Saturday in a shop. For example, on Thursday, 25 newspapers were sold.",
       "markingNote": "Both days are required. One correct day earns seven marks."
     },
     {
@@ -1239,7 +1239,7 @@
         }
       ],
       "questionText": "What was the difference between the number sold on Saturday and on Monday?",
-      "stem": "Use the original bar chart of newspaper sales from Monday to Saturday. On Thursday, 25 newspapers were sold."
+      "stem": "The bar chart shows the number of newspapers sold from Monday to Saturday in a shop. For example, on Thursday, 25 newspapers were sold."
     },
     {
       "suffix": "6-iv",
@@ -1268,7 +1268,7 @@
         }
       ],
       "questionText": "What was the average number of newspapers sold per day over the six days from Monday to Saturday?",
-      "stem": "Use the original bar chart of newspaper sales from Monday to Saturday. On Thursday, 25 newspapers were sold."
+      "stem": "The bar chart shows the number of newspapers sold from Monday to Saturday in a shop. For example, on Thursday, 25 newspapers were sold."
     },
     {
       "suffix": "6-v",
@@ -1297,7 +1297,7 @@
         }
       ],
       "questionText": "If the average number sold per day over the seven days, including Sunday, was 35, how many newspapers were sold on Sunday?",
-      "stem": "Use the original bar chart of newspaper sales from Monday to Saturday. On Thursday, 25 newspapers were sold.",
+      "stem": "The bar chart shows the number of newspapers sold from Monday to Saturday in a shop. For example, on Thursday, 25 newspapers were sold.",
       "markingNote": "A correct answer without work is accepted. Also accept a consistent result from the candidate’s earlier six-day total."
     },
     {
