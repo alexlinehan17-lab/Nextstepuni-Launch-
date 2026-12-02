@@ -1,0 +1,116 @@
+{
+  "checkedAt": "2026-12-02T18:05:49.075421+00:00",
+  "sourceHead": "58fc275346c364b1a4dad52e1025fb895c22fa5b",
+  "previousQaHead": "628cd15e8ecb87b3af315025874cefffa2171587",
+  "approvedDesignHead": "901ec6850a14a0dfa882ef6b58613720b5a9186f",
+  "exactSourceFiles": [
+    "components/MarkBank/cards/lcvp/common.ts",
+    "scripts/markbank/audit-20261130/lcvp-own-questions-20261202.json",
+    "scripts/markbank/audit-20261130/lcvp-own-preservation-20261202.json",
+    "test/lcvpOwnQuestions.test.tsx",
+    "test/markBankLcvp2020.test.ts",
+    "test/markBankLcvp2023.test.ts"
+  ],
+  "readerCorrectionCommit": "a1bd4c66ad717e1f87616ca618f0bf3589725e0f",
+  "exactReaderFiles": [
+    "components/PaperTrail/CropView.tsx",
+    "components/MarkBank/SourceMaterialReader.tsx",
+    "test/cropViewExactScale.test.tsx",
+    "test/markBankSourceMaterialReader.test.tsx",
+    "scripts/markbank/audit-20261130/exact-source-scale-20261202.json"
+  ],
+  "allOtherApplicationFrameAndStyleFilesUnchangedFromPreviousQa": true,
+  "existingMainPrerequisites": {
+    "head": "abe06059694393ae19964dbbf0252c6eb49e4782",
+    "files": [
+      "components/MarkBank/hostedAudio.json",
+      "curriculumRegistry.ts"
+    ]
+  },
+  "all905IdsAndOrderRetainedFromSourceBase": true,
+  "sourceBase": "6193a8faf3dcf000c64f9bcb711423e46c3e0648",
+  "otherFullObjectsUnchangedFromSourceBase": 901,
+  "generatedModulesByteExactSource": true,
+  "changes": [
+    {
+      "cardId": "lcvp-2020-cl-b1",
+      "fields": [
+        "stem",
+        "rows",
+        "sourceMaterial",
+        "additionalSourceMaterials"
+      ],
+      "beforeSha256": "553962c42439ff0ef4937ed990f0f439c67c0bffc4650799d410986d33407d8f",
+      "afterSha256": "6659746c433b720dff0108310605d8a4e809e93559833cd25ae72eb75307507e"
+    },
+    {
+      "cardId": "lcvp-2021-cl-c6d",
+      "fields": [
+        "rows",
+        "sourceMaterial",
+        "additionalSourceMaterials"
+      ],
+      "beforeSha256": "47315e589624cbfe3497b0614c9bffc25c5cfacbe394722e9198dd4fb461ad58",
+      "afterSha256": "a3763194cd1787a8d463838de0e12fccdac9fbe657dcbbc51eb37e5dc17a59bb"
+    },
+    {
+      "cardId": "lcvp-2023-cl-a6",
+      "fields": [
+        "rows",
+        "sourceMaterial",
+        "additionalSourceMaterials",
+        "answerPresentation"
+      ],
+      "beforeSha256": "0fa13a8d1f780c7ddffe8a42f6ee52c8bfe3c270eff8cdc65c20973d3f4fddf9",
+      "afterSha256": "698802f671e58ee46674455cb1a72320eec8745d99e0a368d5f85ad108be17de"
+    },
+    {
+      "cardId": "lcvp-2026-cl-a6",
+      "fields": [
+        "sourceMaterial",
+        "additionalSourceMaterials"
+      ],
+      "beforeSha256": "d3c2b60fc45ccfb6f312460ee563bacd5c7bfdbe309543ea9223e968b588d7e9",
+      "afterSha256": "566ed164c3cb3afea312e41c33f4cbe889f71412df75bcf9e49cf5e3db0a4499"
+    }
+  ],
+  "fixtureReconciliation": "PreviousQA carried563LCVP cards; currentmain already has905. Import six exact committed addition inventories and source preservation assertion; frozen original314hash unchanged. Retain existingQA186ArabicOrdinary/one reviewedGreekaddition with exact original frozen hashes and source ID pins. Five Arabic aliases and2026hosted-media mapping are byte-exact existingmain. No new release source inferred from QA fixture reconciliation.",
+  "checks": {
+    "passingTests": 300,
+    "suites": 8,
+    "configuredTestTypes": true,
+    "scopedLint": true,
+    "browserSyntax": true,
+    "logs": [
+      {
+        "path": "/tmp/markbank-lcvp-qa-tests.log",
+        "sha256": "166e8679947c23ac3d93f4458601cc788e6bd12a33f0a3b28b88813014a1caa3"
+      },
+      {
+        "path": "/tmp/markbank-lcvp-qa-tests2.log",
+        "sha256": "752913a8621333a90ee45897a3123930c4f7fa6fbaa5bb283a7189235f65b6e1"
+      },
+      {
+        "path": "/tmp/markbank-lcvp-qa-tests3.log",
+        "sha256": "9846872149ab117aaaaaf93a9d6f19b8b56330e76d40410876550bfd79762d64"
+      },
+      {
+        "path": "/tmp/markbank-lcvp-qa-types3.log",
+        "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+      },
+      {
+        "path": "/tmp/markbank-lcvp-qa-lint3.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ],
+    "retainedFailures": [
+      "Initial299checks:292pass/7stale QA fixture failures.",
+      "Successor300checks:299pass/one old249-item assertion still present; replaced with exact committed current-source assertion.",
+      "First attempted assertion-copy regex matched old title; stopped the own queued wrapper before retrying corrected source-backed copy."
+    ]
+  },
+  "browserRun": "pending",
+  "actual2026VideoPlayback": "pending",
+  "visualAcceptance": "pending",
+  "qaNeverMerge": true
+}

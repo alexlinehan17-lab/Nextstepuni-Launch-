@@ -1,0 +1,150 @@
+{
+  "base": "6193a8faf3dcf000c64f9bcb711423e46c3e0648",
+  "cards": 905,
+  "allIdsAndOrderExact": true,
+  "otherFullObjectsUnchanged": 901,
+  "authoredInputsByteExact": true,
+  "allQuestionsTotalsTariffsMediaAndScoringRowsRetained": true,
+  "changes": [
+    {
+      "cardId": "lcvp-2020-cl-b1",
+      "fields": [
+        "stem",
+        "rows",
+        "sourceMaterial",
+        "additionalSourceMaterials"
+      ],
+      "beforeSha256": "553962c42439ff0ef4937ed990f0f439c67c0bffc4650799d410986d33407d8f",
+      "afterSha256": "6659746c433b720dff0108310605d8a4e809e93559833cd25ae72eb75307507e"
+    },
+    {
+      "cardId": "lcvp-2021-cl-c6d",
+      "fields": [
+        "rows",
+        "sourceMaterial",
+        "additionalSourceMaterials"
+      ],
+      "beforeSha256": "47315e589624cbfe3497b0614c9bffc25c5cfacbe394722e9198dd4fb461ad58",
+      "afterSha256": "a3763194cd1787a8d463838de0e12fccdac9fbe657dcbbc51eb37e5dc17a59bb"
+    },
+    {
+      "cardId": "lcvp-2023-cl-a6",
+      "fields": [
+        "rows",
+        "sourceMaterial",
+        "additionalSourceMaterials",
+        "answerPresentation"
+      ],
+      "beforeSha256": "0fa13a8d1f780c7ddffe8a42f6ee52c8bfe3c270eff8cdc65c20973d3f4fddf9",
+      "afterSha256": "698802f671e58ee46674455cb1a72320eec8745d99e0a368d5f85ad108be17de"
+    },
+    {
+      "cardId": "lcvp-2026-cl-a6",
+      "fields": [
+        "sourceMaterial",
+        "additionalSourceMaterials"
+      ],
+      "beforeSha256": "d3c2b60fc45ccfb6f312460ee563bacd5c7bfdbe309543ea9223e968b588d7e9",
+      "afterSha256": "566ed164c3cb3afea312e41c33f4cbe889f71412df75bcf9e49cf5e3db0a4499"
+    }
+  ],
+  "previousContentHash": "8fcf1e07000519c3",
+  "contentHash": "bf19e092f4a1a487",
+  "checks": {
+    "uniquePassingTests": 499,
+    "suites": 15,
+    "retainedPriorSuites": 14,
+    "focusedSuccessorTests": 10,
+    "configuredTypes": true,
+    "scopedLint": true,
+    "originalSourceReplay": true,
+    "firstFailure": "New test used loadedData while real media readiness observes canPlay. Corrected the unit-test event; no app gating changes.",
+    "secondFailure": "Added unavailable-media regression looked for a video inside the render root; real dialog is portalled to document. Corrected lookup; retained grade/finish assertions.",
+    "mediaUnitSimulationNotPlaybackEvidence": true,
+    "logs": [
+      {
+        "path": "/tmp/markbank-lcvp-own-tests-first.log",
+        "sha256": "29ecf6093c563b53d811c004969cfff5263467b5eb2f97db0aa5c859fb0f2aa9"
+      },
+      {
+        "path": "/tmp/markbank-lcvp-own-tests2.log",
+        "sha256": "56c94d25dae5c80eefc721ebfd1fd309fa8aedb454152e31e309eb7ccbd33f93"
+      },
+      {
+        "path": "/tmp/markbank-lcvp-own-tests3.log",
+        "sha256": "21d3a737a1c4ff83459ba353fc3e2ae70db8f96fa0429ebfcf77721acbcfa52d"
+      },
+      {
+        "path": "/tmp/markbank-lcvp-own-types.log",
+        "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+      },
+      {
+        "path": "/tmp/markbank-lcvp-own-lint.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "/tmp/markbank-lcvp-own-source.log",
+        "sha256": "ac0a0937d2bd241fe2f307af0c2ad73f24713c9267b56e34dbf18f9ea8439b2e"
+      },
+      {
+        "path": "/tmp/markbank-lcvp-own-build4.log",
+        "sha256": "f752d2fbf82ac7f6d68835b83e0a5b85daa6e2a63f06ac5a5d2303a3cb9d9aeb"
+      },
+      {
+        "path": "/tmp/markbank-lcvp-own-determinism2.log",
+        "sha256": "88ff18fe3f84b7d31c146af939b337dfe283ff37dc21aba14ea0ce321e6f84dd"
+      },
+      {
+        "path": "/tmp/markbank-lcvp-own-rebuild.log",
+        "sha256": "6c1978e3032cb6fed6fb8dc00150bfe409a5a1a0c09ff55ecfd6324b64cae886"
+      },
+      {
+        "path": "/tmp/markbank-lcvp-inline-build.log",
+        "sha256": "f752d2fbf82ac7f6d68835b83e0a5b85daa6e2a63f06ac5a5d2303a3cb9d9aeb"
+      },
+      {
+        "path": "/tmp/markbank-lcvp-inline-source.log",
+        "sha256": "ac0a0937d2bd241fe2f307af0c2ad73f24713c9267b56e34dbf18f9ea8439b2e"
+      },
+      {
+        "path": "/tmp/markbank-lcvp-inline-preservation.log",
+        "sha256": "1df12db838200ec9fc1d809f6cf2fcc1dabdcf0ef15ea75a4e88dade8b9963c7"
+      },
+      {
+        "path": "/tmp/markbank-lcvp-inline-tests.log",
+        "sha256": "8ebaca2af9d06de5c410f4743fcf020f29858af0edfcb20936abbc2b83474610"
+      },
+      {
+        "path": "/tmp/markbank-lcvp-inline-types.log",
+        "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+      },
+      {
+        "path": "/tmp/markbank-lcvp-inline-lint.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "/tmp/markbank-lcvp-inline-build2.log",
+        "sha256": "f752d2fbf82ac7f6d68835b83e0a5b85daa6e2a63f06ac5a5d2303a3cb9d9aeb"
+      },
+      {
+        "path": "/tmp/markbank-lcvp-inline-determinism.log",
+        "sha256": "dedca54a65c10e1c185094e529c63d2f8f740c7557febd344d486ba0a6055eb9"
+      }
+    ],
+    "canonicalRebuildByteExact": true,
+    "rebuildPreparationFailure": "First snapshot referenced nonexistent sizes.ts; retained failed log. Corrected to actual sizes.json, then complete rebuild and all three hashes passed.",
+    "inlineSuccessor": {
+      "tests": 279,
+      "suites": 5,
+      "configuredTypes": true,
+      "scopedLint": true,
+      "sourceReplay": true,
+      "inlineCompleteCaseAfterOwnQuestion": true,
+      "sourceReviewCorrection": "S16 explicitly requires inline accessible context. Before release, enabled existing embedded reader/initially-open complete six-paragraph transcript after the unchanged question. No new frame/style behavior.",
+      "canonicalRebuildByteExact": true
+    }
+  },
+  "videoPlaybackAccepted": false,
+  "visualAccepted": false,
+  "live": false
+}

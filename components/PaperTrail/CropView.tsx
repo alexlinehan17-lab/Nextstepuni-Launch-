@@ -35,6 +35,9 @@ const CropView: React.FC<{
   rotation?: 0 | 90 | 180 | 270;
   /** Raised by readers with explicit zoom controls; the pixel safety cap still applies. */
   maxWidth?: number;
+  /** Maximum CSS pixels per original PDF point. Caps tiny exact fragments
+   *  without trimming their ink or changing their source boundaries. */
+  maxScale?: number;
   /** Cut each segment down to its printed ink: no page margins, blank page,
    *  running header/footer or stray neighbouring rule. Segments share one
    *  horizontal extent so they stack at one scale. */
@@ -44,7 +47,7 @@ const CropView: React.FC<{
   zoom?: number;
   /** Re-render when the host's width changes (a panel that resizes). */
   responsive?: boolean;
-}> = ({ pdf, region, ariaLabel, failText, rotation = 0, maxWidth = 900, trim = false, zoom = 1, responsive = false }) => {
+}> = ({ pdf, region, ariaLabel, failText, rotation = 0, maxWidth = 900, maxScale, trim = false, zoom = 1, responsive = false }) => {
   const outerRef = useRef<HTMLDivElement | null>(null);
   const hostRef = useRef<HTMLDivElement | null>(null);
   const [failed, setFailed] = useState(false);
@@ -109,9 +112,11 @@ const CropView: React.FC<{
             page.cleanup();
             continue;
           }
-          // A trimmed crop with a narrow printed area would otherwise fill the
-          // panel at an outsized scale; past 1.75x print it stops growing.
-          let scale = Math.min(cssWidth / clipW, trim ? MAX_TRIM_SCALE * zoom : Infinity) * dpr;
+          // A narrow printed fragment must not expand a single glyph to the
+          // panel width. Exact regions can opt into the same native-scale cap
+          // as trimmed crops while retaining every source pixel.
+          const scaleLimit = Math.min(maxScale ?? Infinity, trim ? MAX_TRIM_SCALE : Infinity);
+          let scale = Math.min(cssWidth / clipW, scaleLimit * zoom) * dpr;
           const pixels = clipW * scale * (clipH * scale);
           if (pixels > MAX_CANVAS_PIXELS) scale *= Math.sqrt(MAX_CANVAS_PIXELS / pixels);
           const vp = page.getViewport({ scale, rotation: pageRotation });
@@ -159,7 +164,7 @@ const CropView: React.FC<{
       task?.cancel();
       run.task?.cancel();
     };
-  }, [pdf, region, ariaLabel, rotation, maxWidth, trim, zoom, responsive, width]);
+  }, [pdf, region, ariaLabel, rotation, maxWidth, maxScale, trim, zoom, responsive, width]);
 
   return (
     <div ref={outerRef}>
