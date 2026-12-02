@@ -68,6 +68,9 @@ try {
       const frame = await open(`/?${query}`);
       const parts = frame.getByTestId('atlas-parts-on-topic').first();
       await parts.waitFor();
+      if (process.env.SERVING_APPROVED_DESIGN === 'true') {
+        assert.ok(await parts.evaluate(element => element.classList.contains('ta-parts')), 'approved Topic Atlas frame is active');
+      }
       const practice = parts.getByRole('link', { name: /Practise .* in the Mark Bank/ });
       const href = await practice.getAttribute('href');
       const target = new URL(href, origin);
@@ -79,6 +82,9 @@ try {
       assert.ok(normal(await parts.textContent() ?? '').includes(`On this topic: ${c.selectedCards.length} of ${c.allCount} parts`), name);
       await parts.getByText(c.firstQuestionText, { exact: true }).waitFor();
       assert.equal(await parts.locator('ol > li').count(), c.selectedCards.length, name);
+      if (process.env.SERVING_APPROVED_DESIGN === 'true') {
+        assert.equal(await parts.locator('.ta-parts-text').count(), c.selectedCards.length);
+      }
       await parts.scrollIntoViewIfNeeded();
       const atlasTheme = await verifyTheme(frame);
       const geometry = await frame.evaluate(() => ({ viewport: window.innerWidth, scroll: document.documentElement.scrollWidth }));
