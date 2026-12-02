@@ -1,0 +1,20 @@
+{
+  "sourceCommit": "fdba837994f2ce860020a79ea3bbc55c85576313",
+  "sourceOwner": "Audit #461",
+  "files": {
+    "components/MarkBank/ClaimRows.tsx": "3d83eec18d55060adc1075cc33ef9f0221d55e1860978fb7b0ed8acc83d21cd9",
+    "components/MarkBank/FrenchRubricPanel.tsx": "8d2931f5c75c8de95e10c18df813f143768800e47998d07e15ec2a86d75747af",
+    "test/frenchRubricAssessmentStates.test.tsx": "1aff3f5277c8f76fc13ff6e2042fa109de875a81a5b88cba482931f5eed5af8b"
+  },
+  "scope": "Source-only shared marking-grid untouched/explicit zero correction; no audit data stack imported.",
+  "testAdjustment": "frenchWritingSession queries the Communication slider by role because the new explicit-zero group has the same accessible name.",
+  "validation": {
+    "focusedTests": 32,
+    "files": 7,
+    "configuredTestTypes": "PASS",
+    "changedFileLint": "PASS",
+    "log": "/tmp/serving-shared-grid-checks-r2.log"
+  },
+  "authoredAndRuntimeData": "Unchanged from 9fbde1e6b",
+  "approvedDesign": "Pending 72 real Arabic grids across phone/laptop/light/dark, including 60 release grids and 12 recovered follow-on grids."
+}
