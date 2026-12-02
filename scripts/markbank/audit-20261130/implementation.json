@@ -949,5 +949,21 @@
     ],
     "checks": "14originalPDFpages/12owncrops actually inspected; all8publishedPDF hashes exact.499 unique tests/15suites with final inline successor279/5, types/lint/source replay pass.905IDs/order/all901otherobjects and alloriginalquestion/marks/scoring/media unchanged.",
     "remaining": "Approved phone/laptop light/dark review; actual hosted2026 video playback; current-main release/live verification.2023 officialvideo403 remains open; no simulated-event playback claim."
+  },
+  "politicsOwnQuestions": {
+    "cards": [
+      "politics-2018-ol-q1-e-i",
+      "politics-2020-hl-q4",
+      "politics-2021-hl-q2-e",
+      "politics-2024-ol-q3-e",
+      "politics-2026-hl-q3-a"
+    ],
+    "sourceCommit": "1c2eaaee",
+    "sourceEvidence": [
+      "politics-own-questions-20261202.json"
+    ],
+    "checks": "313 tests in8 suites, configured types/lint/source replay PASS.24 original PDF pages and23 final own crops actually inspected.10 published PDFs match full hashes.623 authored cards/IDs/order and618 other deployed full objects unchanged; all five original scoring contracts retained.",
+    "assessment": "2021/2024 originals publish descriptor bands without model answers; retain these complete bands and necessary DocumentA context.2018 Polish and UK is explicitly paper-derived guidance, separate from scheme wording. Untouched Politics criteria remain unplaced, distinct from deliberate zero.",
+    "remaining": "Approved phone/laptop light/dark review; current-main release and complete live readback."
   }
 }

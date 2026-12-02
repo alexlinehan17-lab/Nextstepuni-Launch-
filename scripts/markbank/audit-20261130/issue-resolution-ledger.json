@@ -1757,12 +1757,15 @@
         {
           "cardId": "politics-2026-hl-q3-a",
           "snapshotFingerprint": "74e61ee07feba34f229fe29deb3ff0eb8b122cc6a3963dc1faf5b80add262f5e",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": []
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "politics-own-questions-20261202.json",
+        "../../../test/politicsOwnQuestions.test.tsx"
+      ],
+      "remaining": "Source and component checks pass. Approve current-design phone/laptop light/dark, then release and verify live. Original2021/2024 schemes publish bands without content models; retain full descriptors and required source context, never invent examiner answers."
     },
     {
       "id": "politics-and-society-issue-2",
@@ -1776,12 +1779,15 @@
         {
           "cardId": "politics-2020-hl-q4",
           "snapshotFingerprint": "708515a7da020546b107d26ec0818d07f602d47d3df309d1687e3b4ab2cd46fb",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": []
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "politics-own-questions-20261202.json",
+        "../../../test/politicsOwnQuestions.test.tsx"
+      ],
+      "remaining": "Source and component checks pass. Approve current-design phone/laptop light/dark, then release and verify live. Original2021/2024 schemes publish bands without content models; retain full descriptors and required source context, never invent examiner answers."
     },
     {
       "id": "politics-and-society-issue-3",
@@ -1795,18 +1801,21 @@
         {
           "cardId": "politics-2021-hl-q2-e",
           "snapshotFingerprint": "6bd69e4d4949cfb460c2aa018d7dade180d3c25d86c81dd882ec98328b523e92",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": []
         },
         {
           "cardId": "politics-2024-ol-q3-e",
           "snapshotFingerprint": "ceed84bb196539b263a4e35a88b8352416e6abf0b6b7093f2f9fa48889ec5949",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": []
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "politics-own-questions-20261202.json",
+        "../../../test/politicsOwnQuestions.test.tsx"
+      ],
+      "remaining": "Source and component checks pass. Approve current-design phone/laptop light/dark, then release and verify live. Original2021/2024 schemes publish bands without content models; retain full descriptors and required source context, never invent examiner answers."
     },
     {
       "id": "politics-and-society-issue-4",
@@ -1821,12 +1830,15 @@
         {
           "cardId": "politics-2018-ol-q1-e-i",
           "snapshotFingerprint": "5a222ee24fa2a8631867e2f32d27a7d90197c7643d61257458cfeff71604ecd2",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": []
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "politics-own-questions-20261202.json",
+        "../../../test/politicsOwnQuestions.test.tsx"
+      ],
+      "remaining": "Source and component checks pass. Approve current-design phone/laptop light/dark, then release and verify live. Original2021/2024 schemes publish bands without content models; retain full descriptors and required source context, never invent examiner answers."
     },
     {
       "id": "english-issue-1",
