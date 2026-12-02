@@ -97,19 +97,13 @@ describe('exact source-fragment display scaling', () => {
     attribution: 'SEC', presentationNote: 'Original own fragments.' };
   it('caps the exact modal fragments at 100% and respects deliberate student zoom', async () => {
     render(<SourceMaterialReader source={source} subjectId="classical-studies" year={2010} paperFileid="LC008GLP000EV" />);
-    fireEvent.click(screen.getByRole('button', { name: /Read OWN GUIDANCE/ }));
+    fireEvent.click(screen.getByRole('button', { name: /(?:Read|Open) OWN GUIDANCE/ }));
     const crop = await screen.findByTestId('source-crop');
     expect(crop).toHaveAttribute('data-max-scale', '1.75');
     expect(crop).toHaveAttribute('data-region', JSON.stringify(source.regions));
     fireEvent.click(screen.getByRole('button', { name: 'Zoom in' }));
     expect(screen.getByTestId('source-crop')).toHaveAttribute('data-max-scale', '2.1875');
     expect(screen.getByTestId('source-crop')).toHaveAttribute('data-region', JSON.stringify(source.regions));
-  });
-  it('caps embedded exact fragments without touching their original bounds', async () => {
-    render(<SourceMaterialReader embedded source={source} subjectId="classical-studies" year={2010} paperFileid="LC008GLP000EV" />);
-    const crop = await screen.findByTestId('source-crop');
-    expect(crop).toHaveAttribute('data-max-scale', '1.75');
-    expect(crop).toHaveAttribute('data-region', JSON.stringify(source.regions));
   });
   it('leaves printed-scale measurement pages on their existing scale path', async () => {
     render(<SourceMaterialReader source={{ ...source, measurementRequired: true }} subjectId="maths" year={2010} paperFileid="LC003GLP100EV" />);

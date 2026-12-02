@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-02T17:47:47.711548+00:00",
+  "sourceCommit": "a1bd4c66ad717e1f87616ca618f0bf3589725e0f",
+  "approvedQAParent": "5889fa747",
+  "approvedDesign": "901ec6850a14a0dfa882ef6b58613720b5a9186f",
+  "sourceReaderBeforeSha256": "43e1e2a6257a2a0014ea67e10e52c707ce9fca1f411a9d8676fb7106e446d6a2",
+  "sourceReaderAfterSha256": "8c2b0bdaa0883ba0ec52c4b5acbe6f59361cc708d52d458baad96b86c7656a26",
+  "onlyReaderChange": "Add exact same maxScale prop to existing non-measurement modal CropView. Approved frame has no embedded path, so that unrelated source-side path is not imported.",
+  "testAdaptation": "Source production retains all three reader regressions. Approved QA retains modal/measurement tests with Read/Open label and omits unavailable embedded-path test; separate CropView tests retained exactly.",
+  "initialConflict": "Source commit embedded-path hunk conflicts with approved frame. First adaptation wrongly expected one maxWidth occurrence, asserted before editing; following unguarded shell lines committed conflict markers locally. Corrected immediately before any push/check/run. No CI or acceptance claimed for that local intermediate commit.",
+  "sourceAndCardBoundsChanged": false,
+  "cssChanged": false,
+  "visualAccepted": false,
+  "neverMergeQA": true
+}

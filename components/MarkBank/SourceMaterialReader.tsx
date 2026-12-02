@@ -538,30 +538,6 @@ const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
 
   return (
     <>
-<<<<<<< HEAD
-=======
-      {embedded && !isSupplementary && !isLinked && (
-        <section className="mb-printed-source" aria-label={`${source.title} — original print`}>
-          {source.pages.map((page, index) => (
-            <div key={page} className="mb-printed-source-page">
-              {source.pages.length > 1 && <p>PDF page {page} · {index + 1} of {source.pages.length}</p>}
-              {failed ? <p role="status">The printed page could not load. Use Enlarge printed pages to retry.</p>
-                : isImage ? <img key={loadAttempt} src={url} alt={pageAriaLabel(page)} style={{ width: '100%', height: 'auto' }} onError={() => setFailed(true)} />
-                : pdf ? <CropView pdf={pdf} region={regions[index]} rotation={source.pageRotations?.[page] ?? 0}
-                    ariaLabel={pageAriaLabel} responsive maxWidth={1200}
-                    maxScale={source.regions?.length && !source.measurementRequired ? 1.75 : undefined}
-                    failText="This page could not be rendered. Use Enlarge printed pages to retry." />
-                : <p role="status">Loading printed page…</p>}
-              {pageTexts[index] && <details className="mb-printed-source-transcript" open={source.transcriptInitiallyOpen}>
-                <summary>Read this printed content as text</summary>
-                <p style={{ whiteSpace: 'pre-wrap' }}>{reviewedTranscript(pageTexts[index], source.transcriptUnderlines?.[page])}</p>
-              </details>}
-            </div>
-          ))}
-          <p className="mb-printed-source-attribution">{source.attribution}</p>
-        </section>
-      )}
->>>>>>> a1bd4c66a (Cap exact source fragment display scale without changing crop bounds)
       {source.recordingUnpublished && (
         <p data-testid="mb-recording-unpublished"
           style={{ margin: '12px 0 0', font: "400 14px/1.5 'DM Sans', system-ui, sans-serif", color: 'var(--mb-muted)' }}>
