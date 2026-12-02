@@ -11,11 +11,21 @@ const { chromium } = await import(pathToFileURL(process.env.PLAYWRIGHT_MODULE_PA
 const destination = resolve(process.env.SERVING_BROWSER_OUTPUT);
 const { cases } = JSON.parse(await readFile('test/fixtures/atlasOwnQuestionPractice.json', 'utf8'));
 const origin = 'http://127.0.0.1:5273';
-const server = spawn(process.execPath, ['node_modules/vite/bin/vite.js', '--host', '127.0.0.1', '--port', '5273', '--strictPort'], { stdio: ['ignore', 'pipe', 'pipe'] });
+// The isolated approved checkout shares its parent's node_modules. Allow that
+// exact dependency directory so PDF.js can load its real worker, keeping the
+// normal app config and all assets/source files inside the review checkout.
+const server = spawn(process.execPath, ['--input-type=module', '-e', `
+  import { createServer } from 'vite';
+  import { realpathSync } from 'node:fs';
+  const server = await createServer({ server: { host: '127.0.0.1', port: 5273, strictPort: true,
+    fs: { allow: [process.cwd(), realpathSync('node_modules')] } } });
+  await server.listen();
+  server.printUrls();
+`], { stdio: ['ignore', 'pipe', 'pipe'] });
 let serverOutput = '';
 for (const stream of [server.stdout, server.stderr]) stream.on('data', data => { serverOutput = (serverOutput + data).slice(-12000); });
 const browser = await chromium.launch({ headless: true });
-const results = [], errors = [], writes = [];
+const results = [], errors = [], writes = [], failedRequests = [], consoleErrors = [];
 const normal = text => text.replace(/\s+/gu, ' ').trim();
 let page;
 try {
@@ -29,6 +39,8 @@ try {
   page = await browser.newPage({ viewport: { width: 1440, height: 1000 }, reducedMotion: 'reduce' });
   page.setDefaultTimeout(60000);
   page.on('pageerror', error => errors.push(error.message));
+  page.on('requestfailed', request => failedRequests.push({ url: request.url(), error: request.failure()?.errorText }));
+  page.on('console', message => { if (message.type() === 'error') consoleErrors.push(message.text()); });
   page.on('request', request => {
     if (/firestore\.googleapis\.com.*(?:Commit|Write|batchWrite)/i.test(request.url())) writes.push(request.url());
   });
@@ -80,6 +92,7 @@ try {
       assert.equal(await card.getByRole('button', { name: 'Show the whole printed question', exact: true }).count(), 0);
       // A real paper crop is still decoded and available alongside the action.
       await card.locator('canvas').first().waitFor();
+      await card.locator('canvas').first().evaluate(canvas => { if (!(canvas.width > 0 && canvas.height > 0)) throw new Error('Printed crop has no decoded pixels'); });
       await card.getByRole('button', { name: 'Full paper', exact: true }).waitFor();
       await practice.evaluate(async element => {
         element.scrollIntoView({ block: 'center', behavior: 'instant' });
@@ -129,7 +142,7 @@ try {
   if (page) await page.screenshot({ path: resolve(destination, 'own-question-failure.png'), animations: 'disabled' });
   throw error;
 } finally {
-  await writeFile(resolve(destination, 'own-question-browser.json'), JSON.stringify({ results, errors, writes, serverOutput }, null, 2) + '\n');
+  await writeFile(resolve(destination, 'own-question-browser.json'), JSON.stringify({ results, errors, writes, failedRequests, consoleErrors, serverOutput }, null, 2) + '\n');
   await browser.close();
   server.kill('SIGTERM');
 }
