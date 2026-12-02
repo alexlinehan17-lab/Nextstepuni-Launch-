@@ -1,0 +1,17 @@
+{
+  "checkedAt": "2026-11-30T20:37:46.053276+00:00",
+  "indexUrl": "https://stikleaf.com/past-papers/leaving-cert/classical-studies",
+  "indexReadMethod": "web tool; direct public HTML download returned HTTP 403 and was stopped",
+  "linkedSchemeUrl": "https://exam-papers.stikleaf.com/markingschemes/2011/lc/8/LC008GLP000EV.pdf",
+  "schemeReadMethod": "web tool followed the public index Marking scheme link; returned PDF with eight pages",
+  "observedDocument": "2011 Ordinary question paper, not marking guidance",
+  "coverIdentity": "2011. M. 86; Classical Studies – Ordinary Level; 300 marks",
+  "topic10Variant": {
+    "b": "interior description, 30 marks",
+    "c": "exterior feature, 5 marks"
+  },
+  "conclusion": "This mirror also serves the alternate question-paper variant as its nominal scheme. It does not resolve the missing actual scheme. No byte identity claim is made for this mirror.",
+  "indexScopeObservation": "Its English Ordinary list jumps from 2021 to 2019; no deferred label was present in the returned index text. This third-party listing does not prove official nonpublication.",
+  "actualSchemeRecovered": false,
+  "officialArchiveStatus": "Terms confirmation remains pending; no request to SEC during this check."
+}

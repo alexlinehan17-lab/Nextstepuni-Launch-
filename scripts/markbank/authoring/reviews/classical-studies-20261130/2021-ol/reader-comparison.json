@@ -1,0 +1,84 @@
+{
+  "readerPath": "scripts/markbank/authoring/cl_paper.py",
+  "readerSha256": "728548820a996266f2002037ff3aa00e315556c1d8b1e1ffa9e6e853c2cc87f1",
+  "readerRows": 104,
+  "readerUniqueKeys": 104,
+  "independentAsks": 113,
+  "difference": 9,
+  "changes": [
+    {
+      "address": "T4 Q(ii)(b)",
+      "delta": 1,
+      "paperPage": 3,
+      "schemePage": 14,
+      "reason": "Two points on each named man, with four point values 7+6+6+6. Do not assign thirteen or twelve to a particular man."
+    },
+    {
+      "address": "T5 Q(i)(a)",
+      "delta": 2,
+      "paperPage": 4,
+      "schemePage": 16,
+      "reason": "One manipulation example for each named man. Paper order Jason/Creon/Aegeus differs from scheme order Creon/Aegeus/Jason; unequal values remain unassigned."
+    },
+    {
+      "address": "T5 Q(ii)(b)",
+      "delta": 1,
+      "paperPage": 4,
+      "schemePage": 16,
+      "reason": "The paper asks for her death and his reaction; the scheme explicitly describes her death and his injuries with 13+12. Retain two responses without assigning the unequal values."
+    },
+    {
+      "address": "T9 Q(ii)(a)",
+      "delta": 2,
+      "paperPage": 7,
+      "schemePage": 25,
+      "reason": "Paper specifies three areas; scheme gives three explained rules at 10+10+10. This reading maps one rule to each named area; independent boundary/allocation review required."
+    },
+    {
+      "address": "T9 Q(iii)(a)",
+      "delta": 2,
+      "paperPage": 7,
+      "schemePage": 26,
+      "reason": "The paper names three qualities and the scheme explicitly requires an explanation of each. Unequal point values are not bound to individual qualities."
+    },
+    {
+      "address": "T10 Q(i)(c)",
+      "delta": 1,
+      "paperPage": 8,
+      "schemePage": 27,
+      "reason": "Two separate requests, description and Roman portrait characteristics, followed by two scheme points 8+7. First-reader boundary interpretation; the scheme does not explicitly bind a point to each request. Independent review required; no named mark allocation made."
+    }
+  ],
+  "pageFaults": [],
+  "printedPartMarksAndPagesMatched": 104,
+  "textFaults": [
+    {
+      "key": [
+        "Topic 9(iv)",
+        null,
+        "c",
+        null
+      ],
+      "text": "Do you agree with the opinions of Cephalus on old age? Give a reason for your opinion. _____________________________________________________ Turn Over Topic 10"
+    }
+  ],
+  "printedDiscrepancies": [
+    {
+      "address": "T8 Q(i)(c)",
+      "paperPage": 6,
+      "schemePage": 23,
+      "paperMarks": 20,
+      "schemeMarks": 20,
+      "schemePointMarks": [
+        7,
+        6,
+        6
+      ],
+      "schemePointMarksSum": 19,
+      "note": "Both source totals print twenty, while the three scheme point values sum to nineteen. Preserve both; do not silently correct the source."
+    }
+  ],
+  "sharedReaderChanged": false,
+  "beforeReaderLedgerHashStillMatches": true,
+  "beforeReaderNoteArchive": "READING-before-reader.md"
+}

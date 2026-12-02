@@ -1,0 +1,150 @@
+{
+  "checkedAt": "2026-11-30T18:05:25.507724+00:00",
+  "command": "tools/heavy.sh python3 scripts/markbank/authoring/reviews/classical-studies-20261130/verify_measurement.py",
+  "exitCode": 0,
+  "progress": {
+    "at": "2026-11-30T18:04:50.592657+00:00",
+    "sittings": [
+      {
+        "sitting": "2026-ol",
+        "asks": 41,
+        "readerRows": 45,
+        "readerUniqueKeys": 44
+      },
+      {
+        "sitting": "2026-hl",
+        "asks": 33,
+        "readerRows": 34,
+        "readerUniqueKeys": 34
+      },
+      {
+        "sitting": "2025-ol",
+        "asks": 49,
+        "readerRows": 43,
+        "readerUniqueKeys": 43
+      },
+      {
+        "sitting": "2025-hl",
+        "asks": 33,
+        "readerRows": 37,
+        "readerUniqueKeys": 37
+      },
+      {
+        "sitting": "2024-ol",
+        "asks": 52,
+        "readerRows": 46,
+        "readerUniqueKeys": 46
+      },
+      {
+        "sitting": "2024-hl",
+        "asks": 39,
+        "readerRows": 37,
+        "readerUniqueKeys": 37
+      },
+      {
+        "sitting": "2023-ol",
+        "asks": 54,
+        "readerRows": 52,
+        "readerUniqueKeys": 52
+      },
+      {
+        "sitting": "2023-hl",
+        "asks": 53,
+        "readerRows": 37,
+        "readerUniqueKeys": 37
+      },
+      {
+        "sitting": "2022-ol",
+        "asks": 115,
+        "readerRows": 110,
+        "readerUniqueKeys": 110
+      },
+      {
+        "sitting": "2022-hl",
+        "asks": 99,
+        "readerRows": 88,
+        "readerUniqueKeys": 88
+      },
+      {
+        "sitting": "2021-ol",
+        "asks": 113,
+        "readerRows": 104,
+        "readerUniqueKeys": 104
+      },
+      {
+        "sitting": "2021-hl",
+        "asks": 100,
+        "readerRows": 86,
+        "readerUniqueKeys": 86
+      },
+      {
+        "sitting": "2020-hl",
+        "asks": 95,
+        "readerRows": 87,
+        "readerUniqueKeys": 87
+      },
+      {
+        "sitting": "2019-ol",
+        "asks": 100,
+        "readerRows": 95,
+        "readerUniqueKeys": 95
+      },
+      {
+        "sitting": "2019-hl",
+        "asks": 93,
+        "readerRows": 85,
+        "readerUniqueKeys": 85
+      },
+      {
+        "sitting": "2018-ol",
+        "asks": 108,
+        "readerRows": 101,
+        "readerUniqueKeys": 101
+      },
+      {
+        "sitting": "2018-hl",
+        "asks": 93,
+        "readerRows": 78,
+        "readerUniqueKeys": 78
+      },
+      {
+        "sitting": "2017-ol",
+        "asks": 105,
+        "readerRows": 100,
+        "readerUniqueKeys": 100
+      },
+      {
+        "sitting": "2017-hl",
+        "asks": 105,
+        "readerRows": 89,
+        "readerUniqueKeys": 89
+      },
+      {
+        "sitting": "2016-ol",
+        "asks": 101,
+        "readerRows": 94,
+        "readerUniqueKeys": 94
+      },
+      {
+        "sitting": "2016-hl",
+        "asks": 95,
+        "readerRows": 83,
+        "readerUniqueKeys": 83
+      }
+    ],
+    "asksCounted": 1676,
+    "readerRows": 1531,
+    "readerUniqueKeys": 1530,
+    "sourcePdfHashesVerified": 63,
+    "newCardsAuthored": 0,
+    "availablePapersUnread": 12,
+    "scope": "Sum and integrity of independent first-reader ledgers, not proof of application coverage or completed independent second review.",
+    "reportingCorrection": {
+      "previousIncorrectTotal": 193,
+      "correctTotal": 195,
+      "individualReadingLedgersChanged": false,
+      "reason": "Progress prose added the fifth sitting incorrectly; 156 + 39 = 195."
+    }
+  },
+  "scope": "Evidence integrity only; independent second review and authoring remain."
+}

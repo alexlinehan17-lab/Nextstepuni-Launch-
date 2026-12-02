@@ -1,0 +1,212 @@
+{
+  "readerPath": "scripts/markbank/authoring/cl_paper.py",
+  "readerSha256": "728548820a996266f2002037ff3aa00e315556c1d8b1e1ffa9e6e853c2cc87f1",
+  "readerRows": 94,
+  "readerUniqueKeys": 94,
+  "independentAsks": 101,
+  "difference": 7,
+  "changes": [
+    {
+      "address": "T3 Q(iv)",
+      "delta": 2,
+      "paperPage": 3,
+      "schemePage": 7,
+      "reason": "Three fixed printed roles explicitly priced 25/15/10 in the scheme."
+    },
+    {
+      "address": "T4 Q(i)(b)",
+      "delta": 1,
+      "paperPage": 3,
+      "schemePage": 8,
+      "reason": "Two fixed named relationships share fifteen with 8/7 unassigned. Scheme narrative reverses paper order; do not attach unequal tariffs to either relationship."
+    },
+    {
+      "address": "T8 Q(i)(a)",
+      "delta": 1,
+      "paperPage": 5,
+      "schemePage": 15,
+      "reason": "Temple identity and location explicitly priced five each; Acropolis and Athens are alternative answers to the one location request."
+    },
+    {
+      "address": "T8 Q(iv)(b)",
+      "delta": 1,
+      "paperPage": 5,
+      "schemePage": 16,
+      "reason": "Period is explicitly five and reasons fifteen (8/7); reasons remain one evidence response."
+    },
+    {
+      "address": "T10 Q(ii)(d)",
+      "delta": 1,
+      "paperPage": 6,
+      "schemePage": 18,
+      "reason": "Variety and depth explicitly priced fifteen and ten respectively."
+    },
+    {
+      "address": "T10 Q(iv)(b)",
+      "delta": 1,
+      "paperPage": 6,
+      "schemePage": 18,
+      "reason": "Two fixed positional identity requests priced five each. Paper asks chariot then horseman; scheme names Alexander then Darius. Preserve full image and positional targets."
+    }
+  ],
+  "printedPartMarksAndPagesMatched": 94,
+  "printedPartPagesMatched": 94,
+  "pageFaults": [],
+  "markDifferences": [],
+  "textFaults": [
+    {
+      "key": [
+        "Topic 2(iv)",
+        null,
+        null,
+        null
+      ],
+      "text": "From your reading of Arrian, do you agree that Alexander deserved his title of “Great”? Give reasons for your answer. Page 2 of 6"
+    },
+    {
+      "key": [
+        "Topic 4(iv)",
+        null,
+        null,
+        null
+      ],
+      "text": "Write notes on any two of the following:- Julia (daughter of Augustus); Quinctilius Varus (Augustus’ general); Marcus Agrippa. Page 3 of 6"
+    },
+    {
+      "key": [
+        "Topic 6(iv)",
+        null,
+        "c",
+        null
+      ],
+      "text": "What curse did Dido put on Aeneas before she died? Page 4 of 6"
+    },
+    {
+      "key": [
+        "Topic 8(iv)",
+        null,
+        "d",
+        null
+      ],
+      "text": "In your opinion, why is this statue so admired? Page 5 of 6"
+    },
+    {
+      "key": [
+        "Topic 10(iv)",
+        null,
+        "d",
+        null
+      ],
+      "text": "Do you agree that the artist has brilliantly captured the tumult and terror of battle in this mosaic? Give reasons for your answer. Page 6 of 6 Blank Page Blank Page"
+    }
+  ],
+  "contextFaults": [
+    {
+      "address": "T7 Q(i)(b)",
+      "note": "These poems depends on the three titles and Horace named in (a); carry that context verbatim."
+    },
+    {
+      "address": "T8 Q(i)(b)/(c)/(d)",
+      "note": "Photograph A and temple target introduced in (a); carry full image and source association."
+    },
+    {
+      "address": "T8 Q(iv)(b)/(c)/(d)",
+      "note": "Photograph D and statue target introduced in (a); carry full image without adding identity answer."
+    },
+    {
+      "address": "T9 Q(i)(b)/(c)",
+      "note": "This myth depends on Magnificent Myth in (a); preserve named referent."
+    },
+    {
+      "address": "T9 Q(iv)(b)",
+      "note": "This simile depends on Large and Powerful Animal in (a); preserve named referent."
+    }
+  ],
+  "sharedStemsPresent": [
+    "Alcibiades defection",
+    "Plataea siege date",
+    "Thucydides plague quotation",
+    "Arrian Siwah quotation",
+    "Cleitus death premise",
+    "Gaugamela premise",
+    "Sulpicius letter quotation",
+    "Tiberius departure",
+    "Medea quotation",
+    "Juno storm",
+    "Virgil New Age quotation",
+    "Livy Menenius quotation",
+    "Photographs B/C/E/F/G/H"
+  ],
+  "premisesPreservedInsideWholeRows": [
+    "Oedipus violent temper",
+    "Medea brilliant manipulator"
+  ],
+  "printedChoicesRetainedAsSingleRows": [
+    "T1(iv) any two of three named leaders",
+    "T4(iv) any two of three named Romans"
+  ],
+  "printedDiscrepancies": [],
+  "sourceConflicts": [
+    {
+      "address": "T2 Q(ii)(b)",
+      "schemePage": 5,
+      "note": "Seer persuasion and king above right/wrong attribution needs primary-text verification; no silent change."
+    },
+    {
+      "address": "T3 Q(iii)(a)",
+      "schemePage": 7,
+      "note": "Tullia marriage/children counterfactual needs comparison with Sulpicius letter and prescribed extract."
+    },
+    {
+      "address": "T4 Q(i)(b)",
+      "schemePage": 8,
+      "note": "Germanicus recall and years of little success are scheme interpretations; retain source attribution and verify context."
+    },
+    {
+      "address": "T9 Q(i)(a)",
+      "schemePage": 16,
+      "note": "Class movement is broad wording; verified Higher note distinguishes childhood class assignment from free adult occupational mobility."
+    }
+  ],
+  "sourceGuidanceGaps": [
+    {
+      "address": "T7 Q(iv)(b)",
+      "schemePage": 14,
+      "note": "Clear narrative criterion only, no actual Menenius fable.",
+      "status": "Current official archive/version check required under R4 before any missing-answer label; no invented model answer."
+    },
+    {
+      "address": "T8 Q(iii)(b)",
+      "schemePage": 15,
+      "note": "Clear comparison criterion and photo-not-needed instruction, but no actual high/low relief explanation.",
+      "status": "Current official archive/version check required under R4 before any missing-answer label; no invented model answer."
+    },
+    {
+      "address": "T10 Q(i)(c)",
+      "schemePage": 18,
+      "note": "Any two differences in design or function, but no actual differences.",
+      "status": "Current official archive/version check required under R4 before any missing-answer label; no invented model answer."
+    },
+    {
+      "address": "T10 Q(iii)(c)",
+      "schemePage": 18,
+      "note": "Three significant differences and 9/8/8 only, no actual differences.",
+      "status": "Current official archive/version check required under R4 before any missing-answer label; no invented model answer."
+    },
+    {
+      "address": "T10 Q(iv)(c)",
+      "schemePage": 18,
+      "note": "Base preparation and tesserae laying required but no worked process; distinguish sparse criteria from no answer.",
+      "status": "Current official archive/version check required under R4 before any missing-answer label; no invented model answer."
+    }
+  ],
+  "sharedReaderChanged": false,
+  "beforeReaderLedgerHashStillMatches": true,
+  "beforeReaderNoteArchive": "READING-before-reader.md",
+  "independentBoundaryReviewRequired": [
+    "All six boundaries, especially unassigned relationships and positional figure identities",
+    "Both any-two pools, unsplit named-poem/three-men responses and open entertainment examples",
+    "Three partial-credit routes, Athena requirement without numerical cap and five guidance gaps",
+    "Source flags and cross-part/image context"
+  ]
+}

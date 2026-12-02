@@ -1,0 +1,106 @@
+{
+  "readerPath": "scripts/markbank/authoring/cl_paper.py",
+  "readerSha256": "728548820a996266f2002037ff3aa00e315556c1d8b1e1ffa9e6e853c2cc87f1",
+  "readerRows": 95,
+  "readerUniqueKeys": 95,
+  "independentAsks": 100,
+  "difference": 5,
+  "changes": [
+    {
+      "address": "T8 Q(i)(b)",
+      "delta": 2,
+      "paperPage": 6,
+      "schemePage": 20,
+      "reason": "Three fixed labelled features with 5+5+5. The a/b answer mismatch between illustration and scheme is preserved separately."
+    },
+    {
+      "address": "T10 Q(i)(b)",
+      "delta": 1,
+      "paperPage": 8,
+      "schemePage": 25,
+      "reason": "Two specified definitions with two scheme points. Shared fifteen retained without assigning the unequal awards to definitions."
+    },
+    {
+      "address": "T10 Q(iv)(a)",
+      "delta": 2,
+      "paperPage": 8,
+      "schemePage": 26,
+      "reason": "Three principal figures are fixed identification targets. Shared ten retained; answer order does not establish who earns four marks."
+    }
+  ],
+  "printedPartMarksAndPagesMatched": 95,
+  "pageFaults": [],
+  "textFaults": [
+    {
+      "key": [
+        "Topic 9(iv)",
+        null,
+        "c",
+        null
+      ],
+      "text": "Do you agree with his opinions on music? Explain your answer. ________________________________________ Turn Over Topic 10"
+    }
+  ],
+  "printedDiscrepancies": [
+    {
+      "address": "T4 Q(iv)(a)",
+      "paperPage": 3,
+      "schemePage": 12,
+      "paperMarks": 25,
+      "schemeMarks": 25,
+      "schemePointMarks": [
+        9,
+        9,
+        8
+      ],
+      "schemePointMarksSum": 26,
+      "note": "Printed totals are twenty-five; scheme components add to twenty-six. Preserve both."
+    },
+    {
+      "address": "T8 Q(ii)(d)",
+      "paperPage": 6,
+      "schemePage": 20,
+      "paperMarks": 15,
+      "schemeMarks": 25,
+      "schemePointMarks": [
+        13,
+        12
+      ],
+      "schemePointMarksSum": 25,
+      "note": "Paper total retained in ledger; scheme awards ten more marks. No rescaling."
+    }
+  ],
+  "sourceConflicts": [
+    {
+      "address": "T8 Q(i)(b)",
+      "paperPage": 6,
+      "paperXPage": 1,
+      "schemePage": 20,
+      "schemeLabels": {
+        "a": "pediment",
+        "b": "triglyph",
+        "c": "architrave"
+      },
+      "visualArrowInterpretation": {
+        "a": "triglyph",
+        "b": "pediment",
+        "c": "architrave"
+      },
+      "independentReviewRequired": true
+    },
+    {
+      "schemePage": 3,
+      "note": "General introduction refers to Higher Level in the Ordinary booklet."
+    }
+  ],
+  "sharedReaderChanged": false,
+  "beforeReaderLedgerHashStillMatches": true,
+  "beforeReaderNoteArchive": "READING-before-reader.md",
+  "independentBoundaryReviewRequired": [
+    "T8 Q(i)(b) a/b illustration-versus-scheme identity mismatch",
+    "T8 Q(ii)(d) paper fifteen versus scheme twenty-five",
+    "T9 Q(ii)(a) retained as one wealth-and-poverty explanation",
+    "T10 relief definitions and three-figure boundary/unequal allocations",
+    "All split/choice judgments under normal independent review"
+  ]
+}

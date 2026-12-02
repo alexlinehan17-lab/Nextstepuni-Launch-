@@ -1,0 +1,21 @@
+{
+  "at": "2026-11-30T13:06:18.222303+00:00",
+  "sitting": "2024-ol",
+  "sourcePdfHashesVerified": 3,
+  "asksCounted": 52,
+  "readerRows": 46,
+  "sectionAMarks": 300,
+  "result": "pass",
+  "scope": "Source-record integrity, not independent proof of count correctness or application coverage.",
+  "existingRequiredCheckResult": {
+    "files": 3,
+    "checks": 259,
+    "log": "../first-four-required-checks.log",
+    "applicationFilesUnchangedSinceRun": true
+  },
+  "initialVerifierFailure": {
+    "exception": "KeyError: 'readerUniqueKeys'",
+    "cause": "The first 2026 Higher comparison predates the optional unique-key diagnostic field.",
+    "repair": "Always calculate unique keys from saved output, checking the optional recorded value when present. All six records and 18 PDF hashes then passed."
+  }
+}

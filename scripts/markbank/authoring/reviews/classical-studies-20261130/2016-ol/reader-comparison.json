@@ -1,0 +1,185 @@
+{
+  "readerPath": "scripts/markbank/authoring/cl_paper.py",
+  "readerSha256": "728548820a996266f2002037ff3aa00e315556c1d8b1e1ffa9e6e853c2cc87f1",
+  "readerRows": 94,
+  "readerUniqueKeys": 94,
+  "independentAsks": 101,
+  "difference": 7,
+  "changes": [
+    {
+      "address": "T6 Q(ii)(a)",
+      "delta": 1,
+      "paperPage": 4,
+      "schemePage": 14,
+      "reason": "Two fixed named entities separately requested and answered with two points. Shared fifteen retained without assigning eight to a named entity; independent boundary/mapping review required."
+    },
+    {
+      "address": "T8 Q(i)(a)",
+      "delta": 1,
+      "paperPage": 6,
+      "schemePage": 17,
+      "reason": "Theatre identity and Epidaurus location explicitly priced five each."
+    },
+    {
+      "address": "T8 Q(iii)(b)",
+      "delta": 2,
+      "paperPage": 6,
+      "schemePage": 18,
+      "reason": "Three fixed visible figures in Photograph D and three named gods in scheme. Shared ten retained; four-mark award not assigned to a named god. Independent fixed-figure versus open-slot boundary review required."
+    },
+    {
+      "address": "T10 Q(iv)(a)",
+      "delta": 3,
+      "paperPage": 8,
+      "schemePage": 22,
+      "reason": "Three principal identities explicitly allocated 4,3,3 by name, then ten for scene explanation. Full painting context retained; figure-to-field mapping requires independent review."
+    }
+  ],
+  "printedPartMarksAndPagesMatched": 91,
+  "printedPartPagesMatched": 94,
+  "schemeAllocationDifferences": [
+    {
+      "address": "T3 Q(iii)(a)",
+      "readerMarks": null,
+      "schemeAllocatedMarks": 17,
+      "paperSharedTotalMarks": 50,
+      "schemePage": 9,
+      "note": "Paper has a single group fifty after c; scheme explicitly assigns 17/17/16. Reader values are not individual task allocations."
+    },
+    {
+      "address": "T3 Q(iii)(b)",
+      "readerMarks": null,
+      "schemeAllocatedMarks": 17,
+      "paperSharedTotalMarks": 50,
+      "schemePage": 9,
+      "note": "Paper has a single group fifty after c; scheme explicitly assigns 17/17/16. Reader values are not individual task allocations."
+    },
+    {
+      "address": "T3 Q(iii)(c)",
+      "readerMarks": 50,
+      "schemeAllocatedMarks": 16,
+      "paperSharedTotalMarks": 50,
+      "schemePage": 9,
+      "note": "Paper has a single group fifty after c; scheme explicitly assigns 17/17/16. Reader values are not individual task allocations."
+    }
+  ],
+  "pageFaults": [],
+  "textFaults": [
+    {
+      "key": [
+        "Topic 2(iv)",
+        null,
+        "b",
+        null
+      ],
+      "text": "In Alexander’s speech to the Macedonians, he points out all that he and his father Philip have done for them. Give an account of Alexander’s speech. Page 2 of 8"
+    },
+    {
+      "key": [
+        "Topic 4(iv)",
+        null,
+        null,
+        null
+      ],
+      "text": "Write notes on any two of the following: Livia (wife of Augustus); Julia (daughter of Augustus); Germanicus (nephew of Tiberius). Turn over GROUP II: Topics 5 to 7 Page 3 of 8"
+    },
+    {
+      "key": [
+        "Topic 6(iv)",
+        null,
+        "b",
+        null
+      ],
+      "text": "Explain why Juno hates Aeneas and the Trojans. Page 4 of 8"
+    },
+    {
+      "key": [
+        "Topic 7(iv)",
+        null,
+        "c",
+        null
+      ],
+      "text": "Explain why you chose this particular poem as your favourite. Page 5 of 8"
+    },
+    {
+      "key": [
+        "Topic 8(iv)",
+        null,
+        "d",
+        null
+      ],
+      "text": "How, in your view, has the sculptor shown the tender, playful relationship between the woman and the child? Page 6 of 8"
+    },
+    {
+      "key": [
+        "Topic 9(iv)",
+        null,
+        "b",
+        null
+      ],
+      "text": "Do you agree with Socrates’ arguments? Explain your answer. Page 7 of 8 Topic 10 Turn over"
+    },
+    {
+      "key": [
+        "Topic 10(iv)",
+        null,
+        "c",
+        null
+      ],
+      "text": "Why did the Romans decorate their rooms with wall paintings? Page 8 of 8"
+    }
+  ],
+  "contextFaults": [
+    {
+      "address": "T7 Q(iv)(b)/(c)",
+      "note": "Empty stems omit the Propertius choice from a; carry full original context and the same selected poem."
+    },
+    {
+      "address": "Cross-part anaphora",
+      "note": "T2 Q(i)(b)/(c), T2 Q(ii)(b), T5 Q(i)(b), T5 Q(iv)(b), T6 Q(ii)(c), T7 Q(ii)(b)/(c) and T9 Q(i)(b) require preceding source context despite empty reader stems."
+    }
+  ],
+  "printedDiscrepancies": [],
+  "sourceConflicts": [
+    {
+      "address": "T1 Q(iv)",
+      "schemePage": 5,
+      "otherSchemePage": 4,
+      "note": "Alcibiades not allowed to go and standing trial conflicts apparently with earlier account of deserting Athenian fleet. Preserve both for primary-source verification."
+    },
+    {
+      "address": "T6 Q(i)(a)",
+      "schemePage": 14,
+      "note": "Oedipus appears where paper and surrounding answer name Odysseus; apparent name slip retained."
+    },
+    {
+      "address": "T6 Q(i)(b)",
+      "schemePage": 14,
+      "note": "Shipwreck, loss of all men and Calypso arrival attributed to Poseidon. Flag attribution/sequence for prescribed-text verification; no replacement narrative asserted."
+    },
+    {
+      "address": "T7 Q(iv)(b)",
+      "schemePage": 17,
+      "paperPage": 5,
+      "note": "Scheme discusses enjoyment but paper asks for a summary. Full wording retained for source-task review."
+    },
+    {
+      "address": "T8 Q(ii)(b)",
+      "schemePage": 18,
+      "note": "Pheidias named as Olympia west-pediment sculptor; attribution retained pending authoritative verification."
+    }
+  ],
+  "sharedReaderChanged": false,
+  "beforeReaderLedgerHashStillMatches": true,
+  "beforeReaderNoteArchive": "READING-before-reader.md",
+  "independentBoundaryReviewRequired": [
+    "All four split decisions and mappings, including shared unequal monster and fixed-frieze-figure marks",
+    "Three lettered Catullus opinions with explicitly named 17/17/16 allocations versus required-heading rule",
+    "T2 leadership comparison and Philip/Alexander speech, T3 Caesar/Cato contrast retained as whole tasks",
+    "T6 two-monster encounter and Aeneas/descendant accounts retained; no category awards printed",
+    "T7 Q(i)(c) one simile account despite leaves/birds source examples; T7 chosen poem stays contextual",
+    "Eirene/Ploutos sculpture identity and relationship comment retained without invented figure prices",
+    "Aqueduct comparison, portrait opinion and baths description retain generic-point totals; plan labels are not separately asked",
+    "Three any-two pools, all source issues and figure mappings"
+  ]
+}
