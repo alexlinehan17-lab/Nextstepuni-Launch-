@@ -1,0 +1,160 @@
+{
+  "readerPath": "scripts/markbank/authoring/cl_paper.py",
+  "readerSha256": "728548820a996266f2002037ff3aa00e315556c1d8b1e1ffa9e6e853c2cc87f1",
+  "readerRows": 80,
+  "readerUniqueKeys": 80,
+  "independentAsks": 91,
+  "difference": 11,
+  "changes": [
+    {
+      "address": "T8 Q(i)(a)",
+      "delta": 1,
+      "paperPage": 5,
+      "schemePage": 15,
+      "reason": "Identity and location expressly requested; source prices Parthenon 8, Acropolis 2 and Athens 3 beside a total of ten. Two responses share ten pending resolution of the contradictory component prices. No corrected allocation invented; independent boundary/source review required."
+    },
+    {
+      "address": "T8 Q(ii)(a)",
+      "delta": 1,
+      "paperPage": 5,
+      "schemePage": 16,
+      "reason": "Oinochoe identity and wine use explicitly priced five each."
+    },
+    {
+      "address": "T8 Q(iii)(a)",
+      "delta": 1,
+      "paperPage": 5,
+      "schemePage": 16,
+      "reason": "Kore type and late archaic era explicitly priced five each."
+    },
+    {
+      "address": "T8 Q(iv)(a)",
+      "delta": 1,
+      "paperPage": 5,
+      "schemePage": 16,
+      "reason": "Dying Gaul identity and Pergamon sculpting location explicitly priced five each."
+    },
+    {
+      "address": "T10 Q(i)(a)",
+      "delta": 4,
+      "paperPage": 6,
+      "schemePage": 19,
+      "reason": "Five fixed plan features explicitly priced three each; paired ff and gg labels each refer to one road."
+    },
+    {
+      "address": "T10 Q(i)(b)",
+      "delta": 1,
+      "paperPage": 6,
+      "schemePage": 19,
+      "reason": "Town type and reason for location are separately requested. Two points share fifteen; no unequal award assigned by name. Independent boundary/mapping review required."
+    },
+    {
+      "address": "T10 Q(iii)(a)",
+      "delta": 2,
+      "paperPage": 6,
+      "schemePage": 19,
+      "reason": "Battle and two principal identities separately requested and explicitly priced five each."
+    }
+  ],
+  "printedPartMarksAndPagesMatched": 80,
+  "printedPartPagesMatched": 80,
+  "pageFaults": [],
+  "textFaults": [
+    {
+      "key": [
+        "Topic 2(iv)",
+        null,
+        null,
+        null
+      ],
+      "text": "“That his character and temper grew worse as his power grew greater seems clear.” (Plutarch) From your reading of Arrian and Plutarch, discuss this view of Alexander, with reference to the period from the Battle of Gaugamela in 331 BC to the time of his death in 323 BC. Page 2 of 8"
+    },
+    {
+      "key": [
+        "Topic 4(iv)",
+        null,
+        "c",
+        null
+      ],
+      "text": "What insights into Nero’s character do we get from the manner of his death? Page 3 of 8 Turn over"
+    },
+    {
+      "key": [
+        "Topic 6(iv)",
+        null,
+        null,
+        null
+      ],
+      "text": "Odysseus shows all the qualities of a great action hero in Homer’s Odyssey. Discuss this view supporting your answer with reference to the text. Page 4 of 8"
+    },
+    {
+      "key": [
+        "Topic 8(iv)",
+        null,
+        "c",
+        null
+      ],
+      "text": "Which features of the sculpture are typical of this period? Turn over Page 5 of 8"
+    },
+    {
+      "key": [
+        "Topic 10(iv)",
+        null,
+        "c",
+        null
+      ],
+      "text": "Describe one difference (other than the trend towards enclosed interiors) between Roman and Greek theatres. Page 6 of 8 Blank Page Page 7 of 8 Blank Page Page 8 of 8"
+    }
+  ],
+  "contextFaults": [
+    {
+      "address": "T1 Q(i)(b), T1 Q(iii)(b)",
+      "note": "Empty reader stems omit Archidamus and the Battle of Amphipolis context from preceding parts; carry the complete printed question."
+    },
+    {
+      "address": "T2 Q(ii)(b)/(c), T2 Q(iii)(b)/(c)",
+      "note": "Empty reader stems omit the Battle of Gaugamela and Hyphasis incident context; preserve original preceding wording."
+    },
+    {
+      "address": "T9 Q(ii)(c), T9 Q(iv)(b)",
+      "note": "Plato’s views and the Rulers/Auxiliaries lifestyle question require complete preceding context despite empty reader stems."
+    }
+  ],
+  "printedDiscrepancies": [],
+  "sourceConflicts": [
+    {
+      "address": "T8 Q(i)(a)",
+      "schemePage": 15,
+      "paperPage": 5,
+      "note": "Parthenon 8 + Acropolis 2 + Athens 3 totals thirteen beside the printed ten. No explicit alternative marker; preserve conflict and shared ten without inventing allocation."
+    },
+    {
+      "address": "T10 Q(iv)(c)",
+      "schemePage": 20,
+      "paperPage": 6,
+      "note": "Paper asks for one difference but scheme awards two points 5,5. Retain one ten-mark task and the original discrepancy."
+    },
+    {
+      "address": "T7 Q(iv)(b)",
+      "schemePage": 15,
+      "paperPage": 5,
+      "note": "Right-hand scheme total is visually incomplete in rendered source. Extracted source text gives 35; visible criteria 14/14/7 and paper thirty-five confirm the total. Preserve image and extraction."
+    }
+  ],
+  "sharedReaderChanged": false,
+  "beforeReaderLedgerHashStillMatches": true,
+  "beforeReaderNoteArchive": "READING-before-reader.md",
+  "independentBoundaryReviewRequired": [
+    "All seven split decisions, especially Parthenon conflicting awards and town type/location sharing fifteen",
+    "T1 Q(ii)(b), T2 Q(ii)(a), T4 Q(i)(a) comparisons retained under generic point awards",
+    "T2 Q(i) all three influences under one global rubric; T2 Q(ii)(c) consequences for both protagonists under one ten-mark task",
+    "Whole Topic 5 essays, T6 Ferdia/Turnus and love/justice discussions, T7 multi-theme/text discussions",
+    "Open Ovid choice and multi-poem coverage are not finite choice pools",
+    "T8 materials alternative route and stylisation/naturalism explanation retained",
+    "T9 story categories, yes/no explanation and Rulers/Auxiliaries process retained without invented category prices",
+    "T10 Q(ii)(a) one event with Titus/conquest priced components versus expressly separate mosaic battle/people requests",
+    "T10 perspective/frontality and personality/drama responses retained; one-difference/two-points discrepancy",
+    "Coherent explanation/impression/process awards below thirty have no invented equal point prices; appendix is criteria, no band ladder",
+    "All source issues, context requirements and figure mappings"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "command": "git diff --cached --check",
+  "exitCode": 2,
+  "output": "scripts/markbank/authoring/reviews/classical-studies-20261130/2016-hl/scheme.txt:1498: new blank line at EOF.\n",
+  "exception": "Raw scheme extraction final blank line is source evidence and is retained unchanged. Helper trailing blank line was removed before this recorded check.",
+  "adjustedCommand": "git -c core.whitespace=-blank-at-eof diff --cached --check",
+  "adjustedExitCode": 0
+}

@@ -1,0 +1,106 @@
+{
+  "readerPath": "scripts/markbank/authoring/cl_paper.py",
+  "readerSha256": "728548820a996266f2002037ff3aa00e315556c1d8b1e1ffa9e6e853c2cc87f1",
+  "readerRows": 87,
+  "readerUniqueKeys": 87,
+  "independentAsks": 95,
+  "difference": 8,
+  "changes": [
+    {
+      "address": "T2 Q(i)(a)",
+      "delta": 1,
+      "paperPage": 2,
+      "schemePage": 8,
+      "reason": "Scheme explicitly requires a coherent description of each leader's preparations with 8+7; unequal values remain unassigned to either named leader."
+    },
+    {
+      "address": "T8 Q(i)(a)",
+      "delta": 1,
+      "paperPage": 6,
+      "schemePage": 26,
+      "reason": "Paper asks separately for vase type and use; scheme gives two points at 5+5."
+    },
+    {
+      "address": "T8 Q(ii)(a)",
+      "delta": 1,
+      "paperPage": 6,
+      "schemePage": 27,
+      "reason": "Paper asks separately for building identity and location; scheme gives two points at 5+5."
+    },
+    {
+      "address": "T8 Q(iii)(c)",
+      "delta": 1,
+      "paperPage": 6,
+      "schemePage": 28,
+      "reason": "Paper asks for the era of each specified sculpture; scheme gives two points at 5+5."
+    },
+    {
+      "address": "T10 Q(i)(a)",
+      "delta": 4,
+      "paperPage": 8,
+      "schemePage": 32,
+      "reason": "Five fixed plan labels, with explicit five times three marks in the scheme."
+    }
+  ],
+  "pageFaults": [],
+  "printedPartMarksAndPagesMatched": 87,
+  "textFaults": [
+    {
+      "key": [
+        "Topic 4(iv)",
+        null,
+        null,
+        null
+      ],
+      "text": "Tacitus is a serious writer who has made an accurate contribution to history. Suetonius is purely entertaining. Do you agree with this assessment of the two historians on your course? Support your answer by reference to the prescribed texts. ________________________________________ Turn Over GROUP II: Topics 5 to 7"
+    },
+    {
+      "key": [
+        "Topic 9(iv)",
+        null,
+        "c",
+        null
+      ],
+      "text": "Do you think that Socrates’ views on physical education have any relevance in today’s world? Give reasons for your answer. ________________________________________ Topic 10 Turn Over"
+    }
+  ],
+  "printedDiscrepancies": [
+    {
+      "address": "T3 Q(iii)(a)",
+      "paperPage": 3,
+      "schemePage": 13,
+      "paperMarks": 20,
+      "schemeMarks": 20,
+      "schemePointMarks": [
+        7,
+        6,
+        6
+      ],
+      "schemePointMarksSum": 19,
+      "note": "Both totals print twenty; scheme components add to nineteen. Preserve both."
+    },
+    {
+      "address": "T10 Q(iii)(c)",
+      "paperPage": 8,
+      "schemePage": 34,
+      "paperMarks": 10,
+      "schemeMarks": 5,
+      "note": "The paper prints ten and the scheme one point at five with a five-mark total. Paper question total is fifty, scheme part totals forty-five. No live-mark decision made."
+    }
+  ],
+  "sourceWordingDiscrepancies": [
+    {
+      "address": "T8 Q(ii)(b)/(c)",
+      "schemePage": 27,
+      "note": "The design answer says white marble figures on black marble; the materials answer says black marble figures on Eleusinian limestone. Preserve both for section 10f context."
+    },
+    {
+      "address": "T6 Q(iv)",
+      "schemePage": 23,
+      "note": "Extra (i) marker in scheme; the paper prints one unlettered comparison."
+    }
+  ],
+  "sharedReaderChanged": false,
+  "beforeReaderLedgerHashStillMatches": true,
+  "beforeReaderNoteArchive": "READING-before-reader.md"
+}

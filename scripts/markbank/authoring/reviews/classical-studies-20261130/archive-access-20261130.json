@@ -1,0 +1,19 @@
+{
+  "observedAt": "2026-11-30T15:48:42Z",
+  "purpose": "Check current publication listings for 2020 Ordinary and 2022-2025 deferred Classical Studies sources, without downloading recordings.",
+  "method": "Ordinary native Chrome page, operated through cua_repl one page at a time under Alex's 29 November instruction.",
+  "requestedUrl": "https://www.examinations.ie/archive/",
+  "resultUrl": "https://www.examinations.ie/exammaterialarchive/",
+  "observedPageTitle": "State Examination Commission - Exam Material Archive",
+  "initialBrowserHostAttempt": "In-app browser access host unavailable; native Chrome was available and used instead.",
+  "securityCheck": "The page initially showed automatic security verification and then reached the archive without interacting with a challenge.",
+  "archiveGate": "Unchecked acceptance box for the SEC Terms and Conditions; paper filters/listings are not yet displayed.",
+  "termsUrl": "https://www.examinations.ie/TermsConditions.html",
+  "termsRead": true,
+  "termsAccepted": false,
+  "confirmationRequested": true,
+  "currentListingsVerified": false,
+  "publicationOrAbsenceClaim": null,
+  "recordingsDownloaded": 0,
+  "scope": "The archive landing page is reachable in this browser. This does not verify any paper's publication status or lift the coordinator's restriction on scripted SEC requests. Await explicit permission to accept the terms."
+}

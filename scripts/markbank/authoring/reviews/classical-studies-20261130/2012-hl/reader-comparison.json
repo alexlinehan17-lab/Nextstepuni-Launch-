@@ -1,0 +1,222 @@
+{
+  "readerPath": "scripts/markbank/authoring/cl_paper.py",
+  "readerSha256": "728548820a996266f2002037ff3aa00e315556c1d8b1e1ffa9e6e853c2cc87f1",
+  "readerRows": 82,
+  "readerUniqueKeys": 82,
+  "independentAsks": 89,
+  "difference": 7,
+  "changes": [
+    {
+      "address": "T1 Q(i)(a)",
+      "delta": 1,
+      "paperPage": 2,
+      "schemePage": 4,
+      "reason": "Two named speech summaries, twenty each; two generic ten-mark points per speech do not become extra asks."
+    },
+    {
+      "address": "T8 Q(i)(a)",
+      "delta": 1,
+      "paperPage": 5,
+      "schemePage": 16,
+      "reason": "Vase type and use are independently requested facts, five each."
+    },
+    {
+      "address": "T10 Q(i)(a)",
+      "delta": 4,
+      "paperPage": 6,
+      "schemePage": 19,
+      "reason": "Five fixed labelled targets, three each. Two a labels mark the single aa street feature; retain full plan."
+    },
+    {
+      "address": "T10 Q(i)(b)",
+      "delta": 1,
+      "paperPage": 6,
+      "schemePage": 19,
+      "reason": "Two expressly requested main stages, two points 13/12. Preserve shared twenty-five without attaching unequal awards to named stages. Additional baths may earn some credit but have no third allocated tariff; independent boundary/mapping review required."
+    }
+  ],
+  "printedPartMarksAndPagesMatched": 82,
+  "printedPartPagesMatched": 82,
+  "pageFaults": [],
+  "textFaults": [
+    {
+      "key": [
+        "Topic 2(iv)",
+        null,
+        null,
+        null
+      ],
+      "text": "Alexander was one of the most successful military commanders of all time. In your view, what qualities made him so successful? Refer to the prescribed texts in your answer. Page 2 of 6"
+    },
+    {
+      "key": [
+        "Topic 4(iv)",
+        null,
+        null,
+        null
+      ],
+      "text": "In his introduction to the Annals of Imperial Rome, Tacitus wrote: “I shall write without indignation or partisanship.” Based on your reading of the Annals, in your opinion, did Tacitus live up to his promise? Page 3 of 6"
+    },
+    {
+      "key": [
+        "Topic 6(iv)",
+        null,
+        null,
+        null
+      ],
+      "text": "Virgil’s Aeneid is, above all, a celebration of the greatness of Rome. Discuss this statement supporting your answer with reference to the Aeneid. Page 4 of 6"
+    },
+    {
+      "key": [
+        "Topic 8(iv)",
+        null,
+        "d",
+        null
+      ],
+      "text": "Do you agree with the general view that the frieze represents the high point of Classical Greek art? Give reasons for your answer. Page 5 of 6"
+    },
+    {
+      "key": [
+        "Topic 10(iv)",
+        null,
+        "c",
+        null
+      ],
+      "text": "In your opinion, is Wheeler justified in calling this painting “a masterpiece”? Give reasons for your answer. Page 6 of 6 Blank Page Blank Page"
+    }
+  ],
+  "contextFaults": [
+    {
+      "address": "T2 Q(iii)(b)/(c)",
+      "note": "Empty stems omit the Persepolis episode from (a); (c) also needs the Arrian/Plutarch source pair."
+    },
+    {
+      "address": "T5 Q(i)(b)",
+      "note": "Empty stem omits Frogs title from (a)."
+    },
+    {
+      "address": "T6 Q(i)(b)/(c)",
+      "note": "Retain Homer Odyssey source context from (a); do not import neighbouring Aeneid/Tain comparisons."
+    },
+    {
+      "address": "T7 Q(i)(c)",
+      "note": "Empty stem does not name Love and Peace; carry the poem title from preceding parts."
+    },
+    {
+      "address": "T7 Q(ii)(b), T7 Q(iii)(b)",
+      "note": "Carry Cannae from ii(a), and prescribed Virgil excerpt context from iii(a); no fixed poem list is implied."
+    },
+    {
+      "address": "T8 Q(i)(b)/(c), T10 Q(iv)(b)/(c)",
+      "note": "Photographs A/H are referenced only inside first parts. Following empty-stem rows need original image context; do not insert answer names."
+    },
+    {
+      "address": "T9 Q(i)(b)/(c)",
+      "note": "Both rows name Socrates, and (c) already names physical education; retain ideal-state context from (a) without inventing a missing quotation."
+    }
+  ],
+  "sharedStemsPresent": [
+    "Mytilene debate",
+    "Thucydides quotation",
+    "Alexander orientalism",
+    "Nero first five years",
+    "Photographs B/C/D/E/F/G"
+  ],
+  "printedChoicesRetainedAsSingleRows": [],
+  "schemeAlternativesPreservedInLedger": [
+    "T8 Q(ii)(a): designer or period earns full ten; paper compound wording retained"
+  ],
+  "printedDiscrepancies": [],
+  "sourceConflicts": [
+    {
+      "address": "T2 Q(iv)",
+      "schemePage": 7,
+      "note": "Scheme mislabels commander essay (iii); paper clearly (iv)."
+    },
+    {
+      "address": "T3 Q(iv)",
+      "schemePage": 8,
+      "note": "Scheme mislabels Cicero assessment (i); paper clearly (iv)."
+    },
+    {
+      "address": "T10 Q(iv)",
+      "schemePage": 21,
+      "note": "Scheme mislabels painting question (iii); paper clearly (iv)."
+    },
+    {
+      "address": "T1 Q(ii)",
+      "schemePage": 4,
+      "note": "Naval-power account and Persian contribution wording need primary-text verification."
+    },
+    {
+      "address": "T1 Q(iii)",
+      "schemePage": 5,
+      "note": "Alcibiades/Samos political episode requires primary-text verification."
+    },
+    {
+      "address": "T3 Q(ii)(c)",
+      "schemePage": 8,
+      "note": "Invasion dating and claim all Crassus men died require primary-text verification."
+    },
+    {
+      "address": "T3 Q(iii)",
+      "schemePage": 8,
+      "note": "Pompey marriage/relationship to Sulla and father allegiance need primary-text verification."
+    },
+    {
+      "address": "T4 Q(i)",
+      "schemePage": 9,
+      "note": "Augustus building patronage and temple number require primary-source verification."
+    },
+    {
+      "address": "T4 Q(iii)",
+      "schemePage": 10,
+      "note": "Corbulo chronology, prior Parthian victory and province require primary-source verification."
+    },
+    {
+      "address": "T4 Q(iv)",
+      "schemePage": 10,
+      "note": "Tacitus name appears where surrounding discussion concerns Tiberius motives; retain literal wording and review."
+    },
+    {
+      "address": "T5 Q(iv)",
+      "schemePage": 12,
+      "note": "Medea securing Nurse silence requires primary-text verification."
+    },
+    {
+      "address": "T6 Q(i)(b)",
+      "schemePage": 12,
+      "note": "Phaeacian ship punishment timing relative to journey needs primary-text verification."
+    },
+    {
+      "address": "T6 Q(ii)",
+      "schemePage": 12,
+      "note": "Absolute no-Odyssey-parallel claim for Dido encounter requires review against texts."
+    },
+    {
+      "address": "T8 Q(ii)(c)",
+      "schemePage": 17,
+      "note": "Metope described as shown is absent from this Paper X; establish intended textbook reference."
+    },
+    {
+      "address": "T8 Q(iv)(a)",
+      "schemePage": 17,
+      "note": "Frieze location wording needs authoritative verification."
+    },
+    {
+      "address": "T10 Q(i)(b)",
+      "schemePage": 19,
+      "note": "Lepcis chronology, measurements and architectural account need authoritative source verification."
+    }
+  ],
+  "sharedReaderChanged": false,
+  "beforeReaderLedgerHashStillMatches": true,
+  "beforeReaderNoteArchive": "READING-before-reader.md",
+  "independentBoundaryReviewRequired": [
+    "All four boundaries, especially two-stage history and its unassigned 13/12",
+    "Whole Frogs explanation under named 5/5/15 criteria, supported identity tasks and Olympia sculptural-description boundary",
+    "Olympia designer/date alternative full-credit routes under one printed ten",
+    "Conflatable categories, paired consuls, Sulla two careers, open examples and remaining whole responses",
+    "Scheme heading corrections, source flags, literal wording, figure mappings and cross-part context"
+  ]
+}

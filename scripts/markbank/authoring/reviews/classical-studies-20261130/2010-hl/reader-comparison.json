@@ -1,0 +1,232 @@
+{
+  "readerPath": "scripts/markbank/authoring/cl_paper.py",
+  "readerSha256": "728548820a996266f2002037ff3aa00e315556c1d8b1e1ffa9e6e853c2cc87f1",
+  "readerRows": 82,
+  "readerUniqueKeys": 82,
+  "independentAsks": 92,
+  "difference": 10,
+  "changes": [
+    {
+      "address": "T2 Q(ii)",
+      "delta": 2,
+      "paperPage": 2,
+      "schemePage": 5,
+      "reason": "Three fixed printed headings priced 15/25/10 in order; preparations for both leaders stay one fifteen, without a per-leader allocation."
+    },
+    {
+      "address": "T8 Q(ii)(a)",
+      "delta": 1,
+      "paperPage": 5,
+      "schemePage": 16,
+      "reason": "Two fixed identity requests share fifteen with 8/7 unassigned to the named responses."
+    },
+    {
+      "address": "T8 Q(iii)(b)",
+      "delta": 1,
+      "paperPage": 5,
+      "schemePage": 16,
+      "reason": "Purpose and location separately requested and priced five each."
+    },
+    {
+      "address": "T8 Q(iii)(d)",
+      "delta": 1,
+      "paperPage": 5,
+      "schemePage": 17,
+      "reason": "Period is explicitly five and evidence 8/7; latter remains one supported-evidence response. Preserve ambiguous Classical partial-credit wording."
+    },
+    {
+      "address": "T8 Q(iv)(b)",
+      "delta": 1,
+      "paperPage": 5,
+      "schemePage": 17,
+      "reason": "Two requested tasks explicitly priced description fifteen and why unusual ten; preserve overlapping/inclusive marking instruction in both tasks and independently review this boundary."
+    },
+    {
+      "address": "T10 Q(i)(a)",
+      "delta": 4,
+      "paperPage": 6,
+      "schemePage": 19,
+      "reason": "Five specified map labels, three each; retain complete labelled plan and do not add unrequested A."
+    }
+  ],
+  "printedPartMarksAndPagesMatched": 79,
+  "printedPartPagesMatched": 82,
+  "pageFaults": [],
+  "markDifferences": [
+    {
+      "address": "T2 Q(iv)(c)",
+      "readerMarks": null,
+      "paperPrintedMarks": null,
+      "schemeMarks": 20,
+      "note": "Paper omits tariff; reader correctly leaves it unknown; scheme supplies twenty."
+    },
+    {
+      "address": "T7 Q(i)(a)",
+      "readerMarks": null,
+      "paperPrintedMarks": 25,
+      "schemeMarks": 25,
+      "note": "Reader loses separate 25/25 printed allocations, assigning no marks to man and fifty to lover. Scheme separately confirms twenty-five each."
+    },
+    {
+      "address": "T7 Q(i)(b)",
+      "readerMarks": 50,
+      "paperPrintedMarks": 25,
+      "schemeMarks": 25,
+      "note": "Reader loses separate 25/25 printed allocations, assigning no marks to man and fifty to lover. Scheme separately confirms twenty-five each."
+    }
+  ],
+  "textFaults": [
+    {
+      "key": [
+        "Topic 2(iv)",
+        null,
+        "c",
+        null
+      ],
+      "text": "What evidence is there that Alexander continued to be interested in philosophy throughout his life? Page 2 of 6"
+    },
+    {
+      "key": [
+        "Topic 4(iv)",
+        null,
+        "b",
+        null
+      ],
+      "text": "“Seneca’s death was slow and lingering.” (Tacitus, Annals) According to Tacitus, how did Seneca die? Page 3 of 6"
+    },
+    {
+      "key": [
+        "Topic 6(iv)",
+        null,
+        null,
+        null
+      ],
+      "text": "Compare the status of women in the Táin with the status of women in either the Odyssey or the Aeneid. Page 4 of 6"
+    },
+    {
+      "key": [
+        "Topic 8(iv)",
+        null,
+        "c",
+        null
+      ],
+      "text": "To which period of Greek architecture does it belong? Page 5 of 6"
+    },
+    {
+      "key": [
+        "Topic 10(iv)",
+        null,
+        "d",
+        null
+      ],
+      "text": "Name one other painting on your course that appealed to you and give reasons for your choice. Page 6 of 6 BLANK PAGE BLANK PAGE"
+    }
+  ],
+  "contextFaults": [
+    {
+      "address": "T3 Q(iii)(b)",
+      "note": "Carry The Greatness and Decline of Rome title from (a); same extract otherwise loses its referent."
+    },
+    {
+      "address": "T7 Q(ii)(b)",
+      "note": "Carry Orpheus/Eurydice story identity from (a)."
+    },
+    {
+      "address": "T8 Q(iii)(b)/(c)/(d)",
+      "note": "Photograph C is referenced in (a); retain it and source association in every dependent task without adding identification answers."
+    },
+    {
+      "address": "T9 Q(ii)(b)/(c)",
+      "note": "Carry Simile of the Cave and Republic from (a)."
+    },
+    {
+      "address": "T9 Q(iii)(b)",
+      "note": "Carry ideal-state and Republic context from (a)."
+    },
+    {
+      "address": "T10 Q(iii)(b)/(c)/(d)",
+      "note": "Photograph G introduced in (a); carry the full figure without adding its answer identity."
+    }
+  ],
+  "sharedStemsPresent": [
+    "Amphipolis premise",
+    "Aristotle quotation",
+    "Cicero decision examples",
+    "Seneca tutor premise",
+    "Medea charges",
+    "Propertius man/lover introduction",
+    "Photographs A/B/D/E/F/H"
+  ],
+  "quotationsPreservedInsideWholeRows": [
+    "Thucydides historian quotation"
+  ],
+  "printedChoicesRetainedAsSingleRows": [
+    "T6(iv): Tain versus either Odyssey or Aeneid under one topic/grid"
+  ],
+  "printedDiscrepancies": [
+    {
+      "address": "T2 Q(iv)(c)",
+      "paperPage": 2,
+      "paperPrintedMarks": null,
+      "schemePage": 7,
+      "schemeMarks": 20,
+      "note": "Paper visibly omits part tariff; scheme explicitly supplies twenty. Ledger marks use scheme, not a fictitious paper mark."
+    }
+  ],
+  "sourceConflicts": [
+    {
+      "address": "T2 Q(iii)(a)",
+      "schemePage": 6,
+      "note": "Refusal to cross into India wording requires geographic/primary-text check; no silent correction."
+    },
+    {
+      "address": "T2 Q(iv)(c)",
+      "schemePage": 7,
+      "note": "Hide-parable attribution to Calanus requires primary-text verification."
+    },
+    {
+      "address": "T3 Q(i)",
+      "schemePage": 7,
+      "note": "Repeated tribunacies and Pompeia mistress assertion require primary-text/context verification."
+    },
+    {
+      "address": "T3 Q(ii)(a)",
+      "schemePage": 8,
+      "note": "20/20 beside instruction to know any three examples; retain conflict without creating three priced tasks."
+    },
+    {
+      "address": "T4 Q(ii)",
+      "schemePage": 9,
+      "note": "Sweeping accuracy/no-suppression assertions are scheme interpretations, not established historical findings."
+    },
+    {
+      "address": "T4 Q(iii)(a)",
+      "schemePage": 10,
+      "note": "Tacitus chapter 9 may refer to a particular edition/extract arrangement; verify before correcting citation."
+    },
+    {
+      "address": "T8 Q(i)(b)/(c)",
+      "schemePage": 16,
+      "note": "Vase use, scene and Athena identification require authoritative object-source verification."
+    },
+    {
+      "address": "T8 Q(iii)(d)",
+      "schemePage": 17,
+      "note": "Classical full-answer wording and any mention of Classical three-mark route overlap ambiguously."
+    },
+    {
+      "address": "T9 Q(iv)",
+      "schemePage": 18,
+      "note": "Class immobility and no family life generalisations require primary-text verification."
+    }
+  ],
+  "sharedReaderChanged": false,
+  "beforeReaderLedgerHashStillMatches": true,
+  "beforeReaderNoteArchive": "READING-before-reader.md",
+  "independentBoundaryReviewRequired": [
+    "All six boundaries, especially inclusive overlapping temple description/unusual features",
+    "Shared unassigned 8/7 identities; five map labels; scheme-only twenty and Classical partial-credit ambiguity",
+    "Whole named-person/compound responses, Cicero example mismatch, Tain choice and two caps",
+    "Source flags and cross-part/image context"
+  ]
+}

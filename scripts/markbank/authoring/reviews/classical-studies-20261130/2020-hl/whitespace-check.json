@@ -1,0 +1,9 @@
+{
+  "originalExitCode": 2,
+  "originalOutput": "scripts/markbank/authoring/reviews/classical-studies-20261130/2020-hl/scheme.txt:1503: new blank line at EOF.\n",
+  "exception": "scripts/markbank/authoring/reviews/classical-studies-20261130/2020-hl/scheme.txt",
+  "exceptionReason": "Unmodified extracted source transcript retains the final blank page; do not alter source evidence to satisfy a whitespace check.",
+  "sourceTranscriptSha256": "a9e3dc5354a668ff5d41cd2b4a9afe0cfb08a23f4960904f97bcf93de2838334",
+  "filteredExitCode": 0,
+  "filteredOutput": ""
+}

@@ -1,0 +1,166 @@
+{
+  "readerPath": "scripts/markbank/authoring/cl_paper.py",
+  "readerSha256": "728548820a996266f2002037ff3aa00e315556c1d8b1e1ffa9e6e853c2cc87f1",
+  "readerRows": 104,
+  "readerUniqueKeys": 104,
+  "independentAsks": 106,
+  "difference": 2,
+  "changes": [
+    {
+      "address": "T8 Q(i)(a)",
+      "delta": 1,
+      "paperPage": 5,
+      "schemePage": 15,
+      "reason": "Erechtheion identity and Athenian Acropolis location explicitly priced five each."
+    },
+    {
+      "address": "T8 Q(iii)(a)",
+      "delta": 1,
+      "paperPage": 5,
+      "schemePage": 15,
+      "reason": "Two fixed metope figures explicitly priced five each. Retain the complete image without pre-reveal identity captions."
+    }
+  ],
+  "printedPartMarksAndPagesMatched": 104,
+  "printedPartPagesMatched": 104,
+  "pageFaults": [],
+  "textFaults": [
+    {
+      "key": [
+        "Topic 2(iv)",
+        null,
+        "c",
+        null
+      ],
+      "text": "How did Alexander's ordinary soldiers react after this incident? Page 2 of 8"
+    },
+    {
+      "key": [
+        "Topic 4(iv)",
+        null,
+        "b",
+        null
+      ],
+      "text": "Do you agree that Tiberius was evil at heart? Explain your answer. Turn over Page 3 of 8"
+    },
+    {
+      "key": [
+        "Topic 6(iv)",
+        null,
+        "c",
+        null
+      ],
+      "text": "In what way does Nausicaa help Odysseus? Page 4 of 8"
+    },
+    {
+      "key": [
+        "Topic 8(iv)",
+        null,
+        "e",
+        null
+      ],
+      "text": "How is the statue typical of this period? Page 5 of 8 Turn over"
+    },
+    {
+      "key": [
+        "Topic 10(iv)",
+        null,
+        "c",
+        null
+      ],
+      "text": "Where were paintings like this usually located in a Roman house? Page 6 of 8 Blank Page Page 7 of 8 Blank Page Page 8 of 8"
+    }
+  ],
+  "contextFaults": [
+    {
+      "address": "T1 Q(iv)(b), T2 Q(ii)(c), T2 Q(iv)(b)/(c), T3 Q(i)(b)",
+      "note": "Empty reader stems omit the preceding Sicily, Persian-custom, Mallian and Pharsalus contexts; retain original preceding wording."
+    },
+    {
+      "address": "T5 Q(i)(b), T5 Q(ii)(b)/(c), T5 Q(iv)(b), T6 Q(i)(b)/(c), T6 Q(ii)(c)",
+      "note": "Play/book/episode references need preceding printed context; retain complete question without supplying preceding answers."
+    },
+    {
+      "address": "T6 Q(iv)(b)/(c)",
+      "note": "Nausicaa questions need their original context. Book 5 is specified only in part a; do not relabel the later encounter as occurring in that book."
+    },
+    {
+      "address": "T7 Q(i)(b)/(c)/(d), T7 Q(ii)(b), T7 Q(iii)(b), T9 Q(i)(b), T9 Q(iv)(b)",
+      "note": "Cacus story, Horace pronoun, Virgil reference, Sea Captain simile and Guardian rules need preceding source context. Part-specific text titles remain part-specific."
+    }
+  ],
+  "printedDiscrepancies": [
+    {
+      "address": "T10 Q(ii)(d)",
+      "paperPage": 6,
+      "schemePage": 18,
+      "paperMarks": 10,
+      "schemeMarks": 15,
+      "note": "Paper ten retained; scheme fifteen would make question fifty-five. No silent rescaling."
+    }
+  ],
+  "sourceConflicts": [
+    {
+      "address": "T8 Q(ii)(b)",
+      "paperPage": 5,
+      "schemePage": 15,
+      "note": "Paper asks location; scheme answers A grave marker. Preserve location/function wording mismatch."
+    },
+    {
+      "address": "T3 Q(i)",
+      "schemePage": 7,
+      "note": "Pompeii in death narrative where question concerns Pompey. Burial attribution and preceding cavalry description flagged for prescribed-text review, without replacement account."
+    },
+    {
+      "address": "T4 Q(i)(b)",
+      "paperPage": 3,
+      "schemePage": 9,
+      "note": "Answer includes pre-accession events despite question about Tiberius reign; retain source scope for review."
+    },
+    {
+      "address": "T4 Q(ii)(a)",
+      "schemePage": 9,
+      "note": "Recall from Nola wording retained for primary-text direction/chronology verification."
+    },
+    {
+      "address": "T5 Q(ii)(c)",
+      "schemePage": 11,
+      "note": "Repeated as if to sword as if to wording preserved."
+    },
+    {
+      "address": "T6 Q(iii)(c)",
+      "schemePage": 13,
+      "note": "Answer says carrying Ascanius out of Troy; preceding b names Anchises carried on back. Verify son mode of escape against prescribed text; no substitution asserted."
+    },
+    {
+      "address": "T8 Q(ii)(d)",
+      "schemePage": 15,
+      "note": "Stele period label requires authoritative object verification."
+    },
+    {
+      "address": "T8 Q(iv)(e)",
+      "schemePage": 16,
+      "note": "Claim that bronze casting begins around Early Classical period requires authoritative technique verification."
+    },
+    {
+      "address": "T9 Q(iii)",
+      "schemePage": 17,
+      "note": "No social mobility/class change claim requires prescribed-text verification; retain source wording."
+    }
+  ],
+  "sharedReaderChanged": false,
+  "beforeReaderLedgerHashStillMatches": true,
+  "beforeReaderNoteArchive": "READING-before-reader.md",
+  "independentBoundaryReviewRequired": [
+    "Both explicit five-plus-five boundaries and figure mappings",
+    "Catullus whole global essay and Briton appearance/clothing/warfare under generic points",
+    "Agrippina/children treatment retained; no family-member awards",
+    "Oedipus/Jocasta discovery effects and Creon/Glauce deaths retained under whole narrative awards with unnamed unequal points",
+    "Sirens identity/danger and Anchises signs remain whole single-point explanations",
+    "Cacus crime/concealment and defeat/killing retain connected narratives under generic 8,7 points",
+    "Stele supported period identification has twenty for two reasons and no separate period price",
+    "Music types/explanation, movement/drama, personality and supported opinions retained as whole tasks",
+    "Open entertainment/attribute/rule/information slots are not fixed finite choice pools",
+    "Unallocated point prices, actual appendix, ten/fifteen conflict and all source issues/context requirements"
+  ]
+}
