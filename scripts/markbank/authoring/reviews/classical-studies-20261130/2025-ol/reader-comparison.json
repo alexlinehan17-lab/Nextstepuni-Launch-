@@ -1,0 +1,104 @@
+{
+  "readerPath": "scripts/markbank/authoring/cl_paper.py",
+  "readerSha256": "728548820a996266f2002037ff3aa00e315556c1d8b1e1ffa9e6e853c2cc87f1",
+  "readerRows": 43,
+  "readerUniqueKeys": 43,
+  "independentAsks": 49,
+  "difference": 6,
+  "changes": [
+    {
+      "address": "Q1(a)",
+      "delta": 2,
+      "paperPage": 3,
+      "schemePage": 6,
+      "reason": "Three distinct fact cells, 2 marks each; not an option-matching task."
+    },
+    {
+      "address": "Q2(a)",
+      "delta": 3,
+      "paperPage": 4,
+      "schemePage": 6,
+      "reason": "Name and location of each fixed image, four fields at 2 marks each."
+    },
+    {
+      "address": "Q5(a)",
+      "delta": -2,
+      "paperPage": 7,
+      "schemePage": 8,
+      "reason": "One true/false grid under CARD-STANDARD 10c, retaining three rows."
+    },
+    {
+      "address": "Q6",
+      "delta": -1,
+      "paperPage": 8,
+      "schemePage": 8,
+      "reason": "One printed Alexander/Caesar choice, retaining both options."
+    },
+    {
+      "address": "Q8(a)",
+      "delta": 3,
+      "paperPage": 10,
+      "schemePage": 10,
+      "reason": "Event and building for each fixed image, four fields at 2 marks each."
+    },
+    {
+      "address": "Q9(c)",
+      "delta": 1,
+      "paperPage": 11,
+      "schemePage": 11,
+      "reason": "Identity and connection to tragedy are separate questions, explicitly 5+5."
+    },
+    {
+      "address": "Q10(c)",
+      "delta": 1,
+      "paperPage": 12,
+      "schemePage": 11,
+      "reason": "Theme and importance are separately labelled and marked 3+5."
+    },
+    {
+      "address": "Q11(a)",
+      "delta": 1,
+      "paperPage": 14,
+      "schemePage": 12,
+      "reason": "Lines and explanation are separately labelled and marked 5+15; both retain the topic choice."
+    },
+    {
+      "address": "Q11(b)",
+      "delta": -2,
+      "paperPage": 15,
+      "schemePage": 12,
+      "reason": "One printed philosophy choice retaining all three options."
+    }
+  ],
+  "pageFaults": [
+    "Q10(d) is tagged 12 but printed on 13.",
+    "Q11(b) options are tagged 14 but printed on 15."
+  ],
+  "printedDiscrepancies": [
+    {
+      "address": "Q2(a)",
+      "paperPages": [
+        4
+      ],
+      "illustrationPages": [
+        2
+      ],
+      "schemePages": [
+        6
+      ],
+      "description": "Scheme labels Pantheon Image A; paper and illustration booklet label it C."
+    },
+    {
+      "address": "Q9(b)",
+      "paperPages": [
+        11
+      ],
+      "schemePages": [
+        10,
+        11
+      ],
+      "description": "Paper asks for two features; scheme says name and description of any valid feature and gives 7+3 in any order."
+    }
+  ],
+  "sharedReaderChanged": false
+}
