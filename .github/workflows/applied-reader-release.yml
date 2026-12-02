@@ -9,7 +9,7 @@ jobs:
     # Replay the inspected PDF pixels on their original macOS/arm64 platform.
     # Source hashes, exact pixel hashes and every preservation assertion stay enabled.
     runs-on: macos-26
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
       - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
@@ -49,7 +49,9 @@ jobs:
       - name: Required subject and preservation checks
         env:
           VITEST_MAX_WORKERS: 1
-        run: npx vitest run test/markBankCardPreservation.test.ts test/curriculumRegistry.test.ts test/markBankDeck.test.ts test/markBankCoverage.test.ts test/markBankAppliedMathematics.test.tsx test/appliedQuestionBoundaries.test.tsx
+          # Full-deck source compilation exceeds Node's default 2 GiB heap.
+          NODE_OPTIONS: --max-old-space-size=6144
+        run: npx vitest run --maxWorkers=1 test/markBankCardPreservation.test.ts test/curriculumRegistry.test.ts test/markBankDeck.test.ts test/markBankCoverage.test.ts test/markBankAppliedMathematics.test.tsx test/appliedQuestionBoundaries.test.tsx
       - name: Capture generated changes
         if: always()
         run: |
