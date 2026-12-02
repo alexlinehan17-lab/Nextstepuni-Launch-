@@ -1,0 +1,3 @@
+lcvp: 650/820 paper asks covered (79.3%), 0 excluded, 170 OPEN | 656 cards, 0 orphan(s), 0 unparsed, 11 census flag(s)
+wrote /Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/scripts/markbank/authoring/reviews/lcvp-batch2-20261129/2011/checks-20261130T000927Z/printed-part-ledger.json
+baseline written: /Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/scripts/markbank/coverage-baseline.json

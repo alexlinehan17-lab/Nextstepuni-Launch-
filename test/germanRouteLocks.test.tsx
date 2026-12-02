@@ -1,3 +1,4 @@
+import { signalRenderedMediaReady } from './fixtures/mediaReady';
 /**
  * @license
  * SPDX-License-Identifier: Apache-2.0
@@ -61,6 +62,7 @@ describe('German route locks: route b ticked, route a locked', () => {
     expect(tariffReconciles(c)).toBe(true);
 
     render(<SessionScreen cards={[c]} subjectLabel="German" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} />);
+    signalRenderedMediaReady();
     reveal();
     fireEvent.click(button(routeB));
     expect(button(routeB)).toHaveAttribute('aria-pressed', 'true');
@@ -85,6 +87,7 @@ describe('German route locks: route b ticked, route a locked', () => {
     expect(tariffReconciles(c)).toBe(true);
 
     render(<SessionScreen cards={[c]} subjectLabel="German" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} />);
+    signalRenderedMediaReady();
     reveal();
     fireEvent.click(button('Family — 3 (people)'));
     expect(button('Family — 3 (people)')).toHaveAttribute('aria-pressed', 'true');

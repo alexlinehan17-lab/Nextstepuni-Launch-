@@ -7,7 +7,7 @@ import subprocess
 
 root = Path.cwd()
 assert root.name == 'Nextstepuni-Russian-Release-20261119'
-out = root / 'tmp/russian-release/batch-6-20261129'
+out = root / 'tmp/russian-release/batch-7-20261129'
 out.mkdir(parents=True, exist_ok=True)
 results = []
 

@@ -1,0 +1,15 @@
+test_all_fifteen_original_grammar_gaps_bind_to_nearest_fixed_words (test_ru_2014_hl_sources.Original2014HigherSources) ... ok
+test_concert_partial_remains_in_exact_printed_question_position (test_ru_2014_hl_sources.Original2014HigherSources) ... ok
+test_cultural_rate_uses_general_q1_page_and_original_irish_allowance (test_ru_2014_hl_sources.Original2014HigherSources) ... ok
+test_invented_translation_partial_is_rejected (test_ru_2014_hl_sources.Original2014HigherSources) ... ok
+test_neighbours_allocation_requires_its_original_page (test_ru_2014_hl_sources.Original2014HigherSources) ... ok
+test_originals_and_independent_forty_task_census (test_ru_2014_hl_sources.Original2014HigherSources) ... ok
+test_published_sitting_equals_original_derivation (test_ru_2014_hl_sources.Original2014HigherSources) ... ok
+test_translation_rule_requires_its_own_page (test_ru_2014_hl_sources.Original2014HigherSources) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 2.586s
+
+OK
+1 Russian cards: 5 answer/guidance slices verified against their original scheme pages and explicitly accepted paper bindings.
+40 Russian cards: 416 answer/guidance slices verified against their original scheme pages and explicitly accepted paper bindings.

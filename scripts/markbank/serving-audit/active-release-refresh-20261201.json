@@ -1,0 +1,190 @@
+{
+  "capturedAt": "2026-12-01T23:54:34.754214+00:00",
+  "main": "cf0939b2a7d5f0ec9f95201d90cc0ab5ecb5e270",
+  "merged463": "cf0939b2a7d5f0ec9f95201d90cc0ab5ecb5e270",
+  "production463": "deployment46769305553 still verifying",
+  "openPullRequests": [
+    {
+      "headRefName": "codex/classical-higher-points-20261201",
+      "headRefOid": "3044ca28b94d7ed244f43c130b29eddec2f39216",
+      "isDraft": true,
+      "number": 469,
+      "title": "Add six source-priced 2026 Higher Classical Studies responses",
+      "updatedAt": "2026-12-01T23:49:56Z",
+      "disposition": "Classical six new Higher responses; final checks in progress"
+    },
+    {
+      "headRefName": "codex/markbank-release-union-20261130",
+      "headRefOid": "cef22e1b192310d3a95968099be352fd6e12eead",
+      "isDraft": true,
+      "number": 468,
+      "title": "Release 462 completed Russian, Link Modules and Arabic cards",
+      "updatedAt": "2026-12-01T23:26:56Z",
+      "disposition": "serving release462newcards; final Arabic/footer/CI/design checks in progress"
+    },
+    {
+      "headRefName": "codex/classical-point-cards-20261201",
+      "headRefOid": "0e22542b0309948043065ad586ead10b1508e198",
+      "isDraft": true,
+      "number": 467,
+      "title": "Add seven priced Classical Studies 2026 Ordinary cards",
+      "updatedAt": "2026-12-01T22:38:35Z",
+      "disposition": "Classical seven new Ordinary cards; shared assessment/visual dependencies open"
+    },
+    {
+      "headRefName": "codex/construction-reader-corrections-20261201",
+      "headRefOid": "dcffb3b7d0d4773a3c5047460847aa437847c1c1",
+      "isDraft": true,
+      "number": 466,
+      "title": "Restore Construction scheme bullets and isolate their own question sources",
+      "updatedAt": "2026-12-01T23:41:02Z",
+      "disposition": "integrated into recovered-reader Construction453"
+    },
+    {
+      "headRefName": "codex/maths-reader-corrections-20261201",
+      "headRefOid": "b4109a896f57c86b9cb39ac0e89e1e33ffb38e52",
+      "isDraft": true,
+      "number": 465,
+      "title": "Restore printed line breaks in four reviewed Maths stems",
+      "updatedAt": "2026-12-01T23:41:54Z",
+      "disposition": "integrated into recovered-reader Maths445"
+    },
+    {
+      "headRefName": "codex/classical-source-corrections-20261130",
+      "headRefOid": "20d849839d1b0a35342d820719939e53b17fed49",
+      "isDraft": true,
+      "number": 462,
+      "title": "Restore Classical source passages, audit context and published assessment",
+      "updatedAt": "2026-12-01T22:40:13Z",
+      "disposition": "Classical source corrections; final dependencies open"
+    },
+    {
+      "headRefName": "codex/markbank-audit-fixes-20261130",
+      "headRefOid": "8a565ce4ccb0997c262b8a81ee81312bebe13557",
+      "isDraft": true,
+      "number": 461,
+      "title": "fix(mark-bank): source-backed card repairs, safe Accounting assessment and claim behaviour",
+      "updatedAt": "2026-12-01T22:21:50Z",
+      "disposition": "shared audit owner: ongoing repairs, not a finished release"
+    },
+    {
+      "headRefName": "codex/classical-studies-20261130",
+      "headRefOid": "40e28166b8aa1e63d4d6e728c8f86a94dce9e4fe",
+      "isDraft": false,
+      "number": 460,
+      "title": "Classical Studies: source readings and existing-card reconciliation",
+      "updatedAt": "2026-12-01T23:24:57Z",
+      "disposition": "Classical source readings/reconciliation; source-only"
+    },
+    {
+      "headRefName": "codex/lcvp-batch6-20261130",
+      "headRefOid": "b0ac3b033bf0938f3cd75b4c9575751460d03698",
+      "isDraft": false,
+      "number": 459,
+      "title": "LCVP: apply final approved 2025\u20132026 corrections across 99 asks",
+      "updatedAt": "2026-11-30T12:12:14Z",
+      "disposition": "included exactly in release468"
+    },
+    {
+      "headRefName": "codex/lcvp-batch5-20261130",
+      "headRefOid": "61c747362ae2afcee3a16cba9dd65c63b21bee52",
+      "isDraft": false,
+      "number": 458,
+      "title": "LCVP: apply approved 2021\u20132024 corrections across 202 asks",
+      "updatedAt": "2026-11-30T11:53:41Z",
+      "disposition": "included exactly in release468"
+    },
+    {
+      "headRefName": "codex/lcvp-batch4-20261130",
+      "headRefOid": "bd7ebfbfcbe63a25718fbd524429c747e9058603",
+      "isDraft": false,
+      "number": 457,
+      "title": "Link Modules: approved 2017\u20132020 corrections and 187 source asks",
+      "updatedAt": "2026-11-30T11:21:43Z",
+      "disposition": "included exactly in release468"
+    },
+    {
+      "headRefName": "codex/lcvp-batch3-20261130",
+      "headRefOid": "22a0cf8cf9aee7307b1b2b9198f09e613c904da5",
+      "isDraft": false,
+      "number": 456,
+      "title": "Link Modules: deferred papers and approved 2015\u20132016 corrections",
+      "updatedAt": "2026-11-30T11:42:30Z",
+      "disposition": "included exactly in release468"
+    },
+    {
+      "headRefName": "codex/lcvp-batch2-20261129",
+      "headRefOid": "5b79022883079ecb32c80c5f1aaa456e6f2aa78a",
+      "isDraft": false,
+      "number": 455,
+      "title": "Link Modules: 181 source-reviewed asks from 2010\u20132013",
+      "updatedAt": "2026-11-30T10:27:39Z",
+      "disposition": "included exactly in release468"
+    },
+    {
+      "headRefName": "claude/markbank-construction-rows-20261129",
+      "headRefOid": "06f2726a8c8f41581a915e7494c3553d4aaed483",
+      "isDraft": true,
+      "number": 453,
+      "title": "Construction Studies: the scheme's own words replace 723 \"Such as\" summary rows on 444 cards (draft)",
+      "updatedAt": "2026-12-01T22:15:45Z",
+      "disposition": "recovered reader: Construction rows plus corrected boundaries"
+    },
+    {
+      "headRefName": "codex/russian-batch9-20261129",
+      "headRefOid": "2274aa8b82dfb0a4c631eed05ed95a534f43c329",
+      "isDraft": false,
+      "number": 452,
+      "title": "Russian: complete the 2010 Higher task split and source review",
+      "updatedAt": "2026-11-30T15:19:45Z",
+      "disposition": "included exactly in release468"
+    },
+    {
+      "headRefName": "codex/russian-batch8-20261129",
+      "headRefOid": "0f94ea1c9063474462c0979c66b315a9562d031d",
+      "isDraft": false,
+      "number": 451,
+      "title": "Russian: five missing task cards and four source-reviewed sittings",
+      "updatedAt": "2026-11-30T15:10:20Z",
+      "disposition": "included exactly in release468"
+    },
+    {
+      "headRefName": "codex/russian-batch7-20261129",
+      "headRefOid": "45f75826b0cf9e5f1528773113721cad83472f1f",
+      "isDraft": false,
+      "number": 447,
+      "title": "Russian: four older sittings and seventeen approved card corrections",
+      "updatedAt": "2026-11-30T15:18:23Z",
+      "disposition": "included exactly in release468"
+    },
+    {
+      "headRefName": "claude/markbank-maths-stems-20261129",
+      "headRefOid": "63106a8b67817477bbf7bbb2d67fd0eee64813ff",
+      "isDraft": true,
+      "number": 445,
+      "title": "Mark Bank Maths: older papers' stems are the paper's own words (352 cards, 2010-2012)",
+      "updatedAt": "2026-12-01T22:15:41Z",
+      "disposition": "recovered reader: restored Maths stems plus reviewed boundary replay"
+    },
+    {
+      "headRefName": "claude/markbank-applied-maths-ij-20261129",
+      "headRefOid": "07f4843818c3fdfcb4f1bb2a11910c3f0df0b9d2",
+      "isDraft": true,
+      "number": 443,
+      "title": "Mark Bank Applied Maths: each card's i/j line is the sentence its own paper prints (447 cards)",
+      "updatedAt": "2026-12-01T23:12:09Z",
+      "disposition": "recovered reader: Applied question/solution boundaries in progress"
+    },
+    {
+      "headRefName": "claude/markbank-card-faults-2-20261129",
+      "headRefOid": "06e0b4d0ea7a3bd11184b841be1275802a147c8f",
+      "isDraft": true,
+      "number": 442,
+      "title": "Mark Bank: three more card faults (Japanese 2011 OL note, Ag Science 2025 HL Q1(a), German 2014 OL point A)",
+      "updatedAt": "2026-12-01T23:31:21Z",
+      "disposition": "recovered reader: source/design checks in progress"
+    }
+  ],
+  "localArabic12": "Existing2024Ordinary drafts, source/grids inspected and canonical372candidate generated; separate final release checks pending. No new Arabic authoring.",
+  "scope": "Refresh of active work after the55-subject/1013-ref baseline. A draft or count increase is not proof of finished content. Owner repairs and future subject authoring remain separately claimed."
+}

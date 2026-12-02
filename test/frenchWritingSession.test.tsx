@@ -77,6 +77,6 @@ describe('French writing presentation', () => {
     expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: /reveal/i }));
     expect(screen.getByText('SEC French marking scheme')).toBeInTheDocument();
-    expect(screen.getByLabelText('Communication mark')).toBeInTheDocument();
+    expect(screen.getByRole('slider', { name: 'Communication mark' })).toBeInTheDocument();
   });
 });

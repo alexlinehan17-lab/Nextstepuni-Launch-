@@ -1,0 +1,25 @@
+
+> nextstepuni-app@0.0.0 prebuild
+> node scripts/build-subject-showcase.mjs
+
+Subject showcase: 104 subjects; current Mark Bank, Topic Atlas and paper counts.
+
+> nextstepuni-app@0.0.0 build
+> node --max-old-space-size=8192 ./node_modules/vite/bin/vite.js build
+
+vite v6.4.4 building for production...
+transforming...
+✓ 11277 modules transformed.
+✗ Build failed in 51.49s
+error during build:
+Error: Unable to write the service worker file. 'ENOSPC: no space left on device, open '/Users/alexlinehan/Documents/Nextstepuni-Russian-Release-20261119/dist/sw.js''
+    at writeSWUsingDefaultTemplate (/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/shared/node_modules/workbox-build/build/lib/write-sw-using-default-template.js:68:15)
+    at async generateSW (/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/shared/node_modules/workbox-build/build/generate-sw.js:95:23)
+    at async generateServiceWorker (file:///Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/shared/node_modules/vite-plugin-pwa/dist/index.js:208:23)
+    at async _generateSW (file:///Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/shared/node_modules/vite-plugin-pwa/dist/index.js:234:5)
+    at async Object.handler (file:///Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/shared/node_modules/vite-plugin-pwa/dist/index.js:427:13)
+    at async PluginDriver.hookParallel (file:///Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/shared/node_modules/rollup/dist/es/shared/node-entry.js:22881:17)
+    at async Object.close (file:///Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/shared/node_modules/rollup/dist/es/shared/node-entry.js:23900:13)
+    at async buildEnvironment (file:///Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/shared/node_modules/vite/dist/node/chunks/dep-3O3b9SCF.js:46576:17)
+    at async Object.defaultBuildApp [as buildApp] (file:///Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/shared/node_modules/vite/dist/node/chunks/dep-3O3b9SCF.js:47031:5)
+    at async CAC.<anonymous> (file:///Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/shared/node_modules/vite/dist/node/cli.js:863:7)

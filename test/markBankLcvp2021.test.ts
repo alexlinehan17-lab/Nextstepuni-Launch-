@@ -18,14 +18,14 @@ const get = (suffix: string) => {
 };
 
 describe('LCVP 2021: complete original tasks and contextual source pools', () => {
-  it('reconciles 49 printed leaves with 45 whole tasks and the adjusted 130-mark candidate route', () => {
+  it('preserves the original review and covers 49 independently counted source asks', () => {
     expect(review.manualOriginalLeaves).toBe(49);
     expect(review.manualSectionLeaves).toEqual({ A: 10, B: 8, C: 31 });
     expect(review.candidateWrittenMarks).toBe(130);
-    expect(all).toHaveLength(45);
+    expect(all).toHaveLength(49);
     expect(all.reduce((sum, c) => sum + c.totalMarks, 0)).toBe(230);
-    expect(all.map(c => c.id).sort()).toEqual(review.tasks.map(c => c.id).sort());
-    expect(['a6i', 'a6ii', 'c2a', 'c2b', 'c5c'].map(s => get(s).totalMarks)).toEqual([4, 2, 4, 6, 6]);
+    expect(all.map(c => c.id).sort()).toEqual([...review.tasks.map(c => c.id), 'lcvp-2021-cl-a6i-2', 'lcvp-2021-cl-b3i-2', 'lcvp-2021-cl-c2aii', 'lcvp-2021-cl-c3b-2'].sort());
+    expect(['a6i', 'a6ii', 'c2a', 'c2b', 'c5c'].map(s => get(s).totalMarks)).toEqual([2, 2, 2, 6, 6]);
     for (const c of all) {
       if (c.kind !== 'question') throw new Error(c.id);
       expect(tariffReconciles(c), c.id).toBe(true);
@@ -43,9 +43,10 @@ describe('LCVP 2021: complete original tasks and contextual source pools', () =>
       expect(c.audioMaterial).toBeUndefined();
       expect(c.additionalSourceMaterials?.[0].pages).toEqual([3]);
     }
-    expect(get('a6i').rows.map(r => r.marks)).toEqual([2, 2]);
+    expect(['a6i', 'a6i-2'].map(s => get(s).totalMarks)).toEqual([2, 2]);
+    for (const suffix of ['a6i', 'a6i-2']) expect(get(suffix).rows.at(-1)).toMatchObject({ verbatim: 'The scheme prints no answer for this part.', marks: 0, unprinted: true });
     expect(get('a6i').rows[0].contextNote).toContain('Ability to work under pressure.');
-    expect(get('a6i').rows[1].contextNote).toContain('Dependable');
+    expect(get('a6i-2').rows[0].contextNote).toContain('Dependable');
     expect(get('a6ii').stem).toContain(get('a6i').questionText);
     expect(get('a6ii').rows[0].contextNote).toContain('SAME skill or quality');
     expect(get('a5').rows[0].group?.perOption).toBe(2);
@@ -56,22 +57,26 @@ describe('LCVP 2021: complete original tasks and contextual source pools', () =>
 
   it('keeps complete case definitions/marketing sections and restores matching challenge-solution marks', () => {
     expect(get('b1').rows[0].parts).toHaveLength(3);
+    expect(get('b1').questionText).toBe('Explain three of the following terms\n(i) Market research\n(ii) To invest\n(iii) Diversification\n(iv) Unique selling point');
     for (const name of ['Market research:', 'To invest:', 'Diversification:', 'Unique selling point:']) expect(get('b1').rows[0].contextNote).toContain(name);
     for (const name of ['Market Research Results:', 'Advertising/Promotion:', 'Marketing Budget:', 'Marketing Personnel:', 'Product:', 'Price', 'Place:']) expect(get('b2ii').rows[0].contextNote).toContain(name);
     expect(get('b2ii').rows[0].contextNote).toContain('Situated in a historic town');
-    expect(get('b3i').totalMarks).toBe(4);
-    expect(get('b3i').rows.map(r => r.parts?.map(p => p.marks))).toEqual([[1, 1], [1, 1]]);
-    expect(get('b3i').rows[0].contextNote).toContain('Recession');
+    expect(['b3i', 'b3i-2'].map(s => get(s).totalMarks)).toEqual([2, 2]);
+    expect(get('b3i').rows[0].group).toMatchObject({ claimMax: 2, perOption: 1 });
+    expect(get('b3i-2').rows[0].parts?.map(p => p.marks)).toEqual([1, 1]);
+    expect(get('b3i-2').rows[0]).toMatchObject({ verbatim: 'The scheme prints no answer for this part.', unprinted: true });
+    expect(get('b3i').rows[0].group?.options).toContain('Recession');
     expect(get('b1').stem).toContain('Grosvenor Hotel');
     expect(get('b1').sourceMaterial?.pages).toEqual([10]);
   });
 
   it('retains the whole personal placement profile and six-component original email', () => {
     expect(get('c2a').questionText).toContain('(i)');
-    expect(get('c2a').questionText).toContain('(ii)');
-    expect(get('c2a').rows.map(r => r.marks)).toEqual([2, 2]);
-    expect(get('c2a').rows[1].parts).toHaveLength(2);
-    expect(get('c2a').rows[1].contextNote).toContain('SAME named employer');
+    expect(get('c2aii').questionText).toContain('(ii)');
+    expect(['c2a', 'c2aii'].map(s => get(s).totalMarks)).toEqual([2, 2]);
+    expect(get('c2a').rows[0].permittedMarks).toEqual([0, 2]);
+    expect(get('c2aii').rows[0].parts).toHaveLength(2);
+    expect(get('c2aii').rows[0].contextNote).toContain('Both reasons must concern the same employer/placement selected in (i).');
     const email = get('c2b');
     expect(email.rows.map(r => r.verbatim)).toEqual(['To: email address', 'Subject line', 'Salutation', 'Introduction', 'Reason for email', 'Closing']);
     expect(email.rows.map(r => r.marks)).toEqual(Array(6).fill(1));
@@ -80,8 +85,8 @@ describe('LCVP 2021: complete original tasks and contextual source pools', () =>
   });
 
   it('keeps the required questionnaire categories, layout components and complete eight-question model', () => {
-    expect(get('c3b').rows.map(r => r.group?.claimMax)).toEqual([2, 2]);
-    expect(get('c3b').rows.map(r => r.group?.options.length)).toEqual([6, 9]);
+    expect(['c3b', 'c3b-2'].map(s => get(s).rows[0].group?.claimMax)).toEqual([2, 2]);
+    expect(['c3b', 'c3b-2'].map(s => get(s).rows[0].group?.options.length)).toEqual([6, 9]);
     expect(get('c3c').rows.map(r => r.marks)).toEqual([1, 1, 1, 5]);
     expect(get('c3c').rows[3].parts).toHaveLength(5);
     const guide = get('c3c').rows[3].contextNote;

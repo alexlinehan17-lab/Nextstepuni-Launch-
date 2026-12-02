@@ -1,0 +1,14 @@
+{
+  "checkedAt": "2026-11-29T23:44:30.664410+00:00",
+  "results": [
+    {
+      "check": "joint-tests",
+      "exitCode": 0
+    },
+    {
+      "check": "joint-lint",
+      "exitCode": 0
+    }
+  ],
+  "scope": "Single source/anchor test file after its ordinary-anchor lookup correction. Prior four summary UI tests and both test type/lint runs passed; two unchanged confidence-wording failures remain."
+}

@@ -1,0 +1,18 @@
+test_all_43_independently_reviewed_asks_have_original_source_claims (test_ru_2010_hl_sources.Original2010HigherSources) ... ok
+test_all_missing_glyphs_are_original_id_bound_and_visually_reviewed (test_ru_2010_hl_sources.Original2010HigherSources) ... ok
+test_all_six_prompts_original_story_and_specific_language_allowance_survive (test_ru_2010_hl_sources.Original2010HigherSources) ... ok
+test_borrowed_city_answer_or_invented_numeric_row_is_rejected (test_ru_2010_hl_sources.Original2010HigherSources) ... ok
+test_full_award_survives_and_only_exact_footer_blocks_are_removed (test_ru_2010_hl_sources.Original2010HigherSources) ... ok
+test_infinitive_question_contains_worked_example_and_five_actual_prompts (test_ru_2010_hl_sources.Original2010HigherSources) ... ok
+test_invented_glyph_mapping_fails_before_repair (test_ru_2010_hl_sources.Original2010HigherSources) ... ok
+test_invented_grammar_partial_or_swimming_rule_is_rejected (test_ru_2010_hl_sources.Original2010HigherSources) ... ok
+test_missing_city_is_scored_with_original_audio_and_derived_total (test_ru_2010_hl_sources.Original2010HigherSources) ... ok
+test_published_records_equal_original_derivation (test_ru_2010_hl_sources.Original2010HigherSources) ... ok
+test_summary_exception_requires_its_own_original_page (test_ru_2010_hl_sources.Original2010HigherSources) ... ok
+test_unverified_footer_rectangle_is_rejected (test_ru_2010_hl_sources.Original2010HigherSources) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 14.361s
+
+OK
+43 Russian cards: 393 answer/guidance slices verified against their original scheme pages and explicitly accepted paper bindings.

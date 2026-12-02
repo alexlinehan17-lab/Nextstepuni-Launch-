@@ -1,3 +1,4 @@
+import { signalRenderedMediaReady } from './fixtures/mediaReady';
 import { cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import SessionScreen from '../components/MarkBank/SessionScreen';
@@ -105,6 +106,7 @@ describe('Russian 2020 Higher approved individual questions and source marks',()
   });
   it.each([false,true])('saves the luggage answer with its two available marks, paper layout=%s',async paperLayout=>{
     const card=points('l1-2'),onGrade=vi.fn();render(<SessionScreen paperLayout={paperLayout} cards={[card]} subjectLabel="Russian" onGrade={onGrade} onFinish={vi.fn()} onExit={vi.fn()}/>);
+    signalRenderedMediaReady();
     fireEvent.click(screen.getByRole('button',{name:'Reveal the marking scheme'}));
     await waitFor(()=>expect(screen.getByText(/The scheme gives one mark for a suitcase/)).toBeVisible());
     fireEvent.click(screen.getByRole('button',{name:'Answer 1'}));fireEvent.click(screen.getByRole('button',{name:/One suitcase.*1m/}));

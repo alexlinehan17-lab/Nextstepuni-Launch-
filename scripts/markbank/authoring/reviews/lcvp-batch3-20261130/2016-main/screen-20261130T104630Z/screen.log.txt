@@ -1,0 +1,9 @@
+
+ RUN  v4.1.11 /Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119
+
+
+ Test Files  1 passed (1)
+      Tests  7 passed (7)
+   Start at  10:46:30
+   Duration  2.31s (transform 755ms, setup 31ms, import 1.30s, tests 703ms, environment 210ms)
+

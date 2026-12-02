@@ -1,0 +1,48 @@
+[
+  {
+    "beforeId": "lcvp-2021-cl-c2a",
+    "afterIds": [
+      "lcvp-2021-cl-c2a",
+      "lcvp-2021-cl-c2aii"
+    ],
+    "unchangedCombinedMarks": 4
+  },
+  {
+    "beforeId": "lcvp-2021-cl-b3i",
+    "afterIds": [
+      "lcvp-2021-cl-b3i",
+      "lcvp-2021-cl-b3i-2"
+    ],
+    "unchangedCombinedMarks": 4
+  },
+  {
+    "beforeId": "lcvp-2021-cl-c3b",
+    "afterIds": [
+      "lcvp-2021-cl-c3b",
+      "lcvp-2021-cl-c3b-2"
+    ],
+    "unchangedCombinedMarks": 4
+  },
+  {
+    "beforeId": "lcvp-2021-cl-a6ii",
+    "afterIds": [
+      "lcvp-2021-cl-a6ii"
+    ],
+    "unchangedCombinedMarks": 2
+  },
+  {
+    "beforeId": "lcvp-2021-cl-c7d",
+    "afterIds": [
+      "lcvp-2021-cl-c7d"
+    ],
+    "unchangedCombinedMarks": 9
+  },
+  {
+    "beforeId": "lcvp-2021-cl-a6i",
+    "afterIds": [
+      "lcvp-2021-cl-a6i",
+      "lcvp-2021-cl-a6i-2"
+    ],
+    "unchangedCombinedMarks": 4
+  }
+]

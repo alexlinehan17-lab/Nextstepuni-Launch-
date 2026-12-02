@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/Users/alexlinehan/Documents/Nextstepuni-Russian-Batch7-Refresh-20261130/Nextstepuni-Russian-Release-20261119/scripts/markbank/authoring/reconcile.py", line 1122, in <module>
+    main()
+  File "/Users/alexlinehan/Documents/Nextstepuni-Russian-Batch7-Refresh-20261130/Nextstepuni-Russian-Release-20261119/scripts/markbank/authoring/reconcile.py", line 1084, in main
+    r = reconcile_subject(s)
+  File "/Users/alexlinehan/Documents/Nextstepuni-Russian-Batch7-Refresh-20261130/Nextstepuni-Russian-Release-20261119/scripts/markbank/authoring/reconcile.py", line 707, in reconcile_subject
+    census = census or census_subject(subject)
+  File "/Users/alexlinehan/Documents/Nextstepuni-Russian-Batch7-Refresh-20261130/Nextstepuni-Russian-Release-20261119/scripts/markbank/authoring/paper_census.py", line 4564, in census_subject
+    result = _census_subject(subject)
+  File "/Users/alexlinehan/Documents/Nextstepuni-Russian-Batch7-Refresh-20261130/Nextstepuni-Russian-Release-20261119/scripts/markbank/authoring/paper_census.py", line 4757, in _census_subject
+    for year, level, comps in sittings(subject):
+  File "/Users/alexlinehan/Documents/Nextstepuni-Russian-Batch7-Refresh-20261130/Nextstepuni-Russian-Release-20261119/scripts/markbank/authoring/paper_census.py", line 557, in sittings
+    for f in sorted(os.listdir(root)):
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/alexlinehan/Documents/Nextstepuni-Russian-Batch7-Refresh-20261130/Nextstepuni-Russian-Release-20261119/examiner-reports/russian/papers'

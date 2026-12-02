@@ -9,6 +9,7 @@ from reconcile import parse_ref
 from ru_review_2013_hl import build,source_records,scheme_page,FOOTER_BLOCK_BOUNDS
 from ru_review_census import reviewed_keys
 from ru_verify_review import verify,normal
+from ru_no_answer import FIXED_LINE
 
 
 class Original2013HigherSources(unittest.TestCase):
@@ -60,22 +61,30 @@ class Original2013HigherSources(unittest.TestCase):
             self.assertEqual(card['review']['questionPages'],[5])
             self.assertEqual(card['review']['schemePages'],[5])
             self.assertEqual(card['totalMarks'],8)
-            self.assertEqual(card['tariffModel'],{'kind':'questionTotal'})
+            self.assertEqual(card['tariffModel'],{'kind':'fixed'})
             self.assertEqual(len(card['rows']),1)
-            self.assertEqual(card['rows'][0]['verbatim'],c['publishedSourceBlock'])
-            self.assertIsNone(card['rows'][0]['marks'])
+            row=card['rows'][0]
+            self.assertEqual(row['verbatim'],FIXED_LINE)
+            self.assertEqual(row['kind'],'criterion')
+            self.assertTrue(row['unprinted'])
+            self.assertEqual(row['marks'],8)
+            self.assertEqual(row['permittedMarks'],list(range(9)))
+            self.assertIn(c['publishedSourceBlock'],row['contextNote'])
             self.assertNotIn('answerLanguageRule',card)
-            self.assertIn('not an agreed scoring maximum',card['rows'][0]['contextNote'])
+            self.assertIn('the conflict remains unresolved in the source',row['contextNote'])
+            self.assertIn('without inferring marks per detail',row['contextNote'])
         finally:
             for d in docs.values():d.close()
 
-    def test_cultural_original_options_and_conflicting_totals_survive_as_unpriced_review(self):
+    def test_cultural_original_options_and_conflicting_totals_survive_approved_missing_answer_treatment(self):
         self.verify_cultural_original(self.get('ca1'))
 
     def test_cultural_omitted_option_invented_allocation_and_wrong_page_are_rejected(self):
         for mutation in [lambda c:c.update(questionText=c['questionText'].replace('Санкт-Петербург','')),
                          lambda c:c['rows'][0].update(marks=4),
                          lambda c:c['rows'][0].update(verbatim='Assign two marks for each relevant detail.'),
+                         lambda c:c['rows'][0].update(contextNote='Complete scheme guidance omitted.'),
+                         lambda c:c['rows'][0].update(permittedMarks=[0,4,8]),
                          lambda c:c['review'].update(schemePages=[4]),
                          lambda c:c.update(answerLanguageRule={'otherLanguageMultiplier':0})]:
             card=self.get('ca1');mutation(card)

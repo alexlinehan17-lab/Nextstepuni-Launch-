@@ -1,0 +1,14 @@
+{
+  "failure": "Checker compared the order of a two-heading filing with the generated canonical heading order.",
+  "cardId": "lcvp-2013-cl-b1",
+  "filed": [
+    "link-modules-common-2-enterprise-skills",
+    "link-modules-common-1-introduction-to-working-life"
+  ],
+  "generated": [
+    "link-modules-common-1-introduction-to-working-life",
+    "link-modules-common-2-enterprise-skills"
+  ],
+  "sameExactHeadings": true,
+  "noCardOrFilingChange": true
+}
