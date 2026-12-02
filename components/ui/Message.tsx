@@ -14,10 +14,11 @@
  * the tab bar while the bar is mounted and above the home indicator always,
  * never under the island. A polite live region reads each one out.
  *
- * Migration: the app's ToastProvider (`useToast().showToast(message, type)`,
- * 28 calls) and the Kobra `toast()` (3 calls in lessons and the paper viewer)
- * keep today's look; each can later call showMessage(message) instead, and
- * their two offline banners become one message.
+ * The app's ToastProvider (`useToast().showToast(message, type)`) draws through
+ * this host since area 15 (2 Dec 2026). More than one host may be mounted (the
+ * root's, a staff dashboard's own): only the first still mounted draws, so a
+ * message never shows twice. The Kobra `toast()` (lessons, the paper viewer)
+ * keeps its look until its own pass.
  */
 import { useEffect, useState, useSyncExternalStore } from 'react';
 import { FramePortal } from './Frame';
@@ -29,6 +30,8 @@ export interface MessageOptions {
   action?: { label: string; onPress: () => void };
   /** How long it shows, in ms (default 4000). */
   duration?: number;
+  /** Something the student must hear at once (a failed save): read out as an alert, not politely. Optional. */
+  urgent?: boolean;
 }
 
 interface Message extends MessageOptions { id: number; text: string }
@@ -59,6 +62,31 @@ export function dismissMessage(id?: number) {
 function subscribe(listener: () => void) {
   listeners.add(listener);
   return () => { listeners.delete(listener); };
+}
+
+/** True while a message with these words is showing (a caller that should not show the same words twice). */
+export function isMessageShowing(text: string): boolean {
+  return current?.text === text;
+}
+
+/** The hosts mounted now, oldest first: only the first draws. When it goes, the next takes over. */
+const hosts: object[] = [];
+const hostListeners = new Set<() => void>();
+function useFirstHost(): boolean {
+  const [me] = useState(() => ({}));
+  const [first, setFirst] = useState(false);
+  useEffect(() => {
+    hosts.push(me);
+    const update = () => setFirst(hosts[0] === me);
+    hostListeners.add(update);
+    hostListeners.forEach(listener => listener());
+    return () => {
+      hosts.splice(hosts.indexOf(me), 1);
+      hostListeners.delete(update);
+      hostListeners.forEach(listener => listener());
+    };
+  }, [me]);
+  return first;
 }
 
 /** A message sits 8px above a pinned foot's first control (a sheet's foot with its button, or a screen's
@@ -135,6 +163,7 @@ export function StandingMessage({ text }: { text: string | null }) {
 
 /** Renders the message, if there is one. Mount once. */
 export function MessageHost() {
+  const first = useFirstHost();
   const message = useSyncExternalStore(subscribe, () => current, () => null);
   const [shown, setShown] = useState<Message | null>(message);
   const [state, setState] = useState<'entering' | 'open' | 'leaving'>('entering');
@@ -152,11 +181,13 @@ export function MessageHost() {
     return () => window.clearTimeout(timer);
   }, [message]);
 
-  const clear = useFootClearance(Boolean(shown));
+  const clear = useFootClearance(Boolean(shown) && first);
+  if (!first) return null;
   return (
     <FramePortal>
-      {/* Always present, so a screen reader hears each new message. */}
-      <div className="sr-only" role="status" aria-live="polite">{message?.text ?? ''}</div>
+      {/* Always present, so a screen reader hears each new message: an urgent one at once. */}
+      <div className="sr-only" role="status" aria-live="polite">{message && !message.urgent ? message.text : ''}</div>
+      <div className="sr-only" role="alert">{message?.urgent ? message.text : ''}</div>
       {shown ? (
         <div className="ui-part ui-toast frame-float frame-float-bottom" data-state={state} key={shown.id} style={clear === undefined ? undefined : { bottom: clear }}>
           <span className="ui-toast-text">{shown.text}</span>

@@ -291,11 +291,6 @@
    "hex": 1,
    "tailwind [#…]": 11
   },
-  "components/Toast.tsx": {
-   "hex": 1,
-   "tailwind [#…]": 5,
-   "zinc/neutral-9xx surface": 1
-  },
   "components/ToolIconBlob.tsx": {
    "hex": 32
   },

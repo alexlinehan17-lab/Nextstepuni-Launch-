@@ -330,9 +330,6 @@
   "components/TheLearningRadarModule.tsx": {
    "button": 1
   },
-  "components/Toast.tsx": {
-   "button": 1
-  },
   "components/ToolErrorBoundary.tsx": {
    "button": 1
   },
