@@ -1,6 +1,6 @@
 {
   "at": "2026-12-02T17:15:28.861577+00:00",
-  "sourceHead": "ce368f6a5fe74d9a3d8ba9bab1a8bd18050f1c07",
+  "sourceHead": "f7322cd8cb6cd388527811638fada2b6438c682d",
   "approvedDesign": "901ec6850a14a0dfa882ef6b58613720b5a9186f",
   "approvedQAParent": "0b9b582155ad9936b41ef002fb042479e50b72a1",
   "exactSourceOverlays": {
@@ -18,7 +18,6 @@
   },
   "exactFrameReaderStyleRouteFiles": {
     "components/MarkBank/MarkBankLibrary.tsx": "b8c498b87e39217f63b7b09ce03f1db893cd4a521bf75833ace233c14b427392",
-    "components/MarkBank/SourceMaterialReader.tsx": "43e1e2a6257a2a0014ea67e10e52c707ce9fca1f411a9d8676fb7106e446d6a2",
     "components/MarkBank/PdfRuler.tsx": "b7c65d5ed1e3a15883bab3f20a2f06c3b011ad18e4e1e443d0fe4ad67c488efe",
     "components/MarkBank/FigureZoom.tsx": "1e17ae4c8e3b5f309ef23f673889a53b4af3eef346c8a71b85dd6689bca2f0c1",
     "components/MarkBank/RouteHeading.tsx": "b794afc0efa4f583b09815c2f83642e8d7a95b6ec86262145c9e659e30e45855",
@@ -33,7 +32,6 @@
     "components/MarkBank/figure-zoom.css": "a47e8be88d94a7d0830ea28180703f27cd2a171bfef089e493d17ea6f28f5af2",
     "components/MarkBank/route-heading.css": "6046fa97dcc83ba18a0cdfb4f6089180c7c56d7d192df82514cba2dd6625f71f",
     "components/MarkBank/waysInPanel.css": "8c24af85031b6efdc3baf20d83a718eddbd90e7c0c0a8ad523a648547af4498f",
-    "components/PaperTrail/CropView.tsx": "d959defb76735793d27a7b10f9f29cf6beab8b2e7e7d067a950c784e88a723b2",
     "components/PaperTrail/storage.ts": "71672b1dad4a812aeb5f098bad731d784b297ddfb1d6e7c9712b2b22f2c95d3f",
     "components/PaperTrail/vaultDocs.ts": "e6e65907f3a5333dff13a80518dda721a9297a8be899b4481de8a7dd830aa7b8",
     "utils/bodyScrollLock.ts": "e26e4163086b1d1ce907d748fb0765c8fe7fb00d2033c63e46ae0aabd8cf5597",
@@ -77,12 +75,51 @@
   "approvedFrameLocalChecksPending": false,
   "visualAccepted": false,
   "neverMergeQA": true,
-  "approvedFrameLocalChecks": {
+  "sharedExactScaleReplay": {
+    "at": "2026-12-02T17:47:47.711548+00:00",
+    "sourceCommit": "a1bd4c66ad717e1f87616ca618f0bf3589725e0f",
+    "approvedQAParent": "5889fa747",
+    "approvedDesign": "901ec6850a14a0dfa882ef6b58613720b5a9186f",
+    "sourceReaderBeforeSha256": "43e1e2a6257a2a0014ea67e10e52c707ce9fca1f411a9d8676fb7106e446d6a2",
+    "sourceReaderAfterSha256": "8c2b0bdaa0883ba0ec52c4b5acbe6f59361cc708d52d458baad96b86c7656a26",
+    "onlyReaderChange": "Add exact same maxScale prop to existing non-measurement modal CropView. Approved frame has no embedded path, so that unrelated source-side path is not imported.",
+    "testAdaptation": "Source production retains all three reader regressions. Approved QA retains modal/measurement tests with Read/Open label and omits unavailable embedded-path test; separate CropView tests retained exactly.",
+    "initialConflict": "Source commit embedded-path hunk conflicts with approved frame. First adaptation wrongly expected one maxWidth occurrence, asserted before editing; following unguarded shell lines committed conflict markers locally. Corrected immediately before any push/check/run. No CI or acceptance claimed for that local intermediate commit.",
+    "sourceAndCardBoundsChanged": false,
+    "cssChanged": false,
+    "visualAccepted": false,
+    "neverMergeQA": true,
+    "originalApprovedFrameHashes": {
+      "components/MarkBank/SourceMaterialReader.tsx": "43e1e2a6257a2a0014ea67e10e52c707ce9fca1f411a9d8676fb7106e446d6a2",
+      "components/PaperTrail/CropView.tsx": "d959defb76735793d27a7b10f9f29cf6beab8b2e7e7d067a950c784e88a723b2"
+    },
+    "cropViewExactSourceSha256": "a67d8d5314c56118181c68761b13f5879d81bd1d24f922886f32e180f341a416",
+    "sourceHead": "f7322cd8cb6cd388527811638fada2b6438c682d",
+    "missingSparseFilesRestoredExactly": [
+      "scripts/markbank/unlistedAnswerGroup.mjs",
+      "scripts/markbank/authoring/reviews/classical-2010-ordinary-guidance-20261202/inputs.json",
+      "public/exam-figures/classical-studies/classical-studies-2010-ol-photograph-e.png"
+    ]
+  },
+  "approvedFrameLocalChecksBeforeScaleFix": {
     "at": "2026-12-02T17:19:10.512552+00:00",
     "tests": 50,
     "suites": 3,
     "types": "PASS",
     "scopedLint": "PASS",
     "browserHarnessSyntax": "PASS"
+  },
+  "approvedFrameLocalChecks": {
+    "at": "2026-12-02T17:57:29.827425+00:00",
+    "uniqueTests": 59,
+    "suites": 5,
+    "initialPassed": 43,
+    "resumedReaderPassed": 6,
+    "resumedUnlistedPassed": 10,
+    "types": "PASS",
+    "scopedLint": "PASS",
+    "browserSyntax": "PASS",
+    "initialSparseFixtureFailuresRetained": true,
+    "exactHEADTypeFixturesRestored": 439
   }
 }

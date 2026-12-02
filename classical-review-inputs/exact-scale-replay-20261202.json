@@ -11,5 +11,19 @@
   "sourceAndCardBoundsChanged": false,
   "cssChanged": false,
   "visualAccepted": false,
-  "neverMergeQA": true
+  "neverMergeQA": true,
+  "checks": {
+    "at": "2026-12-02T17:57:29.827425+00:00",
+    "uniqueTests": 59,
+    "suites": 5,
+    "initialPassed": 43,
+    "resumedReaderPassed": 6,
+    "resumedUnlistedPassed": 10,
+    "types": "PASS",
+    "scopedLint": "PASS",
+    "browserSyntax": "PASS",
+    "initialSparseFixtureFailuresRetained": true,
+    "exactHEADTypeFixturesRestored": 439
+  },
+  "sourceHead": "f7322cd8cb6cd388527811638fada2b6438c682d"
 }
