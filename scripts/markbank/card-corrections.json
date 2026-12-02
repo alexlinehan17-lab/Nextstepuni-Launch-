@@ -59334,59 +59334,6 @@
    }
   },
   "agsci-2025-hl-q1a": {
-   "reason": "Source review 1 Dec: show only Q1(a), its A/B labels and both complete photographs; remove sibling parts and answer boxes. Scheme12 publishes 5+1 for the pair; general instructions3–4 award the first correct answer the first value, so either breed alone earns5. Replace the wrongly fixed A=5/B=1 rows with one two-answer ladder, preserving the six-mark total. Retire old row claim keys so old static claims cannot acquire a different meaning. Keep #442’s removal of the unprinted bull-description note.",
-   "set": {
-    "figureKey": null,
-    "labelKey": null,
-    "rows": [
-     {
-      "id": "breeds-5-plus-1",
-      "kind": "anyN",
-      "verbatim": "A: Aberdeen Angus / B: Hereford",
-      "marks": 6,
-      "group": {
-       "claimMax": 2,
-       "perOption": 5,
-       "perOptionSteps": [
-        5,
-        1
-       ],
-       "options": [
-        "A: Aberdeen Angus",
-        "B: Hereford"
-       ]
-      },
-      "contextNote": "The first correct breed earns 5 marks; the second earns 1 more (6 in total). Either correctly labelled breed can earn the first 5 marks. The scheme’s general instructions apply this order to correct answers, not to named positions."
-     }
-    ],
-    "additionalSourceMaterials": [
-     {
-      "kind": "marking-scheme",
-      "documentKind": "scheme",
-      "label": "ORIGINAL MARKING GUIDANCE",
-      "title": "Cattle breeds — published 5+1 award",
-      "pages": [
-       12
-      ],
-      "regions": [
-       {
-        "p": 12,
-        "r": [
-         0.11760358,
-         0.13776722,
-         0.89882737,
-         0.21377672
-        ]
-       }
-      ],
-      "sourceFileid": "LC024ALP000EV",
-      "attribution": "SEC Agricultural Science 2025 Higher Level marking scheme — © State Examinations Commission.",
-      "presentationNote": "Original answers and shared tariff; the general first-correct-answer direction is on scheme pages 3–4."
-     }
-    ]
-   }
-  },
-  "agsci-2025-hl-q1a": {
    "reason": "29 Nov 2026: the \"A: Aberdeen Angus\" row carried a description of both bull photographs written for the app (\"Two bulls photographed side by side. A is solid black ...\"), which the scheme does not print. The rows are now the scheme's own lines only, from the 2025 Higher Level marking scheme, page 12, Q1(a): \"A: Aberdeen Angus\", \"B: Hereford\", marked \"5+1\" (lift_card_faults_2_20261129.py). The photographs still ship as the card's figure with their own description; marks unchanged. Found by the audit decisions page; Alex approved 29 Nov 2026. 1 Dec source review: isolate the complete printed Q1(a), retain its two photographs, and apply the general first-correct 5+1 rule. The old static row keys retire; no existing saved claim changes meaning.",
    "set": {
     "rows": [
