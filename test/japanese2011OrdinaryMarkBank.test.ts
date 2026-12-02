@@ -108,7 +108,9 @@ describe('Japanese 2011 Ordinary original-source review', () => {
     expect(point('1-4-iii').questionText).toContain('c. Fred');
     expect(point('1-4-iii').questionText).toContain('c. Naruto');
     expect(point('3b-1').rows[4].verbatim).toBe('d. で');
-    expect(point('3b-1').rows[4].contextNote).toContain('paper labels it b');
+    // One plain line for the student after the reveal (CARD-STANDARD 10f; Alex, 29 Nov 2026), not a builder's note.
+    expect(point('3b-1').rows[4].contextNote).toContain('The scheme prints this answer as d. で; on the paper で is option b, and there is no option d.');
+    expect(point('3b-1').rows[4].contextNote).not.toMatch(/Source discrepancy|Preserve/);
     expect(point('2c').rows[0].verbatim).toBe('b. にほん');
     expect(point('2c').rows[0].contextNote).toContain('b.  にはん');
     expect(point('2c').rows[0].contextNote).toContain('b. にほん');

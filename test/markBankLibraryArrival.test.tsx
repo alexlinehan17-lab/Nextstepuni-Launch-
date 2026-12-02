@@ -1,0 +1,46 @@
+import { cleanup, fireEvent, render, screen } from '@testing-library/react';
+import { afterEach, beforeAll, expect, it, vi } from 'vitest';
+import MarkBankLibrary, { type LibraryPage } from '../components/MarkBank/MarkBankLibrary';
+import { markBankCurriculumMenu } from '../components/MarkBank/curriculumMenu';
+import { loadCards } from '../components/MarkBank/deck';
+import { loadAtlasModel } from '../components/PaperTrail/atlasModel';
+import type { SecCard } from '../types/markBank';
+
+const realMatchMedia = window.matchMedia;
+afterEach(() => { cleanup(); window.matchMedia = realMatchMedia; });
+let cards: SecCard[];
+beforeAll(async () => {
+  await loadAtlasModel('japanese');
+  cards = (await loadCards('japanese', 'higher')).filter(card => !card.audioMaterial);
+});
+
+const EMPTY = 'No questions are available for this topic in the current corpus.';
+
+// The fault this guards (main, #463): the library chose its topic when it mounted, before the questions
+// had arrived, and froze on Japanese's first topic, which has none. In the design system's library
+// (Structure A, 24 Nov 2026) a topic shows beside its strand's list on a laptop; the one shown when none
+// is named is worked out from the questions that have arrived, and a topic the student picks is kept.
+it('opens a populated topic when questions arrive, while preserving later student choices', () => {
+  window.matchMedia = ((query: string) => ({ matches: true, media: query, addEventListener: vi.fn(), removeEventListener: vi.fn() })) as unknown as typeof window.matchMedia;
+  const menu = markBankCurriculumMenu('japanese', 'higher', undefined, cards);
+  const strand = menu.strands.find(item => item.topics.some(topic => /ORAL Exam/.test(topic.title)));
+  if (!strand) throw new Error('Japanese has no oral exam topic');
+  let pages: LibraryPage[] = [{ at: 'home' }, { at: 'strand', strandId: strand.id }];
+  const props = {
+    subjectId: 'japanese', level: 'higher' as const,
+    state: { v: 1 as const, cards: {}, updatedAt: 0 }, now: () => Date.UTC(2026, 10, 30),
+    chooseSubject: vi.fn(), chooseLevel: vi.fn(), canSelectSubject: () => true,
+    onStart: vi.fn(), busy: false, error: false, onRetry: vi.fn(), online: true,
+    onPagesChange: (next: LibraryPage[]) => { pages = next; },
+  };
+  const { rerender } = render(<MarkBankLibrary {...props} pages={pages} cards={[]} ready={false} loading />);
+  rerender(<MarkBankLibrary {...props} pages={pages} cards={cards} ready loading={false} />);
+  expect(screen.queryByText(EMPTY)).not.toBeInTheDocument();
+  expect(screen.getByRole('button', { name: /^Practise \d+ questions?$/ })).toBeVisible();
+  fireEvent.click(screen.getByRole('button', { name: /ORAL Exam/ }));
+  expect(pages.at(-1)).toMatchObject({ at: 'strand', strandId: strand.id });
+  rerender(<MarkBankLibrary {...props} pages={pages} cards={cards} ready loading={false} />);
+  expect(screen.getByText(EMPTY)).toBeVisible();
+  rerender(<MarkBankLibrary {...props} pages={pages} cards={[...cards]} ready loading={false} />);
+  expect(screen.getByText(EMPTY)).toBeVisible();
+});

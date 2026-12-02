@@ -65,16 +65,34 @@ export function buildVaultLink(subjectId: string, subtopicId: string, origin?: s
   return `${base}?${p.toString()}`;
 }
 
-/** The question a card's Atlas link names (atlasModel.atlasLinkForCard): `year`, `level` and `q` beside the topic.
+/** The question a card's Atlas link names: year, level, booklet and question beside the topic.
  *  Read with the topic link, so the feed opens on that question's year and level. */
-export function initialVaultFocus(): { year?: number; level?: string; n?: string } | null {
+export interface VaultFocus { year?: number; level?: string; n?: string; fileid?: string }
+
+export function initialVaultFocus(): VaultFocus | null {
   const year = Number(getLinkParam('year'));
   const level = getLinkParam('level');
   const n = getLinkParam('q');
+  const fileid = getLinkParam('fileid');
   if (!year && !level) return null;
   return {
     ...(Number.isInteger(year) && year >= 1990 && year <= 2100 ? { year } : {}),
     ...(level && ['higher', 'ordinary', 'foundation', 'common'].includes(level) ? { level } : {}),
     ...(n ? { n } : {}),
+    ...(fileid ? { fileid } : {}),
   };
+}
+
+/** Put the linked question first without hiding the rest of the topic. Older
+ * links without a booklet still work when their question number is unique. */
+export function prioritiseVaultFocus<T extends { year: number; level: string; n: string; fileid: string }>(questions: T[], focus: VaultFocus | null): T[] {
+  if (!focus?.n) return questions;
+  const matches = questions.filter(q => q.n === focus.n
+    && (focus.year === undefined || q.year === focus.year)
+    && (!focus.level || q.level === focus.level)
+    && (!focus.fileid || q.fileid === focus.fileid));
+  // A legacy ambiguous link must not pretend one sitting is the exact target.
+  if (matches.length !== 1) return questions;
+  const target = matches[0];
+  return [target, ...questions.filter(q => q !== target)];
 }

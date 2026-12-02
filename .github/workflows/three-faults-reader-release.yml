@@ -1,0 +1,54 @@
+name: Regenerate three source-reviewed card fixes
+permissions:
+  contents: read
+on:
+  push:
+    branches: [claude/markbank-card-faults-2-20261129]
+jobs:
+  regenerate-and-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: python3 -m pip install PyMuPDF==1.26.5
+      - name: Restore pinned source evidence
+        run: |
+          mkdir -p "$RUNNER_TEMP/reader-inputs" "$RUNNER_TEMP/reader-release" tmp/japanese-review
+          git fetch --no-tags --depth=1 origin fb3bc852c66d10f7ea004c51433106137cbdc5dc
+          git archive fb3bc852c66d10f7ea004c51433106137cbdc5dc | tar -x -C "$RUNNER_TEMP/reader-inputs"
+          python3 scripts/markbank/restore-reader-inputs-20261201.py "$RUNNER_TEMP/reader-inputs"
+          git fetch --no-tags --depth=1 origin b6866d4b2d95e44e4ca028f0527583318727cd2e 08a85f916420d1e4b6c7c9588e29c1e9cc0623de 9982663b9905af3d594f9a719f0e83c4ca95fff0
+      - name: Recheck original source lifts and regenerate Japanese record
+        run: |
+          python3 scripts/markbank/authoring/lift_card_faults_2_20261129.py > "$RUNNER_TEMP/reader-release/source-lift.json"
+          python3 scripts/markbank/authoring/ja_reviewed_2011_ol.py --write > "$RUNNER_TEMP/reader-release/japanese-source.log" 2>&1
+          python3 scripts/markbank/authoring/reader_source_boundaries_20261201.py > "$RUNNER_TEMP/reader-release/reader-boundaries.log" 2>&1
+          python3 scripts/markbank/authoring/agricultural_science_q1a_boundary_20261201.py > "$RUNNER_TEMP/reader-release/agriculture-boundary.log" 2>&1
+      - name: Regenerate served cards and prove exact preservation
+        run: |
+          node scripts/markbank/japanese-reviewed.mjs > "$RUNNER_TEMP/reader-release/japanese-build.log" 2>&1
+          node scripts/markbank/build-deck.mjs scripts/markbank/authored/agricultural-science.json > "$RUNNER_TEMP/reader-release/agriculture-build.log" 2>&1
+          node scripts/markbank/build-deck.mjs scripts/markbank/authored/german.json > "$RUNNER_TEMP/reader-release/german-build.log" 2>&1
+          node scripts/markbank/verify-three-faults-release-20261201.mjs "$RUNNER_TEMP/reader-release/preservation.json"
+      - name: Required subject and preservation checks
+        env:
+          VITEST_MAX_WORKERS: 1
+        run: npx vitest run test/markBankCardPreservation.test.ts test/curriculumRegistry.test.ts test/markBankDeck.test.ts test/markBankCoverage.test.ts test/japanese2011OrdinaryMarkBank.test.ts test/markBankAgriculturalScienceCompletion.test.ts test/agriculturalScienceBreedsBoundary.test.tsx test/sourceBindingRegions.test.ts
+      - name: Capture generated changes
+        if: always()
+        run: |
+          mkdir -p "$RUNNER_TEMP/reader-release"
+          git diff --binary > "$RUNNER_TEMP/reader-release/generated.patch"
+      - name: Upload verification evidence
+        if: always()
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        with:
+          name: three-faults-reader-release
+          path: ${{ runner.temp }}/reader-release
+          if-no-files-found: error
+          retention-days: 7

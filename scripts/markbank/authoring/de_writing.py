@@ -25,6 +25,7 @@ sys.path.insert(0, HERE)
 
 from de_paper import DePaper                       # noqa: E402
 from de_scheme import DeScheme                     # noqa: E402
+from reader_source_boundaries_20261201 import apply_to_card  # noqa: E402
 
 LEVEL_WORD = {'hl': 'higher', 'ol': 'ordinary'}
 LEVEL_TITLE = {'hl': 'Higher', 'ol': 'Ordinary'}
@@ -44,10 +45,12 @@ def _lines(S, start, stop):
                         if l.strip() and not PAGE.match(l.strip())) if x]
 
 
-# 2014 Ordinary sets a few words in a font whose text layer is shifted into
-# control characters: ",FK\x03KHLȕH\x03\x11\x11.. Ich bin ... Jahre alt." for
-# "Ich heiße .. Ich bin …". Those words cannot be lifted; the line keeps only
-# the words after them, as printed.
+# A run set in a font whose text layer is shifted into control characters
+# cannot be lifted from the text; the line keeps only the words after it, as
+# printed. 2014 Ordinary's point-A line (",FK\x03KHLȕH\x03\x11\x11.. Ich bin
+# ... Jahre alt.") was one: since 29 Nov 2026 its scheme text carries that run
+# read by glyph id ("Ich heiβe ..", lift_card_faults_2_20261129.py), so the
+# whole printed line reaches the card and this rule no longer fires on it.
 SHIFTED = re.compile(r'^.*[\x00-\x08\x0b-\x1f][\s.]*')
 
 
@@ -857,6 +860,7 @@ def cards(year, level, card_id, question_ref, concept_for, sitting=None):
         for c in out:
             if c['id'] in SCHEME_CROPS:
                 c['figureKey'] = SCHEME_CROPS[c['id']]
+            apply_to_card(c)
         return out
     # A deferred sitting's cards are "de-2022-hl-deferred-…", cited "… —
     # Deferred sitting", on the deferred booklet.
