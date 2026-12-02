@@ -101466,6 +101466,15 @@
     "marks": 12,
     "contextNote": "Critical angle alone is a complete accepted 12-mark method. General reference to angles or height earns 6. Measurements may be inferred from the diagram.",
     "route": "critical-angle"
+   },
+   {
+    "id": "r6",
+    "kind": "point",
+    "verbatim": "partial answer e.g. angles / height",
+    "marks": 6,
+    "contextNote": "The scheme awards 6 marks for this partial answer instead of the full method. Measurements may be inferred from the diagram.",
+    "route": "partial",
+    "alone": true
    }
   ],
   "notes": "Reviewed 2026-11-01 against the paper and scheme; ledger phys_review_2013_ol.py.",

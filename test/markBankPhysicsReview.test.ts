@@ -329,7 +329,11 @@ describe('Physics — reviewed sittings', () => {
     expect(card('q1-i').totalMarks).toBe(12);
     expect(card('q1-ii').rows).toHaveLength(3);
     expect(card('q2-iv').stem).toContain('When all the ice was melted');
-    expect(card('q3-ii').rows).toHaveLength(5);
+    expect(card('q3-ii').rows).toHaveLength(6);
+    expect(card('q3-ii').rows.slice(0, 5).map(row => row.marks)).toEqual([6, 6, 6, 6, 12]);
+    expect(card('q3-ii').rows[5]).toMatchObject({
+      verbatim: 'partial answer e.g. angles / height', marks: 6, route: 'partial', alone: true,
+    });
     expect(card('q3-ii').totalMarks).toBe(12);
     expect(card('q4-iii').questionFigure?.candId).toBe('physics-2013-ol-q4-graph-question');
     expect(card('q4-iv').stem).toContain('Put θ on the X-axis.');
