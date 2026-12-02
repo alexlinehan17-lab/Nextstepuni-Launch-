@@ -1,0 +1,259 @@
+{
+  "scope": "One source-conflict repair, unscored practice while preserving the original published15total. This does not resolve or reinterpret the SEC conflict.",
+  "base": "4cdf50f5e162e281f966cf74784d1ca075cea7ae",
+  "cardId": "chem-2026-hl-q2-b-i-iv",
+  "authoredBefore": {
+    "id": "chem-2026-hl-q2-b-i-iv",
+    "topicId": "chem-4-2",
+    "conceptId": "preparation-of-soap",
+    "level": "higher",
+    "year": 2026,
+    "subjectId": "chemistry",
+    "section": "A",
+    "questionRef": "2026 HL Q2(b)(i)–(iv)",
+    "questionText": "(i) Name the type of reaction that occurred during reflux. (ii) Identify a suitable solvent for use in the preparation of soap. The solvent was removed by distillation. (iii) Why was it desirable to remove the solvent after the reflux? (iv) How was the soap isolated from the other substances left in the reaction mixture?",
+    "stem": "A sample of soap was prepared by a student by refluxing vegetable fat with excess sodium hydroxide in the presence of a suitable solvent.",
+    "tariffModel": {
+      "kind": "orderedSplit",
+      "notation": "[6+3+2+2+2]"
+    },
+    "totalMarks": 15,
+    "rows": [
+      {
+        "id": "r-1",
+        "kind": "point",
+        "verbatim": "saponification / base hydrolysis / substitution",
+        "marks": null,
+        "openList": true,
+        "contextNote": ""
+      },
+      {
+        "id": "r-2",
+        "kind": "point",
+        "verbatim": "ethanol / alcohol",
+        "marks": null,
+        "openList": true,
+        "contextNote": ""
+      },
+      {
+        "id": "r-3",
+        "kind": "point",
+        "verbatim": "soap is soluble in the solvent / maximise yield of soap",
+        "marks": null,
+        "openList": true,
+        "contextNote": ""
+      },
+      {
+        "id": "r-4",
+        "kind": "point",
+        "verbatim": "reference to using brine",
+        "marks": null,
+        "openList": true,
+        "contextNote": ""
+      },
+      {
+        "id": "r-5",
+        "kind": "point",
+        "verbatim": "reference to filtration",
+        "marks": null,
+        "openList": true,
+        "contextNote": ""
+      }
+    ],
+    "notes": "The scheme prices these points together as [6+3+2+2+2] without saying which point earns which part, so no per-point value is shown."
+  },
+  "correction": {
+    "reason": "Original2026 scheme PDF7 prints [6+3+2+2+2] for four asks, but separates brine and filtration with //; general rule3 on PDF3 forbids combining those alternatives. Preserve15published marks and all source guidance without inventing allocation or a calculated score. Retire five ambiguous old claim IDs. All source crops exclude Q2(a)/(c).",
+    "set": {
+      "questionText": "(i) Name the type of reaction that occurred during reflux.\n(ii) Identify a suitable solvent for use in the preparation of soap.\n\nThe solvent was removed by distillation.\n(iii) Why was it desirable to remove the solvent after the reflux?\n(iv) How was the soap isolated from the other substances left in the reaction mixture?",
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerPresentation": "reference",
+      "rows": [
+        {
+          "id": "soap-guidance-1",
+          "kind": "point",
+          "verbatim": "saponification / base hydrolysis / substitution",
+          "marks": null,
+          "contextNote": "(i)"
+        },
+        {
+          "id": "soap-guidance-2",
+          "kind": "point",
+          "verbatim": "ethanol / alcohol",
+          "marks": null,
+          "contextNote": "(ii)"
+        },
+        {
+          "id": "soap-guidance-3",
+          "kind": "point",
+          "verbatim": "soap is soluble in the solvent / maximise yield of soap",
+          "marks": null,
+          "contextNote": "(iii)"
+        },
+        {
+          "id": "soap-guidance-4",
+          "kind": "point",
+          "verbatim": "reference to using brine //\nreference to filtration",
+          "marks": null,
+          "contextNote": "(iv)"
+        }
+      ],
+      "notes": "The scheme prints five awards, [6+3+2+2+2], but marks the two answers to (iv) as alternatives. Use the original guidance to review your answer; no exam mark is calculated here.",
+      "additionalSourceMaterials": [
+        {
+          "kind": "marking-scheme",
+          "documentKind": "scheme",
+          "displayInline": true,
+          "label": "ORIGINAL MARKING GUIDANCE",
+          "title": "Q2(b)(i)–(iv) — preparation of soap",
+          "pages": [
+            7
+          ],
+          "regions": [
+            {
+              "p": 7,
+              "r": [
+                0.09072276,
+                0.40973872,
+                0.91562788,
+                0.62945368
+              ]
+            }
+          ],
+          "sourceFileid": "LC022ALP000EV",
+          "attribution": "SEC Chemistry 2026 Higher Level marking scheme — © State Examinations Commission.",
+          "presentationNote": "The scheme prints five awards, [6+3+2+2+2], but marks the two answers to (iv) as alternatives. Use the original guidance to review your answer; no exam mark is calculated here."
+        },
+        {
+          "kind": "marking-scheme",
+          "documentKind": "scheme",
+          "displayInline": false,
+          "label": "MARKING SYMBOLS",
+          "title": "General rules 2–4",
+          "pages": [
+            3
+          ],
+          "regions": [
+            {
+              "p": 3,
+              "r": [
+                0.09072276,
+                0.23634204,
+                0.91562788,
+                0.37529691
+              ]
+            }
+          ],
+          "sourceFileid": "LC022ALP000EV",
+          "attribution": "SEC Chemistry 2026 Higher Level marking scheme — © State Examinations Commission.",
+          "presentationNote": "A single slash separates equivalent answers. A double slash separates mutually exclusive answers."
+        }
+      ]
+    }
+  },
+  "binding": {
+    "kind": "text",
+    "pages": [
+      3
+    ],
+    "regions": [
+      {
+        "p": 3,
+        "r": [
+          0.09072276,
+          0.29691211,
+          0.91562788,
+          0.46793349
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "name": "soap-question",
+      "source": "paper-trail-corpus/exampapers/2026/LC022ALP000EV.pdf",
+      "sha256": "e742e6451ed964efae02e4c8d0c24c4b43eab3eb3f2f469e1b6c1a95c7431725",
+      "page": 3,
+      "rect": [
+        54,
+        250,
+        545,
+        394
+      ],
+      "region": {
+        "p": 3,
+        "r": [
+          0.09072276,
+          0.29691211,
+          0.91562788,
+          0.46793349
+        ]
+      },
+      "text": "(b) \nA sample of soap was prepared by a student by refluxing vegetable fat with excess \nsodium hydroxide in the presence of a suitable solvent.  \n(i) \nName the type of reaction that occurred during reflux.  \n(ii) \nIdentify a suitable solvent for use in the preparation of soap.  \nThe solvent was removed by distillation. \n(iii) \nWhy was it desirable to remove the solvent after the reflux? \n(iv) \nHow was the soap isolated from the other substances left in the reaction mixture? (15) \n",
+      "dpi": 140,
+      "imageSha256": "9c8aa80c004cf3d465fbefb5652f1a939249f0657e34e1a74a761d97e1ddc058",
+      "visuallyInspected": true
+    },
+    {
+      "name": "soap-guidance",
+      "source": "paper-trail-corpus/markingschemes/2026/LC022ALP000EV.pdf",
+      "sha256": "202ac12e61ea5c8d54687460f7adfe957737caf16558a41fb11829b3732b06de",
+      "page": 7,
+      "rect": [
+        54,
+        345,
+        545,
+        530
+      ],
+      "region": {
+        "p": 7,
+        "r": [
+          0.09072276,
+          0.40973872,
+          0.91562788,
+          0.62945368
+        ]
+      },
+      "text": "(b) \nA sample of soap was prepared by a student by refluxing vegetable fat with  \nexcess sodium hydroxide in the presence of a suitable solvent.  \n(i) \nName the type of reaction that occurred during reflux.  \nsaponification / base hydrolysis / substitution  \n \n(ii) \nIdentify a suitable solvent for use in the preparation of soap.  \nethanol / alcohol \n \nThe solvent was removed by distillation. \n(iii) \nWhy was it desirable to remove the solvent after the reflux? \nsoap is soluble in the solvent / maximise yield of soap \n \n(iv) \nHow was the soap isolated from the other substances left in the reaction mixture? \nreference to using brine // \n \nreference to filtration  \n \n[6+3+2+2+2] \n",
+      "dpi": 140,
+      "imageSha256": "27e4ef49ad4337925f09ba9fca1d8269d47e6ea9ae20e852ccf8af1d60da4d86",
+      "visuallyInspected": true
+    },
+    {
+      "name": "soap-general-rules",
+      "source": "paper-trail-corpus/markingschemes/2026/LC022ALP000EV.pdf",
+      "sha256": "202ac12e61ea5c8d54687460f7adfe957737caf16558a41fb11829b3732b06de",
+      "page": 3,
+      "rect": [
+        54,
+        199,
+        545,
+        316
+      ],
+      "region": {
+        "p": 3,
+        "r": [
+          0.09072276,
+          0.23634204,
+          0.91562788,
+          0.37529691
+        ]
+      },
+      "text": "2. \nWords, expressions or statements separated by a solidus, /, are alternatives which are equally \nacceptable. \n \n3. \nA double solidus, //, separates answers which are mutually exclusive.  A partial answer from \none side of the // may not be taken in conjunction with a partial answer from the other side. \n \n4. \nThe descriptions, methods and definitions in the scheme are not exhaustive and alternative \nvalid answers are acceptable. \n",
+      "dpi": 140,
+      "imageSha256": "e71b650b64817749dfae5e5a448b21614301b6d0463752c16c7ccec2079fdbac",
+      "visuallyInspected": true
+    }
+  ],
+  "sourceInspection": "Complete originals and all three final crops actually read. Four asks and their common reflux/distillation context retained. No neighbouring Q2(a)/(c), unrelated answers or footer. Rules2–4 are necessary context for the scheme symbols.",
+  "retiredRowIds": [
+    "r-1",
+    "r-2",
+    "r-3",
+    "r-4",
+    "r-5"
+  ],
+  "validation": "277 tests across Chemistry/Biology and required preservation/curriculum/deck files PASS. All3655IDs/order/totals preserved;3654 fullobjects unchanged. Approved-frame review and release pending."
+}

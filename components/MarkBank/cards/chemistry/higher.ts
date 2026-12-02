@@ -9346,14 +9346,85 @@ export const CARDS: SecCard[] = [
     id: "chem-2026-hl-q2-b-i-iv", topicId: "chem-4-2", conceptId: "preparation-of-soap",
     section: "A", questionRef: "2026 HL Q2(b)(i)–(iv)",
     stem: "A sample of soap was prepared by a student by refluxing vegetable fat with excess sodium hydroxide in the presence of a suitable solvent.",
-    questionText: "(i) Name the type of reaction that occurred during reflux. (ii) Identify a suitable solvent for use in the preparation of soap. The solvent was removed by distillation. (iii) Why was it desirable to remove the solvent after the reflux? (iv) How was the soap isolated from the other substances left in the reaction mixture?",
-    tariffModel: {"kind":"orderedSplit","notation":"[6+3+2+2+2]"}, totalMarks: 15,
+    questionText: "(i) Name the type of reaction that occurred during reflux.\n(ii) Identify a suitable solvent for use in the preparation of soap.\n\nThe solvent was removed by distillation.\n(iii) Why was it desirable to remove the solvent after the reflux?\n(iv) How was the soap isolated from the other substances left in the reaction mixture?",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "saponification / base hydrolysis / substitution", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "ethanol / alcohol", marks: null, openList: true },
-    { id: "r-3", kind: "point", verbatim: "soap is soluble in the solvent / maximise yield of soap", marks: null, openList: true },
-    { id: "r-4", kind: "point", verbatim: "reference to using brine", marks: null, openList: true },
-    { id: "r-5", kind: "point", verbatim: "reference to filtration", marks: null, openList: true },
+    { id: "soap-guidance-1", kind: "point", verbatim: "saponification / base hydrolysis / substitution", marks: null, contextNote: "(i)" },
+    { id: "soap-guidance-2", kind: "point", verbatim: "ethanol / alcohol", marks: null, contextNote: "(ii)" },
+    { id: "soap-guidance-3", kind: "point", verbatim: "soap is soluble in the solvent / maximise yield of soap", marks: null, contextNote: "(iii)" },
+    { id: "soap-guidance-4", kind: "point", verbatim: "reference to using brine //\nreference to filtration", marks: null, contextNote: "(iv)" },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "OFFICIAL SOURCE",
+          "title": "Source and question",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.09072276,
+                            0.29691211,
+                            0.91562788,
+                            0.46793349
+                      ]
+                }
+          ],
+          "attribution": "SEC Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the concise prompt above."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": true,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "Q2(b)(i)–(iv) — preparation of soap",
+                "pages": [
+                      7
+                ],
+                "regions": [
+                      {
+                            "p": 7,
+                            "r": [
+                                  0.09072276,
+                                  0.40973872,
+                                  0.91562788,
+                                  0.62945368
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC022ALP000EV",
+                "attribution": "SEC Chemistry 2026 Higher Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The scheme prints five awards, [6+3+2+2+2], but marks the two answers to (iv) as alternatives. Use the original guidance to review your answer; no exam mark is calculated here."
+          },
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": false,
+                "label": "MARKING SYMBOLS",
+                "title": "General rules 2–4",
+                "pages": [
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.09072276,
+                                  0.23634204,
+                                  0.91562788,
+                                  0.37529691
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC022ALP000EV",
+                "attribution": "SEC Chemistry 2026 Higher Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "A single slash separates equivalent answers. A double slash separates mutually exclusive answers."
+          }
     ],
   } as SecCard,
   {

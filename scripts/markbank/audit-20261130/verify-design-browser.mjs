@@ -193,6 +193,31 @@ try {
     }
   }
 
+  const soap = JSON.parse(await readFile('scripts/markbank/audit-20261130/chemistry-soap.json', 'utf8'));
+  for (const viewport of [{ width: 390, height: 844 }, { width: 1280, height: 800 }]) {
+    await page.setViewportSize(viewport);
+    for (const theme of ['light', 'dark']) {
+      const id = soap.cardId, name = `${id}-${viewport.width}-${theme}`;
+      await page.goto(`http://127.0.0.1:8327/.audit-markbank.html?card=${id}${theme === 'dark' ? '&dark=1' : ''}`);
+      await page.locator('.mb-paper-session').waitFor({ state: 'visible' });
+      await page.evaluate(() => document.fonts.ready);
+      assert.equal(await page.getByText('ORIGINAL MARKING GUIDANCE', { exact: true }).count(), 0);
+      await captureScrolls(name, 'question');
+      await captureReader(page.getByRole('button', { name: /Read OFFICIAL SOURCE/i }), `${name}-question`, soap.binding);
+      await page.getByRole('button', { name: 'Reveal the marking scheme', exact: true }).click();
+      await settledSources(1);
+      assert.equal(await page.getByRole('region', { name: 'Published answer guidance' }).getByRole('button').count(), 0);
+      assert.equal(await page.getByRole('button', { name: /Select all|Select full marks/ }).count(), 0);
+      await page.getByText(/Marks are not calculated for this task/).waitFor();
+      await captureScrolls(name, 'answer');
+      await captureReader(page.getByRole('button', { name: 'Enlarge printed pages', exact: true }), `${name}-answer`, soap.correction.set.additionalSourceMaterials[0]);
+      await captureReader(page.getByRole('button', { name: /Open MARKING SYMBOLS/i }), `${name}-rules`, soap.correction.set.additionalSourceMaterials[1]);
+      await page.getByRole('button', { name: 'Shaky', exact: true }).click();
+      assert.deepEqual(await page.evaluate(() => window.auditGrades), [{ cardId: id, grade: 'shaky', marksClaimed: 0, marksAvailable: 0 }]);
+      results.push({ cardId: id, viewport, theme, sourceConflictDisclosed: true, noInventedScore: true, visualAcceptance: 'Requires actual screenshot inspection' });
+    }
+  }
+
   const biology = JSON.parse(await readFile('scripts/markbank/audit-20261130/biology-original-issues.json', 'utf8'));
   for (const viewport of [{ width: 390, height: 844 }, { width: 1280, height: 800 }]) {
     await page.setViewportSize(viewport);
