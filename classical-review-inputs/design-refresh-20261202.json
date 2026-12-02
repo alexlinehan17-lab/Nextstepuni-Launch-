@@ -1,0 +1,10 @@
+{
+  "designHead": "e180843b3815bb4c0d240f822a479b26bd360c2e",
+  "narrowDesignCommit": "23d9eb0fb7c5f7b87bc1403d1861fbdcd81b8020",
+  "reason": "Newest MarkBank change removes subject-home starting-point link; card SessionScreen/source reader/frame unchanged from prior review. Exact two files reused in QA only.",
+  "exactFiles": {
+    "components/MarkBank/MarkBankLibrary.tsx": "b8c498b87e39217f63b7b09ce03f1db893cd4a521bf75833ace233c14b427392",
+    "test/startingPoint.test.tsx": "d9d5388b66969eb08a5819b5c5c0495565628b273ada86b31edbcba084f6e6d6"
+  },
+  "neverMergeThisBranch": true
+}

@@ -1,0 +1,27 @@
+{
+  "sourceHead": "de07fdca55e4e786d1fc5d5944f6d334e05fa9ec",
+  "cards": [
+    "clas-2025-hl-q2c",
+    "clas-2025-hl-q3b",
+    "clas-2025-hl-q5a",
+    "clas-2025-hl-q5b",
+    "clas-2025-hl-q8b",
+    "clas-2025-hl-q9b"
+  ],
+  "runtimeSHA256": "d243d806b72fd6fccd089b65ee683dab13f6b8abff1840f7e9ee97773994e4b5",
+  "allSixAuthoredObjectsExact": true,
+  "modes": [
+    "phone-light",
+    "phone-dark",
+    "laptop-light",
+    "laptop-dark"
+  ],
+  "required": [
+    "complete question and source",
+    "question tail visibility",
+    "all guidance visible",
+    "published awards",
+    "phone 200 percent source pan"
+  ],
+  "neverMergeThisBranch": true
+}

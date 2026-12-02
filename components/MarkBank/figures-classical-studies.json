@@ -46,5 +46,23 @@
     "md5": "7d826d3873361d8e6a401b1f584a6a45",
     "alt": "Question 3(a). Complete the grid below with information about the goddess of the temple in Image D. Three columns: Name of Roman Goddess; Domain (goddess of...); Symbol. One blank answer row.",
     "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level — © State Examinations Commission."
+  },
+  "classical-studies-2025-hl-guidance-image-b": {
+    "src": "/exam-figures/classical-studies/2025/higher/guidance-image-b.png",
+    "alt": "Image B: the printed structure of Books 10–12 of Homer’s Odyssey.",
+    "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level, Paper X — © State Examinations Commission.",
+    "md5": "45ab655388361c432bb1fe02a8c03a5a"
+  },
+  "classical-studies-2025-hl-guidance-images-c-d": {
+    "src": "/exam-figures/classical-studies/2025/higher/guidance-images-c-d.png",
+    "alt": "Images C and D: both original Roman entertainment images, with their printed labels.",
+    "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level, Paper X — © State Examinations Commission.",
+    "md5": "9a98aa5ce6e7421b408b05d2aef40374"
+  },
+  "classical-studies-2025-hl-guidance-image-g": {
+    "src": "/exam-figures/classical-studies/2025/higher/guidance-image-g.png",
+    "alt": "Image G: the original Greek vase painting of a young woman leaving gifts at a gravestone.",
+    "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level, Paper X — © State Examinations Commission.",
+    "md5": "a7ed6b20d3e2a351c271a83ef62ace6e"
   }
 }
