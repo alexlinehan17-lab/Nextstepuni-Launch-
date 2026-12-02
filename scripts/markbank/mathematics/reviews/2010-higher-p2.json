@@ -880,7 +880,7 @@
         "mathematics-higher-trigonometry-triangles"
       ],
       "questionText": "Using the cosine rule, show that cos A + cos C = 7/8.",
-      "stem": "The triangle has sides 4, 5 and 6, with angles A, B and C labelled in the original diagram."
+      "stem": "A triangle has sides of lengths 4, 5 and 6. The angles of the triangle are A, B and C, as in the diagram."
     },
     {
       "id": "maths-2010-hl-p2-q5-b-ii",
@@ -913,7 +913,7 @@
         "mathematics-higher-trigonometry-triangles"
       ],
       "questionText": "Show that cos(A + C) = −9/16.",
-      "stem": "The triangle has sides 4, 5 and 6, with angles A, B and C labelled in the original diagram."
+      "stem": "A triangle has sides of lengths 4, 5 and 6. The angles of the triangle are A, B and C, as in the diagram."
     },
     {
       "id": "maths-2010-hl-p2-q5-c-i",
@@ -1014,7 +1014,6 @@
         "mathematics-higher-trigonometry-functions-identities"
       ],
       "questionText": "Hence solve (cos 4x + cos x)² + (sin 4x + sin x)² = 2 + 2√3 sin 3x for 0° ≤ x ≤ 360°.",
-      "stem": "Use the identity (cos A + cos B)² + (sin A + sin B)² = 2 + 2 cos(A − B).",
       "markingNote": "For the 10-mark solutions component: all six values earn 10, exactly one omitted or incorrect value earns 3, and more than one omitted or incorrect value earns 0."
     },
     {
@@ -1769,7 +1768,7 @@
         "mathematics-higher-algebra-expressions-factorising"
       ],
       "questionText": "Find the identity element.",
-      "stem": "The operation is x ∗ y = x + y − xy. See the original printed domain and the source correction attached to the answer."
+      "stem": "The binary operation ∗ is defined by x ∗ y = x + y − xy, where x, y ∈ ℝ\\{−1}."
     },
     {
       "id": "maths-2010-hl-p2-q10-a-ii",
@@ -1802,7 +1801,7 @@
         "mathematics-higher-algebra-expressions-factorising"
       ],
       "questionText": "Express the inverse of x in terms of x.",
-      "stem": "The operation is x ∗ y = x + y − xy. See the original printed domain and the source correction attached to the answer."
+      "stem": "The binary operation ∗ is defined by x ∗ y = x + y − xy, where x, y ∈ ℝ\\{−1}."
     },
     {
       "id": "maths-2010-hl-p2-q10-b-i",
@@ -1841,7 +1840,7 @@
         "mathematics-higher-algebra-expressions-factorising"
       ],
       "questionText": "Write down the inverses of b and d.",
-      "stem": "G is the group of the six permutations of {1, 2, 3} labelled a, b, c, d, f and g in the original table. The operation is composition."
+      "stem": "G is the set of permutations of {1, 2, 3} and the six elements of G are as follows: (G, ∘) is a group, where ∘ denotes composition."
     },
     {
       "id": "maths-2010-hl-p2-q10-b-ii",
@@ -1881,7 +1880,7 @@
         "mathematics-higher-algebra-expressions-factorising"
       ],
       "questionText": "Verify that (b ∘ d)⁻¹ = d⁻¹ ∘ b⁻¹.",
-      "stem": "G is the group of the six permutations of {1, 2, 3} labelled a, b, c, d, f and g in the original table. The operation is composition."
+      "stem": "G is the set of permutations of {1, 2, 3} and the six elements of G are as follows: (G, ∘) is a group, where ∘ denotes composition."
     },
     {
       "id": "maths-2010-hl-p2-q10-b-iii",
@@ -1914,7 +1913,7 @@
         "mathematics-higher-algebra-expressions-factorising"
       ],
       "questionText": "Write down all subgroups of G of order 2.",
-      "stem": "G is the group of the six permutations of {1, 2, 3} labelled a, b, c, d, f and g in the original table. The operation is composition."
+      "stem": "G is the set of permutations of {1, 2, 3} and the six elements of G are as follows: (G, ∘) is a group, where ∘ denotes composition."
     },
     {
       "id": "maths-2010-hl-p2-q10-b-iv",
@@ -1947,7 +1946,7 @@
         "mathematics-higher-algebra-expressions-factorising"
       ],
       "questionText": "K is the subgroup of G of order 3. List its elements.",
-      "stem": "G is the group of the six permutations of {1, 2, 3} labelled a, b, c, d, f and g in the original table. The operation is composition."
+      "stem": "G is the set of permutations of {1, 2, 3} and the six elements of G are as follows: (G, ∘) is a group, where ∘ denotes composition."
     },
     {
       "id": "maths-2010-hl-p2-q10-b-v",
@@ -1986,7 +1985,7 @@
         "mathematics-higher-algebra-expressions-factorising"
       ],
       "questionText": "Give an isomorphism from K under composition to H under multiplication, fully justifying that it is an isomorphism.",
-      "stem": "G is the group of the six permutations of {1, 2, 3} labelled a, b, c, d, f and g in the original table. The operation is composition. K is the subgroup of order 3. H = {1, w, w²} is a group under multiplication, where w³ = 1.",
+      "stem": "G is the set of permutations of {1, 2, 3} and the six elements of G are as follows: (G, ∘) is a group, where ∘ denotes composition. H is a group under multiplication, where H = {1, w, w²} and w³ = 1.",
       "markingNote": "A complete isomorphism needs an explicit map and full justification. All nine products or the published cyclic-group argument are accepted."
     },
     {

@@ -265,7 +265,7 @@
       "examTopicIds": [
         "mathematics-higher-complex-numbers"
       ],
-      "stem": "A complex number z has modulus greater than 1. The three numbers z, z² and z³ are shown on the original Argand diagram; one lies on the imaginary axis.",
+      "stem": "A complex number z has modulus greater than 1. The three numbers z, z², and z³ are shown on the Argand diagram. One of them lies on the imaginary axis, as shown.",
       "questionText": "Label the three points to show which corresponds to each number. Find θ, the argument of z."
     },
     {

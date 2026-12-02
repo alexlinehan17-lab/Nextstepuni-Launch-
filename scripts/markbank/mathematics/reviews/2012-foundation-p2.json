@@ -271,7 +271,7 @@
       "examTopicIds": [
         "mathematics-foundation-co-ordinate-geometry-of-the-line"
       ],
-      "stem": "Use the original diagram showing A, B and C.",
+      "stem": "The diagram shows the points A, B and C.",
       "questionText": "Write down the co-ordinates of A, B and C."
     },
     {
@@ -298,7 +298,7 @@
       "examTopicIds": [
         "mathematics-foundation-co-ordinate-geometry-of-the-line"
       ],
-      "stem": "Use the original diagram showing A, B and C.",
+      "stem": "The diagram shows the points A, B and C.",
       "questionText": "Find the co-ordinates of the midpoint of [BC]."
     },
     {
@@ -325,7 +325,7 @@
       "examTopicIds": [
         "mathematics-foundation-co-ordinate-geometry-of-the-line"
       ],
-      "stem": "Use the original diagram showing A, B and C.",
+      "stem": "The diagram shows the points A, B and C.",
       "questionText": "Find the slope of AB."
     },
     {
@@ -352,7 +352,7 @@
       "examTopicIds": [
         "mathematics-foundation-co-ordinate-geometry-of-the-line"
       ],
-      "stem": "Use the original diagram showing A, B and C. Part (c) asks for the slope of AB.",
+      "stem": "The diagram shows the points A, B and C.",
       "questionText": "The point X has co-ordinates (7, 17). Is the line AB parallel to the line CX? Give a reason for your answer."
     },
     {
@@ -459,7 +459,7 @@
       "examTopicIds": [
         "mathematics-foundation-geometry"
       ],
-      "stem": "ABCD is a parallelogram inscribed in a circle with centre O. The diagonals meet at O. |AB| = 12, |BC| = 9 and ∠CDB = 37°. Use the original diagram.",
+      "stem": "ABCD is a parallelogram. A circle of centre O passes through the four vertices of the parallelogram. The diagonals of the parallelogram intersect at O. |AB| = 12, |BC| = 9 and |∠CDB| = 37°.",
       "questionText": "Write down ∠BCD."
     },
     {
@@ -486,7 +486,7 @@
       "examTopicIds": [
         "mathematics-foundation-geometry"
       ],
-      "stem": "ABCD is a parallelogram inscribed in a circle with centre O. The diagonals meet at O. |AB| = 12, |BC| = 9 and ∠CDB = 37°. Use the original diagram.",
+      "stem": "ABCD is a parallelogram. A circle of centre O passes through the four vertices of the parallelogram. The diagonals of the parallelogram intersect at O. |AB| = 12, |BC| = 9 and |∠CDB| = 37°.",
       "questionText": "Calculate |DB|."
     },
     {
@@ -513,7 +513,7 @@
       "examTopicIds": [
         "mathematics-foundation-geometry"
       ],
-      "stem": "ABCD is a parallelogram inscribed in a circle with centre O. The diagonals meet at O. |AB| = 12, |BC| = 9 and ∠CDB = 37°. Use the original diagram.",
+      "stem": "ABCD is a parallelogram. A circle of centre O passes through the four vertices of the parallelogram. The diagonals of the parallelogram intersect at O. |AB| = 12, |BC| = 9 and |∠CDB| = 37°.",
       "questionText": "Name two isosceles triangles in the diagram.",
       "selectionChoice": {
         "groupId": "q4b-c-triangle-pair",
@@ -553,7 +553,7 @@
       "examTopicIds": [
         "mathematics-foundation-geometry"
       ],
-      "stem": "ABCD is a parallelogram inscribed in a circle with centre O. The diagonals meet at O. |AB| = 12, |BC| = 9 and ∠CDB = 37°. Use the original diagram.",
+      "stem": "ABCD is a parallelogram. A circle of centre O passes through the four vertices of the parallelogram. The diagonals of the parallelogram intersect at O. |AB| = 12, |BC| = 9 and |∠CDB| = 37°.",
       "questionText": "Find ∠BOC."
     },
     {
@@ -580,7 +580,7 @@
       "examTopicIds": [
         "mathematics-foundation-area-volume"
       ],
-      "stem": "ABCD is a parallelogram inscribed in a circle with centre O. The diagonals meet at O. |AB| = 12, |BC| = 9 and ∠CDB = 37°. Use the original diagram.",
+      "stem": "ABCD is a parallelogram. A circle of centre O passes through the four vertices of the parallelogram. The diagonals of the parallelogram intersect at O. |AB| = 12, |BC| = 9 and |∠CDB| = 37°.",
       "questionText": "Find the area of the triangle ABD."
     },
     {
@@ -608,7 +608,7 @@
       "examTopicIds": [
         "mathematics-foundation-data-statistics"
       ],
-      "stem": "A researcher asks the Principal in her old school to choose students for a survey of weekly study hours among Leaving Certificate students in Ireland. Use the original 25 recorded values.",
+      "stem": "A researcher is investigating the number of hours that Leaving Certificate students in Ireland spend studying each week. The researcher asks the Principal in her old school to pick some students to be surveyed. Each student was asked how many hours they spent studying, on average, each week. The results are as follows:",
       "questionText": "Complete the grouped-frequency table. Each interval includes its lower endpoint and excludes its upper endpoint."
     },
     {
@@ -634,7 +634,7 @@
       "examTopicIds": [
         "mathematics-foundation-data-statistics"
       ],
-      "stem": "A researcher asks the Principal in her old school to choose students for a survey of weekly study hours among Leaving Certificate students in Ireland. Use the original 25 recorded values.",
+      "stem": "A researcher is investigating the number of hours that Leaving Certificate students in Ireland spend studying each week. The researcher asks the Principal in her old school to pick some students to be surveyed. Each student was asked how many hours they spent studying, on average, each week. The results are as follows:",
       "questionText": "How many students took part in the research?"
     },
     {
@@ -661,7 +661,7 @@
       "examTopicIds": [
         "mathematics-foundation-data-statistics"
       ],
-      "stem": "A researcher asks the Principal in her old school to choose students for a survey of weekly study hours among Leaving Certificate students in Ireland. Use the original 25 recorded values.",
+      "stem": "A researcher is investigating the number of hours that Leaving Certificate students in Ireland spend studying each week. The researcher asks the Principal in her old school to pick some students to be surveyed. Each student was asked how many hours they spent studying, on average, each week. The results are as follows:",
       "questionText": "Represent the data using a suitable chart."
     },
     {
@@ -689,7 +689,7 @@
       "examTopicIds": [
         "mathematics-foundation-probability"
       ],
-      "stem": "A researcher asks the Principal in her old school to choose students for a survey of weekly study hours among Leaving Certificate students in Ireland. Use the original 25 recorded values.",
+      "stem": "A researcher is investigating the number of hours that Leaving Certificate students in Ireland spend studying each week. The researcher asks the Principal in her old school to pick some students to be surveyed. Each student was asked how many hours they spent studying, on average, each week. The results are as follows:",
       "questionText": "A student is picked at random from the group. What is the probability that this student spends less than 10 hours a week studying?"
     },
     {
@@ -716,7 +716,7 @@
       "examTopicIds": [
         "mathematics-foundation-data-statistics"
       ],
-      "stem": "A researcher asks the Principal in her old school to choose students for a survey of weekly study hours among Leaving Certificate students in Ireland. Use the original 25 recorded values.",
+      "stem": "A researcher is investigating the number of hours that Leaving Certificate students in Ireland spend studying each week. The researcher asks the Principal in her old school to pick some students to be surveyed. Each student was asked how many hours they spent studying, on average, each week. The results are as follows: A sample should always be chosen in a way that represents the population fairly. Otherwise, the sample may be biased.",
       "questionText": "A sample should represent the population fairly. Give one reason why the sample in this case might be biased."
     },
     {
@@ -743,7 +743,7 @@
       "examTopicIds": [
         "mathematics-foundation-data-statistics"
       ],
-      "stem": "A researcher asks the Principal in her old school to choose students for a survey of weekly study hours among Leaving Certificate students in Ireland. Use the original 25 recorded values.",
+      "stem": "A researcher is investigating the number of hours that Leaving Certificate students in Ireland spend studying each week. The researcher asks the Principal in her old school to pick some students to be surveyed. Each student was asked how many hours they spent studying, on average, each week. The results are as follows:",
       "questionText": "State one thing the researcher could have done to avoid bias in the sample."
     },
     {
@@ -769,7 +769,7 @@
       "examTopicIds": [
         "mathematics-foundation-geometry"
       ],
-      "stem": "Two pictures hang from a horizontal rail. The smaller frame measures 42 cm by 28 cm. The larger is an enlargement with scale factor 2. Use the original diagram.",
+      "stem": "John hangs two pictures from a horizontal rail. The smaller picture frame is a rectangle measuring 42 cm by 28 cm. The larger picture frame is an enlargement of the smaller picture frame. The scale factor of the enlargement is 2.",
       "questionText": "On the diagram, find the centre of enlargement."
     },
     {
@@ -796,7 +796,7 @@
       "examTopicIds": [
         "mathematics-foundation-geometry"
       ],
-      "stem": "Two pictures hang from a horizontal rail. The smaller frame measures 42 cm by 28 cm. The larger is an enlargement with scale factor 2. Use the original diagram.",
+      "stem": "John hangs two pictures from a horizontal rail. The smaller picture frame is a rectangle measuring 42 cm by 28 cm. The larger picture frame is an enlargement of the smaller picture frame. The scale factor of the enlargement is 2.",
       "questionText": "Find the measurements of the larger picture.",
       "fullCreditMinusOne": true
     },
@@ -824,7 +824,7 @@
       "examTopicIds": [
         "mathematics-foundation-geometry"
       ],
-      "stem": "Two pictures hang from a horizontal rail. The smaller frame measures 42 cm by 28 cm. The larger is an enlargement with scale factor 2. Use the original diagram.",
+      "stem": "John hangs two pictures from a horizontal rail. The smaller picture frame is a rectangle measuring 42 cm by 28 cm. The larger picture frame is an enlargement of the smaller picture frame. The scale factor of the enlargement is 2.",
       "questionText": "The centre of enlargement is 70 cm from the nearest corner of the smaller picture. Find x, the distance between the two pictures.",
       "fullCreditMinusOne": true
     },
@@ -852,7 +852,7 @@
       "examTopicIds": [
         "mathematics-foundation-geometry"
       ],
-      "stem": "John moves the larger picture across and up. The original diagram shows the resulting triangle, with hypotenuse 75 cm and vertical side 14 cm.",
+      "stem": "John decides that the pictures might look better if he moves the larger one across and up. To arrange them, he drew the triangle shown and noted the measurements, in centimetres.",
       "questionText": "Use Pythagoras’ theorem to find d, correct to the nearest cm.",
       "fullCreditMinusOne": true
     },
@@ -880,7 +880,7 @@
       "examTopicIds": [
         "mathematics-foundation-trigonometry"
       ],
-      "stem": "John moves the larger picture across and up. The original diagram shows the resulting triangle, with hypotenuse 75 cm and vertical side 14 cm.",
+      "stem": "John decides that the pictures might look better if he moves the larger one across and up. To arrange them, he drew the triangle shown and noted the measurements, in centimetres.",
       "questionText": "Find the angle α, correct to the nearest degree.",
       "fullCreditMinusOne": true
     },
@@ -936,7 +936,7 @@
       "examTopicIds": [
         "mathematics-foundation-area-volume"
       ],
-      "stem": "A cone has base radius 15 mm and height 36 mm. Its slant height is l. Use the original diagram.",
+      "stem": "The diagram shows a cone with a base radius of 15 mm and a height of 36 mm.",
       "questionText": "Find the volume of the cone, correct to the nearest mm³.",
       "fullCreditMinusOne": true
     },
@@ -964,7 +964,7 @@
       "examTopicIds": [
         "mathematics-foundation-geometry"
       ],
-      "stem": "A cone has base radius 15 mm and height 36 mm. Its slant height is l. Use the original diagram.",
+      "stem": "The diagram shows a cone with a base radius of 15 mm and a height of 36 mm.",
       "questionText": "Find l, the slant height of the cone.",
       "fullCreditMinusOne": true
     },
@@ -993,7 +993,7 @@
       "examTopicIds": [
         "mathematics-foundation-area-volume"
       ],
-      "stem": "A solid wax sphere has diameter 12 cm.",
+      "stem": "A solid wax sphere has a diameter of 12 cm.",
       "questionText": "Find the volume of the sphere in terms of π.",
       "fullCreditMinusOne": true
     },
@@ -1021,7 +1021,7 @@
       "examTopicIds": [
         "mathematics-foundation-area-volume"
       ],
-      "stem": "A solid wax sphere has diameter 12 cm. Part (c)(i) asks for its volume in terms of π.",
+      "stem": "A solid wax sphere has a diameter of 12 cm. A solid wax cylinder has a height of 8 cm. The volume of wax in four of these cylinders is the same as the volume of wax in the sphere.",
       "questionText": "A solid wax cylinder has height 8 cm. Four of these cylinders contain the same volume of wax as the sphere. Find the radius of the cylinder.",
       "fullCreditMinusOne": true
     },
@@ -1049,7 +1049,7 @@
       "examTopicIds": [
         "mathematics-foundation-area-volume"
       ],
-      "stem": "A rectangular playing field has perimeter 440 m and shorter side 85 m.",
+      "stem": "The perimeter of a rectangular playing field is 440 m. The length of the shorter side is 85 m.",
       "questionText": "Find the length of the longer side.",
       "fullCreditMinusOne": true
     },
@@ -1077,7 +1077,7 @@
       "examTopicIds": [
         "mathematics-foundation-area-volume"
       ],
-      "stem": "A rectangular playing field has perimeter 440 m and shorter side 85 m.",
+      "stem": "The perimeter of a rectangular playing field is 440 m. The length of the shorter side is 85 m.",
       "questionText": "Find the area of the playing field.",
       "fullCreditMinusOne": true
     },
@@ -1126,7 +1126,7 @@
         "mathematics-foundation-area-volume"
       ],
       "questionText": "Use Simpson’s rule to estimate the area of the school yard.",
-      "stem": "Use the original school-yard diagram. Offsets of 20 m, 15 m, 16 m, 17 m, 14 m and 8 m are measured at intervals of 9 m. The final endpoint lies on the baseline.",
+      "stem": "A school yard is shown in the diagram. Offsets of lengths 20 m, 15 m, 16 m, 17 m, 14 m, and 8 m are measured at intervals of 9 m, as shown.",
       "markingNote": "Mark substitution out of 20 and calculation out of 10 independently. The one-mark rounding or units deduction applies only to the calculation component."
     },
     {
@@ -1154,7 +1154,7 @@
       "examTopicIds": [
         "mathematics-foundation-arithmetic"
       ],
-      "stem": "Use the original school-yard diagram. Offsets of 20 m, 15 m, 16 m, 17 m, 14 m and 8 m are measured at intervals of 9 m. The final endpoint lies on the baseline. Part (b)(i) asks for the area using Simpson’s rule.",
+      "stem": "A school yard is shown in the diagram. Offsets of lengths 20 m, 15 m, 16 m, 17 m, 14 m, and 8 m are measured at intervals of 9 m, as shown.",
       "questionText": "The yard is resurfaced at a cost of €185 for every 10 square metres. Find the cost of resurfacing the yard."
     }
   ],
