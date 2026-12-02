@@ -1,6 +1,6 @@
 {
   "scope": "Numeric-only and mixed marking directions; untouched shared-grid aggregate",
-  "base": "316f27b4494450eff91061dd5670eaa7091fcecb",
+  "base": "723187026853809ae985a90e939676ff634baa01",
   "auditSource": "1b9ab8a39fbeb27d5db82712fb530e9ba3246d26",
   "changes": [
     "Numeric-only cards use Choose your marks and Select full marks.",
@@ -11,7 +11,8 @@
   "validation": {
     "local": "290passed,1existing skipped across9files including required3; configured testtypes and scopedlint PASS",
     "log": "/tmp/markbank-numeric-guidance-validation.log",
-    "approvedFrame": "fd2ea592aa4e272da67166e42dea0b7e35f0a018 / run46842242343 pending actual inspection",
-    "release": "Latest-head remote checks, current-main comparison and live verification remain. No QA/design branch may merge."
+    "approvedFrame": "88automated cases PASS; actual72screenshots/12contact sheets accepted for12numeric/mixed/Arabic cases in allfour modes. See numeric-guidance-visual-20261202.json. Currentdesign805541bf scoped comparison passes.",
+    "release": "Latest-head remote checks, current-main comparison and live verification remain. No QA/design branch may merge.",
+    "integration": "Latestmain Japanese#480 integrated without conflict. All3incoming files exact to main; no generated source changes, no regeneration required. Latest-head CI reruns remain."
   }
 }
