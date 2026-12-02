@@ -1,6 +1,7 @@
 """Replay inspected Applied Maths question boundaries without changing wording."""
 import hashlib
 import json
+import copy
 from pathlib import Path
 import fitz
 
@@ -18,6 +19,47 @@ def inspect_pixels(page, rect, inspected):
     # inspected RGB pixels and dimensions must match, irrespective of encoding.
     assert dict(width=pixmap.width, height=pixmap.height, channels=pixmap.n,
                 sha256=sha(pixmap.samples)) == inspected['pixels'], f'Inspected pixels changed: page {page.number + 1}, rect {rect}'
+
+
+def verify_allocation_review(record):
+    review = record['allocationReview']
+    assert review['visuallyInspected'], record['cardId']
+    assert sha((ROOT / review['source']).read_bytes()) == review['sourceSha256']
+    before, after = review['before'], review['after']
+    assert len(before) == len(after)
+    changed = {a['id'] for a, b in zip(before, after) if a != b}
+    assert changed == {panel['id'] for panel in review['panels']}
+    for a, b in zip(before, after):
+        assert {k: v for k, v in a.items() if k != 'region'} == {k: v for k, v in b.items() if k != 'region'}
+    with fitz.open(ROOT / review['source']) as pdf:
+        for panel in review['panels']:
+            page = pdf[panel['page'] - 1]
+            assert page.rect.contains(fitz.Rect(panel['rect']))
+            inspect_pixels(page, panel['rect'], panel['inspected'])
+            region = dict(p=panel['page'], r=[round(v / (page.rect.width if i % 2 == 0 else page.rect.height), 8) for i, v in enumerate(panel['rect'])])
+            assert region == panel['region']
+            assert next(a for a in after if a['id'] == panel['id'])['region'] == region
+    return review
+
+
+def apply_inspected_allocation_regions(cards):
+    """Repair only independently inspected bands after the normal step cutter."""
+    by_id = {card['id']: card for card in cards}
+    for record in json.loads(REVIEW.read_text())['records']:
+        if not record.get('allocationReview'):
+            continue
+        review = verify_allocation_review(record)
+        card = by_id[record['cardId']]
+        assert card['rubric']['allocations'] == review['before'], f'Automatic step geometry changed: {card["id"]}'
+        solution = card['rubric']['solution']
+        assert Path(review['source']).name == solution['sourceFileid']
+        assert int(Path(review['source']).parent.name) == solution.get('sourceYear', card['year'])
+        for allocation in review['after']:
+            region = allocation['region']
+            outer = solution['regions'][solution['pages'].index(region['p'])]
+            x0, y0, x1, y1 = region['r']
+            assert outer[0] <= x0 < x1 <= outer[2] and outer[1] <= y0 < y1 <= outer[3]
+        card['rubric']['allocations'] = copy.deepcopy(review['after'])
 
 
 def apply(write=False):
@@ -38,6 +80,8 @@ def apply(write=False):
     for record in review['records']:
         cid = record['cardId']
         assert record['visuallyInspected'], cid
+        if record.get('allocationReview'):
+            verify_allocation_review(record)
         with fitz.open(ROOT / record['source']) as pdf:
             page = pdf[record['page'] - 1]
             regions = []

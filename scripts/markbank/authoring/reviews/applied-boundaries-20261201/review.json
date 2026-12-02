@@ -1115,7 +1115,119 @@
             "sha256": "1b02fd5dccdbdbdfe95adecfda269fe2e6078e52104ab3bcbb930f2905eb14be"
           }
         }
-      ]
+      ],
+      "allocationReview": {
+        "source": "paper-trail-corpus/markingschemes/2016/LC020GLP000EV.pdf",
+        "sourceSha256": "ce11acacdaaf6c8addc0dd3ee382a90cdbec902df11d12cf8840a6536d15949b",
+        "before": [
+          {
+            "id": "allocation-1",
+            "label": "Published step 1",
+            "credit": [
+              0,
+              2,
+              5
+            ],
+            "region": {
+              "p": 5,
+              "r": [
+                0.05,
+                0.36883,
+                0.96,
+                0.4018
+              ]
+            }
+          },
+          {
+            "id": "allocation-2",
+            "label": "Published step 2",
+            "credit": [
+              0,
+              2,
+              5
+            ],
+            "region": {
+              "p": 5,
+              "r": [
+                0.05,
+                0.3998,
+                0.96,
+                0.434
+              ]
+            }
+          }
+        ],
+        "after": [
+          {
+            "id": "allocation-1",
+            "label": "Published step 1",
+            "credit": [
+              0,
+              2,
+              5
+            ],
+            "region": {
+              "p": 5,
+              "r": [
+                0.05,
+                0.36883,
+                0.96,
+                0.4018
+              ]
+            }
+          },
+          {
+            "id": "allocation-2",
+            "label": "Published step 2",
+            "credit": [
+              0,
+              2,
+              5
+            ],
+            "region": {
+              "p": 5,
+              "r": [
+                0.05,
+                0.40213777,
+                0.96,
+                0.434
+              ]
+            }
+          }
+        ],
+        "panels": [
+          {
+            "id": "allocation-2",
+            "page": 5,
+            "rect": [
+              29.76099853515625,
+              338.60000234,
+              571.4111718749999,
+              365.428
+            ],
+            "region": {
+              "p": 5,
+              "r": [
+                0.05,
+                0.40213777,
+                0.96,
+                0.434
+              ]
+            },
+            "inspected": {
+              "dpi": 120,
+              "pixels": {
+                "width": 904,
+                "height": 46,
+                "channels": 3,
+                "sha256": "ddf2fa4a1952ee22f99ed760c36421604441958900649e1a7b0a75980590751a"
+              }
+            }
+          }
+        ],
+        "visuallyInspected": true,
+        "reason": "Remove the preceding velocity subscript fragment from the second5-mark line while retaining both vector arrows."
+      }
     },
     {
       "cardId": "am-2017-ol-2-i",
@@ -1885,7 +1997,83 @@
             "sha256": "a2f3393edbf5b223186c8ce1fedd5948f7f3210385ded39cffe767958e7f58d4"
           }
         }
-      ]
+      ],
+      "allocationReview": {
+        "source": "paper-trail-corpus/markingschemes/2022/LC020GLP000EV.pdf",
+        "sourceSha256": "3960d7504e6139a0d95c98c1310a5a6319000d2c4f9e9d2a13810deec977642b",
+        "before": [
+          {
+            "id": "allocation-1",
+            "label": "Published step 1",
+            "credit": [
+              0,
+              2,
+              10
+            ],
+            "region": {
+              "p": 7,
+              "r": [
+                0.05,
+                0.305,
+                0.96,
+                0.3746
+              ]
+            }
+          }
+        ],
+        "after": [
+          {
+            "id": "allocation-1",
+            "label": "Published step 1",
+            "credit": [
+              0,
+              2,
+              10
+            ],
+            "region": {
+              "p": 7,
+              "r": [
+                0.05,
+                0.305,
+                0.96,
+                0.398
+              ]
+            }
+          }
+        ],
+        "panels": [
+          {
+            "id": "allocation-1",
+            "page": 7,
+            "rect": [
+              29.76600036621094,
+              256.78559478759763,
+              571.50720703125,
+              335.0841531982422
+            ],
+            "region": {
+              "p": 7,
+              "r": [
+                0.05,
+                0.305,
+                0.96,
+                0.398
+              ]
+            },
+            "inspected": {
+              "dpi": 120,
+              "pixels": {
+                "width": 904,
+                "height": 132,
+                "channels": 3,
+                "sha256": "24287fa8ee71221f9b05343250b0b492aade85831ab1ab94b4b818639f4b3558"
+              }
+            }
+          }
+        ],
+        "visuallyInspected": true,
+        "reason": "Keep both complete velocity labels below the diagram in the single10-mark step."
+      }
     },
     {
       "cardId": "am-2023-hl-1-a-i",
@@ -2367,7 +2555,81 @@
             "sha256": "b1da23490904a4ae917fd537c8ecfddfcad7c0552b0eb8593c45070d6a87ec98"
           }
         }
-      ]
+      ],
+      "allocationReview": {
+        "source": "paper-trail-corpus/markingschemes/2025/LC020ALP000EV.pdf",
+        "sourceSha256": "2466e2fe959b5d582611504d0937801d33c91c38fd50cc3ecaffb803e8efde3c",
+        "before": [
+          {
+            "id": "allocation-1",
+            "label": "Published step 1",
+            "credit": [
+              0,
+              5
+            ],
+            "region": {
+              "p": 6,
+              "r": [
+                0.05,
+                0.06,
+                0.96,
+                0.1235
+              ]
+            }
+          }
+        ],
+        "after": [
+          {
+            "id": "allocation-1",
+            "label": "Published step 1",
+            "credit": [
+              0,
+              5
+            ],
+            "region": {
+              "p": 6,
+              "r": [
+                0.05,
+                0.06,
+                0.96,
+                0.14
+              ]
+            }
+          }
+        ],
+        "panels": [
+          {
+            "id": "allocation-1",
+            "page": 6,
+            "rect": [
+              29.76099853515625,
+              50.519999999999996,
+              571.4111718749999,
+              117.88000000000001
+            ],
+            "region": {
+              "p": 6,
+              "r": [
+                0.05,
+                0.06,
+                0.96,
+                0.14
+              ]
+            },
+            "inspected": {
+              "dpi": 120,
+              "pixels": {
+                "width": 904,
+                "height": 113,
+                "channels": 3,
+                "sha256": "2f7154444afca63e04eb0a2ece32667fe8ab03407fb0763dc8d8596071fd9760"
+              }
+            }
+          }
+        ],
+        "visuallyInspected": true,
+        "reason": "Keep all three matrix rows in the single5-mark step."
+      }
     },
     {
       "cardId": "am-2015-ol-2-ii",
@@ -2741,6 +3003,146 @@
           }
         },
         "visuallyInspected": true
+      },
+      "allocationReview": {
+        "source": "paper-trail-corpus/markingschemes/2015/LC020GLP000EV.pdf",
+        "sourceSha256": "a33ddf8b0ee63084f8b83c7ad357870ec04357cb0d1027d11f2f48a42b86b90e",
+        "before": [
+          {
+            "id": "allocation-1",
+            "label": "Published step 1",
+            "credit": [
+              0,
+              2,
+              5
+            ],
+            "region": {
+              "p": 5,
+              "r": [
+                0.08735444,
+                0.55232868,
+                0.79794919,
+                0.5917
+              ]
+            }
+          },
+          {
+            "id": "allocation-2",
+            "label": "Published step 2",
+            "credit": [
+              0,
+              2,
+              5
+            ],
+            "region": {
+              "p": 5,
+              "r": [
+                0.08735444,
+                0.5897,
+                0.79794919,
+                0.6355
+              ]
+            }
+          }
+        ],
+        "after": [
+          {
+            "id": "allocation-1",
+            "label": "Published step 1",
+            "credit": [
+              0,
+              2,
+              5
+            ],
+            "region": {
+              "p": 5,
+              "r": [
+                0.08735444,
+                0.55232868,
+                0.79794919,
+                0.60577984
+              ]
+            }
+          },
+          {
+            "id": "allocation-2",
+            "label": "Published step 2",
+            "credit": [
+              0,
+              2,
+              5
+            ],
+            "region": {
+              "p": 5,
+              "r": [
+                0.08735444,
+                0.60815545,
+                0.79794919,
+                0.6355
+              ]
+            }
+          }
+        ],
+        "panels": [
+          {
+            "id": "allocation-1",
+            "page": 5,
+            "rect": [
+              52.00000171074707,
+              465.0000004959522,
+              475.00000280568725,
+              509.9999983713281
+            ],
+            "region": {
+              "p": 5,
+              "r": [
+                0.08735444,
+                0.55232868,
+                0.79794919,
+                0.60577984
+              ]
+            },
+            "inspected": {
+              "dpi": 120,
+              "pixels": {
+                "width": 706,
+                "height": 75,
+                "channels": 3,
+                "sha256": "1ffa8a26eff815e0464eb7e190a5c2e1c419fefc2876c1e013ec2eb8926988a1"
+              }
+            }
+          },
+          {
+            "id": "allocation-2",
+            "page": 5,
+            "rect": [
+              52.00000171074707,
+              512.0000007090272,
+              475.00000280568725,
+              535.021104309082
+            ],
+            "region": {
+              "p": 5,
+              "r": [
+                0.08735444,
+                0.60815545,
+                0.79794919,
+                0.6355
+              ]
+            },
+            "inspected": {
+              "dpi": 120,
+              "pixels": {
+                "width": 706,
+                "height": 39,
+                "channels": 3,
+                "sha256": "7a0de8507b26a1cfd77d11d02bf7034528f371a5a618398ca713ce72c7e0e774"
+              }
+            }
+          }
+        ],
+        "visuallyInspected": true,
+        "reason": "Keep the complete tangent fraction and its5-mark award together; next5-mark distance line excludes the prior denominator."
       }
     },
     {

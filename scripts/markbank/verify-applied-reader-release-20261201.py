@@ -32,6 +32,13 @@ for a, b in zip(old, new):
             x0, y0, x1, y1 = region['r']
             assert outer[0] <= x0 < x1 <= outer[2] and outer[1] <= y0 < y1 <= outer[3], cid
             allocation['region'] = region
+    if record.get('allocationReview'):
+        allocation_review = record['allocationReview']
+        assert allocation_review['visuallyInspected'], cid
+        assert b['rubric']['allocations'] == allocation_review['after'], cid
+        for prior, inspected in zip(expected['rubric']['allocations'], allocation_review['after']):
+            assert {k: v for k, v in prior.items() if k != 'region'} == {k: v for k, v in inspected.items() if k != 'region'}, cid
+        expected['rubric']['allocations'] = copy.deepcopy(allocation_review['after'])
     assert expected == b, f'Unexpected field change: {cid}'
     changed.append(cid)
 assert set(changed) == set(records), (changed, list(records))

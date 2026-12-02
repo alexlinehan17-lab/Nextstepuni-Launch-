@@ -29,6 +29,10 @@ describe('Applied Maths own-question release boundaries', () => {
       expect(card.rubric.solution.pages).toEqual([record.solutionBoundary.page]);
       expect(card.rubric.solution.regions).toEqual([record.solutionBoundary.region]);
     }
+    if ('allocationReview' in record) {
+      expect(card.rubric.allocations).toEqual(record.allocationReview.after);
+      expect(record.allocationReview.after.map(item => item.credit)).toEqual(record.allocationReview.before.map(item => item.credit));
+    }
     const maximums = Object.fromEntries(card.rubric.allocations.map(item => [`applied:${item.id}:credit`, Math.max(...item.credit)]));
     expect(appliedMathematicsMarks(card, maximums)).toBe(card.totalMarks);
     const onGrade = vi.fn();
