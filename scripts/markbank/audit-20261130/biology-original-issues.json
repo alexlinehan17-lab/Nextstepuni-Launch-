@@ -306,7 +306,10 @@
         ],
         "displayInline": true,
         "stripStem": true,
-        "kind": "question"
+        "kind": "question",
+        "transcripts": {
+          "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(d)"
+        }
       },
       "correctionBefore": null,
       "correctionAfter": {
@@ -416,7 +419,12 @@
             5
           ]
         }
-      ]
+      ],
+      "transcriptReview": {
+        "source": "2020-context, 2020-example and own cell crops in this record",
+        "finding": "PDF row-order extraction interleaves eight multi-line word-bank cells. Text below retains each complete printed name in left-to-right cell order, then the completed example and only the own task letter. All original images and crop boundaries remain unchanged.",
+        "status": "Exact context and example print visually re-read; own labels pinned by source regions. Approved-frame replay pending."
+      }
     },
     {
       "cardId": "bio-2012-ol-q1",
@@ -780,7 +788,10 @@
         ],
         "displayInline": true,
         "stripStem": true,
-        "kind": "question"
+        "kind": "question",
+        "transcripts": {
+          "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(a)"
+        }
       },
       "correctionBefore": null,
       "correctionAfter": {
@@ -881,7 +892,12 @@
           },
           "visuallyInspected": true
         }
-      ]
+      ],
+      "transcriptReview": {
+        "source": "2020-context, 2020-example and own cell crops in this record",
+        "finding": "PDF row-order extraction interleaves eight multi-line word-bank cells. Text below retains each complete printed name in left-to-right cell order, then the completed example and only the own task letter. All original images and crop boundaries remain unchanged.",
+        "status": "Exact context and example print visually re-read; own labels pinned by source regions. Approved-frame replay pending."
+      }
     },
     {
       "cardId": "bio-2020-ol-q5-b",
@@ -954,7 +970,10 @@
         ],
         "displayInline": true,
         "stripStem": true,
-        "kind": "question"
+        "kind": "question",
+        "transcripts": {
+          "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(b)"
+        }
       },
       "correctionBefore": null,
       "correctionAfter": {
@@ -1055,7 +1074,12 @@
           },
           "visuallyInspected": true
         }
-      ]
+      ],
+      "transcriptReview": {
+        "source": "2020-context, 2020-example and own cell crops in this record",
+        "finding": "PDF row-order extraction interleaves eight multi-line word-bank cells. Text below retains each complete printed name in left-to-right cell order, then the completed example and only the own task letter. All original images and crop boundaries remain unchanged.",
+        "status": "Exact context and example print visually re-read; own labels pinned by source regions. Approved-frame replay pending."
+      }
     },
     {
       "cardId": "bio-2020-ol-q5-c",
@@ -1128,7 +1152,10 @@
         ],
         "displayInline": true,
         "stripStem": true,
-        "kind": "question"
+        "kind": "question",
+        "transcripts": {
+          "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(c)"
+        }
       },
       "correctionBefore": null,
       "correctionAfter": {
@@ -1229,7 +1256,12 @@
           },
           "visuallyInspected": true
         }
-      ]
+      ],
+      "transcriptReview": {
+        "source": "2020-context, 2020-example and own cell crops in this record",
+        "finding": "PDF row-order extraction interleaves eight multi-line word-bank cells. Text below retains each complete printed name in left-to-right cell order, then the completed example and only the own task letter. All original images and crop boundaries remain unchanged.",
+        "status": "Exact context and example print visually re-read; own labels pinned by source regions. Approved-frame replay pending."
+      }
     },
     {
       "cardId": "bio-2020-ol-q5-e",
@@ -1302,7 +1334,10 @@
         ],
         "displayInline": true,
         "stripStem": true,
-        "kind": "question"
+        "kind": "question",
+        "transcripts": {
+          "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(e)"
+        }
       },
       "correctionBefore": null,
       "correctionAfter": {
@@ -1403,7 +1438,12 @@
           },
           "visuallyInspected": true
         }
-      ]
+      ],
+      "transcriptReview": {
+        "source": "2020-context, 2020-example and own cell crops in this record",
+        "finding": "PDF row-order extraction interleaves eight multi-line word-bank cells. Text below retains each complete printed name in left-to-right cell order, then the completed example and only the own task letter. All original images and crop boundaries remain unchanged.",
+        "status": "Exact context and example print visually re-read; own labels pinned by source regions. Approved-frame replay pending."
+      }
     },
     {
       "cardId": "bio-2020-ol-q5-f",
@@ -1476,7 +1516,10 @@
         ],
         "displayInline": true,
         "stripStem": true,
-        "kind": "question"
+        "kind": "question",
+        "transcripts": {
+          "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(f)"
+        }
       },
       "correctionBefore": null,
       "correctionAfter": {
@@ -1577,7 +1620,12 @@
           },
           "visuallyInspected": true
         }
-      ]
+      ],
+      "transcriptReview": {
+        "source": "2020-context, 2020-example and own cell crops in this record",
+        "finding": "PDF row-order extraction interleaves eight multi-line word-bank cells. Text below retains each complete printed name in left-to-right cell order, then the completed example and only the own task letter. All original images and crop boundaries remain unchanged.",
+        "status": "Exact context and example print visually re-read; own labels pinned by source regions. Approved-frame replay pending."
+      }
     },
     {
       "cardId": "bio-2020-ol-q5-g",
@@ -1650,7 +1698,10 @@
         ],
         "displayInline": true,
         "stripStem": true,
-        "kind": "question"
+        "kind": "question",
+        "transcripts": {
+          "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(g)"
+        }
       },
       "correctionBefore": null,
       "correctionAfter": {
@@ -1751,7 +1802,12 @@
           },
           "visuallyInspected": true
         }
-      ]
+      ],
+      "transcriptReview": {
+        "source": "2020-context, 2020-example and own cell crops in this record",
+        "finding": "PDF row-order extraction interleaves eight multi-line word-bank cells. Text below retains each complete printed name in left-to-right cell order, then the completed example and only the own task letter. All original images and crop boundaries remain unchanged.",
+        "status": "Exact context and example print visually re-read; own labels pinned by source regions. Approved-frame replay pending."
+      }
     }
   ],
   "sourceReview": [
@@ -1827,9 +1883,68 @@
     }
   ],
   "pending": [
-    "Canonical regeneration and preservation",
-    "Source/renderer tests and types",
-    "Current approved-frame phone/laptop/light/dark review",
+    "Current approved-frame phone/laptop/light/dark review inQA7c045909/run46783259734",
     "Final-main checks, merge and live verification"
-  ]
+  ],
+  "checks": {
+    "canonical": {
+      "cards": 6597,
+      "dropped": 0,
+      "changed": 9,
+      "fullObjectsUnchanged": 6588
+    },
+    "sourceReplay": "PASS all7originalPDFhashes and13distinct inspected crop pixel hashes",
+    "requiredAndTargeted": {
+      "files": 5,
+      "tests": 581,
+      "result": "PASS",
+      "log": "/tmp/markbank-biology-final2.log"
+    },
+    "testTypes": "PASS",
+    "testLint": "PASS",
+    "generatorLint": "Build script is excluded by repository ESLint configuration; canonical execution and node syntax check used instead.",
+    "coverage": {
+      "result": "PASS",
+      "covered": 5876,
+      "leaves": 5876,
+      "cards": 6597,
+      "open": 0,
+      "orphans": 0,
+      "unparsed": 0,
+      "censusFlags": 0,
+      "tests": 167,
+      "beforeContentHash": "d24704aebc5d2fc8",
+      "afterContentHash": "78119b868f0014ae",
+      "otherBaselineFields": "unchanged",
+      "log": "/tmp/markbank-biology-coverage.log"
+    }
+  },
+  "allocationLimit": "2012Q1 remains one20-mark reference-guidance response. The source prints ascending2(1)+3(2)+2(6); existing authored review explicitly does not infer a descending reordered ladder or part-specific prices. This repair groups alternatives and preserves that limitation; it does not claim a new automatic scoring resolution.",
+  "categoryReview": {
+    "S1": "All seven official paper/scheme identities and hashes verified; no recording dependency.",
+    "S2": "Thirteen inspected own-question/answer panels exclude neighbouring asks. All seven cells carry their own bound reader.",
+    "S3": "Full original question binding replaces duplicate typed prompt; four-mode readability/enlargement review pending.",
+    "S4": "2020complete instruction, all eight names and completed example retained.2012complete lunch stem retained in original print.",
+    "S5": "2012printed(a)(i)/(ii),(b)(i)/(ii),(c),(d),(e) hierarchy retained; no sibling task imported into the cell/genotype cards.",
+    "S6": "2012answer blanks and2020owncell answer box retained in exact print.",
+    "S7": "Complete cell word-bank table retained; other assessed cells excluded.",
+    "S8": "2012slash/or alternatives grouped under seven original asks; no invented claimable split.",
+    "S9": "Reference guidance has no per-example ticks. Existing published pool note stays explicitly labelled as whole-question allocation.",
+    "S10": "Authoring notes remain data-only; source text checked for footer/instruction contamination.",
+    "S11": "All totals/allocations unchanged; isolated2017/2020/2021tasks remain unscored within shared27/20/20pools.",
+    "S12": "Own2017genotype and2012nutrition original scheme panels appear only after reveal; no adjacent scheme rows.",
+    "S13": "Explicit unscored pool copy retained;2012complete reference response saves no numeric score.",
+    "S14": "No sample or invented extended answer added.",
+    "S15": "Every own-row alternative and2017gender rule retained against original scheme.",
+    "S16": "Sources are bounded; complete reader and phone zoom inspection pending.",
+    "MATHS": "Not applicable to this Biology batch.",
+    "O1": "Source N/n are baseline; no superscript invented. Y extraction underscore restored to visible dash; original print included.",
+    "O2": "Published quote glyphs retained in original source; typed2012alternatives retain correct quotedButter/notspread.",
+    "O3": "Revealed reference rows/source panels require four-mode visual acceptance.",
+    "O4": "No app-added underlining introduced; printed struck-through example in word bank retained.",
+    "T1": "Shared pools remain unscored.2012ascending allocation limitation explicitly retained; no invented numeric whole-response placement.",
+    "T2": "No dependent position/reason pairing in these tasks.",
+    "T3": "No inferred or provisional part marks added.",
+    "T4": "Unpriced/reference guidance exposes no per-option marks; callbacks verified marksClaimed0/marksAvailable0."
+  }
 }

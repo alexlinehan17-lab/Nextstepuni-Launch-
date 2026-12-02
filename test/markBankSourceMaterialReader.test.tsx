@@ -14,6 +14,20 @@ vi.mock('../components/PaperTrail/CropView', () => ({ default: () => <div>Offici
 afterEach(() => { cleanup(); vi.clearAllMocks(); });
 
 describe('Mark Bank source reader provenance', () => {
+  it('uses the inspected crop transcript when PDF columns would scramble complete terms', async () => {
+    const getPage = vi.fn();
+    vi.mocked(vaultPdf).mockResolvedValueOnce({ getPage } as unknown as PDFDocumentProxy);
+    const source: CardSourceMaterial = { kind: 'source-question', label: 'Q5(d)', title: 'Cell names', pages: [5],
+      regions: [{ p: 5, r: [0.1, 0.1, 0.9, 0.4] }, { p: 5, r: [0.1, 0.7, 0.3, 0.9] }],
+      transcripts: { 5: 'Root hair\nRed blood cell\n(d)' },
+      attribution: 'SEC', presentationNote: 'Own task and required word bank.' };
+    render(<SourceMaterialReader embedded source={source} subjectId="biology" year={2020} paperFileid="LC025GLP038EV" />);
+    fireEvent.click(await screen.findByText('Read this printed content as text'));
+    expect(screen.getByText('Root hair Red blood cell (d)')).toBeInTheDocument();
+    expect(screen.getByText('Official PDF page')).toBeInTheDocument();
+    expect(getPage).not.toHaveBeenCalled();
+  });
+
   it('keeps the text view inside every own-task crop, including separated context', async () => {
     const text = (str: string, x: number, top: number, width = 100) => ({
       str, width, height: 10, transform: [10, 0, 0, 10, x, 1000 - top - 10], hasEOL: true,

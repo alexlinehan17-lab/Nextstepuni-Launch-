@@ -11,7 +11,7 @@ const families = [
   {prefix:'maths-',load:()=>Promise.all([import('./components/MarkBank/cards/maths/higher').then(m=>m.CARDS),import('./components/MarkBank/cards/maths/ordinary').then(m=>m.CARDS)]).then(decks=>decks.flat())},
   {prefix:'am-',load:()=>Promise.all([import('./components/MarkBank/cards/applied-maths/reviewed').then(m=>m.REVIEWED_CARDS)]).then(decks=>decks.flat())},
   {prefix:'agsci-',load:()=>Promise.all([import('./components/MarkBank/cards/agricultural-science/higher').then(m=>m.CARDS)]).then(decks=>decks.flat())},
-  {prefix:'chem-',load:()=>Promise.all([import('./components/MarkBank/cards/chemistry/higher').then(m=>m.CARDS)]).then(decks=>decks.flat())},
+  {prefix:'chem-',load:()=>Promise.all([import('./components/MarkBank/cards/chemistry/higher').then(m=>m.CARDS),import('./components/MarkBank/cards/chemistry/ordinary').then(m=>m.CARDS)]).then(decks=>decks.flat())},
   {prefix:'bio-',load:()=>Promise.all([import('./components/MarkBank/cards/biology/higher').then(m=>m.CARDS),import('./components/MarkBank/cards/biology/ordinary').then(m=>m.CARDS)]).then(decks=>decks.flat())},
   {prefix:'agr-',load:()=>Promise.all([import('./components/MarkBank/cards/ancient-greek/higher').then(m=>m.CARDS)]).then(decks=>decks.flat())},
   {prefix:'phys-',load:()=>Promise.all([import('./components/MarkBank/cards/physics/ordinary').then(m=>m.CARDS)]).then(decks=>decks.flat())},

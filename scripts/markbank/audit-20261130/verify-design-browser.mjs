@@ -126,6 +126,73 @@ try {
       console.log(`REVIEW ${name}: question, answer and scoring checked`);
     }
   }
+  async function captureFigure(button, name) {
+    await button.click();
+    const dialog = page.locator('.mb-figzoom-dialog');
+    await dialog.waitFor({ state: 'visible' });
+    await page.waitForFunction(() => { const img = document.querySelector('.mb-figzoom-canvas img'); return img?.complete && img.naturalWidth > 0 && img.clientWidth > 0; });
+    await page.screenshot({ path: resolve(output, `${name}-figure-fit.png`), animations: 'disabled' });
+    for (let i = 0; i < 3; i++) {
+      const plus = dialog.getByRole('button', { name: 'Zoom in', exact: true });
+      if (await plus.isDisabled()) break;
+      await plus.click();
+    }
+    const zoomLabel = await dialog.locator('.mb-figzoom-level').textContent();
+    assert.ok(parseInt(zoomLabel, 10) >= 200, `${name}: meaningful enlargement`);
+    const stage = dialog.locator('.mb-figzoom-stage');
+    const bounds = await stage.evaluate(el => ({ w: el.clientWidth, h: el.clientHeight, width: el.scrollWidth, height: el.scrollHeight }));
+    const rows = Math.max(1, Math.ceil(bounds.height / (bounds.h * 0.8)));
+    const columns = Math.max(1, Math.ceil(bounds.width / (bounds.w * 0.8)));
+    assert.ok(rows * columns < 35, `${name}: bounded figure`);
+    for (let y = 0; y < rows; y++) for (let x = 0; x < columns; x++) {
+      await stage.evaluate((el, pos) => { el.scrollTop = pos.y; el.scrollLeft = pos.x; }, { x: x * bounds.w * 0.8, y: y * bounds.h * 0.8 });
+      await page.screenshot({ path: resolve(output, `${name}-figure-zoom-${y}-${x}.png`), animations: 'disabled' });
+    }
+    await dialog.getByRole('button', { name: 'Close enlarged figure' }).click();
+  }
+  const strongBase = JSON.parse(await readFile('scripts/markbank/audit-20261130/chemistry-strong-base.json', 'utf8'));
+  for (const viewport of [{ width: 390, height: 844 }, { width: 1280, height: 800 }]) {
+    await page.setViewportSize(viewport);
+    for (const theme of ['light', 'dark']) for (const id of ['chem-2024-ol-q9-a-i', 'chem-2012-hl-q1-a', 'chem-2015-ol-q11-b-kc']) {
+      const name = `${id}-${viewport.width}-${theme}`;
+      await page.goto(`http://127.0.0.1:8327/.audit-markbank.html?card=${id}${theme === 'dark' ? '&dark=1' : ''}`);
+      await page.locator('.mb-paper-session').waitFor({ state: 'visible' });
+      await page.evaluate(() => document.fonts.ready);
+      await page.waitForFunction(() => [...document.querySelectorAll('.mb-paper-session img')].every(img => img.complete && img.naturalWidth > 0));
+      const geometry = await page.evaluate(() => ({ viewport: window.innerWidth, scroll: document.documentElement.scrollWidth }));
+      assert.ok(geometry.scroll <= geometry.viewport + 1, `${name}: page overflow`);
+      assert.equal(await page.getByRole('button', { name: 'Enlarge: Marking scheme', exact: true }).count(), 0, 'Scheme image hidden before reveal');
+      assert.equal(await page.getByText('ORIGINAL MARKING GUIDANCE', { exact: true }).count(), 0, 'Own scheme source hidden before reveal');
+      await captureScrolls(name, 'question');
+      if (id === strongBase.cardId) {
+        await captureReader(page.getByRole('button', { name: /Read OFFICIAL SOURCE/i }), `${name}-question`, { pages: [10], regions: [strongBase.regions[0].region] });
+      } else {
+        await captureFigure(page.getByRole('button', { name: /^Enlarge: (Printed question|Figure)$/ }), `${name}-question`);
+      }
+      await page.getByRole('button', { name: 'Reveal the marking scheme', exact: true }).click();
+      if (id === strongBase.cardId) {
+        await settledSources(1);
+        await captureScrolls(name, 'answer-untouched');
+        await page.getByRole('button', { name: /good tendency to/ }).click();
+        assert.equal(await page.getByRole('button', { name: /to produce OH⁻/ }).isDisabled(), true);
+        await page.getByText(/You claimed 3 of 6 marks/).waitFor();
+        await captureScrolls(name, 'answer-partial');
+        await page.getByRole('button', { name: 'Select all in Route B', exact: true }).click();
+        await page.getByText(/You claimed 6 of 6 marks/).waitFor();
+        await captureReader(page.getByRole('button', { name: 'Enlarge printed pages', exact: true }), `${name}-answer`, strongBase.correction.set.additionalSourceMaterials[0]);
+      } else if (id === 'chem-2015-ol-q11-b-kc') {
+        const schemeImage = page.locator('img[src*="chemistry-2015-OL-scheme-q11b-kc"]');
+        await schemeImage.waitFor({ state: 'visible' });
+        assert.equal(await page.getByTestId('mark-bank-question-pane').locator('img[src*="scheme-q11b-kc"]').count(), 0, 'Solution belongs with the revealed answer');
+        await captureFigure(page.getByRole('button', { name: 'Enlarge: Marking scheme', exact: true }), `${name}-answer`);
+      }
+      await captureScrolls(name, 'answer');
+      assert.equal(await page.evaluate(() => window.auditGrades.length), 0);
+      results.push({ cardId: id, viewport, theme, geometry, sourceScope: 'Own original question and required context; scheme hidden until reveal', visualAcceptance: 'Requires actual screenshot inspection' });
+      console.log(`REVIEW ${name}: exact question, answer placement and route state checked`);
+    }
+  }
+
   const biology = JSON.parse(await readFile('scripts/markbank/audit-20261130/biology-original-issues.json', 'utf8'));
   for (const viewport of [{ width: 390, height: 844 }, { width: 1280, height: 800 }]) {
     await page.setViewportSize(viewport);
@@ -149,6 +216,7 @@ try {
         const text = await transcript.locator('p').textContent();
         const own = item.cardId.at(-1);
         assert.ok(text.includes(`(${own})`), `${name}: own cell label remains in its text view`);
+        assert.ok(text.includes('Root hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron'), `${name}: complete word-bank names remain in column order`);
         for (const other of 'abcdefg') if (other !== own) assert.ok(!text.includes(`(${other})`), `${name}: neighbour ${other} leaked into text view`);
         await captureScrolls(name, 'bounded-text');
         await transcript.locator('summary').click();

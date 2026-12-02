@@ -343,6 +343,8 @@ export interface CardSourceMaterial {
   pageRotations?: Record<number, 90 | 180 | 270>;
   /** Optional inspected crops, one per page; coordinates are PDF fractions. */
   regions?: Array<[number, number, number, number] | { p: number; r: [number, number, number, number]; rotate?: 0 | 90 | 180 | 270 }>;
+  /** Source-reviewed text for these exact own-question crops, keyed by PDF page. */
+  transcripts?: Record<number, string>;
   /** Attributed reading editions for named studied works absent from the paper. */
   texts?: SupplementaryReading[];
   /** Published reading copies for named studied works absent from this paper. */
