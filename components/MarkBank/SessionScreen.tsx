@@ -86,7 +86,7 @@ import {
 import type { MarkBankGrade } from './scheduler';
 import { figureUrl } from '../../utils/figureUrl';
 import { getSubjectHex } from '../../utils/subjectColors';
-import { anyNHeading, marksWord, menuLabel, unclaimedName, uniformSplit } from './sessionText';
+import { anyNHeading, marksWord, menuLabel, unclaimedName, descendingSplit } from './sessionText';
 import RouteHeading from './RouteHeading';
 import FigureZoom from './FigureZoom';
 import { cardRoutes, routeDisplayOrder, routeHeadAt, routeSelection } from './routes';
@@ -114,6 +114,8 @@ import AppliedMathematicsRubricPanel, {
 import MathematicsScalePanel, { mathematicsScaleMarks, type MathematicsScaleCard } from './MathematicsScalePanel';
 import AudioSourcePlayer from './AudioSourcePlayer';
 import VideoSourcePlayer from './VideoSourcePlayer';
+import { audioPlaybackUrl } from './audioStorage';
+import type { MediaAvailability } from './useMediaAvailability';
 import AccountingAssessment, { accountingMarks, accountingScoreId } from './AccountingAssessment';
 import type { AccountingScoreId } from './AccountingAssessment';
 import BusinessRubricPanel from './BusinessRubricPanel';
@@ -896,10 +898,12 @@ const MarkRowView: React.FC<{
         {row.contextNote ? <p className="mb-scheme-sub" style={{ whiteSpace: printedLines(row.contextNote) }}>{row.contextNote}</p> : null}
         <div className="mb-step-rows">
           {row.parts.map(part => {
-            const selected = partMarksClaimed(part, partClaims?.[part.id] ?? 'no');
+            const raw = partClaims?.[part.id];
+            const selected = raw === 'yes' ? part.marks
+              : typeof raw === 'number' && part.permittedMarks.includes(raw) ? raw : undefined;
             return (
               <div key={part.id} className="mb-step-row">
-                <span className="mb-step-part" data-on={selected > 0}>{part.verbatim}</span>
+                <span className="mb-step-part" data-on={(selected ?? 0) > 0}>{part.verbatim}</span>
                 <div role="group" aria-label={`Marks for ${part.verbatim} · ${row.verbatim}`} className="mb-mark-buttons">
                   {part.permittedMarks.map(mark => (
                     <button key={mark} type="button" className="mb-step mb-mark-btn" disabled={blocked} aria-pressed={selected === mark}
@@ -909,7 +913,7 @@ const MarkRowView: React.FC<{
                     </button>
                   ))}
                 </div>
-                {languageControl(answerLanguageClaimId(partClaimId(id, part.id)), `${part.verbatim} · ${row.verbatim}`, selected === 0)}
+                {languageControl(answerLanguageClaimId(partClaimId(id, part.id)), `${part.verbatim} · ${row.verbatim}`, !selected)}
               </div>
             );
           })}
@@ -920,7 +924,8 @@ const MarkRowView: React.FC<{
   }
 
   if (row.permittedMarks) {
-    const selected = criterionMarksClaimed(row, claim);
+    const selected = claim === 'yes' ? row.marks ?? 0
+      : typeof claim === 'number' && row.permittedMarks.includes(claim) ? claim : undefined;
     return (
       <section aria-label={`Marking criterion ${index + 1}`} className="mb-criterion">
         <strong className="mb-criterion-name" style={{ whiteSpace: keepLines ? 'pre-line' : printedLines(row.verbatim) }}>{row.verbatim}</strong>
@@ -935,7 +940,7 @@ const MarkRowView: React.FC<{
             </button>
           ))}
         </div>
-        {languageControl(answerLanguageClaimId(id), row.verbatim, selected === 0)}
+        {languageControl(answerLanguageClaimId(id), row.verbatim, !selected)}
         {blocked && blockedReason ? <p>{blockedReason}</p> : null}
       </section>
     );
@@ -2438,6 +2443,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
   const [answerVariantId, setAnswerVariantId] = useState<string | null>(null);
   const [results, setResults] = useState<SessionCardResult[]>([]);
   const [whisper, setWhisper] = useState<string | null>(null);
+  const [mediaAvailability, setMediaAvailability] = useState<Record<string, MediaAvailability>>({});
 
   const [confirmExit, setConfirmExit] = useState(false);
   const [waysInOpen, setWaysInOpen] = useState(false);
@@ -2506,6 +2512,21 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
     );
     return selected ? { ...baseAssessmentCard, rows: selected.rows } : baseAssessmentCard;
   }, [answerVariantId, baseAssessmentCard]);
+  const audioUrl = assessmentCard?.audioMaterial ? audioPlaybackUrl(assessmentCard.audioMaterial) : null;
+  const videoUrl = assessmentCard?.videoMaterial ? audioPlaybackUrl(assessmentCard.videoMaterial) : null;
+  const updateMedia = useCallback((url: string | null, status: MediaAvailability) => {
+    if (!url) return;
+    setMediaAvailability(previous => previous[url] === status ? previous : { ...previous, [url]: status });
+  }, []);
+  const updateAudio = useCallback((status: MediaAvailability) => updateMedia(audioUrl, status), [audioUrl, updateMedia]);
+  const updateVideo = useCallback((status: MediaAvailability) => updateMedia(videoUrl, status), [videoUrl, updateMedia]);
+  const recordingUnpublished = Boolean(assessmentCard?.sourceMaterial?.recordingUnpublished
+    || assessmentCard?.additionalSourceMaterials?.some(source => source.recordingUnpublished));
+  // Embedded schemes are saved by Listening Studio, which owns its recording.
+  const mediaBlocked = !embedded && (recordingUnpublished
+    || [audioUrl, videoUrl].some(url => url && mediaAvailability[url] !== 'ready'));
+  const mediaFailed = recordingUnpublished
+    || [audioUrl, videoUrl].some(url => url && mediaAvailability[url] === 'unavailable');
   const atlasLink = useMemo(() => (assessmentCard ? atlasLinkForCard(assessmentCard.id) : null), [assessmentCard]);
   const wholeResponseAssessment = Boolean(assessmentCard && isPointCard(assessmentCard)
     && assessmentCard.tariffModel.kind === 'questionTotal');
@@ -2723,7 +2744,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
     if (!card || !studyReview || advancedStudyCard.current === card.id) return;
     advancedStudyCard.current = card.id;
     if (!revisit) {
-      studyReview.onResponse(card.id, { claims, picks, rubricScores, requirementChecks, answerVariantId, draft: drafts[card.id] ?? '', waysInWork });
+      if (!mediaBlocked) studyReview.onResponse(card.id, { claims, picks, rubricScores, requirementChecks, answerVariantId, draft: drafts[card.id] ?? '', waysInWork });
       if (result) onGrade(result);
     }
     const nextResults = result ? [...results, result] : results;
@@ -2734,10 +2755,21 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
     setAnswerVariantId(null); setRevealed(false); setWaysInOpen(false);
     setWaysInFocusMode(false); setWaysInWork(emptyWaysInWork()); setSchemeInteracted(false);
     setPosition(position + 1);
-  }, [card, studyReview, revisit, claims, picks, rubricScores, requirementChecks, answerVariantId, drafts, waysInWork, onGrade, results, position, queue.length, onFinish]);
+  }, [card, studyReview, revisit, mediaBlocked, claims, picks, rubricScores, requirementChecks, answerVariantId, drafts, waysInWork, onGrade, results, position, queue.length, onFinish]);
+
+  const skipUnavailableMedia = useCallback(() => {
+    if (!card || !mediaBlocked) return;
+    if (studyReview) { advanceStudy(); return; }
+    setClaims({}); setPicks({}); setRubricScores({}); setRequirementChecks({});
+    setAnswerVariantId(null); setRevealed(false); setWaysInOpen(false);
+    setWaysInFocusMode(false); setWaysInWork(emptyWaysInWork()); setSchemeInteracted(false);
+    setWhisper(null);
+    if (position + 1 >= queue.length) onFinish(results);
+    else setPosition(position + 1);
+  }, [card, mediaBlocked, studyReview, advanceStudy, position, queue.length, onFinish, results]);
 
   const commit = useCallback((grade: MarkBankGrade) => {
-    if (!card) return;
+    if (!card || mediaBlocked) return;
     if (studyReview) {
       advanceStudy({ cardId: card.id, grade, marksClaimed: got, marksAvailable: referenceAnswer ? 0 : total });
       return;
@@ -2803,7 +2835,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
     else setPosition(position + 1);
   }, [
     card, got, hasCombinedListeningAssessment, listeningAssessmentCards,
-    rubricScores, onGrade, results, queue, position, onFinish, studyReview, advanceStudy, total, referenceAnswer,
+    rubricScores, onGrade, results, queue, position, onFinish, studyReview, advanceStudy, total, referenceAnswer, mediaBlocked,
   ]);
 
   useEffect(() => {
@@ -3219,11 +3251,11 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
             {/* The recording stays playable when the SEC's printed question replaces
                 the typed text (a Japanese listening crop): hiding it withheld the one
                 thing the student has to hear. */}
-            {printedQuestionReplacesText && audioMaterial && <AudioSourcePlayer source={audioMaterial} />}
-            {assessmentCard.videoMaterial && <VideoSourcePlayer source={assessmentCard.videoMaterial} />}
+            {printedQuestionReplacesText && audioMaterial && <AudioSourcePlayer source={audioMaterial} onAvailabilityChange={updateAudio} />}
+            {assessmentCard.videoMaterial && <VideoSourcePlayer source={assessmentCard.videoMaterial} onAvailabilityChange={updateVideo} />}
             {!printedQuestionReplacesText && (audioMaterial && listeningScoredAlone(assessmentCard) ? (
               <>
-                <AudioSourcePlayer source={audioMaterial} />
+                <AudioSourcePlayer source={audioMaterial} onAvailabilityChange={updateAudio} />
                 {/* A Music listening question is answered against the listening booklet's
                     own page (staves, lyric sheets, grids), so its reader stays beside the
                     recording, where Music showed it before each card became its own
@@ -3234,7 +3266,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
               </>
             ) : audioMaterial ? (
               <>
-                <AudioSourcePlayer source={audioMaterial} />
+                <AudioSourcePlayer source={audioMaterial} onAvailabilityChange={updateAudio} />
                 {sourceReaders}
                 <ListeningQuestionSet cards={listeningCards} />
               </>
@@ -3558,7 +3590,8 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
 
                       {/* Said only of a split that falls: "4 + 4" pays every answer
                           the same, and "higher than the rest" would be false of it. */}
-                      {assessmentCard.tariffModel.kind === 'orderedSplit' && !uniformSplit(assessmentCard.tariffModel.notation) && (
+                      {!confidenceReview && !unpricedSection && !referenceAnswer
+                        && assessmentCard.tariffModel.kind === 'orderedSplit' && descendingSplit(assessmentCard.tariffModel.notation) && (
                         <p style={{ margin: '2px 0 0', font: `400 12px/1.45 ${SANS}`, color: MUTED }}>
                           The examiner marks the first correct answers higher than the rest
                           ({assessmentCard.tariffModel.notation}) — so what these are worth depends on how many you got.
@@ -3660,10 +3693,17 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
 
         {/* The action. Reveal and grade occupy the same band, so nothing shifts
             at the moment the student's attention moves to the marking points. */}
+        {mediaBlocked && <div style={{ maxWidth: wide ? SURFACE : COLUMN, margin: '0 auto', padding: '12px 16px' }}>
+          <p role="status" style={{ color: INK_2, margin: '0 0 8px' }}>
+            {mediaFailed ? 'The required recording is unavailable.' : 'The required recording has not loaded yet.'}
+            {' '}You can read the marking guidance or skip this question. No attempt will be saved.
+          </p>
+          {!studyReview && <UiButton size="lg" onClick={skipUnavailableMedia}>Skip question</UiButton>}
+        </div>}
         {!revealed && (
           <div className="mb-reveal-area" style={{ padding: `16px 16px calc(16px + var(--sab, 0px))` }}>
             <div className="mb-reveal-inner" style={{ maxWidth: wide ? SURFACE : COLUMN, margin: '0 auto' }}>
-              {studyReview?.requireAttempt && <label className="mb-starting-attempt">
+              {studyReview?.requireAttempt && !mediaBlocked && <label className="mb-starting-attempt">
                 <input type="checkbox" checked={paperAttempts[card.id] ?? false}
                   onChange={event => setPaperAttempts(previous => ({ ...previous, [card.id]: event.target.checked }))} />
                 I tried this on paper or in my head, even if I couldn’t recall an answer.
@@ -3674,7 +3714,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                 autoFocus={answerVariants.length === 0}
                 // Focus lands here on arrival as it always did, without a ring until a key is pressed (area 9).
                 data-quiet-focus={answerVariants.length === 0 ? quietFocus() : undefined}
-                disabled={needsAttempt || (answerVariants.length > 0 && !answerVariantId)}
+                disabled={(!mediaBlocked && needsAttempt) || (answerVariants.length > 0 && !answerVariantId)}
                 // Clear any lingering whisper so the schedule note for the card
                 // just graded does not hang over the one now in front of them.
                 onClick={() => {
@@ -3690,11 +3730,11 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                   background: ACCENT, color: '#FFFFFF', border: 'none',
                   boxShadow: '0 5px 14px rgba(181,77,20,.22)',
                   font: `650 15px/1 ${SANS}`,
-                  cursor: needsAttempt || (answerVariants.length > 0 && !answerVariantId) ? 'not-allowed' : 'pointer',
-                  opacity: needsAttempt || (answerVariants.length > 0 && !answerVariantId) ? .48 : 1,
+                  cursor: (!mediaBlocked && needsAttempt) || (answerVariants.length > 0 && !answerVariantId) ? 'not-allowed' : 'pointer',
+                  opacity: (!mediaBlocked && needsAttempt) || (answerVariants.length > 0 && !answerVariantId) ? .48 : 1,
                 }}
               >
-                {needsAttempt ? 'Try the question first'
+                {!mediaBlocked && needsAttempt ? 'Try the question first'
                   : answerVariants.length > 0 && !answerVariantId
                   ? 'Choose your answer route first'
                   : 'Reveal the marking scheme'}
@@ -3705,10 +3745,10 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
         )}
 
       {studyReview && <div className="sq-question-actions">
-        <span aria-live="polite">{revisit ? 'Reviewing your answers' : revealed ? `${got} / ${total} self-assessed marks` : 'Try the question before revealing the scheme.'}</span>
+        <span aria-live="polite">{revisit ? 'Reviewing your answers' : mediaBlocked ? 'No attempt will be saved.' : revealed ? `${got} / ${total} self-assessed marks` : 'Try the question before revealing the scheme.'}</span>
         <div>
           {!revisit && <UiButton size="lg" onClick={() => advanceStudy()}>Skip question</UiButton>}
-          {revealed && <UiButton kind="main" size="lg" onClick={() => revisit ? advanceStudy() : commit(suggested)}>
+          {revealed && (!mediaBlocked || revisit) && <UiButton kind="main" size="lg" onClick={() => revisit ? advanceStudy() : commit(suggested)}>
             {position + 1 < queue.length ? 'Next question' : revisit ? 'Back to summary' : 'See review summary'}
           </UiButton>}
         </div>
@@ -3716,7 +3756,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
 
       {/* Grade bar. Solid white, never translucent — blurred glass over a
           saturated colour goes muddy and reads as generated UI. */}
-      {revealed && !studyReview && (
+      {revealed && !studyReview && !mediaBlocked && (
         <div className="mb-grade-area" style={{ padding: `12px 16px calc(12px + var(--sab, 0px))` }}>
           <div className="mb-grade-inner" style={{ maxWidth: wide ? SURFACE : COLUMN, margin: '0 auto' }}>
             {showsRowMarks(assessmentCard) && (

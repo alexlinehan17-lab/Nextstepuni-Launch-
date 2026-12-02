@@ -17,6 +17,12 @@ for (const stream of [server.stdout, server.stderr]) stream.on('data', data => {
 const browser = await chromium.launch({ headless: true });
 const results = [], errors = [], writes = [];
 let page;
+let mediaReady = false;
+const wav = Buffer.alloc(44 + 16000);
+wav.write('RIFF', 0); wav.writeUInt32LE(wav.length - 8, 4); wav.write('WAVEfmt ', 8);
+wav.writeUInt32LE(16, 16); wav.writeUInt16LE(1, 20); wav.writeUInt16LE(1, 22);
+wav.writeUInt32LE(8000, 24); wav.writeUInt32LE(16000, 28); wav.writeUInt16LE(2, 32); wav.writeUInt16LE(16, 34);
+wav.write('data', 36); wav.writeUInt32LE(16000, 40);
 try {
   let ready = false;
   for (let attempt = 0; attempt < 100; attempt++) {
@@ -27,6 +33,7 @@ try {
   assert.ok(ready, serverOutput);
   page = await browser.newPage({ reducedMotion: 'reduce' });
   page.setDefaultTimeout(45000);
+  await page.route('**/__audit_media__/*', route => mediaReady ? route.fulfill({ contentType: 'audio/wav', body: wav }) : route.abort('failed'));
   page.on('pageerror', error => errors.push(error.message));
   page.on('request', request => {
     if (/firestore\.googleapis\.com.*(?:Commit|Write|batchWrite)/i.test(request.url())) writes.push(request.url());
@@ -77,6 +84,9 @@ try {
       await settledSources(questionImages + (item.cardId === 'agsci-2021-hl-q14civ' ? 1 : 0));
       if (item.cardId === 'agsci-2021-hl-q14civ') {
         const group = page.getByRole('group', { name: 'Marks for Provide health plan with three recommendations' });
+        assert.equal(await group.locator('[aria-pressed="true"]').count(), 0, 'Untouched does not select zero');
+        await group.getByRole('button', { name: 'Award 0 marks for Provide health plan with three recommendations', exact: true }).click();
+        assert.equal(await group.getByRole('button', { name: 'Award 0 marks for Provide health plan with three recommendations', exact: true }).getAttribute('aria-pressed'), 'true');
         for (const marks of [0, 2, 4, 6]) assert.equal(await group.getByRole('button', { name: `Award ${marks} marks for Provide health plan with three recommendations`, exact: true }).count(), 1);
         await group.getByRole('button', { name: 'Award 4 marks for Provide health plan with three recommendations', exact: true }).click();
         await page.getByText(/You claimed 4 of 6 marks/).waitFor();
@@ -88,9 +98,33 @@ try {
         await page.getByText(/You claimed 6 of 6 marks/).waitFor();
         await captureReader(page.getByRole('button', { name: /Open ORIGINAL MARKING GUIDANCE/i }), `${name}-answer`);
       }
+      if (/agsci-2021-hl-q14c(?:i|ii)$/.test(item.cardId)) assert.equal(await page.getByText(/The examiner marks the first correct answers higher/).count(), 0);
       await captureScrolls(name, 'answer');
       results.push({ cardId: item.cardId, viewport, theme, geometry, sourceRegions: item.bindingAfter.regions, revealed: true });
       console.log(`REVIEW ${name}: question, answer and scoring checked`);
+    }
+  }
+  for (const viewport of [{ width: 390, height: 844 }, { width: 1280, height: 800 }]) {
+    await page.setViewportSize(viewport);
+    for (const theme of ['light', 'dark']) for (const kind of ['audio', 'video']) {
+      mediaReady = false;
+      const name = `fixture-media-${kind}-${viewport.width}-${theme}`;
+      await page.goto(`http://127.0.0.1:8327/.audit-markbank.html?card=fixture-media-${kind}${theme === 'dark' ? '&dark=1' : ''}`);
+      await page.getByText('The required recording is unavailable.', { exact: false }).waitFor();
+      await captureScrolls(name, 'unavailable');
+      await page.getByRole('button', { name: 'Reveal the marking scheme', exact: true }).click();
+      await page.getByRole('button', { name: 'Synthetic answer', exact: true }).click();
+      assert.equal(await page.getByRole('button', { name: 'Got it', exact: true }).count(), 0);
+      assert.equal(await page.evaluate(() => window.auditGrades.length), 0);
+      await captureScrolls(name, 'guidance-no-attempt');
+      mediaReady = true;
+      await page.getByRole('button', { name: kind === 'audio' ? 'Retry recording' : 'Retry video', exact: true }).click();
+      await page.waitForFunction(k => document.querySelector(k)?.readyState >= 2, kind);
+      await page.getByRole('button', { name: 'Got it', exact: true }).waitFor();
+      await captureScrolls(name, 'recovered');
+      await page.getByRole('button', { name: 'Got it', exact: true }).click();
+      assert.deepEqual(await page.evaluate(() => window.auditGrades), [{ cardId: `fixture-media-${kind}`, grade: 'got', marksClaimed: 2, marksAvailable: 2 }]);
+      results.push({ fixture: true, kind, viewport, theme, nativeMediaRecovery: true, examSourceAcceptance: false });
     }
   }
   assert.deepEqual(errors, [], 'No uncaught application errors');

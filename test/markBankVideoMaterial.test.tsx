@@ -90,6 +90,7 @@ describe('source-bound LCVP video', () => {
     expect(baseElement.querySelectorAll('video')).toHaveLength(1);
     expect(baseElement.querySelector('video')).toBe(video);
     fireEvent.click(screen.getByRole('button', { name: /Fixture answer/ }));
+    fireEvent.canPlay(document.querySelector('video')!);
     fireEvent.click(screen.getByRole('button', { name: 'Got it' }));
     expect(onGrade).toHaveBeenCalledWith(expect.objectContaining({ marksClaimed: 2, marksAvailable: 2 }));
   });

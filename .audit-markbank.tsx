@@ -2,6 +2,7 @@ import React from 'react';
 import {createRoot} from 'react-dom/client';
 import './index.css';
 import SessionScreen from './components/MarkBank/SessionScreen';
+import type { SecQuestionCard } from './types/markBank';
 const params = new URLSearchParams(location.search);
 const id=params.get('card') || 'maths-2026-hl-p2-q1-a';
 if(params.get('dark'))document.documentElement.classList.add('dark');
@@ -21,15 +22,35 @@ const families = [
   {prefix:'he-',load:()=>Promise.all([import('./components/MarkBank/cards/home-economics/higher').then(m=>m.CARDS),import('./components/MarkBank/cards/home-economics/ordinary').then(m=>m.CARDS)]).then(decks=>decks.flat())},
   {prefix:'fr-',load:()=>Promise.all([import('./components/MarkBank/cards/french/higher').then(m=>m.CARDS),import('./components/MarkBank/cards/french/ordinary').then(m=>m.CARDS)]).then(decks=>decks.flat())},
   {prefix:'dcg-',load:()=>Promise.all([import('./components/MarkBank/cards/dcg/higher').then(m=>m.CARDS),import('./components/MarkBank/cards/dcg/ordinary').then(m=>m.CARDS)]).then(decks=>decks.flat())},
-  {prefix:'con-',load:()=>Promise.all([import('./components/MarkBank/cards/construction-studies/higher').then(m=>m.CARDS)]).then(decks=>decks.flat())},
+  {prefix:'cons-',load:()=>Promise.all([import('./components/MarkBank/cards/construction-studies/higher').then(m=>m.CARDS),import('./components/MarkBank/cards/construction-studies/ordinary').then(m=>m.CARDS)]).then(decks=>decks.flat())},
   {prefix:'econ-',load:()=>Promise.all([import('./components/MarkBank/cards/economics/ordinary').then(m=>m.CARDS)]).then(decks=>decks.flat())},
   {prefix:'geography-',load:()=>Promise.all([import('./components/MarkBank/cards/geography/higher').then(m=>m.CARDS),import('./components/MarkBank/cards/geography/ordinary').then(m=>m.CARDS)]).then(decks=>decks.flat())},
  ];
 const root=createRoot(document.getElementById('root')!);
+const reviewWindow = window as Window & { auditGrades: unknown[]; auditFinishes: unknown[] };
+reviewWindow.auditGrades = []; reviewWindow.auditFinishes = [];
+const onGrade = (result: unknown) => { reviewWindow.auditGrades.push(result); };
+const onFinish = (result: unknown) => { reviewWindow.auditFinishes.push(result); };
+// Explicitly synthetic media fixture: checks browser states, not an exam source.
+if (id.startsWith('fixture-media-')) {
+  const kind = id.endsWith('video') ? 'video' : 'audio';
+  const source = { kind: `source-${kind}`, label: 'Synthetic recording check', title: 'Synthetic recording check',
+    playbackUrl: `/__audit_media__/${kind}.wav`, canonicalUrl: `/__audit_media__/${kind}.wav`,
+    secFileid: `${kind}.wav`, attribution: 'Browser test fixture', presentationNote: 'Synthetic media for failure and recovery review.' };
+  const card = { id, source: 'sec', kind: 'question', subjectId: 'japanese', year: 2026, level: 'higher', section: 'A',
+    paperFileid: null, topicId: 'fixture', conceptId: 'fixture', specVersion: 'fixture', questionRef: 'Synthetic task',
+    questionText: 'Synthetic recording-dependent prompt.', schemeCitation: 'Browser test fixture', totalMarks: 2,
+    tariffModel: { kind: 'fixed' }, rows: [{ id: 'answer', kind: 'point', verbatim: 'Synthetic answer', marks: 2 }],
+    qa: { gates: [], humanReviewedBy: 'fixture', humanReviewedAt: '2026-12-02' },
+    [kind === 'audio' ? 'audioMaterial' : 'videoMaterial']: source } as SecQuestionCard;
+  root.render(<SessionScreen paperLayout cards={[card]} subjectLabel="Browser test fixture" onGrade={onGrade} onExit={()=>{}} onFinish={onFinish}/>);
+} else {
 const family=families.find(item=>id.startsWith(item.prefix));
 if(!family) throw new Error(`Unknown review card ${id}`);
 family.load().then(cards=>{
   const card=cards.find(c=>c.id===id);
   if(!card) throw new Error(`Missing review card ${id}`);
-  root.render(<SessionScreen paperLayout cards={[card]} subjectLabel={card.subjectId} onGrade={()=>{}} onExit={()=>{}} onFinish={()=>{}}/>);
+  root.render(<SessionScreen paperLayout cards={[card]} subjectLabel={card.subjectId} onGrade={onGrade} onExit={()=>{}} onFinish={onFinish}/>);
 });
+
+}

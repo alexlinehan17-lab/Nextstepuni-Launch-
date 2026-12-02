@@ -75,6 +75,13 @@
   .ls7-host .lp-navigation-header { display: none; }
   .ls7-host.launchpad-shell { padding-top: 0; padding-bottom: 0; }
 }
+/* On a laptop, the laptop page (the survey's section 20): today's layout is kept (Alex, 26 Nov 2026), so with the
+   sidebar open the studio is as today (today's 1140px, the whole room on a narrower window); with the sidebar closed
+   it uses the room up to the cap like every other screen, 18px clear at each side: its own content (28px and 14px
+   inside this column) stops at --page-cap. */
+@media (min-width: 1024px) {
+  .ls7-host:not(.mobile-editorial) > main.launchpad-approved { max-width: max(min(1140px, 100%), min(100% - 36px, var(--page-cap) + 42px)) !important; }
+}
 
 /* The front page's two panels start at 1024px, where they have room beside the sidebar (area 7b second pass). */
 /* ── The front page ─────────────────────────────────────────────────────── */
