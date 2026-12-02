@@ -57,13 +57,13 @@ const MicroLabel: React.FC<{
   className?: string;
 }> = ({ children, tone = 'default', className = '' }) => {
   const toneClass = tone === 'accent'
-    ? 'text-[var(--accent-text)]'
+    ? 'text-[var(--ink-primary)]'
     : tone === 'success'
-      ? 'text-[var(--success-tint-ink)]'
+      ? 'text-[var(--ink-secondary)]'
       : 'text-[var(--ink-muted)]';
 
   return (
-    <p className={`text-[10px] font-bold uppercase tracking-[0.18em] ${toneClass} ${className}`}>
+    <p className={`t-label ${toneClass} ${className}`}>
       {children}
     </p>
   );
@@ -74,10 +74,10 @@ const StatCell: React.FC<{
   value: string;
   meta: string;
   accent?: boolean;
-}> = ({ eyebrow, value, meta, accent = false }) => (
+}> = ({ eyebrow, value, meta, accent: _accent = false }) => (
   <div className="min-w-0">
     <MicroLabel>{eyebrow}</MicroLabel>
-    <p className={`mt-2 font-serif text-[30px] font-semibold leading-none tracking-[-0.025em] ${accent ? 'text-[var(--accent-text)]' : 'text-[var(--ink-primary)]'}`}>
+    <p className="mt-2 text-[30px] font-normal leading-none tracking-[-0.025em] text-[var(--ink-primary)] tabular-nums">
       {value}
     </p>
     <p className="mt-2 text-xs leading-relaxed text-[var(--ink-muted)]">{meta}</p>
@@ -99,7 +99,7 @@ const RefRow: React.FC<{ reference: Reference; number: number }> = ({ reference,
           {reference.authors} ({reference.year}). {reference.title}. <span className="italic">{reference.source}</span>.
         </p>
         <div className="mt-2 flex flex-wrap items-center gap-2.5">
-          <span className="inline-flex items-center gap-1 rounded-full bg-[var(--success-tint)] px-2.5 py-1 text-[9px] font-bold uppercase tracking-[0.1em] text-[var(--success-tint-ink)]">
+          <span className="inline-flex items-center gap-1 t-label text-[var(--ink-secondary)]">
             <Check size={10} strokeWidth={3} aria-hidden="true" />
             {official ? 'Official source' : 'Peer-reviewed'}
           </span>
@@ -109,7 +109,7 @@ const RefRow: React.FC<{ reference: Reference; number: number }> = ({ reference,
               target="_blank"
               rel="noopener noreferrer"
               aria-label={`Open ${official ? 'official source' : 'DOI record'} for ${reference.title}`}
-              className="inline-flex items-center gap-1 text-xs font-semibold text-[var(--accent-text)] underline decoration-dotted underline-offset-4 transition-colors hover:text-[var(--ink-primary)]"
+              className="inline-flex items-center gap-1 text-xs text-[var(--ink-primary)] underline decoration-dotted underline-offset-4 transition-colors hover:text-[var(--ink-primary)]"
             >
               {official ? 'Source record' : 'DOI record'} <ArrowUpRight size={12} aria-hidden="true" />
             </a>
@@ -302,7 +302,7 @@ const AccreditationPage: React.FC<AccreditationPageProps> = ({ onBack, onOpenMod
                   <span className="h-px w-8 bg-[var(--outline-soft)]" aria-hidden="true" />
                   <p className="text-xs text-[var(--ink-muted)]">Research and official guidance</p>
                 </div>
-                <h1 className="mt-4 max-w-3xl font-serif text-[clamp(38px,6vw,68px)] font-semibold leading-[0.96] tracking-[-0.045em] text-[var(--ink-primary)]">
+                <h1 className="mt-4 max-w-3xl text-[clamp(38px,6vw,68px)] font-normal leading-[0.96] tracking-[-0.045em] text-[var(--ink-primary)]">
                   The evidence behind{' '}<br />every research-led module.
                 </h1>
                 <p className="mt-4 max-w-2xl text-sm leading-relaxed text-[var(--ink-secondary)] sm:text-[15px]">
@@ -344,7 +344,7 @@ const AccreditationPage: React.FC<AccreditationPageProps> = ({ onBack, onOpenMod
                     className={`relative pb-3 text-xs font-semibold transition-colors ${activeCategory === tab.id ? 'text-[var(--ink-primary)]' : 'text-[var(--ink-muted)] hover:text-[var(--ink-secondary)]'}`}
                   >
                     {tab.label}
-                    {activeCategory === tab.id && <span className="absolute inset-x-0 -bottom-px h-0.5 bg-[var(--accent-hex)]" />}
+                    {activeCategory === tab.id && <span className="absolute inset-x-0 -bottom-px h-0.5 bg-[var(--ink-primary)]" />}
                   </button>
                 ))}
               </div>
@@ -362,7 +362,7 @@ const AccreditationPage: React.FC<AccreditationPageProps> = ({ onBack, onOpenMod
                 <div className="border-b border-[var(--outline-soft)] px-5 py-5 sm:px-6">
                   <MicroLabel>Module index</MicroLabel>
                   <div className="mt-1 flex items-end justify-between gap-4">
-                    <h2 className="font-serif text-2xl font-semibold tracking-[-0.02em]">Find a module</h2>
+                    <h2 className="text-2xl font-normal tracking-[-0.02em]">Find a module</h2>
                     <p className="shrink-0 text-xs font-semibold tabular-nums text-[var(--ink-muted)]">
                       {visibleModuleCount} shown
                     </p>
@@ -382,12 +382,12 @@ const AccreditationPage: React.FC<AccreditationPageProps> = ({ onBack, onOpenMod
                 <div className="max-h-[62vh] overflow-y-auto px-3 py-3 md:max-h-[calc(100vh-245px)]">
                   {visibleGroups.length === 0 && (
                     <div className="px-3 py-10 text-center">
-                      <p className="font-serif text-xl font-semibold">No modules found</p>
+                      <p className="text-xl font-normal">No modules found</p>
                       <p className="mt-2 text-xs leading-relaxed text-[var(--ink-muted)]">Try a different title or evidence collection.</p>
                       <button
                         type="button"
                         onClick={() => setQuery('')}
-                        className="mt-4 text-xs font-bold text-[var(--accent-text)] underline underline-offset-4"
+                        className="mt-4 text-xs text-[var(--ink-primary)] underline underline-offset-4"
                       >
                         Clear search
                       </button>
@@ -412,14 +412,14 @@ const AccreditationPage: React.FC<AccreditationPageProps> = ({ onBack, onOpenMod
                             >
                               <span className={`h-1.5 w-1.5 shrink-0 rounded-full ${active ? 'bg-[var(--accent-hex)]' : 'bg-[var(--outline-soft)]'}`} aria-hidden="true" />
                               <span className="min-w-0 flex-1">
-                                <span className={`block truncate font-serif text-[15px] font-semibold leading-snug ${active ? 'text-[var(--ink-primary)]' : 'text-[var(--ink-secondary)]'}`}>
+                                <span className={`block truncate text-[15px] font-normal leading-snug ${active ? 'text-[var(--ink-primary)]' : 'text-[var(--ink-secondary)]'}`}>
                                   {course.title}
                                 </span>
                                 <span className="mt-0.5 block text-[11px] text-[var(--ink-muted)]">
                                   {entryById.get(course.id)?.references.length} verified sources
                                 </span>
                               </span>
-                              <ChevronRight size={15} className={`shrink-0 ${active ? 'text-[var(--accent-text)]' : 'text-[var(--ink-muted)] group-hover:text-[var(--ink-primary)]'}`} aria-hidden="true" />
+                              <ChevronRight size={15} className={`shrink-0 ${active ? 'text-[var(--ink-primary)]' : 'text-[var(--ink-muted)] group-hover:text-[var(--ink-primary)]'}`} aria-hidden="true" />
                             </button>
                           );
                         })}
@@ -428,7 +428,7 @@ const AccreditationPage: React.FC<AccreditationPageProps> = ({ onBack, onOpenMod
                           <div key={course.id} className="flex items-center gap-3 px-3 py-3">
                             <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--outline-soft)]" aria-hidden="true" />
                             <span className="min-w-0 flex-1">
-                              <span className="block truncate font-serif text-[15px] leading-snug text-[var(--ink-muted)]">{course.title}</span>
+                              <span className="block truncate text-[15px] leading-snug text-[var(--ink-muted)]">{course.title}</span>
                               <span className="mt-0.5 block text-[11px] text-[var(--ink-muted)]">Evidence review underway</span>
                             </span>
                           </div>
@@ -452,7 +452,7 @@ const AccreditationPage: React.FC<AccreditationPageProps> = ({ onBack, onOpenMod
                     <div className="flex flex-col gap-5 border-b border-[var(--outline-soft)] px-5 py-6 sm:px-7 sm:py-7 lg:flex-row lg:items-start lg:justify-between">
                       <div className="min-w-0 max-w-2xl">
                         <MicroLabel tone="accent">{categoryTitles[selectedCourse.category as CategoryType]}</MicroLabel>
-                        <h2 className="mt-2 font-serif text-[clamp(30px,4vw,44px)] font-semibold leading-[1.02] tracking-[-0.035em] text-[var(--ink-primary)]">
+                        <h2 className="mt-2 text-[clamp(30px,4vw,44px)] font-normal leading-[1.02] tracking-[-0.035em] text-[var(--ink-primary)]">
                           {selectedCourse.title}
                         </h2>
                         <p className="mt-2 text-sm text-[var(--ink-muted)]">{selectedCourse.subtitle}</p>
@@ -486,14 +486,14 @@ const AccreditationPage: React.FC<AccreditationPageProps> = ({ onBack, onOpenMod
                       <div className="min-w-0">
                         <MicroLabel>Source record</MicroLabel>
                         <div className="mt-1 flex items-center gap-2.5">
-                          <BookOpen size={17} className="text-[var(--accent-text)]" aria-hidden="true" />
-                          <h2 className="font-serif text-2xl font-semibold tracking-[-0.02em]">References</h2>
+                          <BookOpen size={17} className="text-[var(--ink-primary)]" aria-hidden="true" />
+                          <h2 className="text-2xl font-normal tracking-[-0.02em]">References</h2>
                         </div>
                         <p className="mt-1 text-xs leading-relaxed text-[var(--ink-muted)]">
                           Numbered exactly as the citations inside this module.
                         </p>
                       </div>
-                      <span className="inline-flex min-h-8 items-center gap-1.5 rounded-full bg-[var(--success-tint)] px-3 text-[10px] font-bold uppercase tracking-[0.1em] text-[var(--success-tint-ink)]">
+                      <span className="inline-flex min-h-8 items-center gap-1.5 t-label text-[var(--ink-secondary)]">
                         <Check size={11} strokeWidth={3} aria-hidden="true" /> {selected.references.length} verified
                       </span>
                     </div>
@@ -525,7 +525,7 @@ const AccreditationPage: React.FC<AccreditationPageProps> = ({ onBack, onOpenMod
                             {direction === -1 && <ArrowLeft size={15} className="shrink-0 text-[var(--ink-muted)]" aria-hidden="true" />}
                             <span className="min-w-0">
                               <MicroLabel>{direction === -1 ? 'Previous' : 'Next'}</MicroLabel>
-                              <span className="mt-1 block truncate font-serif text-sm font-semibold text-[var(--ink-primary)]">
+                              <span className="mt-1 block truncate text-sm font-normal text-[var(--ink-primary)]">
                                 {course?.title ?? '—'}
                               </span>
                             </span>
@@ -540,7 +540,7 @@ const AccreditationPage: React.FC<AccreditationPageProps> = ({ onBack, onOpenMod
               {!hasVisibleSelectedEvidence && (
                 <div className="rounded-[18px] border border-[var(--outline-soft)] bg-[var(--surface-paper)] px-6 py-12 text-center sm:px-10">
                   <MicroLabel>Evidence status</MicroLabel>
-                  <h2 className="mt-3 font-serif text-3xl font-semibold tracking-[-0.025em] text-[var(--ink-primary)]">
+                  <h2 className="mt-3 text-3xl font-normal tracking-[-0.025em] text-[var(--ink-primary)]">
                     {visibleModuleCount > 0 ? 'Review underway' : 'No evidence record found'}
                   </h2>
                   <p className="mx-auto mt-3 max-w-md text-sm leading-7 text-[var(--ink-muted)]">
