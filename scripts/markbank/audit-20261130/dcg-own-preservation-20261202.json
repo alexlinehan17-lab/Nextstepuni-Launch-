@@ -1,0 +1,53 @@
+{
+  "base": "de756ca4f4f1e70ea6f4ea420777da504c96944b",
+  "cards": 1284,
+  "allIdsAndOrderExact": true,
+  "allAuthoredInputsByteExact": true,
+  "otherFullObjectsUnchanged": 1281,
+  "allOriginalQuestionsStemsRowsTariffsTotalsExact": true,
+  "changes": [
+    {
+      "id": "dcg-2017-hl-c5a-7",
+      "fields": [
+        "questionFigure",
+        "practiceFocus",
+        "sourceMaterial",
+        "additionalSourceMaterials"
+      ],
+      "beforeSha256": "eb9b91ee7d65e759098fa1207ab40fabe892d164b68a67b2bebd643a6cd3c018",
+      "afterSha256": "9e3f0e953b7c41c587a3275116954256b3095503567d1af640aec39dfc7230ab"
+    },
+    {
+      "id": "dcg-2024-hl-c2d",
+      "fields": [
+        "questionFigure",
+        "sourceMaterial",
+        "additionalSourceMaterials"
+      ],
+      "beforeSha256": "75a8ca1df2e8407da656d0ae1c0f1cf462f6e515e9f964d3a2b603c44c5ad62e",
+      "afterSha256": "df809a214e1334d44167d0dd63990ee97e423c1aa80362dc216a0c93d99f2b39"
+    },
+    {
+      "id": "dcg-2018-ol-a4a",
+      "fields": [
+        "questionFigure",
+        "sourceMaterial",
+        "additionalSourceMaterials"
+      ],
+      "beforeSha256": "d7596b82677c67142c5f21efc3b2b8346e23e7103739fea04ad4b7b3d05d4cb6",
+      "afterSha256": "7ef940100ddc7ef21f29fe51f9dbbc95d1514cfe84ad1757a1c4ee4f5067e062"
+    }
+  ],
+  "contentHash": "79d5c5a4508b72cb",
+  "previousContentHash": "549fb4e341473556",
+  "visualAcceptance": "pending",
+  "live": false,
+  "checks": {
+    "uniqueTestsPassed": 453,
+    "suites": 8,
+    "sourceReplay": true,
+    "configuredTestTypes": true,
+    "scopedLint": true,
+    "firstFailureDisposition": "Source replay switched to the identical reviewed matrix renderer, preserving PNG metadata/hash. Tests now wait for the real asynchronous source, use numeric mark claims and match the actual Practise prefix. Contour-map guard still checks all151maps while allowing own-question sources. Test claim literal type corrected; no application/scoring assertions removed."
+  }
+}

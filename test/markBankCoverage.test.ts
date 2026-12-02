@@ -333,7 +333,7 @@ describe('Mark Bank paper-coverage ratchet', () => {
         ? ['factory.ts', 'authored.json', 'published-higher.json', 'published-ordinary.json']
         : subject === 'geography' ? ['factory.ts', 'authored.json', 'allocation.ts']
           : subject === 'art' ? ['factory.ts', 'authored.json', 'answers.ts']
-            : subject === 'politics-and-society' ? ['factory.ts', 'authored.json', 'answers.ts', 'corrections.ts', 'corrections.json']
+            : subject === 'politics-and-society' ? ['factory.ts', 'authored.json', 'answers.ts', 'corrections.ts', 'corrections.json', 'ownQuestions.ts', 'ownQuestions.json']
             : subject === 'irish' ? ['factory.ts', ...irishManifests(), 'answers.ts', 'tariffs.ts']
             : subject === 'accounting' ? ['factory.ts', 'authored.json', 'rows.json']
             : ['factory.ts', 'authored.json'];

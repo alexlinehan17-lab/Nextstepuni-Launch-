@@ -72,8 +72,10 @@ describe('DCG step scoring', () => {
 
   it("adds each question's cards up to the tariff its paper prints", () => {
     // The covers: "All questions in Section A carry 20 marks"; Sections B and C
-    // 45 a question to 2020, 60 from 2021. Ordinary Presentation is priced on
-    // the whole question, so it is a row on the question's first card.
+    // 45 a question to 2020, 60 from 2021. Historical Ordinary cards placed
+    // whole-question Presentation on the first part. The source-reviewed
+    // 2018 A4(a) now contains only its own 15 marks; the separate whole-question
+    // presentation allocation remains part of the printed 20, not that task.
     const tariff = (year: number, section: string) => (section === 'A' ? 20 : year <= 2020 ? 45 : 60);
     const totals = new Map<string, { year: number; section: string; sum: number; cards: SecCard[] }>();
     for (const card of cards) {
@@ -92,11 +94,12 @@ describe('DCG step scoring', () => {
     // 2023 C-2(b) prints (9) over steps 3 + 6 + 3, and C-5's "Base (16)" over
     // steps 4 + 9 + 4, under a printed "Total = 60" each.
     const printedSteps = new Map([['2023 HL deferred C-2', 63], ['2023 HL deferred C-5', 61]]);
+    const wholeQuestionOnly = new Map([['2018 OL A-4', 2]]);
     const wrong: string[] = [];
     for (const [key, t] of totals) {
-      if (t.sum !== (printedSteps.get(key) ?? tariff(t.year, t.section))) wrong.push(`${key}: cards add to ${t.sum}`);
+      if (t.sum + (wholeQuestionOnly.get(key) ?? 0) !== (printedSteps.get(key) ?? tariff(t.year, t.section))) wrong.push(`${key}: cards add to ${t.sum}`);
       const presentation = t.cards.flatMap((c, i) => rowsOf(c).filter(r => r.verbatim === 'Presentation').map(() => i));
-      const want = key.includes(' OL ') ? [0] : [];
+      const want = key.includes(' OL ') && !wholeQuestionOnly.has(key) ? [0] : [];
       if (JSON.stringify(presentation) !== JSON.stringify(want)) wrong.push(`${key}: Presentation on cards ${presentation}`);
     }
     expect(wrong).toEqual([]);
