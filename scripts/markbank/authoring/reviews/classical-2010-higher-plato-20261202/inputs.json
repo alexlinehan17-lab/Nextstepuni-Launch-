@@ -1,0 +1,108 @@
+{
+  "at": "2026-12-02T17:41:46.821839+00:00",
+  "base": "ce368f6a5fe74d9a3d8ba9bab1a8bd18050f1c07",
+  "priorCards": 658,
+  "draftAdditions": 8,
+  "draftTotal": 666,
+  "newPrintedPracticeMarks": 200,
+  "referenceCards": 8,
+  "ids": [
+    "clas-2010-hl-t9ia",
+    "clas-2010-hl-t9ib",
+    "clas-2010-hl-t9iia",
+    "clas-2010-hl-t9iib",
+    "clas-2010-hl-t9iic",
+    "clas-2010-hl-t9iiia",
+    "clas-2010-hl-t9iiib",
+    "clas-2010-hl-t9iv"
+  ],
+  "newFigures": [],
+  "filings": [
+    {
+      "id": "clas-2010-hl-t9ia",
+      "heading": "classical-studies-higher-philosophy",
+      "legacyTopic": "9",
+      "reason": "The own task examines or evaluates Socrates/Plato philosophical account of the ideal state, moral or political reasoning, knowledge, property or sex roles in the Republic."
+    },
+    {
+      "id": "clas-2010-hl-t9ib",
+      "heading": "classical-studies-higher-philosophy",
+      "legacyTopic": "9",
+      "reason": "The own task examines or evaluates Socrates/Plato philosophical account of the ideal state, moral or political reasoning, knowledge, property or sex roles in the Republic."
+    },
+    {
+      "id": "clas-2010-hl-t9iia",
+      "heading": "classical-studies-higher-philosophy",
+      "legacyTopic": "9",
+      "reason": "The own task examines or evaluates Socrates/Plato philosophical account of the ideal state, moral or political reasoning, knowledge, property or sex roles in the Republic."
+    },
+    {
+      "id": "clas-2010-hl-t9iib",
+      "heading": "classical-studies-higher-philosophy",
+      "legacyTopic": "9",
+      "reason": "The own task examines or evaluates Socrates/Plato philosophical account of the ideal state, moral or political reasoning, knowledge, property or sex roles in the Republic."
+    },
+    {
+      "id": "clas-2010-hl-t9iic",
+      "heading": "classical-studies-higher-philosophy",
+      "legacyTopic": "9",
+      "reason": "The own task examines or evaluates Socrates/Plato philosophical account of the ideal state, moral or political reasoning, knowledge, property or sex roles in the Republic."
+    },
+    {
+      "id": "clas-2010-hl-t9iiia",
+      "heading": "classical-studies-higher-philosophy",
+      "legacyTopic": "9",
+      "reason": "The own task examines or evaluates Socrates/Plato philosophical account of the ideal state, moral or political reasoning, knowledge, property or sex roles in the Republic."
+    },
+    {
+      "id": "clas-2010-hl-t9iiib",
+      "heading": "classical-studies-higher-philosophy",
+      "legacyTopic": "9",
+      "reason": "The own task examines or evaluates Socrates/Plato philosophical account of the ideal state, moral or political reasoning, knowledge, property or sex roles in the Republic."
+    },
+    {
+      "id": "clas-2010-hl-t9iv",
+      "heading": "classical-studies-higher-philosophy",
+      "legacyTopic": "9",
+      "reason": "The own task examines or evaluates Socrates/Plato philosophical account of the ideal state, moral or political reasoning, knowledge, property or sex roles in the Republic."
+    }
+  ],
+  "sharedReferenceOriginalCommit": "3bb188ae85de0ec208fcf3014b896a08421d319a",
+  "releasePrerequisites": [
+    495,
+    497,
+    496,
+    498
+  ],
+  "pending": [
+    "Current approved four-mode checks",
+    "Shared exact-fragment scale correction",
+    "Current-main integration and final CI",
+    "Live verification"
+  ],
+  "runtimeChecks": {
+    "uniqueChecks": 550,
+    "suites": 16,
+    "mainTests": 549,
+    "atlasPresence": 1,
+    "otherAtlasTestsNotRun": 5,
+    "types": "PASS",
+    "scopedLint": "PASS",
+    "originalSourceReplay": "PASS",
+    "sourceBindings": 29,
+    "originalRows": 17,
+    "canonical": 666,
+    "higher": 289,
+    "ordinary": 377,
+    "drops": 0,
+    "previous658FullObjectsAndJoins": "EXACT",
+    "censusFlagsUnchanged": 1072,
+    "coverage": {
+      "covered": 680,
+      "leaves": 2599,
+      "historicExclusions": 65,
+      "open": 1854
+    },
+    "visualAccepted": false
+  }
+}

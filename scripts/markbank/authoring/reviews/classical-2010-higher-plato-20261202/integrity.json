@@ -1,0 +1,24 @@
+{
+  "base": "ce368f6a5fe74d9a3d8ba9bab1a8bd18050f1c07",
+  "cards": 666,
+  "previousFullObjectsExact": 658,
+  "additions": [
+    "clas-2010-hl-t9ia",
+    "clas-2010-hl-t9ib",
+    "clas-2010-hl-t9iia",
+    "clas-2010-hl-t9iib",
+    "clas-2010-hl-t9iic",
+    "clas-2010-hl-t9iiia",
+    "clas-2010-hl-t9iiib",
+    "clas-2010-hl-t9iv"
+  ],
+  "acceptedSourceObjects": 8,
+  "originalSourceRowsMatched": 17,
+  "ownSourceRegionsReplayed": 29,
+  "atlasJoins": 666,
+  "unplaced": 0,
+  "previousJoinsExact": 658,
+  "independentSourceAndFilingsAccepted": true,
+  "visualAcceptance": false,
+  "released": false
+}

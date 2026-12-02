@@ -1,0 +1,11 @@
+{"at": "2026-12-02T17:45:04.075594+00:00", "step": "canonical", "exitCode": 0}
+{"at": "2026-12-02T17:45:05.836801+00:00", "step": "atlas", "exitCode": 0}
+{"at": "2026-12-02T17:45:06.053651+00:00", "step": "verify", "exitCode": 0}
+{"at": "2026-12-02T17:45:06.807645+00:00", "step": "baseline", "exitCode": 120}
+{"at": "2026-12-02T17:45:07.040837+00:00", "step": "pins", "exitCode": 0}
+{"at": "2026-12-02T17:45:30.225173+00:00", "step": "atlas-presence", "exitCode": 0}
+{"at": "2026-12-02T17:45:31.325606+00:00", "step": "showcase", "exitCode": 0}
+{"at": "2026-12-02T17:46:41.448033+00:00", "step": "tests", "exitCode": 0}
+{"at": "2026-12-02T17:47:45.559638+00:00", "step": "types", "exitCode": 0}
+{"at": "2026-12-02T17:47:46.220773+00:00", "step": "lint", "exitCode": 0}
+{"at": "2026-12-02T17:47:46.474123+00:00", "step": "final-integrity", "exitCode": 0}

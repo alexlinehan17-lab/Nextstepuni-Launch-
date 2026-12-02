@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-02T17:40:15.414696+00:00",
+  "sourceDraftSha256": "73cd18ec4818607b532533787d65ec6b1a6515e0403ae2130e6c663449917e71",
+  "successorDraftSha256": "de8471726d9c2da0ca82e62317af7a15665d57ecdc8c17caaac131379fc7927b",
+  "sourceReview": "../crop-successor/audit-source-scoring-review-20261202.json",
+  "onlyChanges": [
+    {
+      "id": "clas-2010-hl-t9ia",
+      "rowId": "guidance",
+      "before": "35 marks. Socrates will not allow his Rulers (Guardians) to have any private property “beyond the barest essentials.” Housing will be in common, food will be provided by others. They must be told that they have no need of gold or silver because they have the real gold in their hearts. Even touching these precious metals is forbidden. Owning things will make them men of business rather than Guardians “and harsh tyrants” instead of partners. To the objection that these rules will not make them happy he replied that their happiness is not the point. Socrates does allow the Third Class to possess property but says that extremes of wealth and poverty are to be avoided. Wealth in excess will make people unwilling to work whereas poverty will make the quality of the work deteriorate. Guardians too would sink into idleness with too much luxury and into revolution with poverty.",
+      "after": "35 marks. Socrates will not allow his Rulers (Guardians) to have any private property “beyond the barest essentials.” Housing will be in common, food will be provided by others. They must be told that they have no need of gold or silver because they have the real gold in their hearts. Even touching these precious metals is forbidden. Owning things will make them men of business rather than Guardians “and harsh tyrants” instead of partners. To the objection that these rules will not make them happy he replied that their happiness is not the point.\n\nSocrates does allow the Third Class to possess property but says that extremes of wealth and poverty are to be avoided. Wealth in excess will make people unwilling to work whereas poverty will make the quality of the work deteriorate. Guardians too would sink into idleness with too much luxury and into revolution with poverty."
+    },
+    {
+      "id": "clas-2010-hl-t9iv",
+      "rowId": "guidance",
+      "before": "50 marks. Impression. High marks will be gained by candidates who engage with this question while drawing on their knowledge of Plato’s Republic. They should be aware of the pluses and minuses. In Plato’s state, the good of the whole society takes precedence over individual freedom. Citizens are put into a class and have to stay in it. There is no such thing as family life. There is strict censorship. Citizens have no say in the choice of their leaders nor in any of the decisions that affect their lives. For the Guardians, life is hard as they have long years of study with nothing but the most frugal of lifestyles and then must spend more years guiding the state. On the other hand, if Plato’s ideal state were possible it would be one in which men and women would be in many ways equal and in which each citizen would do the work for which he or she was fitted. There would be no internal strife.",
+      "after": "50 marks. Impression. High marks will be gained by candidates who engage with this question while drawing on their knowledge of Plato’s Republic. They should be aware of the pluses and minuses. In Plato’s state, the good of the whole society takes precedence over individual freedom. Citizens are put into a class and have to stay in it. There is no such thing as family life. There is strict censorship. Citizens have no say in the choice of their leaders nor in any of the decisions that affect their lives. For the Guardians, life is hard as they have long years of study with nothing but the most frugal of lifestyles and then must spend more years guiding the state.\n\nOn the other hand, if Plato’s ideal state were possible it would be one in which men and women would be in many ways equal and in which each citizen would do the work for which he or she was fitted. There would be no internal strife."
+    }
+  ],
+  "wordSequenceUnchanged": true,
+  "allOtherFieldsExactlyEqual": true,
+  "sixOtherFullObjectsExactlyEqual": true,
+  "sourceBoundsUnchanged": true,
+  "runtimeAccepted": false
+}
