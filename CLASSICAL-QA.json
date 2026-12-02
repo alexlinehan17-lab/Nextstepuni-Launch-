@@ -19,15 +19,14 @@
   "nativeAttempt": "In-app browser host unavailable; native browser returned to active user browsing before card content appeared. No visual acceptance. Use isolated CI review.",
   "higherCardsHead": "4eb7f450dc994371a623a3c553c41196f892fa7b",
   "higherGeneratedInputSha256": "53dce713acea5817872a92f904dd86f94ae818bca106cfd8ba4bfbdcc250ee50",
-  "currentDesignCheckedThrough": "f4b78e9c97aa65422bcac959a1e6b4997b1d5430",
-  "currentDesignNote": "Only other-subject card/figure data changed after edcab801f in the inspected MarkBank/App/global-style/model paths; approved frame source is unchanged.",
+  "currentDesignCheckedThrough": "ba7a4e08ab5cc2d514925830e605adb6c94aa0eb",
+  "currentDesignNote": "Inspected MarkBank/frame/model paths remain unchanged through ba7a4e08a; the App diff adds the selected avatar only to StreakCelebration. Subject picker/streak changes do not enter this review route.",
   "currentRunBatches": [
-    "headings",
-    "sectionA"
+    "extended"
   ],
-  "currentRunLayoutCases": 24,
+  "currentRunLayoutCases": 4,
   "priorCompletedRun": 46766945787,
-  "releaseDeckProvenanceHead": "29fb8ed7db794575f24238b7e0d29a8d084c863d",
+  "releaseDeckProvenanceHead": "85e602f4e32bc1f20a32f286d5e541c7e1a88da7",
   "releaseDeckProvenanceReason": "Run required markBankDeck.test.ts against the exact release head with all asset files; local sparse checkout deliberately omits other subjects\u2019 figures.",
   "priorCompletedBrowserRun": 46773935085,
   "priorCompletedHigherBrowserRun": 46776450868,
@@ -61,5 +60,8 @@
   "sectionAHead": "29fb8ed7db794575f24238b7e0d29a8d084c863d",
   "priorCompletedResponsesRun": 46787148866,
   "captureRepair": "Actual selected viewport and each numeric group captured before tall element screenshot; no app style or behavior change.",
-  "sectionAGeneratedInputSha256": "ca9083a76abbe9a8005458a3e0de61e56a12e05cfc328f1b2e7375a643948d49"
+  "sectionAGeneratedInputSha256": "ca9083a76abbe9a8005458a3e0de61e56a12e05cfc328f1b2e7375a643948d49",
+  "extendedHead": "85e602f4e32bc1f20a32f286d5e541c7e1a88da7",
+  "extendedGeneratedInputSha256": "f1972eb80eb8e67bfb3b2186ea63338fbeea310d28e35387f29c7b51ce3583d0",
+  "priorCompletedFinalSectionARun": 46790502506
 }

@@ -152,6 +152,31 @@ try {
     await scheme.scrollIntoViewIfNeeded();
     await page.screenshot({ path: resolve(output, `${name}-answer.png`), animations: 'disabled' });
     await scheme.screenshot({ path: resolve(output, `${name}-full-answer.png`), animations: 'disabled' });
+    // Long quality tables need actual viewport evidence for every band; a
+    // tall element screenshot can leave its iframe's offscreen content blank.
+    if (card.reviewBands) {
+      assert.ok(normal(await scheme.innerText()).includes(normal(card.rows[0].contextNote)), `${name}: complete published quality guidance`);
+      for (const [index, band] of card.reviewBands.entries()) {
+        const placement = await scheme.evaluate((element, heading) => {
+          const note = [...element.querySelectorAll('.mb-claim-note')].find(el => el.textContent.includes(heading));
+          if (!note || note.childNodes.length !== 1 || note.firstChild.nodeType !== 3) return null;
+          const range = document.createRange();
+          const start = note.firstChild.textContent.indexOf(heading);
+          range.setStart(note.firstChild, start);
+          range.setEnd(note.firstChild, start + heading.length);
+          let scroller = note.parentElement;
+          while (scroller && !(scroller.scrollHeight > scroller.clientHeight + 1 && /auto|scroll/.test(getComputedStyle(scroller).overflowY))) scroller = scroller.parentElement;
+          scroller ??= document.scrollingElement;
+          const top = range.getBoundingClientRect().top;
+          const target = Math.max(scroller.getBoundingClientRect().top + 20, window.innerWidth < 500 ? 160 : 110);
+          scroller.scrollTo({ top: scroller.scrollTop + top - target, behavior: 'instant' });
+          const box = range.getBoundingClientRect();
+          return { top: box.top, bottom: box.bottom, height: window.innerHeight };
+        }, band);
+        assert.ok(placement && placement.top >= 0 && placement.bottom <= placement.height, `${name}: band ${band} reachable`);
+        await page.screenshot({ path: resolve(output, `${name}-quality-band-${index + 1}.png`), animations: 'disabled' });
+      }
+    }
     const numericGroups = scheme.getByRole('group');
     if (await numericGroups.count()) {
       await numericGroups.last().scrollIntoViewIfNeeded();

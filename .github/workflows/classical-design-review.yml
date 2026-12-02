@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
-          ref: 29fb8ed7db794575f24238b7e0d29a8d084c863d
+          ref: 85e602f4e32bc1f20a32f286d5e541c7e1a88da7
       - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
         with:
           node-version: 22
@@ -33,25 +33,15 @@ jobs:
         run: |
           npm install --prefix "$RUNNER_TEMP/classical-browser" --no-package-lock --ignore-scripts playwright@1.63.0
           node "$RUNNER_TEMP/classical-browser/node_modules/playwright/cli.js" install --with-deps chromium
-      - name: Review final analytical headings and real selected viewports
+      - name: Review complete Odyssey quality bands and selected awards
         if: always()
         run: |
-          cp classical-review-inputs/corrections-higher.ts.txt components/MarkBank/cards/classical-studies/higher.ts
-          cp classical-review-inputs/corrections-ordinary.ts.txt components/MarkBank/cards/classical-studies/ordinary.ts
+          cp classical-review-inputs/extended-higher.ts.txt components/MarkBank/cards/classical-studies/higher.ts
           node classical-review-inputs/verify-browser.mjs
         env:
           PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/classical-browser/node_modules/playwright/index.mjs
           CLASSICAL_BROWSER_OUTPUT: ${{ runner.temp }}/classical-review
-          CLASSICAL_BATCH: headings
-      - name: Review remaining Higher Section A sources and choice scoring
-        if: always()
-        run: |
-          cp classical-review-inputs/section-a-higher.ts.txt components/MarkBank/cards/classical-studies/higher.ts
-          node classical-review-inputs/verify-browser.mjs
-        env:
-          PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/classical-browser/node_modules/playwright/index.mjs
-          CLASSICAL_BROWSER_OUTPUT: ${{ runner.temp }}/classical-review
-          CLASSICAL_BATCH: sectionA
+          CLASSICAL_BATCH: extended
       - name: Upload screenshots and findings
         if: always()
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
