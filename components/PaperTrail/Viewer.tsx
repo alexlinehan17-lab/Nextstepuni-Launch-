@@ -399,15 +399,24 @@ const Viewer: React.FC<ViewerProps> = ({
         totalYears: freq.totalYears,
       });
     }
+    // Older full-paper links can number each reading part while the Atlas
+    // numbers its containing printed question. Never label part (c) as Q3.
+    if (answerMap?.q.some(q => q.topicN)) {
+      return new Map(answerMap.q.flatMap(q => {
+        const info = m.get(q.topicN ?? q.n);
+        return info ? [[q.n, info] as const] : [];
+      }));
+    }
     return m;
-  }, [topics]);
+  }, [topics, answerMap]);
 
   const onTopic = useCallback(
     (n: string) => {
       const info = topicInfoByN?.get(n);
-      if (info) setTopicReveal({ n, subtopicId: info.subtopicId });
+      const topicN = answerMap?.q.find(q => q.n === n)?.topicN ?? n;
+      if (info) setTopicReveal({ n: topicN, subtopicId: info.subtopicId });
     },
-    [topicInfoByN],
+    [topicInfoByN, answerMap],
   );
 
   // Some older papers are image scans with no text layer — the extractor finds
