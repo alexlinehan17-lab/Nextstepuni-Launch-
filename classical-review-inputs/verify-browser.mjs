@@ -86,9 +86,30 @@ try {
     await pane.screenshot({ path: resolve(output, `${name}-full-question.png`), animations: 'disabled' });
 
     const questionText = pane.getByTestId('mark-bank-question-text');
+    let questionTail = null;
     if (await questionText.isVisible()) {
       await questionText.scrollIntoViewIfNeeded();
       await page.screenshot({ path: resolve(output, `${name}-question-ask-visible.png`), animations: 'disabled' });
+      if (card.reviewQuestionTail) {
+        questionTail = await questionText.evaluate(element => {
+          const walker = document.createTreeWalker(element, 4);
+          let last = null;
+          while (walker.nextNode()) if (walker.currentNode.textContent.trim()) last = walker.currentNode;
+          if (!last) return null;
+          const range = document.createRange();
+          range.setStart(last, Math.max(0, last.textContent.trimEnd().length - 35));
+          range.setEnd(last, last.textContent.trimEnd().length);
+          let scroller = element.parentElement;
+          while (scroller && !(scroller.scrollHeight > scroller.clientHeight + 1 && /auto|scroll/.test(getComputedStyle(scroller).overflowY))) scroller = scroller.parentElement;
+          scroller ??= document.scrollingElement;
+          scroller.scrollTo({ top: scroller.scrollTop + range.getBoundingClientRect().top - 180, behavior: 'instant' });
+          const box = [...range.getClientRects()].at(-1);
+          const hit = document.elementFromPoint(box.left + Math.min(box.width / 2, 60), box.top + box.height / 2);
+          return { text: last.textContent, top: box.top, bottom: box.bottom, height: window.innerHeight, unobscured: Boolean(hit && element.contains(hit)) };
+        });
+        assert.ok(questionTail && questionTail.top >= 0 && questionTail.bottom <= questionTail.height && questionTail.unobscured, `${name}: final question text reachable and unobscured`);
+        await page.screenshot({ path: resolve(output, `${name}-question-tail-visible.png`), animations: 'disabled' });
+      }
     }
     const inlineImages = pane.locator('img[src*="exam-figures"]');
     if (await inlineImages.count()) {
@@ -323,7 +344,7 @@ try {
       }
       assert.equal(await scheme.locator('button[aria-pressed="true"]').count(), 0);
     }
-    results.push({ id: card.id, width, theme, exactQuestion: true, geometry, renderedPages, source: card.sourceMaterial, figureEnlarged, panning, readerBottom, readerPages, revealed: true, claims, assessmentChecks });
+    results.push({ id: card.id, width, theme, exactQuestion: true, questionTail, geometry, renderedPages, source: card.sourceMaterial, figureEnlarged, panning, readerBottom, readerPages, revealed: true, claims, assessmentChecks });
     console.log(`CLASSICAL ${name}: exact question, real source reader and marking scheme opened`);
   }
   assert.equal(results.length, cases.length * 4);

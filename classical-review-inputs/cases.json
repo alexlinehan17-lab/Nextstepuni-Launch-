@@ -6502,5 +6502,127 @@
       "reviewReaderZoom": true,
       "reviewFullGuidance": true
     }
+  ],
+  "ordinaryTail": [
+    {
+      "id": "clas-2026-ol-q11b",
+      "subjectId": "classical-studies",
+      "level": "ordinary",
+      "year": 2026,
+      "section": "B",
+      "topicId": "classical-studies-0-2",
+      "conceptId": "these-questions-write-female-characters-homer",
+      "questionRef": "2026 OL Q11(b)",
+      "questionText": "Answer one of these questions.\n\n(i) Write about any two female characters in Homer’s Odyssey.\n\nExamples of points may include: portrayal, role, relationship with other characters, importance to the plot, key moments, comparison, etc.\n\nOR\n\n(ii) Write about the character of Odysseus’ son Telemachus in Homer’s Odyssey.\n\nExamples of points may include: portrayal, role, relationship with other characters, importance to the plot, key moments, etc.\n\nOR\n\n(iii) Write about any two female characters in Virgil’s Aeneid.\n\nExamples of points may include: portrayal, role, relationship with other characters, importance to the plot, key moments, comparison etc.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 30,
+      "coversAsks": 1,
+      "rows": [
+        {
+          "id": "development",
+          "kind": "criterion",
+          "verbatim": "Development of material required to fully answer the question",
+          "marks": 20,
+          "permittedMarks": [
+            0,
+            4,
+            7,
+            8,
+            10,
+            11,
+            14,
+            17,
+            20
+          ],
+          "contextNote": "• Two units of development, 10 marks each\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes some development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on the level of development:\n\n• 10 marks for a developed point (specific)\n\n• 7 marks for a basic point (more generalised)\n\n• 4 marks for a very basic point (very general)\n\n0 marks given if an answer is not attempted or not valid according to marking scheme.",
+          "parts": [
+            {
+              "id": "unit-1",
+              "verbatim": "Unit of development 1",
+              "marks": 10,
+              "permittedMarks": [
+                0,
+                4,
+                7,
+                10
+              ]
+            },
+            {
+              "id": "unit-2",
+              "verbatim": "Unit of development 2",
+              "marks": 10,
+              "permittedMarks": [
+                0,
+                4,
+                7,
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "id": "quality",
+          "kind": "criterion",
+          "verbatim": "Overall quality of the answer",
+          "marks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "contextNote": "• Overall engagement with question and overall understanding of associated material\n\n8-10 marks: Good Quality\n\n• Focuses on the question; points are structured and supported by relevant and accurate evidence.\n\n1-7 marks: Low Quality\n\n• Limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+        }
+      ],
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "PRINTED QUESTION",
+        "title": "The printed question",
+        "pages": [
+          16
+        ],
+        "regions": [
+          [
+            0.09,
+            0.064,
+            0.92,
+            0.373
+          ]
+        ],
+        "sourceFileid": "LC008GLP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+        "presentationNote": "The original printed question and its required context."
+      },
+      "reviewReaderZoom": true,
+      "reviewFullGuidance": true,
+      "reviewGuidance": [
+        {
+          "rowId": "development",
+          "headings": [
+            "Two units of development, 10 marks each",
+            "10 marks for a developed point",
+            "7 marks for a basic point",
+            "4 marks for a very basic point"
+          ]
+        },
+        {
+          "rowId": "quality",
+          "headings": [
+            "8-10 marks: Good Quality",
+            "1-7 marks: Low Quality"
+          ]
+        }
+      ],
+      "reviewQuestionTail": true
+    }
   ]
 }
