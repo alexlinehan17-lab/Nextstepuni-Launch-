@@ -1,0 +1,86 @@
+{
+  "at": "2026-12-02T19:47:44.153177+00:00",
+  "findingCommit": "9ca53c726438331c4fffe6fce8c2b3bfaf16e266",
+  "actualFinding": "LCVP reader phone01/02 were visibly serif/orange/right-close. Checked history showed approved stylesheet import and top-left close were lost. Prior reader-frame acceptance is withdrawn until corrected actual captures are inspected.",
+  "approvedHead": "901ec6850a14a0dfa882ef6b58613720b5a9186f",
+  "restorationQa": "26229830",
+  "latestQa": "2cdf4aab",
+  "fresh56CaseRun": 46954981353,
+  "affectedTopLevelReceipts": [
+    {
+      "receipt": "ancient-greek-visual-20261202.json",
+      "receiptSha256": "a090cb07cb85cab1752acc4686fac4dd149e31b9c2dccb0b24252e8b2290756c",
+      "qaHead": "a9fbd6b68ad6fefcf581c40a24db51584f89046e",
+      "approvedReaderStylesheetImported": false,
+      "qualification": "Source-reader modal styling is not accepted as approved-frame evidence. Retain independently checked source bounds, card content, scoring and actual production readback at their stated scopes."
+    },
+    {
+      "receipt": "arabic-visual-20261202.json",
+      "receiptSha256": "93ff224b8abfe6a522eced2b10cfaec92989ffd6a4e4ff8524ee3ab5a345dddf",
+      "qaHead": "0067fa0d9b4511703d5a86fd6d44f3da1fe2830d",
+      "approvedReaderStylesheetImported": false,
+      "qualification": "Source-reader modal styling is not accepted as approved-frame evidence. Retain independently checked source bounds, card content, scoring and actual production readback at their stated scopes."
+    },
+    {
+      "receipt": "biology-transcript-visual-20261202.json",
+      "receiptSha256": "5ea855b5b7e43dafa06dbda4ba89f5511cfedc00185433de5a7a96bf2c1aed95",
+      "qaHead": "b7cc5268bc36bd0bac8a7748a88fb55f3ebdc53d",
+      "approvedReaderStylesheetImported": false,
+      "qualification": "Source-reader modal styling is not accepted as approved-frame evidence. Retain independently checked source bounds, card content, scoring and actual production readback at their stated scopes."
+    },
+    {
+      "receipt": "chemistry-readable-visual-20261202.json",
+      "receiptSha256": "49826139d2e8ba7a13a4c4f212c88a3584557b9f79f87066b89f758497e6de93",
+      "qaHead": "e32dce16d79ce98353f4304aefee81978a19fee3",
+      "approvedReaderStylesheetImported": false,
+      "qualification": "Source-reader modal styling is not accepted as approved-frame evidence. Retain independently checked source bounds, card content, scoring and actual production readback at their stated scopes."
+    },
+    {
+      "receipt": "chemistry-scoring-fit-visual-20261202.json",
+      "receiptSha256": "c26a621249433890dbdfcccb55bc96f2c30d814f59957fe018ee540a6255f5a1",
+      "qaHead": "8c8741479b422e1dda58d0714cbc219965a33abe",
+      "approvedReaderStylesheetImported": false,
+      "qualification": "Source-reader modal styling is not accepted as approved-frame evidence. Retain independently checked source bounds, card content, scoring and actual production readback at their stated scopes."
+    },
+    {
+      "receipt": "chemistry-soap-visual-20261202.json",
+      "receiptSha256": "a0fca55f741cd359088fa024829b20c8beb1f0e871af5760480d2d68b9d8247c",
+      "qaHead": "5423d88866036acff7e387930bfff25ebc057c25",
+      "approvedReaderStylesheetImported": false,
+      "qualification": "Source-reader modal styling is not accepted as approved-frame evidence. Retain independently checked source bounds, card content, scoring and actual production readback at their stated scopes."
+    },
+    {
+      "receipt": "chemistry-strong-base-visual-20261202.json",
+      "receiptSha256": "3c235707e44d58b3e2cfbf7134bbe354b15995b595e4f51811d614ddd55cab26",
+      "qaHead": "5423d88866036acff7e387930bfff25ebc057c25",
+      "approvedReaderStylesheetImported": false,
+      "qualification": "Source-reader modal styling is not accepted as approved-frame evidence. Retain independently checked source bounds, card content, scoring and actual production readback at their stated scopes."
+    },
+    {
+      "receipt": "dcg-own-visual-review-20261202.json",
+      "receiptSha256": "31655d052f7aa8ffd511adb4af08c2879c26bbb486d1d5fd01f5f5ddb551824f",
+      "qaHead": "628cd15e8ecb87b3af315025874cefffa2171587",
+      "approvedReaderStylesheetImported": false,
+      "qualification": "Source-reader modal styling is not accepted as approved-frame evidence. Retain independently checked source bounds, card content, scoring and actual production readback at their stated scopes."
+    },
+    {
+      "receipt": "numeric-guidance-visual-20261202.json",
+      "receiptSha256": "66cfdf599ca9ab7eb48ac6af251e03c13b4fc58be5f0ceb0f0475a6f4ad37faf",
+      "qaHead": "fd2ea592aa4e272da67166e42dea0b7e35f0a018",
+      "approvedReaderStylesheetImported": false,
+      "qualification": "Source-reader modal styling is not accepted as approved-frame evidence. Retain independently checked source bounds, card content, scoring and actual production readback at their stated scopes."
+    },
+    {
+      "receipt": "physics-partial-visual-20261202.json",
+      "receiptSha256": "99701a653e107e4cd93f33df5fdbca7830ccd4b65717e4daf2e1756cf76ef411",
+      "qaHead": "82dfa3319e727f596517fac1107bd45738078b2f",
+      "approvedReaderStylesheetImported": false,
+      "qualification": "Source-reader modal styling is not accepted as approved-frame evidence. Retain independently checked source bounds, card content, scoring and actual production readback at their stated scopes."
+    }
+  ],
+  "additionalCoverage": "LCVP e8 and Politics714 are likewise superseded; nested follow-up reader captures in these histories inherit the qualification. Classical owners independently show exact approved CSS and close; their separate histories are not implicated.",
+  "recheckPlan": "Existing56case LCVP/DCG/reference-guidance/Politics run in progress. Targeted earlier29card/116mode/188reader recheck prepared from hash-pinned unchanged source evidence, with actual computed frame and full pan/page screenshots. Actual inspection, not screenshot existence, is acceptance.",
+  "production": "495 already merged; release pipeline/live pending. No source-reader design branch changes will merge to main.",
+  "status": "OPEN_REVIEW_REQUIRED",
+  "neverMergeQaOr432": true
+}
