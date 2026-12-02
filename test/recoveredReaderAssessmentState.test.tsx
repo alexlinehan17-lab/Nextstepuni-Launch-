@@ -23,6 +23,7 @@ describe('recovered Construction readers retain explicit assessment', () => {
     const onGrade = vi.fn();
     render(<SessionScreen cards={[card]} subjectLabel="Construction Studies" onGrade={onGrade} onFinish={vi.fn()} onExit={vi.fn()} />);
     fireEvent.click(screen.getByRole('button', { name: 'Reveal the marking scheme' }));
+    expect(screen.queryAllByText(/^0m of \d+m$/)).toHaveLength(0);
     const groups = screen.getAllByRole('group', { name: /^Marks for / });
     for (const group of groups) {
       expect(within(group).getAllByRole('button').every(button => button.getAttribute('aria-pressed') === 'false')).toBe(true);
@@ -31,6 +32,7 @@ describe('recovered Construction readers retain explicit assessment', () => {
     fireEvent.click(zero);
     expect(zero).toHaveAttribute('aria-pressed', 'true');
     fireEvent.click(screen.getByRole('button', { name: 'Select all — I had them all' }));
+    expect(screen.queryAllByText(/^\d+m available$/)).toHaveLength(0);
     expect(zero).toHaveAttribute('aria-pressed', 'false');
     fireEvent.click(screen.getByRole('button', { name: 'Got it' }));
     expect(onGrade).toHaveBeenCalledExactlyOnceWith({ cardId: id, grade: 'got', marksClaimed: card.totalMarks, marksAvailable: card.totalMarks });
