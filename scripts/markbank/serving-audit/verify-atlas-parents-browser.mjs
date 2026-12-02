@@ -26,7 +26,7 @@ try {
     await new Promise(done => setTimeout(done, 500));
   }
   assert.ok(ready, serverOutput);
-  page = await browser.newPage({ viewport: { width: 1280, height: 1000 }, reducedMotion: 'reduce' });
+  page = await browser.newPage({ viewport: { width: 1440, height: 1000 }, reducedMotion: 'reduce' });
   page.setDefaultTimeout(60000);
   page.on('pageerror', error => errors.push(error.message));
   page.on('request', request => {
@@ -58,9 +58,9 @@ try {
     assert.equal(actual.savedDark, dark, 'the demo settings match the requested theme');
     return actual;
   }
-  for (const width of [1280, 390]) for (const theme of ['light', 'dark']) {
+  for (const width of [1440, 390]) for (const theme of ['light', 'dark']) {
     dark = theme === 'dark'; phone = width === 390;
-    await page.setViewportSize({ width, height: 1000 });
+    await page.setViewportSize({ width, height: phone ? 844 : 1000 });
     for (const c of cases) {
       const name = `${c.subjectId}-${c.year}-${c.level}-${c.n}-${width}-${theme}`;
       const query = new URLSearchParams({ view: 'innovation-zone', tool: 'paper-trail', subject: c.atlasId,
@@ -83,8 +83,27 @@ try {
       const atlasTheme = await verifyTheme(frame);
       const geometry = await frame.evaluate(() => ({ viewport: window.innerWidth, scroll: document.documentElement.scrollWidth }));
       assert.ok(geometry.scroll <= geometry.viewport + 1, `${name}: page overflow`);
+      const partGeometry = await parts.getByTestId('atlas-part-question').evaluateAll(elements => elements.map(element => {
+        const text = element.getBoundingClientRect(), row = element.parentElement.getBoundingClientRect();
+        return { rowWidth: row.width, textWidth: text.width, left: text.left - row.left, right: text.right - row.right,
+          clippedText: element.scrollWidth > element.clientWidth + 1 };
+      }));
+      assert.equal(partGeometry.length, c.selectedCards.length);
+      for (const part of partGeometry) {
+        assert.ok(!part.clippedText && part.left >= -1 && part.right <= 1, `${name}: every question fits inside its row`);
+        if (phone) assert.ok(part.textWidth >= part.rowWidth - 1, `${name}: a long reference cannot squeeze the phone question`);
+      }
       await page.screenshot({ path: resolve(destination, `${name}-atlas.png`), animations: 'disabled' });
       await parts.screenshot({ path: resolve(destination, `${name}-parts.png`), animations: 'disabled' });
+      // Whole-element captures can be clipped by the app's own scroll area.
+      // Capture each part in view as well, retaining the panel capture as context.
+      const rows = parts.locator('ol > li');
+      for (let index = 0; index < c.selectedCards.length; index++) {
+        await rows.nth(index).scrollIntoViewIfNeeded();
+        await rows.nth(index).screenshot({ path: resolve(destination, `${name}-part-${index + 1}.png`), animations: 'disabled' });
+      }
+      await practice.scrollIntoViewIfNeeded();
+      await page.screenshot({ path: resolve(destination, `${name}-practice-link.png`), animations: 'disabled' });
       // Reopen the exact UI-produced link in the same documented sample-account
       // harness; a real user's new tab would carry their existing login.
       const bank = await open(href);
@@ -104,7 +123,7 @@ try {
       }
       const practiceTheme = await verifyTheme(bank);
       await page.screenshot({ path: resolve(destination, `${name}-practice.png`), animations: 'disabled' });
-      results.push({ ...c, width, theme, opened: true, exactPracticeLink: true, practiceOpened: true, geometry, atlasTheme, practiceTheme });
+      results.push({ ...c, width, theme, opened: true, exactPracticeLink: true, practiceOpened: true, geometry, partGeometry, atlasTheme, practiceTheme });
       console.log(`ATLAS ${name}: parent parts and exact Mark Bank task opened`);
     }
   }
