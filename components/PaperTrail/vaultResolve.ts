@@ -48,6 +48,10 @@ export const hostedAnchorsUrl = (year: number, fileid: string) =>
  */
 export const HOSTED_ANSWER_OVERRIDES = new Set([
   // Written questions have separate legacy-paragraph and Atlas identities.
+  'portuguese|2023|LC018ALP000EV.pdf',
+  'portuguese|2023|LC018ALP000IV.pdf',
+  'portuguese|2023|LC018GLP000IV.pdf',
+  'portuguese|2025|LC018GLP000IV.pdf',
   'portuguese|2022|LC018GLP000EV.pdf',
   'portuguese|2022|LC018GLP000IV.pdf',
   // Keep the 21 shipped reading-part identities and add the three written tasks.
@@ -501,6 +505,10 @@ export const hostedAnswersUrl = (year: number, fileid: string) =>
  * the full-paper maps retain every reading part plus the three written tasks. */
 export const HOSTED_TOPIC_ANSWER_OVERRIDES = new Set([
   // Written questions have separate legacy-paragraph and Atlas identities.
+  'portuguese|2023|LC018ALP000EV.pdf',
+  'portuguese|2023|LC018ALP000IV.pdf',
+  'portuguese|2023|LC018GLP000IV.pdf',
+  'portuguese|2025|LC018GLP000IV.pdf',
   'portuguese|2022|LC018GLP000EV.pdf',
   'portuguese|2022|LC018GLP000IV.pdf',
   'lithuanian|2024|LC550ALP000EV.pdf',

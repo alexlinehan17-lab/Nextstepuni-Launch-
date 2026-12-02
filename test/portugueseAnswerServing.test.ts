@@ -55,7 +55,8 @@ describe.each(['EV', 'IV'])('Portuguese 2022 Ordinary %s written answers', lang 
     const sibling = resolveSibling({ subjectId: 'portuguese', year: 2022, level: 'ordinary', lang: lang.toLowerCase() as 'ev' | 'iv', fileid: file, paperKey: 'single', n: '3' });
     expect(sibling).not.toBeNull();
     expect(answerMapUrls(sibling!)[0]).toBe(`/paper-topic-answers/2022/${file}.json`);
-    expect(preferredAnswersUrl('portuguese', 2023, file, storage)).toBe(storage);
+    // 2023 Ordinary IV now has its own reviewed correction; use an untouched year.
+    expect(preferredAnswersUrl('portuguese', 2020, file, storage)).toBe(storage);
     expect(read(`scripts/paper-trail/answers/2022/${file}.json`)).toEqual(full);
   });
 });
