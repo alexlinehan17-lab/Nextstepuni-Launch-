@@ -60,8 +60,10 @@ describe('Home on a phone', () => {
     const launchpad = screen.getByRole('button', { name: 'Launchpad: Open your toolkit' });
     expect(launchpad).toHaveAttribute('data-coach', 'launchpad');
     fireEvent.click(launchpad);
-    fireEvent.click(screen.getByRole('button', { name: 'Feedback' }));
-    for (const fn of [p.onOpenMobileProfile, p.onGoToModules, p.onGoToDashboard, p.onGoToLearningPaths, p.onGoToJourney, p.onGoToInnovationZone, p.onOpenFeedback]) {
+    // No Feedback line at the foot of Home on a phone since area 15 (2 Dec 2026): the agreed Home board has none;
+    // Give feedback stays in the account sheet.
+    expect(screen.queryByRole('button', { name: 'Feedback' })).toBeNull();
+    for (const fn of [p.onOpenMobileProfile, p.onGoToModules, p.onGoToDashboard, p.onGoToLearningPaths, p.onGoToJourney, p.onGoToInnovationZone]) {
       expect(fn).toHaveBeenCalledOnce();
     }
   });

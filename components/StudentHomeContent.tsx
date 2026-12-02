@@ -47,6 +47,9 @@ export interface StudentHomeContentProps {
   goal?: ReactNode;
 }
 
+/** Home's Feedback line on a phone (off: the agreed Home board has none). */
+const SHOW_PHONE_FEEDBACK_LINE = false;
+
 export default function StudentHomeContent({ uid, userName, userAvatarSeed, hasUnreadNotifications, onOpenMobileProfile, onOpenFeedback, allCourses, userProgress, categoryTitles, studySessions = [], pointsBalance = 0, onSelectModule, onGoToStudy, onGoToModules, onGoToDashboard, onGoToLearningPaths, onGoToJourney, onGoToInnovationZone, layout = 'desk', plan, goal }: StudentHomeContentProps) {
   const now = new Date();
   const visit = getLastVisit(uid);
@@ -113,7 +116,9 @@ export default function StudentHomeContent({ uid, userName, userAvatarSeed, hasU
           {destinations.filter(item => item.go).map(item => <Row key={item.title} className="sh-go" coach={item.coach} title={item.title} meta={item.copy.replace(/\.$/, '')} onPress={item.go} label={`${item.title}: ${item.action}`} />)}
         </List>
       </section>
-      {onOpenFeedback ? <div className="sh-feedback-line"><TextButton tone="quiet" onClick={onOpenFeedback}>Feedback</TextButton></div> : null}
+      {/* The Feedback line at the foot: not on the agreed Home board, so not shown on a phone since area 15 (2 Dec
+          2026); Give feedback stays in the account sheet. The laptop's Feedback is unchanged. */}
+      {SHOW_PHONE_FEEDBACK_LINE && onOpenFeedback ? <div className="sh-feedback-line"><TextButton tone="quiet" onClick={onOpenFeedback}>Feedback</TextButton></div> : null}
     </main>;
   }
 
