@@ -89,7 +89,13 @@ for (const image of JSON.parse(read(boundaryDir + 'regions.json')).images) {
 const baselinePath = 'scripts/markbank/coverage-baseline.json';
 const baseline = JSON.parse(read(baselinePath)), previous = JSON.parse(old(baselinePath));
 previous['classical-studies'].contentHash = baseline['classical-studies'].contentHash;
-assert.equal(canonical(baseline), canonical(previous));
+// The independently reviewed Classical baseline is unchanged. Other subjects
+// follow the exact integrated main, including Lithuanian's reviewed source hash.
+const metadataMain = '7f74dd3c55442628c408e616e483d1bfb4e62b11';
+const mainBaseline = JSON.parse(execFileSync('git', ['show', `${metadataMain}:${baselinePath}`], { encoding: 'utf8' }));
+assert.equal(canonical(baseline['classical-studies']), canonical(previous['classical-studies']));
+const otherSubjects = value => Object.fromEntries(Object.entries(value).filter(([subject]) => subject !== 'classical-studies'));
+assert.equal(canonical(otherSubjects(baseline)), canonical(otherSubjects(mainBaseline)));
 const contentHash = hash(Buffer.concat(['higher', 'ordinary'].map(level => readFileSync(`components/MarkBank/cards/classical-studies/${level}.ts`)))).slice(0, 16);
 if (process.argv.includes('--update-content-hash')) {
   const previous = `"contentHash": "${baseline['classical-studies'].contentHash}"`;
@@ -97,7 +103,7 @@ if (process.argv.includes('--update-content-hash')) {
   writeFileSync(baselinePath, read(baselinePath).replace(previous, `"contentHash": "${contentHash}"`));
 }
 assert.equal(JSON.parse(read(baselinePath))['classical-studies'].contentHash, contentHash);
-const report = { base: review.base, cards: count, unchangedFullObjects: unchanged,
+const report = { base: review.base, metadataMain, cards: count, unchangedFullObjects: unchanged,
   changedOnlyReviewedScoring: review.records.map(r => r.id), questionWordingIdsAtlasAndSourcesUnchanged: true,
   unchangedTotals: 515, changedTotal: { id: 'clas-2023-ol-q9a', before: 4, after: 10, approval: 'pending' },
   staleFragmentClaimsIgnored: true, sourceRegionsReverified: 12, contentHash,

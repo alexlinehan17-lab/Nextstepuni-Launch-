@@ -1,0 +1,66 @@
+{
+  "id": "lt-2025-hl-b-3-c",
+  "base": "723187026853809ae985a90e939676ff634baa01",
+  "reason": "Question explicitly refers to both texts, but source reader previously offered only page10. Add complete original texts including illustrations and attribution; bound page10 to the shared instruction and chosen option(c), excluding adjacent options and whole-section80marks.",
+  "paperFileid": "LC550ALP000EV.pdf",
+  "paperSha256": "85999e32923056afbdb40d919c07697fbc859ba5aacf3359ad6a7eef346bc80b",
+  "regions": [
+    {
+      "p": 4,
+      "r": [
+        0.08,
+        0.198,
+        0.92,
+        0.88
+      ]
+    },
+    {
+      "p": 7,
+      "r": [
+        0.08,
+        0.109,
+        0.92,
+        0.882
+      ]
+    },
+    {
+      "p": 10,
+      "r": [
+        0.08,
+        0.112,
+        0.92,
+        0.168
+      ]
+    },
+    {
+      "p": 10,
+      "r": [
+        0.08,
+        0.386,
+        0.92,
+        0.431
+      ]
+    }
+  ],
+  "preserved": "Every card ID/order, prompt/stem, rubric, marks, scheme and taxonomy unchanged; other full objects unchanged.",
+  "actuallyViewed": true,
+  "coordinateConvention": "Normalised x0,y0,x1,y1 as consumed by CropView. Initial draft incorrectly used width/height; corrected before validation or release, retaining the reviewed pixel extents.",
+  "inspectedCrops": [
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/lithuanian-card-context-20261202/crop-1-page-4.png",
+      "sha256": "9a44d3dda3d407c35891ff7e78ed750fe5ae465c23a75b11ea40d0b6a7de1d1e"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/lithuanian-card-context-20261202/crop-2-page-7.png",
+      "sha256": "4e1763ab952023d77434d0e47edbeac8b75c9c7ecab895de9c8918bc090b8830"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/lithuanian-card-context-20261202/crop-3-page-10.png",
+      "sha256": "6db92064e653f9aef39918ecc2e5e919dcce8cd0f82343b26ad640a1f782616f"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/lithuanian-card-context-20261202/crop-4-page-10.png",
+      "sha256": "ee7066537e22d9fc83d8706be453d13c517073eb79eaae0999a9468e729b90f8"
+    }
+  ]
+}
