@@ -1,0 +1,86 @@
+{
+  "at": "2026-12-02T15:31:04.138398+00:00",
+  "cardId": "clas-2010-ol-t10iiid",
+  "status": "Accepted source-faithful contract using existing grouped-point controls; owner must generate and test actual successor.",
+  "actualInspection": [
+    {
+      "name": "t10iiid-question",
+      "documentKind": "exampapers",
+      "sourceFileid": "LC008GLP000EV",
+      "pdfPage": 6,
+      "region": [
+        0.106,
+        0.7675,
+        0.93,
+        0.788
+      ],
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008GLP000EV.pdf",
+      "sourceSha256": "c9b4b53b51ef94c9a2f9c668ea9086c006c2fb27223e901339eaa4e6b3837506",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/roman-next/t10iiid-question.png",
+      "imageSha256": "9d207e9f0c106242a38b1a91b29590b8ea3569a9ce2f37a1d8a4cdd5b44d6fdd",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-02T14:38:35.534615+00:00"
+    },
+    {
+      "name": "t10iiid-answer",
+      "documentKind": "markingschemes",
+      "sourceFileid": "LC008GLP000EV",
+      "pdfPage": 18,
+      "region": [
+        0.202,
+        0.52415,
+        0.655,
+        0.5425
+      ],
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/markingschemes/2010/LC008GLP000EV.pdf",
+      "sourceSha256": "7af7fa1b0bee08044f7c0f1947b259575eeb8f4987f047b0fcf2c643c8d1ed6f",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/roman-next/t10iiid-answer.png",
+      "imageSha256": "6a304e9eede4b0c144f06b6ccf2d09e5d54176c68d8bf903f80df45289a3a0a3",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-02T14:38:35.535487+00:00"
+    },
+    {
+      "name": "t10iii-context",
+      "documentKind": "exampapers",
+      "sourceFileid": "LC008GLP000EV",
+      "pdfPage": 6,
+      "region": [
+        0.106,
+        0.671,
+        0.584,
+        0.692
+      ],
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008GLP000EV.pdf",
+      "sourceSha256": "c9b4b53b51ef94c9a2f9c668ea9086c006c2fb27223e901339eaa4e6b3837506",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/roman-next/t10iii-context.png",
+      "imageSha256": "29b8a540be38b7323b490ab8ed8c029a817f681d127cd8d453eee545173ea4e5",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-02T14:38:35.534931+00:00"
+    }
+  ],
+  "sourceFinding": "The actual own scheme prints AND, not OR: (d)10marks.(5,5)Gladiatorial and animal fights. Source packet correctly says and; status/preflight explanatory prose saying or should be corrected.",
+  "contract": {
+    "verbatim": "10 marks. (5,5) Gladiatorial and animal fights.",
+    "options": [
+      "Gladiatorial",
+      "animal fights."
+    ],
+    "requiredRendering": "The full exact source phrase, including shared noun fights, must appear as the group label above both selectors. Its10marks prefix prevents the existing startsWith(firstOption) suppression in menuLabel. Do not remove the prefix without checking label visibility.",
+    "scoring": "Keep fixed10, anyN claimMax2/perOption5/openListtrue; untouched0, either listed or valid-other point5, any2distinctpoints10; no sum beyond10. General valid-other wording unchanged.",
+    "canonicalMatcher": "Full phrase and both exact source substrings pass current claimMatches against only the original own crop. The expanded noncontiguous Gladiatorial fights fails and is not required. No matcher change or exception.",
+    "changedFields": [
+      "rows[0].verbatim",
+      "rows[0].group.options[0]"
+    ],
+    "allOtherDraftFields": "unchanged"
+  },
+  "proposedCandidate": "audit-shared-noun-proposed-card-20261202.json",
+  "candidateSha256": "bca94c0fa5b12e3bfee2041085db5ce7fbc640c7bac10e72339e385860986a1d",
+  "remaining": [
+    "Owner generation/source replay",
+    "Regression verifies complete visible group label with5/10andopenotherstates",
+    "Actual approved four-mode card/source review",
+    "Main and live acceptance"
+  ],
+  "all25AuditCategoriesAndOwnQuestionRuleApplied": true
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-02T16:21:53.103Z",
+  "mainBase": "296f9f6e0007cf02d5c7052deb7d4ad4dbe6c588",
+  "acceptedEightHead": "dd131994cb9b97ac5629cc2585a716c63de62ad7",
+  "sourceHead": "8c253396473b65ff3d7e886e721df03ac3fcea16",
+  "cards": 644,
+  "priorMainFullObjectsAndOrderExact": 631,
+  "priorMainJoinsExact": 631,
+  "addedIds": [
+    "clas-2010-ol-t8ia-identify",
+    "clas-2010-ol-t8ia-location",
+    "clas-2010-ol-t8ib",
+    "clas-2010-ol-t8ic",
+    "clas-2010-ol-t8id",
+    "clas-2010-ol-t8iiia",
+    "clas-2010-ol-t8iiic",
+    "clas-2010-ol-t8iiid",
+    "clas-2010-ol-t10iib",
+    "clas-2010-ol-t10iiia",
+    "clas-2010-ol-t10iiib",
+    "clas-2010-ol-t10iiid",
+    "clas-2010-ol-t10iva"
+  ],
+  "addedPrintedPracticeMarks": 125,
+  "acceptedEightFullObjectsExact": true,
+  "acceptedEightObjectSha256": "f58f2c914db79c8c1af3970f6024d7cfd3258a0140397c461ddbad9f749e4d7e",
+  "runtimeFullObjectsSha256": "e2c83863014717a09e5b39ae73baf1cf26aee89bf9398abee634d2ba78b1b1b9",
+  "unplaced": 0,
+  "releaseScope": "Candidate thirteen-card union; current-main integration after490/495 and finalCI required.",
+  "romanVisualAcceptance": false,
+  "productionAcceptance": false
+}

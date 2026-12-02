@@ -1,0 +1,93 @@
+{
+  "at": "2026-12-02T19:50:24.414454+00:00",
+  "status": "CANONICALLY_REBUILT_THREE_REVIEWED_MATHS_PARENT_ROWS",
+  "base": "d756ed4256aa7b4ee2cfc93c1ccff1b3d72a3f03",
+  "failureRun": 46949551998,
+  "failedTest": "askThePapers exact canonical-index comparison",
+  "canonicalGenerator": "node scripts/landing/ask-topics.mjs",
+  "unchangedTopics": 843,
+  "unchangedPapers": 227,
+  "allQuestionIdentitiesPagesAndOrderExact": 3232,
+  "unchangedQuestionRows": 3229,
+  "changes": [
+    {
+      "paper": {
+        "subjectId": "mathematics",
+        "y": 2014,
+        "l": "H",
+        "f": "LC003ALP230EV.pdf",
+        "p": "Paper Two: Project Maths"
+      },
+      "question": "6",
+      "page": 9,
+      "beforeTopics": [
+        "mathematics-higher-geometry",
+        "mathematics-higher-geometry-constructions-proofs",
+        "papertrail/mathematics-1-0",
+        "papertrail/mathematics-1-3"
+      ],
+      "afterTopics": [
+        "mathematics-higher-geometry-constructions-proofs",
+        "mathematics-higher-geometry",
+        "papertrail/mathematics-1-0",
+        "papertrail/mathematics-1-3"
+      ]
+    },
+    {
+      "paper": {
+        "subjectId": "mathematics",
+        "y": 2012,
+        "l": "H",
+        "f": "LC003ALP230EV.pdf",
+        "p": "Paper Two: Project Maths"
+      },
+      "question": "6",
+      "page": 9,
+      "beforeTopics": [
+        "mathematics-higher-geometry",
+        "mathematics-higher-geometry-constructions-proofs",
+        "papertrail/mathematics-1-0"
+      ],
+      "afterTopics": [
+        "mathematics-higher-geometry-constructions-proofs",
+        "papertrail/mathematics-1-0"
+      ]
+    },
+    {
+      "paper": {
+        "subjectId": "mathematics",
+        "y": 2010,
+        "l": "H",
+        "f": "LC003ALP230EV.pdf",
+        "p": "Paper Two: Project Maths"
+      },
+      "question": "9",
+      "page": 14,
+      "beforeTopics": [
+        "mathematics-higher-statistics-inferential-statistics",
+        "mathematics-higher-statistics-z-scores",
+        "papertrail/mathematics-0-3",
+        "papertrail/mathematics-0-6"
+      ],
+      "afterTopics": [
+        "mathematics-higher-statistics-z-scores",
+        "mathematics-higher-probability",
+        "mathematics-higher-statistics-inferential-statistics",
+        "mathematics-higher-geometry-constructions-proofs",
+        "mathematics-higher-trigonometry-triangles",
+        "papertrail/mathematics-0-3",
+        "papertrail/mathematics-0-6"
+      ]
+    }
+  ],
+  "fileSha256": "c5b4cabe00ae46693325a60a93649418f452ad77b141a608543eb665b61f719b",
+  "cardAndAtlasSourceChanges": false,
+  "tests": {
+    "status": "PASS",
+    "suites": 3,
+    "checks": 23,
+    "log": "atlas-parent-landing-index-checks-20261202.log"
+  },
+  "liveAcceptance": false,
+  "deterministicSecondBuild": true
+}

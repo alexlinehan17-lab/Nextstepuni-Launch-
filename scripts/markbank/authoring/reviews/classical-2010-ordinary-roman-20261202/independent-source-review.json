@@ -1,0 +1,97 @@
+{
+  "at": "2026-12-02T14:52:37.697518+00:00",
+  "status": "PASS_SOURCE_SCOPE_FILING_GAP_EXPLICIT",
+  "cards": 6,
+  "sourceMarks": 45,
+  "draftsSha256": "0e80b1eb5aefaba5eb10eaac77448b1b7db36f8e4ebac2af2ca340da3cc50969",
+  "recordsSha256": "fd15a69d339df0bc18fa1ad7651f8828b9dd04cea69c416f1ad677be0c5d3a2c",
+  "actuallyInspectedImages": {
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/roman-next/t10ii-context.png": "d6dd4b0cedc6b619d13ed9173d0b90cb3d226d1cdfb2d3968d14d7a929898aba",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/roman-next/t10iia-question.png": "71c87b35a68682e6dff1c4ec9373aa6e6de3858cf44142931ff0beba8fb8cf2e",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/roman-next/t10iia-answer.png": "46798586445db9c7c5a4dfb74ca4cdac41beba12f8de762a6b94ae9041296a60",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/roman-next/t10iib-question.png": "a2b9e7793ecc557926883dd83107356161df5706deab1ebf4dff80764acd2211",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/roman-next/t10iib-answer.png": "88dbd5dbd68037e6fecbe670bcfdd0613da8d03622b09f95569f1ac4c8206a63",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/roman-next/t10iii-context.png": "29b8a540be38b7323b490ab8ed8c029a817f681d127cd8d453eee545173ea4e5",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/roman-next/t10iiia-question.png": "97d0b059d8c26604adc9528029334770833a572d41c5272c3981fc4eaf12d3db",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/roman-next/t10iiia-answer.png": "ad437e690ae4a4ed5a44f87b5ab0de3077d12832f810a4e636c47b71940dba5f",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/roman-next/t10iiib-question.png": "3a27ea3dfc167e1673eee22489e7dbaeda06267da8c444370332093b836ef8d1",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/roman-next/t10iiib-answer.png": "63a9863124b940929075b8b8e9d1732f8fb0fe6dcc2f7c3f9aaedf7b32ac745d",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/roman-next/t10iiid-question.png": "9d207e9f0c106242a38b1a91b29590b8ea3569a9ce2f37a1d8a4cdd5b44d6fdd",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/roman-next/t10iiid-answer.png": "6a304e9eede4b0c144f06b6ccf2d09e5d54176c68d8bf903f80df45289a3a0a3",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/roman-next/t10iv-context.png": "4dbd71e0f1e831fc34c1d7c292ed88f4df66a89879c75c82e0294453843f2381",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/roman-next/t10iva-question.png": "16c839dd9086f855248af3abf29f4f95dd868cf27e5b0ec9af3ec712bae2d4ef",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/roman-next/t10iva-answer.png": "2263663761df1647aac75bef954e865e4dfd4326e3a2ac8a1c1606b623c871f7",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/roman-next/roman-photograph-credit.png": "1fec825e2d5e7d42bf8d178ec9f479ee37577f64ef47233665b41d2e871eb29b",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/roman-next/photograph-f.png": "565d2eb885e053b62740f5aa8ecfdda4a22f3824c14659712ff1a212a869d9c6",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/roman-next/photograph-g.png": "66ab498eac2a01a2fbda7cb02d1d85669864318c2a6eb327f4a7d8666d3944da",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/roman-next/photograph-h.png": "c8611c22a9d3c753f0f0055c48d1bc7a28ebe4a837dba398190575301c6ec6d7",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/general-valid-other-points.png": "e045941feffdcee9eb863e152ea7ff68e688be12e011abe655f5ebfe20c0a96d",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/exampapers-LC008GLP000EV-06.png": "b5659662c081fe92218c747e0ece63ba51560215a01b23c8efdf3880a2fcd087",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/markingschemes-LC008GLP000EV-18.png": "35f1e9b9055f74f626f28d2e474a9dd4526bd991d5807588c7ac23d3d8135a48",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/exampapers-LC008GLP004EV-04.png": "6fb5e20da8c968154b2f120485e60e807c7fcccc8c1605d628548170c5ab35c3",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/exampapers-LC008GLP004EV-05.png": "b8fe2211772c8a1009f250ea424d46705f5af5d4c663b9e8ccd0680f446c069d"
+  },
+  "originalSourceHashes": {
+    "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008GLP000EV.pdf": "c9b4b53b51ef94c9a2f9c668ea9086c006c2fb27223e901339eaa4e6b3837506",
+    "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008GLP004EV.pdf": "b8e7329f9826312fda9768c346b7bf00289816c122ac96cba12af4acac2a3a94",
+    "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/markingschemes/2010/LC008GLP000EV.pdf": "7af7fa1b0bee08044f7c0f1947b259575eeb8f4987f047b0fcf2c643c8d1ed6f"
+  },
+  "bindingOccurrences": 30,
+  "readerAFilingsRead": false,
+  "blindFilings": [
+    {
+      "id": "clas-2010-ol-t10iia",
+      "marks": 5,
+      "legacyTopicId": "classical-studies-legacy-10",
+      "heading": null,
+      "reason": "Identify Ara Pacis as a Roman religious monument. The eight present headings have no faithful general Roman-art/monument heading; this is not one of the specified temples, funerary practice, or a request to identify an emperor."
+    },
+    {
+      "id": "clas-2010-ol-t10iib",
+      "marks": 5,
+      "legacyTopicId": "classical-studies-legacy-10",
+      "heading": "classical-studies-ordinary-power-and-identity",
+      "reason": "Identify the Roman emperor represented: political identity. Retain the legacyRomanArt specification, not a claim that Augustus is the currently prescribed leader."
+    },
+    {
+      "id": "clas-2010-ol-t10iiia",
+      "marks": 5,
+      "legacyTopicId": "classical-studies-legacy-10",
+      "heading": "classical-studies-ordinary-roman-spectacle",
+      "reason": "Locate the pictured amphitheatre as a setting of Roman public entertainment."
+    },
+    {
+      "id": "clas-2010-ol-t10iiib",
+      "marks": 10,
+      "legacyTopicId": "classical-studies-legacy-10",
+      "heading": "classical-studies-ordinary-roman-spectacle",
+      "reason": "Historical suppression of shows in the pictured amphitheatre after riots and deaths."
+    },
+    {
+      "id": "clas-2010-ol-t10iiid",
+      "marks": 10,
+      "legacyTopicId": "classical-studies-legacy-10",
+      "heading": "classical-studies-ordinary-roman-spectacle",
+      "reason": "Types of public entertainment in amphitheatres, with explicit5+5 awards and valid-other-points instruction."
+    },
+    {
+      "id": "clas-2010-ol-t10iva",
+      "marks": 10,
+      "legacyTopicId": "classical-studies-legacy-10",
+      "heading": "classical-studies-ordinary-power-and-identity",
+      "reason": "Identify the historical battle depicted in the Alexander mosaic. The task concerns the military event, not generic mosaic technique or visual criticism. Issus10/Gaugamela8 are mutually exclusive published answer prices."
+    }
+  ],
+  "filingGap": [
+    "clas-2010-ol-t10iia"
+  ],
+  "transcriptionDisposition": "Gladiatorial and animal fights -> Gladiatorial fights / animal fights preserves the shared noun and exactlytwo source meanings. Original combined phrase and5+5 remain in the inspected scheme reader; no added criterion or invented answer. This is explicit grammatical expansion, not two contiguous verbatim quotes.",
+  "conditions": [
+    "Keep the battle result restricted to0/8/10; Issus10 and Gaugamela8 are alternative credit, never added.",
+    "Keep the amphitheatre ban as one10-mark explanation, not separately invented5-mark riot/death prices.",
+    "Keep the published5+5 entertainment allocation and general valid-other-points rule.",
+    "AraPacis monument identification needs canonical legacyRomanArt/monuments filing before release, not a localtopic or unrelatedcurrentTemples heading.",
+    "Five other filings have faithful umbrella homes as recorded; all remain2010legacy10."
+  ],
+  "scope": "Source/crop/assessment-contract and independent filing review only. Runtime, approved-design, whole-paper-completeness and live checks remain with the owner. Not a blanket acceptance of other questions on the inspected pages."
+}

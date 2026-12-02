@@ -124,7 +124,13 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
   }, [level]);
   // A new topic starts with fresh level + year filters.
   const focusUsed = useRef(false);
+  const filterScope = useRef<string | null>(null);
   useEffect(() => {
+    // Replayed setup for the same topic must keep its link focus or the
+    // student's selected filters. A different topic still starts afresh.
+    const scope = JSON.stringify([subtopicId, subjectId, restore?.subjectId, restore?.subtopicId, restore?.level]);
+    if (filterScope.current === scope) return;
+    filterScope.current = scope;
     if (!focusUsed.current && focus && boot?.subjectId === subjectId && boot?.subtopicId === subtopicId) {
       focusUsed.current = true;
       setLevelFilter(focus.level ?? 'all');

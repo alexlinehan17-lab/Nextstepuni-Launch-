@@ -1,0 +1,38 @@
+{
+  "at": "2026-12-02T14:46:30.805233+00:00",
+  "base": "37e5131da30cd4083e855de55f88d1d6fa1e07e7",
+  "priorCards": 631,
+  "draftAdditions": 8,
+  "draftTotal": 639,
+  "newPrintedPracticeMarks": 85,
+  "ids": [
+    "clas-2010-ol-t8ia-identify",
+    "clas-2010-ol-t8ia-location",
+    "clas-2010-ol-t8ib",
+    "clas-2010-ol-t8ic",
+    "clas-2010-ol-t8id",
+    "clas-2010-ol-t8iiia",
+    "clas-2010-ol-t8iiic",
+    "clas-2010-ol-t8iiid"
+  ],
+  "newFigures": [
+    "classical-studies-2010-ol-photograph-a",
+    "classical-studies-2010-ol-photograph-c"
+  ],
+  "sourceScope": "Eight exact independently accepted source objects, attribution-only successor and exact printed location-row successor; own-source/filing acceptance complete, runtime/approved-design/live pending.",
+  "pending": [
+    "Current approved four-mode review",
+    "Latest-main CI and live release"
+  ],
+  "runtimeValidation": {
+    "canonicalCards": 639,
+    "drops": 0,
+    "tests": 464,
+    "suites": 11,
+    "configuredTypes": "PASS",
+    "scopedLint": "PASS",
+    "coverage": 654,
+    "denominator": 2599,
+    "open": 1880
+  }
+}

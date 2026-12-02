@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-02T15:19:19.063200+00:00",
+  "status": "PASS_EXACT_BASE_TREE_AND_UNCHANGED_CHECKED_RESULT",
+  "sourceBase": "37e5131da30cd4083e855de55f88d1d6fa1e07e7",
+  "releasedMain": "296f9f6e0007cf02d5c7052deb7d4ad4dbe6c588",
+  "equalBaseTree": "65d47670b313a932bbc76ca89daed0cee9a6403b",
+  "checkedAuthoringHead": "bab262659e6ce2799f3f5bfdcf7ab6429f4add81",
+  "checkedAuthoringTree": "d8ec9f273c36249217ebe0887e521b32e8e7a3f9",
+  "ancestryMerge": "6180f3307fcf9747626446f0bbb6bc85f3ccfea9",
+  "resultTree": "d8ec9f273c36249217ebe0887e521b32e8e7a3f9",
+  "reason": "Main is a squash of the exact source base; recording ancestry introduces no content. Canonical regeneration and464checks ran against exactly this result tree."
+}

@@ -20,6 +20,8 @@ import {
 import { browseTopicIdsForQuestion, questionsForTopics, topicsForPaper } from '../components/PaperTrail/topics';
 import VaultQuestionCard from '../components/PaperTrail/VaultQuestionCard';
 import russianAliases from '../scripts/atlas-model/question-aliases/russian.json';
+import coveredParents from './fixtures/atlasCoveredParentRows.json';
+import { PAPER_TRAIL_INDEX } from '../paperTrailData';
 
 type AliasRow = [string, number, string, string, string, string[]];
 const MODEL_DIR = path.join(__dirname, '..', 'data', 'atlasModel');
@@ -40,6 +42,37 @@ const row = (atlas: string, year: number, level: string, fileid: string, n: stri
 };
 
 describe('question aliases', () => {
+  it('every previously counter-only parent now exposes exactly its reviewed existing cards', () => {
+    const parents = coveredParents.rows as AliasRow[];
+    expect(parents).toHaveLength(2448);
+    expect(parents.reduce((total, parent) => total + parent[5].length, 0)).toBe(11324);
+    for (const [atlas, year, level, fileid, n, cardIds] of parents) {
+      const where = `${atlas} ${year} ${level} ${fileid} ${n}`;
+      expect(isQuestionAlias(atlas, year, level, fileid, n), where).toBe(true);
+      expect(ids(asksForQuestion(atlas, year, level, fileid, n)).sort(), where).toEqual(cardIds);
+    }
+  });
+
+  it('the seventeen obsolete French page-counter rows do not become question aliases', () => {
+    for (const [year, last] of [[2015, 9], [2017, 8]]) {
+      for (let n = 1; n <= last; n++) {
+        expect(isQuestionAlias('french', year, 'ordinary', 'LC010GLP000EV.pdf', String(n))).toBe(false);
+      }
+    }
+  });
+
+  it('an Irish writing container uses its real tasks without creating a story task or moving their own links', () => {
+    const asks = asksForQuestion('irish', 2026, 'foundation', 'LC001BLP100IV.pdf', '3');
+    expect(ids(asks)).toEqual(['irish-2026-fl-w-4a', 'irish-2026-fl-w-4b', 'irish-2026-fl-w-5a', 'irish-2026-fl-w-5b']);
+    expect(new Set(modelTopicsForQuestion('irish', 2026, 'foundation', 'LC001BLP100IV.pdf', '3'))).toEqual(new Set([
+      'irish-foundation-write-a-notice', 'irish-foundation-write-a-letter', 'irish-foundation-write-from-pictures',
+    ]));
+    for (const ask of asks) {
+      expect(params(atlasLinkForCard(ask.cardId)!.href).get('q')).toBe(ask.n);
+      expect(ask.n).not.toBe('3');
+    }
+  });
+
   it('an older Russian row shows the cards of the question it stands for, under their headings', () => {
     // 2018 Ordinary, Section I A, Text 1: the older row "1" over the parts ir1-i to ir1-vii and the language-awareness
     // task inside it (la1, filed under a heading of its own).
@@ -98,12 +131,15 @@ describe('question aliases', () => {
 
   it('every alias names an Atlas row with no card of its own, and resolves only to cards of the same subject, year, level and booklet', () => {
     const withAliases = modelFiles.filter(f => f.aliases).map(f => f.subjectId).sort();
-    expect(withAliases).toEqual(['japanese', 'russian']);
+    expect(withAliases).toEqual(['accounting', 'agricultural-science', 'french', 'irish', 'japanese', 'maths', 'russian']);
     for (const file of modelFiles) {
       for (const [atlas, year, level, fileid, n, cardIds] of file.aliases ?? []) {
         const where = `${file.subjectId} ${year} ${level} ${fileid} ${n}`;
         expect(cardIds.length, where).toBeGreaterThan(0);
-        expect(topicsForPaper(atlas, year, level as never, 'ev', fileid)?.q.some(q => q.n === n), where).toBe(true);
+        const indexed = (PAPER_TRAIL_INDEX[atlas] ?? []).find(entry => entry.year === year
+          && entry.level === level && entry.papers.some(paper => paper.doc.f === fileid));
+        expect(indexed, where).toBeDefined();
+        expect(topicsForPaper(atlas, year, level as never, indexed!.lang, fileid)?.q.some(q => q.n === n), where).toBe(true);
         expect(isQuestionAlias(atlas, year, level, fileid, n), where).toBe(true);
         const asks = asksForQuestion(atlas, year, level, fileid, n);
         expect(ids(asks), where).toEqual(cardIds);

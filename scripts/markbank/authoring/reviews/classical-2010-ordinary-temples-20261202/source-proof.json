@@ -1,0 +1,646 @@
+{
+  "acceptedDraftSha256": "7b10258fc878ac99562bc3014d771c72924b9c66db8dc764c92c7e93f841a97a",
+  "acceptedPreAttributionSha256": "7a36f8524e1d00368a5b78a5d0e25332695e65c4f758939ee5e61ecf3c268955",
+  "ownSourceRegionBindings": [
+    {
+      "id": "clas-2010-ol-t8ia-identify",
+      "label": "PRINTED QUESTION",
+      "documentKind": "exampapers",
+      "sourceFileid": "LC008GLP000EV",
+      "page": 5,
+      "region": [
+        0.058,
+        0.554,
+        0.5685,
+        0.575
+      ],
+      "file": "source-t8ia-identify-question.png",
+      "sha256": "41f84a73a7e2aed14f3329b60256489828cb57631491a6f321482a8bc151475b"
+    },
+    {
+      "id": "clas-2010-ol-t8ia-identify",
+      "label": "Photograph A",
+      "documentKind": "exampapers",
+      "sourceFileid": "LC008GLP004EV",
+      "page": 1,
+      "region": [
+        0.04,
+        0.21,
+        0.9,
+        0.74
+      ],
+      "file": "source-photograph-a.png",
+      "sha256": "ba169e258f54e0219702a3d4bf9beda3a4cc4854daf663d12ba89c103bad0952"
+    },
+    {
+      "id": "clas-2010-ol-t8ia-identify",
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "documentKind": "markingschemes",
+      "sourceFileid": "LC008GLP000EV",
+      "page": 15,
+      "region": [
+        0.354,
+        0.1545,
+        0.507,
+        0.176
+      ],
+      "file": "source-t8ia-identify-answer.png",
+      "sha256": "c3305ff9722a60cff88b477684616f47fc06d1a3b41907ebf09a34ed90a40cfe"
+    },
+    {
+      "id": "clas-2010-ol-t8ia-identify",
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "documentKind": "markingschemes",
+      "sourceFileid": "LC008GLP000EV",
+      "page": 15,
+      "region": [
+        0.262,
+        0.1545,
+        0.35,
+        0.176
+      ],
+      "file": "source-t8ia-shared-allocation.png",
+      "sha256": "f1404e330b2beb5dd316ba3736a08ff50c590d162bdf2b2bb5ce8dd270c6d1c1"
+    },
+    {
+      "id": "clas-2010-ol-t8ia-identify",
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "documentKind": "markingschemes",
+      "sourceFileid": "LC008GLP000EV",
+      "page": 3,
+      "region": [
+        0.143,
+        0.123,
+        0.84,
+        0.151
+      ],
+      "file": "source-general-valid-other-points.png",
+      "sha256": "e045941feffdcee9eb863e152ea7ff68e688be12e011abe655f5ebfe20c0a96d"
+    },
+    {
+      "id": "clas-2010-ol-t8ia-location",
+      "label": "PRINTED QUESTION",
+      "documentKind": "exampapers",
+      "sourceFileid": "LC008GLP000EV",
+      "page": 5,
+      "region": [
+        0.2075,
+        0.554,
+        0.5685,
+        0.575
+      ],
+      "file": "source-t8i-reference-context.png",
+      "sha256": "8cb1a36c322379075df674dcb008df011e92e0411c12c6a175e0952c7e9fe8c4"
+    },
+    {
+      "id": "clas-2010-ol-t8ia-location",
+      "label": "PRINTED QUESTION",
+      "documentKind": "exampapers",
+      "sourceFileid": "LC008GLP000EV",
+      "page": 5,
+      "region": [
+        0.5695,
+        0.554,
+        0.779,
+        0.575
+      ],
+      "file": "source-t8ia-location-question.png",
+      "sha256": "216e6b0fdf7842b3fa00f1e801a4f2adb8e0ff080a729bec034e5ae7c83c0516"
+    },
+    {
+      "id": "clas-2010-ol-t8ia-location",
+      "label": "Photograph A",
+      "documentKind": "exampapers",
+      "sourceFileid": "LC008GLP004EV",
+      "page": 1,
+      "region": [
+        0.04,
+        0.21,
+        0.9,
+        0.74
+      ],
+      "file": "source-photograph-a.png",
+      "sha256": "ba169e258f54e0219702a3d4bf9beda3a4cc4854daf663d12ba89c103bad0952"
+    },
+    {
+      "id": "clas-2010-ol-t8ia-location",
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "documentKind": "markingschemes",
+      "sourceFileid": "LC008GLP000EV",
+      "page": 15,
+      "region": [
+        0.508,
+        0.1545,
+        0.734,
+        0.176
+      ],
+      "file": "source-t8ia-location-answer.png",
+      "sha256": "74db09716e0e3be1ae7ec02ac93a22cb314971b422a4449596e7e98fe4a79a3a"
+    },
+    {
+      "id": "clas-2010-ol-t8ia-location",
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "documentKind": "markingschemes",
+      "sourceFileid": "LC008GLP000EV",
+      "page": 15,
+      "region": [
+        0.262,
+        0.1545,
+        0.35,
+        0.176
+      ],
+      "file": "source-t8ia-shared-allocation.png",
+      "sha256": "f1404e330b2beb5dd316ba3736a08ff50c590d162bdf2b2bb5ce8dd270c6d1c1"
+    },
+    {
+      "id": "clas-2010-ol-t8ia-location",
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "documentKind": "markingschemes",
+      "sourceFileid": "LC008GLP000EV",
+      "page": 3,
+      "region": [
+        0.143,
+        0.123,
+        0.84,
+        0.151
+      ],
+      "file": "source-general-valid-other-points.png",
+      "sha256": "e045941feffdcee9eb863e152ea7ff68e688be12e011abe655f5ebfe20c0a96d"
+    },
+    {
+      "id": "clas-2010-ol-t8ib",
+      "label": "PRINTED QUESTION",
+      "documentKind": "exampapers",
+      "sourceFileid": "LC008GLP000EV",
+      "page": 5,
+      "region": [
+        0.2075,
+        0.554,
+        0.5685,
+        0.575
+      ],
+      "file": "source-t8i-reference-context.png",
+      "sha256": "8cb1a36c322379075df674dcb008df011e92e0411c12c6a175e0952c7e9fe8c4"
+    },
+    {
+      "id": "clas-2010-ol-t8ib",
+      "label": "PRINTED QUESTION",
+      "documentKind": "exampapers",
+      "sourceFileid": "LC008GLP000EV",
+      "page": 5,
+      "region": [
+        0.106,
+        0.5745,
+        0.929,
+        0.595
+      ],
+      "file": "source-t8ib-question.png",
+      "sha256": "344bab495b15ef3d21edf6c4ec4496e7f3c0b70fe6f0570971a467ec01ddcd90"
+    },
+    {
+      "id": "clas-2010-ol-t8ib",
+      "label": "Photograph A",
+      "documentKind": "exampapers",
+      "sourceFileid": "LC008GLP004EV",
+      "page": 1,
+      "region": [
+        0.04,
+        0.21,
+        0.9,
+        0.74
+      ],
+      "file": "source-photograph-a.png",
+      "sha256": "ba169e258f54e0219702a3d4bf9beda3a4cc4854daf663d12ba89c103bad0952"
+    },
+    {
+      "id": "clas-2010-ol-t8ib",
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "documentKind": "markingschemes",
+      "sourceFileid": "LC008GLP000EV",
+      "page": 15,
+      "region": [
+        0.202,
+        0.1865,
+        0.42,
+        0.208
+      ],
+      "file": "source-t8ib-answer.png",
+      "sha256": "dd30a912c0ea68dc1ae8a6aa1ca297b621960e281240a139e37be44bbf0a1c4f"
+    },
+    {
+      "id": "clas-2010-ol-t8ib",
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "documentKind": "markingschemes",
+      "sourceFileid": "LC008GLP000EV",
+      "page": 3,
+      "region": [
+        0.143,
+        0.123,
+        0.84,
+        0.151
+      ],
+      "file": "source-general-valid-other-points.png",
+      "sha256": "e045941feffdcee9eb863e152ea7ff68e688be12e011abe655f5ebfe20c0a96d"
+    },
+    {
+      "id": "clas-2010-ol-t8ic",
+      "label": "PRINTED QUESTION",
+      "documentKind": "exampapers",
+      "sourceFileid": "LC008GLP000EV",
+      "page": 5,
+      "region": [
+        0.2075,
+        0.554,
+        0.5685,
+        0.575
+      ],
+      "file": "source-t8i-reference-context.png",
+      "sha256": "8cb1a36c322379075df674dcb008df011e92e0411c12c6a175e0952c7e9fe8c4"
+    },
+    {
+      "id": "clas-2010-ol-t8ic",
+      "label": "PRINTED QUESTION",
+      "documentKind": "exampapers",
+      "sourceFileid": "LC008GLP000EV",
+      "page": 5,
+      "region": [
+        0.106,
+        0.5945,
+        0.929,
+        0.615
+      ],
+      "file": "source-t8ic-question.png",
+      "sha256": "9e8f919958b93fe3d66eda7920720231bec095a743a68a9259527c479ac8ce61"
+    },
+    {
+      "id": "clas-2010-ol-t8ic",
+      "label": "Photograph A",
+      "documentKind": "exampapers",
+      "sourceFileid": "LC008GLP004EV",
+      "page": 1,
+      "region": [
+        0.04,
+        0.21,
+        0.9,
+        0.74
+      ],
+      "file": "source-photograph-a.png",
+      "sha256": "ba169e258f54e0219702a3d4bf9beda3a4cc4854daf663d12ba89c103bad0952"
+    },
+    {
+      "id": "clas-2010-ol-t8ic",
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "documentKind": "markingschemes",
+      "sourceFileid": "LC008GLP000EV",
+      "page": 15,
+      "region": [
+        0.202,
+        0.2185,
+        0.825,
+        0.304
+      ],
+      "file": "source-t8ic-answer.png",
+      "sha256": "9e337270f525d2dad979215cb7d1431198ad435751c607a79126d8ae60f4463f"
+    },
+    {
+      "id": "clas-2010-ol-t8ic",
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "documentKind": "markingschemes",
+      "sourceFileid": "LC008GLP000EV",
+      "page": 3,
+      "region": [
+        0.143,
+        0.123,
+        0.84,
+        0.151
+      ],
+      "file": "source-general-valid-other-points.png",
+      "sha256": "e045941feffdcee9eb863e152ea7ff68e688be12e011abe655f5ebfe20c0a96d"
+    },
+    {
+      "id": "clas-2010-ol-t8id",
+      "label": "PRINTED QUESTION",
+      "documentKind": "exampapers",
+      "sourceFileid": "LC008GLP000EV",
+      "page": 5,
+      "region": [
+        0.2075,
+        0.554,
+        0.5685,
+        0.575
+      ],
+      "file": "source-t8i-reference-context.png",
+      "sha256": "8cb1a36c322379075df674dcb008df011e92e0411c12c6a175e0952c7e9fe8c4"
+    },
+    {
+      "id": "clas-2010-ol-t8id",
+      "label": "PRINTED QUESTION",
+      "documentKind": "exampapers",
+      "sourceFileid": "LC008GLP000EV",
+      "page": 5,
+      "region": [
+        0.106,
+        0.6145,
+        0.929,
+        0.635
+      ],
+      "file": "source-t8id-question.png",
+      "sha256": "8367605b48d50ba23abb520d9dffd7b265830bb8af8e57e5cca1ac2bd3994cb8"
+    },
+    {
+      "id": "clas-2010-ol-t8id",
+      "label": "Photograph A",
+      "documentKind": "exampapers",
+      "sourceFileid": "LC008GLP004EV",
+      "page": 1,
+      "region": [
+        0.04,
+        0.21,
+        0.9,
+        0.74
+      ],
+      "file": "source-photograph-a.png",
+      "sha256": "ba169e258f54e0219702a3d4bf9beda3a4cc4854daf663d12ba89c103bad0952"
+    },
+    {
+      "id": "clas-2010-ol-t8id",
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "documentKind": "markingschemes",
+      "sourceFileid": "LC008GLP000EV",
+      "page": 15,
+      "region": [
+        0.202,
+        0.3145,
+        0.821,
+        0.368
+      ],
+      "file": "source-t8id-answer.png",
+      "sha256": "adca3bd067f7db91b15a6f5086262e4e6945dce3ba0e6083e1267b45101c03af"
+    },
+    {
+      "id": "clas-2010-ol-t8id",
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "documentKind": "markingschemes",
+      "sourceFileid": "LC008GLP000EV",
+      "page": 3,
+      "region": [
+        0.143,
+        0.123,
+        0.84,
+        0.151
+      ],
+      "file": "source-general-valid-other-points.png",
+      "sha256": "e045941feffdcee9eb863e152ea7ff68e688be12e011abe655f5ebfe20c0a96d"
+    },
+    {
+      "id": "clas-2010-ol-t8iiia",
+      "label": "PRINTED QUESTION",
+      "documentKind": "exampapers",
+      "sourceFileid": "LC008GLP000EV",
+      "page": 5,
+      "region": [
+        0.107,
+        0.7425,
+        0.497,
+        0.763
+      ],
+      "file": "source-t8iii-reference-context.png",
+      "sha256": "caa9d5c62c69d28204d3823b91ec5fc4524b6d47fe66e054f3529e1446ed4533"
+    },
+    {
+      "id": "clas-2010-ol-t8iiia",
+      "label": "PRINTED QUESTION",
+      "documentKind": "exampapers",
+      "sourceFileid": "LC008GLP000EV",
+      "page": 5,
+      "region": [
+        0.106,
+        0.7645,
+        0.929,
+        0.785
+      ],
+      "file": "source-t8iiia-question.png",
+      "sha256": "ff4ec3594a3c7851291d5e8ef3b79b3e1b8e90d5f82c032c7dc7efcd8a0ef9e7"
+    },
+    {
+      "id": "clas-2010-ol-t8iiia",
+      "label": "Photograph C",
+      "documentKind": "exampapers",
+      "sourceFileid": "LC008GLP004EV",
+      "page": 3,
+      "region": [
+        0.04,
+        0.02,
+        0.9,
+        0.26
+      ],
+      "file": "source-photograph-c.png",
+      "sha256": "8d74083de9c2b07a2f70b1a40bdfe606bee2426655dbcab65f7239600a57083c"
+    },
+    {
+      "id": "clas-2010-ol-t8iiia",
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "documentKind": "markingschemes",
+      "sourceFileid": "LC008GLP000EV",
+      "page": 15,
+      "region": [
+        0.145,
+        0.601,
+        0.585,
+        0.623
+      ],
+      "file": "source-t8iiia-answer.png",
+      "sha256": "ab21c1614eb7be65d3680fc36f28e0eb3c7c9e26b054c38da6fb44d08049a1a1"
+    },
+    {
+      "id": "clas-2010-ol-t8iiia",
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "documentKind": "markingschemes",
+      "sourceFileid": "LC008GLP000EV",
+      "page": 3,
+      "region": [
+        0.143,
+        0.123,
+        0.84,
+        0.151
+      ],
+      "file": "source-general-valid-other-points.png",
+      "sha256": "e045941feffdcee9eb863e152ea7ff68e688be12e011abe655f5ebfe20c0a96d"
+    },
+    {
+      "id": "clas-2010-ol-t8iiic",
+      "label": "PRINTED QUESTION",
+      "documentKind": "exampapers",
+      "sourceFileid": "LC008GLP000EV",
+      "page": 5,
+      "region": [
+        0.107,
+        0.7425,
+        0.497,
+        0.763
+      ],
+      "file": "source-t8iii-reference-context.png",
+      "sha256": "caa9d5c62c69d28204d3823b91ec5fc4524b6d47fe66e054f3529e1446ed4533"
+    },
+    {
+      "id": "clas-2010-ol-t8iiic",
+      "label": "PRINTED QUESTION",
+      "documentKind": "exampapers",
+      "sourceFileid": "LC008GLP000EV",
+      "page": 5,
+      "region": [
+        0.106,
+        0.8045,
+        0.929,
+        0.825
+      ],
+      "file": "source-t8iiic-question.png",
+      "sha256": "d2d46c67290daba302ee479ffd5b378287783e6227d6986233bc675a453319c3"
+    },
+    {
+      "id": "clas-2010-ol-t8iiic",
+      "label": "Photograph C",
+      "documentKind": "exampapers",
+      "sourceFileid": "LC008GLP004EV",
+      "page": 3,
+      "region": [
+        0.04,
+        0.02,
+        0.9,
+        0.26
+      ],
+      "file": "source-photograph-c.png",
+      "sha256": "8d74083de9c2b07a2f70b1a40bdfe606bee2426655dbcab65f7239600a57083c"
+    },
+    {
+      "id": "clas-2010-ol-t8iiic",
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "documentKind": "markingschemes",
+      "sourceFileid": "LC008GLP000EV",
+      "page": 15,
+      "region": [
+        0.202,
+        0.6805,
+        0.839,
+        0.766
+      ],
+      "file": "source-t8iiic-answer.png",
+      "sha256": "420e5ce1b665cbeb4d3fbbe54cd50bdfd730a653a04e320ddc4b5fe1b091bf1a"
+    },
+    {
+      "id": "clas-2010-ol-t8iiic",
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "documentKind": "markingschemes",
+      "sourceFileid": "LC008GLP000EV",
+      "page": 3,
+      "region": [
+        0.143,
+        0.123,
+        0.84,
+        0.151
+      ],
+      "file": "source-general-valid-other-points.png",
+      "sha256": "e045941feffdcee9eb863e152ea7ff68e688be12e011abe655f5ebfe20c0a96d"
+    },
+    {
+      "id": "clas-2010-ol-t8iiid",
+      "label": "PRINTED QUESTION",
+      "documentKind": "exampapers",
+      "sourceFileid": "LC008GLP000EV",
+      "page": 5,
+      "region": [
+        0.107,
+        0.7425,
+        0.497,
+        0.763
+      ],
+      "file": "source-t8iii-reference-context.png",
+      "sha256": "caa9d5c62c69d28204d3823b91ec5fc4524b6d47fe66e054f3529e1446ed4533"
+    },
+    {
+      "id": "clas-2010-ol-t8iiid",
+      "label": "PRINTED QUESTION",
+      "documentKind": "exampapers",
+      "sourceFileid": "LC008GLP000EV",
+      "page": 5,
+      "region": [
+        0.106,
+        0.8245,
+        0.929,
+        0.845
+      ],
+      "file": "source-t8iiid-question.png",
+      "sha256": "061202dbb8353c9e8e919dc5a76aa639a5f21d82340e195e0889f68f9cc803f4"
+    },
+    {
+      "id": "clas-2010-ol-t8iiid",
+      "label": "Photograph C",
+      "documentKind": "exampapers",
+      "sourceFileid": "LC008GLP004EV",
+      "page": 3,
+      "region": [
+        0.04,
+        0.02,
+        0.9,
+        0.26
+      ],
+      "file": "source-photograph-c.png",
+      "sha256": "8d74083de9c2b07a2f70b1a40bdfe606bee2426655dbcab65f7239600a57083c"
+    },
+    {
+      "id": "clas-2010-ol-t8iiid",
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "documentKind": "markingschemes",
+      "sourceFileid": "LC008GLP000EV",
+      "page": 15,
+      "region": [
+        0.202,
+        0.776,
+        0.741,
+        0.798
+      ],
+      "file": "source-t8iiid-answer.png",
+      "sha256": "fae5f1a1f5cb08f6f074099147299e5cebce3fb337b39f8fd06ebd1cfcafe44f"
+    },
+    {
+      "id": "clas-2010-ol-t8iiid",
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "documentKind": "markingschemes",
+      "sourceFileid": "LC008GLP000EV",
+      "page": 3,
+      "region": [
+        0.143,
+        0.123,
+        0.84,
+        0.151
+      ],
+      "file": "source-general-valid-other-points.png",
+      "sha256": "e045941feffdcee9eb863e152ea7ff68e688be12e011abe655f5ebfe20c0a96d"
+    }
+  ],
+  "sourceRegionsCopied": 22,
+  "originalSources": [
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008GLP000EV.pdf",
+      "sha256": "c9b4b53b51ef94c9a2f9c668ea9086c006c2fb27223e901339eaa4e6b3837506",
+      "bytes": 168818
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008GLP004EV.pdf",
+      "sha256": "b8e7329f9826312fda9768c346b7bf00289816c122ac96cba12af4acac2a3a94",
+      "bytes": 15015554
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/markingschemes/2010/LC008GLP000EV.pdf",
+      "sha256": "7af7fa1b0bee08044f7c0f1947b259575eeb8f4987f047b0fcf2c643c8d1ed6f",
+      "bytes": 228521
+    }
+  ],
+  "originalCreditPage": {
+    "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/exampapers-LC008GLP004EV-05.png",
+    "sha256": "b8fe2211772c8a1009f250ea424d46705f5af5d4c663b9e8ccd0680f446c069d"
+  },
+  "runtimeAcceptance": false,
+  "visualAcceptance": false,
+  "acceptedAttributionSha256": "7ac8e149602c1ec50d1241bca5be1b58871797302c5a4247b702243701d803b4"
+}
