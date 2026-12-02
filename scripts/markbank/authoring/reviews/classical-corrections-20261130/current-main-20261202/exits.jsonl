@@ -8,3 +8,6 @@
 {"step": "types", "exitCode": 2}
 {"step": "types-retry", "exitCode": 0}
 {"step": "lint", "exitCode": 0}
+{"step": "retry-build", "exitCode": 0}
+{"step": "retry-atlas", "exitCode": 0}
+{"step": "retry-showcase", "exitCode": 0}

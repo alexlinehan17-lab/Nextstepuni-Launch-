@@ -1,0 +1,11 @@
+{
+  "main": "723187026853809ae985a90e939676ff634baa01",
+  "incomingFilesExact": [
+    "components/PaperTrail/vaultResolve.ts",
+    "scripts/markbank/serving-audit/japanese-answer-maps-20261202.json",
+    "test/japaneseAnswerServing.test.ts"
+  ],
+  "canonicalRebuild": "516 built,0 dropped; all516source/runtime/joins byte exact to independently reviewed c3e0fc3;28changed/488unchanged frommain",
+  "localRegression": "331 tests/7suites, configuredtypes/lint passed before this3fileJapanese integration; finalhead fullCI follows.",
+  "releaseAcceptance": false
+}

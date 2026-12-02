@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-02T08:33:52.691939+00:00",
+  "checkedAt": "2026-12-02T08:51:14.379729+00:00",
   "sourceBase": "c3e0fc3fc7388e3f2dc68ebc4b83bd1fe7ec2bda",
-  "main": "316f27b4494450eff91061dd5670eaa7091fcecb",
+  "main": "723187026853809ae985a90e939676ff634baa01",
   "all516AuthoredRuntimeAndJoinsByteExact": true,
   "hashes": {
     "scripts/markbank/authored/classical-studies.json": "331771cfc67320e58e14c19ba6189a2ca65bb464ec9c06e9d360009755d32e16",

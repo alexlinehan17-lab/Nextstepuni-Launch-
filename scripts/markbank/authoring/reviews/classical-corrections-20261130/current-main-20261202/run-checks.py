@@ -1,6 +1,6 @@
 from pathlib import Path
 import subprocess,json,hashlib,datetime
-r=Path('scripts/markbank/authoring/reviews/classical-corrections-20261130/current-main-20261202');base='c3e0fc3fc7388e3f2dc68ebc4b83bd1fe7ec2bda';main='316f27b4494450eff91061dd5670eaa7091fcecb'
+r=Path('scripts/markbank/authoring/reviews/classical-corrections-20261130/current-main-20261202');base='c3e0fc3fc7388e3f2dc68ebc4b83bd1fe7ec2bda';main='723187026853809ae985a90e939676ff634baa01'
 def run(name,args):
  with (r/(name+'.log')).open('w') as f:p=subprocess.run(args,stdout=f,stderr=subprocess.STDOUT)
  with (r/'exits.jsonl').open('a') as f:f.write(json.dumps({'step':name,'exitCode':p.returncode})+'\n')
