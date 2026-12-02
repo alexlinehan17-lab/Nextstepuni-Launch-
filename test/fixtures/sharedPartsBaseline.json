@@ -318,8 +318,7 @@
    "button": 10
   },
   "components/StudyPassportModal.tsx": {
-   "button": 4,
-   "pop-up": 2
+   "button": 2
   },
   "components/SubjectOnboarding.tsx": {
    "button": 1

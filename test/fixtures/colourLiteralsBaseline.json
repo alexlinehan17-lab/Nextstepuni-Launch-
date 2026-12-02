@@ -287,10 +287,6 @@
    "hex": 2,
    "tailwind [#…]": 11
   },
-  "components/StudyPassportModal.tsx": {
-   "hex": 1,
-   "tailwind [#…]": 11
-  },
   "components/ToolIconBlob.tsx": {
    "hex": 32
   },
