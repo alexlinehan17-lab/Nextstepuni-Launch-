@@ -8,7 +8,7 @@ import { vaultPdf } from '../components/PaperTrail/vaultDocs';
 import { paperStoragePath, paperUrl } from '../components/PaperTrail/storage';
 
 vi.mock('../components/PaperTrail/vaultDocs', () => ({ vaultPdf: vi.fn().mockResolvedValue({}) }));
-vi.mock('../components/PaperTrail/CropView', () => ({ default: () => <div>Official PDF page</div> }));
+vi.mock('../components/PaperTrail/CropView', () => ({ default: (props: { maxScale?: number; region: unknown }) => <div data-testid="source-crop" data-max-scale={props.maxScale} data-region={JSON.stringify(props.region)}>Official PDF page</div> }));
 
 afterEach(() => { cleanup(); vi.clearAllMocks(); });
 
@@ -87,5 +87,33 @@ describe('Mark Bank source reader provenance', () => {
     expect(screen.getByRole('link', { name: 'Open the original paper' }).getAttribute('href')).toBe(expected + '#page=20');
     fireEvent.keyDown(document.body, { key: 'Escape' });
     expect(screen.queryByRole('dialog')).toBeNull();
+  });
+});
+
+
+describe('exact source-fragment display scaling', () => {
+  const source: CardSourceMaterial = { kind: 'source-question', label: 'OWN GUIDANCE', title: 'Two exact source fragments', pages: [18],
+    regions: [{ p: 18, r: [0.2, 0.1, 0.22, 0.13] }, { p: 18, r: [0.3, 0.1, 0.5, 0.13] }],
+    attribution: 'SEC', presentationNote: 'Original own fragments.' };
+  it('caps the exact modal fragments at 100% and respects deliberate student zoom', async () => {
+    render(<SourceMaterialReader source={source} subjectId="classical-studies" year={2010} paperFileid="LC008GLP000EV" />);
+    fireEvent.click(screen.getByRole('button', { name: /Read OWN GUIDANCE/ }));
+    const crop = await screen.findByTestId('source-crop');
+    expect(crop).toHaveAttribute('data-max-scale', '1.75');
+    expect(crop).toHaveAttribute('data-region', JSON.stringify(source.regions));
+    fireEvent.click(screen.getByRole('button', { name: 'Zoom in' }));
+    expect(screen.getByTestId('source-crop')).toHaveAttribute('data-max-scale', '2.1875');
+    expect(screen.getByTestId('source-crop')).toHaveAttribute('data-region', JSON.stringify(source.regions));
+  });
+  it('caps embedded exact fragments without touching their original bounds', async () => {
+    render(<SourceMaterialReader embedded source={source} subjectId="classical-studies" year={2010} paperFileid="LC008GLP000EV" />);
+    const crop = await screen.findByTestId('source-crop');
+    expect(crop).toHaveAttribute('data-max-scale', '1.75');
+    expect(crop).toHaveAttribute('data-region', JSON.stringify(source.regions));
+  });
+  it('leaves printed-scale measurement pages on their existing scale path', async () => {
+    render(<SourceMaterialReader source={{ ...source, measurementRequired: true }} subjectId="maths" year={2010} paperFileid="LC003GLP100EV" />);
+    fireEvent.click(screen.getByRole('button', { name: /Open question pages/ }));
+    expect(await screen.findByTestId('source-crop')).not.toHaveAttribute('data-max-scale');
   });
 });
