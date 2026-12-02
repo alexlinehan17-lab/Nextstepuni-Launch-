@@ -131,6 +131,13 @@
 .ss-timer-content .ss-coaching-actions .ui-btn { width: 100%; }
 .ss-timer-content .ss-prompt-countdown { background: var(--outline-soft); }
 .ss-room-coaching .ss-timer-main { padding-bottom: var(--space-6); }
+/* On a phone the Rule stays at the foot of the screen whatever comes up in the room (Notify me, a long Put it into
+   practice): the room is the screen's height and its middle gives way, scrolling on its own if it must. Before,
+   the room grew past the screen and pushed the Rule below it. */
+@media (max-width: 767px) {
+  .ss-timer-content:is(.ss-room-ink, .ss-room-layers) { height: 100%; }
+  .ss-timer-content:is(.ss-room-ink, .ss-room-layers) .ss-timer-main { overflow-y: auto; justify-content: safe center; }
+}
 
 /* a laptop: the phone room with more room; it still fills the window. The subject, clock, Pause and the
    notify line (with the Put it into practice card when it is up) are one group, centred in the height
