@@ -193,14 +193,24 @@ try {
     await frame.getByRole('button', { name: 'Reveal the marking scheme', exact: true }).click();
     const scheme = frame.locator('.mb-scheme-reveal');
     await scheme.waitFor();
+    if (card.rows.some(row => row.parts)) {
+      assert.equal(await scheme.getByText(/^0m of \d+m$/).count(), 0, `${name}: grouped header is untouched`);
+      for (const row of card.rows.filter(row => row.parts)) assert.ok(await scheme.getByText(`${row.marks}m available`, { exact: true }).count(), `${name}: part marks are available until assessed`);
+    }
+    if (card.reviewFullGuidance) {
+      const shown = normal(await scheme.innerText());
+      for (const row of card.rows) if (row.contextNote) assert.ok(shown.includes(normal(row.contextNote)), `${name}: complete ${row.id} guidance`);
+    }
     await scheme.scrollIntoViewIfNeeded();
     await page.screenshot({ path: resolve(output, `${name}-answer.png`), animations: 'disabled' });
     await scheme.screenshot({ path: resolve(output, `${name}-full-answer.png`), animations: 'disabled' });
     // Long quality tables need actual viewport evidence for every band; a
     // tall element screenshot can leave its iframe's offscreen content blank.
-    if (card.reviewBands) {
-      assert.ok(normal(await scheme.innerText()).includes(normal(card.rows[0].contextNote)), `${name}: complete published quality guidance`);
-      for (const [index, band] of card.reviewBands.entries()) {
+    const guidanceChecks = card.reviewGuidance ?? (card.reviewBands ? [{ rowId: card.rows[0].id, headings: card.reviewBands }] : []);
+    for (const check of guidanceChecks) {
+      const guide = card.rows.find(row => row.id === check.rowId)?.contextNote;
+      assert.ok(guide && normal(await scheme.innerText()).includes(normal(guide)), `${name}: complete published ${check.rowId} guidance`);
+      for (const [index, band] of check.headings.entries()) {
         const placement = await scheme.evaluate((element, { heading, expected }) => {
           const note = [...element.querySelectorAll('p, span')].find(el => el.textContent === expected);
           if (!note || note.childNodes.length !== 1 || note.firstChild.nodeType !== 3) return null;
@@ -212,13 +222,19 @@ try {
           while (scroller && !(scroller.scrollHeight > scroller.clientHeight + 1 && /auto|scroll/.test(getComputedStyle(scroller).overflowY))) scroller = scroller.parentElement;
           scroller ??= document.scrollingElement;
           const top = range.getBoundingClientRect().top;
-          const target = Math.max(scroller.getBoundingClientRect().top + 20, window.innerWidth < 500 ? 160 : 110);
+          let clipTop = 0;
+          for (let ancestor = note.parentElement; ancestor; ancestor = ancestor.parentElement) {
+            if (/auto|scroll|hidden|clip/.test(getComputedStyle(ancestor).overflowY)) clipTop = Math.max(clipTop, ancestor.getBoundingClientRect().top);
+          }
+          const target = Math.max(scroller.getBoundingClientRect().top + 20, clipTop + 24, 160);
           scroller.scrollTo({ top: scroller.scrollTop + top - target, behavior: 'instant' });
           const box = range.getBoundingClientRect();
-          return { top: box.top, bottom: box.bottom, height: window.innerHeight };
-        }, { heading: band, expected: card.rows[0].contextNote });
-        assert.ok(placement && placement.top >= 0 && placement.bottom <= placement.height, `${name}: band ${band} reachable`);
-        await page.screenshot({ path: resolve(output, `${name}-quality-band-${index + 1}.png`), animations: 'disabled' });
+          const hit = document.elementFromPoint(box.left + Math.min(box.width / 2, 80), box.top + box.height / 2);
+          return { top: box.top, bottom: box.bottom, height: window.innerHeight, unobscured: Boolean(hit && note.contains(hit)) };
+        }, { heading: band, expected: guide });
+        assert.ok(placement && placement.top >= 0 && placement.bottom <= placement.height && placement.unobscured, `${name}: band ${band} reachable and unobscured`);
+        const prefix = card.reviewBands ? '' : `${check.rowId}-`;
+        await page.screenshot({ path: resolve(output, `${name}-${prefix}quality-band-${index + 1}.png`), animations: 'disabled' });
       }
     }
     const numericGroups = scheme.getByRole('group');

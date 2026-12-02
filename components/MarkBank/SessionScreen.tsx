@@ -896,11 +896,15 @@ const MarkRowView: React.FC<{
     // "Design feature 1 (2 for point, 4 for discussion)": each named component
     // is placed on its own marks and the row scores their sum.
     const placed = row.parts.reduce((sum, part) => sum + partMarksClaimed(part, partClaims?.[part.id] ?? 'no'), 0);
+    const hasPlacement = row.parts.some(part => {
+      const raw = partClaims?.[part.id];
+      return raw === 'yes' || (typeof raw === 'number' && part.permittedMarks.includes(raw));
+    });
     return (
       <section aria-label={`Marking criterion ${index + 1}`} className="mb-criterion">
         <div className="mb-scheme-group-head">
           <strong className="mb-criterion-name" style={{ whiteSpace: keepLines ? 'pre-line' : printedLines(row.verbatim) }}>{row.verbatim}</strong>
-          <span className="mb-claim-count" data-on={placed > 0}>{placed}m of {row.marks}m</span>
+          <span className="mb-claim-count" data-on={placed > 0}>{hasPlacement ? `${placed}m of ${row.marks}m` : `${row.marks}m available`}</span>
         </div>
         {row.contextNote ? <p className="mb-scheme-sub" style={{ whiteSpace: printedLines(row.contextNote) }}>{row.contextNote}</p> : null}
         <div className="mb-step-rows">

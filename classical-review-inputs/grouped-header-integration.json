@@ -1,0 +1,16 @@
+{
+  "ownerSource": "bf03763b716566f7ba1fd5adc3b7665c8ea90c7f",
+  "scope": "Grouped criterion header placement only; exact source predicate and conditional string integrated into approved-frame classes. No style/card/score formula changes. Owner constructionParts regression copied verbatim, including earlier explicit-zero assertions.",
+  "releaseDataPins": {
+    "ordinaryExtended": "47e38360e48e455542811f18a60ce211d6fe5838",
+    "higherExtended": "85e602f4e32bc1f20a32f286d5e541c7e1a88da7"
+  },
+  "requiredLaterReleaseIntegration": true,
+  "qaBranchMustNeverMerge": true,
+  "verification": {
+    "ownerPredicateAndHeaderExact": true,
+    "ownerRegressionByteExact": true,
+    "constructionPartsTests": 4,
+    "passed": true
+  }
+}

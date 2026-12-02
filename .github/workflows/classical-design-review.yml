@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
-          ref: b8aa01179a7440b979a24aabbbc27999d7fb0b53
+          ref: 47e38360e48e455542811f18a60ce211d6fe5838
       - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
         with:
           node-version: 22
@@ -33,15 +33,24 @@ jobs:
         run: |
           npm install --prefix "$RUNNER_TEMP/classical-browser" --no-package-lock --ignore-scripts playwright@1.63.0
           node "$RUNNER_TEMP/classical-browser/node_modules/playwright/cli.js" install --with-deps chromium
-      - name: Review twenty-two complete Ordinary tasks and both source pages
+      - name: Review complete Ordinary extended tasks and component guidance
         if: always()
         run: |
-          cp classical-review-inputs/ordinary-guidance.ts.txt components/MarkBank/cards/classical-studies/ordinary.ts
+          cp classical-review-inputs/ordinary-extended.ts.txt components/MarkBank/cards/classical-studies/ordinary.ts
           node classical-review-inputs/verify-browser.mjs
         env:
           PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/classical-browser/node_modules/playwright/index.mjs
           CLASSICAL_BROWSER_OUTPUT: ${{ runner.temp }}/classical-review
-          CLASSICAL_BATCH: ordinaryGuidance
+          CLASSICAL_BATCH: ordinaryExtended
+      - name: Review unobscured Odyssey bands and complete phone source enlargement
+        if: always()
+        run: |
+          cp classical-review-inputs/extended-higher.ts.txt components/MarkBank/cards/classical-studies/higher.ts
+          node classical-review-inputs/verify-browser.mjs
+        env:
+          PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/classical-browser/node_modules/playwright/index.mjs
+          CLASSICAL_BROWSER_OUTPUT: ${{ runner.temp }}/classical-review
+          CLASSICAL_BATCH: extended
       - name: Upload screenshots and findings
         if: always()
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
