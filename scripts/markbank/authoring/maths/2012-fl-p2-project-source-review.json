@@ -279,7 +279,7 @@
         51
       ],
       "questionText": "Write down the co-ordinates of A, B and C.",
-      "stem": "The original coordinate diagram shows the points A, B and C.",
+      "stem": "The diagram shows the points A, B and C.",
       "measurementRequired": true
     },
     {
@@ -297,7 +297,7 @@
         51
       ],
       "questionText": "Find the co-ordinates of the midpoint of [BC].",
-      "stem": "The original coordinate diagram shows the points A, B and C."
+      "stem": "The diagram shows the points A, B and C."
     },
     {
       "suffix": "4-c",
@@ -314,7 +314,7 @@
         51
       ],
       "questionText": "Find the slope of AB.",
-      "stem": "The original coordinate diagram shows the points A, B and C."
+      "stem": "The diagram shows the points A, B and C."
     },
     {
       "suffix": "4-d",
@@ -331,7 +331,7 @@
         51
       ],
       "questionText": "The point X has co-ordinates (7, 17). Is the line AB parallel to the line CX? Give a reason.",
-      "stem": "The original coordinate diagram shows the points A, B and C."
+      "stem": "The diagram shows the points A, B and C."
     },
     {
       "suffix": "5",
@@ -419,7 +419,7 @@
         54
       ],
       "questionText": "Write down ∠BCD.",
-      "stem": "ABCD is a parallelogram. A circle with centre O passes through its four vertices. The diagonals intersect at O. |AB| = 12, |BC| = 9 and ∠CDB = 37°. Use the original diagram."
+      "stem": "ABCD is a parallelogram. A circle of centre O passes through the four vertices of the parallelogram. The diagonals of the parallelogram intersect at O. |AB| = 12, |BC| = 9 and |∠CDB| = 37°."
     },
     {
       "suffix": "6b-b",
@@ -436,7 +436,7 @@
         54
       ],
       "questionText": "Calculate |DB|.",
-      "stem": "ABCD is a parallelogram. A circle with centre O passes through its four vertices. The diagonals intersect at O. |AB| = 12, |BC| = 9 and ∠CDB = 37°. Use the original diagram."
+      "stem": "ABCD is a parallelogram. A circle of centre O passes through the four vertices of the parallelogram. The diagonals of the parallelogram intersect at O. |AB| = 12, |BC| = 9 and |∠CDB| = 37°."
     },
     {
       "suffix": "6b-c",
@@ -453,7 +453,7 @@
         54
       ],
       "questionText": "Name two isosceles triangles in the diagram.",
-      "stem": "ABCD is a parallelogram. A circle with centre O passes through its four vertices. The diagonals intersect at O. |AB| = 12, |BC| = 9 and ∠CDB = 37°. Use the original diagram."
+      "stem": "ABCD is a parallelogram. A circle of centre O passes through the four vertices of the parallelogram. The diagonals of the parallelogram intersect at O. |AB| = 12, |BC| = 9 and |∠CDB| = 37°."
     },
     {
       "suffix": "6b-d",
@@ -470,7 +470,7 @@
         54
       ],
       "questionText": "Find ∠BOC.",
-      "stem": "ABCD is a parallelogram. A circle with centre O passes through its four vertices. The diagonals intersect at O. |AB| = 12, |BC| = 9 and ∠CDB = 37°. Use the original diagram."
+      "stem": "ABCD is a parallelogram. A circle of centre O passes through the four vertices of the parallelogram. The diagonals of the parallelogram intersect at O. |AB| = 12, |BC| = 9 and |∠CDB| = 37°."
     },
     {
       "suffix": "6b-e",
@@ -487,7 +487,7 @@
         54
       ],
       "questionText": "Find the area of the triangle ABD.",
-      "stem": "ABCD is a parallelogram. A circle with centre O passes through its four vertices. The diagonals intersect at O. |AB| = 12, |BC| = 9 and ∠CDB = 37°. Use the original diagram."
+      "stem": "ABCD is a parallelogram. A circle of centre O passes through the four vertices of the parallelogram. The diagonals of the parallelogram intersect at O. |AB| = 12, |BC| = 9 and |∠CDB| = 37°."
     },
     {
       "suffix": "7-a-i",
@@ -678,7 +678,7 @@
         56
       ],
       "questionText": "On the diagram, find the centre of enlargement.",
-      "stem": "John hangs two pictures from a horizontal rail. The smaller rectangular frame measures 42 cm by 28 cm. The larger picture is an enlargement with scale factor 2. Use the original diagram.",
+      "stem": "John hangs two pictures from a horizontal rail. The smaller picture frame is a rectangle measuring 42 cm by 28 cm. The larger picture frame is an enlargement of the smaller picture frame. The scale factor of the enlargement is 2.",
       "measurementRequired": true
     },
     {
@@ -696,7 +696,7 @@
         56
       ],
       "questionText": "Find the measurements of the larger picture.",
-      "stem": "John hangs two pictures from a horizontal rail. The smaller rectangular frame measures 42 cm by 28 cm. The larger picture is an enlargement with scale factor 2. Use the original diagram.",
+      "stem": "John hangs two pictures from a horizontal rail. The smaller picture frame is a rectangle measuring 42 cm by 28 cm. The larger picture frame is an enlargement of the smaller picture frame. The scale factor of the enlargement is 2.",
       "fullCreditMinusOne": true
     },
     {
@@ -714,7 +714,7 @@
         56
       ],
       "questionText": "The centre of enlargement is 70 cm from the nearest corner of the smaller picture. Find x, the distance between the two pictures.",
-      "stem": "John hangs two pictures from a horizontal rail. The smaller rectangular frame measures 42 cm by 28 cm. The larger picture is an enlargement with scale factor 2. Use the original diagram.",
+      "stem": "John hangs two pictures from a horizontal rail. The smaller picture frame is a rectangle measuring 42 cm by 28 cm. The larger picture frame is an enlargement of the smaller picture frame. The scale factor of the enlargement is 2.",
       "fullCreditMinusOne": true
     },
     {
@@ -733,7 +733,7 @@
         56
       ],
       "questionText": "Verify that the ratio of the area of the larger picture to the area of the smaller picture is equal to the square of the scale factor.",
-      "stem": "John hangs two pictures from a horizontal rail. The smaller rectangular frame measures 42 cm by 28 cm. The larger picture is an enlargement with scale factor 2. Use the original diagram.",
+      "stem": "John hangs two pictures from a horizontal rail. The smaller picture frame is a rectangle measuring 42 cm by 28 cm. The larger picture frame is an enlargement of the smaller picture frame. The scale factor of the enlargement is 2.",
       "fullCreditMinusOne": true
     },
     {
@@ -751,7 +751,7 @@
         56
       ],
       "questionText": "Use Pythagoras’ theorem to find the horizontal length d, correct to the nearest cm.",
-      "stem": "John moves the larger picture across and up. The original diagram gives a right-angled triangle with hypotenuse 75 cm and vertical side 14 cm.",
+      "stem": "John decides that the pictures might look better if he moves the larger one across and up. To arrange them, he drew the triangle shown and noted the measurements, in centimetres.",
       "fullCreditMinusOne": true
     },
     {
@@ -770,7 +770,7 @@
         56
       ],
       "questionText": "Find the angle α between the horizontal and the 75 cm side, correct to the nearest degree.",
-      "stem": "John moves the larger picture across and up. The original diagram gives a right-angled triangle with hypotenuse 75 cm and vertical side 14 cm.",
+      "stem": "John decides that the pictures might look better if he moves the larger one across and up. To arrange them, he drew the triangle shown and noted the measurements, in centimetres.",
       "fullCreditMinusOne": true
     },
     {
@@ -789,7 +789,7 @@
         56
       ],
       "questionText": "John makes a different frame for the larger picture. Framing material is sold by the metre. He estimates the length needed by calculating the existing perimeter and adding 5%. How many metres of framing material does he need to buy?",
-      "stem": "John hangs two pictures from a horizontal rail. The smaller rectangular frame measures 42 cm by 28 cm. The larger picture is an enlargement with scale factor 2. Use the original diagram.",
+      "stem": "John decides to make a different frame for the larger picture. The framing material is sold by the metre. John estimates the length of framing material he needs by calculating the perimeter of the existing picture frame and adding 5%.",
       "fullCreditMinusOne": true
     }
   ],

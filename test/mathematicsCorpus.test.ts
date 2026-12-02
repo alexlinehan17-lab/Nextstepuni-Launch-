@@ -126,6 +126,18 @@ import ordinary2026p2 from '../scripts/markbank/mathematics/reviews/2026-ordinar
 const HIGHER = HIGHER_DECK as SecQuestionCard[];
 const ORDINARY = ORDINARY_DECK as SecQuestionCard[];
 const FOUNDATION = FOUNDATION_DECK as SecQuestionCard[];
+// 29 Nov 2026: the 2010-2012 stems that retold the question ("Use the original diagram ...")
+// became the paper's own words (scripts/markbank/authoring/lift_maths_stems_20261129.py). A card
+// its record lists carries exactly the stem the record gives, read from the paper; the context the
+// retelling restated (a table's data, an earlier part's result) is in the printed question picture.
+const LIFTED_STEMS: Map<string, string | undefined> = new Map(
+  (JSON.parse(readFileSync(`${__dirname}/../scripts/markbank/authoring/reviews/maths-stems-20261129.json`, 'utf8')).cards as
+    { id: string; changed: boolean; stemAfter: string }[])
+    .filter(c => c.changed).map(c => [c.id, c.stemAfter || undefined]));
+const liftedStem = (card: SecQuestionCard) => {
+  expect(LIFTED_STEMS.has(card.id), `${card.id} is in the lifted-stem record`).toBe(true);
+  return LIFTED_STEMS.get(card.id);
+};
 const mathsSchemeCatalogue = JSON.parse(readFileSync(`${__dirname}/../scripts/markbank/authored/maths-scheme-row-figures-catalogue.json`, 'utf8'));
 const questionCropOverrides = JSON.parse(readFileSync(`${__dirname}/../scripts/markbank/authoring/maths_qfig_overrides.json`, 'utf8'));
 const schemeRowFigures = JSON.parse(readFileSync(`${__dirname}/../scripts/markbank/authored/maths-scheme-row-figures-catalogue.json`, 'utf8'));
@@ -201,7 +213,7 @@ describe('2012 Higher Project Maths Phase 3 Paper 1', () => {
     }
     expect(card('3-a').stem).toContain('81/16');
     expect(card('8-f').sourceMaterial?.pages).toEqual([12,13,14,15]);
-    expect(card('8-f').stem).toContain('154π/3');
+    expect(card('8-f').stem).toBe(liftedStem(card('8-f')));
     expect(card('9-a-ii').stem).toContain('to one decimal place');
     expect(card('4-a').topicId).toBe('maths-4-1');
     expect(card('8-f').topicId).toBe('maths-2-3');
@@ -2555,9 +2567,9 @@ describe('2012 Higher Phase 1 Paper 2', () => {
     expect(card('6b').figure?.sourceNote).toContain('∠PCR');
     expect(card('7-e').figure?.sourceNote).toContain('0.3324');
     expect(card('7-e').figure?.sourceNote).toContain('0.0224');
-    expect(card('7-e').stem).toContain('145 414');
-    expect(card('8-b').stem).toContain('24 cm right and 7 cm above');
-    expect(card('8-d').stem).toContain('|PQ| = 20 cm and |QR| = 12 cm');
+    expect(card('7-e').stem).toBe(liftedStem(card('7-e')));
+    expect(card('8-b').stem).toBe(liftedStem(card('8-b')));
+    expect(card('8-d').stem).toBe(liftedStem(card('8-d')));
     for (const s of ['7-d-i','7-d-ii','7-d-iii']) expect(card(s).questionFigure?.alt).toContain('two decimal places');
   });
   it('binds every card to the exact paper, scheme and canonical Atlas placement', () => {
@@ -2624,9 +2636,9 @@ describe('2012 Higher Phase 3 Paper 2', () => {
     expect(card('6b').figure?.sourceNote).toContain('∠PCR');
     expect(card('7-e').figure?.sourceNote).toContain('0.3324');
     expect(card('7-e').figure?.sourceNote).toContain('0.0224');
-    expect(card('7-e').stem).toContain('145 414');
-    expect(card('8-b').stem).toContain('24 cm right and 7 cm above');
-    expect(card('8-d').stem).toContain('|PQ| = 20 cm and |QR| = 12 cm');
+    expect(card('7-e').stem).toBe(liftedStem(card('7-e')));
+    expect(card('8-b').stem).toBe(liftedStem(card('8-b')));
+    expect(card('8-d').stem).toBe(liftedStem(card('8-d')));
     for (const s of ['7-d-i','7-d-ii','7-d-iii']) expect(card(s).questionFigure?.alt).toContain('two decimal places');
   });
   it('binds every card to the exact paper, scheme and canonical Atlas placement', () => {
@@ -2741,7 +2753,7 @@ describe('2012 Ordinary Phase 1 Paper 2', () => {
     for (const s of ['5a-a-ii','5a-b','6-c-i','8-b-i']) expect(card(s).sourceMaterial?.measurementRequired).toBe(true);
     expect(card('6-c-ii').sourceMaterial?.pages).toEqual([10,12]);
     expect(card('6-c-ii').rows.map(r=>r.verbatim).join(' ')).toContain('Selects B or C.');
-    expect(card('6-d-iii').stem).toContain('12 diesel and 12 petrol');
+    expect(card('6-d-iii').stem).toBe(liftedStem(card('6-d-iii')));
     expect(card('7-e').sourceMaterial?.pages).toEqual([14,16]);
     expect(card('8-b-i').rows.map(r=>r.verbatim).join(' ')).toContain('all correct measurements are shown in (b) (ii)');
     expect(card('8-b-ii').stem).toContain('5 mm');
@@ -2874,8 +2886,8 @@ describe('2012 Foundation Phase 1 Paper 2', () => {
     expect(card('5-e').stem).toContain('Principal in her old school');
     expect(card('5-e').sourceMaterial?.pages).toEqual([8,9]);
     expect(card('5-f').sourceMaterial?.pages).toEqual([8,9]);
-    expect(card('6-a-iii').stem).toContain('scale factor 2');
-    expect(card('7-c-ii').stem).toContain('diameter 12 cm');
+    expect(card('6-a-iii').stem).toBe(liftedStem(card('6-a-iii')));
+    expect(card('7-c-ii').stem).toBe(liftedStem(card('7-c-ii')));
     expect(card('8-b-ii').sourceMaterial?.pages).toEqual([14,15]);
     expect(card('8-b-ii').stem).toContain('intervals of 9 m');
     expect(card('6-b-ii').rows.map(r=>r.verbatim).join(' ')).toContain('sin⁻¹(14/75)');
@@ -2931,7 +2943,7 @@ describe('2012 Ordinary Phase 3 Paper 1', () => {
       .toEqual(['7-a','7-d','7-f','7-g','9-a-i'].map(s=>card(s).id).sort());
     expect(card('7-a').rows.map(r=>r.verbatim).join(' ')).toMatch(/units/);
     for (const s of ['7-b-i','7-b-ii','7-b-iii']) {
-      expect(card(s).stem).toContain('meaning of any letters');
+      expect(card(s).stem).toBe(liftedStem(card(s)));
       expect(card(s).mathematicsScale?.marks).toEqual([0,3,5]);
     }
     for (const s of ['7-b-ii','7-b-iii']) expect(card(s).figure?.sourceNote).toMatch(/once/);
@@ -2945,7 +2957,7 @@ describe('2012 Ordinary Phase 3 Paper 1', () => {
     expect(card('7-g').sourceMaterial?.pages).toEqual([10,12,13]);
     expect(card('6-c').sourceMaterial?.pages).toEqual([8,9]);
     expect(card('9-b').sourceMaterial?.pages).toEqual([18,19]);
-    expect(card('3-b-c-d').stem).toContain('Argand diagram');
+    expect(card('3-b-c-d').stem).toBe(liftedStem(card('3-b-c-d')));
     expect(card('8-f-g').questionText).toContain('337');
     expect(card('8-f-g').questionText).toContain('first 40');
   });
@@ -3172,7 +3184,7 @@ describe('2012 Foundation Phase 3 Paper 2', () => {
     expect(card('8-a-iv').sourceMaterial?.pages).toEqual([13,14]);
     expect(card('8-b-ii').sourceMaterial?.pages).toEqual([14,15]);
     expect(card('8-c').sourceMaterial?.pages).toEqual([13,15]);
-    expect(card('8-c').stem).toContain('42 cm by 28 cm');
+    expect(card('8-c').stem).toBe(liftedStem(card('8-c')));
     expect(card('8-c').questionText).toContain('adding 5%');
   });
   it('binds every card to the exact original paper and canonical Topic Atlas placement', () => {
@@ -3312,8 +3324,8 @@ describe('2011 Higher Paper 2 — all eleven legacy questions', () => {
     expect(card('11-b-ii').figure?.sourceNote).toContain('(3 cos θ + 4 sin θ)²');
   });
   it('carries diagrams, complete tables and prior choices into dependent tasks', () => {
-    expect(card('10-a-ii').questionFigure?.alt).toContain('row c is b,c,a');
-    for (const s of ['10-b-iii','10-b-iv','10-b-v']) expect(card(s).stem).toContain('Choose x of order 3 and y of order 2');
+    expect(card('10-a-ii').questionFigure?.alt).toContain(liftedStem(card('10-a-ii'))!);
+    for (const s of ['10-b-iii','10-b-iv','10-b-v']) expect(card(s).stem).toBe(liftedStem(card(s)));
     expect(card('7-b-iv').questionFigure?.alt).toContain('both land at P');
     expect(card('11-b-iii').stem).toContain('The preceding part establishes');
     expect(questionCropOverrides['maths-2011-hl-p2-q5-c-i'].regions.some(r=>r.page===4 && r.bottom>=425)).toBe(true);
@@ -3391,7 +3403,7 @@ describe('2011 Ordinary legacy Paper 1 — all eight questions', () => {
     expect(questionCropOverrides['maths-2011-ol-p1-q6-c-ii'].regions.some(r=>r.top<=724 && r.bottom>=782)).toBe(true);
     expect(questionCropOverrides['maths-2011-ol-p1-q6-a-ii'].regions.some(r=>r.top<=414 && r.bottom>=554)).toBe(true);
     expect(questionCropOverrides['maths-2011-ol-p1-q8-iv'].regions.some(r=>r.top<=216 && r.bottom>=578)).toBe(true);
-    expect(card('8-iv').stem).toContain('−5 ≤ x ≤ 1');
+    expect(card('8-iv').stem).toBe(liftedStem(card('8-iv')));
   });
   it('maps every card into Atlas with the exact unusually named original paper', () => {
     const spec=resolveCurriculumSpecification('mathematics',2011)!;
@@ -3460,8 +3472,8 @@ describe('2011 Ordinary legacy Paper 2 — every selectable task', () => {
     expect(card('11-b-i').mathematicsScale?.markingNote).toContain('parking space');
   });
   it('keeps shared context, data, vector notation and complete diagrams in each task', () => {
-    expect(card('1-b-i').stem).toContain('0.6, 1.8, 2.7, 2.2, 2.4 and 2.0');
-    expect(card('7-c-iii').stem).toContain('unequal class widths');
+    expect(card('1-b-i').stem).toBe(liftedStem(card('1-b-i')));
+    expect(card('7-c-iii').stem).toBe(liftedStem(card('7-c-iii')));
     expect(card('11-b-iii').stem).toContain('€40 for a small van and €50');
     expect(questionCropOverrides['maths-2011-ol-p2-q4-c-iv'].regions.some(r=>r.top<=528 && r.bottom>=593)).toBe(true);
     expect(questionCropOverrides['maths-2011-ol-p2-q5-a'].regions[0].top).toBeLessThanOrEqual(35);
@@ -3777,7 +3789,7 @@ describe('2011 Ordinary Project Maths Phase 2 Paper 2', () => {
     }
     for(const suffix of ['7-e-i','7-e-ii','7-e-iii','7-e-iv']) {
       expect(card(suffix).sourceMaterial?.pages).toContain(12);
-      expect(card(suffix).stem).toContain('percentages of households');
+      expect(card(suffix).stem).toBe(liftedStem(card(suffix)));
     }
     expect(card('7-a-iii').rows.some(r=>r.kind==='point' && r.verbatim.includes('2·8 with no work'))).toBe(true);
     expect(card('7-c').rows.some(r=>r.kind==='point' && r.verbatim.includes('correct answer with no work'))).toBe(true);
@@ -4404,7 +4416,7 @@ describe('2010 Higher Project Maths Paper 2 — exact first-year scales', () => 
       if (!('regions' in crop)) throw new Error(`Missing graph regions: ${suffix}`);
       const regions=crop.regions;
       expect(regions.some(r=>r.page===10 && r.top<=157 && r.bottom>=552)).toBe(true);
-      expect(card(suffix).stem).toContain('source attribution');
+      expect(card(suffix).stem).toBe(liftedStem(card(suffix)));
     }
     expect(8*Math.sqrt(17)).toBeCloseTo(32.9848,3);
   });
@@ -4550,9 +4562,8 @@ describe('2010 Ordinary legacy Paper 2 — every core and optional task', () => 
     expect(Math.sqrt(sumSq/20)).toBeCloseTo(13.2665,4);
     expect(Math.sqrt(sumSq/19)).toBeCloseTo(13.6111,4);
     expect(card('7-a-iii').figure?.sourceNote).toContain('13.139');
-    expect(card('7-a-iii').stem).toContain('donation intervals');
-    expect(card('7-a-iii').stem).toContain('excludes its upper endpoint');
-    expect(card('9-c-ii').stem).toContain('position vector u = OU');
+    expect(card('7-a-iii').stem).toBe(liftedStem(card('7-a-iii')));
+    expect(card('9-c-ii').stem).toBe(liftedStem(card('9-c-ii')));
     expect(card('9-c-ii').mathematicsScale?.markingNote).toContain('RU = u − r');
     expect([(9+2*12)/3,(12+2*(-9))/3]).toEqual([11,-2]);
     expect(card('5-c-i').questionText).toContain('cable PR');
@@ -4834,7 +4845,7 @@ describe('2010 Foundation Project Paper 2 — all compulsory tasks and mixed mar
     expect(card('2-c-ii').stem).toContain('diameter 9 cm and height 12 cm');
     for(const suffix of ['a','b','c']) expect(questionCropOverrides[`maths-2010-fl-p2-project-q6-${suffix}`].regions[0]).toMatchObject({page:11,top:73,bottom:384});
     expect(questionCropOverrides['maths-2010-fl-p2-project-q8-d'].regions.map(r=>r.page)).toEqual([14,14,15,15]);
-    expect(card('8-d').stem).toContain('scale factor 3/5');
+    expect(card('8-d').stem).toBe(liftedStem(card('8-d')));
     expect(card('7-b-iv').mathematicsScale?.markingNote).toContain('either the mean or median');
     for(const suffix of ['5-c','8-e']) expect(card(suffix).sourceMaterial?.measurementRequired).toBe(true);
   });

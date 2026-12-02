@@ -178,7 +178,7 @@
       ],
       "questionText": "There are three regions in the diagram that represent empty sets. One of these is shaded. Shade in the other two.",
       "scale": "15B",
-      "stem": "Let G be the set {x + yi | x, y ∈ ℤ, i² = −1}. Consider the original Venn diagram showing ℂ, ℝ, ℚ, ℤ and G."
+      "stem": "Let G be the set {x + yi | x, y ∈ ℤ, i² = −1}. Consider the Venn diagram below."
     },
     {
       "suffix": "2-b",
@@ -194,7 +194,7 @@
       ],
       "questionText": "Insert each of the following numbers in its correct region on the diagram: √2, 7, √3 − i, 4 + 3i, 1/2, 1/2 + 2i.",
       "scale": "5C",
-      "stem": "Let G be the set {x + yi | x, y ∈ ℤ, i² = −1}. Consider the original Venn diagram showing ℂ, ℝ, ℚ, ℤ and G."
+      "stem": "Let G be the set {x + yi | x, y ∈ ℤ, i² = −1}. Consider the Venn diagram below."
     },
     {
       "suffix": "2-c",
@@ -210,7 +210,7 @@
       ],
       "questionText": "Consider the product ab, where a ∈ G and b ∈ ℚ. There is a non-empty region in the diagram where ab cannot be. Write the word “here” in this region.",
       "scale": "5B",
-      "stem": "Let G be the set {x + yi | x, y ∈ ℤ, i² = −1}. Consider the original Venn diagram showing ℂ, ℝ, ℚ, ℤ and G."
+      "stem": "Let G be the set {x + yi | x, y ∈ ℤ, i² = −1}. Consider the Venn diagram below."
     },
     {
       "suffix": "3-a",
@@ -288,7 +288,7 @@
       ],
       "questionText": "Find the co-ordinates of the two points where the curves y = f(x) and y = g(x) intersect.",
       "scale": "10C",
-      "stem": "The functions f and g are defined for x ∈ ℝ as f(x) = 2x² − 3x + 2 and g(x) = x² + x + 7. Refer to the original sketch of the two curves."
+      "stem": "The functions f and g are defined for x ∈ ℝ as f: x ↦ 2x² − 3x + 2 and g: x ↦ x² + x + 7."
     },
     {
       "suffix": "5-b",
@@ -304,7 +304,7 @@
       ],
       "questionText": "Find the area of the region enclosed between the two curves.",
       "scale": "15D",
-      "stem": "The functions f and g are defined for x ∈ ℝ as f(x) = 2x² − 3x + 2 and g(x) = x² + x + 7. Refer to the original sketch of the two curves."
+      "stem": "The functions f and g are defined for x ∈ ℝ as f: x ↦ 2x² − 3x + 2 and g: x ↦ x² + x + 7."
     },
     {
       "suffix": "6-a",
@@ -450,7 +450,7 @@
       ],
       "questionText": "By expressing r² in terms of h, show that the capacity of the cup, in cm³, is V = (π/3)h(81 − h²).",
       "scale": "10B",
-      "stem": "A company makes conical drinking cups from a sector AOB cut from a circular piece of waterproof paper of radius 9 cm. Edges AO and OB are joined. The rim radius is r and the cup height is h. Refer to the original sector and cup diagrams."
+      "stem": "A company uses waterproof paper to make disposable conical drinking cups. To make each cup, a sector AOB is cut from a circular piece of paper of radius 9 cm. The edges AO and OB are then joined to form the cup, as shown. The radius of the rim of the cup is r, and the height of the cup is h."
     },
     {
       "suffix": "8-b",
@@ -467,7 +467,7 @@
       ],
       "questionText": "There are two positive values of h for which the capacity of the cup is 154π/3. One of these values is an integer. Find the two values. Give the non-integer value correct to two decimal places.",
       "scale": "20D",
-      "stem": "A company makes conical drinking cups from a sector AOB cut from a circular piece of waterproof paper of radius 9 cm. Edges AO and OB are joined. The rim radius is r and the cup height is h. Refer to the original sector and cup diagrams. The capacity is V = (π/3)h(81 − h²) cm³.",
+      "stem": "A company uses waterproof paper to make disposable conical drinking cups. To make each cup, a sector AOB is cut from a circular piece of paper of radius 9 cm. The edges AO and OB are then joined to form the cup, as shown. The radius of the rim of the cup is r, and the height of the cup is h.",
       "fullCreditMinusOne": true
     },
     {
@@ -485,7 +485,7 @@
       ],
       "questionText": "Find the maximum possible volume of the cup, correct to the nearest cm³.",
       "scale": "5C",
-      "stem": "A company makes conical drinking cups from a sector AOB cut from a circular piece of waterproof paper of radius 9 cm. Edges AO and OB are joined. The rim radius is r and the cup height is h. Refer to the original sector and cup diagrams. The capacity is V = (π/3)h(81 − h²) cm³.",
+      "stem": "A company uses waterproof paper to make disposable conical drinking cups. To make each cup, a sector AOB is cut from a circular piece of paper of radius 9 cm. The edges AO and OB are then joined to form the cup, as shown. The radius of the rim of the cup is r, and the height of the cup is h.",
       "fullCreditMinusOne": true
     },
     {
@@ -504,7 +504,7 @@
       ],
       "questionText": "Complete the table to show the radius, height, and capacity of each of the cups involved in parts (b) and (c). In each case, give the radius and height correct to two decimal places.",
       "scale": "5C",
-      "stem": "A company makes conical drinking cups from a sector AOB cut from a circular piece of waterproof paper of radius 9 cm. Edges AO and OB are joined. The rim radius is r and the cup height is h. Refer to the original sector and cup diagrams. The capacity is V = (π/3)h(81 − h²) cm³. Part (b): find both positive heights giving volume 154π/3. Part (c): find the maximum possible volume.",
+      "stem": "A company uses waterproof paper to make disposable conical drinking cups. To make each cup, a sector AOB is cut from a circular piece of paper of radius 9 cm. The edges AO and OB are then joined to form the cup, as shown. The radius of the rim of the cup is r, and the height of the cup is h.",
       "fullCreditMinusOne": true
     },
     {
@@ -524,7 +524,7 @@
       ],
       "questionText": "In practice, which one of the three cups above is the most reasonable shape for a conical cup? Give a reason for your answer.",
       "scale": "5B",
-      "stem": "A company makes conical drinking cups from a sector AOB cut from a circular piece of waterproof paper of radius 9 cm. Edges AO and OB are joined. The rim radius is r and the cup height is h. Refer to the original sector and cup diagrams. The capacity is V = (π/3)h(81 − h²) cm³. Compare the two cups with capacity 154π/3 and the cup of maximum volume; calculate their radii and heights as in parts (b)–(d)."
+      "stem": "A company uses waterproof paper to make disposable conical drinking cups. To make each cup, a sector AOB is cut from a circular piece of paper of radius 9 cm. The edges AO and OB are then joined to form the cup, as shown. The radius of the rim of the cup is r, and the height of the cup is h."
     },
     {
       "suffix": "8-f",
@@ -543,7 +543,7 @@
       ],
       "questionText": "For the cup you have chosen in part (e), find the measure of the angle AOB that must be cut from the circular disc in order to make the cup. Give your answer in degrees, correct to the nearest degree.",
       "scale": "5C",
-      "stem": "A company makes conical drinking cups from a sector AOB cut from a circular piece of waterproof paper of radius 9 cm. Edges AO and OB are joined. The rim radius is r and the cup height is h. Refer to the original sector and cup diagrams. The capacity is V = (π/3)h(81 − h²) cm³. Parts (b)–(e): compare the two cups with capacity 154π/3 and the maximum-volume cup; select and justify the most reasonable cup.",
+      "stem": "A company uses waterproof paper to make disposable conical drinking cups. To make each cup, a sector AOB is cut from a circular piece of paper of radius 9 cm. The edges AO and OB are then joined to form the cup, as shown. The radius of the rim of the cup is r, and the height of the cup is h.",
       "fullCreditMinusOne": true
     },
     {
