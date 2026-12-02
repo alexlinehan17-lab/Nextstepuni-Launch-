@@ -1,0 +1,1078 @@
+{
+  "method": "Unscaled actual captures with labels; no clipping or omitted pixels within each included source image. Additional actual scroll/fragment captures assessed separately.",
+  "count": 48,
+  "sheets": [
+    {
+      "file": "comparison/t9ia-1280-light-content.png",
+      "sha256": "fe09c8f9794258f5bdf24f72e1159523b940d6d64a45d55582ea9154ee2e7439",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9ia-1280-light-full-question.png",
+          "sha256": "31421f549dacfa24a74dd38915f067e4280d13af97bceb933da47613f173b49d"
+        },
+        {
+          "file": "clas-2010-hl-t9ia-1280-light-full-answer.png",
+          "sha256": "00c5e10d97be56c3c47a7f1b3459e8c3062f077a64bae9c815824930c5ca6d47"
+        }
+      ],
+      "actuallyInspected": true,
+      "width": 444,
+      "height": 1010
+    },
+    {
+      "file": "comparison/t9ia-1280-dark-content.png",
+      "sha256": "42c5d322ceb1d26a9f2b4e2875d15be8bc8ddc9dd2d67e80ecf3dec20be9ed2d",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9ia-1280-dark-full-question.png",
+          "sha256": "379d55623154c27b6ac3bad7d548f664666754d42dcedc6db3b0de63f048da70"
+        },
+        {
+          "file": "clas-2010-hl-t9ia-1280-dark-full-answer.png",
+          "sha256": "6c03d2ff31ad48d14f4a5fc0adc7b3b3f7e05048f6d030019d508e890868be56"
+        }
+      ],
+      "actuallyInspected": true,
+      "width": 444,
+      "height": 1010
+    },
+    {
+      "file": "comparison/t9ia-390-light-content.png",
+      "sha256": "b869e4db14f10ed01ef734937a79a8f09e05115d8d044a8e88be13da423dd316",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9ia-390-light-full-question.png",
+          "sha256": "500b2385532c40c2978b50ec368947d920c39915986db078076ac0f151472036"
+        },
+        {
+          "file": "clas-2010-hl-t9ia-390-light-full-answer.png",
+          "sha256": "fb1ce7a719d1b96303cc5fd7dc64ec9ca7c96353b34c97c4689a8073be85d6fc"
+        }
+      ],
+      "actuallyInspected": true,
+      "width": 362,
+      "height": 1164
+    },
+    {
+      "file": "comparison/t9ia-390-dark-content.png",
+      "sha256": "1a901a6565fe7a93a31140276c0f5dbbfd01f49b235b68ab8e67aa4f5f14ca6a",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9ia-390-dark-full-question.png",
+          "sha256": "de7cfd72062f3d8c2c9b78d8ae39e8438a9cffc456f9cdd7312620c46cdfc4f5"
+        },
+        {
+          "file": "clas-2010-hl-t9ia-390-dark-full-answer.png",
+          "sha256": "3605b20e3f016174c1522c6eeb9873c9d443c393a3d1e72670e28a9b53085e7e"
+        }
+      ],
+      "actuallyInspected": true,
+      "width": 362,
+      "height": 1164
+    },
+    {
+      "file": "comparison/t9ia-light-sources.png",
+      "sha256": "b3df23f3ef89c6de0e2fe27ce9f168a3f37227e872285f5e1d024c91eadb6e0b",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9ia-1280-light-reader.png",
+          "sha256": "d3b17995eddd2b0bef379fad4107bce982b08d882177f3fe9b23db93d6f6b8f3"
+        },
+        {
+          "file": "clas-2010-hl-t9ia-390-light-reader.png",
+          "sha256": "55859e8474df47531705531c1e499b7067d967c0f822aa966c9a07c7ee00e51a"
+        },
+        {
+          "file": "clas-2010-hl-t9ia-1280-light-scheme-reader-1-page-1.png",
+          "sha256": "c0be74febab45051d7a4862db6fc4e65dd0f694cf8cf4eb05ce11d7cfa74a3cd"
+        },
+        {
+          "file": "clas-2010-hl-t9ia-390-light-scheme-reader-1-page-1.png",
+          "sha256": "8230e8e778b6670127e2d58617bd13d729389aade3ab8905595bf26fa6b1d215"
+        },
+        {
+          "file": "clas-2010-hl-t9ia-1280-light-scheme-reader-1-page-2.png",
+          "sha256": "ab3761bd4b56869baa0b88af65fe7da3ffebd64f70b4a773826543a4976a2648"
+        },
+        {
+          "file": "clas-2010-hl-t9ia-390-light-scheme-reader-1-page-2.png",
+          "sha256": "171fad6dba485093228d7a85aa1693e8a5c6534adb3b560efceb9167e81174ab"
+        }
+      ],
+      "actuallyInspected": false,
+      "width": 1300,
+      "height": 5410
+    },
+    {
+      "file": "comparison/t9ia-dark-sources.png",
+      "sha256": "6d44c5964e2186a378a981d16259ff501ac22456e7be7f31235e2dc12ffd6b07",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9ia-1280-dark-reader.png",
+          "sha256": "5a2f0607a27e5766908abfdcad69d41bd1765ff55604337c87a5d87c7fd9157f"
+        },
+        {
+          "file": "clas-2010-hl-t9ia-390-dark-reader.png",
+          "sha256": "9c1b50638b3408442c7dfbecd7ca7e8010e412968cff81b83b55aa14fe472113"
+        },
+        {
+          "file": "clas-2010-hl-t9ia-1280-dark-scheme-reader-1-page-1.png",
+          "sha256": "85d844624409403ec2b998789deae42b2654c356f511a7a6bab0a17ab147e8c8"
+        },
+        {
+          "file": "clas-2010-hl-t9ia-390-dark-scheme-reader-1-page-1.png",
+          "sha256": "ac6e8a3796e003f226dedd2757368ecbb4e9e0d1420aa67138c25517f5925906"
+        },
+        {
+          "file": "clas-2010-hl-t9ia-1280-dark-scheme-reader-1-page-2.png",
+          "sha256": "ae1f648972d5c5511712819d8512fdc794b32e264e00885470e1cd22d5473a49"
+        },
+        {
+          "file": "clas-2010-hl-t9ia-390-dark-scheme-reader-1-page-2.png",
+          "sha256": "4f3bda968b229d9e6b48d0290570faf21403540bcfdce138b4ca75e6b1e42978"
+        }
+      ],
+      "actuallyInspected": false,
+      "width": 1300,
+      "height": 5410
+    },
+    {
+      "file": "comparison/t9ib-1280-light-content.png",
+      "sha256": "9bf7e8d1cd6b7828c2a4fa6487916ff1cfd8f1c9e86743305017ea803b4730a9",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9ib-1280-light-full-question.png",
+          "sha256": "9ac2c73a8109a17bbeea6102b8840896204b868ca1f6b5fe62d35ecdd0fb1591"
+        },
+        {
+          "file": "clas-2010-hl-t9ib-1280-light-full-answer.png",
+          "sha256": "849219235d9752cbd9e9c952b2ae62cd51beb0cada7e17ae52406cc81752e61c"
+        }
+      ],
+      "actuallyInspected": true,
+      "width": 444,
+      "height": 767
+    },
+    {
+      "file": "comparison/t9ib-1280-dark-content.png",
+      "sha256": "56481e777c930111a039c3cabc696b9e2cac5ffcf76df527b7ba5cca7edf89cd",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9ib-1280-dark-full-question.png",
+          "sha256": "2de9a107228fa45c5cd8f477a17808aa880cfc1673a5aa04b692c661f954bc34"
+        },
+        {
+          "file": "clas-2010-hl-t9ib-1280-dark-full-answer.png",
+          "sha256": "cc4637fb9b34cfe01b3c36510491dfcca1d71174c70ac8c8fe3ba635f2b07099"
+        }
+      ],
+      "actuallyInspected": true,
+      "width": 444,
+      "height": 767
+    },
+    {
+      "file": "comparison/t9ib-390-light-content.png",
+      "sha256": "2794538912ff9fefd12488bc6628c0b389b173e5771936951de6bb213f37d856",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9ib-390-light-full-question.png",
+          "sha256": "4e0d18da0f06a71dbbd4e9c52c38feecd68475b25ace014e3a4698e5e391ebfe"
+        },
+        {
+          "file": "clas-2010-hl-t9ib-390-light-full-answer.png",
+          "sha256": "345db5f4bce2c9f953d25ecf0ea9ec33ad3a5ca4a8ab60bcac154f33144a76b2"
+        }
+      ],
+      "actuallyInspected": true,
+      "width": 362,
+      "height": 860
+    },
+    {
+      "file": "comparison/t9ib-390-dark-content.png",
+      "sha256": "9c46eaab3467759d141924e0fa2f44954b98ac1eee7d21483ae2a6dd7af8fe41",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9ib-390-dark-full-question.png",
+          "sha256": "d057c72e55c79446a1509bcc2d3577501f1f62cecea59912434744996db42851"
+        },
+        {
+          "file": "clas-2010-hl-t9ib-390-dark-full-answer.png",
+          "sha256": "19803b7c25e90c8b98ca4af4578a88e8c5c26d0a77aceabeb8f6d5a276db1bac"
+        }
+      ],
+      "actuallyInspected": true,
+      "width": 362,
+      "height": 860
+    },
+    {
+      "file": "comparison/t9ib-light-sources.png",
+      "sha256": "4741a60820473a8a5710ea1f4f2f9b1fdd3a9b9cf45f70090fdb6ba0efbcdf58",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9ib-1280-light-reader.png",
+          "sha256": "c4c37da3a72b6b055bac13ad70bef9e080bec5277c57a190bd63b66acc8fcc28"
+        },
+        {
+          "file": "clas-2010-hl-t9ib-390-light-reader.png",
+          "sha256": "e9a92ed9daf378a867ad4c860c409bce7616ed899ab3ca82217e3a8adebd8525"
+        },
+        {
+          "file": "clas-2010-hl-t9ib-1280-light-scheme-reader-1-page-1.png",
+          "sha256": "c7165932f7b3b43a63a257a0edf06b66190a0e0e3b14d0a905a4a26ac70f2a86"
+        },
+        {
+          "file": "clas-2010-hl-t9ib-390-light-scheme-reader-1-page-1.png",
+          "sha256": "13e4eefc66c63f3f06bc3e38527ee705d2f10e739d3302cc379b7bc3e41ed7d2"
+        },
+        {
+          "file": "clas-2010-hl-t9ib-1280-light-scheme-reader-1-page-2.png",
+          "sha256": "3bbeb9c13d047c7e47c6f7301f6e5fa593e52b1ca39dc50b01a2eed2b695621a"
+        },
+        {
+          "file": "clas-2010-hl-t9ib-390-light-scheme-reader-1-page-2.png",
+          "sha256": "171fad6dba485093228d7a85aa1693e8a5c6534adb3b560efceb9167e81174ab"
+        }
+      ],
+      "actuallyInspected": false,
+      "width": 1300,
+      "height": 5410
+    },
+    {
+      "file": "comparison/t9ib-dark-sources.png",
+      "sha256": "fcd22dcd35a30a79e4f89c9d96cb494f09c2e295ccc212cf335e68c9ea32033c",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9ib-1280-dark-reader.png",
+          "sha256": "c8d140d5cdcdf608134df0dfe577871de986cd261446a6481c768be1d75e828c"
+        },
+        {
+          "file": "clas-2010-hl-t9ib-390-dark-reader.png",
+          "sha256": "90fe2f286bfde4daa98a017af9ed1512f685928b6a12febe69982d8d93451d5a"
+        },
+        {
+          "file": "clas-2010-hl-t9ib-1280-dark-scheme-reader-1-page-1.png",
+          "sha256": "31ab806dccf652491b1f650a7d6134676327563a4d823f70543e80471b0bc448"
+        },
+        {
+          "file": "clas-2010-hl-t9ib-390-dark-scheme-reader-1-page-1.png",
+          "sha256": "1b514ec18d0babb67a0e75e61ee3b8556d074e17a3282042bdf3afe0313cd14c"
+        },
+        {
+          "file": "clas-2010-hl-t9ib-1280-dark-scheme-reader-1-page-2.png",
+          "sha256": "ffdca26dcfd2fd07e8e7cbfc555b3ad6f306b84f6a44e71ebc5619d50600be4d"
+        },
+        {
+          "file": "clas-2010-hl-t9ib-390-dark-scheme-reader-1-page-2.png",
+          "sha256": "4f3bda968b229d9e6b48d0290570faf21403540bcfdce138b4ca75e6b1e42978"
+        }
+      ],
+      "actuallyInspected": false,
+      "width": 1300,
+      "height": 5410
+    },
+    {
+      "file": "comparison/t9iia-1280-light-content.png",
+      "sha256": "f44d3b4fa88633a6cbb9e0c0e5169fb61dbe483af278925aa4d7e751cfa5468b",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9iia-1280-light-full-question.png",
+          "sha256": "e1fdb050812ea1c6d6f8aa6a7528b7dd3b0222ceb5e9caac2b54f4f7b770f14e"
+        },
+        {
+          "file": "clas-2010-hl-t9iia-1280-light-full-answer.png",
+          "sha256": "71b214c996958e5b14314e1e872cfa62db88b9da1c675665c70bfd1d33356f2f"
+        }
+      ],
+      "actuallyInspected": true,
+      "width": 444,
+      "height": 688
+    },
+    {
+      "file": "comparison/t9iia-1280-dark-content.png",
+      "sha256": "879df3ad1d11c12a81cda0da07e4f49b0f106709e2333f16c15da106eb72b770",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9iia-1280-dark-full-question.png",
+          "sha256": "e330cfe14dd3abd174e0321c623223897da7918484256a3942609b9a4680a704"
+        },
+        {
+          "file": "clas-2010-hl-t9iia-1280-dark-full-answer.png",
+          "sha256": "cc25669b3ff6f3696978287dfb2e82e7e273051676ed5911057cfac3e7b30539"
+        }
+      ],
+      "actuallyInspected": true,
+      "width": 444,
+      "height": 688
+    },
+    {
+      "file": "comparison/t9iia-390-light-content.png",
+      "sha256": "0e127341b28bbdbbc97a34b505c794ea0d1c898097ee62f8c6d8753961aaac89",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9iia-390-light-full-question.png",
+          "sha256": "108f8da085e7ce329c5853553d0b42edc20ee26c42bb276a064467cfb2c4a435"
+        },
+        {
+          "file": "clas-2010-hl-t9iia-390-light-full-answer.png",
+          "sha256": "47640a7d980fb41c9939d823dff3138cb0a3c2c1fe26fcd9f87b583e43823fc7"
+        }
+      ],
+      "actuallyInspected": true,
+      "width": 362,
+      "height": 782
+    },
+    {
+      "file": "comparison/t9iia-390-dark-content.png",
+      "sha256": "46c29eeb216486675fcfd412bf9a906e27058d4996a8c2a50d249674c47d7545",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9iia-390-dark-full-question.png",
+          "sha256": "fa7b706779532f5378baaaa7f903377dcb1b8f273f4181e56ef1b62f533d5129"
+        },
+        {
+          "file": "clas-2010-hl-t9iia-390-dark-full-answer.png",
+          "sha256": "c7e7777af273b9d390492ce6b086fa110cee448a411873986c214338b87fb2e5"
+        }
+      ],
+      "actuallyInspected": true,
+      "width": 362,
+      "height": 782
+    },
+    {
+      "file": "comparison/t9iia-light-sources.png",
+      "sha256": "3e75e9dc069daa733602626040e85d9bc6dac4e620c87de819fd78207091a119",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9iia-1280-light-reader.png",
+          "sha256": "4d9e198ddc26fe83cc0d9c1786747eae0ba6a8d9b44922056e28434554a2be02"
+        },
+        {
+          "file": "clas-2010-hl-t9iia-390-light-reader.png",
+          "sha256": "65cf379b5518479b0b32e276d9155218402c370c54a9c29b5f0c131e76b14519"
+        },
+        {
+          "file": "clas-2010-hl-t9iia-1280-light-scheme-reader-1-page-1.png",
+          "sha256": "a93754d3bab1a42fcd5d7e0b687dc1787a1d200094c45ef6e3aade7844e60c59"
+        },
+        {
+          "file": "clas-2010-hl-t9iia-390-light-scheme-reader-1-page-1.png",
+          "sha256": "23caea08c990706d0c9d4e166dfb26c783857393b232195333113072f5d37166"
+        },
+        {
+          "file": "clas-2010-hl-t9iia-1280-light-scheme-reader-1-page-2.png",
+          "sha256": "d8f8dfef28204b492aed6f1300fce17a7c92aac8ad5fda46001ce9b5bca987af"
+        },
+        {
+          "file": "clas-2010-hl-t9iia-390-light-scheme-reader-1-page-2.png",
+          "sha256": "171fad6dba485093228d7a85aa1693e8a5c6534adb3b560efceb9167e81174ab"
+        }
+      ],
+      "actuallyInspected": false,
+      "width": 1300,
+      "height": 5410
+    },
+    {
+      "file": "comparison/t9iia-dark-sources.png",
+      "sha256": "a4d142ee6897d9d593201cbba92822ce0f417ae33c4054f38c0cf72307035b5b",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9iia-1280-dark-reader.png",
+          "sha256": "95fe69a281fccb156c95baa2b5d6e8801dba6d013c8b1d855c49537f5480a1b2"
+        },
+        {
+          "file": "clas-2010-hl-t9iia-390-dark-reader.png",
+          "sha256": "432098f24346345ce60805bf2b31e8188ce6e29b78efae3b7fb6be78091d1c2a"
+        },
+        {
+          "file": "clas-2010-hl-t9iia-1280-dark-scheme-reader-1-page-1.png",
+          "sha256": "d1e08e599d484dae66295dcccf5e3271448100b23bd1356b73dc56a6914dec66"
+        },
+        {
+          "file": "clas-2010-hl-t9iia-390-dark-scheme-reader-1-page-1.png",
+          "sha256": "b649e6a71068351e71666403e10a58faa5168e25f2ffed82b6e960aaed61db60"
+        },
+        {
+          "file": "clas-2010-hl-t9iia-1280-dark-scheme-reader-1-page-2.png",
+          "sha256": "ace8a336b2f1e70e6128a9a83a560ddd53a79d681e7c89dd489bfbfa1f9b3a26"
+        },
+        {
+          "file": "clas-2010-hl-t9iia-390-dark-scheme-reader-1-page-2.png",
+          "sha256": "4f3bda968b229d9e6b48d0290570faf21403540bcfdce138b4ca75e6b1e42978"
+        }
+      ],
+      "actuallyInspected": false,
+      "width": 1300,
+      "height": 5410
+    },
+    {
+      "file": "comparison/t9iib-1280-light-content.png",
+      "sha256": "2be4bd4ccfab8f460d4129b03e3a0bb034479c2ca3ef38164cbd5604f0e4a4ef",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9iib-1280-light-full-question.png",
+          "sha256": "015f9d0c1220d328112c87e65bc7af517530902a37a776ff00937655afbe4823"
+        },
+        {
+          "file": "clas-2010-hl-t9iib-1280-light-full-answer.png",
+          "sha256": "5bab0484c174086bc66e8cc69892b187004896d5e49598d840202b13948b2001"
+        }
+      ],
+      "actuallyInspected": true,
+      "width": 444,
+      "height": 702
+    },
+    {
+      "file": "comparison/t9iib-1280-dark-content.png",
+      "sha256": "a77d51dd9ccbdce0ed3fe4b0acb266191fe33ff0ca4316192f46a6c77f8a7356",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9iib-1280-dark-full-question.png",
+          "sha256": "12bd6216b3d5b63cde1e4d8e65755ff855a1a1b6a1f2e4598a58229a7583a778"
+        },
+        {
+          "file": "clas-2010-hl-t9iib-1280-dark-full-answer.png",
+          "sha256": "ecd2112851de795bc88e6f923fcd6c1bd8e97853f5fef822290e5bcb3943ec0f"
+        }
+      ],
+      "actuallyInspected": true,
+      "width": 444,
+      "height": 702
+    },
+    {
+      "file": "comparison/t9iib-390-light-content.png",
+      "sha256": "3e14fcab7e81314030845d852ffd7caeb20d887b7a7ce49a29e69195830eecc6",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9iib-390-light-full-question.png",
+          "sha256": "761caa073fb8b8b0cdf81c36beac53661c1dff032902aa06be64f409355c26c6"
+        },
+        {
+          "file": "clas-2010-hl-t9iib-390-light-full-answer.png",
+          "sha256": "a609b640c652d3de5dd56008c841dc11f19196ab76b168af016c2a278f00210b"
+        }
+      ],
+      "actuallyInspected": true,
+      "width": 362,
+      "height": 796
+    },
+    {
+      "file": "comparison/t9iib-390-dark-content.png",
+      "sha256": "a0ee5bf8acb87b11ec0336f5ccd07d01432084da4d21a6a3c121a4d57be6ba07",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9iib-390-dark-full-question.png",
+          "sha256": "4e3a49d80f18f070a8f8c1c3b498dad9b15c4aa9c577874c1f86ad8cdb3a1ecf"
+        },
+        {
+          "file": "clas-2010-hl-t9iib-390-dark-full-answer.png",
+          "sha256": "f842b003280c842aa91082291004ba8e124af41954888260ebdc085224f11795"
+        }
+      ],
+      "actuallyInspected": true,
+      "width": 362,
+      "height": 796
+    },
+    {
+      "file": "comparison/t9iib-light-sources.png",
+      "sha256": "cc513937176c551de3474b0b7caf23fa70ab0522b3e8c5eff4dbccdd9ed952ca",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9iib-1280-light-reader.png",
+          "sha256": "90b0d0e10668da8106bd680618cfce318f0158fdcd093743b1ad02ec4b3c5f78"
+        },
+        {
+          "file": "clas-2010-hl-t9iib-390-light-reader.png",
+          "sha256": "f97f85415fd596ebc239664c39791af7d9e84e532e0e90f52446dcfb59c0ee54"
+        },
+        {
+          "file": "clas-2010-hl-t9iib-1280-light-scheme-reader-1-page-1.png",
+          "sha256": "3ca470f8a640ddf8d36c040e313e0e0c6fd8ec0f5ec8abee1f0a67c29579cf49"
+        },
+        {
+          "file": "clas-2010-hl-t9iib-390-light-scheme-reader-1-page-1.png",
+          "sha256": "3ad3473ac2dff404e2a98d1ba1cd3bd7e62876380c477fc43116be8de075d021"
+        },
+        {
+          "file": "clas-2010-hl-t9iib-1280-light-scheme-reader-1-page-2.png",
+          "sha256": "e2740a77f60436ec0e0e318e9bb5822af994fa3258ad436c00f85ee7590f22e3"
+        },
+        {
+          "file": "clas-2010-hl-t9iib-390-light-scheme-reader-1-page-2.png",
+          "sha256": "171fad6dba485093228d7a85aa1693e8a5c6534adb3b560efceb9167e81174ab"
+        }
+      ],
+      "actuallyInspected": false,
+      "width": 1300,
+      "height": 5410
+    },
+    {
+      "file": "comparison/t9iib-dark-sources.png",
+      "sha256": "f596a368e41a17bc9b75f51ed0191623a52b00f6c4b5f9977c661a7c76f18cf8",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9iib-1280-dark-reader.png",
+          "sha256": "2f44f9f72e72ec9318d0cbe14c437676721830d7c4647af90015df722c3c9cca"
+        },
+        {
+          "file": "clas-2010-hl-t9iib-390-dark-reader.png",
+          "sha256": "87ca52bd820a4fefc426369002672505c0aed0f6fc9ee44e4de77eb475c4cb1d"
+        },
+        {
+          "file": "clas-2010-hl-t9iib-1280-dark-scheme-reader-1-page-1.png",
+          "sha256": "cf0316271bde08d88fa2d660f86bba1b5a9b36ab908306ef344e366addfdc25f"
+        },
+        {
+          "file": "clas-2010-hl-t9iib-390-dark-scheme-reader-1-page-1.png",
+          "sha256": "35271e27fed3948884bd582224968cc0a465ddd5aa3603d96d6290dafb6363b4"
+        },
+        {
+          "file": "clas-2010-hl-t9iib-1280-dark-scheme-reader-1-page-2.png",
+          "sha256": "da46f75e2994cde4872e245557b48bf64cd78ae656686498e946fff9421799a1"
+        },
+        {
+          "file": "clas-2010-hl-t9iib-390-dark-scheme-reader-1-page-2.png",
+          "sha256": "4f3bda968b229d9e6b48d0290570faf21403540bcfdce138b4ca75e6b1e42978"
+        }
+      ],
+      "actuallyInspected": false,
+      "width": 1300,
+      "height": 5410
+    },
+    {
+      "file": "comparison/t9iic-1280-light-content.png",
+      "sha256": "4f2e1dd3796ff09683373a7e8470daab4e48840412cce66d6a04f3a7ec978d5d",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9iic-1280-light-full-question.png",
+          "sha256": "2535e13b60a32c321130ab5807be4c180fdd36280315c253d421ffc475434db8"
+        },
+        {
+          "file": "clas-2010-hl-t9iic-1280-light-full-answer.png",
+          "sha256": "8f12aaa2588e3f5103ee9da185437ff9fd116fe202f0f382100d319701c12b8e"
+        }
+      ],
+      "actuallyInspected": true,
+      "width": 444,
+      "height": 726
+    },
+    {
+      "file": "comparison/t9iic-1280-dark-content.png",
+      "sha256": "1c8970c24b64a7fb597b7002ae8bb4f42d2b4a41f388a59a131a3990ab414a5b",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9iic-1280-dark-full-question.png",
+          "sha256": "e9501ee29ecc33d2285eff6c6a8ada1e36946d2cdf840ef8c37b6a5e02dc84b5"
+        },
+        {
+          "file": "clas-2010-hl-t9iic-1280-dark-full-answer.png",
+          "sha256": "f0cc45003fc9af80f98054e4858ea49f1130cf297e24ae92e96c74d8c3b88824"
+        }
+      ],
+      "actuallyInspected": true,
+      "width": 444,
+      "height": 726
+    },
+    {
+      "file": "comparison/t9iic-390-light-content.png",
+      "sha256": "bdbcbd8c9f1e2bdc1c84be68e08ba44c42540d6b25a48bec729a895ff52262f2",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9iic-390-light-full-question.png",
+          "sha256": "e319f58e73b348821c79e3eee9bacca38c3085c1846d0fd75ff707d1e824e737"
+        },
+        {
+          "file": "clas-2010-hl-t9iic-390-light-full-answer.png",
+          "sha256": "9ad9680a83ce932496aa89117562bb3d6e126d3da70da08b36c1e34c9848113b"
+        }
+      ],
+      "actuallyInspected": true,
+      "width": 362,
+      "height": 844
+    },
+    {
+      "file": "comparison/t9iic-390-dark-content.png",
+      "sha256": "a25c738c409185f83c4a0d33a13a508d6db147df8e7c145848a5762b2c4e6922",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9iic-390-dark-full-question.png",
+          "sha256": "ac9765e677a21bf882ac3b46044e48cc932998122f74e1839ca94235c30dd689"
+        },
+        {
+          "file": "clas-2010-hl-t9iic-390-dark-full-answer.png",
+          "sha256": "03c8140f08824934099111edd03213a418b80e833de54d91e451f23cfa98e7fd"
+        }
+      ],
+      "actuallyInspected": true,
+      "width": 362,
+      "height": 844
+    },
+    {
+      "file": "comparison/t9iic-light-sources.png",
+      "sha256": "2992a6af17c728da78e37fa79f480a61372024590d29aabd662d49a3d17ae3f2",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9iic-1280-light-reader.png",
+          "sha256": "991fcf0f039a0a6f37ab3d113f275cbd68b7d8970872a92c997f7a356fb869fb"
+        },
+        {
+          "file": "clas-2010-hl-t9iic-390-light-reader.png",
+          "sha256": "04e2850c72c49d74c409a73e20e2458951e91d2f63aa6a1920b670ebf039a807"
+        },
+        {
+          "file": "clas-2010-hl-t9iic-1280-light-scheme-reader-1-page-1.png",
+          "sha256": "bafd4dfa8438dd0eb52c4f18b0971d0e104fa2f7bf2810605a7a8436d5d4b211"
+        },
+        {
+          "file": "clas-2010-hl-t9iic-390-light-scheme-reader-1-page-1.png",
+          "sha256": "f3ebd844cbdea5c849a7e53a5145204f843f54fbb22deaea34d4e9e8c2099693"
+        },
+        {
+          "file": "clas-2010-hl-t9iic-1280-light-scheme-reader-1-page-2.png",
+          "sha256": "4b72b732f2863fe18f037c81dadfec49c315fb97d2db289c9055e865db2033f6"
+        },
+        {
+          "file": "clas-2010-hl-t9iic-390-light-scheme-reader-1-page-2.png",
+          "sha256": "171fad6dba485093228d7a85aa1693e8a5c6534adb3b560efceb9167e81174ab"
+        }
+      ],
+      "actuallyInspected": false,
+      "width": 1300,
+      "height": 5410
+    },
+    {
+      "file": "comparison/t9iic-dark-sources.png",
+      "sha256": "4868b6df05784a684d7267905614c0e25bead02934261338cc05db5dc4a42d21",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9iic-1280-dark-reader.png",
+          "sha256": "c251444419f8da06b6f660647a68393f6115dc216fb75d56f4394890fd36142a"
+        },
+        {
+          "file": "clas-2010-hl-t9iic-390-dark-reader.png",
+          "sha256": "c7e3e9ce12897d208fbe9d456d420220e0d5c03fab04f488dd5a14c6a898e3e8"
+        },
+        {
+          "file": "clas-2010-hl-t9iic-1280-dark-scheme-reader-1-page-1.png",
+          "sha256": "8a2d6c166d7f4a043aed4f96e9f2dd5cde0356fd735ca9ea5ed4fc5c6c70ab28"
+        },
+        {
+          "file": "clas-2010-hl-t9iic-390-dark-scheme-reader-1-page-1.png",
+          "sha256": "9198d8dfd12480639c46df6c6505d17d5ca8172023a2df38be81c6f2fbfbbcf5"
+        },
+        {
+          "file": "clas-2010-hl-t9iic-1280-dark-scheme-reader-1-page-2.png",
+          "sha256": "5883258f88c8af5a3ebb7b98c034a83e824fc6ca5cd714cce46aae6dfab01c72"
+        },
+        {
+          "file": "clas-2010-hl-t9iic-390-dark-scheme-reader-1-page-2.png",
+          "sha256": "4f3bda968b229d9e6b48d0290570faf21403540bcfdce138b4ca75e6b1e42978"
+        }
+      ],
+      "actuallyInspected": false,
+      "width": 1300,
+      "height": 5410
+    },
+    {
+      "file": "comparison/t9iiia-1280-light-content.png",
+      "sha256": "681e1ab97b18a5a2faada6a0049830cd925c77ca04f79e2d76d770bfff5411b5",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9iiia-1280-light-full-question.png",
+          "sha256": "eebcc1236b7316fd1a27a1bb492fb7d6ef29996167d2e2705ce397deb621b6cc"
+        },
+        {
+          "file": "clas-2010-hl-t9iiia-1280-light-full-answer.png",
+          "sha256": "fdc57055148b3e81db464c74db0913534891d22d5a2325bf760d0dccd5e362f2"
+        }
+      ],
+      "actuallyInspected": true,
+      "width": 444,
+      "height": 793
+    },
+    {
+      "file": "comparison/t9iiia-1280-dark-content.png",
+      "sha256": "faf033c0eedaddd4365ea0b30913500534db694b88c3965576ca56da166d0809",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9iiia-1280-dark-full-question.png",
+          "sha256": "28f7562f228dadd062d3d82316f4657d6499fe9424e7f3bd992f9b3e5ebe0c08"
+        },
+        {
+          "file": "clas-2010-hl-t9iiia-1280-dark-full-answer.png",
+          "sha256": "5350600a4af1d4abee082bd9c989711b8c800cf78bec3e7869392b7921bb121f"
+        }
+      ],
+      "actuallyInspected": true,
+      "width": 444,
+      "height": 793
+    },
+    {
+      "file": "comparison/t9iiia-390-light-content.png",
+      "sha256": "a581eed4013aa4c9f664e83b9f99d182f4a36218414abcec22678f010a21faa5",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9iiia-390-light-full-question.png",
+          "sha256": "4c87472f63d2433cd1db1d684c69badef1c961756e795dd0348cf4efa726eb24"
+        },
+        {
+          "file": "clas-2010-hl-t9iiia-390-light-full-answer.png",
+          "sha256": "b29d97fc6da2877929e4764275b8d8d34459eddf30c8a00f0c262f46befe62e1"
+        }
+      ],
+      "actuallyInspected": true,
+      "width": 362,
+      "height": 907
+    },
+    {
+      "file": "comparison/t9iiia-390-dark-content.png",
+      "sha256": "55c6a7e11e0ab7d475a2c981faa4a1da795a1f9449786639f5a335a7aeccca39",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9iiia-390-dark-full-question.png",
+          "sha256": "3b9f899a75b45d0545616fce5bee61f565a44017b616aaffab9d791164fc5bce"
+        },
+        {
+          "file": "clas-2010-hl-t9iiia-390-dark-full-answer.png",
+          "sha256": "2e2f32487f492cf85ed1030f51f8b5433f009e593cc6944ac72dbfb13a87699a"
+        }
+      ],
+      "actuallyInspected": true,
+      "width": 362,
+      "height": 907
+    },
+    {
+      "file": "comparison/t9iiia-light-sources.png",
+      "sha256": "3431fa1beadb0cd8c36102bb0670c8e2807028752e6617d0b9125ec228458bb2",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9iiia-1280-light-reader.png",
+          "sha256": "78a43837031c21d3604db7b5930d787f7e0a5a4ae8d0a74e61620e72813391e5"
+        },
+        {
+          "file": "clas-2010-hl-t9iiia-390-light-reader.png",
+          "sha256": "5055df7391102b1ea9934333f2eb92c5c047c3f069059ac6b149998c8ee8e1bd"
+        },
+        {
+          "file": "clas-2010-hl-t9iiia-1280-light-scheme-reader-1-page-1.png",
+          "sha256": "1c694cde4a115518a05218086f8d7dbcc5a1c113ba8a487dc4e07f8f2911a450"
+        },
+        {
+          "file": "clas-2010-hl-t9iiia-390-light-scheme-reader-1-page-1.png",
+          "sha256": "b2d3f420a5918ff686c7d59532916d17e657fcfd6392e4adecb870d90c5e2ae9"
+        },
+        {
+          "file": "clas-2010-hl-t9iiia-1280-light-scheme-reader-1-page-2.png",
+          "sha256": "eac358be7c46dd8104d046b32ed3b279a70d2a6bd89aba6fd4a0cd3f89ee636a"
+        },
+        {
+          "file": "clas-2010-hl-t9iiia-390-light-scheme-reader-1-page-2.png",
+          "sha256": "171fad6dba485093228d7a85aa1693e8a5c6534adb3b560efceb9167e81174ab"
+        }
+      ],
+      "actuallyInspected": false,
+      "width": 1300,
+      "height": 5410
+    },
+    {
+      "file": "comparison/t9iiia-dark-sources.png",
+      "sha256": "a06ad9cb56a9c3d8aa67e605ab9e271751662677bffb26c0a5ee77ac9f6c5cdf",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9iiia-1280-dark-reader.png",
+          "sha256": "3ab42fed81d18de1cdb25c0f3fc7ad396a7c372c9e4fd8ae69e09e40237c43f0"
+        },
+        {
+          "file": "clas-2010-hl-t9iiia-390-dark-reader.png",
+          "sha256": "1a9451e7bbab598c6c9862a2c1d05e8aabf2762f06e8f1e969abe2231707e51a"
+        },
+        {
+          "file": "clas-2010-hl-t9iiia-1280-dark-scheme-reader-1-page-1.png",
+          "sha256": "243548f27fc262f9348dfa9439c9e2ef877f27ef195f7d42b9302db1c31b0496"
+        },
+        {
+          "file": "clas-2010-hl-t9iiia-390-dark-scheme-reader-1-page-1.png",
+          "sha256": "28999967b4e0a78ec62d9a6ce62c28749ad5d5f7a777984e48601cec0c80a21d"
+        },
+        {
+          "file": "clas-2010-hl-t9iiia-1280-dark-scheme-reader-1-page-2.png",
+          "sha256": "6b9f964ac16ca44ca286550ab14c3d9e74bb12248b0b294ac7a80a34dbf736b2"
+        },
+        {
+          "file": "clas-2010-hl-t9iiia-390-dark-scheme-reader-1-page-2.png",
+          "sha256": "4f3bda968b229d9e6b48d0290570faf21403540bcfdce138b4ca75e6b1e42978"
+        }
+      ],
+      "actuallyInspected": false,
+      "width": 1300,
+      "height": 5410
+    },
+    {
+      "file": "comparison/t9iiib-1280-light-content.png",
+      "sha256": "4a9922b76d867890082f9b46193ea12d0385061c22efa3f9ef127040e6bd2c3a",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9iiib-1280-light-full-question.png",
+          "sha256": "d014d3fd3915e78a19136d0dc9cd20ef9b8ca9ceff2edda6ba1c4e92ccbd0f29"
+        },
+        {
+          "file": "clas-2010-hl-t9iiib-1280-light-full-answer.png",
+          "sha256": "e904144553824c5425d162bcdc6753b9e6dfbb222aeeb92e9852b0735a43b852"
+        }
+      ],
+      "actuallyInspected": true,
+      "width": 444,
+      "height": 824
+    },
+    {
+      "file": "comparison/t9iiib-1280-dark-content.png",
+      "sha256": "79114d1aa8fb7b8ea1900940d2429b5594f7ca5c169f85d66d6032d980669217",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9iiib-1280-dark-full-question.png",
+          "sha256": "6a76ee92ae029fa584dc855123b404a125a6cbeafbfda67073b28f2e5ce59f7d"
+        },
+        {
+          "file": "clas-2010-hl-t9iiib-1280-dark-full-answer.png",
+          "sha256": "e3478fe41a2ab638ee69c56196240420af58101f2fca539b9b2faea765345d55"
+        }
+      ],
+      "actuallyInspected": true,
+      "width": 444,
+      "height": 824
+    },
+    {
+      "file": "comparison/t9iiib-390-light-content.png",
+      "sha256": "0c8e1c4b3798c838bca21a153af799d37a9e5815268ec061092fa1ee985ecf94",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9iiib-390-light-full-question.png",
+          "sha256": "89589dd2b62b961aa1fad023b91093272f59bbbb985e252e154214f84351daf8"
+        },
+        {
+          "file": "clas-2010-hl-t9iiib-390-light-full-answer.png",
+          "sha256": "a8ac4669d743f1b3172be101b1648dfa1e3538069713636ddc5a5efe2f20ea49"
+        }
+      ],
+      "actuallyInspected": true,
+      "width": 362,
+      "height": 986
+    },
+    {
+      "file": "comparison/t9iiib-390-dark-content.png",
+      "sha256": "fb03b9285e452745674d390ec8c6000c1214e52d6a721fa76e6f3691a7f95a21",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9iiib-390-dark-full-question.png",
+          "sha256": "495b59907346068d01cf45c25867c7e4860da38a8fb3cbf5ce34e72764c580ec"
+        },
+        {
+          "file": "clas-2010-hl-t9iiib-390-dark-full-answer.png",
+          "sha256": "d1042932573aa095df025c4f5fe21773833f6e04d07199ec5b08e76a5b721c2c"
+        }
+      ],
+      "actuallyInspected": true,
+      "width": 362,
+      "height": 986
+    },
+    {
+      "file": "comparison/t9iiib-light-sources.png",
+      "sha256": "2099a4c9741b8424a58df2077929619fda667d84433a140c132e88e777341f3a",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9iiib-1280-light-reader.png",
+          "sha256": "67b110287bc7c35341b989a1822871605736dbe6bf157b386053588d253fe4fb"
+        },
+        {
+          "file": "clas-2010-hl-t9iiib-390-light-reader.png",
+          "sha256": "9958b71c85775ecdce3d1ec6ff423c9f88ed92412abef6b7f5d64d4645b4ccd2"
+        },
+        {
+          "file": "clas-2010-hl-t9iiib-1280-light-scheme-reader-1-page-1.png",
+          "sha256": "5c982cf9ba56ef0bd434c1f61683308876ff194b79dc52b8d68abb64edb2cf3a"
+        },
+        {
+          "file": "clas-2010-hl-t9iiib-390-light-scheme-reader-1-page-1.png",
+          "sha256": "49d927f21767e87165a1b964f4af50940b7f9414f531f2d397bb89dcec617f3e"
+        },
+        {
+          "file": "clas-2010-hl-t9iiib-1280-light-scheme-reader-1-page-2.png",
+          "sha256": "46f11207b289516f6786c2086a6122c2f073039001680b1ba8fe756452d1f4a8"
+        },
+        {
+          "file": "clas-2010-hl-t9iiib-390-light-scheme-reader-1-page-2.png",
+          "sha256": "171fad6dba485093228d7a85aa1693e8a5c6534adb3b560efceb9167e81174ab"
+        }
+      ],
+      "actuallyInspected": false,
+      "width": 1300,
+      "height": 5410
+    },
+    {
+      "file": "comparison/t9iiib-dark-sources.png",
+      "sha256": "f9ee4523c9afa4f7607060a10f7d04fa779317ec96a63a27f563f2aa609b2760",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9iiib-1280-dark-reader.png",
+          "sha256": "f209c3507091758e395831ac90be53ee24ba560a61b2881509c08ffc9cdf92d6"
+        },
+        {
+          "file": "clas-2010-hl-t9iiib-390-dark-reader.png",
+          "sha256": "40f5e304e96768b6569e3ec3f30ecdebd1b39ea69fe8b008b8afd9cff3c9875c"
+        },
+        {
+          "file": "clas-2010-hl-t9iiib-1280-dark-scheme-reader-1-page-1.png",
+          "sha256": "682f20ba55d7ceb8e5b4f0609f180fc18e51d8904e10c721c0e1fe9b037a9f6d"
+        },
+        {
+          "file": "clas-2010-hl-t9iiib-390-dark-scheme-reader-1-page-1.png",
+          "sha256": "0622faf77dad54760855e575a8dce4731185e906a8a640e95d45b7480c471648"
+        },
+        {
+          "file": "clas-2010-hl-t9iiib-1280-dark-scheme-reader-1-page-2.png",
+          "sha256": "f5675119895e0df976cc54a4bf98e717b4d2e3e8a12e0ace1f573dd91dddfd12"
+        },
+        {
+          "file": "clas-2010-hl-t9iiib-390-dark-scheme-reader-1-page-2.png",
+          "sha256": "4f3bda968b229d9e6b48d0290570faf21403540bcfdce138b4ca75e6b1e42978"
+        }
+      ],
+      "actuallyInspected": false,
+      "width": 1300,
+      "height": 5410
+    },
+    {
+      "file": "comparison/t9iv-1280-light-content.png",
+      "sha256": "f7baaf8e83c6c292ecabd8ce6b3a051b06a0e5003d18da8573de303a04b6000b",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9iv-1280-light-full-question.png",
+          "sha256": "ba16d81ce223e4066d164b011137bcfcae843d063f577fdb0682b194ab4df772"
+        },
+        {
+          "file": "clas-2010-hl-t9iv-1280-light-full-answer.png",
+          "sha256": "d71628f8d088e21ce1b3a1f102308559d5e0477275720935033d73a8ccca58cc"
+        }
+      ],
+      "actuallyInspected": true,
+      "width": 444,
+      "height": 955
+    },
+    {
+      "file": "comparison/t9iv-1280-dark-content.png",
+      "sha256": "77cf3c2990f0fab2e14f9bf531681f456b9a38f0d74c4a05b1b544bb0800ade0",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9iv-1280-dark-full-question.png",
+          "sha256": "65aaba089837a31fe969c55e354dbe57becf66866c35a56575938c55c8dddf77"
+        },
+        {
+          "file": "clas-2010-hl-t9iv-1280-dark-full-answer.png",
+          "sha256": "53d5aa16947ed9e10d7034a001e75d48c3d3d5c546689447c865944ce49cf4d8"
+        }
+      ],
+      "actuallyInspected": true,
+      "width": 444,
+      "height": 955
+    },
+    {
+      "file": "comparison/t9iv-390-light-content.png",
+      "sha256": "1d5af391635f28afa4f16619eb106726922b386807bcda6a8495880d95f2594e",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9iv-390-light-full-question.png",
+          "sha256": "8ad347ffc845036d1cdf65e4cf0ab29e7e28107299899c6be2d87b4cbd9e2cf9"
+        },
+        {
+          "file": "clas-2010-hl-t9iv-390-light-full-answer.png",
+          "sha256": "b212ee1f5fc144be61c5f4ab2d1c4f2c7e42313c1455381dd882d7c48442e93b"
+        }
+      ],
+      "actuallyInspected": true,
+      "width": 362,
+      "height": 1134
+    },
+    {
+      "file": "comparison/t9iv-390-dark-content.png",
+      "sha256": "48dbfdbaae61bba8ec1c7b9e267b7c0b55f02204b6bffdb004243e3699e188a2",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9iv-390-dark-full-question.png",
+          "sha256": "3a023cc95754140681264addf5380da9fce497daa8c4a8c42808ff9a7e34810d"
+        },
+        {
+          "file": "clas-2010-hl-t9iv-390-dark-full-answer.png",
+          "sha256": "f9d94b615ecd4239ef1bc170a46fa299da56ebb862c827d5381f817fca13f0c7"
+        }
+      ],
+      "actuallyInspected": true,
+      "width": 362,
+      "height": 1134
+    },
+    {
+      "file": "comparison/t9iv-light-sources.png",
+      "sha256": "5bd746e7072b8ce454053a23afda89d1a561ab2a3a105cd619a889298656888c",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9iv-1280-light-reader.png",
+          "sha256": "3ef5ceeaa335fd3fe100b38628916804fd16a57f45b22949cd8765ca9022322a"
+        },
+        {
+          "file": "clas-2010-hl-t9iv-390-light-reader.png",
+          "sha256": "33e540d4703d55857c9479e4d77097f6ffab92b43c213d5d264987abecfabe13"
+        },
+        {
+          "file": "clas-2010-hl-t9iv-1280-light-scheme-reader-1-page-1.png",
+          "sha256": "75b7c96050408f360d79628a37699f6e9f0caec9311ef7bc7bba79787dc9cea3"
+        },
+        {
+          "file": "clas-2010-hl-t9iv-390-light-scheme-reader-1-page-1.png",
+          "sha256": "3430b96d688be3c4e615429448a020a82448f6f91249e0a26652d54b33b1bc47"
+        },
+        {
+          "file": "clas-2010-hl-t9iv-1280-light-scheme-reader-1-page-2.png",
+          "sha256": "3840841f9f400de6cb105dec52b532d6021c73990071228179ac4eb0f273fd2b"
+        },
+        {
+          "file": "clas-2010-hl-t9iv-390-light-scheme-reader-1-page-2.png",
+          "sha256": "171fad6dba485093228d7a85aa1693e8a5c6534adb3b560efceb9167e81174ab"
+        }
+      ],
+      "actuallyInspected": false,
+      "width": 1300,
+      "height": 5410
+    },
+    {
+      "file": "comparison/t9iv-dark-sources.png",
+      "sha256": "3f313a1b9a679982900fe2eecf5fff51f0c3fadb2e50a0c741e4d3b43d11cf6b",
+      "inputs": [
+        {
+          "file": "clas-2010-hl-t9iv-1280-dark-reader.png",
+          "sha256": "bf547a35be29071d54552a80832010162f41f0cc0c4aa8b85503e81d19bc79b3"
+        },
+        {
+          "file": "clas-2010-hl-t9iv-390-dark-reader.png",
+          "sha256": "e5b17a45e5251971230120eab516e62e6098184432267352d7c0d53c89bc2f87"
+        },
+        {
+          "file": "clas-2010-hl-t9iv-1280-dark-scheme-reader-1-page-1.png",
+          "sha256": "b5aaf39dd5f6ea160cd4a65cf29b40012dd0e730bd18f8bd0746cb924c92d175"
+        },
+        {
+          "file": "clas-2010-hl-t9iv-390-dark-scheme-reader-1-page-1.png",
+          "sha256": "687806fb512e609e7392800dd1059d643fead2705209a8911f52e292cf689077"
+        },
+        {
+          "file": "clas-2010-hl-t9iv-1280-dark-scheme-reader-1-page-2.png",
+          "sha256": "2e3bec594dfbfa241b39c30ab9f9877418271d948f6c129053fced40c65eb379"
+        },
+        {
+          "file": "clas-2010-hl-t9iv-390-dark-scheme-reader-1-page-2.png",
+          "sha256": "4f3bda968b229d9e6b48d0290570faf21403540bcfdce138b4ca75e6b1e42978"
+        }
+      ],
+      "actuallyInspected": false,
+      "width": 1300,
+      "height": 5410
+    }
+  ]
+}

@@ -70,12 +70,10 @@
   "sharedReferenceOriginalCommit": "3bb188ae85de0ec208fcf3014b896a08421d319a",
   "releasePrerequisites": [
     495,
-    497,
     496,
     498
   ],
   "pending": [
-    "Current approved four-mode checks",
     "Current-main integration and final CI",
     "Live verification"
   ],
@@ -102,7 +100,7 @@
       "historicExclusions": 65,
       "open": 1854
     },
-    "visualAccepted": false,
+    "visualAccepted": true,
     "exactScaleSuccessor": {
       "tests": 314,
       "suites": 8,
@@ -112,7 +110,8 @@
       "uniqueCumulativeChecks": 556,
       "uniqueCumulativeSuites": 17,
       "newChecks": "3exact CropView regressions and3source-reader regressions beyond initial550checks"
-    }
+    },
+    "visualAcceptanceScope": "Exact source 1d69 and approved frame 901; 8 cards/32 cases, not production/native acceptance"
   },
   "originalAuthoringBase": "ce368f6a5fe74d9a3d8ba9bab1a8bd18050f1c07",
   "visualFindingsIntegration": {
@@ -123,5 +122,12 @@
       "clas-2010-ol-t9iiib"
     ],
     "allEightHigherPlatoObjectsUnchanged": true
-  }
+  },
+  "approvedVisualReview": {
+    "run": 46950547860,
+    "qaHead": "7f7ce9b523d59e8bc96fe27ddb03640075598a58",
+    "receipt": "approved-visual-review.json",
+    "sha256": "86bdfb0b66a38b3434a2924803698726bb8328d358351db7cf9ef71d373af59f"
+  },
+  "immutable497": "Adopted by the combined #496 union; do not merge separately or close until union is live."
 }
