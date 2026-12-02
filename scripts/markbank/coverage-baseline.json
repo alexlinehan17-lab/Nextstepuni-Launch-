@@ -16,7 +16,7 @@
   },
   "agricultural-science": {
     "cards": 2549,
-    "contentHash": "e66c6c9f2f9275d1",
+    "contentHash": "f237f660efa9bd4b",
     "coveragePct": 100.0,
     "covered": 2927,
     "excluded": 0,
@@ -379,7 +379,7 @@
   },
   "german": {
     "cards": 1776,
-    "contentHash": "e33cbe5eaf5e5f10",
+    "contentHash": "a5d1fb95ef0fd50f",
     "coveragePct": 100.0,
     "covered": 1742,
     "excluded": 0,
@@ -469,7 +469,7 @@
   },
   "japanese": {
     "cards": 1941,
-    "contentHash": "590f3b7d410664f0",
+    "contentHash": "b3948226b64e8e9b",
     "coveragePct": 100.0,
     "covered": 1941,
     "excluded": 0,
