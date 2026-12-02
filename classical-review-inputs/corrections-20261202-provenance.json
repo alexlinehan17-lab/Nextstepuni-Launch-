@@ -1,11 +1,11 @@
 {
-  "source": "cf46ce987a3c644e5fc70a911dcc5cfadea85128",
+  "source": "a35fae4f4e05c6d58790833fef37286d6f1a0c3e",
   "reviewedSource": "c3e0fc3fc7388e3f2dc68ebc4b83bd1fe7ec2bda",
   "count": 28,
   "total516Preserved": true,
   "hashes": {
-    "higher": "460b5e590d7fb18b3d137b33c677ba93278572991cd233376633ef100e368e66",
-    "ordinary": "43886369982be676761d83804e4d56a125cedc33ed59cbbd890c72f887debb77"
+    "higher": "7beabe2902130b2a60ad091ea736e263e2a1b7b62cec917cf9c5699f9393b926",
+    "ordinary": "3978489dc2e040f4479e9e240b51c4b6d7caf7833ea0281cd48aa2a9fe9ecb43"
   },
   "paragraphSupport": "Already released in main via#475/0e4728d5a; stemText matches approved frame and retains Classical breaks. Earlier pending paragraph gate was stale.",
   "numericDirections": "Exact #482/635f874d changes applied in QA4f588; dependency still needs its own release.",
@@ -45,6 +45,14 @@
     "same26FilesAs": "current-design-2ae182592.json",
     "cardRoutes": "28fixed/questionTotal cards; no anyN/open-list/audio/video/rubric route.",
     "sessionDifferences": "Open-list hint class change inactive. Redundant referenceAnswer guard only concerned orderedSplit, absent here. Listening/media changes inactive; Atlas citation now includes questionRef, not task content.",
-    "fullText": "Original21 complete source passages and paragraph breaks asserted; source reader checks every own crop and phone200% edges."
+    "fullText": "All 21 full passages retained; source paragraph, paired extract, and verse/stanza boundaries asserted exactly. Reader checks all own crops and phone200% edges."
+  },
+  "preParagraphSource": "cf46ce987a3c644e5fc70a911dcc5cfadea85128",
+  "sourceParagraphFollowup": {
+    "cards": 18,
+    "originalPages": 9,
+    "wordsPunctuationMarksIdentitiesSourcesAssetsUnchanged": true,
+    "independentReview": "pending",
+    "priorFinding": "Actual screenshots from run46847600142 showed flattened source paragraphs; source whitespace corrected, renderer already supports breaks."
   }
 }

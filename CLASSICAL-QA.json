@@ -27,7 +27,7 @@
   "currentRunLayoutCases": 4,
   "priorCompletedRun": 46766945787,
   "releaseDeckProvenanceHead": "85e602f4e32bc1f20a32f286d5e541c7e1a88da7",
-  "releaseDeckProvenanceReason": "Run required markBankDeck.test.ts against the exact release head with all asset files; local sparse checkout deliberately omits other subjects\u2019 figures.",
+  "releaseDeckProvenanceReason": "Run required markBankDeck.test.ts against the exact release head with all asset files; local sparse checkout deliberately omits other subjects’ figures.",
   "priorCompletedBrowserRun": 46773935085,
   "priorCompletedHigherBrowserRun": 46776450868,
   "selectorRepair": "The actual printed-question Enlarge button is labelled Enlarge: Printed question; previous selector incorrectly requested Figure. No app behavior changed.",
@@ -39,8 +39,8 @@
   ],
   "sharedIntegrationScope": "MarkBank source files only, applied with three-way reconciliation preserving existing approved design classes/buttons. No production release of these QA integrations. A structural answerPresentation check preserves the audit reference guard without importing its unrelated earlier model/feature; this matrix certifies Classical paths only.",
   "correctionGeneratedInputs": {
-    "higher": "460b5e590d7fb18b3d137b33c677ba93278572991cd233376633ef100e368e66",
-    "ordinary": "43886369982be676761d83804e4d56a125cedc33ed59cbbd890c72f887debb77"
+    "higher": "7beabe2902130b2a60ad091ea736e263e2a1b7b62cec917cf9c5699f9393b926",
+    "ordinary": "3978489dc2e040f4479e9e240b51c4b6d7caf7833ea0281cd48aa2a9fe9ecb43"
   },
   "priorCompletedGridBrowserRun": 46779607358,
   "guidanceFullDeckProvenanceRun": 46779607358,
@@ -65,12 +65,13 @@
   "extendedGeneratedInputSha256": "f1972eb80eb8e67bfb3b2186ea63338fbeea310d28e35387f29c7b51ce3583d0",
   "priorCompletedFinalSectionARun": 46790502506,
   "activeReplay20261202": {
-    "source": "cf46ce987a3c644e5fc70a911dcc5cfadea85128",
+    "source": "a35fae4f4e05c6d58790833fef37286d6f1a0c3e",
     "batch": "corrections",
     "cards": 28,
     "modes": 112,
     "authoritativeProvenance": "classical-review-inputs/corrections-20261202-provenance.json",
     "numericDependency": "#482/635f874d",
-    "noLiveOrFinalVisualAcceptance": true
+    "noLiveOrFinalVisualAcceptance": true,
+    "paragraphFollowupCards": 18
   }
 }
