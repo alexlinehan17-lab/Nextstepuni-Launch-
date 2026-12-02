@@ -2,8 +2,13 @@ import React, { useEffect, useRef, useState } from 'react';
 import { TextButton } from '../ui/Button';
 
 /** Resizing is local to the drawer: dragging does not rerender the island tree.
- *  The drawer is headed by its line ("A little more of your world.") with Smaller beside it
- *  (r5-b2.html, "Build"); its grab line resizes it. */
+ *  The drawer is headed by its line ("A little more of your world."). On a phone Smaller sits beside it
+ *  (r5-b2.html, "Build") and its grab line resizes it.
+ *  On a laptop the drawer has one height, the one it was drawn at, where the search, the filters, a row of
+ *  tiles and the place panel all fit: no grab line and no Smaller. Dragged or made smaller it cut the filters
+ *  off under the bar and squeezed the tiles until name and price overlapped (Alex, 2 Dec 2026: "It's possible
+ *  to extend and contract it so it looks like this - Which just looks bad", "The small button makes it look
+ *  like this, which just looks awful"). */
 export default function BuildDrawer({ open, children, title }: { open: boolean; children: React.ReactNode; title?: React.ReactNode }) {
   const root = useRef<HTMLDivElement>(null);
   const drag = useRef<{ pointer: number; y: number; height: number } | null>(null);
@@ -15,8 +20,9 @@ export default function BuildDrawer({ open, children, title }: { open: boolean; 
   const preferred = narrow ? 450 : 310;
   // On a phone the island keeps about 120px above the drawer (the agreed board); on a laptop 180.
   const maximum = Math.max(minimum, Math.min(preferred + 100, available - (narrow ? 120 : 180)));
-  const height = Math.max(minimum, Math.min(maximum, size ?? preferred));
-  const compact = height < preferred - 40;
+  const resizable = narrow;
+  const height = Math.max(minimum, Math.min(maximum, resizable ? size ?? preferred : preferred));
+  const compact = resizable && height < preferred - 40;
 
   useEffect(() => {
     const media = window.matchMedia('(max-width:700px)');
@@ -33,7 +39,7 @@ export default function BuildDrawer({ open, children, title }: { open: boolean; 
     style={{ '--build-drawer-height': `${height}px` } as React.CSSProperties}
     inert={!open} aria-hidden={!open}>
     <div className="build-drawer-toolbar">
-      <div className="build-drawer-grip" role="slider" tabIndex={open ? 0 : -1}
+      {resizable && <div className="build-drawer-grip" role="slider" tabIndex={open ? 0 : -1}
         aria-label="Build drawer height" aria-orientation="vertical"
         aria-valuemin={minimum} aria-valuemax={maximum} aria-valuenow={Math.round(height)}
         aria-valuetext={`${compact ? 'Compact' : 'Expanded'}, ${Math.round(height)} pixels. Drag down to shrink, or use the arrow keys.`}
@@ -58,13 +64,13 @@ export default function BuildDrawer({ open, children, title }: { open: boolean; 
           if (next !== null) { event.preventDefault(); resize(next); }
         }}>
         <span className="build-drawer-grab-line" aria-hidden="true" /><span className="sr-only">Drag to resize</span>
-      </div>
+      </div>}
       <div className="build-drawer-head">
         {title ? <h2 className="t-heading build-drawer-title">{title}</h2> : <span />}
-        <TextButton tone="quiet" className="build-drawer-toggle" aria-label={compact ? 'Expand build drawer' : 'Make build drawer smaller'}
+        {resizable && <TextButton tone="quiet" className="build-drawer-toggle" aria-label={compact ? 'Expand build drawer' : 'Make build drawer smaller'}
           onClick={() => resize(compact ? preferred : minimum)}>
           {compact ? 'Expand' : 'Smaller'}
-        </TextButton>
+        </TextButton>}
       </div>
     </div>
     {children}

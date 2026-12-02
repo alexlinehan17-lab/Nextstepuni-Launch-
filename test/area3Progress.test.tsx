@@ -71,9 +71,10 @@ describe('My Progress, the frame', () => {
     await settle();
     expect(partButton()).toHaveTextContent(/Practice\s*·?\s*4 of 5/);
     expect(screen.getByRole('heading', { name: 'Topic readiness' })).toBeInTheDocument();
-    // The foot of a part names the next one.
-    fireEvent.click(screen.getByRole('button', { name: /Next · 5 of 5\s*Milestones/ }));
-    expect(partButton()).toHaveTextContent(/Milestones\s*·?\s*5 of 5/);
+    // No part ends with a "Next · 5 of 5" row any more (Alex, 2 Dec 2026: "We can get rid of these buttons at the
+    // end of the progress pages."): the menu at the top is how you move between the five.
+    expect(screen.queryByRole('button', { name: /^Next · / })).not.toBeInTheDocument();
+    expect(document.querySelector('.mp-next-wrap')).toBeNull();
   });
 
   test('Week, Month and Year are words that switch the period, the chosen one checked', () => {
@@ -102,9 +103,12 @@ describe('My Progress, the numbers', () => {
     expect(figure('Study streak')).toBe('18');
     const minutes = Math.round(week.reduce((sum, item) => sum + Math.max(0, item.actualSeconds), 0) / 60);
     expect(document.querySelector('.pr-focus-total')).toHaveAccessibleName(minutes >= 60 ? `${Math.floor(minutes / 60)}h${minutes % 60 ? ` ${minutes % 60}m` : ''}` : `${minutes}m`);
-    // Journey points: earned and spendable stay two different values.
-    expect(screen.getByText('6,240')).toBeInTheDocument();
-    expect(screen.getByText('5,065 available to spend')).toBeInTheDocument();
+    // Journey points are off the Overview (Alex, 2 Dec 2026: "We don't need the journey points here, it just
+    // sticks out a bit like a sore thumb."). Earned and spendable are on Milestones and My Island.
+    expect(document.querySelector('.mp-jp')).toBeNull();
+    expect(screen.queryByText('earned to date')).not.toBeInTheDocument();
+    // The four figures under the mountains went the same day ("We can get rid of these under the mountains.").
+    expect(screen.queryByText('Furthest along')).not.toBeInTheDocument();
   });
 
   test('a student with no check-ins is told so, not shown a made-up figure', () => {
@@ -129,7 +133,11 @@ describe('My Progress, the numbers', () => {
     expect((bar.firstElementChild as HTMLElement).style.width).toBe('70%');
     expect(screen.getByRole('heading', { name: 'The work adds up.' })).toBeInTheDocument();
     expect(screen.getAllByText(/^(Day streak|Sessions|Focused time|Badges)$/, { selector: 'dt' })).toHaveLength(4);
-    expect(screen.getByText('Longest streak: 42 days.')).toBeInTheDocument();
+    // The longest streak sits under the streak figure, in ink and medium weight (Alex, 2 Dec 2026: "Bold this and
+    // put it under streak in Milestones."); it was a grey line centred under all four.
+    const longest = screen.getByText('Longest streak: 42 days');
+    expect(longest).toHaveClass('mp-fig-note');
+    expect(within(longest.closest('.mp-fig') as HTMLElement).getByText('Day streak')).toBeInTheDocument();
   });
 });
 

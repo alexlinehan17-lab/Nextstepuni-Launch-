@@ -116,8 +116,13 @@ describe('student analytics dashboard', () => {
     };
     const { container, rerender } = render(<DashboardView {...props} activeTab="study" />);
 
-    fireEvent.click(screen.getByRole('button', { name: 'Show minutes' }));
-    expect(screen.getByRole('img', { name: 'Study activity chart showing minutes' })).toBeInTheDocument();
+    // The three buttons under the study graph are gone (Alex, 2 Dec 2026: "Get rid of these buttons on the Study
+    // page"). The graph counts sessions, and its day-by-day numbers stay in the page for a screen reader.
+    for (const name of ['Show minutes', 'Read the numbers', 'Show study activity insights']) expect(screen.queryByRole('button', { name })).toBeNull();
+    expect(screen.getByRole('img', { name: 'Study activity chart showing sessions' })).toBeInTheDocument();
+    const numbers = screen.getByRole('table', { name: /^Study activity, / });
+    expect(numbers).toHaveClass('sr-only');
+    expect(within(numbers).getAllByRole('row').length).toBeGreaterThan(1);
 
     rerender(<DashboardView {...props} activeTab="overview" />);
     await chooseSubject('Biology');
@@ -215,8 +220,12 @@ describe('student analytics dashboard', () => {
     expect(mockCard().getByText('Full one')).toBeInTheDocument();
     expect(mockCard().getByText('Full two')).toBeInTheDocument();
     expect(mockCard().queryByText('Biology paper')).not.toBeInTheDocument();
+    // The chart is orange bars, the same as Points Passport's Mock Tracker (Alex, 2 Dec 2026); it was a line.
     fireEvent.click(mockCard().getByRole('button', { name: 'Show the chart' }));
-    expect(mockCard().getByRole('img', { name: 'Mock exam total points trajectory' })).toBeInTheDocument();
+    const bars = mockCard().getByRole('group', { name: 'Mock exam total points, oldest to newest' });
+    expect(bars).toHaveClass('pp7-slide');
+    expect(bars.querySelectorAll('.pp7-col')).toHaveLength(2);
+    expect(bars.querySelectorAll('.pp7-chart-bar')).toHaveLength(2);
 
     fireEvent.click(mockCard().getByRole('button', { name: 'Show mock trajectory insights' }));
     expect(await screen.findByRole('heading', { name: 'Total points' })).toBeInTheDocument();
@@ -260,8 +269,12 @@ describe('student analytics dashboard', () => {
     expect(screen.getByRole('img', { name: 'Study activity chart showing sessions' })).toBeInTheDocument();
     expect(screen.getByRole('group', { name: 'Session types' })).toBeInTheDocument();
     expect(screen.getByRole('button', { name: /Choose a method/ })).toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: 'Show the rhythm' }));
-    expect(screen.getByRole('img', { name: /^Thirteen week study rhythm:/ })).toBeInTheDocument();
+    // On a laptop the rhythm is simply there, for the last five weeks (Alex, 2 Dec 2026: "remove the toggle so
+    // just have it there, and have it track the last month"); the "Thirteen weeks" line is gone.
+    expect(screen.queryByRole('button', { name: /the rhythm$/ })).toBeNull();
+    expect(screen.queryByText('Thirteen weeks of recorded study activity.')).toBeNull();
+    const rhythm = screen.getByRole('img', { name: /^Study rhythm, the last 5 weeks:/ });
+    expect(rhythm.querySelectorAll('.mp-rhythm-cell[title], .mp-rhythm-cell[data-level="future"]')).toHaveLength(35);
 
     rerender(view('confidence'));
     expect(screen.getByRole('img', { name: 'Confidence over time by subject' })).toBeInTheDocument();
@@ -269,7 +282,7 @@ describe('student analytics dashboard', () => {
     rerender(view('practice'));
     expect(screen.getByRole('group', { name: 'Readiness levels' })).toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: 'Show the chart' }));
-    expect(screen.getByRole('img', { name: 'Mock exam total points trajectory' })).toBeInTheDocument();
+    expect(screen.getByRole('group', { name: 'Mock exam total points, oldest to newest' })).toBeInTheDocument();
   });
 
   test('keeps goals, rank, strategy milestones and achievements inside My Progress', () => {

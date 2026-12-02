@@ -69,6 +69,12 @@
 .journey-paper.journey-paper.jm-frame .build-drawer-toolbar { flex-direction: column; align-items: stretch; height: auto; border-bottom: 0; }
 .journey-paper.journey-paper.jm-frame .build-drawer-grip { flex: none; height: 20px; gap: 0; }
 .journey-paper.journey-paper.jm-frame .build-drawer-grab-line { width: 36px; height: 5px; border-radius: 3px; background: var(--outline-soft); }
+/* a laptop: no grab line above the heading, so the heading keeps the same room above it */
+@media (min-width: 701px) {
+  .journey-paper.journey-paper.jm-frame .build-drawer-toolbar { padding-top: var(--space-5); }
+  /* the place panel sits beside the shelf here, not under it: no line across its top */
+  .journey-paper.journey-paper.jm-frame .coast-build-tray > .placement-inspector { border-top: 0; }
+}
 .journey-paper.journey-paper.jm-frame .build-drawer-head { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); min-height: 40px; padding: 0 var(--space-6); }
 .journey-paper.journey-paper.jm-frame .build-drawer-head .ui-link { min-height: 40px; }
 .journey-paper.journey-paper.jm-frame .build-drawer-title { margin: 0; color: var(--ink-primary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -176,8 +182,13 @@
 .island-sheet .jm-facts > div { display: flex; align-items: baseline; justify-content: space-between; gap: var(--space-3); padding: var(--space-3) 0; border-bottom: 1px solid var(--hairline); }
 .island-sheet .jm-facts dt { color: var(--ink-secondary); font-size: 15px; }
 .island-sheet .jm-facts dd { margin: 0; }
-.island-sheet .jm-discovery-art { display: grid; place-items: center; height: 200px; border-radius: var(--r-box); background-size: cover; background-position: center; }
-.island-sheet .jm-discovery-art > * { width: 150px; height: 150px; }
+/* A sticker you found: the sticker is what the sheet is about, so it is large and centred on its piece of the
+   map, the same height as a tile's portrait. (The old paper rules for this panel, a two-column grid with a
+   415px picture area and the art at its left, were still winning here: the sticker came up small in a corner
+   of a tall blue field. Alex, 2 Dec 2026: "Why does the sticker come up so small".) */
+.island-sheet .journey-paper.jm-sheet-inner .discovery-detail-panel { display: flex; flex-direction: column; grid-template-columns: none; }
+.island-sheet .journey-paper.jm-sheet-inner .discovery-detail-panel > .jm-discovery-art { display: grid; place-items: center; height: 232px; min-height: 0; margin: 0 0 var(--space-3); padding: 0; border-radius: var(--r-box); background-size: cover; background-position: center; }
+.island-sheet .journey-paper.jm-sheet-inner .discovery-detail-panel > .jm-discovery-art > * { width: 190px; height: 190px; }
 @media (min-width: 640px) {
   .ui-sheet.island-sheet.has-visitor { width: min(100%, 680px); }
 }

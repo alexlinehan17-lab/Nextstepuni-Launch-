@@ -130,7 +130,8 @@ describe('Modules on a laptop', () => {
 
   test('a starting point opens its three lessons under the tiles, each opens its module, and pressing it again closes them', () => {
     const { onSelectModule } = renderModules();
-    expect(screen.getByText('What would help? Each one leads to three short lessons.')).toBeInTheDocument();
+    // No line under the heading on a laptop, so the tiles start level with the Notebook's box (Alex, 2 Dec 2026).
+    expect(screen.queryByText('What would help? Each one leads to three short lessons.')).not.toBeInTheDocument();
     const tiles = MODULE_ENTRY_ROUTES.map(route => screen.getByRole('button', { name: new RegExp(`^${route.title}`) }));
     expect(tiles).toHaveLength(6);
     const start = MODULE_ENTRY_ROUTES.find(route => route.id === 'start')!;

@@ -336,8 +336,10 @@ export const ModulesView: React.FC<ModulesViewProps> = ({ onBack, onSelectCatego
     // them (pressing it again closes it), and the Notebook beside them.
     <div className="mw-ends mw-ends--a">
       <section className="mw-end" aria-labelledby="mw-start-head">
+        {/* No line under this heading: with it the first row of tiles sat lower than the Notebook's box beside it
+            (Alex, 2 Dec 2026: "Maybe let's just remove that if it means that ... the boxes on both sides will be
+            aligned and the headings will be aligned."). The sheet on a phone keeps its line. */}
         <div className="mw-sec-head"><h2 id="mw-start-head" className="t-heading">Find a starting point</h2></div>
-        <p className="t-sub mw-end-line">What would help? Each one leads to three short lessons.</p>
         <div className="mw-needs">
           {routes.map(route => {
             const open = route.id === routeId;

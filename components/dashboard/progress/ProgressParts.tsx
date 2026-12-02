@@ -44,7 +44,8 @@ export function Section({ label, title, big = false, ruled = true, aside, childr
   );
 }
 
-export interface Figure { name: string; value: ReactNode; unit?: string; description?: string }
+/** `note` is a short line under the figure, in ink and medium weight (the longest streak under the streak). */
+export interface Figure { name: string; value: ReactNode; unit?: string; description?: string; note?: string }
 
 /** The supporting figures in one line, each number over nothing but its name, centred in its column. */
 export function Figures({ items, className = '' }: { items: Figure[]; className?: string }) {
@@ -56,8 +57,9 @@ export function Figures({ items, className = '' }: { items: Figure[]; className?
           <dd className="mp-fig-pair">
             <span className="mp-fig-value">{item.value}</span>
             {item.unit ? <span className="mp-fig-unit">{item.unit}</span> : null}
-            {item.description ? <span className="sr-only">{`. ${item.description}`}</span> : null}
+            {item.description && !item.note ? <span className="sr-only">{`. ${item.description}`}</span> : null}
           </dd>
+          {item.note ? <dd className="mp-fig-note">{item.note}</dd> : null}
         </div>
       ))}
     </dl>

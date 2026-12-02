@@ -1,4 +1,4 @@
-import React, { useRef } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { useReducedMotion } from 'framer-motion';
 import { Stamp } from 'lucide-react';
 import './student-screens.css';
@@ -36,6 +36,7 @@ interface ModuleCompleteScreenProps {
 }
 
 const pad = (n: number) => String(n).padStart(2, '0');
+const FINISH_CREW = '/assets/landing/starguy-512.png';
 
 const ModuleCompleteScreen: React.FC<ModuleCompleteScreenProps> = ({
   isOpen, moduleTitle, modulesCompleted, totalModules,
@@ -44,6 +45,13 @@ const ModuleCompleteScreen: React.FC<ModuleCompleteScreenProps> = ({
   const reduceMotion = useReducedMotion();
   const panel = useRef<HTMLDivElement>(null);
   useModal(isOpen, onContinue, panel);
+  // The character used to "clip in": its picture was only asked for when this screen opened, so it arrived part
+  // of the way through its own entrance (Alex, 2 Dec 2026: "randomly clips in at the end of completing a module
+  // ... it should have like a sleek animation"). The picture is fetched while the module is being read, and
+  // the entrance waits until it has been drawn: the screen fades in, then the character steps up into place.
+  const [crewReady, setCrewReady] = useState(false);
+  useEffect(() => { const picture = new Image(); picture.src = FINISH_CREW; }, []);
+  useEffect(() => { if (!isOpen) setCrewReady(false); }, [isOpen]);
   if (!isOpen) return null;
   const steps = sections?.length ? sections : Array.from({ length: sectionsCount }, (_, i) => ({ title: `Section ${i + 1}` }));
   return (
@@ -57,7 +65,8 @@ const ModuleCompleteScreen: React.FC<ModuleCompleteScreenProps> = ({
                 <p className="t-label rd-finish-label">One chapter further</p>
                 <h1 id="module-complete-title" className="t-display">Something to take with you.</h1>
               </div>
-              <img className="rd-finish-crew" src="/assets/landing/starguy-512.png" alt="" />
+              <img className="rd-finish-crew" src={FINISH_CREW} alt="" data-ready={crewReady || undefined}
+                ref={picture => { if (picture?.complete && picture.naturalWidth > 0) setCrewReady(true); }} onLoad={() => setCrewReady(true)} />
             </div>
             <p className="t-sub">You’ve finished reading {moduleTitle}.</p>
           </div>

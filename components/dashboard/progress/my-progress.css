@@ -39,6 +39,7 @@
 .mp-pair { display: flex; flex-direction: column; gap: var(--space-8); }
 .mp-page--desk .mp-pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 56px; align-items: start; }
 .mp-page--desk .mp-pair--tight { column-gap: 56px; }
+.mp-pair-stack { display: flex; flex-direction: column; gap: var(--space-8); min-width: 0; }
 .mp-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-4); margin-top: var(--space-1); }
 .mp-graph-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--space-5); }
 .mp-empty { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; padding: var(--space-2) 0; }
@@ -90,6 +91,7 @@
 .mp-fig-pair { display: flex; align-items: baseline; justify-content: center; margin: 0; white-space: nowrap; }
 .mp-fig-value { font-size: 36px; line-height: 38px; letter-spacing: -0.055em; font-variant-numeric: lining-nums proportional-nums; color: var(--ink-primary); }
 .mp-fig-value small { font-size: 15px; }
+.mp-fig-note { margin: var(--space-1) 0 0; color: var(--ink-primary); font-size: 13px; line-height: 18px; font-weight: 500; }
 .mp-fig-unit { margin-left: 0.3em; color: var(--ink-muted); font-size: 15px; line-height: 20px; letter-spacing: -0.01em; }
 
 /* Journey points, at the left under the figures (on a laptop too: Alex, 26 Nov 2026) */
@@ -229,13 +231,12 @@ h2.pr-goal-gap { margin: 0; font-size: 21px; line-height: 26px; letter-spacing: 
 .mp-rankbar { position: relative; height: 3px; margin: 10px 0 4px; border-radius: 2px; background: var(--outline-soft); }
 .mp-rankbar > i { position: relative; display: block; height: 100%; border-radius: inherit; background: var(--ink-primary); }
 .mp-rankbar > i::after { content: ""; position: absolute; top: -5px; right: -1.5px; width: 3px; height: 13px; border-radius: 1.5px; background: var(--nsu-orange); }
-.mp-ms-longest { text-align: center; }
 .mp-ms-intro { display: flex; flex-direction: column; gap: var(--space-3); }
 .mp-page--desk .mp-ms-top { display: grid; grid-template-columns: minmax(0, 1fr) 400px; column-gap: 56px; row-gap: var(--space-2); align-items: end; }
 .mp-page--desk .mp-ms-intro { gap: var(--space-2); }
 .mp-page--desk .mp-ms-intro .mp-title { font-size: 44px; line-height: 46px; letter-spacing: -0.045em; }
 .mp-page--desk .mp-ms-top > .mp-rank { margin: 0; }
-.mp-page--desk .mp-ms-top > .mp-figs, .mp-page--desk .mp-ms-top > .mp-ms-longest { grid-column: 1 / -1; }
+.mp-page--desk .mp-ms-top > .mp-figs { grid-column: 1 / -1; }
 .mp-page--desk .mp-ms-top > .mp-figs { margin-top: 30px; }
 .mp-badges { display: flex; gap: var(--space-3); overflow-x: auto; padding: var(--space-2) 0 var(--space-1); }
 .mp-badges > button { display: flex; flex: none; flex-direction: column; align-items: center; gap: 4px; width: 96px; padding: 0; border: 0; background: none; color: var(--ink-primary); text-align: center; }
@@ -282,3 +283,19 @@ h2.pr-goal-gap { margin: 0; font-size: 21px; line-height: 26px; letter-spacing: 
 .mp-mock-list .dashboard-mock-record > ul.ui-list > li.ui-row-item { padding: 0; border-top: 0; }
 .mp-mock-list .ui-row-chev--down { transform: rotate(-90deg); transition: transform var(--t-ui) var(--ease-out); }
 .mp-mock-list .ui-row-chev--down[data-open] { transform: none; }
+
+/* Study rhythm: the last five weeks as a calendar. A row a week, Monday to Sunday across, a box a day: an
+   outlined box for a day with no study, a deeper orange for one, two, three or more sessions. */
+.mp-rhythm-chart { display: flex; flex-direction: column; gap: var(--space-3); }
+.mp-rhythm-grid { display: grid; grid-template-columns: max-content repeat(7, minmax(0, 1fr)); gap: 6px; align-items: center; }
+.mp-rhythm-day { color: var(--ink-muted); text-align: center; }
+.mp-rhythm-week { padding-right: var(--space-2); color: var(--ink-muted); white-space: nowrap; }
+.mp-rhythm-cell { display: block; height: 30px; border-radius: var(--r-xs); background: var(--surface-paper); box-shadow: inset 0 0 0 1px var(--outline-soft); }
+.mp-rhythm-cell[data-level='1'] { background: var(--dashboard-heat-1); box-shadow: none; }
+.mp-rhythm-cell[data-level='2'] { background: var(--dashboard-heat-2); box-shadow: none; }
+.mp-rhythm-cell[data-level='3'] { background: var(--nsu-orange); box-shadow: none; }
+.mp-rhythm-cell[data-level='future'] { background: none; box-shadow: none; }
+.mp-rhythm-key { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); }
+.mp-rhythm-key .t-meta { margin: 0; }
+.mp-rhythm-scale { display: inline-flex; align-items: center; gap: 6px; }
+.mp-rhythm-scale > .mp-rhythm-cell { width: 14px; height: 14px; }

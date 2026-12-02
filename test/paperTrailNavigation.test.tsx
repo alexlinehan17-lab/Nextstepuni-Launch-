@@ -108,6 +108,14 @@ describe('Paper Trail archive → existing reader', () => {
 
   // The design's archive page has one door to the Topic Atlas, under "Prefer to practise by topic?" (main's
   // layout had a second in its subject rail). It hands the Atlas the subject you are on (#485).
+  // The home's own "Open Topic Atlas" went on 2 Dec 2026 (Alex: "We can remove this button from the bottom of the
+  // screen."); the Topic Atlas is a tool of its own, and each subject's page keeps its door (the next test).
+  it('has no Open Topic Atlas on the home, and keeps the line under the subjects', () => {
+    start();
+    expect(screen.queryByRole('button', { name: 'Open Topic Atlas' })).toBeNull();
+    expect(screen.getByText(/· Your subjects, your levels$/)).toBeInTheDocument();
+  });
+
   it('passes the selected archive subject through Open Topic Atlas', () => {
     start(); click('Mathematics Higher level');
     fireEvent.click(screen.getByRole('button', { name: 'Open Topic Atlas' }));

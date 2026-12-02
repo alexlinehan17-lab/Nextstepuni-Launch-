@@ -67,13 +67,14 @@ export function ProgressMilestones({ state, streak, sessions, strategyMastery, w
           aria-valuetext={`${rankProgress}% of the way from ${state.currentRank.title} to ${state.nextRank?.title ?? 'the top'}`}><i style={{ width: `${rankProgress}%` }} /></div>
         <p className="t-meta">{`${state.totalPointsEarned.toLocaleString()} XP earned`}{pointsAvailable !== undefined ? ` · ${pointsAvailable.toLocaleString()} JP available to spend` : ''}</p>
       </div>
+      {/* The longest streak sits under the streak, in ink and medium weight (Alex, 2 Dec 2026: "Bold this and put
+          it under streak in Milestones."). It was a grey line centred under all four figures. */}
       <Figures className="mp-figs--four" items={[
-        { name: 'Day streak', value: streak.currentStreak.toLocaleString(), unit: 'days', description: `Your longest was ${streak.longestStreak.toLocaleString()} days.` },
+        { name: 'Day streak', value: streak.currentStreak.toLocaleString(), unit: 'days', note: `Longest streak: ${streak.longestStreak.toLocaleString()} ${streak.longestStreak === 1 ? 'day' : 'days'}` },
         { name: 'Sessions', value: sessions.length.toLocaleString() },
         { name: 'Focused time', value: <Duration minutes={minutes} /> },
         { name: 'Badges', value: earned.length, unit: `/ ${visible.length}` },
       ]} />
-      <p className="t-meta mp-ms-longest">{`Longest streak: ${streak.longestStreak.toLocaleString()} days.`}</p>
     </Section>
     <div className="mp-pair">
       <Section label={`This week · ${resetDays === 1 ? 'resets tomorrow' : `resets in ${resetDays} days`}`} title="Three useful targets." className="pm-targets">

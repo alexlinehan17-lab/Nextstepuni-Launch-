@@ -191,6 +191,16 @@
 .sset--desk .sset-methods .sset-method .ui-choice-meta { text-align: left; }
 .sset--desk .sset-method .ui-choice-body { flex-direction: row; align-items: center; justify-content: space-between; gap: var(--space-4); }
 .sset--desk .sset-method .ui-choice-meta { text-align: right; }
+/* Three across needs room: under about 560px of column (a 1280 window with the sidebar open) "New Learning"
+   and its line wrapped to four lines and filled the box (Alex, 2 Dec 2026: "The box on the left looks cramped
+   with text when the sidebar is open"). There each way of working is a row of its own, its name at the left
+   and its line at the right, like the Open-ended row below. */
+@container (max-width: 560px) {
+  .sset--desk .sset-methods { grid-template-columns: minmax(0, 1fr); }
+  .sset--desk .sset-methods .ui-choice.sset-method { height: 56px; min-height: 56px; }
+  .sset--desk .sset-methods .sset-method .ui-choice-body { flex-direction: row; align-items: center; justify-content: space-between; gap: var(--space-4); }
+  .sset--desk .sset-methods .sset-method .ui-choice-meta { text-align: right; }
+}
 .sset--desk .sset-presets { grid-template-columns: repeat(3, 1fr) 1.4fr; }
 .sset--desk .sset-custom { grid-column: auto; }
 .sset-aside { position: sticky; top: 24px; display: flex; flex-direction: column; }

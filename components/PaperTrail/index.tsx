@@ -1024,8 +1024,10 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
         </div>}
         <PaperSubjects subjects={visibleSubjects} labelFor={paperTrailSubjectLabel} levelFor={levelFor}
           scope={scope} onScope={setScope} query={query} onQuery={setQuery} suggestions={suggestions} onSelect={pickSubject} />
+        {/* No "Open Topic Atlas" here (Alex, 2 Dec 2026: "We can remove this button from the bottom of the
+            screen."). The Topic Atlas is a tool of its own in the Launchpad and the sidebar, and each subject's
+            page keeps its door to that subject's topics. */}
         <section className="pt-end">
-          <TextButton arrow="forward" onClick={() => setView({ v: 'revise' })}>Open Topic Atlas</TextButton>
           <p className="t-meta">{junior ? 'Junior Cycle' : isLca ? 'Leaving Cert Applied' : 'Leaving Certificate'} · Your subjects, your levels</p>
         </section>
       </div>

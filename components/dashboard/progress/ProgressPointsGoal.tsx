@@ -16,8 +16,8 @@ export function ProgressPointsGoal({ standing, onEditGrades, onAddMockResult }: 
 
   const gradesLabel = standing.status === 'no-goal' ? 'Set your target grades' : 'Update your grades';
   const actions = (primary: 'grades' | 'mock') => {
-    const first = primary === 'grades' ? (onEditGrades ? { label: gradesLabel, press: onEditGrades } : null) : (onAddMockResult ? { label: 'Add a mock result', press: onAddMockResult } : null);
-    const second = primary === 'grades' ? (onAddMockResult ? { label: 'Add a mock result', press: onAddMockResult } : null) : (onEditGrades ? { label: gradesLabel, press: onEditGrades } : null);
+    const first = primary === 'grades' ? (onEditGrades ? { label: gradesLabel, press: onEditGrades } : null) : (onAddMockResult ? { label: 'Add an exam result', press: onAddMockResult } : null);
+    const second = primary === 'grades' ? (onAddMockResult ? { label: 'Add an exam result', press: onAddMockResult } : null) : (onEditGrades ? { label: gradesLabel, press: onEditGrades } : null);
     if (!first && !second) return null;
     return <div className="pr-goal-actions">
       {first ? <Button block onClick={first.press}>{first.label}</Button> : null}
@@ -36,7 +36,7 @@ export function ProgressPointsGoal({ standing, onEditGrades, onAddMockResult }: 
   if (standing.status === 'no-current') {
     return <PaperSheet className="pr-goal pr-goal-empty" label="CAO points goal">
       <div className="pr-goal-figures"><p className="t-label pr-goal-label">CAO points</p><h2 className="pr-goal-gap">Your goal: <span className="pr-goal-number">{standing.goal}</span> points.</h2>
-        <p className="t-meta pr-goal-source">Add a mock result or your current grades to see how far you are from it.</p></div>
+        <p className="t-meta pr-goal-source">Add an exam result or your current grades to see how far you are from it.</p></div>
       {actions('mock')}
     </PaperSheet>;
   }

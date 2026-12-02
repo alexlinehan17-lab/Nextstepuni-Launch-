@@ -4,9 +4,11 @@
  */
 
 import LaunchpadSelect from './launchpad/LaunchpadSelect';
-import React, { useState, useMemo, useEffect, useLayoutEffect, useRef, useCallback } from 'react';
+import React, { useState, useMemo, useEffect } from 'react';
 import { AnimatePresence } from 'framer-motion';
 import { MotionDiv } from './Motion';
+import { PointsTrajectory } from './dashboard/progress/PointsTrajectory';
+import { clearRecordExamAsk, recordExamAsked } from '../utils/recordExamAsk';
 import { TrendingUp, Plus, Trash2, ArrowRight, Shield, Target, Pencil } from 'lucide-react';
 import {
   type StudentSubjectProfile, type Grade, type Level,
@@ -50,8 +52,6 @@ type PassportTab = 'overview' | 'mocks' | 'planner' | 'scenarios' | 'bargains';
 
 const CAOPointsSimulator = React.lazy(() => import('./CAOPointsSimulator'));
 
-/** The tallest a bar can be (625 points), px: the agreed chart (before-building 3). */
-const CHART_BAR_MAX = 128;
 /** The picture he said yes to (29 Nov 2026) showed a recorded mock's date as its day key ("2026-11-27"). The short
  *  form ("27 Nov") was Claude's change at the build; it waits for his yes (his rule of 26 Nov). true puts it back. */
 const MOCK_DATES_SHORT: boolean = false;
@@ -95,20 +95,15 @@ const PointsPassport: React.FC<PointsPassportProps> = ({ uid, profile, onOpenSet
   const { showToast } = useToast();
   const { rawProgressDoc } = useProgress();
   const isDemo = uid === DEMO_STUDENT_UID;
-  const [activeTab, setActiveTab] = useState<PassportTab>(initialTab);
+  // Opened by My Progress's "Add an exam result": straight to the Mock Tracker with the form ready.
+  const [recordAsked] = useState(recordExamAsked);
+  const [activeTab, setActiveTab] = useState<PassportTab>(recordAsked ? 'mocks' : initialTab);
 
   // One app-wide academic record. War Zone, the CAO Simulator and Points
   // Passport must never instantiate competing copies of mock history.
   const { mockResults: mockResultsHook } = useInnovationData();
   const loaded = mockResultsHook.isLoaded;
 
-  // The trajectory slides sideways when its mocks do not fit, and opens on the newest and Now
-  // (before-building 3): its right end is shown before the first paint, so nothing jumps.
-  const chartSlideRef = useRef<HTMLDivElement | null>(null);
-  const attachChartSlide = useCallback((slide: HTMLDivElement | null) => {
-    chartSlideRef.current = slide;
-    if (slide) slide.scrollLeft = slide.scrollWidth;
-  }, []);
   // Derive MockResult[] for local display from unified mocks
   const mockResults: MockResult[] = useMemo(() => {
     return mockResultsHook.mocks.map(m => ({
@@ -151,9 +146,17 @@ const PointsPassport: React.FC<PointsPassportProps> = ({ uid, profile, onOpenSet
   }, [uid, isDemo, rawProgressDoc.caoSimulator, rawProgressDoc.computedPoints]);
 
   // Mock entry form state
-  const [showMockForm, setShowMockForm] = useState(false);
+  const [showMockForm, setShowMockForm] = useState(recordAsked);
+  // Opened to record an exam, the form is the first thing on the Mock Tracker; opened from its own button under
+  // the record, it opens there.
+  const [formFirst, setFormFirst] = useState(recordAsked);
   const [mockLabel, setMockLabel] = useState('');
-  const [mockGrades, setMockGrades] = useState<Record<string, Grade>>({});
+  const [mockGrades, setMockGrades] = useState<Record<string, Grade>>(() => recordAsked ? Object.fromEntries(profile.subjects.map(s => [s.subjectName, s.currentGrade])) : {});
+  useEffect(() => {
+    if (!recordAsked) return;
+    clearRecordExamAsk();
+    document.getElementById('pp7-record-form')?.scrollIntoView?.({ block: 'start' });
+  }, [recordAsked]);
   const [pendingDeleteMock, setPendingDeleteMock] = useState<MockResult | null>(null);
 
   // Scenario runway state (feature F7) — local-only, per uid
@@ -215,6 +218,7 @@ const PointsPassport: React.FC<PointsPassportProps> = ({ uid, profile, onOpenSet
     profile.subjects.forEach(s => { grades[s.subjectName] = s.currentGrade; });
     setMockGrades(grades);
     setMockLabel('');
+    setFormFirst(false);
     setShowMockForm(true);
   };
 
@@ -265,10 +269,6 @@ const PointsPassport: React.FC<PointsPassportProps> = ({ uid, profile, onOpenSet
       isMock: false,
     };
   }, [mockResults, profile, currentPoints]);
-  useLayoutEffect(() => {
-    const slide = chartSlideRef.current;
-    if (slide) slide.scrollLeft = slide.scrollWidth;
-  }, [mockResults.length]);
 
   const startEditScenario = (slot: ScenarioSlot) => {
     const existing = scenarios[slot];
@@ -322,6 +322,32 @@ const PointsPassport: React.FC<PointsPassportProps> = ({ uid, profile, onOpenSet
   if (!loaded) {
     return <LoadingState label="Loading your points passport" />;
   }
+
+  const mockForm = (
+    <MotionDiv id="pp7-record-form" initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} className="pp7-form">
+      <h3 className="t-heading">Record exam results</h3>
+      <div className="pp7-section">
+        <p className="t-label pp7-label">Exam name</p>
+        <div className="pp7-presets" role="group" aria-label="Exam name">
+          {MOCK_PRESETS.map(preset => <ChoiceTile key={preset} compact kind="toggle" chosen={mockLabel === preset} label={preset} onClick={() => setMockLabel(preset)} />)}
+        </div>
+      </div>
+      <div className="pp7-section">
+        <p className="t-label pp7-label">Grades</p>
+        {profile.subjects.map(sub => (
+          <div key={sub.subjectName} className="pp7-wsub">
+            <span className="pp7-wsub-name">{sub.subjectName}</span>
+            <ChoiceRuler label={`${sub.subjectName} mock grade`} value={mockGrades[sub.subjectName] ?? ''} onChange={g => setMockGrades(prev => ({ ...prev, [sub.subjectName]: g as Grade }))}
+              options={getGradesForLevel(sub.level).map(g => ({ value: g, label: g, name: `${sub.subjectName} ${g}` }))} />
+          </div>
+        ))}
+      </div>
+      <div className="pp7-actions">
+        <Button kind="main" size="lg" block onClick={saveMock}>Save mock</Button>
+        <TextButton tone="quiet" onClick={() => setShowMockForm(false)}>Cancel</TextButton>
+      </div>
+    </MotionDiv>
+  );
 
   return (
     <>
@@ -417,39 +443,18 @@ const PointsPassport: React.FC<PointsPassportProps> = ({ uid, profile, onOpenSet
             exit={{ opacity: 0, y: -8 }}
             className="space-y-5"
           >
+            {formFirst && showMockForm && mockForm}
             {/* The points trajectory: the student's own totals drawn (orange is their own value). */}
             {mockResults.length > 0 && (
               <section className="pp7-section" aria-label="Points trajectory">
                 <p className="t-label pp7-label">Points trajectory</p>
                 {/* Fixed-width columns in a strip that slides sideways when they do not fit (to the screen's
-                    edges on a phone), opening on the newest mocks and Now; arrow keys slide it. */}
-                <div className="pp7-slide" ref={attachChartSlide} tabIndex={0} aria-label="Points trajectory">
-                <div className="pp7-chart">
-                  {/* mockResults is newest-first: oldest to newest left to right, each delta against the previous. */}
-                  {[...mockResults].reverse().map((mock, idx, chrono) => {
-                    const barPx = Math.round(Math.min(1, mock.totalPoints / 625) * CHART_BAR_MAX);
-                    const prevPts = idx > 0 ? chrono[idx - 1].totalPoints : null;
-                    const delta = prevPts !== null ? mock.totalPoints - prevPts : null;
-                    return (
-                      <div key={mock.id} className="pp7-col">
-                        <div className="pp7-plot">
-                          <span className="t-readout">{mock.totalPoints}</span>
-                          {delta !== null && <span className="pp7-delta">{delta >= 0 ? '+' : ''}{delta}</span>}
-                          <MotionDiv className="pp7-chart-bar" initial={{ height: 0 }} animate={{ height: barPx }} transition={{ delay: idx * 0.1, duration: 0.5 }} />
-                        </div>
-                        <span className="pp7-col-label">{mock.label}</span>
-                      </div>
-                    );
-                  })}
-                  <div className="pp7-col">
-                    <div className="pp7-plot">
-                      <span className="t-readout">{currentPoints}</span>
-                      <MotionDiv className="pp7-chart-bar pp7-chart-bar--now" initial={{ height: 0 }} animate={{ height: Math.round(Math.min(1, currentPoints / 625) * CHART_BAR_MAX) }} transition={{ delay: mockResults.length * 0.1, duration: 0.5 }} />
-                    </div>
-                    <span className="pp7-col-label pp7-col-label--now">Now</span>
-                  </div>
-                </div>
-                </div>
+                    edges on a phone), opening on the newest mocks and Now; arrow keys slide it.
+                    mockResults is newest-first: oldest to newest left to right, each change against the one before. */}
+                <PointsTrajectory columns={[
+                  ...[...mockResults].reverse().map(mock => ({ id: mock.id, label: mock.label, points: mock.totalPoints })),
+                  { id: 'now', label: 'Now', points: currentPoints, now: true },
+                ]} />
               </section>
             )}
 
@@ -473,33 +478,11 @@ const PointsPassport: React.FC<PointsPassportProps> = ({ uid, profile, onOpenSet
               </div>
             )}
 
+            {/* Opened from My Progress to record an exam, the form is the first thing on the page (above); otherwise
+                it opens here, under the record, from its button. */}
             {!showMockForm ? (
               <Button kind="main" size="lg" block onClick={initMockForm}><span className="pp7-inline"><Plus size={20} aria-hidden="true" />Record exam results</span></Button>
-            ) : (
-              <MotionDiv initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} className="pp7-form">
-                <h3 className="t-heading">Record exam results</h3>
-                <div className="pp7-section">
-                  <p className="t-label pp7-label">Exam name</p>
-                  <div className="pp7-presets" role="group" aria-label="Exam name">
-                    {MOCK_PRESETS.map(preset => <ChoiceTile key={preset} compact kind="toggle" chosen={mockLabel === preset} label={preset} onClick={() => setMockLabel(preset)} />)}
-                  </div>
-                </div>
-                <div className="pp7-section">
-                  <p className="t-label pp7-label">Grades</p>
-                  {profile.subjects.map(sub => (
-                    <div key={sub.subjectName} className="pp7-wsub">
-                      <span className="pp7-wsub-name">{sub.subjectName}</span>
-                      <ChoiceRuler label={`${sub.subjectName} mock grade`} value={mockGrades[sub.subjectName] ?? ''} onChange={g => setMockGrades(prev => ({ ...prev, [sub.subjectName]: g as Grade }))}
-                        options={getGradesForLevel(sub.level).map(g => ({ value: g, label: g, name: `${sub.subjectName} ${g}` }))} />
-                    </div>
-                  ))}
-                </div>
-                <div className="pp7-actions">
-                  <Button kind="main" size="lg" block onClick={saveMock}>Save mock</Button>
-                  <TextButton tone="quiet" onClick={() => setShowMockForm(false)}>Cancel</TextButton>
-                </div>
-              </MotionDiv>
-            )}
+            ) : formFirst ? null : mockForm}
           </MotionDiv>
         )}
 

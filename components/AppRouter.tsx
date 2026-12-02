@@ -1,5 +1,6 @@
 import { getBlockId } from './subjectData';
 import { queueTopicStudy, queueTopicPractice } from '../utils/topicLaunch';
+import { askToRecordExam } from '../utils/recordExamAsk';
 /**
  * @license
  * SPDX-License-Identifier: Apache-2.0
@@ -580,7 +581,7 @@ const AppRouterContent: React.FC<AppRouterProps> = (props) => {
           darkMode={settings.darkMode}
           onToggleTheme={() => updateSetting('darkMode', !settings.darkMode)}
           onEditGrades={() => setChangeSubjectsOpen(true)}
-          onAddMockResult={() => nav.navigateToInnovationZone('points-passport')}
+          onAddMockResult={() => { askToRecordExam(); nav.navigateToInnovationZone('points-passport'); }}
         />
       </Suspense>
     );

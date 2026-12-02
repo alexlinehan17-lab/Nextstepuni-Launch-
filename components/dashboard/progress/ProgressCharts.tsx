@@ -9,9 +9,8 @@ import type { UnifiedMockResult } from '../../../types';
 import { CONFIDENCE_LABELS, type ConfidenceObservation, type RangeBounds } from '../dashboardAnalytics';
 import { confidenceChartData, subjectColour } from './progressData';
 import { Section } from './ProgressParts';
-import { COLORS } from '../../../design/tokens';
+import { PointsTrajectory } from './PointsTrajectory';
 
-const orange = COLORS.accent;
 const dayLabel = (value: number) => new Date(value).toLocaleDateString('en-IE', { day: 'numeric', month: 'short' });
 
 /** Confidence over time: today's line chart by subject, on the page, below the subjects' scales.
@@ -50,7 +49,8 @@ export function ProgressConfidence({ observations, bounds, subjects, universe, o
   </section>;
 }
 
-/** Mock trajectory: each full sitting as a row with its points (the latest first), opening its subjects; the line on request. */
+/** Mock trajectory: each full sitting as a row with its points (the latest first), opening its subjects; the
+ *  sittings as orange bars on request (the same bars as Points Passport's Mock Tracker). */
 export function ProgressMocks({ mocks, period, subjectLabel, onInsights, className = '' }: { mocks: UnifiedMockResult[]; period: string; subjectLabel: string; onInsights?: () => void; className?: string }) {
   const [chart, setChart] = useState(false);
   const [open, setOpen] = useState<string | null>(null);
@@ -66,7 +66,7 @@ export function ProgressMocks({ mocks, period, subjectLabel, onInsights, classNa
         {open === mock.id && <div className="mp-mock-detail"><p className="t-meta">Full sitting, all subjects. Recorded result, not a forecast.</p><ul>{mock.entries.map(entry => <li key={entry.subjectName}><SubjectAvatar subject={entry.subjectName} bare className="mp-art mp-art--sm" /><span className="t-body">{entry.subjectName}</span><strong className="t-readout">{entry.grade}</strong></li>)}</ul></div>}
       </div>)}</div>
       <div className="mp-graph-actions"><TextButton tone="quiet" aria-expanded={chart} onClick={() => setChart(value => !value)}>{chart ? 'Hide the chart' : 'Show the chart'}</TextButton></div>
-      {chart && <div role="img" aria-label="Mock exam total points trajectory"><ChartContainer config={{ points: { label: 'Points', color: orange } }} className="pr-activity-chart"><LineChart data={data} accessibilityLayer margin={{ top: 20, right: 24, bottom: 8, left: 4 }}><CartesianGrid vertical={false} stroke="var(--hairline)" /><XAxis dataKey="timestamp" type="number" domain={['dataMin', 'dataMax']} ticks={data.map(item => item.timestamp)} tickFormatter={dayLabel} tickLine={false} axisLine={false} minTickGap={24} /><YAxis domain={[0, 625]} width={38} tickLine={false} axisLine={false} /><ChartTooltip content={<ChartTooltipContent labelFormatter={label => dayLabel(Number(label))} />} /><Line dataKey="points" stroke="var(--ink-primary)" strokeWidth={2} dot={{ r: 3.5, fill: 'var(--ink-primary)', strokeWidth: 0 }} activeDot={{ r: 5, fill: orange, strokeWidth: 0 }} isAnimationActive={false} /></LineChart></ChartContainer></div>}
+      {chart && <PointsTrajectory label="Mock exam total points, oldest to newest" columns={data.map(mock => ({ id: mock.id, label: mock.label, sub: dayLabel(mock.timestamp), points: mock.points }))} />}
     </>}
   </Section>;
 }

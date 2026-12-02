@@ -43,7 +43,9 @@
 .pt-row-art { display: block; width: 40px; height: 40px; object-fit: contain; }
 .pt-empty-subjects { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-3); padding-block: var(--space-6); }
 .pt-empty-subjects > p { margin: 0; color: var(--ink-secondary); font-size: 15px; line-height: 21px; }
-.pt-lastopened { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); margin-top: 20px; padding-top: var(--space-4); border-top: 1px solid var(--hairline); }
+/* Last opened sits clear of the subjects under it: a section's gap below, not a sibling's (Alex, 2 Dec 2026:
+   "this text is too close to the boxes below showing the subjects"). */
+.pt-lastopened { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); margin-top: 20px; margin-bottom: var(--space-6); padding-top: var(--space-4); border-top: 1px solid var(--hairline); }
 .pt-lastopened > div { min-width: 0; }
 .pt-lastopened p { margin: 0; }
 

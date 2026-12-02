@@ -129,7 +129,7 @@ interface DashboardViewProps extends TopicHistoryActions {
   onToggleTheme?: () => void;
   /** Opens Change subjects, where current and target grades live. */
   onEditGrades?: () => void;
-  /** Opens the Points Passport, where mock results are recorded. */
+  /** "Add an exam result": opens Points Passport at the form where the grades are recorded. */
   onAddMockResult?: () => void;
 }
 
@@ -304,7 +304,8 @@ const DashboardView: React.FC<DashboardViewProps> = ({
   );
   const methodRecords = useMemo(() => buildMethodJournal(scopedSessions, scopedDebriefs, range), [scopedSessions, scopedDebriefs, range]);
   const sessionMix = useMemo(() => buildSessionMix(sessionsInRange), [sessionsInRange]);
-  const rhythm = useMemo(() => buildStudyRhythm(scopedSessions), [scopedSessions]);
+  // The last month, as five calendar weeks ending with this one (Alex, 2 Dec 2026; it was thirteen).
+  const rhythm = useMemo(() => buildStudyRhythm(scopedSessions, undefined, 5), [scopedSessions]);
   const masterySummary = useMemo(() => selectedSubjects.length
     ? selectedSubjects.map(item => buildMasterySummary(topicMastery, item)).reduce((total, item) => ({
       notStarted: total.notStarted + item.notStarted, shaky: total.shaky + item.shaky,
@@ -439,6 +440,19 @@ const DashboardView: React.FC<DashboardViewProps> = ({
   // A laptop keeps both. PHONE_OVERVIEW_TODAY puts "Today" back on a phone.
   const PHONE_OVERVIEW_TODAY = false;
   const showToday = !mobileAppDesign || PHONE_OVERVIEW_TODAY;
+  // His review of the built app, 2 Dec 2026 (feedback/localhost-review-2026-12-02.md, notes 9 to 15). Each of
+  // these is something he asked to take off; set one to true and it is back exactly as it was.
+  //   Journey points under the three figures: "We don't need the journey points here, it just sticks out a bit
+  //     like a sore thumb." (Points and what is left to spend stay on Milestones and My Island.)
+  //   The four figures under the mountains: "We can get rid of these under the mountains."
+  //   The "Next · 2 of 5" row that closed every part: "We can get rid of these buttons at the end of the
+  //     progress pages." The menu at the top moves between the five parts.
+  //   Show minutes / Read the numbers / Insights under the study graph: "Get rid of these buttons on the Study
+  //     page". The day-by-day numbers stay in the page for a screen reader (the table below, not drawn).
+  const OVERVIEW_JOURNEY_POINTS: boolean = false;
+  const CLIMB_FIGURES: boolean = false;
+  const PART_PAGER: boolean = false;
+  const STUDY_GRAPH_BUTTONS: boolean = false;
   const programme = (
     <Section label="Programme progress" title="Five climbs, all your own." className="mp-programme">
       <p className="t-sub">{fiveWorldCompleted === 0
@@ -448,12 +462,12 @@ const DashboardView: React.FC<DashboardViewProps> = ({
       {(!mobileAppDesign || climbsOpen) && <>
         <div className="mp-climbs"><div className="mp-climbs-art"><MountainLandscape progress={worldProgress} /></div></div>
         {mobileAppDesign && <p className="t-meta">Swipe across to explore all five climbs.</p>}
-        <Figures className="mp-figs--four" items={[
+        {CLIMB_FIGURES && <Figures className="mp-figs--four" items={[
           { name: 'Overall', value: overallPct, unit: '%' },
           { name: 'Modules', value: fiveWorldCompleted, unit: `/ ${fiveWorldTotal}` },
           { name: 'Furthest along', value: WORLD_LABEL[furthest.world], unit: `${furthest.percent}%` },
           { name: 'Longest streak', value: streak.longestStreak ?? streak.currentStreak, unit: 'days' },
-        ]} />
+        ]} />}
       </>}
     </Section>
   );
@@ -488,11 +502,13 @@ const DashboardView: React.FC<DashboardViewProps> = ({
           <tbody>{activityBuckets.map(day => <tr key={day.key}><th scope="row">{day.accessibleLabel}</th><td>{day.sessions}</td><td>{day.minutes}</td></tr>)}</tbody></table>
         : <div role="img" aria-label={`Study activity chart showing ${metric}`}><ProgressGraph buckets={activityBuckets} metric={metric} height={mobileAppDesign ? 168 : 230} average={average} /></div>}
       <Figures items={figuresStudy} />
-      <div className="mp-graph-actions">
+      {STUDY_GRAPH_BUTTONS && <div className="mp-graph-actions">
         <TextButton tone="quiet" onClick={() => setMetric(metric === 'sessions' ? 'minutes' : 'sessions')}>{metric === 'sessions' ? 'Show minutes' : 'Show sessions'}</TextButton>
         <TextButton tone="quiet" onClick={() => setReadNumbers(value => !value)}>{readNumbers ? 'Show graph' : 'Read the numbers'}</TextButton>
         <TextButton tone="quiet" aria-label="Show study activity insights" onClick={() => insightsFor('activity')}>Insights</TextButton>
-      </div>
+      </div>}
+      {!STUDY_GRAPH_BUTTONS && activityTotal > 0 && <table className="sr-only"><caption>{`Study activity, ${rangeBounds.label}, ${subjectLabel}`}</caption><thead><tr><th scope="col">Date</th><th scope="col">Sessions</th><th scope="col">Minutes</th></tr></thead>
+        <tbody>{activityBuckets.map(day => <tr key={day.key}><th scope="row">{day.accessibleLabel}</th><td>{day.sessions}</td><td>{day.minutes}</td></tr>)}</tbody></table>}
     </Section>
   );
 
@@ -514,11 +530,13 @@ const DashboardView: React.FC<DashboardViewProps> = ({
     </Section>
   ) : null;
 
+  // On a laptop the rhythm is simply there, beside Learning mix and about its height ("remove the toggle so just
+  // have it there"). On a phone it stays behind its button: his phone drawing of this part leaves it off.
+  const rhythmShown = !mobileAppDesign || rhythmOpen;
   const rhythmSection = (
-    <Section label="Consistency" title="Study rhythm" className="mp-rhythm">
-      <p className="t-sub">Thirteen weeks of recorded study activity.</p>
-      <TextButton arrow="menu" aria-expanded={rhythmOpen} onClick={() => setRhythmOpen(open => !open)}>{rhythmOpen ? 'Hide the rhythm' : 'Show the rhythm'}</TextButton>
-      {rhythmOpen && <StudyRhythmChart weeks={rhythm} />}
+    <Section label="Consistency · last five weeks" title="Study rhythm" className="mp-rhythm">
+      {mobileAppDesign && <TextButton arrow="menu" aria-expanded={rhythmOpen} onClick={() => setRhythmOpen(open => !open)}>{rhythmOpen ? 'Hide the rhythm' : 'Show the rhythm'}</TextButton>}
+      {rhythmShown && <StudyRhythmChart weeks={rhythm} />}
     </Section>
   );
 
@@ -538,7 +556,7 @@ const DashboardView: React.FC<DashboardViewProps> = ({
         <p className="mp-big mp-big--xl pr-focus-total" aria-label={formatMinutes(totalMinutes)}><Duration minutes={totalMinutes} /></p>
         <div role="group" aria-label="Focus time in the selected period"><ProgressGraph buckets={activityBuckets} metric="minutes" height={mobileAppDesign ? 168 : 230} /></div>
         <Figures items={figuresOverview} />
-        {journeyPoints}
+        {OVERVIEW_JOURNEY_POINTS && journeyPoints}
       </Section>
     );
     part = !hasLearningEvidence ? <>
@@ -558,11 +576,15 @@ const DashboardView: React.FC<DashboardViewProps> = ({
           {subjectAllocation.some(item => item.value > 0) ? <SubjectBars values={subjectAllocation} order={subjectOrder} /> : <p className="t-meta">Log a study session and its subject will appear here.</p>}
           {noTime.length > 0 && subjectAllocation.some(item => item.value > 0) && <p className="t-meta">{`No time yet this ${rangeWord}: ${noTime.join(', ')}.`}</p>}
         </Section>
-        <Section label={`Practice · ${masterySummary.solid + masterySummary.shaky + masterySummary.notStarted} topics`} title="How your topics feel right now." className="mp-practice-glance">
-          <ReadinessStrip summary={masterySummary} />
-        </Section>
+        {/* "Today" sits under the topics, beside the subjects, where there was empty space (Alex, 2 Dec 2026:
+            "perhaps we could put THIS BIT in the white space in a sleek way"; it also shortens the page). */}
+        <div className="mp-pair-stack">
+          <Section label={`Practice · ${masterySummary.solid + masterySummary.shaky + masterySummary.notStarted} topics`} title="How your topics feel right now." className="mp-practice-glance">
+            <ReadinessStrip summary={masterySummary} />
+          </Section>
+          {today}
+        </div>
       </div>
-      {today}
       {programme}
     </>;
   } else if (tab === 'study') {
@@ -620,7 +642,7 @@ const DashboardView: React.FC<DashboardViewProps> = ({
         <main className="mp-part" aria-label={TABS[partIndex].label}>
           {tab === 'overview' && pointsGoal.status !== 'hidden' && <div className="mp-goal"><ProgressPointsGoal standing={pointsGoal} onEditGrades={onEditGrades} onAddMockResult={onAddMockResult} /></div>}
           {part}
-          {next ? <div className="mp-next-wrap">{next}</div> : null}
+          {PART_PAGER && next ? <div className="mp-next-wrap">{next}</div> : null}
         </main>
       </div>
       {insightSheet}

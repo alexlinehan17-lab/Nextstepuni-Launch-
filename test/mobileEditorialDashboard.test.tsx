@@ -82,13 +82,16 @@ test('all seven subjects remain visible and full mocks retain their all-subject 
   }
 });
 
-test('the next part is named at the foot, the programme belongs only to Overview, and a phone has no Today block', async () => {
+test('no part ends with a Next row, the programme belongs only to Overview, and a phone has no Today block', async () => {
   show();
   // The board he approved says what it leaves off the Overview: "Today's plan and the daily quest (both on Home)".
   // "Five climbs" is not in that list, so it stays.
   expect(screen.getByText('Five climbs, all your own.')).toBeInTheDocument();
   expect(document.querySelector('.mp-today')).toBeNull();
-  fireEvent.click(screen.getByRole('button', { name: /Next · 2 of 5\s*Study/ }));
+  // The "Next · 2 of 5" row is gone from every part (Alex, 2 Dec 2026: "We can get rid of these buttons at the end
+  // of the progress pages."); the menu moves between the parts.
+  expect(screen.queryByRole('button', { name: /^Next/ })).not.toBeInTheDocument();
+  await chooseSection('Study');
   expect(sectionButton()).toHaveTextContent(/Study.*2 of 5/);
   expect(screen.queryByText('Five climbs, all your own.')).not.toBeInTheDocument();
   await chooseSection('Confidence');

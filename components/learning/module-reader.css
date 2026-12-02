@@ -254,14 +254,20 @@
 .rd-finish-extra { margin: var(--space-3) 0 0; }
 .rd-finish-review { margin-top: var(--space-4); }
 .rd-finish .ui-foot { align-self: center; width: min(100%, 560px); }
-.rd-finish--play .rd-finish-crew { animation: rd-settle 620ms var(--ease-out) both; }
+/* The finish arrives in two beats: the screen fades in over the reader, then the character steps up into place
+   (once its picture has been drawn: data-ready), and the ticks draw after it. No bounce. */
+.rd-finish--play { animation: rd-finish-in var(--t-move) var(--ease-out) both; }
+.rd-finish--play .rd-finish-crew { opacity: 0; transform-origin: 50% 100%; }
+.rd-finish--play .rd-finish-crew[data-ready] { animation: rd-settle 520ms var(--ease-out) 140ms both; }
 .rd-finish--play .rd-dtick { animation: rd-pop var(--t-ui) var(--ease-out) both; animation-delay: calc(260ms + var(--i) * 110ms); }
 .rd-finish--play .rd-dtick path { stroke-dasharray: 22; stroke-dashoffset: 22; animation: rd-draw 180ms var(--ease-out) forwards; animation-delay: calc(320ms + var(--i) * 110ms); }
-@keyframes rd-settle { from { transform: translateY(10px); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes rd-finish-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes rd-settle { from { transform: translateY(14px) scale(0.94); opacity: 0; } to { transform: none; opacity: 1; } }
 @keyframes rd-pop { from { opacity: 0; transform: scale(0.97); } to { opacity: 1; transform: none; } }
 @keyframes rd-draw { to { stroke-dashoffset: 0; } }
 
 @media (prefers-reduced-motion: reduce) {
-  .rd-finish--play .rd-finish-crew, .rd-finish--play .rd-dtick, .rd-finish--play .rd-dtick path { animation: none; }
+  .rd-finish--play, .rd-finish--play .rd-finish-crew, .rd-finish--play .rd-dtick, .rd-finish--play .rd-dtick path { animation: none; }
+  .rd-finish--play .rd-finish-crew { opacity: 1; }
   .rd-finish--play .rd-dtick path { stroke-dashoffset: 0; }
 }

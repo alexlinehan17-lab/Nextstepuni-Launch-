@@ -12,6 +12,7 @@ import { afterEach, describe, expect, test, vi } from 'vitest';
 import PointsPassport from '@/components/PointsPassport';
 import type { StudentSubjectProfile } from '@/components/subjectData';
 import { DEMO_STUDENT_UID } from '@/data/devStudent';
+import { askToRecordExam, recordExamAsked } from '@/utils/recordExamAsk';
 
 const LABELS = ['Baseline papers', 'Autumn checkpoint', 'Term assessment', 'Winter papers', 'January checkpoint', 'Spring papers', 'Timed paper set', 'Weekly assessment', 'Latest practice mock'];
 const mocks = LABELS.map((label, i) => ({
@@ -56,5 +57,26 @@ describe('Mock Tracker with many mocks', () => {
     // The short form ("26 Nov") was Claude's change at the build and waits for his yes (MOCK_DATES_SHORT).
     expect(within(recorded).getByText('2026-11-26')).toBeInTheDocument();
     expect(within(recorded).queryByText('26 Nov')).toBeNull();
+  });
+});
+
+// My Progress's "Add an exam result" (Alex, 2 Dec 2026: "That button does not currently bring studnts to a page
+// also where thye can add their mock grades."). It opened Points Passport's first screen; now it opens the Mock
+// Tracker with the form ready, every subject on the grade the student holds.
+describe('Points Passport opened to record an exam', () => {
+  test('it opens on the Mock Tracker with the form for the grades, and the ask is used once', async () => {
+    askToRecordExam();
+    const first = render(<PointsPassport uid={DEMO_STUDENT_UID} profile={profile} />);
+    expect(screen.getByRole('button', { name: /Points Passport sections/ })).toHaveTextContent('Mock Tracker');
+    expect(await screen.findByRole('heading', { name: 'Record exam results' })).toBeInTheDocument();
+    expect(screen.getByRole('group', { name: 'Exam name' })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Save mock' })).toBeInTheDocument();
+    expect(document.getElementById('pp7-record-form')).not.toBeNull();
+    expect(recordExamAsked()).toBe(false);
+    first.unmount();
+    // Opened the ordinary way afterwards, it starts where it always did.
+    render(<PointsPassport uid={DEMO_STUDENT_UID} profile={profile} />);
+    expect(screen.getByRole('button', { name: /Points Passport sections/ })).not.toHaveTextContent('Mock Tracker');
+    expect(screen.queryByRole('heading', { name: 'Record exam results' })).toBeNull();
   });
 });
