@@ -1,0 +1,125 @@
+{
+  "id": "clas-2010-ol-t10iiid",
+  "subjectId": "classical-studies",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "Topic 10(iii)",
+  "topicId": "classical-studies-legacy-10",
+  "conceptId": "amphitheatre-entertainment",
+  "questionRef": "2010 OL Topic 10(iii) Q(d)",
+  "questionText": "Briefly describe the entertainment provided in amphitheatres generally.",
+  "stem": "Study the amphitheatre shown in Photograph G on Paper X.",
+  "tariffModel": {
+    "kind": "fixed"
+  },
+  "totalMarks": 10,
+  "coversAsks": 1,
+  "rows": [
+    {
+      "id": "entertainment",
+      "kind": "anyN",
+      "verbatim": "10 marks. (5,5) Gladiatorial and animal fights.",
+      "marks": null,
+      "openList": true,
+      "group": {
+        "claimMax": 2,
+        "perOption": 5,
+        "options": [
+          "Gladiatorial",
+          "animal fights."
+        ]
+      },
+      "contextNote": "NB Answers may contain valid points other than those listed."
+    }
+  ],
+  "questionFigureKey": "classical-studies-2010-ol-photograph-g",
+  "questionFigureIncludesPrompt": false,
+  "sourceMaterial": {
+    "kind": "source-question",
+    "label": "PRINTED QUESTION",
+    "title": "The printed question and necessary context",
+    "pages": [
+      6
+    ],
+    "regions": [
+      {
+        "p": 6,
+        "r": [
+          0.106,
+          0.671,
+          0.584,
+          0.692
+        ]
+      },
+      {
+        "p": 6,
+        "r": [
+          0.106,
+          0.7675,
+          0.93,
+          0.788
+        ]
+      }
+    ],
+    "sourceFileid": "LC008GLP000EV",
+    "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission.",
+    "presentationNote": "The original printed material required for this question."
+  },
+  "additionalSourceMaterials": [
+    {
+      "kind": "source-illustration",
+      "label": "Photograph G",
+      "title": "Photograph G",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.043,
+            0.098,
+            0.845,
+            0.502
+          ]
+        }
+      ],
+      "sourceFileid": "LC008GLP004EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission. Photographs E, F, G and H are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    {
+      "kind": "marking-scheme",
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "The published marking guidance for this question",
+      "pages": [
+        18,
+        3
+      ],
+      "regions": [
+        {
+          "p": 18,
+          "r": [
+            0.202,
+            0.52415,
+            0.655,
+            0.5425
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0.143,
+            0.123,
+            0.84,
+            0.151
+          ]
+        }
+      ],
+      "sourceFileid": "LC008GLP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission.",
+      "presentationNote": "The original marking guidance for this question, including its applicable general instruction.",
+      "documentKind": "scheme"
+    }
+  ]
+}

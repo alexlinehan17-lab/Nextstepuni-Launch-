@@ -1,0 +1,124 @@
+{
+  "at": "2026-12-02T14:34:07.111161+00:00",
+  "status": "PASS_SOURCE_SCOPE_AND_BLIND_FILINGS",
+  "cards": 8,
+  "sourceMarks": 85,
+  "draftsSha256": "7a36f8524e1d00368a5b78a5d0e25332695e65c4f758939ee5e61ecf3c268955",
+  "recordsSha256": "8f30e64d18583239e810c9cf2ac56080d78ea851626a5b4bf299d3cdd81fa4b1",
+  "readerAFilingsRead": false,
+  "actuallyInspectedImages": {
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/exampapers-LC008GLP000EV-05.png": "2dc1485eae6776a25f01ee08780d04c5269ae9815756acf17f584234b61ffa55",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/markingschemes-LC008GLP000EV-15.png": "b71c6a87ec8ca1983cc33ba7de1d3420b55f1155bdb4a3161635728fd425a358",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/exampapers-LC008GLP004EV-01.png": "34f201d7d5677b56eeb7919eaaf98562dae6b8e0e39475a07f99410bd5df4f44",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/exampapers-LC008GLP004EV-03.png": "9dd30c50f60aad208bc11325b798cca65372eafb8b5321f55dedd2bd00bba1df",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/markingschemes-LC008GLP000EV-03.png": "9d162518a1f580526d07b5d6fc6e563005a9a052d7d64ec00e8e510d0445c299",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/t8ia-identify-question.png": "41f84a73a7e2aed14f3329b60256489828cb57631491a6f321482a8bc151475b",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/t8ia-location-question.png": "216e6b0fdf7842b3fa00f1e801a4f2adb8e0ff080a729bec034e5ae7c83c0516",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/t8i-reference-context.png": "8cb1a36c322379075df674dcb008df011e92e0411c12c6a175e0952c7e9fe8c4",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/t8ia-shared-allocation.png": "f1404e330b2beb5dd316ba3736a08ff50c590d162bdf2b2bb5ce8dd270c6d1c1",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/t8ia-identify-answer.png": "c3305ff9722a60cff88b477684616f47fc06d1a3b41907ebf09a34ed90a40cfe",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/t8ia-location-answer.png": "74db09716e0e3be1ae7ec02ac93a22cb314971b422a4449596e7e98fe4a79a3a",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/t8ib-question.png": "344bab495b15ef3d21edf6c4ec4496e7f3c0b70fe6f0570971a467ec01ddcd90",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/t8ib-answer.png": "dd30a912c0ea68dc1ae8a6aa1ca297b621960e281240a139e37be44bbf0a1c4f",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/t8ic-question.png": "9e8f919958b93fe3d66eda7920720231bec095a743a68a9259527c479ac8ce61",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/t8ic-answer.png": "9e337270f525d2dad979215cb7d1431198ad435751c607a79126d8ae60f4463f",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/t8id-question.png": "8367605b48d50ba23abb520d9dffd7b265830bb8af8e57e5cca1ac2bd3994cb8",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/t8id-answer.png": "adca3bd067f7db91b15a6f5086262e4e6945dce3ba0e6083e1267b45101c03af",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/t8iii-reference-context.png": "caa9d5c62c69d28204d3823b91ec5fc4524b6d47fe66e054f3529e1446ed4533",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/t8iiia-question.png": "ff4ec3594a3c7851291d5e8ef3b79b3e1b8e90d5f82c032c7dc7efcd8a0ef9e7",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/t8iiia-answer.png": "ab21c1614eb7be65d3680fc36f28e0eb3c7c9e26b054c38da6fb44d08049a1a1",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/t8iiic-question.png": "d2d46c67290daba302ee479ffd5b378287783e6227d6986233bc675a453319c3",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/t8iiic-answer.png": "420e5ce1b665cbeb4d3fbbe54cd50bdfd730a653a04e320ddc4b5fe1b091bf1a",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/t8iiid-question.png": "061202dbb8353c9e8e919dc5a76aa639a5f21d82340e195e0889f68f9cc803f4",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/t8iiid-answer.png": "fae5f1a1f5cb08f6f074099147299e5cebce3fb337b39f8fd06ebd1cfcafe44f",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/general-valid-other-points.png": "e045941feffdcee9eb863e152ea7ff68e688be12e011abe655f5ebfe20c0a96d",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/photograph-a.png": "ba169e258f54e0219702a3d4bf9beda3a4cc4854daf663d12ba89c103bad0952",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/photograph-c.png": "8d74083de9c2b07a2f70b1a40bdfe606bee2426655dbcab65f7239600a57083c"
+  },
+  "originalSources": [
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008GLP000EV.pdf",
+      "sha256": "c9b4b53b51ef94c9a2f9c668ea9086c006c2fb27223e901339eaa4e6b3837506",
+      "bytes": 168818
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008GLP004EV.pdf",
+      "sha256": "b8e7329f9826312fda9768c346b7bf00289816c122ac96cba12af4acac2a3a94",
+      "bytes": 15015554
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/markingschemes/2010/LC008GLP000EV.pdf",
+      "sha256": "7af7fa1b0bee08044f7c0f1947b259575eeb8f4987f047b0fcf2c643c8d1ed6f",
+      "bytes": 228521
+    }
+  ],
+  "allOwnBindingsExact": true,
+  "bindingOccurrences": 41,
+  "blindFilings": [
+    {
+      "id": "clas-2010-ol-t8ia-identify",
+      "marks": 5,
+      "legacyTopicId": "classical-studies-legacy-8",
+      "heading": "classical-studies-ordinary-temples",
+      "reason": "Identification of the specific temple in Photograph A."
+    },
+    {
+      "id": "clas-2010-ol-t8ia-location",
+      "marks": 5,
+      "legacyTopicId": "classical-studies-legacy-8",
+      "heading": "classical-studies-ordinary-temples",
+      "reason": "Location of the specific temple in Photograph A."
+    },
+    {
+      "id": "clas-2010-ol-t8ib",
+      "marks": 5,
+      "legacyTopicId": "classical-studies-legacy-8",
+      "heading": "classical-studies-ordinary-temples",
+      "reason": "Construction material of the depicted temple."
+    },
+    {
+      "id": "clas-2010-ol-t8ic",
+      "marks": 25,
+      "legacyTopicId": "classical-studies-legacy-8",
+      "heading": "classical-studies-ordinary-temples",
+      "reason": "Architectural description of the depicted temple; pooled7+6+6+6, at least4features, no prescribed first named feature."
+    },
+    {
+      "id": "clas-2010-ol-t8id",
+      "marks": 10,
+      "legacyTopicId": "classical-studies-legacy-8",
+      "heading": "classical-studies-ordinary-temples",
+      "reason": "An Ionic architectural feature of the depicted temple; the scheme gives the continuous frieze as its most obvious example, not the only permitted answer."
+    },
+    {
+      "id": "clas-2010-ol-t8iiia",
+      "marks": 5,
+      "legacyTopicId": "classical-studies-legacy-8",
+      "heading": "classical-studies-ordinary-temples",
+      "reason": "Iconographic subject of the explicitly named Parthenon frieze: the temple decoration, not a generic myth or funerary practice."
+    },
+    {
+      "id": "clas-2010-ol-t8iiic",
+      "marks": 20,
+      "legacyTopicId": "classical-studies-legacy-8",
+      "heading": "classical-studies-ordinary-temples",
+      "reason": "Visual treatment of the explicitly named Parthenon frieze, a study of this temple’s sculptural decoration. Two photo-based points10+10; scheme examples are not an exhaustive closed menu."
+    },
+    {
+      "id": "clas-2010-ol-t8iiid",
+      "marks": 10,
+      "legacyTopicId": "classical-studies-legacy-8",
+      "heading": "classical-studies-ordinary-temples",
+      "reason": "Physical position of the named Parthenon frieze within the temple."
+    }
+  ],
+  "conditions": [
+    "Preserve the two separately published5-mark clauses without sibling question/answer leakage.",
+    "Pooled architecture award7+6+6+6 applies in any chosen-feature order; at least4features and valid unlisted points must remain possible.",
+    "The Ionic continuous-frieze example is not an exhaustive closed menu.",
+    "Movement is any two valid photo-based points10+10, not all three listed examples or separate combination cards.",
+    "Every question keeps its own necessary photograph/context; own scheme sources and shared10allocation remain after reveal.",
+    "Retain the2010legacy specification. Temple decoration is filed by its explicit Parthenon subject; this does not file standalone Greek sculpture or relief terminology under Temples."
+  ],
+  "scope": "Independent source, crop, scoring-contract and canonical umbrella review only. No runtime, interaction, approved-design, whole-paper-completeness or production acceptance. The unpriced15-mark relief explanation remains outside this eight-card draft and with the shared assessment reviewer."
+}

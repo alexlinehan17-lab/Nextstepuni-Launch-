@@ -1,0 +1,37 @@
+{
+  "at": "2026-12-02T14:25:01.479912+00:00",
+  "status": "PASS_SOURCE_AVAILABILITY",
+  "sources": [
+    {
+      "original": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008GLP000EV.pdf",
+      "publishedUrl": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fclassical-studies%2F2010%2Fpaper%2FLC008GLP000EV.pdf?alt=media",
+      "finalUrl": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fclassical-studies%2F2010%2Fpaper%2FLC008GLP000EV.pdf?alt=media",
+      "status": 200,
+      "contentType": "application/pdf",
+      "bytes": 168818,
+      "sha256": "c9b4b53b51ef94c9a2f9c668ea9086c006c2fb27223e901339eaa4e6b3837506",
+      "exactOriginal": true
+    },
+    {
+      "original": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008GLP004EV.pdf",
+      "publishedUrl": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fclassical-studies%2F2010%2Fpaper%2FLC008GLP004EV.pdf?alt=media",
+      "finalUrl": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fclassical-studies%2F2010%2Fpaper%2FLC008GLP004EV.pdf?alt=media",
+      "status": 200,
+      "contentType": "application/pdf",
+      "bytes": 15015554,
+      "sha256": "b8e7329f9826312fda9768c346b7bf00289816c122ac96cba12af4acac2a3a94",
+      "exactOriginal": true
+    },
+    {
+      "original": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/markingschemes/2010/LC008GLP000EV.pdf",
+      "publishedUrl": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fclassical-studies%2F2010%2Fscheme%2FLC008GLP000EV.pdf?alt=media",
+      "finalUrl": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fclassical-studies%2F2010%2Fscheme%2FLC008GLP000EV.pdf?alt=media",
+      "status": 200,
+      "contentType": "application/pdf",
+      "bytes": 228521,
+      "sha256": "7af7fa1b0bee08044f7c0f1947b259575eeb8f4987f047b0fcf2c643c8d1ed6f",
+      "exactOriginal": true
+    }
+  ],
+  "runtimeOrLiveCardAcceptance": false
+}

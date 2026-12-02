@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-02T15:02:26.430867+00:00",
+  "status": "PASS_EXACT_PRINT_SUCCESSOR",
+  "previousDraftSha256": "7ac8e149602c1ec50d1241bca5be1b58871797302c5a4247b702243701d803b4",
+  "successorDraftSha256": "7b10258fc878ac99562bc3014d771c72924b9c66db8dc764c92c7e93f841a97a",
+  "actuallyViewedSourceImage": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/t8ia-location-answer.png",
+  "sourceImageSha256": "74db09716e0e3be1ae7ec02ac93a22cb314971b422a4449596e7e98fe4a79a3a",
+  "change": "One location answer now preserves the exact printed inline mark annotations and final punctuation.",
+  "award": "One5-mark point retained; Acropolis or Athens are alternatives, never two summed awards.",
+  "allOtherFullObjectFieldsExact": true,
+  "scope": "Narrow source wording successor only; prior source/filing acceptance retained. Runtime, approved-design and production acceptance remain separate."
+}
