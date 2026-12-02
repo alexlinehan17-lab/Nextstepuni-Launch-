@@ -1,0 +1,63 @@
+{
+  "at": "2026-12-02T19:46:52.987036+00:00",
+  "sourceOwnerCommit": "7dd2f9d9be1ccdb96b5fb7a3055ff4f12b4a6a42",
+  "approvedFrame": "901ec6850a14a0dfa882ef6b58613720b5a9186f",
+  "qaParent": "bca2cbd34d451c33fb18ca7788bb62f2c75ae2ac",
+  "path": "components/PaperTrail/ReviseByTopic.tsx",
+  "beforeSha256": "0a106e5dfbb23e9f728a25f93615fb03c34ce107cbe115ce60de339a0183ad9c",
+  "afterSha256": "b465a1ec80d551cebf55804bc9138de2e4dd42ebd4ded9423df6848841684d4e",
+  "exactOwnerPatchSha256": "9effee8e7e862ec74c033724443261fd051cbc96f057341861d5af9b9ca9e485",
+  "changes": "Exactly six source-owner effect lines; no frame, CSS, card, reader or marking changes.",
+  "review": "Existing strict and normal source regression passes per owner; actual 56-case Roman route successor required.",
+  "localValidation": {
+    "at": "2026-12-02T20:00:39.819318+00:00",
+    "normalAndStrictModeActualYearMenu": "PASS: 4 tests including both existing tests and both new filter regressions",
+    "applicationTypes": "PASS",
+    "testTypes": "PASS",
+    "scopedLint": "PASS",
+    "browserHarnessSyntax": "PASS",
+    "logs": [
+      {
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/roman-focus-qa-lint.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/roman-focus-qa-syntax.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/roman-focus-qa-tests-initial.log",
+        "sha256": "5c372d788baa8c1bb6867d77df21ea84f514982ddcb81730f0f40aa9f7439d13"
+      },
+      {
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/roman-focus-qa-tests-menu-name.log",
+        "sha256": "05778f8d3b9ad62dcd84738621e617d21affc552ccbb2a6403739e7c09d290da"
+      },
+      {
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/roman-focus-qa-tests.log",
+        "sha256": "ed18a18b98683308fd299fa393e5228b6b9ff619cdba3f036ff518e05a7da2b6"
+      },
+      {
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/roman-focus-qa-testtypes.log",
+        "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+      },
+      {
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/roman-focus-qa-types.log",
+        "sha256": "59925f4b026bd55ff54374e4d96c1d662f0018373be22840bf14358894b759f6"
+      }
+    ],
+    "retainedResolvedFindings": [
+      "First fixture used single-year Art heading, correctly lacking a Year menu; the same linked year is tested under the multi-year Power and Identity heading.",
+      "Second fixture expected a space absent from the accessible name; whitespace-tolerant matching retains exact selected-year meaning."
+    ],
+    "distinctChecks": "Four topicPracticeLaunch tests supplement the preceding 94 unique checks; no repeated run is counted again."
+  },
+  "browserSuccessor": {
+    "supersedesFailedRun": 46954030113,
+    "failedArtifact": 15645967218,
+    "finding": "An unscoped question pane locator matched both the background card and the actual in-place Practice dialog.",
+    "correction": "Scope the returned pane and Atlas link to the exact Practice: Classical Studies dialog, retaining all requested heading, deck and full question assertions.",
+    "sourceHead": "86b90b74c2b1b2018ef3cca10937ef9b1d1088ec",
+    "visualAcceptance": "PENDING actual 56-case browser run and inspection"
+  }
+}

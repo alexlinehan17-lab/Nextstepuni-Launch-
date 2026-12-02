@@ -31,7 +31,7 @@ jobs:
           cache: npm
       - run: npm ci
       - name: Verify own scheme gating in the approved frame
-        run: npx --no-install vitest run test/classical2010HigherRoman.test.tsx test/markBankProseResponseSlots.test.tsx test/classicalStudiesExamTopics.test.ts test/vaultDeepLink.test.ts test/atlasModelLink.test.ts test/markBankReferenceGuidance.test.tsx test/markBankUnlistedOnlyAnswers.test.tsx test/markBankSourceMaterialReader.test.tsx test/cropViewExactScale.test.tsx --maxWorkers=1
+        run: npx --no-install vitest run test/topicPracticeLaunch.test.tsx test/classical2010HigherRoman.test.tsx test/markBankProseResponseSlots.test.tsx test/classicalStudiesExamTopics.test.ts test/vaultDeepLink.test.ts test/atlasModelLink.test.ts test/markBankReferenceGuidance.test.tsx test/markBankUnlistedOnlyAnswers.test.tsx test/markBankSourceMaterialReader.test.tsx test/cropViewExactScale.test.tsx --maxWorkers=1
       - name: Install isolated browser tools
         run: |
           npm install --prefix "$RUNNER_TEMP/classical-browser" --no-package-lock --ignore-scripts playwright@1.63.0

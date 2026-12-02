@@ -600,10 +600,13 @@ try {
       await page.screenshot({ path: resolve(output, `${name}-atlas-parts-practice.png`), animations: 'disabled' });
       await parts.screenshot({ path: resolve(output, `${name}-atlas-full-parts.png`), animations: 'disabled' });
       await practice.click();
-      await pane.waitFor();
+      const practiceDialog = frame.getByRole('dialog', { name: 'Practice: Classical Studies', exact: true });
+      await practiceDialog.waitFor();
+      const practicePane = practiceDialog.getByTestId('mark-bank-question-pane');
+      await practicePane.waitFor();
       const first = cases.find(candidate => candidate.id === ids[0]);
-      assert.ok(normal(await pane.innerText()).includes(normal(first.questionText)), `${name}: actual in-place Practice opens the scoped deck`);
-      const returnedLink = frame.getByTestId('mb-atlas-link');
+      assert.ok(normal(await practicePane.innerText()).includes(normal(first.questionText)), `${name}: actual in-place Practice opens the scoped deck`);
+      const returnedLink = practiceDialog.getByTestId('mb-atlas-link');
       assert.equal(new URL(await returnedLink.getAttribute('href'), origin).searchParams.get('topic'), card.reviewAtlasHeading);
       await page.screenshot({ path: resolve(output, `${name}-atlas-returned-practice.png`), animations: 'disabled' });
       atlasNavigation = { outwardHref, returnHref, heading: card.reviewAtlasHeading, practiceIds: ids, actualPracticeClick: true, firstReturnedCard: first.id };
