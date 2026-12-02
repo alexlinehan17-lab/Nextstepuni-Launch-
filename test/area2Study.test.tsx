@@ -53,6 +53,22 @@ function Setup({ start = vi.fn(), initial = {} as { subject?: string; method?: M
 }
 
 describe('study set-up', () => {
+  test('below the Your session box: no today total, no plan rows, no strategies; the quiz and colour switches stay (Alex, 24 Nov 2026)', () => {
+    // "everything below the your session box can go. We need to keep the quiz button."
+    render(<StudySessionSetup
+      subjects={[{ subjectName: 'Mathematics', level: 'higher' }]} selectedSubject="" onSubject={vi.fn()} selectedType="" onType={vi.fn()}
+      selectedMinutes={0} onMinutes={vi.fn()} onClear={vi.fn()} sessionCount={3} todayMinutes={121} reflectionCount={0}
+      todayBlocks={[{ blockId: 'b1', subject: 'Mathematics', sessionType: 'practice', durationMinutes: 25 }] as never}
+      strategyMastery={{ 'mastering-active-recall-protocol': { tier: 'learned' } } as never}
+      onBlock={vi.fn()} onReflections={vi.fn()} onBack={vi.fn()} onStart={vi.fn()} canStart={false} startHint={null}
+      quizAtEnd onQuizAtEndChange={vi.fn()} colourfulTimer={false} onColourfulTimerChange={vi.fn()} />);
+    expect(screen.queryByText(/3 sessions today/)).toBeNull();
+    expect(screen.queryByText('On your plan today')).toBeNull();
+    expect(screen.queryByText('Your study strategies')).toBeNull();
+    expect(screen.getByRole('switch', { name: 'Offer me questions when I finish' })).toBeInTheDocument();
+    expect(screen.getByRole('switch', { name: 'I want my timer to have more colour!' })).toBeInTheDocument();
+  });
+
   test('Start session names every missing step, takes the student to the first one and starts nothing', () => {
     const start = vi.fn();
     render(<Setup start={start} initial={{ subject: 'Mathematics' }} />);

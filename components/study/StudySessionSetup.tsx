@@ -282,6 +282,11 @@ const StudySessionSetup: React.FC<StudySessionSetupProps> = (props) => {
   // Today's quieter extras, kept in the look below the box: the timer's colour
   // (the "more colour" room stays), app blocking on iOS, today's total, the
   // plan's rows and the strategies list (none of them is on the agreed board).
+  // Alex, 24 Nov 2026: "everything below the your session box can go. We need to keep the quiz button." Today's
+  // total, "On your plan today" and "Your study strategies" are no longer shown, on a phone or a laptop (area 15,
+  // 2 Dec 2026; no agreed board, phone or laptop, draws them). Their code and data stay. The quiz switch (in the box)
+  // and the colour switch (a setting a student may have on; his call) stay.
+  const SHOW_BELOW_BOX_INFO = false;
   const extras = (
     <div className="sset-extras">
       {props.onColourfulTimerChange && (
@@ -299,12 +304,12 @@ const StudySessionSetup: React.FC<StudySessionSetupProps> = (props) => {
         </div>
       )}
       <StudyFocusChoice />
-      <p className="t-meta sset-today">
+      {SHOW_BELOW_BOX_INFO && <p className="t-meta sset-today">
         {sessionCount
           ? `${sessionCount} session${sessionCount === 1 ? '' : 's'} today · ${todayMinutes} min total`
           : 'Your first session of the day.'}
-      </p>
-      {todayBlocks.length > 0 && (
+      </p>}
+      {SHOW_BELOW_BOX_INFO && todayBlocks.length > 0 && (
         <section className="sset-plan" aria-label="Today’s timetable">
           <h2 className="t-heading">On your plan today</h2>
           <List>
@@ -321,7 +326,7 @@ const StudySessionSetup: React.FC<StudySessionSetupProps> = (props) => {
           </List>
         </section>
       )}
-      {strategyMastery && Object.keys(strategyMastery).length > 0 && (
+      {SHOW_BELOW_BOX_INFO && strategyMastery && Object.keys(strategyMastery).length > 0 && (
         <details className="sset-mastery">
           <summary>
             <span className="t-heading">Your study strategies</span>
