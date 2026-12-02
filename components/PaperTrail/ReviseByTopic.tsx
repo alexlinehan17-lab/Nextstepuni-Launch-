@@ -117,6 +117,8 @@ interface Props {
   mineIds: string[];
   uid?: string;
   subjectLabel: (id: string) => string;
+  /** Subject explicitly chosen in Paper Trail before opening its topic map. */
+  initialSubjectId?: string;
   /** Re-open the feed at this subject/topic — set when returning from a
    *  "Full paper" round-trip (the parent carries it on the viewer view). */
   restore?: { subjectId: string; subtopicId: string; level?: string };
@@ -127,7 +129,7 @@ interface Props {
   onBack: () => void;
 }
 
-const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, restore, openedByLink = false, onOpenQuestion, onBack }) => {
+const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, initialSubjectId, restore, openedByLink = false, onOpenQuestion, onBack }) => {
   // A shared "?subject=…&topic=…" link opens the vault straight at that topic
   // (consumed once per load — see vaultDeepLink; safe, never touches history).
   const [boot] = useState(() => consumeInitialVaultLocation());
@@ -136,7 +138,7 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
   const [subjectId, setSubjectState] = useState<string | null>(() => {
     let saved = '';
     try { saved = localStorage.getItem(`atlas.subject:${uid ?? 'guest'}`) ?? ''; } catch { /* private mode */ }
-    const candidates = [restore?.subjectId, boot?.subjectId, saved, ...mineIds, ...subjects.map(s => s.id)];
+    const candidates = [restore?.subjectId, initialSubjectId, boot?.subjectId, saved, ...mineIds, ...subjects.map(s => s.id)];
     return candidates.find(id => id && subjects.some(s => s.id === id && canSelectSubject(s.label))) ?? null;
   });
   const setSubjectId = (id: string) => {

@@ -31,6 +31,9 @@ vi.mock('../components/PaperTrail/Viewer', () => ({ default: (props: ReaderProps
   </div>;
 } }));
 vi.mock('../components/PaperTrail/PaperCover', () => ({ default: () => <span>Cover</span> }));
+vi.mock('../components/PaperTrail/ReviseByTopic', () => ({
+  default: ({ initialSubjectId }: { initialSubjectId?: string }) => <div aria-label="Topic Atlas subject">{initialSubjectId ?? 'none'}</div>,
+}));
 // The archive-outage probe would otherwise make a real network request (and a
 // live outage would add a second status region); it has its own tests.
 vi.mock('../components/PaperTrail/archiveHealth', () => ({ archiveHealth: () => Promise.resolve('ok') }));
@@ -101,6 +104,14 @@ describe('Paper Trail archive → existing reader', () => {
     click('Close reader');
     expect(radio('Level', 'Ordinary')).toHaveAttribute('aria-checked', 'true');
     expect(screen.getByRole('button', { name: /Paper language/ })).toHaveTextContent('Gaeilge');
+  });
+
+  // The design's archive page has one door to the Topic Atlas, under "Prefer to practise by topic?" (main's
+  // layout had a second in its subject rail). It hands the Atlas the subject you are on (#485).
+  it('passes the selected archive subject through Open Topic Atlas', () => {
+    start(); click('Mathematics Higher level');
+    fireEvent.click(screen.getByRole('button', { name: 'Open Topic Atlas' }));
+    expect(screen.getByLabelText('Topic Atlas subject')).toHaveTextContent('mathematics');
   });
 
   // The real cover opens its document (the preview pop-up went with the agreed page).
