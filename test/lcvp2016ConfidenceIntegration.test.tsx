@@ -66,7 +66,7 @@ describe('LCVP 2016 approved stakeholder split', () => {
     expect(screen.queryByText(/^Confidence review/)).not.toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: 'Reveal the marking scheme' }));
     await waitFor(() => expect(screen.getAllByText(/If not linked; mark both and disallow the lower mark/)[0]).toBeVisible());
-    fireEvent.click(screen.getByRole('button', { name: 'Select all — I had them all' }));
+    fireEvent.click(screen.getByRole('button', { name: suffix === 'b2aii' ? 'Select full marks' : 'Select all — I had them all' }));
     fireEvent.click(screen.getByRole('button', { name: 'Got it' }));
     expect(onGrade).toHaveBeenCalledWith(expect.objectContaining({
       cardId: card.id, grade: 'got', marksClaimed: marks, marksAvailable: marks,

@@ -1,0 +1,444 @@
+{
+  "scope": "Numeric-only and mixed controls plus untouched shared-grid aggregate only. Not blanket acceptance of88cases or source data.",
+  "qaHead": "fd2ea592aa4e272da67166e42dea0b7e35f0a018",
+  "qaRun": 46842242343,
+  "browser": {
+    "totalCasesPassed": 88,
+    "errors": 0,
+    "writes": 0,
+    "acceptedForThisRelease": 12,
+    "states": [
+      "untouched",
+      "explicit-zero",
+      "full-award"
+    ],
+    "screenshotsActuallyRead": 72,
+    "contactSheets": 12,
+    "sizes": [
+      [
+        390,
+        844
+      ],
+      [
+        1280,
+        800
+      ]
+    ],
+    "themes": [
+      "light",
+      "dark"
+    ]
+  },
+  "findings": [
+    "Numeric-only instructions and bulk action correctly name marks, with8m available before a choice.",
+    "Mixed guidance names both controls and preserves the2mark point plus8mark numeric components.",
+    "Untouched Arabic total is a dash; explicit zero is0/35 and full credit35/35. Selected controls are distinct and legible in both themes.",
+    "All relevant controls/footer remain reachable in scroll-tail views; no clipping or horizontal overflow in these accepted modes.",
+    "Per-criterion /maximum heading is intentionally a capacity label, with selection indicated by controls."
+  ],
+  "designHead": "805541bf167c8f968af8b3632b2e6c72830473aa",
+  "exactFiles": {
+    "components/MarkBank/PdfRuler.tsx": "b7c65d5ed1e3a15883bab3f20a2f06c3b011ad18e4e1e443d0fe4ad67c488efe",
+    "components/MarkBank/FigureZoom.tsx": "1e17ae4c8e3b5f309ef23f673889a53b4af3eef346c8a71b85dd6689bca2f0c1",
+    "components/MarkBank/RouteHeading.tsx": "b794afc0efa4f583b09815c2f83642e8d7a95b6ec86262145c9e659e30e45855",
+    "components/MarkBank/WaysInPanel.tsx": "2013921737b0bf61b7370619e310643a276b23e899227f63ace1301d31c3998c",
+    "components/MarkBank/sessionText.ts": "e5ca59f3750b07849abb48b60dd23c06e16f2c42288f6ee88e2195ba414ac76e",
+    "components/MarkBank/stemText.ts": "39c49255d103f26c350327fa4816231f1cb87d90c5b5d076df5e7475b7726db0",
+    "components/MarkBank/questionEmphasis.ts": "1add44f1daadedc6b86ce31fd933079a5b2fd80ebb8baa7307f990f544165fe4",
+    "components/MarkBank/questionParts.ts": "d757d6e838a73893903842b177266246bbf6a21b4dac5e50e8378055e0eb7f63",
+    "components/MarkBank/mark-bank-library.css": "f6fa788200d61d194ca363d7e10324e993c4b53fc77cd5495c20d854e17baac4",
+    "components/MarkBank/mark-bank-session-paper.css": "f921bc41e135bbb4109d5559780f25b3289ac564615c0cad35e6e3bcf5f1cef6",
+    "components/MarkBank/source-reader-7.css": "b8763491920d6073135471c8965ad67b1fdc1d18bb1d5f0f0da7e97aa284c144",
+    "components/MarkBank/figure-zoom.css": "a47e8be88d94a7d0830ea28180703f27cd2a171bfef089e493d17ea6f28f5af2",
+    "components/MarkBank/route-heading.css": "6046fa97dcc83ba18a0cdfb4f6089180c7c56d7d192df82514cba2dd6625f71f",
+    "components/MarkBank/waysInPanel.css": "8c24af85031b6efdc3baf20d83a718eddbd90e7c0c0a8ad523a648547af4498f",
+    "components/PaperTrail/CropView.tsx": "d959defb76735793d27a7b10f9f29cf6beab8b2e7e7d067a950c784e88a723b2",
+    "components/PaperTrail/storage.ts": "71672b1dad4a812aeb5f098bad731d784b297ddfb1d6e7c9712b2b22f2c95d3f",
+    "components/PaperTrail/vaultDocs.ts": "e6e65907f3a5333dff13a80518dda721a9297a8be899b4481de8a7dd830aa7b8",
+    "utils/bodyScrollLock.ts": "e26e4163086b1d1ce907d748fb0765c8fe7fb00d2033c63e46ae0aabd8cf5597",
+    "components/ui/Button.tsx": "8ed77a0aa68117161c471089ebe8feb334dbc49fbafc57d34a1ad71802aef1c6",
+    "components/ui/Frame.tsx": "a311a5097e5bf8faa41e1825780ae5689e63699986d8a48ac24edb319c225779",
+    "design/postcss-hover-only.js": "1afc8f13e8f50624f54256f38f96d3849559c06dfdbca733cefbe25c74588665",
+    "design/quiet-focus.css": "5fb2173edb695ed127f2b73700632ef833f31a5bff8eda80e7aae9396a9cadfc",
+    "design/tokens.ts": "b1f53df5798b2a7e29491361811170ed18918e7ba231e5c68b8b86b5ec586986",
+    "components/MarkBank/french-rubric.css": "485c917019c8a3ed579d1d5cbdbf46a4572cf311d256330144315f95c45a53a0",
+    "components/MarkBank/frenchRubric.ts": "cea7483878ea693cbfce86bdf689771b8cab4670ff8a4dbc1e74336a9113cd0c"
+  },
+  "changedSharedFiles": [
+    "components/MarkBank/MarkBankLibrary.tsx",
+    "components/MarkBank/SourceMaterialReader.tsx",
+    "components/MarkBank/claim-rows.css"
+  ],
+  "scopedDifferences": [
+    "Source reader has audit-only bounded-text/inline changes; it is not opened and not inline in the accepted Arabic task. Numeric fixtures have no source.",
+    "Claim-row CSS only changes disabled control opacity; no disabled point controls occur in this scope.",
+    "MarkBankLibrary starting-point-door difference is outside these direct SessionScreen captures.",
+    "SessionScreen reference-answer/inline-source/solution/media branches are inactive for these3tasks. App-added question-emphasis removal does not match the synthetic or Arabic wording. Numeric change is the release patch; all existing approved classes/geometry retained.",
+    "FrenchRubricPanel matches the release source exactly and differs from currentdesign only by the aggregate-state fix.",
+    "805541bf changes only serving browser verification froma82a7c5e; no runtime/style difference."
+  ],
+  "limitations": "No authenticated live acceptance yet. No source-content certification for the synthetic fixtures. Broader Biology/media/source review remains separate.",
+  "screenshots": [
+    {
+      "sheet": "/tmp/markbank-numeric-visual/fixture-numeric-parts-390-light.png",
+      "images": [
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-numeric-parts-390-light-untouched-0.png",
+          "sha256": "4f467a3f610f152c839860cf8678675d14e4fb8a888be6f3e114aebba4b7525a"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-numeric-parts-390-light-untouched-1.png",
+          "sha256": "25b3fcd7e779d533c2bc3ddf73e5ff528a9b5048709ffdab1771e5c78cd3e6c4"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-numeric-parts-390-light-explicit-zero-0.png",
+          "sha256": "29fe00c0e864874520701e78f247fa8029e81ba3c16faa01fb0f26495a47ef90"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-numeric-parts-390-light-explicit-zero-1.png",
+          "sha256": "e2d3fe21211312eef0e1819328542438440e2ae951c6a0a51ee69c4b3ac86675"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-numeric-parts-390-light-full-award-0.png",
+          "sha256": "c831a2064033252e759d173682a270b2b4af156c22b4a07b63029a49c2b9d105"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-numeric-parts-390-light-full-award-1.png",
+          "sha256": "7e799340acc14963f5b166f85bef1b9619a2329ebb957020cb272b5b469c64d3"
+        }
+      ],
+      "inspected": true
+    },
+    {
+      "sheet": "/tmp/markbank-numeric-visual/fixture-numeric-parts-390-dark.png",
+      "images": [
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-numeric-parts-390-dark-untouched-0.png",
+          "sha256": "4238c8d1b0fa0fadc99cfff69e6c9f2c189220bf501c946386ce083d35d0fcf8"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-numeric-parts-390-dark-untouched-1.png",
+          "sha256": "d1e4553960c88fd0b110c9a37f070c5f30c5427e51e6c27f6f30c5878b97a7f5"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-numeric-parts-390-dark-explicit-zero-0.png",
+          "sha256": "144e9bf948d469c13d5b0064f15aa1bc0a9a12ce3ba0777831727a9a030167b3"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-numeric-parts-390-dark-explicit-zero-1.png",
+          "sha256": "d35d8ad5953e3169600dfc490066895a37b823595c59b0a67feec68d1739c264"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-numeric-parts-390-dark-full-award-0.png",
+          "sha256": "5873bc131343b33e6e58edb5fb09e826cf87386395c40b1fc577c7b9a9b4a8a5"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-numeric-parts-390-dark-full-award-1.png",
+          "sha256": "cc39a02c18b5de2a0d480b3dba24ea85d6ecaa4314a9b3312383ef11172d82c5"
+        }
+      ],
+      "inspected": true
+    },
+    {
+      "sheet": "/tmp/markbank-numeric-visual/fixture-numeric-parts-1280-light.png",
+      "images": [
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-numeric-parts-1280-light-untouched-0.png",
+          "sha256": "22899d3d2ddda64b26ee8bd6c75a2672b3c1013936d48f996d0a73eebdbd5a4a"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-numeric-parts-1280-light-untouched-1.png",
+          "sha256": "66f1b808212d463b4f8f1b5eff0db7bd6bb61ec8f5bda3835cd691082336cc6c"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-numeric-parts-1280-light-explicit-zero-0.png",
+          "sha256": "8ca0ae3171357b639f546a2b625bd817ada05445007d00ae5207a612f8b6a3d3"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-numeric-parts-1280-light-explicit-zero-1.png",
+          "sha256": "a9a4e0d1576f7ea29f90f89e5fd87e392b21ed9c447dd4551cb05903fb64b8e3"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-numeric-parts-1280-light-full-award-0.png",
+          "sha256": "5bbcaa59af3a7246ac080a53dd86b4754593e9334c3bb9dcf2f8c383d229e2a4"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-numeric-parts-1280-light-full-award-1.png",
+          "sha256": "514ffb57318b52c3a6f1dfaa1718c326061c5601e7f66f27cf5d7f2c2517de89"
+        }
+      ],
+      "inspected": true
+    },
+    {
+      "sheet": "/tmp/markbank-numeric-visual/fixture-numeric-parts-1280-dark.png",
+      "images": [
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-numeric-parts-1280-dark-untouched-0.png",
+          "sha256": "515c3ebe9228b0f7a6652e0547d112d1bb1d8ac15a425978277bba81d50c1367"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-numeric-parts-1280-dark-untouched-1.png",
+          "sha256": "8718c0c383d9580424a09f67aa9337372ba3c26e7db8805e8d32066aa212cd6c"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-numeric-parts-1280-dark-explicit-zero-0.png",
+          "sha256": "6e939c5532102aaf979a8cbbef335b4f249dc35f11527a29f37da1e24c0f178c"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-numeric-parts-1280-dark-explicit-zero-1.png",
+          "sha256": "d627af2c9c6b3039ed88403c685257636c476457a7c598d6eaa792643913a22b"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-numeric-parts-1280-dark-full-award-0.png",
+          "sha256": "93a558310b54dba2e3b43bc85fec3b4736a71c8a75a69e85b3adf1dba54f671e"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-numeric-parts-1280-dark-full-award-1.png",
+          "sha256": "0991ef792883ca41e0b650cfd0e727f8e84de68b93f4dba3023a4f8e9850b65f"
+        }
+      ],
+      "inspected": true
+    },
+    {
+      "sheet": "/tmp/markbank-numeric-visual/fixture-mixed-marks-390-light.png",
+      "images": [
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-mixed-marks-390-light-untouched-0.png",
+          "sha256": "b7c8fa9ecabd04593c472c1f7161e180a1b4682e8f392dea7d78f10e845c0b31"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-mixed-marks-390-light-untouched-1.png",
+          "sha256": "6c61baad55f87dea5f934326b7c215d2ad64a1e5a9b85d7a616599b5408bb8df"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-mixed-marks-390-light-explicit-zero-0.png",
+          "sha256": "6ed5e4bd671be0defe1d20060b20ff7dbf77de8f9de5dc7de47360b7a80a70ea"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-mixed-marks-390-light-explicit-zero-1.png",
+          "sha256": "723b28f8b8bc4c5590c4f5bd8cf7e9a52f820fb15e3d9e5835701c7ba76e6fbb"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-mixed-marks-390-light-full-award-0.png",
+          "sha256": "8f318e9b86252d2e218d408ec1fc0476221c641c63ba7297445c8de664f4f29a"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-mixed-marks-390-light-full-award-1.png",
+          "sha256": "8835735aca7d2b292a4e058cbdd4be19c19c523876406238ec55acb0f31e88c3"
+        }
+      ],
+      "inspected": true
+    },
+    {
+      "sheet": "/tmp/markbank-numeric-visual/fixture-mixed-marks-390-dark.png",
+      "images": [
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-mixed-marks-390-dark-untouched-0.png",
+          "sha256": "6fe988ca3a051e2ef273eb730d2069515ceaf6487930e4b9767526cda9b18c50"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-mixed-marks-390-dark-untouched-1.png",
+          "sha256": "3d0c1f3ecf6fb06eeeaae8d2ea57f3966e9700c6bd9f606d9e7a5312ceb53f09"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-mixed-marks-390-dark-explicit-zero-0.png",
+          "sha256": "8d4340fa10884720f0ac17eb7930b120e9924d4e8a9bf45de3197948b0cfdf93"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-mixed-marks-390-dark-explicit-zero-1.png",
+          "sha256": "778e20c80c74186177c04cba44817c0b0e8126adfa7ddff8083ac9b351ef92fe"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-mixed-marks-390-dark-full-award-0.png",
+          "sha256": "7ea9f8c4d27484b4461932cff98a08e917b9d2d28fe1aea30260b3dd41413736"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-mixed-marks-390-dark-full-award-1.png",
+          "sha256": "9ee7ab928d8b839ac7e77bc9a7e875f9e3f51fa46b55c97b4d558687bbf035df"
+        }
+      ],
+      "inspected": true
+    },
+    {
+      "sheet": "/tmp/markbank-numeric-visual/fixture-mixed-marks-1280-light.png",
+      "images": [
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-mixed-marks-1280-light-untouched-0.png",
+          "sha256": "22f6331df3ccc015a8935c5bfef5ab87f7db4053d5d4499808ec16adcf8a3c9d"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-mixed-marks-1280-light-untouched-1.png",
+          "sha256": "987c7fc8c0ae8748302a3f9e270b11bcfbba46c36ceb6acbfb16d5bbf27c2dad"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-mixed-marks-1280-light-explicit-zero-0.png",
+          "sha256": "8d64a7ca6488582e39f4c884b42380160166e476bc101895a1541d4f2b2ea922"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-mixed-marks-1280-light-explicit-zero-1.png",
+          "sha256": "2850478a09fe2900370fe79a38748d25231a87dd9feecc9345474409dc2b9940"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-mixed-marks-1280-light-full-award-0.png",
+          "sha256": "e0cf727f7cbc87bba665fbdf1dd04a62b7f5f42563a301be6f3d7c70c49d8d6b"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-mixed-marks-1280-light-full-award-1.png",
+          "sha256": "6b9bafbdca83d3e24037bb0755bd3dfbd3a77dc935f74aacf9eb4c28cb263ea5"
+        }
+      ],
+      "inspected": true
+    },
+    {
+      "sheet": "/tmp/markbank-numeric-visual/fixture-mixed-marks-1280-dark.png",
+      "images": [
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-mixed-marks-1280-dark-untouched-0.png",
+          "sha256": "c0744bfb8788860556dc6771b8ccca4e953acddcf18cdfb669c00afdf3201d66"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-mixed-marks-1280-dark-untouched-1.png",
+          "sha256": "17db65fd78ca0e2f67c03f339021f34497a1270a9564b5a7cefe7f053ba5af4d"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-mixed-marks-1280-dark-explicit-zero-0.png",
+          "sha256": "b9b1fd4fbfd24f13e2e0fb05be03f15492b67d44d3a854e19e1d7acde35fdc34"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-mixed-marks-1280-dark-explicit-zero-1.png",
+          "sha256": "6a8b3f5f26edf42787419f03dd0d11245d7a4aea82d6d009f0645e4b544253c3"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-mixed-marks-1280-dark-full-award-0.png",
+          "sha256": "bb6dad12acaafe947064e3074ede5894eb170b406b9aa58ac3720f09ec943273"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/fixture-mixed-marks-1280-dark-full-award-1.png",
+          "sha256": "29654f611ae48dc495e3cd33b723a13d8e5e645434ce29d15b24c90eda3715b7"
+        }
+      ],
+      "inspected": true
+    },
+    {
+      "sheet": "/tmp/markbank-numeric-visual/ara-2024-hl-q7-c-390-light.png",
+      "images": [
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/ara-2024-hl-q7-c-390-light-untouched-2.png",
+          "sha256": "96e4b14e9e39f74d3c35421bf5a9f75538950aa83a40061a41591a9bb7fc503d"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/ara-2024-hl-q7-c-390-light-untouched-3.png",
+          "sha256": "96e4b14e9e39f74d3c35421bf5a9f75538950aa83a40061a41591a9bb7fc503d"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/ara-2024-hl-q7-c-390-light-explicit-zero-2.png",
+          "sha256": "202464f24a7a6edb4f9ae4c7589c88caf713d85f6ce7625aeb19f8fd23e5b4ee"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/ara-2024-hl-q7-c-390-light-explicit-zero-3.png",
+          "sha256": "e01733c297368acda442237369b252605261189a754d66f24ec83e68d6d502bb"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/ara-2024-hl-q7-c-390-light-full-award-2.png",
+          "sha256": "c6de27f19e92daeb3a31a6ad98e02fb9cc3c48f67d2f1d4ab69f4bfb469b4216"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/ara-2024-hl-q7-c-390-light-full-award-3.png",
+          "sha256": "e9f5b19c3fbbb63a14c5a8d94daa2d7bbb9ea5654ecc2779ebcfa8c45810c305"
+        }
+      ],
+      "inspected": true
+    },
+    {
+      "sheet": "/tmp/markbank-numeric-visual/ara-2024-hl-q7-c-390-dark.png",
+      "images": [
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/ara-2024-hl-q7-c-390-dark-untouched-2.png",
+          "sha256": "547cdee24528b65b4c0bd944e8962031aee91e7639d66e0590c77ea0b41ab9d6"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/ara-2024-hl-q7-c-390-dark-untouched-3.png",
+          "sha256": "547cdee24528b65b4c0bd944e8962031aee91e7639d66e0590c77ea0b41ab9d6"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/ara-2024-hl-q7-c-390-dark-explicit-zero-2.png",
+          "sha256": "e0cb17ddece104337f086af74785982d6439681ecba300d6a6ab00dd2cf24145"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/ara-2024-hl-q7-c-390-dark-explicit-zero-3.png",
+          "sha256": "5ac5cf7380b6356e9c9909a679b7bee2d0c791f0bc0d03d80016717364720e9b"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/ara-2024-hl-q7-c-390-dark-full-award-2.png",
+          "sha256": "a1cde53bb6f4f6095bf50f52a97e5697ff72842c369a9c62a62d53ca2ae69f3a"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/ara-2024-hl-q7-c-390-dark-full-award-3.png",
+          "sha256": "dfb435c1d90cf1879104a6cb2ba0c5f9904de49f0939453cabb4c67fc05d41fa"
+        }
+      ],
+      "inspected": true
+    },
+    {
+      "sheet": "/tmp/markbank-numeric-visual/ara-2024-hl-q7-c-1280-light.png",
+      "images": [
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/ara-2024-hl-q7-c-1280-light-untouched-1.png",
+          "sha256": "9859d77aa34a8d5bc601ee41844d34cc8aed64e5261b560f4579c4356276081d"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/ara-2024-hl-q7-c-1280-light-untouched-2.png",
+          "sha256": "f8d4ece68f1b4f5c249d5e386e43652203607d6c1767413751913873a7927853"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/ara-2024-hl-q7-c-1280-light-explicit-zero-1.png",
+          "sha256": "0265a1fa0358ad57f2822995fff23ab4626b8d554ac7cec995e99200d62c7586"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/ara-2024-hl-q7-c-1280-light-explicit-zero-2.png",
+          "sha256": "9bd7bc3307d978ab99b4d0765cc4763d4ffa5f12d26a83eceb004a193ef0f1c7"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/ara-2024-hl-q7-c-1280-light-full-award-1.png",
+          "sha256": "4b676af8ce83cc2ecb41192597371513be82ba650460a8938aa1da0c420306cd"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/ara-2024-hl-q7-c-1280-light-full-award-2.png",
+          "sha256": "8e0f70ee6fc5065c3a652e747412bc1483d0c43f62467c3090089694992c39cc"
+        }
+      ],
+      "inspected": true
+    },
+    {
+      "sheet": "/tmp/markbank-numeric-visual/ara-2024-hl-q7-c-1280-dark.png",
+      "images": [
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/ara-2024-hl-q7-c-1280-dark-untouched-1.png",
+          "sha256": "8867bed8d63aedbe333215039c3b9252ee4404601ad65b81de707d9d792d5797"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/ara-2024-hl-q7-c-1280-dark-untouched-2.png",
+          "sha256": "1bddb2ee2e2c1751c5a48a70da446c711ab2ee0f87945485d67d6eb673484f5a"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/ara-2024-hl-q7-c-1280-dark-explicit-zero-1.png",
+          "sha256": "0a30895db592e8f030a92d8aec735dcd17d42cbb2f73aadb6f2936e80dedb6fb"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/ara-2024-hl-q7-c-1280-dark-explicit-zero-2.png",
+          "sha256": "8b719852819cd36312d42b3d939bd8fb2c35a8c8a4be4c2bc1014eb15ae5418e"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/ara-2024-hl-q7-c-1280-dark-full-award-1.png",
+          "sha256": "413a6a8e836b5d0f401735cd94dd27ba39d58e7209fab7e48f9274fe0540940c"
+        },
+        {
+          "path": "/tmp/markbank-audit-design-46842242343/ara-2024-hl-q7-c-1280-dark-full-award-2.png",
+          "sha256": "1a56602a2b12c2b8350ced63d5216171d656f14b74a97faddab6225536eadd1b"
+        }
+      ],
+      "inspected": true
+    }
+  ],
+  "neverMergeDesignOrQA": true
+}
