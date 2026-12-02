@@ -172,3 +172,19 @@ print('passed')
 `], { encoding: 'utf8' });
   expect(output.trim()).toBe('passed');
 });
+
+
+test('paired epic sources retain their printed headings and complete separate paragraphs', () => {
+  const paper = readFileSync(reviewDir + 'audit-four/2023-hl-paper-12.txt', 'utf8');
+  const source = paper.split('(20 marks)')[1].split('(a)')[0].replace(/\s+/g, ' ').trim();
+  for (const id of ['clas-2023-hl-q10a', 'clas-2023-hl-q10b', 'clas-2023-hl-q10c']) {
+    const stem = HIGHER_CARDS.find(c => c.id === id)!.stem!;
+    const ownSource = stem.split('\n\nContext from part (a):')[0];
+    expect(ownSource.replace(/\s+/g, ' ').trim()).toBe(source);
+    expect(ownSource.split('\n\n')).toHaveLength(5);
+    expect(ownSource).toContain('\n\nText A: The Odyssey\n\nTell me, Muse,');
+    expect(ownSource).toContain('\n\nText B: The Aeneid\n\nI sing of arms');
+    expect(ownSource).toMatch(/Can there be so much anger in the hearts of the heavenly gods\?$/);
+    expect(ownSource).not.toContain('What other storytelling techniques');
+  }
+});

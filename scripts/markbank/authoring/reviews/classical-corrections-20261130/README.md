@@ -140,3 +140,11 @@ allocation is printed in the scheme, while the standing exception names marks
 printed in the paper. Keep this PR draft until its outstanding checks and
 release conditions are satisfied. Neither the subject nor the four audit
 examples are claimed fully accepted or live.
+
+
+2 December paragraph follow-up: `paragraphs/` restores the printed introduction,
+Text A and Text B boundaries on the three2023HigherQ10 stems using whitespace
+only. The new source helper runs last in the legacy generator and guards exact
+before/after source strings. Its current proof supersedes the older boundary
+verifier for final-head acceptance, retaining that earlier evidence unchanged.
+The shared S5/S16 renderer remains audit-owned; no shared UI/style changed.
