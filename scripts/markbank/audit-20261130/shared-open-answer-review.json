@@ -21,5 +21,12 @@
   "pending": [
     "Approved-frame source-specific phone/laptop/light/dark review",
     "Final-main checks, merge and live verification"
-  ]
+  ],
+  "approvedFrameBrowser": {
+    "commit": "5968b3c897b554d8a5887684f9ce578cd81e27e7",
+    "run": 46780007026,
+    "cases": 4,
+    "status": "PASS and independently inspected complete source/answer-bottom captures on phone390/laptop1280 in light/dark",
+    "limitations": "Synthetic contract only; real Classical source acceptance remains with its authoring lane."
+  }
 }

@@ -32,7 +32,7 @@
     "changedFileLint": "pass"
   },
   "pending": [
-    "Current approved-frame phone/laptop/light/dark review",
+    "Biology and Arabic/French-grid extension approved-frame review",
     "Final-main required checks after Construction release",
     "Merge and production verification"
   ],
@@ -41,12 +41,30 @@
     "Component checks do not certify every listening source or all audit issues."
   ],
   "approvedFrame": {
-    "commit": "94ca81d39e7932615b53223eaa829d9f05cbbfcf",
+    "commit": "5968b3c897b554d8a5887684f9ce578cd81e27e7",
     "designCommit": "35d642236",
     "focusedTests": 20,
     "testTypes": "pass",
-    "browserRun": 46776825336,
-    "browserStatus": "24 Agricultural Science cases pass, including explicit-zero/unpriced-copy checks; first synthetic media case stopped on incorrect exact answer-button locator. Locator corrected; rerun pending.",
-    "mediaFixtureLimit": "Synthetic native media failure/recovery cases exercise runtime behavior; they do not certify an examination recording."
+    "browserRun": 46780007026,
+    "browserStatus": "PASS36cases:24 Agricultural Science,8 synthetic media,4 synthetic bounded-other-answer/paragraph. Complete fixture question/answer-bottom captures independently inspected in four modes.",
+    "mediaFixtureLimit": "Synthetic native media failure/recovery cases exercise runtime behavior; they do not certify an examination recording.",
+    "reviewSha256": "94b79e6ebb88ebbdac57e2fe97ee694698e2c2e3698315bc33f3a96acad6a8cf"
+  },
+  "gridUntouchedExtension": {
+    "reportedBy": "Serving review STATUS 2026-12-02 00:36; ara-2024-hl-q7-c",
+    "behavior": [
+      "Untouched, disabled and invalidated lower-scale placements do not highlight zero.",
+      "Existing long-range and counted controls expose an explicit zero button, since an unmoved zero thumb cannot record a choice.",
+      "Native slider accessibility text distinguishes no placement from zero; published count rates, lower scales and zero-when-zero scoring remain unchanged."
+    ],
+    "tests": {
+      "files": 5,
+      "tests": 23,
+      "result": "PASS",
+      "configuredTestTypes": "PASS",
+      "changedFileLint": "PASS",
+      "log": "/tmp/markbank-french-state-final.log"
+    },
+    "approvedFrame": "Pending exact Arabic release-card review and synthetic counted fixture"
   }
 }
