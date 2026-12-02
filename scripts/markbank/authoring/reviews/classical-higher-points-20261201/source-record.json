@@ -1,0 +1,90 @@
+{
+  "rawQuestionA": "  Name the two boys shown in Image C.\n\n   https://en.wikipedia.org/wiki/Romulus_and_Remus#/media/File:Lupa_Capitolina,_Rome.jpg\n\n\n",
+  "rawQuestionB": "   Write the Roman name of each god/ goddess next to their description in the table below.\n                     Description                         Roman Name\n\n The god who fathered the boys in Image C.\n\n Aeneas’ greatest divine enemy; she hates the Trojans.\n\n Aeneas’ mother.\n\n The Sybil of Cumae is this god’s priestess.\n\n\n",
+  "schemeA": "2 marks, 1 mark each: Romulus, Remus",
+  "schemeB": "4 marks, 1 mark each: Mars, Juno, Venus, Apollo",
+  "hiddenHyperlinkExcluded": true,
+  "matchingHeadings": [
+    "Description",
+    "Roman Name"
+  ],
+  "matchingDescriptions": [
+    "The god who fathered the boys in Image C.",
+    "Aeneas’ greatest divine enemy; she hates the Trojans.",
+    "Aeneas’ mother.",
+    "The Sybil of Cumae is this god’s priestess."
+  ],
+  "paperPdfPage": 5,
+  "schemePdfPage": 8,
+  "imagePdfPage": 3,
+  "identification": {
+    "question2": "State the name of the architectural feature in Image B and the temple it comes from.",
+    "question4": "Who is the speaker of this passage and who is being addressed?",
+    "scheme2a": "4 marks, 2 marks each: Caryatid, Erechtheion",
+    "scheme4a": "2 marks, 1 mark each: Achilles, Odysseus",
+    "sourceSpans": [
+      {
+        "id": "clas-2026-hl-q2a-feature",
+        "originalQuestion": "State the name of the architectural feature in Image B and the temple it comes from.",
+        "spans": [
+          [
+            0,
+            54
+          ]
+        ],
+        "questionText": "State the name of the architectural feature in Image B",
+        "sourceLabel": "Feature:"
+      },
+      {
+        "id": "clas-2026-hl-q2a-temple",
+        "originalQuestion": "State the name of the architectural feature in Image B and the temple it comes from.",
+        "spans": [
+          [
+            0,
+            18
+          ],
+          [
+            59,
+            84
+          ]
+        ],
+        "questionText": "State the name of the temple it comes from.",
+        "sourceLabel": "Temple:"
+      },
+      {
+        "id": "clas-2026-hl-q4a-speaker",
+        "originalQuestion": "Who is the speaker of this passage and who is being addressed?",
+        "spans": [
+          [
+            0,
+            34
+          ]
+        ],
+        "questionText": "Who is the speaker of this passage",
+        "sourceLabel": "Speaker:"
+      },
+      {
+        "id": "clas-2026-hl-q4a-addressee",
+        "originalQuestion": "Who is the speaker of this passage and who is being addressed?",
+        "spans": [
+          [
+            39,
+            62
+          ]
+        ],
+        "questionText": "who is being addressed?",
+        "sourceLabel": "Addressee:"
+      }
+    ],
+    "fullPassage": "‘Don’t say a word,’ he answered, ‘in death's favour; I would rather be a paid servant in a poor man's house and be above ground than king of kings among the dead. But give me news about my son; is he gone to the wars and will he be a great soldier, or not? Tell me also if you have heard anything about my father Peleus – does he still rule among the Myrmidons, or do they show him no respect throughout Hellas and Phthia now that he is old and his limbs fail him? Could I but stand by his side, in the light of day, with the same strength that I had when I killed the bravest of our foes upon the plain of Troy – could I but be as I then was and go even for a short time to my father's house, any one who tried to do him violence or supersede him would soon have me to deal with.’",
+    "paperPages": [
+      4,
+      6
+    ],
+    "schemePages": [
+      7,
+      8
+    ],
+    "hiddenQuestion2HyperlinkExcluded": true
+  }
+}

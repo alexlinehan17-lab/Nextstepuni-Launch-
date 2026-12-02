@@ -1,0 +1,98 @@
+{
+  "reviewer": "Codex serving review (independent of Classical authoring terminal)",
+  "reviewedAt": "2026-12-02T01:16:27.178635+00:00",
+  "sourceCommits": {
+    "higher": "4eb7f450dc994371a623a3c553c41196f892fa7b",
+    "guidance": "d4b9b50b5a86ce0f38a7b68ec0a4d98e5ce2bb85"
+  },
+  "sourceIdentity": "All three original PDFs hash-identical to source contract; original paper3\u20136, Paper X1\u20133 and scheme7\u20138 independently inspected.",
+  "cards": [
+    {
+      "id": "clas-2026-hl-q3a",
+      "totalMarks": 2,
+      "cardHash": "a93300570662f82b3a829305d8c0375bdb75aca7161200a91e5ad03b505ed5e1",
+      "sourceReview": "PASS: own question and necessary shared context; exact source allocations and no sibling asks."
+    },
+    {
+      "id": "clas-2026-hl-q3b",
+      "totalMarks": 4,
+      "cardHash": "b526ea7bde17b097b98fc13ba9fa7a6b597949e9af485252470a71573f47aefb",
+      "sourceReview": "PASS: own question and necessary shared context; exact source allocations and no sibling asks."
+    },
+    {
+      "id": "clas-2026-hl-q2a-feature",
+      "totalMarks": 2,
+      "cardHash": "17a91e5f9379f1b506bfa3803fa3b57e0f260176e0729ca36c2054b21c83faf6",
+      "sourceReview": "PASS: own question and necessary shared context; exact source allocations and no sibling asks."
+    },
+    {
+      "id": "clas-2026-hl-q2a-temple",
+      "totalMarks": 2,
+      "cardHash": "eebfa167f7cd6f72292839945966489e1461b76cad212bd4d6c30b0bca5614c6",
+      "sourceReview": "PASS: own question and necessary shared context; exact source allocations and no sibling asks."
+    },
+    {
+      "id": "clas-2026-hl-q4a-speaker",
+      "totalMarks": 1,
+      "cardHash": "6218da82e669d9b7ce6cd8594a6171237cf2de6dc9918ac359650faf360788a3",
+      "sourceReview": "PASS: own question and necessary shared context; exact source allocations and no sibling asks."
+    },
+    {
+      "id": "clas-2026-hl-q4a-addressee",
+      "totalMarks": 1,
+      "cardHash": "c4e7694446978ced293ea93079399049722986b3aef7a31e88a1c3d490f9cb33",
+      "sourceReview": "PASS: own question and necessary shared context; exact source allocations and no sibling asks."
+    },
+    {
+      "id": "clas-2026-hl-q1a",
+      "totalMarks": 8,
+      "cardHash": "1dd8c94a6b9f41451a8c08e440b627c349adbe2bf15923d895e182019aaff050",
+      "sourceReview": "PASS: own question and necessary shared context; exact source allocations and no sibling asks."
+    },
+    {
+      "id": "clas-2026-hl-q1b",
+      "totalMarks": 12,
+      "cardHash": "50461142b29ac0367e1fc49931e19bc306f889ba9551ad600776ffb5245b029a",
+      "sourceReview": "PASS: own question and necessary shared context; exact source allocations and no sibling asks."
+    },
+    {
+      "id": "clas-2026-hl-q2b",
+      "totalMarks": 10,
+      "cardHash": "c78f93a0a3a7d0e83537d6e9b05c54d6c7852866c3a873f2ed886059cd9a69a7",
+      "sourceReview": "PASS: own question and necessary shared context; exact source allocations and no sibling asks."
+    },
+    {
+      "id": "clas-2026-hl-q2c",
+      "totalMarks": 6,
+      "cardHash": "86f88761d4d3e83f3b1f347ac56557a1cae83f8e0aa6f167d16e39d8e1744727",
+      "sourceReview": "PASS: own question and necessary shared context; exact source allocations and no sibling asks."
+    }
+  ],
+  "categoryDisposition": "Read both complete 25-category tables plus section11; agree with source/scoring dispositions. Actual complete reader geometry, shared paragraph/untouched-state, final-main CI and production remain with authoring/shared owners.",
+  "details": [
+    "Q3(a): Romulus/Remus 1+1. Q3(b): Mars/Juno/Venus/Apollo map exactly to four original descriptions, 1 each; blank table and Image C required before reveal.",
+    "Q2(a): feature/temple are separately labelled and explicitly priced 2+2; both retain full front/back Image B. Shared imperative/source clause spans are preserved.",
+    "Q4(a): speaker/addressee separately labelled, explicitly priced 1+1; full Odyssey passage and introduction retained, no Q4(b) ask.",
+    "Q1(a): exact 0/4/6/8. Q1(b): printed four bands cover1..12 plus explicit general0; all role/duty/expectation aspects remain one response.",
+    "Q2(b): exact0/4/8/10. Q2(c): exact0/2/4/6; descriptor trailing comma verified in original PDF text, not an authoring typo.",
+    "All images bound to exact A/B/C, no unrelated Paper X photograph. Own-passage source crop ends before Q4(a) response row. No scheme drawing or generated sample belongs to these ten tasks."
+  ],
+  "scopeLimit": "Independent source/content/scoring acceptance for these ten records only. Not visual, whole-subject, release or production acceptance.",
+  "imageEvidence": {
+    "illustrations-02.png": "0013293fa84aa47f1b8601979c48f92fd316217c3b1d7ad4b79f09c3ad2d550f",
+    "classical-studies-2026-hl-q3b-matching-table.png": "2d48eff6d8b7395477db53b8dc372615c0b8a7ae4829216ff21d68e3453e714b",
+    "classical-studies-2026-hl-paper-x-p03-image-c.png": "888eee1d7db305b5d510416fbf5afa02ff145f8256034c3d3a6811cb514130e9",
+    "paper-06.png": "4a41b440505abdaf77c5be76f9cdc42529c1a2280a4fae03de20c19465b69209",
+    "classical-studies-2026-hl-paper-x-p01-image-a.png": "8f0707751d97da3b54aa2badc885b6a2bae578a0780ef3e234126b556c9cab37",
+    "classical-studies-2026-hl-paper-x-p02-image-b.png": "9741e1a41b17f63aeed8d9cf45ddcc46b7fce7c20ebc7e83a8f4b91bc8d58da6",
+    "guidance/illustrations-01.png": "25aed5424b54fb2f42bc13aaa9003dfa06f7ffdf534fb50cd37fdd16185ae4e8",
+    "guidance/scheme-07.png": "e17fbe17ddb65122151e1066fa7adc9caca5a5462c1daa262ef2fa5f9c2ff261",
+    "guidance/paper-04.png": "58489cdf60887f68e2d3104ab73d8609003397a5b4852619f69abe39818061ea",
+    "guidance/paper-03.png": "3dd2fe7b991911fc3e4f41b45c7cf61aa53dc477d4423cbf9f1f67988953d4b3",
+    "higher/scheme-full.png": "6b6e47974eaaf1a6579b94a1218e74e63ac0194b54cfb46eee304922e1fbeb85",
+    "higher/illustration-full.png": "e2ce26396ab7bc606c48245c322756f009ecbaaadc46852381b49aa9c8631da6",
+    "higher/q4-passage.png": "255316319a137256c4be3887581d0f4f256fb3ef481890ecbff2103ee556cb0c",
+    "higher/paper-full.png": "976d171972082c91da6bb3e71eafb6ace8e0a9e09d2bd36cf531cf022ea84403"
+  },
+  "finalFigureReview": "Four exact committed figure hashes verified and each image independently inspected against full original page: complete A/B/C and all four empty matching cells; passage crop also inspected."
+}

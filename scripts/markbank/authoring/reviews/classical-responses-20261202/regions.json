@@ -1,0 +1,175 @@
+[
+  {
+    "key": "classical-studies-2026-hl-q3c-question",
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008ALP000EV.pdf",
+    "sourceSha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+    "pdfPage": 5,
+    "region": [
+      0.09,
+      0.36,
+      0.91,
+      0.395
+    ],
+    "cropText": "(c) \nWhat values do you think are reflected in Roman mythology? Support your answer with \nreference to any Roman myths you have studied.  \n",
+    "imageSha256": "a4794ac96c06a42bfbebd3d1c1b5199b21502282646b72210ae42ffce971b353",
+    "visuallyChecked": true,
+    "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-responses-20261202/classical-studies-2026-hl-q3c-question.png",
+    "visuallyCheckedAt": "2026-12-02T01:15:47.078887+00:00",
+    "visualFinding": "Complete own task or required shared source, with all labels/edges; no neighbouring ask, answer field or page furniture."
+  },
+  {
+    "key": "classical-studies-2026-hl-q5b-question",
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008ALP000EV.pdf",
+    "sourceSha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+    "pdfPage": 7,
+    "region": [
+      0.09,
+      0.585,
+      0.91,
+      0.61
+    ],
+    "cropText": "(b) \nDiscuss the use of masks in the performance of Tragedy in ancient Athens.   \n",
+    "imageSha256": "20d2103ba93034fc68c8221f5a9c7c96e7347bb86a41353baee45eb41930848c",
+    "visuallyChecked": true,
+    "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-responses-20261202/classical-studies-2026-hl-q5b-question.png",
+    "visuallyCheckedAt": "2026-12-02T01:15:47.078979+00:00",
+    "visualFinding": "Complete own task or required shared source, with all labels/edges; no neighbouring ask, answer field or page furniture."
+  },
+  {
+    "key": "classical-studies-2026-hl-q6b-question",
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008ALP000EV.pdf",
+    "sourceSha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+    "pdfPage": 8,
+    "region": [
+      0.09,
+      0.315,
+      0.91,
+      0.338
+    ],
+    "cropText": "(b) \nName one ancient Greek theatre that you have studied. \n",
+    "imageSha256": "979a80a29f52c10e13c12aa81b8afd6d2467597d21d23f600f7fba1b35ff82fb",
+    "visuallyChecked": true,
+    "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-responses-20261202/classical-studies-2026-hl-q6b-question.png",
+    "visuallyCheckedAt": "2026-12-02T01:15:47.078981+00:00",
+    "visualFinding": "Complete own task or required shared source, with all labels/edges; no neighbouring ask, answer field or page furniture."
+  },
+  {
+    "key": "classical-studies-2026-hl-q6c-question",
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008ALP000EV.pdf",
+    "sourceSha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+    "pdfPage": 8,
+    "region": [
+      0.09,
+      0.39,
+      0.91,
+      0.413
+    ],
+    "cropText": "(c) \nExplain in detail how ancient Greek theatres were designed, including how sites were chosen. \n",
+    "imageSha256": "97b8c813aebb6b2a5d716f1f527930d2a6b3b70911bedd81b960f32983274d51",
+    "visuallyChecked": true,
+    "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-responses-20261202/classical-studies-2026-hl-q6c-question.png",
+    "visuallyCheckedAt": "2026-12-02T01:15:47.078982+00:00",
+    "visualFinding": "Complete own task or required shared source, with all labels/edges; no neighbouring ask, answer field or page furniture."
+  },
+  {
+    "key": "classical-studies-2026-hl-q9b-question",
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008ALP000EV.pdf",
+    "sourceSha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+    "pdfPage": 12,
+    "region": [
+      0.09,
+      0.55,
+      0.91,
+      0.59
+    ],
+    "cropText": "(b) \nDo you think that inscriptions are important sources for understanding society in ancient \nRome? Give reasons for your answer.  \n",
+    "imageSha256": "19b2439acc6ed06a9184728ff60265689b6d3919fd5265eec07d3873bfc9a736",
+    "visuallyChecked": true,
+    "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-responses-20261202/classical-studies-2026-hl-q9b-question.png",
+    "visuallyCheckedAt": "2026-12-02T01:15:47.078983+00:00",
+    "visualFinding": "Complete own task or required shared source, with all labels/edges; no neighbouring ask, answer field or page furniture."
+  },
+  {
+    "key": "classical-studies-2026-hl-q9-passage",
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008ALP000EV.pdf",
+    "sourceSha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+    "pdfPage": 12,
+    "region": [
+      0.09,
+      0.09,
+      0.91,
+      0.19
+    ],
+    "cropText": "Here I lie victorious, Diodorus the wretched. After breaking my opponent Demetrius, I did not \nkill him immediately. But murderous Fate and the cunning treachery of the referee killed me, \nand leaving the light I have gone to Hades… A good friend buried me here because of his piety. \nRead the text below which is from the tomb of Diodorus the gladiator. \n \n \n",
+    "imageSha256": "b0cd4e5def6af0d9dd15df2bb7a4b2b05721cb69cd2e314b87ec6abebda48f69",
+    "visuallyChecked": true,
+    "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-responses-20261202/classical-studies-2026-hl-q9-passage.png",
+    "visuallyCheckedAt": "2026-12-02T01:15:47.078984+00:00",
+    "visualFinding": "Complete own task or required shared source, with all labels/edges; no neighbouring ask, answer field or page furniture."
+  },
+  {
+    "key": "classical-studies-2026-hl-q10-passage",
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008ALP000EV.pdf",
+    "sourceSha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+    "pdfPage": 13,
+    "region": [
+      0.09,
+      0.09,
+      0.91,
+      0.215
+    ],
+    "cropText": "Read the following extract from Plato’s Crito and answer the questions that follow. \nNow, before we go farther, let us examine, upon the principles you have agreed to, whether \nmy departure from here, without the permission of the Athenians, is just or unjust. If it be \nfound just, we must do our utmost to bring it about... If this be an unjust thing, we need not \nreason much upon the point, since it is better to abide here and die than to undergo \nsomething more terrible than death.   \n",
+    "imageSha256": "b170fb5b8276d0919f8706fb3a4985f5a5c9cbcba49d939920b8ef1a19dabce4",
+    "visuallyChecked": true,
+    "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-responses-20261202/classical-studies-2026-hl-q10-passage.png",
+    "visuallyCheckedAt": "2026-12-02T01:15:47.078985+00:00",
+    "visualFinding": "Complete own task or required shared source, with all labels/edges; no neighbouring ask, answer field or page furniture."
+  },
+  {
+    "key": "classical-studies-2026-hl-paper-x-p04-images-de",
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008ALP004BV.pdf",
+    "sourceSha256": "bea6c17118f9026a036136a7e8132dc355038929bc223ec0f6e6ceb21707e2bb",
+    "pdfPage": 4,
+    "region": [
+      0.09,
+      0.115,
+      0.91,
+      0.86
+    ],
+    "cropText": " \n \n \n \nD \nE \n",
+    "imageSha256": "cb8376f48d7bb68b2199dc706291297fc18ab45bc37c5967ba1155b2eee06d0e",
+    "visuallyChecked": true,
+    "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+    "src": "/exam-figures/classical-studies/classical-studies-2026-hl-paper-x-p04-images-de.png",
+    "alt": "Images D and E: the complete printed scenes from modern performances of Greek Tragedy.",
+    "visuallyCheckedAt": "2026-12-02T01:15:47.078986+00:00",
+    "visualFinding": "Complete own task or required shared source, with all labels/edges; no neighbouring ask, answer field or page furniture."
+  },
+  {
+    "key": "classical-studies-2026-hl-paper-x-p05-image-f",
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008ALP004BV.pdf",
+    "sourceSha256": "bea6c17118f9026a036136a7e8132dc355038929bc223ec0f6e6ceb21707e2bb",
+    "pdfPage": 5,
+    "region": [
+      0.09,
+      0.13,
+      0.91,
+      0.74
+    ],
+    "cropText": " \n \n \n \n    F \n",
+    "imageSha256": "4b7131131d81ceaccd1be338b7dbb4e3d1662d645794d8758958279b4e76e1bc",
+    "visuallyChecked": true,
+    "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level Paper X — © State Examinations Commission.",
+    "src": "/exam-figures/classical-studies/classical-studies-2026-hl-paper-x-p05-image-f.png",
+    "alt": "Image F: the complete printed map showing locations of ancient Greek theatres near the Aegean Sea.",
+    "visuallyCheckedAt": "2026-12-02T01:15:47.078987+00:00",
+    "visualFinding": "Complete own task or required shared source, with all labels/edges; no neighbouring ask, answer field or page furniture."
+  }
+]

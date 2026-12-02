@@ -1,0 +1,650 @@
+[
+  {
+    "sheet": "sheets/responses-clas-2026-hl-q3c-question-ask-visible.jpg",
+    "inputs": [
+      {
+        "path": "responses/clas-2026-hl-q3c-390-light-question-ask-visible.png",
+        "sha256": "e4f3e1826248c6a027ec019dcd0f9b9f572032ef0bf22e1d25c8a6643b66343f"
+      },
+      {
+        "path": "responses/clas-2026-hl-q3c-390-dark-question-ask-visible.png",
+        "sha256": "0af32cf7795dcf6080adb5f02f4de093ee393a2b6baaaadd60ac878290bc6cbb"
+      },
+      {
+        "path": "responses/clas-2026-hl-q3c-1280-light-question-ask-visible.png",
+        "sha256": "3bd77ac118b15067c6c9e6df20274e75d7b79e098df91fe70630fafec4468e80"
+      },
+      {
+        "path": "responses/clas-2026-hl-q3c-1280-dark-question-ask-visible.png",
+        "sha256": "48234b983f9d02eb9c4ac822e594899c125290c421a99e9c08ea77afcc1566e1"
+      }
+    ],
+    "inspected": true,
+    "inspectedAt": "2026-12-02T01:47:15.311180+00:00",
+    "sheetSha256": "9abbc1be29d487f980a11a028a6ac247583a8b54405681227a5155dfd7487408"
+  },
+  {
+    "sheet": "sheets/responses-clas-2026-hl-q3c-selected-answer-viewport.jpg",
+    "inputs": [
+      {
+        "path": "responses/clas-2026-hl-q3c-390-light-selected-answer-viewport.png",
+        "sha256": "98f7d56d6ee274732efd7ff9c002b3e5e3fc5611b62c50af644c5b86305c22e2"
+      },
+      {
+        "path": "responses/clas-2026-hl-q3c-390-dark-selected-answer-viewport.png",
+        "sha256": "29dd2d56d6888c4e5e10e5ce210f9d310c512ba47a19e3f1838549a336363bf8"
+      },
+      {
+        "path": "responses/clas-2026-hl-q3c-1280-light-selected-answer-viewport.png",
+        "sha256": "200cccd76114b76fd6bb221b8d0dfb4dde812d9d32db0dc2b40679caa22c0956"
+      },
+      {
+        "path": "responses/clas-2026-hl-q3c-1280-dark-selected-answer-viewport.png",
+        "sha256": "7b627de08c2a1cee348e33b87503714eba97dc2b686e2812c7d3a13f2faa1475"
+      }
+    ],
+    "inspected": true,
+    "inspectedAt": "2026-12-02T01:47:15.311913+00:00",
+    "sheetSha256": "f80375b4deb480dc32fdceabdbd9ce013ea48ee4e196b95bb00dcfb904829cc0"
+  },
+  {
+    "sheet": "sheets/responses-clas-2026-hl-q4b-question-ask-visible.jpg",
+    "inputs": [
+      {
+        "path": "responses/clas-2026-hl-q4b-390-light-question-ask-visible.png",
+        "sha256": "e00b671ea06880b3c728142f198c613dbf9468c1f7ed539ea491a669c4565da4"
+      },
+      {
+        "path": "responses/clas-2026-hl-q4b-390-dark-question-ask-visible.png",
+        "sha256": "d598e8af7cd4fe3ec8dcfd5123e4dae30321036258af105744574919e4d007fe"
+      },
+      {
+        "path": "responses/clas-2026-hl-q4b-1280-light-question-ask-visible.png",
+        "sha256": "c67781bf5e7d6d0436429ddfdf298ef576bc1245135ffa9b9c5d231d19e656a4"
+      },
+      {
+        "path": "responses/clas-2026-hl-q4b-1280-dark-question-ask-visible.png",
+        "sha256": "814876a5fcee6833722ad2028c97adb8c48674d2dfdbab643f9fd3553d3e79fc"
+      }
+    ],
+    "inspected": true,
+    "inspectedAt": "2026-12-02T01:47:15.312343+00:00",
+    "sheetSha256": "54cdadc642f58cebed09910c30ed128febfa96dc464cc0e06008de2f5d6b725c"
+  },
+  {
+    "sheet": "sheets/responses-clas-2026-hl-q4b-selected-answer-viewport.jpg",
+    "inputs": [
+      {
+        "path": "responses/clas-2026-hl-q4b-390-light-selected-answer-viewport.png",
+        "sha256": "76a8c1fdc9ee875e26acdd9dd588e631f0a53c3a6171a171a49fce24caa3ffe3"
+      },
+      {
+        "path": "responses/clas-2026-hl-q4b-390-dark-selected-answer-viewport.png",
+        "sha256": "893cb846219b9fe333d3c3e638dc675958f565490620a6145c5e86e9f13d5c04"
+      },
+      {
+        "path": "responses/clas-2026-hl-q4b-1280-light-selected-answer-viewport.png",
+        "sha256": "0137cf2b0909d29a83af7f2db781d626c460a918783aacc6177088eb7fbbae82"
+      },
+      {
+        "path": "responses/clas-2026-hl-q4b-1280-dark-selected-answer-viewport.png",
+        "sha256": "a8ee887246a519437ffacaea80ee96d112de4faa0932a82bcd0392246f1241fb"
+      }
+    ],
+    "inspected": true,
+    "inspectedAt": "2026-12-02T01:47:15.312812+00:00",
+    "sheetSha256": "e4c000ac624809e1484d9ee743cfad4ca83584a8bd3fb0eff97400507198f281"
+  },
+  {
+    "sheet": "sheets/responses-clas-2026-hl-q5a-question-ask-visible.jpg",
+    "inputs": [
+      {
+        "path": "responses/clas-2026-hl-q5a-390-light-question-ask-visible.png",
+        "sha256": "256fb4530abd6b6d692bea61c09e878434a2e465fd7a8c6c633a9236370fcf2d"
+      },
+      {
+        "path": "responses/clas-2026-hl-q5a-390-dark-question-ask-visible.png",
+        "sha256": "33f8c8fcf0456fc017129bcf86a05575b05033d6d50d86d6de2d04fd2e50fe84"
+      },
+      {
+        "path": "responses/clas-2026-hl-q5a-1280-light-question-ask-visible.png",
+        "sha256": "abe7ef8a3c49913f4275e3c047f13c03dbb6ee9e1f8520563c3192978483d493"
+      },
+      {
+        "path": "responses/clas-2026-hl-q5a-1280-dark-question-ask-visible.png",
+        "sha256": "32d13f8c0203222ded3586cd868abad736afab7a4b5e4e3a83a308d956b284ad"
+      }
+    ],
+    "inspected": true,
+    "inspectedAt": "2026-12-02T01:47:15.313217+00:00",
+    "sheetSha256": "d7cf6a3063226370c26926c4b87943a3097fe27baf5642edb7b36668ace18d23"
+  },
+  {
+    "sheet": "sheets/responses-clas-2026-hl-q5a-selected-answer-viewport.jpg",
+    "inputs": [
+      {
+        "path": "responses/clas-2026-hl-q5a-390-light-selected-answer-viewport.png",
+        "sha256": "602dbea6a406a53cd8e5cf6385342b20159ca969399369dc6dad671858a0768e"
+      },
+      {
+        "path": "responses/clas-2026-hl-q5a-390-dark-selected-answer-viewport.png",
+        "sha256": "6f6df896dd59ccb86f06c6ca3f65fffa1e3e9587fff01d7f8340aec50a936b67"
+      },
+      {
+        "path": "responses/clas-2026-hl-q5a-1280-light-selected-answer-viewport.png",
+        "sha256": "52034aeef1c6ffb3ed309776bf5aa662b2623cc89dc83d772ef3ddcc9db1a265"
+      },
+      {
+        "path": "responses/clas-2026-hl-q5a-1280-dark-selected-answer-viewport.png",
+        "sha256": "11d1f7df0187ee90b3813824151c50a0957752c536763f915e4fe74a4919282b"
+      }
+    ],
+    "inspected": true,
+    "inspectedAt": "2026-12-02T01:47:15.313593+00:00",
+    "sheetSha256": "a182039f005e89cd9230d4ac8d525d574c87bdcd06a7f7181f2c31d46a3eed51"
+  },
+  {
+    "sheet": "sheets/responses-clas-2026-hl-q5b-question-ask-visible.jpg",
+    "inputs": [
+      {
+        "path": "responses/clas-2026-hl-q5b-390-light-question-ask-visible.png",
+        "sha256": "06cd824efde64eb0d142d6c4b0fd9ed75009cae95c323971a73709ef393fd725"
+      },
+      {
+        "path": "responses/clas-2026-hl-q5b-390-dark-question-ask-visible.png",
+        "sha256": "b0a709fc12ff4da1b18333c68c1a27a42f9286547d3cefbe3e18327c58d5c06b"
+      },
+      {
+        "path": "responses/clas-2026-hl-q5b-1280-light-question-ask-visible.png",
+        "sha256": "e0418a878dfdff6391f833dada137bffe590d8ce25c599255be4f99d9ff01b4f"
+      },
+      {
+        "path": "responses/clas-2026-hl-q5b-1280-dark-question-ask-visible.png",
+        "sha256": "7360c6a00d432627a86dd4d8d2220cfcca1526dcefceaf3445b8df6d2360a5b2"
+      }
+    ],
+    "inspected": true,
+    "inspectedAt": "2026-12-02T01:47:15.313985+00:00",
+    "sheetSha256": "5fe1c89874d75cd9e35070ce5ab3edb62f805cfc914ecec0490757c2093bfa20"
+  },
+  {
+    "sheet": "sheets/responses-clas-2026-hl-q5b-selected-answer-viewport.jpg",
+    "inputs": [
+      {
+        "path": "responses/clas-2026-hl-q5b-390-light-selected-answer-viewport.png",
+        "sha256": "ee5c3eddd69997a03b88a5e172a9570fa7fcf12727cd8ac7d7e9bf850f88bf7d"
+      },
+      {
+        "path": "responses/clas-2026-hl-q5b-390-dark-selected-answer-viewport.png",
+        "sha256": "4eeadf53439cc9b3816262cd6e7f8d15a1eb9ce9f089992f0e40d13a5da852a3"
+      },
+      {
+        "path": "responses/clas-2026-hl-q5b-1280-light-selected-answer-viewport.png",
+        "sha256": "d1a6366f15947f10e7fb2372aafd31961ee18dcbc7348c449cfadb8743c620aa"
+      },
+      {
+        "path": "responses/clas-2026-hl-q5b-1280-dark-selected-answer-viewport.png",
+        "sha256": "8feca25de87fdd6b3b70ea19d93cacf7281d79c136d94b6027e09c8a1f91a8d4"
+      }
+    ],
+    "inspected": true,
+    "inspectedAt": "2026-12-02T01:47:15.314271+00:00",
+    "sheetSha256": "6b8ba9af314b6d326343f8e3cd618f28dfc56bc5dfb05f570d0243ebe6bc9a4a"
+  },
+  {
+    "sheet": "sheets/responses-clas-2026-hl-q6a-question-ask-visible.jpg",
+    "inputs": [
+      {
+        "path": "responses/clas-2026-hl-q6a-390-light-question-ask-visible.png",
+        "sha256": "73c07935118a69c5f14383d6b6882f7adfff80268bd6577abd237efb8893a063"
+      },
+      {
+        "path": "responses/clas-2026-hl-q6a-390-dark-question-ask-visible.png",
+        "sha256": "06d74e40cff0c5ff68a9524bf563bec2b717c453e62111362e85a4c3cd186df7"
+      },
+      {
+        "path": "responses/clas-2026-hl-q6a-1280-light-question-ask-visible.png",
+        "sha256": "21c3d2c1020ccdeec110576ddbe2c428eb9c641d31e2ed454dd871eb99c6bc10"
+      },
+      {
+        "path": "responses/clas-2026-hl-q6a-1280-dark-question-ask-visible.png",
+        "sha256": "96e05ff817e456c7d5306b9e67e46960099ef0c4440a535dd0a7bb793fda6b0d"
+      }
+    ],
+    "inspected": true,
+    "inspectedAt": "2026-12-02T01:47:15.314636+00:00",
+    "sheetSha256": "3b9b493aceaf922709e40a1ac11047d797475fb24e31a0debecdeadc6c455a49"
+  },
+  {
+    "sheet": "sheets/responses-clas-2026-hl-q6a-selected-answer-viewport.jpg",
+    "inputs": [
+      {
+        "path": "responses/clas-2026-hl-q6a-390-light-selected-answer-viewport.png",
+        "sha256": "6103878c5dec6fe1154e9b119c5a646e36d61789139d43c2cb4ad5f5e1be724f"
+      },
+      {
+        "path": "responses/clas-2026-hl-q6a-390-dark-selected-answer-viewport.png",
+        "sha256": "ec0c69c64d2b4a0a193e7324b7d48119092025e8c050fa8367be577abac48778"
+      },
+      {
+        "path": "responses/clas-2026-hl-q6a-1280-light-selected-answer-viewport.png",
+        "sha256": "9eed1a35e56cb171c69e511cbb84ab8c99e87f1ad18e6c634e1b9ee6f2508f1c"
+      },
+      {
+        "path": "responses/clas-2026-hl-q6a-1280-dark-selected-answer-viewport.png",
+        "sha256": "3d9b4a7bc1aa623d0e8498f49b1e26a45c37a975102c713bf32abe19a715d2ee"
+      }
+    ],
+    "inspected": true,
+    "inspectedAt": "2026-12-02T01:47:15.314962+00:00",
+    "sheetSha256": "ce3c5cc638871da068550fc69916f02b9455154ac292155ab9377a7da8194ecd"
+  },
+  {
+    "sheet": "sheets/responses-clas-2026-hl-q6b-question-ask-visible.jpg",
+    "inputs": [
+      {
+        "path": "responses/clas-2026-hl-q6b-390-light-question-ask-visible.png",
+        "sha256": "13ee058b2768973df1832a539ec52acfb14de98280c2d9171d2767ef1b260f44"
+      },
+      {
+        "path": "responses/clas-2026-hl-q6b-390-dark-question-ask-visible.png",
+        "sha256": "e5ab77e371f92663349c6ddf9aca410a599eab180b31ba9d868f5b461d12d4ff"
+      },
+      {
+        "path": "responses/clas-2026-hl-q6b-1280-light-question-ask-visible.png",
+        "sha256": "b4b0a635a6b8a41bd77ef0f28afba675e2d68a5e580695ef3f1ada78931e7439"
+      },
+      {
+        "path": "responses/clas-2026-hl-q6b-1280-dark-question-ask-visible.png",
+        "sha256": "0e785de951ff51d09b6e4bb0721cc8ccd305e1ae1883aaeadc9c666ad955c44f"
+      }
+    ],
+    "inspected": true,
+    "inspectedAt": "2026-12-02T01:47:15.315329+00:00",
+    "sheetSha256": "2a0c4e1798701ef7fb03603e2d394f06fc5b587bfd8bd793c3ea25dd35f1c983"
+  },
+  {
+    "sheet": "sheets/responses-clas-2026-hl-q6b-selected-answer-viewport.jpg",
+    "inputs": [
+      {
+        "path": "responses/clas-2026-hl-q6b-390-light-selected-answer-viewport.png",
+        "sha256": "550f426b7c29ae9da4d54a9005b674a463802c0a8273f8f683fd3b86e0c764fe"
+      },
+      {
+        "path": "responses/clas-2026-hl-q6b-390-dark-selected-answer-viewport.png",
+        "sha256": "bbe8809daa6ffe4e45acb9137e21f20e790ad272128a1c8cc19ed72cbcb06533"
+      },
+      {
+        "path": "responses/clas-2026-hl-q6b-1280-light-selected-answer-viewport.png",
+        "sha256": "a0d8e01e40e35116fe606ac6ac2ce51927e3617958d4bbce7e9e83c229517cff"
+      },
+      {
+        "path": "responses/clas-2026-hl-q6b-1280-dark-selected-answer-viewport.png",
+        "sha256": "682a61978ee32858ea34e9f9e960fa3424e7b022c81e3fa21f8d8551ef25d03e"
+      }
+    ],
+    "inspected": true,
+    "inspectedAt": "2026-12-02T01:47:15.315608+00:00",
+    "sheetSha256": "5345720dba814dfcb8c20c9825e1cfbc10ec15b7dd9420c97d23fcaa02a3693c"
+  },
+  {
+    "sheet": "sheets/responses-clas-2026-hl-q6c-question-ask-visible.jpg",
+    "inputs": [
+      {
+        "path": "responses/clas-2026-hl-q6c-390-light-question-ask-visible.png",
+        "sha256": "de7c98b983dccc0b730d8d4c3e2d5669e27c376aae61b571fc5e0a4a9c1ccf94"
+      },
+      {
+        "path": "responses/clas-2026-hl-q6c-390-dark-question-ask-visible.png",
+        "sha256": "5a093fb44a0c09cdca11b5e5759d3bbe51c26fa80b4b2b4a32b53d13ca93a8c7"
+      },
+      {
+        "path": "responses/clas-2026-hl-q6c-1280-light-question-ask-visible.png",
+        "sha256": "b3c1505f587f85232515cc2a4193e7632d07d0eda46048680db58240debe1bde"
+      },
+      {
+        "path": "responses/clas-2026-hl-q6c-1280-dark-question-ask-visible.png",
+        "sha256": "265abc4feb63c65665c93514aa790f67481c12cd775c91cb2d92cf480d58d1f5"
+      }
+    ],
+    "inspected": true,
+    "inspectedAt": "2026-12-02T01:47:15.315957+00:00",
+    "sheetSha256": "ed6b7c7f84122d7ed5ed394aac1c590f969085c263c62fd2ae844c8ec67ef0ee"
+  },
+  {
+    "sheet": "sheets/responses-clas-2026-hl-q6c-selected-answer-viewport.jpg",
+    "inputs": [
+      {
+        "path": "responses/clas-2026-hl-q6c-390-light-selected-answer-viewport.png",
+        "sha256": "f06ec67e04c2f32514c0b02e66c338783980e5602c5cc480a487ec8db19ca4c3"
+      },
+      {
+        "path": "responses/clas-2026-hl-q6c-390-dark-selected-answer-viewport.png",
+        "sha256": "867d86a8a7356a8368f7f4db4db47cd1477b0254daf8a355c2625168e4f671d9"
+      },
+      {
+        "path": "responses/clas-2026-hl-q6c-1280-light-selected-answer-viewport.png",
+        "sha256": "66824b51a4138ef4a4ed3270a302d2d73ade4e282da5ad4be6be6d823713fac9"
+      },
+      {
+        "path": "responses/clas-2026-hl-q6c-1280-dark-selected-answer-viewport.png",
+        "sha256": "73df7b4fa2e7dc59b112d146055a69110bab293d3f317f8684cfac472c95af24"
+      }
+    ],
+    "inspected": true,
+    "inspectedAt": "2026-12-02T01:47:15.316218+00:00",
+    "sheetSha256": "05dd0dbe4c9691d299967f81a677374abd37fcede92e72929babc71e3d567ef9"
+  },
+  {
+    "sheet": "sheets/responses-clas-2026-hl-q9a-question-ask-visible.jpg",
+    "inputs": [
+      {
+        "path": "responses/clas-2026-hl-q9a-390-light-question-ask-visible.png",
+        "sha256": "14e76519a3a9195a9a2fd5e16959851dce4729d98633fca4c7ecfce0f44ed3df"
+      },
+      {
+        "path": "responses/clas-2026-hl-q9a-390-dark-question-ask-visible.png",
+        "sha256": "2d26c6a8b644885ed24e4d27e279d0041dc66f76d86b87b24197dbb9c4675b9f"
+      },
+      {
+        "path": "responses/clas-2026-hl-q9a-1280-light-question-ask-visible.png",
+        "sha256": "c7d92ebe456e0eb95c95f10b3b3678d5c76908c32d404854e431576184c03b0d"
+      },
+      {
+        "path": "responses/clas-2026-hl-q9a-1280-dark-question-ask-visible.png",
+        "sha256": "4cb425238fc3c7d642e7bcf7e7ef2bbff0ffec41d0a4f678426206a9dc91ee4b"
+      }
+    ],
+    "inspected": true,
+    "inspectedAt": "2026-12-02T01:47:15.316535+00:00",
+    "sheetSha256": "3bc61b6fbf3d6be4279372295b8363323ba0aa1bab21f9d3bedc4a6578b60beb"
+  },
+  {
+    "sheet": "sheets/responses-clas-2026-hl-q9a-selected-answer-viewport.jpg",
+    "inputs": [
+      {
+        "path": "responses/clas-2026-hl-q9a-390-light-selected-answer-viewport.png",
+        "sha256": "2f367bb705f9c59e3e9ddb674b2734eea5e8d4df51e0a9c658039ee395cdf1e5"
+      },
+      {
+        "path": "responses/clas-2026-hl-q9a-390-dark-selected-answer-viewport.png",
+        "sha256": "c08f01b3ff9a97f2a898cced864966c3fdf705b3b8674d16cc9230b4a75b019f"
+      },
+      {
+        "path": "responses/clas-2026-hl-q9a-1280-light-selected-answer-viewport.png",
+        "sha256": "f291f168117383dde5c5374119a874b634dfd4b662e102d6cee98b4228f29325"
+      },
+      {
+        "path": "responses/clas-2026-hl-q9a-1280-dark-selected-answer-viewport.png",
+        "sha256": "f2d8620975859452dba3319846046d30a3b63a5220bf598c64dac45b6024b4af"
+      }
+    ],
+    "inspected": true,
+    "inspectedAt": "2026-12-02T01:47:15.316832+00:00",
+    "sheetSha256": "d7d115a920e8b9e27e7dd34c31beb22809eec09caf36af3c7807ff893672a885"
+  },
+  {
+    "sheet": "sheets/responses-clas-2026-hl-q9b-question-ask-visible.jpg",
+    "inputs": [
+      {
+        "path": "responses/clas-2026-hl-q9b-390-light-question-ask-visible.png",
+        "sha256": "fd27b75585be18da49859401102a1ad246a9aa737a77803e2caf5663c8754fd3"
+      },
+      {
+        "path": "responses/clas-2026-hl-q9b-390-dark-question-ask-visible.png",
+        "sha256": "dd522182c01047e2cfbbdf829bd7911fff694d367e930e788d641e944ee0e991"
+      },
+      {
+        "path": "responses/clas-2026-hl-q9b-1280-light-question-ask-visible.png",
+        "sha256": "5b843d21387370e84e0d79a078223ae4fd3deacae1577e0f13a84bb0a8e0f1ff"
+      },
+      {
+        "path": "responses/clas-2026-hl-q9b-1280-dark-question-ask-visible.png",
+        "sha256": "a47d43e1b8cb33fbfab7008e6be6db861e290a93cf2ec18a05dd46cf3f3d0c75"
+      }
+    ],
+    "inspected": true,
+    "inspectedAt": "2026-12-02T01:47:15.317164+00:00",
+    "sheetSha256": "17e769f9811d63eb41b650140f5266dcd17c738098d5554e81e294075d273ddb"
+  },
+  {
+    "sheet": "sheets/responses-clas-2026-hl-q9b-selected-answer-viewport.jpg",
+    "inputs": [
+      {
+        "path": "responses/clas-2026-hl-q9b-390-light-selected-answer-viewport.png",
+        "sha256": "cd7a0b4d18d7a0d3862def727941e016c6133c86341541fb3ccac4150184fb44"
+      },
+      {
+        "path": "responses/clas-2026-hl-q9b-390-dark-selected-answer-viewport.png",
+        "sha256": "7258de50534f77678db34bb28ef1ce2f082a07a1e15b7d37ac903ea1450af498"
+      },
+      {
+        "path": "responses/clas-2026-hl-q9b-1280-light-selected-answer-viewport.png",
+        "sha256": "9e6bf90476000363774885b894592cb7584705f33efcf4cba2caed3db5dc088b"
+      },
+      {
+        "path": "responses/clas-2026-hl-q9b-1280-dark-selected-answer-viewport.png",
+        "sha256": "ba38b862e6e1aee9e34c0e570f9a8729907e5b439515f3f6bd00a4a9c71d5181"
+      }
+    ],
+    "inspected": true,
+    "inspectedAt": "2026-12-02T01:47:15.317451+00:00",
+    "sheetSha256": "a3ff4a1e3b2875d21a385164910d7878ad60055e424a514b6b0153446679f4e8"
+  },
+  {
+    "sheet": "sheets/responses-clas-2026-hl-q10a-question-ask-visible.jpg",
+    "inputs": [
+      {
+        "path": "responses/clas-2026-hl-q10a-390-light-question-ask-visible.png",
+        "sha256": "2ba0bf29d981a38b47dae057f97e20f655e6ec2938fca286e615d5338682f320"
+      },
+      {
+        "path": "responses/clas-2026-hl-q10a-390-dark-question-ask-visible.png",
+        "sha256": "ce4f6366628c441e98c6f53b46facf013615d3772c53f05e221e4e6ca487d3db"
+      },
+      {
+        "path": "responses/clas-2026-hl-q10a-1280-light-question-ask-visible.png",
+        "sha256": "6f0fb843da44e2fcc1acb882f7daeb542058317a814e8acc7da345d2e558e044"
+      },
+      {
+        "path": "responses/clas-2026-hl-q10a-1280-dark-question-ask-visible.png",
+        "sha256": "b8d2f65d4a2a2d534c5139382a6f8cc361fcad0d8e3ed171abc2296777754228"
+      }
+    ],
+    "inspected": true,
+    "inspectedAt": "2026-12-02T01:47:15.317740+00:00",
+    "sheetSha256": "56104073f089b377f557743c37eacb45f3acca023e024421b2f62228da416ebf"
+  },
+  {
+    "sheet": "sheets/responses-clas-2026-hl-q10a-selected-answer-viewport.jpg",
+    "inputs": [
+      {
+        "path": "responses/clas-2026-hl-q10a-390-light-selected-answer-viewport.png",
+        "sha256": "db11289e915f3ff632b4f17ee7d9b851d5fa9eb7b48bfa407d28ddd7eee44ebd"
+      },
+      {
+        "path": "responses/clas-2026-hl-q10a-390-dark-selected-answer-viewport.png",
+        "sha256": "f556f25b57b13af5beec71713252316638bd039cac5211aa7ddf8b2ab7d0f913"
+      },
+      {
+        "path": "responses/clas-2026-hl-q10a-1280-light-selected-answer-viewport.png",
+        "sha256": "3587c138865fc9165460d63bf9ccb971b75e07b7ff059f4572d8ee293b52ec9b"
+      },
+      {
+        "path": "responses/clas-2026-hl-q10a-1280-dark-selected-answer-viewport.png",
+        "sha256": "c06d773dc5334fe90c106e71d9fd061c4c13b24c813be719bf92c309e028f58c"
+      }
+    ],
+    "inspected": true,
+    "inspectedAt": "2026-12-02T01:47:15.317921+00:00",
+    "sheetSha256": "3478112e3882eca18a87374a4282f9235f3367fd712839864829384732a3a175"
+  },
+  {
+    "sheet": "sheets/responses-clas-2026-hl-q10b-question-ask-visible.jpg",
+    "inputs": [
+      {
+        "path": "responses/clas-2026-hl-q10b-390-light-question-ask-visible.png",
+        "sha256": "8279d0ade29ea0eb0e81c6fc6949005e66aec82a76bdd2806f298c7a027494c3"
+      },
+      {
+        "path": "responses/clas-2026-hl-q10b-390-dark-question-ask-visible.png",
+        "sha256": "95b86d88043af80d04565c7b3f6f2f48b60236d73d4f64efa4c66cded87fad76"
+      },
+      {
+        "path": "responses/clas-2026-hl-q10b-1280-light-question-ask-visible.png",
+        "sha256": "70aa6b850f1420cb8ffbceda45315b1b5d13d1ed1be9ae4b46685c3c440a12a9"
+      },
+      {
+        "path": "responses/clas-2026-hl-q10b-1280-dark-question-ask-visible.png",
+        "sha256": "7fd89a54e3b029e8f2b7019213c76c8f546cda0f9b215364cd6a633f9bf52296"
+      }
+    ],
+    "inspected": true,
+    "inspectedAt": "2026-12-02T01:47:15.318119+00:00",
+    "sheetSha256": "f605460518685f623082cad78121b060b9e26255927cd9dff20f512865d60f9c"
+  },
+  {
+    "sheet": "sheets/responses-clas-2026-hl-q10b-selected-answer-viewport.jpg",
+    "inputs": [
+      {
+        "path": "responses/clas-2026-hl-q10b-390-light-selected-answer-viewport.png",
+        "sha256": "5814e25e75c47331f6391ede1793c3be10dce772d9ce843856c4b17df051c232"
+      },
+      {
+        "path": "responses/clas-2026-hl-q10b-390-dark-selected-answer-viewport.png",
+        "sha256": "73ab779d0fb4b3563029326bbe565057864dcb2e82a89c700b06a06d11b20bed"
+      },
+      {
+        "path": "responses/clas-2026-hl-q10b-1280-light-selected-answer-viewport.png",
+        "sha256": "c12055f8e4cb9f5fcadfc53ae4c8d62151fb3c06302c9ae6750f725b1438b49f"
+      },
+      {
+        "path": "responses/clas-2026-hl-q10b-1280-dark-selected-answer-viewport.png",
+        "sha256": "f3acb6bff5941ff6f552401aa182d05779fceb417ff7e0c4bb4e4c107926ab1c"
+      }
+    ],
+    "inspected": true,
+    "inspectedAt": "2026-12-02T01:47:15.318286+00:00",
+    "sheetSha256": "f7a76012a6a8bfd51af08eb10c84ae927e8f55a405b4c9b0133f8c9ce786c427"
+  },
+  {
+    "sheet": "sheets/responses-clas-2026-hl-q4b-reader-bottom.jpg",
+    "inputs": [
+      {
+        "path": "responses/clas-2026-hl-q4b-390-light-reader-bottom.png",
+        "sha256": "ded9c514df2bafb9cf310555922abb4f6133681740e03699c4b7f34e4826e0da"
+      },
+      {
+        "path": "responses/clas-2026-hl-q4b-390-dark-reader-bottom.png",
+        "sha256": "da4813fb3f4be5826520fb5a3a4773b6e41ad9c62d21fa33c622c9b18c63601c"
+      },
+      {
+        "path": "responses/clas-2026-hl-q4b-1280-light-reader-bottom.png",
+        "sha256": "61517d435ee4b46c0f37003d48bfaa56f9a71aaadd5711dece0b6a5b367fea5b"
+      },
+      {
+        "path": "responses/clas-2026-hl-q4b-1280-dark-reader-bottom.png",
+        "sha256": "760e834155ed5ce18975c397b508af5ac6a94fab7ce7d249854fce0e3ee96808"
+      }
+    ],
+    "inspected": true,
+    "inspectedAt": "2026-12-02T01:47:15.318461+00:00",
+    "sheetSha256": "3a3fb04c14c33267293221698530ed049bef50e012ef0968d80fc687c470eb81"
+  },
+  {
+    "sheet": "sheets/responses-clas-2026-hl-q9a-reader-bottom.jpg",
+    "inputs": [
+      {
+        "path": "responses/clas-2026-hl-q9a-390-light-reader-bottom.png",
+        "sha256": "37ed34bb2c035ed24c5f45e6ee3295c3cb7882ae7a8b14eeb69111904fdec93a"
+      },
+      {
+        "path": "responses/clas-2026-hl-q9a-390-dark-reader-bottom.png",
+        "sha256": "b70aef5ca3e2e1fcc677e388d91cfbf592deca3e7823d8b048efd2f9f773a96b"
+      },
+      {
+        "path": "responses/clas-2026-hl-q9a-1280-light-reader-bottom.png",
+        "sha256": "0d242a7dcc856994acfc8f7a1cfe36a036ddbee68abe700c25bf69bbf7fcd54a"
+      },
+      {
+        "path": "responses/clas-2026-hl-q9a-1280-dark-reader-bottom.png",
+        "sha256": "ccaf20ce89db8f9da05597246ba82961f586553532aa1f7292b6763b766cbca7"
+      }
+    ],
+    "inspected": true,
+    "inspectedAt": "2026-12-02T01:47:15.318619+00:00",
+    "sheetSha256": "d1479175545946048976ccb7ea21a1f0d8da722d8979b44d9e36d7308e818951"
+  },
+  {
+    "sheet": "sheets/responses-clas-2026-hl-q10a-reader-bottom.jpg",
+    "inputs": [
+      {
+        "path": "responses/clas-2026-hl-q10a-390-light-reader-bottom.png",
+        "sha256": "451ff62e119084784549de97391940c01f4bd73064042ac0412084ed0cecbe60"
+      },
+      {
+        "path": "responses/clas-2026-hl-q10a-390-dark-reader-bottom.png",
+        "sha256": "49c6f61ebd90b1aac4e006b270acbf805207210632a39b95e814dd6bee9e73fb"
+      },
+      {
+        "path": "responses/clas-2026-hl-q10a-1280-light-reader-bottom.png",
+        "sha256": "1d684aa45e90712f7fe6c832bc0cc479d1059dd54f68a2245869e98b4ebe2f07"
+      },
+      {
+        "path": "responses/clas-2026-hl-q10a-1280-dark-reader-bottom.png",
+        "sha256": "5990ffd7e3c5a3c7834c6626436a9d9b8beb1f55f041e83b6745e1f616d03c27"
+      }
+    ],
+    "inspected": true,
+    "inspectedAt": "2026-12-02T01:47:15.318741+00:00",
+    "sheetSha256": "3590291c93a86027ac5981f2c04af969c5c79a6a58beaadba0f39aa2290b00e9"
+  },
+  {
+    "sheet": "sheets/responses-clas-2026-hl-q5a-last-figure-visible.jpg",
+    "inputs": [
+      {
+        "path": "responses/clas-2026-hl-q5a-390-light-last-figure-visible.png",
+        "sha256": "1b98416f1eee88a7a7a7877acdbf968b95fbfe3073cdeca5b744f8db3e4f1cf6"
+      },
+      {
+        "path": "responses/clas-2026-hl-q5a-390-dark-last-figure-visible.png",
+        "sha256": "3834fcb9fede693538059e174a290355c5110e48c62dd361ec72ac4df1a2c6ac"
+      },
+      {
+        "path": "responses/clas-2026-hl-q5a-1280-light-last-figure-visible.png",
+        "sha256": "3fa055831761c9bac95e7632da260167552eb6a9fc08fb704c558843541caa48"
+      },
+      {
+        "path": "responses/clas-2026-hl-q5a-1280-dark-last-figure-visible.png",
+        "sha256": "62bb3fd9d479fbedc6f57f9800384a056a4b517b8c161360ff45246cb38bbac7"
+      }
+    ],
+    "inspected": true,
+    "inspectedAt": "2026-12-02T01:47:15.318872+00:00",
+    "sheetSha256": "9630163188a3df5833358ee6a1a3a3a26921f1c5cecbd3b4fab4ba375ccfcd77"
+  },
+  {
+    "sheet": "sheets/responses-clas-2026-hl-q6a-last-figure-visible.jpg",
+    "inputs": [
+      {
+        "path": "responses/clas-2026-hl-q6a-390-light-last-figure-visible.png",
+        "sha256": "50ff391ac6704d0a1cd4456dfdbdb016cf84d5592185982844142eeaf8553cd4"
+      },
+      {
+        "path": "responses/clas-2026-hl-q6a-390-dark-last-figure-visible.png",
+        "sha256": "e1757afffcb06be4628ffdd9910cb91a6211a15d9aaba8bf32932d7da5fe63eb"
+      },
+      {
+        "path": "responses/clas-2026-hl-q6a-1280-light-last-figure-visible.png",
+        "sha256": "21c3d2c1020ccdeec110576ddbe2c428eb9c641d31e2ed454dd871eb99c6bc10"
+      },
+      {
+        "path": "responses/clas-2026-hl-q6a-1280-dark-last-figure-visible.png",
+        "sha256": "96e05ff817e456c7d5306b9e67e46960099ef0c4440a535dd0a7bb793fda6b0d"
+      }
+    ],
+    "inspected": true,
+    "inspectedAt": "2026-12-02T01:47:15.319056+00:00",
+    "sheetSha256": "52d5985d9e5380738a36a60e3746681d68261bf3eaf3f81b45821f48361256be"
+  }
+]
