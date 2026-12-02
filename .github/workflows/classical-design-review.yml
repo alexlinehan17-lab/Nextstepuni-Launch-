@@ -45,16 +45,37 @@ jobs:
           PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/classical-browser/node_modules/playwright/index.mjs
           CLASSICAL_BROWSER_OUTPUT: ${{ runner.temp }}/classical-review
           CLASSICAL_BATCH: higherAthens2010
-      - name: Verify every Roman guidance row is reachable above the fixed footer
-        run: node classical-review-inputs/verify-guidance-scroll.mjs
-        env:
-          PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/classical-browser/node_modules/playwright/index.mjs
-          CLASSICAL_BROWSER_OUTPUT: ${{ runner.temp }}/classical-review
-          CLASSICAL_BATCH: higherRoman2010
       - name: Upload screenshots and findings
         if: always()
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
         with:
           name: classical-approved-design-review
           path: ${{ runner.temp }}/classical-review
+          retention-days: 7
+  roman-guidance-review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Install isolated browser tools
+        run: |
+          npm install --prefix "$RUNNER_TEMP/classical-browser" --no-package-lock --ignore-scripts playwright@1.63.0
+          node "$RUNNER_TEMP/classical-browser/node_modules/playwright/cli.js" install --with-deps chromium
+      - name: Verify every Roman guidance row, option and response slot above the footer
+        run: node classical-review-inputs/verify-guidance-scroll.mjs
+        env:
+          PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/classical-browser/node_modules/playwright/index.mjs
+          CLASSICAL_BROWSER_OUTPUT: ${{ runner.temp }}/classical-guidance
+          CLASSICAL_BATCH: higherRoman2010
+      - name: Upload actual guidance viewports and findings
+        if: always()
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        with:
+          name: classical-roman-guidance-review
+          path: ${{ runner.temp }}/classical-guidance
           retention-days: 7

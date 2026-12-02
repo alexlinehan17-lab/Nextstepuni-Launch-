@@ -62,7 +62,15 @@ try {
     const scheme = frame.locator('.mb-scheme-reveal'); await scheme.waitFor();
     const chunks = [];
     for (const [rowIndex, row] of card.rows.entries()) {
-      for (const [kind, expected] of [['wording', row.verbatim], ['context', row.contextNote]]) {
+      const entries = [['wording', row.verbatim], ['context', row.contextNote]];
+      if (row.kind === 'anyN' && row.group) {
+        entries.push(...row.group.options.map((text, index) => [`option-${index + 1}`, text]));
+        if (row.openList && !row.exactTermRequired && !row.group.optionMarks && !row.group.optionOf) {
+          entries.push(...Array.from({ length: row.group.claimMax }, (_, index) =>
+            [`response-slot-${index + 1}`, `${row.group.responseSlotsOnly ? 'Valid point' : 'Other valid answer'} ${index + 1}`]));
+        }
+      }
+      for (const [kind, expected] of entries) {
         if (!expected) continue;
         assert.ok(normal(await scheme.innerText()).includes(normal(expected)), `${name}: complete ${row.id} ${kind}`);
         for (let start = 0, chunk = 1; start < expected.length; chunk++) {
