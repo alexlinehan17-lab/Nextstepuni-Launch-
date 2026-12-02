@@ -1,0 +1,191 @@
+{
+  "checkedAt": "2026-12-02T12:01:16.140420+00:00",
+  "scope": "Independent source-only review of nine drafts, not runtime/design/live acceptance",
+  "packetSha256": "95fc9256186ea9311500b320f513fa5d023675fe606afaaf60dcadd851d7fcd0",
+  "readerAFilingsRead": false,
+  "sourceReview": "PASS",
+  "cards": 9,
+  "sourceMarks": 180,
+  "sourcePDFs": {
+    "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008ALP000EV.pdf": "f738bcfa805e9936bdac88ddb227e69a5850370e179f41bcecc913386f485d26",
+    "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/markingschemes/2010/LC008ALP000EV.pdf": "3cec7aac6123dc0fd43db03b5ce51bad4ef7d9034f37350db393db50200acead",
+    "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008ALP004EV.pdf": "c2c8456f819cff3b0d50cc1979d175bbf51c60f53e25f051ea2768310462749e"
+  },
+  "actuallyInspectedImages": [
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-next-20261202/exampapers-02.png",
+      "sha256": "1cfc409a198ae2f69e8e6c43b4e0a7130e59e049af599484eadd8cf9416403b3"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-next-20261202/markingschemes-03.png",
+      "sha256": "f6c3e8bdf3f82094bc9266dce91c3c83af3706c8d8305dfbae1d72d9331b62aa"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-next-20261202/markingschemes-04.png",
+      "sha256": "e07a65addcf34b9d8c498145365bbc7a2900630ce9980438387b1e583a5621b5"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-next-20261202/markingschemes-05.png",
+      "sha256": "67065e452fd50492a652f14e72c94347f612b20352650f9764d0152fd99969b1"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-next-20261202/t1-i-question.png",
+      "sha256": "a1e0f7483de288f1e2845826f5be70883612655c389b4efc4ea0b4b54e7f4fc2"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-next-20261202/t1-iii-a-question.png",
+      "sha256": "464d57aa60a8da006c3b3283c7a833d92500e6076eb524b5c8645326a98dce61"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-next-20261202/t1-iii-b-shared-stem.png",
+      "sha256": "2ac6bb1a3e71f6811828127c891d7675a8e8f05cb9f07b3c0bbe187cf4a4ef49"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-next-20261202/t1-iii-b-question.png",
+      "sha256": "189253d0831ab4121f4695376b9f6fd1488ee511b23d59e6c525573a5fa6c36e"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-next-20261202/t1-iv-question.png",
+      "sha256": "3f40e5c9d1fc266951f0b4390bdcfc5024962871fe418f75f231d21f402f78e2"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-next-20261202/general-valid-points.png",
+      "sha256": "5b03175632e6273a6f908fb8fa802e8988d9ca701802e59e7c580e676b05546a"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-next-20261202/t1-i-scheme.png",
+      "sha256": "2f83ea7a9a89c6ddf34edf788e068005a6d1de40dc918fd6da2140b6649b6a4a"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-next-20261202/t1-iii-a-scheme.png",
+      "sha256": "1cf2d1e16ecfe4354817b387baefce6c8354113514afc98b1faf38cdaffacfb6"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-next-20261202/t1-iii-b-scheme.png",
+      "sha256": "3e6736be38447582e77d4b7dc18327a088aa2d6122399effb1a556ab00d337ad"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-next-20261202/t1-iv-scheme-1.png",
+      "sha256": "84f89f66457fa0833fdd69a0161d81e744c1ab12d579be4ec49f5f2227fcefe9"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-next-20261202/t1-iv-scheme-2.png",
+      "sha256": "5b4f2f6ee950cb6e9c0a4dba5b42daecf44d7c3271f68113487ee359ed0ae19a"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/paper-05.png",
+      "sha256": "3ffc80f31c79f06fac02356a1ed4911ed6c73369c1577f8a9e6c2c2ee6ae4ac0"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/scheme-16.png",
+      "sha256": "84452652a637117e5c72724b7bc068fb9807ad688dda9dd276b1679f81e4516d"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/scheme-17.png",
+      "sha256": "1ffd9c18c8b14ef6d1ca1ea0760840c7f38680a007ef2bb9a015b7f48639c3c8"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/illustrations-01.png",
+      "sha256": "252c17f791992a998d3c0f99475e6ae22eeb3f7d6584fe449d6dcae07380461c"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/illustrations-02.png",
+      "sha256": "00e6b44d7def928ad99818e32d7bc4f3e6899dcfdf956e8166faa67205f969c1"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/illustrations-03.png",
+      "sha256": "6518e8ed2f06112e842d76e0b3b51b9d4690edc7f0d846e11583ca123fa2b516"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/paper-regions-review.png",
+      "sha256": "d2ab877dde6e6355826853854cb117d2cec1f8444b69e54ad4348daabec3aafe"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/scheme-regions-review.png",
+      "sha256": "221826ea486b417b06e18b5f443f071a08546496ab7e1d3fd38b9ff0c4b4e58a"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/photograph-a.png",
+      "sha256": "6305a61a39a3e3c03d442dccbb065414a19c2d115a57e676c2bb26451bfe9ea8"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/photograph-b.png",
+      "sha256": "4a6192efdf7ac2d155a420cfa6a6e82d3cfce5fd52811c8e6d5662a178d76bb8"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/photograph-c.png",
+      "sha256": "305436f169ae71a54817668621ce647cc935b0b19ae52f800902c64e643f74a1"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/photograph-d.png",
+      "sha256": "ccfcda87a37bca1a45e1e272a0a16e7ec17337adf66b3127dc149014bba81355"
+    }
+  ],
+  "findings": [
+    "All nine complete own questions/stems match original pages; no neighbouring task in the proposed source crops.",
+    "Four whole-response tasks retain full50/35/15/50 totals and ordered guidance with marks:null. Their reference-only runtime and complete post-reveal scheme reader remain audit-owned dependencies, not accepted from source objects alone.",
+    "Thucydides guidance includes both original pages and the general other-valid-points rule. No invented per-point awards.",
+    "Five image tasks retain all own photographs/plan/scale and exact5/10/5/5/5 awards. Panathenaic use is optional guidance, not an extra answer; Early Classical5/Classical3 is explicitly printed.",
+    "The two separately pending Topic8 boundaries are outside this nine-card acceptance."
+  ],
+  "blindFilings": [
+    {
+      "id": "clas-2010-hl-t1i",
+      "heading": "classical-studies-higher-power-and-identity",
+      "reason": "The ask concerns Athenian political decision-making, a military engagement, or its political consequences. Retain the 2010 legacy specification/topic; this is an Atlas umbrella, not a claim that Thucydides is prescribed in the current Alexander/Caesar specification.",
+      "status": "independent filing"
+    },
+    {
+      "id": "clas-2010-hl-t1iiia",
+      "heading": "classical-studies-higher-power-and-identity",
+      "reason": "The ask concerns Athenian political decision-making, a military engagement, or its political consequences. Retain the 2010 legacy specification/topic; this is an Atlas umbrella, not a claim that Thucydides is prescribed in the current Alexander/Caesar specification.",
+      "status": "independent filing"
+    },
+    {
+      "id": "clas-2010-hl-t1iiib",
+      "heading": "classical-studies-higher-power-and-identity",
+      "reason": "The ask concerns Athenian political decision-making, a military engagement, or its political consequences. Retain the 2010 legacy specification/topic; this is an Atlas umbrella, not a claim that Thucydides is prescribed in the current Alexander/Caesar specification.",
+      "status": "independent filing"
+    },
+    {
+      "id": "clas-2010-hl-t1iv",
+      "heading": null,
+      "reason": "The ask assesses Thucydides as a historian and his literary/historical methods. None of the eight supplied modern headings accurately names that task. Retain legacy Athens at War; use a reviewed legacy historiography heading/crosswalk rather than forcing Philosophy or current Power and Identity.",
+      "status": "canonical legacy heading required"
+    },
+    {
+      "id": "clas-2010-hl-t8ia",
+      "heading": null,
+      "reason": "The ask assesses Greek vase shape/use or sculptural period. It does not ask about burial, mythology, heroic narrative or temple architecture. The supplied eight current headings lack a faithful home; retain legacy Art and Architecture in Greek Society and resolve that canonical Atlas heading before release.",
+      "status": "canonical legacy heading required"
+    },
+    {
+      "id": "clas-2010-hl-t8ib",
+      "heading": null,
+      "reason": "The ask assesses Greek vase shape/use or sculptural period. It does not ask about burial, mythology, heroic narrative or temple architecture. The supplied eight current headings lack a faithful home; retain legacy Art and Architecture in Greek Society and resolve that canonical Atlas heading before release.",
+      "status": "canonical legacy heading required"
+    },
+    {
+      "id": "clas-2010-hl-t8iib",
+      "heading": null,
+      "reason": "The ask assesses Greek vase shape/use or sculptural period. It does not ask about burial, mythology, heroic narrative or temple architecture. The supplied eight current headings lack a faithful home; retain legacy Art and Architecture in Greek Society and resolve that canonical Atlas heading before release.",
+      "status": "canonical legacy heading required"
+    },
+    {
+      "id": "clas-2010-hl-t8iiia",
+      "heading": "classical-studies-higher-temples",
+      "reason": "Identification of an architectural Karyatid from the Erechtheion, or the period of the specified temple of Zeus; both concern temple architecture.",
+      "status": "independent filing"
+    },
+    {
+      "id": "clas-2010-hl-t8ivc",
+      "heading": "classical-studies-higher-temples",
+      "reason": "Identification of an architectural Karyatid from the Erechtheion, or the period of the specified temple of Zeus; both concern temple architecture.",
+      "status": "independent filing"
+    }
+  ],
+  "releaseRequirements": [
+    "Resolve the four legacy heading gaps without filing by neighbouring illustration or modern syllabus guesswork.",
+    "Build and verify source bindings, reference-only behavior, exact score contracts, then inspect current approved laptop/phone/light/dark output."
+  ]
+}

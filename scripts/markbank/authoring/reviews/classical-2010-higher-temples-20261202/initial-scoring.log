@@ -1,0 +1,36 @@
+
+ RUN  v4.1.11 /Users/alexlinehan/Documents/Nextstepuni-Classical-2010-Higher-20261202
+
+ ❯ test/classical2010Temples.test.tsx (9 tests | 1 failed) 398ms
+     × caps different architectural features at the published three or four awards 3ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/classical2010Temples.test.tsx > 2010 Higher temple tasks preserve their own source and awards > caps different architectural features at the published three or four awards
+AssertionError: expected [ 'a cella (naos)', 'pronaos', …(1) ] to deeply equal [ 'a cella (naos)', …(1) ]
+
+- Expected
++ Received
+
+  [
+    "a cella (naos)",
++   "pronaos",
+    "two rows of columns inside the cella",
+  ]
+
+ ❯ test/classical2010Temples.test.tsx:46:84
+     44|       expect(marksClaimed(c, {}, { features: [-1, -2] })).toBe(10);
+     45|     }
+     46|     expect(card('t8iva').rows[0].group!.options.filter(x => /cella|nao…
+       |                                                                                    ^
+     47|   });
+     48|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 8 passed (9)
+   Start at  12:57:54
+   Duration  2.02s (transform 483ms, setup 55ms, import 1.16s, tests 398ms, environment 344ms)
+

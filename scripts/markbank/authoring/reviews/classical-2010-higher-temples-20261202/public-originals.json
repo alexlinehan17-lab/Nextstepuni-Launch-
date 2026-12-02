@@ -1,0 +1,37 @@
+{
+  "at": "2026-12-02T12:51:53.383665+00:00",
+  "status": "PASS_SOURCE_AVAILABILITY",
+  "sources": [
+    {
+      "original": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008ALP000EV.pdf",
+      "publishedUrl": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fclassical-studies%2F2010%2Fpaper%2FLC008ALP000EV.pdf?alt=media",
+      "finalUrl": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fclassical-studies%2F2010%2Fpaper%2FLC008ALP000EV.pdf?alt=media",
+      "status": 200,
+      "contentType": "application/pdf",
+      "bytes": 161334,
+      "sha256": "f738bcfa805e9936bdac88ddb227e69a5850370e179f41bcecc913386f485d26",
+      "exactOriginal": true
+    },
+    {
+      "original": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/markingschemes/2010/LC008ALP000EV.pdf",
+      "publishedUrl": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fclassical-studies%2F2010%2Fscheme%2FLC008ALP000EV.pdf?alt=media",
+      "finalUrl": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fclassical-studies%2F2010%2Fscheme%2FLC008ALP000EV.pdf?alt=media",
+      "status": 200,
+      "contentType": "application/pdf",
+      "bytes": 236475,
+      "sha256": "3cec7aac6123dc0fd43db03b5ce51bad4ef7d9034f37350db393db50200acead",
+      "exactOriginal": true
+    },
+    {
+      "original": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008ALP004EV.pdf",
+      "publishedUrl": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fclassical-studies%2F2010%2Fpaper%2FLC008ALP004EV.pdf?alt=media",
+      "finalUrl": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fclassical-studies%2F2010%2Fpaper%2FLC008ALP004EV.pdf?alt=media",
+      "status": 200,
+      "contentType": "application/pdf",
+      "bytes": 9665141,
+      "sha256": "c2c8456f819cff3b0d50cc1979d175bbf51c60f53e25f051ea2768310462749e",
+      "exactOriginal": true
+    }
+  ],
+  "runtimeOrLiveCardAcceptance": false
+}

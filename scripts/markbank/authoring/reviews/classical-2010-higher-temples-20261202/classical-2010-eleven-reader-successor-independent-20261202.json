@@ -1,0 +1,311 @@
+{
+  "at": "2026-12-02T12:57:13.028399+00:00",
+  "status": "PASS_SOURCE_BINDINGS_ONLY",
+  "cards": 11,
+  "sourceMarks": 190,
+  "draftsSha256": "ea74cff606153c7b081b3157f92b3bd5a2d3aa4e4ffb7530a4cc9c1d326b8896",
+  "integritySha256": "5119f068c72bce1986e8f413a71feb97a06f99b926015e066d15e6a8d0c20a50",
+  "predecessors": {
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-next-20261202/draft-cards.json": "07f1944d5daf2fcff47589ecf8d86feb6b6a822514f0aa429d1d4d7e9832994d",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/draft-split-cards.json": "916143b6934698b0943ec7ccab868c4c50dc37b4feba3acc97c1f1981f3da1bd"
+  },
+  "priorActualInspectionReceipts": {
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2010-nine-draft-independent-20261202.json": "5ab6010c81efc3499e649b41851e9ccb3c18668c234b47d19eb4c9745d065f7e",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2010-two-split-independent-20261202.json": "5b6c4c185cc13ece677f3cb934efdefd2cffa0ac3e3211d000cf40716577536e"
+  },
+  "sourcePDFs": {
+    "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008ALP000EV.pdf": "f738bcfa805e9936bdac88ddb227e69a5850370e179f41bcecc913386f485d26",
+    "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/markingschemes/2010/LC008ALP000EV.pdf": "3cec7aac6123dc0fd43db03b5ce51bad4ef7d9034f37350db393db50200acead",
+    "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008ALP004EV.pdf": "c2c8456f819cff3b0d50cc1979d175bbf51c60f53e25f051ea2768310462749e"
+  },
+  "proof": [
+    {
+      "id": "clas-2010-hl-t1i",
+      "onlyAppendedOneOwnScheme": true,
+      "regions": [
+        {
+          "page": 3,
+          "region": [
+            0.13,
+            0.176,
+            0.9,
+            0.785
+          ],
+          "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-next-20261202/t1-i-scheme.png",
+          "sha256": "2f83ea7a9a89c6ddf34edf788e068005a6d1de40dc918fd6da2140b6649b6a4a",
+          "acceptedEvidenceImage": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-next-20261202/t1-i-scheme.png"
+        },
+        {
+          "page": 3,
+          "region": [
+            0.13,
+            0.09,
+            0.9,
+            0.123
+          ],
+          "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-next-20261202/general-valid-points.png",
+          "sha256": "5b03175632e6273a6f908fb8fa802e8988d9ca701802e59e7c580e676b05546a",
+          "acceptedEvidenceImage": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-next-20261202/general-valid-points.png"
+        }
+      ]
+    },
+    {
+      "id": "clas-2010-hl-t1iiia",
+      "onlyAppendedOneOwnScheme": true,
+      "regions": [
+        {
+          "page": 4,
+          "region": [
+            0.12,
+            0.436,
+            0.9,
+            0.56
+          ],
+          "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-next-20261202/t1-iii-a-scheme.png",
+          "sha256": "1cf2d1e16ecfe4354817b387baefce6c8354113514afc98b1faf38cdaffacfb6",
+          "acceptedEvidenceImage": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-next-20261202/t1-iii-a-scheme.png"
+        },
+        {
+          "page": 3,
+          "region": [
+            0.13,
+            0.09,
+            0.9,
+            0.123
+          ],
+          "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-next-20261202/general-valid-points.png",
+          "sha256": "5b03175632e6273a6f908fb8fa802e8988d9ca701802e59e7c580e676b05546a",
+          "acceptedEvidenceImage": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-next-20261202/general-valid-points.png"
+        }
+      ]
+    },
+    {
+      "id": "clas-2010-hl-t1iiib",
+      "onlyAppendedOneOwnScheme": true,
+      "regions": [
+        {
+          "page": 4,
+          "region": [
+            0.17,
+            0.57,
+            0.9,
+            0.69
+          ],
+          "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-next-20261202/t1-iii-b-scheme.png",
+          "sha256": "3e6736be38447582e77d4b7dc18327a088aa2d6122399effb1a556ab00d337ad",
+          "acceptedEvidenceImage": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-next-20261202/t1-iii-b-scheme.png"
+        },
+        {
+          "page": 3,
+          "region": [
+            0.13,
+            0.09,
+            0.9,
+            0.123
+          ],
+          "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-next-20261202/general-valid-points.png",
+          "sha256": "5b03175632e6273a6f908fb8fa802e8988d9ca701802e59e7c580e676b05546a",
+          "acceptedEvidenceImage": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-next-20261202/general-valid-points.png"
+        }
+      ]
+    },
+    {
+      "id": "clas-2010-hl-t1iv",
+      "onlyAppendedOneOwnScheme": true,
+      "regions": [
+        {
+          "page": 4,
+          "region": [
+            0.12,
+            0.715,
+            0.9,
+            0.905
+          ],
+          "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-next-20261202/t1-iv-scheme-1.png",
+          "sha256": "84f89f66457fa0833fdd69a0161d81e744c1ab12d579be4ec49f5f2227fcefe9",
+          "acceptedEvidenceImage": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-next-20261202/t1-iv-scheme-1.png"
+        },
+        {
+          "page": 5,
+          "region": [
+            0.17,
+            0.088,
+            0.9,
+            0.245
+          ],
+          "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-next-20261202/t1-iv-scheme-2.png",
+          "sha256": "5b4f2f6ee950cb6e9c0a4dba5b42daecf44d7c3271f68113487ee359ed0ae19a",
+          "acceptedEvidenceImage": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-next-20261202/t1-iv-scheme-2.png"
+        },
+        {
+          "page": 3,
+          "region": [
+            0.13,
+            0.09,
+            0.9,
+            0.123
+          ],
+          "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-next-20261202/general-valid-points.png",
+          "sha256": "5b03175632e6273a6f908fb8fa802e8988d9ca701802e59e7c580e676b05546a",
+          "acceptedEvidenceImage": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-next-20261202/general-valid-points.png"
+        }
+      ]
+    },
+    {
+      "id": "clas-2010-hl-t8ia",
+      "onlyAppendedOneOwnScheme": true,
+      "regions": [
+        {
+          "page": 16,
+          "region": [
+            0.13,
+            0.238,
+            0.9,
+            0.263
+          ],
+          "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/t8ia-scheme.png",
+          "sha256": "2db70246d77d25301d365795062efabcdb6172a2d7d23aa1eac4b338472aa274",
+          "acceptedEvidenceImage": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/scheme-regions-review.png"
+        }
+      ]
+    },
+    {
+      "id": "clas-2010-hl-t8ib",
+      "onlyAppendedOneOwnScheme": true,
+      "regions": [
+        {
+          "page": 16,
+          "region": [
+            0.18,
+            0.272,
+            0.9,
+            0.307
+          ],
+          "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/t8ib-scheme.png",
+          "sha256": "4502fc04956368ec1532a2cc6484707a60e537cf1b45d3ca63d83186c7f3bf70",
+          "acceptedEvidenceImage": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/scheme-regions-review.png"
+        }
+      ]
+    },
+    {
+      "id": "clas-2010-hl-t8iib",
+      "onlyAppendedOneOwnScheme": true,
+      "regions": [
+        {
+          "page": 16,
+          "region": [
+            0.19,
+            0.582,
+            0.9,
+            0.605
+          ],
+          "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/t8iib-scheme.png",
+          "sha256": "f6cc710fab8042f62551f897cc494f1fa2183b3620fd8bd844a75530be1599d9",
+          "acceptedEvidenceImage": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/scheme-regions-review.png"
+        }
+      ]
+    },
+    {
+      "id": "clas-2010-hl-t8iiia",
+      "onlyAppendedOneOwnScheme": true,
+      "regions": [
+        {
+          "page": 16,
+          "region": [
+            0.13,
+            0.729,
+            0.9,
+            0.754
+          ],
+          "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/t8iiia-scheme.png",
+          "sha256": "34599618ad1b1879a009170216db8ec390c7886711514604c3e9f3316b3a7a3c",
+          "acceptedEvidenceImage": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/scheme-regions-review.png"
+        }
+      ]
+    },
+    {
+      "id": "clas-2010-hl-t8ivc",
+      "onlyAppendedOneOwnScheme": true,
+      "regions": [
+        {
+          "page": 17,
+          "region": [
+            0.18,
+            0.421,
+            0.9,
+            0.44
+          ],
+          "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/t8ivc-scheme.png",
+          "sha256": "001130991bec65cbce1a578e509abd5ae6843cb2f8aa91981916254e66b3164d",
+          "acceptedEvidenceImage": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/scheme-regions-review.png"
+        }
+      ]
+    },
+    {
+      "id": "clas-2010-hl-t8iiib-purpose",
+      "onlyAppendedOneOwnScheme": true,
+      "regions": [
+        {
+          "page": 16,
+          "region": [
+            0.198,
+            0.76,
+            0.39,
+            0.789
+          ],
+          "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/t8iiib-shared-tariff.png",
+          "sha256": "cacbcc2703882498a72023b1d431a7ad35bd6bb7e4b21d658d6ff8bb678a518b",
+          "acceptedEvidenceImage": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/t8iiib-shared-tariff.png"
+        },
+        {
+          "page": 16,
+          "region": [
+            0.392,
+            0.76,
+            0.609,
+            0.789
+          ],
+          "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/t8iiib-purpose-scheme.png",
+          "sha256": "e29d342e379cb5f9b09316c232f3295912506274baa4a2074eac0baeec37d439",
+          "acceptedEvidenceImage": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/t8iiib-purpose-scheme.png"
+        }
+      ]
+    },
+    {
+      "id": "clas-2010-hl-t8iiib-location",
+      "onlyAppendedOneOwnScheme": true,
+      "regions": [
+        {
+          "page": 16,
+          "region": [
+            0.198,
+            0.76,
+            0.39,
+            0.789
+          ],
+          "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/t8iiib-shared-tariff.png",
+          "sha256": "cacbcc2703882498a72023b1d431a7ad35bd6bb7e4b21d658d6ff8bb678a518b",
+          "acceptedEvidenceImage": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/t8iiib-shared-tariff.png"
+        },
+        {
+          "page": 16,
+          "region": [
+            0.61,
+            0.76,
+            0.759,
+            0.789
+          ],
+          "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/t8iiib-location-scheme.png",
+          "sha256": "bdcacd5e5bbc12d439165d74d73c0e2ff048ec03a6eb27495d018c68ee525ba9",
+          "acceptedEvidenceImage": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/t8iiib-location-scheme.png"
+        }
+      ]
+    }
+  ],
+  "findings": [
+    "Every prior full card field and question/figure binding is unchanged; exactly one own scheme source appended per card.",
+    "All18 region occurrences are exact previously actually inspected original-source crops; complete continuations and applicable general instruction retained. No new or uninspected crop substituted.",
+    "Purpose/location each retain common10(5,5) allocation and only own answer; original figure retained."
+  ],
+  "limits": "Source bindings only. Main scheme-reader API does not itself prove rendered gating, reference behavior, approved design or live deployment. Four canonical gaps and audit-owned reference contract remain pending. No owner edits."
+}
