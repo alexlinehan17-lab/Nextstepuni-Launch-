@@ -1,15 +1,15 @@
 {
-  "source": "a35fae4f4e05c6d58790833fef37286d6f1a0c3e",
+  "source": "534a24e3cd67ea1e873d36ab79cd478f42ee8ff0",
   "reviewedSource": "c3e0fc3fc7388e3f2dc68ebc4b83bd1fe7ec2bda",
   "count": 28,
   "total516Preserved": true,
   "hashes": {
-    "higher": "7beabe2902130b2a60ad091ea736e263e2a1b7b62cec917cf9c5699f9393b926",
-    "ordinary": "3978489dc2e040f4479e9e240b51c4b6d7caf7833ea0281cd48aa2a9fe9ecb43"
+    "higher": "872640a2da6f5970f91125d51d9bf16f60250f41ce172277dc6e6a055a9e3ceb",
+    "ordinary": "3db774219792013f70eed69dbb50c16a1393a3a95c7f3ee7b90a9030480815b6"
   },
   "paragraphSupport": "Already released in main via#475/0e4728d5a; stemText matches approved frame and retains Classical breaks. Earlier pending paragraph gate was stale.",
   "numericDirections": "Exact #482/635f874d changes applied in QA4f588; dependency still needs its own release.",
-  "currentDesign": "2ae182592",
+  "currentDesign": "360a867dfe58cfad74ede05dcf837b8531704f68",
   "cards": [
     "clas-2021-ol-t8iia",
     "clas-2021-ol-t8iib",
@@ -42,9 +42,9 @@
   ],
   "neverMergeQA": true,
   "currentDesignScope": {
-    "same26FilesAs": "current-design-2ae182592.json",
-    "cardRoutes": "28fixed/questionTotal cards; no anyN/open-list/audio/video/rubric route.",
-    "sessionDifferences": "Open-list hint class change inactive. Redundant referenceAnswer guard only concerned orderedSplit, absent here. Listening/media changes inactive; Atlas citation now includes questionRef, not task content.",
+    "same26FilesAs": "current-design-360a867df.json",
+    "cardRoutes": "28 fixed/questionTotal cards, including numeric-only, point-only and mixed marking. No anyN open-answer control, audio/video or rubric route.",
+    "sessionDifferences": "Numeric instructions replay exact #482 changes. Open-list hint class change is inactive because the single openList flag belongs to a point row, not anyN. Listening, orderedSplit and media differences inactive; Atlas citation includes questionRef in design, not task content.",
     "fullText": "All 21 full passages retained; source paragraph, paired extract, and verse/stanza boundaries asserted exactly. Reader checks all own crops and phone200% edges."
   },
   "preParagraphSource": "cf46ce987a3c644e5fc70a911dcc5cfadea85128",
@@ -52,7 +52,24 @@
     "cards": 18,
     "originalPages": 9,
     "wordsPunctuationMarksIdentitiesSourcesAssetsUnchanged": true,
-    "independentReview": "pending",
+    "independentReview": "a35 successor accepted; copied independent-successor-review.json",
     "priorFinding": "Actual screenshots from run46847600142 showed flattened source paragraphs; source whitespace corrected, renderer already supports breaks."
-  }
+  },
+  "preAnswerSource": "a35fae4f4e05c6d58790833fef37286d6f1a0c3e",
+  "answerFollowup": {
+    "cards": 19,
+    "originalSchemePages": 18,
+    "quotedLinesVerified": 102,
+    "localTests": 361,
+    "typesLintGeneratorIntegrity": "PASS",
+    "unchangedFullObjectsFromA35": 497,
+    "cumulativeRepairIds": 28,
+    "specificTotalConfirmationPending": [
+      "clas-2023-ol-q9a",
+      "clas-2025-ol-q10a"
+    ],
+    "independentReview": "requested, pending",
+    "visualAcceptance": "pending this new replay and actual inspection"
+  },
+  "guidanceParagraphCaptures": 54
 }

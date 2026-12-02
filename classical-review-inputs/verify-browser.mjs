@@ -261,6 +261,13 @@ try {
       const words = await frame.locator('body').innerText();
       assert.ok(!words.includes('Tap every point that appeared'), `${name}: no point-only instructions on numeric card`);
     }
+    if (batch === 'corrections' && card.tariffModel.kind === 'fixed' && card.rows.some(row => row.permittedMarks)) {
+      const numericOnly = card.rows.every(row => row.permittedMarks);
+      const explanation = await frame.locator('#mark-bank-grade-guidance').innerText();
+      assert.ok(explanation.includes(numericOnly ? 'No marks selected yet.' : 'Nothing selected yet.'), `${name}: directions match numeric or mixed assessment`);
+      assert.equal(await frame.getByRole('button', { name: numericOnly ? 'Select full marks' : 'Select all — I had them all', exact: true }).count(), 1);
+      if (numericOnly) assert.ok(!(await frame.locator('body').innerText()).includes('Tap every point that appeared'), `${name}: numeric guidance does not request point ticks`);
+    }
     if (card.rows.some(row => row.parts)) {
       assert.equal(await scheme.getByText(/^0m of \d+m$/).count(), 0, `${name}: grouped header is untouched`);
       for (const row of card.rows.filter(row => row.parts)) assert.ok(await scheme.getByText(`${row.marks}m available`, { exact: true }).count(), `${name}: part marks are available until assessed`);

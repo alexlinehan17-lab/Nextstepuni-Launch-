@@ -4116,7 +4116,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the feature of epic poetry found in both Text A and Text B.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "An invocation to the muse:", marks: 2 },
+    { id: "r-1", kind: "point", verbatim: "An invocation to the muse:", marks: 2, accepts: ["in medias res"], contextNote: "* in medias res also accepted for full marks" },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -4180,13 +4180,9 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q10(c)",
     stem: "Read the opening lines of the Odyssey and the Aeneid in Text A and Text B below.\n\nText A: The Odyssey\n\nTell me, Muse, the story of that resourceful man who was driven to wander far and wide after he had sacked the holy citadel of Troy. He saw the cities of many people and he learnt their ways. He suffered great anguish on the high seas in his struggles to preserve his life and bring his comrades home. But he failed to save those comrades, in spite of all his efforts. It was their own transgression that brought them to their doom, for in their folly they devoured the oxen of Hyperion the sun God and he saw to it that day would never return. Tell us this story, goddess daughter of Zeus, beginning at whatever point you will.\n\nText B: The Aeneid\n\nI sing of arms and of the man, fated to be an exile, who long since left the land of Troy and came to Italy to the shores of Lavinium; and a great pounding he took by land and sea at the hands of the heavenly gods because of the fierce and unforgetting anger of Juno. Great too were his sufferings in war before he could find his city and carry his gods into Latium. This was the beginning of the Latin race, the Alban fathers and the high walls of Rome. Tell me, muse, the causes of her anger. How did he violate the will of the queen of the gods? What was his offence? Why did she drive a man famous for his piety to such endless hardship and suffering? Can there be so much anger in the hearts of the heavenly gods?",
     questionText: "Based on your reading of the Odyssey or the Aeneid, do you think that the opening lines give an accurate overview of what happens in the epic? Explain your answer with reference to Text A or Text B.",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 12,
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "8-10: At least two points relating to later events in the chosen epic associated with opening lines", marks: null },
-    { id: "r-2", kind: "point", verbatim: "Reference to text provided to support opinion presented", marks: null },
-    { id: "r-3", kind: "point", verbatim: "1-4: Mention of event(s), not engaging with accuracy of opening lines", marks: null },
-    { id: "r-4", kind: "point", verbatim: "No reference to text A or B", marks: null },
-    { id: "r-5", kind: "point", verbatim: "SECTION B: EXTENDED ANSWERS", marks: null },
+    { id: "epic-explanation", kind: "criterion", verbatim: "A coherent explanation referencing one text:", marks: 12, contextNote: "11-12: Full explanation. At least two developed points relating to later events in the chosen epic associated with opening lines. Coherent links made; a full, accurate explanation of ideas.\n\n8-10: At least two points relating to later events in the chosen epic associated with opening lines. Reference to text provided to support opinion presented. Links made, and partial explanation given.\n\n5-7: A reference to a relevant event from later in the epic, connection with text provided and explained to some extent.\n\n1-4: Mention of event(s), not engaging with accuracy of opening lines. No reference to text A or B.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -4763,10 +4759,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 HL Q9(a)",
     stem: "Read the passage below, which is taken from Book 2 of Virgil’s Aeneid.\n\n“O husband that I love, why do you choose to give yourself to such wild grief? These things do not happen without the approval of the gods. It is not their will that Creusa should go with you when you leave this place. The king of High Olympus does not allow it. Before you lies a long exile and a vast expanse of sea to plough before you reach the land of Hesperia where the Lydian river Thybris flows with smooth advance through a rich land of brave warriors. There prosperity is waiting for you, and a Kingdom and a royal bride. Wipe away the tears you are shedding for Creusa whom you loved. I shall not have to see proud palaces of the Myrmidons and Dolopians. I am a daughter of Dardanus and my husband was the son of Venus, and I shall never go to be a slave to any matron of Greece. The Great Mother of the Gods keeps me here in Troy. They fare you well. Do not fail in your love for our son.”",
     questionText: "Who is the speaker of this passage and who is being addressed? Give their names. Speaker: Addressee:",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 4,
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Speaker: Creusa", marks: null },
-    { id: "r-2", kind: "point", verbatim: "Addressee: Aeneas", marks: null },
+    { id: "speaker", kind: "point", verbatim: "Speaker: Creusa", marks: 2 },
+    { id: "addressee", kind: "point", verbatim: "Addressee: Aeneas", marks: 2 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -5615,23 +5611,9 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2025 HL Q11(a)(i)",
     stem: "Read this extract from Odes 3.29 by Horace and answer the questions which follow.\n\nGod foresees all future time and hides\nWhat is to come in mist and darkness.\nHe smiles if mortals fret too much.\n\nMake sure you deal calmly\nWith what is here. Everything else\nFlows by like a river, now gliding peacefully\nIn mid-channel down to the Tuscan sea…\n\nA man will be happy and in control\nOf his life if he can say at each day’s end,\n‘I have lived’. Tomorrow Father Jupiter\nCan fill the sky with dark cloud\n\nOr cloudless sunlight, but he will not\nAnnul what is behind us, nor\nWill he remake or cancel\nWhat the flying hour has brought.",
     questionText: "In this poem, how does Horace show the relationship between human decision and divine will? Support your answer with analysis of at least two phrases or sentences.",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 25,
+    tariffModel: {"kind":"fixed"}, totalMarks: 25,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Marks 11 ai Descriptors 22-25 Demonstrates a thorough and very detailed knowledge of the material", marks: null },
-    { id: "r-2", kind: "point", verbatim: "Excellent/ Selects excellent examples or evidence to support ideas /opinions", marks: null },
-    { id: "r-3", kind: "point", verbatim: "Comprehensive Addresses the question asked in a sustained and coherent manner", marks: null },
-    { id: "r-4", kind: "point", verbatim: "All ideas and/or points are purposeful and relevant", marks: null },
-    { id: "r-5", kind: "point", verbatim: "Very Good / Selects very good examples or evidence", marks: null },
-    { id: "r-6", kind: "point", verbatim: "Full Addresses the question asked, but not always in a coherent manner", marks: null },
-    { id: "r-7", kind: "point", verbatim: "Most ideas/ points are purposeful and relevant", marks: null },
-    { id: "r-8", kind: "point", verbatim: "Good / Selects good sources or evidence, but often not supportive of opinions /ideas", marks: null },
-    { id: "r-9", kind: "point", verbatim: "Partial Some aspects of the question are not addressed in a coherent manner", marks: null },
-    { id: "r-10", kind: "point", verbatim: "Some ideas/ points are purposeful and relevant", marks: null },
-    { id: "r-11", kind: "point", verbatim: "Basic Selects few or no examples or evidence to support points/ opinions", marks: null },
-    { id: "r-12", kind: "point", verbatim: "Most or all aspects of the question are not addressed, and there is no structure", marks: null },
-    { id: "r-13", kind: "point", verbatim: "Many ideas/ points lack purpose and relevance", marks: null },
-    { id: "r-14", kind: "point", verbatim: "Very Basic No examples or evidence to support points", marks: null },
-    { id: "r-15", kind: "point", verbatim: "Most or all ideas/ points lack purpose and relevance", marks: null },
+    { id: "horace-descriptors", kind: "criterion", verbatim: "11 ai Descriptors", marks: 25, contextNote: "22-25 Excellent/ Comprehensive\nDemonstrates a thorough and very detailed knowledge of the material.\nSelects excellent examples or evidence to support ideas /opinions.\nAddresses the question asked in a sustained and coherent manner.\nAll ideas and/or points are purposeful and relevant.\nTwo valid phrases/ sentences identified, excellent analysis\n\n19-21 Very Good / Full\nDemonstrates very good knowledge of the material.\nSelects very good examples or evidence.\nAddresses the question asked, but not always in a coherent manner.\nMost ideas/ points are purposeful and relevant.\nTwo valid phrases/ sentences identified, very good analysis\n\n13-18 Good / Partial\nDemonstrates a good knowledge of the material, but some is not relevant.\nSelects good sources or evidence, but often not supportive of opinions /ideas.\nSome aspects of the question are not addressed in a coherent manner.\nSome ideas/ points are purposeful and relevant.\nTwo valid phrases/ sentences identified, good analysis\n\n7-12 Basic\nDemonstrates some knowledge or understanding of the material.\nSelects few or no examples or evidence to support points/ opinions.\nMost or all aspects of the question are not addressed, and there is no structure.\nMany ideas/ points lack purpose and relevance.\nTwo valid phrases/ sentences identified, very limited analysis\n\n1-6 Very Basic\nLack of understanding of the material; irrelevant or no details.\nNo examples or evidence to support points.\nMost or all ideas/ points lack purpose and relevance.\nOne valid phrase/ sentence identified, no analysis", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -5662,10 +5644,9 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2025 HL Q11(a)(ii)",
     stem: "Read this extract from Odes 3.29 by Horace and answer the questions which follow.\n\nGod foresees all future time and hides\nWhat is to come in mist and darkness.\nHe smiles if mortals fret too much.\n\nMake sure you deal calmly\nWith what is here. Everything else\nFlows by like a river, now gliding peacefully\nIn mid-channel down to the Tuscan sea…\n\nA man will be happy and in control\nOf his life if he can say at each day’s end,\n‘I have lived’. Tomorrow Father Jupiter\nCan fill the sky with dark cloud\n\nOr cloudless sunlight, but he will not\nAnnul what is behind us, nor\nWill he remake or cancel\nWhat the flying hour has brought.",
     questionText: "Do you agree with the message of this poem? Explain your answer.",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Personal response, with reference to Horace’s poetry", marks: null },
-    { id: "r-2", kind: "point", verbatim: "only answers yes or no, no other valid point made", marks: null },
+    { id: "horace-personal-response", kind: "criterion", verbatim: "Personal response, with reference to Horace’s poetry.", marks: 15, contextNote: "May agree or disagree.\n\n15 marks – full; opinion given and explanation fully developed.\n\n10 marks – partial; opinion given, explanation includes specific points\n\n5 marks – basic; opinion give, limited explanation, mostly generic points\n\n1 mark – only answers yes or no, no other valid point made.", permittedMarks: [0,1,5,10,15] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -5748,7 +5729,8 @@ export const CARDS: SecCard[] = [
     questionText: "Who is the speaker of this passage and who is being addressed? Speaker: Addressee:",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Jupiter, Venus", marks: 2 },
+    { id: "speaker", kind: "point", verbatim: "Jupiter", marks: 1 },
+    { id: "addressee", kind: "point", verbatim: "Venus", marks: 1 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -5779,10 +5761,9 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2025 HL Q3(c)",
     stem: "Read the passage below, which is taken from Book 1 of Virgil’s Aeneid.\n\nSince this trouble gnaws at my heart, I’ll speak and unroll the secret scroll of destiny – this son of yours will wage a mighty war in Italy, destroy proud peoples, and establish laws and city walls for his warriors…. But the boy Ascanius, surnamed Iulus – he was Ilus while the Ilian kingdom was a reality – will rule complete for thirty great circles of the turning months, and transfer his throne from its site at Lavinium, mighty in power, and will build the walls of Alba Longa… From this glorious source a Trojan Caesar will be born, who will bound the empire with Ocean…",
     questionText: "Give one other example of where Virgil uses propaganda in the Aeneid. Explain the significance of this propaganda to Augustan policy.",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 12,
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "One other example explained with specific significance to Augustan policy", marks: null },
-    { id: "r-2", kind: "point", verbatim: "1- 4 marks: valid example of propaganda", marks: null },
+    { id: "augustan-significance", kind: "criterion", verbatim: "One other example explained with specific significance to Augustan policy.", marks: 12, contextNote: "11- 12 marks: full, valid example, very good explanation, clear understanding of significance.\n\n8 - 10 marks: partial, valid example, good explanation, significance addressed .\n\n5-7 marks: incomplete, valid example, some explanation, significance not addressed.\n\n1- 4 marks: valid example of propaganda", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -5815,7 +5796,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do you consider to be the most important phrase or sentence that foreshadows the plot development in your chosen extract? Explain your answer with analysis of the play.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Analysis of language in any line or phrase, linked to plot development", marks: 12 },
+    { id: "plot-analysis", kind: "criterion", verbatim: "Analysis of language in any line or phrase, linked to plot development.", marks: 12, contextNote: "11- 12 marks: full - phrase/sentence, very good explanation, clear understanding of importance in wider context of plot development, good analysis.\n\n8 - 10 marks: partial - phrase/sentence, good explanation, addresses importance in context of plot development, some analysis.\n\n5-7 marks: incomplete - phrase/sentence, at least one good point, importance lacks specificity to plot development, some analysis.\n\n1- 4 marks: basic – phrase/sentence with at least one point made", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -5848,7 +5829,7 @@ export const CARDS: SecCard[] = [
     questionText: "Briefly explain how your chosen extract gives insight into the character of the speaker.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "One insight with specific reference to the extract", marks: 8 },
+    { id: "character-insight", kind: "criterion", verbatim: "One insight with specific reference to the extract.", marks: 8, contextNote: "8 marks – full, detailed answer.\n\n6 marks – partial, lacking detail.\n\n4 marks – very basic / generic, no detail, link to extract is lacking.", permittedMarks: [0,4,6,8] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -5881,7 +5862,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss the political importance of Roman entertainment, using evidence from this extract and your study of Roman spectacle.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Or attempt at discussion, some development, supported by both", marks: 12 },
+    { id: "political-discussion", kind: "criterion", verbatim: "Must refer to specific points from the extract and other studied evidence for top band.", marks: 12, contextNote: "11- 12 marks: full - very good discussion, high-level of development, supported by extract and other studied evidence\n\n8 - 10 marks: partial - good discussion, good development, supported by extract and other studied evidence\n\n5-7 marks: incomplete - good discussion, supported by extract or other studied evidence\nOr attempt at discussion, some development, supported by both\n\n1- 4 marks: basic – at least one valid point, supported by extract or other studied evidence", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -5914,7 +5895,7 @@ export const CARDS: SecCard[] = [
     questionText: "Do you think that modern forms of public entertainment have political importance? Give a reason for your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "only a yes or no answer, no other valid point made", marks: 8 },
+    { id: "modern-political-importance", kind: "criterion", verbatim: "One developed point for full marks.", marks: 8, contextNote: "May agree or disagree and can refer to any form of modern, public entertainment.\n\n8 marks – full, good point, some development, reference to political importance\n\n6 marks – partial, more general point(s), attempt at development\n\n4 marks – very basic, one valid point\n\n1 mark – only a yes or no answer, no other valid point made.", permittedMarks: [0,1,4,6,8] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -5947,7 +5928,7 @@ export const CARDS: SecCard[] = [
     questionText: "What two characteristics does your chosen extract reveal about the character of Alexander or Caesar? Support your answer with analysis of your chosen extract.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Any two characteristics of Alexander or Caesar with analysis of the extract", marks: 10 },
+    { id: "characteristics", kind: "criterion", verbatim: "Any two characteristics of Alexander or Caesar with analysis of the extract.", marks: 10, contextNote: "1-5 marks for each characteristic, based on quality of analysis.\n\n5 marks: full, valid characteristic, very good analysis of extract\n\n3 marks: partial, valid characteristic, good analysis of extract\n\n1 marks: basic, valid characteristic", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10], parts: [{"id":"characteristic-1","verbatim":"Characteristic 1","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"characteristic-2","verbatim":"Characteristic 2","marks":5,"permittedMarks":[0,1,2,3,4,5]}] },
     ],
     sourceMaterial: {
           "kind": "source-text",

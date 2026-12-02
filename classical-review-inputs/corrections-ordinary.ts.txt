@@ -1752,10 +1752,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 8(ii)", questionRef: "2021 OL Topic 8(ii) Q(b)",
     stem: "Photograph B on Paper X shows a relief sculpture from the Temple of Artemis at Korkyra.",
     questionText: "Where was this sculpture located originally on the temple? (You may use a labelled diagram as your answer.)",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "The sculpture is on the pediment of the temple", marks: null },
-    { id: "r-2", kind: "point", verbatim: "(Sketch can be used here.)", marks: null },
+    { id: "pediment", kind: "point", verbatim: "The sculpture is on the pediment of the temple.", marks: 10, contextNote: "(Sketch can be used here.)" },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -1788,7 +1787,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the period of Greek sculpture to which this piece belongs.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "This belongs to the Early Archaic period", marks: 10 },
+    { id: "r-1", kind: "point", verbatim: "This belongs to the Early Archaic period. C.660-580 BC.", marks: 10 },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -5029,9 +5028,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2023 OL Q9(a)",
     stem: "Read Text A and Text B below, which are taken from the Odyssey and the Aeneid.\n\nText A: The Odyssey, Book 5.\n\nOdysseus’ knees shook and his spirit failed. In anguish he reflected deeply: “Poor wretch that I am, what will become of me after all? …Three and four times blessed are those countrymen of mine who fell long ago on the broad plains of Troy in loyal service to the sons of Atreus. If only I too could have met my fate and died the day the Trojan hordes let fly at me with their bronze spears over Achilles’ corpse!”\n\nText B: The Aeneid, Book 1.\n\nAt once Aeneas, limbs limp in the chill of fear, groaning and lifting both his palms toward the stars cries out: “Three and four times blessed, my comrades lucky to die beneath the soaring walls of Troy—before their parents’ eyes! If only I’d gone down under your right hand— Diomedes, strongest Greek afield—and poured out my life on the battlegrounds of Troy!”",
     questionText: "Identify one emotion found in both texts. List one phrase from each text that helped you decide on this emotion. Emotion: Text A: Text B:",
-    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "for expression of valid emotion (e.g. fear, sadness, despair, overwhelmed, guilt, wants to die, etc.) 3 + 3 marks for phrase from each text conveying the emotion", marks: 4 },
+    { id: "emotion", kind: "point", verbatim: "for expression of valid emotion", marks: 4, contextNote: "(e.g. fear, sadness, despair, overwhelmed, guilt, wants to die, etc.)", openList: true },
+    { id: "phrases", kind: "criterion", verbatim: "phrase from each text conveying the emotion.", marks: 6, contextNote: "3 + 3 marks for phrase from each text conveying the emotion.", permittedMarks: [0,3,6], parts: [{"id":"text-a","verbatim":"Text A","marks":3,"permittedMarks":[0,3]},{"id":"text-b","verbatim":"Text B","marks":3,"permittedMarks":[0,3]}] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -5064,7 +5064,8 @@ export const CARDS: SecCard[] = [
     questionText: "Which hero, Odysseus or Aeneas, was better at overcoming challenges? Give reasons for your answer with reference to either the Odyssey or the Aeneid.",
     tariffModel: {"kind":"fixed"}, totalMarks: 13,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Opinion given, with clear explanation about one hero (may include both), supported by evidence. 1 mark for opinion", marks: 13 },
+    { id: "opinion", kind: "point", verbatim: "Opinion given", marks: 1 },
+    { id: "explanation", kind: "criterion", verbatim: "clear explanation about one hero (may include both), supported by evidence.", marks: 12, contextNote: "12 marks for explanation, banded.\n\nFull: 11-12\nPartial: 7-10\nVery Basic: 1-6", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -5430,7 +5431,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do Text A and Text B reveal about the relationship between Dido and Aeneas? Support your answer with an example from Text A and Text B.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "big change in tone from beginning to end; from love to hate", marks: 12 },
+    { id: "relationship", kind: "criterion", verbatim: "big change in tone from beginning to end; from love to hate.", marks: 12, contextNote: "12 marks, banded:\n\n1-6: very basic; 7-10: basic/incomplete; 11-12: partial/full (quality of analysis/ use of evidence from Text A and Text B).", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -5461,10 +5462,9 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2024 OL Q7(b)",
     stem: "Read Text A and Text B, which both come from Virgil’s Aeneid.\n\nText A: The Aeneid, Book 1.\n\nSidonian Dido was first amazed at the hero’s good looks,\nthen at his great misfortunes, and she spoke, saying:\n“Son of a goddess, what fate pursues you through all\nthese dangers? What force drives you to these barbarous shores?\nAre you truly that Aeneas whom kindly Venus bore to Trojan Anchises?”\n\nText B: The Aeneid, Book 4.\n\nOf her own accord Dido finally blames Aeneas with these words:\n“Faithless one, did you really think you could hide\nsuch wickedness, and vanish from my land in silence?\nWill my love not hold you, nor the pledge I once gave you,\nnor the promise that Dido will die a cruel death?”",
     questionText: "In your opinion, is Aeneas responsible for what happens to Dido? Give reasons for your answer based on your study of the Aeneid.",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 8,
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Aeneid)", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "• Indicative Material: Duty to Rome, stayed in Carthage making Dido think he would stay, Dido’s role as Queen before Aeneas arrived, role of gods/fate. o Blame can be one sided, must be supported by reference not simply personal response", marks: null, openList: true },
+    { id: "responsibility", kind: "criterion", verbatim: "Duty to Rome, stayed in Carthage making Dido think he would stay, Dido’s role as Queen before Aeneas arrived, role of gods/fate.", marks: 8, contextNote: "8 marks, banded:\n\n1-4: very basic/basic (general); 5-8: partial/full (specific details, link to wider context of Aeneid).\n\nBlame can be one sided, must be supported by reference not simply personal response.", permittedMarks: [0,1,2,3,4,5,6,7,8] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -5646,7 +5646,7 @@ export const CARDS: SecCard[] = [
     questionText: "Do you feel sympathy for any character in Euripides’ Medea or Sophocles’ Philoctetes? Support your answer with examples from your chosen text and/ or other scenes in the play you studied.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "How chosen character is treated by others, relationship with the Chorus, why did they act as they did", marks: 10 },
+    { id: "sympathy-response", kind: "criterion", verbatim: "based on development of opinion or amount of knowledge, at least one clear example", marks: 10, contextNote: "10 marks: partial/full\n\n5 marks: very basic\n\nIndicative Material: How chosen character is treated by others, relationship with the Chorus, why did they act as they did.", permittedMarks: [0,5,10] },
     ],
     sourceMaterial: {
           "kind": "source-text",

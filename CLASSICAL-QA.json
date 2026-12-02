@@ -19,15 +19,15 @@
   "nativeAttempt": "In-app browser host unavailable; native browser returned to active user browsing before card content appeared. No visual acceptance. Use isolated CI review.",
   "higherCardsHead": "4eb7f450dc994371a623a3c553c41196f892fa7b",
   "higherGeneratedInputSha256": "53dce713acea5817872a92f904dd86f94ae818bca106cfd8ba4bfbdcc250ee50",
-  "currentDesignCheckedThrough": "ba7a4e08ab5cc2d514925830e605adb6c94aa0eb",
-  "currentDesignNote": "Inspected MarkBank/frame/model paths remain unchanged through ba7a4e08a; the App diff adds the selected avatar only to StreakCelebration. Subject picker/streak changes do not enter this review route.",
+  "currentDesignCheckedThrough": "360a867dfe58cfad74ede05dcf837b8531704f68",
+  "currentDesignNote": "26 frame/reader/style files exact; Mark Bank session unchanged from2ae; six new changes concern Home/Dashboard/KnowledgeTree. See current-design-360a867df.json.",
   "currentRunBatches": [
-    "extended"
+    "corrections"
   ],
-  "currentRunLayoutCases": 4,
+  "currentRunLayoutCases": 112,
   "priorCompletedRun": 46766945787,
-  "releaseDeckProvenanceHead": "85e602f4e32bc1f20a32f286d5e541c7e1a88da7",
-  "releaseDeckProvenanceReason": "Run required markBankDeck.test.ts against the exact release head with all asset files; local sparse checkout deliberately omits other subjects’ figures.",
+  "releaseDeckProvenanceHead": "534a24e3cd67ea1e873d36ab79cd478f42ee8ff0",
+  "releaseDeckProvenanceReason": "Run required markBankDeck.test.ts against the exact release head with all asset files; local sparse checkout deliberately omits other subjects\u2019 figures.",
   "priorCompletedBrowserRun": 46773935085,
   "priorCompletedHigherBrowserRun": 46776450868,
   "selectorRepair": "The actual printed-question Enlarge button is labelled Enlarge: Printed question; previous selector incorrectly requested Figure. No app behavior changed.",
@@ -39,8 +39,8 @@
   ],
   "sharedIntegrationScope": "MarkBank source files only, applied with three-way reconciliation preserving existing approved design classes/buttons. No production release of these QA integrations. A structural answerPresentation check preserves the audit reference guard without importing its unrelated earlier model/feature; this matrix certifies Classical paths only.",
   "correctionGeneratedInputs": {
-    "higher": "7beabe2902130b2a60ad091ea736e263e2a1b7b62cec917cf9c5699f9393b926",
-    "ordinary": "3978489dc2e040f4479e9e240b51c4b6d7caf7833ea0281cd48aa2a9fe9ecb43"
+    "higher": "872640a2da6f5970f91125d51d9bf16f60250f41ce172277dc6e6a055a9e3ceb",
+    "ordinary": "3db774219792013f70eed69dbb50c16a1393a3a95c7f3ee7b90a9030480815b6"
   },
   "priorCompletedGridBrowserRun": 46779607358,
   "guidanceFullDeckProvenanceRun": 46779607358,
@@ -54,8 +54,7 @@
   "responsesGeneratedInputSha256": "3eb421cce44f4120799b0071f64040bf33ea0725dc4062d098626e433de8c88f",
   "priorCompleted80ModeRun": 46784048312,
   "knownPendingSharedFindings": [
-    "Criterion-parts untouched header displays 0m of total before any selection.",
-    "Criterion-only numeric assessment retains point-checkbox instruction copy."
+    "Shared numeric copy #482 has been replayed in QA; its audit-owner production release remains pending."
   ],
   "sectionAHead": "29fb8ed7db794575f24238b7e0d29a8d084c863d",
   "priorCompletedResponsesRun": 46787148866,
@@ -65,13 +64,16 @@
   "extendedGeneratedInputSha256": "f1972eb80eb8e67bfb3b2186ea63338fbeea310d28e35387f29c7b51ce3583d0",
   "priorCompletedFinalSectionARun": 46790502506,
   "activeReplay20261202": {
-    "source": "a35fae4f4e05c6d58790833fef37286d6f1a0c3e",
+    "source": "534a24e3cd67ea1e873d36ab79cd478f42ee8ff0",
     "batch": "corrections",
     "cards": 28,
     "modes": 112,
     "authoritativeProvenance": "classical-review-inputs/corrections-20261202-provenance.json",
     "numericDependency": "#482/635f874d",
     "noLiveOrFinalVisualAcceptance": true,
-    "paragraphFollowupCards": 18
+    "paragraphFollowupCards": 18,
+    "answerFollowupCards": 19,
+    "guidanceParagraphCaptures": 54,
+    "currentDesign": "360a867dfe58cfad74ede05dcf837b8531704f68"
   }
 }
