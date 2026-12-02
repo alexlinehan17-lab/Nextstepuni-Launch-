@@ -8760,4 +8760,900 @@ export const CARDS: SecCard[] = [
           "presentationNote": "The original printed source required for this question."
     },
   } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2010 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2010-ol-t8ia-identify", topicId: "classical-studies-legacy-8", conceptId: "identify-temple-photograph-a",
+    section: "Topic 8(i)", questionRef: "2010 OL Topic 8(i) Q(a) — identify",
+    questionText: "Identify the temple shown in Photograph A on Paper X",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "answer", kind: "point", verbatim: "The Parthenon", marks: 5 },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.058,
+                            0.554,
+                            0.5685,
+                            0.575
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Photograph A",
+                "title": "Photograph A",
+                "pages": [
+                      1
+                ],
+                "regions": [
+                      {
+                            "p": 1,
+                            "r": [
+                                  0.04,
+                                  0.21,
+                                  0.9,
+                                  0.74
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008GLP004EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission. Photographs A, B, C and D are taken from A handbook of Greek Art, G. Richter, Phaidon Press.",
+                "presentationNote": "The original printed material required for this question."
+          },
+          {
+                "kind": "marking-scheme",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The published marking guidance for this question",
+                "pages": [
+                      15,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.354,
+                                  0.1545,
+                                  0.507,
+                                  0.176
+                            ]
+                      },
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.262,
+                                  0.1545,
+                                  0.35,
+                                  0.176
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.143,
+                                  0.123,
+                                  0.84,
+                                  0.151
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008GLP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance for this question, including its applicable general instruction.",
+                "documentKind": "scheme"
+          }
+    ],
+    questionFigure: {
+          "candId": "classical-studies-2010-ol-photograph-a",
+          "src": "/exam-figures/classical-studies/classical-studies-2010-ol-photograph-a.png",
+          "srcHash": "76ceb8b80a10d449dbf32cdf5da3753f",
+          "alt": "Photograph A. The complete temple shown on Paper X.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission. Photographs A, B, C and D are taken from A handbook of Greek Art, G. Richter, Phaidon Press.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2010 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2010-ol-t8ia-location", topicId: "classical-studies-legacy-8", conceptId: "locate-temple-photograph-a",
+    section: "Topic 8(i)", questionRef: "2010 OL Topic 8(i) Q(a) — location",
+    stem: "the temple shown in Photograph A on Paper X",
+    questionText: "and say where it is located.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "answer", kind: "point", verbatim: "Acropolis (5) or Athens (5).", marks: 5 },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.2075,
+                            0.554,
+                            0.5685,
+                            0.575
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.5695,
+                            0.554,
+                            0.779,
+                            0.575
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Photograph A",
+                "title": "Photograph A",
+                "pages": [
+                      1
+                ],
+                "regions": [
+                      {
+                            "p": 1,
+                            "r": [
+                                  0.04,
+                                  0.21,
+                                  0.9,
+                                  0.74
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008GLP004EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission. Photographs A, B, C and D are taken from A handbook of Greek Art, G. Richter, Phaidon Press.",
+                "presentationNote": "The original printed material required for this question."
+          },
+          {
+                "kind": "marking-scheme",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The published marking guidance for this question",
+                "pages": [
+                      15,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.508,
+                                  0.1545,
+                                  0.734,
+                                  0.176
+                            ]
+                      },
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.262,
+                                  0.1545,
+                                  0.35,
+                                  0.176
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.143,
+                                  0.123,
+                                  0.84,
+                                  0.151
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008GLP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance for this question, including its applicable general instruction.",
+                "documentKind": "scheme"
+          }
+    ],
+    questionFigure: {
+          "candId": "classical-studies-2010-ol-photograph-a",
+          "src": "/exam-figures/classical-studies/classical-studies-2010-ol-photograph-a.png",
+          "srcHash": "76ceb8b80a10d449dbf32cdf5da3753f",
+          "alt": "Photograph A. The complete temple shown on Paper X.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission. Photographs A, B, C and D are taken from A handbook of Greek Art, G. Richter, Phaidon Press.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2010 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2010-ol-t8ib", topicId: "classical-studies-legacy-8", conceptId: "temple-construction-stone",
+    section: "Topic 8(i)", questionRef: "2010 OL Topic 8(i) Q(b)",
+    stem: "the temple shown in Photograph A on Paper X",
+    questionText: "Which type of stone was used in its construction?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "answer", kind: "point", verbatim: "Marble.", marks: 5 },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.2075,
+                            0.554,
+                            0.5685,
+                            0.575
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.106,
+                            0.5745,
+                            0.929,
+                            0.595
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Photograph A",
+                "title": "Photograph A",
+                "pages": [
+                      1
+                ],
+                "regions": [
+                      {
+                            "p": 1,
+                            "r": [
+                                  0.04,
+                                  0.21,
+                                  0.9,
+                                  0.74
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008GLP004EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission. Photographs A, B, C and D are taken from A handbook of Greek Art, G. Richter, Phaidon Press.",
+                "presentationNote": "The original printed material required for this question."
+          },
+          {
+                "kind": "marking-scheme",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The published marking guidance for this question",
+                "pages": [
+                      15,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.202,
+                                  0.1865,
+                                  0.42,
+                                  0.208
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.143,
+                                  0.123,
+                                  0.84,
+                                  0.151
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008GLP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance for this question, including its applicable general instruction.",
+                "documentKind": "scheme"
+          }
+    ],
+    questionFigure: {
+          "candId": "classical-studies-2010-ol-photograph-a",
+          "src": "/exam-figures/classical-studies/classical-studies-2010-ol-photograph-a.png",
+          "srcHash": "76ceb8b80a10d449dbf32cdf5da3753f",
+          "alt": "Photograph A. The complete temple shown on Paper X.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission. Photographs A, B, C and D are taken from A handbook of Greek Art, G. Richter, Phaidon Press.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2010 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2010-ol-t8ic", topicId: "classical-studies-legacy-8", conceptId: "temple-description-correct-architectural-terms",
+    section: "Topic 8(i)", questionRef: "2010 OL Topic 8(i) Q(c)",
+    stem: "the temple shown in Photograph A on Paper X",
+    questionText: "Give a description of this temple using correct architectural terms.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 25,
+    rows: [
+    { id: "features", kind: "anyN", verbatim: "Candidates should be able to include at least four features", marks: null, contextNote: "NB Answers may contain valid points other than those listed.", openList: true, group: {"claimMax":4,"perOption":7,"options":["Doric pillars","pediments","metopes","triglyphs","naos","pronaos","opisthodomus","frieze","styobate","stereobate"],"perOptionSteps":[7,6,6,6]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.2075,
+                            0.554,
+                            0.5685,
+                            0.575
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.106,
+                            0.5945,
+                            0.929,
+                            0.615
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Photograph A",
+                "title": "Photograph A",
+                "pages": [
+                      1
+                ],
+                "regions": [
+                      {
+                            "p": 1,
+                            "r": [
+                                  0.04,
+                                  0.21,
+                                  0.9,
+                                  0.74
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008GLP004EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission. Photographs A, B, C and D are taken from A handbook of Greek Art, G. Richter, Phaidon Press.",
+                "presentationNote": "The original printed material required for this question."
+          },
+          {
+                "kind": "marking-scheme",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The published marking guidance for this question",
+                "pages": [
+                      15,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.202,
+                                  0.2185,
+                                  0.825,
+                                  0.304
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.143,
+                                  0.123,
+                                  0.84,
+                                  0.151
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008GLP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance for this question, including its applicable general instruction.",
+                "documentKind": "scheme"
+          }
+    ],
+    questionFigure: {
+          "candId": "classical-studies-2010-ol-photograph-a",
+          "src": "/exam-figures/classical-studies/classical-studies-2010-ol-photograph-a.png",
+          "srcHash": "76ceb8b80a10d449dbf32cdf5da3753f",
+          "alt": "Photograph A. The complete temple shown on Paper X.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission. Photographs A, B, C and D are taken from A handbook of Greek Art, G. Richter, Phaidon Press.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2010 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2010-ol-t8id", topicId: "classical-studies-legacy-8", conceptId: "ionic-feature-temple",
+    section: "Topic 8(i)", questionRef: "2010 OL Topic 8(i) Q(d)",
+    stem: "the temple shown in Photograph A on Paper X",
+    questionText: "Identify one Ionic feature in this temple.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "features", kind: "anyN", verbatim: "The most obvious Ionic feature is", marks: null, contextNote: "NB Answers may contain valid points other than those listed.", openList: true, group: {"claimMax":1,"perOption":10,"options":["the continuous frieze inside the colonnade."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.2075,
+                            0.554,
+                            0.5685,
+                            0.575
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.106,
+                            0.6145,
+                            0.929,
+                            0.635
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Photograph A",
+                "title": "Photograph A",
+                "pages": [
+                      1
+                ],
+                "regions": [
+                      {
+                            "p": 1,
+                            "r": [
+                                  0.04,
+                                  0.21,
+                                  0.9,
+                                  0.74
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008GLP004EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission. Photographs A, B, C and D are taken from A handbook of Greek Art, G. Richter, Phaidon Press.",
+                "presentationNote": "The original printed material required for this question."
+          },
+          {
+                "kind": "marking-scheme",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The published marking guidance for this question",
+                "pages": [
+                      15,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.202,
+                                  0.3145,
+                                  0.821,
+                                  0.368
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.143,
+                                  0.123,
+                                  0.84,
+                                  0.151
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008GLP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance for this question, including its applicable general instruction.",
+                "documentKind": "scheme"
+          }
+    ],
+    questionFigure: {
+          "candId": "classical-studies-2010-ol-photograph-a",
+          "src": "/exam-figures/classical-studies/classical-studies-2010-ol-photograph-a.png",
+          "srcHash": "76ceb8b80a10d449dbf32cdf5da3753f",
+          "alt": "Photograph A. The complete temple shown on Paper X.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission. Photographs A, B, C and D are taken from A handbook of Greek Art, G. Richter, Phaidon Press.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2010 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2010-ol-t8iiia", topicId: "classical-studies-legacy-8", conceptId: "important-event-parthenon-frieze",
+    section: "Topic 8(iii)", questionRef: "2010 OL Topic 8(iii) Q(a)",
+    stem: "Photograph C shows part of the Parthenon Frieze.",
+    questionText: "What important event is depicted in the frieze?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "answer", kind: "point", verbatim: "The Panathenaic Procession.", marks: 5 },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.107,
+                            0.7425,
+                            0.497,
+                            0.763
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.106,
+                            0.7645,
+                            0.929,
+                            0.785
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Photograph C",
+                "title": "Photograph C",
+                "pages": [
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.04,
+                                  0.02,
+                                  0.9,
+                                  0.26
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008GLP004EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission. Photographs A, B, C and D are taken from A handbook of Greek Art, G. Richter, Phaidon Press.",
+                "presentationNote": "The original printed material required for this question."
+          },
+          {
+                "kind": "marking-scheme",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The published marking guidance for this question",
+                "pages": [
+                      15,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.145,
+                                  0.601,
+                                  0.585,
+                                  0.623
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.143,
+                                  0.123,
+                                  0.84,
+                                  0.151
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008GLP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance for this question, including its applicable general instruction.",
+                "documentKind": "scheme"
+          }
+    ],
+    questionFigure: {
+          "candId": "classical-studies-2010-ol-photograph-c",
+          "src": "/exam-figures/classical-studies/classical-studies-2010-ol-photograph-c.png",
+          "srcHash": "97c89738ae118979e2d59a767f9e7eb6",
+          "alt": "Photograph C. The complete sculpture shown on Paper X.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission. Photographs A, B, C and D are taken from A handbook of Greek Art, G. Richter, Phaidon Press.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2010 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2010-ol-t8iiic", topicId: "classical-studies-legacy-8", conceptId: "sculptor-sense-of-movement-frieze",
+    section: "Topic 8(iii)", questionRef: "2010 OL Topic 8(iii) Q(c)",
+    stem: "Photograph C shows part of the Parthenon Frieze.",
+    questionText: "In your opinion, how has the sculptor conveyed a sense of movement in this piece?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "features", kind: "anyN", verbatim: "Any two points based on the photograph.", marks: null, contextNote: "NB Answers may contain valid points other than those listed.", openList: true, group: {"claimMax":2,"perOption":10,"options":["The extraordinary carving of the horses’ legs in a variety of positions","the arm of the last rider","the turning of the horses’ heads."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.107,
+                            0.7425,
+                            0.497,
+                            0.763
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.106,
+                            0.8045,
+                            0.929,
+                            0.825
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Photograph C",
+                "title": "Photograph C",
+                "pages": [
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.04,
+                                  0.02,
+                                  0.9,
+                                  0.26
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008GLP004EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission. Photographs A, B, C and D are taken from A handbook of Greek Art, G. Richter, Phaidon Press.",
+                "presentationNote": "The original printed material required for this question."
+          },
+          {
+                "kind": "marking-scheme",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The published marking guidance for this question",
+                "pages": [
+                      15,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.202,
+                                  0.6805,
+                                  0.839,
+                                  0.766
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.143,
+                                  0.123,
+                                  0.84,
+                                  0.151
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008GLP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance for this question, including its applicable general instruction.",
+                "documentKind": "scheme"
+          }
+    ],
+    questionFigure: {
+          "candId": "classical-studies-2010-ol-photograph-c",
+          "src": "/exam-figures/classical-studies/classical-studies-2010-ol-photograph-c.png",
+          "srcHash": "97c89738ae118979e2d59a767f9e7eb6",
+          "alt": "Photograph C. The complete sculpture shown on Paper X.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission. Photographs A, B, C and D are taken from A handbook of Greek Art, G. Richter, Phaidon Press.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2010 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2010-ol-t8iiid", topicId: "classical-studies-legacy-8", conceptId: "location-frieze-temple",
+    section: "Topic 8(iii)", questionRef: "2010 OL Topic 8(iii) Q(d)",
+    stem: "Photograph C shows part of the Parthenon Frieze.",
+    questionText: "Where on the temple was the frieze located?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "answer", kind: "point", verbatim: "It ran along the four sides inside the colonnade.", marks: 10 },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.107,
+                            0.7425,
+                            0.497,
+                            0.763
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.106,
+                            0.8245,
+                            0.929,
+                            0.845
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Photograph C",
+                "title": "Photograph C",
+                "pages": [
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.04,
+                                  0.02,
+                                  0.9,
+                                  0.26
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008GLP004EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission. Photographs A, B, C and D are taken from A handbook of Greek Art, G. Richter, Phaidon Press.",
+                "presentationNote": "The original printed material required for this question."
+          },
+          {
+                "kind": "marking-scheme",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The published marking guidance for this question",
+                "pages": [
+                      15,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.202,
+                                  0.776,
+                                  0.741,
+                                  0.798
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.143,
+                                  0.123,
+                                  0.84,
+                                  0.151
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008GLP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance for this question, including its applicable general instruction.",
+                "documentKind": "scheme"
+          }
+    ],
+    questionFigure: {
+          "candId": "classical-studies-2010-ol-photograph-c",
+          "src": "/exam-figures/classical-studies/classical-studies-2010-ol-photograph-c.png",
+          "srcHash": "97c89738ae118979e2d59a767f9e7eb6",
+          "alt": "Photograph C. The complete sculpture shown on Paper X.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission. Photographs A, B, C and D are taken from A handbook of Greek Art, G. Richter, Phaidon Press.",
+          "includesPrompt": false
+    },
+  } as SecCard,
 ];

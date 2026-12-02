@@ -1,0 +1,47 @@
+{
+  "at": "2026-12-02T15:20:15.011869+00:00",
+  "status": "COMMITTED_SOURCE_QA_INPUTS",
+  "sourceHead": "dd131994cb9b97ac5629cc2585a716c63de62ad7",
+  "sourceBase": "37e5131da30cd4083e855de55f88d1d6fa1e07e7",
+  "sourceFinalChecksPending": false,
+  "literalSuccessorIndependentReviewPending": false,
+  "approvedDesign": "901ec6850a14a0dfa882ef6b58613720b5a9186f",
+  "approvedQAParent": "a603d533ab1745ada885e633d55ba525832b135c",
+  "exactSourceOverlays": {
+    "components/MarkBank/cards/classical-studies/higher.ts": "e737a18cb43f3bd9372bf1bd3d9bd8dd56ac8323da5d5bdb43f25eeee4addf78",
+    "components/MarkBank/cards/classical-studies/ordinary.ts": "1abd9434a49bdf14d05d9d7e37d1ed264a5e674b0d64802ae052048611de22a9",
+    "components/MarkBank/cards/sizes.json": "7f2c228edf613c73d9212f85ce4532a14926dd54f5c0dd27a1d9b4af3531fdd7",
+    "data/atlasModel/classical-studies.json": "9134b9fae23d4aa546a8d42e27ebe2d65e5f2011e1984e75b6e1f3ec8d6758f0",
+    "components/MarkBank/figures-classical-studies.json": "01f7a0a4a9519cf9082c485b0f9987726b800fe34002b2477f01d48f27b04cb3",
+    "test/classical2010OrdinaryTemples.test.tsx": "79d9d58439cbaf91d16cc667a758ec4b3e360cc2c2a4b76d972fc702da8e0191",
+    "public/exam-figures/classical-studies/classical-studies-2010-ol-photograph-a.png": "ba169e258f54e0219702a3d4bf9beda3a4cc4854daf663d12ba89c103bad0952",
+    "public/exam-figures/classical-studies/classical-studies-2010-ol-photograph-c.png": "8d74083de9c2b07a2f70b1a40bdfe606bee2426655dbcab65f7239600a57083c"
+  },
+  "cards": 8,
+  "modes": 32,
+  "batch": "ordinaryTemples2010",
+  "readerSourcesPerCard": 3,
+  "questionReadersBeforeReveal": 2,
+  "schemeReadersAfterReveal": 1,
+  "schemePagesPerCard": 2,
+  "sharedReaderReplay": "temples-reader-harness.json",
+  "notForMerge": true,
+  "visualAccepted": false,
+  "releaseFinalCIPending": true,
+  "localChecks": {
+    "tests": 464,
+    "suites": 11,
+    "types": "PASS",
+    "scopedLint": "PASS",
+    "canonical": 639,
+    "drops": 0
+  },
+  "approvedFrameLocalChecks": {
+    "tests": 11,
+    "types": "PASS",
+    "scopedLint": "PASS",
+    "sparseTypeFixtureFailuresRetained": true,
+    "exactHEADFixturesRestored": 442,
+    "appFrameChanged": false
+  }
+}

@@ -11,14 +11,14 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
-          ref: eac94a9936ba97b85d47832ae9e6c95a15d8c9c2
+          ref: dd131994cb9b97ac5629cc2585a716c63de62ad7
       - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
         with:
           node-version: 22
           cache: npm
       - run: npm ci
       - name: Verify the exact release deck with the full source asset checkout
-        run: npx --no-install vitest run test/markBankDeck.test.ts test/curriculumRegistry.test.ts test/markBankCardPreservation.test.ts test/classical2010Temples.test.tsx test/markBankSourceMaterialReader.test.tsx test/markBankSourceDocument.test.ts --maxWorkers=1
+        run: npx --no-install vitest run test/markBankDeck.test.ts test/curriculumRegistry.test.ts test/markBankCardPreservation.test.ts test/classical2010OrdinaryTemples.test.tsx test/markBankSourceMaterialReader.test.tsx test/markBankSourceDocument.test.ts --maxWorkers=1
   classical-review:
     runs-on: ubuntu-latest
     timeout-minutes: 60
@@ -30,20 +30,20 @@ jobs:
           cache: npm
       - run: npm ci
       - name: Verify own scheme gating in the approved frame
-        run: npx --no-install vitest run test/classical2010Temples.test.tsx --maxWorkers=1
+        run: npx --no-install vitest run test/classical2010OrdinaryTemples.test.tsx --maxWorkers=1
       - name: Install isolated browser tools
         run: |
           npm install --prefix "$RUNNER_TEMP/classical-browser" --no-package-lock --ignore-scripts playwright@1.63.0
           node "$RUNNER_TEMP/classical-browser/node_modules/playwright/cli.js" install --with-deps chromium
-      - name: Review six2010 temple tasks with all own readers and published awards
+      - name: Review eight2010 Ordinary temple tasks with all own readers and published awards
         run: |
-          cp classical-review-inputs/temples-higher.ts.txt components/MarkBank/cards/classical-studies/higher.ts
-          cp classical-review-inputs/temples-ordinary.ts.txt components/MarkBank/cards/classical-studies/ordinary.ts
+          cp classical-review-inputs/ordinary2010-higher.ts.txt components/MarkBank/cards/classical-studies/higher.ts
+          cp classical-review-inputs/ordinary2010-ordinary.ts.txt components/MarkBank/cards/classical-studies/ordinary.ts
           node classical-review-inputs/verify-browser.mjs
         env:
           PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/classical-browser/node_modules/playwright/index.mjs
           CLASSICAL_BROWSER_OUTPUT: ${{ runner.temp }}/classical-review
-          CLASSICAL_BATCH: temples2010
+          CLASSICAL_BATCH: ordinaryTemples2010
       - name: Upload screenshots and findings
         if: always()
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a

@@ -172,5 +172,17 @@
     "md5": "b4d690786233b79d13a3eebb4dce6aa0",
     "alt": "Photograph D. The complete temple plan and scale shown on Paper X.",
     "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level, Paper X — © State Examinations Commission."
+  },
+  "classical-studies-2010-ol-photograph-a": {
+    "src": "/exam-figures/classical-studies/classical-studies-2010-ol-photograph-a.png",
+    "md5": "76ceb8b80a10d449dbf32cdf5da3753f",
+    "alt": "Photograph A. The complete temple shown on Paper X.",
+    "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission. Photographs A, B, C and D are taken from A handbook of Greek Art, G. Richter, Phaidon Press."
+  },
+  "classical-studies-2010-ol-photograph-c": {
+    "src": "/exam-figures/classical-studies/classical-studies-2010-ol-photograph-c.png",
+    "md5": "97c89738ae118979e2d59a767f9e7eb6",
+    "alt": "Photograph C. The complete sculpture shown on Paper X.",
+    "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission. Photographs A, B, C and D are taken from A handbook of Greek Art, G. Richter, Phaidon Press."
   }
 }
