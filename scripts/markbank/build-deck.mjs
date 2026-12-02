@@ -41,6 +41,7 @@ import { audioMaterialFault, audioQuestionPaperFileid } from './audioMaterial.mj
 import { videoMaterialFault } from './videoMaterial.mjs';
 import { withLiveConceptId } from './liveConceptIds.mjs';
 import { sourceBindingRegions } from './sourceBindingRegions.mjs';
+import { ancientGreekPhotoChoiceFault } from './ancientGreekPhotoChoice.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 
@@ -1826,6 +1827,38 @@ const seenHash = new Map();
 let unresolvedPapers = 0;
 
 for (const c of cards) {
+  // The reviewed photograph choice has priced response components, while
+  // its indicative examples remain prose. Use the existing grouped rubric
+  // renderer, with a source-specific gate; do not broaden other rubric paths.
+  if (c.kind === 'rubric' && SUBJECT_ID === 'ancient-greek' && c.rubric?.system === 'language-points') {
+    if (seenId.has(c.id)) { dropped.push(`${c.id}: duplicate id`); continue; }
+    const scheme = schemeFor(SUBJECT_ID, c);
+    const fault = badQuestion(c.questionText, c) || ancientGreekPhotoChoiceFault(c, scheme);
+    if (fault) { dropped.push(`${c.id}: ${fault}`); continue; }
+    const sources = [c.sourceMaterial, ...(c.additionalSourceMaterials ?? [])];
+    const sourceFault = sources.map((source, i) => sourceMaterialFault(source, `source[${i}]`)).find(Boolean);
+    if (sourceFault) { dropped.push(`${c.id}: ${sourceFault}`); continue; }
+    repairGlyphs(c);
+    const mangled = mangledText(c);
+    if (mangled) { dropped.push(`${c.id}: ${mangled}`); continue; }
+    const fileid = resolvePaperFileid(SUBJECT_ID, c.year, c.level, c.section);
+    if (!fileid) { dropped.push(`${c.id}: no original paper in the index`); continue; }
+    seenId.add(c.id);
+    out.push({ id: c.id, level: c.level, code: `  {
+    ...base, kind: "rubric",
+    year: ${c.year}, level: ${q(c.level)},
+    paperFileid: ${q(fileid)},
+    schemeCitation: ${q(`Allocation and indicative guidance quoted from the SEC marking scheme, Ancient Greek 2023 Higher Level, pp.5,8 — © State Examinations Commission.`)},
+    id: ${q(c.id)}, topicId: ${q(c.topicId)}, conceptId: ${q(c.conceptId)},
+    section: ${q(c.section)}, questionRef: ${q(c.questionRef)},
+    stem: ${q(c.stem)}, questionText: ${q(c.questionText)},
+    totalMarks: ${c.totalMarks},
+    rubric: ${JSON.stringify(c.rubric, null, 6).replace(/\n/g, '\n    ')},
+    sourceMaterial: ${JSON.stringify(c.sourceMaterial, null, 6).replace(/\n/g, '\n    ')},
+    additionalSourceMaterials: ${JSON.stringify(c.additionalSourceMaterials, null, 6).replace(/\n/g, '\n    ')},
+  } as SecCard,` });
+    continue;
+  }
   /* An unseen translation marked unit by unit (Latin): a RUBRIC card of its
    * own system, with its own gate. Only a card authored with
    * rubric.system 'translation' takes this path, so every other deck,

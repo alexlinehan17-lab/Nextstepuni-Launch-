@@ -59546,5 +59546,259 @@
     ]
    }
   }
- }
+ },
+  "ancient-greek": {
+    "agr-2022-hl-b-q3-ii-g": {
+      "reason": "CARD-STANDARD section5: separately priced scansion6 and metre4 are separately practicable tasks. Preserve the existing identity for scansion, add one metre identity; every other original authored card stays unchanged. All readers are clipped to their own clause, allocation and answer; both keep the necessary first Greek line.",
+      "set": {
+        "questionFigureKey": "ancient-greek-2022-HL-q3Bii-g-first-line-20261202",
+        "questionFigureIncludesPrompt": false,
+        "rows": [
+          {
+            "id": "scansion",
+            "kind": "point",
+            "verbatim": "– – u – | u – u – | – – u –",
+            "marks": 6
+          }
+        ],
+        "additionalSourceMaterials": [
+          {
+            "kind": "marking-scheme",
+            "documentKind": "scheme",
+            "displayInline": false,
+            "label": "ORIGINAL MARKING GUIDANCE",
+            "title": "2022 HL Section B Q3(ii)(g) — scansion",
+            "pages": [
+              5,
+              7
+            ],
+            "regions": [
+              {
+                "p": 5,
+                "r": [
+                  0.21166667,
+                  0.39672652,
+                  0.31666006,
+                  0.4204826
+                ]
+              },
+              {
+                "p": 7,
+                "r": [
+                  0.1444844,
+                  0.85273159,
+                  0.43177315,
+                  0.87410926
+                ]
+              }
+            ],
+            "sourceFileid": "LC007ALP000EV",
+            "attribution": "SEC Ancient Greek 2022 Higher Level marking scheme — © State Examinations Commission.",
+            "presentationNote": "The original allocation and guidance for this question only."
+          }
+        ],
+        "questionText": "Scan the first line in the passage above. Mark the quantities",
+        "totalMarks": 6,
+        "stem": null,
+        "notes": "The scheme separately allocates6 marks to scansion and4 to naming the metre. This existing identity retains the scansion task; the metre task is agr-2022-hl-b-q3-ii-g-metre. Original combined total10 preserved across the two tasks."
+      }
+    },
+    "agr-2023-hl-q4-viii": {
+      "reason": "Keep one complete printed any-two task with all three photographs; every reader contains only its own question or scheme. Restore the original5 + (5 + 5) allocation for each chosen option, without pricing indicative examples or creating combination cards.",
+      "set": {
+        "notes": "Any TWO photographs; each option has the printed5 + (5 + 5) allocation. Identification earns5; the developed response has two5-mark awards. Scheme examples are unpriced guidance. The existing identity, complete question and total30 remain.",
+        "additionalSourceMaterials": [
+          {
+            "kind": "marking-scheme",
+            "documentKind": "scheme",
+            "displayInline": false,
+            "label": "ORIGINAL MARKING GUIDANCE",
+            "title": "2023 HL Q4(viii) — any two photographs",
+            "pages": [
+              5,
+              8
+            ],
+            "regions": [
+              {
+                "p": 5,
+                "r": [
+                  0.08736266,
+                  0.58432304,
+                  0.29736905,
+                  0.64251781
+                ]
+              },
+              {
+                "p": 8,
+                "r": [
+                  0.09072276,
+                  0.67672209,
+                  0.90050742,
+                  0.80285036
+                ]
+              }
+            ],
+            "sourceFileid": "LC007ALP000EV",
+            "attribution": "SEC Ancient Greek 2023 Higher Level marking scheme — © State Examinations Commission.",
+            "presentationNote": "The original allocation and guidance for this question only."
+          }
+        ],
+        "kind": "rubric",
+        "rows": null,
+        "tariffModel": null,
+        "rubric": {
+          "system": "language-points",
+          "count": 2,
+          "taskRequirements": [
+            "Look at Photographs A, B and C below and answer any two of the following questions:",
+            "(a) 5 + (5 + 5)",
+            "(b) 5 + (5 + 5)",
+            "(c) 5 + (5 + 5)"
+          ],
+          "groups": [
+            {
+              "id": "a",
+              "label": "Photograph A",
+              "rows": [],
+              "criteria": [
+                {
+                  "id": "a-identification",
+                  "label": "Type of building",
+                  "maxMarks": 5,
+                  "permittedMarks": [
+                    0,
+                    5
+                  ],
+                  "guidance": [
+                    "Theatre"
+                  ]
+                },
+                {
+                  "id": "a-response",
+                  "label": "Features and their functions",
+                  "maxMarks": 10,
+                  "permittedMarks": [
+                    0,
+                    5,
+                    10
+                  ],
+                  "guidance": [
+                    "Photo A Theatre: Theatron, Orchestra, Skene, Parodos, Exodos, Altar. Seating set into a hill, good acoustics."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "b",
+              "label": "Photograph B",
+              "rows": [],
+              "criteria": [
+                {
+                  "id": "b-identification",
+                  "label": "Red Figure or Black Figure",
+                  "maxMarks": 5,
+                  "permittedMarks": [
+                    0,
+                    5
+                  ],
+                  "guidance": [
+                    "Red figure"
+                  ]
+                },
+                {
+                  "id": "b-response",
+                  "label": "Evaluation of the scene",
+                  "maxMarks": 10,
+                  "permittedMarks": [
+                    0,
+                    5,
+                    10
+                  ],
+                  "guidance": [
+                    "Photo B Red figure vase comment may include: composition, poses, framing, proportion, details of figures and the action portrayed."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c",
+              "label": "Photograph C",
+              "rows": [],
+              "criteria": [
+                {
+                  "id": "c-identification",
+                  "label": "Period",
+                  "maxMarks": 5,
+                  "permittedMarks": [
+                    0,
+                    5
+                  ],
+                  "guidance": [
+                    "the beginning of the Classical period"
+                  ]
+                },
+                {
+                  "id": "c-response",
+                  "label": "Opinion and explanation",
+                  "maxMarks": 10,
+                  "permittedMarks": [
+                    0,
+                    5,
+                    10
+                  ],
+                  "guidance": [
+                    "Photo C The Artemision Bronze of Zeus/Poseidon from the beginning of the Classical period. Free standing, pose, emphasis on the human form, male nude, musculature, idealised but naturalistic"
+                  ]
+                }
+              ]
+            }
+          ],
+          "markingGuideNote": "Each chosen photograph is marked 5 + (5 + 5). Assess the identification and the developed response against the original guidance. The examples are guidance, not a checklist of separately priced answers."
+        }
+      }
+    },
+    "agr-2022-hl-b-q3-ii-g-metre": {
+      "reason": "CARD-STANDARD section5: separately priced scansion6 and metre4 are separately practicable tasks. Preserve the existing identity for scansion, add one metre identity; every other original authored card stays unchanged. All readers are clipped to their own clause, allocation and answer; both keep the necessary first Greek line.",
+      "set": {
+        "questionFigureKey": "ancient-greek-2022-HL-q3Bii-g-first-line-20261202",
+        "questionFigureIncludesPrompt": false,
+        "additionalSourceMaterials": [
+          {
+            "kind": "marking-scheme",
+            "documentKind": "scheme",
+            "displayInline": false,
+            "label": "ORIGINAL MARKING GUIDANCE",
+            "title": "2022 HL Section B Q3(ii)(g) — metre",
+            "pages": [
+              5,
+              7
+            ],
+            "regions": [
+              {
+                "p": 5,
+                "r": [
+                  0.33093916,
+                  0.39672652,
+                  0.49220901,
+                  0.4204826
+                ]
+              },
+              {
+                "p": 7,
+                "r": [
+                  0.17640537,
+                  0.87470309,
+                  0.31920972,
+                  0.89548694
+                ]
+              }
+            ],
+            "sourceFileid": "LC007ALP000EV",
+            "attribution": "SEC Ancient Greek 2022 Higher Level marking scheme — © State Examinations Commission.",
+            "presentationNote": "The original allocation and guidance for this question only."
+          }
+        ]
+      }
+    }
+  }
 }

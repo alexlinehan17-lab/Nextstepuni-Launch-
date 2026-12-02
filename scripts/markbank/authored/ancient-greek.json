@@ -10587,6 +10587,30 @@
   "stem": "Answer any three of the following questions. They carry ten marks each:-"
  },
  {
+  "id": "agr-2022-hl-b-q3-ii-g-metre",
+  "subjectId": "ancient-greek",
+  "level": "higher",
+  "year": 2022,
+  "section": "Q3",
+  "topicId": "ancient-greek-4-3",
+  "conceptId": "agr-first-line-mark-metre",
+  "questionRef": "2022 HL Section B Q3(ii)(g) — metre",
+  "questionText": "and name the metre.",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 4,
+  "rows": [
+   {
+    "id": "metre",
+    "kind": "point",
+    "verbatim": "Iambic Trimeter",
+    "marks": 4
+   }
+  ],
+  "notes": "Separately priced4-mark metre task split from agr-2022-hl-b-q3-ii-g under CARD-STANDARD section5. The same original first Greek line is necessary context. Original6+4total10 preserved."
+ },
+ {
   "id": "agr-2022-hl-q4-i",
   "subjectId": "ancient-greek",
   "level": "higher",

@@ -22,10 +22,15 @@
     },
     {
       "subject": "ancient-greek",
-      "cardsUnchanged": 404,
-      "refsHashUnchanged": "d07829765aae8bf1",
       "before": "20c4392f54a33e25",
-      "after": "9e00542315ed6d54"
+      "after": "0ad9be203396b9fd",
+      "originalCardsPreserved": 404,
+      "cardsAfter": 405,
+      "refsHashBefore": "d07829765aae8bf1",
+      "refsHashAfter": "209b4846abcd3a0f",
+      "sourceEvidence": "ancient-greek-original-issues.json",
+      "preservationEvidence": "ancient-greek-preservation.json",
+      "change": "Retain all404 original IDs/order, split the explicitly priced6-mark scansion and4-mark metre into separate tasks, and restore the2023photograph own sources and printed any-two5+(5+5)assessment.402other complete runtime objects unchanged.27-paper canonical reconciliation retains408covered/350historicexclusions/zeroopen/zeroorphans; no new whole-subject completion claim."
     },
     {
       "subject": "biology",

@@ -3177,12 +3177,12 @@
       "categories": [
         "S4"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "agr-2022-hl-b-q3-ii-g",
           "snapshotFingerprint": "1a7b923d448fe96d2b25d303a46147fed72b5cd1f0a7725e02f7598ac8b8c661",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": [
             {
               "status": "proposal_regression",
@@ -3199,8 +3199,14 @@
           ]
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "ancient-greek-original-issues.json",
+        "ancient-greek-preservation.json",
+        "ancient-greek-atlas-20261202.json",
+        "../../authoring/ancient_greek_audit_20261202.py",
+        "../../../test/ancientGreekAuditSources.test.tsx"
+      ],
+      "remaining": "Actual approved-frame phone/laptop light/dark review, final-main release and live verification. All original IDs retained; one separately priced metre addition. Existing broader Greek filing gaps remain separate and explicit."
     },
     {
       "id": "ancient-greek-issue-2",
@@ -3209,12 +3215,12 @@
       "categories": [
         "S2"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "agr-2023-hl-q4-viii",
           "snapshotFingerprint": "5e44ba548bef1b1eb0d284e89e8bb91e47825f7e337b265fd52c353c6486d651",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": [
             {
               "status": "proposal_regression",
@@ -3235,8 +3241,14 @@
           ]
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "ancient-greek-original-issues.json",
+        "ancient-greek-preservation.json",
+        "ancient-greek-atlas-20261202.json",
+        "../../authoring/ancient_greek_audit_20261202.py",
+        "../../../test/ancientGreekAuditSources.test.tsx"
+      ],
+      "remaining": "Actual approved-frame phone/laptop light/dark review, final-main release and live verification. All original IDs retained; one separately priced metre addition. Existing broader Greek filing gaps remain separate and explicit."
     },
     {
       "id": "arabic-issue-1",
@@ -3259,9 +3271,10 @@
         "arabic-original-issues.json",
         "arabic-preservation.json",
         "test/arabicAuditSources.test.tsx",
-        "arabic-visual-20261202.json"
+        "arabic-visual-20261202.json",
+        "arabic-production-20261202.json"
       ],
-      "remaining": "Current-main integration, required final-head checks, release and live verification."
+      "remaining": "These original reviewed examples are merged and verified live in#487/main6f719: successful production46880886671, both domains372exact objects/order and original underline, seven actually inspected authenticated native views. No answer, marks or grade submitted. Wider category scope is tracked separately."
     },
     {
       "id": "arabic-issue-2",
@@ -3283,9 +3296,10 @@
         "arabic-original-issues.json",
         "arabic-preservation.json",
         "test/arabicAuditSources.test.tsx",
-        "arabic-visual-20261202.json"
+        "arabic-visual-20261202.json",
+        "arabic-production-20261202.json"
       ],
-      "remaining": "Current-main integration, required final-head checks, release and live verification."
+      "remaining": "These original reviewed examples are merged and verified live in#487/main6f719: successful production46880886671, both domains372exact objects/order and original underline, seven actually inspected authenticated native views. No answer, marks or grade submitted. Wider category scope is tracked separately."
     },
     {
       "id": "bulgarian-issue-1",
@@ -3694,9 +3708,10 @@
         "physics-original-issues.json",
         "physics-preservation.json",
         "../../authoring/physics_audit_20261202.py",
-        "../../../test/physicsAuditSources.test.tsx"
+        "../../../test/physicsAuditSources.test.tsx",
+        "physics-visual-20261202.json"
       ],
-      "remaining": "Actual approved-frame phone/laptop light/dark review and release/live verification. All original categories in this issue retain their exact-source/preservation evidence."
+      "remaining": "Approved four-mode source/context/scoring review accepted, with47earlier sheets plus23fresh2017sheets scoped in visual receipt. Narrow release#489 b92e898a onmainf630 passes436current-main tests/configuredtypes; final remote checks/merge/live remain."
     },
     {
       "id": "small-physics-2",
@@ -3731,9 +3746,10 @@
         "physics-original-issues.json",
         "physics-preservation.json",
         "../../authoring/physics_audit_20261202.py",
-        "../../../test/physicsAuditSources.test.tsx"
+        "../../../test/physicsAuditSources.test.tsx",
+        "physics-visual-20261202.json"
       ],
-      "remaining": "Actual approved-frame phone/laptop light/dark review and release/live verification. All original categories in this issue retain their exact-source/preservation evidence."
+      "remaining": "Approved four-mode source/context/scoring review accepted, with47earlier sheets plus23fresh2017sheets scoped in visual receipt. Narrow release#489 b92e898a onmainf630 passes436current-main tests/configuredtypes; final remote checks/merge/live remain."
     },
     {
       "id": "small-physics-3",
@@ -3771,9 +3787,10 @@
         "physics-original-issues.json",
         "physics-preservation.json",
         "../../authoring/physics_audit_20261202.py",
-        "../../../test/physicsAuditSources.test.tsx"
+        "../../../test/physicsAuditSources.test.tsx",
+        "physics-visual-20261202.json"
       ],
-      "remaining": "Actual approved-frame phone/laptop light/dark review and release/live verification. All original categories in this issue retain their exact-source/preservation evidence."
+      "remaining": "Approved four-mode source/context/scoring review accepted, with47earlier sheets plus23fresh2017sheets scoped in visual receipt. Narrow release#489 b92e898a onmainf630 passes436current-main tests/configuredtypes; final remote checks/merge/live remain."
     },
     {
       "id": "small-physics-4",
@@ -3801,9 +3818,10 @@
         "physics-original-issues.json",
         "physics-preservation.json",
         "../../authoring/physics_audit_20261202.py",
-        "../../../test/physicsAuditSources.test.tsx"
+        "../../../test/physicsAuditSources.test.tsx",
+        "physics-visual-20261202.json"
       ],
-      "remaining": "Actual approved-frame phone/laptop light/dark review and release/live verification. All original categories in this issue retain their exact-source/preservation evidence."
+      "remaining": "Approved four-mode source/context/scoring review accepted, with47earlier sheets plus23fresh2017sheets scoped in visual receipt. Narrow release#489 b92e898a onmainf630 passes436current-main tests/configuredtypes; final remote checks/merge/live remain."
     },
     {
       "id": "small-biology-1",

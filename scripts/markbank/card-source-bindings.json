@@ -18960,5 +18960,108 @@
       ],
       "sourceFileid": "LC059GLP000EV"
     }
+  },
+  "ancient-greek": {
+    "agr-2022-hl-b-q3-ii-g": {
+      "kind": "text",
+      "displayInline": false,
+      "pages": [
+        8
+      ],
+      "regions": [
+        {
+          "p": 8,
+          "r": [
+            0.30240921,
+            0.15914489,
+            0.68042072,
+            0.18052257
+          ]
+        },
+        {
+          "p": 8,
+          "r": [
+            0.13608414,
+            0.82185273,
+            0.67151645,
+            0.84441805
+          ]
+        }
+      ],
+      "sourceFileid": "LC007ALP000EV"
+    },
+    "agr-2023-hl-q4-viii": {
+      "kind": "question",
+      "displayInline": true,
+      "pages": [
+        9,
+        10,
+        11
+      ],
+      "regions": [
+        {
+          "p": 9,
+          "r": [
+            0.09072276,
+            0.44536817,
+            0.91394783,
+            0.92042755
+          ]
+        },
+        {
+          "p": 10,
+          "r": [
+            0.09072276,
+            0.1543943,
+            0.91226778,
+            0.72684086
+          ]
+        },
+        {
+          "p": 11,
+          "r": [
+            0.09072276,
+            0.1543943,
+            0.93074834,
+            0.83847981
+          ]
+        }
+      ],
+      "sourceFileid": "LC007ALP000EV",
+      "transcripts": {
+        "9": "(viii) Look at Photographs A, B and C below and answer any two of the following questions: \n(a) \nWhat type of building is shown in Photograph A? State the main features of this type \nof building and give a brief description of their functions.   \n \n(b) \nIs the vase in Photograph B Red Figure or Black Figure?  \nEvaluate how the scene on this vase has been depicted.  \n \n(c) \nTo what period does the statue in Photograph C belong? In your opinion, is this a good \nexample of sculpture from this period? Explain your answer. \n \n \nA \n \nA",
+        "10": "B",
+        "11": "C"
+      },
+      "transcriptInitiallyOpen": true
+    },
+    "agr-2022-hl-b-q3-ii-g-metre": {
+      "kind": "text",
+      "displayInline": false,
+      "pages": [
+        8
+      ],
+      "regions": [
+        {
+          "p": 8,
+          "r": [
+            0.30240921,
+            0.15914489,
+            0.68042072,
+            0.18052257
+          ]
+        },
+        {
+          "p": 8,
+          "r": [
+            0.67252448,
+            0.82185273,
+            0.85178594,
+            0.84441805
+          ]
+        }
+      ],
+      "sourceFileid": "LC007ALP000EV"
+    }
   }
 }

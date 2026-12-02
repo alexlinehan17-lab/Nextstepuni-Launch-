@@ -1,0 +1,940 @@
+{
+  "scope": "Two original Ancient Greek audit issues: separately priced6/4split and original any-two15-per-photograph assessment. All original identities retained; final component and visual/release acceptance pending.",
+  "base": "ab221ceb71b995035b52cf3b7771ccac5e0de6b7",
+  "sourceInspection": "Ten complete original pages and nine final own-task crops actually inspected. First allocation crop caught a preceding(f) sliver; final y334 crop re-rendered and inspected. Six separately priced own-clause crops subsequently rendered and actually inspected.",
+  "figure": {
+    "key": "ancient-greek-2022-HL-q3Bii-g-first-line-20261202",
+    "record": {
+      "src": "/exam-figures/ancient-greek/ancient-greek-2022-HL-q3Bii-g-first-line-20261202.png",
+      "md5": "9f2773e7bee7c981bdc3a120310c0a8f",
+      "alt": "The first printed Greek line required for this scansion question.",
+      "lettersVisible": [],
+      "labelMeanings": [],
+      "questionRef": "Q3B(ii)(g)",
+      "year": 2022,
+      "level": "higher",
+      "attribution": "SEC Leaving Certificate Ancient Greek 2022 Higher Level examination paper — © State Examinations Commission."
+    },
+    "source": {
+      "name": "2022-first-line",
+      "source": "paper-trail-corpus/exampapers/2022/LC007ALP000EV.pdf",
+      "sha256": "8afa57e807d514caa2fd028a0dd632aafaaaaa1789daee6e8e307b1c70e456d9",
+      "page": 8,
+      "rect": [
+        180,
+        134,
+        405,
+        152
+      ],
+      "region": {
+        "p": 8,
+        "r": [
+          0.30240921,
+          0.15914489,
+          0.68042072,
+          0.18052257
+        ]
+      },
+      "text": "a!g’:  w(j fi/lw| ga_r o1nti soi koinw&somai: \n",
+      "image": "/tmp/markbank-ancient-greek-originals/2022-first-line.png",
+      "imageSha256": "a7ce7db646e84fe11727db82b739baf6e07f5e15e323ab80f26a4811ec15cae0",
+      "dpi": 180,
+      "visuallyInspected": true,
+      "finding": "Complete own task/shared necessary source or own scheme only; no adjacent task. Photograph kept complete."
+    }
+  },
+  "cards": [
+    {
+      "cardId": "agr-2022-hl-b-q3-ii-g",
+      "authoredBefore": {
+        "id": "agr-2022-hl-b-q3-ii-g",
+        "subjectId": "ancient-greek",
+        "level": "higher",
+        "year": 2022,
+        "section": "Q3",
+        "topicId": "ancient-greek-4-3",
+        "conceptId": "agr-first-line-mark-metre",
+        "questionRef": "2022 HL Section B Q3(ii)(g)",
+        "questionText": "Scan the first line in the passage above. Mark the quantities and name the metre.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 10,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "– – u – | u – u – | – – u – Iambic Trimeter",
+            "marks": 10
+          }
+        ],
+        "notes": "The examiner's printed allocation for this ask is '6 (scansion) + 4 (name of metre)'. The paper prints it on page 8 of the question booklet.",
+        "stem": "Answer any three of the following questions. They carry ten marks each:-"
+      },
+      "correction": {
+        "reason": "CARD-STANDARD section5: separately priced scansion6 and metre4 are separately practicable tasks. Preserve the existing identity for scansion, add one metre identity; every other original authored card stays unchanged. All readers are clipped to their own clause, allocation and answer; both keep the necessary first Greek line.",
+        "set": {
+          "questionFigureKey": "ancient-greek-2022-HL-q3Bii-g-first-line-20261202",
+          "questionFigureIncludesPrompt": false,
+          "rows": [
+            {
+              "id": "scansion",
+              "kind": "point",
+              "verbatim": "– – u – | u – u – | – – u –",
+              "marks": 6
+            }
+          ],
+          "additionalSourceMaterials": [
+            {
+              "kind": "marking-scheme",
+              "documentKind": "scheme",
+              "displayInline": false,
+              "label": "ORIGINAL MARKING GUIDANCE",
+              "title": "2022 HL Section B Q3(ii)(g) — scansion",
+              "pages": [
+                5,
+                7
+              ],
+              "regions": [
+                {
+                  "p": 5,
+                  "r": [
+                    0.21166667,
+                    0.39672652,
+                    0.31666006,
+                    0.4204826
+                  ]
+                },
+                {
+                  "p": 7,
+                  "r": [
+                    0.1444844,
+                    0.85273159,
+                    0.43177315,
+                    0.87410926
+                  ]
+                }
+              ],
+              "sourceFileid": "LC007ALP000EV",
+              "attribution": "SEC Ancient Greek 2022 Higher Level marking scheme — © State Examinations Commission.",
+              "presentationNote": "The original allocation and guidance for this question only."
+            }
+          ],
+          "questionText": "Scan the first line in the passage above. Mark the quantities",
+          "totalMarks": 6,
+          "stem": null,
+          "notes": "The scheme separately allocates6 marks to scansion and4 to naming the metre. This existing identity retains the scansion task; the metre task is agr-2022-hl-b-q3-ii-g-metre. Original combined total10 preserved across the two tasks."
+        }
+      },
+      "binding": {
+        "kind": "text",
+        "displayInline": false,
+        "pages": [
+          8
+        ],
+        "regions": [
+          {
+            "p": 8,
+            "r": [
+              0.30240921,
+              0.15914489,
+              0.68042072,
+              0.18052257
+            ]
+          },
+          {
+            "p": 8,
+            "r": [
+              0.13608414,
+              0.82185273,
+              0.67151645,
+              0.84441805
+            ]
+          }
+        ],
+        "sourceFileid": "LC007ALP000EV"
+      },
+      "regions": [
+        {
+          "name": "2022-first-line",
+          "source": "paper-trail-corpus/exampapers/2022/LC007ALP000EV.pdf",
+          "sha256": "8afa57e807d514caa2fd028a0dd632aafaaaaa1789daee6e8e307b1c70e456d9",
+          "page": 8,
+          "rect": [
+            180,
+            134,
+            405,
+            152
+          ],
+          "region": {
+            "p": 8,
+            "r": [
+              0.30240921,
+              0.15914489,
+              0.68042072,
+              0.18052257
+            ]
+          },
+          "text": "a!g’:  w(j fi/lw| ga_r o1nti soi koinw&somai: \n",
+          "image": "/tmp/markbank-ancient-greek-originals/2022-first-line.png",
+          "imageSha256": "a7ce7db646e84fe11727db82b739baf6e07f5e15e323ab80f26a4811ec15cae0",
+          "dpi": 180,
+          "visuallyInspected": true,
+          "finding": "Complete own task/shared necessary source or own scheme only; no adjacent task. Photograph kept complete."
+        },
+        {
+          "name": "2022-scansion-question",
+          "source": "paper-trail-corpus/exampapers/2022/LC007ALP000EV.pdf",
+          "sha256": "8afa57e807d514caa2fd028a0dd632aafaaaaa1789daee6e8e307b1c70e456d9",
+          "page": 8,
+          "rect": [
+            81,
+            692,
+            399.7,
+            711
+          ],
+          "region": {
+            "p": 8,
+            "r": [
+              0.13608414,
+              0.82185273,
+              0.67151645,
+              0.84441805
+            ]
+          },
+          "text": "(g)  Scan the first line in the passage above. Mark the quantities \n",
+          "image": "/tmp/markbank-ancient-greek-originals/2022-scansion-question.png",
+          "imageSha256": "f38cda9c20d57bea4fd615ef178953dadb57ae5c318edebab7bb8fdddac0c2ea",
+          "dpi": 180,
+          "visuallyInspected": true,
+          "finding": "Own separately priced clause/answer/allocation only; no adjacent component or question. Actually inspected at native size."
+        },
+        {
+          "name": "2022-scansion-allocation",
+          "source": "paper-trail-corpus/markingschemes/2022/LC007ALP000EV.pdf",
+          "sha256": "d90427eb38e7c08b5d72cab2e53d6439a7e7f5c83b90e5f2b4a91851677502aa",
+          "page": 5,
+          "rect": [
+            126,
+            334,
+            188.5,
+            354
+          ],
+          "region": {
+            "p": 5,
+            "r": [
+              0.21166667,
+              0.39672652,
+              0.31666006,
+              0.4204826
+            ]
+          },
+          "text": "6 (scansion) \n",
+          "image": "/tmp/markbank-ancient-greek-originals/2022-scansion-allocation.png",
+          "imageSha256": "06af24d763f6a7c8b699b2803dd84dd54b87cb2d276e8fffea75d77ec1a7af1c",
+          "dpi": 180,
+          "visuallyInspected": true,
+          "finding": "Own separately priced clause/answer/allocation only; no adjacent component or question. Actually inspected at native size."
+        },
+        {
+          "name": "2022-scansion-answer",
+          "source": "paper-trail-corpus/markingschemes/2022/LC007ALP000EV.pdf",
+          "sha256": "d90427eb38e7c08b5d72cab2e53d6439a7e7f5c83b90e5f2b4a91851677502aa",
+          "page": 7,
+          "rect": [
+            86,
+            718,
+            257,
+            736
+          ],
+          "region": {
+            "p": 7,
+            "r": [
+              0.1444844,
+              0.85273159,
+              0.43177315,
+              0.87410926
+            ]
+          },
+          "text": "(g) –  –  u  – | u  –  u  – | –  –  u  –\n",
+          "image": "/tmp/markbank-ancient-greek-originals/2022-scansion-answer.png",
+          "imageSha256": "3392b9d3314916fdc266d60af9f5aa31621677450a39e6bc1dc0262015c1ded9",
+          "dpi": 180,
+          "visuallyInspected": true,
+          "finding": "Own separately priced clause/answer/allocation only; no adjacent component or question. Actually inspected at native size."
+        }
+      ],
+      "publishedSources": [
+        {
+          "path": "papers/lc/ancient-greek/2022/paper/LC007ALP000EV.pdf",
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fancient-greek%2F2022%2Fpaper%2FLC007ALP000EV.pdf?alt=media",
+          "sha256": "8afa57e807d514caa2fd028a0dd632aafaaaaa1789daee6e8e307b1c70e456d9",
+          "bytes": 1366966,
+          "matchesInspectedOriginal": true
+        },
+        {
+          "path": "papers/lc/ancient-greek/2022/scheme/LC007ALP000EV.pdf",
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fancient-greek%2F2022%2Fscheme%2FLC007ALP000EV.pdf?alt=media",
+          "sha256": "d90427eb38e7c08b5d72cab2e53d6439a7e7f5c83b90e5f2b4a91851677502aa",
+          "bytes": 323910,
+          "matchesInspectedOriginal": true
+        }
+      ],
+      "scoringStatus": "Source-verified separate6-mark scansion task; original identity retained. Legacy conflated r-1 claim retired."
+    },
+    {
+      "cardId": "agr-2022-hl-b-q3-ii-g-metre",
+      "authoredBefore": null,
+      "authoredAddition": {
+        "id": "agr-2022-hl-b-q3-ii-g-metre",
+        "subjectId": "ancient-greek",
+        "level": "higher",
+        "year": 2022,
+        "section": "Q3",
+        "topicId": "ancient-greek-4-3",
+        "conceptId": "agr-first-line-mark-metre",
+        "questionRef": "2022 HL Section B Q3(ii)(g) — metre",
+        "questionText": "and name the metre.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 4,
+        "rows": [
+          {
+            "id": "metre",
+            "kind": "point",
+            "verbatim": "Iambic Trimeter",
+            "marks": 4
+          }
+        ],
+        "notes": "Separately priced4-mark metre task split from agr-2022-hl-b-q3-ii-g under CARD-STANDARD section5. The same original first Greek line is necessary context. Original6+4total10 preserved."
+      },
+      "correction": {
+        "reason": "CARD-STANDARD section5: separately priced scansion6 and metre4 are separately practicable tasks. Preserve the existing identity for scansion, add one metre identity; every other original authored card stays unchanged. All readers are clipped to their own clause, allocation and answer; both keep the necessary first Greek line.",
+        "set": {
+          "questionFigureKey": "ancient-greek-2022-HL-q3Bii-g-first-line-20261202",
+          "questionFigureIncludesPrompt": false,
+          "additionalSourceMaterials": [
+            {
+              "kind": "marking-scheme",
+              "documentKind": "scheme",
+              "displayInline": false,
+              "label": "ORIGINAL MARKING GUIDANCE",
+              "title": "2022 HL Section B Q3(ii)(g) — metre",
+              "pages": [
+                5,
+                7
+              ],
+              "regions": [
+                {
+                  "p": 5,
+                  "r": [
+                    0.33093916,
+                    0.39672652,
+                    0.49220901,
+                    0.4204826
+                  ]
+                },
+                {
+                  "p": 7,
+                  "r": [
+                    0.17640537,
+                    0.87470309,
+                    0.31920972,
+                    0.89548694
+                  ]
+                }
+              ],
+              "sourceFileid": "LC007ALP000EV",
+              "attribution": "SEC Ancient Greek 2022 Higher Level marking scheme — © State Examinations Commission.",
+              "presentationNote": "The original allocation and guidance for this question only."
+            }
+          ]
+        }
+      },
+      "binding": {
+        "kind": "text",
+        "displayInline": false,
+        "pages": [
+          8
+        ],
+        "regions": [
+          {
+            "p": 8,
+            "r": [
+              0.30240921,
+              0.15914489,
+              0.68042072,
+              0.18052257
+            ]
+          },
+          {
+            "p": 8,
+            "r": [
+              0.67252448,
+              0.82185273,
+              0.85178594,
+              0.84441805
+            ]
+          }
+        ],
+        "sourceFileid": "LC007ALP000EV"
+      },
+      "regions": [
+        {
+          "name": "2022-first-line",
+          "source": "paper-trail-corpus/exampapers/2022/LC007ALP000EV.pdf",
+          "sha256": "8afa57e807d514caa2fd028a0dd632aafaaaaa1789daee6e8e307b1c70e456d9",
+          "page": 8,
+          "rect": [
+            180,
+            134,
+            405,
+            152
+          ],
+          "region": {
+            "p": 8,
+            "r": [
+              0.30240921,
+              0.15914489,
+              0.68042072,
+              0.18052257
+            ]
+          },
+          "text": "a!g’:  w(j fi/lw| ga_r o1nti soi koinw&somai: \n",
+          "image": "/tmp/markbank-ancient-greek-originals/2022-first-line.png",
+          "imageSha256": "a7ce7db646e84fe11727db82b739baf6e07f5e15e323ab80f26a4811ec15cae0",
+          "dpi": 180,
+          "visuallyInspected": true,
+          "finding": "Complete own task/shared necessary source or own scheme only; no adjacent task. Photograph kept complete."
+        },
+        {
+          "name": "2022-metre-question",
+          "source": "paper-trail-corpus/exampapers/2022/LC007ALP000EV.pdf",
+          "sha256": "8afa57e807d514caa2fd028a0dd632aafaaaaa1789daee6e8e307b1c70e456d9",
+          "page": 8,
+          "rect": [
+            400.3,
+            692,
+            507,
+            711
+          ],
+          "region": {
+            "p": 8,
+            "r": [
+              0.67252448,
+              0.82185273,
+              0.85178594,
+              0.84441805
+            ]
+          },
+          "text": "and name the metre.\n",
+          "image": "/tmp/markbank-ancient-greek-originals/2022-metre-question.png",
+          "imageSha256": "86bf41fcee06a472c10c103c3457f4ea14d5e788a60c1bf7ea10a2054c607997",
+          "dpi": 180,
+          "visuallyInspected": true,
+          "finding": "Own separately priced clause/answer/allocation only; no adjacent component or question. Actually inspected at native size."
+        },
+        {
+          "name": "2022-metre-allocation",
+          "source": "paper-trail-corpus/markingschemes/2022/LC007ALP000EV.pdf",
+          "sha256": "d90427eb38e7c08b5d72cab2e53d6439a7e7f5c83b90e5f2b4a91851677502aa",
+          "page": 5,
+          "rect": [
+            197,
+            334,
+            293,
+            354
+          ],
+          "region": {
+            "p": 5,
+            "r": [
+              0.33093916,
+              0.39672652,
+              0.49220901,
+              0.4204826
+            ]
+          },
+          "text": "4 (name of metre)\n",
+          "image": "/tmp/markbank-ancient-greek-originals/2022-metre-allocation.png",
+          "imageSha256": "e08a704ab34e346a882da522cfa264b4383e90a78083e977d9e4267d41e017b8",
+          "dpi": 180,
+          "visuallyInspected": true,
+          "finding": "Own separately priced clause/answer/allocation only; no adjacent component or question. Actually inspected at native size."
+        },
+        {
+          "name": "2022-metre-answer",
+          "source": "paper-trail-corpus/markingschemes/2022/LC007ALP000EV.pdf",
+          "sha256": "d90427eb38e7c08b5d72cab2e53d6439a7e7f5c83b90e5f2b4a91851677502aa",
+          "page": 7,
+          "rect": [
+            105,
+            736.5,
+            190,
+            754
+          ],
+          "region": {
+            "p": 7,
+            "r": [
+              0.17640537,
+              0.87470309,
+              0.31920972,
+              0.89548694
+            ]
+          },
+          "text": "Iambic Trimeter\n",
+          "image": "/tmp/markbank-ancient-greek-originals/2022-metre-answer.png",
+          "imageSha256": "4acd713e5f1c96557068ce7281ca22b3cc65708b3cd71d505e4c4b46dcd501df",
+          "dpi": 180,
+          "visuallyInspected": true,
+          "finding": "Own separately priced clause/answer/allocation only; no adjacent component or question. Actually inspected at native size."
+        }
+      ],
+      "publishedSources": [
+        {
+          "path": "papers/lc/ancient-greek/2022/paper/LC007ALP000EV.pdf",
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fancient-greek%2F2022%2Fpaper%2FLC007ALP000EV.pdf?alt=media",
+          "sha256": "8afa57e807d514caa2fd028a0dd632aafaaaaa1789daee6e8e307b1c70e456d9",
+          "bytes": 1366966,
+          "matchesInspectedOriginal": true
+        },
+        {
+          "path": "papers/lc/ancient-greek/2022/scheme/LC007ALP000EV.pdf",
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fancient-greek%2F2022%2Fscheme%2FLC007ALP000EV.pdf?alt=media",
+          "sha256": "d90427eb38e7c08b5d72cab2e53d6439a7e7f5c83b90e5f2b4a91851677502aa",
+          "bytes": 323910,
+          "matchesInspectedOriginal": true
+        }
+      ],
+      "scoringStatus": "Source-verified separate4-mark metre task; one explicit addition,6+4original10 preserved."
+    },
+    {
+      "cardId": "agr-2023-hl-q4-viii",
+      "authoredBefore": {
+        "id": "agr-2023-hl-q4-viii",
+        "subjectId": "ancient-greek",
+        "level": "higher",
+        "year": 2023,
+        "section": "Q4",
+        "topicId": "ancient-greek-4-5",
+        "conceptId": "agr-belong-black-building-depicted",
+        "questionRef": "2023 HL Q4(viii)(a), (b), (c)",
+        "questionText": "(a) What type of building is shown in Photograph A? State the main features of this type of building and give a brief description of their functions. (b) Is the vase in Photograph B Red Figure or Black Figure? Evaluate how the scene on this vase has been depicted. (c) To what period does the statue in Photograph C belong? In your opinion, is this a good example of sculpture from this period? Explain your answer.",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 30,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "Photo A Theatre: Theatron, Orchestra, Skene, Parodos, Exodos, Altar.",
+            "marks": null
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "Seating set into a hill, good acoustics.",
+            "marks": null
+          },
+          {
+            "id": "r-3",
+            "kind": "point",
+            "verbatim": "Photo B Red figure vase comment may include: composition, poses, framing, proportion, details of figures and the action portrayed.",
+            "marks": null
+          },
+          {
+            "id": "r-4",
+            "kind": "point",
+            "verbatim": "Photo C The Artemision Bronze of Zeus/Poseidon from the beginning of the Classical period.",
+            "marks": null
+          },
+          {
+            "id": "r-5",
+            "kind": "point",
+            "verbatim": "Free standing, pose, emphasis on the human form, male nude, musculature, idealised but naturalistic",
+            "marks": null
+          }
+        ],
+        "notes": "The examination prints this ask at 30 marks. The paper prints it on page 9 of the question booklet. The examination letters this ask (a), (b), (c) and answers all of them together, so one card carries all three.",
+        "stem": "Look at Photographs A, B and C below and answer any two of the following questions:",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "Photograph A, Photograph B, Photograph C",
+          "title": "The photographs printed with this question",
+          "pages": [
+            9,
+            10,
+            11
+          ],
+          "attribution": "SEC Ancient Greek 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The plates exactly as the examination printed them at the back of the booklet."
+        }
+      },
+      "correction": {
+        "reason": "Keep one complete printed any-two task with all three photographs; every reader contains only its own question or scheme. Restore the original5 + (5 + 5) allocation for each chosen option, without pricing indicative examples or creating combination cards.",
+        "set": {
+          "notes": "Any TWO photographs; each option has the printed5 + (5 + 5) allocation. Identification earns5; the developed response has two5-mark awards. Scheme examples are unpriced guidance. The existing identity, complete question and total30 remain.",
+          "additionalSourceMaterials": [
+            {
+              "kind": "marking-scheme",
+              "documentKind": "scheme",
+              "displayInline": false,
+              "label": "ORIGINAL MARKING GUIDANCE",
+              "title": "2023 HL Q4(viii) — any two photographs",
+              "pages": [
+                5,
+                8
+              ],
+              "regions": [
+                {
+                  "p": 5,
+                  "r": [
+                    0.08736266,
+                    0.58432304,
+                    0.29736905,
+                    0.64251781
+                  ]
+                },
+                {
+                  "p": 8,
+                  "r": [
+                    0.09072276,
+                    0.67672209,
+                    0.90050742,
+                    0.80285036
+                  ]
+                }
+              ],
+              "sourceFileid": "LC007ALP000EV",
+              "attribution": "SEC Ancient Greek 2023 Higher Level marking scheme — © State Examinations Commission.",
+              "presentationNote": "The original allocation and guidance for this question only."
+            }
+          ],
+          "kind": "rubric",
+          "rows": null,
+          "tariffModel": null,
+          "rubric": {
+            "system": "language-points",
+            "count": 2,
+            "taskRequirements": [
+              "Look at Photographs A, B and C below and answer any two of the following questions:",
+              "(a) 5 + (5 + 5)",
+              "(b) 5 + (5 + 5)",
+              "(c) 5 + (5 + 5)"
+            ],
+            "groups": [
+              {
+                "id": "a",
+                "label": "Photograph A",
+                "rows": [],
+                "criteria": [
+                  {
+                    "id": "a-identification",
+                    "label": "Type of building",
+                    "maxMarks": 5,
+                    "permittedMarks": [
+                      0,
+                      5
+                    ],
+                    "guidance": [
+                      "Theatre"
+                    ]
+                  },
+                  {
+                    "id": "a-response",
+                    "label": "Features and their functions",
+                    "maxMarks": 10,
+                    "permittedMarks": [
+                      0,
+                      5,
+                      10
+                    ],
+                    "guidance": [
+                      "Photo A Theatre: Theatron, Orchestra, Skene, Parodos, Exodos, Altar. Seating set into a hill, good acoustics."
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "b",
+                "label": "Photograph B",
+                "rows": [],
+                "criteria": [
+                  {
+                    "id": "b-identification",
+                    "label": "Red Figure or Black Figure",
+                    "maxMarks": 5,
+                    "permittedMarks": [
+                      0,
+                      5
+                    ],
+                    "guidance": [
+                      "Red figure"
+                    ]
+                  },
+                  {
+                    "id": "b-response",
+                    "label": "Evaluation of the scene",
+                    "maxMarks": 10,
+                    "permittedMarks": [
+                      0,
+                      5,
+                      10
+                    ],
+                    "guidance": [
+                      "Photo B Red figure vase comment may include: composition, poses, framing, proportion, details of figures and the action portrayed."
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "c",
+                "label": "Photograph C",
+                "rows": [],
+                "criteria": [
+                  {
+                    "id": "c-identification",
+                    "label": "Period",
+                    "maxMarks": 5,
+                    "permittedMarks": [
+                      0,
+                      5
+                    ],
+                    "guidance": [
+                      "the beginning of the Classical period"
+                    ]
+                  },
+                  {
+                    "id": "c-response",
+                    "label": "Opinion and explanation",
+                    "maxMarks": 10,
+                    "permittedMarks": [
+                      0,
+                      5,
+                      10
+                    ],
+                    "guidance": [
+                      "Photo C The Artemision Bronze of Zeus/Poseidon from the beginning of the Classical period. Free standing, pose, emphasis on the human form, male nude, musculature, idealised but naturalistic"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "markingGuideNote": "Each chosen photograph is marked 5 + (5 + 5). Assess the identification and the developed response against the original guidance. The examples are guidance, not a checklist of separately priced answers."
+          }
+        }
+      },
+      "binding": {
+        "kind": "question",
+        "displayInline": true,
+        "pages": [
+          9,
+          10,
+          11
+        ],
+        "regions": [
+          {
+            "p": 9,
+            "r": [
+              0.09072276,
+              0.44536817,
+              0.91394783,
+              0.92042755
+            ]
+          },
+          {
+            "p": 10,
+            "r": [
+              0.09072276,
+              0.1543943,
+              0.91226778,
+              0.72684086
+            ]
+          },
+          {
+            "p": 11,
+            "r": [
+              0.09072276,
+              0.1543943,
+              0.93074834,
+              0.83847981
+            ]
+          }
+        ],
+        "sourceFileid": "LC007ALP000EV",
+        "transcripts": {
+          "9": "(viii) Look at Photographs A, B and C below and answer any two of the following questions: \n(a) \nWhat type of building is shown in Photograph A? State the main features of this type \nof building and give a brief description of their functions.   \n \n(b) \nIs the vase in Photograph B Red Figure or Black Figure?  \nEvaluate how the scene on this vase has been depicted.  \n \n(c) \nTo what period does the statue in Photograph C belong? In your opinion, is this a good \nexample of sculpture from this period? Explain your answer. \n \n \nA \n \nA",
+          "10": "B",
+          "11": "C"
+        },
+        "transcriptInitiallyOpen": true
+      },
+      "regions": [
+        {
+          "name": "2023-own-viii-and-A",
+          "source": "paper-trail-corpus/exampapers/2023/LC007ALP000EV.pdf",
+          "sha256": "3df937b1f0c79184b2e895cdb0e9b91f6fd297e5f81e3e6c937857bda4428b86",
+          "page": 9,
+          "rect": [
+            54,
+            375,
+            544,
+            775
+          ],
+          "region": {
+            "p": 9,
+            "r": [
+              0.09072276,
+              0.44536817,
+              0.91394783,
+              0.92042755
+            ]
+          },
+          "text": "(viii) Look at Photographs A, B and C below and answer any two of the following questions: \n(a) \nWhat type of building is shown in Photograph A? State the main features of this type \nof building and give a brief description of their functions.   \n \n(b) \nIs the vase in Photograph B Red Figure or Black Figure?  \nEvaluate how the scene on this vase has been depicted.  \n \n(c) \nTo what period does the statue in Photograph C belong? In your opinion, is this a good \nexample of sculpture from this period? Explain your answer. \n \n \nA \n \nA \n \n \n \n \n \n \n",
+          "image": "/tmp/markbank-ancient-greek-originals/2023-own-viii-and-A.png",
+          "imageSha256": "859acd0af9ed1fd94921e638eeb7e27852fbd03d6846fd997528ab4a3f18d41e",
+          "dpi": 180,
+          "visuallyInspected": true,
+          "finding": "Complete own task/shared necessary source or own scheme only; no adjacent task. Photograph kept complete."
+        },
+        {
+          "name": "2023-photo-B",
+          "source": "paper-trail-corpus/exampapers/2023/LC007ALP000EV.pdf",
+          "sha256": "3df937b1f0c79184b2e895cdb0e9b91f6fd297e5f81e3e6c937857bda4428b86",
+          "page": 10,
+          "rect": [
+            54,
+            130,
+            543,
+            612
+          ],
+          "region": {
+            "p": 10,
+            "r": [
+              0.09072276,
+              0.1543943,
+              0.91226778,
+              0.72684086
+            ]
+          },
+          "text": "B \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+          "image": "/tmp/markbank-ancient-greek-originals/2023-photo-B.png",
+          "imageSha256": "28d64fcce434d679403813ea17c9b009f2f78df71770ea77fa6e19b3f1acff27",
+          "dpi": 180,
+          "visuallyInspected": true,
+          "finding": "Complete own task/shared necessary source or own scheme only; no adjacent task. Photograph kept complete."
+        },
+        {
+          "name": "2023-photo-C",
+          "source": "paper-trail-corpus/exampapers/2023/LC007ALP000EV.pdf",
+          "sha256": "3df937b1f0c79184b2e895cdb0e9b91f6fd297e5f81e3e6c937857bda4428b86",
+          "page": 11,
+          "rect": [
+            54,
+            130,
+            554,
+            706
+          ],
+          "region": {
+            "p": 11,
+            "r": [
+              0.09072276,
+              0.1543943,
+              0.93074834,
+              0.83847981
+            ]
+          },
+          "text": "C \n",
+          "image": "/tmp/markbank-ancient-greek-originals/2023-photo-C.png",
+          "imageSha256": "a154223a9b8fab1fba8e6a90490f2db92464504ecb59c7279cabdd0e79e0d98f",
+          "dpi": 180,
+          "visuallyInspected": true,
+          "finding": "Complete own task/shared necessary source or own scheme only; no adjacent task. Photograph kept complete."
+        },
+        {
+          "name": "2023-viii-allocation",
+          "source": "paper-trail-corpus/markingschemes/2023/LC007ALP000EV.pdf",
+          "sha256": "ebd8b06248880202e99e72f327040054645d189df650102c1657744807a49f34",
+          "page": 5,
+          "rect": [
+            52,
+            492,
+            177,
+            541
+          ],
+          "region": {
+            "p": 5,
+            "r": [
+              0.08736266,
+              0.58432304,
+              0.29736905,
+              0.64251781
+            ]
+          },
+          "text": "(\n)\n (viii) \n(a) 5 + (5 + 5) \n \n \n(b) 5 + (5 + 5) \n \n \n(c) 5 + (5 + 5) \n",
+          "image": "/tmp/markbank-ancient-greek-originals/2023-viii-allocation.png",
+          "imageSha256": "9015c96304c9dc9ec2c5ea8806c8ef50b25aede2d0b37a78ac3047194ec4a010",
+          "dpi": 180,
+          "visuallyInspected": true,
+          "finding": "Complete own task/shared necessary source or own scheme only; no adjacent task. Photograph kept complete."
+        },
+        {
+          "name": "2023-viii-answer",
+          "source": "paper-trail-corpus/markingschemes/2023/LC007ALP000EV.pdf",
+          "sha256": "ebd8b06248880202e99e72f327040054645d189df650102c1657744807a49f34",
+          "page": 8,
+          "rect": [
+            54,
+            569.8,
+            536,
+            676
+          ],
+          "region": {
+            "p": 8,
+            "r": [
+              0.09072276,
+              0.67672209,
+              0.90050742,
+              0.80285036
+            ]
+          },
+          "text": "(viii) Photo A Theatre: Theatron, Orchestra, Skene, Parodos, Exodos, Altar. Seating set into a hill, \ngood acoustics. \nPhoto B Red figure vase comment may include: composition, poses, framing, proportion, \ndetails of figures and the action portrayed. \nPhoto C  The Artemision Bronze of Zeus/Poseidon from the beginning of the Classical \nperiod. Free standing, pose, emphasis on the human form, male nude, musculature, \nidealised but naturalistic \n",
+          "image": "/tmp/markbank-ancient-greek-originals/2023-viii-answer.png",
+          "imageSha256": "8d0666068a63288d34b2fb81910db38366bbd6e0743618370c9d0890a750a485",
+          "dpi": 180,
+          "visuallyInspected": true,
+          "finding": "Complete own task/shared necessary source or own scheme only; no adjacent task. Photograph kept complete."
+        }
+      ],
+      "publishedSources": [
+        {
+          "path": "papers/lc/ancient-greek/2023/paper/LC007ALP000EV.pdf",
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fancient-greek%2F2023%2Fpaper%2FLC007ALP000EV.pdf?alt=media",
+          "sha256": "3df937b1f0c79184b2e895cdb0e9b91f6fd297e5f81e3e6c937857bda4428b86",
+          "bytes": 1773868,
+          "matchesInspectedOriginal": true
+        },
+        {
+          "path": "papers/lc/ancient-greek/2023/scheme/LC007ALP000EV.pdf",
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fancient-greek%2F2023%2Fscheme%2FLC007ALP000EV.pdf?alt=media",
+          "sha256": "ebd8b06248880202e99e72f327040054645d189df650102c1657744807a49f34",
+          "bytes": 345118,
+          "matchesInspectedOriginal": true
+        }
+      ],
+      "scoringStatus": "Source-verified any TWO groups, each identification5 plus response5+5, total30. Original examples remain unpriced guidance; component/visual acceptance pending."
+    }
+  ],
+  "split": {
+    "originalId": "agr-2022-hl-b-q3-ii-g",
+    "addedId": "agr-2022-hl-b-q3-ii-g-metre",
+    "beforeTotal": 10,
+    "afterTotals": [
+      6,
+      4
+    ],
+    "allOriginalIdsRetained": true,
+    "reason": "CARD-STANDARD section5: separate prices for separately answered components. The same line supplies necessary context to both."
+  }
+}

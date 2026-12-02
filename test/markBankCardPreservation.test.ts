@@ -2903,8 +2903,12 @@ const treatmentAdditionIds = new Set([...LATIN_HIGHER, ...AGREEK_ORDINARY]
   .filter(card => (card.kind === 'rubric' && card.rubric.system === 'translation')
     || ((card.kind === 'question' || card.kind === 'diagram') && card.noScheme === true))
   .map(card => card.id));
+// Original scheme 2022 HL Q3(ii)(g) separately prices scansion6 and metre4.
+// The old identity stays on scansion; the one new metre identity is additive.
+const ancientGreekAuditAdditionIds = new Set(['agr-2022-hl-b-q3-ii-g-metre']);
 const frozenIds = (name: string, cards: readonly { id: string }[]) => {
   const ids = cards.map(card => card.id);
+  if (name === 'ancient-greek:higher') return ids.filter(id => !ancientGreekAuditAdditionIds.has(id));
   if (name === 'latin:higher' || name === 'ancient-greek:ordinary') return ids.filter(id => !treatmentAdditionIds.has(id));
   if (name.startsWith('history:')) return ids.filter(id => !historyEssayIds.has(id));
   if (name === 'lcvp:common') return ids.filter(id => !lcvpAdditionIds.has(id));
@@ -3830,6 +3834,7 @@ describe('Mark Bank card preservation', () => {
         : name.startsWith('technology:') ? cards.filter(card => isTechnologyAdded(card.id)).length
         : name.startsWith('engineering:') ? cards.filter(card => engineeringAdditionIds.has(card.id)).length
         : name.startsWith('dcg:') ? cards.filter(card => isDcgAdded(card.id)).length
+        : name === 'ancient-greek:higher' ? cards.filter(card => ancientGreekAuditAdditionIds.has(card.id)).length
         : name === 'latin:higher' || name === 'ancient-greek:ordinary' ? cards.filter(card => treatmentAdditionIds.has(card.id)).length
         : name.startsWith('italian:') ? cards.filter(card => isItalianAdded(card.id)).length
         : name.startsWith('arabic:') ? cards.filter(card => isArabicAdded(card.id)).length
@@ -3875,7 +3880,7 @@ describe('Mark Bank card preservation', () => {
         + physicsAdditionIds.size - physicsAliasIds.length + homeEconomicsAdditionIds.size - homeEconomicsAliasIds.length
         + japaneseAdditionIds.size - japaneseAliasIds.length + lcvpAdditionIds.size
         // Review pack 1 prototypes: Latin 4 + Ancient Greek 21.
-        + treatmentAdditionIds.size
+        + treatmentAdditionIds.size + ancientGreekAuditAdditionIds.size
         // Italian (classics-italian lane): every card on top of the frozen 350.
         + italianAddedCount
         // Arabic (Arabic lane): every card on top of the frozen 250.

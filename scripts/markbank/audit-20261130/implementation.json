@@ -868,19 +868,21 @@
     "evidence": [
       "arabic-original-issues.json",
       "arabic-preservation.json",
-      "arabic-visual-20261202.json"
+      "arabic-visual-20261202.json",
+      "arabic-production-20261202.json"
     ],
     "cards": [
       "ara-2021-ol-q10-d",
       "ara-2023-ol-q12-b"
     ],
     "sourceAndComponent": "verified; question/answer vowel marks restored, exact own-task readers added, original underlining retained",
-    "browserAndRelease": "Four-mode visual scope PASS:26sheets/88unique captures actually read,42byte-identicalduplicates mapped,4fullsize desktopcaptures additionally inspected; release/live remain."
+    "browserAndRelease": "MERGED#487 main6f719, production46880886671PASS; all372objects/order and underlineexact on bothdomains, seven authenticated native views actually inspected. Approved four-mode evidence remains separately scoped."
   },
   "physicsOriginalIssues": {
     "evidence": [
       "physics-original-issues.json",
-      "physics-preservation.json"
+      "physics-preservation.json",
+      "physics-visual-20261202.json"
     ],
     "cards": [
       "phys-2026-hl-q1-iv",
@@ -890,7 +892,22 @@
       "phys-2017-ol-q11-h"
     ],
     "sourceAndComponent": "verified; all four original Physics issues have source/context repairs plus source-explicit partial/deduction awards",
-    "browserAndRelease": "Pending132-caseQA7a22d7d1 and actual four-mode inspection; release/live remain"
+    "browserAndRelease": "Accepted scoped four-mode visual review0c9e6fef; narrow release#489 b92e898a includesmainf630,436current-main tests/typesPASS, finalCIrunning."
   },
-  "numericGuidanceLive": "../numeric-guidance-live-20261202.json"
+  "numericGuidanceLive": "../numeric-guidance-live-20261202.json",
+  "ancientGreekOriginalIssues": {
+    "evidence": [
+      "ancient-greek-original-issues.json",
+      "ancient-greek-preservation.json",
+      "ancient-greek-atlas-20261202.json"
+    ],
+    "cards": [
+      "agr-2022-hl-b-q3-ii-g",
+      "agr-2022-hl-b-q3-ii-g-metre",
+      "agr-2023-hl-q4-viii"
+    ],
+    "sourceAndComponent": "verified: own first Greek line; original6+4split; completeABC and printed any-two5+(5+5)assessment.405cards/drop0,404oldIDs/order preserved,402otherfullobjects exact.",
+    "checks": "277unique required/focused/Atlas checks pass after9-test Atlas rerun,167coverage checks, configuredtypes, TS test lint and source replay pass. Source gate syntax checked; ESLint excludes the .mjs file by repo config. Canonical27paper remeasurement zeroopen/zeroorphans retains350historicexclusions.",
+    "browserAndRelease": "12-mode approved-design review prepared; no visual acceptance or release claim."
+  }
 }
