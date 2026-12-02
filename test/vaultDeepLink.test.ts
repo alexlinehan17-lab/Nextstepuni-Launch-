@@ -16,6 +16,8 @@ import {
   hasInitialVaultTopic,
   consumeInitialVaultLocation,
   __resetVaultDeepLinkForTest,
+  initialVaultFocus,
+  prioritiseVaultFocus,
 } from '@/components/PaperTrail/vaultDeepLink';
 import { taggedSubjects, topicsForSubject } from '@/components/PaperTrail/topics';
 
@@ -28,6 +30,16 @@ beforeEach(() => {
 });
 
 describe('vault deep link', () => {
+  it('distinguishes June and deferred questions with the same year, level and number', () => {
+    const june = { year:2023, level:'common', n:'1', fileid:'LC462CLP000EV.pdf' };
+    const deferred = { ...june, fileid:'LC462CLP000EV-deferred.pdf' };
+    bootParams = { year:'2023', level:'common', q:'1', fileid:deferred.fileid };
+    expect(initialVaultFocus()).toEqual(deferred);
+    expect(prioritiseVaultFocus([june,deferred],initialVaultFocus())).toEqual([deferred,june]);
+    expect(prioritiseVaultFocus([june,deferred],{year:2023,level:'common',n:'1'})).toEqual([june,deferred]);
+    expect(prioritiseVaultFocus([june,deferred],{...deferred,fileid:'missing.pdf'})).toEqual([june,deferred]);
+  });
+
   it('builds a shareable URL carrying the app nav params + subject/topic', () => {
     const url = buildVaultLink(sid, tid, 'https://app.example', '/');
     const u = new URL(url);

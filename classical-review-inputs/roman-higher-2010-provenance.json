@@ -1,0 +1,170 @@
+{
+  "at": "2026-12-02T19:24:13.583347+00:00",
+  "sourceHead": "86b90b74c2b1b2018ef3cca10937ef9b1d1088ec",
+  "approvedDesign": "901ec6850a14a0dfa882ef6b58613720b5a9186f",
+  "approvedQAParent": "7f7ce9b523d59e8bc96fe27ddb03640075598a58",
+  "cards": 14,
+  "modes": 56,
+  "batch": "higherRoman2010",
+  "exactSourceOverlays": {
+    "components/MarkBank/cards/classical-studies/higher.ts": "238d3eff5381efdeddc08a893d374efb5ccdc63d8db4a3fa8e2e56abe82b3039",
+    "components/MarkBank/cards/classical-studies/ordinary.ts": "974f1b75e420596159ba15e206d62c77fd04c953554c5d1d95f1e16acc9b3e5a",
+    "components/MarkBank/cards/sizes.json": "f8d51bd15eb06b572b313c3f93d416a602aacf595bf6f4163170d8a7e867f8a3",
+    "data/atlasModel/classical-studies.json": "d91f0b81f0dac5b6f0c6e7650aaf4d6f8e82465ce263643392b31e2e363118f9",
+    "components/MarkBank/figures-classical-studies.json": "216b7e96c9ef4ae62d2d104bf578f3cbfbc9646f4bdd39093f11a661fc375e63",
+    "test/classical2010HigherRoman.test.tsx": "fe4ecfd8c074097e35ecfdb2b78bc5f0a796a3a46a492724b033c9c449909814",
+    "test/markBankProseResponseSlots.test.tsx": "b68d19b8ce860c28ba4f71d718ba082ee21bb9404dcac4c4f5fc5bed3b3e0a5b",
+    "test/classicalStudiesExamTopics.test.ts": "657c81fda878a1c36c04e8555c86c6fea49368511f61fee20196ec5152fdde3b",
+    "types/markBank.ts": "d157e8d9dc5fca64f2e902f352046172cdf5b519cfad55e3279c69a3f046020a",
+    "scripts/markbank/unlistedAnswerGroup.mjs": "bdac540f62329699836f8f2057cd2ddcd95f56cdcd22f1575e139d6166dcdf0d",
+    "data/examTopics/registry.ts": "cdeb9e281648fec7a0a3c2cc79e4ac7260a2bbbe51cf84af9d94fbee72073ffb",
+    "components/MarkBank/sessionText.ts": "ac4155578997c09fe372389a90863566513b82dfff36e79c31eb3e9a2673bf18",
+    "scripts/markbank/authoring/reviews/classical-2010-higher-roman-20261202/inputs.json": "dc4c9618faa36914042abd7f386719a42a483953a74cbfc3853844f7c3a7747d",
+    "public/exam-figures/classical-studies/classical-studies-2010-hl-photograph-e.png": "b08859b68a9ecf83a05ce05d2c2c7cf2a289730f23512d330426cd546a928142",
+    "public/exam-figures/classical-studies/classical-studies-2010-hl-photograph-f.png": "440b03b1b59a9ece15bd79754664f956c0888e453ed35ad480177cc3e1b608aa",
+    "public/exam-figures/classical-studies/classical-studies-2010-hl-photograph-g.png": "cc00ea27f2388485c4458bbf8032cb2f25cedd786a0c47d31f40416fbaffa0fa",
+    "public/exam-figures/classical-studies/classical-studies-2010-hl-photograph-h.png": "a270c3bb239a9a5c43646793a433a55a9f7311596519630baf4de530438aeadb",
+    "data/atlasModel/headings.json": "8a67d6fa0a125a31c2f7e8b650e3e5f9dfc5f3b12b719d6eeb7521deaf97390e"
+  },
+  "exactFrameReaderStyleRouteFiles": {
+    "components/MarkBank/MarkBankLibrary.tsx": "b8c498b87e39217f63b7b09ce03f1db893cd4a521bf75833ace233c14b427392",
+    "components/MarkBank/PdfRuler.tsx": "b7c65d5ed1e3a15883bab3f20a2f06c3b011ad18e4e1e443d0fe4ad67c488efe",
+    "components/MarkBank/FigureZoom.tsx": "1e17ae4c8e3b5f309ef23f673889a53b4af3eef346c8a71b85dd6689bca2f0c1",
+    "components/MarkBank/RouteHeading.tsx": "b794afc0efa4f583b09815c2f83642e8d7a95b6ec86262145c9e659e30e45855",
+    "components/MarkBank/WaysInPanel.tsx": "2013921737b0bf61b7370619e310643a276b23e899227f63ace1301d31c3998c",
+    "components/MarkBank/stemText.ts": "39c49255d103f26c350327fa4816231f1cb87d90c5b5d076df5e7475b7726db0",
+    "components/MarkBank/questionEmphasis.ts": "1add44f1daadedc6b86ce31fd933079a5b2fd80ebb8baa7307f990f544165fe4",
+    "components/MarkBank/questionParts.ts": "d757d6e838a73893903842b177266246bbf6a21b4dac5e50e8378055e0eb7f63",
+    "components/MarkBank/mark-bank-library.css": "f6fa788200d61d194ca363d7e10324e993c4b53fc77cd5495c20d854e17baac4",
+    "components/MarkBank/mark-bank-session-paper.css": "f921bc41e135bbb4109d5559780f25b3289ac564615c0cad35e6e3bcf5f1cef6",
+    "components/MarkBank/source-reader-7.css": "b8763491920d6073135471c8965ad67b1fdc1d18bb1d5f0f0da7e97aa284c144",
+    "components/MarkBank/claim-rows.css": "8bad3d429527d7c12638bd2322bdd20e2e23d3b3b89cf43d5547a7baffa87743",
+    "components/MarkBank/figure-zoom.css": "a47e8be88d94a7d0830ea28180703f27cd2a171bfef089e493d17ea6f28f5af2",
+    "components/MarkBank/route-heading.css": "6046fa97dcc83ba18a0cdfb4f6089180c7c56d7d192df82514cba2dd6625f71f",
+    "components/MarkBank/waysInPanel.css": "8c24af85031b6efdc3baf20d83a718eddbd90e7c0c0a8ad523a648547af4498f",
+    "components/PaperTrail/storage.ts": "71672b1dad4a812aeb5f098bad731d784b297ddfb1d6e7c9712b2b22f2c95d3f",
+    "components/PaperTrail/vaultDocs.ts": "e6e65907f3a5333dff13a80518dda721a9297a8be899b4481de8a7dd830aa7b8",
+    "utils/bodyScrollLock.ts": "e26e4163086b1d1ce907d748fb0765c8fe7fb00d2033c63e46ae0aabd8cf5597",
+    "components/ui/Button.tsx": "8ed77a0aa68117161c471089ebe8feb334dbc49fbafc57d34a1ad71802aef1c6",
+    "components/ui/Frame.tsx": "a311a5097e5bf8faa41e1825780ae5689e63699986d8a48ac24edb319c225779",
+    "design/postcss-hover-only.js": "1afc8f13e8f50624f54256f38f96d3849559c06dfdbca733cefbe25c74588665",
+    "design/quiet-focus.css": "5fb2173edb695ed127f2b73700632ef833f31a5bff8eda80e7aae9396a9cadfc",
+    "design/tokens.ts": "b1f53df5798b2a7e29491361811170ed18918e7ba231e5c68b8b86b5ec586986",
+    "components/MarkBank/MarkBank.tsx": "8f71f5d05aeb2af3ad897075306bed7779e8ca4009646d77f0b9e9ff1eda188f",
+    "components/MarkBank/markBankDeepLink.ts": "6414e97abd81067683a1b9bbf3c377bf12e897b0aef36861c489e5e18776467a"
+  },
+  "approvedNavigationRefresh": {
+    "beforeHashes": {
+      "components/PaperTrail/ReviseByTopic.tsx": "e037af385a0eb21f67fe131641bc3a95395c6af7d503b80979e8e6399f11b13e",
+      "components/PaperTrail/Viewer.tsx": "a305dffc2f7e3825e76371fb0f447fffe92e4995a4826723feb5ac360ab00eeb",
+      "components/PaperTrail/atlasModel.ts": "86979412435fbcc25b439e5a0544e7d2458f56b26b51b808228a826209db3ff9",
+      "components/PaperTrail/index.tsx": "1e1408cafdcad3e9bb42becad53c5e1d96cf18a74eee6dd75bb17700f270f197",
+      "components/PaperTrail/topics.ts": "d0ba4ec7b23a3a906b11c97642d9b4fa63aaa8da21a44a7973bc749e467c3db7",
+      "components/PaperTrail/vaultDeepLink.ts": "2ba0baff3c2a6a13b4555c6bca4461948bf960f26d108f5da255f1a7c0cda48f",
+      "components/PaperTrail/vaultResolve.ts": "a99a0bbd66462b789deac815d69aad34c9ab7c36055078627f29f07408a3f305",
+      "types/paperTrail.ts": "66c26f9a8bcf94f4cfe3da65e91934ca7c1f962b79ac5789c49da4ae953f0342",
+      "test/vaultDeepLink.test.ts": "554f7b4ba2c987a77b54193d42f98ffeb87dce49ce6dd87baf6563c43e086977",
+      "test/atlasModelLink.test.ts": "42f6c937f6788b8cd57962ff8dfeee8807b67be7985c718d4e890154ff70ba24",
+      "data/atlasModel/arabic.json": "e2604bf451be2607deb0d4ad6c7a35db3cc09bc58e5fa2f90cd19cea13f1f989"
+    },
+    "exactCurrentDesignHashes": {
+      "components/PaperTrail/ReviseByTopic.tsx": "0a106e5dfbb23e9f728a25f93615fb03c34ce107cbe115ce60de339a0183ad9c",
+      "components/PaperTrail/Viewer.tsx": "bc4c839f81d9dacd083c70f7bd39fa517af1dd095b07fd978cc4cb57309d61d8",
+      "components/PaperTrail/atlasModel.ts": "8151774160299d9a6c6e74c2f4cf78dc9add24869e17f616f4b0fb58ccb4e2d0",
+      "components/PaperTrail/index.tsx": "2fa8c40adeefd55204dfa00cb5733ac93bf384cd066e6d0e7bc9a5205cb84029",
+      "components/PaperTrail/topics.ts": "ac3209e0e2e722db92a2dd89ad7fb131836a1c5e78a0cc63c2b2da644d250862",
+      "components/PaperTrail/vaultDeepLink.ts": "81382a029235d3e576116310728e295da37dc9340f609d918c591591ebb1d989",
+      "components/PaperTrail/vaultResolve.ts": "a004d6c2c4ab59a00592842c620dfa3f857c58d71f77ed371124bbd92768743b",
+      "types/paperTrail.ts": "264bb2402864d18edc76c4fd7482b01c8dc4274aba667bba1fe9919740bfa847",
+      "test/vaultDeepLink.test.ts": "5cfb6b0029dd18a42cc17d36e5935991eb814819792ce4220f5a672a73bfc54b",
+      "test/atlasModelLink.test.ts": "a2b17d549c424934c3ea9b7e455e469c60f8e4c365cc4b73438ffd90ebe9ae20",
+      "data/atlasModel/arabic.json": "82afcd6ff37455fd9ca3954094f07f1ea8ad7baa4679c68c82322ce3ba0cae0a"
+    },
+    "why": "Before first full new-Art two-way browser acceptance, read-only preflight found older functional Atlas routes in this QA checkout. Refresh all seven differing navigation/reader-host files and matching type/tests exactly from approved901; preserve separately checked CropView/source-reader functional replay. No production/source branch changed.",
+    "earlierPreflightStoppedBeforeAnyOverlay": true,
+    "cssChanged": false
+  },
+  "sharedResponseReplay": {
+    "commit": "f3526dc3db913719568dcdb0fabdbbb8b5e11cf4",
+    "sessionBeforeSha256": "3c3d728f069ad20e1c5a3de30fd3591b1b08d28c7d92ab47d8ad48cd6ddae9e1",
+    "sessionAfterSha256": "be94f6d945f5c5c86d7ca5ca72334ac6f420a6e75085796e65c5a52c0173fe5f",
+    "scope": "Exactly two conditional labels from the checked source commit; all approved styles/control framing unchanged. Exact source type/helper/sessionText/test copied.",
+    "cssChanged": false
+  },
+  "sourceLocalValidation": {
+    "checks": 570,
+    "suites": 13,
+    "focusedRetest": 41,
+    "types": "PASS",
+    "lint": "PASS",
+    "canonical": 680,
+    "prior666FullObjectsAndJoins": "EXACT"
+  },
+  "localQAValidationPending": false,
+  "visualAccepted": false,
+  "neverMergeQA": true,
+  "initialQAFindings": [
+    "Initial82/94checks passed. Eleven new heading checks correctly rejected omitted generated Classical heading metadata:9 Art asks resolved through old index8 as Ordinary funerary. Added exact source headings.json; all54other subject entries and rootmetadata unchanged. No source/release defect or test assertion changed.",
+    "Current-approved route regression expects Arabic key17, while the old QA fixture retained11. Exact approved901 Arabic model now accompanies exact approved test/code; no Arabic authoring or production change.",
+    "Earlier path preflight used guessed response-slot test filename and stopped before any overlay; actual checked filename markBankProseResponseSlots.test.tsx now used."
+  ],
+  "readerFrameVerification": {
+    "exactApprovedReaderExceptCheckedScaleProp": true,
+    "approvedSha256": "43e1e2a6257a2a0014ea67e10e52c707ce9fca1f411a9d8676fb7106e446d6a2",
+    "actualSha256": "8c2b0bdaa0883ba0ec52c4b5acbe6f59361cc708d52d458baad96b86c7656a26",
+    "approvedCssImportAndTopLeftCloseRetained": true,
+    "readerCssSha256": "b8763491920d6073135471c8965ad67b1fdc1d18bb1d5f0f0da7e97aa284c144",
+    "noLegacyFrameReplay": true
+  },
+  "localValidation": {
+    "at": "2026-12-02T19:37:19.205329+00:00",
+    "uniqueTests": 94,
+    "suites": 9,
+    "firstPass": 82,
+    "affectedRetest": 53,
+    "applicationTypes": "PASS",
+    "testTypes": "PASS",
+    "scopedLint": "PASS",
+    "harnessSyntax": "PASS",
+    "exits": [
+      {
+        "at": "2026-12-02T19:29:18.408873+00:00",
+        "step": "tests",
+        "exitCode": 1
+      },
+      {
+        "at": "2026-12-02T19:32:17.699406+00:00",
+        "step": "tests-successor",
+        "exitCode": 0
+      },
+      {
+        "at": "2026-12-02T19:32:59.197484+00:00",
+        "step": "types",
+        "exitCode": 0
+      },
+      {
+        "at": "2026-12-02T19:34:03.135376+00:00",
+        "step": "testtypes",
+        "exitCode": 0
+      },
+      {
+        "at": "2026-12-02T19:34:03.999273+00:00",
+        "step": "lint",
+        "exitCode": 0
+      },
+      {
+        "at": "2026-12-02T19:34:04.019030+00:00",
+        "step": "syntax",
+        "exitCode": 0
+      }
+    ],
+    "logs": {
+      "roman-higher-qa-testtypes.log": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28",
+      "roman-higher-qa-syntax.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "roman-higher-qa-types.log": "59925f4b026bd55ff54374e4d96c1d662f0018373be22840bf14358894b759f6",
+      "roman-higher-qa-tests-successor.log": "506254555852802eeea19ee38b5f0fdc091c603cb3cf9469f5966ee35433c12b",
+      "roman-higher-qa-lint.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "roman-higher-qa-tests.log": "de2def00dcc2685bfb33d8a91971d60d5670657d887a0408bd2e002fc2a81866"
+    }
+  }
+}

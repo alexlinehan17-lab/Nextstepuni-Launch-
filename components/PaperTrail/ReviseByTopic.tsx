@@ -33,7 +33,7 @@ import { queueTopicPractice } from '../../utils/topicLaunch';
 import { PaperSubjectArtwork } from './PaperSubjects';
 import './atlas.css';
 import { releaseVaultPdfs } from './vaultDocs';
-import { buildVaultLink, consumeInitialVaultLocation, initialVaultFocus } from './vaultDeepLink';
+import { buildVaultLink, consumeInitialVaultLocation, initialVaultFocus, prioritiseVaultFocus } from './vaultDeepLink';
 import { examTopicTaxonomyFor } from '../../data/examTopics/registry';
 import { isModelLoaded, isModelSubject, loadAtlasModel } from './atlasModel';
 
@@ -117,6 +117,8 @@ interface Props {
   mineIds: string[];
   uid?: string;
   subjectLabel: (id: string) => string;
+  /** Subject explicitly chosen in Paper Trail before opening its topic map. */
+  initialSubjectId?: string;
   /** Re-open the feed at this subject/topic — set when returning from a
    *  "Full paper" round-trip (the parent carries it on the viewer view). */
   restore?: { subjectId: string; subtopicId: string; level?: string };
@@ -127,7 +129,7 @@ interface Props {
   onBack: () => void;
 }
 
-const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, restore, openedByLink = false, onOpenQuestion, onBack }) => {
+const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, initialSubjectId, restore, openedByLink = false, onOpenQuestion, onBack }) => {
   // A shared "?subject=…&topic=…" link opens the vault straight at that topic
   // (consumed once per load — see vaultDeepLink; safe, never touches history).
   const [boot] = useState(() => consumeInitialVaultLocation());
@@ -136,7 +138,7 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
   const [subjectId, setSubjectState] = useState<string | null>(() => {
     let saved = '';
     try { saved = localStorage.getItem(`atlas.subject:${uid ?? 'guest'}`) ?? ''; } catch { /* private mode */ }
-    const candidates = [restore?.subjectId, boot?.subjectId, saved, ...mineIds, ...subjects.map(s => s.id)];
+    const candidates = [restore?.subjectId, initialSubjectId, boot?.subjectId, saved, ...mineIds, ...subjects.map(s => s.id)];
     return candidates.find(id => id && subjects.some(s => s.id === id && canSelectSubject(s.label))) ?? null;
   });
   const setSubjectId = (id: string) => {
@@ -175,6 +177,7 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
   // Language preference — English by default, remembered per device. The feed
   // shows one edition per question; the other stays a click away.
   const [langPref, setLangPref] = useState<'ev' | 'iv'>(() => {
+    if (focus?.fileid) return /IV(?:-deferred)?\.pdf$/i.test(focus.fileid) ? 'iv' : 'ev';
     try { return localStorage.getItem('atlas.lang') === 'iv' ? 'iv' : 'ev'; } catch { return 'ev'; }
   });
   const pickLang = (l: 'ev' | 'iv') => {
@@ -315,7 +318,8 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
     const levels = [...new Set(questions.map(q => q.level))];
     const yearList = [...years].sort((a, b) => b - a);
     const inYear = yearFilter === 'all' ? questions : questions.filter(q => q.year === yearFilter);
-    const shown = levelFilter === 'all' ? inYear : inYear.filter(q => q.level === levelFilter);
+    const filtered = levelFilter === 'all' ? inYear : inYear.filter(q => q.level === levelFilter);
+    const shown = prioritiseVaultFocus(filtered, boot?.subjectId === subjectId && boot?.subtopicId === subtopicId ? focus : null);
     const levelCount = (l: string) => (l === 'all' ? inYear.length : inYear.filter(q => q.level === l).length);
     const stats = subjectAtlasStats(subjectId);
     const shownYears = [...new Set(shown.map(q => q.year))].sort((a, b) => b - a);

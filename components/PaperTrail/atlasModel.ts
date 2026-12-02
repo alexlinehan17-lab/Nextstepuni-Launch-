@@ -204,12 +204,22 @@ export function modelHeadings(subjectId: string): ModelHeading[] | null {
   return id ? bySubject.get(id)!.headings : null;
 }
 
-/** The Mark Bank's heading groups at one level ('all' groups too), in list order. */
+/** Heading lists can be shared by exam levels. An Atlas 'common' topic list
+ *  (Japanese) is not a Common-level exam deck: Higher and Ordinary keep their
+ *  own cards. Match the topic-level rule below at the group boundary too. */
+export function modelHeadingGroupLabel(group: Pick<ModelHeadingGroup, 'level' | 'label'>, examLevels: readonly string[]): string {
+  return group.level === 'common' && group.label === 'Common Level' && examLevels.some(level => level !== 'common')
+    ? 'Topics' : group.label;
+}
+
 export function modelHeadingGroups(subjectId: string, level: string): ModelHeadingGroup[] {
   const id = modelSubjectOf(subjectId);
   if (!id) return [];
-  return bySubject.get(id)!.groups.filter(g => g.level === level || g.level === 'all')
-    .map(g => ({ ...g, topics: g.topics.filter(t => t.level === level || t.level === 'all' || t.level === 'common' || level === 'common') }))
+  return bySubject.get(id)!.groups.filter(g => g.level === level || g.level === 'all' || g.level === 'common')
+    .map(g => ({ ...g,
+      label: modelHeadingGroupLabel(g, [level]),
+      topics: g.topics.filter(t => t.level === level || t.level === 'all' || t.level === 'common' || level === 'common'),
+    }))
     .filter(g => g.topics.length);
 }
 
@@ -232,18 +242,23 @@ const LEVEL_WORD: Record<string, string> = { higher: 'Higher', ordinary: 'Ordina
 
 /** Where a card sits in the Topic Atlas, as a link the Mark Bank opens (the Atlas's own deep link, plus the
  *  question's year, level and number so the topic opens on it). Null until the card's subject has loaded. */
-export function atlasLinkForCard(cardId: string): { href: string; heading: ModelHeading; question: string } | null {
+export function atlasLinkForCard(cardId: string, questionRef?: string): { href: string; heading: ModelHeading; question: string } | null {
   const ask = askRecord(cardId);
   if (!ask || !ask.topics.length || !ask.n) return null;
   const heading = ask.topics[0];
   const p = new URLSearchParams({ view: 'innovation-zone', tool: 'paper-trail', subject: ask.atlasSubjectId, topic: heading.id, year: String(ask.year), level: ask.level, q: ask.n });
+  // June and deferred papers can reuse the same year, level and question
+  // number. Carry the exact booklet so the Atlas can open the right one.
+  if (ask.fileid) p.set('fileid', ask.fileid);
   // Some Atlas lists number a paper's questions or parts in their own way (Agricultural Science 1001, 1002…;
   // Russian c1-1-i): name the printed question only when the Atlas number is one, the card shows its own citation.
   // A 2010-2019 Geography booklet files Part One as 1000 + its printed number (topics.ts questionLabel).
   const geographyPartOne = /^LC005[AG]LP000(EV|IV)\.pdf$/.test(ask.fileid) && Number(ask.n) > 1000 ? Number(ask.n) - 1000 : 0;
   const printed = geographyPartOne ? ` Part One Question ${geographyPartOne}`
     : /^\d{1,2}[a-z]?$|^[A-Z]{1,3}\d{0,2}$|^S\dQ\d{1,2}$|^\d{1,2}[A-Z]?\([a-z]+\)/.test(ask.n) ? ` Question ${ask.n}` : '';
-  return { href: `/?${p.toString()}`, heading, question: `${ask.year} ${LEVEL_WORD[ask.level] ?? ask.level}${printed}` };
+  // The card's source citation is authoritative. Atlas keys can also be small
+  // ordinal numbers (Arabic Q11(e) is key17), so their shape alone proves nothing.
+  return { href: `/?${p.toString()}`, heading, question: questionRef || `${ask.year} ${LEVEL_WORD[ask.level] ?? ask.level}${printed}` };
 }
 
 /** A link that opens the Mark Bank on exactly these cards (read once at boot by markBankDeepLink.ts). */

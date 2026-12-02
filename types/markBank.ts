@@ -215,6 +215,11 @@ export interface MarkRow {
      * answers. Requires openList and an empty options array; verbatim retains
      * the complete printed requirement. Never inferred from a missing list. */
     unlistedAnswersOnly?: true;
+    /** Reviewed scheme prices distinct responses but its conditional prose is
+     * not a priced list of example answers. Keep that prose in verbatim and
+     * offer neutral response slots, never selectable sentence fragments.
+     * Requires openList, empty options, and no unlistedAnswersOnly flag. */
+    responseSlotsOnly?: true;
     /**
      * Ordered per-option values, where the scheme does not pay the same for
      * every option claimed. Preserve their printed order: Agricultural Science
@@ -326,6 +331,8 @@ export interface LinkedReading {
 }
 
 export interface CardSourceMaterial {
+  /** Source-reviewed content displayed on the card; scheme content waits for reveal. */
+  displayInline?: boolean;
   /** The SEC never published the recording this listening paper was set to (Irish 2010 Foundation aural, whose
    * ledger records the audio as 'unavailable'): the reader says so, in one plain line, above its trigger. */
   recordingUnpublished?: boolean;
@@ -345,6 +352,16 @@ export interface CardSourceMaterial {
   pageRotations?: Record<number, 90 | 180 | 270>;
   /** Optional inspected crops, one per page; coordinates are PDF fractions. */
   regions?: Array<[number, number, number, number] | { p: number; r: [number, number, number, number]; rotate?: 0 | 90 | 180 | 270 }>;
+  /** Source-reviewed text for these exact crops, keyed by PDF page. Use when
+   * column order or PDF glyphs corrupt extraction; never include neighbouring
+   * questions or replace the original printed figures. */
+  transcripts?: Record<number, string>;
+  /** Show a reviewed reading copy immediately when fitted print is too small.
+   * Requires transcripts and exact source regions; the original stays visible. */
+  transcriptInitiallyOpen?: boolean;
+  /** Exact, unique phrases underlined in the original print. Never inferred
+   * emphasis; these phrases must occur in the corresponding reviewed transcript. */
+  transcriptUnderlines?: Record<number, string[]>;
   /** Attributed reading editions for named studied works absent from the paper. */
   texts?: SupplementaryReading[];
   /** Published reading copies for named studied works absent from this paper. */
@@ -635,6 +652,8 @@ export interface SecPointCardBase extends SecCardBase {
     fullCreditMinusOne: boolean;
     schemeFileid: string;
     schemePages: number[];
+    /** Inspected task-only regions; general marking pages are attached separately. */
+    schemeRegions?: Array<{ p: number; r: [number, number, number, number]; rotate?: 0 | 90 | 180 | 270 }>;
     generalNotesPages: number[];
   } & ({ code: string; marks: number[]; components?: never; methods?: never }
     | { code?: never; marks?: never; methods?: never; components: { id: string; label: string; code: string; marks: number[]; fullCreditMinusOne?: boolean }[] }
@@ -1458,6 +1477,8 @@ export interface BusinessRubric {
   /** Exact official support notes, shown only after the scheme is revealed. */
   schemeFileid: string;
   schemePages: number[];
+  /** Independently reviewed answer and allocation regions, in reader order. */
+  schemeRegions?: CardSourceMaterial['regions'];
   markingGuideNote: string;
 }
 

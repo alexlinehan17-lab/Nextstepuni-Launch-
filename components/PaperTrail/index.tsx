@@ -198,7 +198,7 @@ type View =
   | { v: 'home' }
   | { v: 'saved' }
   | { v: 'practice' }
-  | { v: 'revise'; restore?: VaultOrigin; byLink?: boolean }
+  | { v: 'revise'; restore?: VaultOrigin; byLink?: boolean; subjectId?: string }
   | { v: 'review' }
   | { v: 'progress' }
   | { v: 'mock' }
@@ -638,6 +638,7 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
                 view.year,
                 view.item.doc.f,
                 paperUrl(paperAnswersPath(subj.cycle, subj.id, view.year, view.item.doc.f)),
+                view.focusQuestion ? 'topic' : 'paper',
               )
             : undefined
         }
@@ -695,6 +696,7 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
         subjectLabel={subjectLabelForId}
         restore={view.restore}
         openedByLink={view.byLink}
+        initialSubjectId={view.subjectId}
         onOpenQuestion={openCrossYear}
         onBack={() => setView({ v: 'home' })}
       />
@@ -843,7 +845,7 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
       onOpen={(selectedEntry, item, side) => openItem(subj, selectedEntry, item, side)}
       onSave={handleTogglePin}
       onBack={() => { setView({ v: 'home' }); setYear(null); setAllYears(false); }}
-      onTopics={() => setView({ v: 'revise' })}
+      onTopics={() => setView({ v: 'revise', subjectId: subj.id })}
     />;
   }
 

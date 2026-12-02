@@ -47,6 +47,11 @@ export const hostedAnchorsUrl = (year: number, fileid: string) =>
  * Storage object is live, an entry can be removed without changing callers.
  */
 export const HOSTED_ANSWER_OVERRIDES = new Set([
+  // Keep the 21 shipped reading-part identities and add the three written tasks.
+  'lithuanian|2024|LC550ALP000EV.pdf',
+  'lithuanian|2024|LC550ALP000IV.pdf',
+  'lithuanian|2025|LC550ALP000EV.pdf',
+  'lithuanian|2025|LC550ALP000IV.pdf',
   // Independently reviewed 2014 LCVP written and audiovisual questions.
   'link-modules|2014|LC462CLP000EV.pdf',
   // Newly reviewed Russian 2017 Ordinary sitting.
@@ -487,6 +492,20 @@ export const HOSTED_ANSWER_OVERRIDES = new Set([
 export const hostedAnswersUrl = (year: number, fileid: string) =>
   `/paper-answers/${year}/${encodeURIComponent(fileid)}.json`;
 
+/** These four papers have two established numbering systems: 21 full-paper
+ * reading-part links, and five printed Atlas questions. Keep both identities.
+ * The reviewed whole-question maps serve Atlas cards and their focused reader;
+ * the full-paper maps retain every reading part plus the three written tasks. */
+export const HOSTED_TOPIC_ANSWER_OVERRIDES = new Set([
+  'lithuanian|2024|LC550ALP000EV.pdf',
+  'lithuanian|2024|LC550ALP000IV.pdf',
+  'lithuanian|2025|LC550ALP000EV.pdf',
+  'lithuanian|2025|LC550ALP000IV.pdf',
+]);
+
+export const hostedTopicAnswersUrl = (year: number, fileid: string) =>
+  `/paper-topic-answers/${year}/${encodeURIComponent(fileid)}.json`;
+
 /** Prefer a committed, visually audited answer map over a missing/stale live
  * Storage sidecar. All other papers continue to use Storage. */
 export const preferredAnswersUrl = (
@@ -494,9 +513,12 @@ export const preferredAnswersUrl = (
   year: number,
   fileid: string,
   storageUrl: string,
-) => HOSTED_ANSWER_OVERRIDES.has(`${subjectId}|${year}|${fileid}`)
-  ? hostedAnswersUrl(year, fileid)
-  : storageUrl;
+  context: 'paper' | 'topic' = 'paper',
+) => context === 'topic' && HOSTED_TOPIC_ANSWER_OVERRIDES.has(`${subjectId}|${year}|${fileid}`)
+  ? hostedTopicAnswersUrl(year, fileid)
+  : HOSTED_ANSWER_OVERRIDES.has(`${subjectId}|${year}|${fileid}`)
+    ? hostedAnswersUrl(year, fileid)
+    : storageUrl;
 
 /**
  * Subjects whose classic Storage sidecar uses a DIFFERENT question numbering
@@ -528,12 +550,10 @@ export const preferredAnswersUrl = (
  * and the corrected answers/ sidecars go live, remove 'irish' from this map
  * to restore the richer crop+reveal maps.
  *
- * Japanese: the complete audited repair set currently lives in the repo while
- * Storage still carries a mixture of absent and pre-repair sidecars. Generated
- * hosted anchors preserve all 93 paper variants plus the additive
- * section-restart/end-bound metadata, so prefer those honest paper crops until
- * the audited Storage upload completes. This temporarily withholds inline
- * Japanese answer reveals rather than serving stale or mismatched scheme crops.
+ * Japanese's reviewed Storage maps were published on 2 December 2026. All 101
+ * maps match the committed source bytes, so it uses the normal Storage-first
+ * route. The hosted paper anchors still overlay their audited crop metadata;
+ * japaneseAnswerServing.test.ts preserves all 1,374 tagged question crops.
  *
  * German: the legacy Topic Atlas numbering enumerates reading questions while
  * several Storage maps insert grammar and short-writing cards into the same
@@ -560,34 +580,16 @@ export const VAULT_PREFER_ANCHORS = new Map<string, (fileid: string) => boolean>
   ['geography', fileid => fileid.includes('LP000')],
   ['german', () => true],
   ['irish', () => true],
-  ['japanese', () => true],
   ['religious-education', () => true],
 ]);
 
 /**
  * Single papers (subject|year|fileid) whose Storage sidecar is numbered against a
- * different run than their Atlas rows, where the same file id is right in other
- * years, so a per-fileid rule cannot name them. Lithuanian: the Atlas lists the
- * 2022-2026 written papers by printed question (Higher 1-5, Ordinary 1-5); the 2024
- * and 2025 Higher sidecars number the 21 reading sub-parts and the 2022 and 2024
- * Ordinary sidecars five regions inside the reading texts, so row 3 (Question 3, a
- * written task) would open "Reading Comprehension 1 (c)"; the old 2015-2017 Higher
- * sidecars number the three parts (I, II, III DALIS) where the Atlas lists I Q1-Q6, II, III.
- * Their hosted anchors
- * (scripts/paper-trail/lithuanian_anchors.py) carry the printed starts.
+ * different run than their Atlas rows. The ten Lithuanian overrides were
+ * retired after six corrected Storage maps were verified and the four Higher
+ * numbering conflicts received separate, reviewed maps for each context.
  */
-export const VAULT_PREFER_ANCHOR_PAPERS = new Set([
-  'lithuanian|2015|LC550ALP000EV.pdf',
-  'lithuanian|2016|LC550ALP000EV.pdf',
-  'lithuanian|2017|LC550ALP000EV.pdf',
-  'lithuanian|2022|LC550GLP000EV.pdf',
-  'lithuanian|2022|LC550GLP000IV.pdf',
-  'lithuanian|2024|LC550ALP000EV.pdf',
-  'lithuanian|2024|LC550ALP000IV.pdf',
-  'lithuanian|2024|LC550GLP000EV.pdf',
-  'lithuanian|2025|LC550ALP000EV.pdf',
-  'lithuanian|2025|LC550ALP000IV.pdf',
-]);
+export const VAULT_PREFER_ANCHOR_PAPERS = new Set<string>();
 
 /** Ordered answer-map candidates. Normally the verified Storage sidecar first
  *  (it may carry scheme crops), then the hosted paper-only anchors. But for a
@@ -696,6 +698,7 @@ export function resolveSibling(t: TopicSibling): ResolvedSibling | null {
           t.year,
           item.doc.f,
           paperUrl(paperAnswersPath(cycle, t.subjectId, t.year, item.doc.f)),
+          'topic',
         ),
         anchorsUrl: hostedAnchorsUrl(t.year, item.doc.f),
         paperLabel: item.label,

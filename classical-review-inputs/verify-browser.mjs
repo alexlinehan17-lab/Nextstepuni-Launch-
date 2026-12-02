@@ -512,7 +512,8 @@ try {
     const openRows = card.rows.filter(row => row.kind === 'anyN' && row.openList && row.group);
     for (const [index, row] of openRows.entries()) {
       const menu = scheme.locator('.mb-anyn').nth(index);
-      const other = n => menu.getByRole('button', { name: new RegExp(`^Other valid answer ${n}(?:\\s|$)`) });
+      const slotLabel = row.group.responseSlotsOnly ? 'Valid point' : 'Other valid answer';
+      const other = n => menu.getByRole('button', { name: new RegExp(`^${slotLabel} ${n}(?:\\s|$)`) });
       const all = menu.getByRole('button');
       assert.equal(await all.count(), row.group.options.length + row.group.claimMax);
       let score = 0;
@@ -528,7 +529,8 @@ try {
       assert.equal(score, card.totalMarks);
       if (row.group.options.length) assert.ok(await all.first().isDisabled(), `${name}: examples share the same cap`);
       else {
-        assert.equal(row.group.unlistedAnswersOnly, true);
+        assert.ok(row.group.unlistedAnswersOnly === true || row.group.responseSlotsOnly === true);
+        assert.ok(!(row.group.unlistedAnswersOnly && row.group.responseSlotsOnly));
         assert.equal(await all.count(), row.group.claimMax);
         for (let n = 1; n <= row.group.claimMax; n++) assert.equal(await other(n).getAttribute('aria-pressed'), 'true');
         assert.ok(normal(await menu.innerText()).includes(normal(row.verbatim)), `${name}: complete no-example requirement visible`);
@@ -539,13 +541,17 @@ try {
       await page.screenshot({ path: resolve(output, `${name}-other-answers-selected.png`), animations: 'disabled' });
       assert.ok(await pane.isVisible(), `${name}: practice remains mounted after selected viewport capture`);
       await other(1).click();
+      const remainingScore = row.group.perOptionSteps
+        ? row.group.perOptionSteps.slice(0, row.group.claimMax - 1).reduce((sum, mark) => sum + mark, 0)
+        : (row.group.claimMax - 1) * row.group.perOption;
+      assert.ok((await frame.locator('#mark-bank-grade-guidance').innerText()).includes(`You claimed ${remainingScore} of ${card.totalMarks} marks`));
       assert.ok(await all.first().isEnabled());
       await all.first().click();
       assert.ok((await frame.locator('#mark-bank-grade-guidance').innerText()).includes(`You claimed ${card.totalMarks} of ${card.totalMarks} marks`));
       await all.first().scrollIntoViewIfNeeded();
       await page.screenshot({ path: resolve(output, `${name}-mixed-answers-selected.png`), animations: 'disabled' });
       assert.ok(await pane.isVisible(), `${name}: practice remains mounted after mixed viewport capture`);
-      assessmentChecks.push({ openAnswers: row.id, otherAnswerScores: stages, sharedCapAndReplacement: true, unlistedAnswersOnly: row.group.unlistedAnswersOnly === true });
+      assessmentChecks.push({ openAnswers: row.id, otherAnswerScores: stages, removalScore: remainingScore, sharedCapAndReplacement: true, unlistedAnswersOnly: row.group.unlistedAnswersOnly === true, responseSlotsOnly: row.group.responseSlotsOnly === true });
     }
 
     const claims = [];
@@ -569,8 +575,41 @@ try {
       }
       assert.equal(await scheme.locator('button[aria-pressed="true"]').count(), 0);
     }
+    let atlasNavigation = null;
+    if (card.reviewAtlasHeading) {
+      const outward = frame.getByTestId('mb-atlas-link');
+      await outward.scrollIntoViewIfNeeded();
+      const outwardHref = await outward.getAttribute('href');
+      const query = new URL(outwardHref, origin).searchParams;
+      assert.equal(query.get('topic'), card.reviewAtlasHeading);
+      assert.equal(query.get('year'), String(card.year));
+      assert.equal(query.get('level'), card.level);
+      assert.equal(query.get('q'), '10');
+      await page.screenshot({ path: resolve(output, `${name}-atlas-outward-link.png`), animations: 'disabled' });
+      await outward.click();
+      const practice = frame.locator(`a.ta-parts-practise[href*="${card.id}"]`);
+      await practice.waitFor();
+      const parts = frame.getByTestId('atlas-parts-on-topic').filter({ has: practice });
+      assert.equal(await parts.count(), 1, `${name}: exactly one own parent question under the explicit heading`);
+      const expected = cases.filter(candidate => candidate.reviewAtlasHeading === card.reviewAtlasHeading);
+      const returnHref = await practice.getAttribute('href');
+      const ids = new URL(returnHref, origin).searchParams.get('cards').split(',');
+      assert.deepEqual([...ids].sort(), expected.map(candidate => candidate.id).sort(), `${name}: practice includes all and only this heading's parts`);
+      for (const candidate of expected) assert.ok(normal(await parts.innerText()).includes(normal(candidate.questionText)), `${name}: complete filed ask ${candidate.id}`);
+      await practice.scrollIntoViewIfNeeded();
+      await page.screenshot({ path: resolve(output, `${name}-atlas-parts-practice.png`), animations: 'disabled' });
+      await parts.screenshot({ path: resolve(output, `${name}-atlas-full-parts.png`), animations: 'disabled' });
+      await practice.click();
+      await pane.waitFor();
+      const first = cases.find(candidate => candidate.id === ids[0]);
+      assert.ok(normal(await pane.innerText()).includes(normal(first.questionText)), `${name}: actual in-place Practice opens the scoped deck`);
+      const returnedLink = frame.getByTestId('mb-atlas-link');
+      assert.equal(new URL(await returnedLink.getAttribute('href'), origin).searchParams.get('topic'), card.reviewAtlasHeading);
+      await page.screenshot({ path: resolve(output, `${name}-atlas-returned-practice.png`), animations: 'disabled' });
+      atlasNavigation = { outwardHref, returnHref, heading: card.reviewAtlasHeading, practiceIds: ids, actualPracticeClick: true, firstReturnedCard: first.id };
+    }
     const themeEnd = await readTheme();
-    results.push({ id: card.id, width, theme, themeStart, themeEnd, exactQuestion: true, printedSourceSha256, questionTail, geometry, renderedPages, expectedRenders, renderedRegions, source: card.sourceMaterial, additionalReaders, schemeReadersHiddenBeforeReveal: additional.filter(isScheme).length, figureEnlarged, panning, readerBottom, readerPages, revealed: true, claims, assessmentChecks });
+    results.push({ id: card.id, width, theme, themeStart, themeEnd, exactQuestion: true, printedSourceSha256, questionTail, geometry, renderedPages, expectedRenders, renderedRegions, source: card.sourceMaterial, additionalReaders, schemeReadersHiddenBeforeReveal: additional.filter(isScheme).length, figureEnlarged, panning, readerBottom, readerPages, revealed: true, claims, assessmentChecks, atlasNavigation });
     console.log(`CLASSICAL ${name}: exact question, real source reader and marking scheme opened`);
   }
   assert.equal(results.length, cases.length * 4);
