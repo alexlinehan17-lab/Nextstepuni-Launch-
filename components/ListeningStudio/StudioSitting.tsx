@@ -27,6 +27,8 @@ import {
   isNoSchemeCard, isUnpricedSectionCard, type CardSourceMaterial, type SecCard,
 } from '../../types/markBank';
 import { clock, useStudioAudio } from './useStudioAudio';
+import { audioPlaybackUrl } from '../MarkBank/audioStorage';
+import type { MediaAvailability } from '../MarkBank/useMediaAvailability';
 import { partLabel, type StudioSection } from './model';
 import './listening-studio.css';
 
@@ -143,6 +145,18 @@ const StudioSitting: React.FC<StudioSittingProps> = ({
   const extract = extracts[Math.min(index, extracts.length - 1)];
   const cards = section.cards;
   const audio = useStudioAudio(extract.audio);
+  const currentAudioUrl = audioPlaybackUrl(extract.audio);
+  const [availability, setAvailability] = useState<Record<string, MediaAvailability>>({});
+  useEffect(() => {
+    setAvailability(previous => previous[currentAudioUrl] === audio.availability ? previous
+      : { ...previous, [currentAudioUrl]: audio.availability });
+  }, [currentAudioUrl, audio.availability]);
+  const recordingReady = (card: SecCard) => {
+    if (!card.audioMaterial || card.sourceMaterial?.recordingUnpublished
+      || card.additionalSourceMaterials?.some(source => source.recordingUnpublished)) return false;
+    const url = audioPlaybackUrl(card.audioMaterial);
+    return (url === currentAudioUrl ? audio.availability : availability[url]) === 'ready';
+  };
   const singles = useMemo(() => new Map(cards.map(card => [card.id, [card]])), [cards]);
   const answered = cards.filter(card => (drafts[card.id] ?? '').trim()).length;
   const unsavedWork = mode !== 'saved' && (answered > 0 || Object.values(assessments).some(a => a.touched));
@@ -170,9 +184,11 @@ const StudioSitting: React.FC<StudioSittingProps> = ({
 
   // A part is recorded once the student has typed an answer for it or touched
   // its scheme. One they never reached stays unrecorded, not marked as missed.
-  const recordable = cards.filter(card => assessments[card.id]
+  const readyCards = cards.filter(recordingReady);
+  const recordable = readyCards.filter(card => assessments[card.id]
     && (assessments[card.id].touched || (drafts[card.id] ?? '').trim()));
   const save = () => {
+    if (!recordable.length) return;
     for (const card of recordable) {
       const result = assessments[card.id];
       onGrade({
@@ -184,8 +200,8 @@ const StudioSitting: React.FC<StudioSittingProps> = ({
     setMode('saved');
   };
 
-  const claimed = cards.reduce((sum, card) => sum + (assessments[card.id]?.marksClaimed ?? 0), 0);
-  const available = cards.reduce((sum, card) => sum + (assessments[card.id]?.marksAvailable ?? 0), 0);
+  const claimed = readyCards.reduce((sum, card) => sum + (assessments[card.id]?.marksClaimed ?? 0), 0);
+  const available = readyCards.reduce((sum, card) => sum + (assessments[card.id]?.marksAvailable ?? 0), 0);
   const unscored = cards.filter(card => assessments[card.id] && assessments[card.id].marksAvailable === 0).length;
   const played = audio.duration > 0 ? Math.min(1, audio.time / audio.duration) : 0;
   const extractMarks = extract.cards.reduce((sum, card) => sum + (showsMarks(card) ? card.totalMarks : 0), 0);
@@ -209,7 +225,7 @@ const StudioSitting: React.FC<StudioSittingProps> = ({
 
       {/* The one recording element. It stays mounted through marking, so a
           student who goes back to their answers finds it where they left it. */}
-      <audio {...audio.element} hidden />
+      <audio key={currentAudioUrl} {...audio.element} hidden />
 
       {mode === 'sit' ? (
         <div className="ls-center">
@@ -254,9 +270,9 @@ const StudioSitting: React.FC<StudioSittingProps> = ({
         </div>
       ) : (
         <div className="ls-big">
-          <span className="ls-num" aria-label={`${claimed} of ${available} marks`}>{claimed}<small>/ {available}</small></span>
+          {readyCards.length > 0 && <span className="ls-num" aria-label={`${claimed} of ${available} marks`}>{claimed}<small>/ {available}</small></span>}
           <p className="ls-cap">
-            Your marks for {section.title}.
+            {readyCards.length ? `Your marks for ${section.title}.` : 'Marking guidance · no attempt saved.'}
             {unscored > 0 && ` ${unscored} ${unscored === 1 ? 'part is' : 'parts are'} checked without marks and ${unscored === 1 ? 'is' : 'are'} not in this total.`}
           </p>
         </div>
@@ -292,7 +308,7 @@ const StudioSitting: React.FC<StudioSittingProps> = ({
         {mode === 'mark' && (
           <div className="ls-stack">
             <button type="button" className="ls-btn-primary" disabled={recordable.length === 0} onClick={save}>
-              Save {claimed} of {available} to Mark Bank
+              {readyCards.length ? `Save ${claimed} of ${available} to Mark Bank` : 'Recording needed before saving'}
             </button>
             <button type="button" className="ls-btn" onClick={() => setMode('sit')}>Back to my answers</button>
           </div>
@@ -406,7 +422,10 @@ const StudioSitting: React.FC<StudioSittingProps> = ({
           })}
         </React.Fragment>
       ))}
-      {mode === 'mark' && recordable.length === 0 && (
+      {mode === 'mark' && readyCards.length < cards.length && (
+        <p className="ls-note" role="status">A required recording has not loaded. You can read its marking guidance; those parts will not be saved as attempts.</p>
+      )}
+      {mode === 'mark' && readyCards.length > 0 && recordable.length === 0 && (
         <p className="ls-note">Select what you got in a scheme, or go back and write an answer, and that part can be saved.</p>
       )}
       {citations.map(citation => <p className="ls-credit" key={citation}>{citation}</p>)}

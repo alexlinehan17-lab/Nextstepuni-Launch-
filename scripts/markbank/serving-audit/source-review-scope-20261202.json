@@ -1,0 +1,60 @@
+{
+  "baselineRun": 46780091578,
+  "baselineCommit": "246134cb7b7fe41b47292ab19fe8d3983cbf8626",
+  "overallResult": "FAIL on known hidden Russian source reader; not full555acceptance",
+  "completedSourceCases": [
+    {
+      "mode": "390-dark",
+      "artifactId": 15559330298,
+      "sha256": "f36115fcda73b6109d68a5eb2560b078854110469119c3a91660144bc4b60613",
+      "successfulCases": 472,
+      "lcvpCases": 438,
+      "russianCases": 34,
+      "expectedFailure": "ru-2010-hl-l1-1-i"
+    },
+    {
+      "mode": "390-light",
+      "artifactId": 15559355836,
+      "sha256": "d267b8fcf581899076d881f9ffb490bcebf77e138b6a8c6702e47e1492a2eba7",
+      "successfulCases": 472,
+      "lcvpCases": 438,
+      "russianCases": 34,
+      "expectedFailure": "ru-2010-hl-l1-1-i"
+    },
+    {
+      "mode": "1440-light",
+      "artifactId": 15558389218,
+      "sha256": "73b34d321e73c382204f545a2a3d559554aadcb5bd8a3dd3f05602af2a89a7d9",
+      "successfulCases": 472,
+      "lcvpCases": 438,
+      "russianCases": 34,
+      "expectedFailure": "ru-2010-hl-l1-1-i"
+    },
+    {
+      "mode": "1440-dark",
+      "artifactId": 15560225552,
+      "sha256": "5ff54cccc52c4ac2b27b9348120d29057f23cbca5e6a4dd82a31e7ec3d3e9419",
+      "successfulCases": 472,
+      "lcvpCases": 438,
+      "russianCases": 34,
+      "expectedFailure": "ru-2010-hl-l1-1-i"
+    }
+  ],
+  "sourcePreservation": "LCVP/Russian/Arabic authored data and LCVP generated module byte-identical through current main-integrated release.",
+  "remainingSourceReplay": {
+    "run": 46785744667,
+    "cases": 117,
+    "scope": "Every Russian46/Arabic71 source case, four modes, with complete source panning and corrected Russian reader."
+  },
+  "assessmentFollowups": [
+    "Arabic72grid review46784627344",
+    "Real LCVP unlisted-answer and required-media check after shared source integration"
+  ],
+  "independentInspectedCaptures": [
+    "390-dark/lcvp-2016-cl-c4d-question.png",
+    "1440-light/lcvp-2016-cl-c4d-source-0.png",
+    "390-light/lcvp-2010-cl-b2ii-answer.png",
+    "1440-light/lcvp-2010-cl-b2ii-question.png"
+  ],
+  "scopeNote": "Existing same-printed-question practice scopes and published allocations are unchanged; source attachments preserve each printed question boundary. This report does not waive remaining assessment or complete-reader acceptance."
+}
