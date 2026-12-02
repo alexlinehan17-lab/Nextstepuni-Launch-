@@ -1,0 +1,13 @@
+{
+  "scope": "Display-only shared-topic label and Paper Trail selected-subject handoff",
+  "reason": "Japanese's shared topic list said Common Level although its exams and questions are Higher and Ordinary. Opening Topic Atlas from a selected Paper Trail subject restored an unrelated saved Atlas subject.",
+  "changes": [
+    "Reuse the same group-label rule in both tools. A shared Common Level topic list is called Topics when the actual tagged papers have other exam levels.",
+    "Keep Common Level for the actual Link Modules Common examination.",
+    "Pass the explicitly selected Paper Trail subject from both archive topic links, ahead of the saved Atlas preference; retain full-paper return origins and unavailable-subject fallback."
+  ],
+  "preserved": "No card, topic ID, question tag, model filing, scoring, generated data or CSS changes. Existing Higher/Ordinary filters remain intact.",
+  "validation": "On main0900:298 tests across9 suites passed across final integration and exact restored-fixture runs; configured test TypeScript and scoped ESLint passed. Initial sparse fixture omissions and unsupported test options corrected; all failed logs retained. Functional native live review remains before completion.",
+  "design": "Existing frame, markup and styles retained; no #432 merge or design-system implementation.",
+  "baseMain": "0900f3f10d83f8c24edf7421ae6883937290014c"
+}
