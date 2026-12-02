@@ -1,0 +1,1007 @@
+{
+  "reviewedAt": "2026-12-02T16:02:52.258241+00:00",
+  "baseAudit": "de756ca4f4f1e70ea6f4ea420777da504c96944b",
+  "allNineOriginalPagesActuallyInspected": true,
+  "allSixPublishedPdfHashesMatch": true,
+  "cards": [
+    {
+      "cardId": "dcg-2017-hl-c5a-7",
+      "authoredBefore": {
+        "id": "dcg-2017-hl-c5a-7",
+        "topicId": "design-and-communication-graphics-2-4",
+        "conceptId": "dcg-2-4",
+        "level": "higher",
+        "year": 2017,
+        "subjectId": "dcg",
+        "section": "C",
+        "questionRef": "2017 HL Section C Q5(a) — LCD Mount Bracket",
+        "questionText": "Draw a full-size sectional elevation on A-A, showing the parts fully assembled, with the Parallel Arms horizontal and the LCD Mount Bracket vertical. (Unless otherwise stated, fillets are 6mm and chamfers 1×1mm. Some dimensions have been removed for clarity and any omitted dimensions may be estimated.) Note: All assembly fits are loose, push or friction fit as required. Springs, which are required for the device to operate, have been omitted for clarity.",
+        "stem": "Details of a Desk Monitor Stand are shown in Fig. C-5. The parts list is given below together with a partially exploded 3D graphic of the stand and its constituent parts.",
+        "figureKey": "",
+        "questionFigureKey": "dcg-2017-HL-paper-secC-q5-art",
+        "labelKey": [],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "(3)"
+        },
+        "totalMarks": 3,
+        "rows": [
+          {
+            "id": "dcg-2017-hl-c5a-7-r1",
+            "kind": "point",
+            "verbatim": "Hinged Portion",
+            "marks": 1
+          },
+          {
+            "id": "dcg-2017-hl-c5a-7-r2",
+            "kind": "point",
+            "verbatim": "Vertical ‘Face Plate’ portion",
+            "marks": 2
+          }
+        ],
+        "notes": "The scheme heads this 'LCD Mount Bracket' and prices it at 3. Construction lines must be shown on all solutions, and the scheme notes that other valid solutions are acceptable and are marked accordingly.",
+        "questionFigureIncludesPrompt": false
+      },
+      "correction": {
+        "reason": "Original paper and scheme visually inspected. Replace the shared whole-question thumbnail with exact own-question regions, required drawing/context and an initially open readable transcript. Exclude neighbouring printed asks and marking rows. Original question/stem/identity/saved rows/tariff/total remain; own solution appears only after reveal. This card assesses the published LCD bracket component (1+2), not the whole42mark assembly.",
+        "set": {
+          "questionFigureKey": null,
+          "questionFigureIncludesPrompt": null,
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "ORIGINAL QUESTION",
+            "title": "LCD Mount Bracket · question and drawing",
+            "pages": [
+              9
+            ],
+            "regions": [
+              {
+                "p": 9,
+                "r": [
+                  0.06720205,
+                  0.08907363,
+                  0.95426906,
+                  0.29572447
+                ]
+              },
+              {
+                "p": 9,
+                "r": [
+                  0.05040153,
+                  0.36603325,
+                  0.95426906,
+                  0.78741093
+                ]
+              },
+              {
+                "p": 9,
+                "r": [
+                  0.05040153,
+                  0.78741093,
+                  0.66866036,
+                  0.94180523
+                ]
+              },
+              {
+                "p": 9,
+                "r": [
+                  0.67034041,
+                  0.78741093,
+                  0.9458688,
+                  0.94774347
+                ]
+              }
+            ],
+            "sourceFileid": "LC562ALP015EV",
+            "displayInline": true,
+            "transcripts": {
+              "9": "Details of a Desk Monitor Stand are shown in Fig. C-5. The parts list is given below together with a partially exploded 3D graphic of the stand and its constituent parts.\n\n(a) Draw a full-size sectional elevation on A-A, showing the parts fully assembled, with the Parallel Arms horizontal and the LCD Mount Bracket vertical. (Unless otherwise stated, fillets are 6mm and chamfers 1×1mm. Some dimensions have been removed for clarity and any omitted dimensions may be estimated.) Note: All assembly fits are loose, push or friction fit as required. Springs, which are required for the device to operate, have been omitted for clarity."
+            },
+            "transcriptInitiallyOpen": true,
+            "attribution": "SEC Design and Communication Graphics 2017 Higher Level examination paper — © State Examinations Commission.",
+            "presentationNote": "The original question and the shared drawing needed for this task."
+          },
+          "additionalSourceMaterials": [
+            {
+              "kind": "marking-scheme",
+              "documentKind": "scheme",
+              "label": "ORIGINAL MARKING GUIDANCE",
+              "title": "LCD Mount Bracket · marking guidance",
+              "pages": [
+                13
+              ],
+              "regions": [
+                {
+                  "p": 13,
+                  "r": [
+                    0.17304527,
+                    0.65320665,
+                    0.92066803,
+                    0.72090261
+                  ]
+                }
+              ],
+              "sourceFileid": "LC562ALP000EV",
+              "displayInline": false,
+              "attribution": "SEC Design and Communication Graphics 2017 Higher Level marking scheme — © State Examinations Commission.",
+              "presentationNote": "The original marking guidance for the assessed part."
+            },
+            {
+              "kind": "source-scheme",
+              "documentKind": "scheme",
+              "label": "OFFICIAL SOLUTION",
+              "title": "LCD Mount Bracket · official drawing",
+              "pages": [
+                22
+              ],
+              "regions": [
+                {
+                  "p": 22,
+                  "r": [
+                    0.09576292,
+                    0.06769596,
+                    0.62497903,
+                    0.22565321
+                  ],
+                  "rotate": 90
+                }
+              ],
+              "sourceFileid": "LC562ALP000EV",
+              "displayInline": true,
+              "attribution": "SEC Design and Communication Graphics 2017 Higher Level marking scheme — © State Examinations Commission.",
+              "presentationNote": "The LCD Mount Bracket in the original sectional elevation. Assess its hinged portion (1 mark) and vertical face plate (2 marks)."
+            }
+          ],
+          "practiceFocus": "LCD Mount Bracket only — 3 marks. Use the printed assembly and dimensions as context."
+        }
+      },
+      "regions": [
+        {
+          "name": "2017-question",
+          "year": 2017,
+          "kind": "paper",
+          "source": "paper-trail-corpus/exampapers/2017/LC562ALP015EV.pdf",
+          "sha256": "d75988ca7f85e67b468ad89e406ef5d3925afcb0b95c29a3cae6d6a173371dbc",
+          "page": 9,
+          "rect": [
+            40,
+            75,
+            568,
+            249
+          ],
+          "pageRotation": 0,
+          "additionalRotation": 0,
+          "region": {
+            "p": 9,
+            "r": [
+              0.06720205,
+              0.08907363,
+              0.95426906,
+              0.29572447
+            ]
+          },
+          "text": " \nC-5. Details of a Desk Monitor Stand are shown in Fig. C-5.  The parts  \nlist is given below together with a partially exploded 3D graphic  \nof the stand and its constituent parts. \n \n(a) Draw a full-size sectional elevation on A-A, showing the parts  \nfully assembled, with the Parallel Arms horizontal and the  \nLCD Mount Bracket vertical. \n \n(Unless otherwise stated, fillets are 6mm and chamfers 1×1mm.  \nSome dimensions have been removed for clarity and  \nany omitted dimensions may be estimated.) \n \nNote: All assembly fits are loose, push or friction fit as required.  Springs,  \nwhich are required for the device to operate, have been omitted for clarity.   \n \n",
+          "imageSha256": "dcce8a6cd03833d06c0081adb51d6f7207174fe7f8a37f8b5b28c2012bacf9fe",
+          "dpi": 144,
+          "visuallyInspected": true
+        },
+        {
+          "name": "2017-drawing",
+          "year": 2017,
+          "kind": "paper",
+          "source": "paper-trail-corpus/exampapers/2017/LC562ALP015EV.pdf",
+          "sha256": "d75988ca7f85e67b468ad89e406ef5d3925afcb0b95c29a3cae6d6a173371dbc",
+          "page": 9,
+          "rect": [
+            30,
+            308.2,
+            568,
+            663
+          ],
+          "pageRotation": 0,
+          "additionalRotation": 0,
+          "region": {
+            "p": 9,
+            "r": [
+              0.05040153,
+              0.36603325,
+              0.95426906,
+              0.78741093
+            ]
+          },
+          "text": " \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+          "imageSha256": "36f90146c7dcd325eb372a1930f614f5a0e16951a4f08a8a35d582f4c05a0f41",
+          "dpi": 144,
+          "visuallyInspected": true
+        },
+        {
+          "name": "2017-exploded",
+          "year": 2017,
+          "kind": "paper",
+          "source": "paper-trail-corpus/exampapers/2017/LC562ALP015EV.pdf",
+          "sha256": "d75988ca7f85e67b468ad89e406ef5d3925afcb0b95c29a3cae6d6a173371dbc",
+          "page": 9,
+          "rect": [
+            30,
+            663,
+            398,
+            793
+          ],
+          "pageRotation": 0,
+          "additionalRotation": 0,
+          "region": {
+            "p": 9,
+            "r": [
+              0.05040153,
+              0.78741093,
+              0.66866036,
+              0.94180523
+            ]
+          },
+          "text": " \n \n \n \n \n \n \n \nFig. C-5 \n",
+          "imageSha256": "39a69fbfe77a1d6e39e42b865d02dc89e435fe3c0353e530bbfca3db36f3d74c",
+          "dpi": 144,
+          "visuallyInspected": true
+        },
+        {
+          "name": "2017-parts-table",
+          "year": 2017,
+          "kind": "paper",
+          "source": "paper-trail-corpus/exampapers/2017/LC562ALP015EV.pdf",
+          "sha256": "d75988ca7f85e67b468ad89e406ef5d3925afcb0b95c29a3cae6d6a173371dbc",
+          "page": 9,
+          "rect": [
+            399,
+            663,
+            563,
+            798
+          ],
+          "pageRotation": 0,
+          "additionalRotation": 0,
+          "region": {
+            "p": 9,
+            "r": [
+              0.67034041,
+              0.78741093,
+              0.9458688,
+              0.94774347
+            ]
+          },
+          "text": "Part\nName\nQty.\n1\nBase\n1\n2\nVertical Hinge Post\n2\n3\nParallel Arms\n2\n4\nTop Cranked Arm\n1\n5\nLCD Mount Bracket\n1\n6\nVertical Hinge Pin\n2\n7\nParallel Arm Pin\n4\n8\nLCD Mount Pin\n1\n",
+          "imageSha256": "0af5611fc6dcfb7b92332a6420b5fc30031891abbcddfe38a0d7f7ab84e58ae2",
+          "dpi": 144,
+          "visuallyInspected": true
+        },
+        {
+          "name": "2017-scheme",
+          "year": 2017,
+          "kind": "scheme",
+          "source": "paper-trail-corpus/markingschemes/2017/LC562ALP000EV.pdf",
+          "sha256": "985c45a66faf115192d7901c9c609a290a96f30d9e2c550b063d958f148d54b5",
+          "page": 13,
+          "rect": [
+            103,
+            550,
+            548,
+            607
+          ],
+          "pageRotation": 0,
+          "additionalRotation": 0,
+          "region": {
+            "p": 13,
+            "r": [
+              0.17304527,
+              0.65320665,
+              0.92066803,
+              0.72090261
+            ]
+          },
+          "text": "LCD Mount Bracket (3) \n(xv) \nHinged Portion .........................................................................................................1 \n(xvi) \nVertical ‘Face Plate’ portion  ...................................................................................2 \n",
+          "imageSha256": "fa6434b1bdc39d8058bc29ace83cad714c52adce3c1128ffb62984b8a18dd19e",
+          "dpi": 144,
+          "visuallyInspected": true
+        },
+        {
+          "name": "2017-solution",
+          "year": 2017,
+          "kind": "scheme",
+          "source": "paper-trail-corpus/markingschemes/2017/LC562ALP000EV.pdf",
+          "sha256": "985c45a66faf115192d7901c9c609a290a96f30d9e2c550b063d958f148d54b5",
+          "page": 22,
+          "rect": [
+            57,
+            57,
+            372,
+            190
+          ],
+          "pageRotation": 0,
+          "additionalRotation": 90,
+          "region": {
+            "p": 22,
+            "r": [
+              0.09576292,
+              0.06769596,
+              0.62497903,
+              0.22565321
+            ],
+            "rotate": 90
+          },
+          "text": "",
+          "imageSha256": "daf066e12d601af39ebd70c092a3a0fae5ea7c75de217b56edbf369ac4a19104",
+          "dpi": 144,
+          "visuallyInspected": true
+        }
+      ],
+      "publishedSources": [
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fdesign-and-communication-graphics%2F2017%2Fpaper%2FLC562ALP015EV.pdf?alt=media",
+          "path": "papers/lc/design-and-communication-graphics/2017/paper/LC562ALP015EV.pdf",
+          "status": 200,
+          "bytes": 6132161,
+          "sha256": "d75988ca7f85e67b468ad89e406ef5d3925afcb0b95c29a3cae6d6a173371dbc",
+          "matchesInspectedOriginal": true
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fdesign-and-communication-graphics%2F2017%2Fscheme%2FLC562ALP000EV.pdf?alt=media",
+          "path": "papers/lc/design-and-communication-graphics/2017/scheme/LC562ALP000EV.pdf",
+          "status": 200,
+          "bytes": 2216159,
+          "sha256": "985c45a66faf115192d7901c9c609a290a96f30d9e2c550b063d958f148d54b5",
+          "matchesInspectedOriginal": true
+        }
+      ]
+    },
+    {
+      "cardId": "dcg-2018-ol-a4a",
+      "authoredBefore": {
+        "id": "dcg-2018-ol-a4a",
+        "topicId": "design-and-communication-graphics-0-1",
+        "conceptId": "dcg-0-1",
+        "level": "ordinary",
+        "year": 2018,
+        "subjectId": "dcg",
+        "section": "A",
+        "questionRef": "2018 OL Section A Q4(a)",
+        "questionText": "Complete the end view.",
+        "stem": "The image below shows a concertina. The instrument is hexagonal in cross-section. The plan, elevation and the partially completed end view of the instrument are also shown.",
+        "figureKey": "",
+        "questionFigureKey": "dcg-2018-OL-paper-secA-q4-art",
+        "labelKey": [],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "(15)"
+        },
+        "totalMarks": 15,
+        "rows": [
+          {
+            "id": "dcg-2018-ol-a4a-r1",
+            "kind": "point",
+            "verbatim": "Projections from plan",
+            "marks": 8,
+            "contextNote": "The 2 presentation marks belong to the complete Q4, not to this standalone 15-mark part (a)."
+          },
+          {
+            "id": "dcg-2018-ol-a4a-r2",
+            "kind": "point",
+            "verbatim": "Points defined in end view",
+            "marks": 3
+          },
+          {
+            "id": "dcg-2018-ol-a4a-r3",
+            "kind": "point",
+            "verbatim": "Complete visible end",
+            "marks": 2
+          },
+          {
+            "id": "dcg-2018-ol-a4a-r4",
+            "kind": "point",
+            "verbatim": "Complete end view….(incl. hidden detail)",
+            "marks": 2
+          }
+        ],
+        "notes": "The scheme heads this 'End View' and prices it at 15. Construction lines must be shown on all solutions, and the scheme notes that other valid solutions are acceptable and are marked accordingly.",
+        "questionFigureIncludesPrompt": false
+      },
+      "correction": {
+        "reason": "Original paper and scheme visually inspected. Replace the shared whole-question thumbnail with exact own-question regions, required drawing/context and an initially open readable transcript. Exclude neighbouring printed asks and marking rows. Original question/stem/identity/saved rows/tariff/total remain; own solution appears only after reveal. ",
+        "set": {
+          "questionFigureKey": null,
+          "questionFigureIncludesPrompt": null,
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "ORIGINAL QUESTION",
+            "title": "Part (a) · end view · question and drawing",
+            "pages": [
+              2
+            ],
+            "regions": [
+              {
+                "p": 2,
+                "r": [
+                  0.51217464,
+                  0.52019002,
+                  0.9697733,
+                  0.58907363
+                ]
+              },
+              {
+                "p": 2,
+                "r": [
+                  0.5138539,
+                  0.6175772,
+                  0.97481108,
+                  0.92755344
+                ]
+              }
+            ],
+            "sourceFileid": "LC562GLP014EV",
+            "displayInline": true,
+            "transcripts": {
+              "2": "The image below shows a concertina. The instrument is hexagonal in cross-section. The plan, elevation and the partially completed end view of the instrument are also shown.\n\n(a) Complete the end view."
+            },
+            "transcriptInitiallyOpen": true,
+            "attribution": "SEC Design and Communication Graphics 2018 Ordinary Level examination paper — © State Examinations Commission.",
+            "presentationNote": "The original question and the shared drawing needed for this task."
+          },
+          "additionalSourceMaterials": [
+            {
+              "kind": "marking-scheme",
+              "documentKind": "scheme",
+              "label": "ORIGINAL MARKING GUIDANCE",
+              "title": "Part (a) · end view · marking guidance",
+              "pages": [
+                5
+              ],
+              "regions": [
+                {
+                  "p": 5,
+                  "r": [
+                    0.11760358,
+                    0.52019002,
+                    0.92066803,
+                    0.65320665
+                  ]
+                }
+              ],
+              "sourceFileid": "LC562GLP000EV",
+              "displayInline": false,
+              "attribution": "SEC Design and Communication Graphics 2018 Ordinary Level marking scheme — © State Examinations Commission.",
+              "presentationNote": "The original marking guidance for the assessed part."
+            },
+            {
+              "kind": "source-scheme",
+              "documentKind": "scheme",
+              "label": "OFFICIAL SOLUTION",
+              "title": "Part (a) · end view · official drawing",
+              "pages": [
+                14
+              ],
+              "regions": [
+                {
+                  "p": 14,
+                  "r": [
+                    0.61321867,
+                    0.03325416,
+                    0.92066803,
+                    0.17220903
+                  ],
+                  "rotate": 90
+                }
+              ],
+              "sourceFileid": "LC562GLP000EV",
+              "displayInline": true,
+              "attribution": "SEC Design and Communication Graphics 2018 Ordinary Level marking scheme — © State Examinations Commission.",
+              "presentationNote": "The completed end view from the original solution; the given plan and elevation remain with the question."
+            }
+          ]
+        }
+      },
+      "regions": [
+        {
+          "name": "2018-question",
+          "year": 2018,
+          "kind": "paper",
+          "source": "paper-trail-corpus/exampapers/2018/LC562GLP014EV.pdf",
+          "sha256": "f27356d11e0e842739fd1b20d2ea81ade4039ade43b59fe8ae108489de499817",
+          "page": 2,
+          "rect": [
+            610,
+            438,
+            1155,
+            496
+          ],
+          "pageRotation": 90,
+          "additionalRotation": 0,
+          "region": {
+            "p": 2,
+            "r": [
+              0.51217464,
+              0.52019002,
+              0.9697733,
+              0.58907363
+            ]
+          },
+          "text": "A-4. \nThe image below shows a concertina.  The instrument is hexagonal in cross-section.    \n \n \n \nThe plan, elevation and the partially completed end view of the instrument are also shown. \n \n(a) Complete the end view.  \n",
+          "imageSha256": "998d9191bdfcf4524671477c0cc32e93399242e97732e280b749828dca838b7f",
+          "dpi": 144,
+          "visuallyInspected": true
+        },
+        {
+          "name": "2018-drawing",
+          "year": 2018,
+          "kind": "paper",
+          "source": "paper-trail-corpus/exampapers/2018/LC562GLP014EV.pdf",
+          "sha256": "f27356d11e0e842739fd1b20d2ea81ade4039ade43b59fe8ae108489de499817",
+          "page": 2,
+          "rect": [
+            612,
+            520,
+            1161,
+            781
+          ],
+          "pageRotation": 90,
+          "additionalRotation": 0,
+          "region": {
+            "p": 2,
+            "r": [
+              0.5138539,
+              0.6175772,
+              0.97481108,
+              0.92755344
+            ]
+          },
+          "text": " \n",
+          "imageSha256": "19898cd7f9fd85e050836942176123a1f807fc599f8145a5d3c03b4650b599bc",
+          "dpi": 144,
+          "visuallyInspected": true
+        },
+        {
+          "name": "2018-scheme",
+          "year": 2018,
+          "kind": "scheme",
+          "source": "paper-trail-corpus/markingschemes/2018/LC562GLP000EV.pdf",
+          "sha256": "4ecc36e96a321639409855c31d7f0226e712b6fa10306a37f4b43bdf09d6732c",
+          "page": 5,
+          "rect": [
+            70,
+            438,
+            548,
+            550
+          ],
+          "pageRotation": 0,
+          "additionalRotation": 0,
+          "region": {
+            "p": 5,
+            "r": [
+              0.11760358,
+              0.52019002,
+              0.92066803,
+              0.65320665
+            ]
+          },
+          "text": "(a) \nEnd View (15) \n(i) \nProjections from plan  ......................................................................... 8 \n(ii) \nPoints defined in end view .................................................................. 3 \n(iii) \nComplete visible end  .......................................................................... 2 \n(iv) \nComplete end view….(incl. hidden detail) ........................................... 2 \n",
+          "imageSha256": "52c861ceb3c6eee68f6b99cdfc17f44960a757584d2d4b95d3867da52204d618",
+          "dpi": 144,
+          "visuallyInspected": true
+        },
+        {
+          "name": "2018-solution",
+          "year": 2018,
+          "kind": "scheme",
+          "source": "paper-trail-corpus/markingschemes/2018/LC562GLP000EV.pdf",
+          "sha256": "4ecc36e96a321639409855c31d7f0226e712b6fa10306a37f4b43bdf09d6732c",
+          "page": 14,
+          "rect": [
+            365,
+            28,
+            548,
+            145
+          ],
+          "pageRotation": 0,
+          "additionalRotation": 90,
+          "region": {
+            "p": 14,
+            "r": [
+              0.61321867,
+              0.03325416,
+              0.92066803,
+              0.17220903
+            ],
+            "rotate": 90
+          },
+          "text": "",
+          "imageSha256": "86579f096d501ec9d97ac5e0cbe70724253fc2cef6974883186403577f3ff06b",
+          "dpi": 144,
+          "visuallyInspected": true
+        }
+      ],
+      "publishedSources": [
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fdesign-and-communication-graphics%2F2018%2Fpaper%2FLC562GLP014EV.pdf?alt=media",
+          "path": "papers/lc/design-and-communication-graphics/2018/paper/LC562GLP014EV.pdf",
+          "status": 200,
+          "bytes": 2002757,
+          "sha256": "f27356d11e0e842739fd1b20d2ea81ade4039ade43b59fe8ae108489de499817",
+          "matchesInspectedOriginal": true
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fdesign-and-communication-graphics%2F2018%2Fscheme%2FLC562GLP000EV.pdf?alt=media",
+          "path": "papers/lc/design-and-communication-graphics/2018/scheme/LC562GLP000EV.pdf",
+          "status": 200,
+          "bytes": 2316648,
+          "sha256": "4ecc36e96a321639409855c31d7f0226e712b6fa10306a37f4b43bdf09d6732c",
+          "matchesInspectedOriginal": true
+        }
+      ]
+    },
+    {
+      "cardId": "dcg-2024-hl-c2d",
+      "authoredBefore": {
+        "id": "dcg-2024-hl-c2d",
+        "topicId": "design-and-communication-graphics-2-1",
+        "conceptId": "dcg-2-1",
+        "level": "higher",
+        "year": 2024,
+        "subjectId": "dcg",
+        "section": "C",
+        "questionRef": "2024 HL Section C Q2(d)",
+        "questionText": "Show the curvature of the surface when intersected by a horizontal cutting plane passing through points D and B.",
+        "stem": "The image on the right shows a golf practice net. The shape of the net is based on a hyperbolic paraboloid. The projections of a similar practice net are shown in Fig. C-2 below. The surface of the net is formed by extending the hyperbolic paraboloid surface ABCD.",
+        "figureKey": "",
+        "questionFigureKey": "dcg-2024-HL-paper-secC-q2-art",
+        "labelKey": [],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "(12)"
+        },
+        "totalMarks": 12,
+        "rows": [
+          {
+            "id": "dcg-2024-hl-c2d-r1",
+            "kind": "point",
+            "verbatim": "Use of line joining B and D in elevation",
+            "marks": 2
+          },
+          {
+            "id": "dcg-2024-hl-c2d-r2",
+            "kind": "point",
+            "verbatim": "Projections from intersections with elements in elevation to plan",
+            "marks": 3
+          },
+          {
+            "id": "dcg-2024-hl-c2d-r3",
+            "kind": "point",
+            "verbatim": "Establish widths in plan",
+            "marks": 4
+          },
+          {
+            "id": "dcg-2024-hl-c2d-r4",
+            "kind": "criterion",
+            "verbatim": "Draw required curvature ………(any = 1)",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          }
+        ],
+        "notes": "The scheme heads this 'Curvature of the surface through points D and B' and prices it at 12. Construction lines must be shown on all solutions, and the scheme notes that other valid solutions are acceptable and are marked accordingly.",
+        "questionFigureIncludesPrompt": false
+      },
+      "correction": {
+        "reason": "Original paper and scheme visually inspected. Replace the shared whole-question thumbnail with exact own-question regions, required drawing/context and an initially open readable transcript. Exclude neighbouring printed asks and marking rows. Original question/stem/identity/saved rows/tariff/total remain; own solution appears only after reveal. ",
+        "set": {
+          "questionFigureKey": null,
+          "questionFigureIncludesPrompt": null,
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "ORIGINAL QUESTION",
+            "title": "Part (d) · curvature through D and B · question and drawing",
+            "pages": [
+              6
+            ],
+            "regions": [
+              {
+                "p": 6,
+                "r": [
+                  0.08064246,
+                  0.08313539,
+                  0.59473811,
+                  0.21140143
+                ]
+              },
+              {
+                "p": 6,
+                "r": [
+                  0.62161893,
+                  0.08313539,
+                  0.93746855,
+                  0.30285036
+                ]
+              },
+              {
+                "p": 6,
+                "r": [
+                  0.12768389,
+                  0.35391924,
+                  0.91562788,
+                  0.39311164
+                ]
+              },
+              {
+                "p": 6,
+                "r": [
+                  0.08232251,
+                  0.39786223,
+                  0.92570819,
+                  0.82541568
+                ]
+              }
+            ],
+            "sourceFileid": "LC562ALP039EV",
+            "displayInline": true,
+            "transcripts": {
+              "6": "The image on the right shows a golf practice net. The shape of the net is based on a hyperbolic paraboloid. The projections of a similar practice net are shown in Fig. C-2 below. The surface of the net is formed by extending the hyperbolic paraboloid surface ABCD.\n\n(d) Show the curvature of the surface when intersected by a horizontal cutting plane passing through points D and B."
+            },
+            "transcriptInitiallyOpen": true,
+            "attribution": "SEC Design and Communication Graphics 2024 Higher Level examination paper — © State Examinations Commission.",
+            "presentationNote": "The original question and the shared drawing needed for this task."
+          },
+          "additionalSourceMaterials": [
+            {
+              "kind": "marking-scheme",
+              "documentKind": "scheme",
+              "label": "ORIGINAL MARKING GUIDANCE",
+              "title": "Part (d) · curvature through D and B · marking guidance",
+              "pages": [
+                10
+              ],
+              "regions": [
+                {
+                  "p": 10,
+                  "r": [
+                    0.11760358,
+                    0.53562945,
+                    0.91898798,
+                    0.66152019
+                  ]
+                }
+              ],
+              "sourceFileid": "LC562ALP000EV",
+              "displayInline": false,
+              "attribution": "SEC Design and Communication Graphics 2024 Higher Level marking scheme — © State Examinations Commission.",
+              "presentationNote": "The original marking guidance for the assessed part."
+            },
+            {
+              "kind": "source-scheme",
+              "documentKind": "scheme",
+              "label": "OFFICIAL SOLUTION",
+              "title": "Part (d) · curvature through D and B · official drawing",
+              "pages": [
+                21
+              ],
+              "regions": [
+                {
+                  "p": 21,
+                  "r": [
+                    0.09263658,
+                    0.06720205,
+                    0.95961995,
+                    0.9492289
+                  ]
+                }
+              ],
+              "sourceFileid": "LC562ALP000EV",
+              "displayInline": true,
+              "attribution": "SEC Design and Communication Graphics 2024 Higher Level marking scheme — © State Examinations Commission.",
+              "presentationNote": "The original curvature construction through D and B, with the shared projections needed to establish it. Assess part (d), worth 12 marks."
+            }
+          ]
+        }
+      },
+      "regions": [
+        {
+          "name": "2024-stem",
+          "year": 2024,
+          "kind": "paper",
+          "source": "paper-trail-corpus/exampapers/2024/LC562ALP039EV.pdf",
+          "sha256": "e6ab3d6ec0171a085c211d7f46c3c1da559ff888f4baefcf6537ae11623414cb",
+          "page": 6,
+          "rect": [
+            48,
+            70,
+            354,
+            178
+          ],
+          "pageRotation": 0,
+          "additionalRotation": 0,
+          "region": {
+            "p": 6,
+            "r": [
+              0.08064246,
+              0.08313539,
+              0.59473811,
+              0.21140143
+            ]
+          },
+          "text": "C-2. The image on the right shows a golf practice net.   \nThe shape of the net is based on a hyperbolic  \nparaboloid. \n \nThe projections of a similar practice net are shown in  \nFig. C-2 below.  The surface of the net is formed by  \nextending the hyperbolic paraboloid surface ABCD. \n",
+          "imageSha256": "7245ab97b538aafe6c17691690097f6633e6a4830bcb54b532b9bd5267030702",
+          "dpi": 144,
+          "visuallyInspected": true
+        },
+        {
+          "name": "2024-photo",
+          "year": 2024,
+          "kind": "paper",
+          "source": "paper-trail-corpus/exampapers/2024/LC562ALP039EV.pdf",
+          "sha256": "e6ab3d6ec0171a085c211d7f46c3c1da559ff888f4baefcf6537ae11623414cb",
+          "page": 6,
+          "rect": [
+            370,
+            70,
+            558,
+            255
+          ],
+          "pageRotation": 0,
+          "additionalRotation": 0,
+          "region": {
+            "p": 6,
+            "r": [
+              0.62161893,
+              0.08313539,
+              0.93746855,
+              0.30285036
+            ]
+          },
+          "text": "",
+          "imageSha256": "3701e7b150388d98e04471f08ccf375d8ccb697b0174ed2080a8b60f40d15759",
+          "dpi": 144,
+          "visuallyInspected": true
+        },
+        {
+          "name": "2024-question",
+          "year": 2024,
+          "kind": "paper",
+          "source": "paper-trail-corpus/exampapers/2024/LC562ALP039EV.pdf",
+          "sha256": "e6ab3d6ec0171a085c211d7f46c3c1da559ff888f4baefcf6537ae11623414cb",
+          "page": 6,
+          "rect": [
+            76,
+            298,
+            545,
+            331
+          ],
+          "pageRotation": 0,
+          "additionalRotation": 0,
+          "region": {
+            "p": 6,
+            "r": [
+              0.12768389,
+              0.35391924,
+              0.91562788,
+              0.39311164
+            ]
+          },
+          "text": "(d) \nShow the curvature of the surface when intersected by a horizontal cutting plane  \npassing through points D and B. \n",
+          "imageSha256": "8bf40e3947db7e3c713c615371464253ea9a41009e808525fcbbe764f2af382c",
+          "dpi": 144,
+          "visuallyInspected": true
+        },
+        {
+          "name": "2024-drawing",
+          "year": 2024,
+          "kind": "paper",
+          "source": "paper-trail-corpus/exampapers/2024/LC562ALP039EV.pdf",
+          "sha256": "e6ab3d6ec0171a085c211d7f46c3c1da559ff888f4baefcf6537ae11623414cb",
+          "page": 6,
+          "rect": [
+            49,
+            335,
+            551,
+            695
+          ],
+          "pageRotation": 0,
+          "additionalRotation": 0,
+          "region": {
+            "p": 6,
+            "r": [
+              0.08232251,
+              0.39786223,
+              0.92570819,
+              0.82541568
+            ]
+          },
+          "text": " \n \n \n \n \n  \n \n \nFig. C-2 \nScale 1:10 \n",
+          "imageSha256": "3d672af13a6bb6196d18c0fb699353e20f647ebe56c962c5e86b8c7c4ca24ea9",
+          "dpi": 144,
+          "visuallyInspected": true
+        },
+        {
+          "name": "2024-scheme",
+          "year": 2024,
+          "kind": "scheme",
+          "source": "paper-trail-corpus/markingschemes/2024/LC562ALP000EV.pdf",
+          "sha256": "627a6ef0645082f11fe2a545a7ff5271347ab5140a2f51987a28e3feb9eb807b",
+          "page": 10,
+          "rect": [
+            70,
+            451,
+            547,
+            557
+          ],
+          "pageRotation": 0,
+          "additionalRotation": 0,
+          "region": {
+            "p": 10,
+            "r": [
+              0.11760358,
+              0.53562945,
+              0.91898798,
+              0.66152019
+            ]
+          },
+          "text": "(d) \nCurvature of the surface through points D and B (12) \n(xi) \nUse of line joining B and D in elevation  ................................................................. 2 \n(xii) \nProjections from intersections with elements in elevation to plan ....................... 3 \n(xiii) \nEstablish widths in plan  .......................................................................................... 4 \n(xiv) \nDraw required curvature ………(any = 1)  ................................................................ 3 \n",
+          "imageSha256": "e98df5b788b636c8b17f8eea52c5dc692c981cdfd9669d8865e092e3205cece0",
+          "dpi": 144,
+          "visuallyInspected": true
+        },
+        {
+          "name": "2024-solution",
+          "year": 2024,
+          "kind": "scheme",
+          "source": "paper-trail-corpus/markingschemes/2024/LC562ALP000EV.pdf",
+          "sha256": "627a6ef0645082f11fe2a545a7ff5271347ab5140a2f51987a28e3feb9eb807b",
+          "page": 21,
+          "rect": [
+            78,
+            40,
+            808,
+            565
+          ],
+          "pageRotation": 90,
+          "additionalRotation": 0,
+          "region": {
+            "p": 21,
+            "r": [
+              0.09263658,
+              0.06720205,
+              0.95961995,
+              0.9492289
+            ]
+          },
+          "text": "Design & Communication Graphics – Higher Level \nMarking Scheme \nQuestion C-2 \nScale: n/a \nJune 2024 \n",
+          "imageSha256": "815e7b2b2167ccbad407e45047b9a412ad960d12deeb53b230cf4ec68384f6ea",
+          "dpi": 144,
+          "visuallyInspected": true
+        }
+      ],
+      "publishedSources": [
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fdesign-and-communication-graphics%2F2024%2Fpaper%2FLC562ALP039EV.pdf?alt=media",
+          "path": "papers/lc/design-and-communication-graphics/2024/paper/LC562ALP039EV.pdf",
+          "status": 200,
+          "bytes": 2884743,
+          "sha256": "e6ab3d6ec0171a085c211d7f46c3c1da559ff888f4baefcf6537ae11623414cb",
+          "matchesInspectedOriginal": true
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fdesign-and-communication-graphics%2F2024%2Fscheme%2FLC562ALP000EV.pdf?alt=media",
+          "path": "papers/lc/design-and-communication-graphics/2024/scheme/LC562ALP000EV.pdf",
+          "status": 200,
+          "bytes": 4228906,
+          "sha256": "627a6ef0645082f11fe2a545a7ff5271347ab5140a2f51987a28e3feb9eb807b",
+          "matchesInspectedOriginal": true
+        }
+      ]
+    }
+  ],
+  "section11": "Each source includes only its own ask and required common context. 2017 excludes(b),2018excludes(b),2024excludes(a)-(c); shared drawing remains. Marking rows are only the published assessed component/part.",
+  "solutionScope": {
+    "2017": "Only the bracket portion of the published assembled solution, with its hinge/pin connection; not represented as the whole42mark assembly.",
+    "2018": "Only the complete end view and its immediately adjoining projection arcs. The given plan/elevation remain on the question side; no true-shape answer or ask.",
+    "2024": "The complete construction is shared necessary geometry for the curvature: lineBD, projections, widths and curve. The associated sole marking allocation is part(d)12."
+  },
+  "runtimeAndApprovedDesignAcceptance": "pending",
+  "live": false
+}

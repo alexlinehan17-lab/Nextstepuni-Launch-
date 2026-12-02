@@ -90,7 +90,10 @@ describe('DCG Geologic Geometry carries its contour map', () => {
     for (const card of cards) {
       const source = card.sourceMaterial;
       const isC1 = /Section C Q1\b/.test(card.questionRef);
-      if (!isC1) { if (source) wrong.push(`${card.id}: unexpected source`); continue; }
+      if (!isC1) {
+        if (source?.label === 'Contour Map') wrong.push(`${card.id}: unexpected contour map`);
+        continue;
+      }
       const booklet = tags.find(p => p.lang === 'ev' && p.year === card.year && p.level === card.level
         && p.paperKey === 'section-a' && deferredPaper(p) === deferredCard(card));
       if (!source || source.kind !== 'source-illustration' || JSON.stringify(source.pages) !== '[3]'
@@ -106,7 +109,7 @@ describe('DCG Geologic Geometry carries its contour map', () => {
     // Ordinary 3, 2011 Higher 6, 2011 Ordinary 3, 2010 Higher 6, 2010
     // Ordinary 3), and the deferred sittings' (2022 Higher 2, 2023 Higher 5,
     // each opening its own deferred Section A sheet).
-    expect(cards.filter(c => c.sourceMaterial).length).toBe(151);
+    expect(cards.filter(c => c.sourceMaterial?.label === 'Contour Map').length).toBe(151);
   });
 });
 
