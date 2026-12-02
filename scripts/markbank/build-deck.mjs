@@ -659,7 +659,9 @@ function unpricedSectionFault(c) {
   if (s === undefined) return 'a card with no total of its own must name the section its paper prices (unpricedSection)';
   if (c.noScheme) return 'an unpriced-section card has a scheme to lift its answers from';
   if (typeof s !== 'object' || s === null || typeof s.label !== 'string' || !s.label.length || s.label !== s.label.trim()
-    || !Number.isInteger(s.totalMarks) || s.totalMarks <= 0 || Object.keys(s).some(k => !['label', 'totalMarks'].includes(k))) {
+    || !Number.isInteger(s.totalMarks) || s.totalMarks <= 0
+    || (s.allocationSource !== undefined && s.allocationSource !== 'scheme')
+    || Object.keys(s).some(k => !['label', 'totalMarks', 'allocationSource'].includes(k))) {
     return 'unpricedSection is { label: the section as printed, totalMarks: its printed total }';
   }
   if ((c.tariffModel ?? {}).kind !== 'questionTotal') return 'an unpriced-section card has the questionTotal tariff';
