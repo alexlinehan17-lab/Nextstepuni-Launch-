@@ -3777,7 +3777,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
         )}
 
       {studyReview && <div className="sq-question-actions">
-        <span aria-live="polite">{revisit ? 'Reviewing your answers' : mediaBlocked ? 'No attempt will be saved.' : revealed ? `${got} / ${total} self-assessed marks` : 'Try the question before revealing the scheme.'}</span>
+        <span aria-live="polite">{revisit ? 'Reviewing your answers' : mediaBlocked ? 'No attempt will be saved.' : revealed ? referenceAnswer ? 'Compare your answer with the published guidance. Marks are not calculated for this task.' : `${got} / ${total} self-assessed marks` : 'Try the question before revealing the scheme.'}</span>
         <div>
           {!revisit && <UiButton size="lg" onClick={() => advanceStudy()}>Skip question</UiButton>}
           {revealed && (!mediaBlocked || revisit) && <UiButton kind="main" size="lg" onClick={() => revisit ? advanceStudy() : commit(suggested)}>

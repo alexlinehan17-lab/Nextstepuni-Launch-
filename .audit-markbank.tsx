@@ -80,7 +80,7 @@ if(!family) throw new Error(`Unknown review card ${id}`);
 family.load().then(cards=>{
   const card=cards.find(c=>c.id===id);
   if(!card) throw new Error(`Missing review card ${id}`);
-  root.render(<SessionScreen paperLayout cards={[card]} subjectLabel={card.subjectId} onGrade={onGrade} onExit={()=>{}} onFinish={onFinish}/>);
+  root.render(<SessionScreen paperLayout cards={[card]} subjectLabel={card.subjectId} studyReview={params.get('study') ? { banner: null, topicTitle: () => card.subjectId, onCue: () => {}, onResponse: () => {} } : undefined} onGrade={onGrade} onExit={()=>{}} onFinish={onFinish}/>);
 });
 
 }

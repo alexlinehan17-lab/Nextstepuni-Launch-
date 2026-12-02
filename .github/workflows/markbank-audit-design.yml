@@ -25,7 +25,7 @@ jobs:
           npm install --prefix "$RUNNER_TEMP/audit-browser" --no-package-lock --ignore-scripts playwright@1.63.0
           node "$RUNNER_TEMP/audit-browser/node_modules/playwright/cli.js" install --with-deps chromium
       - name: Inspect repaired cards at phone and laptop sizes in both themes
-        run: node scripts/markbank/audit-20261130/verify-ancient-greek-design.mjs
+        run: node scripts/markbank/audit-20261130/verify-reference-guidance-design.mjs
         env:
           PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/audit-browser/node_modules/playwright/index.mjs
           AUDIT_BROWSER_OUTPUT: ${{ runner.temp }}/audit-review
