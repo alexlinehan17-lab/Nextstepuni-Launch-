@@ -1,0 +1,9 @@
+clas-2026-hl-q10b: filed but not a card
+file:///Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/atlas-model/build-ask-topics.mjs:14
+    if (problems.length) { console.error(problems.slice(0, 20).join('\n')); throw new Error(`${subjectId}: ${problems.length} cards have no topic record`); }
+                                                                                  ^
+
+Error: classical-studies: 1 cards have no topic record
+    at file:///Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/atlas-model/build-ask-topics.mjs:14:83
+
+Node.js v24.19.0

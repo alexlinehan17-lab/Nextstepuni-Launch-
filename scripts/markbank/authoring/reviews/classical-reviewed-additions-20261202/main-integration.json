@@ -1,0 +1,15 @@
+{
+  "checkedAt": "2026-12-02T05:29:17.392855+00:00",
+  "main": "0e4728d5a46533155e6d057afbcad2a8424d901e",
+  "incomingFiles": 1547,
+  "exactIncomingBlobsExceptRebuiltBaselines": true,
+  "deliberateRebuiltOrPreservationPaths": [
+    "components/MarkBank/cards/sizes.json",
+    "components/landing/subjectShowcase.json",
+    "scripts/markbank/coverage-baseline.json",
+    "test/fixtures/atlasModelKnownMisses.json",
+    "test/markBankCardPreservation.test.ts"
+  ],
+  "unrelatedKnownMissEntriesExact": true,
+  "sharedSourceAndAssessmentFilesExactToMain": true
+}

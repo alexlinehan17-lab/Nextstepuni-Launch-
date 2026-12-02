@@ -1,0 +1,68 @@
+{
+  "finding": "The static Zero marks awarded annotation was copied from the online marking symbol legend into23 new cards and remained visible even at full credit.",
+  "sourceHeadBefore": "1e486821ddcea684d782305a8b19d3bdb8a6a753",
+  "runBefore": 46837212051,
+  "browserAutomationBefore": "92 cases passed, but actual screenshot review rejected answer guidance.",
+  "artifact": {
+    "id": 15582599075,
+    "bytes": 176572941,
+    "sha256": "c6d0d505ffb748351eb835f0c78a21e67d665c9de6b2ddd857cc87972c50c7cd"
+  },
+  "sourceEvidence": "scheme-03.png; row Zero denotes the examiner annotation Zero marks awarded; it is not task guidance or the current student award.",
+  "affectedCards": 23,
+  "unaffectedPriorCards": 602,
+  "correction": "Remove only the static zero-legend sentence from context notes. Retain the source-backed zero mark choice, every permitted award/part/total, and all actual task guidance.",
+  "redRegression": {
+    "status": "EXPECTED_FAIL",
+    "log": "zero-legend-red.log.txt",
+    "tests": 1
+  },
+  "browserReplay": "pending",
+  "independentReview": "pending",
+  "sourceAcceptance": false,
+  "visualAcceptance": false,
+  "live": false,
+  "checkedAt": "2026-12-02T08:20:01.124907+00:00",
+  "changedIds": [
+    "clas-2024-ol-q1a",
+    "clas-2024-ol-q1b",
+    "clas-2024-ol-q2a",
+    "clas-2024-ol-q3a",
+    "clas-2024-ol-q4a",
+    "clas-2024-ol-q5a",
+    "clas-2024-ol-q5b",
+    "clas-2024-ol-q7c-i",
+    "clas-2024-ol-q7c-ii",
+    "clas-2024-ol-q7c-iii",
+    "clas-2024-ol-q7c-iv",
+    "clas-2024-ol-q7c-v",
+    "clas-2024-ol-q8a",
+    "clas-2024-ol-q9a",
+    "clas-2024-ol-q9b",
+    "clas-2024-ol-q9c",
+    "clas-2024-ol-q9d",
+    "clas-2024-ol-q11a",
+    "clas-2024-ol-q11b",
+    "clas-2024-ol-q12",
+    "clas-2024-ol-q14",
+    "clas-2024-ol-q15",
+    "clas-2024-ol-q16"
+  ],
+  "fullSourceObjectComparison": "All625 objects/order exact after only removing the static zero legend from23 task context notes.",
+  "prior602FullObjectsUnchanged": true,
+  "allPublishedQuestionGuidanceAwardsAndAssetsUnchanged": true,
+  "firstGreenAttempt": {
+    "tests": 370,
+    "failure": "New regression called selectAllClaims without its .claims member. Corrected the test caller; no product scoring change.",
+    "log": "zero-legend-tests.log"
+  },
+  "independentReviewBeforeCorrection": "Serving accepted original1e486 source/crops/preservation; final successor comparison requested after source correction.",
+  "localChecks": {
+    "tests": 371,
+    "suites": 10,
+    "types": "PASS",
+    "lint": "PASS",
+    "canonical625": "PASS",
+    "all602PriorObjectsPreserved": true
+  }
+}

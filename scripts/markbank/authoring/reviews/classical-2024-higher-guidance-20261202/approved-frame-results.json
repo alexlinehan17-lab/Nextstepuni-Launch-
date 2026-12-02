@@ -1,0 +1,1114 @@
+{
+  "batch": "higher2024Guidance",
+  "expected": 12,
+  "results": [
+    {
+      "id": "clas-2024-hl-q1b",
+      "width": 1280,
+      "theme": "light",
+      "exactQuestion": true,
+      "printedSourceSha256": null,
+      "questionTail": {
+        "text": " to the success of its army.",
+        "top": 594.390625,
+        "bottom": 615.390625,
+        "height": 900,
+        "unobscured": true
+      },
+      "geometry": {
+        "viewport": 1280,
+        "scroll": 1280
+      },
+      "renderedPages": [
+        {
+          "label": "Images A and B, PDF page 1, shown as an image — © State Examinations Commission",
+          "width": 900,
+          "height": 948
+        }
+      ],
+      "source": {
+        "kind": "source-illustration",
+        "label": "Images A and B",
+        "title": "Images A and B",
+        "pages": [
+          1
+        ],
+        "regions": [
+          [
+            0.12,
+            0.424,
+            0.775,
+            0.912
+          ]
+        ],
+        "sourceFileid": "LC008ALP004BV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level, Paper X — © State Examinations Commission.",
+        "presentationNote": "The original printed source required for this question."
+      },
+      "figureEnlarged": 1,
+      "panning": [],
+      "readerBottom": {
+        "top": 323,
+        "maximum": 323
+      },
+      "readerPages": [],
+      "revealed": true,
+      "claims": [],
+      "assessmentChecks": [
+        {
+          "label": "Marks for A brief explanation of one term’s contribution.",
+          "allowedAndSelected": [
+            0,
+            4,
+            7,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clas-2024-hl-q7a",
+      "width": 1280,
+      "theme": "light",
+      "exactQuestion": true,
+      "printedSourceSha256": "cd03d7becff9f24d26dfc817c8afef42b1c997c4a07ad47ddcadf74e6e8f1f19",
+      "questionTail": null,
+      "geometry": {
+        "viewport": 1280,
+        "scroll": 1280
+      },
+      "renderedPages": [
+        {
+          "label": "Image I, PDF page 5, shown as an image — © State Examinations Commission",
+          "width": 900,
+          "height": 975
+        }
+      ],
+      "source": {
+        "kind": "source-illustration",
+        "label": "Image I",
+        "title": "Image I",
+        "pages": [
+          5
+        ],
+        "regions": [
+          [
+            0.09,
+            0.135,
+            0.91,
+            0.763
+          ]
+        ],
+        "sourceFileid": "LC008ALP004BV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level, Paper X — © State Examinations Commission.",
+        "presentationNote": "The original printed source required for this question."
+      },
+      "figureEnlarged": 1,
+      "panning": [],
+      "readerBottom": {
+        "top": 350,
+        "maximum": 350
+      },
+      "readerPages": [],
+      "revealed": true,
+      "claims": [],
+      "assessmentChecks": [
+        {
+          "label": "Marks for Greek name of god / goddess — row 1 · 1 mark for Greek name of each goddess, 1 mark for each valid detail",
+          "allowedAndSelected": [
+            0,
+            1
+          ]
+        },
+        {
+          "label": "Marks for Identifying Feature — row 1 · 1 mark for Greek name of each goddess, 1 mark for each valid detail",
+          "allowedAndSelected": [
+            0,
+            1
+          ]
+        },
+        {
+          "label": "Marks for Greek name of god / goddess — row 2 · 1 mark for Greek name of each goddess, 1 mark for each valid detail",
+          "allowedAndSelected": [
+            0,
+            1
+          ]
+        },
+        {
+          "label": "Marks for Identifying Feature — row 2 · 1 mark for Greek name of each goddess, 1 mark for each valid detail",
+          "allowedAndSelected": [
+            0,
+            1
+          ]
+        },
+        {
+          "label": "Marks for Greek name of god / goddess — row 3 · 1 mark for Greek name of each goddess, 1 mark for each valid detail",
+          "allowedAndSelected": [
+            0,
+            1
+          ]
+        },
+        {
+          "label": "Marks for Identifying Feature — row 3 · 1 mark for Greek name of each goddess, 1 mark for each valid detail",
+          "allowedAndSelected": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clas-2024-hl-q9b",
+      "width": 1280,
+      "theme": "light",
+      "exactQuestion": true,
+      "printedSourceSha256": null,
+      "questionTail": {
+        "text": " in this extract, referring to two examples.",
+        "top": 512,
+        "bottom": 533,
+        "height": 900,
+        "unobscured": true
+      },
+      "geometry": {
+        "viewport": 1280,
+        "scroll": 1280
+      },
+      "renderedPages": [
+        {
+          "label": "PRINTED QUESTION, PDF page 11, shown as an image — © State Examinations Commission",
+          "width": 900,
+          "height": 243
+        },
+        {
+          "label": "PRINTED QUESTION, PDF page 11, shown as an image — © State Examinations Commission",
+          "width": 900,
+          "height": 31
+        }
+      ],
+      "source": {
+        "kind": "source-question",
+        "label": "PRINTED QUESTION",
+        "title": "The printed question and source",
+        "pages": [
+          11
+        ],
+        "regions": [
+          {
+            "p": 11,
+            "r": [
+              0.09,
+              0.091,
+              0.91,
+              0.248
+            ]
+          },
+          {
+            "p": 11,
+            "r": [
+              0.09,
+              0.327,
+              0.91,
+              0.347
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original printed source required for this question."
+      },
+      "figureEnlarged": 0,
+      "panning": [],
+      "readerBottom": {
+        "top": 0,
+        "maximum": 0
+      },
+      "readerPages": [],
+      "revealed": true,
+      "claims": [],
+      "assessmentChecks": [
+        {
+          "label": "Marks for A clear evaluation, with analysis of two examples from extract",
+          "allowedAndSelected": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clas-2024-hl-q1b",
+      "width": 1280,
+      "theme": "dark",
+      "exactQuestion": true,
+      "printedSourceSha256": null,
+      "questionTail": {
+        "text": " to the success of its army.",
+        "top": 594.390625,
+        "bottom": 615.390625,
+        "height": 900,
+        "unobscured": true
+      },
+      "geometry": {
+        "viewport": 1280,
+        "scroll": 1280
+      },
+      "renderedPages": [
+        {
+          "label": "Images A and B, PDF page 1, shown as an image — © State Examinations Commission",
+          "width": 900,
+          "height": 948
+        }
+      ],
+      "source": {
+        "kind": "source-illustration",
+        "label": "Images A and B",
+        "title": "Images A and B",
+        "pages": [
+          1
+        ],
+        "regions": [
+          [
+            0.12,
+            0.424,
+            0.775,
+            0.912
+          ]
+        ],
+        "sourceFileid": "LC008ALP004BV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level, Paper X — © State Examinations Commission.",
+        "presentationNote": "The original printed source required for this question."
+      },
+      "figureEnlarged": 1,
+      "panning": [],
+      "readerBottom": {
+        "top": 323,
+        "maximum": 323
+      },
+      "readerPages": [],
+      "revealed": true,
+      "claims": [],
+      "assessmentChecks": [
+        {
+          "label": "Marks for A brief explanation of one term’s contribution.",
+          "allowedAndSelected": [
+            0,
+            4,
+            7,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clas-2024-hl-q7a",
+      "width": 1280,
+      "theme": "dark",
+      "exactQuestion": true,
+      "printedSourceSha256": "cd03d7becff9f24d26dfc817c8afef42b1c997c4a07ad47ddcadf74e6e8f1f19",
+      "questionTail": null,
+      "geometry": {
+        "viewport": 1280,
+        "scroll": 1280
+      },
+      "renderedPages": [
+        {
+          "label": "Image I, PDF page 5, shown as an image — © State Examinations Commission",
+          "width": 900,
+          "height": 975
+        }
+      ],
+      "source": {
+        "kind": "source-illustration",
+        "label": "Image I",
+        "title": "Image I",
+        "pages": [
+          5
+        ],
+        "regions": [
+          [
+            0.09,
+            0.135,
+            0.91,
+            0.763
+          ]
+        ],
+        "sourceFileid": "LC008ALP004BV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level, Paper X — © State Examinations Commission.",
+        "presentationNote": "The original printed source required for this question."
+      },
+      "figureEnlarged": 1,
+      "panning": [],
+      "readerBottom": {
+        "top": 350,
+        "maximum": 350
+      },
+      "readerPages": [],
+      "revealed": true,
+      "claims": [],
+      "assessmentChecks": [
+        {
+          "label": "Marks for Greek name of god / goddess — row 1 · 1 mark for Greek name of each goddess, 1 mark for each valid detail",
+          "allowedAndSelected": [
+            0,
+            1
+          ]
+        },
+        {
+          "label": "Marks for Identifying Feature — row 1 · 1 mark for Greek name of each goddess, 1 mark for each valid detail",
+          "allowedAndSelected": [
+            0,
+            1
+          ]
+        },
+        {
+          "label": "Marks for Greek name of god / goddess — row 2 · 1 mark for Greek name of each goddess, 1 mark for each valid detail",
+          "allowedAndSelected": [
+            0,
+            1
+          ]
+        },
+        {
+          "label": "Marks for Identifying Feature — row 2 · 1 mark for Greek name of each goddess, 1 mark for each valid detail",
+          "allowedAndSelected": [
+            0,
+            1
+          ]
+        },
+        {
+          "label": "Marks for Greek name of god / goddess — row 3 · 1 mark for Greek name of each goddess, 1 mark for each valid detail",
+          "allowedAndSelected": [
+            0,
+            1
+          ]
+        },
+        {
+          "label": "Marks for Identifying Feature — row 3 · 1 mark for Greek name of each goddess, 1 mark for each valid detail",
+          "allowedAndSelected": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clas-2024-hl-q9b",
+      "width": 1280,
+      "theme": "dark",
+      "exactQuestion": true,
+      "printedSourceSha256": null,
+      "questionTail": {
+        "text": " in this extract, referring to two examples.",
+        "top": 512,
+        "bottom": 533,
+        "height": 900,
+        "unobscured": true
+      },
+      "geometry": {
+        "viewport": 1280,
+        "scroll": 1280
+      },
+      "renderedPages": [
+        {
+          "label": "PRINTED QUESTION, PDF page 11, shown as an image — © State Examinations Commission",
+          "width": 900,
+          "height": 243
+        },
+        {
+          "label": "PRINTED QUESTION, PDF page 11, shown as an image — © State Examinations Commission",
+          "width": 900,
+          "height": 31
+        }
+      ],
+      "source": {
+        "kind": "source-question",
+        "label": "PRINTED QUESTION",
+        "title": "The printed question and source",
+        "pages": [
+          11
+        ],
+        "regions": [
+          {
+            "p": 11,
+            "r": [
+              0.09,
+              0.091,
+              0.91,
+              0.248
+            ]
+          },
+          {
+            "p": 11,
+            "r": [
+              0.09,
+              0.327,
+              0.91,
+              0.347
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original printed source required for this question."
+      },
+      "figureEnlarged": 0,
+      "panning": [],
+      "readerBottom": {
+        "top": 0,
+        "maximum": 0
+      },
+      "readerPages": [],
+      "revealed": true,
+      "claims": [],
+      "assessmentChecks": [
+        {
+          "label": "Marks for A clear evaluation, with analysis of two examples from extract",
+          "allowedAndSelected": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clas-2024-hl-q1b",
+      "width": 390,
+      "theme": "light",
+      "exactQuestion": true,
+      "printedSourceSha256": null,
+      "questionTail": {
+        "text": " to the success of its army.",
+        "top": 256.234375,
+        "bottom": 277.234375,
+        "height": 844,
+        "unobscured": true
+      },
+      "geometry": {
+        "viewport": 390,
+        "scroll": 390
+      },
+      "renderedPages": [
+        {
+          "label": "Images A and B, PDF page 1, shown as an image — © State Examinations Commission",
+          "width": 364,
+          "height": 383
+        }
+      ],
+      "source": {
+        "kind": "source-illustration",
+        "label": "Images A and B",
+        "title": "Images A and B",
+        "pages": [
+          1
+        ],
+        "regions": [
+          [
+            0.12,
+            0.424,
+            0.775,
+            0.912
+          ]
+        ],
+        "sourceFileid": "LC008ALP004BV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level, Paper X — © State Examinations Commission.",
+        "presentationNote": "The original printed source required for this question."
+      },
+      "figureEnlarged": 1,
+      "panning": [
+        {
+          "figureIndex": 0,
+          "left": 0,
+          "end": {
+            "left": 450,
+            "maximum": 450
+          }
+        }
+      ],
+      "readerBottom": {
+        "top": 0,
+        "maximum": 0
+      },
+      "readerPages": [
+        {
+          "page": 1,
+          "zoom": 2,
+          "start": {
+            "x": 0,
+            "y": 0
+          },
+          "end": {
+            "x": 374,
+            "y": 138,
+            "maxX": 374,
+            "maxY": 138
+          }
+        }
+      ],
+      "revealed": true,
+      "claims": [],
+      "assessmentChecks": [
+        {
+          "label": "Marks for A brief explanation of one term’s contribution.",
+          "allowedAndSelected": [
+            0,
+            4,
+            7,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clas-2024-hl-q7a",
+      "width": 390,
+      "theme": "light",
+      "exactQuestion": true,
+      "printedSourceSha256": "cd03d7becff9f24d26dfc817c8afef42b1c997c4a07ad47ddcadf74e6e8f1f19",
+      "questionTail": null,
+      "geometry": {
+        "viewport": 390,
+        "scroll": 390
+      },
+      "renderedPages": [
+        {
+          "label": "Image I, PDF page 5, shown as an image — © State Examinations Commission",
+          "width": 364,
+          "height": 394
+        }
+      ],
+      "source": {
+        "kind": "source-illustration",
+        "label": "Image I",
+        "title": "Image I",
+        "pages": [
+          5
+        ],
+        "regions": [
+          [
+            0.09,
+            0.135,
+            0.91,
+            0.763
+          ]
+        ],
+        "sourceFileid": "LC008ALP004BV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level, Paper X — © State Examinations Commission.",
+        "presentationNote": "The original printed source required for this question."
+      },
+      "figureEnlarged": 1,
+      "panning": [
+        {
+          "figureIndex": 0,
+          "left": 0,
+          "end": {
+            "left": 450,
+            "maximum": 450
+          }
+        }
+      ],
+      "readerBottom": {
+        "top": 0,
+        "maximum": 0
+      },
+      "readerPages": [
+        {
+          "page": 5,
+          "zoom": 2,
+          "start": {
+            "x": 0,
+            "y": 0
+          },
+          "end": {
+            "x": 374,
+            "y": 157,
+            "maxX": 374,
+            "maxY": 157
+          }
+        }
+      ],
+      "revealed": true,
+      "claims": [],
+      "assessmentChecks": [
+        {
+          "label": "Marks for Greek name of god / goddess — row 1 · 1 mark for Greek name of each goddess, 1 mark for each valid detail",
+          "allowedAndSelected": [
+            0,
+            1
+          ]
+        },
+        {
+          "label": "Marks for Identifying Feature — row 1 · 1 mark for Greek name of each goddess, 1 mark for each valid detail",
+          "allowedAndSelected": [
+            0,
+            1
+          ]
+        },
+        {
+          "label": "Marks for Greek name of god / goddess — row 2 · 1 mark for Greek name of each goddess, 1 mark for each valid detail",
+          "allowedAndSelected": [
+            0,
+            1
+          ]
+        },
+        {
+          "label": "Marks for Identifying Feature — row 2 · 1 mark for Greek name of each goddess, 1 mark for each valid detail",
+          "allowedAndSelected": [
+            0,
+            1
+          ]
+        },
+        {
+          "label": "Marks for Greek name of god / goddess — row 3 · 1 mark for Greek name of each goddess, 1 mark for each valid detail",
+          "allowedAndSelected": [
+            0,
+            1
+          ]
+        },
+        {
+          "label": "Marks for Identifying Feature — row 3 · 1 mark for Greek name of each goddess, 1 mark for each valid detail",
+          "allowedAndSelected": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clas-2024-hl-q9b",
+      "width": 390,
+      "theme": "light",
+      "exactQuestion": true,
+      "printedSourceSha256": null,
+      "questionTail": {
+        "text": " in this extract, referring to two examples.",
+        "top": 256,
+        "bottom": 277,
+        "height": 844,
+        "unobscured": true
+      },
+      "geometry": {
+        "viewport": 390,
+        "scroll": 390
+      },
+      "renderedPages": [
+        {
+          "label": "PRINTED QUESTION, PDF page 11, shown as an image — © State Examinations Commission",
+          "width": 364,
+          "height": 98
+        },
+        {
+          "label": "PRINTED QUESTION, PDF page 11, shown as an image — © State Examinations Commission",
+          "width": 364,
+          "height": 12
+        }
+      ],
+      "source": {
+        "kind": "source-question",
+        "label": "PRINTED QUESTION",
+        "title": "The printed question and source",
+        "pages": [
+          11
+        ],
+        "regions": [
+          {
+            "p": 11,
+            "r": [
+              0.09,
+              0.091,
+              0.91,
+              0.248
+            ]
+          },
+          {
+            "p": 11,
+            "r": [
+              0.09,
+              0.327,
+              0.91,
+              0.347
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original printed source required for this question."
+      },
+      "figureEnlarged": 0,
+      "panning": [],
+      "readerBottom": {
+        "top": 0,
+        "maximum": 0
+      },
+      "readerPages": [
+        {
+          "page": 11,
+          "zoom": 2,
+          "start": {
+            "x": 0,
+            "y": 0
+          },
+          "end": {
+            "x": 374,
+            "y": 0,
+            "maxX": 374,
+            "maxY": 0
+          }
+        }
+      ],
+      "revealed": true,
+      "claims": [],
+      "assessmentChecks": [
+        {
+          "label": "Marks for A clear evaluation, with analysis of two examples from extract",
+          "allowedAndSelected": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clas-2024-hl-q1b",
+      "width": 390,
+      "theme": "dark",
+      "exactQuestion": true,
+      "printedSourceSha256": null,
+      "questionTail": {
+        "text": " to the success of its army.",
+        "top": 256.234375,
+        "bottom": 277.234375,
+        "height": 844,
+        "unobscured": true
+      },
+      "geometry": {
+        "viewport": 390,
+        "scroll": 390
+      },
+      "renderedPages": [
+        {
+          "label": "Images A and B, PDF page 1, shown as an image — © State Examinations Commission",
+          "width": 364,
+          "height": 383
+        }
+      ],
+      "source": {
+        "kind": "source-illustration",
+        "label": "Images A and B",
+        "title": "Images A and B",
+        "pages": [
+          1
+        ],
+        "regions": [
+          [
+            0.12,
+            0.424,
+            0.775,
+            0.912
+          ]
+        ],
+        "sourceFileid": "LC008ALP004BV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level, Paper X — © State Examinations Commission.",
+        "presentationNote": "The original printed source required for this question."
+      },
+      "figureEnlarged": 1,
+      "panning": [
+        {
+          "figureIndex": 0,
+          "left": 0,
+          "end": {
+            "left": 450,
+            "maximum": 450
+          }
+        }
+      ],
+      "readerBottom": {
+        "top": 0,
+        "maximum": 0
+      },
+      "readerPages": [
+        {
+          "page": 1,
+          "zoom": 2,
+          "start": {
+            "x": 0,
+            "y": 0
+          },
+          "end": {
+            "x": 374,
+            "y": 138,
+            "maxX": 374,
+            "maxY": 138
+          }
+        }
+      ],
+      "revealed": true,
+      "claims": [],
+      "assessmentChecks": [
+        {
+          "label": "Marks for A brief explanation of one term’s contribution.",
+          "allowedAndSelected": [
+            0,
+            4,
+            7,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clas-2024-hl-q7a",
+      "width": 390,
+      "theme": "dark",
+      "exactQuestion": true,
+      "printedSourceSha256": "cd03d7becff9f24d26dfc817c8afef42b1c997c4a07ad47ddcadf74e6e8f1f19",
+      "questionTail": null,
+      "geometry": {
+        "viewport": 390,
+        "scroll": 390
+      },
+      "renderedPages": [
+        {
+          "label": "Image I, PDF page 5, shown as an image — © State Examinations Commission",
+          "width": 364,
+          "height": 394
+        }
+      ],
+      "source": {
+        "kind": "source-illustration",
+        "label": "Image I",
+        "title": "Image I",
+        "pages": [
+          5
+        ],
+        "regions": [
+          [
+            0.09,
+            0.135,
+            0.91,
+            0.763
+          ]
+        ],
+        "sourceFileid": "LC008ALP004BV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level, Paper X — © State Examinations Commission.",
+        "presentationNote": "The original printed source required for this question."
+      },
+      "figureEnlarged": 1,
+      "panning": [
+        {
+          "figureIndex": 0,
+          "left": 0,
+          "end": {
+            "left": 450,
+            "maximum": 450
+          }
+        }
+      ],
+      "readerBottom": {
+        "top": 0,
+        "maximum": 0
+      },
+      "readerPages": [
+        {
+          "page": 5,
+          "zoom": 2,
+          "start": {
+            "x": 0,
+            "y": 0
+          },
+          "end": {
+            "x": 374,
+            "y": 157,
+            "maxX": 374,
+            "maxY": 157
+          }
+        }
+      ],
+      "revealed": true,
+      "claims": [],
+      "assessmentChecks": [
+        {
+          "label": "Marks for Greek name of god / goddess — row 1 · 1 mark for Greek name of each goddess, 1 mark for each valid detail",
+          "allowedAndSelected": [
+            0,
+            1
+          ]
+        },
+        {
+          "label": "Marks for Identifying Feature — row 1 · 1 mark for Greek name of each goddess, 1 mark for each valid detail",
+          "allowedAndSelected": [
+            0,
+            1
+          ]
+        },
+        {
+          "label": "Marks for Greek name of god / goddess — row 2 · 1 mark for Greek name of each goddess, 1 mark for each valid detail",
+          "allowedAndSelected": [
+            0,
+            1
+          ]
+        },
+        {
+          "label": "Marks for Identifying Feature — row 2 · 1 mark for Greek name of each goddess, 1 mark for each valid detail",
+          "allowedAndSelected": [
+            0,
+            1
+          ]
+        },
+        {
+          "label": "Marks for Greek name of god / goddess — row 3 · 1 mark for Greek name of each goddess, 1 mark for each valid detail",
+          "allowedAndSelected": [
+            0,
+            1
+          ]
+        },
+        {
+          "label": "Marks for Identifying Feature — row 3 · 1 mark for Greek name of each goddess, 1 mark for each valid detail",
+          "allowedAndSelected": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clas-2024-hl-q9b",
+      "width": 390,
+      "theme": "dark",
+      "exactQuestion": true,
+      "printedSourceSha256": null,
+      "questionTail": {
+        "text": " in this extract, referring to two examples.",
+        "top": 256,
+        "bottom": 277,
+        "height": 844,
+        "unobscured": true
+      },
+      "geometry": {
+        "viewport": 390,
+        "scroll": 390
+      },
+      "renderedPages": [
+        {
+          "label": "PRINTED QUESTION, PDF page 11, shown as an image — © State Examinations Commission",
+          "width": 364,
+          "height": 98
+        },
+        {
+          "label": "PRINTED QUESTION, PDF page 11, shown as an image — © State Examinations Commission",
+          "width": 364,
+          "height": 12
+        }
+      ],
+      "source": {
+        "kind": "source-question",
+        "label": "PRINTED QUESTION",
+        "title": "The printed question and source",
+        "pages": [
+          11
+        ],
+        "regions": [
+          {
+            "p": 11,
+            "r": [
+              0.09,
+              0.091,
+              0.91,
+              0.248
+            ]
+          },
+          {
+            "p": 11,
+            "r": [
+              0.09,
+              0.327,
+              0.91,
+              0.347
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original printed source required for this question."
+      },
+      "figureEnlarged": 0,
+      "panning": [],
+      "readerBottom": {
+        "top": 0,
+        "maximum": 0
+      },
+      "readerPages": [
+        {
+          "page": 11,
+          "zoom": 2,
+          "start": {
+            "x": 0,
+            "y": 0
+          },
+          "end": {
+            "x": 374,
+            "y": 0,
+            "maxX": 374,
+            "maxY": 0
+          }
+        }
+      ],
+      "revealed": true,
+      "claims": [],
+      "assessmentChecks": [
+        {
+          "label": "Marks for A clear evaluation, with analysis of two examples from extract",
+          "allowedAndSelected": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "writes": []
+}

@@ -1,0 +1,151 @@
+{
+  "reviewer": "Codex serving review, independent of authoring terminal",
+  "reviewedAt": "2026-12-02T03:40:19.905848+00:00",
+  "sourceCommit": "47e38360e48e455542811f18a60ce211d6fe5838",
+  "scope": "Independent source, content, own-question boundaries and published scoring only; approved-frame interaction/latest-main CI/live gates remain separate.",
+  "result": "PASS all eight source records;300 marks across alternatives, examination choice100",
+  "sourcePDFs": [
+    {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+      "sha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+      "pdfPages": 28,
+      "officialFileid": "LC008GLP000EV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-ol"
+    },
+    {
+      "role": "illustrations",
+      "path": "paper-trail-corpus/exampapers/2026/LC008GLP004BV.pdf",
+      "sha256": "fb9db94d528998b75b022dedb7e5dbe195940911c2625af7503932c39bb7b01e",
+      "pdfPages": 12,
+      "officialFileid": "LC008GLP004BV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-ol"
+    },
+    {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2026/LC008GLP000EV.pdf",
+      "sha256": "d69ab0fd3a3059e3874f72bf344cbd21cab9070789505f00546378cd3dfc8c8e",
+      "pdfPages": 13,
+      "officialFileid": "LC008GLP000EV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-ol"
+    }
+  ],
+  "independentlyRenderedAndViewed": {
+    "paper": [
+      15,
+      16,
+      19
+    ],
+    "scheme": [
+      11,
+      12
+    ],
+    "generalZeroAlreadyVerified": "same hashed scheme page7, prior22-record independent review"
+  },
+  "finalRegions": [
+    {
+      "file": "crop-essay-guidance.png",
+      "sha256": "1c83540679e6abe67bded5ff810367db871aa0659289aeb56129bc5e347e7008",
+      "independentlyViewed": true
+    },
+    {
+      "file": "crop-q11ai-question.png",
+      "sha256": "249fc71498e1d34cba2f54d0f7e9bda0d737f4b31fb0da16d75ff863c4db9622",
+      "independentlyViewed": true
+    },
+    {
+      "file": "crop-q11aii-question.png",
+      "sha256": "a426ff20008b20e5ef30ed5428701a6ed474583c7df6661da0d81677b3c3d492",
+      "independentlyViewed": true
+    },
+    {
+      "file": "crop-q11b-guidance.png",
+      "sha256": "a51fb28014cda53e46d6f1c029d3e57d5b46001fb591931464cb4580e5b9e063",
+      "independentlyViewed": true
+    },
+    {
+      "file": "crop-q11b-question.png",
+      "sha256": "5e98f1ee35ae85dd6f216ca4dc7c1a8509e2b25deadf15adf4cb8893e9857b13",
+      "independentlyViewed": true
+    },
+    {
+      "file": "crop-q12-question.png",
+      "sha256": "3960024285a9fbb3804152610a3f536bc30129e63b417bb026b39782db2c23a3",
+      "independentlyViewed": true
+    },
+    {
+      "file": "crop-q13-question.png",
+      "sha256": "03d71bc4f6cba2dd89fd847488a9776596eda9fa09b109ca37530dfc7d3b35ff",
+      "independentlyViewed": true
+    },
+    {
+      "file": "crop-q14-question.png",
+      "sha256": "4b263feb5016b6e996a0ad9e15a042af442821a4cabb213d0eebda54dd67955c",
+      "independentlyViewed": true
+    },
+    {
+      "file": "crop-q15-question.png",
+      "sha256": "9f1f2301a1690b9671f5f4cb82286a3319b62d9f121f81b73b15479b0ad94d5b",
+      "independentlyViewed": true
+    },
+    {
+      "file": "crop-q16-question.png",
+      "sha256": "b51b6a1d3a173cf269fe5ef6bd791dd303ac51bbe0ad87ab6c04edaafc5013d2",
+      "independentlyViewed": true
+    }
+  ],
+  "cards": [
+    {
+      "id": "clas-2026-ol-q11ai",
+      "marks": 12,
+      "cardHash": "19ef018b2fd9f4bda8ce73ca9539f0ba22d26fbd9d6ce1d468dea8b3d00f6b32",
+      "result": "Exact complete own question, source allocations and guidance."
+    },
+    {
+      "id": "clas-2026-ol-q11aii",
+      "marks": 8,
+      "cardHash": "00b8559c16a53580d8354fbd5fdde98dde8b658727bed9d0a273b46b017cfd26",
+      "result": "Exact complete own question, source allocations and guidance."
+    },
+    {
+      "id": "clas-2026-ol-q11b",
+      "marks": 30,
+      "cardHash": "d12b665ee143f2e282463a5f1b72c60d5b5071ff949552594378f931cc25305a",
+      "result": "Exact complete own question, source allocations and guidance."
+    },
+    {
+      "id": "clas-2026-ol-q12",
+      "marks": 50,
+      "cardHash": "b737c33be06f11db5a20a4bd6b0f94b3467994e40d67e664a094a8599a5392c5",
+      "result": "Exact complete own question, source allocations and guidance."
+    },
+    {
+      "id": "clas-2026-ol-q13",
+      "marks": 50,
+      "cardHash": "41b552bc7b6da8f53b31e1c6a4f4131d24b5ffa48a7d364f10d609de04b80b2c",
+      "result": "Exact complete own question, source allocations and guidance."
+    },
+    {
+      "id": "clas-2026-ol-q14",
+      "marks": 50,
+      "cardHash": "c3659b82fbf38b861edce61bdaeb6e043e45443790696de659854f76c62a2d69",
+      "result": "Exact complete own question, source allocations and guidance."
+    },
+    {
+      "id": "clas-2026-ol-q15",
+      "marks": 50,
+      "cardHash": "dada7ede9152938dfa2cf5be2793506c40993f9a80cc938f513d2455005f5899",
+      "result": "Exact complete own question, source allocations and guidance."
+    },
+    {
+      "id": "clas-2026-ol-q16",
+      "marks": 50,
+      "cardHash": "71deef0ba86fc1aa32dff8413456719eda8bd77e54b0029947858d0f3e7a675a",
+      "result": "Exact complete own question, source allocations and guidance."
+    }
+  ],
+  "audit": "All25categories and CARD-STANDARD section11 considered. Both hero statements retained in Q11a context, without parent or sibling assessed asks. Q11b keeps all three source alternatives/illustrative prompts as one30-mark task, two exact0/4/7/10development units and full quality0..10bands. Source typo11bii duplicated only in source evidence; operative assessment unambiguous. Q12–16 are five distinct50-mark tasks; printed30development plus20quality retained. Aggregate0..30is attainable from printed1..15unit awards plus generalzero; flexible indicative unit structures and all descriptors preserved, with no arbitrary fixed decomposition. No Higher-level conditional80mark contract imported. No UI/production acceptance inferred."
+}

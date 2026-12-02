@@ -1,0 +1,13 @@
+{
+  "base": "29fb8ed7db794575f24238b7e0d29a8d084c863d",
+  "main": "b01ce74a8005c964debf65ab7ffbe2d23b62ec71",
+  "all541ClassicalCardsAuthoredRuntimeAndAtlasByteIdentical": true,
+  "showcaseOnlyClassicalCountChanged": true,
+  "hashes": {
+    "scripts/markbank/authored/classical-studies.json": "dd71b74433c45ce05d942848308730325ab6cdce1071f75825e122d9bfe1b366",
+    "scripts/atlas-model/filings/classical-studies.json": "1729347bc817cc4355e2cda14dac135f8702a4e128db733a437dbb715bbe0072",
+    "components/MarkBank/cards/classical-studies/higher.ts": "ca9083a76abbe9a8005458a3e0de61e56a12e05cfc328f1b2e7375a643948d49",
+    "components/MarkBank/cards/classical-studies/ordinary.ts": "68148d01afe933cbddc8a770393ae0707a6ced57552d826d8d5550013d451c7b",
+    "data/atlasModel/classical-studies.json": "37fb2c1d3db85148ddf91a25bcf6300300a0c2edf9c9bc9e9d9ad6e57f631196"
+  }
+}

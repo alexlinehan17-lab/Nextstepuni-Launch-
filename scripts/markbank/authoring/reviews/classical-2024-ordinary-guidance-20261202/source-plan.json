@@ -1,0 +1,48 @@
+{
+  "base": "8aa7b2f8198a142f892bb98acb7ca3fc4d23e501",
+  "status": "CANONICAL_SOURCE_PRESERVATION_PASS_ZERO_LEGEND_CORRECTED_REVIEW_PENDING",
+  "candidateTasks": [
+    "q1a",
+    "q1b",
+    "q2a",
+    "q3a",
+    "q4a",
+    "q5a",
+    "q5b",
+    "q7c-i",
+    "q7c-ii",
+    "q7c-iii",
+    "q7c-iv",
+    "q7c-v",
+    "q8a",
+    "q9a",
+    "q9b",
+    "q9c",
+    "q9d",
+    "q11a",
+    "q11b",
+    "q12",
+    "q14",
+    "q15",
+    "q16"
+  ],
+  "candidateCount": 23,
+  "candidateMarks": 351,
+  "needsSeparateSharedContract": [
+    "Q10b two examples per leader with6+4 marking; do not fix allocations by response position without source evidence.",
+    "Q13 both-parts condition limits development units and quality; no silent unconditional30+20 card."
+  ],
+  "sourceChecks": [
+    "Q1a five blank cells at2marks; prefilled Mercury must not earn marks.",
+    "Q2a two features1mark each and descriptions1..4 each; keep optional drawing space.",
+    "Q7c five distinct published2mark questions; clip each own ask/options independently.",
+    "Q9c needs neutral prior-event context without importing the earlier account-writing task.",
+    "Q11a choose-one pool, both completeY/Z drawings, four5mark slots and all indicative terms.",
+    "Q11b allthree options share one20+10 grid and one topic; one card.",
+    "Q12/14/15/16 flexible30+20 pluscomplete overall50 descriptors.",
+    "All candidates require full source/crop review before authorship."
+  ],
+  "currentParent": "d3bdad73e",
+  "assets": 12,
+  "sourcePresentation": "Q11a uses one two-page own-question source reader for both complete Y/Z alternatives. No single-image inline bias or stitched substitute."
+}

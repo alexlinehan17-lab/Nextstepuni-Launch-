@@ -1,0 +1,373 @@
+{
+  "status": "Source contract for six essay tasks; not authored/runtime cards; existing shared scoring owner decision required.",
+  "sources": [
+    {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2026/LC008ALP000EV.pdf",
+      "sha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+      "pdfPages": 32,
+      "officialFileid": "LC008ALP000EV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-hl"
+    },
+    {
+      "role": "illustrations",
+      "path": "paper-trail-corpus/exampapers/2026/LC008ALP004BV.pdf",
+      "sha256": "bea6c17118f9026a036136a7e8132dc355038929bc223ec0f6e6ceb21707e2bb",
+      "pdfPages": 8,
+      "officialFileid": "LC008ALP004BV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-hl"
+    },
+    {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2026/LC008ALP000EV.pdf",
+      "sha256": "10c44004ee415e7918ee760f5ab3d9032238ceef7b89aedc13232a25c9e2e9cc",
+      "pdfPages": 16,
+      "officialFileid": "LC008ALP000EV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-hl"
+    }
+  ],
+  "questions": {
+    "Q11(b)": "Answer one of the following questions.                                        (80 marks)\n\n        (i)   Evaluate the role of Athena in the Odyssey and/or Juno in the Aeneid.\n\n                               OR\n\n        (ii)   Evaluate the role of divine intervention in the Odyssey and/or the Aeneid.\n\n                               OR\n\n         (iii)   Evaluate the role of suffering in Virgil’s Aeneid.",
+    "Q12": "Discuss how the phrase carpe diem (pluck the day) is characteristic of Horace’s views on living\nwell. Support your answer with analysis of at least two poems from Horace’s Odes and Epodes.",
+    "Q13": "Assess the role of the Chorus in Greek Tragedy as both a dramatic device and a reflection of\nancient Greek society. Support your answer with examples from Euripides’ Medea or Sophocles’\nPhiloctetes.",
+    "Q14": "Compare Alexander’s treatment of the Persians with Caesar’s treatment of the Gauls. Support\nyour answer with analysis of examples from your studied texts.",
+    "Q15": "Answer (a) and (b).\n\n(a)   Describe the layout and design of the Parthenon or the Pantheon using architectural terms.\n\n(b)   Explain the significance that the temple described in part (a) had for its society.",
+    "Q16": "The people that once bestowed commands, consulships, legions and all else, now meddle no\n more and long eagerly for just two things – bread and circuses.\n                                                                               Juvenal, Satire 10\n\nDiscuss the political and social importance of spectacle to Roman society, based on your study of\nthe Colosseum and the Circus Maximus."
+  },
+  "paperPdfPages": [
+    18,
+    24
+  ],
+  "schemePdfPages": [
+    12,
+    13,
+    14
+  ],
+  "publishedGuide": [
+    {
+      "pdfPage": 12,
+      "text": "                                  Leaving Certificate Classical Studies\n                                         Higher Level Exam\n                                    2026 Marking Scheme\n\n Question 11 (b) – Question 16: 80 mark essay style questions\n\n For each of these essay style questions a common marking scheme is employed and it is divided\n into two components:\n   • Development of material required to fully answer the question (60 marks)\n   •  Overall quality of the answer (20 marks)\n\n NB: Subdivided questions, such as Question 15 in this examination paper:\n  o Answer must address the full question (parts a and b), for more than three units of\n     development to be included in the marks for Development of Material\n  o Answer must address the full question (parts a and b), for its Overall Quality to be\n      considered above the Low Quality range\n  o Material included in each part can be awarded to either part, where relevant, but in such a\n     way that it is not counted twice.\n Development of Material (60 marks)\n•  15 marks per unit of development\n\n•  Features of a unit of development: candidate makes relevant point, includes relevant evidence\n   to support the point (knowledge/understanding) and develops the point\n    (analysis/elaboration/discussion).\n\n•  Each unit of development is marked based on its level of development:\n   o 14-15 for a highly-developed point\n   o 12-13 for a well-developed point\n   o 10-11 marks for a developed point\n   o 3-9 marks for a basic point\n•  Look for 4 units of development (P1, P2, P3, P4)\n\n Overall Quality (20 marks)\n •  Overall engagement with question and overall understanding of associated material\n\n   16-20: High Quality\n     •   analysis / evaluation is coherent, well-structured, and supported by relevant, accurate\n        and varied points.\n    11-15: Good Quality\n     •   analysis focuses on the question; points are structured and supported by relevant and\n         accurate evidence.\n    1-10: Low Quality\n\n     •   limited engagement with the question; attempt to make points, but there is a lack of\n        evidence/examples to support points made; relies mostly on narrative.\n\n                                            10"
+    },
+    {
+      "pdfPage": 13,
+      "text": "                                Leaving Certificate Classical Studies\n                                       Higher Level Exam\n                                  2026 Marking Scheme\n\n\nExample of essay structure with four Units of Development\n\n Point/      1  Makes point, includes evidence and makes development.\n Paragraph\n\n Point/      2   Expands on previous point by including new evidence and new/ further\n Paragraph      development.\n            OR\n              Makes new point, includes evidence and makes development.\n\n Point/      3                Expands on previous point by including new evidence and new/ further\n Paragraph                development.\n            OR\n              Makes new point, includes evidence and makes development.\n\n\n Point/      4                Expands on previous point by including new evidence and new/ further Paragraph                development.\n            OR\n              Makes new point, includes evidence and makes development.\n\n\n\n\n\n                                          11"
+    },
+    {
+      "pdfPage": 14,
+      "text": "                                   Leaving Certificate Classical Studies\n                                          Higher Level Exam\n                                    2026 Marking Scheme\n\n\nMarks              Grade descriptors for overall marks awarded to Questions 11b-16\nGrade\n72-80    Demonstrates a thorough and detailed knowledge of the material.\n           Selects excellent evidence to support their points and discussion.\nH1       Addresses the question asked in a sustained and coherent manner.\n            All ideas/ points are purposeful and relevant, and all demonstrate highly creative/\n             critical thinking.\n             •  At least two highly-developed points\n\n64-71    Demonstrates very good knowledge of the material.\n           Selects very good evidence to support their points and discussion.\nH2       Addresses the question, but not always in a sustained and coherent manner.\n        Most ideas/ points are purposeful and relevant, and most demonstrate creative/ critical\n           thinking.\n             •  Mostly well-developed points\n\n56-63    Demonstrates a good knowledge of the material, but some is not relevant.\n           Selects good evidence, but not all is supportive of their points and discussion.\nH3      Some aspects of the question are not addressed in a sustained and coherent manner.\n        Most ideas/ points are purposeful and relevant, and many demonstrate creative/ critical\n           thinking.\n             •  Some well-developed points\n\n48-55    Demonstrates a good knowledge of the material.\n          Selects evidence to support points, but discussion is limited.\nH4     Some aspects of the question are not addressed in a coherent manner.\n       Some ideas/ points are purposeful and relevant, and some creative/critical thinking is shown.\n\n40-47    Demonstrates some knowledge of the material, but many details are irrelevant.\n          Selects weak or irrelevant evidence that does not adequately support points and discussion.\nH5     Many aspects of the question are not addressed in a coherent manner.\n       Few ideas/ points are purposeful and relevant, and at most a basic level of creative/critical\n          thinking is shown.\n\n1-39     Demonstrates limited knowledge or understanding of the material.\n          Selects few/no evidence to support of their points and discussion.\nH6-8    Most or all aspects of the question are not addressed, and there is no coherent structure.\n        Most or all ideas / points lack purpose and relevance, and at most a very basic level of\n           creative/critical thinking is shown.\n\n\n\n\n\n                                            12"
+    }
+  ],
+  "sourceRegions": [
+    {
+      "key": "q11a-question",
+      "role": "paper",
+      "sourcePath": "paper-trail-corpus/exampapers/2026/LC008ALP000EV.pdf",
+      "sourceSha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+      "pdfPage": 17,
+      "region": [
+        0.09,
+        0.162,
+        0.91,
+        0.267
+      ],
+      "cropText": " \n‘How surprising that men blame the gods, and say their troubles come from us, though they, \nthrough their own recklessness, find suffering beyond what is fated.’ \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n- Zeus, the Odyssey  \n(a) \nDiscuss how certain characters in the Odyssey ‘suffer because of their own recklessness’.  \n(40 marks) \n",
+      "reviewPath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-extended-20261202/q11a-question.png",
+      "imageSha256": "8af1d54ec44c85f5aa3a0936ba228f747525ecb2ede8a56631dec212bef8f11c",
+      "visuallyChecked": true,
+      "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission."
+    },
+    {
+      "key": "q11b-question",
+      "role": "paper",
+      "sourcePath": "paper-trail-corpus/exampapers/2026/LC008ALP000EV.pdf",
+      "sourceSha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+      "pdfPage": 18,
+      "region": [
+        0.09,
+        0.065,
+        0.91,
+        0.255
+      ],
+      "cropText": "(b) \nAnswer one of the following questions.  \n(80 marks) \n \n(i)  \nEvaluate the role of Athena in the Odyssey and/or Juno in the Aeneid. \nOR \n \n(ii)  Evaluate the role of divine intervention in the Odyssey and/or the Aeneid.  \n  OR  \n \n(iii)     Evaluate the role of suffering in Virgil’s Aeneid.   \n",
+      "reviewPath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-extended-20261202/q11b-question.png",
+      "imageSha256": "1cd3de9e41f99b3ffd99f4e8a9929415cb159ec2fe2d73a4cbd9856ca4516d51",
+      "visuallyChecked": true,
+      "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission."
+    },
+    {
+      "key": "q12-question",
+      "role": "paper",
+      "sourcePath": "paper-trail-corpus/exampapers/2026/LC008ALP000EV.pdf",
+      "sourceSha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+      "pdfPage": 24,
+      "region": [
+        0.09,
+        0.1,
+        0.91,
+        0.154
+      ],
+      "cropText": "Question 12 \nDiscuss how the phrase carpe diem (pluck the day) is characteristic of Horace’s views on living \nwell. Support your answer with analysis of at least two poems from Horace’s Odes and Epodes. \n",
+      "reviewPath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-extended-20261202/q12-question.png",
+      "imageSha256": "a66a81cfd40e2cac7d467a2676eac6824a4437014848c1903f6af9b4ea279511",
+      "visuallyChecked": true,
+      "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission."
+    },
+    {
+      "key": "q13-question",
+      "role": "paper",
+      "sourcePath": "paper-trail-corpus/exampapers/2026/LC008ALP000EV.pdf",
+      "sourceSha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+      "pdfPage": 24,
+      "region": [
+        0.09,
+        0.187,
+        0.91,
+        0.258
+      ],
+      "cropText": "Question 13 \nAssess the role of the Chorus in Greek Tragedy as both a dramatic device and a reflection of \nancient Greek society. Support your answer with examples from Euripides’ Medea or Sophocles’ \nPhiloctetes.  \n",
+      "reviewPath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-extended-20261202/q13-question.png",
+      "imageSha256": "f474218d7cdb20176dc430fc3bc866cd10ad84d51217e0ed5b8bcbc24af9f836",
+      "visuallyChecked": true,
+      "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission."
+    },
+    {
+      "key": "q14-question",
+      "role": "paper",
+      "sourcePath": "paper-trail-corpus/exampapers/2026/LC008ALP000EV.pdf",
+      "sourceSha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+      "pdfPage": 24,
+      "region": [
+        0.09,
+        0.292,
+        0.91,
+        0.348
+      ],
+      "cropText": "Question 14  \nCompare Alexander’s treatment of the Persians with Caesar’s treatment of the Gauls. Support \nyour answer with analysis of examples from your studied texts.   \n        \n",
+      "reviewPath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-extended-20261202/q14-question.png",
+      "imageSha256": "e3eaf08229c0fd885a71194673c20a086de3b5a74de5c5eda683dc96caca489a",
+      "visuallyChecked": true,
+      "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission."
+    },
+    {
+      "key": "q15-question",
+      "role": "paper",
+      "sourcePath": "paper-trail-corpus/exampapers/2026/LC008ALP000EV.pdf",
+      "sourceSha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+      "pdfPage": 24,
+      "region": [
+        0.09,
+        0.382,
+        0.91,
+        0.472
+      ],
+      "cropText": "Question 15   \nAnswer (a) and (b).  \n(a) \nDescribe the layout and design of the Parthenon or the Pantheon using architectural terms.    \n \n(b)  Explain the significance that the temple described in part (a) had for its society.  \n",
+      "reviewPath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-extended-20261202/q15-question.png",
+      "imageSha256": "8243442759a88bcc9e88f2a8b4b8579f282093c8f2bf4ddaf71371c2c501f605",
+      "visuallyChecked": true,
+      "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission."
+    },
+    {
+      "key": "q16-question",
+      "role": "paper",
+      "sourcePath": "paper-trail-corpus/exampapers/2026/LC008ALP000EV.pdf",
+      "sourceSha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+      "pdfPage": 24,
+      "region": [
+        0.09,
+        0.511,
+        0.91,
+        0.632
+      ],
+      "cropText": "The people that once bestowed commands, consulships, legions and all else, now meddle no \nmore and long eagerly for just two things – bread and circuses.   \n \nJuvenal, Satire 10 \nQuestion 16  \n \n \n \nDiscuss the political and social importance of spectacle to Roman society, based on your study of  \nthe Colosseum and the Circus Maximus. \n",
+      "reviewPath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-extended-20261202/q16-question.png",
+      "imageSha256": "3d027aee64c1f3c5d445f0117d8d6dfd68b8989579bbf5f706402ce15b4e112a",
+      "visuallyChecked": true,
+      "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission."
+    },
+    {
+      "key": "q11a-scheme",
+      "role": "scheme",
+      "sourcePath": "paper-trail-corpus/markingschemes/2026/LC008ALP000EV.pdf",
+      "sourceSha256": "10c44004ee415e7918ee760f5ab3d9032238ceef7b89aedc13232a25c9e2e9cc",
+      "pdfPage": 11,
+      "region": [
+        0.085,
+        0.137,
+        0.925,
+        0.772
+      ],
+      "cropText": "Question 11a \n(40 marks) \n11(a) A discussion of the statement, supported by specific, accurate, and relevant examples of \ncharacters in the Odyssey.  \nMarks \n11a Descriptors \n36-40 \nExcellent / \nComprehensive \nDemonstrates a thorough and very detailed knowledge of the material. \nSelects excellent examples or evidence to support ideas /opinions. \nAddresses the question asked in a sustained and coherent manner. \nAll ideas and/or points are purposeful and relevant. \no Engages with full statement ‘suffering because of their own recklessness’  \n31-35 \nVery Good / \nFull \nDemonstrates very good knowledge of the material \nSelects very good examples or evidence \nAddresses the question asked, but not always in a coherent manner. \nMost ideas/ points are purposeful and relevant. \no Engages with statement \n21-30 \nGood / \nPartial \nDemonstrates a good knowledge of the material, but some is not relevant. \nSelects good sources or evidence, but often not supportive of opinions /ideas. \nSome aspects of the question are not addressed in a coherent manner. \nSome ideas/ points are purposeful and relevant. \no Engages with statement \n11-20 \nBasic \nDemonstrates some knowledge or understanding of the material. \nSelects few or no examples or evidence to support points/ opinions. \nMost or all aspects of the question are not addressed, and there is no structure. \nMany ideas/ points lack purpose and relevance. \n1-10 \nVery Basic \nLack of understanding of the material and irrelevant / no details. \nNo examples or evidence to support points. \nMost or all ideas/ points lack purpose and relevance. \n",
+      "reviewPath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-extended-20261202/q11a-scheme.png",
+      "imageSha256": "5ea6ae6bbc796e23dbf2a23e26723b94f130a449781b8718ad4057edac8ef037",
+      "visuallyChecked": true,
+      "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission."
+    },
+    {
+      "key": "essay-lead",
+      "role": "scheme",
+      "sourcePath": "paper-trail-corpus/markingschemes/2026/LC008ALP000EV.pdf",
+      "sourceSha256": "10c44004ee415e7918ee760f5ab3d9032238ceef7b89aedc13232a25c9e2e9cc",
+      "pdfPage": 12,
+      "region": [
+        0.085,
+        0.08,
+        0.92,
+        0.19
+      ],
+      "cropText": "Question 11 (b) – Question 16: 80 mark essay style questions \nFor each of these essay style questions a common marking scheme is employed and it is divided \ninto two components: \n• Development of material required to fully answer the question (60 marks) \n• Overall quality of the answer (20 marks) \n",
+      "reviewPath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-extended-20261202/essay-lead.png",
+      "imageSha256": "45ddf2d54d92b6a865b307d9f5aec4a2e05f5b7d13221c63d72161f063a49227",
+      "visuallyChecked": true,
+      "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission."
+    },
+    {
+      "key": "essay-parts-rule",
+      "role": "scheme",
+      "sourcePath": "paper-trail-corpus/markingschemes/2026/LC008ALP000EV.pdf",
+      "sourceSha256": "10c44004ee415e7918ee760f5ab3d9032238ceef7b89aedc13232a25c9e2e9cc",
+      "pdfPage": 12,
+      "region": [
+        0.085,
+        0.21,
+        0.92,
+        0.336
+      ],
+      "cropText": "NB: Subdivided questions, such as Question 15 in this examination paper: \no Answer must address the full question (parts a and b), for more than three units of \ndevelopment to be included in the marks for Development of Material \no Answer must address the full question (parts a and b), for its Overall Quality to be \nconsidered above the Low Quality range \no Material included in each part can be awarded to either part, where relevant, but in such a \nway that it is not counted twice. \n",
+      "reviewPath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-extended-20261202/essay-parts-rule.png",
+      "imageSha256": "3c033373443126203c03e3f60f89227e0edc13423a240ab1cb198be11e66446d",
+      "visuallyChecked": true,
+      "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission."
+    },
+    {
+      "key": "essay-allocation",
+      "role": "scheme",
+      "sourcePath": "paper-trail-corpus/markingschemes/2026/LC008ALP000EV.pdf",
+      "sourceSha256": "10c44004ee415e7918ee760f5ab3d9032238ceef7b89aedc13232a25c9e2e9cc",
+      "pdfPage": 12,
+      "region": [
+        0.075,
+        0.345,
+        0.925,
+        0.905
+      ],
+      "cropText": "Development of Material (60 marks) \n• 15 marks per unit of development \n• Features of a unit of development: candidate makes relevant point, includes relevant evidence \nto support the point (knowledge/understanding) and develops the point \n(analysis/elaboration/discussion). \n• Each unit of development is marked based on its level of development: \no 14-15 for a highly-developed point \no 12-13 for a well-developed point \no 10-11 marks for a developed point \no 3-9 marks for a basic point \n• Look for 4 units of development (P1, P2, P3, P4) \nOverall Quality (20 marks) \n• Overall engagement with question and overall understanding of associated material \n16-20: High Quality \n• analysis / evaluation is coherent, well-structured, and supported by relevant, accurate \nand varied points. \n11-15: Good Quality  \n• analysis focuses on the question; points are structured and supported by relevant and \naccurate evidence. \n1-10: Low Quality \n• \nlimited engagement with the question; attempt to make points, but there is a lack of \nevidence/examples to support points made; relies mostly on narrative.\n",
+      "reviewPath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-extended-20261202/essay-allocation.png",
+      "imageSha256": "a038f76b153cf871e9614f16af77e09bf95cf34003e8c8633e4f2eab3764f91a",
+      "visuallyChecked": true,
+      "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission."
+    },
+    {
+      "key": "essay-example",
+      "role": "scheme",
+      "sourcePath": "paper-trail-corpus/markingschemes/2026/LC008ALP000EV.pdf",
+      "sourceSha256": "10c44004ee415e7918ee760f5ab3d9032238ceef7b89aedc13232a25c9e2e9cc",
+      "pdfPage": 13,
+      "region": [
+        0.09,
+        0.1,
+        0.89,
+        0.522
+      ],
+      "cropText": "Example of essay structure with four Units of Development \nPoint/ \nParagraph \nPoint/ \nParagraph \nPoint/ \nParagraph \nPoint/ \nParagraph \n1 \n2 \n3 \n4 \nMakes point, includes evidence and makes development. \nExpands on previous point by including new evidence and new/ further \ndevelopment. \nOR \nMakes new point, includes evidence and makes development. \nExpands on previous point by including new evidence and new/ further \ndevelopment. \nOR \nMakes new point, includes evidence and makes development. \nExpands on previous point by including new evidence and new/ further \ndevelopment. \nOR \nMakes new point, includes evidence and makes development. \n",
+      "reviewPath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-extended-20261202/essay-example.png",
+      "imageSha256": "9537f2f10811fb4691f4eab480d6a30981a7173a8c9ab9f5ed404b0d6c78e91b",
+      "visuallyChecked": true,
+      "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission."
+    },
+    {
+      "key": "essay-overall",
+      "role": "scheme",
+      "sourcePath": "paper-trail-corpus/markingschemes/2026/LC008ALP000EV.pdf",
+      "sourceSha256": "10c44004ee415e7918ee760f5ab3d9032238ceef7b89aedc13232a25c9e2e9cc",
+      "pdfPage": 14,
+      "region": [
+        0.06,
+        0.105,
+        0.935,
+        0.827
+      ],
+      "cropText": "Marks \nGrade \nGrade descriptors for overall marks awarded to Questions 11b-16 \n72-80 \nH1 \nDemonstrates a thorough and detailed knowledge of the material. \nSelects excellent evidence to support their points and discussion. \nAddresses the question asked in a sustained and coherent manner. \nAll ideas/ points are purposeful and relevant, and all demonstrate highly creative/ \ncritical thinking. \n• At least two highly-developed points \n64-71 \nH2 \nDemonstrates very good knowledge of the material. \nSelects very good evidence to support their points and discussion. \nAddresses the question, but not always in a sustained and coherent manner. \nMost ideas/ points are purposeful and relevant, and most demonstrate creative/ critical \nthinking. \n• Mostly well-developed points \n \n56-63 \nH3 \nDemonstrates a good knowledge of the material, but some is not relevant. \nSelects good evidence, but not all is supportive of their points and discussion. \nSome aspects of the question are not addressed in a sustained and coherent manner. \nMost ideas/ points are purposeful and relevant, and many demonstrate creative/ critical \nthinking. \n• Some well-developed points \n \n48-55 \nH4 \nDemonstrates a good knowledge of the material. \nSelects evidence to support points, but discussion is limited. \nSome aspects of the question are not addressed in a coherent manner. \nSome ideas/ points are purposeful and relevant, and some creative/critical thinking is shown. \n40-47 \nH5 \nDemonstrates some knowledge of the material, but many details are irrelevant. \nSelects weak or irrelevant evidence that does not adequately support points and discussion. \nMany aspects of the question are not addressed in a coherent manner. \nFew ideas/ points are purposeful and relevant, and at most a basic level of creative/critical \nthinking is shown. \n1-39 \nH6-8 \nDemonstrates limited knowledge or understanding of the material. \nSelects few/no evidence to support of their points and discussion. \nMost or all aspects of the question are not addressed, and there is no coherent structure. \nMost or all ideas / points lack purpose and relevance, and at most a very basic level of \ncreative/critical thinking is shown. \n",
+      "reviewPath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-extended-20261202/essay-overall.png",
+      "imageSha256": "2f6b33d0ffebbe377a6f4041294962e479b7801514fa7a9d879bee1108d2bf3c",
+      "visuallyChecked": true,
+      "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission."
+    }
+  ],
+  "selectionAnalysis": {
+    "Q11(b)": "One choose-one-of-three task: same 80-mark grid and World of Heroes heading; and/or is not combination expansion. No Q11(a) quotation/ask needed.",
+    "Q12–Q16": "Five different subjects/topics (Philosophy, Greek Drama, Power and Identity, Temples, Roman Spectacle) meet the per-option different-topic exception. Each must keep only its own printed task.",
+    "Q12": "At least two poems is an open choice, not cards per poem; full instruction remains.",
+    "Q13": "Medea or Philoctetes stays one same-topic task, not two cards.",
+    "Q15": "One 80-mark task containing both (a) and (b). No independently priced subpart; exact reduced limits if full task not addressed. Parthenon or Pantheon is one choice.",
+    "Q16": "Complete Juvenal quotation and attribution remain with own question."
+  },
+  "requiredAssessment": {
+    "developmentMaximum": 60,
+    "units": 4,
+    "unitMaximum": 15,
+    "printedPositiveUnitAwards": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "zeroRule": "0 marks given if an answer is not attempted or not valid according to marking scheme.",
+    "qualityMaximum": 20,
+    "printedPositiveQualityAwards": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "q15IfBothPartsNotAddressed": {
+      "maximumDevelopmentUnits": 3,
+      "maximumDevelopment": 45,
+      "maximumQuality": 10,
+      "noDoubleCredit": true
+    },
+    "overallH1Descriptor": "At least two highly-developed points",
+    "overallH1Range": [
+      72,
+      80
+    ],
+    "exampleStructureIsIllustrative": true
+  },
+  "acceptanceCases": [
+    "Each unit permits explicit zero or 3–15; no 1/2 or fraction invented. Untouched is not selected zero.",
+    "P1–P4 retain complete definitions/bands. Examples allow expansion of an earlier point using new evidence, not four compulsory unrelated facts.",
+    "Q15 requires both parts for a fourth credited development unit and quality above 10; evidence must not be credited twice.",
+    "Overall descriptor table remains complete, including H1 at least two highly-developed points. Naive 13+13+13+13+20 gives 72 without satisfying that descriptor.",
+    "No transfer of History-specific grade rules or 12-mark paragraph ladder. The supplied Classical scheme alone controls assessment.",
+    "No confidence-only conversion or single manual 80-mark grid that hides the explicit 60+20 structure.",
+    "Own question crops inspected. Q15-only conditional source block stays with Q15, not neighbouring tasks.",
+    "Shared app changes belong to audit/coordinator; this lane will author exact source data and test the agreed contract."
+  ]
+}

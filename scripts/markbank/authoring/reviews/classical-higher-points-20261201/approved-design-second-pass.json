@@ -1,0 +1,97 @@
+{
+  "reviewedAt": "2026-12-02T00:06:54.020940+00:00",
+  "run": 46773935085,
+  "qaHead": "76375643e7ab113fb5fe8dfe6c8d5aefe26f2ebf",
+  "releaseHead": "3044ca28b94d7ed244f43c130b29eddec2f39216",
+  "automatedCases": 24,
+  "errors": [],
+  "writes": [],
+  "overall": "Not final acceptance: scrolling/panning and shared paragraph follow-up remain.",
+  "findings": [
+    "Q3(b) required Image C is inline and blank matching table follows its exact instruction in every mode.",
+    "All six selected-answer four-mode sheets show exact scheme names, marks and strong ink selection, with no coloured rail. Automated scores and unselect passed.",
+    "Both Q2 tasks retain the complete labelled front/back Image B and its bounded original source. Initial viewport hides the task below the tall inline figure; actual scrolled-task and reader-bottom capture follows.",
+    "Both Q4 tasks retain the full original Odyssey passage and their own separate clause. Reader excludes unrelated Q4(b), labels and answer boxes. Typed introduction/paragraph breaks still collapse: shared S5/S16 dependency.",
+    "Q3(b) phone default grid text is small; 225% enlargement is readable but horizontally cropped as expected. Actual left/right pan capture follows before acceptance.",
+    "No neighbouring task is visible in the bounded B/C/passage readers; full-source crop hashes remain checked."
+  ],
+  "inspectedSheets": [
+    {
+      "path": "sheets/q2a-feature-full-question.jpg",
+      "sha256": "aec8cd53dcada3709f2683e9753a01e2d340aee3961a95d11db2b93a472b62a4"
+    },
+    {
+      "path": "sheets/q2a-feature-reader.jpg",
+      "sha256": "5a76c26da2b27cd813453de68c0b67523e7153f5a701d85a92acb724c3648a41"
+    },
+    {
+      "path": "sheets/q2a-feature-selected-answer.jpg",
+      "sha256": "b0fa0de41b080cbe3eab2c3fd32c102fef88d98d96e7e109886bbeb5c311c755"
+    },
+    {
+      "path": "sheets/q2a-temple-full-question.jpg",
+      "sha256": "3f6ba8ea3fb863550fff9914ac22602ff23ca4ed19ce4a9c1a606cb15c7e062c"
+    },
+    {
+      "path": "sheets/q2a-temple-reader.jpg",
+      "sha256": "5a76c26da2b27cd813453de68c0b67523e7153f5a701d85a92acb724c3648a41"
+    },
+    {
+      "path": "sheets/q2a-temple-selected-answer.jpg",
+      "sha256": "7a1c42e6efb8824b731301d90d621d8f8dc26e8342e118dd83045fef377c9c7e"
+    },
+    {
+      "path": "sheets/q3a-full-question.jpg",
+      "sha256": "b9ee74c12196d3a4698222c845c23e3fec782b0ccdb5f50a3d5a5694f5679ac3"
+    },
+    {
+      "path": "sheets/q3a-reader.jpg",
+      "sha256": "4267f053d7de0e3c3a7b9b1a0d062742623c7cd45afa018bddc01c352368e67e"
+    },
+    {
+      "path": "sheets/q3a-selected-answer.jpg",
+      "sha256": "7eacb0278de6d079638990f2dfe16d81dc9cc743d8e571e947a448f597fefdbe"
+    },
+    {
+      "path": "sheets/q3b-full-question.jpg",
+      "sha256": "d59981f1d1e3fa8c9d5d4e0cae71084d7dca0658a57c208c306c0df3ab6e8678"
+    },
+    {
+      "path": "sheets/q3b-reader.jpg",
+      "sha256": "803e297dc53af2674de9f9da3380290b88509f6a41ce37453c489a05bf6b04a0"
+    },
+    {
+      "path": "sheets/q3b-selected-answer.jpg",
+      "sha256": "ae4a5e2fea3bfcf6b177f9d802408e6565e8a74df98c3057171cb15cc7757831"
+    },
+    {
+      "path": "sheets/q4a-addressee-full-question.jpg",
+      "sha256": "c61194d123467546c5f5824da703f8e7f740e6000354a9d0838b71fffed70fa5"
+    },
+    {
+      "path": "sheets/q4a-addressee-reader.jpg",
+      "sha256": "ac97a82ab54c20393921622d40b0a6ac3dcf7048578c774d7c465a94c0f5e5ad"
+    },
+    {
+      "path": "sheets/q4a-addressee-selected-answer.jpg",
+      "sha256": "829269c29d636f35d53f75408ed1fa86f267650a862a5f2ab89583c4a5ee6e12"
+    },
+    {
+      "path": "sheets/q4a-speaker-full-question.jpg",
+      "sha256": "1ef1c44ca605e169b912fde91c9af2b95447c8d1abb618815aeaf36c1ecf9a60"
+    },
+    {
+      "path": "sheets/q4a-speaker-reader.jpg",
+      "sha256": "ac97a82ab54c20393921622d40b0a6ac3dcf7048578c774d7c465a94c0f5e5ad"
+    },
+    {
+      "path": "sheets/q4a-speaker-selected-answer.jpg",
+      "sha256": "c404cab9d1f824bec06dae97f6f3bdcd95ffdb1cd36c1a09c4c1ec314d498b05"
+    }
+  ],
+  "inspectedIndividual": [
+    "higher/clas-2026-hl-q3b-390-light-figure-2-enlarged.png",
+    "higher/clas-2026-hl-q3b-390-light-figure-2-zoomed.png",
+    "higher/clas-2026-hl-q3b-1280-dark-figure-2-enlarged.png"
+  ]
+}

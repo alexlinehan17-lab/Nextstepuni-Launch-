@@ -1,0 +1,30 @@
+
+ RUN  v4.1.11 /Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130
+
+ ❯ test/classical2024OrdinaryGuidance.test.ts (20 tests | 1 failed | 19 skipped) 4ms
+     × does not present the examiner annotation legend as a current score or task guidance 3ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/classical2024OrdinaryGuidance.test.ts > Classical 2024 Ordinary published task boundaries and awards > does not present the examiner annotation legend as a current score or task guidance
+AssertionError: expected '[{"id":"response","kind":"criterion",…' not to contain 'Zero marks awarded.'
+
+Expected: "Zero marks awarded."
+Received: "[{"id":"response","kind":"criterion","verbatim":"The scheme prints no answer for this part.","marks":10,"contextNote":"The scheme reads: “10 marks, 2 marks each”\n\nZero marks awarded.","permittedMarks":[0,2,4,6,8,10],"parts":[{"id":"a-greek","verbatim":"Image A — Greek Name","marks":2,"permittedMarks":[0,2]},{"id":"a-symbol","verbatim":"Image A — Symbol","marks":2,"permittedMarks":[0,2]},{"id":"b-greek","verbatim":"Image B — Greek Name","marks":2,"permittedMarks":[0,2]},{"id":"b-roman","verbatim":"Image B — Roman Name","marks":2,"permittedMarks":[0,2]},{"id":"b-symbol","verbatim":"Image B — Symbol","marks":2,"permittedMarks":[0,2]}],"unprinted":true}]"
+
+ ❯ test/classical2024OrdinaryGuidance.test.ts:20:45
+     18|     for (const key of keys) {
+     19|       const card = find(key);
+     20|       expect(JSON.stringify(card.rows)).not.toContain('Zero marks awar…
+       |                                             ^
+     21|       expect(marksClaimed(card, {})).toBe(0);
+     22|       expect(marksClaimed(card, selectAllClaims(card))).toBe(card.tota…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 19 skipped (20)
+   Start at  08:18:56
+   Duration  1.80s (transform 619ms, setup 52ms, import 1.33s, tests 4ms, environment 350ms)
+

@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-12-02T05:39:47.677373+00:00",
+  "status": "PASS",
+  "pr": 478,
+  "head": "1a2c9d63591a3d257101d036a7f6c3f539407e8b",
+  "inputs": {
+    "higher": "04ea8db26ae04ba5445d38ec8f3ffe5674519fef",
+    "ordinary": "525fc3cae75b93449df32ae7b3ed0c616413ab0d",
+    "main": "0e4728d5a46533155e6d057afbcad2a8424d901e"
+  },
+  "authoredCards": 599,
+  "originalFullObjectsUnchanged": 516,
+  "reviewedAdditions": 83,
+  "levels": [
+    {
+      "level": "higher",
+      "reviewedHead": "04ea8db26ae04ba5445d38ec8f3ffe5674519fef",
+      "runtimeBytesExact": true,
+      "cards": 272,
+      "sha256": "d243d806b72fd6fccd089b65ee683dab13f6b8abff1840f7e9ee97773994e4b5"
+    },
+    {
+      "level": "ordinary",
+      "reviewedHead": "525fc3cae75b93449df32ae7b3ed0c616413ab0d",
+      "runtimeBytesExact": true,
+      "cards": 327,
+      "sha256": "ba57f45f1a0046122a44e92def83293cdd6c4ebcdedfa11ab526fc4debd5120e"
+    }
+  ],
+  "allAtlasJoinsExact": 599,
+  "unplaced": 0,
+  "reviewedFigureAssets": {
+    "public/exam-figures/classical-studies/classical-studies-2026-hl-paper-x-p03-image-c.png": "888eee1d7db305b5d510416fbf5afa02ff145f8256034c3d3a6811cb514130e9",
+    "public/exam-figures/classical-studies/classical-studies-2026-hl-q3b-matching-table.png": "2d48eff6d8b7395477db53b8dc372615c0b8a7ae4829216ff21d68e3453e714b",
+    "public/exam-figures/classical-studies/classical-studies-2026-hl-paper-x-p02-image-b.png": "9741e1a41b17f63aeed8d9cf45ddcc46b7fce7c20ebc7e83a8f4b91bc8d58da6",
+    "public/exam-figures/classical-studies/classical-studies-2026-hl-paper-x-p01-image-a.png": "8f0707751d97da3b54aa2badc885b6a2bae578a0780ef3e234126b556c9cab37",
+    "public/exam-figures/classical-studies/classical-studies-2026-hl-paper-x-p04-images-de.png": "cb8376f48d7bb68b2199dc706291297fc18ab45bc37c5967ba1155b2eee06d0e",
+    "public/exam-figures/classical-studies/classical-studies-2026-hl-paper-x-p05-image-f.png": "4b7131131d81ceaccd1be338b7dbb4e3d1662d645794d8758958279b4e76e1bc",
+    "public/exam-figures/classical-studies/2025/higher/guidance-image-b.png": "6a7d44753c4eb1e212a3f5b4f031d58d40b66e3fdd71c8a21d52940461b9df75",
+    "public/exam-figures/classical-studies/2025/higher/guidance-images-c-d.png": "8d2e0afe5432ff577e86c6eebccea5cc9e461ada893f2071b0e805d8b7c58428",
+    "public/exam-figures/classical-studies/2025/higher/guidance-image-g.png": "22073eac5c95cdd73ae468e9acf3704c271681a922109f0f70ecc1112645a388",
+    "public/exam-figures/classical-studies/classical-studies-2026-ol-q4b-true-false.png": "c2de34ed23b399b0fec518399dfcbee3d369683130282194bdfc178851f56b51",
+    "public/exam-figures/classical-studies/classical-studies-2026-ol-q3a-goddess-grid.png": "0653440eb333dadba792ef315754976fd14db275ec7441a51f84669c22682bd0",
+    "public/exam-figures/classical-studies/2025/ordinary/guidance-image-a.png": "a2d1628701db7b85ad514449f61a339e93f0f87f6d4104fc656acf62dbaa19d9",
+    "public/exam-figures/classical-studies/2025/ordinary/guidance-images-b-c.png": "b006254c19e1901fe1abf2654521ef3d521f4a6341e8c9bdd8b5b2b48b1ae17d"
+  },
+  "scope": "Independent committed-blob equality to the exact source-reviewed inputs. No owner worktree changed. Source acceptance does not certify remaining numeric-copy, browser, CI, merge or live gates."
+}
